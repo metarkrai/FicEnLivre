@@ -310,7 +310,8 @@ BASCULE = ("var r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='
 def page(titre, corps, racine, attrs="", scripts=()):
     noms = ["catalogue.js", "menu.js", *scripts]
     js = "".join(f'<script src="{racine}assets/{n}"></script>' for n in noms)
-    marque = f'<a class="marque" href="{racine}index.html"><i></i><span><b>FicEnLivre</b><small>La bibliothèque des fics</small></span></a>'
+    marque = (f'<a class="marque" href="{racine}index.html"><img class="logo" src="{racine}assets/logo.webp" alt="FicEnLivre">'
+              f'<img class="tetiere" src="{racine}assets/icone.png" alt=""><b>FicEnLivre</b></a>')
     rail = (f'<aside id="rail">{marque}<button type="button" id="bmenu">☰ Menu</button><nav id="nav"></nav>'
             f'<div class="pied-rail"><button type="button" onclick="{html.escape(BASCULE)}">◐ Thème clair / sombre</button></div></aside>')
     tete = (f'<header id="top"><b>{html.escape(titre)}</b><form action="{racine}index.html">'
@@ -318,6 +319,7 @@ def page(titre, corps, racine, attrs="", scripts=()):
     return ('<!doctype html><html lang="fr"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
             '<meta name="robots" content="noindex">' + THEME +
+            f'<link rel="icon" href="{racine}assets/icone.png"><link rel="apple-touch-icon" href="{racine}assets/icone.png">'
             f'<title>{html.escape(titre)}</title><link rel="stylesheet" href="{racine}assets/style.css">'
             f'<link rel="stylesheet" href="{racine}assets/perso.css">'
             f'</head><body data-racine="{racine}" {attrs}>{rail}<div id="droite">{tete}<div id="page">{corps}</div></div>{js}</body></html>')
@@ -342,9 +344,8 @@ img{max-width:100%;height:auto;vertical-align:middle}
 h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;text-wrap:balance}
 :focus-visible{outline:3px solid var(--sea);outline-offset:2px}
 #rail{position:fixed;top:0;bottom:0;left:0;width:248px;display:flex;flex-direction:column;gap:14px;padding:18px 12px;overflow-y:auto;background:var(--surface);border-right:1px solid var(--line);z-index:30}
-.marque{display:flex;align-items:center;gap:10px;padding:0 6px 14px;border-bottom:2px dashed var(--line);text-decoration:none;color:var(--ink)}
-.marque i{flex:0 0 34px;height:38px;border-radius:8px;background:linear-gradient(90deg,var(--marker) 0 28%,var(--sea) 28%);border:3px solid var(--ink)}
-.marque b{display:block;font:700 21px/1.1 var(--display)}.marque small{color:var(--muted);font-size:12px}
+.marque{display:flex;justify-content:center;align-items:center;gap:8px;padding:0 6px 12px;border-bottom:2px dashed var(--line);text-decoration:none;color:var(--ink)}
+.marque .logo{width:180px}.marque .tetiere,.marque b,.accueil-logo{display:none}.marque b{font:700 21px var(--display)}
 #nav{display:flex;flex-direction:column;gap:2px}
 #nav a{display:flex;gap:10px;padding:8px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:700;font-size:15px}
 #nav a span{flex:0 0 20px;text-align:center;color:var(--muted)}#nav a em{margin-left:auto;font-style:normal;font-weight:400;color:var(--muted)}
@@ -410,7 +411,7 @@ nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margi
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}
 @media(max-width:820px){#rail{position:static;width:auto;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;border-right:0;border-bottom:1px solid var(--line)}
-.marque{border:0;padding:0}.marque small{display:none}#rail #bmenu{display:inline-flex}#nav,.pied-rail{display:none;flex:1 1 100%}body.menu #nav,body.menu .pied-rail{display:flex}body.menu .pied-rail{display:block}
+.marque{border:0;padding:0}.marque .logo{display:none}.marque .tetiere{display:block;width:44px;height:44px}.marque b{display:block}.accueil-logo{display:block;width:min(230px,64%);margin:0 auto 16px}#rail #bmenu{display:inline-flex}#nav,.pied-rail{display:none;flex:1 1 100%}body.menu #nav,body.menu .pied-rail{display:flex}body.menu .pied-rail{display:block}
 #droite{margin-left:0}#top{position:static}#top b{display:none}#top form{flex:1}}
 @media(min-width:700px){.outils .ou{order:0;flex:1 1 12rem}.fiche .couv{margin:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
@@ -647,6 +648,21 @@ def nettoyer_images():
         if f.parent.name + "/" + f.name not in utilisees:
             f.unlink()
 
+def logo():
+    """fiches/logo.png (fond transparent) -> logo du site et icône d'onglet."""
+    source = FICHES / "logo.png"
+    if not source.exists():
+        return
+    with Image.open(source) as im:
+        im = im.convert("RGBA")
+        petit = im.copy()
+        petit.thumbnail((460, 460))
+        petit.save(SITE / "assets/logo.webp", "WEBP", quality=90)
+        l, h = im.size      # icône : le visage, en carré
+        c = round(l * .72)
+        x = round(l * .61 - c / 2)
+        im.crop((x, 0, x + c, c)).resize((192, 192), Image.LANCZOS).save(SITE / "assets/icone.png", optimize=True)
+
 def polices_site():
     """Polices de l'habillage (fiches/polices-site/, nom : Famille--poids-style--jeu.woff2)."""
     css = ""
@@ -698,7 +714,7 @@ def main():
         nettoyer_images()
     livres = [json.loads(m.read_text(encoding="utf-8")) for m in SITE.glob("fictions/*/meta.json")]
     (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";", encoding="utf-8")
-    corps = ('<div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
+    corps = ('<img class="accueil-logo" src="assets/logo.webp" alt="FicEnLivre"><div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
              'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
              '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Rechercher un mot ou une phrase dans les fictions">'
              '<button class="btn">Rechercher</button></form><div id="trouves"></div></section>'
@@ -708,6 +724,7 @@ def main():
              '<select id="tri"><option value="titre">Tri par titre</option><option value="auteur">Tri par auteur</option></select></div>'
              '<div id="liste"></div>')
     (SITE / "index.html").write_text(page("Bibliothèque", corps, "", scripts=["accueil.js"]), encoding="utf-8")
+    logo()
     versionner()
     poids = sum(f.stat().st_size for f in SITE.rglob("*") if f.is_file())
     print(f"Poids du site : {poids/1048576:.1f} Mo (limite GitHub Pages : 1 Go)")

@@ -8,9 +8,8 @@ img{max-width:100%;height:auto;vertical-align:middle}
 h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;text-wrap:balance}
 :focus-visible{outline:3px solid var(--sea);outline-offset:2px}
 #rail{position:fixed;top:0;bottom:0;left:0;width:248px;display:flex;flex-direction:column;gap:14px;padding:18px 12px;overflow-y:auto;background:var(--surface);border-right:1px solid var(--line);z-index:30}
-.marque{display:flex;align-items:center;gap:10px;padding:0 6px 14px;border-bottom:2px dashed var(--line);text-decoration:none;color:var(--ink)}
-.marque i{flex:0 0 34px;height:38px;border-radius:8px;background:linear-gradient(90deg,var(--marker) 0 28%,var(--sea) 28%);border:3px solid var(--ink)}
-.marque b{display:block;font:700 21px/1.1 var(--display)}.marque small{color:var(--muted);font-size:12px}
+.marque{display:flex;justify-content:center;align-items:center;gap:8px;padding:0 6px 12px;border-bottom:2px dashed var(--line);text-decoration:none;color:var(--ink)}
+.marque .logo{width:180px}.marque .tetiere,.marque b,.accueil-logo{display:none}.marque b{font:700 21px var(--display)}
 #nav{display:flex;flex-direction:column;gap:2px}
 #nav a{display:flex;gap:10px;padding:8px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:700;font-size:15px}
 #nav a span{flex:0 0 20px;text-align:center;color:var(--muted)}#nav a em{margin-left:auto;font-style:normal;font-weight:400;color:var(--muted)}
@@ -76,7 +75,7 @@ nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margi
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}
 @media(max-width:820px){#rail{position:static;width:auto;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;border-right:0;border-bottom:1px solid var(--line)}
-.marque{border:0;padding:0}.marque small{display:none}#rail #bmenu{display:inline-flex}#nav,.pied-rail{display:none;flex:1 1 100%}body.menu #nav,body.menu .pied-rail{display:flex}body.menu .pied-rail{display:block}
+.marque{border:0;padding:0}.marque .logo{display:none}.marque .tetiere{display:block;width:44px;height:44px}.marque b{display:block}.accueil-logo{display:block;width:min(230px,64%);margin:0 auto 16px}#rail #bmenu{display:inline-flex}#nav,.pied-rail{display:none;flex:1 1 100%}body.menu #nav,body.menu .pied-rail{display:flex}body.menu .pied-rail{display:block}
 #droite{margin-left:0}#top{position:static}#top b{display:none}#top form{flex:1}}
 @media(min-width:700px){.outils .ou{order:0;flex:1 1 12rem}.fiche .couv{margin:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
