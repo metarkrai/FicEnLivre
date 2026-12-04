@@ -1,0 +1,17 @@
+body{max-width:46rem;margin:auto;padding:1rem;font:1.05rem/1.6 Arial,Helvetica,sans-serif;overflow-wrap:break-word}
+img{max-width:100%;height:auto;vertical-align:middle}p{margin:.4em 0}
+.g{font-weight:bold}.i{font-style:italic}.s{text-decoration:underline}.b{text-decoration:line-through}
+.centre{text-align:center}.cit{background:#8883;border-left:2px solid;padding:0 .8em;margin:0 0 .2em 1em}
+.arc{opacity:.7;margin:0;font-size:.9em}ul{padding-left:1.2em}
+nav{display:flex;justify-content:space-between;gap:1rem;margin:1.5rem 0}
+progress{width:100%}li{margin:.4em 0}li.lu a{opacity:.55}
+.filtres{display:flex;flex-wrap:wrap;gap:.5rem}input,select{font:inherit;padding:.3rem}
+#liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(9rem,1fr));gap:1rem;margin-top:1rem}
+#liste a{text-decoration:none;color:inherit}#liste img,.couv{width:100%;aspect-ratio:2/3;object-fit:cover}
+.couv{max-width:14rem;display:block}.tag{display:inline-block;background:#8883;border-radius:1em;padding:0 .7em;margin:.15em;font-size:.85em}
+.saut{height:4rem}.musique{display:inline-block;max-width:100%}.musique button{font:inherit;padding:.3em .8em}
+.musique iframe{display:block;width:20rem;max-width:100%;height:200px;border:0;margin:.5em 0}
+.outils{position:sticky;top:0;display:flex;gap:.5rem;justify-content:flex-end;padding:.4rem 0;background:Canvas;z-index:1}
+.outils button{font:14px sans-serif;padding:.4em .8em}
+[hidden]{display:none!important}
+:root{color-scheme:light dark}
