@@ -140,6 +140,37 @@ def sans_fond(dest):
     im.save(sortie, "WEBP", quality=QUALITE)
     return sortie.name
 
+def bandes_noires(im):
+    """(gauche, haut, droite, bas) sans les bandes noires ajoutées à un sticker 4/3, sinon None.
+    Prudent : deux bandes opposées, de même épaisseur, au bord droit et net."""
+    l, h = im.size
+    if max(l, h) > STICKER_PX or abs(l / h - 4 / 3) > .03:
+        return None
+    sombre = im.convert("RGB")
+    r, v, b = sombre.split()
+    noir = ImageChops.lighter(ImageChops.lighter(r, v), b).point(lambda x: 255 if x <= 28 else 0)
+    for vertical in (True, False):      # bandes à gauche/droite, puis en haut/en bas
+        long_, travers = (l, h) if vertical else (h, l)
+        def part(i):
+            zone = (i, 0, i + 1, h) if vertical else (0, i, l, i + 1)
+            return noir.crop(zone).histogram()[255] / travers
+        def epaisseur(rangs):
+            n = 0
+            for i in rangs:
+                if part(i) < .99: break
+                n += 1
+            return n
+        a, z = epaisseur(range(long_)), epaisseur(range(long_ - 1, -1, -1))
+        if min(a, z) < 3 or abs(a - z) > 2 or a + z > long_ * .7:
+            continue
+        # juste après la bande, l'image doit commencer franchement (pas un simple fond sombre)
+        if any(min(part(i + k * sens) for k in range(3)) > .75 for i, sens in ((a, 1), (long_ - 1 - z, -1))):
+            continue
+        a, z = a + 1, z + 1             # liseré dû à la compression
+        return (a, 0, l - z, h) if vertical else (0, a, l, h - z)
+
+ROGNAGES = {}   # empreinte -> (zone à garder ou None, part de la largeur conservée)
+
 def image(z, cadre, base):
     img = cadre.find(".//" + q("draw", "image"))
     if img is None:
@@ -147,13 +178,20 @@ def image(z, cadre, base):
     chemin = posixpath.normpath(img.get(HREF, ""))
     try:
         data = z.read(chemin)
-        nom = hashlib.sha1(data).hexdigest()[:16] + ".webp"
-        nom = nom[:2] + "/" + nom
+        cle = hashlib.sha1(data).hexdigest()[:16]
+        if cle not in ROGNAGES:
+            with Image.open(io.BytesIO(data)) as im:
+                zone = bandes_noires(im)
+                ROGNAGES[cle] = zone, (zone[2] - zone[0]) / im.width if zone else 1
+        zone, garde = ROGNAGES[cle]
+        nom = cle[:2] + "/" + cle + ("-r" if zone else "") + ".webp"
         dest = SITE / "img" / nom
         if not dest.exists():
             dest.parent.mkdir(parents=True, exist_ok=True)
             with Image.open(io.BytesIO(data)) as im:
                 im = im.convert("RGBA" if im.mode in ("P", "RGBA", "LA") else "RGB")
+                if zone:
+                    im = im.crop(zone)
                 im.thumbnail((MAX_PX, MAX_PX))
                 im.save(dest, "WEBP", quality=QUALITE)
         with Image.open(dest) as im:
@@ -167,7 +205,7 @@ def image(z, cadre, base):
     # taille d'affichage reprise du document
     m = re.match(r"([\d.]+)(cm|mm|in|pt)", cadre.get(q("svg", "width"), ""))
     # en "em" : le rapport image / texte reste celui du document
-    style = ' style="width:%.3fem"' % (float(m.group(1)) * EN_PT[m.group(2)] / base) if m else ""
+    style = ' style="width:%.3fem"' % (float(m.group(1)) * garde * EN_PT[m.group(2)] / base) if m else ""
     return '<img src="../../img/%s" loading="lazy" alt=""%s%s>' % (nom, dim, style)
 
 def rendre(z, styles, el, base):
@@ -749,7 +787,7 @@ def nettoyer_images():
     """Supprime les images qui ne sont plus utilisées par aucun chapitre."""
     utilisees = set()
     for p in SITE.glob("fictions/*/*.html"):
-        utilisees.update(re.findall(r'(?:src|data-sf)="../../img/(../[0-9a-f]+(?:-sf)?\.webp)"', p.read_text(encoding="utf-8")))
+        utilisees.update(re.findall(r'(?:src|data-sf)="../../img/(../[0-9a-f]+(?:-r)?(?:-sf)?\.webp)"', p.read_text(encoding="utf-8")))
     for f in SITE.glob("img/*/*.webp"):
         if f.parent.name + "/" + f.name not in utilisees:
             f.unlink()
