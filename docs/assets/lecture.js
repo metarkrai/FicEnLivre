@@ -7,7 +7,7 @@ function bouton(t,f,c){const b=el('button',t,c);b.type='button';b.onclick=()=>f(
 let taille=lire('taille',100),sansFond=lire('sansfond',false);
 function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
 // stickers : version à fond transparent, préparée par le script
-function stickers(zone){zone.querySelectorAll('img[data-sf]').forEach(i=>{i.dataset.o=i.dataset.o||i.getAttribute('src');
+function stickers(zone){decorer(zone);zone.querySelectorAll('img[data-sf]').forEach(i=>{i.dataset.o=i.dataset.o||i.getAttribute('src');
  const s=sansFond?i.dataset.sf:i.dataset.o;if(i.getAttribute('src')!==s)i.setAttribute('src',s);i.classList.toggle('sf',sansFond)})}
 const nomFond=()=>sansFond?'◧ Stickers sans fond':'◨ Stickers avec fond';
 function boutonFond(c){return bouton(nomFond(),b=>{sansFond=!sansFond;noter('sansfond',sansFond);stickers(document);b.textContent=nomFond()},c)}
@@ -16,12 +16,23 @@ function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren()
   if(ouvrir)a.onclick=v=>{v.preventDefault();ouvrir(q)};
   li.append(a,bouton('✕',()=>{const s=etat();s.marques=s.marques.filter(y=>y.d!==q.d);noter(k,s);listeMarques(zone,ouvrir)}));u.append(li)});
  zone.append(el('h3','Marque-pages'),u);return true}
-document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b)return;
- document.querySelectorAll('.musique iframe').forEach(f=>{f.previousElementSibling.hidden=false;f.remove()});
- const f=document.createElement('iframe');
+// titres et états des vidéos, relevés par le script (assets/videos.js)
+function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.querySelectorAll('.musique button:not([data-vu])').forEach(b=>{b.dataset.vu=1;
+ const i=b.dataset.v,v=V[i];if(!v)return;if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent='▶ Musique d\'ambiance (autre version)';return}
+ const nom=v.t||'titre inconnu';b.dataset.nom=v.t;
+ if(v.e==='ok'){if(v.t)b.textContent='▶ '+v.t;return}
+ const s=el('span','','morte'),a=el('a',v.e==='restreinte'?'Ouvrir sur YouTube':'Chercher une autre version');a.target='_blank';a.rel='noopener';
+ a.href=v.e==='restreinte'||!v.t?'https://www.youtube.com/watch?v='+i:'https://www.youtube.com/results?search_query='+encodeURIComponent(v.t);
+ if(v.e!=='restreinte'&&!v.t)a.textContent='Voir le lien';
+ s.append((v.e==='restreinte'?'♪ Lecture impossible ici : ':'✖ Vidéo indisponible : ')+nom+' · ',a);b.replaceWith(s)})}
+// un seul petit lecteur, fixe : la musique continue pendant le défilement
+function arreter(){document.getElementById('lecteur')?.remove()}
+document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b)return;arreter();
+ const z=el('div'),t=el('div'),f=document.createElement('iframe');z.id='lecteur';
+ t.append(el('span','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕',arreter));
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
  f.allow='autoplay; encrypted-media';f.referrerPolicy='strict-origin-when-cross-origin';f.title='Lecteur YouTube';
- b.after(f);b.hidden=true});
+ z.append(t,f);document.body.append(z)});
 
 if(d.chap){
  const total=(CATALOGUE.find(f=>f.slug===d.fic)||{}).n||+d.chap,page=document.getElementById('page'),pied=page.querySelector('nav.pied');

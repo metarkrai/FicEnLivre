@@ -9,10 +9,14 @@ Chaque nouveau livre ajoute une ligne à fiches/catalogue.csv (séparateur ";",
 à ouvrir avec LibreOffice) : surnom, titre, auteur, univers (Original, Pokémon,
 Harry Potter...), genres (univers et genres : séparés par des virgules), synopsis, couverture, pdf. Couvertures dans fiches/, polices
 facultatives (.ttf, .otf, .woff2) dans fiches/polices/. Style personnel :
-docs/assets/perso.css. Dépendance : pip install pillow
+docs/assets/perso.css. Vidéos YouTube : titres et états gardés dans
+fiches/youtube.json, revérifiés tous les 30 jours (option --videos : tout de suite) ;
+liens à problème listés dans fiches/videos-a-verifier.csv. Dépendance : pip install pillow
 """
-import collections, csv, hashlib, html, io, json, posixpath, re, shutil, sys, unicodedata, zipfile
-from urllib.parse import urlparse, parse_qs
+import collections, concurrent.futures, csv, datetime, hashlib, html, io, json, posixpath, re, shutil, sys, unicodedata, zipfile
+from urllib.parse import urlparse, parse_qs, quote
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw
@@ -191,7 +195,7 @@ def rendre(z, styles, el, base):
 def youtube(url):
     """(identifiant, début en secondes) si l'URL est une vidéo YouTube."""
     u = urlparse(url)
-    h = (u.hostname or "").removeprefix("www.").removeprefix("m.").removeprefix("music.")
+    h = re.sub(r"^(?:(?:www|m|music)\.)+", "", u.hostname or "")
     p = parse_qs(u.query)
     v = ""
     if h == "youtu.be": v = u.path.strip("/")
@@ -448,7 +452,10 @@ hr{border:0;border-top:1px solid var(--line);margin:1.5em 22%}
 main .cit{margin:0 0 .3em 1em;padding:.35em .8em;background:var(--surface2);border-left:3px solid var(--muted);border-radius:0 6px 6px 0;font-size:.93em}
 nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margin:28px auto 0;padding-top:18px;border-top:1px dashed var(--line)}
 .saut{height:3.5rem}.musique{display:inline-block;max-width:100%}
-.musique iframe{display:block;width:20rem;max-width:100%;height:200px;border:0;margin:.5em 0;border-radius:8px}
+#lecteur{position:fixed;right:10px;bottom:10px;z-index:40;width:216px;padding:7px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#lecteur div{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:13px}#lecteur span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lecteur button{border:1px solid var(--line);background:var(--surface2);border-radius:6px;width:30px;height:28px}#lecteur iframe{display:block;width:200px;height:200px;border:0;border-radius:6px}
+.musique button{text-align:left}.morte{color:var(--muted);font-size:.9em}
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}
 @media(max-width:820px){#rail{position:static;width:auto;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;border-right:0;border-bottom:1px solid var(--line)}
@@ -467,7 +474,7 @@ function bouton(t,f,c){const b=el('button',t,c);b.type='button';b.onclick=()=>f(
 let taille=lire('taille',100),sansFond=lire('sansfond',false);
 function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
 // stickers : version à fond transparent, préparée par le script
-function stickers(zone){zone.querySelectorAll('img[data-sf]').forEach(i=>{i.dataset.o=i.dataset.o||i.getAttribute('src');
+function stickers(zone){decorer(zone);zone.querySelectorAll('img[data-sf]').forEach(i=>{i.dataset.o=i.dataset.o||i.getAttribute('src');
  const s=sansFond?i.dataset.sf:i.dataset.o;if(i.getAttribute('src')!==s)i.setAttribute('src',s);i.classList.toggle('sf',sansFond)})}
 const nomFond=()=>sansFond?'◧ Stickers sans fond':'◨ Stickers avec fond';
 function boutonFond(c){return bouton(nomFond(),b=>{sansFond=!sansFond;noter('sansfond',sansFond);stickers(document);b.textContent=nomFond()},c)}
@@ -476,12 +483,23 @@ function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren()
   if(ouvrir)a.onclick=v=>{v.preventDefault();ouvrir(q)};
   li.append(a,bouton('✕',()=>{const s=etat();s.marques=s.marques.filter(y=>y.d!==q.d);noter(k,s);listeMarques(zone,ouvrir)}));u.append(li)});
  zone.append(el('h3','Marque-pages'),u);return true}
-document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b)return;
- document.querySelectorAll('.musique iframe').forEach(f=>{f.previousElementSibling.hidden=false;f.remove()});
- const f=document.createElement('iframe');
+// titres et états des vidéos, relevés par le script (assets/videos.js)
+function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.querySelectorAll('.musique button:not([data-vu])').forEach(b=>{b.dataset.vu=1;
+ const i=b.dataset.v,v=V[i];if(!v)return;if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent='▶ Musique d\'ambiance (autre version)';return}
+ const nom=v.t||'titre inconnu';b.dataset.nom=v.t;
+ if(v.e==='ok'){if(v.t)b.textContent='▶ '+v.t;return}
+ const s=el('span','','morte'),a=el('a',v.e==='restreinte'?'Ouvrir sur YouTube':'Chercher une autre version');a.target='_blank';a.rel='noopener';
+ a.href=v.e==='restreinte'||!v.t?'https://www.youtube.com/watch?v='+i:'https://www.youtube.com/results?search_query='+encodeURIComponent(v.t);
+ if(v.e!=='restreinte'&&!v.t)a.textContent='Voir le lien';
+ s.append((v.e==='restreinte'?'♪ Lecture impossible ici : ':'✖ Vidéo indisponible : ')+nom+' · ',a);b.replaceWith(s)})}
+// un seul petit lecteur, fixe : la musique continue pendant le défilement
+function arreter(){document.getElementById('lecteur')?.remove()}
+document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b)return;arreter();
+ const z=el('div'),t=el('div'),f=document.createElement('iframe');z.id='lecteur';
+ t.append(el('span','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕',arreter));
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
  f.allow='autoplay; encrypted-media';f.referrerPolicy='strict-origin-when-cross-origin';f.title='Lecteur YouTube';
- b.after(f);b.hidden=true});
+ z.append(t,f);document.body.append(z)});
 
 if(d.chap){
  const total=(CATALOGUE.find(f=>f.slug===d.fic)||{}).n||+d.chap,page=document.getElementById('page'),pied=page.querySelector('nav.pied');
@@ -627,7 +645,7 @@ def lire_catalogue():
 
 def ajouter_au_catalogue(fichiers):
     lignes = lire_catalogue()
-    neufs = {f.stem.removesuffix("_images"): f for f in fichiers}
+    neufs = {re.sub(r"_images$", "", f.stem): f for f in fichiers}
     neufs = {n: f for n, f in neufs.items() if n not in lignes}
     for n, f in neufs.items():
         try:
@@ -664,7 +682,7 @@ def couverture(fiche, s):
         return ""
 
 def convertir(odt, catalogue):
-    nom = odt.stem.removesuffix("_images")
+    nom = re.sub(r"_images$", "", odt.stem)
     s = slug(nom)
     print("Conversion :", odt.name)
     fiche = dict(catalogue[nom])
@@ -693,7 +711,7 @@ def convertir(odt, catalogue):
         sur = f'<p class="arc">{html.escape(c["arc"])}</p>' if c["arc"] and c["arc"] != c["titre"] else ""
         corps = (style_police + f'<article class="lecture"><header>{sur}<h2>{html.escape(c["titre"])}</h2></header><main>'
                  + "\n".join(c["html"]) + "</main></article>" + nav)
-        (d / f"{n}.html").write_text(page(c["titre"], corps, "../../", f'data-fic="{s}" data-chap="{n}"', ["lecture.js"]), encoding="utf-8")
+        (d / f"{n}.html").write_text(page(c["titre"], corps, "../../", f'data-fic="{s}" data-chap="{n}"', ["videos.js", "lecture.js"]), encoding="utf-8")
     liste, arc = "", None
     for n, c in enumerate(chs, 1):
         if c["arc"] != arc:
@@ -714,7 +732,7 @@ def convertir(odt, catalogue):
              f'<progress max="{len(chs)}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
              f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div></div></section>'
              f'<div id="marques"></div><section class="panel ltoc"><h2 class="sec">Sommaire</h2>{liste}</section>')
-    (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["lecture.js"]), encoding="utf-8")
+    (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["videos.js", "lecture.js"]), encoding="utf-8")
     meta = {"slug": s, "titre": titre, "surnom": fiche["surnom"], "auteur": fiche["auteur"], "univers": univers, "genres": fiche["genres"], "couverture": couv, "n": len(chs),
             "pdf": fiche["pdf"] if fiche["pdf"].startswith("https://") else ""}
     textes = []
@@ -751,6 +769,78 @@ def logo():
         x = round(l * .61 - c / 2)
         im.crop((x, 0, x + c, c)).resize((192, 192), Image.LANCZOS).save(SITE / "assets/icone.png", optimize=True)
 
+def telecharger(url):
+    with urlopen(Request(url, headers={"User-Agent": "Mozilla/5.0 FicEnLivre"}), timeout=15) as r:
+        return r.read(2_000_000).decode("utf-8", "replace")
+
+def titre_archive(i):
+    """Titre d'une vidéo disparue, d'après la Wayback Machine (pas toujours disponible)."""
+    try:
+        r = json.loads(telecharger("https://archive.org/wayback/available?url=" + quote("youtube.com/watch?v=" + i, safe="")))
+        page_archivee = telecharger(r["archived_snapshots"]["closest"]["url"].replace("http://", "https://", 1))
+        m = (re.search(r'<meta (?:property|name)="(?:og:)?title" content="([^"]+)"', page_archivee)
+             or re.search(r"<title>\s*(.+?) - YouTube\s*</title>", page_archivee, re.S))
+        t = " ".join(html.unescape(m[1]).split()) if m else ""
+        return "" if t.lower() in ("", "youtube") else t
+    except Exception:
+        return ""
+
+def tester_video(i):
+    """(état, titre) ; None si YouTube n'a pas pu être interrogé."""
+    try:
+        r = json.loads(telecharger("https://www.youtube.com/oembed?format=json&url=" + quote("https://www.youtube.com/watch?v=" + i, safe="")))
+        return "ok", r.get("title", "")
+    except HTTPError as e:
+        if e.code in (400, 404): return "indisponible", ""
+        if e.code in (401, 403): return "restreinte", ""    # privée, ou lecture hors YouTube refusée
+    except Exception:
+        pass
+
+def videos(forcer=False):
+    """Vérifie les vidéos citées dans le site ; écrit youtube.json, videos-a-verifier.csv et assets/videos.js."""
+    cites = {}
+    for p in sorted(SITE.glob("fictions/*/[0-9]*.html"), key=lambda p: (p.parent.name, int(p.stem))):
+        for i in re.findall(r'data-v="([\w-]{11})"', p.read_text(encoding="utf-8")):
+            cites.setdefault(i, []).append(f"{p.parent.name}/{p.name}")
+    f = FICHES / "youtube.json"
+    connu = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    jour = datetime.date.today()
+    limite = (jour - datetime.timedelta(days=30)).isoformat()
+    a_voir = [i for i in cites if forcer or connu.get(i, {}).get("date", "") < limite]
+    if a_voir:
+        print("Vérification de", len(a_voir), "vidéo(s) YouTube...")
+        def voir(i):
+            r = tester_video(i)
+            if r and r[0] != "ok" and not connu.get(i, {}).get("titre"):
+                r = r[0], titre_archive(i)
+            return i, r
+        echecs = 0
+        with concurrent.futures.ThreadPoolExecutor(6) as ex:
+            for i, r in ex.map(voir, a_voir):
+                if not r:
+                    echecs += 1
+                    continue
+                v = connu.setdefault(i, {"titre": "", "remplacement": ""})
+                v.update(etat=r[0], titre=r[1] or v.get("titre", ""), date=jour.isoformat())
+        if echecs:
+            print(" ", echecs, "vidéo(s) non vérifiée(s) : pas de réponse de YouTube")
+    f.write_text(json.dumps(connu, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
+    site, soucis = {}, []
+    for i, lieux in cites.items():
+        v = connu.get(i)
+        if not v:
+            continue
+        r = youtube(v.get("remplacement", "")) if v.get("remplacement") else None
+        site[i] = {"t": v.get("titre", ""), "e": v.get("etat", ""), "r": r[0] if r else ""}
+        if v.get("etat") not in (None, "ok") and not r:
+            soucis.append([v["etat"], v.get("titre", ""), "https://www.youtube.com/watch?v=" + i, " ".join(lieux)])
+    with open(FICHES / "videos-a-verifier.csv", "w", encoding="utf-8-sig", newline="") as sortie:
+        w = csv.writer(sortie, delimiter=";")
+        w.writerows([["etat", "titre", "lien", "pages"], *soucis])
+    (SITE / "assets/videos.js").write_text("const VIDEOS=" + json.dumps(site, ensure_ascii=False) + ";", encoding="utf-8")
+    if soucis:
+        print(" ", len(soucis), "vidéo(s) à vérifier : fiches/videos-a-verifier.csv")
+
 def polices_site():
     """Polices de l'habillage (fiches/polices-site/, nom : Famille--poids-style--jeu.woff2)."""
     css = ""
@@ -780,7 +870,8 @@ def polices():
 def main():
     for d in (SITE / "assets", SITE / "img", SITE / "couvertures", SITE / "fictions", FICHES / "polices", ODT):
         d.mkdir(parents=True, exist_ok=True)
-    fichiers = [Path(a) for a in sys.argv[1:]] or sorted(ODT.rglob("*.odt"))
+    forcer = "--videos" in sys.argv
+    fichiers = [Path(a) for a in sys.argv[1:] if a != "--videos"] or sorted(ODT.rglob("*.odt"))
     if not fichiers:
         print("Aucun .odt dans", ODT, ": seul l'accueil est régénéré.")
     for nom, texte in (("assets/style.css", CSS + polices_site() + polices()), ("assets/perso.css", "/* vos retouches */\n"), ("assets/lecture.js", LECTURE), ("assets/accueil.js", ACCUEIL), ("assets/menu.js", MENU), (".nojekyll", "")):
@@ -813,6 +904,7 @@ def main():
              '<select id="tri"><option value="titre">Tri par titre</option><option value="auteur">Tri par auteur</option></select></div>'
              '<div id="liste"></div>')
     (SITE / "index.html").write_text(page("Bibliothèque", corps, "", scripts=["accueil.js"]), encoding="utf-8")
+    videos(forcer)
     logo()
     versionner()
     poids = sum(f.stat().st_size for f in SITE.rglob("*") if f.is_file())

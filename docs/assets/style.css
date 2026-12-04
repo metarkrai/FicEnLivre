@@ -81,7 +81,10 @@ hr{border:0;border-top:1px solid var(--line);margin:1.5em 22%}
 main .cit{margin:0 0 .3em 1em;padding:.35em .8em;background:var(--surface2);border-left:3px solid var(--muted);border-radius:0 6px 6px 0;font-size:.93em}
 nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margin:28px auto 0;padding-top:18px;border-top:1px dashed var(--line)}
 .saut{height:3.5rem}.musique{display:inline-block;max-width:100%}
-.musique iframe{display:block;width:20rem;max-width:100%;height:200px;border:0;margin:.5em 0;border-radius:8px}
+#lecteur{position:fixed;right:10px;bottom:10px;z-index:40;width:216px;padding:7px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+#lecteur div{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:13px}#lecteur span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lecteur button{border:1px solid var(--line);background:var(--surface2);border-radius:6px;width:30px;height:28px}#lecteur iframe{display:block;width:200px;height:200px;border:0;border-radius:6px}
+.musique button{text-align:left}.morte{color:var(--muted);font-size:.9em}
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}
 @media(max-width:820px){#rail{position:static;width:auto;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;border-right:0;border-bottom:1px solid var(--line)}
