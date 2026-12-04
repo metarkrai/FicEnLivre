@@ -6,8 +6,8 @@ odt_vers_site.py : génère le site de lecture dans docs/ (GitHub Pages).
     python scripts/odt_vers_site.py livre.odt    convertit un seul livre
 
 Chaque nouveau livre ajoute une ligne à fiches/catalogue.csv (séparateur ";",
-à ouvrir avec LibreOffice) : surnom, titre, auteur, genres (séparés par des
-virgules), synopsis, couverture, pdf. Couvertures dans fiches/, polices
+à ouvrir avec LibreOffice) : surnom, titre, auteur, univers (Original, Pokémon,
+Harry Potter...), genres (univers et genres : séparés par des virgules), synopsis, couverture, pdf. Couvertures dans fiches/, polices
 facultatives (.ttf, .otf, .woff2) dans fiches/polices/. Style personnel :
 docs/assets/perso.css. Dépendance : pip install pillow
 """
@@ -271,7 +271,7 @@ def chapitres(z):
             res[-1]["html"].append("<hr>")
             continue
         titre, niveau = None, 3
-        if p.tag == q("text", "h") and brut:
+        if p.tag == q("text", "h") and brut and int(p.get(q("text", "outline-level"), "1")) < 4:
             titre, niveau = propre(brut), int(p.get(q("text", "outline-level"), "1"))
         elif apres_sep and brut.endswith(":") and len(brut) <= 150:
             titre = propre(brut)
@@ -381,6 +381,7 @@ input,select{padding:9px 12px;border:1px solid var(--line);border-radius:8px;bac
 .infos{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1}.infos h3{font-size:21px}.infos small{color:var(--muted)}
 .tag{display:inline-block;border:1px solid var(--line);background:var(--surface2);color:var(--muted);border-radius:999px;padding:0 .7em;margin:0 4px 4px 0;font-size:.8rem}
 .jauge{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:auto}.jauge i{display:block;height:100%;background:var(--sea)}
+.tag.univers{background:var(--sea-soft);border-color:var(--sea);color:var(--sea);font-weight:700}
 .fiche{display:flex;flex-wrap:wrap;gap:18px}.fiche .couv{width:min(220px,60%);aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);margin:0 auto}
 .fiche .texte{flex:1 1 260px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}.fiche h1{font-size:clamp(26px,5vw,36px)}
 .surnom,.auteur{color:var(--muted)}.avatar{font-size:11px}.avatar img{border-radius:8px}.avatar:empty{display:none}
@@ -425,7 +426,8 @@ let taille=lire('taille',100);
 function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
 if(d.chap){const n=+d.chap,ps=[...document.querySelectorAll('main>p')];
  const barre=document.createElement('div');barre.className='outils';
- const ou=document.createElement('span');ou.className='ou';ou.textContent=document.querySelector('h2').textContent;
+ const nom=[...document.querySelectorAll('.lecture header>*')].map(x=>x.textContent).join(' · ');
+ const ou=document.createElement('span');ou.className='ou';ou.textContent=nom;
  const jauge=document.createElement('div');jauge.className='jauge';const trait=document.createElement('i');jauge.append(trait);barre.append(ou);
  const avancer=()=>{const h=document.documentElement.scrollHeight-innerHeight;trait.style.width=(h>0?Math.min(100,100*scrollY/h):100)+'%'};
  addEventListener('scroll',avancer,{passive:true});addEventListener('load',avancer);
@@ -438,7 +440,7 @@ if(d.chap){const n=+d.chap,ps=[...document.querySelectorAll('main>p')];
  const garder=()=>{const e=etat();e.dernier=n;e.pos[n]=ici();noter(k,e)};
  const changer=p=>{const q=ici();regler(p);aller(q);garder()};
  bouton('A−',()=>changer(-10));bouton('A+',()=>changer(10));
- bouton('🔖 Marquer',b=>{const e=etat();e.marques=[{c:n,...ici(),titre:document.querySelector('h2').textContent,d:Date.now()},...e.marques].slice(0,60);
+ bouton('🔖 Marquer',b=>{const e=etat();e.marques=[{c:n,...ici(),titre:nom,d:Date.now()},...e.marques].slice(0,60);
   noter(k,e);b.textContent='🔖 Ajouté';setTimeout(()=>b.textContent='🔖 Marquer',1500)});
  const so=document.createElement('a');so.className='btn';so.href='index.html';so.textContent='☰ Sommaire';barre.prepend(so);
  barre.append(jauge);document.getElementById('page').prepend(barre);regler(0);
@@ -478,13 +480,13 @@ document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('men
 function lien(ico,texte,url,actif,nb){const a=document.createElement('a'),i=document.createElement('span');a.href=R+url;i.textContent=ico;a.append(i,texte);
  if(nb){const e=document.createElement('em');e.textContent=nb;a.append(e)}if(actif)a.className='on';nav.append(a)}
 function titre(t){const b=document.createElement('b');b.textContent=t;nav.append(b)}
-const accueil=!moi,libre=accueil&&!P.get('auteur')&&!P.get('genre');
+const libre=!moi&&!['auteur','genre','univers'].some(k=>P.get(k));
 lien('⌂','Bibliothèque','index.html',libre,CATALOGUE.length);
 lien('⌕','Recherche dans le texte','index.html#recherche');
 const f=CATALOGUE.find(x=>x.slug===moi);
 if(f){titre('Cette fiction');lien('☰','Sommaire','fictions/'+moi+'/index.html',!document.body.dataset.chap);
  try{const d=JSON.parse(localStorage.getItem('fic:'+moi)).dernier;if(d)lien('▶','Reprendre','fictions/'+moi+'/'+d+'.html#reprise')}catch(x){}}
-for(const [nom,cle,ico,val] of [['Genres','genre','✦',x=>x.genres],['Auteurs','auteur','✎',x=>[x.auteur]]]){
+for(const [nom,cle,ico,val] of [['Univers','univers','◎',x=>x.univers||[]],['Genres','genre','✦',x=>x.genres],['Auteurs','auteur','✎',x=>[x.auteur]]]){
  const n={};CATALOGUE.forEach(x=>val(x).forEach(v=>n[v]=(n[v]||0)+1));const l=Object.keys(n).sort((a,b)=>a.localeCompare(b,'fr'));
  if(l.length){titre(nom);l.forEach(v=>lien(ico,v,'index.html?'+cle+'='+encodeURIComponent(v),P.get(cle)===v,n[v]))}}
 })();
@@ -494,23 +496,23 @@ ACCUEIL = """const $=i=>document.getElementById(i);
 function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
 function options(s,v){[...new Set(v)].sort((a,b)=>a.localeCompare(b,'fr')).forEach(x=>s.add(new Option(x,x)))}
 function lus(f){try{return JSON.parse(localStorage.getItem('fic:'+f.slug)).lus.filter(n=>n<=f.n).length}catch(x){return 0}}
-options($('auteur'),CATALOGUE.map(f=>f.auteur));options($('genre'),CATALOGUE.flatMap(f=>f.genres));
-const P=new URLSearchParams(location.search);for(const k of ['q','auteur','genre'])if(P.get(k))$(k).value=P.get(k);
+options($('auteur'),CATALOGUE.map(f=>f.auteur));options($('genre'),CATALOGUE.flatMap(f=>f.genres));options($('univers'),CATALOGUE.flatMap(f=>f.univers||[]));
+const P=new URLSearchParams(location.search);for(const k of ['q','auteur','genre','univers'])if(P.get(k))$(k).value=P.get(k);
 const plat=t=>t.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/’/g,"'");
-function filtrees(){const t=plat($('q').value),a=$('auteur').value,g=$('genre').value,tri=$('tri').value;
- return CATALOGUE.filter(f=>(!a||f.auteur===a)&&(!g||f.genres.includes(g))&&plat(f.titre+' '+f.surnom+' '+f.auteur).includes(t))
+function filtrees(){const t=plat($('q').value),a=$('auteur').value,g=$('genre').value,u=$('univers').value,tri=$('tri').value;
+ return CATALOGUE.filter(f=>(!a||f.auteur===a)&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+f.auteur).includes(t))
  .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))}
 function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url;return a}
 function afficher(){const l=filtrees();
  $('liste').replaceChildren(...l.map(f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
   cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.couverture;i.alt='';i.loading='lazy';cv.append(i)}h.append(n);
   c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
-  f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(f.genres.length)c.append(tags);
+  (f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
   const j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
   const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
   r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'),pdf);c.append(j,r);d.append(cv,c);return d}));
  if(!l.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
-['q','auteur','genre','tri'].forEach(i=>$(i).addEventListener('input',afficher));
+['q','auteur','genre','univers','tri'].forEach(i=>$(i).addEventListener('input',afficher));
 $('q').form.onsubmit=e=>e.preventDefault();afficher();
 const TEXTES={};
 function charger(s){return TEXTES[s]?Promise.resolve():new Promise((ok,non)=>{const x=document.createElement('script');x.src='fictions/'+s+'/texte.js?v='+CATALOGUE.find(f=>f.slug===s).v;x.onload=ok;x.onerror=non;document.head.append(x)})}
@@ -526,7 +528,7 @@ if(location.hash==='#recherche')$('mot').focus();
 addEventListener('hashchange',()=>{if(location.hash==='#recherche')$('mot').focus()});
 """
 
-COLONNES = ["fichier", "titre", "surnom", "auteur", "genres", "synopsis", "couverture", "pdf"]
+COLONNES = ["fichier", "titre", "surnom", "auteur", "univers", "genres", "synopsis", "couverture", "pdf"]
 
 def lire_catalogue():
     f = FICHES / "catalogue.csv"
@@ -584,6 +586,7 @@ def convertir(odt, catalogue):
     fiche = dict(catalogue[nom])
     titre = fiche["titre"] or nom
     fiche["genres"] = lire_genres(fiche["genres"])
+    univers = [u.strip() for u in fiche["univers"].split(",") if u.strip()]
     with zipfile.ZipFile(odt) as z:
         chs, police, extra = chapitres(z)
         couv = couverture(fiche, s)
@@ -616,7 +619,8 @@ def convertir(odt, catalogue):
         liste += f'<li id="c{n}"><a href="{n}.html">{html.escape(c["titre"])}</a></li>'
     liste += "</ul>" if chs else ""
     img = f'<img class="couv" src="../../{couv}" alt="Couverture">' if couv else ""
-    tags = "".join(f'<span class="tag">{html.escape(g)}</span>' for g in fiche["genres"])
+    tags = "".join(f'<span class="tag univers">Univers : {html.escape(u)}</span>' for u in univers)
+    tags += "".join(f'<span class="tag">{html.escape(g)}</span>' for g in fiche["genres"])
     synopsis = "".join(f"<p>{html.escape(l)}</p>" for l in fiche["synopsis"].splitlines() if l.strip())
     pdf = f'<p><a href="{html.escape(fiche["pdf"])}">Télécharger le PDF</a></p>' if fiche["pdf"].startswith("https://") else ""
     pdf = f'<a class="btn" href="{html.escape(fiche["pdf"])}">Télécharger le PDF</a>' if fiche["pdf"].startswith("https://") else ""
@@ -627,12 +631,12 @@ def convertir(odt, catalogue):
              f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div></div></section>'
              f'<div id="marques"></div><section class="panel ltoc"><h2 class="sec">Sommaire</h2>{liste}</section>')
     (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["lecture.js"]), encoding="utf-8")
-    meta = {"slug": s, "titre": titre, "surnom": fiche["surnom"], "auteur": fiche["auteur"], "genres": fiche["genres"], "couverture": couv, "n": len(chs),
+    meta = {"slug": s, "titre": titre, "surnom": fiche["surnom"], "auteur": fiche["auteur"], "univers": univers, "genres": fiche["genres"], "couverture": couv, "n": len(chs),
             "pdf": fiche["pdf"] if fiche["pdf"].startswith("https://") else ""}
     textes = []
     for n, c in enumerate(chs, 1):
         ps = [" ".join(html.unescape(re.sub(r"<[^>]*>", "", re.sub(r'<span class="musique">.*?</span>', "", h))).split()) for h in c["html"]]
-        textes.append([n, c["titre"], [t for t in ps if t]])
+        textes.append([n, " · ".join(x for x in (c["arc"] if c["arc"] != c["titre"] else "", c["titre"]) if x), [t for t in ps if t]])
     js = f"TEXTES[{json.dumps(s)}]=" + json.dumps(textes, ensure_ascii=False, separators=(",", ":")) + ";"
     (d / "texte.js").write_text(js, encoding="utf-8")
     meta["v"] = hashlib.sha1(js.encode()).hexdigest()[:8]
@@ -720,6 +724,7 @@ def main():
              '<button class="btn">Rechercher</button></form><div id="trouves"></div></section>'
              '<h2 class="sec">Fictions</h2><div class="filtres">'
              '<select id="auteur"><option value="">Tous les auteurs</option></select>'
+             '<select id="univers"><option value="">Tous les univers</option></select>'
              '<select id="genre"><option value="">Tous les genres</option></select>'
              '<select id="tri"><option value="titre">Tri par titre</option><option value="auteur">Tri par auteur</option></select></div>'
              '<div id="liste"></div>')

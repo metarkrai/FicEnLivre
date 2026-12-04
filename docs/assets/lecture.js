@@ -6,7 +6,8 @@ let taille=lire('taille',100);
 function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
 if(d.chap){const n=+d.chap,ps=[...document.querySelectorAll('main>p')];
  const barre=document.createElement('div');barre.className='outils';
- const ou=document.createElement('span');ou.className='ou';ou.textContent=document.querySelector('h2').textContent;
+ const nom=[...document.querySelectorAll('.lecture header>*')].map(x=>x.textContent).join(' · ');
+ const ou=document.createElement('span');ou.className='ou';ou.textContent=nom;
  const jauge=document.createElement('div');jauge.className='jauge';const trait=document.createElement('i');jauge.append(trait);barre.append(ou);
  const avancer=()=>{const h=document.documentElement.scrollHeight-innerHeight;trait.style.width=(h>0?Math.min(100,100*scrollY/h):100)+'%'};
  addEventListener('scroll',avancer,{passive:true});addEventListener('load',avancer);
@@ -19,7 +20,7 @@ if(d.chap){const n=+d.chap,ps=[...document.querySelectorAll('main>p')];
  const garder=()=>{const e=etat();e.dernier=n;e.pos[n]=ici();noter(k,e)};
  const changer=p=>{const q=ici();regler(p);aller(q);garder()};
  bouton('A−',()=>changer(-10));bouton('A+',()=>changer(10));
- bouton('🔖 Marquer',b=>{const e=etat();e.marques=[{c:n,...ici(),titre:document.querySelector('h2').textContent,d:Date.now()},...e.marques].slice(0,60);
+ bouton('🔖 Marquer',b=>{const e=etat();e.marques=[{c:n,...ici(),titre:nom,d:Date.now()},...e.marques].slice(0,60);
   noter(k,e);b.textContent='🔖 Ajouté';setTimeout(()=>b.textContent='🔖 Marquer',1500)});
  const so=document.createElement('a');so.className='btn';so.href='index.html';so.textContent='☰ Sommaire';barre.prepend(so);
  barre.append(jauge);document.getElementById('page').prepend(barre);regler(0);
