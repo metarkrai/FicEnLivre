@@ -27,6 +27,7 @@ if(d.chap){const n=+d.chap,ps=[...document.querySelectorAll('main>p')];
  let pret=false,m;history.scrollRestoration='manual';
  addEventListener('load',()=>{const h=location.hash;let q=null;
   if(h==='#reprise')q=e.pos[n];else if(h.startsWith('#m'))q=e.marques.find(x=>x.d===+h.slice(2));
+  else if(h.startsWith('#q=')){const plat=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/’/g,"'"),m=plat(decodeURIComponent(h.slice(3))),i=ps.findIndex(p=>plat(p.textContent).includes(m));if(i>=0){ps[i].classList.add('hit');q={i,f:0}}}
   else if(performance.getEntriesByType('navigation')[0]?.type!=='navigate')q=e.pos[n];
   if(q)aller(q);setTimeout(()=>pret=true,100)});
  addEventListener('scroll',()=>{if(!pret)return;clearTimeout(m);m=setTimeout(garder,250)},{passive:true});

@@ -308,15 +308,28 @@ BASCULE = ("var r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='
            "r.dataset.theme=s?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}")
 
 def page(titre, corps, racine, attrs="", scripts=()):
-    js = "".join(f'<script src="{racine}assets/{n}"></script>' for n in scripts)
-    tete = (f'<header id="top"><a class="marque" href="{racine}index.html"><i></i><b>FicEnLivre</b></a>'
-            f'<button type="button" title="Thème clair / sombre" onclick="{html.escape(BASCULE)}">◐</button></header>')
+    noms = ["catalogue.js", "menu.js", *scripts]
+    js = "".join(f'<script src="{racine}assets/{n}"></script>' for n in noms)
+    marque = f'<a class="marque" href="{racine}index.html"><i></i><span><b>FicEnLivre</b><small>La bibliothèque des fics</small></span></a>'
+    rail = (f'<aside id="rail">{marque}<button type="button" id="bmenu">☰ Menu</button><nav id="nav"></nav>'
+            f'<div class="pied-rail"><button type="button" onclick="{html.escape(BASCULE)}">◐ Thème clair / sombre</button></div></aside>')
+    tete = (f'<header id="top"><b>{html.escape(titre)}</b><form action="{racine}index.html">'
+            '<input id="q" name="q" type="search" placeholder="Chercher un titre ou un auteur"></form></header>')
     return ('<!doctype html><html lang="fr"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
             '<meta name="robots" content="noindex">' + THEME +
             f'<title>{html.escape(titre)}</title><link rel="stylesheet" href="{racine}assets/style.css">'
             f'<link rel="stylesheet" href="{racine}assets/perso.css">'
-            f'</head><body {attrs}>{tete}<div id="page">{corps}</div>{js}</body></html>')
+            f'</head><body data-racine="{racine}" {attrs}>{rail}<div id="droite">{tete}<div id="page">{corps}</div></div>{js}</body></html>')
+
+def versionner():
+    """Ajoute ?v=empreinte aux fichiers d'assets : le navigateur recharge ceux qui changent."""
+    v = {f.name: hashlib.sha1(f.read_bytes()).hexdigest()[:8] for f in (SITE / "assets").glob("*") if f.is_file()}
+    for p in [SITE / "index.html", *SITE.glob("fictions/*/*.html")]:
+        t = p.read_text(encoding="utf-8")
+        n = re.sub(r'(assets/([\w.-]+\.(?:css|js)))(?:\?v=\w+)?"', lambda m: f'{m[1]}?v={v[m[2]]}"' if m[2] in v else m[0], t)
+        if n != t:
+            p.write_text(n, encoding="utf-8")
 
 SOMBRE = "--bg:#0e1a1d;--surface:#15262a;--surface2:#1a2f33;--ink:#e6efec;--muted:#93a8a6;--line:#294045;--sea:#5cc6c4;--sea-soft:#17383c;--marker:#f26a80;--sand:#3a3524;--shadow:0 1px 2px #0006,0 8px 22px #0005;color-scheme:dark"
 CSS = """:root{--bg:#eef3ee;--surface:#fff;--surface2:#f5f8f4;--ink:#16282b;--muted:#566869;--line:#d3ddd5;--sea:#17757c;--sea-soft:#dbeeec;--marker:#c22f47;--sand:#f2e6c4;--shadow:0 1px 2px #16282b14,0 6px 18px #16282b0f;--display:"Outfit","Trebuchet MS",Verdana,sans-serif;--body:"Atkinson Hyperlegible","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color-scheme:light}
@@ -328,22 +341,40 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:var
 img{max-width:100%;height:auto;vertical-align:middle}
 h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;text-wrap:balance}
 :focus-visible{outline:3px solid var(--sea);outline-offset:2px}
-#top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(16px,3vw,40px);background:var(--surface);border-bottom:1px solid var(--line)}
-.marque{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 21px var(--display)}
-.marque i{width:34px;height:34px;border-radius:8px;background:linear-gradient(90deg,var(--marker) 0 28%,var(--sea) 28%);border:3px solid var(--ink)}
-#top button,.btn,.outils button,.musique button{min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
-#top button:hover,.btn:hover,.outils button:hover,.musique button:hover{border-color:var(--sea)}
+#rail{position:fixed;top:0;bottom:0;left:0;width:248px;display:flex;flex-direction:column;gap:14px;padding:18px 12px;overflow-y:auto;background:var(--surface);border-right:1px solid var(--line);z-index:30}
+.marque{display:flex;align-items:center;gap:10px;padding:0 6px 14px;border-bottom:2px dashed var(--line);text-decoration:none;color:var(--ink)}
+.marque i{flex:0 0 34px;height:38px;border-radius:8px;background:linear-gradient(90deg,var(--marker) 0 28%,var(--sea) 28%);border:3px solid var(--ink)}
+.marque b{display:block;font:700 21px/1.1 var(--display)}.marque small{color:var(--muted);font-size:12px}
+#nav{display:flex;flex-direction:column;gap:2px}
+#nav a{display:flex;gap:10px;padding:8px 10px;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:700;font-size:15px}
+#nav a span{flex:0 0 20px;text-align:center;color:var(--muted)}#nav a em{margin-left:auto;font-style:normal;font-weight:400;color:var(--muted)}
+#nav a:hover{background:var(--surface2)}#nav a.on{background:var(--sea-soft);color:var(--sea)}
+#nav b{font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);padding:12px 10px 3px}
+.pied-rail{margin-top:auto}.pied-rail button{width:100%}#rail #bmenu{display:none}
+#droite{margin-left:248px}
+#top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;min-height:60px;padding:8px clamp(14px,3vw,40px);background:var(--bg);border-bottom:1px solid var(--line)}
+#top b{font:700 18px var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#top form{margin-left:auto;flex:0 1 360px}#top input{width:100%}
+body[data-chap] #top{position:static}
+.pied-rail button,#bmenu,.btn,.outils button,.musique button{min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.pied-rail button:hover,#bmenu:hover,.btn:hover,.outils button:hover,.musique button:hover{border-color:var(--sea)}
 .btn.plein{background:var(--sea);border-color:var(--sea);color:var(--surface)}
+.btn.off{opacity:.45;cursor:default;border-style:dashed}
+.tete{margin-bottom:18px}.tete h1{font-size:clamp(28px,4vw,36px)}.tete p{color:var(--muted);max-width:68ch;margin-top:4px}
+.chercher{display:flex;gap:8px;flex-wrap:wrap}.chercher input{flex:1 1 12rem}
+#trouves a{display:block;padding:10px 12px;margin-top:8px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);text-decoration:none;color:var(--ink)}
+#trouves a b{display:block;font-size:14px;color:var(--sea)}#trouves>p{margin-top:10px;color:var(--muted)}mark{background:var(--sand);color:inherit}
+main p.hit{background:var(--sand);box-shadow:0 0 0 6px var(--sand)}
 #page{max-width:1180px;margin:0 auto;padding:22px clamp(14px,3vw,40px) 80px;display:flow-root}
 .panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow);margin-bottom:18px}
 .sec{display:flex;align-items:center;gap:10px;font:700 14px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:4px 0 14px}
 .sec::after{content:'';flex:1;border-top:2px dashed var(--line)}
 .filtres{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
 input,select{padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);min-width:0}
-#q{flex:1 1 100%}.filtres select{flex:1 1 9rem}
+.filtres select{flex:0 1 14rem}
 #liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
 .carte{display:flex;gap:14px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);text-decoration:none;color:inherit}
-.carte:hover{border-color:var(--sea)}
+.carte:hover{border-color:var(--sea)}.carte h3 a{text-decoration:none;color:inherit}.carte .row{gap:8px}.carte .btn{min-height:34px;padding:3px 14px}
 .cv{flex:0 0 92px;aspect-ratio:3/4;align-self:flex-start;border-radius:6px;overflow:hidden;background:var(--sea-soft);border:1px solid var(--line);display:grid;place-items:center;font:700 26px var(--display);color:var(--sea)}
 .cv img{width:100%;height:100%;object-fit:cover}
 .infos{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1}.infos h3{font-size:21px}.infos small{color:var(--muted)}
@@ -363,7 +394,7 @@ progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress
 #marques li a{flex:1;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);text-decoration:none;color:var(--ink)}
 #marques li button{flex:none;width:40px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}
 #marques h3{margin:4px 0 8px}
-.outils{position:sticky;top:0;z-index:15;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 0;margin-bottom:14px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.outils{position:sticky;top:0;z-index:15;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 0;margin-bottom:14px;background:var(--bg);border-bottom:1px solid var(--line)}
 .outils .ou{order:-1;flex:1 1 100%;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
 .outils .jauge{flex:1 1 100%;height:4px}
 .lecture{max-width:72ch;margin:0 auto;font-size:calc(18px * var(--z,1))}
@@ -378,7 +409,10 @@ nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margi
 .musique iframe{display:block;width:20rem;max-width:100%;height:200px;border:0;margin:.5em 0;border-radius:8px}
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}
-@media(min-width:700px){#q{flex:2 1 16rem}.outils .ou{order:0;flex:1 1 12rem}.fiche .couv{margin:0}}
+@media(max-width:820px){#rail{position:static;width:auto;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;border-right:0;border-bottom:1px solid var(--line)}
+.marque{border:0;padding:0}.marque small{display:none}#rail #bmenu{display:inline-flex}#nav,.pied-rail{display:none;flex:1 1 100%}body.menu #nav,body.menu .pied-rail{display:flex}body.menu .pied-rail{display:block}
+#droite{margin-left:0}#top{position:static}#top b{display:none}#top form{flex:1}}
+@media(min-width:700px){.outils .ou{order:0;flex:1 1 12rem}.fiche .couv{margin:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 """.replace("SOMBRE}", SOMBRE + "}")
 
@@ -411,6 +445,7 @@ if(d.chap){const n=+d.chap,ps=[...document.querySelectorAll('main>p')];
  let pret=false,m;history.scrollRestoration='manual';
  addEventListener('load',()=>{const h=location.hash;let q=null;
   if(h==='#reprise')q=e.pos[n];else if(h.startsWith('#m'))q=e.marques.find(x=>x.d===+h.slice(2));
+  else if(h.startsWith('#q=')){const plat=t=>t.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/’/g,"'"),m=plat(decodeURIComponent(h.slice(3))),i=ps.findIndex(p=>plat(p.textContent).includes(m));if(i>=0){ps[i].classList.add('hit');q={i,f:0}}}
   else if(performance.getEntriesByType('navigation')[0]?.type!=='navigate')q=e.pos[n];
   if(q)aller(q);setTimeout(()=>pret=true,100)});
  addEventListener('scroll',()=>{if(!pret)return;clearTimeout(m);m=setTimeout(garder,250)},{passive:true});
@@ -437,21 +472,57 @@ document.querySelectorAll('.musique button').forEach(b=>b.onclick=()=>{
  b.after(f);b.hidden=true});
 """
 
+MENU = """(()=>{const R=document.body.dataset.racine,nav=document.getElementById('nav'),P=new URLSearchParams(location.search),moi=document.body.dataset.fic;
+document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('menu');
+function lien(ico,texte,url,actif,nb){const a=document.createElement('a'),i=document.createElement('span');a.href=R+url;i.textContent=ico;a.append(i,texte);
+ if(nb){const e=document.createElement('em');e.textContent=nb;a.append(e)}if(actif)a.className='on';nav.append(a)}
+function titre(t){const b=document.createElement('b');b.textContent=t;nav.append(b)}
+const accueil=!moi,libre=accueil&&!P.get('auteur')&&!P.get('genre');
+lien('⌂','Bibliothèque','index.html',libre,CATALOGUE.length);
+lien('⌕','Recherche dans le texte','index.html#recherche');
+const f=CATALOGUE.find(x=>x.slug===moi);
+if(f){titre('Cette fiction');lien('☰','Sommaire','fictions/'+moi+'/index.html',!document.body.dataset.chap);
+ try{const d=JSON.parse(localStorage.getItem('fic:'+moi)).dernier;if(d)lien('▶','Reprendre','fictions/'+moi+'/'+d+'.html#reprise')}catch(x){}}
+for(const [nom,cle,ico,val] of [['Genres','genre','✦',x=>x.genres],['Auteurs','auteur','✎',x=>[x.auteur]]]){
+ const n={};CATALOGUE.forEach(x=>val(x).forEach(v=>n[v]=(n[v]||0)+1));const l=Object.keys(n).sort((a,b)=>a.localeCompare(b,'fr'));
+ if(l.length){titre(nom);l.forEach(v=>lien(ico,v,'index.html?'+cle+'='+encodeURIComponent(v),P.get(cle)===v,n[v]))}}
+})();
+"""
+
 ACCUEIL = """const $=i=>document.getElementById(i);
 function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
 function options(s,v){[...new Set(v)].sort((a,b)=>a.localeCompare(b,'fr')).forEach(x=>s.add(new Option(x,x)))}
 function lus(f){try{return JSON.parse(localStorage.getItem('fic:'+f.slug)).lus.filter(n=>n<=f.n).length}catch(x){return 0}}
 options($('auteur'),CATALOGUE.map(f=>f.auteur));options($('genre'),CATALOGUE.flatMap(f=>f.genres));
-function afficher(){const t=$('q').value.toLowerCase(),a=$('auteur').value,g=$('genre').value,tri=$('tri').value;
- $('liste').replaceChildren(...CATALOGUE.filter(f=>(!a||f.auteur===a)&&(!g||f.genres.includes(g))&&(f.titre+' '+f.surnom+' '+f.auteur).toLowerCase().includes(t))
- .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))
- .map(f=>{const l=el('a','','carte'),cv=el('div',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),tags=el('div');l.href='fictions/'+f.slug+'/index.html';
-  if(f.couverture){const i=el('img');i.src=f.couverture;i.alt='';i.loading='lazy';cv.append(i)}
-  c.append(el('h3',f.surnom||f.titre),el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur));
-  f.genres.forEach(x=>tags.append(el('span',x,'tag')));c.append(tags);
-  const k=lus(f),j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
-  c.append(el('small',k?k+' / '+f.n+' chapitres lus':(f.n||0)+' chapitres'),j);l.append(cv,c);return l}))}
-['q','auteur','genre','tri'].forEach(i=>$(i).addEventListener('input',afficher));afficher();
+const P=new URLSearchParams(location.search);for(const k of ['q','auteur','genre'])if(P.get(k))$(k).value=P.get(k);
+const plat=t=>t.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/’/g,"'");
+function filtrees(){const t=plat($('q').value),a=$('auteur').value,g=$('genre').value,tri=$('tri').value;
+ return CATALOGUE.filter(f=>(!a||f.auteur===a)&&(!g||f.genres.includes(g))&&plat(f.titre+' '+f.surnom+' '+f.auteur).includes(t))
+ .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))}
+function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url;return a}
+function afficher(){const l=filtrees();
+ $('liste').replaceChildren(...l.map(f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
+  cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.couverture;i.alt='';i.loading='lazy';cv.append(i)}h.append(n);
+  c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
+  f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(f.genres.length)c.append(tags);
+  const j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
+  const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
+  r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'),pdf);c.append(j,r);d.append(cv,c);return d}));
+ if(!l.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
+['q','auteur','genre','tri'].forEach(i=>$(i).addEventListener('input',afficher));
+$('q').form.onsubmit=e=>e.preventDefault();afficher();
+const TEXTES={};
+function charger(s){return TEXTES[s]?Promise.resolve():new Promise((ok,non)=>{const x=document.createElement('script');x.src='fictions/'+s+'/texte.js?v='+CATALOGUE.find(f=>f.slug===s).v;x.onload=ok;x.onerror=non;document.head.append(x)})}
+$('recherche').onsubmit=async e=>{e.preventDefault();const mot=$('mot').value.trim(),m=plat(mot),z=$('trouves');
+ if(m.length<3){z.replaceChildren(el('p','Tapez au moins 3 caractères.'));return}
+ z.replaceChildren(el('p','Recherche…'));const r=[];let total=0;
+ for(const f of filtrees()){try{await charger(f.slug)}catch(x){continue}
+  for(const [n,titre,ps] of TEXTES[f.slug])for(const t of ps){const i=plat(t).indexOf(m);if(i<0)continue;total++;if(r.length>=60)continue;
+   const a=el('a'),p=el('span'),d=Math.max(0,i-60);a.href='fictions/'+f.slug+'/'+n+'.html#q='+encodeURIComponent(mot);
+   p.append((d?'…':'')+t.slice(d,i),el('mark',t.slice(i,i+m.length)),t.slice(i+m.length,i+m.length+80)+'…');a.append(el('b',(f.surnom||f.titre)+' · '+titre),p);r.push(a)}}
+ z.replaceChildren(el('p',total?total+' résultat(s)'+(total>60?', 60 affichés':''):'Aucun résultat.'),...r)};
+if(location.hash==='#recherche')$('mot').focus();
+addEventListener('hashchange',()=>{if(location.hash==='#recherche')$('mot').focus()});
 """
 
 COLONNES = ["fichier", "titre", "surnom", "auteur", "genres", "synopsis", "couverture", "pdf"]
@@ -555,7 +626,15 @@ def convertir(odt, catalogue):
              f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div></div></section>'
              f'<div id="marques"></div><section class="panel ltoc"><h2 class="sec">Sommaire</h2>{liste}</section>')
     (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["lecture.js"]), encoding="utf-8")
-    meta = {"slug": s, "titre": titre, "surnom": fiche["surnom"], "auteur": fiche["auteur"], "genres": fiche["genres"], "couverture": couv, "n": len(chs)}
+    meta = {"slug": s, "titre": titre, "surnom": fiche["surnom"], "auteur": fiche["auteur"], "genres": fiche["genres"], "couverture": couv, "n": len(chs),
+            "pdf": fiche["pdf"] if fiche["pdf"].startswith("https://") else ""}
+    textes = []
+    for n, c in enumerate(chs, 1):
+        ps = [" ".join(html.unescape(re.sub(r"<[^>]*>", "", re.sub(r'<span class="musique">.*?</span>', "", h))).split()) for h in c["html"]]
+        textes.append([n, c["titre"], [t for t in ps if t]])
+    js = f"TEXTES[{json.dumps(s)}]=" + json.dumps(textes, ensure_ascii=False, separators=(",", ":")) + ";"
+    (d / "texte.js").write_text(js, encoding="utf-8")
+    meta["v"] = hashlib.sha1(js.encode()).hexdigest()[:8]
     (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
     print(f"  {len(chs)} chapitre(s)")
 
@@ -600,7 +679,7 @@ def main():
     fichiers = [Path(a) for a in sys.argv[1:]] or sorted(ODT.rglob("*.odt"))
     if not fichiers:
         print("Aucun .odt dans", ODT, ": seul l'accueil est régénéré.")
-    for nom, texte in (("assets/style.css", CSS + polices_site() + polices()), ("assets/perso.css", "/* vos retouches */\n"), ("assets/lecture.js", LECTURE), ("assets/accueil.js", ACCUEIL), (".nojekyll", "")):
+    for nom, texte in (("assets/style.css", CSS + polices_site() + polices()), ("assets/perso.css", "/* vos retouches */\n"), ("assets/lecture.js", LECTURE), ("assets/accueil.js", ACCUEIL), ("assets/menu.js", MENU), (".nojekyll", "")):
         f = SITE / nom
         if nom != "assets/perso.css" or not f.exists():   # seul perso.css est conservé
             f.write_text(texte, encoding="utf-8")
@@ -619,12 +698,17 @@ def main():
         nettoyer_images()
     livres = [json.loads(m.read_text(encoding="utf-8")) for m in SITE.glob("fictions/*/meta.json")]
     (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";", encoding="utf-8")
-    corps = ('<h1 class="sec">Bibliothèque</h1><div class="filtres"><input id="q" type="search" placeholder="Chercher un titre ou un auteur">'
+    corps = ('<div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
+             'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
+             '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Rechercher un mot ou une phrase dans les fictions">'
+             '<button class="btn">Rechercher</button></form><div id="trouves"></div></section>'
+             '<h2 class="sec">Fictions</h2><div class="filtres">'
              '<select id="auteur"><option value="">Tous les auteurs</option></select>'
              '<select id="genre"><option value="">Tous les genres</option></select>'
              '<select id="tri"><option value="titre">Tri par titre</option><option value="auteur">Tri par auteur</option></select></div>'
              '<div id="liste"></div>')
-    (SITE / "index.html").write_text(page("Bibliothèque", corps, "", scripts=["catalogue.js", "accueil.js"]), encoding="utf-8")
+    (SITE / "index.html").write_text(page("Bibliothèque", corps, "", scripts=["accueil.js"]), encoding="utf-8")
+    versionner()
     poids = sum(f.stat().st_size for f in SITE.rglob("*") if f.is_file())
     print(f"Poids du site : {poids/1048576:.1f} Mo (limite GitHub Pages : 1 Go)")
 

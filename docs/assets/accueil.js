@@ -3,13 +3,32 @@ function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n
 function options(s,v){[...new Set(v)].sort((a,b)=>a.localeCompare(b,'fr')).forEach(x=>s.add(new Option(x,x)))}
 function lus(f){try{return JSON.parse(localStorage.getItem('fic:'+f.slug)).lus.filter(n=>n<=f.n).length}catch(x){return 0}}
 options($('auteur'),CATALOGUE.map(f=>f.auteur));options($('genre'),CATALOGUE.flatMap(f=>f.genres));
-function afficher(){const t=$('q').value.toLowerCase(),a=$('auteur').value,g=$('genre').value,tri=$('tri').value;
- $('liste').replaceChildren(...CATALOGUE.filter(f=>(!a||f.auteur===a)&&(!g||f.genres.includes(g))&&(f.titre+' '+f.surnom+' '+f.auteur).toLowerCase().includes(t))
- .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))
- .map(f=>{const l=el('a','','carte'),cv=el('div',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),tags=el('div');l.href='fictions/'+f.slug+'/index.html';
-  if(f.couverture){const i=el('img');i.src=f.couverture;i.alt='';i.loading='lazy';cv.append(i)}
-  c.append(el('h3',f.surnom||f.titre),el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur));
-  f.genres.forEach(x=>tags.append(el('span',x,'tag')));c.append(tags);
-  const k=lus(f),j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
-  c.append(el('small',k?k+' / '+f.n+' chapitres lus':(f.n||0)+' chapitres'),j);l.append(cv,c);return l}))}
-['q','auteur','genre','tri'].forEach(i=>$(i).addEventListener('input',afficher));afficher();
+const P=new URLSearchParams(location.search);for(const k of ['q','auteur','genre'])if(P.get(k))$(k).value=P.get(k);
+const plat=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/’/g,"'");
+function filtrees(){const t=plat($('q').value),a=$('auteur').value,g=$('genre').value,tri=$('tri').value;
+ return CATALOGUE.filter(f=>(!a||f.auteur===a)&&(!g||f.genres.includes(g))&&plat(f.titre+' '+f.surnom+' '+f.auteur).includes(t))
+ .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))}
+function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url;return a}
+function afficher(){const l=filtrees();
+ $('liste').replaceChildren(...l.map(f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
+  cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.couverture;i.alt='';i.loading='lazy';cv.append(i)}h.append(n);
+  c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
+  f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(f.genres.length)c.append(tags);
+  const j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
+  const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
+  r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'),pdf);c.append(j,r);d.append(cv,c);return d}));
+ if(!l.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
+['q','auteur','genre','tri'].forEach(i=>$(i).addEventListener('input',afficher));
+$('q').form.onsubmit=e=>e.preventDefault();afficher();
+const TEXTES={};
+function charger(s){return TEXTES[s]?Promise.resolve():new Promise((ok,non)=>{const x=document.createElement('script');x.src='fictions/'+s+'/texte.js?v='+CATALOGUE.find(f=>f.slug===s).v;x.onload=ok;x.onerror=non;document.head.append(x)})}
+$('recherche').onsubmit=async e=>{e.preventDefault();const mot=$('mot').value.trim(),m=plat(mot),z=$('trouves');
+ if(m.length<3){z.replaceChildren(el('p','Tapez au moins 3 caractères.'));return}
+ z.replaceChildren(el('p','Recherche…'));const r=[];let total=0;
+ for(const f of filtrees()){try{await charger(f.slug)}catch(x){continue}
+  for(const [n,titre,ps] of TEXTES[f.slug])for(const t of ps){const i=plat(t).indexOf(m);if(i<0)continue;total++;if(r.length>=60)continue;
+   const a=el('a'),p=el('span'),d=Math.max(0,i-60);a.href='fictions/'+f.slug+'/'+n+'.html#q='+encodeURIComponent(mot);
+   p.append((d?'…':'')+t.slice(d,i),el('mark',t.slice(i,i+m.length)),t.slice(i+m.length,i+m.length+80)+'…');a.append(el('b',(f.surnom||f.titre)+' · '+titre),p);r.push(a)}}
+ z.replaceChildren(el('p',total?total+' résultat(s)'+(total>60?', 60 affichés':''):'Aucun résultat.'),...r)};
+if(location.hash==='#recherche')$('mot').focus();
+addEventListener('hashchange',()=>{if(location.hash==='#recherche')$('mot').focus()});
