@@ -2,52 +2,98 @@ const d=document.body.dataset,k='fic:'+d.fic;
 function lire(c,def){try{return JSON.parse(localStorage.getItem(c))??def}catch(x){return def}}
 function noter(c,v){try{localStorage.setItem(c,JSON.stringify(v))}catch(x){}}
 function etat(){return {lus:[],pos:{},marques:[],...lire(k,{})}}
-let taille=lire('taille',100);
+function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
+function bouton(t,f,c){const b=el('button',t,c);b.type='button';b.onclick=()=>f(b);return b}
+let taille=lire('taille',100),sansFond=lire('sansfond',false);
 function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
-if(d.chap){const n=+d.chap,ps=[...document.querySelectorAll('main>p')];
- const barre=document.createElement('div');barre.className='outils';
- const nom=[...document.querySelectorAll('.lecture header>*')].map(x=>x.textContent).join(' · ');
- const ou=document.createElement('span');ou.className='ou';ou.textContent=nom;
- const jauge=document.createElement('div');jauge.className='jauge';const trait=document.createElement('i');jauge.append(trait);barre.append(ou);
- const avancer=()=>{const h=document.documentElement.scrollHeight-innerHeight;trait.style.width=(h>0?Math.min(100,100*scrollY/h):100)+'%'};
- addEventListener('scroll',avancer,{passive:true});addEventListener('load',avancer);
- const bouton=(t,f)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>f(b);barre.append(b)};
- // premier paragraphe visible sous la barre, et part déjà lue de ce paragraphe
- const ici=()=>{const h=barre.offsetHeight,i=Math.max(0,ps.findIndex(p=>p.getBoundingClientRect().bottom>h+1));
-  const r=ps[i]?.getBoundingClientRect();return {i,f:r&&r.height?Math.max(0,(h-r.top)/r.height):0,t:(ps[i]?.textContent||'').trim().slice(0,80)}};
- const aller=q=>{let p=ps[q.i];if(q.t&&!p?.textContent.trim().startsWith(q.t))p=ps.find(x=>x.textContent.trim().startsWith(q.t))||p;
-  if(p){const r=p.getBoundingClientRect();scrollTo(0,scrollY+r.top+q.f*r.height-barre.offsetHeight)}};
- const garder=()=>{const e=etat();e.dernier=n;e.pos[n]=ici();noter(k,e)};
- const changer=p=>{const q=ici();regler(p);aller(q);garder()};
- bouton('A−',()=>changer(-10));bouton('A+',()=>changer(10));
- bouton('🔖 Marquer',b=>{const e=etat();e.marques=[{c:n,...ici(),titre:nom,d:Date.now()},...e.marques].slice(0,60);
-  noter(k,e);b.textContent='🔖 Ajouté';setTimeout(()=>b.textContent='🔖 Marquer',1500)});
- const so=document.createElement('a');so.className='btn';so.href='index.html';so.textContent='☰ Sommaire';barre.prepend(so);
- barre.append(jauge);document.getElementById('page').prepend(barre);regler(0);
- const e=etat();e.dernier=n;if(!e.lus.includes(n))e.lus.push(n);noter(k,e);
- let pret=false,m;history.scrollRestoration='manual';
- addEventListener('load',()=>{const h=location.hash;let q=null;
-  if(h==='#reprise')q=e.pos[n];else if(h.startsWith('#m'))q=e.marques.find(x=>x.d===+h.slice(2));
-  else if(h.startsWith('#q=')){const plat=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/’/g,"'"),m=plat(decodeURIComponent(h.slice(3))),i=ps.findIndex(p=>plat(p.textContent).includes(m));if(i>=0){ps[i].classList.add('hit');q={i,f:0}}}
-  else if(performance.getEntriesByType('navigation')[0]?.type!=='navigate')q=e.pos[n];
-  if(q)aller(q);setTimeout(()=>pret=true,100)});
- addEventListener('scroll',()=>{if(!pret)return;clearTimeout(m);m=setTimeout(garder,250)},{passive:true});
- addEventListener('pagehide',()=>{if(pret)garder()});
-}else{regler(0);const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
- e.lus.forEach(n=>document.getElementById('c'+n)?.classList.add('lu'));
- if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false;document.getElementById('debut').classList.remove('plein')}
- const zone=document.getElementById('marques');
- function lister(){const l=etat().marques;zone.replaceChildren();if(!l.length)return;
-  const t=document.createElement('h3');t.textContent='Marque-pages';const u=document.createElement('ul');
-  l.forEach(q=>{const li=document.createElement('li'),a=document.createElement('a'),x=document.createElement('button');
-   a.href=q.c+'.html#m'+q.d;a.textContent=q.titre+(q.t?' : « '+q.t+'… »':'');x.type='button';x.textContent='✕';x.title='Supprimer';
-   x.onclick=()=>{const s=etat();s.marques=s.marques.filter(y=>y.d!==q.d);noter(k,s);lister()};li.append(a,' ',x);u.append(li)});
-  zone.append(t,u)}
- lister();addEventListener('pageshow',v=>{if(v.persisted)location.reload()})}
-
-document.querySelectorAll('.musique button').forEach(b=>b.onclick=()=>{
+// stickers : version à fond transparent, préparée par le script
+function stickers(zone){zone.querySelectorAll('img[data-sf]').forEach(i=>{i.dataset.o=i.dataset.o||i.getAttribute('src');
+ const s=sansFond?i.dataset.sf:i.dataset.o;if(i.getAttribute('src')!==s)i.setAttribute('src',s);i.classList.toggle('sf',sansFond)})}
+const nomFond=()=>sansFond?'◧ Stickers sans fond':'◨ Stickers avec fond';
+function boutonFond(c){return bouton(nomFond(),b=>{sansFond=!sansFond;noter('sansfond',sansFond);stickers(document);b.textContent=nomFond()},c)}
+function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren();if(!l.length)return false;
+ const u=el('ul');l.forEach(q=>{const li=el('li'),a=el('a',q.titre+(q.t?' : « '+q.t+'… »':''));a.href=q.c+'.html#m'+q.d;
+  if(ouvrir)a.onclick=v=>{v.preventDefault();ouvrir(q)};
+  li.append(a,bouton('✕',()=>{const s=etat();s.marques=s.marques.filter(y=>y.d!==q.d);noter(k,s);listeMarques(zone,ouvrir)}));u.append(li)});
+ zone.append(el('h3','Marque-pages'),u);return true}
+document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b)return;
  document.querySelectorAll('.musique iframe').forEach(f=>{f.previousElementSibling.hidden=false;f.remove()});
  const f=document.createElement('iframe');
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
  f.allow='autoplay; encrypted-media';f.referrerPolicy='strict-origin-when-cross-origin';f.title='Lecteur YouTube';
  b.after(f);b.hidden=true});
+
+if(d.chap){
+ const total=(CATALOGUE.find(f=>f.slug===d.fic)||{}).n||+d.chap,page=document.getElementById('page'),pied=page.querySelector('nav.pied');
+ const flux=el('div'),haut=el('div','','haut'),bas=el('div','','bas'),premier=page.querySelector('article.lecture');
+ premier.dataset.n=d.chap;premier.before(haut,flux,bas);flux.append(premier);stickers(premier);
+ let courant=+d.chap,occupe=false,continu=true,pret=false,minuteur;
+ const barre=el('div','','outils'),ou=el('span','','ou'),jauge=el('div','','jauge'),trait=el('i');jauge.append(trait);
+ const art=n=>flux.querySelector('article[data-n="'+n+'"]');
+ const nomDe=a=>[...a.querySelectorAll('header>*')].map(x=>x.textContent).join(' · ');
+ const paras=()=>[...art(courant).querySelectorAll('main>p')];
+ const hb=()=>barre.offsetHeight;
+ // premier paragraphe visible sous la barre, et part déjà lue de ce paragraphe
+ const ici=()=>{const h=hb(),ps=paras(),i=Math.max(0,ps.findIndex(p=>p.getBoundingClientRect().bottom>h+1));
+  const r=ps[i]?.getBoundingClientRect();return {i,f:r&&r.height?Math.max(0,(h-r.top)/r.height):0,t:(ps[i]?.textContent||'').trim().slice(0,80)}};
+ const aller=q=>{const ps=paras();let p=ps[q.i];if(q.t&&!p?.textContent.trim().startsWith(q.t))p=ps.find(x=>x.textContent.trim().startsWith(q.t))||p;
+  if(p){const r=p.getBoundingClientRect();scrollTo(0,scrollY+r.top+q.f*r.height-hb())}};
+ const garder=()=>{const e=etat();e.dernier=courant;e.pos[courant]=ici();if(!e.lus.includes(courant))e.lus.push(courant);noter(k,e)};
+ function suivre(){const h=hb(),l=[...flux.children],a=l.find(x=>x.getBoundingClientRect().bottom>h+40)||l[l.length-1],n=+a.dataset.n;
+  if(n!==courant){courant=n;try{history.replaceState(null,'',n+'.html')}catch(x){}}
+  const nom=nomDe(a),r=a.getBoundingClientRect(),f=Math.min(1,Math.max(0,(innerHeight-r.top)/(r.height||1)));
+  ou.textContent=nom;document.title=nom;trait.style.width=100*(n-1+f)/total+'%'}
+ async function chercher(n){const r=await fetch(n+'.html');if(!r.ok)throw new Error(r.status);
+  const doc=new DOMParser().parseFromString(await r.text(),'text/html'),a=document.importNode(doc.querySelector('article.lecture'),true);
+  a.dataset.n=n;stickers(a);return a}
+ function bords(){const a=+flux.firstElementChild.dataset.n,b=+flux.lastElementChild.dataset.n;
+  haut.replaceChildren();if(continu&&a>1)haut.append(bouton('↑ Chapitre précédent',avant,'btn'));
+  if(!continu)return;pied.hidden=true;bas.replaceChildren();
+  if(b>=total){const s=el('a','☰ Sommaire','btn plein');s.href='index.html';s.onclick=v=>{v.preventDefault();sommaire()};bas.append(el('h3','Fin'),s)}
+  else bas.append(el('p','Chargement de la suite…'))}
+ // les chapitres suivants s'ajoutent avant qu'on arrive en bas
+ async function remplir(){if(occupe||!continu)return;occupe=true;
+  try{let b;while((b=+flux.lastElementChild.dataset.n)<total&&bas.getBoundingClientRect().top<innerHeight+2500){
+    const a=await chercher(b+1);if(+flux.lastElementChild.dataset.n!==b)continue;flux.append(a);bords()}}
+  catch(x){continu=false;pied.hidden=false;bas.replaceChildren();haut.replaceChildren()}
+  occupe=false}
+ async function avant(){const x=flux.firstElementChild,y=x.getBoundingClientRect().top,a=await chercher(+x.dataset.n-1);
+  flux.prepend(a);bords();scrollBy(0,x.getBoundingClientRect().top-y);suivre()}
+ async function ouvrir(n,q){fermer();
+  try{if(!art(n)){const a=await chercher(n);pret=false;flux.replaceChildren(a)}}catch(x){location.href=n+'.html'+(q?'#m'+q.d:'');return}
+  courant=n;bords();try{history.replaceState(null,'',n+'.html')}catch(x){}
+  if(q){aller(q);await remplir();aller(q)}else scrollTo(0,scrollY+art(n).getBoundingClientRect().top-hb()-8);
+  pret=true;suivre();garder();remplir()}
+ // sommaire par-dessus la page
+ let masque;
+ function fermer(){if(masque){masque.remove();masque=null;document.body.classList.remove('bloque')}}
+ async function sommaire(){let doc;
+  try{const r=await fetch('index.html');if(!r.ok)throw 0;doc=new DOMParser().parseFromString(await r.text(),'text/html')}catch(x){location.href='index.html';return}
+  fermer();masque=el('div','','masque');const f=el('div','','tiroir ltoc'),t=el('div','','entete'),m=el('div','','mq'),fiche=el('a','Fiche','btn');
+  fiche.href='index.html';t.append(el('b','Sommaire'),fiche,bouton('✕ Fermer',fermer,'btn'));
+  const s=document.importNode(doc.querySelector('.ltoc'),true);s.querySelector('h2')?.remove();
+  const lus=etat().lus;s.querySelectorAll('li').forEach(li=>{const n=+li.id.slice(1);li.removeAttribute('id');if(lus.includes(n))li.classList.add('lu');
+   if(n===courant)li.classList.add('ici');li.querySelector('a').onclick=v=>{v.preventDefault();ouvrir(n)}});
+  listeMarques(m,q=>ouvrir(q.c,q));f.append(t,m,...s.childNodes);masque.append(f);masque.onclick=v=>{if(v.target===masque)fermer()};
+  document.body.append(masque);document.body.classList.add('bloque');f.querySelector('.ici')?.scrollIntoView({block:'center'})}
+ addEventListener('keydown',v=>{if(v.key==='Escape')fermer()});
+ const changer=p=>{const q=ici();regler(p);aller(q);garder()};
+ const so=bouton('☰ Sommaire',sommaire,'btn');
+ barre.append(ou,so,bouton('A−',()=>changer(-10)),bouton('A+',()=>changer(10)),
+  bouton('🔖 Marquer',b=>{const e=etat();e.marques=[{c:courant,...ici(),titre:nomDe(art(courant)),d:Date.now()},...e.marques].slice(0,60);
+   noter(k,e);b.textContent='🔖 Ajouté';setTimeout(()=>b.textContent='🔖 Marquer',1500)}));
+ if(CATALOGUE.find(f=>f.slug===d.fic))barre.append(boutonFond());
+ barre.append(jauge);page.prepend(barre);regler(0);ou.textContent=nomDe(premier);
+ history.scrollRestoration='manual';
+ addEventListener('load',async()=>{const h=location.hash,e=etat(),ps=paras();let q=null;
+  if(h==='#reprise')q=e.pos[courant];else if(h.startsWith('#m'))q=e.marques.find(x=>x.d===+h.slice(2));
+  else if(h.startsWith('#q=')){const plat=t=>t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/’/g,"'"),m=plat(decodeURIComponent(h.slice(3))),i=ps.findIndex(p=>plat(p.textContent).includes(m));if(i>=0){ps[i].classList.add('hit');q={i,f:0}}}
+  else if(performance.getEntriesByType('navigation')[0]?.type!=='navigate')q=e.pos[courant];
+  bords();if(q){aller(q);await remplir();aller(q)}
+  setTimeout(()=>{pret=true;suivre();const e=etat();e.dernier=courant;if(!e.lus.includes(courant))e.lus.push(courant);noter(k,e);remplir()},100)});
+ addEventListener('scroll',()=>{if(!pret)return;suivre();remplir();clearTimeout(minuteur);minuteur=setTimeout(garder,250)},{passive:true});
+ addEventListener('pagehide',()=>{if(pret)garder()});
+}else{regler(0);stickers(document);const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
+ e.lus.forEach(n=>document.getElementById('c'+n)?.classList.add('lu'));
+ if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false;document.getElementById('debut').classList.remove('plein')}
+ listeMarques(document.getElementById('marques'));addEventListener('pageshow',v=>{if(v.persisted)location.reload()})}

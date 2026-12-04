@@ -63,6 +63,15 @@ progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress
 .outils{position:sticky;top:0;z-index:15;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 0;margin-bottom:14px;background:var(--bg);border-bottom:1px solid var(--line)}
 .outils .ou{order:-1;flex:1 1 100%;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
 .outils .jauge{flex:1 1 100%;height:4px}
+.lecture+.lecture{margin-top:34px;padding-top:30px;border-top:2px dashed var(--line)}
+.haut,.bas{text-align:center;max-width:72ch;margin:0 auto}.haut .btn{margin-bottom:16px}.bas{padding-top:26px;color:var(--muted)}.bas h3{margin-bottom:12px;color:var(--ink)}
+body.bloque{overflow:hidden}.masque{position:fixed;top:0;right:0;bottom:0;left:0;z-index:50;background:rgba(0,0,0,.65);display:flex;justify-content:flex-end}
+.tiroir{width:min(520px,100%);height:100%;overflow-y:auto;overscroll-behavior:contain;background:var(--surface);padding:0 18px 40px}
+.tiroir .entete{position:sticky;top:0;display:flex;gap:8px;align-items:center;padding:12px 0;background:var(--surface);border-bottom:1px solid var(--line);margin-bottom:12px;z-index:1}
+.tiroir .entete .btn{white-space:nowrap}.tiroir .entete b{margin-right:auto;font:700 20px var(--display)}.tiroir .mq:not(:empty){margin-bottom:16px}
+.tiroir .mq ul{list-style:none}.tiroir .mq li{display:flex;gap:8px;margin-bottom:8px}.tiroir .mq li a{flex:1;min-width:0;padding:8px 10px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}.tiroir .mq li button{flex:none;width:40px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}
+.ltoc li.ici a{background:var(--sea);border-color:var(--sea);color:var(--surface);font-weight:700}
+main img.sf,.avatar img.sf{border-radius:0}
 .lecture{max-width:72ch;margin:0 auto;font-size:calc(18px * var(--z,1))}
 .lecture header{margin-bottom:18px}.lecture h2{font-size:1.5em}
 .arc{font:700 13px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--sea);margin-bottom:4px}
