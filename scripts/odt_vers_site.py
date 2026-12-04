@@ -375,7 +375,7 @@ CSS = """:root{--bg:#eef3ee;--surface:#fff;--surface2:#f5f8f4;--ink:#16282b;--mu
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-wrap:break-word}
 button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--sea)}
-img{max-width:100%;height:auto;vertical-align:middle}
+img{max-width:100%;height:auto;vertical-align:middle}main img,.avatar img{vertical-align:baseline}
 h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;text-wrap:balance}
 :focus-visible{outline:3px solid var(--sea);outline-offset:2px}
 #rail{position:fixed;top:0;bottom:0;left:0;width:248px;display:flex;flex-direction:column;gap:14px;padding:18px 12px;overflow-y:auto;background:var(--surface);border-right:1px solid var(--line);z-index:30}
