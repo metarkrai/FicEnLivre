@@ -302,42 +302,98 @@ def chapitres(z):
             final.append(c)
     return final, police, extra
 
+THEME = ("<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}"
+         "catch(e){}</script>")
+BASCULE = ("var r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;"
+           "r.dataset.theme=s?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}")
+
 def page(titre, corps, racine, attrs="", scripts=()):
     js = "".join(f'<script src="{racine}assets/{n}"></script>' for n in scripts)
+    tete = (f'<header id="top"><a class="marque" href="{racine}index.html"><i></i><b>FicEnLivre</b></a>'
+            f'<button type="button" title="Thème clair / sombre" onclick="{html.escape(BASCULE)}">◐</button></header>')
     return ('<!doctype html><html lang="fr"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            '<meta name="robots" content="noindex">'
+            '<meta name="robots" content="noindex">' + THEME +
             f'<title>{html.escape(titre)}</title><link rel="stylesheet" href="{racine}assets/style.css">'
             f'<link rel="stylesheet" href="{racine}assets/perso.css">'
-            f'</head><body {attrs}>{corps}{js}</body></html>')
+            f'</head><body {attrs}>{tete}<div id="page">{corps}</div>{js}</body></html>')
 
-CSS = """body{max-width:46rem;margin:auto;padding:1rem;font:1.05rem/1.6 Arial,Helvetica,sans-serif;overflow-wrap:break-word}
-img{max-width:100%;height:auto;vertical-align:middle}p{margin:.4em 0}
-.g{font-weight:bold}.i{font-style:italic}.s{text-decoration:underline}.b{text-decoration:line-through}
-.centre{text-align:center}.cit{background:#8883;border-left:2px solid;padding:0 .8em;margin:0 0 .2em 1em}
-.arc{opacity:.7;margin:0;font-size:.9em}ul{padding-left:1.2em}
-nav{display:flex;justify-content:space-between;gap:1rem;margin:1.5rem 0}
-progress{width:100%}li{margin:.4em 0}li.lu a{opacity:.55}
-.filtres{display:flex;flex-wrap:wrap;gap:.5rem}input,select{font:inherit;padding:.3rem}
-#liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(9rem,1fr));gap:1rem;margin-top:1rem}
-#liste a{text-decoration:none;color:inherit}#liste img,.couv{width:100%;aspect-ratio:2/3;object-fit:cover}
-.couv{max-width:14rem;display:block}.tag{display:inline-block;background:#8883;border-radius:1em;padding:0 .7em;margin:.15em;font-size:.85em}
-.saut{height:4rem}.musique{display:inline-block;max-width:100%}.musique button{font:inherit;padding:.3em .8em}
-.musique iframe{display:block;width:20rem;max-width:100%;height:200px;border:0;margin:.5em 0}
-.outils{position:sticky;top:0;display:flex;gap:.5rem;justify-content:flex-end;padding:.4rem 0;background:Canvas;z-index:1}
-.outils button{font:14px sans-serif;padding:.4em .8em}
+SOMBRE = "--bg:#0e1a1d;--surface:#15262a;--surface2:#1a2f33;--ink:#e6efec;--muted:#93a8a6;--line:#294045;--sea:#5cc6c4;--sea-soft:#17383c;--marker:#f26a80;--sand:#3a3524;--shadow:0 1px 2px #0006,0 8px 22px #0005;color-scheme:dark"
+CSS = """:root{--bg:#eef3ee;--surface:#fff;--surface2:#f5f8f4;--ink:#16282b;--muted:#566869;--line:#d3ddd5;--sea:#17757c;--sea-soft:#dbeeec;--marker:#c22f47;--sand:#f2e6c4;--shadow:0 1px 2px #16282b14,0 6px 18px #16282b0f;--display:"Outfit","Trebuchet MS",Verdana,sans-serif;--body:"Atkinson Hyperlegible","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){SOMBRE}}
+:root[data-theme="dark"]{SOMBRE}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);overflow-wrap:break-word}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}a{color:var(--sea)}
+img{max-width:100%;height:auto;vertical-align:middle}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;text-wrap:balance}
+:focus-visible{outline:3px solid var(--sea);outline-offset:2px}
+#top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px clamp(16px,3vw,40px);background:var(--surface);border-bottom:1px solid var(--line)}
+.marque{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 21px var(--display)}
+.marque i{width:34px;height:34px;border-radius:8px;background:linear-gradient(90deg,var(--marker) 0 28%,var(--sea) 28%);border:3px solid var(--ink)}
+#top button,.btn,.outils button,.musique button{min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+#top button:hover,.btn:hover,.outils button:hover,.musique button:hover{border-color:var(--sea)}
+.btn.plein{background:var(--sea);border-color:var(--sea);color:var(--surface)}
+#page{max-width:1180px;margin:0 auto;padding:22px clamp(14px,3vw,40px) 80px;display:flow-root}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:var(--shadow);margin-bottom:18px}
+.sec{display:flex;align-items:center;gap:10px;font:700 14px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:4px 0 14px}
+.sec::after{content:'';flex:1;border-top:2px dashed var(--line)}
+.filtres{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+input,select{padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);min-width:0}
+#q{flex:1 1 100%}.filtres select{flex:1 1 9rem}
+#liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.carte{display:flex;gap:14px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);text-decoration:none;color:inherit}
+.carte:hover{border-color:var(--sea)}
+.cv{flex:0 0 92px;aspect-ratio:3/4;align-self:flex-start;border-radius:6px;overflow:hidden;background:var(--sea-soft);border:1px solid var(--line);display:grid;place-items:center;font:700 26px var(--display);color:var(--sea)}
+.cv img{width:100%;height:100%;object-fit:cover}
+.infos{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1}.infos h3{font-size:21px}.infos small{color:var(--muted)}
+.tag{display:inline-block;border:1px solid var(--line);background:var(--surface2);color:var(--muted);border-radius:999px;padding:0 .7em;margin:0 4px 4px 0;font-size:.8rem}
+.jauge{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:auto}.jauge i{display:block;height:100%;background:var(--sea)}
+.fiche{display:flex;flex-wrap:wrap;gap:18px}.fiche .couv{width:min(220px,60%);aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);margin:0 auto}
+.fiche .texte{flex:1 1 260px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}.fiche h1{font-size:clamp(26px,5vw,36px)}
+.surnom,.auteur{color:var(--muted)}.avatar{font-size:11px}.avatar img{border-radius:8px}.avatar:empty{display:none}
+progress{width:100%;height:8px;border:0;border-radius:4px;overflow:hidden;background:var(--line);accent-color:var(--sea);appearance:none}
+progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress-value{background:var(--sea)}progress::-moz-progress-bar{background:var(--sea)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.ltoc h3{margin:16px 0 8px;font:700 13px var(--body);text-transform:uppercase;letter-spacing:.06em;color:var(--sea)}
+.ltoc ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px}
+.ltoc li a{display:block;border:1px solid var(--line);background:var(--surface2);border-radius:6px;padding:7px 11px;text-decoration:none;color:var(--ink)}
+.ltoc li a:hover{border-color:var(--sea)}.ltoc li.lu a{background:var(--sea-soft);color:var(--sea)}
+#marques ul{list-style:none}#marques li{display:flex;gap:8px;margin-bottom:8px}
+#marques li a{flex:1;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);text-decoration:none;color:var(--ink)}
+#marques li button{flex:none;width:40px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}
+#marques h3{margin:4px 0 8px}
+.outils{position:sticky;top:0;z-index:15;display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:8px 0;margin-bottom:14px;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.outils .ou{order:-1;flex:1 1 100%;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}
+.outils .jauge{flex:1 1 100%;height:4px}
+.lecture{max-width:72ch;margin:0 auto;font-size:calc(18px * var(--z,1))}
+.lecture header{margin-bottom:18px}.lecture h2{font-size:1.5em}
+.arc{font:700 13px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--sea);margin-bottom:4px}
+main{line-height:1.7}main p{margin:0 0 .6em;min-height:1em}main img{border-radius:6px}
+hr{border:0;border-top:1px solid var(--line);margin:1.5em 22%}
+.g{font-weight:bold}.i{font-style:italic}.s{text-decoration:underline}.b{text-decoration:line-through}.centre{text-align:center}
+main .cit{margin:0 0 .3em 1em;padding:.35em .8em;background:var(--surface2);border-left:3px solid var(--muted);border-radius:0 6px 6px 0;font-size:.93em}
+nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margin:28px auto 0;padding-top:18px;border-top:1px dashed var(--line)}
+.saut{height:3.5rem}.musique{display:inline-block;max-width:100%}
+.musique iframe{display:block;width:20rem;max-width:100%;height:200px;border:0;margin:.5em 0;border-radius:8px}
 [hidden]{display:none!important}
-:root{color-scheme:light dark}
-"""
+@media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}
+@media(min-width:700px){#q{flex:2 1 16rem}.outils .ou{order:0;flex:1 1 12rem}.fiche .couv{margin:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+""".replace("SOMBRE}", SOMBRE + "}")
 
 LECTURE = """const d=document.body.dataset,k='fic:'+d.fic;
 function lire(c,def){try{return JSON.parse(localStorage.getItem(c))??def}catch(x){return def}}
 function noter(c,v){try{localStorage.setItem(c,JSON.stringify(v))}catch(x){}}
 function etat(){return {lus:[],pos:{},marques:[],...lire(k,{})}}
 let taille=lire('taille',100);
-function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.body.style.fontSize=(1.05*taille/100)+'rem';noter('taille',taille)}
+function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
 if(d.chap){const n=+d.chap,ps=[...document.querySelectorAll('main>p')];
  const barre=document.createElement('div');barre.className='outils';
+ const ou=document.createElement('span');ou.className='ou';ou.textContent=document.querySelector('h2').textContent;
+ const jauge=document.createElement('div');jauge.className='jauge';const trait=document.createElement('i');jauge.append(trait);barre.append(ou);
+ const avancer=()=>{const h=document.documentElement.scrollHeight-innerHeight;trait.style.width=(h>0?Math.min(100,100*scrollY/h):100)+'%'};
+ addEventListener('scroll',avancer,{passive:true});addEventListener('load',avancer);
  const bouton=(t,f)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.onclick=()=>f(b);barre.append(b)};
  // premier paragraphe visible sous la barre, et part déjà lue de ce paragraphe
  const ici=()=>{const h=barre.offsetHeight,i=Math.max(0,ps.findIndex(p=>p.getBoundingClientRect().bottom>h+1));
@@ -347,9 +403,10 @@ if(d.chap){const n=+d.chap,ps=[...document.querySelectorAll('main>p')];
  const garder=()=>{const e=etat();e.dernier=n;e.pos[n]=ici();noter(k,e)};
  const changer=p=>{const q=ici();regler(p);aller(q);garder()};
  bouton('A−',()=>changer(-10));bouton('A+',()=>changer(10));
- bouton('🔖 Marquer ici',b=>{const e=etat();e.marques=[{c:n,...ici(),titre:document.querySelector('h2').textContent,d:Date.now()},...e.marques].slice(0,60);
-  noter(k,e);b.textContent='🔖 Ajouté';setTimeout(()=>b.textContent='🔖 Marquer ici',1500)});
- document.body.prepend(barre);regler(0);
+ bouton('🔖 Marquer',b=>{const e=etat();e.marques=[{c:n,...ici(),titre:document.querySelector('h2').textContent,d:Date.now()},...e.marques].slice(0,60);
+  noter(k,e);b.textContent='🔖 Ajouté';setTimeout(()=>b.textContent='🔖 Marquer',1500)});
+ const so=document.createElement('a');so.className='btn';so.href='index.html';so.textContent='☰ Sommaire';barre.prepend(so);
+ barre.append(jauge);document.getElementById('page').prepend(barre);regler(0);
  const e=etat();e.dernier=n;if(!e.lus.includes(n))e.lus.push(n);noter(k,e);
  let pret=false,m;history.scrollRestoration='manual';
  addEventListener('load',()=>{const h=location.hash;let q=null;
@@ -360,7 +417,7 @@ if(d.chap){const n=+d.chap,ps=[...document.querySelectorAll('main>p')];
  addEventListener('pagehide',()=>{if(pret)garder()});
 }else{regler(0);const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
  e.lus.forEach(n=>document.getElementById('c'+n)?.classList.add('lu'));
- if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false}
+ if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false;document.getElementById('debut').classList.remove('plein')}
  const zone=document.getElementById('marques');
  function lister(){const l=etat().marques;zone.replaceChildren();if(!l.length)return;
   const t=document.createElement('h3');t.textContent='Marque-pages';const u=document.createElement('ul');
@@ -383,13 +440,17 @@ document.querySelectorAll('.musique button').forEach(b=>b.onclick=()=>{
 ACCUEIL = """const $=i=>document.getElementById(i);
 function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
 function options(s,v){[...new Set(v)].sort((a,b)=>a.localeCompare(b,'fr')).forEach(x=>s.add(new Option(x,x)))}
+function lus(f){try{return JSON.parse(localStorage.getItem('fic:'+f.slug)).lus.filter(n=>n<=f.n).length}catch(x){return 0}}
 options($('auteur'),CATALOGUE.map(f=>f.auteur));options($('genre'),CATALOGUE.flatMap(f=>f.genres));
 function afficher(){const t=$('q').value.toLowerCase(),a=$('auteur').value,g=$('genre').value,tri=$('tri').value;
  $('liste').replaceChildren(...CATALOGUE.filter(f=>(!a||f.auteur===a)&&(!g||f.genres.includes(g))&&(f.titre+' '+f.surnom+' '+f.auteur).toLowerCase().includes(t))
  .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))
- .map(f=>{const l=el('a');l.href='fictions/'+f.slug+'/index.html';
-  if(f.couverture){const i=el('img');i.src=f.couverture;i.alt='';i.loading='lazy';l.append(i)}
-  l.append(el('div',f.surnom||f.titre,'g'),el('div',f.auteur));f.genres.forEach(x=>l.append(el('span',x,'tag')));return l}))}
+ .map(f=>{const l=el('a','','carte'),cv=el('div',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),tags=el('div');l.href='fictions/'+f.slug+'/index.html';
+  if(f.couverture){const i=el('img');i.src=f.couverture;i.alt='';i.loading='lazy';cv.append(i)}
+  c.append(el('h3',f.surnom||f.titre),el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur));
+  f.genres.forEach(x=>tags.append(el('span',x,'tag')));c.append(tags);
+  const k=lus(f),j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
+  c.append(el('small',k?k+' / '+f.n+' chapitres lus':(f.n||0)+' chapitres'),j);l.append(cv,c);return l}))}
 ['q','auteur','genre','tri'].forEach(i=>$(i).addEventListener('input',afficher));afficher();
 """
 
@@ -461,17 +522,18 @@ def convertir(odt, catalogue):
                 print("  couverture du livre ignorée :", e)
     police_css = re.sub(r"[^\w -]", "", re.split(r"[;,]", police)[0]).strip()
     print("  police :", police_css)
-    style_police = "<style>body{font-family:'%s',Arial,Helvetica,sans-serif}</style>" % police_css
+    style_police = "<style>main,.avatar{font-family:'%s',Arial,Helvetica,sans-serif}</style>" % police_css
     d = SITE / "fictions" / s
     d.mkdir(parents=True, exist_ok=True)
     for vieux in d.glob("*.html"):
         vieux.unlink()
     for n, c in enumerate(chs, 1):
-        prec = f'<a href="{n-1}.html">← Précédent</a>' if n > 1 else "<span></span>"
-        suiv = f'<a href="{n+1}.html">Suivant →</a>' if n < len(chs) else "<span></span>"
-        nav = f'<nav>{prec}<a href="index.html">Sommaire</a>{suiv}</nav>'
+        prec = f'<a class="btn" href="{n-1}.html">← Précédent</a>' if n > 1 else "<span></span>"
+        suiv = f'<a class="btn plein" href="{n+1}.html">Suivant →</a>' if n < len(chs) else '<a class="btn" href="index.html">Sommaire</a>'
+        nav = f'<nav class="pied">{prec}{suiv}</nav>'
         sur = f'<p class="arc">{html.escape(c["arc"])}</p>' if c["arc"] and c["arc"] != c["titre"] else ""
-        corps = style_police + nav + sur + f'<h2>{html.escape(c["titre"])}</h2><main>' + "\n".join(c["html"]) + "</main>" + nav
+        corps = (style_police + f'<article class="lecture"><header>{sur}<h2>{html.escape(c["titre"])}</h2></header><main>'
+                 + "\n".join(c["html"]) + "</main></article>" + nav)
         (d / f"{n}.html").write_text(page(c["titre"], corps, "../../", f'data-fic="{s}" data-chap="{n}"', ["lecture.js"]), encoding="utf-8")
     liste, arc = "", None
     for n, c in enumerate(chs, 1):
@@ -485,11 +547,15 @@ def convertir(odt, catalogue):
     tags = "".join(f'<span class="tag">{html.escape(g)}</span>' for g in fiche["genres"])
     synopsis = "".join(f"<p>{html.escape(l)}</p>" for l in fiche["synopsis"].splitlines() if l.strip())
     pdf = f'<p><a href="{html.escape(fiche["pdf"])}">Télécharger le PDF</a></p>' if fiche["pdf"].startswith("https://") else ""
-    corps = (f'<p><a href="../../index.html">← Accueil</a></p>{img}<h1>{html.escape(titre)}</h1>'
-             f'<p><i>{html.escape(fiche["surnom"])}</i></p><p>par {html.escape(fiche["auteur"])}</p><p class="avatar">{extra["avatar"]}</p><p>{tags}</p>{synopsis}{pdf}'
-             f'<progress max="{len(chs)}" value="0"></progress><p><a id="reprendre" hidden>Reprendre la lecture</a></p><div id="marques"></div>{liste}')
+    pdf = f'<a class="btn" href="{html.escape(fiche["pdf"])}">Télécharger le PDF</a>' if fiche["pdf"].startswith("https://") else ""
+    surnom = f'<p class="surnom"><i>{html.escape(fiche["surnom"])}</i></p>' if fiche["surnom"] else ""
+    corps = (style_police + f'<section class="panel fiche">{img}<div class="texte"><h1>{html.escape(titre)}</h1>{surnom}'
+             f'<p class="auteur">par {html.escape(fiche["auteur"])}</p><div>{tags}</div>{synopsis}<p class="avatar">{extra["avatar"]}</p>'
+             f'<progress max="{len(chs)}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
+             f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div></div></section>'
+             f'<div id="marques"></div><section class="panel ltoc"><h2 class="sec">Sommaire</h2>{liste}</section>')
     (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["lecture.js"]), encoding="utf-8")
-    meta = {"slug": s, "titre": titre, "surnom": fiche["surnom"], "auteur": fiche["auteur"], "genres": fiche["genres"], "couverture": couv}
+    meta = {"slug": s, "titre": titre, "surnom": fiche["surnom"], "auteur": fiche["auteur"], "genres": fiche["genres"], "couverture": couv, "n": len(chs)}
     (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
     print(f"  {len(chs)} chapitre(s)")
 
@@ -501,6 +567,21 @@ def nettoyer_images():
     for f in SITE.glob("img/*/*.webp"):
         if f.parent.name + "/" + f.name not in utilisees:
             f.unlink()
+
+def polices_site():
+    """Polices de l'habillage (fiches/polices-site/, nom : Famille--poids-style--jeu.woff2)."""
+    css = ""
+    plages = {"latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+FFFD",
+              "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF"}
+    for f in sorted((FICHES / "polices-site").glob("*.woff2")):
+        famille, forme, jeu = f.stem.split("--")
+        poids, style = forme.split("-")
+        (SITE / "assets/polices").mkdir(exist_ok=True)
+        dest = slug(f.stem) + ".woff2"
+        shutil.copy(f, SITE / "assets/polices" / dest)
+        css += ("@font-face{font-family:'%s';font-weight:%s;font-style:%s;font-display:swap;src:url('polices/%s');unicode-range:%s}\n"
+                % (famille, poids, style, dest, plages[jeu]))
+    return css
 
 def polices():
     """Copie les fichiers de fiches/polices/ ; le nom du fichier = nom de la police."""
@@ -519,7 +600,7 @@ def main():
     fichiers = [Path(a) for a in sys.argv[1:]] or sorted(ODT.rglob("*.odt"))
     if not fichiers:
         print("Aucun .odt dans", ODT, ": seul l'accueil est régénéré.")
-    for nom, texte in (("assets/style.css", CSS + polices()), ("assets/perso.css", "/* vos retouches */\n"), ("assets/lecture.js", LECTURE), ("assets/accueil.js", ACCUEIL), (".nojekyll", "")):
+    for nom, texte in (("assets/style.css", CSS + polices_site() + polices()), ("assets/perso.css", "/* vos retouches */\n"), ("assets/lecture.js", LECTURE), ("assets/accueil.js", ACCUEIL), (".nojekyll", "")):
         f = SITE / nom
         if nom != "assets/perso.css" or not f.exists():   # seul perso.css est conservé
             f.write_text(texte, encoding="utf-8")
@@ -538,7 +619,7 @@ def main():
         nettoyer_images()
     livres = [json.loads(m.read_text(encoding="utf-8")) for m in SITE.glob("fictions/*/meta.json")]
     (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";", encoding="utf-8")
-    corps = ('<h1>Bibliothèque</h1><div class="filtres"><input id="q" type="search" placeholder="Rechercher">'
+    corps = ('<h1 class="sec">Bibliothèque</h1><div class="filtres"><input id="q" type="search" placeholder="Chercher un titre ou un auteur">'
              '<select id="auteur"><option value="">Tous les auteurs</option></select>'
              '<select id="genre"><option value="">Tous les genres</option></select>'
              '<select id="tri"><option value="titre">Tri par titre</option><option value="auteur">Tri par auteur</option></select></div>'

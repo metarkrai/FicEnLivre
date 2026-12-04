@@ -1,1 +1,1 @@
-const CATALOGUE=[];
+const CATALOGUE=[{"slug": "fic-jadeorlabitte-hunter", "titre": "Célestin ! Encore à ton entraînement ?", "surnom": "", "auteur": "JadeOrlabitte", "genres": [], "couverture": "couvertures/fic-jadeorlabitte-hunter.webp", "n": 56}];
