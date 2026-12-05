@@ -1,6 +1,6 @@
 nom: Ormeau vapeur à la façon d’Edo
 japonais: 江戸風蒸しアワビ
-litteral: «ormeau vapeur de style Edo»
+litteral: 
 romaji: Edo-fū mushi awabi
 anglais: Edo-style steamed abalone
 francais: ormeau à la façon d’Edo
@@ -30,14 +30,16 @@ Cuire juste couvert d'eau, à feu doux, puis laisser refroidir avant de trancher
 
 ## Recette simple
 ### Ingrédients
-- Ormeaux frais
-- Eau, sel, saké
+- 2 à 4 ormeaux vivants et bien fermes, de pêche ou d'élevage autorisé
+- Du gros sel pour les brosser
+- De l'eau et du saké à parts égales, de quoi les couvrir à peine
 
 ### Étapes
-1. Brosser et décoquiller.
-2. Cuire à peine couverts, doucement, jusqu’à tendreté.
-3. Laisser refroidir au réfrigérateur dans le jus.
-4. Trancher.
+1. Brossez la chair avec du gros sel sous l'eau froide pour enlever le dépôt sombre et visqueux.
+2. Décoquillez chaque ormeau avec une grosse cuillère, puis retirez les viscères et la petite bouche dure.
+3. Rangez-les dans une casserole, couvrez à peine d'eau et de saké, puis posez un couvercle.
+4. Cuisez très doucement, sans gros bouillons, jusqu'à ce qu'une pique traverse la chair sans résistance.
+5. Laissez refroidir dans leur jus, rangez au réfrigérateur, puis taillez en tranches épaisses juste avant de servir.
 
 ## Lexique
 - 鮑 (あわび) ormeau

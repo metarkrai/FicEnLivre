@@ -1,10 +1,10 @@
-nom: Galettes de pommes de terre
+nom: Râpées de pommes de terre (Kartoffelpuffer)
 japonais: ジャガイモのパンケーキ
-litteral: «crêpe de pomme de terre»
+litteral: 
 romaji: jagaimo no pankēki
 anglais: potato pancakes (Kartoffelpuffer)
-francais: galettes de pommes de terre (Kartoffelpuffer)
-en_clair: galettes allemandes à la pomme de terre râpée
+francais: râpées, criques
+en_clair: galettes allemandes, cousines des criques ardéchoises
 autres_noms: 
 theme: 
 liens: soupe-champignons
@@ -20,7 +20,7 @@ image: t02-kartoffelpuffer-1.jpg
 planches: t02-kartoffelpuffer-1.jpg | La râpe ; t02-kartoffelpuffer-2.jpg | La pâte ; t02-kartoffelpuffer-3.jpg | À la louche ; t02-kartoffelpuffer-4.jpg | La faire sauter ; t02-kartoffelpuffer-5.jpg | Galettes et soupe
 statut: à vérifier
 sources: 
-resume: Galettes allemandes à la pomme de terre râpée.
+resume: Version allemande de la râpée ou crique.
 
 ## L'essentiel
 Servies avec de la compote de pommes, souvent aux côtés d'une soupe de champignons.
@@ -30,17 +30,17 @@ Râper au moment, verser à la louche dans une poêle chaude, retourner quand le
 
 ## Recette simple
 ### Ingrédients
-- 600 g de pommes de terre
-- 1 œuf, un peu de liquide et de farine
-- Sel, beurre ou huile
-- Compote de pommes
+- 600 g de pommes de terre à chair farineuse, râpées au dernier moment
+- 1 œuf, 2 cuillères à soupe de farine et un petit filet de lait
+- Du sel, puis du beurre ou de l'huile pour la poêle
+- De la compote de pommes peu sucrée pour accompagner
 
 ### Étapes
-1. Râper les pommes de terre.
-2. Mélanger avec les liants.
-3. Verser des louches dans la poêle chaude.
-4. Dorer des deux côtés, bien cuire.
-5. Servir avec la compote.
+1. Pelez les pommes de terre, râpez-les au-dessus d'un saladier et pressez-les pour retirer une partie du jus.
+2. Ajoutez l'œuf, la farine, le lait et le sel, puis fouettez jusqu'à obtenir une pâte épaisse mais coulante.
+3. Chauffez la matière grasse dans une poêle et versez une louche de pâte pour former une galette régulière.
+4. Laissez dorer le dessous, retournez la galette quand les bords brunissent, puis cuisez bien le second côté.
+5. Égouttez sur du papier, tenez au chaud et servez les galettes avec la compote de pommes.
 
 ## Lexique
 - 芋 (いも) tubercule

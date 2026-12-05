@@ -1,6 +1,6 @@
 nom: Tokobushi vapeur au saké
 japonais: とこぶしの酒蒸し
-litteral: «tokobushi cuit à la vapeur de saké»
+litteral: 
 romaji: tokobushi no sakamushi
 anglais: sake-steamed small abalone
 francais: 

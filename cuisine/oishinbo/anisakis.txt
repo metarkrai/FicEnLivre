@@ -1,10 +1,10 @@
-nom: Anisakis (ver du poisson)
+nom: Anisakis
 japonais: アニサキス
-litteral: (nom scientifique du ver)
+litteral: 
 romaji: anisakisu
 anglais: anisakis
 francais: anisakis
-en_clair: parasite des poissons et calmars crus
+en_clair: ver parasite des poissons et calmars crus
 autres_noms: 
 theme: poisson-cru
 liens: 

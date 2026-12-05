@@ -1,6 +1,6 @@
 nom: Cuisines régionales du Japon
 japonais: 郷土料理
-litteral: cuisine du pays natal
+litteral: 
 romaji: kyōdo ryōri
 anglais: regional cuisine
 francais: cuisine du terroir

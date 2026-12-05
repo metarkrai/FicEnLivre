@@ -1,6 +1,6 @@
 nom: Cuisine d’Aomori
 japonais: 青森の郷土料理
-litteral: cuisine du pays d’Aomori (« forêt bleue »)
+litteral: « forêt bleue » (Ao-mori)
 romaji: Aomori
 anglais: Aomori cuisine
 francais: 

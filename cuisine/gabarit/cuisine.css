@@ -17,3 +17,7 @@ details{border:1px solid var(--line);border-radius:10px;padding:10px 14px}summar
 #liste>.renvois a{border:1px solid currentColor;border-radius:20px;padding:4px 12px;margin:0 8px 8px 0;text-decoration:none}
 .litteral{font-weight:600;margin:2px 0}
 .planches figure{margin:10px 0;text-align:center}.planches img{max-width:100%;border-radius:8px;border:1px solid var(--line)}.planches figcaption{font-size:.9rem}
+
+.japonais{margin-top:1.5em;border-top:1px solid #8884;font-size:.92em}
+#merci{margin:3em 0 1em;padding-top:1em;border-top:1px solid #8884;font-size:.9em;text-align:center}
+.planches img,.photo{max-height:320px;width:auto;max-width:100%}

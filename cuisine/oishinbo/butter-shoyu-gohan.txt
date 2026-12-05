@@ -1,6 +1,6 @@
 nom: Riz au beurre et shōyu
 japonais: バター醤油ご飯
-litteral: riz au beurre et à la sauce soja
+litteral: 
 romaji: batā shōyu gohan
 anglais: 
 francais: 

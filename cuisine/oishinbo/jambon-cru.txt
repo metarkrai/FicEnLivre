@@ -1,6 +1,6 @@
 nom: Jambon cru
 japonais: 生ハム
-litteral: «jambon cru»
+litteral: 
 romaji: nama-hamu
 anglais: dry-cured ham
 francais: jambon cru

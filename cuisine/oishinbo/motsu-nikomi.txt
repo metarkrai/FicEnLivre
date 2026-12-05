@@ -1,6 +1,6 @@
 nom: Motsu nikomi
 japonais: もつ煮込み
-litteral: «abats mijotés»
+litteral: 
 romaji: motsu nikomi
 anglais: simmered offal stew
 francais: ragoût d’abats
@@ -32,11 +32,12 @@ Abats toujours cuits à cœur ; refroidir vite et garder au froid entre deux mij
 
 ## Recette simple
 ### Ingrédients
-- Abats de porc ou de bœuf nettoyés
-- Eau, sauce soja
-- Ciboule
+- 600 g d'abats de porc ou de bœuf (tripes, intestins) déjà nettoyés par le boucher
+- De l'eau en grande quantité et environ 6 cl de sauce soja
+- Deux tiges de ciboule
 
 ### Étapes
-1. Blanchir les abats dans beaucoup d'eau, jeter l'eau, recommencer.
-2. Couvrir d'eau et mijoter très longuement en écumant.
-3. Assaisonner à la sauce soja, servir brûlant avec la ciboule.
+1. Plongez les abats dans beaucoup d'eau bouillante quelques minutes, jetez cette eau, puis recommencez une seconde fois.
+2. Rincez les morceaux, coupez-les en bouchées, couvrez-les d'eau propre et portez doucement à frémissement.
+3. Laissez mijoter plusieurs heures en écumant et en rajoutant de l'eau, jusqu'à ce qu'ils soient très tendres.
+4. Assaisonnez avec la sauce soja en fin de cuisson et servez brûlant, parsemé de ciboule émincée.

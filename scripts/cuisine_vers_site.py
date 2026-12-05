@@ -24,41 +24,33 @@ def lire(p):
     r["id"] = p.stem
     return r
 
-def image(r, manga):
-    nom = r.pop("image", "")
-    if not nom:
-        return
+def vignette(nom):
+    """Convertit une image de cuisine/images/ en webp gris léger ; une même source ne donne qu'un fichier."""
     src = FICHES / "images" / nom
     if not src.is_file():
         print(f"  image introuvable : {src}")
-        return
+        return ""
     from PIL import Image
-    im = Image.open(src).convert("RGB")
-    im.thumbnail((600, 600))
-    cible = SITE / "img" / f"{manga}-{r['id']}.webp"
+    im = Image.open(src).convert("L")
+    im.thumbnail((480, 480))
+    cible = SITE / "img" / f"{empreinte(src)}.webp"
     cible.parent.mkdir(parents=True, exist_ok=True)
-    im.save(cible, "WEBP", quality=80)
-    r["tome_image"] = (re.match(r"t0*(\d+)-", nom) or [0, ""])[1]
-    r["image"] = f"img/{cible.name}?v={empreinte(cible)}"
+    im.save(cible, "WEBP", quality=68, method=6)
+    return f"img/{cible.name}"
 
-def planches(r, manga):
+def image(r):
+    nom = r.pop("image", "")
+    if nom:
+        r["image"] = vignette(nom)
+
+def planches(r):
     """planches: fichier.jpg | légende ; fichier2.jpg | légende"""
     liste = []
-    for n, x in enumerate(r.pop("planches", "").split(";"), 1):
+    for x in r.pop("planches", "").split(";"):
         nom, _, legende = (v.strip() for v in x.partition("|"))
-        if not nom:
-            continue
-        src = FICHES / "images" / nom
-        if not src.is_file():
-            print(f"  image introuvable : {src}")
-            continue
-        from PIL import Image
-        im = Image.open(src).convert("RGB")
-        im.thumbnail((600, 600))
-        cible = SITE / "img" / f"{manga}-{r['id']}-{n}.webp"
-        cible.parent.mkdir(parents=True, exist_ok=True)
-        im.save(cible, "WEBP", quality=80)
-        liste.append({"src": f"img/{cible.name}?v={empreinte(cible)}", "legende": legende, "tome": (re.match(r"t0*(\d+)-", nom) or [0, ""])[1]})
+        src = vignette(nom) if nom else ""
+        if src:
+            liste.append({"src": src, "legende": legende})
     r["planches"] = liste
 
 def empreinte(p):
@@ -71,8 +63,8 @@ def main():
     for cle, titre in MANGAS.items():
         fiches = [lire(p) for p in sorted((FICHES / cle).glob("*.txt")) if not p.name.startswith("_")]
         for r in fiches:
-            image(r, cle)
-            planches(r, cle)
+            image(r)
+            planches(r)
         ids = {r["id"] for r in fiches}
         for r in fiches:
             if r.get("theme") and r["theme"] not in ids:

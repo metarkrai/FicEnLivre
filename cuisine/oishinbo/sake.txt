@@ -1,6 +1,6 @@
 nom: Saké
 japonais: 日本酒
-litteral: alcool du Japon
+litteral: 
 romaji: nihonshu
 anglais: sake
 francais: saké

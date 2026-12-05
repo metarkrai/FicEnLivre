@@ -1,6 +1,6 @@
 nom: Tomate mûrie sur pied
 japonais: 完熟トマト
-litteral: «tomate parfaitement mûre»
+litteral: 
 romaji: kanjuku tomato
 anglais: vine-ripened tomato
 francais: tomate mûrie sur pied

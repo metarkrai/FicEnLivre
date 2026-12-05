@@ -1,10 +1,10 @@
-nom: Daikon (fraîcheur du légume)
+nom: Daikon (variété de radis)
 japonais: 大根
-litteral: grande racine
+litteral: 
 romaji: daikon
 anglais: daikon radish
-francais: radis blanc
-en_clair: long radis blanc japonais
+francais: daikon
+en_clair: long radis blanc japonais, juteux : reconnaître sa fraîcheur
 autres_noms: 
 liens: ankimo, mizutaki, tempura
 pays: Japon
@@ -17,7 +17,7 @@ chapitre: 8
 episode: 3
 image: t01-daikon-frais.jpg
 statut: à vérifier
-resume: Le grand radis blanc, très sensible à sa fraîcheur.
+resume: 
 
 ## L'essentiel
 Signes de fraîcheur : il casse net et sent fort. Un daikon lavé et stocké depuis des jours se dessèche, même au froid.
@@ -27,13 +27,14 @@ Servi à peine sorti de terre, brossé et tranché sur place, comme un sashimi d
 
 ## Recette simple
 ### Ingrédients
-- 1/2 daikon avec ses fanes si possible
-- Sel, vinaigre de riz, un peu de sucre
+- Un demi-daikon bien ferme et lourd, avec ses fanes vertes si possible
+- Une demi-cuillère à café de sel
+- 2 cuillères à soupe de vinaigre de riz et 1 cuillère à café de sucre
 
 ### Étapes
-1. Couper en fines lamelles.
-2. Saler 10 min et presser.
-3. Assaisonner.
+1. Brossez le daikon sous l'eau, pelez-le si la peau est épaisse, puis coupez-le en fines lamelles.
+2. Mélangez les lamelles avec le sel, attendez 10 minutes, puis pressez-les entre vos mains pour retirer l'eau.
+3. Arrosez de vinaigre sucré, mélangez bien et servez rapidement tant que le légume reste croquant.
 
 ## Recette détaillée
 Le haut est plus doux (cru), la pointe plus piquante (râpée). Les fanes se font sauter au sésame.

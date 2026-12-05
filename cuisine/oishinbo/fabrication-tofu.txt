@@ -1,6 +1,6 @@
 nom: Fabriquer le tofu
 japonais: 豆腐作り
-litteral: fabrication du tofu
+litteral: 
 romaji: tōfu-zukuri
 anglais: tofu making
 francais: 

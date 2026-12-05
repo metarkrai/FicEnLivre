@@ -1,6 +1,6 @@
 nom: Alcools
 japonais: 酒
-litteral: alcool
+litteral: 
 romaji: sake
 anglais: alcoholic drinks
 francais: 

@@ -1,4 +1,5 @@
 nom: Riz blanc nature
+litteral: 
 japonais: ご飯
 romaji: gohan
 anglais: steamed rice
@@ -27,14 +28,14 @@ Polir juste avant de laver. Laver pour ôter le son sans emporter le goût. Cuis
 
 ## Recette simple
 ### Ingrédients
-- 300 g de riz japonais
+- 300 g de riz rond japonais, le plus récent possible
 - Environ 360 ml d'eau
 
 ### Étapes
-1. Rincer jusqu'à ce que l'eau soit presque claire.
-2. Faire tremper 30 min.
-3. Cuire à couvert : ébullition, puis 12 min à feu doux.
-4. Laisser reposer 10 min et aérer.
+1. Rincez le riz dans plusieurs eaux en le remuant du bout des doigts, jusqu'à ce que l'eau soit presque claire.
+2. Laissez-le tremper 30 minutes dans l'eau de cuisson pour que les grains s'hydratent jusqu'au centre.
+3. Couvrez, portez à ébullition, puis baissez à feu doux et laissez cuire 12 minutes sans soulever le couvercle.
+4. Laissez reposer 10 minutes hors du feu, puis aérez délicatement avec une spatule sans écraser les grains.
 
 ## Recette détaillée
 Choisir un riz récent. Ne pas soulever le couvercle pendant la cuisson ni pendant le repos.

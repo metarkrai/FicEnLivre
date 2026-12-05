@@ -1,6 +1,6 @@
 nom: Foie gras
 japonais: フォアグラ
-litteral: (emprunt au français)
+litteral: 
 romaji: foagura
 anglais: foie gras
 francais: foie gras

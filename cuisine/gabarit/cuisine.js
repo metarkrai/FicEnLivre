@@ -18,7 +18,7 @@ function liste(){const q=net($('q').value.trim()),l=R.filter(r=>Object.entries(s
  for(const r of l){if(lettre(r)!==c){c=lettre(r);const h=el('h2',c);h.id='l-'+c;g=el('div','','grille');$('liste').append(h,g);const b=el('button',c);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}
   const b=el('button','','carte'),v=el('div',r.image?'':(r.japonais||r.nom).slice(0,2),'cv'),i=el('div','','infos'),t=el('div');
   if(r.image){const im=el('img');im.src=r.image;im.alt='';v.append(im)}
-  [...r.saveur,...r.familles].forEach(x=>t.append(el('span',x,'tag')));i.append(el('h3',r.nom),...(r.litteral?[el('p','« '+r.litteral+' »','litteral')]:[]),el('p',r.en_clair||r.resume,'enclair'),t);b.append(v,i);b.onclick=()=>location.hash=r.id;g.append(b)}}
+  [...r.saveur,...r.familles].forEach(x=>t.append(el('span',x,'tag')));const ec=utile(r.nom,r.en_clair||r.resume);i.append(el('h3',r.nom),...(ec?[el('p',ec,'enclair')]:[]),t);b.append(v,i);b.onclick=()=>location.hash=r.id;g.append(b)}}
 const nomDe=id=>(R.find(r=>r.id===id)||{}).nom||id;
 const lien=(id,t)=>{const a=el('a',t||nomDe(id));a.href='#'+id;return a};
 function riche(tag,s){const e=el(tag);s.split(/(\[\[[^\]]+\]\])/).forEach(p=>{const m=p.match(/^\[\[([^\]|]+)(?:\|([^\]]+))?\]\]$/);e.append(m?(R.some(r=>r.id===m[1])?lien(m[1],m[2]):m[2]||m[1]):p)});return e}
@@ -26,24 +26,27 @@ function renvois(t,titre,ids){if(!ids.length)return;const d=el('section','','ren
 function texte(dest,s){let l;for(const x of (s||'').split('\n')){let m;if(m=x.match(/^###\s+(.*)/)){dest.append(el('h3',m[1]));l=null}
  else if(m=x.match(/^(-|\d+\.)\s+(.*)/)){const t=m[1]==='-'?'UL':'OL';if(!l||l.tagName!==t){l=el(t);dest.append(l)}l.append(riche('li',m[2]))}
  else if(x.trim()){dest.append(riche('p',x));l=null}}}
-const credit=t=>'Extraits d’Oishinbo, tome '+t.join(' et ')+' © Tetsu Kariya / Akira Hanasaki, Shōgakukan';
+const mots=s=>net(s||'').split(/[^a-z0-9]+/).filter(m=>m.length>3).map(m=>m.replace(/[sx]$/,''));
+const utile=(nom,t)=>{const n=new Set(mots(nom));return mots(t).some(m=>!n.has(m))?t:''};
 let fond;
 function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque');const r=R.find(r=>r.id===decodeURIComponent(location.hash.slice(1)));if(!r)return;
  fond=el('div','','masque');const t=el('div','','tiroir'),h=el('div','','entete'),x=el('button','✕ Fermer','btn');t.setAttribute('role','dialog');
  const fermer=()=>{history.pushState('',document.title,location.pathname+location.search);fiche()};x.onclick=fermer;fond.onclick=e=>{if(e.target===fond)fermer()};
- h.append(el('b',r.nom),x);t.append(h);if(r.litteral)t.append(el('p','Mot à mot : « '+r.litteral+' »','litteral'));
- if(r.en_clair)t.append(el('p',r.en_clair,'enclair'));
- const noms=el('dl','','noms');for(const [k,lib] of [['japonais','Japonais'],['romaji','Romaji'],['anglais','Anglais'],['francais','Français'],['autres_noms','Aussi']])if(r[k])noms.append(el('dt',lib),el('dd',r[k]));t.append(noms);
+ h.append(el('b',r.nom),x);t.append(h);
+ const ec=utile(r.nom,r.en_clair);if(ec)t.append(el('p',ec,'enclair'));
  if(r.theme){const f=el('p','Thème : ','surnom');f.append(lien(r.theme));t.append(f)}
  const tags=el('div');[...r.pays,...r.saveur,...r.familles,...r.etiquettes].forEach(v=>tags.append(el('span',v,'tag')));t.append(tags);
  const ou=[r.tome.length&&'Tome '+r.tome.join(', '),r.chapitre&&'chapitre '+r.chapitre,r.episode.length&&'Épisode '+r.episode.join(', ')+' de l’anime'].filter(Boolean).join(', ');
- if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;t.append(im);if(r.tome_image)t.append(el('p',credit([r.tome_image]),'surnom'))}
- if(net(r.resume||'')!==net((r.en_clair||'')+'.'))t.append(el('p',r.resume));
- for(const [nom,s] of Object.entries(r.sections)){if(nom==='Recette détaillée'){const d=el('details');d.append(el('summary',nom));texte(d,s);t.append(d)}
-  else{const d=el('section','',nom==='Recette simple'?'simple':'');d.append(el('h3',nom));texte(d,s);t.append(d)}}
- if((r.planches||[]).length){const d=el('section','','planches');d.append(el('h3','En images'));r.planches.forEach((p,n)=>{const f=el('figure'),im=el('img');im.src=p.src;im.alt=p.legende;im.loading='lazy';f.append(im,el('figcaption',(n+1)+'. '+p.legende));d.append(f)});d.append(el('p',credit([...new Set(r.planches.map(p=>p.tome).filter(Boolean))]),'surnom'));t.append(d)}
+ if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;t.append(im)}
+ if(r.resume&&mots(r.resume).some(m=>!mots(r.nom+' '+r.en_clair).includes(m)))t.append(el('p',r.resume));
+ for(const [nom,s] of Object.entries(r.sections)){if(nom==='Lexique')continue;if(nom==='Recette détaillée'){const d=el('details');d.append(el('summary','Pour aller plus loin'));texte(d,s);t.append(d)}
+  else{const d=el('section','',nom==='Recette simple'?'simple':'');d.append(el('h3',nom==='Recette simple'?'La recette':nom));texte(d,s);t.append(d)}}
+ if((r.planches||[]).length){const d=el('section','','planches');d.append(el('h3','En images'));r.planches.forEach((p,n)=>{const f=el('figure'),im=el('img');im.src=p.src;im.alt=p.legende;im.loading='lazy';f.append(im,el('figcaption',(n+1)+'. '+p.legende));d.append(f)});t.append(d)}
  renvois(t,'Dans ce thème',R.filter(x=>x.theme===r.id).map(x=>x.id));
  renvois(t,'Voir aussi',r.liens.filter(i=>i!==r.theme&&!R.some(x=>x.id===i&&x.theme===r.id)));renvois(t,'Fiches qui en parlent',R.filter(x=>x.liens.includes(r.id)&&!r.liens.includes(x.id)&&x.theme!==r.id&&x.id!==r.theme).map(x=>x.id));
+ const jp=el('section','','japonais');jp.append(el('h3','Noms et japonais'));
+ const noms=el('dl','','noms');for(const [k,lib] of [['japonais','Japonais'],['romaji','Romaji'],['litteral','Mot à mot'],['anglais','Anglais'],['francais','Français'],['autres_noms','Aussi']]){let v=r[k];if(k==='litteral'){v=utile(r.nom+' '+r.en_clair+' '+(r.francais||''),v);if(v)v=v.replace(/^«\s*([^»]*)»$/,'$1')}if(k==='francais'&&v&&net(v)===net(r.nom))v='';if(v)noms.append(el('dt',lib),el('dd',v))}
+ if(noms.children.length)jp.append(noms);if(r.sections.Lexique){jp.append(el('h4','Petit lexique'));texte(jp,r.sections.Lexique)}if(jp.children.length>1)t.append(jp);
  if(r.statut)t.append(el('p','Fiche non vérifiée, recette non testée.','surnom'));
  fond.append(t);document.body.append(fond);document.body.classList.add('bloque');x.focus()}
 $('q').oninput=liste;addEventListener('hashchange',fiche);addEventListener('popstate',fiche);addEventListener('keydown',e=>{if(e.key==='Escape'&&fond){history.pushState('',document.title,location.pathname+location.search);fiche()}});

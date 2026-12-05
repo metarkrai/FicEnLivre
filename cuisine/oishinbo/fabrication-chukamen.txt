@@ -1,6 +1,6 @@
 nom: Nouilles chinoises étirées à la main
 japonais: 手延べ中華麺
-litteral: «nouilles chinoises étirées à la main»
+litteral: 
 romaji: tenobe chūkamen
 anglais: hand-pulled noodles
 francais: nouilles étirées à la main
@@ -30,16 +30,17 @@ Pétrir, laisser reposer, étirer et replier jusqu'à des fils fins. Cuire en gr
 
 ## Recette simple
 ### Ingrédients
-- Farine de blé
-- Eau, sel, kansui
-- Farine pour fleurer
+- 500 g de farine de blé assez riche en gluten (T45 de gruau ou T65)
+- Environ 230 ml d'eau et 5 g de sel
+- Du kansui, mélange de sels alcalins, dosé selon l'emballage
+- Un peu de farine ou de fécule pour que les fils ne collent pas
 
 ### Étapes
-1. Pétrir longuement.
-2. Laisser reposer.
-3. Étirer puis plier en deux, plusieurs fois.
-4. Fariner et couper les extrémités.
-5. Pocher aussitôt en grande eau, égoutter, servir en bouillon.
+1. Dissolvez le sel et le kansui dans l'eau, versez sur la farine et pétrissez longuement jusqu'à obtenir une pâte lisse.
+2. Couvrez la pâte et laissez-la reposer pour que le réseau de gluten se détende et devienne extensible.
+3. Roulez un long boudin, étirez-le en écartant les bras, puis pliez-le en deux et recommencez plusieurs fois.
+4. Farinez entre chaque pliage pour séparer les fils, puis coupez les extrémités épaisses tenues dans les mains.
+5. Plongez aussitôt les nouilles dans une grande marmite d'eau bouillante, égouttez-les et servez-les dans un bouillon chaud.
 
 ## Lexique
 - 麺 (めん) nouilles

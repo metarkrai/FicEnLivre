@@ -1,10 +1,10 @@
-nom: Soupe de champignons allemande
+nom: Soupe de champignons à l’allemande
 japonais: マッシュルームスープ
 litteral: 
 romaji: masshurūmu sūpu
 anglais: mushroom soup
-francais: soupe aux champignons
-en_clair: soupe de champignons de Paris, plat de souvenir
+francais: 
+en_clair: aux champignons de Paris
 autres_noms: 
 theme: 
 liens: kartoffelpuffer
