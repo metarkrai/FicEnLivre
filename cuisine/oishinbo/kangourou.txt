@@ -1,0 +1,27 @@
+nom: Kangourou
+japonais: カンガルー
+romaji: kangarū
+anglais: kangaroo meat
+francais: viande de kangourou
+en_clair: viande rouge très maigre
+autres_noms: 
+theme: australie
+liens: 
+pays: Australie
+saveur: salé
+familles: viande
+type: ingrédient
+etiquettes: 
+tome: 33, 35
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Viande rouge très maigre.
+
+## L'essentiel
+Saveur de gibier.
+
+## Technique
+Saisir vite et laisser reposer ; trop cuite, elle durcit.

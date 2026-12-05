@@ -1,0 +1,30 @@
+nom: Whisky écossais
+japonais: ウイスキー
+romaji: uisukī
+anglais: Scotch whisky
+francais: whisky écossais
+en_clair: eau-de-vie de céréales vieillie en fût
+autres_noms: 
+theme: alcools
+liens: 
+pays: Écosse
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: 
+tome: 70
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Eau-de-vie de céréales vieillie en fût.
+
+## L'essentiel
+Malt : orge maltée. Blended : mélange de whiskies de malt et de grain. L'île d'Islay donne des whiskies tourbés.
+
+## Technique
+Maltage, brassage, fermentation, distillation, vieillissement d'au moins 3 ans. Quelques gouttes d'eau ouvrent les arômes.
+
+## À savoir
+Taketsuru Masataka, formé en Écosse, est un pionnier du whisky japonais. Alcool : modération.

@@ -1,0 +1,27 @@
+nom: Kanten (agar-agar)
+japonais: 寒天
+romaji: kanten
+anglais: agar
+francais: agar-agar
+en_clair: gélifiant tiré d’algues rouges
+autres_noms: 
+theme: wagashi
+liens: 
+pays: Japon
+saveur: 
+familles: algue
+type: ingrédient
+etiquettes: 
+tome: 22
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Gélifiant tiré d’algues rouges.
+
+## L'essentiel
+Gelée ferme et nette, qui tient à température ambiante.
+
+## Technique
+Doit bouillir pour se dissoudre. Le tokoroten en est la forme en filaments.

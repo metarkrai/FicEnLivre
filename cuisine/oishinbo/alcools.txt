@@ -1,0 +1,24 @@
+nom: Alcools
+japonais: 酒
+romaji: sake
+anglais: alcoholic drinks
+francais: 
+en_clair: saké, awamori, whisky
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: boisson
+type: thème
+etiquettes: 
+tome: 54, 70
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Saké, awamori, whisky.
+
+## L'essentiel
+En japonais, « sake » désigne tout alcool. Voir [[sake]], [[awamori]], [[whisky]].

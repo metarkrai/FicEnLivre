@@ -1,0 +1,27 @@
+nom: Fromages
+japonais: チーズ
+romaji: chīzu
+anglais: cheese
+francais: fromage
+en_clair: familles et accords vus du Japon
+autres_noms: 
+theme: 
+liens: 
+pays: Japon, France, Italie
+saveur: salé
+familles: laitage
+type: thème
+etiquettes: 
+tome: 73
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Familles et accords vus du Japon.
+
+## L'essentiel
+Fromages frais, filés (mozzarella), à croûte fleurie (camembert, brie), lavée (livarot), persillés (roquefort), pâtes pressées (cheddar, mimolette) et cuites (parmigiano). Fromage naturel : vivant ; fromage fondu : refondu et stabilisé.
+
+## À savoir
+Lait cru : à éviter pendant la grossesse et chez le jeune enfant.

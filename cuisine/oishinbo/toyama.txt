@@ -1,0 +1,24 @@
+nom: Cuisine de Toyama
+japonais: 富山の郷土料理
+romaji: Toyama
+anglais: Toyama cuisine
+francais: 
+en_clair: baie profonde de la mer du Japon
+autres_noms: 
+theme: regions
+liens: kombu
+pays: Japon
+saveur: salé
+familles: 
+type: région
+etiquettes: 
+tome: 84
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Baie profonde de la mer du Japon.
+
+## L'essentiel
+Tara-jiru (soupe de morue), calmar-luciole, forte culture du kombu.

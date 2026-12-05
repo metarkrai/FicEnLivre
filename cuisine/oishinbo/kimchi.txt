@@ -1,0 +1,24 @@
+nom: Kimchi
+japonais: 김치
+romaji: gimchi
+anglais: kimchi
+francais: kimchi
+en_clair: légumes fermentés coréens
+autres_noms: 
+theme: coree
+liens: 
+pays: Corée
+saveur: salé
+familles: légume
+type: fabrication
+etiquettes: 
+tome: 50
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Légumes fermentés coréens.
+
+## L'essentiel
+Chou salé puis fermenté avec piment, ail, gingembre, souvent saumure de poisson. Mul-kimchi : version en saumure claire, sans pâte pimentée épaisse.

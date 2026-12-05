@@ -1,0 +1,27 @@
+nom: Galbi
+japonais: 갈비
+romaji: galbi
+anglais: Korean short ribs
+francais: travers coréens
+en_clair: côtes de bœuf marinées et grillées
+autres_noms: 
+theme: coree
+liens: 
+pays: Corée
+saveur: salé
+familles: viande
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Côtes de bœuf marinées et grillées.
+
+## L'essentiel
+Marinade au soja, sucre, ail, sésame, souvent poire.
+
+## Technique
+Découpe fine ou incisée pour que la marinade pénètre.

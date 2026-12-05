@@ -1,0 +1,27 @@
+nom: Fotiaoqiang
+japonais: 佛跳牆
+romaji: fótiàoqiáng
+anglais: Buddha Jumps Over the Wall
+francais: 
+en_clair: grande soupe du Fujian aux produits séchés
+autres_noms: 
+theme: chine
+liens: 
+pays: Chine
+saveur: salé
+familles: soupe
+type: plat
+etiquettes: 
+tome: 9, 47
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Grande soupe du Fujian aux produits séchés.
+
+## L'essentiel
+Produits séchés de prix mijotés longuement en jarre avec vin de Shaoxing.
+
+## Technique
+Version sans espèces menacées : ormeaux d'élevage, pétoncles séchés, champignons, volaille, jambon.

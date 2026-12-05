@@ -1,0 +1,24 @@
+nom: Cuisine d’Ōita
+japonais: 大分の郷土料理
+romaji: Ōita
+anglais: Oita cuisine
+francais: 
+en_clair: Kyūshū : rivières, mer et sources chaudes
+autres_noms: 
+theme: regions
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: région
+etiquettes: 
+tome: 71
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Kyūshū : rivières, mer et sources chaudes.
+
+## L'essentiel
+Dango-jiru (soupe aux pâtes plates), torimeshi (riz au poulet), uruka (entrailles d'ayu salées), cuisson à la vapeur thermale.

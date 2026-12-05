@@ -1,0 +1,24 @@
+nom: Eau
+japonais: 水
+romaji: mizu
+anglais: water
+francais: 
+en_clair: l’eau change le goût des plats
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: boisson
+type: thème
+etiquettes: 
+tome: 60
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: L’eau change le goût des plats.
+
+## L'essentiel
+La dureté et le goût de l'eau jouent sur le [[dashi]], le [[riz]], le [[the]], le [[tofu]].

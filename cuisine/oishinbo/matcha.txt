@@ -1,0 +1,27 @@
+nom: Matcha
+japonais: 抹茶
+romaji: matcha
+anglais: matcha
+francais: matcha
+en_clair: thé vert d’ombre moulu en poudre
+autres_noms: 
+theme: the
+liens: 
+pays: Japon
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Thé vert d’ombre moulu en poudre.
+
+## L'essentiel
+Feuilles ombragées, débarrassées des nervures et moulues.
+
+## Technique
+Tamiser, ajouter un peu d'eau chaude, fouetter au chasen.

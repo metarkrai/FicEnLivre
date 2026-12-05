@@ -1,0 +1,24 @@
+nom: Cuisines régionales du Japon
+japonais: 郷土料理
+romaji: kyōdo ryōri
+anglais: regional cuisine
+francais: cuisine du terroir
+en_clair: tour du Japon par préfecture
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: thème
+etiquettes: 
+tome: 71, 75, 77, 80, 84
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Tour du Japon par préfecture.
+
+## L'essentiel
+Voir [[oita]], [[miyagi]], [[osaka]], [[yamanashi]], [[toyama]].

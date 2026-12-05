@@ -1,0 +1,27 @@
+nom: Jjigae
+japonais: 찌개
+romaji: jjigae
+anglais: Korean stew
+francais: ragoût coréen
+en_clair: marmite coréenne relevée
+autres_noms: 
+theme: coree
+liens: 
+pays: Corée
+saveur: salé
+familles: soupe
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Marmite coréenne relevée.
+
+## L'essentiel
+Base de pâte de soja (doenjang) ou de piment, ou kimchi.
+
+## Technique
+Servi bouillonnant, avec du riz.

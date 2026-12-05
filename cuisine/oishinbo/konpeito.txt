@@ -1,0 +1,27 @@
+nom: Konpeitō
+japonais: 金平糖
+romaji: konpeitō
+anglais: sugar candy
+francais: 
+en_clair: petite dragée de sucre à pointes
+autres_noms: 
+theme: wagashi
+liens: 
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: plat
+etiquettes: 
+tome: 47
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Petite dragée de sucre à pointes.
+
+## L'essentiel
+Introduite par les Portugais.
+
+## Technique
+Des noyaux tournent dans une bassine chauffée, arrosés de sirop pendant de longs jours : les pointes poussent.

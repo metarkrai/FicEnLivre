@@ -1,0 +1,27 @@
+nom: Thé noir
+japonais: 紅茶
+romaji: kōcha
+anglais: black tea
+francais: thé noir
+en_clair: feuilles entièrement oxydées
+autres_noms: 
+theme: the
+liens: 
+pays: Inde, Sri Lanka
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: 
+tome: 52, 66
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Feuilles entièrement oxydées.
+
+## L'essentiel
+Darjeeling : parfumé, léger. Ceylan (Sri Lanka) : vif, coloré.
+
+## Technique
+Eau bouillante, théière préchauffée, durée selon la taille des feuilles.

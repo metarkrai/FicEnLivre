@@ -1,0 +1,24 @@
+nom: Thé
+japonais: 茶
+romaji: cha
+anglais: tea
+francais: 
+en_clair: du thé vert japonais au thé noir
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: boisson
+type: thème
+etiquettes: 
+tome: 29, 66
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Du thé vert japonais au thé noir.
+
+## L'essentiel
+Tous viennent du même théier ; la différence tient à l'oxydation. Voir [[sencha]], [[gyokuro]], [[matcha]], [[the-noir]].

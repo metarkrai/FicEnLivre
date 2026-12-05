@@ -1,0 +1,27 @@
+nom: Gyokuro
+japonais: 玉露
+romaji: gyokuro
+anglais: gyokuro
+francais: 
+en_clair: thé vert d’ombre, très doux
+autres_noms: 
+theme: the
+liens: umami
+pays: Japon
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: 
+tome: 29
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Thé vert d’ombre, très doux.
+
+## L'essentiel
+Théiers ombragés avant la récolte : plus d'umami, moins d'amertume.
+
+## Technique
+Eau tiède, petite quantité ; peut aussi s'infuser à froid.

@@ -1,0 +1,27 @@
+nom: Gyōza
+japonais: 餃子
+romaji: gyōza
+anglais: potsticker dumplings
+francais: raviolis grillés
+en_clair: raviolis d’origine chinoise
+autres_noms: 
+theme: chine
+liens: 
+pays: Japon, Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: 
+tome: 57
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Raviolis d’origine chinoise.
+
+## L'essentiel
+Fine pâte de blé, farce de porc, chou, ciboule chinoise, ail.
+
+## Technique
+Saisir, ajouter de l'eau, couvrir, puis découvrir pour recroustiller.

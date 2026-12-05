@@ -1,0 +1,27 @@
+nom: Larve witchetty
+japonais: ウィチェティ・グラブ
+romaji: wichetī gurabu
+anglais: witchetty grub
+francais: 
+en_clair: grosse larve, aliment aborigène
+autres_noms: 
+theme: australie
+liens: 
+pays: Australie
+saveur: salé
+familles: insecte
+type: ingrédient
+etiquettes: 
+tome: 35, 59
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Grosse larve, aliment aborigène.
+
+## L'essentiel
+Larve vivant dans les racines ; goût souvent comparé à l'œuf et à la noix.
+
+## Technique
+Grillée dans la cendre, ou en potage.

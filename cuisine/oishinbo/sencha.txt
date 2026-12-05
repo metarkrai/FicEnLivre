@@ -1,0 +1,27 @@
+nom: Sencha
+japonais: 煎茶
+romaji: sencha
+anglais: sencha
+francais: 
+en_clair: thé vert japonais courant
+autres_noms: 
+theme: the
+liens: 
+pays: Japon
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Thé vert japonais courant.
+
+## L'essentiel
+Feuilles étuvées puis roulées et séchées.
+
+## Technique
+Eau non bouillante (environ 70 à 80 °C), infusion courte.

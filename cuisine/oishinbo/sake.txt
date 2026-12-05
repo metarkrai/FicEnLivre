@@ -5,8 +5,8 @@ anglais: sake
 francais: saké
 en_clair: boisson fermentée de riz
 autres_noms: 
-theme: riz
-liens: koji
+theme: alcools
+liens: koji, riz
 pays: Japon
 saveur: salé
 familles: boisson

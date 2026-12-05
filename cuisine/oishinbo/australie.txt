@@ -1,0 +1,24 @@
+nom: Cuisine d’Australie
+japonais: オーストラリア料理
+romaji: Ōsutoraria ryōri
+anglais: Australian food
+francais: 
+en_clair: produits australiens et aborigènes
+autres_noms: 
+theme: 
+liens: 
+pays: Australie
+saveur: salé
+familles: cuisine
+type: thème
+etiquettes: 
+tome: 33, 37, 40, 44, 59
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Produits australiens et aborigènes.
+
+## L'essentiel
+Voir [[barramundi]], [[marron]], [[witchetty]], [[kangourou]].

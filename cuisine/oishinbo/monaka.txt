@@ -1,0 +1,27 @@
+nom: Monaka
+japonais: 最中
+romaji: monaka
+anglais: monaka
+francais: 
+en_clair: garniture entre deux gaufrettes de riz
+autres_noms: 
+theme: wagashi
+liens: 
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: plat
+etiquettes: 
+tome: 26
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Garniture entre deux gaufrettes de riz.
+
+## L'essentiel
+Fines coques de mochi cuit, croustillantes, garnies d'[[anko]].
+
+## Technique
+Garnir au dernier moment pour garder le croquant.

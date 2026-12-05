@@ -1,0 +1,24 @@
+nom: Cuisine chinoise
+japonais: 中国料理
+romaji: Chūgoku ryōri
+anglais: Chinese cuisine
+francais: 
+en_clair: plats chinois rencontrés
+autres_noms: 
+theme: 
+liens: 
+pays: Chine
+saveur: salé
+familles: cuisine
+type: thème
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Plats chinois rencontrés.
+
+## L'essentiel
+Voir [[congee]], [[mapo-tofu]], [[fotiaoqiang]], [[daoxiaomian]], [[gyoza]].

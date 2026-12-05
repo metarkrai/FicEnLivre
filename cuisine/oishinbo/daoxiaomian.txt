@@ -1,0 +1,27 @@
+nom: Dāoxiāomiàn
+japonais: 刀削麺
+romaji: dāoxiāomiàn
+anglais: knife-cut noodles
+francais: nouilles taillées au couteau
+en_clair: copeaux de pâte tranchés au-dessus de la marmite
+autres_noms: 
+theme: chine
+liens: nouilles
+pays: Chine
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 25
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Copeaux de pâte tranchés au-dessus de la marmite.
+
+## L'essentiel
+Spécialité du Shanxi.
+
+## Technique
+Un bloc de pâte ferme, taillé directement dans l'eau bouillante.

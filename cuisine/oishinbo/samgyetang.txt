@@ -1,0 +1,27 @@
+nom: Samgyetang
+japonais: 삼계탕
+romaji: samgyetang
+anglais: ginseng chicken soup
+francais: soupe de poulet au ginseng
+en_clair: jeune poulet farci mijoté
+autres_noms: 
+theme: coree
+liens: 
+pays: Corée
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: 
+tome: 50
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Jeune poulet farci mijoté.
+
+## L'essentiel
+Poulet entier farci de riz gluant, ginseng, jujubes, ail.
+
+## Technique
+Mijoter longuement ; saler à table.

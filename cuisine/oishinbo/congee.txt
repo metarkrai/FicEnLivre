@@ -1,0 +1,24 @@
+nom: Congee
+japonais: 粥
+romaji: zhōu
+anglais: congee
+francais: congee
+en_clair: bouillie de riz chinoise
+autres_noms: 
+theme: chine
+liens: okayu
+pays: Chine
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 21
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Bouillie de riz chinoise.
+
+## L'essentiel
+Riz longuement cuit, souvent dans un bouillon, avec garnitures.

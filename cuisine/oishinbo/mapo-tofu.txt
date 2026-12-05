@@ -1,0 +1,27 @@
+nom: Mapo tofu
+japonais: 麻婆豆腐
+romaji: mápó dòufu
+anglais: mapo tofu
+francais: 
+en_clair: tofu en sauce pimentée du Sichuan
+autres_noms: 
+theme: chine
+liens: tofu
+pays: Chine
+saveur: salé
+familles: soja
+type: plat
+etiquettes: 
+tome: 30, 64
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Tofu en sauce pimentée du Sichuan.
+
+## L'essentiel
+Tofu, viande hachée, pâte de fève pimentée (doubanjiang), poivre du Sichuan.
+
+## Technique
+Pocher le tofu en eau salée avant de le mettre en sauce ; lier à la fécule.

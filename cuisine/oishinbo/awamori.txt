@@ -1,0 +1,24 @@
+nom: Awamori
+japonais: 泡盛
+romaji: awamori
+anglais: awamori
+francais: awamori
+en_clair: eau-de-vie de riz d’Okinawa
+autres_noms: 
+theme: alcools
+liens: tofuyo, koji
+pays: Japon
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: 
+tome: 28
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Eau-de-vie de riz d’Okinawa.
+
+## L'essentiel
+Riz (souvent long, thaï) fermenté au kōji noir puis distillé. Vieilli, il devient kūsu.

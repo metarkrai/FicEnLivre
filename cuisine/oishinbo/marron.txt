@@ -1,0 +1,27 @@
+nom: Marron (écrevisse)
+japonais: マロン
+romaji: maron
+anglais: marron (crayfish)
+francais: marron
+en_clair: grosse écrevisse d’Australie-Occidentale
+autres_noms: 
+theme: australie
+liens: 
+pays: Australie
+saveur: salé
+familles: crustacé
+type: ingrédient
+etiquettes: 
+tome: 40
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Grosse écrevisse d’Australie-Occidentale.
+
+## L'essentiel
+Chair douce, proche du homard. Rien à voir avec la châtaigne.
+
+## Technique
+Cuisson brève à l'eau ou au beurre.

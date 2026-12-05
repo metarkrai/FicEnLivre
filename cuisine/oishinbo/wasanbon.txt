@@ -1,0 +1,27 @@
+nom: Wasanbon
+japonais: 和三盆
+romaji: wasanbon
+anglais: wasanbon sugar
+francais: 
+en_clair: sucre fin artisanal de Shikoku
+autres_noms: 
+theme: wagashi
+liens: 
+pays: Japon
+saveur: sucré
+familles: sucre
+type: ingrédient
+etiquettes: 
+tome: 37
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Sucre fin artisanal de Shikoku.
+
+## L'essentiel
+Sucre de canne local, travaillé et pressé à plusieurs reprises : grain très fin, fond vite.
+
+## Technique
+Pressé en petits bonbons moulés.

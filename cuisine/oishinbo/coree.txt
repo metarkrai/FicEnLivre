@@ -1,0 +1,24 @@
+nom: Cuisine coréenne
+japonais: 韓国料理
+romaji: Kankoku ryōri
+anglais: Korean cuisine
+francais: 
+en_clair: fermentations, piment, grillades, soupes
+autres_noms: 
+theme: 
+liens: 
+pays: Corée
+saveur: salé
+familles: cuisine
+type: thème
+etiquettes: 
+tome: 22, 50
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Fermentations, piment, grillades, soupes.
+
+## L'essentiel
+Voir [[kimchi]], [[jjigae]], [[samgyetang]], [[galbi]].

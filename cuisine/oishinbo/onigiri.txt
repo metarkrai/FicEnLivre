@@ -1,0 +1,30 @@
+nom: Onigiri
+japonais: おにぎり
+romaji: onigiri
+anglais: rice ball
+francais: boulette de riz
+en_clair: riz façonné à la main, nature ou garni
+autres_noms: 
+theme: riz
+liens: umeboshi
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 26, 82
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Riz façonné à la main, nature ou garni.
+
+## L'essentiel
+Au sel, à l'umeboshi, grillé au shōyu ou au miso.
+
+## Technique
+Mains mouillées et salées, presser peu.
+
+## À savoir
+Préparer proprement (film ou gants) et ne pas laisser longtemps à température ambiante.

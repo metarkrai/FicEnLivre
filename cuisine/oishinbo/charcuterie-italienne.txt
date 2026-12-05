@@ -1,0 +1,24 @@
+nom: Charcuteries d’Italie
+japonais: サルーミ
+romaji: sarūmi
+anglais: Italian cured meats
+francais: charcuterie italienne
+en_clair: prosciutto, culatello, pancetta, coppa, lardo
+autres_noms: 
+theme: 
+liens: 
+pays: Italie
+saveur: salé
+familles: viande
+type: thème
+etiquettes: 
+tome: 81
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Prosciutto, culatello, pancetta, coppa, lardo.
+
+## L'essentiel
+Porc salé puis affiné. Culatello : cœur de la cuisse, affiné en climat humide près de Parme. Lardo : lard gras aux aromates.

@@ -1,0 +1,24 @@
+nom: Yōkan
+japonais: 羊羹
+romaji: yōkan
+anglais: sweet bean jelly
+francais: 
+en_clair: pâte de haricot prise à l’agar
+autres_noms: 
+theme: wagashi
+liens: anko, kanten
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: plat
+etiquettes: 
+tome: 26
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Pâte de haricot prise à l’agar.
+
+## L'essentiel
+Bloc dense et sucré, tranché. Variantes au kaki, à la châtaigne.

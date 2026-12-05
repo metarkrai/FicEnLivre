@@ -1,0 +1,27 @@
+nom: Oden
+japonais: おでん
+romaji: oden
+anglais: oden
+francais: 
+en_clair: pot-au-feu japonais au dashi léger
+autres_noms: 
+theme: dashi
+liens: daikon-frais
+pays: Japon
+saveur: salé
+familles: soupe
+type: plat
+etiquettes: 
+tome: 32, 79
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Pot-au-feu japonais au dashi léger.
+
+## L'essentiel
+Daikon, œuf, konnyaku, tofu frit, pâtes de poisson mijotent doucement.
+
+## Technique
+Précuire le daikon ; ne jamais faire bouillir fort.
