@@ -1,0 +1,42 @@
+nom: Cuisine grecque : moussaka et dolmadakia
+japonais: ギリシア料理
+litteral: 
+romaji: girishia ryōri
+anglais: Greek cuisine
+francais: 
+en_clair: gratin d’aubergines, feuilles de vigne farcies, poissons
+autres_noms: 
+theme: 
+liens: poulpe-huile-olive
+pays: Grèce
+saveur: salé
+familles: viande
+type: thème
+etiquettes: 
+tome: 3
+chapitre: 24
+episode: 
+image: t03-cuisine-grecque-1.jpg
+planches: t03-cuisine-grecque-1.jpg | Moussaka ; t03-cuisine-grecque-2.jpg | Dolmadakia ; t03-cuisine-grecque-3.jpg | Poissons et feuilles de vigne
+statut: à vérifier
+sources: 
+resume: 
+
+## L'essentiel
+- **Moussaka** : gratin d'aubergines et de viande hachée.
+- **Dolmadakia** : riz et viande roulés dans des feuilles de vigne, puis mijotés.
+- **Kakavia** : soupe de pêcheurs, proche d'une marmite de poisson japonaise.
+- **Psari plaki** : poisson blanc cuit au four avec des aromates.
+
+## Recette simple
+### Ingrédients
+- 30 feuilles de vigne en saumure
+- 150 g de riz rond et 200 g de viande hachée
+- 1 oignon, de l’aneth ou de la menthe, de l’huile d’olive et un citron
+
+### Étapes
+1. Rincez les feuilles de vigne, plongez-les une minute dans l’eau bouillante et coupez les queues.
+2. Mélangez le riz cru, la viande, l’oignon haché, les herbes, du sel et un filet d’huile.
+3. Posez une cuillère de farce sur chaque feuille, rabattez les côtés puis roulez sans trop serrer.
+4. Rangez-les serrés dans une casserole, arrosez de citron et d’huile, couvrez d’eau et posez une assiette dessus.
+5. Laissez mijoter à couvert jusqu’à ce que le riz soit tendre et la viande cuite à cœur.

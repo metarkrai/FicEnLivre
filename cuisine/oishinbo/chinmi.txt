@@ -1,0 +1,37 @@
+nom: Chinmi, les mets rares à saké
+japonais: 珍味
+litteral: 
+romaji: chinmi
+anglais: regional delicacies
+francais: 
+en_clair: petites spécialités régionales à grignoter
+autres_noms: 
+theme: 
+liens: sake
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 3
+chapitre: 23
+episode: 
+image: t03-chinmi-1.jpg
+planches: t03-chinmi-1.jpg | Kuchiko d’Ishikawa ; t03-chinmi-2.jpg | Debira, petit flet séché ; t03-chinmi-3.jpg | Hyakuhiro de Hakata ; t03-chinmi-4.jpg | Oursin au sel
+statut: à vérifier
+sources: 
+resume: 
+
+## L'essentiel
+- **Kuchiko** (Ishikawa) : gonades de concombre de mer séchées en éventail.
+- **Ormeau au kasu** (Iwate) : mariné dans la lie de saké.
+- **Debira** (Hiroshima) : petit poisson plat séché, très parfumé une fois grillé.
+- **Hyakuhiro** (Hakata) : intestin de baleine bouilli, tranché.
+- **Oursin au sel** : préféré ici à celui conservé à l'alcool, qui couvre son parfum.
+
+## Technique
+Un repas de dégustation suit un ordre : apéritif (un blanc sec de Yamanashi), amuse-bouches, plats, riz, dessert, puis un calvados.
+
+## Lexique
+- 珍味 (ちんみ) mets rare
+- 塩漬け (しおづけ) salaison

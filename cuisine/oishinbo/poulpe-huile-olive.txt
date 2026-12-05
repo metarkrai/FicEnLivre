@@ -1,0 +1,42 @@
+nom: Poulpe à l’huile d’olive, à la grecque
+japonais: タコのオリーブオイルがけ
+litteral: 
+romaji: tako no orību oiru gake
+anglais: Greek boiled octopus with olive oil
+francais: 
+en_clair: poulpe bouilli, tranché et copieusement arrosé
+autres_noms: 
+theme: 
+liens: cuisine-grecque
+pays: Grèce
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 3
+chapitre: 24
+episode: 
+image: t03-poulpe-huile-olive-2.jpg
+planches: t03-poulpe-huile-olive-1.jpg | Trancher le poulpe bouilli ; t03-poulpe-huile-olive-2.jpg | Arroser d’huile d’olive ; t03-poulpe-huile-olive-3.jpg | Petits poissons grillés
+statut: à vérifier
+sources: 
+resume: 
+
+## L'essentiel
+Cuisine de village de pêcheurs : une huile non raffinée, à l'odeur d'olive puissante, versée sans compter sur le poulpe comme sur les poissons grillés.
+
+## Recette simple
+### Ingrédients
+- 1 poulpe d’environ 1 kg, nettoyé (la congélation préalable l’attendrit)
+- Une huile d’olive vierge extra très fruitée
+- 1 citron, du sel, de l’origan et quelques tomates
+
+### Étapes
+1. Plongez le poulpe dans l’eau frémissante en trempant d’abord les tentacules pour qu’ils s’enroulent.
+2. Couvrez et laissez cuire doucement jusqu’à ce qu’un couteau traverse la base sans résistance.
+3. Laissez-le tiédir dans son eau, égouttez-le puis coupez les tentacules en rondelles épaisses.
+4. Dressez avec les tomates, arrosez généreusement d’huile, ajoutez le citron, l’origan et le sel.
+
+## Lexique
+- 蛸 (たこ) poulpe
+- 油 (あぶら) huile

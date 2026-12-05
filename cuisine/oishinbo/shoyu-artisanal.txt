@@ -1,0 +1,41 @@
+nom: Sauce soja artisanale
+japonais: 本醸造の手造り醤油
+litteral: 
+romaji: tezukuri shōyu
+anglais: traditionally brewed soy sauce
+francais: 
+en_clair: brassée en cuves de bois pendant plus de deux ans
+autres_noms: 
+theme: shoyu
+liens: shoyu, koji
+pays: Japon
+saveur: salé
+familles: soja
+type: fabrication
+etiquettes: 
+tome: 3
+chapitre: 22
+episode: 
+image: t03-shoyu-artisanal-4.jpg
+planches: t03-shoyu-artisanal-1.jpg | Torréfier le blé ; t03-shoyu-artisanal-2.jpg | Le soja entier cuit ; t03-shoyu-artisanal-3.jpg | La salle à kōji ; t03-shoyu-artisanal-4.jpg | Les grandes cuves de bois ; t03-shoyu-artisanal-5.jpg | Brasser le moromi ; t03-shoyu-artisanal-6.jpg | Presser en sacs ; t03-shoyu-artisanal-7.jpg | Au pinceau sur les galettes
+statut: à vérifier
+sources: 
+resume: 
+
+## L'essentiel
+Blé torréfié, soja entier cuit, [[koji|kōji]], sel et eau : rien d'autre. La brasserie visitée compte au moins deux ans et demi entre la mise en cuve et la vente.
+
+## Technique
+1. Torréfier le blé et cuire le soja.
+2. Ensemencer le mélange dans la salle à kōji.
+3. Ajouter la saumure : c'est le moromi, brassé en cuves et gardé deux étés.
+4. Presser dans des sacs, chauffer pour arrêter la fermentation, puis laisser mûrir au moins six mois.
+
+## À savoir
+Pour choisir : lisez la liste des ingrédients (soja entier plutôt que déshuilé, sans arômes ni édulcorants). La différence ressort sur le sashimi et à la cuisson.
+
+## Lexique
+- 麹 (こうじ) kōji
+- 諸味 (もろみ) moût en fermentation
+- 小麦 (こむぎ) blé
+- 大豆 (だいず) soja

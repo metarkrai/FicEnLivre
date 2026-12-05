@@ -1,0 +1,51 @@
+nom: Anguille kabayaki
+japonais: 鰻の蒲焼
+litteral: 
+romaji: unagi no kabayaki
+anglais: grilled glazed eel
+francais: anguille laquée grillée
+en_clair: grillée, passée à la vapeur puis laquée au soja sucré
+autres_noms: 
+theme: 
+liens: shoyu, riz-nature
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 3
+chapitre: 18
+episode: 
+image: t03-unagi-kabayaki-7.jpg
+planches: t03-unagi-kabayaki-1.jpg | Ouvrir l’anguille ; t03-unagi-kabayaki-2.jpg | Filets parés ; t03-unagi-kabayaki-3.jpg | Sur braises, en brochettes ; t03-unagi-kabayaki-4.jpg | Passage à la vapeur ; t03-unagi-kabayaki-5.jpg | Tremper dans la sauce ; t03-unagi-kabayaki-6.jpg | Dernier gril, bien laqué ; t03-unagi-kabayaki-7.jpg | En bol, au sortir du gril
+statut: à vérifier
+sources: https://www.city.machida.tokyo.jp/iryo/hokenjo/syokuhin/oshirase/tabemonomimiyori01.files/mimiyori56.pdf
+resume: 
+
+## L'essentiel
+La version soignée se prépare à la commande : comptez plus d'une demi-heure entre l'ouverture du poisson et le service. Les anguilles au dos tirant sur le bleu-vert sont réputées les meilleures.
+
+## Technique
+Le charbon de bois dégage peu de vapeur d'eau : la graisse et la sauce tombent sur la braise et la fumée parfume la chair. Une anguille grillée d'avance puis réchauffée perd son parfum.
+
+## À savoir
+L'anguille d'Europe est une espèce en danger critique : n'en achetez que d'origine légale et traçable, avec modération.
+
+## Recette simple
+### Ingrédients
+- 2 filets d’anguille déjà ouverts et désarêtés par le poissonnier
+- 10 cl de sauce soja, 10 cl de mirin (vin de riz doux), 5 cl de saké et 30 g de sucre
+- Du riz japonais fraîchement cuit pour servir
+
+### Étapes
+1. Faites réduire doucement la sauce soja, le mirin, le saké et le sucre jusqu’à obtenir un sirop léger.
+2. Coupez les filets en deux, piquez-les sur des brochettes et grillez-les d’abord sans aucune sauce.
+3. Passez les morceaux à la vapeur pour attendrir la chair et faire fondre une partie de la graisse.
+4. Trempez-les dans la sauce, remettez-les sur la braise, puis recommencez deux ou trois fois jusqu’au laquage.
+5. Vérifiez que la chair est cuite à cœur, puis posez-la aussitôt sur un bol de riz brûlant et couvrez.
+
+## Lexique
+- 鰻 (うなぎ) anguille
+- 蒲焼 (かばやき) grillé et laqué
+- 丼 (どんぶり) grand bol
+- 炭 (すみ) charbon de bois

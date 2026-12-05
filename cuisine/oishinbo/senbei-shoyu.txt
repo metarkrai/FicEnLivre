@@ -1,0 +1,41 @@
+nom: Senbei au shōyu grillés à la main
+japonais: 手焼き煎餅
+litteral: 
+romaji: teyaki senbei
+anglais: hand-grilled soy rice crackers
+francais: galettes de riz au soja
+en_clair: grillées au charbon et badigeonnées au pinceau
+autres_noms: 
+theme: 
+liens: shoyu-artisanal
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: 
+tome: 3
+chapitre: 22
+episode: 
+image: t03-senbei-shoyu-1.jpg
+planches: t03-senbei-shoyu-1.jpg | Retourner sur le gril à charbon ; t03-senbei-shoyu-2.jpg | Badigeonner de shōyu
+statut: à vérifier
+sources: 
+resume: 
+
+## L'essentiel
+Avec si peu d'ingrédients, la qualité de la sauce soja s'entend tout de suite : une bonne fait ressortir le goût du riz.
+
+## Recette simple
+### Ingrédients
+- Des galettes de riz sèches non assaisonnées (ou des tranches de mochi bien séchées)
+- 3 cuillères à soupe de shōyu de bonne qualité et 1 cuillère à café de mirin
+
+### Étapes
+1. Posez les galettes sur un gril au-dessus d’une chaleur douce et retournez-les très souvent.
+2. Continuez jusqu’à ce qu’elles gonflent, deviennent croquantes et prennent une couleur dorée régulière.
+3. Badigeonnez une face au pinceau avec le mélange, puis repassez brièvement sur le gril sans brûler.
+4. Faites de même sur l’autre face et laissez sécher sur une grille avant de les ranger.
+
+## Lexique
+- 煎餅 (せんべい) galette de riz
+- 手焼き (てやき) grillé à la main

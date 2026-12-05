@@ -1,4 +1,6 @@
 nom: Wagashi
+image: t03-wagashi-1.jpg
+planches: t03-wagashi-1.jpg | Assortiment de saison
 japonais: 和菓子
 litteral: douceur japonaise
 romaji: wagashi
@@ -16,7 +18,6 @@ etiquettes:
 tome: 26, 56
 chapitre: 
 episode: 
-image: 
 statut: à vérifier
 sources: 
 resume: Pâtisseries japonaises.

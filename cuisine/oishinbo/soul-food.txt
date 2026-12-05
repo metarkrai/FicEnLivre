@@ -1,0 +1,42 @@
+nom: Abats de porc aux haricots (soul food)
+japonais: ソウル・フード
+litteral: 
+romaji: sōru fūdo
+anglais: soul food: pork offal and beans
+francais: 
+en_clair: plat mijoté de la cuisine afro-américaine
+autres_noms: 
+theme: 
+liens: motsu-nikomi
+pays: États-Unis
+saveur: salé
+familles: viande
+type: plat
+etiquettes: 
+tome: 3
+chapitre: 24
+episode: 
+image: t03-soul-food-1.jpg
+planches: t03-soul-food-1.jpg | La cocotte d’abats et de haricots
+statut: à vérifier
+sources: https://www.city.machida.tokyo.jp/iryo/hokenjo/syokuhin/oshirase/tabemonomimiyori01.files/mimiyori56.pdf
+resume: 
+
+## L'essentiel
+Abats de porc et haricots mijotés ensemble : un plat né de la nécessité à l'époque de l'esclavage, devenu symbole d'identité.
+
+## Recette simple
+### Ingrédients
+- 600 g de tripes ou d’abats de porc nettoyés par le boucher
+- 250 g de haricots secs trempés une nuit
+- 1 oignon, 2 gousses d’ail, un peu de piment, du vinaigre et du sel
+
+### Étapes
+1. Faites blanchir les abats dans une grande eau, jetez-la, puis rincez soigneusement chaque morceau.
+2. Couvrez-les d’eau fraîche avec l’oignon, l’ail et le piment, et laissez frémir en écumant.
+3. Ajoutez les haricots égouttés après la première heure et poursuivez jusqu’à ce que tout soit fondant.
+4. Salez en fin de cuisson, relevez d’un trait de vinaigre et servez très chaud dans des assiettes creuses.
+
+## Lexique
+- 臓物 (ぞうもつ) abats
+- 豆 (まめ) haricots

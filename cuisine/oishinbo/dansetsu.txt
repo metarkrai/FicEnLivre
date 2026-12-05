@@ -1,0 +1,46 @@
+nom: Dansetsu, gâteau au kuzu
+japonais: 暖雪
+litteral: 
+romaji: dansetsu
+anglais: kuzu cake with sweet bean filling
+francais: 
+en_clair: boule d’anko sous une épaisse gelée de kuzu
+autres_noms: 
+theme: wagashi
+liens: anko, wasanbon
+pays: Japon
+saveur: sucré
+familles: pâtisserie
+type: plat
+etiquettes: 
+tome: 3
+chapitre: 19
+episode: 
+image: t03-dansetsu-3.jpg
+planches: t03-dansetsu-1.jpg | Le gâteau sur son papier ; t03-dansetsu-2.jpg | La coupe, élastique ; t03-dansetsu-3.jpg | Cœur d’anko, enveloppe épaisse ; t03-dansetsu-4.jpg | Bassins du kuzu de Yoshino ; t03-dansetsu-5.jpg | Bloc de fécule très blanc
+statut: à vérifier
+sources: 
+resume: 
+
+## L'essentiel
+Une enveloppe de kuzu bien plus épaisse que celle d'un kuzu-zakura : tendre, élastique, elle se coupe net. Le nom signifie « neige tiède ».
+
+## Technique
+Le dosage de l'eau décide de tout : trop peu, la gelée durcit ; trop, elle s'affaisse. Le sucre wasanbon se met pour moitié pendant la cuisson de la pâte de haricot, pour moitié une fois refroidie, afin de garder son parfum.
+
+## Recette simple
+### Ingrédients
+- 50 g de fécule de kuzu pure, de préférence de Yoshino
+- 250 ml d’eau et 40 g de sucre (wasanbon si possible)
+- 150 g d’anko (pâte sucrée de haricots azuki), façonnée en 6 petites boules
+
+### Étapes
+1. Délayez la fécule de kuzu dans l’eau froide avec le sucre, puis filtrez pour éliminer les grumeaux.
+2. Chauffez à feu moyen en remuant sans arrêt jusqu’à ce que la masse devienne épaisse et translucide.
+3. Étalez une couche généreuse sur un film alimentaire, posez une boule d’anko et refermez en torsadant.
+4. Passez quelques minutes à la vapeur jusqu’à transparence complète, puis laissez tiédir avant de déballer.
+
+## Lexique
+- 葛 (くず) kuzu, plante à fécule
+- 餡 (あん) pâte de haricot
+- 雪 (ゆき) neige
