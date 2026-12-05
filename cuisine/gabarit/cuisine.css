@@ -1,0 +1,13 @@
+.marque b{display:block!important;text-align:center}
+#onglets{margin-bottom:16px}#onglets .btn.on{background:var(--sea);border-color:var(--sea);color:var(--surface)}
+#compte{color:var(--muted);margin-bottom:8px}#lettres{gap:4px;margin-bottom:8px}#lettres button{min-width:36px;min-height:36px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+#liste{display:block}
+#liste h2{margin:18px 0 10px;color:var(--sea);scroll-margin-top:70px}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.grille .carte{text-align:left;font:inherit;color:inherit;width:100%}
+.infos p{font-size:.93rem}.cv{font-size:22px}
+.tiroir{width:min(640px,100%)}.tiroir h2{margin:6px 0}.tiroir h3{margin:14px 0 6px;font-size:17px}.tiroir p{margin-bottom:8px}.tiroir ul,.tiroir ol{margin:0 0 8px 1.4em}
+.tiroir .photo{display:block;margin:8px auto;border-radius:8px}
+.simple{background:var(--sand);border-radius:10px;padding:4px 16px 10px;margin:14px 0}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px}summary{cursor:pointer;font-weight:700}
+.alerte{font-size:.85rem;color:var(--muted)}

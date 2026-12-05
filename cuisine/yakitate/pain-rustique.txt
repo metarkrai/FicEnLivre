@@ -1,0 +1,31 @@
+nom: Pain rustique
+japonais: 
+pays: France
+saveur: salé
+familles: pain
+type: plat
+etiquettes: blé, Soissons, gluten
+tome: 
+chapitre: 
+episode: 24
+image: 
+statut: à vérifier
+resume: Pain peu façonné à mie ouverte.
+
+## Dans le manga
+Kanmuri emploie du blé venu de Soissons ; Azuma ajoute du gluten extrait d'une première pâte.
+
+## Recette simple
+### Ingrédients
+- 500 g de farine T65
+- 375 ml d'eau
+- 10 g de sel, 3 g de levure
+
+### Étapes
+1. Mélanger, 3 rabats en 1 h 30.
+2. Laisser pousser.
+3. Couper des pâtons sans façonner.
+4. Cuire 25 min à 240 °C avec vapeur.
+
+## Recette détaillée
+On peut ajouter 10 g de gluten de blé pour plus de tenue.

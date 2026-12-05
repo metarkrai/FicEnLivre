@@ -1,0 +1,32 @@
+nom: Nigirizushi
+japonais: にぎり寿司
+pays: Japon
+saveur: salé
+familles: poisson, riz
+type: plat
+etiquettes: sushi, vinaigre, wasabi
+tome: 1
+chapitre: 3
+episode: 
+image: 
+statut: à vérifier
+resume: Bouchée de riz vinaigré formée à la main et surmontée de poisson.
+
+## Dans le manga
+Récit « Le cœur du sushi » : le travail de la main sur la boulette de riz.
+
+## Recette simple
+### Ingrédients
+- 300 g de riz rond japonais
+- 45 ml de vinaigre de riz, 20 g de sucre, 8 g de sel
+- 200 g de poisson pour consommation crue
+- Wasabi, sauce soja
+
+### Étapes
+1. Cuire le riz et l'assaisonner encore chaud.
+2. Trancher le poisson en biais.
+3. Mains humides, former 20 g de riz sans écraser.
+4. Poser un peu de wasabi et le poisson, presser légèrement.
+
+## Recette détaillée
+Le riz doit se tenir mais se défaire en bouche, avec de l'air entre les grains ; il se sert tiède. Poisson cru fait maison : le congeler à -20 °C au moins 7 jours contre les parasites.

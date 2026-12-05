@@ -1,0 +1,30 @@
+nom: Riz blanc nature
+japonais: ご飯
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: repas simple, cuisson
+tome: 1
+chapitre: 4
+episode: 
+image: 
+statut: à vérifier
+resume: Un bol de riz parfaitement cuit.
+
+## Dans le manga
+Récit « L'exceptionnel dans l'ordinaire » : un repas fait de riz, de soupe miso et de sardines séchées.
+
+## Recette simple
+### Ingrédients
+- 300 g de riz japonais
+- Environ 360 ml d'eau
+
+### Étapes
+1. Rincer jusqu'à ce que l'eau soit presque claire.
+2. Faire tremper 30 min.
+3. Cuire à couvert : ébullition, puis 12 min à feu doux.
+4. Laisser reposer 10 min et aérer.
+
+## Recette détaillée
+Choisir un riz récent. Ne pas soulever le couvercle pendant la cuisson ni pendant le repos.

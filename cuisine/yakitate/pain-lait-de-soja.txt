@@ -1,0 +1,32 @@
+nom: Pain au lait de soja
+japonais: 
+pays: Japon
+saveur: sucré
+familles: pain, soja
+type: plat
+etiquettes: pain, lait de soja
+tome: 
+chapitre: 
+episode: 1
+image: 
+statut: à vérifier
+resume: Pain moelleux au lait de soja, pensé pour accompagner un repas japonais.
+
+## Dans le manga
+Azuma ajoute du lait de soja pour que son pain s'accorde avec le nattō et la soupe miso de son grand-père.
+
+## Recette simple
+### Ingrédients
+- 500 g de farine T65
+- 320 ml de lait de soja tiède
+- 8 g de sel, 25 g de sucre, 6 g de levure sèche
+- 30 g de beurre
+
+### Étapes
+1. Pétrir 12 min, le beurre en dernier.
+2. Laisser doubler (1 h).
+3. Façonner, laisser lever 45 min.
+4. Cuire 25 à 30 min à 190 °C.
+
+## Recette détaillée
+Le lait de soja nature, sans arôme, donne une mie serrée et douce. Essayer 20 % de farine de riz pour se rapprocher du goût du riz.

@@ -1,0 +1,30 @@
+nom: Panini yakisoba
+japonais: 
+pays: Japon
+saveur: salé
+familles: pain, nouilles
+type: plat
+etiquettes: yakisoba, sandwich
+tome: 
+chapitre: 
+episode: 15
+image: 
+statut: à vérifier
+resume: Pain aux nouilles sautées, écrasé et grillé comme un okonomiyaki.
+
+## Dans le manga
+Azuma aplatit son pain au yakisoba sur un wok brûlant.
+
+## Recette simple
+### Ingrédients
+- 4 pains à hot-dog
+- 300 g de nouilles yakisoba
+- Chou, porc émincé, sauce yakisoba
+
+### Étapes
+1. Sauter porc, chou, nouilles et sauce.
+2. Garnir les pains.
+3. Presser fortement à la poêle des deux côtés.
+
+## Recette détaillée
+Laisser réduire la sauce pour que le pain ne détrempe pas. Finir avec aonori et gingembre mariné.

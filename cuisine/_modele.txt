@@ -1,0 +1,25 @@
+nom: 
+japonais: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+pages: 
+episode: 
+image: 
+statut: à vérifier
+resume: 
+
+## Dans le manga
+
+## Recette simple
+### Ingrédients
+- 
+
+### Étapes
+1. 
+
+## Recette détaillée

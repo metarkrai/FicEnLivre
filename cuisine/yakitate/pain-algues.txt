@@ -1,0 +1,32 @@
+nom: Pain à la levure marine
+japonais: 
+pays: Japon
+saveur: salé
+familles: pain, algue
+type: plat
+etiquettes: levure, mer
+tome: 
+chapitre: 
+episode: 20
+image: 
+statut: à vérifier
+resume: Petit pain français évoquant la mer.
+
+## Dans le manga
+Kanmuri utilise une levure d'origine marine.
+
+## Recette simple
+### Ingrédients
+- 500 g de farine T65
+- 340 ml d'eau
+- 9 g de sel, 4 g de levure
+- 8 g d'algues séchées en paillettes
+
+### Étapes
+1. La levure marine étant difficile à trouver, la remplacer par une levure classique et des algues.
+2. Pétrir, pointer 2 h avec un rabat.
+3. Façonner, apprêt 1 h.
+4. Cuire 20 min à 240 °C avec vapeur.
+
+## Recette détaillée
+Adaptation maison : le goût iodé vient ici des algues et non de la levure.

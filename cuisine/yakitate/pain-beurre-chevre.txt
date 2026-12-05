@@ -1,0 +1,32 @@
+nom: Pain au beurre de chèvre
+japonais: 
+pays: Japon
+saveur: salé
+familles: pain, laitage
+type: plat
+etiquettes: chèvre, beurre maison
+tome: 
+chapitre: 
+episode: 5
+image: 
+statut: à vérifier
+resume: Pain enrichi d'un beurre fait à partir de lait de chèvre.
+
+## Dans le manga
+Azuma transforme du lait de chèvre en beurre pour son pain.
+
+## Recette simple
+### Ingrédients
+- 500 g de farine
+- 300 ml de lait de chèvre
+- 40 g de beurre de chèvre
+- 9 g de sel, 20 g de sucre, 6 g de levure sèche
+
+### Étapes
+1. Pétrir, beurre en dernier.
+2. Pointer 1 h 15.
+3. Façonner, apprêt 45 min.
+4. Cuire 25 min à 200 °C.
+
+## Recette détaillée
+Le beurre de chèvre s'achète tout prêt ; le baratter soi-même demande de la crème de chèvre, rare.

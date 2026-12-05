@@ -1,0 +1,30 @@
+nom: Tofu nature (dégustation tofu et eau)
+japonais: 豆腐
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: tofu, eau, dégustation
+tome: 1
+chapitre: 1
+episode: 
+image: 
+statut: à vérifier
+resume: Le tofu goûté pour lui-même, où la qualité du soja et de l'eau fait tout.
+
+## Dans le manga
+Premier récit de la série, « Le tofu et l'eau » : une épreuve de dégustation qui sert à choisir qui s'occupera du Menu ultime.
+
+## Recette simple
+### Ingrédients
+- 1 bloc de tofu soyeux de bonne qualité
+- Ciboule, gingembre râpé
+- Un filet de sauce soja
+
+### Étapes
+1. Rafraîchir le tofu au réfrigérateur.
+2. L'égoutter délicatement et le couper.
+3. Ajouter les condiments à part, goûter d'abord nature.
+
+## Recette détaillée
+Version hiyayakko. Pour comparer comme dans une dégustation : servir deux ou trois tofus différents à la même température, sans sauce à la première bouchée.

@@ -1,0 +1,32 @@
+nom: Pain à l'avoine
+japonais: 
+pays: Japon
+saveur: salé
+familles: pain, céréale
+type: plat
+etiquettes: avoine
+tome: 
+chapitre: 
+episode: 5
+image: 
+statut: à vérifier
+resume: Pain rustique aux flocons d'avoine.
+
+## Dans le manga
+Kawachi prépare un pain à l'avoine.
+
+## Recette simple
+### Ingrédients
+- 400 g de farine T65
+- 100 g de flocons d'avoine
+- 350 ml d'eau
+- 10 g de sel, 15 g de miel, 5 g de levure sèche
+
+### Étapes
+1. Tremper l'avoine dans une partie de l'eau chaude 30 min.
+2. Pétrir avec le reste.
+3. Deux levées.
+4. Cuire 35 min à 220 °C.
+
+## Recette détaillée
+Torréfier les flocons avant trempage renforce le goût de noisette.

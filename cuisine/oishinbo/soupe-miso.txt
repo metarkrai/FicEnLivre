@@ -1,0 +1,30 @@
+nom: Soupe miso
+japonais: 味噌汁
+pays: Japon
+saveur: salé
+familles: soja, poisson
+type: plat
+etiquettes: miso, dashi
+tome: 1
+chapitre: 4
+episode: 
+image: 
+statut: à vérifier
+resume: Bouillon dashi lié au miso.
+
+## Dans le manga
+Même récit que le riz nature : l'un des éléments du repas simple.
+
+## Recette simple
+### Ingrédients
+- 800 ml de dashi
+- 50 à 60 g de miso
+- Tofu, wakame, ciboule
+
+### Étapes
+1. Chauffer le dashi avec la garniture.
+2. Hors ébullition, délayer le miso à la louche.
+3. Servir aussitôt.
+
+## Recette détaillée
+Ne jamais faire bouillir après le miso, qui perd son parfum. Mélanger deux misos donne plus de profondeur.

@@ -1,0 +1,32 @@
+nom: Mizutaki
+japonais: 水炊き
+pays: Japon
+saveur: salé
+familles: viande, légume
+type: plat
+etiquettes: fondue, poulet, ponzu
+tome: 1
+chapitre: 9
+episode: 
+image: 
+statut: à vérifier
+resume: Fondue de poulet cuite dans un bouillon clair, trempée dans le ponzu.
+
+## Dans le manga
+Récit « Le goût dans sa mémoire », autour du mizutaki.
+
+## Recette simple
+### Ingrédients
+- 800 g de poulet avec os
+- 10 g de kombu
+- Chou chinois, poireau, champignons, tofu
+- Sauce ponzu
+
+### Étapes
+1. Blanchir le poulet et le rincer.
+2. Cuire 45 min avec le kombu (retiré avant ébullition), en écumant.
+3. Ajouter légumes et tofu.
+4. Tremper dans le ponzu à table.
+
+## Recette détaillée
+Une ébullition vive donne un bouillon blanc et riche, un frémissement un bouillon limpide. Finir avec du riz dans le bouillon (zosui).

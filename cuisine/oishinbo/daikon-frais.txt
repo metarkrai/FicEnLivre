@@ -1,0 +1,29 @@
+nom: Daikon (fraîcheur du légume)
+japonais: 大根
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: radis, fraîcheur
+tome: 1
+chapitre: 8
+episode: 
+image: 
+statut: à vérifier
+resume: Le grand radis blanc, très sensible à sa fraîcheur.
+
+## Dans le manga
+Récit « La fraîcheur des légumes », autour du daikon.
+
+## Recette simple
+### Ingrédients
+- 1/2 daikon avec ses fanes si possible
+- Sel, vinaigre de riz, un peu de sucre
+
+### Étapes
+1. Couper en fines lamelles.
+2. Saler 10 min et presser.
+3. Assaisonner.
+
+## Recette détaillée
+Le haut est plus doux (cru), la pointe plus piquante (râpée). Les fanes se font sauter au sésame.

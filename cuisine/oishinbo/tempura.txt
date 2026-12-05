@@ -1,0 +1,32 @@
+nom: Tempura
+japonais: 天ぷら
+pays: Japon
+saveur: salé
+familles: poisson, légume
+type: plat
+etiquettes: friture, crevette
+tome: 1
+chapitre: 6
+episode: 
+image: 
+statut: à vérifier
+resume: Poissons, crustacés et légumes frits dans une pâte très légère.
+
+## Dans le manga
+Récit « Le son de l'huile » : la friture et ce qu'on peut en entendre.
+
+## Recette simple
+### Ingrédients
+- 100 g de farine faible en gluten
+- 1 œuf, 160 ml d'eau glacée
+- Crevettes, légumes
+- Huile de friture
+
+### Étapes
+1. Mélanger à peine la pâte, grumeaux compris.
+2. Chauffer l'huile à 170-180 °C.
+3. Fariner, tremper et frire par petites quantités.
+4. Égoutter sur grille.
+
+## Recette détaillée
+Le froid de la pâte et le peu de mélange limitent le gluten. Le crépitement change à mesure que l'eau s'échappe : il devient plus aigu et plus fin quand la friture est prête.

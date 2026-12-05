@@ -1,0 +1,32 @@
+nom: Pain au wasabi
+japonais: 
+pays: Japon
+saveur: salé
+familles: pain
+type: plat
+etiquettes: wasabi, piquant
+tome: 
+chapitre: 
+episode: 9
+image: 
+statut: à vérifier
+resume: Pain relevé au wasabi.
+
+## Dans le manga
+Azuma prépare un pain au wasabi.
+
+## Recette simple
+### Ingrédients
+- 500 g de farine
+- 320 ml d'eau
+- 10 g de sel, 15 g de sucre, 6 g de levure
+- 15 à 25 g de pâte de wasabi, 30 g de beurre
+
+### Étapes
+1. Pétrir la pâte.
+2. Pointer 1 h.
+3. Étaler, tartiner de beurre au wasabi, rouler.
+4. Apprêt 40 min, cuire 25 min à 200 °C.
+
+## Recette détaillée
+Le piquant s'évapore à la cuisson : ajouter un peu de beurre au wasabi à la sortie du four.

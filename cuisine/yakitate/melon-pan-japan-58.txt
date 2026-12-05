@@ -1,0 +1,30 @@
+nom: Melon pan sushi (Ja-pan n° 58)
+japonais: 
+pays: Japon
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: melon pan, biscuit, melon
+tome: 
+chapitre: 
+episode: 13
+image: 
+statut: à vérifier
+resume: Pain brioché et croûte biscuitée cuits à part puis assemblés avec une pâte de melon.
+
+## Dans le manga
+Azuma présente son Ja-pan n° 58.
+
+## Recette simple
+### Ingrédients
+- Petits pains briochés cuits
+- Pâte sablée : 100 g de farine, 40 g de beurre, 50 g de sucre, 1/2 œuf
+- Confiture ou pâte de melon
+
+### Étapes
+1. Cuire la pâte sablée en disques quadrillés.
+2. Tartiner les pains de melon.
+3. Poser le biscuit dessus.
+
+## Recette détaillée
+La cuisson séparée garde le biscuit croustillant et la mie moelleuse.

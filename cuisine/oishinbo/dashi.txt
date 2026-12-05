@@ -1,0 +1,31 @@
+nom: Dashi (katsuobushi et kombu)
+japonais: だし
+pays: Japon
+saveur: salé
+familles: poisson, algue
+type: base
+etiquettes: bouillon, bonite, kombu, umami
+tome: 1
+chapitre: 7
+episode: 
+image: 
+statut: à vérifier
+resume: Le bouillon de base de la cuisine japonaise.
+
+## Dans le manga
+Récit « Le secret du dashi » : la bonite séchée et le kombu.
+
+## Recette simple
+### Ingrédients
+- 1 l d'eau
+- 10 g de kombu
+- 20 g de copeaux de bonite
+
+### Étapes
+1. Tremper le kombu 30 min.
+2. Chauffer doucement et le retirer avant l'ébullition.
+3. Porter à frémissement, ajouter la bonite, couper le feu.
+4. Filtrer après 2 min sans presser.
+
+## Recette détaillée
+Les copeaux râpés au dernier moment sont plus parfumés. Garder kombu et bonite pour un second bouillon ou un furikake.
