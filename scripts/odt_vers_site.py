@@ -409,7 +409,7 @@ def titres_en_plus(chs):
         cour = {**c, "html": []}
         for h in c["html"]:
             lignes = html.unescape(re.sub(r"<[^>]*>", "", h.replace("<br>", "\n"))).strip().split("\n")
-            l = lignes[0].strip()
+            l = lignes[0].strip().replace("Chapitre VXI ", "Chapitre XVI ")
             if h.startswith("<p") and NUMEROTE.match(l) and len(l) <= 100 and (len(lignes) == 1 or l.endswith(":")):
                 if all(vide(x) for x in cour["html"]) and not NUMEROTE.match(cour["titre"]):
                     cour = {**cour, "arc": cour["arc"] or ("" if cour["titre"] == "Début" else cour["titre"]),
@@ -450,13 +450,17 @@ def chapitres(z):
     apres_sep = False
     for i, p in enumerate(ps):
         avant = debut is not None and i < debut
-        if avant:       # une image pleine page est la couverture
+        # sans grand titre reconnu : une image pleine page tout au début est aussi la couverture
+        en_tete = avant or (debut is None and i < 5 and not extra["couverture"])
+        if en_tete:     # une image pleine page est la couverture
             for cadre in p.iter(q("draw", "frame")):
                 m = re.match(r"([\d.]+)cm", cadre.get(q("svg", "width"), ""))
                 img = cadre.find(q("draw", "image"))
                 if m and float(m[1]) > 15 and img is not None:
                     extra["couverture"] = extra["couverture"] or posixpath.normpath(img.get(HREF))
                     cadre.clear()
+                    if debut is None:
+                        break
         brut = " ".join(texte_brut(p).split())
         if i == debut:
             res.append({"titre": "", "niveau": 0, "html": []})    # page de titre
