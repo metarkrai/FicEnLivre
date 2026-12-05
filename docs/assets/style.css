@@ -93,6 +93,9 @@ nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margi
 @media(min-width:700px){.outils .ou{order:0;flex:1 1 12rem}.fiche .couv{margin:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
+.rang{display:flex;align-items:flex-end;width:100%}.rang img{min-width:0;height:auto;border-radius:0}
+main p.mosaique{min-height:0}main p.capture img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:0}
+main p.colle{margin-bottom:0}.lecture [hidden]{display:none}
 .lecture header img,.ltoc img{width:auto!important;height:auto!important;max-height:64px;max-width:85px;vertical-align:middle}
 .ltoc img{max-height:44px;max-width:59px}
 .serie{display:flex;flex-direction:column;gap:8px;min-width:0}.serie>.carte{flex:0 0 auto}.serie .plus{align-self:flex-start}

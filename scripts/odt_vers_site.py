@@ -559,6 +559,9 @@ def versionner():
 
 SOMBRE = "--bg:#0e1a1d;--surface:#15262a;--surface2:#1a2f33;--ink:#e6efec;--muted:#93a8a6;--line:#294045;--sea:#5cc6c4;--sea-soft:#17383c;--marker:#f26a80;--sand:#3a3524;--shadow:0 1px 2px #0006,0 8px 22px #0005;color-scheme:dark"
 CSS_PLUS = """
+.rang{display:flex;align-items:flex-end;width:100%}.rang img{min-width:0;height:auto;border-radius:0}
+main p.mosaique{min-height:0}main p.capture img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:0}
+main p.colle{margin-bottom:0}.lecture [hidden]{display:none}
 .lecture header img,.ltoc img{width:auto!important;height:auto!important;max-height:64px;max-width:85px;vertical-align:middle}
 .ltoc img{max-height:44px;max-width:59px}
 .serie{display:flex;flex-direction:column;gap:8px;min-width:0}.serie>.carte{flex:0 0 auto}.serie .plus{align-self:flex-start}
@@ -671,7 +674,26 @@ function bouton(t,f,c){const b=el('button',t,c);b.type='button';b.onclick=()=>f(
 let taille=lire('taille',100),sansFond=lire('sansfond',false);
 function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
 // stickers : version à fond transparent, préparée par le script
-function stickers(zone){decorer(zone);zone.querySelectorAll('img[data-sf]').forEach(i=>{i.dataset.o=i.dataset.o||i.getAttribute('src');
+// mosaïques réduites à la largeur de l'écran ; captures d'écran qui se suivent collées entre elles
+const em=i=>parseFloat(i.style.width)||0;
+function lignes(p){const l=[[]];[...p.childNodes].forEach(n=>{if(n.nodeName==='BR')l.push([]);else l[l.length-1].push(n)});return l}
+const seules=l=>l.every(n=>n.nodeName==='IMG'||(n.nodeType===3&&!n.textContent.trim()));
+function composer(zone){zone.querySelectorAll('main:not([data-mis])').forEach(m=>{m.dataset.mis=1;let avant=null,vides=[];
+ [...m.children].forEach(x=>{
+  const vide=x.matches('.saut')||(x.tagName==='P'&&!x.textContent.trim()&&!x.querySelector('img'));
+  if(vide){vides.push(x);return}
+  let genre=null;
+  if(x.tagName==='P'){const L=lignes(x),I=[...x.querySelectorAll('img')];
+   if(I.length&&!x.textContent.trim()&&I.every(i=>em(i)>=18)&&L.every(seules)){genre='capture';x.replaceChildren(...I);x.classList.add('capture')}
+   else{let rangs=0;const neuf=[];
+    L.forEach((l,k)=>{const i=l.filter(n=>n.nodeName==='IMG'),w=i.reduce((t,n)=>t+em(n),0);
+     if(i.length>1&&seules(l)&&i.every(em)&&w<=46){const r=document.createElement('span');r.className='rang';r.style.maxWidth=w+'em';
+      i.forEach(n=>{n.style.flex=em(n)+' 1 0';r.append(n)});neuf.push({r:1,n:[r]});rangs++}else neuf.push({r:0,n:l})});
+    if(rangs){x.replaceChildren();neuf.forEach((l,k)=>{if(k&&!l.r&&!neuf[k-1].r)x.append(document.createElement('br'));x.append(...l.n)});
+     if(rangs===neuf.length){genre='mosaique';x.classList.add('mosaique')}}}}
+  if(genre&&avant&&avant.genre===genre){vides.forEach(v=>v.hidden=true);avant.x.classList.add('colle')}
+  avant={genre,x};vides=[]})})}
+function stickers(zone){composer(zone);decorer(zone);zone.querySelectorAll('img[data-sf]').forEach(i=>{i.dataset.o=i.dataset.o||i.getAttribute('src');
  const s=sansFond?i.dataset.sf:i.dataset.o;if(i.getAttribute('src')!==s)i.setAttribute('src',s);i.classList.toggle('sf',sansFond)})}
 const nomFond=()=>sansFond?'◧ Stickers sans fond':'◨ Stickers avec fond';
 function boutonFond(c){return bouton(nomFond(),b=>{sansFond=!sansFond;noter('sansfond',sansFond);stickers(document);b.textContent=nomFond()},c)}
