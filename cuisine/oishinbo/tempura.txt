@@ -14,7 +14,7 @@ type: plat
 etiquettes: friture, crevette
 tome: 1
 chapitre: 6
-episode: 
+episode: 2
 image: 
 statut: à vérifier
 resume: Poissons, crustacés et légumes frits dans une pâte très légère.

@@ -14,7 +14,7 @@ type: thème
 etiquettes: tofu, eau, dégustation
 tome: 1
 chapitre: 1
-episode: 
+episode: 1
 image: 
 statut: à vérifier
 resume: Le tofu goûté pour lui-même, où la qualité du soja et de l'eau fait tout.

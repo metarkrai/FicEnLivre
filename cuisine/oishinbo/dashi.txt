@@ -14,7 +14,7 @@ type: thème
 etiquettes: bouillon, bonite, kombu, umami
 tome: 1
 chapitre: 7
-episode: 
+episode: 12
 image: 
 statut: à vérifier
 resume: Le bouillon de base de la cuisine japonaise.

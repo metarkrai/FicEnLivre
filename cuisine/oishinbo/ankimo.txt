@@ -14,7 +14,7 @@ type: plat
 etiquettes: abats, saké, vapeur, ponzu
 tome: 1
 chapitre: 2
-episode: 
+episode: 1
 image: 
 statut: à vérifier
 resume: Foie de lotte roulé et cuit à la vapeur, souvent surnommé le foie gras de la mer.

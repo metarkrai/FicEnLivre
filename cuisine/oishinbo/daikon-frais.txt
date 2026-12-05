@@ -14,7 +14,7 @@ type: ingrédient
 etiquettes: radis, fraîcheur
 tome: 1
 chapitre: 8
-episode: 
+episode: 3
 image: 
 statut: à vérifier
 resume: Le grand radis blanc, très sensible à sa fraîcheur.

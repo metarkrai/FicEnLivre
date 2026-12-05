@@ -15,7 +15,7 @@ type: plat
 etiquettes: sushi, vinaigre, wasabi
 tome: 1
 chapitre: 3
-episode: 
+episode: 9
 image: 
 statut: à vérifier
 resume: Bouchée de riz vinaigré formée à la main et surmontée de poisson.

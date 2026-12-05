@@ -14,7 +14,7 @@ familles: soja
 type: fabrication
 etiquettes: 
 tome: 5
-chapitre: 
+chapitre: 36 
 episode: 
 image: 
 statut: à vérifier

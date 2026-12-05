@@ -14,7 +14,7 @@ type: plat
 etiquettes: séchage, grillade, sardine
 tome: 1
 chapitre: 4
-episode: 
+episode: 2
 image: 
 statut: à vérifier
 resume: Petites sardines salées, séchées entières puis grillées.

@@ -14,7 +14,7 @@ type: plat
 etiquettes: miso, dashi
 tome: 1
 chapitre: 4
-episode: 
+episode: 2
 image: 
 statut: à vérifier
 resume: Bouillon dashi lié au miso.
