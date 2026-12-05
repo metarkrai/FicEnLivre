@@ -53,6 +53,9 @@ def main():
             image(r, cle)
         ids = {r["id"] for r in fiches}
         for r in fiches:
+            if r.get("theme") and r["theme"] not in ids:
+                print(f"  thème inconnu dans {r['id']} : {r['theme']}")
+                r["theme"] = ""
             cites = re.findall(r"\[\[([^\]|]+)", " ".join(r["sections"].values()))
             r["liens"] = list(dict.fromkeys(r["liens"] + cites))
             for x in [x for x in r["liens"] if x not in ids]:
