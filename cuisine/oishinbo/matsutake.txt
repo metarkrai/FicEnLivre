@@ -1,0 +1,27 @@
+nom: Matsutake
+japonais: 松茸
+romaji: matsutake
+anglais: matsutake mushroom
+francais: matsutake
+en_clair: champignon des pinèdes
+autres_noms: 
+theme: 
+liens: dashi
+pays: Japon
+saveur: salé
+familles: champignon
+type: ingrédient
+etiquettes: 
+tome: 23, 105
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Champignon des pinèdes.
+
+## L'essentiel
+Parfum très recherché. Vit avec le pin rouge, dans des forêts entretenues.
+
+## Technique
+Essuyer sans laver ; en dobin-mushi ou grillé sur braise.

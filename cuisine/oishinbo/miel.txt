@@ -1,0 +1,27 @@
+nom: Miel
+japonais: 蜂蜜
+romaji: hachimitsu
+anglais: honey
+francais: miel
+en_clair: miels japonais
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: sucré
+familles: sucre
+type: ingrédient
+etiquettes: 
+tome: 105
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Miels japonais.
+
+## L'essentiel
+Miels de néflier, de renge (astragale), de cerisier ; l'abeille japonaise donne des miels de fleurs mêlées.
+
+## À savoir
+Ne jamais donner de miel à un nourrisson (risque de botulisme).

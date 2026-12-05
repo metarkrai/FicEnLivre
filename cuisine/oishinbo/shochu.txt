@@ -1,0 +1,30 @@
+nom: Shōchū
+japonais: 焼酎
+romaji: shōchū
+anglais: shochu
+francais: 
+en_clair: eau-de-vie japonaise
+autres_noms: 
+theme: alcools
+liens: koji, awamori
+pays: Japon
+saveur: 
+familles: boisson
+type: fabrication
+etiquettes: 
+tome: 95
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Eau-de-vie japonaise.
+
+## L'essentiel
+Distillée de patate douce, orge, riz, sucre brun ou sarrasin. Le honkaku (distillation simple) garde le goût de la matière.
+
+## Technique
+Sec, sur glace, allongé d'eau froide ou chaude.
+
+## À savoir
+Alcool : modération.

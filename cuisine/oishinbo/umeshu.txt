@@ -1,0 +1,30 @@
+nom: Umeshu
+japonais: 梅酒
+romaji: umeshu
+anglais: plum liqueur
+francais: liqueur de prune
+en_clair: prunes ume macérées dans l’alcool et le sucre
+autres_noms: 
+theme: alcools
+liens: umeboshi
+pays: Japon
+saveur: sucré
+familles: boisson
+type: fabrication
+etiquettes: 
+tome: 103
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Prunes ume macérées dans l’alcool et le sucre.
+
+## L'essentiel
+Prunes vertes, sucre candi, alcool.
+
+## Technique
+Laver, sécher, ôter les pédoncules, laisser macérer des mois à l'abri de la lumière.
+
+## À savoir
+Alcool : modération.

@@ -1,0 +1,24 @@
+nom: Cuisine d’Aomori
+japonais: 青森の郷土料理
+romaji: Aomori
+anglais: Aomori cuisine
+francais: 
+en_clair: extrême nord de Honshū : mer et pommes
+autres_noms: 
+theme: regions
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: région
+etiquettes: 
+tome: 100
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Extrême nord de Honshū : mer et pommes.
+
+## L'essentiel
+Tsugaru soba (liée au soja), nanbu senbei, raie mijotée, nombreuses variétés de pommes.

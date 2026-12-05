@@ -1,0 +1,27 @@
+nom: Ishiri
+japonais: いしり
+romaji: ishiri
+anglais: squid fish sauce
+francais: sauce de calmar
+en_clair: sauce de poisson de la péninsule de Noto
+autres_noms: 
+theme: poisson-cru
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 93
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Sauce de poisson de la péninsule de Noto.
+
+## L'essentiel
+Entrailles de calmar salées et longuement fermentées.
+
+## Technique
+Quelques gouttes pour relever mijotés et grillades.

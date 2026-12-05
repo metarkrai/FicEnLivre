@@ -1,0 +1,27 @@
+nom: Castella
+japonais: カステラ
+romaji: kasutera
+anglais: castella
+francais: 
+en_clair: génoise japonaise d’origine portugaise
+autres_noms: 
+theme: nagasaki
+liens: wagashi
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: plat
+etiquettes: 
+tome: 67, 98
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Génoise japonaise d’origine portugaise.
+
+## L'essentiel
+Œufs, sucre, farine et sirop d'amidon, sans matière grasse.
+
+## Technique
+Battre longuement les œufs ; cuire en cadre de bois ; laisser reposer.

@@ -1,0 +1,24 @@
+nom: Shippoku
+japonais: 卓袱料理
+romaji: shippoku ryōri
+anglais: shippoku cuisine
+francais: 
+en_clair: banquet de Nagasaki, mi-japonais, mi-chinois et européen
+autres_noms: 
+theme: nagasaki
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: 
+tome: 98
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Banquet de Nagasaki, mi-japonais, mi-chinois et européen.
+
+## L'essentiel
+Plats partagés sur une table ronde.

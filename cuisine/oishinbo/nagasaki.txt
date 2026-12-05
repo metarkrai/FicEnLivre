@@ -1,0 +1,24 @@
+nom: Cuisine de Nagasaki
+japonais: 長崎の郷土料理
+romaji: Nagasaki
+anglais: Nagasaki cuisine
+francais: 
+en_clair: port ouvert aux influences étrangères
+autres_noms: 
+theme: regions
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: région
+etiquettes: 
+tome: 98
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Port ouvert aux influences étrangères.
+
+## L'essentiel
+Goût volontiers sucré. [[shippoku]], [[castella]], [[karasumi]], cuisine de baleine d'Ikitsuki.

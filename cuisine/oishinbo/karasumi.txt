@@ -1,0 +1,27 @@
+nom: Karasumi
+japonais: 唐墨
+romaji: karasumi
+anglais: dried mullet roe
+francais: poutargue
+en_clair: œufs de mulet salés et séchés
+autres_noms: 
+theme: nagasaki
+liens: daikon-frais
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 35, 98
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Œufs de mulet salés et séchés.
+
+## L'essentiel
+Proche de la poutargue méditerranéenne.
+
+## Technique
+Tranches fines, avec daikon.

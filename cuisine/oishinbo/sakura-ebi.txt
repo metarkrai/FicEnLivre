@@ -1,0 +1,27 @@
+nom: Sakura ebi
+japonais: 桜えび
+romaji: sakura ebi
+anglais: sakura shrimp
+francais: 
+en_clair: minuscule crevette rose de la baie de Suruga
+autres_noms: 
+theme: 
+liens: tempura
+pays: Japon
+saveur: salé
+familles: crustacé
+type: ingrédient
+etiquettes: 
+tome: 92
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Minuscule crevette rose de la baie de Suruga.
+
+## L'essentiel
+Se mange fraîche, ébouillantée (kamaage) ou séchée.
+
+## Technique
+En kakiage : peu de pâte, friture brève.
