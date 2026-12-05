@@ -1,0 +1,23 @@
+nom: Sandwich façon okonomiyaki
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: pain pressé à chaud, goût d’okonomiyaki
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Pain pressé à chaud, goût d’okonomiyaki.
+
+## L'essentiel
+Chou, œuf, sauce brune et mayonnaise, entre deux tranches écrasées dans une presse.

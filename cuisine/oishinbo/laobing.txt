@@ -1,0 +1,25 @@
+nom: Laobing
+japonais: 烙餅
+litteral: galette cuite au fer
+romaji: rōpin (chinois : làobǐng)
+anglais: 
+francais: 
+en_clair: galette chinoise feuilletée à la ciboule et au sésame
+autres_noms: 
+theme: chine
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: 
+tome: 12
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: https://animatetimes.com/news/details.php?id=1796284328
+resume: Galette chinoise feuilletée à la ciboule et au sésame.
+
+## L'essentiel
+Pâte de farine étalée, huile de sésame, sel et ciboule, roulée puis aplatie et cuite à la poêle.

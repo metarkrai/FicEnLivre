@@ -1,0 +1,23 @@
+nom: Pain aux feuilles de bambou nain
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: parfum de sasa et châtaigne
+autres_noms: 
+theme: fermentation
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Parfum de sasa et châtaigne.
+
+## L'essentiel
+Associe le kuri kinton (pâte de châtaigne sucrée) de Nakatsugawa, une pâte avec [[vieille-pate]] et du thé de feuilles de sasa.

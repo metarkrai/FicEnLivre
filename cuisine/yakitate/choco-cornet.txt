@@ -1,0 +1,24 @@
+nom: Choco cornet
+japonais: チョココロネ
+litteral: cornet au chocolat
+romaji: choko korone
+anglais: 
+francais: 
+en_clair: brioche en cornet à la crème au chocolat
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Brioche en cornet à la crème au chocolat.
+
+## L'essentiel
+Un boudin de pâte enroulé sur un moule conique, cuit puis garni.

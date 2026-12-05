@@ -1,0 +1,24 @@
+nom: Udon express au katsuobushi
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: udon, bonite, prune salée et eau chaude
+autres_noms: 
+theme: nouilles
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: 
+tome: 29
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: https://animatetimes.com/news/details.php?id=1796284328
+resume: Udon, bonite, prune salée et eau chaude.
+
+## L'essentiel
+Udon cuits, [[katsuobushi]] fraîchement râpé, [[umeboshi]], ciboule, shōyu, eau bouillante.

@@ -1,0 +1,23 @@
+nom: Pain au poireau courbé d’Ōmagari
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: pain au long oignon vert d’Akita
+autres_noms: 
+theme: cuisson
+liens: baguettes
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Pain au long oignon vert d’Akita.
+
+## L'essentiel
+Le magari-negi pousse couché puis se courbe ; il est doux et tendre. Il est blanchi avant d'être associé au pain.

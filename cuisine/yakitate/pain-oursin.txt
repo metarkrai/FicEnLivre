@@ -1,0 +1,26 @@
+nom: Pain à l’oursin façon chawanmushi
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: flan salé à l’oursin dans un bol de pain
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Flan salé à l’oursin dans un bol de pain.
+
+## L'essentiel
+Un pain creusé sert de récipient à un flan au dashi garni d'oursin violet, avec des croûtons.
+
+## À savoir
+Oursin très frais, au froid.

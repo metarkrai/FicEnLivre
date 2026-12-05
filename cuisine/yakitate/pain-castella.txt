@@ -1,0 +1,23 @@
+nom: Pain façon castella
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: pain rappelant le gâteau castella
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Pain rappelant le gâteau castella.
+
+## L'essentiel
+La castella est une génoise japonaise dense et humide, aux œufs, au sucre et au sirop de céréales.

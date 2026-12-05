@@ -1,0 +1,25 @@
+nom: Riz au beurre et shōyu
+japonais: バター醤油ご飯
+litteral: riz au beurre et à la sauce soja
+romaji: batā shōyu gohan
+anglais: 
+francais: 
+en_clair: riz chaud, beurre fondant et sauce soja
+autres_noms: 
+theme: riz
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: 
+tome: 30
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: https://animatetimes.com/news/details.php?id=1796284328
+resume: Riz chaud, beurre fondant et sauce soja.
+
+## L'essentiel
+Une noix de beurre dans le riz brûlant, quelques gouttes de [[shoyu]], on mélange.

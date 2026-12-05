@@ -1,0 +1,23 @@
+nom: Pain au gluten ajouté
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: mie très élastique
+autres_noms: 
+theme: farines
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Mie très élastique.
+
+## L'essentiel
+Du [[gluten]] extrait en rinçant une pâte sous l'eau est réincorporé dans une pâte neuve : texture très rebondie.

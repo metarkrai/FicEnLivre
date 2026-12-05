@@ -1,0 +1,25 @@
+nom: Uzume-meshi
+japonais: うずめ飯
+litteral: riz enfoui
+romaji: uzume-meshi
+anglais: 
+francais: 
+en_clair: bouillon et garnitures cachés sous le riz
+autres_noms: 
+theme: riz
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: 
+tome: 9
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: https://animatetimes.com/news/details.php?id=1796284328
+resume: Bouillon et garnitures cachés sous le riz.
+
+## L'essentiel
+Carotte, shiitake, tofu et mitsuba en petits dés, dans un [[dashi]] au shōyu et saké, recouverts de riz ; nori et wasabi. Spécialité de [[shimane]].

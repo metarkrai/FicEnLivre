@@ -1,0 +1,26 @@
+nom: Pain à l’autocuiseur de riz
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: pain cuit dans la cuve à riz
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Pain cuit dans la cuve à riz.
+
+## L'essentiel
+La cuve chauffe par le fond et les côtés : mie moelleuse, croûte pâle.
+
+## À savoir
+Retourner le pain à mi-cuisson et vérifier que le cœur est cuit.

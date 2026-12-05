@@ -1,0 +1,24 @@
+nom: Pâte fermentée ajoutée
+japonais: 老麺法
+litteral: méthode de la vieille pâte
+romaji: rōmen-hō
+anglais: 
+francais: 
+en_clair: un reste de pâte de la veille
+autres_noms: 
+theme: fermentation
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Un reste de pâte de la veille.
+
+## L'essentiel
+Un morceau de pâte déjà levée, ajouté à la nouvelle, apporte arômes et force.

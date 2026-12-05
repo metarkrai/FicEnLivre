@@ -1,0 +1,26 @@
+nom: Tarte à la nèfle du Japon
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: tarte au biwa
+autres_noms: 
+theme: farines
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Tarte au biwa.
+
+## L'essentiel
+Pâte levée et farine riche en protéines, garnie d'une pâte de nèfle du Japon, spécialité du sud de Chiba.
+
+## À savoir
+Les noyaux de nèfle du Japon ne se mangent pas.

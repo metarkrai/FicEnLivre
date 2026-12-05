@@ -1,0 +1,23 @@
+nom: Pain dur frit façon kabukiage
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: pain rassis frit et glacé au soja sucré
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Pain rassis frit et glacé au soja sucré.
+
+## L'essentiel
+Le pain invendu, sec, est frit puis enrobé d'une sauce sucrée-salée, comme les crackers de riz kabukiage.

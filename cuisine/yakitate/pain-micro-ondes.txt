@@ -1,0 +1,26 @@
+nom: Levée au micro-ondes
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: accélérer la pousse avec le micro-ondes
+autres_noms: 
+theme: fermentation
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Accélérer la pousse avec le micro-ondes.
+
+## L'essentiel
+De très courtes impulsions à faible puissance tiédissent la pâte, entrecoupées de repos.
+
+## À savoir
+Trop de chaleur tue la [[levure]].

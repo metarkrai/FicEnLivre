@@ -1,0 +1,24 @@
+nom: Anpan
+japonais: あんパン
+litteral: pain à la pâte de haricot
+romaji: anpan
+anglais: 
+francais: 
+en_clair: petit pain à la pâte de haricot rouge
+autres_noms: 
+theme: fermentation
+liens: levure
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Petit pain à la pâte de haricot rouge.
+
+## L'essentiel
+Brioche douce fourrée d'anko, le grand classique des boulangeries japonaises.
