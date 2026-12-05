@@ -389,6 +389,54 @@ def vide(bloc):
     """Séparateur ou paragraphe sans texte ni image."""
     return "<img" not in bloc and not html.unescape(re.sub(r"<[^>]*>", "", bloc)).strip()
 
+def texte_brut(e):
+    """Texte d'un paragraphe, sans les notes de bas de page ni les commentaires."""
+    t = e.text or ""
+    for f in e:
+        if f.tag not in (q("text", "note"), q("office", "annotation")):
+            t += texte_brut(f)
+        t += f.tail or ""
+    return t
+
+NUMEROTE = re.compile(r"^(?:chapitre|[ée]pisode)\s*(?:\d+|[IVXL]+\b)", re.I)
+BLOC = re.compile(r'<p(?: [^>]*)?>.*?</p>|<hr>|<div class="saut"></div>', re.S)
+
+def titres_en_plus(chs):
+    """Ajoute au sommaire les "Chapitre N" restés en texte simple (livres listés dans
+    fiches/titres-en-plus.txt)."""
+    res = []
+    for c in chs:
+        cour = {**c, "html": []}
+        for h in c["html"]:
+            lignes = html.unescape(re.sub(r"<[^>]*>", "", h.replace("<br>", "\n"))).strip().split("\n")
+            l = lignes[0].strip()
+            if h.startswith("<p") and NUMEROTE.match(l) and len(l) <= 100 and (len(lignes) == 1 or l.endswith(":")):
+                if all(vide(x) for x in cour["html"]) and not NUMEROTE.match(cour["titre"]):
+                    cour = {**cour, "arc": cour["arc"] or ("" if cour["titre"] == "Début" else cour["titre"]),
+                            "titre": propre(l), "html": []}
+                else:
+                    res.append(cour)
+                    cour = {**cour, "titre": propre(l), "html": []}
+                if len(lignes) == 1:
+                    continue
+            cour["html"].append(h)
+        res.append(cour)
+    for c in res:
+        while c["html"] and vide(c["html"][0]): c["html"].pop(0)
+        while c["html"] and vide(c["html"][-1]): c["html"].pop()
+    return [c for c in res if c["html"]]
+
+def provisoire(couv, nom):
+    """Vrai si la couverture est l'image d'attente (fiches/couverture-provisoire.webp)."""
+    modele = FICHES / "couverture-provisoire.webp"
+    if not couv or not modele.exists() or nom.startswith(("Kalos", "Fic Avaltout")):
+        return False
+    def mini(f):
+        with Image.open(f) as im:
+            return im.convert("L").resize((32, 48))
+    ecart = ImageChops.difference(mini(SITE / couv), mini(modele)).histogram()
+    return sum(i * n for i, n in enumerate(ecart)) / (32 * 48) < 4
+
 def chapitres(z):
     contenu = ET.fromstring(z.read("content.xml"))
     preparer_images(z, contenu)
@@ -409,7 +457,7 @@ def chapitres(z):
                 if m and float(m[1]) > 15 and img is not None:
                     extra["couverture"] = extra["couverture"] or posixpath.normpath(img.get(HREF))
                     cadre.clear()
-        brut = " ".join("".join(p.itertext()).split())
+        brut = " ".join(texte_brut(p).split())
         if i == debut:
             res.append({"titre": "", "niveau": 0, "html": []})    # page de titre
             continue
@@ -844,8 +892,17 @@ def convertir(odt, catalogue):
                 couv = enregistrer_couverture(io.BytesIO(z.read(extra["couverture"])), s)
             except Exception as e:
                 print("  couverture du livre ignorée :", e)
+    if provisoire(couv, nom):
+        (SITE / couv).unlink()
+        couv = ""
+    liste_titres = FICHES / "titres-en-plus.txt"
+    if liste_titres.exists() and nom in liste_titres.read_text(encoding="utf-8-sig").splitlines():
+        chs = titres_en_plus(chs)
     police_css = re.sub(r"[^\w -]", "", re.split(r"[;,]", police)[0]).strip()
     print("  police :", police_css)
+    ecrire_pages(s, nom, titre, couv, chs, extra["avatar"], police_css, fiche)
+
+def ecrire_pages(s, nom, titre, couv, chs, avatar, police_css, fiche):
     style_police = "<style>main,.avatar{font-family:'%s',Arial,Helvetica,sans-serif}</style>" % police_css
     d = SITE / "fictions" / s
     d.mkdir(parents=True, exist_ok=True)
@@ -869,7 +926,7 @@ def convertir(odt, catalogue):
     liste += "</ul>" if chs else ""
     # tout ce qu'il faut pour refaire la fiche sans l'ODT, quand le catalogue change
     meta = {"slug": s, "fichier": nom, "titre": titre, "couverture": couv, "n": len(chs),
-            "fiche": {"liste": liste, "avatar": extra["avatar"], "police": police_css}}
+            "fiche": {"liste": liste, "avatar": avatar, "police": police_css}}
     ecrire_fiche(meta, fiche)
     textes = []
     for n, c in enumerate(chs, 1):
