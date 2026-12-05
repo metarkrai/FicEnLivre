@@ -26,7 +26,11 @@ function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie
      suite.replaceChildren(...(o?v.slice(1).map(carte):[]))};
    b.type='button';b.onclick=()=>{ouvertes.has(nom)?ouvertes.delete(nom):ouvertes.add(nom);maj()};maj();z.append(b,suite)}
   return z}));
- if(!l.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
+ // entrées hors fictions (fiches/extras.json), toujours en dernier
+ const X=(typeof EXTRAS==='undefined'?[]:EXTRAS).filter(x=>!$('auteur').value&&!$('genre').value&&!$('univers').value&&plat(x.titre+' '+x.texte).includes(plat($('q').value)));
+ X.forEach(x=>{const d=el('div','','carte'),cv=el('a','','cv'),i=el('img'),c=el('div','','infos'),h=el('h3'),n=el('a',x.titre),r=el('div','','row');
+  cv.href=n.href=x.url;i.src=x.couverture;i.alt='';i.loading='lazy';cv.append(i);h.append(n);r.append(bouton('Ouvrir',x.url,'plein'));c.append(h,el('small',x.texte),r);d.append(cv,c);$('liste').append(d)});
+ if(!l.length&&!X.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
 ['q','auteur','genre','univers','tri'].forEach(i=>$(i).addEventListener('input',afficher));
 $('q').form.onsubmit=e=>e.preventDefault();afficher();
 const TEXTES={};

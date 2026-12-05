@@ -841,7 +841,11 @@ function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie
      suite.replaceChildren(...(o?v.slice(1).map(carte):[]))};
    b.type='button';b.onclick=()=>{ouvertes.has(nom)?ouvertes.delete(nom):ouvertes.add(nom);maj()};maj();z.append(b,suite)}
   return z}));
- if(!l.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
+ // entrées hors fictions (fiches/extras.json), toujours en dernier
+ const X=(typeof EXTRAS==='undefined'?[]:EXTRAS).filter(x=>!$('auteur').value&&!$('genre').value&&!$('univers').value&&plat(x.titre+' '+x.texte).includes(plat($('q').value)));
+ X.forEach(x=>{const d=el('div','','carte'),cv=el('a','','cv'),i=el('img'),c=el('div','','infos'),h=el('h3'),n=el('a',x.titre),r=el('div','','row');
+  cv.href=n.href=x.url;i.src=x.couverture;i.alt='';i.loading='lazy';cv.append(i);h.append(n);r.append(bouton('Ouvrir',x.url,'plein'));c.append(h,el('small',x.texte),r);d.append(cv,c);$('liste').append(d)});
+ if(!l.length&&!X.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
 ['q','auteur','genre','univers','tri'].forEach(i=>$(i).addEventListener('input',afficher));
 $('q').form.onsubmit=e=>e.preventDefault();afficher();
 const TEXTES={};
@@ -913,6 +917,11 @@ def liens_series():
     """fiches/liens-series.json : {"Nom de la série": {"texte": ..., "url": ...}}"""
     f = FICHES / "liens-series.json"
     return json.loads(f.read_text(encoding="utf-8-sig")) if f.exists() else {}
+
+def extras():
+    """fiches/extras.json : entrées de l'accueil qui ne sont pas des fictions."""
+    f = FICHES / "extras.json"
+    return json.loads(f.read_text(encoding="utf-8-sig")) if f.exists() else []
 
 def lien_serie(titre):
     l = liens_series().get(titre.split(" – ")[0])
@@ -1172,7 +1181,7 @@ def main():
     livres = [json.loads(m.read_text(encoding="utf-8")) for m in SITE.glob("fictions/*/meta.json")]
     for l in livres:
         l.pop("fiche", None)        # sert à refaire la fiche, inutile à l'accueil
-    (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";", encoding="utf-8")
+    (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";\nconst EXTRAS=" + json.dumps(extras(), ensure_ascii=False) + ";", encoding="utf-8")
     corps = ('<img class="accueil-logo" src="assets/logo.webp" alt="FicEnLivre"><div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
              'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
              '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Rechercher un mot ou une phrase dans les fictions">'
