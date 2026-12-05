@@ -183,34 +183,43 @@ def detourer(dest):
     ecrire_image(im, sortie)
     return sortie.name
 
+SCENE_SOMBRE = 60
+
+
 def bandes_noires(im):
-    """(gauche, haut, droite, bas) sans les bandes noires ajoutées à un sticker 4/3, sinon None.
-    Prudent : deux bandes opposées, de même épaisseur, au bord droit et net."""
+    """(gauche, haut, droite, bas) sans les bandes noires ajoutées autour d'une image, sinon None.
+    Prudent : on ne retire qu'une bande franchement noire dont le bord est net."""
     l, h = im.size
-    if max(l, h) > STICKER_PX or abs(l / h - 4 / 3) > .03:
+    if l < 40 or h < 40:
         return None
-    sombre = im.convert("RGB")
-    r, v, b = sombre.split()
-    noir = ImageChops.lighter(ImageChops.lighter(r, v), b).point(lambda x: 255 if x <= 28 else 0)
-    for vertical in (True, False):      # bandes à gauche/droite, puis en haut/en bas
-        long_, travers = (l, h) if vertical else (h, l)
-        def part(i):
-            zone = (i, 0, i + 1, h) if vertical else (0, i, l, i + 1)
-            return noir.crop(zone).histogram()[255] / travers
-        def epaisseur(rangs):
+    if im.mode in ("P", "RGBA", "LA") and im.convert("RGBA").getchannel("A").getextrema()[0] < 250:
+        return None     # image à transparence : rien à rogner
+    r, v, b = im.convert("RGB").split()
+    noir = ImageChops.lighter(ImageChops.lighter(r, v), b).point(lambda x: 255 if x <= 30 else 0)
+    zone = [0, 0, l, h]
+    for axe, long_ in ((0, l), (1, h)):
+        parts = list(noir.resize((l, 1) if axe == 0 else (1, h), Image.BOX).tobytes())
+        def bande(p):
             n = 0
-            for i in rangs:
-                if part(i) < .99: break
-                n += 1
-            return n
-        a, z = epaisseur(range(long_)), epaisseur(range(long_ - 1, -1, -1))
-        if min(a, z) < 3 or abs(a - z) > 2 or a + z > long_ * .7:
+            while n < long_ and p[n] >= 250: n += 1
+            # part de noir juste après la bande (en sautant le liseré de compression)
+            apres = min(p[n + 1:n + 4], default=255) / 255
+            return n, apres
+        a, apres_a = bande(parts)
+        z, apres_z = bande(parts[::-1])
+        if a + z > long_ * .85:
             continue
-        # juste après la bande, l'image doit commencer franchement (pas un simple fond sombre)
-        if any(min(part(i + k * sens) for k in range(3)) > .75 for i, sens in ((a, 1), (long_ - 1 - z, -1))):
-            continue
-        a, z = a + 1, z + 1             # liseré dû à la compression
-        return (a, 0, l - z, h) if vertical else (0, a, l, h - z)
+        paire = min(a, z) >= 3 and abs(a - z) <= max(2, long_ * .02) and apres_a <= .5 and apres_z <= .5
+        coupe_a = a + 1 if a >= 2 and (paire or apres_a <= .1) else 0
+        coupe_z = z + 1 if z >= 2 and (paire or apres_z <= .1) else 0
+        if not paire:     # d'un seul côté : l'image doit être claire juste après, sinon c'est une scène sombre
+            gris = list(im.convert("L").resize((l, 1) if axe == 0 else (1, h), Image.BOX).tobytes())
+            if coupe_a and max(gris[coupe_a:coupe_a + 3], default=0) < SCENE_SOMBRE:
+                coupe_a = 0
+            if coupe_z and max(gris[::-1][coupe_z:coupe_z + 3], default=0) < SCENE_SOMBRE:
+                coupe_z = 0
+        zone[axe], zone[axe + 2] = coupe_a, long_ - coupe_z
+    return tuple(zone) if zone != [0, 0, l, h] else None
 
 ROGNAGES = {}   # empreinte -> (zone à garder ou None, part de la largeur conservée)
 PRETES = {}     # empreinte -> (nom du fichier, attributs HTML, part de la largeur conservée)
@@ -890,7 +899,8 @@ def convertir(odt, catalogue):
     titre = fiche["titre"] or nom
     with zipfile.ZipFile(odt) as z:
         chs, police, extra = chapitres(z)
-        couv = couverture(fiche, s)
+        attente = fiche["couverture"].startswith("couvertures-attente/")
+        couv = "" if attente else couverture(fiche, s)
         if not couv and extra["couverture"]:      # couverture reprise du livre
             try:
                 couv = enregistrer_couverture(io.BytesIO(z.read(extra["couverture"])), s)
@@ -899,6 +909,8 @@ def convertir(odt, catalogue):
     if provisoire(couv, nom):
         (SITE / couv).unlink()
         couv = ""
+    if not couv and attente:      # image d'attente, tant que le livre n'a pas sa couverture
+        couv = couverture(fiche, s)
     liste_titres = FICHES / "titres-en-plus.txt"
     if liste_titres.exists() and nom in liste_titres.read_text(encoding="utf-8-sig").splitlines():
         chs = titres_en_plus(chs)
