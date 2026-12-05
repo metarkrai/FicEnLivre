@@ -36,7 +36,7 @@ function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque
  if(r.theme){const f=el('p','Thème : ','surnom');f.append(lien(r.theme));t.append(f)}
  const tags=el('div');[...r.pays,...r.saveur,...r.familles,...r.etiquettes].forEach(v=>tags.append(el('span',v,'tag')));t.append(tags);
  const ou=[r.tome.length&&'Tome '+r.tome.join(', '),r.chapitre&&'chapitre '+r.chapitre,r.episode.length&&'Épisode '+r.episode.join(', ')+' de l’anime'].filter(Boolean).join(', ');
- if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;t.append(im)}
+ if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;t.append(im);if(r.id&&(r.tome||[]).includes('1'))t.append(el('p','Extrait d’Oishinbo, tome 1 © Tetsu Kariya / Akira Hanasaki, Shōgakukan','surnom'))}
  if(net(r.resume||'')!==net((r.en_clair||'')+'.'))t.append(el('p',r.resume));
  for(const [nom,s] of Object.entries(r.sections)){if(nom==='Recette détaillée'){const d=el('details');d.append(el('summary',nom));texte(d,s);t.append(d)}
   else{const d=el('section','',nom==='Recette simple'?'simple':'');d.append(el('h3',nom));texte(d,s);t.append(d)}}

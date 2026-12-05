@@ -15,12 +15,12 @@ etiquettes: séchage, grillade, sardine
 tome: 1
 chapitre: 4
 episode: 2
-image: 
+image: t01-iwashi-maruboshi.jpg
 statut: à vérifier
 resume: Petites sardines salées, séchées entières puis grillées.
 
-## Dans le manga
-Même récit que le riz et la soupe miso.
+## L'essentiel
+Référence : les maruboshi de Tosa, simplement grillées à point.
 
 ## Recette simple
 ### Ingrédients

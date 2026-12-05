@@ -1,0 +1,25 @@
+nom: Tokobushi vapeur au saké
+japonais: とこぶしの酒蒸し
+litteral: «tokobushi cuit à la vapeur de saké»
+romaji: tokobushi no sakamushi
+anglais: sake-steamed small abalone
+francais: 
+en_clair: petit coquillage cousin de l’ormeau, au saké
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: 
+tome: 1
+chapitre: 4
+episode: 2
+image: t01-tokobushi.jpg
+statut: à vérifier
+sources: 
+resume: Petit coquillage cousin de l’ormeau, au saké.
+
+## L'essentiel
+Petit coquillage proche de l'ormeau. La cuisson vapeur au saké lui donne une saveur profonde.

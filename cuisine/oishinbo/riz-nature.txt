@@ -15,12 +15,15 @@ etiquettes: repas simple, cuisson
 tome: 1
 chapitre: 4
 episode: 2
-image: 
+image: t01-riz-nature.jpg
 statut: à vérifier
 resume: Un bol de riz parfaitement cuit.
 
-## Dans le manga
-Récit « L'exceptionnel dans l'ordinaire » : un repas fait de riz, de soupe miso et de sardines séchées.
+## L'essentiel
+Exemple d'excellence : riz Sasanishiki de la région de Shōnai (Amarume, Yamagata), séché au soleil.
+
+## Technique
+Polir juste avant de laver. Laver pour ôter le son sans emporter le goût. Cuisson au fourneau à bois (kamado), avec une poignée de paille avant le repos à couvert.
 
 ## Recette simple
 ### Ingrédients

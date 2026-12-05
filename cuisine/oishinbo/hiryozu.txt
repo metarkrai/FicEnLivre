@@ -1,0 +1,25 @@
+nom: Hiryōzu
+japonais: 飛竜頭
+litteral: «tête de dragon volant»
+romaji: hiryōzu
+anglais: fried tofu dumpling
+francais: 
+en_clair: boulette de tofu frite, garnie
+autres_noms: 
+theme: tofu
+liens: junsai, tofu
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: 
+tome: 1
+chapitre: 4
+episode: 2
+image: 
+statut: à vérifier
+sources: 
+resume: Boulette de tofu frite, garnie.
+
+## L'essentiel
+Pâte de [[tofu]] pressé liée et garnie, puis frite ; autre nom : ganmodoki. Version de luxe à la langouste (ise-ebi), servie dans un bouillon clair au [[junsai]].

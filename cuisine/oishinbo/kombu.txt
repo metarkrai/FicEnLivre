@@ -6,16 +6,16 @@ francais: kombu
 en_clair: grande algue séchée, source d’umami
 autres_noms: 
 theme: dashi
-liens: 
+liens: dashi
 pays: Japon
 saveur: salé
 familles: algue
 type: ingrédient
 etiquettes: 
-tome: 
-chapitre: 
-episode: 
-image: 
+tome: 1
+chapitre: 7
+episode: 12
+image: t01-kombu.jpg
 statut: à vérifier
 sources: 
 resume: Grande algue séchée, source d’umami.
@@ -23,8 +23,12 @@ resume: Grande algue séchée, source d’umami.
 ## L'essentiel
 Riche en glutamate. Les variétés (ma, rishiri, rausu, hidaka) donnent des bouillons différents.
 
+Pour un poisson mijoté, un dashi de kombu seul évite de doubler le goût de poisson.
+
 ## Technique
 Essuyer sans laver à grande eau ; infuser à froid ou à feu doux, retirer avant l'ébullition.
+
+Autre geste montré : rincer sous un filet d'eau, sans frotter fort. Hikidashi-kombu : l'algue est seulement passée dans l'eau chaude puis retirée.
 
 ## À savoir
 Très riche en iode : consommation modérée, prudence en cas de trouble de la thyroïde ou de grossesse.

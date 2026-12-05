@@ -15,12 +15,15 @@ etiquettes: radis, fraîcheur
 tome: 1
 chapitre: 8
 episode: 3
-image: 
+image: t01-daikon-frais.jpg
 statut: à vérifier
 resume: Le grand radis blanc, très sensible à sa fraîcheur.
 
-## Dans le manga
-Récit « La fraîcheur des légumes », autour du daikon.
+## L'essentiel
+Signes de fraîcheur : il casse net et sent fort. Un daikon lavé et stocké depuis des jours se dessèche, même au froid.
+
+## Technique
+Servi à peine sorti de terre, brossé et tranché sur place, comme un sashimi de légume : sucré, croquant, parfumé.
 
 ## Recette simple
 ### Ingrédients

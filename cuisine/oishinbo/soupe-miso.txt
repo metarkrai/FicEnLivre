@@ -15,15 +15,14 @@ etiquettes: miso, dashi
 tome: 1
 chapitre: 4
 episode: 2
-image: 
+image: t01-soupe-miso.jpg
 statut: à vérifier
 resume: Bouillon dashi lié au miso.
 
-## Dans le manga
-Même récit que le riz nature : l'un des éléments du repas simple.
-
 ## L'essentiel
 Le bouillon est un [[dashi]] ; la garniture la plus courante est le [[tofu]].
+
+Version de référence : miso de soja japonais et sel naturel, dashi du cœur de [[katsuobushi]] mâle (Makurazaki), [[tofu]] au vrai nigari.
 
 ## Recette simple
 ### Ingrédients

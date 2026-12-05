@@ -1,0 +1,28 @@
+nom: Dorade et sa peau (tomokawa-ae)
+japonais: 鯛の共皮和え
+litteral: «dorade mêlée à sa propre peau»
+romaji: tai no tomokawa-ae
+anglais: sea bream with its own skin
+francais: 
+en_clair: dorade assaisonnée avec sa peau
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 1
+chapitre: 4
+episode: 2
+image: t01-tai-tomokawa.jpg
+statut: à vérifier
+sources: 
+resume: Dorade assaisonnée avec sa peau.
+
+## L'essentiel
+Entrée de restaurant traditionnel, avec une salade de fougère aigle (warabi ohitashi).
+
+## Technique
+La dorade est maigre et moins savoureuse juste après la ponte, à partir d'avril.

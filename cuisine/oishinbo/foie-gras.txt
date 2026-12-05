@@ -1,0 +1,25 @@
+nom: Foie gras
+japonais: フォアグラ
+litteral: (emprunt au français)
+romaji: foagura
+anglais: foie gras
+francais: foie gras
+en_clair: foie gras d’oie ou de canard
+autres_noms: 
+theme: 
+liens: ankimo
+pays: France
+saveur: salé
+familles: volaille
+type: ingrédient
+etiquettes: 
+tome: 1
+chapitre: 2
+episode: 1
+image: t01-foie-gras.jpg
+statut: à vérifier
+sources: 
+resume: Foie gras d’oie ou de canard.
+
+## L'essentiel
+Foie engraissé par gavage (maïs cuit). Mis en balance avec le foie de lotte, [[ankimo]].

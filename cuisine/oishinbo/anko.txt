@@ -7,16 +7,16 @@ francais: pâte de haricot rouge
 en_clair: haricots sucrés en pâte
 autres_noms: 
 theme: wagashi
-liens: 
+liens: ankimo
 pays: Japon
 saveur: sucré
 familles: confiserie
 type: ingrédient
 etiquettes: 
-tome: 56
-chapitre: 
-episode: 
-image: 
+tome: 1, 56
+chapitre: 2
+episode: 1
+image: t01-anko.jpg
 statut: à vérifier
 sources: 
 resume: Haricots sucrés en pâte.
@@ -24,5 +24,10 @@ resume: Haricots sucrés en pâte.
 ## L'essentiel
 Le plus souvent d'azuki. Tsubuan : grains gardés. Koshian : lisse, peaux retirées.
 
+Poisson d'hiver. Hors saison, un beau spécimen est rare (pêche de mai au large de Nakaminato, Ibaraki).
+
 ## Technique
 Cuire les haricots, jeter la première eau, sucrer une fois tendres.
+
+Découpe suspendue (tsurushi-giri) : chair molle et sans côtes, il se tient mal sur la planche ; pendu, le ventre gonflé d'eau versée par la bouche, il se découpe net.
+

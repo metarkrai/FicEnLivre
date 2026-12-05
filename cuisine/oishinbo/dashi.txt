@@ -15,15 +15,14 @@ etiquettes: bouillon, bonite, kombu, umami
 tome: 1
 chapitre: 7
 episode: 12
-image: 
+image: t01-dashi.jpg
 statut: à vérifier
 resume: Le bouillon de base de la cuisine japonaise.
 
-## Dans le manga
-Récit « Le secret du dashi » : la bonite séchée et le kombu.
-
 ## L'essentiel
 Bouillon bref, base des soupes, sauces et mijotés. Ses sources : [[kombu]], [[katsuobushi]], [[niboshi]], shiitake séché. Sa saveur : [[umami]].
+
+Choisir le bouillon selon le plat : [[kombu]] seul pour un poisson, kombu et [[katsuobushi]] pour un bouillon clair.
 
 ## Recette simple
 ### Ingrédients

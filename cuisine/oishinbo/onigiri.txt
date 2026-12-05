@@ -13,16 +13,18 @@ saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 26, 82
-chapitre: 
-episode: 
-image: 
+tome: 1, 26, 82
+chapitre: 3
+episode: 9
+image: t01-onigiri.jpg
 statut: à vérifier
 sources: 
 resume: Riz façonné à la main, nature ou garni.
 
 ## L'essentiel
 Au sel, à l'umeboshi, grillé au shōyu ou au miso.
+
+Une boulette de riz mal faite se juge aussi sévèrement qu'un sushi : riz, sel et pression comptent.
 
 ## Technique
 Mains mouillées et salées, presser peu.

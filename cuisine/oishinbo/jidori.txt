@@ -1,0 +1,31 @@
+nom: Poulet élevé dehors
+japonais: 地鶏
+litteral: «poulet du terroir»
+romaji: jidori
+anglais: free-range chicken
+francais: poulet fermier
+en_clair: volaille qui court, au soleil, et mange varié
+autres_noms: 
+theme: 
+liens: mizutaki
+pays: Japon
+saveur: salé
+familles: volaille
+type: ingrédient
+etiquettes: 
+tome: 1
+chapitre: 9
+episode: 25
+image: t01-jidori.jpg
+statut: à vérifier
+sources: https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000128335.pdf
+resume: Volaille qui court, au soleil, et mange varié.
+
+## L'essentiel
+Opposé au poulet d'élevage intensif (broiler), élevé serré dans la pénombre et abattu vers deux mois. En liberté : soleil, exercice, vers, insectes, herbes.
+
+## Technique
+À la mâche, le goût continue de sortir : riche sans être lourd.
+
+## À savoir
+« Frais » ne veut pas dire sûr cru : poulet cuit à cœur, 75 °C au moins 1 minute.

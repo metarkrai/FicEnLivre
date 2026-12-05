@@ -1,0 +1,31 @@
+nom: Ayu
+japonais: 鮎
+litteral: 
+romaji: ayu
+anglais: sweetfish
+francais: ayu
+en_clair: poisson de rivière au parfum délicat
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 1
+chapitre: 4
+episode: 2
+image: t01-ayu.jpg
+statut: à vérifier
+sources: 
+resume: Poisson de rivière au parfum délicat.
+
+## L'essentiel
+Poisson de rivière de l'été. Avant l'ouverture de la pêche (souvent début juin), il vient d'élevage et manque du parfum attendu.
+
+## Technique
+Grillé entier au sel.
+
+## À savoir
+À manger bien cuit : les poissons d'eau douce peuvent porter des parasites.

@@ -12,13 +12,16 @@ saveur:
 familles: boisson
 type: thème
 etiquettes: 
-tome: 60
-chapitre: 
-episode: 
-image: 
+tome: 1, 60
+chapitre: 1
+episode: 1
+image: t01-eau.jpg
 statut: à vérifier
 sources: 
 resume: L’eau change le goût des plats.
 
 ## L'essentiel
 La dureté et le goût de l'eau jouent sur le [[dashi]], le [[riz]], le [[the]], le [[tofu]].
+
+Trois eaux à reconnaître au goût : robinet (odeur de chlore), puits (une pointe salée si le terrain fut un fond marin), source de montagne (goût de calcium, ici Tanzawa).
+

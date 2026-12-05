@@ -1,0 +1,28 @@
+nom: Junsai
+japonais: 蓴菜
+litteral: «herbe d’eau chun»
+romaji: junsai
+anglais: water shield
+francais: brasénie
+en_clair: jeunes pousses d’une plante d’eau, enrobées d’un gel
+autres_noms: 
+theme: 
+liens: hiryozu
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: 
+tome: 1
+chapitre: 4
+episode: 2
+image: t01-junsai.jpg
+statut: à vérifier
+sources: 
+resume: Jeunes pousses d’une plante d’eau, enrobées d’un gel.
+
+## L'essentiel
+Plante aquatique dont les jeunes feuilles sont entourées d'un mucilage. Texture glissante et croquante, dans les bouillons clairs.
+
+## Technique
+Le produit frais de saison surpasse nettement celui en bocal.

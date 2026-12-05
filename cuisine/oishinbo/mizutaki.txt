@@ -6,7 +6,7 @@ anglais: mizutaki (chicken hot pot)
 francais: 
 en_clair: marmite de poulet au bouillon clair
 autres_noms: 
-liens: dashi, daikon-frais, tofu
+liens: dashi, daikon-frais, tofu, jidori
 pays: Japon
 saveur: salé
 familles: viande, légume
@@ -15,12 +15,15 @@ etiquettes: fondue, poulet, ponzu
 tome: 1
 chapitre: 9
 episode: 25
-image: 
+image: t01-mizutaki.jpg
 statut: à vérifier
 resume: Fondue de poulet cuite dans un bouillon clair, trempée dans le ponzu.
 
-## Dans le manga
-Récit « Le goût dans sa mémoire », autour du mizutaki.
+## L'essentiel
+Tout tient à la volaille : un poulet élevé dehors donne un goût qui monte à la mâche, riche sans lourdeur et sans odeur désagréable ([[jidori]]).
+
+## À savoir
+Cuire le poulet à cœur : 75 °C pendant au moins 1 minute (ministère japonais de la Santé).
 
 ## Recette simple
 ### Ingrédients

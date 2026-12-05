@@ -7,16 +7,16 @@ francais: bonite séchée
 en_clair: bonite cuite, fumée et séchée
 autres_noms: 
 theme: dashi
-liens: 
+liens: dashi
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
-tome: 
-chapitre: 
-episode: 
-image: 
+tome: 1
+chapitre: 7
+episode: 12
+image: t01-katsuobushi.jpg
 statut: à vérifier
 sources: 
 resume: Bonite cuite, fumée et séchée.
@@ -24,5 +24,10 @@ resume: Bonite cuite, fumée et séchée.
 ## L'essentiel
 Filets cuits, fumés à répétition ; les meilleurs (karebushi) sont ensuite ensemencés de moisissures et séchés au soleil.
 
+Le morceau mâle (dos, obushi) donne un bouillon net.
+
 ## Technique
 Râper au dernier moment. En dashi : infusion brève, sans presser.
+
+Lame du rabot parfaitement affûtée : copeaux presque transparents. Pour le dashi, retirer du feu juste avant le retour de l'ébullition et filtrer : trop cuit, le bouillon sent le poisson.
+

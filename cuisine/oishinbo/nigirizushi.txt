@@ -16,12 +16,15 @@ etiquettes: sushi, vinaigre, wasabi
 tome: 1
 chapitre: 3
 episode: 9
-image: 
+image: t01-nigirizushi.jpg
 statut: à vérifier
 resume: Bouchée de riz vinaigré formée à la main et surmontée de poisson.
 
-## Dans le manga
-Récit « Le cœur du sushi » : le travail de la main sur la boulette de riz.
+## L'essentiel
+Un bon nigiri tient dans les doigts puis se défait sur la langue : le riz garde de petites poches d'air régulières. Trop serré, il forme un bloc inégal.
+
+## Technique
+La différence se joue dans la main qui forme, à poisson égal.
 
 ## Recette simple
 ### Ingrédients

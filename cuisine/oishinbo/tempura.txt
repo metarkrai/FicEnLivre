@@ -15,12 +15,15 @@ etiquettes: friture, crevette
 tome: 1
 chapitre: 6
 episode: 2
-image: 
+image: t01-tempura.jpg
 statut: à vérifier
 resume: Poissons, crustacés et légumes frits dans une pâte très légère.
 
-## Dans le manga
-Récit « Le son de l'huile » : la friture et ce qu'on peut en entendre.
+## L'essentiel
+On juge un cuisinier avant même la friture : mains, bouche, dents, absence de parfum ou de tabac.
+
+## Technique
+Œufs froids, farine sortie du froid, eau glacée. Mélanger vite et peu pour ne pas développer le gluten. À l'oreille : les bulles deviennent plus petites et le crépitement monte quand la friture est prête.
 
 ## Recette simple
 ### Ingrédients

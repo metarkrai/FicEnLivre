@@ -1,0 +1,25 @@
+nom: Jambon cru
+japonais: 生ハム
+litteral: «jambon cru»
+romaji: nama-hamu
+anglais: dry-cured ham
+francais: jambon cru
+en_clair: jambon salé et séché
+autres_noms: 
+theme: 
+liens: charcuterie-italienne
+pays: Japon
+saveur: salé
+familles: viande
+type: ingrédient
+etiquettes: 
+tome: 1
+chapitre: 5
+episode: 
+image: t01-jambon-cru.jpg
+statut: à vérifier
+sources: 
+resume: Jambon salé et séché.
+
+## L'essentiel
+Offert en fin de récit par un chef français ; parfum et goût sans rapport avec un jambon ordinaire.

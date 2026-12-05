@@ -1,0 +1,25 @@
+nom: Tomate mûrie sur pied
+japonais: 完熟トマト
+litteral: «tomate parfaitement mûre»
+romaji: kanjuku tomato
+anglais: vine-ripened tomato
+francais: tomate mûrie sur pied
+en_clair: tomate cueillie rouge, très parfumée
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: 
+tome: 1
+chapitre: 8
+episode: 3
+image: t01-tomate-mure.jpg
+statut: à vérifier
+sources: 
+resume: Tomate cueillie rouge, très parfumée.
+
+## L'essentiel
+Cueillie verte, la tomate rougit pendant le transport sans retrouver parfum ni goût. Mûrie sur pied et mangée aussitôt, elle sent fort.

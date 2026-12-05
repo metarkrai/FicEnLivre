@@ -1,0 +1,31 @@
+nom: Crème et beurre frais
+japonais: 生クリームとバター
+litteral: «crème crue et beurre»
+romaji: nama-kurīmu to batā
+anglais: fresh cream and butter
+francais: crème et beurre
+en_clair: crème séparée du lait d’une seule vache, battue sur place
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: laitage
+type: fabrication
+etiquettes: 
+tome: 1
+chapitre: 5
+episode: 
+image: t01-beurre-fermier.jpg
+statut: à vérifier
+sources: 
+resume: Crème séparée du lait d’une seule vache, battue sur place.
+
+## L'essentiel
+Socle de la cuisine française : si crème et beurre sont mauvais, le plat l'est aussi. Le lait de commerce mélange de nombreux troupeaux.
+
+## Technique
+Écrémer à la centrifugeuse puis baratter aussitôt : beurre ferme, moins humide.
+
+## À savoir
+Utiliser du lait et de la crème pasteurisés à la maison.

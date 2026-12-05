@@ -6,7 +6,7 @@ anglais: tofu
 francais: tofu
 en_clair: lait de soja caillé et moulé
 autres_noms: 
-liens: soupe-miso, mizutaki
+liens: soupe-miso, mizutaki, eau, nigari
 pays: Japon
 saveur: salé
 familles: soja
@@ -15,15 +15,14 @@ etiquettes: tofu, eau, dégustation
 tome: 1
 chapitre: 1
 episode: 1
-image: 
+image: t01-tofu.jpg
 statut: à vérifier
 resume: Le tofu goûté pour lui-même, où la qualité du soja et de l'eau fait tout.
 
-## Dans le manga
-Premier récit de la série, « Le tofu et l'eau » : une épreuve de dégustation qui sert à choisir qui s'occupera du Menu ultime.
-
 ## L'essentiel
 Lait de soja caillé puis moulé. Types : [[tofu-momen]], [[tofu-kinugoshi]], [[zaru-dofu]]. Fabrication : [[fabrication-tofu]], [[nigari]]. Dérivés : [[yuba]], [[okara]], [[aburaage]], [[koya-dofu]], [[tofuyo]].
+
+Le tofu perd vite son parfum après sa fabrication et supporte mal le voyage : le goûter près de l'atelier. Les meilleurs reposent sur du soja japonais, une bonne [[eau]] et un vrai [[nigari]].
 
 ## Recette simple
 ### Ingrédients

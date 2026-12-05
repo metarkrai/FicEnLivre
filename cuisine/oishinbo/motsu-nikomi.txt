@@ -1,0 +1,42 @@
+nom: Motsu nikomi
+japonais: もつ煮込み
+litteral: «abats mijotés»
+romaji: motsu nikomi
+anglais: simmered offal stew
+francais: ragoût d’abats
+en_clair: abats longuement mijotés
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: abats
+type: plat
+etiquettes: 
+tome: 1
+chapitre: 5
+episode: 
+image: t01-motsu-nikomi.jpg
+statut: à vérifier
+sources: 
+resume: Abats longuement mijotés.
+
+## L'essentiel
+Plat de bistrot (izakaya), souvent avec un chūhai (alcool shōchū allongé de soda).
+
+## Technique
+Montré : aucune épice, uniquement de l'eau et un long travail. Blanchir plusieurs fois, mijoter des jours, assaisonner au shōyu : plus d'odeur d'abats.
+
+## À savoir
+Abats toujours cuits à cœur ; refroidir vite et garder au froid entre deux mijotages.
+
+## Recette simple
+### Ingrédients
+- Abats de porc ou de bœuf nettoyés
+- Eau, sauce soja
+- Ciboule
+
+### Étapes
+1. Blanchir les abats dans beaucoup d'eau, jeter l'eau, recommencer.
+2. Couvrir d'eau et mijoter très longuement en écumant.
+3. Assaisonner à la sauce soja, servir brûlant avec la ciboule.
