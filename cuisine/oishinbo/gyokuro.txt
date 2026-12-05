@@ -1,5 +1,6 @@
 nom: Gyokuro
 japonais: 玉露
+litteral: rosée de jade
 romaji: gyokuro
 anglais: gyokuro
 francais: 

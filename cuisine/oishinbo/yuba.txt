@@ -1,5 +1,6 @@
 nom: Yuba
 japonais: 湯葉
+litteral: peau d’eau chaude (étymologie discutée)
 romaji: yuba
 anglais: tofu skin
 francais: peau de lait de soja

@@ -1,5 +1,6 @@
 nom: Sauce soja (shōyu)
 japonais: 醤油
+litteral: huile (jus) de sauce fermentée
 romaji: shōyu
 anglais: soy sauce
 francais: sauce soja

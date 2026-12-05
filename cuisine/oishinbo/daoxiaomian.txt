@@ -1,5 +1,6 @@
 nom: Dāoxiāomiàn
 japonais: 刀削麺
+litteral: nouilles rabotées au couteau
 romaji: dāoxiāomiàn
 anglais: knife-cut noodles
 francais: nouilles taillées au couteau

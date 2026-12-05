@@ -12,7 +12,7 @@ saveur: sucré
 familles: pain
 type: plat
 etiquettes: melon pan, biscuit, melon
-tome: 
+tome: 4
 chapitre: 
 episode: 13
 image: 

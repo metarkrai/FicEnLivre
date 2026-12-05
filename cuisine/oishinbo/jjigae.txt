@@ -1,5 +1,6 @@
 nom: Jjigae
 japonais: 찌개
+litteral: ragoût
 romaji: jjigae
 anglais: Korean stew
 francais: ragoût coréen

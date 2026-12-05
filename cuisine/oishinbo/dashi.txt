@@ -1,5 +1,6 @@
 nom: Dashi
 japonais: だし
+litteral: (jus) tiré
 romaji: dashi
 anglais: dashi (Japanese soup stock)
 francais: 

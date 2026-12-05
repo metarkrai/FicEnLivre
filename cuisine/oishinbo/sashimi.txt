@@ -1,5 +1,6 @@
 nom: Sashimi
 japonais: 刺身
+litteral: chair piquée
 romaji: sashimi
 anglais: sashimi
 francais: sashimi

@@ -1,5 +1,6 @@
 nom: Kohada
 japonais: 小鰭
+litteral: petite peau
 romaji: kohada
 anglais: gizzard shad
 francais: alose japonaise

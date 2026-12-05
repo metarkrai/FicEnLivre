@@ -1,5 +1,6 @@
 nom: Samgyetang
 japonais: 삼계탕
+litteral: soupe de poulet au ginseng
 romaji: samgyetang
 anglais: ginseng chicken soup
 francais: soupe de poulet au ginseng

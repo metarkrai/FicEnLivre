@@ -1,5 +1,6 @@
 nom: Sardines séchées entières
 japonais: 鰯の丸干し
+litteral: sardines séchées entières
 romaji: iwashi no maruboshi
 anglais: whole dried sardines
 francais: 

@@ -1,5 +1,6 @@
 nom: Ago dashi
 japonais: あごだし
+litteral: bouillon de « mâchoire » (ago : nom local du poisson volant)
 romaji: ago dashi
 anglais: flying fish dashi
 francais: 

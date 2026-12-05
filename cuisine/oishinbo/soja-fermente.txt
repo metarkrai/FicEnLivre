@@ -1,5 +1,6 @@
 nom: Soja fermenté
 japonais: 大豆発酵食品
+litteral: aliments fermentés au grand haricot
 romaji: daizu hakkō shokuhin
 anglais: fermented soy foods
 francais: 

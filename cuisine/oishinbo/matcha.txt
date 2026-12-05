@@ -1,5 +1,6 @@
 nom: Matcha
 japonais: 抹茶
+litteral: thé broyé
 romaji: matcha
 anglais: matcha
 francais: matcha

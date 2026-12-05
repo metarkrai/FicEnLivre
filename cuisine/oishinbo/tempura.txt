@@ -1,5 +1,6 @@
 nom: Tempura
 japonais: 天ぷら
+litteral: probablement du portugais, lié aux jours maigres
 romaji: tenpura
 anglais: tempura
 francais: 

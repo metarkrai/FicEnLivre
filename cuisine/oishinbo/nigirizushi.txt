@@ -1,5 +1,6 @@
 nom: Nigirizushi
 japonais: にぎり寿司
+litteral: sushi serré à la main
 romaji: nigirizushi
 anglais: nigiri sushi
 francais: 

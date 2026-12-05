@@ -1,5 +1,6 @@
 nom: Umeshu
 japonais: 梅酒
+litteral: alcool de prune ume
 romaji: umeshu
 anglais: plum liqueur
 francais: liqueur de prune

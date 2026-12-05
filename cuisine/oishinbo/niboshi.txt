@@ -1,5 +1,6 @@
 nom: Niboshi
 japonais: 煮干し
+litteral: bouilli puis séché
 romaji: niboshi
 anglais: dried baby sardines
 francais: 

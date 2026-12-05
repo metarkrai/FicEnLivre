@@ -1,5 +1,6 @@
 nom: Ramen
 japonais: ラーメン
+litteral: nouilles étirées (du chinois lamian)
 romaji: rāmen
 anglais: ramen
 francais: ramen

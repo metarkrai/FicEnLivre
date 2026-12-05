@@ -1,5 +1,6 @@
 nom: Kozuyu
 japonais: こづゆ
+litteral: petit bouillon
 romaji: kozuyu
 anglais: kozuyu soup
 francais: 

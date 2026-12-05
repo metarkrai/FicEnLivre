@@ -1,5 +1,6 @@
 nom: Shōjin ryōri
 japonais: 精進料理
+litteral: cuisine de la pratique assidue
 romaji: shōjin ryōri
 anglais: Buddhist temple cuisine
 francais: cuisine bouddhique végétale

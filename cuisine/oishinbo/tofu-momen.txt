@@ -1,5 +1,6 @@
 nom: Tofu momen
 japonais: 木綿豆腐
+litteral: tofu « coton »
 romaji: momen-dōfu
 anglais: firm tofu
 francais: tofu ferme

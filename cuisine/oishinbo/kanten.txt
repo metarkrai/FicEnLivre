@@ -1,5 +1,6 @@
 nom: Kanten (agar-agar)
 japonais: 寒天
+litteral: ciel froid
 romaji: kanten
 anglais: agar
 francais: agar-agar

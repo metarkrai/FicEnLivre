@@ -1,5 +1,6 @@
 nom: Cuisine chinoise
 japonais: 中国料理
+litteral: cuisine du pays du milieu
 romaji: Chūgoku ryōri
 anglais: Chinese cuisine
 francais: 

@@ -15,3 +15,4 @@ details{border:1px solid var(--line);border-radius:10px;padding:10px 14px}summar
 .enclair{font-style:italic}
 .renvois a{display:inline-block;margin:0 10px 6px 0}
 #liste>.renvois a{border:1px solid currentColor;border-radius:20px;padding:4px 12px;margin:0 8px 8px 0;text-decoration:none}
+.litteral{font-weight:600;margin:2px 0}

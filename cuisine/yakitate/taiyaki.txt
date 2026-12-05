@@ -1,5 +1,6 @@
 nom: Taiyaki
 japonais: たい焼き
+litteral: daurade grillée
 romaji: taiyaki
 anglais: 
 francais: 

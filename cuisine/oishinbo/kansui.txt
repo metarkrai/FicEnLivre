@@ -1,5 +1,6 @@
 nom: Kansui
 japonais: かん水
+litteral: eau alcaline
 romaji: kansui
 anglais: alkaline water (kansui)
 francais: 

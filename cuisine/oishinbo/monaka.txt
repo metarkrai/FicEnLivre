@@ -1,5 +1,6 @@
 nom: Monaka
 japonais: 最中
+litteral: plein milieu (de la lune)
 romaji: monaka
 anglais: monaka
 francais: 

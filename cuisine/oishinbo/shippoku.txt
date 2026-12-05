@@ -1,5 +1,6 @@
 nom: Shippoku
 japonais: 卓袱料理
+litteral: (nappe de) table, mot d’origine chinoise
 romaji: shippoku ryōri
 anglais: shippoku cuisine
 francais: 

@@ -1,5 +1,6 @@
 nom: Katsuobushi
 japonais: 鰹節
+litteral: morceau de bonite
 romaji: katsuobushi
 anglais: dried bonito
 francais: bonite séchée

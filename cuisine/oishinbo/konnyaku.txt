@@ -1,5 +1,6 @@
 nom: Konnyaku
 japonais: 蒟蒻
+litteral: konjac
 romaji: konnyaku
 anglais: konjac
 francais: konjac

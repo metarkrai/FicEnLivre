@@ -1,5 +1,6 @@
 nom: Wagashi
 japonais: 和菓子
+litteral: douceur japonaise
 romaji: wagashi
 anglais: Japanese sweets
 francais: 

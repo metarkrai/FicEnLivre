@@ -1,5 +1,6 @@
 nom: Karasumi
 japonais: 唐墨
+litteral: encre de Chine (d’après sa forme)
 romaji: karasumi
 anglais: dried mullet roe
 francais: poutargue

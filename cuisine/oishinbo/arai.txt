@@ -1,5 +1,6 @@
 nom: Arai
 japonais: 洗い
+litteral: lavé
 romaji: arai
 anglais: arai (ice-washed sashimi)
 francais: 

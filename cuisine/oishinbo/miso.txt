@@ -1,5 +1,6 @@
 nom: Miso
 japonais: 味噌
+litteral: (nom propre, sens d’origine incertain)
 romaji: miso
 anglais: miso
 francais: miso

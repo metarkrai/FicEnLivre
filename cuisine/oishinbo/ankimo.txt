@@ -1,5 +1,6 @@
 nom: Ankimo (foie de lotte)
 japonais: あん肝
+litteral: foie de lotte
 romaji: ankimo
 anglais: monkfish liver
 francais: foie de lotte

@@ -1,5 +1,6 @@
 nom: Sencha
 japonais: 煎茶
+litteral: thé infusé
 romaji: sencha
 anglais: sencha
 francais: 

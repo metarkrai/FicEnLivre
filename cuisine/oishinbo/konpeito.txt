@@ -1,5 +1,6 @@
 nom: Konpeitō
 japonais: 金平糖
+litteral: sucre-confit, du portugais « confeito »
 romaji: konpeitō
 anglais: sugar candy
 francais: 

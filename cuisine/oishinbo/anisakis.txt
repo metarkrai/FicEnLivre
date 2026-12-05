@@ -1,5 +1,6 @@
 nom: Anisakis (ver du poisson)
 japonais: アニサキス
+litteral: (nom scientifique du ver)
 romaji: anisakisu
 anglais: anisakis
 francais: anisakis

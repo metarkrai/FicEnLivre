@@ -1,5 +1,6 @@
 nom: Zaru-dōfu
 japonais: ざる豆腐
+litteral: tofu en panier
 romaji: zaru-dōfu
 anglais: basket tofu
 francais: 

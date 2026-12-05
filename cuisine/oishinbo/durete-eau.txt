@@ -1,5 +1,6 @@
 nom: Eau douce, eau dure
 japonais: 軟水・硬水
+litteral: eau molle, eau dure
 romaji: nansui, kōsui
 anglais: soft and hard water
 francais: eau douce et eau dure

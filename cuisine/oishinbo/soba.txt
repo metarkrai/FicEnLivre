@@ -1,5 +1,6 @@
 nom: Soba
 japonais: 蕎麦
+litteral: sarrasin
 romaji: soba
 anglais: buckwheat noodles
 francais: nouilles de sarrasin

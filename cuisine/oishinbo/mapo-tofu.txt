@@ -1,5 +1,6 @@
 nom: Mapo tofu
 japonais: 麻婆豆腐
+litteral: tofu de la vieille femme grêlée
 romaji: mápó dòufu
 anglais: mapo tofu
 francais: 

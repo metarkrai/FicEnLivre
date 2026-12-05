@@ -1,5 +1,6 @@
 nom: Wasanbon
 japonais: 和三盆
+litteral: trois plateaux japonais (d’après le travail du sucre)
 romaji: wasanbon
 anglais: wasanbon sugar
 francais: 

@@ -1,0 +1,23 @@
+nom: Confitures pour le pain
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: fruits cuits au sucre
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 18
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Fruits cuits au sucre.
+
+## L'essentiel
+Variantes au calvados ou à un vin liquoreux.

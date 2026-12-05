@@ -1,5 +1,6 @@
 nom: Tofu soyeux (kinugoshi)
 japonais: 絹ごし豆腐
+litteral: tofu filtré à la soie
 romaji: kinugoshi-dōfu
 anglais: silken tofu
 francais: tofu soyeux

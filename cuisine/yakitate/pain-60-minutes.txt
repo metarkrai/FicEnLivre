@@ -1,0 +1,23 @@
+nom: Pain en 60 minutes
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: pain levé express
+autres_noms: 
+theme: fermentation
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: 
+tome: 9
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Pain levé express.
+
+## L'essentiel
+Pâte tiède, plus de levure, petites pièces.

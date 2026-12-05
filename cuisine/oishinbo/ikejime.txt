@@ -1,5 +1,6 @@
 nom: Ikejime
 japonais: 活け締め
+litteral: achever vivant
 romaji: ikejime
 anglais: ikejime
 francais: 

@@ -1,5 +1,6 @@
 nom: Tofu
 japonais: 豆腐
+litteral: haricot « caillé »
 romaji: tōfu
 anglais: tofu
 francais: tofu

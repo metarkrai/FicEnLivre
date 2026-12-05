@@ -1,5 +1,6 @@
 nom: Onigiri
 japonais: おにぎり
+litteral: serré à la main
 romaji: onigiri
 anglais: rice ball
 francais: boulette de riz

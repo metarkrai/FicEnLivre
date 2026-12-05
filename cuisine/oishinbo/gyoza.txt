@@ -1,5 +1,6 @@
 nom: Gyōza
 japonais: 餃子
+litteral: raviolis (lecture chinoise « jiaozi »)
 romaji: gyōza
 anglais: potsticker dumplings
 francais: raviolis grillés

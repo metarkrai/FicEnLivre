@@ -1,5 +1,6 @@
 nom: Ishiri
 japonais: いしり
+litteral: jus de poisson (dialecte de Noto)
 romaji: ishiri
 anglais: squid fish sauce
 francais: sauce de calmar

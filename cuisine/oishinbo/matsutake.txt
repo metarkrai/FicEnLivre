@@ -1,5 +1,6 @@
 nom: Matsutake
 japonais: 松茸
+litteral: champignon du pin
 romaji: matsutake
 anglais: matsutake mushroom
 francais: matsutake

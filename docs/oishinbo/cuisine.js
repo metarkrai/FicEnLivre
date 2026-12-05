@@ -18,7 +18,7 @@ function liste(){const q=net($('q').value.trim()),l=R.filter(r=>Object.entries(s
  for(const r of l){if(lettre(r)!==c){c=lettre(r);const h=el('h2',c);h.id='l-'+c;g=el('div','','grille');$('liste').append(h,g);const b=el('button',c);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}
   const b=el('button','','carte'),v=el('div',r.image?'':(r.japonais||r.nom).slice(0,2),'cv'),i=el('div','','infos'),t=el('div');
   if(r.image){const im=el('img');im.src=r.image;im.alt='';v.append(im)}
-  [...r.saveur,...r.familles].forEach(x=>t.append(el('span',x,'tag')));i.append(el('h3',r.nom),el('p',r.en_clair||r.resume,'enclair'),t);b.append(v,i);b.onclick=()=>location.hash=r.id;g.append(b)}}
+  [...r.saveur,...r.familles].forEach(x=>t.append(el('span',x,'tag')));i.append(el('h3',r.nom),...(r.litteral?[el('p','« '+r.litteral+' »','litteral')]:[]),el('p',r.en_clair||r.resume,'enclair'),t);b.append(v,i);b.onclick=()=>location.hash=r.id;g.append(b)}}
 const nomDe=id=>(R.find(r=>r.id===id)||{}).nom||id;
 const lien=(id,t)=>{const a=el('a',t||nomDe(id));a.href='#'+id;return a};
 function riche(tag,s){const e=el(tag);s.split(/(\[\[[^\]]+\]\])/).forEach(p=>{const m=p.match(/^\[\[([^\]|]+)(?:\|([^\]]+))?\]\]$/);e.append(m?(R.some(r=>r.id===m[1])?lien(m[1],m[2]):m[2]||m[1]):p)});return e}
@@ -30,7 +30,8 @@ let fond;
 function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque');const r=R.find(r=>r.id===decodeURIComponent(location.hash.slice(1)));if(!r)return;
  fond=el('div','','masque');const t=el('div','','tiroir'),h=el('div','','entete'),x=el('button','✕ Fermer','btn');t.setAttribute('role','dialog');
  const fermer=()=>{history.pushState('',document.title,location.pathname+location.search);fiche()};x.onclick=fermer;fond.onclick=e=>{if(e.target===fond)fermer()};
- h.append(el('b',r.nom),x);t.append(h);if(r.en_clair)t.append(el('p',r.en_clair,'enclair'));
+ h.append(el('b',r.nom),x);t.append(h);if(r.litteral)t.append(el('p','Mot à mot : « '+r.litteral+' »','litteral'));
+ if(r.en_clair)t.append(el('p',r.en_clair,'enclair'));
  const noms=el('dl','','noms');for(const [k,lib] of [['japonais','Japonais'],['romaji','Romaji'],['anglais','Anglais'],['francais','Français'],['autres_noms','Aussi']])if(r[k])noms.append(el('dt',lib),el('dd',r[k]));t.append(noms);
  if(r.theme){const f=el('p','Thème : ','surnom');f.append(lien(r.theme));t.append(f)}
  const tags=el('div');[...r.pays,...r.saveur,...r.familles,...r.etiquettes].forEach(v=>tags.append(el('span',v,'tag')));t.append(tags);

@@ -1,5 +1,6 @@
 nom: Oden
 japonais: おでん
+litteral: forme abrégée du « dengaku », plat en brochette
 romaji: oden
 anglais: oden
 francais: 

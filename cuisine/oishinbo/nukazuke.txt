@@ -1,5 +1,6 @@
 nom: Nukazuke
 japonais: 糠漬け
+litteral: mariné dans le son
 romaji: nukazuke
 anglais: rice bran pickles
 francais: 

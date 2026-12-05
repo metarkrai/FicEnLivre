@@ -1,5 +1,6 @@
 nom: Okara
 japonais: おから
+litteral: la « coque », ce qui reste
 romaji: okara
 anglais: soy pulp
 francais: 

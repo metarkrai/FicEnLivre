@@ -1,5 +1,6 @@
 nom: Anko
 japonais: 餡
+litteral: farce (de pâtisserie)
 romaji: anko
 anglais: sweet bean paste
 francais: pâte de haricot rouge

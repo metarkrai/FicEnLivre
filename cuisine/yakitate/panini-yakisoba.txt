@@ -1,5 +1,6 @@
 nom: Panini yakisoba
 japonais: 
+litteral: nouilles sautées
 romaji: 
 anglais: yakisoba panini
 francais: panini yakisoba

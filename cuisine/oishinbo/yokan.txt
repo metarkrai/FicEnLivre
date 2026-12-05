@@ -1,5 +1,6 @@
 nom: Yōkan
 japonais: 羊羹
+litteral: bouillon de mouton (plat chinois d’origine)
 romaji: yōkan
 anglais: sweet bean jelly
 francais: 

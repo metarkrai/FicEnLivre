@@ -1,5 +1,6 @@
 nom: Aburaage
 japonais: 油揚げ
+litteral: frit à l’huile
 romaji: aburaage
 anglais: fried tofu pouch
 francais: 

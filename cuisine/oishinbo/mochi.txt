@@ -1,5 +1,6 @@
 nom: Mochi
 japonais: 餅
+litteral: pâte de riz pilé
 romaji: mochi
 anglais: rice cake
 francais: 

@@ -1,5 +1,6 @@
 nom: Reba-sashi (foie de bœuf cru)
 japonais: レバ刺し
+litteral: sashimi de foie
 romaji: reba-sashi
 anglais: raw beef liver sashimi
 francais: 

@@ -1,5 +1,6 @@
 nom: Mizutaki
 japonais: 水炊き
+litteral: cuit à l’eau
 romaji: mizutaki
 anglais: mizutaki (chicken hot pot)
 francais: 

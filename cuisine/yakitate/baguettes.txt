@@ -1,0 +1,23 @@
+nom: Baguettes d’exception
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: mie alvéolée et croûte qui craque
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 7
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Mie alvéolée et croûte qui craque.
+
+## L'essentiel
+La croûte « chante » en refroidissant : elle se fendille.

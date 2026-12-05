@@ -1,5 +1,6 @@
 nom: Shōchū
 japonais: 焼酎
+litteral: alcool brûlé (distillé)
 romaji: shōchū
 anglais: shochu
 francais: 

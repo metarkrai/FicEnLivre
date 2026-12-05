@@ -1,5 +1,6 @@
 nom: Kimchi
 japonais: 김치
+litteral: légumes trempés (étymologie probable)
 romaji: gimchi
 anglais: kimchi
 francais: kimchi

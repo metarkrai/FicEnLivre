@@ -1,5 +1,6 @@
 nom: Daikon (fraîcheur du légume)
 japonais: 大根
+litteral: grande racine
 romaji: daikon
 anglais: daikon radish
 francais: radis blanc

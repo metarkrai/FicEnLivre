@@ -1,0 +1,26 @@
+nom: Pain de mie qui moisit peu
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: conserver le pain sans additif
+autres_noms: 
+theme: fermentation
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: notion
+etiquettes: 
+tome: 3
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Conserver le pain sans additif.
+
+## L'essentiel
+L'acidité (vinaigre, levain) freine les moisissures.
+
+## À savoir
+Pain moisi : jeter entier.

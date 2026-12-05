@@ -1,5 +1,6 @@
 nom: Galbi
 japonais: 갈비
+litteral: côtes
 romaji: galbi
 anglais: Korean short ribs
 francais: travers coréens

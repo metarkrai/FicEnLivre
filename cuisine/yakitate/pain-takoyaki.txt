@@ -1,0 +1,23 @@
+nom: Pain façon takoyaki
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: boule à deux couches de pâte
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Boule à deux couches de pâte.
+
+## L'essentiel
+Deux pâtes plates cuites ensemble ; défaut : la forme retombe.

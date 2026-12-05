@@ -1,5 +1,6 @@
 nom: Goma-dōfu
 japonais: 胡麻豆腐
+litteral: tofu de sésame
 romaji: goma-dōfu
 anglais: sesame tofu
 francais: 

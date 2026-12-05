@@ -21,3 +21,6 @@ Le dépôt reste public : ces champs se lisent sur GitHub.
 
 ## Thèmes
 Grand thème : `type: thème`. Petite fiche : `theme: identifiant-du-parent` (plusieurs niveaux possibles).
+
+## Sens littéral
+`litteral:` sens mot à mot du nom d'origine, affiché entre guillemets. Étymologie incertaine : le dire.

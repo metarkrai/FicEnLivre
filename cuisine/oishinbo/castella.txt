@@ -1,5 +1,6 @@
 nom: Castella
 japonais: カステラ
+litteral: (pain de) Castille, d’après le portugais
 romaji: kasutera
 anglais: castella
 francais: 

@@ -1,5 +1,6 @@
 nom: Tsukemono
 japonais: 漬物
+litteral: chose marinée
 romaji: tsukemono
 anglais: Japanese pickles
 francais: légumes en saumure

@@ -1,5 +1,6 @@
 nom: Umeboshi
 japonais: 梅干し
+litteral: prune ume séchée
 romaji: umeboshi
 anglais: pickled plum
 francais: prune salée

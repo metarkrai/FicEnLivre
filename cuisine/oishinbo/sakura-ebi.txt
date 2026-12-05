@@ -1,5 +1,6 @@
 nom: Sakura ebi
 japonais: 桜えび
+litteral: crevette fleur de cerisier
 romaji: sakura ebi
 anglais: sakura shrimp
 francais: 

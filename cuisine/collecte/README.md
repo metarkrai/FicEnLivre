@@ -17,3 +17,4 @@ Rien ici ne doit passer dans les fiches sans vérification (voir le contexte du 
 - Risques : fugu (3, 11, 15), viandes crues (18), maquereau (13), huîtres (20), marrons (20).
 
 Aussi : `oishinbo/complements.md`, `yakitate-japan-numeros.md`, `interdits.md`.
+Aussi : `yakitate-tomes.md`.

@@ -1,5 +1,6 @@
 nom: Fugu
 japonais: 河豚
+litteral: cochon de rivière
 romaji: fugu
 anglais: pufferfish
 francais: poisson-globe

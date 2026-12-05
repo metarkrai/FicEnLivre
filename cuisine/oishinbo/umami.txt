@@ -1,5 +1,6 @@
 nom: Umami
 japonais: うま味
+litteral: goût délicieux
 romaji: umami
 anglais: umami
 francais: umami

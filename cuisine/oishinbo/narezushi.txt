@@ -1,5 +1,6 @@
 nom: Narezushi
 japonais: なれ寿司
+litteral: sushi mûri
 romaji: narezushi
 anglais: fermented sushi
 francais: 

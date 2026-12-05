@@ -1,5 +1,6 @@
 nom: Poisson cru
 japonais: 生魚
+litteral: poisson frais (cru)
 romaji: namazakana
 anglais: raw fish
 francais: poisson cru

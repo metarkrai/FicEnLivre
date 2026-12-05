@@ -1,5 +1,6 @@
 nom: Kōji
 japonais: 麹
+litteral: moisissure du grain
 romaji: kōji
 anglais: koji
 francais: 

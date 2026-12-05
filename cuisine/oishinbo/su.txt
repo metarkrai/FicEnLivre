@@ -1,5 +1,6 @@
 nom: Vinaigre de riz
 japonais: 米酢
+litteral: vinaigre de riz
 romaji: komezu
 anglais: rice vinegar
 francais: vinaigre de riz
