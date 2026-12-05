@@ -1,5 +1,11 @@
 nom: Pain rustique
 japonais: 
+romaji: 
+anglais: rustic bread
+francais: pain rustique
+en_clair: pain peu façonné, mie ouverte
+autres_noms: 
+liens: 
 pays: France
 saveur: salé
 familles: pain

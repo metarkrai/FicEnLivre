@@ -11,3 +11,6 @@
 .simple{background:var(--sand);border-radius:10px;padding:4px 16px 10px;margin:14px 0}
 details{border:1px solid var(--line);border-radius:10px;padding:10px 14px}summary{cursor:pointer;font-weight:700}
 .alerte{font-size:.85rem;color:var(--muted)}
+.noms{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:8px 0}.noms dt{opacity:.6}.noms dd{margin:0}
+.enclair{font-style:italic}
+.renvois a{display:inline-block;margin:0 10px 6px 0}

@@ -10,6 +10,11 @@ Les scans eux-mêmes ne vont jamais sur GitHub.
 Donner à Claude les pages d'un tome avec cette consigne :
 > Pour chaque plat, ingrédient ou technique culinaire de ces pages, crée une fiche au format de
 > `cuisine/_modele.txt`. Indique tome, chapitre et pages. Résume avec tes mots, sans recopier les
-> dialogues. « Dans le manga » : seulement ce que montrent les pages. Si la recette est incomplète
-> dans le manga, signale ce que tu ajoutes. Complète une fiche existante plutôt que d'en créer un doublon.
+> dialogues. Pas de résumé d'histoire : les informations seulement, corrigées si besoin (note interne). Complète une fiche existante plutôt que d'en créer un doublon.
 Après relecture, remplacer `statut: à vérifier` par rien (ligne vide après les deux-points).
+
+## Noms et liens
+`romaji`, `anglais`, `francais` (seulement s'il existe), `en_clair` (toujours), `autres_noms`.
+`liens: identifiant, identifiant` ou `[[identifiant]]` dans le texte (identifiant = nom du fichier).
+Non exportés sur le site : `note_interne`, `sources`, `verification`, `pages`, bloc « Dans le manga ».
+Le dépôt reste public : ces champs se lisent sur GitHub.

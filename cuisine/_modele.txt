@@ -1,5 +1,11 @@
 nom: 
 japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: 
+autres_noms: 
+liens: 
 pays: Japon
 saveur: salé
 familles: poisson
@@ -12,8 +18,15 @@ episode:
 image: 
 statut: à vérifier
 resume: 
+note_interne: 
+sources: 
+verification: 
 
-## Dans le manga
+## L'essentiel
+
+## Technique
+
+## À savoir
 
 ## Recette simple
 ### Ingrédients

@@ -1,5 +1,11 @@
 nom: Melon pan sushi (Ja-pan n° 58)
 japonais: 
+romaji: meron pan
+anglais: melon bread
+francais: 
+en_clair: brioche à croûte biscuitée
+autres_noms: melon pan, メロンパン
+liens: 
 pays: Japon
 saveur: sucré
 familles: pain

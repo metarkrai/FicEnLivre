@@ -1,5 +1,11 @@
 nom: Pain à l'avoine
 japonais: 
+romaji: 
+anglais: oat bread
+francais: pain à l'avoine
+en_clair: pain rustique aux flocons
+autres_noms: 
+liens: 
 pays: Japon
 saveur: salé
 familles: pain, céréale

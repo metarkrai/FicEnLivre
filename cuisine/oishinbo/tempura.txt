@@ -1,5 +1,11 @@
 nom: Tempura
 japonais: 天ぷら
+romaji: tenpura
+anglais: tempura
+francais: 
+en_clair: friture en pâte très légère
+autres_noms: 天麩羅
+liens: dashi, daikon-frais
 pays: Japon
 saveur: salé
 familles: poisson, légume

@@ -1,5 +1,11 @@
 nom: Pain au beurre de chèvre
 japonais: 
+romaji: 
+anglais: goat butter bread
+francais: pain au beurre de chèvre
+en_clair: pain enrichi au beurre de chèvre
+autres_noms: 
+liens: 
 pays: Japon
 saveur: salé
 familles: pain, laitage

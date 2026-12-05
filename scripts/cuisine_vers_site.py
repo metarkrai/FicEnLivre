@@ -13,11 +13,14 @@ def lire(p):
     r = {k.strip(): v.strip() for k, v in (l.split(":", 1) for l in tete.splitlines() if ":" in l)}
     if not r.get("nom"):
         raise SystemExit(f"{p} : ligne « nom: » manquante")
-    for k in LISTES:
+    for k in ("note_interne", "sources", "verification", "pages"):
+        r.pop(k, None)
+    for k in LISTES + ("liens",):
         r[k] = [x.strip() for x in r.get(k, "").split(",") if x.strip()]
     for k in ("tome", "episode"):
         r[k] = [x.strip() for x in r.get(k, "").split(",") if x.strip()]
     r["sections"] = {b.split("\n", 1)[0].strip(): b.partition("\n")[2].strip() for b in blocs}
+    r["sections"].pop("Dans le manga", None)
     r["id"] = p.stem
     return r
 
@@ -48,6 +51,13 @@ def main():
         fiches = [lire(p) for p in sorted((FICHES / cle).glob("*.txt")) if not p.name.startswith("_")]
         for r in fiches:
             image(r, cle)
+        ids = {r["id"] for r in fiches}
+        for r in fiches:
+            cites = re.findall(r"\[\[([^\]|]+)", " ".join(r["sections"].values()))
+            r["liens"] = list(dict.fromkeys(r["liens"] + cites))
+            for x in [x for x in r["liens"] if x not in ids]:
+                print(f"  lien inconnu dans {r['id']} : {x}")
+            r["liens"] = [x for x in r["liens"] if x in ids and x != r["id"]]
         donnees.append({"cle": cle, "titre": titre, "recettes": fiches})
         print(f"{titre} : {len(fiches)} fiches")
     (SITE / "donnees.js").write_text("const MANGAS=" + json.dumps(donnees, ensure_ascii=False) + ";\n", encoding="utf-8")

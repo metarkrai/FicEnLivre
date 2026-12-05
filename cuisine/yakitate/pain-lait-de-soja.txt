@@ -1,5 +1,11 @@
 nom: Pain au lait de soja
 japonais: 
+romaji: 
+anglais: soy milk bread
+francais: pain au lait de soja
+en_clair: pain moelleux sans lait de vache
+autres_noms: 
+liens: pain-rustique
 pays: Japon
 saveur: sucré
 familles: pain, soja

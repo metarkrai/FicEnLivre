@@ -1,5 +1,11 @@
 nom: Daikon (fraîcheur du légume)
 japonais: 大根
+romaji: daikon
+anglais: daikon radish
+francais: radis blanc
+en_clair: long radis blanc japonais
+autres_noms: 
+liens: ankimo, mizutaki, tempura
 pays: Japon
 saveur: salé
 familles: légume

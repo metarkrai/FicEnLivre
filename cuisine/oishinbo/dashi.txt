@@ -1,5 +1,11 @@
 nom: Dashi (katsuobushi et kombu)
 japonais: だし
+romaji: dashi
+anglais: dashi (Japanese soup stock)
+francais: 
+en_clair: bouillon de base japonais, rôle proche de nos fonds
+autres_noms: 
+liens: soupe-miso, mizutaki, tempura
 pays: Japon
 saveur: salé
 familles: poisson, algue

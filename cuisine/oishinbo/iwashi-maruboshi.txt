@@ -1,5 +1,11 @@
 nom: Sardines séchées entières
 japonais: 鰯の丸干し
+romaji: iwashi no maruboshi
+anglais: whole dried sardines
+francais: 
+en_clair: petites sardines salées et séchées entières
+autres_noms: 
+liens: riz-nature
 pays: Japon
 saveur: salé
 familles: poisson

@@ -14,3 +14,4 @@ L'étiquette publiée demande une source officielle ; sinon rester dans « à co
 | brochettes de grive tsugumi | 21 | protection de l'oiseau, texte officiel |
 | foie de porc cru | - | le ministère le déconseille ; interdiction à sourcer |
 | yukke, cheval cru, serpent marin, civette | 9, 18, 28 | encadrement (pas forcément interdit) |
+| calmar-luciole vivant, baleine, bœuf cru, crevettes ivres | 37, 47, 50 | encadrement et risques à sourcer |

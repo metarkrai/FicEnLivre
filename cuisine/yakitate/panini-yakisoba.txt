@@ -1,5 +1,11 @@
 nom: Panini yakisoba
 japonais: 
+romaji: 
+anglais: yakisoba panini
+francais: panini yakisoba
+en_clair: sandwich pressé aux nouilles sautées
+autres_noms: 焼きそばパン
+liens: 
 pays: Japon
 saveur: salé
 familles: pain, nouilles

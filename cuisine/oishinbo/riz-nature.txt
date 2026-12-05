@@ -1,5 +1,11 @@
 nom: Riz blanc nature
 japonais: ご飯
+romaji: gohan
+anglais: steamed rice
+francais: riz blanc
+en_clair: riz cuit à l'eau, sans assaisonnement
+autres_noms: 白飯
+liens: soupe-miso, nigirizushi, iwashi-maruboshi
 pays: Japon
 saveur: salé
 familles: riz

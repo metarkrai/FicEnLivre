@@ -1,5 +1,11 @@
 nom: Ankimo (foie de lotte)
 japonais: あん肝
+romaji: ankimo
+anglais: monkfish liver
+francais: foie de lotte
+en_clair: foie de lotte cuit à la vapeur
+autres_noms: 
+liens: dashi, daikon-frais
 pays: Japon
 saveur: salé
 familles: poisson

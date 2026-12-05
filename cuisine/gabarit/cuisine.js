@@ -17,21 +17,28 @@ function liste(){const q=net($('q').value.trim()),l=R.filter(r=>Object.entries(s
  for(const r of l){if(lettre(r)!==c){c=lettre(r);const h=el('h2',c);h.id='l-'+c;g=el('div','','grille');$('liste').append(h,g);const b=el('button',c);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}
   const b=el('button','','carte'),v=el('div',r.image?'':(r.japonais||r.nom).slice(0,2),'cv'),i=el('div','','infos'),t=el('div');
   if(r.image){const im=el('img');im.src=r.image;im.alt='';v.append(im)}
-  [...r.saveur,...r.familles].forEach(x=>t.append(el('span',x,'tag')));i.append(el('h3',r.nom),el('p',r.resume),t);b.append(v,i);b.onclick=()=>location.hash=r.id;g.append(b)}}
+  [...r.saveur,...r.familles].forEach(x=>t.append(el('span',x,'tag')));i.append(el('h3',r.nom),el('p',r.en_clair||r.resume,'enclair'),t);b.append(v,i);b.onclick=()=>location.hash=r.id;g.append(b)}}
+const nomDe=id=>(R.find(r=>r.id===id)||{}).nom||id;
+const lien=(id,t)=>{const a=el('a',t||nomDe(id));a.href='#'+id;return a};
+function riche(tag,s){const e=el(tag);s.split(/(\[\[[^\]]+\]\])/).forEach(p=>{const m=p.match(/^\[\[([^\]|]+)(?:\|([^\]]+))?\]\]$/);e.append(m?(R.some(r=>r.id===m[1])?lien(m[1],m[2]):m[2]||m[1]):p)});return e}
+function renvois(t,titre,ids){if(!ids.length)return;const d=el('section','','renvois');d.append(el('h3',titre));ids.forEach(i=>d.append(lien(i)));t.append(d)}
 function texte(dest,s){let l;for(const x of (s||'').split('\n')){let m;if(m=x.match(/^###\s+(.*)/)){dest.append(el('h3',m[1]));l=null}
- else if(m=x.match(/^(-|\d+\.)\s+(.*)/)){const t=m[1]==='-'?'UL':'OL';if(!l||l.tagName!==t){l=el(t);dest.append(l)}l.append(el('li',m[2]))}
- else if(x.trim()){dest.append(el('p',x));l=null}}}
+ else if(m=x.match(/^(-|\d+\.)\s+(.*)/)){const t=m[1]==='-'?'UL':'OL';if(!l||l.tagName!==t){l=el(t);dest.append(l)}l.append(riche('li',m[2]))}
+ else if(x.trim()){dest.append(riche('p',x));l=null}}}
 let fond;
 function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque');const r=R.find(r=>r.id===decodeURIComponent(location.hash.slice(1)));if(!r)return;
  fond=el('div','','masque');const t=el('div','','tiroir'),h=el('div','','entete'),x=el('button','✕ Fermer','btn');t.setAttribute('role','dialog');
  const fermer=()=>{history.pushState('',document.title,location.pathname+location.search);fiche()};x.onclick=fermer;fond.onclick=e=>{if(e.target===fond)fermer()};
- h.append(el('b',r.nom),x);t.append(h);if(r.japonais)t.append(el('p',r.japonais));
+ h.append(el('b',r.nom),x);t.append(h);if(r.en_clair)t.append(el('p',r.en_clair,'enclair'));
+ const noms=el('dl','','noms');for(const [k,lib] of [['japonais','Japonais'],['romaji','Romaji'],['anglais','Anglais'],['francais','Français'],['autres_noms','Aussi']])if(r[k])noms.append(el('dt',lib),el('dd',r[k]));t.append(noms);
  const tags=el('div');[...r.pays,...r.saveur,...r.familles,...r.etiquettes].forEach(v=>tags.append(el('span',v,'tag')));t.append(tags);
  const ou=[r.tome.length&&'Tome '+r.tome.join(', '),r.chapitre&&'chapitre '+r.chapitre,r.episode.length&&'Épisode '+r.episode.join(', ')+' de l’anime'].filter(Boolean).join(', ');
  if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;t.append(im)}
- t.append(el('p',r.resume));if(r.statut)t.append(el('p','Statut de la fiche : '+r.statut,'alerte'));
+ t.append(el('p',r.resume));
  for(const [nom,s] of Object.entries(r.sections)){if(nom==='Recette détaillée'){const d=el('details');d.append(el('summary',nom));texte(d,s);t.append(d)}
   else{const d=el('section','',nom==='Recette simple'?'simple':'');d.append(el('h3',nom));texte(d,s);t.append(d)}}
+ renvois(t,'Voir aussi',r.liens);renvois(t,'Fiches qui en parlent',R.filter(x=>x.liens.includes(r.id)&&!r.liens.includes(x.id)).map(x=>x.id));
+ if(r.statut)t.append(el('p','Fiche non vérifiée, recette non testée.','surnom'));
  fond.append(t);document.body.append(fond);document.body.classList.add('bloque');x.focus()}
 $('q').oninput=liste;addEventListener('hashchange',fiche);addEventListener('popstate',fiche);addEventListener('keydown',e=>{if(e.key==='Escape'&&fond){history.pushState('',document.title,location.pathname+location.search);fiche()}});
 liste();fiche()})();

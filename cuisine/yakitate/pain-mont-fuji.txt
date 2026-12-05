@@ -1,5 +1,11 @@
 nom: Pain mont Fuji
 japonais: 
+romaji: 
+anglais: Mount Fuji bread
+francais: 
+en_clair: pain non levé en forme de montagne
+autres_noms: 
+liens: 
 pays: Japon
 saveur: salé
 familles: pain

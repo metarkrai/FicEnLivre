@@ -1,5 +1,11 @@
 nom: Mizutaki
 japonais: 水炊き
+romaji: mizutaki
+anglais: mizutaki (chicken hot pot)
+francais: 
+en_clair: marmite de poulet au bouillon clair
+autres_noms: 
+liens: dashi, daikon-frais, tofu
 pays: Japon
 saveur: salé
 familles: viande, légume

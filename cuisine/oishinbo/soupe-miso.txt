@@ -1,5 +1,11 @@
 nom: Soupe miso
 japonais: 味噌汁
+romaji: misoshiru
+anglais: miso soup
+francais: soupe miso
+en_clair: bouillon au soja fermenté
+autres_noms: お味噌汁
+liens: dashi, tofu, riz-nature
 pays: Japon
 saveur: salé
 familles: soja, poisson
@@ -14,6 +20,9 @@ resume: Bouillon dashi lié au miso.
 
 ## Dans le manga
 Même récit que le riz nature : l'un des éléments du repas simple.
+
+## L'essentiel
+Le bouillon est un [[dashi]] ; la garniture la plus courante est le [[tofu]].
 
 ## Recette simple
 ### Ingrédients

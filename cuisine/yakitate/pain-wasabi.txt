@@ -1,5 +1,11 @@
 nom: Pain au wasabi
 japonais: 
+romaji: 
+anglais: wasabi bread
+francais: pain au wasabi
+en_clair: pain relevé au raifort japonais
+autres_noms: 
+liens: 
 pays: Japon
 saveur: salé
 familles: pain

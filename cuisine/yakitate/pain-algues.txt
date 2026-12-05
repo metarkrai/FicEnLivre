@@ -1,5 +1,11 @@
 nom: Pain à la levure marine
 japonais: 
+romaji: 
+anglais: seaweed bread
+francais: pain aux algues
+en_clair: petit pain au goût marin
+autres_noms: 
+liens: 
 pays: Japon
 saveur: salé
 familles: pain, algue
