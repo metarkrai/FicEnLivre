@@ -16,6 +16,7 @@ tome: 1
 chapitre: 4
 episode: 2
 image: t01-soupe-miso.jpg
+planches: t01-soupe-miso-g1.jpg | Le bol de soupe au tofu
 statut: à vérifier
 resume: Bouillon dashi lié au miso.
 

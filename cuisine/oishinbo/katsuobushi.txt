@@ -17,7 +17,7 @@ tome: 1
 chapitre: 7
 episode: 12
 image: t01-katsuobushi.jpg
-planches: t01-katsuobushi-1.jpg | Le rabot ; t01-katsuobushi-2.jpg | Raboter fin ; t01-katsuobushi-3.jpg | Dans l’eau ; t01-katsuobushi-4.jpg | Au frémissement ; t01-katsuobushi-5.jpg | Filtrer
+planches: t01-katsuobushi-g1.jpg | Le rabot : vérifier la lame ; t01-katsuobushi-g2.jpg | Régler la lame à petits coups ; t01-katsuobushi-g3.jpg | Racler le bloc avec un éclat de verre ; t01-katsuobushi-g4.jpg | Raboter la bonite
 statut: à vérifier
 sources: 
 resume: Bonite cuite, fumée et séchée.
@@ -31,6 +31,19 @@ Le morceau mâle (dos, obushi) donne un bouillon net.
 Râper au dernier moment. En dashi : infusion brève, sans presser.
 
 Lame du rabot parfaitement affûtée : copeaux presque transparents. Pour le dashi, retirer du feu juste avant le retour de l'ébullition et filtrer : trop cuit, le bouillon sent le poisson.
+
+Outils : un rabot posé sur sa boîte à tiroir et un petit maillet pour régler la lame. Avant de raboter, le manga montre une astuce : racler la surface du bloc avec un éclat de verre. À la maison, préférez le dos d'un couteau : pas de risque d'éclat dans l'aliment.
+## Recette simple
+### Ingrédients
+- Un bloc de katsuobushi bien sec, qui sonne clair quand on le frappe
+- Un rabot à bonite à lame affûtée, avec sa boîte qui recueille les copeaux
+- Un chiffon propre et le dos d’un couteau pour nettoyer la surface du bloc
+
+### Étapes
+1. Regardez la lame à contre-jour et réglez-la par petits coups de maillet : elle doit dépasser très peu.
+2. Raclez la surface du bloc pour retirer la couche poudreuse et grasse avant de commencer à raboter.
+3. Tenez le bloc à pleine main et faites-le glisser à plat sur la lame, d’un geste long et régulier.
+4. Ouvrez le tiroir et utilisez aussitôt les copeaux, fins au point de laisser passer la lumière.
 
 ## Lexique
 - 削る (けずる) raboter

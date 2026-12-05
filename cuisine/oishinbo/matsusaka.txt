@@ -17,6 +17,7 @@ tome: 1
 chapitre: 5
 episode: 
 image: t01-matsusaka.jpg
+planches: t01-matsusaka-g1.jpg | La grillade sur le brasero
 statut: à vérifier
 sources: 
 resume: Bœuf japonais très persillé.
@@ -29,3 +30,8 @@ Préparations montrées : filet grillé sur filet métallique, avec daikon râp�
 
 ## À savoir
 La viande de bœuf crue présente un risque d'intoxication : pas de recette crue ici.
+
+## Lexique
+- 松阪牛 (まつさかうし) bœuf de Matsusaka
+- 網焼き (あみやき) grillé sur grille
+- 大根おろし (だいこんおろし) daikon râpé

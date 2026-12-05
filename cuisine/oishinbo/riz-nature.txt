@@ -17,6 +17,7 @@ tome: 1
 chapitre: 4
 episode: 2
 image: t01-riz-nature.jpg
+planches: t01-riz-nature-g1.jpg | Le plateau : riz, miso, sardine séchée
 statut: à vérifier
 resume: Un bol de riz parfaitement cuit.
 

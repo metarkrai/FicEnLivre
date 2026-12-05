@@ -17,6 +17,7 @@ tome: 1
 chapitre: 9
 episode: 25
 image: t01-jidori.jpg
+planches: t01-jidori-g1.jpg | Poule élevée au sol ; t01-jidori-g2.jpg | Elle cherche sa nourriture ; t01-jidori-g3.jpg | Découpe de la volaille
 statut: à vérifier
 sources: https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000128335.pdf
 resume: Volaille qui court, au soleil, et mange varié.
@@ -29,3 +30,7 @@ Opposé au poulet d'élevage intensif (broiler), élevé serré dans la pénombr
 
 ## À savoir
 « Frais » ne veut pas dire sûr cru : poulet cuit à cœur, 75 °C au moins 1 minute.
+
+## Lexique
+- 地鶏 (じどり) poulet fermier
+- 養鶏場 (ようけいじょう) élevage de volailles

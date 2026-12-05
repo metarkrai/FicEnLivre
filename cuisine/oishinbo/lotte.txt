@@ -1,0 +1,50 @@
+nom: Lotte (ankō) et découpe suspendue
+japonais: 鮟鱇
+litteral: 
+romaji: ankō
+anglais: monkfish
+francais: lotte, baudroie
+en_clair: poisson d'hiver mou, découpé pendu à un crochet
+autres_noms: 吊るし切り (tsurushi-giri)
+theme: 
+liens: ankimo, foie-gras
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: découpe, foie, couteaux
+tome: 1
+chapitre: 2
+episode: 1
+image: t01-anko.jpg
+planches: t01-anko-g1.jpg | La lotte remontée dans le filet ; t01-anko-g2.jpg | La trousse de couteaux ; t01-anko-g3.jpg | Le couteau sorti de son étui ; t01-anko-g4.jpg | Eau versée par la bouche ; t01-anko-g5.jpg | Première incision, pendue ; t01-anko-g6.jpg | Ouvrir autour de la gueule ; t01-anko-g7.jpg | Décoller la peau ; t01-anko-g8.jpg | Vider le poisson suspendu ; t01-anko-g9.jpg | Détacher le foie
+statut: à vérifier
+sources: 
+resume: Poisson à chair molle que l'on découpe suspendu, le ventre lesté d'eau.
+
+## L'essentiel
+Poisson d'hiver. Hors saison, un beau spécimen est rare (pêche de mai au large de Nakaminato, Ibaraki).
+
+## Technique
+Sans côtes et très mou, il glisse sur la planche. Pendu à un crochet, le ventre gonflé d'eau, il se tend et se découpe net.
+
+## Recette simple
+### Ingrédients
+- Une lotte entière très fraîche, ou plus simplement des queues et du foie préparés par le poissonnier
+- Un crochet solide fixé en hauteur, un grand récipient d'eau et une cruche pour la verser
+- Des couteaux bien affûtés rangés dans leur trousse, dont un couteau épais à lame courte
+
+### Étapes
+1. Suspendez le poisson par la mâchoire inférieure, à bonne hauteur, au-dessus d'un grand bac qui recueillera les morceaux.
+2. Versez de l'eau dans la gueule jusqu'à remplir l'estomac : le poids tend le corps et facilite la coupe.
+3. Entaillez la peau autour de la gueule, puis tirez-la vers le bas d'un geste continu pour la décoller.
+4. Ouvrez le ventre sans percer les organes et laissez descendre les entrailles dans le récipient placé dessous.
+5. Détachez le foie avec précaution, puis levez la chair, les nageoires et les joues autour de la colonne.
+
+## À savoir
+À la maison, laissez cette découpe au poissonnier. Consommez la lotte et son foie cuits à cœur.
+
+## Lexique
+- 鮟鱇 (あんこう) lotte
+- 吊るし切り (つるしぎり) découpe suspendue
+- 包丁 (ほうちょう) couteau de cuisine

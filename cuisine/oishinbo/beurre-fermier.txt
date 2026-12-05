@@ -17,6 +17,7 @@ tome: 1
 chapitre: 5
 episode: 
 image: t01-beurre-fermier.jpg
+planches: t01-beurre-fermier-g1.jpg | Le bocal et le beurre emballé ; t01-beurre-fermier-g2.jpg | Le poisson à la sauce au beurre
 statut: à vérifier
 sources: 
 resume: Crème séparée du lait d’une seule vache, battue sur place.
@@ -29,3 +30,18 @@ Socle de la cuisine française : si crème et beurre sont mauvais, le plat l'est
 
 ## À savoir
 Utiliser du lait et de la crème pasteurisés à la maison.
+
+## Recette simple
+### Ingrédients
+- 50 cl de crème liquide entière pasteurisée, la plus fraîche possible
+- Un grand bocal à vis propre, de l’eau glacée et une pincée de sel (facultatif)
+
+### Étapes
+1. Remplissez le bocal à moitié avec la crème à peine fraîche, puis fermez-le très soigneusement.
+2. Secouez énergiquement jusqu’à ce que des grains jaunes se séparent d’un liquide clair, le babeurre.
+3. Égouttez, puis pétrissez le beurre dans l’eau glacée en changeant l’eau jusqu’à ce qu’elle reste claire.
+4. Salez si vous le souhaitez, emballez dans du papier et gardez au réfrigérateur quelques jours seulement.
+
+## Lexique
+- 牛乳 (ぎゅうにゅう) lait de vache
+- 牧場 (ぼくじょう) ferme d’élevage

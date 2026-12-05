@@ -6,7 +6,7 @@ anglais: monkfish liver
 francais: foie de lotte
 en_clair: foie de lotte cuit à la vapeur
 autres_noms: 
-liens: dashi, daikon-frais, anko, foie-gras
+liens: dashi, daikon-frais, lotte, foie-gras
 pays: Japon
 saveur: salé
 familles: poisson
@@ -16,7 +16,7 @@ tome: 1
 chapitre: 2
 episode: 1
 image: t01-ankimo.jpg
-planches: t01-ankimo-1.jpg | On apporte le saké ; t01-ankimo-2.jpg | Laver le foie au saké ; t01-ankimo-3.jpg | La cuisson vapeur à bord ; t01-ankimo-4.jpg | La marmite vapeur
+planches: t01-ankimo-g1.jpg | Laver le foie au saké ; t01-ankimo-g2.jpg | La marmite vapeur ; t01-ankimo-g3.jpg | La tranche servie
 statut: à vérifier
 resume: Foie de lotte roulé et cuit à la vapeur, souvent surnommé le foie gras de la mer.
 

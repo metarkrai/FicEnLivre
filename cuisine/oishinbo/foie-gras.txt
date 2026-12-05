@@ -17,9 +17,14 @@ tome: 1
 chapitre: 2
 episode: 1
 image: t01-foie-gras.jpg
+planches: t01-foie-gras-g1.jpg | La tranche et ses truffes
 statut: à vérifier
 sources: 
 resume: Foie gras d’oie ou de canard.
 
 ## L'essentiel
 Foie engraissé par gavage (maïs cuit). Mis en balance avec le foie de lotte, [[ankimo]].
+
+## Lexique
+- 肝 (きも) foie
+- 珍味 (ちんみ) mets rare

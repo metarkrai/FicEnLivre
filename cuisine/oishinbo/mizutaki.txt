@@ -16,6 +16,7 @@ tome: 1
 chapitre: 9
 episode: 25
 image: t01-mizutaki.jpg
+planches: t01-mizutaki-g1.jpg | La marmite à table
 statut: à vérifier
 resume: Fondue de poulet cuite dans un bouillon clair, trempée dans le ponzu.
 

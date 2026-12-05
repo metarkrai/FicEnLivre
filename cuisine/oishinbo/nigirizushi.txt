@@ -17,7 +17,7 @@ tome: 1
 chapitre: 3
 episode: 9
 image: t01-nigirizushi.jpg
-planches: t01-nigirizushi-1.jpg | Former le nigiri ; t01-nigirizushi-2.jpg | Trois nigiri ; t01-nigirizushi-3.jpg | Coupe au scanner : le bon, aéré ; t01-nigirizushi-4.jpg | Le trop serré
+planches: t01-nigirizushi-1.jpg | Former le nigiri ; t01-nigirizushi-2.jpg | Trois nigiri ; t01-nigirizushi-3.jpg | Coupe au scanner : le bon, aéré ; t01-nigirizushi-4.jpg | Le trop serré ; t01-nigirizushi-g1.jpg | Le tour de main d’un vieux chef
 statut: à vérifier
 resume: Bouchée de riz vinaigré formée à la main et surmontée de poisson.
 

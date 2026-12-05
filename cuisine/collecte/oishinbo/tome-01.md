@@ -53,3 +53,7 @@ Vignettes du dictionnaire (`cuisine/images/t01-*.jpg`) : petits extraits de ce t
 - Mizutaki de poulet : une grand-mère reconnaît que la volaille a changé.
 - Élevage intensif : pénombre pour économiser l'énergie, aliment composé avec antibiotiques, abattage vers deux mois.
 - Poulet en liberté (soleil, vers, insectes, herbes) : goût qui revient à la mâche, sans odeur.
+
+## Deuxième passe : gestes et outils
+- Vignettes refaites (`cuisine/images/t01-<fiche>-gN.jpg`) : découpe suspendue de la lotte (nouvelle fiche `lotte`, auparavant mêlée à `anko`), foie, trois eaux, rabot et éclat de verre, kombu passé dans l'eau, dashi, friture, daikon de la terre à l'assiette, baratte au bocal, poules.
+- Éclat de verre pour racler la bonite : geste montré ; conseiller le dos d'un couteau.

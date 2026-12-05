@@ -16,6 +16,7 @@ tome: 1, 2
 chapitre: 7, 12
 episode: 5, 12
 image: t01-dashi.jpg
+planches: t01-dashi-g1.jpg | Les copeaux tombent dans l’eau ; t01-dashi-g2.jpg | Au premier frémissement, on arrête ; t01-dashi-g3.jpg | Une grosse pincée de copeaux ; t01-dashi-g4.jpg | Filtrer sans attendre
 statut: à vérifier
 resume: Le bouillon de base de la cuisine japonaise.
 
@@ -40,3 +41,8 @@ Pour la [[soba-tsuyu]], à l'inverse d'un bouillon clair : copeaux épais et lon
 
 ## Recette détaillée
 Les copeaux râpés au dernier moment sont plus parfumés. Garder kombu et bonite pour un second bouillon ou un furikake.
+
+## Lexique
+- 出汁 (だし) bouillon
+- 昆布 (こんぶ) algue kombu
+- 鰹節 (かつおぶし) bonite séchée

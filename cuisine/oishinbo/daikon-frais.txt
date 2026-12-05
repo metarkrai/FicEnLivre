@@ -16,6 +16,7 @@ tome: 1
 chapitre: 8
 episode: 3
 image: t01-daikon-frais.jpg
+planches: t01-daikon-frais-g1.jpg | Arracher le daikon au dernier moment ; t01-daikon-frais-g2.jpg | Brosser dans un seau d’eau ; t01-daikon-frais-g3.jpg | Détailler les fanes ; t01-daikon-frais-g4.jpg | Trancher la racine ; t01-daikon-frais-g5.jpg | Servi aussitôt, en fines tranches
 statut: à vérifier
 resume: 
 
@@ -24,6 +25,8 @@ Signes de fraîcheur : il casse net et sent fort. Un daikon lavé et stocké dep
 
 ## Technique
 Servi à peine sorti de terre, brossé et tranché sur place, comme un sashimi de légume : sucré, croquant, parfumé.
+
+Geste montré, comme pour un poisson préparé vivant : arracher au dernier moment, brosser dans un seau, trancher les fanes puis la racine, servir tout de suite.
 
 ## Recette simple
 ### Ingrédients

@@ -16,6 +16,7 @@ tome: 1, 60
 chapitre: 1
 episode: 1
 image: t01-eau.jpg
+planches: t01-eau-g1.jpg | Trois eaux, trois tofu
 statut: à vérifier
 sources: 
 resume: L’eau change le goût des plats.
@@ -25,3 +26,17 @@ La dureté et le goût de l'eau jouent sur le [[dashi]], le [[riz]], le [[the]],
 
 Trois eaux à reconnaître au goût : robinet (odeur de chlore), puits (une pointe salée si le terrain fut un fond marin), source de montagne (goût de calcium, ici Tanzawa).
 
+## Recette simple
+### Ingrédients
+- Trois eaux différentes, servies dans des verres identiques repérés au dos par une lettre
+- Trois petits blocs de tofu du même jour, chacun gardé dans l’une de ces eaux
+
+### Étapes
+1. Servez les trois verres à la même température, sans dire lequel contient quelle eau.
+2. Goûtez lentement chaque eau et notez l’odeur, la douceur, une pointe salée ou minérale.
+3. Goûtez ensuite les tofus et cherchez quelle eau correspond à chacun, puis dévoilez les lettres.
+
+## Lexique
+- 水 (みず) eau
+- 井戸水 (いどみず) eau de puits
+- 水道水 (すいどうすい) eau du robinet

@@ -17,9 +17,13 @@ tome: 1
 chapitre: 5
 episode: 
 image: t01-jambon-cru.jpg
+planches: t01-jambon-cru-g1.jpg | Le jambon entier
 statut: à vérifier
 sources: 
 resume: Jambon salé et séché.
 
 ## L'essentiel
 Offert en fin de récit par un chef français ; parfum et goût sans rapport avec un jambon ordinaire.
+
+## Lexique
+- 生ハム (なまハム) jambon cru

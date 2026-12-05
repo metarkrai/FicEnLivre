@@ -16,7 +16,7 @@ tome: 1
 chapitre: 7
 episode: 12
 image: t01-kombu.jpg
-planches: t01-kombu-1.jpg | Rincer sous un filet d’eau ; t01-kombu-2.jpg | Plonger ; t01-kombu-3.jpg | Passer ; t01-kombu-4.jpg | Retirer
+planches: t01-kombu-g1.jpg | Rincer le kombu sous un filet d’eau ; t01-kombu-g2.jpg | Plonger le kombu dans l’eau chaude ; t01-kombu-g3.jpg | Le faire passer dans l’eau ; t01-kombu-g4.jpg | Le retirer aussitôt
 statut: à vérifier
 sources: 
 resume: Grande algue séchée, source d’umami.
@@ -33,6 +33,17 @@ Autre geste montré : rincer sous un filet d'eau, sans frotter fort. Hikidashi-k
 
 ## À savoir
 Très riche en iode : consommation modérée, prudence en cas de trouble de la thyroïde ou de grossesse.
+
+## Recette simple
+### Ingrédients
+- Une belle feuille de kombu à dashi, épaisse et sèche, d’environ 10 g
+- 1 litre d’eau douce et des baguettes de cuisine pour manier l’algue
+
+### Étapes
+1. Passez l’algue sous un très léger filet d’eau pour ôter les poussières, sans la frotter.
+2. Faites chauffer l’eau jusqu’à ce qu’elle frémisse, avec de petites bulles bien visibles.
+3. Tenez le kombu avec les baguettes, plongez-le et promenez-le quelques instants dans l’eau chaude.
+4. Retirez-le aussitôt : le bouillon reste clair, avec un goût discret qui ne couvre pas le poisson.
 
 ## Lexique
 - 昆布 (こんぶ) kombu

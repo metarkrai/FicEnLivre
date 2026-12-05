@@ -16,7 +16,7 @@ tome: 1
 chapitre: 6
 episode: 2
 image: t01-tempura.jpg
-planches: t01-tempura-1.jpg | Mélanger la pâte ; t01-tempura-2.jpg | La friture
+planches: t01-tempura-g1.jpg | Le plan de travail avant friture ; t01-tempura-g2.jpg | Se rincer les mains ; t01-tempura-g3.jpg | Casser l’œuf dans le bol ; t01-tempura-g4.jpg | Battre la pâte, brièvement ; t01-tempura-g5.jpg | La friture dans la bassine de fonte
 statut: à vérifier
 resume: Poissons, crustacés et légumes frits dans une pâte très légère.
 
