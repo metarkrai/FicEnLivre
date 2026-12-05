@@ -13,13 +13,13 @@ docs/assets/perso.css. Vidéos YouTube : titres et états gardés dans
 fiches/youtube.json, revérifiés tous les 30 jours (option --videos : tout de suite) ;
 liens à problème listés dans fiches/videos-a-verifier.csv. Dépendance : pip install pillow
 """
-import collections, concurrent.futures, csv, datetime, hashlib, html, io, json, posixpath, re, shutil, sys, unicodedata, zipfile
+import collections, concurrent.futures, csv, datetime, hashlib, html, io, json, os, posixpath, re, shutil, sys, threading, unicodedata, zipfile
 from urllib.parse import urlparse, parse_qs, quote
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from PIL import Image, ImageChops, ImageDraw
+from PIL import Image, ImageChops
 
 RACINE = Path(__file__).resolve().parent.parent
 SITE, FICHES, ODT = RACINE / "docs", RACINE / "fiches", RACINE / "odt"
@@ -114,10 +114,56 @@ EN_PT = {"pt": 1, "in": 72, "cm": 72 / 2.54, "mm": 72 / 25.4}
 
 STICKER_PX = 300    # au-delà, ce n'est plus un sticker
 
+FONDS = {}      # image -> nom de la variante, ou None (analyse faite une seule fois)
+
 def sans_fond(dest):
+    if dest not in FONDS:
+        FONDS[dest] = detourer(dest)
+    return FONDS[dest]
+
+def ecrire_image(im, dest):
+    """Écriture en deux temps : une interruption ne laisse jamais une image tronquée."""
+    temp = dest.with_name("%s.%d.tmp" % (dest.name, threading.get_ident()))
+    im.save(temp, "WEBP", quality=QUALITE)
+    temp.replace(dest)
+
+def intacte(f):
+    try:
+        with Image.open(f) as im:
+            im.load()
+        return True
+    except Exception:
+        return False
+
+def relie_au_bord(masque, l, h):
+    """masque : un octet par pixel (255 = blanc). Rend le blanc relié au bord (remplissage par lignes)."""
+    reste, fond = bytearray(masque), bytearray(l * h)
+    pile = [i for x in range(l) for i in (x, (h - 1) * l + x)] + [i for y in range(h) for i in (y * l, y * l + l - 1)]
+    while pile:
+        i = pile.pop()
+        if not reste[i]:
+            continue
+        debut = i - i % l
+        g = reste.rfind(0, debut, i) + 1 or debut
+        d = reste.find(0, i, debut + l)
+        if d < 0: d = debut + l
+        n = d - g
+        fond[g:d] = b"\xff" * n
+        reste[g:d] = bytes(n)
+        for v in (g - l, g + l):        # un point de départ par segment blanc voisin
+            if 0 <= v < l * h:
+                j = reste.find(255, v, v + n)
+                while j >= 0:
+                    pile.append(j)
+                    k = reste.find(0, j, v + n)
+                    if k < 0: break
+                    j = reste.find(255, k, v + n)
+    return bytes(fond)
+
+def detourer(dest):
     """Crée <image>-sf.webp, fond blanc rendu transparent ; renvoie son nom, ou None."""
     sortie = dest.with_name(dest.stem + "-sf.webp")
-    if sortie.exists():
+    if sortie.exists() and intacte(sortie):
         return sortie.name
     with Image.open(dest) as im:
         if max(im.size) > STICKER_PX:
@@ -126,18 +172,15 @@ def sans_fond(dest):
     r, v, b, a = im.split()
     blanc = ImageChops.darker(ImageChops.darker(r, v), b).point(lambda x: 255 if x >= 232 else 0)
     l, h = im.size
-    cadre = Image.new("L", (l + 2, h + 2), 255)
-    cadre.paste(blanc, (1, 1))
     bord = [blanc.getpixel((x, y)) for x in range(l) for y in (0, h - 1)] + [blanc.getpixel((x, y)) for y in range(h) for x in (0, l - 1)]
     if bord.count(255) < len(bord) * .2:
         return None
-    ImageDraw.floodfill(cadre, (0, 0), 128)       # seul le blanc relié au bord est retiré
-    fond = cadre.crop((1, 1, l + 1, h + 1)).point(lambda x: 255 if x == 128 else 0)
+    fond = Image.frombytes("L", (l, h), relie_au_bord(blanc.tobytes(), l, h))     # seul le blanc relié au bord est retiré
     part = fond.histogram()[255] / (l * h)
     if not .03 < part < .92:
         return None
     im.putalpha(ImageChops.subtract(a, fond))
-    im.save(sortie, "WEBP", quality=QUALITE)
+    ecrire_image(im, sortie)
     return sortie.name
 
 def bandes_noires(im):
@@ -170,6 +213,58 @@ def bandes_noires(im):
         return (a, 0, l - z, h) if vertical else (0, a, l, h - z)
 
 ROGNAGES = {}   # empreinte -> (zone à garder ou None, part de la largeur conservée)
+PRETES = {}     # empreinte -> (nom du fichier, attributs HTML, part de la largeur conservée)
+LUES = {}       # (ODT, chemin dans l'ODT) -> empreinte
+
+def preparer(cle, data):
+    """Écrit l'image du site (une seule fois par contenu différent)."""
+    if cle in PRETES:
+        return PRETES[cle]
+    if cle not in ROGNAGES:
+        with Image.open(io.BytesIO(data)) as im:
+            zone = bandes_noires(im)
+            ROGNAGES[cle] = zone, (zone[2] - zone[0]) / im.width if zone else 1
+    zone, garde = ROGNAGES[cle]
+    nom = cle[:2] + "/" + cle + ("-r" if zone else "") + ".webp"
+    dest = SITE / "img" / nom
+    if not (dest.exists() and intacte(dest)):
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        with Image.open(io.BytesIO(data)) as im:
+            im = im.convert("RGBA" if im.mode in ("P", "RGBA", "LA") else "RGB")
+            if zone:
+                im = im.crop(zone)
+            im.thumbnail((MAX_PX, MAX_PX))
+            ecrire_image(im, dest)
+    with Image.open(dest) as im:
+        dim = ' width="%d" height="%d"' % im.size
+    autre = sans_fond(dest)
+    if autre:
+        dim += ' data-sf="../../img/%s/%s"' % (nom[:2], autre)
+    PRETES[cle] = nom, dim, garde
+    return PRETES[cle]
+
+def preparer_images(z, contenu):
+    """Traite d'avance les images du livre, sur plusieurs coeurs, en affichant l'avancement."""
+    uniques = {}
+    for chemin in {posixpath.normpath(i.get(HREF, "")) for i in contenu.iter(q("draw", "image"))}:
+        try:
+            cle = LUES[z.filename, chemin] = hashlib.sha1(z.read(chemin)).hexdigest()[:16]
+            uniques[cle] = chemin
+        except Exception:
+            pass        # signalée au moment de l'affichage
+    a_faire = [(c, p) for c, p in uniques.items() if c not in PRETES]
+    if not a_faire:
+        return
+    print("  ", len(a_faire), "image(s) à préparer", flush=True)
+    def une(x):
+        try:
+            preparer(x[0], z.read(x[1]))
+        except Exception:
+            pass
+    with concurrent.futures.ThreadPoolExecutor(min(8, os.cpu_count() or 2)) as ex:
+        for n, _ in enumerate(ex.map(une, a_faire), 1):
+            if n % 50 == 0 or n == len(a_faire):
+                print("    images : %d / %d" % (n, len(a_faire)), flush=True)
 
 def image(z, cadre, base):
     img = cadre.find(".//" + q("draw", "image"))
@@ -177,28 +272,12 @@ def image(z, cadre, base):
         return ""
     chemin = posixpath.normpath(img.get(HREF, ""))
     try:
-        data = z.read(chemin)
-        cle = hashlib.sha1(data).hexdigest()[:16]
-        if cle not in ROGNAGES:
-            with Image.open(io.BytesIO(data)) as im:
-                zone = bandes_noires(im)
-                ROGNAGES[cle] = zone, (zone[2] - zone[0]) / im.width if zone else 1
-        zone, garde = ROGNAGES[cle]
-        nom = cle[:2] + "/" + cle + ("-r" if zone else "") + ".webp"
-        dest = SITE / "img" / nom
-        if not dest.exists():
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            with Image.open(io.BytesIO(data)) as im:
-                im = im.convert("RGBA" if im.mode in ("P", "RGBA", "LA") else "RGB")
-                if zone:
-                    im = im.crop(zone)
-                im.thumbnail((MAX_PX, MAX_PX))
-                im.save(dest, "WEBP", quality=QUALITE)
-        with Image.open(dest) as im:
-            dim = ' width="%d" height="%d"' % im.size
-        autre = sans_fond(dest)
-        if autre:
-            dim += ' data-sf="../../img/%s/%s"' % (nom[:2], autre)
+        cle = LUES.get((z.filename, chemin))
+        if cle not in PRETES:
+            data = z.read(chemin)
+            cle = LUES[z.filename, chemin] = hashlib.sha1(data).hexdigest()[:16]
+            preparer(cle, data)
+        nom, dim, garde = PRETES[cle]
     except Exception as e:
         print("  image ignorée :", chemin, e)
         return ""
@@ -312,6 +391,7 @@ def vide(bloc):
 
 def chapitres(z):
     contenu = ET.fromstring(z.read("content.xml"))
+    preparer_images(z, contenu)
     racines = [ET.fromstring(z.read("styles.xml")), contenu]
     styles = lire_styles(racines)
     police, base = police_dominante(racines, contenu.find(q("office", "body")))
@@ -872,7 +952,10 @@ def videos(forcer=False):
             return i, r
         echecs = 0
         with concurrent.futures.ThreadPoolExecutor(6) as ex:
-            for i, r in ex.map(voir, a_voir):
+            for n, (i, r) in enumerate(ex.map(voir, a_voir), 1):
+                if n % 20 == 0:
+                    print("    vidéos : %d / %d" % (n, len(a_voir)), flush=True)
+                    f.write_text(json.dumps(connu, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
                 if not r:
                     echecs += 1
                     continue

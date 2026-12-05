@@ -77,6 +77,12 @@ def main():
             meta(f).unlink()        # réapparaît seulement si la conversion réussit
     options = ["--videos"] if "--videos" in sys.argv else []
     sys.argv = [sys.argv[0]] + [str(f) for f in a_faire] + options
+    convertir = site.convertir
+    def convertir_et_noter(f, catalogue):      # un livre terminé n'est pas refait si l'on interrompt
+        convertir(f, catalogue)
+        etat[f.name] = empreinte(f)
+        suivi.write_text(json.dumps(etat, ensure_ascii=False, indent=1), encoding="utf-8")
+    site.convertir = convertir_et_noter
     site.main()
     rates = [f.name for f in a_faire if not meta(f).exists()]
     for f in a_faire:
