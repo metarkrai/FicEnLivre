@@ -1,0 +1,22 @@
+nom: Reba-sashi (foie de bœuf cru)
+japonais: レバ刺し
+pays: Japon
+saveur: salé
+familles: viande
+type: histoire
+etiquettes: interdit aujourd'hui, abats, tradition
+tome: 18
+chapitre: 
+episode: 
+image: 
+statut: 
+resume: Interdit aujourd'hui. Foie de bœuf mangé cru, à la façon d'un sashimi.
+
+## Un plat d'autrefois
+Au Japon, la vente et le service de foie de bœuf à manger cru sont interdits depuis le 1er juillet 2012.
+
+## Pourquoi
+Des bactéries (E. coli entérohémorragiques) peuvent se trouver à l'intérieur même du foie. Aucun moyen sûr de le manger cru n'était connu lors de l'interdiction.
+
+## Aujourd'hui
+Le foie de bœuf se mange cuit à cœur : au moins 75 °C pendant 1 minute, ou 63 °C pendant 30 minutes (ministère japonais de la Santé).

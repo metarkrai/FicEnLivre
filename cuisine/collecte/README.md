@@ -15,3 +15,5 @@ Rien ici ne doit passer dans les fiches sans vérification (voir le contexte du 
 - Qualité et industrie : additifs (11, 16), nouilles du commerce (8), bière (16, 18), origine affichée (4).
 - Sauvage, élevage, culture : daurade (7), tomate (7), bœuf et volaille (19).
 - Risques : fugu (3, 11, 15), viandes crues (18), maquereau (13), huîtres (20), marrons (20).
+
+Aussi : `oishinbo/complements.md`, `yakitate-japan-numeros.md`, `interdits.md`.
