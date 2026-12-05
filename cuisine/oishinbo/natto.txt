@@ -1,0 +1,30 @@
+nom: Nattō
+japonais: 納豆
+romaji: nattō
+anglais: natto
+francais: 
+en_clair: soja fermenté filant
+autres_noms: 
+theme: soja-fermente
+liens: riz-nature
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 27, 48
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Soja fermenté filant.
+
+## L'essentiel
+Grains cuits fermentés par Bacillus subtilis var. natto. Odeur forte, texture collante.
+
+## Technique
+Battre longuement, assaisonner de shōyu, moutarde, ciboule ; sur du riz chaud.
+
+## À savoir
+Très riche en vitamine K : demander un avis médical sous anticoagulants.

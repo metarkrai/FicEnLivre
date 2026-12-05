@@ -1,0 +1,27 @@
+nom: Riz
+japonais: 米
+romaji: kome
+anglais: rice
+francais: riz
+en_clair: le grain central de la table japonaise
+autres_noms: 
+theme: 
+liens: riz-nature
+pays: Japon
+saveur: salé
+familles: céréale
+type: thème
+etiquettes: 
+tome: 36, 49
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Le grain central de la table japonaise.
+
+## L'essentiel
+Riz japonais à grain court, collant. Cuit nature ([[riz-nature]]), en bouillie ([[okayu]]), pilé ([[mochi]]) ou fermenté ([[sake]], [[su]]).
+
+## Technique
+Rincer, tremper, cuire à couvert, laisser étuver. Le riz long thaï se cuit autrement : à grande eau, égoutté puis étuvé.

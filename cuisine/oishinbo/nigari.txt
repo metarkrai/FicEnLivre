@@ -1,0 +1,27 @@
+nom: Nigari
+japonais: にがり
+romaji: nigari
+anglais: nigari (bittern)
+francais: nigari
+en_clair: coagulant tiré de l’eau de mer
+autres_noms: 
+theme: tofu
+liens: fabrication-tofu
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Coagulant tiré de l’eau de mer.
+
+## L'essentiel
+Liquide ou sel riche en chlorure de magnésium, restant après l'extraction du sel marin. Il fait cailler le lait de soja.
+
+## Technique
+Autre coagulant courant : le sulfate de calcium, plus doux et plus facile à doser.

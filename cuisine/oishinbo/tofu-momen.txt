@@ -1,0 +1,27 @@
+nom: Tofu momen
+japonais: 木綿豆腐
+romaji: momen-dōfu
+anglais: firm tofu
+francais: tofu ferme
+en_clair: tofu pressé, ferme
+autres_noms: 
+theme: tofu
+liens: 
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Tofu pressé, ferme.
+
+## L'essentiel
+Le caillé est brisé, versé dans un moule percé tapissé de toile puis pressé.
+
+## Technique
+Il tient à la cuisson : à choisir pour sauter, griller, frire ou mettre en marmite.

@@ -1,0 +1,27 @@
+nom: Goma-dōfu
+japonais: 胡麻豆腐
+romaji: goma-dōfu
+anglais: sesame tofu
+francais: 
+en_clair: flan de sésame, sans soja
+autres_noms: 
+theme: tofu
+liens: 
+pays: Japon
+saveur: salé
+familles: sésame
+type: plat
+etiquettes: 
+tome: 26, 50
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Flan de sésame, sans soja.
+
+## L'essentiel
+Malgré son nom, pas de lait de soja : pâte de sésame et fécule de kuzu.
+
+## Technique
+Remuer longuement sur le feu jusqu'à une pâte lisse et élastique, puis mouler.

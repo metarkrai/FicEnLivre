@@ -1,0 +1,30 @@
+nom: Kohada
+japonais: 小鰭
+romaji: kohada
+anglais: gizzard shad
+francais: alose japonaise
+en_clair: petit poisson mariné pour les sushis
+autres_noms: 
+theme: poisson-cru
+liens: nigirizushi, su
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 33, 45
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Petit poisson mariné pour les sushis.
+
+## L'essentiel
+Test classique du savoir-faire d'un sushiya. Les tout jeunes (shinko) sont recherchés en été.
+
+## Technique
+Saler, rincer, mariner au vinaigre : le dosage suit la taille et le gras.
+
+## À savoir
+Le vinaigre ne tue pas l'[[anisakis]].

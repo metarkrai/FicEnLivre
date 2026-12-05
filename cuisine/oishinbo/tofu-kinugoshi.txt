@@ -1,0 +1,27 @@
+nom: Tofu soyeux (kinugoshi)
+japonais: 絹ごし豆腐
+romaji: kinugoshi-dōfu
+anglais: silken tofu
+francais: tofu soyeux
+en_clair: tofu lisse et fragile, non pressé
+autres_noms: 
+theme: tofu
+liens: 
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Tofu lisse et fragile, non pressé.
+
+## L'essentiel
+Un lait de soja concentré prend directement dans le moule, sans être égoutté.
+
+## Technique
+Se sert tel quel, froid ou en soupe. Manipuler à plat.

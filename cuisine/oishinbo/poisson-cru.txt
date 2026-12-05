@@ -1,0 +1,27 @@
+nom: Poisson cru
+japonais: 生魚
+romaji: namazakana
+anglais: raw fish
+francais: poisson cru
+en_clair: fraîcheur, découpe et sécurité
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: thème
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Fraîcheur, découpe et sécurité.
+
+## L'essentiel
+La qualité dépend de la mise à mort ([[ikejime]]), du froid et de la découpe ([[sashimi]]). La sécurité passe d'abord par le risque de parasites ([[anisakis]]).
+
+## Technique
+Autres préparations : [[katsuo-tataki]], [[nigirizushi]], [[kohada]].

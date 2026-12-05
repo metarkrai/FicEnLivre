@@ -5,6 +5,7 @@ anglais:
 francais: 
 en_clair: 
 autres_noms: 
+theme: 
 liens: 
 pays: Japon
 saveur: salé

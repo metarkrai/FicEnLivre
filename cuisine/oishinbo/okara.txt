@@ -1,0 +1,30 @@
+nom: Okara
+japonais: おから
+romaji: okara
+anglais: soy pulp
+francais: 
+en_clair: pulpe de soja restant après filtrage
+autres_noms: 
+theme: tofu
+liens: fabrication-tofu
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Pulpe de soja restant après filtrage.
+
+## L'essentiel
+Riche en fibres, au goût neutre.
+
+## Technique
+Sauté avec légumes, shōyu et dashi (unohana).
+
+## À savoir
+Se gâte vite : à garder au froid et utiliser rapidement.

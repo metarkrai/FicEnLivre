@@ -1,0 +1,30 @@
+nom: Nukazuke
+japonais: 糠漬け
+romaji: nukazuke
+anglais: rice bran pickles
+francais: 
+en_clair: légumes fermentés dans le son de riz
+autres_noms: 
+theme: tsukemono
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: fabrication
+etiquettes: 
+tome: 21, 41, 69
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Légumes fermentés dans le son de riz.
+
+## L'essentiel
+Un lit de son de riz salé, vivant, où l'on enfouit concombre, daikon, igname.
+
+## Technique
+Brasser très régulièrement pour entretenir le lit.
+
+## À savoir
+Odeur putride ou moisissures colorées : jeter.

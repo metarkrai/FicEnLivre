@@ -5,6 +5,7 @@ anglais: nigiri sushi
 francais: 
 en_clair: sushi façonné à la main
 autres_noms: 握り寿司
+theme: poisson-cru
 liens: riz-nature
 pays: Japon
 saveur: salé

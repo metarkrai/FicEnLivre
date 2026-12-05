@@ -1,0 +1,27 @@
+nom: Yuba
+japonais: 湯葉
+romaji: yuba
+anglais: tofu skin
+francais: peau de lait de soja
+en_clair: pellicule formée sur le lait de soja chaud
+autres_noms: 
+theme: tofu
+liens: 
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 27, 53
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Pellicule formée sur le lait de soja chaud.
+
+## L'essentiel
+On soulève la peau qui se forme à la surface. Fraîche ou séchée.
+
+## Technique
+Frais : avec wasabi et shōyu. Séché : réhydraté en soupe ou mijoté. Spécialité de Kyōto et Nikkō.

@@ -1,0 +1,27 @@
+nom: Soja fermenté
+japonais: 大豆発酵食品
+romaji: daizu hakkō shokuhin
+anglais: fermented soy foods
+francais: 
+en_clair: shōyu, miso, nattō et leurs cousins
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: soja
+type: thème
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Shōyu, miso, nattō et leurs cousins.
+
+## L'essentiel
+Le soja fermenté donne les grands assaisonnements japonais. Le [[koji]] lance la plupart des fermentations ; le [[natto]] utilise une bactérie.
+
+## Technique
+Voir [[shoyu]], [[miso]], [[natto]], [[tofuyo]].

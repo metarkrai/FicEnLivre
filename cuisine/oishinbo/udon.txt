@@ -1,0 +1,27 @@
+nom: Udon
+japonais: 饂飩
+romaji: udon
+anglais: udon
+francais: udon
+en_clair: grosses nouilles de blé
+autres_noms: 
+theme: nouilles
+liens: shoyu, dashi
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 29, 53
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Grosses nouilles de blé.
+
+## L'essentiel
+Pâte de farine, eau salée, longuement foulée.
+
+## Technique
+Bouillon sombre à la sauce soja koikuchi dans l'Est, clair à l'usukuchi dans l'Ouest.

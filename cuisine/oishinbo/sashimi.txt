@@ -1,0 +1,30 @@
+nom: Sashimi
+japonais: 刺身
+romaji: sashimi
+anglais: sashimi
+francais: sashimi
+en_clair: tranches de poisson cru
+autres_noms: 
+theme: poisson-cru
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+etiquettes: 
+tome: 60, 62
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Tranches de poisson cru.
+
+## L'essentiel
+La découpe fait la texture.
+
+## Technique
+Couteau long très affûté, coupe en tirant d'un seul geste. Chair ferme (daurade, [[fugu]]) : tranches fines ; chair tendre (thon) : épaisses. Arai : tranches raffermies dans l'eau glacée.
+
+## À savoir
+Choisir un poisson destiné au cru et traité contre l'[[anisakis]].

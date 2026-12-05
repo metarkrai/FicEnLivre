@@ -1,0 +1,27 @@
+nom: Okayu
+japonais: お粥
+romaji: okayu
+anglais: rice porridge
+francais: bouillie de riz
+en_clair: riz cuit dans beaucoup d’eau
+autres_noms: 
+theme: riz
+liens: 
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 21, 63, 65
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Riz cuit dans beaucoup d’eau.
+
+## L'essentiel
+Doux et digeste. Cousin chinois : le congee (粥).
+
+## Technique
+Cuire à feu très doux sans trop remuer.

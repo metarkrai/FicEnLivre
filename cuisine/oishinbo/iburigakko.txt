@@ -1,0 +1,27 @@
+nom: Iburigakko
+japonais: いぶりがっこ
+romaji: iburigakko
+anglais: smoked daikon pickle
+francais: 
+en_clair: daikon fumé puis mariné, d’Akita
+autres_noms: 
+theme: tsukemono
+liens: daikon-frais
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: 
+tome: 37
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Daikon fumé puis mariné, d’Akita.
+
+## L'essentiel
+Le fumage remplace le séchage dehors dans une région au climat froid et humide.
+
+## Technique
+Tranches fines ; très bon avec un fromage frais.

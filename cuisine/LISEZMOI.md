@@ -18,3 +18,6 @@ Après relecture, remplacer `statut: à vérifier` par rien (ligne vide après l
 `liens: identifiant, identifiant` ou `[[identifiant]]` dans le texte (identifiant = nom du fichier).
 Non exportés sur le site : `note_interne`, `sources`, `verification`, `pages`, bloc « Dans le manga ».
 Le dépôt reste public : ces champs se lisent sur GitHub.
+
+## Thèmes
+Grand thème : `type: thème`. Petite fiche : `theme: identifiant-du-parent` (plusieurs niveaux possibles).

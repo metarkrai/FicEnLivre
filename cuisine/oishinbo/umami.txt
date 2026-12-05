@@ -1,0 +1,27 @@
+nom: Umami
+japonais: うま味
+romaji: umami
+anglais: umami
+francais: umami
+en_clair: la saveur savoureuse, avec sucré, salé, acide, amer
+autres_noms: 
+theme: dashi
+liens: 
+pays: Japon
+saveur: salé
+familles: bouillon
+type: notion
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: La saveur savoureuse, avec sucré, salé, acide, amer.
+
+## L'essentiel
+Portée par le glutamate ([[kombu]]), l'inosinate ([[katsuobushi]], viandes) et le guanylate (shiitake séché).
+
+## Technique
+Associer glutamate et inosinate renforce nettement la saveur : principe du dashi mixte. Identifiée par Kikunae Ikeda en 1908.

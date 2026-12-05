@@ -1,0 +1,30 @@
+nom: Sauce soja (shōyu)
+japonais: 醤油
+romaji: shōyu
+anglais: soy sauce
+francais: sauce soja
+en_clair: assaisonnement liquide de soja et de blé fermentés
+autres_noms: 
+theme: soja-fermente
+liens: koji
+pays: Japon
+saveur: salé
+familles: soja
+type: fabrication
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Assaisonnement liquide de soja et de blé fermentés.
+
+## L'essentiel
+Soja, blé, sel et [[koji]] ; fermentation en saumure puis pressage.
+
+## Technique
+Koikuchi : courante, foncée. Usukuchi : claire mais plus salée. Tamari : presque sans blé.
+
+## À savoir
+Les versions rapides ajoutent des protéines hydrolysées, du sucre ou des arômes : lire la liste des ingrédients (honjōzō = brassage).

@@ -1,4 +1,4 @@
-nom: Tofu nature (dégustation tofu et eau)
+nom: Tofu
 japonais: 豆腐
 romaji: tōfu
 anglais: tofu
@@ -9,7 +9,7 @@ liens: soupe-miso, mizutaki
 pays: Japon
 saveur: salé
 familles: soja
-type: ingrédient
+type: thème
 etiquettes: tofu, eau, dégustation
 tome: 1
 chapitre: 1
@@ -20,6 +20,9 @@ resume: Le tofu goûté pour lui-même, où la qualité du soja et de l'eau fait
 
 ## Dans le manga
 Premier récit de la série, « Le tofu et l'eau » : une épreuve de dégustation qui sert à choisir qui s'occupera du Menu ultime.
+
+## L'essentiel
+Lait de soja caillé puis moulé. Types : [[tofu-momen]], [[tofu-kinugoshi]], [[zaru-dofu]]. Fabrication : [[fabrication-tofu]], [[nigari]]. Dérivés : [[yuba]], [[okara]], [[aburaage]], [[koya-dofu]], [[tofuyo]].
 
 ## Recette simple
 ### Ingrédients

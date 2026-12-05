@@ -1,0 +1,27 @@
+nom: Ramen
+japonais: ラーメン
+romaji: rāmen
+anglais: ramen
+francais: ramen
+en_clair: nouilles en bouillon d’origine chinoise
+autres_noms: 
+theme: nouilles
+liens: 
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 38, 70
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Nouilles en bouillon d’origine chinoise.
+
+## L'essentiel
+Quatre éléments : bouillon, assaisonnement de base, nouilles, garnitures.
+
+## Technique
+La mâche (koshi) vient de la farine, de l'eau et du [[kansui]].

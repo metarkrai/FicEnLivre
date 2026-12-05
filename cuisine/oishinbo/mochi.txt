@@ -1,0 +1,30 @@
+nom: Mochi
+japonais: 餅
+romaji: mochi
+anglais: rice cake
+francais: 
+en_clair: pâte élastique de riz gluant
+autres_noms: 
+theme: riz
+liens: 
+pays: Japon
+saveur: 
+familles: céréale
+type: ingrédient
+etiquettes: 
+tome: 31, 53
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Pâte élastique de riz gluant.
+
+## L'essentiel
+Riz gluant cuit à la vapeur puis pilé. Grillé, en soupe de Nouvel An (ozōni) ou sucré.
+
+## Technique
+Le kagami mochi, offrande du Nouvel An, se mange ensuite frit ou en soupe.
+
+## À savoir
+Risque réel d'étouffement : petits morceaux, bien mâcher, vigilance avec les enfants et les personnes âgées.

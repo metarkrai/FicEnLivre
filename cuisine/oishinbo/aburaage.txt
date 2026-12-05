@@ -1,0 +1,27 @@
+nom: Aburaage
+japonais: 油揚げ
+romaji: aburaage
+anglais: fried tofu pouch
+francais: 
+en_clair: tranche fine de tofu frite
+autres_noms: 
+theme: tofu
+liens: 
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 61, 64
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Tranche fine de tofu frite.
+
+## L'essentiel
+Tofu mince frit deux fois, qui s'ouvre en poche.
+
+## Technique
+Ébouillanter pour ôter l'excès d'huile, puis mijoter. Sert aux inari-zushi.

@@ -1,0 +1,27 @@
+nom: Niboshi
+japonais: 煮干し
+romaji: niboshi
+anglais: dried baby sardines
+francais: 
+en_clair: petits poissons bouillis puis séchés
+autres_noms: 
+theme: dashi
+liens: soupe-miso
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 67
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Petits poissons bouillis puis séchés.
+
+## L'essentiel
+Surtout de jeunes anchois. Bouillon plus rustique, apprécié pour la soupe miso.
+
+## Technique
+Ôter tête et viscères pour limiter l'amertume ; tremper avant de chauffer.

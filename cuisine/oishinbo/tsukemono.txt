@@ -1,0 +1,24 @@
+nom: Tsukemono
+japonais: 漬物
+romaji: tsukemono
+anglais: Japanese pickles
+francais: légumes en saumure
+en_clair: légumes salés, fermentés ou marinés
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: thème
+etiquettes: 
+tome: 60
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Légumes salés, fermentés ou marinés.
+
+## L'essentiel
+Accompagnent le riz. Grandes méthodes : sel, son de riz ([[nukazuke]]), prune salée ([[umeboshi]]), fumage ([[iburigakko]]).

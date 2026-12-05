@@ -1,0 +1,30 @@
+nom: Anisakis (ver du poisson)
+japonais: アニサキス
+romaji: anisakisu
+anglais: anisakis
+francais: anisakis
+en_clair: parasite des poissons et calmars crus
+autres_noms: 
+theme: poisson-cru
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: risque
+etiquettes: 
+tome: 30
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf ; https://www.pref.osaka.lg.jp/documents/637/anisakisu_1.pdf
+resume: Parasite des poissons et calmars crus.
+
+## L'essentiel
+Ver blanc de 2 à 3 cm, notamment chez maquereau, chinchard, saumon, bonite, sardine, calmar.
+
+## Technique
+Congélation à -20 °C à cœur pendant au moins 24 h, ou cuisson à 60 °C à cœur pendant au moins 1 minute. Vider vite le poisson.
+
+## À savoir
+Sel, vinaigre et wasabi ne le tuent pas. L'examen à l'œil ne suffit pas. Vérifier que son congélateur atteint réellement -20 °C. Douleur vive au ventre après du poisson cru : consulter.

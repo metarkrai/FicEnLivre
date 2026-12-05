@@ -1,0 +1,27 @@
+nom: Kōya-dōfu
+japonais: 高野豆腐
+romaji: kōya-dōfu
+anglais: freeze-dried tofu
+francais: 
+en_clair: tofu congelé puis séché
+autres_noms: 
+theme: tofu
+liens: dashi
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Tofu congelé puis séché.
+
+## L'essentiel
+Se conserve longtemps ; texture d'éponge.
+
+## Technique
+Réhydrater puis mijoter dans un dashi sucré-salé : il boit le bouillon.

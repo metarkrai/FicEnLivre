@@ -1,0 +1,27 @@
+nom: Katsuobushi
+japonais: 鰹節
+romaji: katsuobushi
+anglais: dried bonito
+francais: bonite séchée
+en_clair: bonite cuite, fumée et séchée
+autres_noms: 
+theme: dashi
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Bonite cuite, fumée et séchée.
+
+## L'essentiel
+Filets cuits, fumés à répétition ; les meilleurs (karebushi) sont ensuite ensemencés de moisissures et séchés au soleil.
+
+## Technique
+Râper au dernier moment. En dashi : infusion brève, sans presser.

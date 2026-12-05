@@ -1,4 +1,4 @@
-nom: Dashi (katsuobushi et kombu)
+nom: Dashi
 japonais: だし
 romaji: dashi
 anglais: dashi (Japanese soup stock)
@@ -9,7 +9,7 @@ liens: soupe-miso, mizutaki, tempura
 pays: Japon
 saveur: salé
 familles: poisson, algue
-type: base
+type: thème
 etiquettes: bouillon, bonite, kombu, umami
 tome: 1
 chapitre: 7
@@ -20,6 +20,9 @@ resume: Le bouillon de base de la cuisine japonaise.
 
 ## Dans le manga
 Récit « Le secret du dashi » : la bonite séchée et le kombu.
+
+## L'essentiel
+Bouillon bref, base des soupes, sauces et mijotés. Ses sources : [[kombu]], [[katsuobushi]], [[niboshi]], shiitake séché. Sa saveur : [[umami]].
 
 ## Recette simple
 ### Ingrédients

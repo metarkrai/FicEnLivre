@@ -1,0 +1,27 @@
+nom: Tōfuyō
+japonais: 豆腐餻
+romaji: tōfuyō
+anglais: fermented tofu (Okinawa)
+francais: 
+en_clair: tofu fermenté d’Okinawa
+autres_noms: 
+theme: tofu
+liens: 
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 28, 47, 67
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Tofu fermenté d’Okinawa.
+
+## L'essentiel
+Cubes séchés puis affinés dans un mélange au koji rouge et à l'awamori. Pâte fondante, puissante.
+
+## Technique
+Se déguste en très petites bouchées.

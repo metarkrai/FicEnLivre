@@ -1,0 +1,27 @@
+nom: Kansui
+japonais: かん水
+romaji: kansui
+anglais: alkaline water (kansui)
+francais: 
+en_clair: sels alcalins des nouilles ramen
+autres_noms: 
+theme: nouilles
+liens: ramen
+pays: Japon
+saveur: salé
+familles: additif
+type: ingrédient
+etiquettes: 
+tome: 38
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Sels alcalins des nouilles ramen.
+
+## L'essentiel
+Carbonates de sodium et de potassium, parfois phosphates. Donnent couleur jaune, élasticité et parfum.
+
+## Technique
+À doser avec précision ; produit alimentaire uniquement.

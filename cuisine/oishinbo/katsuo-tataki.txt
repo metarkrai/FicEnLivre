@@ -1,0 +1,30 @@
+nom: Bonite en tataki
+japonais: 鰹のたたき
+romaji: katsuo no tataki
+anglais: seared bonito
+francais: bonite mi-cuite
+en_clair: bonite saisie en surface, crue au cœur
+autres_noms: 
+theme: poisson-cru
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Bonite saisie en surface, crue au cœur.
+
+## L'essentiel
+Spécialité de Kōchi.
+
+## Technique
+Saisir à flamme vive (paille), refroidir, trancher épais ; sel ou ponzu, ail, ciboule.
+
+## À savoir
+La saisie de surface ne détruit pas l'[[anisakis]] à cœur.

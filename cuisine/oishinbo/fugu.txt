@@ -1,0 +1,27 @@
+nom: Fugu
+japonais: 河豚
+romaji: fugu
+anglais: pufferfish
+francais: poisson-globe
+en_clair: poisson toxique réservé aux préparateurs qualifiés
+autres_noms: 
+theme: poisson-cru
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 37, 62
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Poisson toxique réservé aux préparateurs qualifiés.
+
+## L'essentiel
+Chair très ferme et délicate, en tranches translucides, en marmite ou frite.
+
+## À savoir
+Poison mortel sans antidote dans certains organes. Ne jamais préparer soi-même ; la vente de ce poisson est interdite en France.

@@ -1,0 +1,30 @@
+nom: Kombu
+japonais: 昆布
+romaji: konbu
+anglais: kelp
+francais: kombu
+en_clair: grande algue séchée, source d’umami
+autres_noms: 
+theme: dashi
+liens: 
+pays: Japon
+saveur: salé
+familles: algue
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Grande algue séchée, source d’umami.
+
+## L'essentiel
+Riche en glutamate. Les variétés (ma, rishiri, rausu, hidaka) donnent des bouillons différents.
+
+## Technique
+Essuyer sans laver à grande eau ; infuser à froid ou à feu doux, retirer avant l'ébullition.
+
+## À savoir
+Très riche en iode : consommation modérée, prudence en cas de trouble de la thyroïde ou de grossesse.

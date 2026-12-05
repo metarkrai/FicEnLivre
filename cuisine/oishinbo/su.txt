@@ -1,0 +1,27 @@
+nom: Vinaigre de riz
+japonais: 米酢
+romaji: komezu
+anglais: rice vinegar
+francais: vinaigre de riz
+en_clair: vinaigre doux de riz
+autres_noms: 
+theme: riz
+liens: nigirizushi
+pays: Japon
+saveur: 
+familles: fermentation
+type: fabrication
+etiquettes: 
+tome: 66
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Vinaigre doux de riz.
+
+## L'essentiel
+Alcool de riz transformé en acide acétique. Le vinaigre noir (kurozu) vieillit plus longtemps.
+
+## Technique
+« Junmai-su » : riz seul. Assaisonne le riz à sushi.

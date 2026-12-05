@@ -1,0 +1,33 @@
+nom: Fabriquer le tofu
+japonais: 豆腐作り
+romaji: tōfu-zukuri
+anglais: tofu making
+francais: 
+en_clair: du grain de soja au bloc
+autres_noms: 
+theme: tofu
+liens: 
+pays: Japon
+saveur: salé
+familles: soja
+type: fabrication
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Du grain de soja au bloc.
+
+## L'essentiel
+1. Tremper le soja puis le broyer avec de l'eau.
+2. Cuire la bouillie et filtrer : lait de soja d'un côté, [[okara]] de l'autre.
+3. Ajouter le coagulant au lait chaud.
+4. Mouler, presser ou non.
+
+## Technique
+Le dosage du [[nigari]] et la température règlent la fermeté.
+
+## À savoir
+Le soja et son lait ne se consomment pas crus : ils doivent être bien cuits.

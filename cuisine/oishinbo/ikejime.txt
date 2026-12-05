@@ -1,0 +1,30 @@
+nom: Ikejime
+japonais: 活け締め
+romaji: ikejime
+anglais: ikejime
+francais: 
+en_clair: mise à mort immédiate et saignée du poisson
+autres_noms: 
+theme: poisson-cru
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+etiquettes: 
+tome: 40
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Mise à mort immédiate et saignée du poisson.
+
+## L'essentiel
+Le poisson est tué net puis saigné : chair plus ferme, meilleure conservation. Son contraire, nojime : mort lente à l'air ou sur glace.
+
+## Technique
+Souvent suivi d'un repos au froid qui développe la saveur.
+
+## À savoir
+Ne supprime pas le risque d'[[anisakis]].

@@ -1,0 +1,24 @@
+nom: Kōji
+japonais: 麹
+romaji: kōji
+anglais: koji
+francais: 
+en_clair: riz, orge ou soja ensemencé d’un moule
+autres_noms: 
+theme: soja-fermente
+liens: 
+pays: Japon
+saveur: salé
+familles: fermentation
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Riz, orge ou soja ensemencé d’un moule.
+
+## L'essentiel
+Le moule Aspergillus oryzae transforme amidon et protéines en sucres et acides aminés. Base du miso, du shōyu, du saké et du vinaigre de riz.

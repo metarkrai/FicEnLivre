@@ -1,0 +1,27 @@
+nom: Miso
+japonais: 味噌
+romaji: miso
+anglais: miso
+francais: miso
+en_clair: pâte de soja fermentée et salée
+autres_noms: 
+theme: soja-fermente
+liens: soupe-miso, koji
+pays: Japon
+saveur: salé
+familles: soja
+type: fabrication
+etiquettes: 
+tome: 5
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Pâte de soja fermentée et salée.
+
+## L'essentiel
+Soja cuit, sel et [[koji]] de riz, d'orge ou de soja.
+
+## Technique
+Blanc : court, doux. Rouge : long, corsé. L'ajouter en fin de cuisson, hors ébullition, pour garder l'arôme.
