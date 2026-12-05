@@ -719,14 +719,43 @@ def couverture(fiche, s):
         print("  couverture ignorée :", e)
         return ""
 
+def ecrire_fiche(meta, ligne):
+    """Page de présentation d'une fiction, d'après sa ligne du catalogue ; complète meta."""
+    s, couv, f = meta["slug"], meta["couverture"], meta["fiche"]
+    titre = ligne["titre"] or meta["fichier"]
+    genres = lire_genres(ligne["genres"])
+    univers = [u.strip() for u in ligne["univers"].split(",") if u.strip()]
+    lien_pdf = ligne["pdf"] if ligne["pdf"].startswith("https://") else ""
+    img = f'<img class="couv" src="../../{couv}" alt="Couverture">' if couv else ""
+    tags = "".join(f'<span class="tag univers">Univers : {html.escape(u)}</span>' for u in univers)
+    tags += "".join(f'<span class="tag">{html.escape(g)}</span>' for g in genres)
+    synopsis = "".join(f"<p>{html.escape(l)}</p>" for l in ligne["synopsis"].splitlines() if l.strip())
+    pdf = f'<a class="btn" href="{html.escape(lien_pdf)}">Télécharger le PDF</a>' if lien_pdf else ""
+    surnom = f'<p class="surnom"><i>{html.escape(ligne["surnom"])}</i></p>' if ligne["surnom"] else ""
+    style_police = "<style>main,.avatar{font-family:'%s',Arial,Helvetica,sans-serif}</style>" % f["police"]
+    corps = (style_police + f'<section class="panel fiche">{img}<div class="texte"><h1>{html.escape(titre)}</h1>{surnom}'
+             f'<p class="auteur">par {html.escape(ligne["auteur"])}</p><div>{tags}</div>{synopsis}<p class="avatar">{f["avatar"]}</p>'
+             f'<progress max="{meta["n"]}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
+             f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div></div></section>'
+             f'<div id="marques"></div><section class="panel ltoc"><h2 class="sec">Sommaire</h2>{f["liste"]}</section>')
+    d = SITE / "fictions" / s
+    (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["videos.js", "lecture.js"]), encoding="utf-8")
+    meta.update(titre=titre, surnom=ligne["surnom"], auteur=ligne["auteur"], univers=univers, genres=genres, pdf=lien_pdf)
+
+def refaire_fiches(catalogue):
+    """Reporte les changements du catalogue sur les fictions déjà converties."""
+    for m in SITE.glob("fictions/*/meta.json"):
+        meta = json.loads(m.read_text(encoding="utf-8"))
+        if "fiche" in meta and meta.get("fichier") in catalogue:
+            ecrire_fiche(meta, catalogue[meta["fichier"]])
+            m.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+
 def convertir(odt, catalogue):
     nom = re.sub(r"_images$", "", odt.stem)
     s = slug(nom)
     print("Conversion :", odt.name)
     fiche = dict(catalogue[nom])
     titre = fiche["titre"] or nom
-    fiche["genres"] = lire_genres(fiche["genres"])
-    univers = [u.strip() for u in fiche["univers"].split(",") if u.strip()]
     with zipfile.ZipFile(odt) as z:
         chs, police, extra = chapitres(z)
         couv = couverture(fiche, s)
@@ -758,21 +787,10 @@ def convertir(odt, catalogue):
             liste += (f'<h3>{html.escape(arc)}</h3>' if arc else "") + "<ul>"
         liste += f'<li id="c{n}"><a href="{n}.html">{html.escape(c["titre"])}</a></li>'
     liste += "</ul>" if chs else ""
-    img = f'<img class="couv" src="../../{couv}" alt="Couverture">' if couv else ""
-    tags = "".join(f'<span class="tag univers">Univers : {html.escape(u)}</span>' for u in univers)
-    tags += "".join(f'<span class="tag">{html.escape(g)}</span>' for g in fiche["genres"])
-    synopsis = "".join(f"<p>{html.escape(l)}</p>" for l in fiche["synopsis"].splitlines() if l.strip())
-    pdf = f'<p><a href="{html.escape(fiche["pdf"])}">Télécharger le PDF</a></p>' if fiche["pdf"].startswith("https://") else ""
-    pdf = f'<a class="btn" href="{html.escape(fiche["pdf"])}">Télécharger le PDF</a>' if fiche["pdf"].startswith("https://") else ""
-    surnom = f'<p class="surnom"><i>{html.escape(fiche["surnom"])}</i></p>' if fiche["surnom"] else ""
-    corps = (style_police + f'<section class="panel fiche">{img}<div class="texte"><h1>{html.escape(titre)}</h1>{surnom}'
-             f'<p class="auteur">par {html.escape(fiche["auteur"])}</p><div>{tags}</div>{synopsis}<p class="avatar">{extra["avatar"]}</p>'
-             f'<progress max="{len(chs)}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
-             f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div></div></section>'
-             f'<div id="marques"></div><section class="panel ltoc"><h2 class="sec">Sommaire</h2>{liste}</section>')
-    (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["videos.js", "lecture.js"]), encoding="utf-8")
-    meta = {"slug": s, "titre": titre, "surnom": fiche["surnom"], "auteur": fiche["auteur"], "univers": univers, "genres": fiche["genres"], "couverture": couv, "n": len(chs),
-            "pdf": fiche["pdf"] if fiche["pdf"].startswith("https://") else ""}
+    # tout ce qu'il faut pour refaire la fiche sans l'ODT, quand le catalogue change
+    meta = {"slug": s, "fichier": nom, "titre": titre, "couverture": couv, "n": len(chs),
+            "fiche": {"liste": liste, "avatar": extra["avatar"], "police": police_css}}
+    ecrire_fiche(meta, fiche)
     textes = []
     for n, c in enumerate(chs, 1):
         ps = [" ".join(html.unescape(re.sub(r"<[^>]*>", "", re.sub(r'<span class="musique">.*?</span>', "", h))).split()) for h in c["html"]]
@@ -929,7 +947,10 @@ def main():
             print("  ERREUR :", e)
     if fichiers and not erreurs:
         nettoyer_images()
+    refaire_fiches(catalogue)
     livres = [json.loads(m.read_text(encoding="utf-8")) for m in SITE.glob("fictions/*/meta.json")]
+    for l in livres:
+        l.pop("fiche", None)        # sert à refaire la fiche, inutile à l'accueil
     (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";", encoding="utf-8")
     corps = ('<img class="accueil-logo" src="assets/logo.webp" alt="FicEnLivre"><div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
              'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
