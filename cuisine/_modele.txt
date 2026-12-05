@@ -38,3 +38,9 @@ verification:
 1. 
 
 ## Recette détaillée
+
+# Optionnel, en-tête : galerie « En images » (étapes dans l'ordre, variantes)
+#   planches: t02-id-1.jpg | légende ; t02-id-2.jpg | légende
+# Optionnel, section : petit lexique (léger, 3 à 5 lignes)
+#   ## Lexique
+#   - 皮 (かわ) peau, couenne

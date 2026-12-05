@@ -1,0 +1,37 @@
+nom: Maquereau (saba)
+japonais: 鯖
+litteral: 
+romaji: saba
+anglais: mackerel
+francais: maquereau
+en_clair: poisson dit commun, superbe quand il est sédentaire
+autres_noms: 
+theme: poisson-cru
+liens: anisakis
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 2
+chapitre: 16
+episode: 6
+image: t02-saba-1.jpg
+planches: t02-saba-1.jpg | Le maquereau pris ; t02-saba-2.jpg | Chez le sushiya ; t02-saba-3.jpg | En sashimi
+statut: à vérifier
+sources: 
+resume: Poisson dit commun, superbe quand il est sédentaire.
+
+## L'essentiel
+Certains maquereaux restent près des rochers de Hayama au lieu de migrer : gras, parfumés, rarissimes. Pêche à la ligne avec de petits anchois vivants.
+
+## Technique
+Traditionnellement mariné au sel et au vinaigre (shime-saba).
+
+## À savoir
+**Ne pas le manger cru** à la maison : risque élevé d'[[anisakis]], non détruit par le vinaigre, et dégradation rapide (histamine).
+
+## Lexique
+- 鯖 (さば) maquereau
+- 釣る (つる) pêcher à la ligne
+- 下魚 (げざかな) poisson ordinaire

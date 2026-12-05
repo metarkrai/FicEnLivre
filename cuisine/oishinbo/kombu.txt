@@ -16,6 +16,7 @@ tome: 1
 chapitre: 7
 episode: 12
 image: t01-kombu.jpg
+planches: t01-kombu-1.jpg | Rincer sous un filet d’eau ; t01-kombu-2.jpg | Plonger ; t01-kombu-3.jpg | Passer ; t01-kombu-4.jpg | Retirer
 statut: à vérifier
 sources: 
 resume: Grande algue séchée, source d’umami.
@@ -32,3 +33,7 @@ Autre geste montré : rincer sous un filet d'eau, sans frotter fort. Hikidashi-k
 
 ## À savoir
 Très riche en iode : consommation modérée, prudence en cas de trouble de la thyroïde ou de grossesse.
+
+## Lexique
+- 昆布 (こんぶ) kombu
+- 引き出す (ひきだす) retirer, faire ressortir

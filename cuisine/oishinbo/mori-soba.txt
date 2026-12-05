@@ -1,0 +1,50 @@
+nom: Mori soba
+japonais: もりそば
+litteral: «sarrasin empilé»
+romaji: mori soba
+anglais: cold soba on a tray
+francais: soba froides
+en_clair: nouilles de sarrasin froides à tremper
+autres_noms: 
+theme: nouilles
+liens: soba-tsuyu, eau
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 12
+episode: 5
+image: t02-mori-soba-1.jpg
+planches: t02-mori-soba-1.jpg | Nouilles crues ; t02-mori-soba-2.jpg | La passoire ; t02-mori-soba-3.jpg | Lavage à l’eau ; t02-mori-soba-4.jpg | Service sur claie
+statut: à vérifier
+sources: 
+resume: Nouilles de sarrasin froides à tremper.
+
+## L'essentiel
+[[soba]] froides sur claie, avec wasabi, condiments et [[soba-tsuyu]]. Ici 100 % sarrasin, sans farine de blé, en farine japonaise.
+
+## Technique
+Cuire à feu fort dans beaucoup d'eau, laver à l'eau froide, finir avec une eau sans odeur de chlore. On aspire, sans trop mâcher.
+
+## À savoir
+Le sarrasin est un allergène puissant.
+
+## Recette simple
+### Ingrédients
+- Soba fraîches
+- Soba-tsuyu
+- Wasabi, ciboule
+
+### Étapes
+1. Porter une grande marmite à gros bouillons.
+2. Cuire les nouilles brièvement.
+3. Les laver sous l’eau froide en les frottant doucement.
+4. Rincer à l’eau de bonne qualité, égoutter, dresser.
+5. Tremper le bout dans la sauce et aspirer.
+
+## Lexique
+- 蕎麦 (そば) sarrasin
+- 茹でる (ゆでる) pocher
+- 水洗い (みずあらい) lavage à l’eau

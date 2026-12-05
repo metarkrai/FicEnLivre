@@ -13,10 +13,11 @@ saveur: salé
 familles: poisson
 type: technique
 etiquettes: 
-tome: 40
-chapitre: 
-episode: 
-image: 
+tome: 2, 40
+chapitre: 11
+episode: 4
+image: t02-ikejime-1.jpg
+planches: t02-ikejime-1.jpg | La pointe à la tête ; t02-ikejime-2.jpg | Entaille à la queue ; t02-ikejime-3.jpg | Saignée
 statut: à vérifier
 sources: 
 resume: Mise à mort immédiate et saignée du poisson.
@@ -24,8 +25,15 @@ resume: Mise à mort immédiate et saignée du poisson.
 ## L'essentiel
 Le poisson est tué net puis saigné : chair plus ferme, meilleure conservation. Son contraire, nojime : mort lente à l'air ou sur glace.
 
+Geste montré au marché : choc ou pointe à la tête, entaille à la queue, saignée dans l'eau, puis glace.
+
 ## Technique
 Souvent suivi d'un repos au froid qui développe la saveur.
 
 ## À savoir
 Ne supprime pas le risque d'[[anisakis]].
+
+## Lexique
+- 締める (しめる) abattre, raffermir
+- 血抜き (ちぬき) saignée
+- 氷 (こおり) glace

@@ -1,0 +1,37 @@
+nom: Katsuramuki
+japonais: 桂剥き
+litteral: «épluchage katsura»
+romaji: katsuramuki
+anglais: rotary peeling
+francais: 
+en_clair: daikon pelé en un long ruban continu
+autres_noms: 
+theme: 
+liens: daikon-frais, couteau-sashimi
+pays: Japon
+saveur: salé
+familles: légume
+type: technique
+etiquettes: 
+tome: 2
+chapitre: 14
+episode: 21
+image: t02-katsuramuki-1.jpg
+planches: t02-katsuramuki-1.jpg | Le ruban ; t02-katsuramuki-2.jpg | La feuille fine
+statut: à vérifier
+sources: 
+resume: Daikon pelé en un long ruban continu.
+
+## L'essentiel
+L'exercice de base du couteau japonais : dérouler un tronçon de [[daikon-frais]] en une feuille très fine. Objectif cité : plus de 3 mètres sans rupture.
+
+## Technique
+Le pouce guide l'épaisseur ; c'est le légume qui tourne vers la lame.
+
+## À savoir
+Lame très affûtée, avancer lentement : risque de coupure.
+
+## Lexique
+- 大根 (だいこん) radis blanc
+- 剥く (むく) peler
+- 修練 (しゅうれん) entraînement

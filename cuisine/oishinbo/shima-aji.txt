@@ -1,0 +1,33 @@
+nom: Shima-aji
+japonais: 縞鯵
+litteral: «chinchard rayé»
+romaji: shima-aji
+anglais: striped jack
+francais: carangue
+en_clair: carangue très recherchée en sashimi
+autres_noms: 
+theme: poisson-cru
+liens: ikejime
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 2
+chapitre: 11
+episode: 4
+image: t02-shima-aji-1.jpg
+planches: t02-shima-aji-1.jpg | Shima-aji en vivier ; t02-shima-aji-2.jpg | Sur la glace
+statut: à vérifier
+sources: 
+resume: Carangue très recherchée en sashimi.
+
+## L'essentiel
+Poisson de la famille des carangues, réputé en sashimi (île d'Ōshima citée).
+
+## À savoir
+Poisson cru ou saisi à la glace : risque d’[[anisakis]]. La glace, le vinaigre et le sel ne le tuent pas.
+
+## Lexique
+- 縞 (しま) rayure
+- 鯵 (あじ) chinchard

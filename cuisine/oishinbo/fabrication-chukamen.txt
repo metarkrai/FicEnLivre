@@ -1,0 +1,48 @@
+nom: Nouilles chinoises étirées à la main
+japonais: 手延べ中華麺
+litteral: «nouilles chinoises étirées à la main»
+romaji: tenobe chūkamen
+anglais: hand-pulled noodles
+francais: nouilles étirées à la main
+en_clair: pâte pétrie, reposée, étirée et repliée
+autres_noms: 
+theme: nouilles
+liens: kansui, ramen
+pays: Japon
+saveur: salé
+familles: céréale
+type: fabrication
+etiquettes: 
+tome: 2
+chapitre: 17
+episode: 24
+image: t02-fabrication-chukamen-1.jpg
+planches: t02-fabrication-chukamen-1.jpg | La pâte ; t02-fabrication-chukamen-2.jpg | Premier étirage ; t02-fabrication-chukamen-3.jpg | Étirer et replier ; t02-fabrication-chukamen-4.jpg | Les fils se multiplient ; t02-fabrication-chukamen-5.jpg | Pochage
+statut: à vérifier
+sources: 
+resume: Pâte pétrie, reposée, étirée et repliée.
+
+## L'essentiel
+La tenue vient du gluten (gliadine + gluténine). Le [[kansui]], eau alcaline, le renforce ; en excès il jaunit la pâte et laisse un goût de bicarbonate.
+
+## Technique
+Pétrir, laisser reposer, étirer et replier jusqu'à des fils fins. Cuire en grande eau : un bouillonnement trop violent abîme la surface et le goût fuit.
+
+## Recette simple
+### Ingrédients
+- Farine de blé
+- Eau, sel, kansui
+- Farine pour fleurer
+
+### Étapes
+1. Pétrir longuement.
+2. Laisser reposer.
+3. Étirer puis plier en deux, plusieurs fois.
+4. Fariner et couper les extrémités.
+5. Pocher aussitôt en grande eau, égoutter, servir en bouillon.
+
+## Lexique
+- 麺 (めん) nouilles
+- 練る (ねる) pétrir
+- 腰 (こし) tenue, nerf
+- 梘水 (かんすい) eau alcaline

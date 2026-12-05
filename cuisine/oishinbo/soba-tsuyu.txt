@@ -1,0 +1,52 @@
+nom: Sauce à soba (tsuyu)
+japonais: そばツユ
+litteral: «jus pour sarrasin»
+romaji: soba-tsuyu
+anglais: soba dipping sauce
+francais: 
+en_clair: sauce-bouillon corsée pour tremper les soba
+autres_noms: 
+theme: nouilles
+liens: kaeshi, soba, katsuobushi
+pays: Japon
+saveur: salé
+familles: bouillon
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 12
+episode: 5
+image: t02-soba-tsuyu-1.jpg
+planches: t02-soba-tsuyu-1.jpg | Copeaux épais ; t02-soba-tsuyu-2.jpg | Filtrer ; t02-soba-tsuyu-3.jpg | Ajouter le kaeshi ; t02-soba-tsuyu-4.jpg | En pot de terre ; t02-soba-tsuyu-5.jpg | Bain-marie
+statut: à vérifier
+sources: 
+resume: Sauce-bouillon corsée pour tremper les soba.
+
+## L'essentiel
+[[kaeshi]] + [[dashi]] de bonite très réduit + mirin. Sa force doit suivre la nouille : légère pour une farine blanche du cœur du grain (sarashina), corsée pour le grain broyé entier (hikigurumi).
+
+## Technique
+Style Yabu : copeaux de bonite **épais** bouillis environ 90 minutes, volume réduit de plus de moitié (7 mesures d'eau pour 3 de bouillon), filtré.
+
+## À savoir
+La maison laisse reposer la sauce deux fois 24 heures, avec un bain-marie entre les deux. Chez soi, faire ces repos au réfrigérateur et consommer vite.
+
+## Recette simple
+### Ingrédients
+- Copeaux épais de bonite séchée
+- Eau
+- Kaeshi
+- Mirin
+
+### Étapes
+1. Faire bouillir la bonite et réduire longuement (environ 90 min).
+2. Filtrer.
+3. Ajouter le kaeshi et le mirin.
+4. Chauffer sans faire bouillir.
+5. Refroidir vite, laisser reposer 24 h au froid.
+6. Chauffer au bain-marie 45 min, refroidir, reposer encore 24 h au froid.
+
+## Lexique
+- 出汁 (だし) bouillon
+- 煮詰める (につめる) réduire
+- 鰹節 (かつおぶし) bonite séchée

@@ -17,6 +17,7 @@ tome: 1
 chapitre: 3
 episode: 9
 image: t01-nigirizushi.jpg
+planches: t01-nigirizushi-1.jpg | Former le nigiri ; t01-nigirizushi-2.jpg | Trois nigiri ; t01-nigirizushi-3.jpg | Coupe au scanner : le bon, aéré ; t01-nigirizushi-4.jpg | Le trop serré
 statut: à vérifier
 resume: Bouchée de riz vinaigré formée à la main et surmontée de poisson.
 
@@ -41,3 +42,7 @@ La différence se joue dans la main qui forme, à poisson égal.
 
 ## Recette détaillée
 Le riz doit se tenir mais se défaire en bouche, avec de l'air entre les grains ; il se sert tiède. Poisson cru fait maison : le congeler à -20 °C au moins 7 jours contre les parasites.
+
+## Lexique
+- 寿司 (すし) sushi
+- 握る (にぎる) presser dans la main

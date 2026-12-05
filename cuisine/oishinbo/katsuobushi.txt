@@ -17,6 +17,7 @@ tome: 1
 chapitre: 7
 episode: 12
 image: t01-katsuobushi.jpg
+planches: t01-katsuobushi-1.jpg | Le rabot ; t01-katsuobushi-2.jpg | Raboter fin ; t01-katsuobushi-3.jpg | Dans l’eau ; t01-katsuobushi-4.jpg | Au frémissement ; t01-katsuobushi-5.jpg | Filtrer
 statut: à vérifier
 sources: 
 resume: Bonite cuite, fumée et séchée.
@@ -31,3 +32,6 @@ Râper au dernier moment. En dashi : infusion brève, sans presser.
 
 Lame du rabot parfaitement affûtée : copeaux presque transparents. Pour le dashi, retirer du feu juste avant le retour de l'ébullition et filtrer : trop cuit, le bouillon sent le poisson.
 
+## Lexique
+- 削る (けずる) raboter
+- 鰹 (かつお) bonite

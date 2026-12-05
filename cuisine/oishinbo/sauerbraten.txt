@@ -1,0 +1,32 @@
+nom: Bœuf mariné au vin (Sauerbraten)
+japonais: 牛肉のワイン漬け煮込み
+litteral: «bœuf mariné au vin et mijoté»
+romaji: gyūniku no wainzuke nikomi
+anglais: sauerbraten
+francais: bœuf mariné et braisé à l’allemande
+en_clair: bœuf mariné deux à trois jours puis braisé
+autres_noms: 
+theme: 
+liens: 
+pays: Allemagne
+saveur: salé
+familles: viande
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 15
+episode: 107
+image: 
+statut: à vérifier
+sources: 
+resume: Bœuf mariné deux à trois jours puis braisé.
+
+## L'essentiel
+La viande reste 2 à 3 jours dans la marinade au vin avant de mijoter. Autres plats cités : viande salée pochée, fumaisons avec choucroute.
+
+## À savoir
+Mariner au réfrigérateur.
+
+## Lexique
+- 漬ける (つける) mariner
+- 煮込み (にこみ) mijoté

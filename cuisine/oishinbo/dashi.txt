@@ -12,9 +12,9 @@ saveur: salé
 familles: poisson, algue
 type: thème
 etiquettes: bouillon, bonite, kombu, umami
-tome: 1
-chapitre: 7
-episode: 12
+tome: 1, 2
+chapitre: 7, 12
+episode: 5, 12
 image: t01-dashi.jpg
 statut: à vérifier
 resume: Le bouillon de base de la cuisine japonaise.
@@ -23,6 +23,8 @@ resume: Le bouillon de base de la cuisine japonaise.
 Bouillon bref, base des soupes, sauces et mijotés. Ses sources : [[kombu]], [[katsuobushi]], [[niboshi]], shiitake séché. Sa saveur : [[umami]].
 
 Choisir le bouillon selon le plat : [[kombu]] seul pour un poisson, kombu et [[katsuobushi]] pour un bouillon clair.
+
+Pour la [[soba-tsuyu]], à l'inverse d'un bouillon clair : copeaux épais et longue réduction.
 
 ## Recette simple
 ### Ingrédients

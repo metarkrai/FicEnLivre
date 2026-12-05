@@ -1,0 +1,47 @@
+nom: Cœur de bœuf rôti, sauce porto
+japonais: 牛肉のロースト
+litteral: 
+romaji: gyūniku no rōsuto
+anglais: roast beef with port sauce
+francais: rôti de bœuf sauce porto
+en_clair: gros bloc rôti, une goutte de soja en secret
+autres_noms: 
+theme: 
+liens: shoyu, matsusaka
+pays: France
+saveur: salé
+familles: viande
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 13
+episode: 
+image: t02-roti-boeuf-soja-1.jpg
+planches: t02-roti-boeuf-soja-1.jpg | La pièce nappée
+statut: à vérifier
+sources: https://www.city.machida.tokyo.jp/iryo/hokenjo/syokuhin/oshirase/tabemonomimiyori01.files/mimiyori56.pdf
+resume: Gros bloc rôti, une goutte de soja en secret.
+
+## L'essentiel
+Rôtir une grosse pièce pour n'en servir que le cœur rosé. Sauce : porto et jus réduits, beurre, truffe et champignon hachés, et **une goutte de sauce soja**. Bœuf de Hirado (Nagasaki), élevé sur des prés salés par le vent marin.
+
+## À savoir
+Viande cuite à cœur : repère officiel japonais 75 °C pendant 1 minute au moins, ou 63 °C pendant 30 minutes.
+
+## Recette simple
+### Ingrédients
+- Rôti de bœuf épais
+- Porto, jus de cuisson, beurre
+- Champignons (truffe) hachés
+- Sauce soja
+
+### Étapes
+1. Saisir et rôtir la pièce entière jusqu’à la température de sécurité.
+2. Laisser reposer.
+3. Réduire porto et jus, ajouter champignons puis beurre.
+4. Ajouter une goutte de soja, napper.
+
+## Lexique
+- 牛肉 (ぎゅうにく) bœuf
+- 隠し味 (かくしあじ) saveur cachée
+- 一滴 (いってき) une goutte

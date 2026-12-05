@@ -16,6 +16,7 @@ tome: 1
 chapitre: 6
 episode: 2
 image: t01-tempura.jpg
+planches: t01-tempura-1.jpg | Mélanger la pâte ; t01-tempura-2.jpg | La friture
 statut: à vérifier
 resume: Poissons, crustacés et légumes frits dans une pâte très légère.
 
@@ -40,3 +41,8 @@ On juge un cuisinier avant même la friture : mains, bouche, dents, absence de p
 
 ## Recette détaillée
 Le froid de la pâte et le peu de mélange limitent le gluten. Le crépitement change à mesure que l'eau s'échappe : il devient plus aigu et plus fin quand la friture est prête.
+
+## Lexique
+- 油 (あぶら) huile
+- 揚げる (あげる) frire
+- 衣 (ころも) pâte d’enrobage

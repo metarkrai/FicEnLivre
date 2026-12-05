@@ -1,0 +1,29 @@
+nom: Consommé de suppon
+japonais: すっぽん
+litteral: 
+romaji: suppon
+anglais: soft-shelled turtle consommé
+francais: consommé de tortue à carapace molle
+en_clair: bouillon clair et riche de tortue d’eau douce
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: bouillon
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 13
+episode: 
+image: t02-suppon-1.jpg
+planches: t02-suppon-1.jpg | La tortue en marmite
+statut: à vérifier
+sources: 
+resume: Bouillon clair et riche de tortue d’eau douce.
+
+## L'essentiel
+La tortue à carapace molle d'élevage donne un bouillon à la fois riche et élégant, tenu pour un mets rare. À ne pas confondre avec la tortue marine, protégée.
+
+## Lexique
+- 亀 (かめ) tortue

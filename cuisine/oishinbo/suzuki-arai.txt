@@ -1,0 +1,37 @@
+nom: Arai de bar
+japonais: 鱸の洗い
+litteral: «bar lavé»
+romaji: suzuki no arai
+anglais: ice-washed sea bass
+francais: 
+en_clair: fines tranches de bar raffermies à l’eau glacée
+autres_noms: 
+theme: poisson-cru
+liens: arai, couteau-sashimi, anisakis
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 14
+episode: 21
+image: t02-suzuki-arai-1.jpg
+planches: t02-suzuki-arai-1.jpg | Glace et poisson ; t02-suzuki-arai-2.jpg | Tailler la glace ; t02-suzuki-arai-3.jpg | Arai dans son bol ; t02-suzuki-arai-4.jpg | Bol dressé sur glace
+statut: à vérifier
+sources: 
+resume: Fines tranches de bar raffermies à l’eau glacée.
+
+## L'essentiel
+Les tranches très fines sont agitées dans l'eau glacée : la chair se raffermit et devient croquante. Servi sur glace.
+
+## Technique
+La découpe décide de tout : avec une coupe écrasée, le suc part et l'eau entre. Glace taillée fine : elle refroidit plus vite.
+
+## À savoir
+Poisson cru ou saisi à la glace : risque d’[[anisakis]]. La glace, le vinaigre et le sel ne le tuent pas.
+
+## Lexique
+- 鱸 (すずき) bar
+- 洗い (あらい) tranches rincées à l’eau glacée
+- 歯ごたえ (はごたえ) croquant

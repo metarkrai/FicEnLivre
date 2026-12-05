@@ -26,6 +26,7 @@ function renvois(t,titre,ids){if(!ids.length)return;const d=el('section','','ren
 function texte(dest,s){let l;for(const x of (s||'').split('\n')){let m;if(m=x.match(/^###\s+(.*)/)){dest.append(el('h3',m[1]));l=null}
  else if(m=x.match(/^(-|\d+\.)\s+(.*)/)){const t=m[1]==='-'?'UL':'OL';if(!l||l.tagName!==t){l=el(t);dest.append(l)}l.append(riche('li',m[2]))}
  else if(x.trim()){dest.append(riche('p',x));l=null}}}
+const credit=t=>'Extraits d’Oishinbo, tome '+t.join(' et ')+' © Tetsu Kariya / Akira Hanasaki, Shōgakukan';
 let fond;
 function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque');const r=R.find(r=>r.id===decodeURIComponent(location.hash.slice(1)));if(!r)return;
  fond=el('div','','masque');const t=el('div','','tiroir'),h=el('div','','entete'),x=el('button','✕ Fermer','btn');t.setAttribute('role','dialog');
@@ -36,10 +37,11 @@ function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque
  if(r.theme){const f=el('p','Thème : ','surnom');f.append(lien(r.theme));t.append(f)}
  const tags=el('div');[...r.pays,...r.saveur,...r.familles,...r.etiquettes].forEach(v=>tags.append(el('span',v,'tag')));t.append(tags);
  const ou=[r.tome.length&&'Tome '+r.tome.join(', '),r.chapitre&&'chapitre '+r.chapitre,r.episode.length&&'Épisode '+r.episode.join(', ')+' de l’anime'].filter(Boolean).join(', ');
- if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;t.append(im);if(r.id&&(r.tome||[]).includes('1'))t.append(el('p','Extrait d’Oishinbo, tome 1 © Tetsu Kariya / Akira Hanasaki, Shōgakukan','surnom'))}
+ if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;t.append(im);if(r.tome_image)t.append(el('p',credit([r.tome_image]),'surnom'))}
  if(net(r.resume||'')!==net((r.en_clair||'')+'.'))t.append(el('p',r.resume));
  for(const [nom,s] of Object.entries(r.sections)){if(nom==='Recette détaillée'){const d=el('details');d.append(el('summary',nom));texte(d,s);t.append(d)}
   else{const d=el('section','',nom==='Recette simple'?'simple':'');d.append(el('h3',nom));texte(d,s);t.append(d)}}
+ if((r.planches||[]).length){const d=el('section','','planches');d.append(el('h3','En images'));r.planches.forEach((p,n)=>{const f=el('figure'),im=el('img');im.src=p.src;im.alt=p.legende;im.loading='lazy';f.append(im,el('figcaption',(n+1)+'. '+p.legende));d.append(f)});d.append(el('p',credit([...new Set(r.planches.map(p=>p.tome).filter(Boolean))]),'surnom'));t.append(d)}
  renvois(t,'Dans ce thème',R.filter(x=>x.theme===r.id).map(x=>x.id));
  renvois(t,'Voir aussi',r.liens.filter(i=>i!==r.theme&&!R.some(x=>x.id===i&&x.theme===r.id)));renvois(t,'Fiches qui en parlent',R.filter(x=>x.liens.includes(r.id)&&!r.liens.includes(x.id)&&x.theme!==r.id&&x.id!==r.theme).map(x=>x.id));
  if(r.statut)t.append(el('p','Fiche non vérifiée, recette non testée.','surnom'));

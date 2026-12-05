@@ -17,6 +17,7 @@ tome: 1, 56
 chapitre: 2
 episode: 1
 image: t01-anko.jpg
+planches: t01-anko-1.jpg | La lotte dans le filet ; t01-anko-2.jpg | Les couteaux ; t01-anko-3.jpg | Eau versée par la bouche ; t01-anko-4.jpg | La découpe pendue ; t01-anko-5.jpg | Retrait du foie
 statut: à vérifier
 sources: 
 resume: Haricots sucrés en pâte.
@@ -31,3 +32,6 @@ Cuire les haricots, jeter la première eau, sucrer une fois tendres.
 
 Découpe suspendue (tsurushi-giri) : chair molle et sans côtes, il se tient mal sur la planche ; pendu, le ventre gonflé d'eau versée par la bouche, il se découpe net.
 
+## Lexique
+- 鮟鱇 (あんこう) lotte
+- 吊るし切り (つるしぎり) découpe suspendue

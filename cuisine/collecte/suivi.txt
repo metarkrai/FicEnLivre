@@ -4,6 +4,10 @@ TOMES RELUS SUR EXEMPLAIRE
 - Oishinbo tome 1, japonais, scan fourni : lu en entier (235 images, chapitres 1 à 9).
   Détail : cuisine/collecte/oishinbo/tome-01.md ; 26 vignettes dans cuisine/images/.
 
+- Oishinbo tome 2, japonais, scan fourni : lu en entier (217 images, chapitres 10 à 17).
+  Détail : cuisine/collecte/oishinbo/tome-02.md ; galeries d'étapes t02-*.
+- Tome 1 complété : lexique et galeries pour les fiches principales.
+
 TOMES TRAITÉS D'APRÈS LE WEB (résumés et sommaires, pas de lecture des planches)
 - Oishinbo : voir les fichiers de cuisine/collecte/oishinbo/ (un par tome ou groupe de tomes).
 
@@ -39,8 +43,8 @@ NON UTILISÉ
 - ja.wikid.org (refus des robots), japan.nusutto.jp (page en boucle).
 
 FICHES
-- Oishinbo : 134. Yakitate!! Japan : 48.
+- Oishinbo : 152. Yakitate!! Japan : 48.
 
 À FAIRE
 - Relire les anciennes fiches ; tome 91 (dernières histoires) ; Yakitate : chapitres et épisodes.
-- Tomes 2 et suivants sur exemplaire quand les scans arrivent.
+- Tomes 3 et suivants sur exemplaire quand les scans arrivent.

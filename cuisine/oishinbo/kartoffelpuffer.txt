@@ -1,0 +1,47 @@
+nom: Galettes de pommes de terre
+japonais: ジャガイモのパンケーキ
+litteral: «crêpe de pomme de terre»
+romaji: jagaimo no pankēki
+anglais: potato pancakes (Kartoffelpuffer)
+francais: galettes de pommes de terre (Kartoffelpuffer)
+en_clair: galettes allemandes à la pomme de terre râpée
+autres_noms: 
+theme: 
+liens: soupe-champignons
+pays: Allemagne
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 15
+episode: 107
+image: t02-kartoffelpuffer-1.jpg
+planches: t02-kartoffelpuffer-1.jpg | La râpe ; t02-kartoffelpuffer-2.jpg | La pâte ; t02-kartoffelpuffer-3.jpg | À la louche ; t02-kartoffelpuffer-4.jpg | La faire sauter ; t02-kartoffelpuffer-5.jpg | Galettes et soupe
+statut: à vérifier
+sources: 
+resume: Galettes allemandes à la pomme de terre râpée.
+
+## L'essentiel
+Servies avec de la compote de pommes, souvent aux côtés d'une soupe de champignons.
+
+## Technique
+Râper au moment, verser à la louche dans une poêle chaude, retourner quand le bord dore.
+
+## Recette simple
+### Ingrédients
+- 600 g de pommes de terre
+- 1 œuf, un peu de liquide et de farine
+- Sel, beurre ou huile
+- Compote de pommes
+
+### Étapes
+1. Râper les pommes de terre.
+2. Mélanger avec les liants.
+3. Verser des louches dans la poêle chaude.
+4. Dorer des deux côtés, bien cuire.
+5. Servir avec la compote.
+
+## Lexique
+- 芋 (いも) tubercule
+- 焼く (やく) cuire, griller

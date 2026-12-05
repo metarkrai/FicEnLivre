@@ -38,7 +38,28 @@ def image(r, manga):
     cible = SITE / "img" / f"{manga}-{r['id']}.webp"
     cible.parent.mkdir(parents=True, exist_ok=True)
     im.save(cible, "WEBP", quality=80)
+    r["tome_image"] = (re.match(r"t0*(\d+)-", nom) or [0, ""])[1]
     r["image"] = f"img/{cible.name}?v={empreinte(cible)}"
+
+def planches(r, manga):
+    """planches: fichier.jpg | légende ; fichier2.jpg | légende"""
+    liste = []
+    for n, x in enumerate(r.pop("planches", "").split(";"), 1):
+        nom, _, legende = (v.strip() for v in x.partition("|"))
+        if not nom:
+            continue
+        src = FICHES / "images" / nom
+        if not src.is_file():
+            print(f"  image introuvable : {src}")
+            continue
+        from PIL import Image
+        im = Image.open(src).convert("RGB")
+        im.thumbnail((600, 600))
+        cible = SITE / "img" / f"{manga}-{r['id']}-{n}.webp"
+        cible.parent.mkdir(parents=True, exist_ok=True)
+        im.save(cible, "WEBP", quality=80)
+        liste.append({"src": f"img/{cible.name}?v={empreinte(cible)}", "legende": legende, "tome": (re.match(r"t0*(\d+)-", nom) or [0, ""])[1]})
+    r["planches"] = liste
 
 def empreinte(p):
     return hashlib.sha1(p.read_bytes()).hexdigest()[:8]
@@ -51,6 +72,7 @@ def main():
         fiches = [lire(p) for p in sorted((FICHES / cle).glob("*.txt")) if not p.name.startswith("_")]
         for r in fiches:
             image(r, cle)
+            planches(r, cle)
         ids = {r["id"] for r in fiches}
         for r in fiches:
             if r.get("theme") and r["theme"] not in ids:

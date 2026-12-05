@@ -7,15 +7,15 @@ francais:
 en_clair: sels alcalins des nouilles ramen
 autres_noms: 
 theme: nouilles
-liens: ramen
+liens: ramen, fabrication-chukamen
 pays: Japon
 saveur: salé
 familles: additif
 type: ingrédient
 etiquettes: 
-tome: 38
-chapitre: 
-episode: 
+tome: 2, 38
+chapitre: 17
+episode: 24
 image: 
 statut: à vérifier
 sources: 
@@ -23,6 +23,8 @@ resume: Sels alcalins des nouilles ramen.
 
 ## L'essentiel
 Carbonates de sodium et de potassium, parfois phosphates. Donnent couleur jaune, élasticité et parfum.
+
+Il favorise la formation du gluten. Trop dosé : nouilles trop jaunes, odeur de bicarbonate, tenue perdue.
 
 ## Technique
 À doser avec précision ; produit alimentaire uniquement.

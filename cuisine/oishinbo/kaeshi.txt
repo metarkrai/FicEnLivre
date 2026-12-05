@@ -1,0 +1,48 @@
+nom: Kaeshi
+japonais: かえし
+litteral: «ce qu’on retourne» (sens discuté)
+romaji: kaeshi
+anglais: kaeshi soba base
+francais: 
+en_clair: base sucrée-salée mûrie de la sauce à soba
+autres_noms: 
+theme: nouilles
+liens: soba-tsuyu, shoyu
+pays: Japon
+saveur: salé
+familles: assaisonnement
+type: fabrication
+etiquettes: 
+tome: 2
+chapitre: 12
+episode: 5
+image: t02-kaeshi-1.jpg
+planches: t02-kaeshi-1.jpg | Le soja dans la jarre ; t02-kaeshi-2.jpg | Le sucre dissous
+statut: à vérifier
+sources: 
+resume: Base sucrée-salée mûrie de la sauce à soba.
+
+## L'essentiel
+Sauce soja et sucre, reposée au moins trois semaines pour s'arrondir. Mêlée au [[dashi]], elle donne la [[soba-tsuyu]].
+
+## Technique
+Maison traditionnelle : en jarre enterrée.
+
+## À savoir
+Chez soi : récipient propre, fermé, au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- Sauce soja
+- Sucre
+- Un peu d’eau chaude
+
+### Étapes
+1. Dissoudre le sucre dans l’eau chaude.
+2. Verser dans la sauce soja.
+3. Couvrir et laisser mûrir au réfrigérateur au moins 3 semaines.
+
+## Lexique
+- 醤油 (しょうゆ) sauce soja
+- 砂糖 (さとう) sucre
+- 寝かせる (ねかせる) laisser reposer

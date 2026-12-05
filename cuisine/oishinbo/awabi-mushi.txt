@@ -1,0 +1,44 @@
+nom: Ormeau vapeur à la façon d’Edo
+japonais: 江戸風蒸しアワビ
+litteral: «ormeau vapeur de style Edo»
+romaji: Edo-fū mushi awabi
+anglais: Edo-style steamed abalone
+francais: ormeau à la façon d’Edo
+en_clair: ormeau mijoté doucement, servi froid
+autres_noms: 
+theme: 
+liens: tokobushi
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 13
+episode: 
+image: t02-awabi-mushi-1.jpg
+planches: t02-awabi-mushi-1.jpg | Ormeau tranché, servi froid
+statut: à vérifier
+sources: 
+resume: Ormeau mijoté doucement, servi froid.
+
+## L'essentiel
+Technique des maisons de sushi de Tokyo : tendre et délicat, sans vin blanc ni fumage.
+
+## Technique
+Cuire juste couvert d'eau, à feu doux, puis laisser refroidir avant de trancher.
+
+## Recette simple
+### Ingrédients
+- Ormeaux frais
+- Eau, sel, saké
+
+### Étapes
+1. Brosser et décoquiller.
+2. Cuire à peine couverts, doucement, jusqu’à tendreté.
+3. Laisser refroidir au réfrigérateur dans le jus.
+4. Trancher.
+
+## Lexique
+- 鮑 (あわび) ormeau
+- 冷製 (れいせい) servi froid

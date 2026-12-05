@@ -1,0 +1,49 @@
+nom: Ayu en papillote au sudachi
+japonais: 鮎のホイル焼き
+litteral: «ayu cuit en feuille»
+romaji: ayu no hoiru-yaki
+anglais: ayu baked in foil
+francais: ayu en papillote
+en_clair: ayu entier cuit sous aluminium, jus de sudachi
+autres_noms: 
+theme: 
+liens: ayu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 13
+episode: 
+image: t02-ayu-papillote-1.jpg
+planches: t02-ayu-papillote-1.jpg | La papillote ; t02-ayu-papillote-2.jpg | Presser le sudachi
+statut: à vérifier
+sources: 
+resume: Ayu entier cuit sous aluminium, jus de sudachi.
+
+## L'essentiel
+L'[[ayu]] broute les algues des pierres : d'où son parfum. Le sudachi, petit agrume vert, le relève mieux que le citron.
+
+## Technique
+Ouvrir la papillote à table.
+
+## À savoir
+Poisson d'eau douce : bien cuit à cœur.
+
+## Recette simple
+### Ingrédients
+- Ayu (ou petite truite)
+- Sel
+- Sudachi (ou citron vert)
+
+### Étapes
+1. Saler le poisson.
+2. Fermer en papillote.
+3. Cuire au four jusqu’à chair opaque à cœur.
+4. Ouvrir et presser le sudachi.
+
+## Lexique
+- 鮎 (あゆ) ayu
+- 香り (かおり) parfum
+- 苔 (こけ) algue, mousse

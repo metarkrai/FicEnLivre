@@ -1,0 +1,34 @@
+nom: Ikezukuri (sashimi sur poisson vif)
+japonais: 活け造り
+litteral: «préparation du vivant»
+romaji: ikezukuri
+anglais: live sashimi
+francais: 
+en_clair: poisson tranché vivant et dressé entier
+autres_noms: 
+theme: poisson-cru
+liens: ikejime, sashimi
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+etiquettes: 
+tome: 2
+chapitre: 11
+episode: 4
+image: t02-ikezukuri-1.jpg
+planches: t02-ikezukuri-1.jpg | Sashimis comparés ; t02-ikezukuri-2.jpg | Levée des filets
+statut: à vérifier
+sources: 
+resume: Poisson tranché vivant et dressé entier.
+
+## L'essentiel
+Présentation spectaculaire : les tranches sont dressées sur le poisson. L'effet visuel ne garantit pas le goût : un poisson resté une semaine en vivier jeûne, stresse et maigrit.
+
+## À savoir
+Poisson cru ou saisi à la glace : risque d’[[anisakis]]. La glace, le vinaigre et le sel ne le tuent pas.
+
+## Lexique
+- 活ける (いける) garder vivant
+- 造り (つくり) sashimi, préparation
+- 水槽 (すいそう) aquarium

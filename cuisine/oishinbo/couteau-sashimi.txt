@@ -1,0 +1,34 @@
+nom: Couper le sashimi (yanagiba)
+japonais: 柳刃包丁
+litteral: «couteau lame de saule»
+romaji: yanagiba bōchō
+anglais: yanagiba sashimi knife
+francais: couteau à sashimi
+en_clair: longue lame tirée en un seul geste
+autres_noms: 
+theme: poisson-cru
+liens: suzuki-arai, katsuramuki
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+etiquettes: 
+tome: 2
+chapitre: 14
+episode: 21
+image: t02-couteau-sashimi-1.jpg
+planches: t02-couteau-sashimi-1.jpg | Lame tirée : coupe nette ; t02-couteau-sashimi-2.jpg | Lame poussée : coupe écrasée
+statut: à vérifier
+sources: 
+resume: Longue lame tirée en un seul geste.
+
+## L'essentiel
+Tirer la lame sur toute sa longueur : surface lisse, cellules nettes. Pousser avec un couteau ordinaire écrase les cellules : la chair s'oxyde plus vite et perd son goût.
+
+## Technique
+Lame sans ébréchure, un seul mouvement vers soi.
+
+## Lexique
+- 包丁 (ほうちょう) couteau de cuisine
+- 刺身 (さしみ) sashimi
+- 切断面 (せつだんめん) surface de coupe
