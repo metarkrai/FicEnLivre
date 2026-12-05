@@ -611,13 +611,13 @@ input,select{padding:9px 12px;border:1px solid var(--line);border-radius:8px;bac
 #liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
 .carte{display:flex;gap:14px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);text-decoration:none;color:inherit}
 .carte:hover{border-color:var(--sea)}.carte h3 a{text-decoration:none;color:inherit}.carte .row{gap:8px}.carte .btn{min-height:34px;padding:3px 14px}
-.cv{flex:0 0 92px;aspect-ratio:3/4;align-self:flex-start;border-radius:6px;overflow:hidden;background:var(--sea-soft);border:1px solid var(--line);display:grid;place-items:center;font:700 26px var(--display);color:var(--sea)}
-.cv img{width:100%;height:100%;object-fit:cover}
+.cv{flex:0 0 92px;aspect-ratio:2/3;align-self:flex-start;border-radius:6px;overflow:hidden;background:var(--sea-soft);border:1px solid var(--line);display:grid;place-items:center;font:700 26px var(--display);color:var(--sea)}
+.cv img{width:100%;height:100%;object-fit:fill}
 .infos{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1}.infos h3{font-size:21px}.infos small{color:var(--muted)}
 .tag{display:inline-block;border:1px solid var(--line);background:var(--surface2);color:var(--muted);border-radius:999px;padding:0 .7em;margin:0 4px 4px 0;font-size:.8rem}
 .jauge{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:auto}.jauge i{display:block;height:100%;background:var(--sea)}
 .tag.univers{background:var(--sea-soft);border-color:var(--sea);color:var(--sea);font-weight:700}
-.fiche{display:flex;flex-wrap:wrap;gap:18px}.fiche .couv{width:min(220px,60%);aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);margin:0 auto}
+.fiche{display:flex;flex-wrap:wrap;gap:18px}.fiche .couv{width:min(220px,60%);aspect-ratio:2/3;object-fit:fill;height:auto;border-radius:8px;border:1px solid var(--line);margin:0 auto}
 .fiche .texte{flex:1 1 260px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}.fiche h1{font-size:clamp(26px,5vw,36px)}
 .surnom,.auteur{color:var(--muted)}.avatar{font-size:11px}.avatar img{border-radius:8px}.avatar:empty{display:none}
 progress{width:100%;height:8px;border:0;border-radius:4px;overflow:hidden;background:var(--line);accent-color:var(--sea);appearance:none}
@@ -896,7 +896,7 @@ def lire_genres(texte):
 def enregistrer_couverture(source, s):
     with Image.open(source) as im:
         im = im.convert("RGB")
-        im.thumbnail((500, 750))
+        im = im.resize((400, 600), Image.LANCZOS)     # même format partout : léger étirement, rien de rogné
         im.save(SITE / "couvertures" / (s + ".webp"), "WEBP", quality=QUALITE)
     return "couvertures/" + s + ".webp"
 
