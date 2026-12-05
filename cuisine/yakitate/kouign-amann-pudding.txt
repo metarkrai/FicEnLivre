@@ -5,6 +5,7 @@ anglais: kouign-amann with custard
 francais: kouign-amann au flan
 en_clair: gâteau breton au beurre, garni de crème
 autres_noms: 
+theme: feuilletage
 liens: 
 pays: France
 saveur: sucré

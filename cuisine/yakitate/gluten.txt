@@ -1,0 +1,26 @@
+nom: Gluten
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: réseau élastique de la pâte de blé
+autres_noms: 
+theme: farines
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: notion
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Réseau élastique de la pâte de blé.
+
+## L'essentiel
+Formé par les protéines du blé au pétrissage ; il retient le gaz.
+
+## À savoir
+Exclu en cas de maladie cœliaque.

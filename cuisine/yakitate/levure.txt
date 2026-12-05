@@ -1,0 +1,26 @@
+nom: Levure de boulanger
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: champignon qui fait lever la pâte
+autres_noms: 
+theme: fermentation
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Champignon qui fait lever la pâte.
+
+## L'essentiel
+Saccharomyces cerevisiae. Fraîche, sèche active ou instantanée.
+
+## Technique
+L'eau trop chaude la tue ; le sel la freine.

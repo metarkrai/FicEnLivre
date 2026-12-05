@@ -1,0 +1,30 @@
+nom: Konnyaku
+japonais: 蒟蒻
+romaji: konnyaku
+anglais: konjac
+francais: konjac
+en_clair: gelée ferme tirée du tubercule de konjac
+autres_noms: 
+theme: shojin
+liens: oden
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: 
+tome: 57, 110
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Gelée ferme tirée du tubercule de konjac.
+
+## L'essentiel
+Presque sans calories, texture élastique. En sashimi, mijoté, dans l'oden.
+
+## Technique
+Ébouillanter pour ôter l'odeur.
+
+## À savoir
+Risque d'étouffement avec les gelées et gros morceaux.

@@ -5,6 +5,7 @@ anglais: Mount Fuji bread
 francais: 
 en_clair: pain non levé en forme de montagne
 autres_noms: 
+theme: cuisson
 liens: 
 pays: Japon
 saveur: salé

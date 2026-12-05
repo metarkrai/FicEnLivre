@@ -1,0 +1,23 @@
+nom: Feuilletage
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: couches de pâte et de beurre
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: thème
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Couches de pâte et de beurre.
+
+## L'essentiel
+Les tours multiplient les couches ; l'eau du beurre et de la pâte les sépare à la cuisson. Voir [[croissant-324]].

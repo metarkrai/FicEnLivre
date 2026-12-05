@@ -5,6 +5,7 @@ anglais: seaweed bread
 francais: pain aux algues
 en_clair: petit pain au goût marin
 autres_noms: 
+theme: fermentation
 liens: 
 pays: Japon
 saveur: salé

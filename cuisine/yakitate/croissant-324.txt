@@ -1,0 +1,26 @@
+nom: Croissant à 324 couches
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: feuilletage poussé à 324 couches
+autres_noms: 
+theme: feuilletage
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 1
+chapitre: 
+episode: 3
+image: 
+statut: à vérifier
+resume: Feuilletage poussé à 324 couches.
+
+## L'essentiel
+Nombre obtenu en combinant des tours triples et doubles du beurre.
+
+## Technique
+Tout garder bien froid : au-delà d'un certain nombre de couches, elles se confondent.

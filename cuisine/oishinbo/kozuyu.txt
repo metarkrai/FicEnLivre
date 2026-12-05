@@ -1,0 +1,24 @@
+nom: Kozuyu
+japonais: こづゆ
+romaji: kozuyu
+anglais: kozuyu soup
+francais: 
+en_clair: soupe de fête d’Aizu aux pétoncles séchés
+autres_noms: 
+theme: fukushima
+liens: dashi
+pays: Japon
+saveur: salé
+familles: soupe
+type: plat
+etiquettes: 
+tome: 110
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Soupe de fête d’Aizu aux pétoncles séchés.
+
+## L'essentiel
+Pétoncles séchés, taro, carotte, champignons, petites perles de gluten (mamefu), servis dans des bols plats.

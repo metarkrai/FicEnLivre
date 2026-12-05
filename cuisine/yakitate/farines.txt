@@ -1,0 +1,23 @@
+nom: Farines
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: blé, seigle, riz, sarrasin
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: thème
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Blé, seigle, riz, sarrasin.
+
+## L'essentiel
+Voir [[gluten]], [[farine-de-riz]], [[ble-germe]].

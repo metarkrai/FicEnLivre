@@ -1,0 +1,24 @@
+nom: Ago dashi
+japonais: あごだし
+romaji: ago dashi
+anglais: flying fish dashi
+francais: 
+en_clair: bouillon de poisson volant
+autres_noms: 
+theme: dashi
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 109
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Bouillon de poisson volant.
+
+## L'essentiel
+Poisson volant séché ou grillé : bouillon clair, doux et profond.

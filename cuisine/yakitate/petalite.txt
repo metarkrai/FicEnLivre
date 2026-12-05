@@ -1,0 +1,26 @@
+nom: Plaque de pétalite
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: cuisson sur pierre
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: 
+tome: 3, 4, 5
+chapitre: 
+episode: 21
+image: 
+statut: à vérifier
+resume: Cuisson sur pierre.
+
+## L'essentiel
+Minéral qui supporte les chocs thermiques, utilisé dans des céramiques de cuisson.
+
+## À savoir
+N'utiliser que des pierres et plats vendus pour l'usage alimentaire.

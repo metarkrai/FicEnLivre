@@ -1,0 +1,23 @@
+nom: Pousse lente au froid
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: fermentation longue au réfrigérateur
+autres_noms: 
+theme: fermentation
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Fermentation longue au réfrigérateur.
+
+## L'essentiel
+Levée ralentie : plus d'arômes, pâte plus facile à façonner.

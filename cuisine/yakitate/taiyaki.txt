@@ -1,0 +1,23 @@
+nom: Taiyaki
+japonais: たい焼き
+romaji: taiyaki
+anglais: 
+francais: 
+en_clair: gaufre en forme de daurade
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 38
+image: 
+statut: à vérifier
+resume: Gaufre en forme de daurade.
+
+## L'essentiel
+Pâte à gaufre cuite dans un moule, garnie de pâte de haricot ou de crème.

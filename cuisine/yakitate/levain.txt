@@ -1,0 +1,23 @@
+nom: Levain
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: culture de levures et de bactéries
+autres_noms: 
+theme: fermentation
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: fabrication
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Culture de levures et de bactéries.
+
+## L'essentiel
+Farine et eau entretenues par rafraîchis. Pain plus acide, qui se garde mieux.

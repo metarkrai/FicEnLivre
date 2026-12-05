@@ -1,0 +1,23 @@
+nom: Fermentation
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: faire lever la pâte
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: thème
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Faire lever la pâte.
+
+## L'essentiel
+Les levures produisent gaz et arômes. Voir [[levure]], [[levain]], [[pousse-au-froid]].

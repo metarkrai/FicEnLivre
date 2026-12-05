@@ -12,7 +12,7 @@ saveur: salé
 familles: 
 type: thème
 etiquettes: 
-tome: 71, 75, 77, 80, 84, 87, 98, 100, 103
+tome: 71, 75, 77, 80, 84, 87, 98, 100, 103, 109, 110
 chapitre: 
 episode: 
 image: 
@@ -21,4 +21,4 @@ sources:
 resume: Tour du Japon par préfecture.
 
 ## L'essentiel
-Voir [[oita]], [[miyagi]], [[osaka]], [[yamanashi]], [[toyama]], [[kochi]], [[nagasaki]], [[aomori]], [[wakayama]].
+Voir [[oita]], [[miyagi]], [[osaka]], [[yamanashi]], [[toyama]], [[kochi]], [[nagasaki]], [[aomori]], [[wakayama]], [[shimane]], [[fukushima]].

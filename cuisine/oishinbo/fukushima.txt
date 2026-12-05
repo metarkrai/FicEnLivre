@@ -1,0 +1,24 @@
+nom: Cuisine de Fukushima
+japonais: 福島の郷土料理
+romaji: Fukushima
+anglais: Fukushima cuisine
+francais: 
+en_clair: trois régions : côte, centre, Aizu
+autres_noms: 
+theme: regions
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: région
+etiquettes: 
+tome: 110, 111
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Trois régions : côte, centre, Aizu.
+
+## L'essentiel
+[[kozuyu]], hareng au poivre sanshō, périlla egoma, konnyaku maison, pêches.

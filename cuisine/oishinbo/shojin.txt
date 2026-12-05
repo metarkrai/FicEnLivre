@@ -1,0 +1,27 @@
+nom: Shōjin ryōri
+japonais: 精進料理
+romaji: shōjin ryōri
+anglais: Buddhist temple cuisine
+francais: cuisine bouddhique végétale
+en_clair: cuisine des temples, sans chair animale
+autres_noms: 
+theme: 
+liens: kombu, goma-dofu
+pays: Japon
+saveur: salé
+familles: légume
+type: thème
+etiquettes: 
+tome: 55, 106
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Cuisine des temples, sans chair animale.
+
+## L'essentiel
+Légumes, [[tofu]], algues, graines. Dashi de kombu et shiitake.
+
+## Technique
+Principe : ne rien gaspiller, respecter la saison.

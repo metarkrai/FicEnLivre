@@ -1,0 +1,23 @@
+nom: Pain à la farine de riz
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: pain à base de riz
+autres_noms: 
+theme: farines
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 44
+image: 
+statut: à vérifier
+resume: Pain à base de riz.
+
+## L'essentiel
+Sans gluten de blé, la pâte retient mal le gaz : on ajoute un liant. Mie moelleuse.

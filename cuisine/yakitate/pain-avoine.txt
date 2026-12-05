@@ -5,6 +5,7 @@ anglais: oat bread
 francais: pain à l'avoine
 en_clair: pain rustique aux flocons
 autres_noms: 
+theme: farines
 liens: 
 pays: Japon
 saveur: salé

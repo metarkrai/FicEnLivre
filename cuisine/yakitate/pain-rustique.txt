@@ -5,6 +5,7 @@ anglais: rustic bread
 francais: pain rustique
 en_clair: pain peu façonné, mie ouverte
 autres_noms: 
+theme: farines
 liens: 
 pays: France
 saveur: salé
