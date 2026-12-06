@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, marinade, miso
-tome: 
+tome: 87
 chapitre: 
 episode: 
 image: ds-024.jpg
-planches: ds-024.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Filets de poulet grillés, marinés une nuit dans du miso rouge au saké avec du myōga.
-note_interne: Fiche tirée du jeu DS (recette n°24) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°24) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°24
 verification: 
 
@@ -28,15 +28,19 @@ verification:
 Les filets sont grillés jusqu'à ce que la chaleur pénètre, puis plongés dans un miso rouge délayé au saké avec des myōga. Servis en fines lamelles le lendemain.
 
 ## Recette simple
-### Ingrédients
-- 2 filets de poulet (sasami)
-- 3 cuillères à soupe de miso rouge, 2 cuillères à soupe de saké
-- 2 myōga
+### Ingrédients (quantités du jeu, pour 1 personne)
+- filets de poulet (sasami) : 3 pièce(s)
+- myōga : 3 pièce(s)
+- miso rouge : 50 g
+- saké : 1 c. à soupe
 
 ### Étapes
 1. Grillez les filets jusqu'à ce que la chaleur les traverse.
 2. Délayez le miso avec le saké ; mariez-y filets et myōga une nuit au frais.
 3. Tranchez finement pour servir.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 87, histoire n°3 du tome, « 情熱の試験 ». Une aubergiste cherche un chef ; un jeune cuisinier lui demande de cuisiner du poulet, et Yamaoka suggère le filet.
 
 ## Lexique
 - ササミ filet de poulet

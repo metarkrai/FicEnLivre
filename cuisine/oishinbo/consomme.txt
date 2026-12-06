@@ -17,7 +17,7 @@ tome: 6
 chapitre: 50
 episode: 
 image: t06-consomme-g0.jpg
-planches: t06-consomme-g0.jpg | Consommé clair dans une tasse ; ds-091.jpg | Photo du plat dans le jeu DS
+planches: t06-consomme-g0.jpg | Consommé clair dans une tasse ; ds-091.jpg |
 statut: à vérifier
 resume: Bouillon de bœuf clarifié : gros morceau de viande maigre mijoté sans trouble, écumé et dégraissé.
 note_interne: Le chapitre le décrit en quelques mots par un convive : gros morceau de bœuf maigre, mijotage sans troubler, dégraissage ; il est opposé au suimono. La clarification au blanc d'œuf est la méthode classique, non montrée par le manga.
@@ -42,6 +42,21 @@ Le consommé est un bouillon de bœuf rendu limpide : un gros morceau de viande 
 
 ## Version du jeu DS
 Le jeu clarifie un bouillon de jarret de bœuf avec os, carotte, oignon, céleri, persil et laurier en les enrobant de blanc d'œuf avant d'ajouter l'eau : le blanc emprisonne les impuretés qui remontent en écume. Mijoter environ 3 heures à frémissement sans bouillir, passer, ajouter un trait de sherry, sel et poivre ; on sert avec du pain déchiré et un jaune d'œuf au centre.
+
+### Quantités du jeu DS (recette n°91, pour 3 personnes)
+- pain de mie : selon le goût
+- jaunes d'œuf : 2 pièce(s)
+- sel : un peu
+- poivre : un peu
+- sherry : un peu
+- jarret de bœuf : 400 g
+- carotte : 1 pièce(s)
+- oignon : 1 pièce(s)
+- céleri : 1 pièce(s)
+- tiges de persil : 1 pièce(s)
+- laurier : 1–2 feuille(s)
+- blanc d'œuf : 1 pièce(s)
+
 
 ## Lexique
 - コンソメ (こんそめ) consommé

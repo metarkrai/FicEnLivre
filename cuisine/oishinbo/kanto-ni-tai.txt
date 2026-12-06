@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-089.jpg
-planches: ds-089.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Boulettes de daurade frites mijotées longuement dans un dashi clair avec daikon, poulpe et chikuwa.
-note_interne: Fiche tirée du jeu DS (recette n°89) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°89) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°89
 verification: 
 
@@ -28,10 +28,24 @@ verification:
 La daurade hachée au couteau puis broyée au suribachi jusqu'à pâte collante, avec jus de gingembre, sel, ciboulette. Boulettes de 4-5 cm, frites à 170 °C. Dashi de kombu et bonite au shoyu clair, mirin, saké, sel.
 
 ## Recette simple
-### Ingrédients
-- 200 g de chair de daurade, 1 cuillère à café de jus de gingembre, sel, ciboulette
-- 500 ml de dashi, 1 cuillère à soupe de shoyu clair, 1 de mirin, 1 de saké, sel
-- daikon, 100 g de poulpe, 2 chikuwa, tofu grillé
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- daurade : 600 g
+- ciboulette (asatsuki) : 1/2 botte(s)
+- gingembre : 1 pièce(s)
+- sel : 2 c. à café
+- huile : selon le goût
+- daikon : selon le goût
+- poulpe : selon le goût
+- chikuwa : selon le goût
+- tofu grillé : selon le goût
+
+Dashi :
+- bonite séchée (katsuobushi) : 32 g
+- kombu : 16 cm de côté1 feuille(s)
+- shoyu clair : 2 c. à soupe
+- mirin : 3 c. à soupe
+- sel : 1 c. à café
+- saké : 1 c. à soupe
 
 ### Étapes
 1. Hachez la chair, broyez au suribachi, ajoutez gingembre, sel, ciboulette.

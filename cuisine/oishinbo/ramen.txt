@@ -17,7 +17,7 @@ tome: 2, 8, 38, 70
 chapitre: 17
 episode: 24
 image: ds-069.jpg
-planches: ds-069.jpg | Photo du plat dans le jeu DS
+planches: ds-069.jpg |
 statut: à vérifier
 sources: 
 resume: Nouilles en bouillon d’origine chinoise.
@@ -35,4 +35,18 @@ Le chapitre « Soupe et nouilles » juge les ramen de rue sur leurs nouilles seu
 
 ## Version du jeu DS (recette n°69)
 Ramen au miso façon Oishinbo (jeu) : niku-miso (ail à l'huile de sésame, oignon, porc, shiitake, ciboulette chinoise, miso Hatchō délayé au saké), dashi de bonite en abondance, nouilles dans le bol chaud.
+
+### Quantités du jeu DS (recette n°69, pour 2 personnes)
+- nouilles chinoises : 2 pièce(s)
+- porc haché : 200 g
+- oignon : 40 g
+- shiitake : 2 feuille(s)
+- ciboulette chinoise : 6 pièce(s)
+- ail : 2 gousse(s)
+- ciboule (négi) : 1/2 pièce(s)
+- miso Hatchō : 2 c. à soupe
+- saké : 1.5 c. à soupe
+- huile de sésame : 2 c. à soupe
+- bonite séchée (katsuobushi) : 20 g
+- shoyu clair : 3 c. à soupe
 

@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-003.jpg
-planches: ds-003.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Chapeaux de champignons remplis de sauce tomate et de béchamel au bacon, gratinés au four.
-note_interne: Fiche tirée du jeu DS (recette n°3) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°3) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°3
 verification: 
 
@@ -28,11 +28,27 @@ verification:
 Deux sauces sont préparées à part, tomate et béchamel au bacon, puis versées côte à côte dans chaque chapeau : fromage dessus, four très chaud. La béchamel se fait roux blond, lait tiède versé peu à peu.
 
 ## Recette simple
-### Ingrédients
-- 6 gros champignons de Paris (pied retiré)
-- Sauce tomate : 1/2 oignon, 1 gousse d'ail, 150 g de tomates pelées en boîte, 1 cuillère à soupe d'huile d'olive, sel, poivre
-- Béchamel : 15 g de beurre, 15 g de farine, 150 ml de lait à 60 °C, 1 tranche de bacon et 1/4 d'oignon en dés
-- 40 g de fromage râpé
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- gros champignons de Paris : 8 pièce(s)
+- fromage : 100 g
+
+Sauce tomate :
+- tomates pelées en boîte : 1 boîte(s)
+- oignon : 1/2 pièce(s)
+- ail : 1 gousse(s)
+- sel : 1/2 c. à café
+- poivre : un peu
+- huile d'olive : 1/2 c. à soupe
+
+Gratin :
+- bacon : 2 tranche(s)
+- oignon : 1/2 pièce(s)
+- sel : 1/2 c. à café
+- poivre : un peu
+- huile d'olive : 1/2 c. à soupe
+- beurre : 50 g
+- farine de blé : 140 g
+- lait : 400 ml
 
 ### Étapes
 1. Sauce tomate : faites revenir ail et oignon hachés dans l'huile d'olive, ajoutez les tomates, mijotez 10 min, salez, poivrez.

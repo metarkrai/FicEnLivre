@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-085.jpg
-planches: ds-085.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Boulettes moelleuses de poulet, yamaimo et œuf mijotées dans la sauce don, sur riz.
-note_interne: Fiche tirée du jeu DS (recette n°85) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°85) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°85
 verification: 
 
@@ -28,10 +28,19 @@ verification:
 Le blanc de poulet haché est malaxé au sel jusqu'au collant, puis lié au yamaimo râpé et à l'œuf. Les boulettes se forment directement dans la sauce frémissante.
 
 ## Recette simple
-### Ingrédients
-- 200 g de blanc de poulet haché, sel, 40 g de yamaimo râpé, 1/2 œuf
-- Sauce : 150 ml de dashi, 1 cuillère à soupe de mirin, 1 de saké, 1 de shoyu
-- 2 œufs, mitsuba, 3 bols de riz
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- blanc de poulet : 170 g
+- yamaimo : 40 g
+- jaunes d'œuf : 1 pièce(s)
+- œufs : 2 pièce(s)
+- sel : un peu
+- riz cuit : 500 g
+- mitsuba : selon le goût
+- dashi de kombu et de bonite : 160 ml
+- mirin : 8 c. à soupe
+- saké : 4 c. à soupe
+- shoyu : 2 c. à soupe
+- jaunes d'œuf : 2 pièce(s)
 
 ### Étapes
 1. Malaxez le poulet au sel jusqu'au collant, ajoutez yamaimo et œuf.

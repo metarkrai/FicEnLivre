@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-098.jpg
-planches: ds-098.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Crème anglaise à la vanille refroidie sur glace, glacée en moule rouleau dans un bain de glace salée à -10 °C.
-note_interne: Fiche tirée du jeu DS (recette n°98) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°98) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°98
 verification: 
 
@@ -28,9 +28,14 @@ verification:
 Jaunes et sucre fouettés au bain-marie, lait chaud, vanille, refroidissement sur glace, crème fouettée ; moule métallique rempli au huitième et roulé dans glace pilée et sel.
 
 ## Recette simple
-### Ingrédients
-- 2 jaunes d'œuf, 50 g de sucre, 150 ml de lait chaud, 1 gousse de vanille, 100 ml de crème fouettée
-- glace pilée et sel (pour atteindre -10 °C)
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- lait : 100 ml
+- crème fraîche : 100 ml
+- jaunes d'œuf : 3 pièce(s)
+- sucre : 60 g
+- gousse de vanille : 1/2 pièce(s)
+- sel : 200 g
+- glace : 2 kg
 
 ### Étapes
 1. Fouettez jaunes et sucre au bain-marie.

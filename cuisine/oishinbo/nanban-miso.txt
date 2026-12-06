@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-112.jpg
-planches: ds-112.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Piments verts sautés, sucrés, mêlés au miso, finis à la bonite.
-note_interne: Fiche tirée du jeu DS (recette n°112) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°112) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°112
 verification: 
 
@@ -28,9 +28,12 @@ verification:
 Quand les graines éclatent, le sucre ; sans attacher ; miso à feu doux jusqu'à lisse ; bonite en fin.
 
 ## Recette simple
-### Ingrédients
-- 4 piments verts hachés, 1 cuillère à soupe d'huile
-- 1 cuillère à soupe de sucre, 3 cuillères à soupe de miso, bonite
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- piments verts : 15 pièce(s)
+- miso : 3–4 c. à soupe
+- sucre : 2 c. à soupe
+- bonite séchée (katsuobushi) : 3 c. à soupe
+- huile : 1/2 c. à soupe
 
 ### Étapes
 1. Sautez les piments dans l'huile à feu moyen.

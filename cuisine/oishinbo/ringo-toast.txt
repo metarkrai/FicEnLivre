@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-100.jpg
-planches: ds-100.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Pommes en lamelles de 5 à 7 mm, sautées au sucre à feu moyen, sans les cuire trop, sur pain grillé.
-note_interne: Fiche tirée du jeu DS (recette n°100) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°100) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°100
 verification: 
 
@@ -28,9 +28,11 @@ verification:
 Il faut garder de la tenue : une cuisson courte.
 
 ## Recette simple
-### Ingrédients
-- 1 pomme en lamelles de 5-7 mm, 1 cuillère à soupe de sucre
-- 2 tranches de pain grillé, beurre
+### Ingrédients (quantités du jeu, pour 1 personne)
+- pomme : 1 pièce(s)
+- sucre : 50 g
+- beurre : selon le goût
+- pain de mie : 2 tranche(s)
 
 ### Étapes
 1. Sautez les pommes avec le sucre à feu moyen sans trop cuire.

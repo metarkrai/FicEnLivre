@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-062.jpg
-planches: ds-062.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Bacon fumé sur grille au-dessus de la braise, sandwich à la moutarde ; version poêle avec œufs dans la graisse.
-note_interne: Fiche tirée du jeu DS (recette n°62) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°62) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°62
 verification: 
 
@@ -28,9 +28,18 @@ verification:
 Sur braise, la graisse tombe et la fumée imprègne ; le bacon est prêt quand il a un peu rétréci et que son gras est translucide. À la poêle : feu doux, retourner jusqu'à croustillant, puis cuire les œufs dans la graisse.
 
 ## Recette simple
-### Ingrédients
-- 4 tranches de bacon épais, 4 tranches de pain grillé, moutarde en quantité
-- 2 œufs, sel, poivre
+### Ingrédients (quantités du jeu, pour 1 personne)
+
+Sandwich au bacon :
+- bacon : 3 tranche(s)
+- moutarde : selon le goût
+- pain de mie : 2 tranche(s)
+
+Œufs au bacon :
+- bacon : 6 tranche(s)
+- œufs : 1 pièce(s)
+- sel : un peu
+- poivre : un peu
 
 ### Étapes
 1. Braise : posez le bacon sur la grille chaude, retirez quand il a rétréci et que le gras est translucide.

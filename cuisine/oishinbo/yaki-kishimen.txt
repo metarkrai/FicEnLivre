@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nouilles, sauté
-tome: 
+tome: 65
 chapitre: 
 episode: 
 image: ds-057.jpg
-planches: ds-057.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Kishimen cuits, rincés en frottant, sautés à feu vif dans l'huile d'arachide avec une sauce shoyu-ail-gingembre.
-note_interne: Fiche tirée du jeu DS (recette n°57) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°57) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°57
 verification: 
 
@@ -28,16 +28,21 @@ verification:
 Le rinçage en frottant sous l'eau courante ôte le gluant. La sauce est versée sur la paroi du wok pour caraméliser ; on laisse parfois attacher pour dorer.
 
 ## Recette simple
-### Ingrédients
-- 1 portion de kishimen
-- Sauce : 1 cuillère à soupe de shoyu, 1/2 gousse d'ail râpée, 1 cuillère à café de jus de gingembre
-- huile d'arachide
+### Ingrédients (quantités du jeu, pour 1 personne)
+- kishimen : 200 g
+- ail : 1 gousse(s)
+- gingembre : 1 morceau(x)
+- shoyu : 2 c. à soupe
+- huile d'arachide : 2 c. à soupe
 
 ### Étapes
 1. Cuisez les kishimen, rincez en frottant, égouttez bien.
 2. Sautez à feu vif dans l'huile d'arachide.
 3. Versez la sauce sur la paroi, mêlez vite.
 4. Laissez attacher de temps en temps pour dorer.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 65, histoire n°2 du tome, « 感動の多い料理店 » (seconde partie). Un jeune entrepreneur dit avoir perdu sa sensibilité ; Yamaoka tente de la lui rendre.
 
 ## Lexique
 - 焼き (やき) grillé, sauté

@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-077.jpg
-planches: ds-077.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Pâte de farine et de farine de riz (9:1), ciboulette, crevettes, huîtres, œuf versé en dernier.
-note_interne: Fiche tirée du jeu DS (recette n°77) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°77) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°77
 verification: 
 
@@ -28,11 +28,27 @@ verification:
 Ciboulette alignée sur une plaque huilée, fruits de mer dessus, pâte versée, cuisson à couvert ; quand la surface sèche, œuf salé versé, galette retournée. Sauce au gochujang.
 
 ## Recette simple
-### Ingrédients
-- Pâte : 90 g de farine faible, 10 g de farine de riz, sel, 1 œuf, 130 ml d'eau
-- Garniture : 100 g de ciboulette (wakegi) en 10 cm, 6 crevettes décortiquées salées et rincées, 4 huîtres lavées au daikon
-- 1 œuf supplémentaire salé, huile
-- Sauce : gochujang, saumure de petites crevettes, shoyu, alcool de riz, huile de sésame
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- ciboulette japonaise (wakegi) : 1/2 botte(s)
+- huîtres : 6 pièce(s)
+- crevettes : 6 poisson(s)
+- œufs : 2 pièce(s)
+- daikon : 1/4 pièce(s)
+- sel : 1 c. à soupe
+- huile : 2 c. à café
+
+Pâte :
+- farine faible : 90 g
+- farine de riz : 30 g
+- œufs : 1 pièce(s)
+- sel : un peu
+
+Sauce :
+- gochujang : 2 c. à café
+- salaison de petites crevettes (ami) : 1/2 c. à soupe
+- shoyu : 1 c. à soupe
+- alcool de riz chinois : 1 c. à soupe
+- huile de sésame : 2 c. à café
 
 ### Étapes
 1. Pâte : mêlez farines, sel, œuf ; ajoutez l'eau peu à peu, lisse.

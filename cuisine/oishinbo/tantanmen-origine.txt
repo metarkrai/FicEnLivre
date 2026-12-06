@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nouilles, cacahuètes
-tome: 
+tome: 88
 chapitre: 
 episode: 
 image: ds-046.jpg
-planches: ds-046.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Sauce d'arachide à l'huile de soja, au sansho et aux crevettes séchées, nouilles garnies de porc.
-note_interne: Fiche tirée du jeu DS (recette n°46) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°46) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°46
 verification: 
 
@@ -28,16 +28,31 @@ verification:
 La sauce vient de cacahuètes grillées légèrement et concassées, mêlées à de l'huile de soja jusqu'à consistance lisse, avec ail sauté, sansho, ciboule, crevettes séchées, zha cai, shoyu, huile pimentée, vinaigre et bouillon. Le porc est sauté puis assaisonné de tianmianjiang ou de miso Hatchō.
 
 ## Recette simple
-### Ingrédients
-- 2 portions de nouilles chinoises
-- Sauce : 40 g de cacahuètes grillées concassées, 2 cuillères à soupe d'huile de soja, 1 gousse d'ail hachée, sansho écrasé, 1 ciboule, 1 cuillère à soupe de crevettes séchées réhydratées, 1 cuillère à soupe de zha cai haché, 1 cuillère à soupe de shoyu, 1 cuillère à café d'huile pimentée, 1 cuillère à café de vinaigre, 200 ml de bouillon
-- Garniture : 100 g de porc haché sauté à l'huile de sésame, 1 cuillère à soupe de tianmianjiang ou de miso Hatchō
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- nouilles chinoises : 2 pièce(s)
+- porc haché : 50 g
+- ciboule (négi) : 1 c. à soupe
+- ail : 1 gousse(s)
+- cacahuètes : 50 g
+- crevettes séchées : 8 g
+- zha cai : 20 g
+- baies de sansho : 1 c. à café
+- bouillon de carcasses de poulet : 80 ml
+- tianmianjiang : 1 c. à soupe
+- shoyu : 1 c. à soupe
+- vinaigre : 1 c. à café
+- huile pimentée : 2 c. à café
+- huile de soja : 2 c. à soupe
+- huile de sésame : 2 c. à café
 
 ### Étapes
 1. Mêlez cacahuètes et huile de soja en pâte lisse.
 2. Sautez l'ail dans l'huile de soja, ajoutez sansho, ciboule, crevettes séchées, zha cai, mêlez aux cacahuètes ; assaisonnez de shoyu, huile pimentée, vinaigre, allongez de bouillon : la sauce.
 3. Sautez le porc à l'huile de sésame, assaisonnez.
 4. Mettez les nouilles dans la sauce, garnissez de porc et de ciboule.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 88, histoire n°3 du tome, « 坦々麺のルーツと元祖 » (première partie). Un restaurateur de ramen est critiqué pour avoir mis les tantanmen au menu ; l'équipe retrouve leur origine.
 
 ## Lexique
 - 担々麺 (たんたんめん) tantanmen

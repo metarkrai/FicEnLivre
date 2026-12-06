@@ -17,7 +17,7 @@ tome: 6
 chapitre: 52
 episode: 50
 image: t06-tai-chazuke-g1.jpg
-planches: t06-tai-chazuke-g1.jpg | Bol de riz à la daurade, nori et thé ; ds-036.jpg | Photo du plat dans le jeu DS
+planches: t06-tai-chazuke-g1.jpg | Bol de riz à la daurade, nori et thé ; ds-036.jpg |
 statut: à vérifier
 resume: Fin de repas : riz chaud, daurade en tranches fines, nori, wasabi, thé ou dashi chaud versé dessus.
 note_interne: Le manga montre le bol terminé sans détailler la préparation : recette courante recoupée en ligne. Verser un liquide bouillant cuit complètement le poisson : le baisser de température ou verser doucement.
@@ -48,6 +48,19 @@ Les recettes courantes préfèrent un liquide à environ 80 °C : un liquide bou
 
 ## Version du jeu DS
 La version « Ureshino » du jeu : daurade en tranches fines mariée 20 min dans une sauce de saké, shoyu et mirin avec ciboulette en rondelles et sésame blanc broyé ; elle est posée sur le riz avec nori ciselé, pousses de sansho et wasabi, et on verse le thé par-dessus.
+
+### Quantités du jeu DS (recette n°36, pour 1 personne)
+- daurade : 1 pavé(s)
+- sésame blanc : 5 c. à soupe
+- shoyu : 2 c. à soupe
+- mirin : 2 c. à soupe
+- saké : 2 c. à soupe
+- ciboulette (asatsuki) : 1 c. à soupe
+- nori : selon le goût
+- feuilles de sansho (kinome) : selon le goût
+- wasabi : selon le goût
+- riz cuit : 200 g
+
 
 ## Lexique
 - 鯛 (たい) daurade

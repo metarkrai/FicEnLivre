@@ -31,11 +31,12 @@ def vignette(nom):
         print(f"  image introuvable : {src}")
         return ""
     from PIL import Image
-    im = Image.open(src).convert("L")
+    couleur = nom.startswith("ds-")      # photos du jeu DS : on garde la couleur
+    im = Image.open(src).convert("RGB" if couleur else "L")
     im.thumbnail((480, 480))
     cible = SITE / "img" / f"{empreinte(src)}.webp"
     cible.parent.mkdir(parents=True, exist_ok=True)
-    im.save(cible, "WEBP", quality=68, method=6)
+    im.save(cible, "WEBP", quality=70 if couleur else 68, method=6)
     return f"img/{cible.name}"
 
 def image(r):

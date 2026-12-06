@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-052.jpg
-planches: ds-052.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Riz gluant cuit à la vapeur avec jujubes et sucre candi, enrobé d'une pâte levée, cuit 10 min à la vapeur.
-note_interne: Fiche tirée du jeu DS (recette n°52) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°52) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°52
 verification: 
 
@@ -28,9 +28,13 @@ verification:
 Le riz gluant trempé une nuit cuit à la vapeur sur linge avec jujubes séchés et sucre candi. La pâte (farine, levure, sucre dans 30 ml d'eau chaude) est aplatie autour du riz.
 
 ## Recette simple
-### Ingrédients
-- Garniture : 100 g de riz gluant trempé une nuit, 2 jujubes séchés, 1 cuillère à soupe de sucre candi
-- Pâte : 80 g de farine, 1/2 cuillère à café de levure, 1 cuillère à soupe de sucre, 30 ml d'eau chaude
+### Ingrédients (quantités du jeu, pour 1 personne)
+- riz gluant : 2 gō (180 ml de riz)
+- sucre candi : 120 g
+- jujubes séchés : 10 pièce(s)
+- levure chimique : 1 g
+- sucre : 75 g
+- farine de blé : 150 g
 
 ### Étapes
 1. Vapeur du riz sur linge avec jujubes et sucre candi.

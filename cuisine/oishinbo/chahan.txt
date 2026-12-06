@@ -17,7 +17,7 @@ tome: 4
 chapitre: 27
 episode: 16
 image: t04-chahan-g1.jpg
-planches: t04-chahan-g1.jpg | Le riz lancé en l'air dans le wok ; t04-chahan-g2.jpg | Le riz traverse la flamme ; ds-061.jpg | Photo du plat dans le jeu DS
+planches: t04-chahan-g1.jpg | Le riz lancé en l'air dans le wok ; t04-chahan-g2.jpg | Le riz traverse la flamme ; ds-061.jpg |
 statut: à vérifier
 resume: Riz sauté où chaque grain reste séparé, légèrement doré et enrobé d'huile.
 note_interne: Le geste de lancer le riz dans la flamme est spectaculaire en cuisine pro mais dangereux à la maison : on ne le reprend pas dans la recette.
@@ -50,6 +50,14 @@ Pour deux assiettes, cuire en deux fournées plutôt qu'en une : sur un feu dome
 
 ## Version du jeu DS (recette n°61)
 Variante du jeu : salaison de bonite sautée avec la ciboule dans le wok chaud ; quand elle embaume, riz à feu vif, poussé de côté, œuf battu au fond mêlé à mi-cuisson.
+
+### Quantités du jeu DS (recette n°61, pour 1 personne)
+- riz cuit : 600 g
+- salaison de bonite (shiokara) : 3 c. à soupe
+- ciboule (négi) : 1 pièce(s)
+- œufs : 3 pièce(s)
+- huile : 3 c. à soupe
+
 
 ## Lexique
 - 炒 (いた) sauter à feu vif

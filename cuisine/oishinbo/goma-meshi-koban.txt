@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-094.jpg
-planches: ds-094.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Riz mêlé au sésame noir moulu, pilé comme un mochi, grillé et laqué de sauce miso-sésame.
-note_interne: Fiche tirée du jeu DS (recette n°94) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°94) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°94
 verification: 
 
@@ -28,9 +28,12 @@ verification:
 Sésame noir moulu au suribachi, riz ajouté et mouillé, pilé au pilon jusqu'à presque la texture du mochi. Sauce épaisse : sésame blanc, miso, saké. Formées en koban, grillées, laquées, regrillées.
 
 ## Recette simple
-### Ingrédients
-- 2 bols de riz, 2 cuillères à soupe de sésame noir
-- Sauce : 1 cuillère à soupe de sésame blanc, 1 de miso, 1 de saké, épaisse
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- riz cuit : 300 g
+- sésame noir : 3 c. à soupe
+- sésame blanc : 3 c. à soupe
+- miso : 2 c. à soupe
+- saké : 1.5 c. à soupe
 
 ### Étapes
 1. Moulez le sésame noir au suribachi.

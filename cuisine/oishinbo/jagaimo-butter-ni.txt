@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-080.jpg
-planches: ds-080.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Pommes de terre qui remontent puis retombent pendant une cuisson de quatre heures à très petit feu.
-note_interne: Fiche tirée du jeu DS (recette n°80) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. Le jeu cite des durées (40 min, 2 h 30, 30 min, 4 h de repos) ; la quantité de dashi est estimée.
+note_interne: Fiche tirée du jeu DS (recette n°80) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. Le jeu cite des durées (40 min, 2 h 30, 30 min, 4 h de repos) ; la quantité de dashi est estimée.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°80
 verification: 
 
@@ -28,10 +28,12 @@ verification:
 Très peu de sel et de sucre, beaucoup de dashi de bonite, beurre salé : après 40 min les pommes de terre remontent, retombent ; à 2 h 30 elles remontent encore. Repos de 4 h, meilleur le lendemain.
 
 ## Recette simple
-### Ingrédients
-- 4 pommes de terre pelées, trempées quelques minutes
-- 500 ml de dashi de bonite, 1 pincée de sel, 1 cuillère à café de sucre
-- 20 g de beurre salé
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- pommes de terre : 10 pièce(s)
+- beurre : 200–225 g
+- bonite séchée (katsuobushi) : 150 g
+- sucre : un peu
+- sel : un peu
 
 ### Étapes
 1. Trempez les pommes de terre pelées pour ôter l'amidon.

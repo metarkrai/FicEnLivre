@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-076.jpg
-planches: ds-076.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Porc et épinards au dashi de kombu, avec une sauce ume préparée la veille.
-note_interne: Fiche tirée du jeu DS (recette n°76) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°76) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°76
 verification: 
 
@@ -28,11 +28,21 @@ verification:
 Saké et umeboshi mijotés et réduits aux 7/10, laissés une nuit, passés, mêlés à du shoyu et à beaucoup de sésame broyé. En fin de repas : tofu et riz arrosé de sauce au dashi.
 
 ## Recette simple
-### Ingrédients
-- 150 g de porc en fines tranches, 1 botte d'épinards
-- 500 ml de dashi de kombu, gingembre
-- Sauce : 50 ml de saké et 2 umeboshi réduits aux 7/10, 1 cuillère à soupe de shoyu, 2 cuillères à soupe de sésame broyé
-- tofu en cubes de 1 cm, 2 bols de riz
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- longe de porc : 300 g
+- épinards : 1 botte(s)
+- gingembre : 1 pièce(s)
+- kombu : 20 g
+
+Sauce :
+- umeboshi : 6 pièce(s)
+- saké : 6 gō (180 ml de riz)
+- sésame moulu : 1 tasse(s) de 200 ml
+- shoyu : 5 c. à soupe
+
+Pour finir :
+- tofu : 1/2 bloc(s)
+- riz cuit : 300 g
 
 ### Étapes
 1. La veille : mijotez saké et umeboshi, réduisez aux 7/10, laissez une nuit.

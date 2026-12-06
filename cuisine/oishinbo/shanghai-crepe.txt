@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-047.jpg
-planches: ds-047.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Crêpe salée à l'œuf étalé, garnie de bœuf mijoté émietté et de ciboule.
-note_interne: Fiche tirée du jeu DS (recette n°47) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°47) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°47
 verification: 
 
@@ -28,10 +28,21 @@ verification:
 Le bœuf haché mijote avec gingembre, saké, shoyu et sucre jusqu'à évaporation (soboro). La pâte repose 1 h ; un œuf est cassé et étalé sur la crêpe qui prend, puis garni et roulé.
 
 ## Recette simple
-### Ingrédients
-- Soboro : 80 g de bœuf haché, 1 cuillère à café de gingembre râpé, 1 cuillère à soupe de saké, 1 cuillère à café de shoyu, 1 cuillère à café de sucre
-- Pâte : 60 g de farine, 1 œuf, 100 ml de lait, sel, huile de sésame
-- 1 œuf pour la garniture, ciboule hachée
+### Ingrédients (quantités du jeu, pour 1 personne)
+- bœuf haché : 100 g
+- œufs : 2 pièce(s)
+- ciboule (négi) : 1 pièce(s)
+- gingembre : 1 morceau(x)
+- shoyu : 1 c. à soupe
+- sucre : 1.5 c. à soupe
+- saké : 1/2 c. à soupe
+- huile de sésame : 2 c. à café
+
+Pâte à crêpes :
+- farine de blé : 100 g
+- œufs : 1 pièce(s)
+- lait : 200 ml
+- sel : un peu
 
 ### Étapes
 1. Mijotez le bœuf avec gingembre, saké, shoyu et sucre jusqu'à évaporation.

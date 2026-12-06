@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-095.jpg
-planches: ds-095.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Chair de langouste et nappe de spaghettis dorés enfilées en brochette, sauce de fumet réduite à la truffe.
-note_interne: Fiche tirée du jeu DS (recette n°95) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°95) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 4 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°95
 verification: 
 
@@ -28,10 +28,29 @@ verification:
 Fumet de daurade, vin blanc et légumes (20 min), soupe avec carcasses et têtes pressées ; spaghettis badigeonnés de sauce et de beurre, 180 °C jusqu'à dorure, enfilés avec la langouste.
 
 ## Recette simple
-### Ingrédients
-- 1 langouste (400 g), ébouillantée brièvement
-- Fumet : 200 g de daurade, 100 ml de vin blanc, 1/2 carotte, 1/2 oignon, laurier, poivre
-- spaghettis (60 g), 20 g de beurre, 10 g de truffe hachée
+### Ingrédients (quantités du jeu, pour 4 personnes)
+- langouste : 1 poisson(s)
+- truffe : 1/2 pièce(s)
+- spaghetti : selon le goût
+- beurre : 10 g
+- beurre : 40 g
+
+Groupe A :
+- carcasses de daurade : 1 poisson(s)
+- oignon : 1/2 pièce(s)
+- ciboule (négi) : 1 pièce(s)
+- citron : 1 feuille(s)
+- laurier : 1 feuille(s)
+- grains de poivre noir : 20 grain(s)
+- vin blanc : 2 c. à soupe
+
+Groupe B :
+- oignon : 1/2 pièce(s)
+- carotte : 1 pièce(s)
+- céleri : 1 pièce(s)
+- poireau : 1 pièce(s)
+- persil : 1 pièce(s)
+- laurier : 1 feuille(s)
 
 ### Étapes
 1. Séparez tête et corps, coupez la chair en bouchées.

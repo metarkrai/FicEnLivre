@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nouilles, Nagoya
-tome: 
+tome: 80
 chapitre: 
 episode: 
 image: ds-048.jpg
-planches: ds-048.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Nouilles plates précuites mijotées dans un bouillon de volaille au miso Hatchō, avec mizuna.
-note_interne: Fiche tirée du jeu DS (recette n°48) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°48) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°48
 verification: 
 
@@ -28,17 +28,25 @@ verification:
 Le bouillon vient de carcasses de poule Nagoya Cochin ; la cuisse en fines tranches, le saké et le miso Hatchō donnent une saveur forte. Mizuna en fin de cuisson ; mochi, œuf ou riz possibles.
 
 ## Recette simple
-### Ingrédients
-- 2 portions de kishimen précuits
-- 600 ml de bouillon de carcasses de poule, 1 cuisse en tranches fines
-- 1 cuillère à soupe de saké, 1 cuillère à soupe de miso Hatchō
-- mizuna, 1 mochi grillé, 1 œuf (facultatifs)
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- cuisse de poulet : 300 g
+- carcasses de poulet : 2 pièce(s)
+- mizuna : 1/2 botte(s)
+- miso Hatchō : 200 g
+- saké : 80 ml
+- kishimen : 250–300 g
+- œufs : 3 pièce(s)
+- riz cuit : 300 g
+- mochi : 3 pièce(s)
 
 ### Étapes
 1. Chauffez le bouillon, ajoutez la cuisse.
 2. Assaisonnez de saké et de miso Hatchō.
 3. Mijotez les kishimen précuits.
 4. Ajoutez le mizuna en fin de cuisson ; mochi, œuf ou riz si désiré.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 80, histoire n°3 du tome, « 夏バテ局長命令！ ». Deux chefs de service rivaux souffrent de la chaleur de l'été.
 
 ## Lexique
 - きしめん nouilles plates

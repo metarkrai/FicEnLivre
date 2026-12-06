@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-026.jpg
-planches: ds-026.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Boulettes de porc frites puis mijotées au dashi avec chou, shiitake et aburaage.
-note_interne: Fiche tirée du jeu DS (recette n°26) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°26) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°26
 verification: 
 
@@ -28,10 +28,19 @@ verification:
 Les boulettes (porc haché, shiitake séchés, ciboule, jus de gingembre, œuf) sont frites à 170 °C avant d'aller dans le dashi de kombu et de bonite relevé de saké et de shoyu.
 
 ## Recette simple
-### Ingrédients
-- 200 g de porc haché, 2 shiitake séchés réhydratés et hachés, 1/2 ciboule, 1 cuillère à café de jus de gingembre, sel, saké, 1/2 œuf
-- Légumes : 150 g de chou, 2 shiitake frais, 1 aburaage
-- 500 ml de dashi de kombu et bonite, 1 cuillère à soupe de saké, 1 cuillère à soupe de shoyu
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- porc haché : 400 g
+- chou chinois : 1/4 pied(s)
+- ciboule (négi) : 1 pièce(s)
+- shiitake frais : 8 feuille(s)
+- shiitake séchés : 2 pièce(s)
+- aburaage : 2 feuille(s)
+- gingembre : 2 morceau(x)
+- œufs : 2 pièce(s)
+- dashi de kombu et de bonite : 2 l
+- shoyu : 100–120 ml
+- saké : 80 ml
+- sel : 1 c. à café
 
 ### Étapes
 1. Pétrissez le porc avec shiitake, ciboule, gingembre, sel, saké, puis liez à l'œuf.

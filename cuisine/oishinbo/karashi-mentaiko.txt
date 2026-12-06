@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-114.jpg
-planches: ds-114.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Tarako entre deux kombu humectés de saké, 2-3 jours au frais, roulé dans le piment coréen.
-note_interne: Fiche tirée du jeu DS (recette n°114) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°114) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°114
 verification: 
 
@@ -28,9 +28,11 @@ verification:
 Excès de piment secoué.
 
 ## Recette simple
-### Ingrédients
-- 2 tarako, 2 morceaux de kombu, saké
-- piment coréen en poudre
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- tarako : 2 paire(s) de poches
+- piment coréen en poudre : selon le goût
+- kombu : 2 feuille(s)
+- saké : 50 ml
 
 ### Étapes
 1. Humectez le kombu de saké 30 min.

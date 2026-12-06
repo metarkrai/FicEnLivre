@@ -17,7 +17,7 @@ tome: 1, 26, 82
 chapitre: 3
 episode: 9
 image: t01-onigiri.jpg
-planches: ds-044.jpg | Photo du plat dans le jeu DS
+planches: ds-044.jpg |
 statut: à vérifier
 sources: 
 resume: Riz façonné à la main, nature ou garni.
@@ -35,6 +35,17 @@ Préparer proprement (film ou gants) et ne pas laisser longtemps à température
 
 ## Versions du jeu DS
 Le jeu propose notamment : onigiri farci de tsukudani de kombu et enveloppé de tororo kombu juste avant de manger ; riz au chirimen-jako et baies de sansho enveloppé de takana salé ; onigiri frit à l'umeboshi (180 °C) servi dans un dashi léger ; farce de sésame noir broyé, noix concassées et miel, saupoudrée de kinako ; onigiri au tsukudani de nori ou au poulet frit (cuisse marinée dans shoyu, ail et gingembre, 15 min) saupoudré de yukari.
+
+## Version du jeu DS (recette n°44)
+### Quantités du jeu DS (recette n°44, pour 1 personne)
+- umeboshi : 1 pièce(s)
+- dashi de bonite : 200 ml
+- shoyu clair : 1/2 c. à soupe
+- saké : 2 c. à café
+- huile : selon le goût
+- mitsuba : selon le goût
+- riz cuit : 200 g
+
 
 ## Lexique
 - お握り (おにぎり) boulette de riz

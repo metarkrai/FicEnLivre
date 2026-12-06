@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-027.jpg
-planches: ds-027.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Marmite douce de lait de soja et de dashi de kombu, avec tofu, yuba et légumes.
-note_interne: Fiche tirée du jeu DS (recette n°27) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°27) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°27
 verification: 
 
@@ -28,10 +28,19 @@ verification:
 Le soja apparaît en trois états : lait, tofu et yuba (la peau du lait de soja). Lait et dashi à parts égales chauffent sans bouillir ; le yuba arrive quand ça frémit. Sauce de shoyu, saké, mirin et dashi.
 
 ## Recette simple
-### Ingrédients
-- 250 ml de lait de soja nature et 250 ml de dashi de kombu
-- 1/2 bloc de tofu en bouchées, 40 g de yuba, 2 shiitake, 4 rondelles de carotte en fleur, ginkgo
-- gingembre en fils, nori ; sauce : 1 cuillère à soupe de shoyu, 1 de saké, 1 de mirin, 2 de dashi
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- tofu : 1 bloc(s)
+- yuba : 200 g
+- lait de soja : 800 ml
+- shiitake : 4 pièce(s)
+- carotte : 4 tranche(s)
+- ginkgo : 8 pièce(s)
+- dashi de kombu : 800 ml
+- gingembre : 1 morceau(x)
+- nori : selon le goût
+- shoyu : 2 c. à soupe
+- mirin : 1 c. à soupe
+- saké : 1 c. à soupe
 
 ### Étapes
 1. Chauffez lait de soja et dashi à parts égales sans faire bouillir.

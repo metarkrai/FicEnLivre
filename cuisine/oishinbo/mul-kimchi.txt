@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, fermentation, légumes
-tome: 
+tome: 82
 chapitre: 
 episode: 
 image: ds-025.jpg
-planches: ds-025.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Légumes salés une nuit, puis mis à mûrir dans leur eau salée avec de la poire.
-note_interne: Fiche tirée du jeu DS (recette n°25) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. Taux de sel 3 % donné par le jeu ; sources japonaises : 2-3 % du poids des légumes, fermentation quelques heures à 1-3 jours à température ambiante selon la saison.
+note_interne: Fiche tirée du jeu DS (recette n°25) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. Taux de sel 3 % donné par le jeu ; sources japonaises : 2-3 % du poids des légumes, fermentation quelques heures à 1-3 jours à température ambiante selon la saison.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°25
 verification: 
 
@@ -28,15 +28,20 @@ verification:
 Le sel (3 % du poids des légumes) fait sortir l'eau, qui sert de saumure ; une poire en lanières apporte le sucre pour la fermentation. Des recettes japonaises récentes comptent 2-3 % de sel et de quelques jours de maturation à température ambiante avant le froid.
 
 ## Recette simple
-### Ingrédients
-- 150 g de daikon et 150 g de chou chinois en lamelles
-- 1/2 poire en lanières, 3 brins de ciboulette (wakegi) à la même longueur
-- sel : 3 % du poids des légumes (soit environ 9 g), eau salée à 2 % pour compléter
+### Ingrédients (quantités du jeu, pour 1 personne)
+- daikon : 120 g
+- chou chinois : 100 g
+- ciboulette japonaise (wakegi) : 50 g
+- poire : 1/4 pièce(s)
+- sel : 8 g
 
 ### Étapes
 1. Mêlez les légumes au sel, laissez une nuit : l'eau sort.
 2. Ajoutez la poire et la ciboulette, complétez d'eau salée.
 3. Gardez au frais pour une maturation lente.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 82, histoire n°1 du tome, « 黒いマスコミ王 » (épisode 1 de la série). Deux soupes anti-gueule de bois remettent Yamaoka d'aplomb avant un face-à-face avec l'adversaire de son journal.
 
 ## Lexique
 - 水 (みず) eau

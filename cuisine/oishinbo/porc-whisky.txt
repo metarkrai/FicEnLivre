@@ -17,7 +17,7 @@ tome: 6
 chapitre: 46
 episode: 68
 image: t06-porc-whisky-g1.jpg
-planches: t06-porc-whisky-g1.jpg | Porc sauté dans deux poêles ; ds-067.jpg | Photo du plat dans le jeu DS
+planches: t06-porc-whisky-g1.jpg | Porc sauté dans deux poêles ; ds-067.jpg |
 statut: à vérifier
 resume: Porc sauté avec de la sauce soja et du whisky, accompagné d'oignon, de tomate et de shiitake.
 note_interne: Plat de l'apprenti du chapitre ; quantités et durée absentes du manga, proportions de départ à confirmer. Sert surtout d'exemple d'odeurs qui contaminent la poêle à œufs.
@@ -42,6 +42,20 @@ Du porc en tranches fines sauté vivement avec de l'oignon, de la tomate et des 
 
 ## Version du jeu DS
 Le jeu incise le gras blanc du porc pour que la viande ne se rétracte pas, sale et poivre, saisit aux 80 % puis retourne et flambe avec un peu de whisky. L'accompagnement est cuit à part : oignon, shiitake et tomate pelée en dés de 2 cm, flambés avec un trait de whisky, relevés d'un peu de shoyu et servis sur le porc.
+
+### Quantités du jeu DS (recette n°67, pour 2 personnes)
+- longe de porc : 2 tranche(s)
+- oignon : 1/4 pièce(s)
+- tomate : 1 pièce(s)
+- shiitake : 2 feuille(s)
+- whisky : 1/2 c. à soupe
+- whisky : 1 c. à soupe
+- shoyu : 2/3 c. à soupe
+- sel : un peu
+- poivre : un peu
+- huile : 1/2 c. à soupe
+- huile : 1 c. à soupe
+
 
 ## Lexique
 - 豚肉 (ぶたにく) porc

@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-035.jpg
-planches: ds-035.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Garniture de peau et chair de cuisse sautées au wok avec la bardane, posée sur le riz et mêlée.
-note_interne: Fiche tirée du jeu DS (recette n°35) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°35) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°35
 verification: 
 
@@ -28,10 +28,14 @@ verification:
 Peau et chair sont séparées : la peau rend sa graisse, la chair blanchit avec une pincée d'ail, puis la bardane (râpée en copeaux, trempée) est assaisonnée de saké, sucre, shoyu jusqu'à ce que le jus presque disparaisse.
 
 ## Recette simple
-### Ingrédients
-- 1 cuisse de poulet (200 g), 1/2 bardane, 1 pincée d'ail râpé
-- 1 cuillère à soupe de saké, 1 cuillère à café de sucre, 1 cuillère à soupe de shoyu
-- 2 bols de riz cuit chaud
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- cuisse de poulet : 1 tranche(s)
+- bardane : 1 pièce(s)
+- ail : 1 gousse(s)
+- shoyu : 2 c. à soupe
+- sucre : 1 c. à soupe
+- saké : 2 c. à soupe
+- riz cru : 2 gō (180 ml de riz)
 
 ### Étapes
 1. Séparez peau et chair, hachez grossièrement.

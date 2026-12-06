@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-074.jpg
-planches: ds-074.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Tofu émietté sauté jusqu'à évaporation au dashi, carotte et shiitake, replié dans une omelette.
-note_interne: Fiche tirée du jeu DS (recette n°74) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°74) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°74
 verification: 
 
@@ -28,10 +28,16 @@ verification:
 Le tofu bien égoutté, émietté à la main, mijote avec carotte et shiitake en julienne dans dashi, shoyu, mirin à feu vif jusqu'à disparition du liquide. Œufs salés remués vite, garniture d'un côté, repli de l'autre.
 
 ## Recette simple
-### Ingrédients
-- 1/2 bloc de tofu égoutté, 1/4 carotte et 1 shiitake séché en julienne
-- 3 cuillères à soupe de dashi, 1 cuillère à café de shoyu, 1 cuillère à café de mirin
-- 3 œufs, sel, huile
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- œufs : 3 pièce(s)
+- tofu : 1/2 bloc(s)
+- carotte : 1/3 pièce(s)
+- shiitake séchés : 2 pièce(s)
+- dashi de kombu et de bonite : 2/3 tasse(s) de 200 ml
+- shoyu : 1.5 c. à soupe
+- mirin : 1.5 c. à soupe
+- sel : 1 pincée
+- huile : 2/3 c. à soupe
 
 ### Étapes
 1. Mijotez carotte, shiitake et tofu émietté dans dashi, shoyu, mirin à feu vif jusqu'à ce que le liquide ait disparu.

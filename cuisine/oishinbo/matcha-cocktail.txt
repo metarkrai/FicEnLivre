@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-107.jpg
-planches: ds-107.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Matcha dissous dans le gin, miel, tamisé, glace, eau gazeuse, rondelle de citron.
-note_interne: Fiche tirée du jeu DS (recette n°107) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°107) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°107
 verification: 
 
@@ -28,9 +28,12 @@ verification:
 Le tamisage garde la boisson nette.
 
 ## Recette simple
-### Ingrédients
-- 1 cuillère à café de matcha, 40 ml de gin
-- 1 cuillère à café de miel, glace, eau gazeuse, 1 rondelle de citron
+### Ingrédients (quantités du jeu, pour 1 personne)
+- matcha : 2–3 c. à café
+- miel : 1 c. à soupe
+- citron : 1 feuille(s)
+- gin : 30–50 ml
+- eau gazeuse : 150 ml
 
 ### Étapes
 1. Dissolvez le matcha dans le gin, ajoutez le miel, tamisez.

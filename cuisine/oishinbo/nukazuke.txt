@@ -17,7 +17,7 @@ tome: 8, 21, 41, 69
 chapitre: 71
 episode: 105
 image: t08-nuka-tonneau.jpg
-planches: ds-088.jpg | Photo du plat dans le jeu DS
+planches: ds-088.jpg |
 statut: à vérifier
 sources: 
 resume: Légumes fermentés dans le son de riz.
@@ -37,3 +37,11 @@ Dans le chapitre, un cuisinier de tempura prépare un nukazuke maison pour rafra
 ## Version du jeu DS (recette n°88)
 Riz au daikon râpé et nukazuke (jeu) : le daikon passe une nuit dans le nukadoko, est rincé de son son, râpé grossièrement ; sauce dashi concentré et shoyu sur le riz.
 
+### Quantités du jeu DS (recette n°88, pour 3 personnes)
+- daikon : 1 pièce(s)
+- son de riz (nukamiso) : selon le goût
+- dashi de kombu et de bonite : 3–4 c. à soupe
+- shoyu : 1 c. à soupe
+- riz cuit : 200 g
+
+Selon le jeu DS, la recette vient du tome 85, histoire n°3 du tome, « おかず対決 » (seconde partie). Nouvelle série de duels sur « l'accompagnement idéal pour le riz ».

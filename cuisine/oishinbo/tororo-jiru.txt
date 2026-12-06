@@ -17,7 +17,7 @@ tome: 10
 chapitre: 87
 episode: 80
 image: t10-tororo-bol.jpg
-planches: t10-tororo-bol.jpg | Bol de tororo servi sur du riz ; t10-tororo-suribachi.jpg | Igname râpée dans le mortier ; ds-072.jpg | Photo du plat dans le jeu DS
+planches: t10-tororo-bol.jpg | Bol de tororo servi sur du riz ; t10-tororo-suribachi.jpg | Igname râpée dans le mortier ; ds-072.jpg |
 statut: à vérifier
 resume: La chair de l'igname se râpe lentement au mortier pour garder son parfum et sa consistance, puis se délaie au bouillon et se verse sur le riz chaud.
 note_interne: Le chapitre montre le geste (mortier, patience) et conclut qu'avec un jinenjo frais il ne faut pas raccourcir la préparation. Les proportions de bouillon et de miso viennent de recettes japonaises.
@@ -50,6 +50,16 @@ L'igname ne se cuit pas : une chaleur excessive la fait cailler, et son parfum s
 
 ## Version du jeu DS (recette n°72)
 Hiyamugi chaud au tororo (jeu) : dashi de kombu (800 ml), shirasu et shoyu, hiyamugi un peu fermes rincés en frottant, beaucoup de nagaimo râpé et de ciboulette.
+
+### Quantités du jeu DS (recette n°72, pour 2 personnes)
+- hiyamugi : 200 g
+- shirasu séchés : 80 g
+- nagaimo râpé : 1 tasse(s) de 200 ml
+- ciboulette japonaise (wakegi) : selon le goût
+- kombu : 20 g
+- shoyu : 2–3 c. à soupe
+
+Selon le jeu DS, la recette vient du tome 75, histoire n°4 du tome, « こだわり夜食自慢大会！ ». Yamaoka, pressé par un article, prépare un dîner de nuit au supermarché avec un inconnu.
 
 ## Lexique
 - とろろ (とろろ) igname râpée

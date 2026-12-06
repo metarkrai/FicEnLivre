@@ -17,7 +17,7 @@ tome: 61, 64
 chapitre: 
 episode: 
 image: ds-014.jpg
-planches: ds-014.jpg | Photo du plat dans le jeu DS
+planches: ds-014.jpg |
 statut: à vérifier
 sources: 
 resume: Tranche fine de tofu frite.
@@ -30,3 +30,8 @@ Tofu mince frit deux fois, qui s'ouvre en poche.
 
 ## Version du jeu DS
 Pour faire son aburaage et son nama-age (tofu frit épais), le jeu coupe le tofu dans l'épaisseur et le presse jusqu'à la moitié de son épaisseur, idéalement dès la veille. Première friture à 100-110 °C : on sort le tofu dès qu'il remonte, la surface est raffermie mais encore crème ; seconde friture à 180 °C : il gonfle et dore.
+
+### Quantités du jeu DS (recette n°14, pour 2 personnes)
+- tofu ferme (momen) : 3 bloc(s)
+- huile : selon le goût
+

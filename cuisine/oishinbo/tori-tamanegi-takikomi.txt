@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-092.jpg
-planches: ds-092.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Riz, shoyu et saké en marmite de terre ; oignons et cuisses dessus ; poulet effilé et enrobé de sauce.
-note_interne: Fiche tirée du jeu DS (recette n°92) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°92) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°92
 verification: 
 
@@ -28,10 +28,16 @@ verification:
 Feu fort jusqu'à la vapeur, puis doux 15 min, 15 min de repos. Le poulet est retiré, désossé, effiloché, enrobé de saké et de shoyu bouillis (sauce sans alcool).
 
 ## Recette simple
-### Ingrédients
-- 2 tasses de riz (300 g), eau, 2 cuillères à soupe de shoyu, 2 de saké
-- 2 petits oignons en 6 quartiers, 2 cuisses de poulet
-- 1 cuillère à soupe de saké et 1 de shoyu pour la sauce
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- riz cru : 2 gō (180 ml de riz)
+- cuisse de poulet : 2 pièce(s)
+- oignon : 2 pièce(s)
+- shoyu : 1.5 c. à soupe
+- saké : 1 c. à soupe
+
+Sauce :
+- shoyu : 2 c. à soupe
+- saké : 3 c. à soupe
 
 ### Étapes
 1. Mettez riz, eau, shoyu, saké dans la marmite de terre, oignons espacés, cuisses dessus.

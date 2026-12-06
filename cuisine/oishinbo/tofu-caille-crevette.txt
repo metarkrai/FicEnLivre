@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-009.jpg
-planches: ds-009.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Bouchées de tofu fourrées de caille hachée ou de crevettes au natto de Daitokuji, mijotées au dashi.
-note_interne: Fiche tirée du jeu DS (recette n°9) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°9) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°9
 verification: 
 
@@ -28,11 +28,26 @@ verification:
 Deux farces : caille hachée au daikon râpé liée au kuzu, et crevettes hachées au natto de Daitokuji (fermenté, salé). Le tofu est creusé, farci, puis cuit à frémissement dans un dashi au shoyu clair.
 
 ## Recette simple
-### Ingrédients
-- 1 bloc de tofu ferme coupé en 8 cubes d'une bouchée
-- Farce 1 : 60 g de chair de caille hachée, 40 g de daikon râpé grossièrement, 100 ml de dashi, shoyu clair, piment, 1 cuillère à café de kuzu délayée
-- Farce 2 : 60 g de crevettes hachées, 1 cuillère à café de natto de Daitokuji, un peu de dashi, kuzu
-- Dashi assaisonné de shoyu clair, 4 feuilles de mitsuba
+### Ingrédients (quantités du jeu, pour 3 personnes)
+
+Farce à la caille :
+- tofu soyeux (kinugoshi) : 1 bloc(s)
+- chair de caille : 20 g
+- daikon : 2 cm
+- piment rouge (takanotsume) : 1/2 pièce(s)
+- fécule de kuzu : 1 c. à soupe
+- dashi de bonite : 2 tasse(s) de 200 ml
+- dashi de bonite : 1/2 tasse(s) de 200 ml
+- shoyu clair : 2.5 c. à café
+
+Farce aux crevettes :
+- tofu soyeux (kinugoshi) : 1 bloc(s)
+- crevettes shiba : 20 g
+- natto de Daitokuji : 1 c. à café
+- feuilles de mitsuba (seri) : un peu
+- fécule de kuzu : 1 c. à soupe
+- dashi de bonite : 2 tasse(s) de 200 ml
+- dashi de bonite : 1/2 tasse(s) de 200 ml
 
 ### Étapes
 1. Farce 1 : mijotez la caille et le daikon juste couverts de dashi ; à l'ébullition ajoutez shoyu clair et piment, liez au kuzu.

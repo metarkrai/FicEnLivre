@@ -17,7 +17,7 @@ tome: 8, 27, 48
 chapitre: 66
 episode: 63
 image: t08-natto-bols.jpg
-planches: ds-055.jpg | Photo du plat dans le jeu DS
+planches: ds-055.jpg |
 statut: à vérifier
 sources: chapitre 66 (tome 8) ; voir [[natto-wara]]
 resume: Soja fermenté filant.
@@ -36,3 +36,12 @@ Le chapitre compare un natto de barquette en polystyrène et un natto de paille,
 
 ## Version du jeu DS
 Le jeu bat le natto sans shoyu jusqu'à ce qu'il fasse des fils, puis ajoute un peu de shoyu quand il durcit et recommence : il devient lisse et ne file plus. On y ajoute moutarde et ciboule, puis on le pose sur du riz tiède et on verse un thé en poudre rincé (chazuke). Autre recette : natto haché très fin au couteau avec des dés de tofu et un peu de shoyu.
+
+### Quantités du jeu DS (recette n°55, pour 1 personne)
+- natto : 50 g
+- ciboule (négi) : 1 c. à soupe
+- shoyu : 1 c. à café
+- moutarde japonaise en pâte : selon le goût
+- thé en poudre : 1 c. à soupe
+- riz cuit : 100 g
+

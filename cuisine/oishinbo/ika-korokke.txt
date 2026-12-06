@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-090.jpg
-planches: ds-090.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Pâte de calmar liée au riz cuit, panée à la chapelure fraîche, avec mayonnaise maison.
-note_interne: Fiche tirée du jeu DS (recette n°90) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°90) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°90
 verification: 
 
@@ -28,10 +28,25 @@ verification:
 Calmar mixé avec ciboule, gingembre, shiitake séchés, sel ; le riz cuit sert de liant. Mayonnaise : jaune, huile, vinaigre, moutarde au mixeur plongeant dans un gobelet étroit.
 
 ## Recette simple
-### Ingrédients
-- 200 g de calmar pelé et vidé, 1 ciboule, jus de gingembre, 2 shiitake séchés réhydratés hachés, sel, 40 g de riz cuit
-- farine, œuf, chapelure fraîche (pain sans croûte mixé)
-- Mayonnaise : 1 jaune, 100 ml d'huile, 1 cuillère à soupe de vinaigre, 1 cuillère à café de moutarde, sel, poivre
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- calmar : 2 pièce(s)
+- ciboule (négi) : 1 pièce(s)
+- shiitake séchés : 2 pièce(s)
+- gingembre : 1 morceau(x)
+- riz cuit : 80 g
+- sel : 1 c. à café
+- pain de mie : selon le goût
+- œufs : selon le goût
+- farine de blé : selon le goût
+- huile : selon le goût
+
+Mayonnaise :
+- jaunes d'œuf : 1 pièce(s)
+- vinaigre : 1 c. à soupe
+- moutarde : 1 c. à café
+- sel : un peu
+- poivre : un peu
+- huile : 200 ml
 
 ### Étapes
 1. Mixez le calmar fin avec ciboule, gingembre, shiitake, sel ; broyez en pâte, ajoutez le riz.

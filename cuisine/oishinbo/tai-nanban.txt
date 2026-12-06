@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-001.jpg
-planches: ds-001.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Tête de daurade salée, ébouillantée, cuite à l'étouffée sous du vert de ciboule puis redorée, nappée de dashi au shoyu.
-note_interne: Fiche tirée du jeu DS (recette n°1) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°1) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°1
 verification: 
 
@@ -28,10 +28,16 @@ verification:
 Tout est dans le nettoyage : sel 10 min, eau bouillante (shimofuri) sur grille, écailles raclées au dos du couteau. La ciboule verte protège et parfume la première cuisson (8 min) puis est jetée avec l'huile.
 
 ## Recette simple
-### Ingrédients
-- 1 tête de daurade, sel, poivre, 2 cuillères à soupe de farine faible, 2 ciboules
-- 2 cuillères à soupe d'huile
-- Sauce : 150 ml de dashi de bonite, 1 cuillère à café de shoyu clair, 1 cuillère à soupe de saké
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- tête de daurade : 1 poisson(s)
+- ciboule (négi) : 4 pièce(s)
+- farine faible : 2 c. à soupe
+- sel : un peu moins de 1 c. à café
+- poivre noir : un peu
+- dashi de bonite : 2 tasse(s) de 200 ml
+- shoyu clair : 2/3 c. à soupe
+- saké : 1 c. à soupe
+- huile : 4 c. à soupe
 
 ### Étapes
 1. Salez la tête, laissez reposer 10 min.

@@ -17,7 +17,7 @@ tome: 27, 53
 chapitre: 
 episode: 
 image: ds-005.jpg
-planches: ds-005.jpg | Photo du plat dans le jeu DS
+planches: ds-005.jpg |
 statut: à vérifier
 sources: 
 resume: Pellicule formée sur le lait de soja chaud.
@@ -30,3 +30,19 @@ Frais : avec wasabi et shōyu. Séché : réhydraté en soupe ou mijoté. Spéci
 
 ## Version du jeu DS
 Le jeu sert le yuba en gratin : béchamel liée à la farine (lait réchauffé à 60 °C ajouté peu à peu), oignon et champignons étuvés, yuba en bouchées, fromage râpé, gratiné au four jusqu'à belle couleur. Une marmite « aux trois soja » mêle aussi lait de soja et dashi de kombu à parts égales, tofu, yuba et ginkgo.
+
+### Quantités du jeu DS (recette n°5, pour 2 personnes)
+- yuba frais : 200 g
+- oignon : 1/2 pièce(s)
+- champignons de Paris : 6 pièce(s)
+- bouillon de carcasses de poulet : 60 ml
+- sel : 1/2 c. à café
+- poivre : un peu
+- beurre : 30 g
+- parmesan râpé : 2 c. à soupe
+
+Sauce béchamel :
+- farine de blé : 140 g
+- beurre : 100 g
+- lait : 800 ml
+

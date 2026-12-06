@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, mijoté
-tome: 
+tome: 63
 chapitre: 
 episode: 
 image: ds-086.jpg
-planches: ds-086.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Bœuf mariné et poulpe mijotés à couvert dans la marmite ; le poulpe rend l'eau qui cuit la viande.
-note_interne: Fiche tirée du jeu DS (recette n°86) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°86) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°86
 verification: 
 
@@ -28,17 +28,29 @@ verification:
 Bœuf en tranches de 5 mm mariné (vin de riz, shoyu, sucre, ciboule, ail, poivre, sésame, huile de sésame) une nuit ; poulpe salé, frotté, en tronçons de 6 cm, au fond de la marmite, viande dessus, 1 h. Ginkgo et marrons en garniture.
 
 ## Recette simple
-### Ingrédients
-- 300 g de poitrine de bœuf en tranches de 5 mm
-- Marinade : 2 cuillères à soupe d'alcool de riz, 1 de shoyu, 1 de sucre, ciboule, 1 gousse d'ail râpée, poivre, sésame blanc, 1 cuillère à soupe d'huile de sésame
-- 1 petit poulpe salé et frotté, en tronçons de 6 cm
-- ginkgo grillés, marrons
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- poitrine de bœuf : 500 g
+- poulpe vivant : 1 tasse(s)
+- ginkgo : 15 pièce(s)
+- marrons : 8 pièce(s)
+- sel : selon le goût
+- ciboule (négi) : 1 pièce(s)
+- ail : 2 gousse(s)
+- sésame blanc : 1 c. à soupe
+- alcool de riz chinois : 80 ml
+- shoyu : 50 ml
+- sucre : 60 g
+- poivre : un peu
+- huile de sésame : 2 c. à soupe
 
 ### Étapes
 1. Marinez le bœuf une nuit au frais.
 2. Poulpe au fond d'une marmite épaisse, viande dessus.
 3. Couvrez, feu vif d'abord ; la viande mijote dans l'eau du poulpe, 1 h.
 4. Garnissez de ginkgo et de marrons.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 63, histoire n°4 du tome, « 韓国食試合！ » (épisode 2 de la série). Duel avec un cuisinier coréen : Yamaoka doit défendre le Japon.
 
 ## Lexique
 - 蛸 (たこ) poulpe

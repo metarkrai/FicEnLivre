@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-116.jpg
-planches: ds-116.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Camembert en six, croûte retirée, mariné au calvados, posé sur baguette, quelques minutes au four.
-note_interne: Fiche tirée du jeu DS (recette n°116) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°116) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°116
 verification: 
 
@@ -28,9 +28,10 @@ verification:
 Marinade au frais, 2-3 jours.
 
 ## Recette simple
-### Ingrédients
-- 1 camembert, 100 ml de calvados
-- baguette
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- camembert : 1 pièce(s)
+- calvados : selon le goût
+- baguette : 6 tranche(s)
 
 ### Étapes
 1. Coupez le camembert en six, retirez la croûte.

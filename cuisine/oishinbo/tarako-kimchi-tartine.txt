@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, tartine
-tome: 
+tome: 43
 chapitre: 
 episode: 
 image: ds-040.jpg
-planches: ds-040.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Kimchi pressé et haché, mêlé au tarako sans peau, tartiné sur pain beurré ou baguette.
-note_interne: Fiche tirée du jeu DS (recette n°40) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°40) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°40
 verification: 
 
@@ -28,14 +28,19 @@ verification:
 Le kimchi est pressé pour le rendre moins aqueux. Le tarako, sans peau, se mêle au kimchi : sel, piment et fermentation, en cinq minutes.
 
 ## Recette simple
-### Ingrédients
-- 1 tarako (50 g) sans peau, 40 g de kimchi
-- 2 tranches de pain beurré ou baguette
+### Ingrédients (quantités du jeu, pour 1 personne)
+- tarako : 1 paire
+- kimchi : 1 c. à soupe
+- baguette : 1/2 pièce(s)
+- beurre : selon le goût
 
 ### Étapes
 1. Pressez et hachez le kimchi.
 2. Mêlez-le au tarako sans peau.
 3. Tartinez sur le pain.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 43, histoire n°6 du tome, « サンドイッチ作戦 ». Pour obtenir l'accord de l'oncle professeur, Yamaoka lui apporte des sandwichs pendant qu'il écrit.
 
 ## Lexique
 - たらこ œufs de morue

@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-073.jpg
-planches: ds-073.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Gras de faux-filet fondu, viande saisie miyuki, sauce au jus et beurre, riz à l'ail sauté.
-note_interne: Fiche tirée du jeu DS (recette n°73) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°73) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°73
 verification: 
 
@@ -28,10 +28,14 @@ verification:
 Le gras en dés de 7 mm fond à feu moyen jusqu'à diminuer de moitié ; la viande saisie reste rosée (« miyuki », la surface dorée). Riz sauté à l'ail doré au beurre, avec le gras croustillant.
 
 ## Recette simple
-### Ingrédients
-- 200 g de faux-filet avec son gras, sel, poivre
-- Sauce : jus de poêle, 10 g de beurre, 1 cuillère à soupe de shoyu
-- Riz à l'ail : 10 g de beurre, 2 gousses d'ail en tranches, 2 bols de riz, sel, poivre
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- faux-filet de bœuf : 250 g
+- ail : 3 gousse(s)
+- beurre : 20 g–30 g
+- shoyu : 1 c. à soupe
+- sel : un peu
+- poivre : un peu
+- riz cuit : 400 g
 
 ### Étapes
 1. Découpez le gras en dés de 7 mm, fondez-le à feu moyen jusqu'à réduire de moitié et blondir ; retirez, gardez la graisse.

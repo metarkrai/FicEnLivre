@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture, riz
-tome: 
+tome: 22
 chapitre: 
 episode: 
 image: ds-083.jpg
-planches: ds-083.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Risotto refroidi, façonné en boules autour de mozzarella, pané et frit.
-note_interne: Fiche tirée du jeu DS (recette n°83) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°83) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°83
 verification: 
 
@@ -28,16 +28,29 @@ verification:
 Le riz non lavé est sauté, mouillé au vin blanc réduit, puis au bouillon chaud en 4-5 fois sur 20 min ; il reste un peu ferme, lié de parmesan et de persil. Panure à l'anglaise.
 
 ## Recette simple
-### Ingrédients
-- 100 g de riz, 20 g de beurre, 1/2 oignon, 80 ml de vin blanc, 300 ml de bouillon de volaille chaud, parmesan, persil
-- mozzarella en cubes
-- farine, œuf, chapelure, huile d'olive
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- riz cru : 2 gō (180 ml de riz)
+- parmesan : 150 g
+- oignon : 1/2 pièce(s)
+- persil plat : 2 c. à soupe
+- vin blanc : 160 ml
+- bouillon de carcasses de poulet : 900 ml
+- sel : un peu
+- beurre : 40 g
+- mozzarella : 100 g
+- œufs : selon le goût
+- farine de blé : selon le goût
+- chapelure : selon le goût
+- huile d'olive : selon le goût
 
 ### Étapes
 1. Beurre, oignon ; sautez le riz non lavé à feu moyen.
 2. Vin blanc réduit, bouillon en 4-5 fois, 20 min, riz un peu ferme ; parmesan et persil ; refroidissez.
 3. Boulettes avec mozzarella au cœur.
 4. Farine, œuf, chapelure, œuf, chapelure ; frisez à feu doux à moyen dans l'huile d'olive.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 22, histoire n°3 du tome, « チーズ対決！！ » (épisode 4 de la série). Duel du fromage : Yamaoka cherche comment faire apprécier le fromage à un judoka qui n'aime pas la cuisine occidentale.
 
 ## Lexique
 - ライスコロッケ croquette de riz

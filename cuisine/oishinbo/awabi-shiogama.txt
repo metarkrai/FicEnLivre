@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-097.jpg
-planches: ds-097.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Ormeau frotté au sel, enveloppé de wakame, cuit 3 h dans une croûte de sel dans un four à 100-110 °C.
-note_interne: Fiche tirée du jeu DS (recette n°97) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°97) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 4 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°97
 verification: 
 
@@ -28,10 +28,21 @@ verification:
 La croûte : farine forte, sel gemme, blanc d'œuf, pâte ferme. Le four à 100-110 °C et 3 h donnent un ormeau très tendre ; le foie est cuit à part au saké, vert vif, passé au tamis.
 
 ## Recette simple
-### Ingrédients
-- 2 ormeaux décoquillés, foie séparé, sel, wakame
-- Croûte : 200 g de farine forte, 200 g de sel gemme, 1 blanc d'œuf
-- Foie : 2 cuillères à soupe de saké, jus de kabosu, shoyu mêlé de bonite
+### Ingrédients (quantités du jeu, pour 4 personnes)
+- ormeau : 1 pièce(s)
+- wakame : selon le goût
+- sel : selon le goût
+
+Sauce :
+- saké : 1 c. à soupe
+- jus de kabosu : 1–2 c. à café
+- bonite séchée (katsuobushi) : 1 poignée
+- shoyu : 5 c. à soupe
+
+Croûte de sel :
+- farine forte : 100 g
+- sel gemme : 1 kg
+- blanc d'œuf : 3–4 pièce(s)
 
 ### Étapes
 1. Décoquillez à la spatule, séparez le foie, frottez au sel puis lavez : le sel raffermit la chair.

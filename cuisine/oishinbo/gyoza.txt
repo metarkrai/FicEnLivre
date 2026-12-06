@@ -17,7 +17,7 @@ tome: 57
 chapitre: 
 episode: 
 image: ds-068.jpg
-planches: ds-068.jpg | Photo du plat dans le jeu DS
+planches: ds-068.jpg |
 statut: à vérifier
 sources: 
 resume: Raviolis d’origine chinoise.
@@ -30,3 +30,12 @@ Saisir, ajouter de l'eau, couvrir, puis découvrir pour recroustiller.
 
 ## Version du jeu DS
 Deux idées du jeu : des gyoza de tofu chaud (farce de porc, chou blanchi pressé, ciboulette chinoise et ciboule ; pochés dans l'eau frémissante puis on ajoute des cubes de tofu, sauce shoyu-vinaigre-yuzu-kosho) et des gyoza de chinchard haché au couteau puis tapoté, frits dans beaucoup d'huile, servis avec moutarde et gingembre-shoyu.
+
+### Quantités du jeu DS (recette n°68, pour 2 personnes)
+- chinchard : 3 poisson(s)
+- pâtes à gyoza : 24 feuille(s)
+- huile : selon le goût
+- shoyu : selon le goût
+- moutarde japonaise (karashi) : selon le goût
+- gingembre : selon le goût
+

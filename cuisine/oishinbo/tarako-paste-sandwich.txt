@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-079.jpg
-planches: ds-079.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Tarako cuit à cœur à feu doux, émietté, mêlé à la mayonnaise et au basilic, avec moutarde.
-note_interne: Fiche tirée du jeu DS (recette n°79) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°79) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°79
 verification: 
 
@@ -28,9 +28,13 @@ verification:
 Le tarako cuit sans la peau devient pâte parfumée au basilic ; moutarde sur le pain beurré.
 
 ## Recette simple
-### Ingrédients
-- 1 tarako (50 g), 1 cuillère à soupe de mayonnaise, basilic haché
-- 4 tranches de pain ou 1/2 baguette, beurre, moutarde
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- tarako : 1 paire(s) de poches
+- basilic : 3 feuille(s)
+- mayonnaise : 2 c. à soupe
+- beurre : selon le goût
+- moutarde japonaise (karashi) : selon le goût
+- pain de mie : selon le goût
 
 ### Étapes
 1. Cuisez le tarako à feu doux jusqu'au cœur, retirez la peau, émiettez.

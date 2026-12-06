@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-020.jpg
-planches: ds-020.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Bœuf en tranches fines mariné au miso, mirin et saké, saisi, servi sur riz au nori avec wasabi.
-note_interne: Fiche tirée du jeu DS (recette n°20) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°20) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°20
 verification: 
 
@@ -28,10 +28,15 @@ verification:
 Le miso dilué au mirin et au saké imprègne le bœuf une nuit. À la poêle, la viande reste rosée ; coupée en bandes, elle est posée en rayons sur un riz couvert de nori émietté.
 
 ## Recette simple
-### Ingrédients
-- 200 g de bœuf en tranches de 5 mm
-- Marinade : 2 cuillères à soupe de miso, 1 cuillère à soupe de mirin, 1 cuillère à soupe de saké
-- 2 bols de riz, nori émietté en abondance, wasabi, un peu d'huile
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- bœuf : 100 g
+- miso : 1.5 c. à soupe
+- mirin : 1 c. à soupe
+- saké : 1 c. à soupe
+- huile : 2 c. à café
+- nori : selon le goût
+- wasabi : selon le goût
+- riz cuit : 250 g
 
 ### Étapes
 1. Délayez le miso avec mirin et saké, mariez-y la viande une nuit au frais.

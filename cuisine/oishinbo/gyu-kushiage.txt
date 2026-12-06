@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-093.jpg
-planches: ds-093.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Bâtons de filet de bœuf de 2 cm, frits en trois façons : tempura, pané, karaage.
-note_interne: Fiche tirée du jeu DS (recette n°93) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°93) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°93
 verification: 
 
@@ -28,11 +28,24 @@ verification:
 Sauce : shoyu, moutarde, jus de gingembre. Tempura : pâte eau glacée-œuf-farine mêlée à peine, huile de coton. Panée : farine légère, œuf, chapelure. Karaage : fécule.
 
 ## Recette simple
-### Ingrédients
-- 300 g de filet de bœuf en bâtons de 2 cm, marinés 5 min
-- Tempura : eau glacée, œuf, farine ; panée : farine, œuf, chapelure ; karaage : fécule
-- huile de coton, brochettes de bambou
-- Sauce : shoyu, moutarde, jus de gingembre
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- filet de bœuf : 400 g
+- shoyu : 2 c. à café
+- jus de gingembre : 1 c. à café
+- moutarde japonaise en pâte : 1/2 c. à café
+- huile de coton : selon le goût
+
+Pâte à tempura :
+- farine de blé : 1 tasse(s) de 200 ml
+- œufs : 1 pièce(s)
+
+Panure :
+- farine de blé : selon le goût
+- chapelure : selon le goût
+- œufs : selon le goût
+
+Enrobage de karaage :
+- fécule : selon le goût
 
 ### Étapes
 1. Marinez le bœuf, embrochez.

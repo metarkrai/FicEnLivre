@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, friture
-tome: 
+tome: 18
 chapitre: 
 episode: 
 image: ds-019.jpg
-planches: ds-019.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Huîtres frites enrobées chaudes d'une sauce au piment et sésame, posées sur du riz au kimchi.
-note_interne: Fiche tirée du jeu DS (recette n°19) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°19) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°19
 verification: 
 
@@ -28,11 +28,18 @@ verification:
 Même lavage au daikon que pour l'omelette (n°2). Enrobées de sauce tout de suite après la friture, les huîtres chaudes absorbent la sauce. Le kimchi se coupe en lanières.
 
 ## Recette simple
-### Ingrédients
-- 8 huîtres, 40 g de daikon râpé
-- 1 cuillère à soupe de farine, huile de friture
-- Sauce : 1/2 cuillère à café de piment en poudre, 1 cuillère à café d'huile de sésame, 1 cuillère à café de sésame moulu, 1 cuillère à soupe de shoyu, 1 cuillère à soupe de mirin
-- 2 bols de riz, 60 g de kimchi en lanières
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- huîtres : 6 pièce(s)
+- kimchi : selon le goût
+- farine de blé : 1 c. à soupe
+- huile : selon le goût
+- riz cuit : 200–250 g
+- sésame moulu : 1 c. à soupe
+- piment : un peu
+- shoyu : 1 c. à soupe
+- mirin : 1 c. à soupe
+- huile de sésame : 2 c. à café
+- daikon : selon le goût
 
 ### Étapes
 1. Lavez les huîtres au daikon râpé, rincez, épongez.
@@ -40,6 +47,9 @@ Même lavage au daikon que pour l'omelette (n°2). Enrobées de sauce tout de su
 3. Farinez finement les huîtres, frisez à 170 °C.
 4. Égouttez et enrobez tout de suite de sauce.
 5. Servez sur le riz avec le kimchi.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 18, histoire n°5 du tome, « 命名騒動！？ » (seconde partie). Naissance de jumeaux : dispute sur les prénoms, et l'idée d'y mettre le caractère « jouer ».
 
 ## Lexique
 - 唐揚げ (からあげ) friture sans pâte

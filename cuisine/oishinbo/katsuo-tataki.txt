@@ -17,7 +17,7 @@ tome: 23
 chapitre: 
 episode: 
 image: ds-023.jpg
-planches: ds-023.jpg | Photo du plat dans le jeu DS
+planches: ds-023.jpg |
 statut: à vérifier
 sources: 
 resume: Bonite saisie en surface, crue au cœur.
@@ -33,3 +33,9 @@ La saisie de surface ne détruit pas l'[[anisakis]] à cœur.
 
 ## Version du jeu DS
 Le jeu propose une version « au sel » : pavé de bonite piqué de brochettes et saisi à feu vif en surface, tranché épais encore chaud, salé, puis frappé à la main pour faire entrer le sel, nappé de jus de gingembre pressé. Une autre recette du jeu badigeonne le pavé de shoyu 10 min avant de le trancher à 3 mm (carpaccio).
+
+### Quantités du jeu DS (recette n°23, pour 1 personne)
+- bonite : 1 pavé(s)
+- sel : 1/2 c. à café
+- gingembre : 1 morceau(x)
+

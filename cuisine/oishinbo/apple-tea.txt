@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-103.jpg
-planches: ds-103.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Eau parfumée aux peaux de pomme rouge, versée sur du thé.
-note_interne: Fiche tirée du jeu DS (recette n°103) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°103) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°103
 verification: 
 
@@ -28,9 +28,9 @@ verification:
 On chauffe l'eau avec les peaux jusqu'au rose pâle avant de la verser sur la théière.
 
 ## Recette simple
-### Ingrédients
-- peaux d'une pomme rouge, 300 ml d'eau
-- 1 cuillère à café de thé
+### Ingrédients (quantités du jeu, pour 1 personne)
+- peaux de pomme : 1 pièce(s)
+- thé noir : c. à café 3 tasse(s)
 
 ### Étapes
 1. Chauffez l'eau avec les peaux de pomme à feu moyen jusqu'au rose pâle.

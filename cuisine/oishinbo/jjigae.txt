@@ -17,7 +17,7 @@ tome: 22
 chapitre: 
 episode: 
 image: ds-082.jpg
-planches: ds-082.jpg | Photo du plat dans le jeu DS
+planches: ds-082.jpg |
 statut: à vérifier
 sources: 
 resume: Marmite coréenne relevée.
@@ -31,3 +31,17 @@ Servi bouillonnant, avec du riz.
 ## Version du jeu DS (recette n°82)
 Chigae de poisson du jeu : poisson blanc, daikon en lamelles de 5 mm, palourdes, piments, carotte, ail et piment pilés, gochujang ; huîtres ensuite, shungiku en dernier feu éteint.
 
+### Quantités du jeu DS (recette n°82, pour 2 personnes)
+- poisson blanc : 1 poisson(s)
+- palourdes : 25 pièce(s)
+- huîtres : 15 pièce(s)
+- daikon : 1/4 pièce(s)
+- carotte : 1/2 pièce(s)
+- shungiku : 1 botte(s)
+- piments rouges : 5 pièce(s)
+- piments verts : 5 pièce(s)
+- ail : 3 gousse(s)
+- gochujang : 6–8 c. à soupe
+- piment en poudre (ichimi) : 1 c. à café
+
+Selon le jeu DS, la recette vient du tome 63, histoire n°2 du tome, « 韓国食試合！ » (épisode 1 de la série). Pour soigner la gueule de bois, l'équipe enquête sur le chigae coréen.

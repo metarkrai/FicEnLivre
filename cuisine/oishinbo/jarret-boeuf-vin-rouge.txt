@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-007.jpg
-planches: ds-007.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Jarret entier mariné deux jours au vin, puis mijoté 4 h à feu doux avec ses légumes.
-note_interne: Fiche tirée du jeu DS (recette n°7) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. Le jeu ne donne pas la quantité de vin ; elle dépend du récipient (le vin doit couvrir).
+note_interne: Fiche tirée du jeu DS (recette n°7) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. Le jeu ne donne pas la quantité de vin ; elle dépend du récipient (le vin doit couvrir).
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°7
 verification: 
 
@@ -28,10 +28,16 @@ verification:
 Ni farine ni brunissage : le jarret trempe entier dans le vin avec les légumes, puis cuit doucement jusqu'à fondre. L'écumage à l'ébullition garde le jus net.
 
 ## Recette simple
-### Ingrédients
-- 600 g de jarret de bœuf, en un morceau
-- 1 oignon en quartiers, 1 branche de céleri, 1 carotte, 2 gousses d'ail
-- 1 feuille de laurier, environ 500 ml de vin rouge, sel, poivre
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- jarret de bœuf : 1.5 kg
+- oignon : 2 pièce(s)
+- céleri : 1 pièce(s)
+- carotte : 2 pièce(s)
+- ail : 3 gousse(s)
+- vin rouge : 2 pièce(s)
+- laurier : 2 feuille(s)
+- sel : 2–3 c. à café
+- poivre : selon le goût
 
 ### Étapes
 1. Mettez le jarret avec les légumes et le laurier dans une marmite, versez le vin pour couvrir, couvrez et laissez 2 jours au réfrigérateur.

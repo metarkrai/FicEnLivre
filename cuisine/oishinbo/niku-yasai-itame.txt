@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-004.jpg
-planches: ds-004.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Sauté simple dont le secret est de passer d'abord le porc mariné dans l'huile tiède, puis de le reprendre avec le chou à feu vif.
-note_interne: Fiche tirée du jeu DS (recette n°4) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°4) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°4
 verification: 
 
@@ -28,12 +28,23 @@ verification:
 Le jeu insiste sur l'« abura-doshi » : le porc mariné passe une minute dans de l'huile à 120-140 °C, puis on jette l'huile. Le chou, ajouté ensuite, reste croquant et la viande tendre.
 
 ## Recette simple
-### Ingrédients
-- 150 g de porc (cuisse) en tranches de 1 cm
-- Marinade : 1 cuillère à café de shoyu, 1 cuillère à café de jus de gingembre pressé, 1 cuillère à café d'huile, 1 cuillère à café de fécule
-- 200 g de chou chinois coupé grossièrement
-- Assaisonnement : 2 cuillères à café de shoyu, 1/2 cuillère à café de sel, 1 cuillère à café de sucre, 1 cuillère à soupe de saké
-- Huile pour le wok
+### Ingrédients (quantités du jeu, pour 1 personne)
+- chou chinois : 1/4 pied(s)
+- cuisse de porc : 200 g
+- huile : 500 ml
+- huile : selon le goût
+
+Sauce :
+- shoyu : 1 c. à café
+- gingembre : 1 morceau(x)
+- fécule : 2/3 c. à soupe
+- huile : 3 c. à soupe
+
+Assaisonnement :
+- shoyu : 1.5 c. à soupe
+- sel : un peu
+- sucre : 1 c. à soupe
+- saké : 1 c. à soupe
 
 ### Étapes
 1. Marinez le porc 10 min dans la marinade.

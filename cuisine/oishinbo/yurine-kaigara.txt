@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-115.jpg
-planches: ds-115.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Pelures de lys bouillies 10 s, grillées, formant des coquilles garnies sur tofu.
-note_interne: Fiche tirée du jeu DS (recette n°115) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°115) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°115
 verification: 
 
@@ -28,10 +28,28 @@ verification:
 Garnitures sur tofu : dashi, shoyu clair, mirin ; miso blanc à l'œuf et mirin (kinome-miso aux feuilles de sansho) ; oursin cru touché de shoyu ; umeboshi ramollie au mirin.
 
 ## Recette simple
-### Ingrédients
-- 2 bulbes de lys, 1/2 bloc de tofu
-- dashi, shoyu clair, mirin, miso blanc, jaune d'œuf, feuilles de sansho
-- oursin, 1 umeboshi
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- bulbes de lys : 1 pièce(s)
+
+Tofu passé :
+- tofu : 1/3 bloc(s)
+- dashi de kombu et de bonite : 1/2 c. à soupe
+- shoyu clair : 1/2 c. à soupe
+- mirin : 1/2 c. à soupe
+
+Kinome-miso :
+- miso blanc : 50 g
+- jaunes d'œuf : 1 pièce(s)
+- mirin : 3 c. à soupe
+- feuilles de sansho : selon le goût
+
+Oursin au shoyu :
+- oursin frais : selon le goût
+- shoyu : un peu
+
+Umeboshi passée :
+- umeboshi : 2 pièce(s)
+- mirin : 1 c. à café
 
 ### Étapes
 1. Séparez les pelures du lys, 10 s à l'eau bouillante, grillez légèrement.

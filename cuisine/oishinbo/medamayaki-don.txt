@@ -17,7 +17,7 @@ tome: 18
 chapitre: 
 episode: 
 image: ds-018.jpg
-planches: ds-018.jpg | Photo du plat dans le jeu DS
+planches: ds-018.jpg |
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Œuf au plat coulant sur du riz.
@@ -27,3 +27,10 @@ Bol préchauffé, riz juste cuit, œuf au plat au jaune mollet, shōyu ; on crè
 
 ## Version du jeu DS
 Le jeu cuit l'œuf à feu doux jusqu'à ce que le blanc soit blanc et le jaune presque cru ; le riz est servi tout juste cuit dans un bol réchauffé à l'eau chaude, avec un filet de shoyu, et le jaune se casse en mangeant.
+
+### Quantités du jeu DS (recette n°18, pour 1 personne)
+- œufs : 1 pièce(s)
+- shoyu : 1 c. à café
+- huile : 2/3 c. à café
+- riz cuit : 200 g
+

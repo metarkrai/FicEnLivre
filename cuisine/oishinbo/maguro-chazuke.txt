@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-054.jpg
-planches: ds-054.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Thon en tranches de 1 cm sur du riz tiède, arrosé de thé juste avant que la chair ne blanchisse.
-note_interne: Fiche tirée du jeu DS (recette n°54) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°54) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°54
 verification: 
 
@@ -28,9 +28,13 @@ verification:
 Le thé en poudre, rincé dans une passoire à thé, est versé en arrosant partout : la chaleur gagne le thon sans le cuire. Wasabi pour finir.
 
 ## Recette simple
-### Ingrédients
-- 80 g de thon en tranches de 1 cm, 1 bol de riz tiède, shoyu, daikon râpé
-- thé en poudre, eau chaude, wasabi
+### Ingrédients (quantités du jeu, pour 1 personne)
+- thon : 3 tranche(s)
+- daikon râpé : 2 c. à soupe
+- shoyu : 1 c. à café
+- wasabi : selon le goût
+- thé en poudre : 1 c. à soupe
+- riz cuit : 100 g
 
 ### Étapes
 1. Posez le thon sur le riz, arrosez de shoyu, daikon râpé à côté.

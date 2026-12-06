@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-008.jpg
-planches: ds-008.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Velouté de maïs mixé dans un bouillon de volaille, servi avec de la chair de crabe.
-note_interne: Fiche tirée du jeu DS (recette n°8) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°8) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°8
 verification: 
 
@@ -28,11 +28,12 @@ verification:
 Le bouillon de carcasses blanchies est la base : on l'écume, on le mijote 1 h. Le maïs est cuit juste couvert de bouillon puis mixé froid ; le crabe, cuit à part, garnit le bol.
 
 ## Recette simple
-### Ingrédients
-- 2 épis de maïs (grains détachés au couteau)
-- 400 ml de bouillon de volaille (carcasses blanchies, oignon, carotte, céleri, mijotés 1 h)
-- 60 g de chair de crabe cuite
-- sel, poivre
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- maïs : 2 pièce(s)
+- crabe hanasaki : tentacule(s)2 pièce(s)
+- bouillon de carcasses de poulet : 400 ml
+- sel : 1/2 c. à café
+- poivre : un peu
 
 ### Étapes
 1. Blanchissez les carcasses, lavez-les, remettez-les avec eau, oignon, carotte, céleri ; écumez et mijotez 1 h.

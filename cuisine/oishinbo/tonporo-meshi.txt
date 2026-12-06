@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-096.jpg
-planches: ds-096.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Poitrine flambée, blanchie, saisie, cuite 2 h à la vapeur, puis servie avec un riz cuit au jus.
-note_interne: Fiche tirée du jeu DS (recette n°96) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. Sources japonaises pour le tonpōrō : sauce environ 1 part d'alcool pour 1 de shoyu et de sucre, cuisson 30-120 min ; le jeu donne 2 h de vapeur.
+note_interne: Fiche tirée du jeu DS (recette n°96) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 4 pers.) ; les étapes sont reformulées. Sources japonaises pour le tonpōrō : sauce environ 1 part d'alcool pour 1 de shoyu et de sucre, cuisson 30-120 min ; le jeu donne 2 h de vapeur.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°96
 verification: 
 
@@ -28,10 +28,21 @@ verification:
 Marinade shoyu-saké 10 min, saisie, assaisonnement shoyu-mirin-sucre-bouillon-saké-ciboule-anis étoilé-gingembre ; vapeur 2 h en marmite fermée. Le riz cuit dans le jus dilué ; porc émietté mêlé au riz.
 
 ## Recette simple
-### Ingrédients
-- 500 g de poitrine de porc en brochettes, shoyu et saké (2 cuillères à soupe chacun), 1 cuillère à soupe d'huile
-- Assaisonnement : 3 cuillères à soupe de shoyu, 2 de mirin, 1 de sucre, 200 ml de bouillon, 2 de saké, 1 ciboule, 1 anis étoilé, poivre, gingembre
-- 2 tasses de riz
+### Ingrédients (quantités du jeu, pour 4 personnes)
+- poitrine de porc : 800 g
+- ciboule (négi) : 1 pièce(s)
+- gingembre : 1 pièce(s)
+- anis étoilé : 2–3 pièce(s)
+- grains de poivre noir : 15 grain(s)
+- shoyu : 150 ml
+- shoyu : 130 ml
+- sucre : 3 c. à soupe
+- mirin : 2 c. à soupe
+- saké : 50 ml
+- saké : 3 c. à soupe
+- bouillon chinois : 300 ml
+- huile : 1 c. à soupe
+- riz cru : 2 gō (180 ml de riz)
 
 ### Étapes
 1. Embrochez la poitrine en éventail, flambez la peau, blanchissez.

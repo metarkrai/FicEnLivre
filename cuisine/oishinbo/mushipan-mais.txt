@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-051.jpg
-planches: ds-051.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Pâte au lait et à la semoule de maïs cuite à la vapeur, accompagnée de confiture maison.
-note_interne: Fiche tirée du jeu DS (recette n°51) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°51) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°51
 verification: 
 
@@ -28,9 +28,14 @@ verification:
 Farine, semoule de maïs, levure, sucre, sel ; lait ajouté peu à peu ; vapeur dans un moule garni de papier cuisson jusqu'à gonflement. Confiture : myrtilles, sucre, 50 ml d'eau, arrêtée avant que les fruits ne se défassent.
 
 ## Recette simple
-### Ingrédients
-- Pâte : 60 g de farine, 40 g de semoule de maïs, 1 cuillère à café de levure chimique, 30 g de sucre, 1 pincée de sel, 100 ml de lait
-- Confiture : 100 g de myrtilles, 40 g de sucre, 50 ml d'eau
+### Ingrédients (quantités du jeu, pour 1 personne)
+- semoule de maïs : 100 g
+- farine de blé : 100 g
+- levure chimique : 20 g
+- lait : 250 ml
+- sel : un peu
+- myrtilles : 500 g
+- sucre : 200 g
 
 ### Étapes
 1. Mêlez les poudres, ajoutez le lait en petites quantités.

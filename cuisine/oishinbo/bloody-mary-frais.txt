@@ -13,14 +13,14 @@ saveur: acide
 familles: 
 type: plat
 etiquettes: jeu DS, cocktail
-tome: 
+tome: 69
 chapitre: 
 episode: 
 image: ds-108.jpg
-planches: ds-108.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Tomates ébouillantées 10 s, pelées, épépinées, mixées ; vodka versée, complétée de jus.
-note_interne: Fiche tirée du jeu DS (recette n°108) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°108) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°108
 verification: 
 
@@ -28,13 +28,16 @@ verification:
 Chaud-froid 10 s pour peler.
 
 ## Recette simple
-### Ingrédients
-- 2 tomates mûres, 40 ml de vodka
-- glace
+### Ingrédients (quantités du jeu, pour 1 personne)
+- tomate : 1 pièce(s)
+- vodka : à volonté
 
 ### Étapes
 1. Plongez les tomates 10 s dans l'eau bouillante, puis dans l'eau glacée, pelez, épépinez, mixez.
 2. Versez la vodka dans un verre, complétez du jus.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 69, histoire n°2 du tome, « 太陽の味 ». Un collègue ruiné par un prêt à un ami est réconforté par Yamaoka.
 
 ## Lexique
 - トマト tomate

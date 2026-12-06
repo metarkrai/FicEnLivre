@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-117.jpg
-planches: ds-117.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Pavé de bonite mariné 10 min au shoyu, en tranches de 3 mm, pesto de shiso, câpres et basilic.
-note_interne: Fiche tirée du jeu DS (recette n°117) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°117) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°117
 verification: 
 
@@ -28,10 +28,20 @@ verification:
 Pesto au suribachi : shiso vert, câpres, basilic, thym, ail.
 
 ## Recette simple
-### Ingrédients
-- 150 g de bonite en pavé, shoyu
-- Pesto : 6 feuilles de shiso, 1 cuillère à café de câpres, basilic, thym, 1 gousse d'ail
-- vinaigrette française
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- bonite : 1/2 pavé(s)
+- shoyu : selon le goût
+- basilic : 1 brin(s)
+- shiso vert : 5 feuille(s)
+- câpres : 1 c. à soupe
+- thym : 1/2 feuille(s)
+- ail : 1 gousse(s)
+
+Vinaigrette française :
+- huile : 3 c. à soupe
+- vinaigre : 1 c. à soupe
+- sel : un peu
+- poivre : un peu
 
 ### Étapes
 1. Badigeonnez la bonite de shoyu, 10 min.

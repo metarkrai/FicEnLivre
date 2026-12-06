@@ -17,7 +17,7 @@ tome: 9
 chapitre: 81
 episode: 33
 image: t09-uzume-g1.jpg
-planches: t09-uzume-g1.jpg | Le bol terminé, nori et wasabi ; t09-uzume-g2.jpg | On verse le bouillon, puis le riz ; t09-uzume-g3.jpg | Dashi au kombu, au katsuobushi et à l'eau de trempage ; ds-032.jpg | Photo du plat dans le jeu DS
+planches: t09-uzume-g1.jpg | Le bol terminé, nori et wasabi ; t09-uzume-g2.jpg | On verse le bouillon, puis le riz ; t09-uzume-g3.jpg | Dashi au kombu, au katsuobushi et à l'eau de trempage ; ds-032.jpg |
 statut: à vérifier
 resume: Petits dés de tofu, de shiitake et de carotte mijotés dans un dashi dense, couverts de riz chaud, parfumés au wasabi et au nori.
 note_interne: Version du chapitre : tofu en cubes de 1 cm, shiitake de 5 mm, carotte coupée plus fin, mijotés dans un dashi de kombu et de beaucoup de katsuobushi, allongé de l'eau de trempage des shiitake, assaisonné de shōyu et de saké ; le tout dans un bol, riz dessus, puis wasabi, nori et mitsuba. Version de Tsuwano : kamaboko ajouté, riz servi bien chaud, bouillon un peu plus relevé qu'un suimono. L'ordre exact riz-bouillon dans le manga est à confirmer.
@@ -57,6 +57,20 @@ Ce plat est une spécialité de la ville de Tsuwano, dans la préfecture de [[sh
 
 ## Version du jeu DS
 Le jeu fait un dashi de kombu et de bonite, y ajoute l'eau de trempage des shiitake séchés, puis mijote shiitake en dés de 5 mm, carotte plus fine et tofu en cubes de 1 cm ; il ajoute du saké, le laisse « se lever » à l'ébullition, assaisonne de shoyu clair, et sert la garniture sur le riz avec nori, wasabi et mitsuba.
+
+### Quantités du jeu DS (recette n°32, pour 2 personnes)
+- tofu : 1 bloc(s)
+- shiitake séchés : 3 pièce(s)
+- carotte : 1 pièce(s)
+- shoyu clair : 1.5 c. à soupe
+- saké : 1 c. à soupe
+- nori : selon le goût
+- wasabi : selon le goût
+- mitsuba : selon le goût
+- riz cuit : 800 g
+- kombu : 10 cm
+- bonite séchée (katsuobushi) : 20 g
+
 
 ## Lexique
 - うずめる enfouir

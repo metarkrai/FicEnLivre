@@ -17,10 +17,10 @@ tome:
 chapitre: 
 episode: 
 image: ds-002.jpg
-planches: ds-002.jpg | Photo du plat dans le jeu DS
+planches: 
 statut: à vérifier
 resume: Huîtres lavées au daikon râpé, sautées vite avec ail et ciboule, enrobées d'un œuf à peine pris.
-note_interne: Fiche tirée du jeu DS (recette n°2) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+note_interne: Fiche tirée du jeu DS (recette n°2) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°2
 verification: 
 
@@ -28,11 +28,14 @@ verification:
 Le geste clé est le lavage : le daikon râpé attrape les saletés des huîtres sans les abîmer. L'œuf est retiré à 70 % de cuisson pour rester crémeux, et le nuoc-mam au pinceau remplace le sel.
 
 ## Recette simple
-### Ingrédients
-- 6 huîtres décoquillées (environ 100 g) et 60 g de daikon râpé
-- 2 œufs battus
-- 1 gousse d'ail hachée et 1 petite ciboule en rondelles
-- 1 cuillère à soupe d'huile, 1 cuillère à café de nuoc-mam
+### Ingrédients (quantités du jeu, pour 1 personne)
+- huîtres : 8 pièce(s)
+- œufs : 4 pièce(s)
+- ciboule (négi) : 1/2 pièce(s)
+- ail : 1 gousse(s)
+- nuoc-mam : selon le goût
+- huile : 2 c. à soupe
+- daikon : selon le goût
 
 ### Étapes
 1. Mêlez les huîtres et le daikon râpé dans un bol, en les piquant délicatement du bout des doigts : la saleté passe dans le daikon.
