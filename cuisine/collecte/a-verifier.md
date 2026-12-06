@@ -107,5 +107,5 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 ## Jeu DS : fiches ingrédients, conseils et quiz (lot 3)
 
 - 22 fiches d'ingrédients groupées (boeuf-morceaux … thes-et-alcools) : les opinions du jeu sur le « vrai » et le « faux » (produits industriels, huiles, vinaigres de synthèse, kansui) sont rapportées comme avis du jeu ; à recouper avant de les présenter comme des faits.
-- Conseils du jeu (« ## Conseil du jeu DS », 114 fiches) : traduits du texte Advice ; quelques affirmations sont à vérifier (glace vendue « trop froide », piment coréen pour le mentaiko, laitue/saumon).
+- Conseils du jeu (« ## Conseil », 114 fiches) : traduits du texte Advice ; points à vérifier : piment coréen pour le mentaiko, laitue/saumon. Fiche personnages : noms non lus dans le jeu (images), rôles seuls.
 - Quiz : 248 questions traduites ; réponses du jeu non recoupées une à une. Douteuses non retenues : baguette 350 g, cuisson de la poêle en fer (nombre de passages), types de woks, plusieurs « affirmation fausse » ambiguës.

@@ -21,3 +21,5 @@ Jeu DS : fusion faite. Restent à exploiter : quiz (351), dictionnaire d'ingréd
 Jeu DS, suite (6 décembre 2026) : tome et histoire du manga ajoutés en Repères pour les 119 recettes ; 66 fiches ustensile (type ustensile), 21 fiches technique, 23 fiches produit authentique + 20 enrichies, calendrier-saisons, champs saison et conservation (filtres du site), page quiz.html (116 questions). Total : 467 fiches Oishinbo. À faire : fiches ingrédients du jeu (Syokuzai, 332 entrées, texte nettoyé dans la ROM extraite), anecdotes des conseils (Advice) et des personnages (Chara), crédit studio si on retrouve les noms.
 
 Lot 3 (jeu DS) : 22 fiches d'ingrédients groupées, conseils du jeu ajoutés à 114 fiches, quiz porté à 248 questions liées aux fiches, entrée « Quiz de cuisine » dans le menu. Total : 489 fiches Oishinbo.
+
+Lot 3 (suite) : sections « Conseil » avec liens vers les fiches, fiche personnages (jeu DS). Total : 490 fiches Oishinbo.
