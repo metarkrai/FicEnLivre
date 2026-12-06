@@ -23,6 +23,7 @@ resume: Alcool sucré de riz gluant, de koji et d'alcool, qui donne brillance et
 note_interne: Chiffres de teneur : environ 14 % d'alcool et 45 % de sucres pour le hon-mirin, moins de 1 % d'alcool pour le mirin-fū.
 sources: 
 verification: 
+conservation: se garde longtemps
 
 ## L'essentiel
 Le vrai mirin (hon-mirin) est fabriqué à partir de riz gluant, de [[koji]] de riz et d'alcool ([[shochu]]) ; l'ensemble est laissé à fermenter plusieurs semaines, ce qui transforme l'amidon en sucres. Il contient environ 14 % d'alcool et environ 45 % de sucres. Les produits dits « de type mirin » (mirin-fū) sont des mélanges de sirops, d'arômes et d'acides, avec moins de 1 % d'alcool.

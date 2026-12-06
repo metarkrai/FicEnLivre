@@ -23,6 +23,7 @@ resume: Séché puis longuement réhydraté, l'ormeau libère un parfum et une p
 note_interne: Le chapitre cite les îles Gotō de Nagasaki comme zone de production d'ormeau séché pour la Chine. La chair fraîche est simplement croquante ; le séchage et la cuisson libèrent une saveur plus complexe.
 sources: chapitre ; sources japonaises sur l'ormeau séché (production à Nagasaki, exportation vers la Chine)
 verification: Relu dans le chapitre ; production non recoupée en détail.
+conservation: se garde longtemps
 
 ## L'essentiel
 L'ormeau séché (hoshi-awabi) est un produit chinois et japonais de luxe : ouvert, bouilli, salé puis séché longtemps au soleil. Réhydraté, il reste ferme, mais il a pris une saveur profonde et complexe que la chair fraîche, simplement croquante, n'a pas. Le chapitre le montre sur un plat à côté d'ormeaux et de concombres de mer séchés, produits typiques des îles Gotō.

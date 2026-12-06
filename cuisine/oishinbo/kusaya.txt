@@ -23,6 +23,7 @@ resume: Poisson séché dans une saumure fermentée, grillé avant de le manger.
 note_interne: 
 sources: 
 verification: 
+conservation: se garde longtemps
 
 ## L'essentiel
 Le kusaya est un poisson ouvert et séché après un bain dans une saumure vieille de plusieurs années, qui lui donne une odeur très forte et un goût profond et salé. On le grille puis on l'effiloche à la main.

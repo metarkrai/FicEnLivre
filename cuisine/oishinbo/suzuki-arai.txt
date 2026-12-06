@@ -21,6 +21,7 @@ planches: t02-suzuki-arai-1.jpg | Glace et poisson ; t02-suzuki-arai-2.jpg | Tai
 statut: à vérifier
 sources: 
 resume: Fines tranches de bar raffermies à l’eau glacée.
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Les tranches très fines sont agitées dans l'eau glacée : la chair se raffermit et devient croquante. Servi sur glace.

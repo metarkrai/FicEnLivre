@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Petits poissons bouillis puis séchés.
+conservation: se garde longtemps
 
 ## L'essentiel
 Surtout de jeunes anchois. Bouillon plus rustique, apprécié pour la soupe miso.

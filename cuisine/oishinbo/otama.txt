@@ -1,0 +1,32 @@
+nom: Louche
+japonais: お玉
+litteral: 
+romaji: otama
+anglais: 
+francais: louche
+en_clair: Louche ronde, aussi utilisée comme mesure.
+autres_noms: 
+theme: 
+liens: soupe-miso
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, mesure
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Louche ronde, aussi utilisée comme mesure.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°19
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+La louche remplit une quantité fixe : on s'en sert pour mesurer. Deux tailles courantes, 90 cc (demi-gō) et 180 cc (un gō) ; celle de la cuisine japonaise (hasseki-dama) fait environ 150 cc.
+
+## Lexique
+- お玉 (おたま) louche
+- 合 (ごう) unité de 180 ml

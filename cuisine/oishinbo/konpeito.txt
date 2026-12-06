@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Petite dragée de sucre à pointes.
+conservation: se garde longtemps
 
 ## L'essentiel
 Introduite par les Portugais.

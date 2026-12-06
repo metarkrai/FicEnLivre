@@ -23,6 +23,7 @@ resume: Côtelette de porc panée à la chapelure, frite et servie tranchée.
 note_interne: Le manga insiste sur une chapelure maison de pain et sur de la viande épaisse ; les mesures de panure lues sur la planche restent à revérifier.
 sources: 
 verification: 
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Le tonkatsu est une côte de porc épaisse, panée et frite, servie tranchée avec du chou râpé et une sauce brune. Le plat est une adaptation japonaise de la côtelette européenne, popularisée à l'ère Meiji. Sa réussite tient à une viande juteuse sous une panure fine, croustillante et peu grasse.

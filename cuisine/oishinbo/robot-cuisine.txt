@@ -1,0 +1,32 @@
+nom: Robot de cuisine
+japonais: フードプロセッサー
+litteral: 
+romaji: fūdo purosessā
+anglais: 
+francais: 
+en_clair: Hache, broie, mélange ; changer la lame change l'usage.
+autres_noms: 
+theme: 
+liens: hamburger
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, appareil électrique
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Hache, broie, mélange ; changer la lame change l'usage.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°40
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Hache, broie et mélange vite. Selon la lame : farce de hamburger, chapelure, jus.
+
+## Lexique
+- フードプロセッサー robot
+- パン粉 (ぱんこ) chapelure

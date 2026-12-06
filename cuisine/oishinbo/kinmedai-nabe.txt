@@ -23,6 +23,7 @@ resume: Kinmedai en morceaux, ébouillantés pour retirer l'odeur, cuits dans du
 note_interne: Fiche tirée du jeu DS (recette n°31) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°31
 verification: 
+saison: automne, hiver
 
 ## L'essentiel
 Yu-biki : le poisson posé sur une passoire, peau en haut, reçoit de l'eau bouillante. Le kombu, retiré juste avant l'ébullition, donne un dashi propre.

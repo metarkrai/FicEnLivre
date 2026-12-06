@@ -23,6 +23,7 @@ resume: Eau bouillante versée sur la peau seule, puis choc d'eau glacée : la p
 note_interne: 
 sources: 
 verification: 
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Le matsukawa-zukuri est un sashimi taillé sur un poisson dont on a gardé la peau, ébouillantée en surface puis refroidie à l'eau glacée. La peau, qui se resserre en une surface rugueuse comme l'écorce de pin, devient tendre et on y goûte le gras situé juste sous elle, très parfumé chez la daurade.

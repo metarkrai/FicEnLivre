@@ -19,6 +19,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Eau-de-vie de céréales vieillie en fût.
+conservation: se garde longtemps
 
 ## L'essentiel
 Malt : orge maltée. Blended : mélange de whiskies de malt et de grain. L'île d'Islay donne des whiskies tourbés.

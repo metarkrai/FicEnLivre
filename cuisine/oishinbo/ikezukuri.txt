@@ -21,6 +21,7 @@ planches: t02-ikezukuri-1.jpg | Sashimis comparés ; t02-ikezukuri-2.jpg | Levé
 statut: à vérifier
 sources: 
 resume: Poisson tranché vivant et dressé entier.
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Présentation spectaculaire : les tranches sont dressées sur le poisson. L'effet visuel ne garantit pas le goût : un poisson resté une semaine en vivier jeûne, stresse et maigrit.

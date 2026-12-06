@@ -20,9 +20,14 @@ image:
 statut: à vérifier
 sources: 
 resume: Vinaigre doux de riz.
+conservation: se garde longtemps
 
 ## L'essentiel
 Alcool de riz transformé en acide acétique. Le vinaigre noir (kurozu) vieillit plus longtemps.
 
 ## Technique
 « Junmai-su » : riz seul. Assaisonne le riz à sushi.
+
+## Précisions du jeu DS
+Avis du jeu : le vinaigre vient du riz fermenté en alcool puis en acide acétique. Beaucoup de saké et de vinaigre vendus sont allongés d'alcool de brasserie, avec des nutriments artificiels.
+

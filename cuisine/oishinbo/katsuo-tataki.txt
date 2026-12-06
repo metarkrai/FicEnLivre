@@ -21,6 +21,8 @@ planches: ds-023.jpg |
 statut: à vérifier
 sources: 
 resume: Bonite saisie en surface, crue au cœur.
+saison: automne
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Spécialité de Kōchi.

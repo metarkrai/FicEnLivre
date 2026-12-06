@@ -23,6 +23,7 @@ resume: Pointe tendre d'une pousse de bambou tout juste déterrée, précuite tr
 note_interne: Dans le manga, la pousse est mangée juste après la récolte. Les sources actuelles recommandent une précuisson légère (20 à 30 minutes avec du son de riz) car l'âcreté augmente dès la récolte ; le cru strict n'est pas conseillé à la maison.
 sources: 
 verification: 
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Une pousse de bambou déterrée au petit matin, à peine sortie de terre, est si tendre et peu âcre qu'on peut la déguster en tranches fines. Le manga relève le signe qui trahit la pousse : la terre soulevée au pied des bambous. Quelques heures après la récolte, la chair durcit et l'âcreté augmente ; il faut alors la cuire plus longuement.

@@ -23,6 +23,7 @@ resume: Fin de repas : riz chaud, daurade en tranches fines, nori, wasabi, thé 
 note_interne: Le manga montre le bol terminé sans détailler la préparation : recette courante recoupée en ligne. Verser un liquide bouillant cuit complètement le poisson : le baisser de température ou verser doucement.
 sources: mod.go.jp/msdf/kanmeshi/menu/jp/034/index.html (poisson tranché mariné, nori, wasabi, bouillon dans une théière) ; lifehacker.jp/article/111107ochaduke (sauce au sésame, thé)
 verification: Recette courante recoupée avec deux sources ; manga : image seule.
+saison: printemps
 
 ## L'essentiel
 Le chazuke de daurade est un bol de riz chaud recouvert de tranches fines de daurade marinées, d'algue nori et de [[wasabi]], sur lequel on verse un thé ou un [[dashi]] chaud : le poisson blanchit à peine, et le tout se boit presque. Dans le chapitre, il clôt un repas de kaiseki à Kyoto.

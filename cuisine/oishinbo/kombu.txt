@@ -20,6 +20,7 @@ planches: t01-kombu-g1.jpg | Rincer le kombu sous un filet d’eau ; t01-kombu-g
 statut: à vérifier
 sources: 
 resume: Grande algue séchée, source d’umami.
+saison: été
 
 ## L'essentiel
 Riche en glutamate. Les variétés (ma, rishiri, rausu, hidaka) donnent des bouillons différents.
@@ -47,6 +48,9 @@ Le ma-kombu du sud de Hokkaidō (Ofusabe, Shirakuchihama : « roi du kombu ») p
 2. Faites chauffer l’eau jusqu’à ce qu’elle frémisse, avec de petites bulles bien visibles.
 3. Tenez le kombu avec les baguettes, plongez-le et promenez-le quelques instants dans l’eau chaude.
 4. Retirez-le aussitôt : le bouillon reste clair, avec un goût discret qui ne couvre pas le poisson.
+
+## Précisions du jeu DS
+Le kombu de Rishiri, récolté à Rishiri (Hokkaidō), rend bien son goût, d'où son emploi pour le dashi ; très collant, il est aussi matière première des oboro et tororo kombu. Son dashi est corsé, salin, parfumé, clair et élégant, indispensable à la cuisine de Kyōto.
 
 ## Lexique
 - 昆布 (こんぶ) kombu

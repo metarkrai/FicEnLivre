@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Tofu égoutté dans un panier.
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Le caillé frais est déposé dans un panier et s'égoutte seul : texture entre le soyeux et le ferme.

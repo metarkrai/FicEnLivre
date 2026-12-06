@@ -1,0 +1,32 @@
+nom: Écumoire chinoise
+japonais: ザーレン
+litteral: 
+romaji: zāren
+anglais: 
+francais: écumoire à huile
+en_clair: Écumoire percée pour passer à l'huile et égoutter.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, chinois
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Écumoire percée pour passer à l'huile et égoutter.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°10
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Louche ou panier à fines perforations, nommé aussi jāren ou tsāren. Pour le « passage à l'huile » chinois (aliments plongés brièvement dans une huile tiède) ou pour verser de l'huile sur viande et poisson afin que la chaleur pénètre doucement.
+
+## Lexique
+- ザーレン écumoire chinoise
+- 油通し (あぶらどおし) passage à l'huile

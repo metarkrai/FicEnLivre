@@ -21,6 +21,7 @@ planches: t02-kaeshi-1.jpg | Le soja dans la jarre ; t02-kaeshi-2.jpg | Le sucre
 statut: à vérifier
 sources: 
 resume: Base sucrée-salée mûrie de la sauce à soba.
+conservation: se garde longtemps
 
 ## L'essentiel
 Sauce soja et sucre, reposée au moins trois semaines pour s'arrondir. Mêlée au [[dashi]], elle donne la [[soba-tsuyu]].

@@ -1,0 +1,33 @@
+nom: Thon rouge (hon-maguro)
+japonais: 本マグロ
+litteral: 
+romaji: hon-maguro
+anglais: 
+francais: thon rouge
+en_clair: Le meilleur thon, sans odeur de poisson, chaque morceau a son goût.
+autres_noms: 
+theme: 
+liens: maguro-chazuke, sashimi
+pays: Japon
+saveur: 
+familles: poisson
+type: ingrédient
+etiquettes: jeu DS, poisson
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Le meilleur thon, sans odeur de poisson, chaque morceau a son goût.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+saison: automne, hiver
+
+## L'essentiel
+Un thon de première qualité ne sent pas le poisson : le parfum est frais, presque sucré. Le toro est excellent, mais d'autres parties étonnent : près de la queue (sunazuri), le haut de la tête (nōten, muscle venant du corps), la nageoire sous la dorsale… à quelques centimètres près, le goût change.
+
+## Lexique
+- 本マグロ (ほんマグロ) thon rouge
+- トロ toro, ventre gras

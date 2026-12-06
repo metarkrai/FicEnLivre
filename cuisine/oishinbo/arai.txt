@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Tranches de poisson raffermies à l’eau glacée.
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Très fines tranches de poisson très frais, rincées à l'eau froide : chair ferme et nette.

@@ -19,6 +19,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Prosciutto, culatello, pancetta, coppa, lardo.
+conservation: se garde longtemps
 
 ## L'essentiel
 Porc salé puis affiné. Culatello : cœur de la cuisse, affiné en climat humide près de Parme. Lardo : lard gras aux aromates.

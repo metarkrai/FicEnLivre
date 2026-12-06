@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Tofu lisse et fragile, non pressé.
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Un lait de soja concentré prend directement dans le moule, sans être égoutté.

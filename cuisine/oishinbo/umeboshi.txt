@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Prune japonaise salée et séchée.
+conservation: se garde longtemps
 
 ## L'essentiel
 Fruit de l'ume (proche de l'abricot), salé, parfois coloré au shiso, séché au soleil.
@@ -29,3 +30,7 @@ Sur le riz, en onigiri, en ochazuke.
 
 ## À savoir
 Les versions peu salées moisissent plus facilement : au froid.
+
+## Précisions du jeu DS
+Traditionnellement, plus de 20 % du poids des prunes en sel : la chair atteint 20 à 25 % de sel, très salée. Les versions peu salées sont devenues courantes. Mangées avec modération, la teneur d'autrefois ne pose pas de problème (avis du jeu).
+

@@ -1,0 +1,32 @@
+nom: Faux ikura
+japonais: 人造イクラ
+litteral: 
+romaji: jinzō ikura
+anglais: 
+francais: 
+en_clair: Billes de gélatine imitant les œufs de saumon.
+autres_noms: 
+theme: 
+liens: oeufs-de-poisson
+pays: Japon
+saveur: 
+familles: poisson, faux
+type: ingrédient
+etiquettes: jeu DS, œufs de poisson, test
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Billes de gélatine imitant les œufs de saumon.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Capsules de gélatine remplies d'huile de foie de poisson assaisonnée. Contrairement au vrai ikura, tendre et éclatant sous la langue, c'est tout autre chose. Test du jeu : verser de l'eau chaude ; le vrai blanchit, le faux ne change pas.
+
+## Lexique
+- イクラ œufs de saumon
+- 人造 (じんぞう) artificiel

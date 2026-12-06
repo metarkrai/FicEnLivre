@@ -1,0 +1,32 @@
+nom: Poêle à oyakodon
+japonais: 親子鍋
+litteral: 
+romaji: oyakonabe
+anglais: 
+francais: 
+en_clair: Petite poêle à manche vertical pour garnir les bols de riz.
+autres_noms: 
+theme: 
+liens: tsukune-oyakodon, katsudon
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, casserole
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Petite poêle à manche vertical pour garnir les bols de riz.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°7
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Casserole basse dont le manche se dresse à angle droit : conçue pour cuire la garniture des donburi. Son nom vient directement de l'oyakodon (poulet et œuf).
+
+## Lexique
+- 親子鍋 (おやこなべ) poêle à oyakodon
+- 丼 (どんぶり) bol de riz garni

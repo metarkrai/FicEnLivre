@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Eau-de-vie de riz d’Okinawa.
+conservation: se garde longtemps
 
 ## L'essentiel
 Riz (souvent long, thaï) fermenté au kōji noir puis distillé. Vieilli, il devient kūsu.

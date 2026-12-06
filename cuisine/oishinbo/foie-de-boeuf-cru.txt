@@ -18,6 +18,7 @@ episode:
 image: 
 statut: 
 resume: Interdit aujourd'hui. Foie de bœuf mangé cru, à la façon d'un sashimi.
+conservation: à consommer tout de suite
 
 ## Un plat d'autrefois
 Au Japon, la vente et le service de foie de bœuf à manger cru sont interdits depuis le 1er juillet 2012.

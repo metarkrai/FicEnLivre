@@ -21,6 +21,7 @@ planches: ds-055.jpg |
 statut: à vérifier
 sources: chapitre 66 (tome 8) ; voir [[natto-wara]]
 resume: Soja fermenté filant.
+saison: printemps
 
 ## L'essentiel
 Grains cuits fermentés par Bacillus subtilis var. natto. Odeur forte, texture collante.

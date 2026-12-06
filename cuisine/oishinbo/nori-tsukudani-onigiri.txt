@@ -23,6 +23,7 @@ resume: Onigiri au nori mijoté (tsukudani) ou au poulet karaage, saupoudré de 
 note_interne: Fiche tirée du jeu DS (recette n°75) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°75
 verification: 
+saison: hiver
 
 ## L'essentiel
 Nori déchiré mijoté avec shoyu et saké jusqu'à évaporation. Le poulet (cuisse en bouchées) marine 15 min dans shoyu, ail, gingembre avant de frire.

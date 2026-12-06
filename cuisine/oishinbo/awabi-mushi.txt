@@ -21,6 +21,7 @@ planches: t02-awabi-mushi-1.jpg | Ormeau tranché, servi froid
 statut: à vérifier
 sources: 
 resume: Ormeau mijoté doucement, servi froid.
+saison: été, automne
 
 ## L'essentiel
 Technique des maisons de sushi de Tokyo : tendre et délicat, sans vin blanc ni fumage.

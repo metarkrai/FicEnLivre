@@ -1,0 +1,32 @@
+nom: Filtre à thé
+japonais: 茶漉し
+litteral: 
+romaji: chakoshi
+anglais: 
+francais: 
+en_clair: Filtre qui retient feuilles et poussière de thé.
+autres_noms: 
+theme: 
+liens: the
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, thé
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Filtre qui retient feuilles et poussière de thé.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°43
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+En bambou tressé ou en métal. Pour le thé chinois, on le verse d'abord par le filtre dans une petite verseuse (chahai), ce qui égalise la force du thé.
+
+## Lexique
+- 茶漉し (ちゃこし) filtre à thé
+- 茶海 (ちゃかい) verseuse à thé

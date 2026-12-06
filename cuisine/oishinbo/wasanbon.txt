@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Sucre fin artisanal de Shikoku.
+conservation: se garde longtemps
 
 ## L'essentiel
 Sucre de canne local, travaillé et pressé à plusieurs reprises : grain très fin, fond vite.

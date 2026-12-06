@@ -20,6 +20,7 @@ image: t01-nigirizushi.jpg
 planches: t01-nigirizushi-1.jpg | Former le nigiri ; t01-nigirizushi-2.jpg | Trois nigiri ; t01-nigirizushi-3.jpg | Coupe au scanner : le bon, aéré ; t01-nigirizushi-4.jpg | Le trop serré ; t01-nigirizushi-g1.jpg | Le tour de main d’un vieux chef
 statut: à vérifier
 resume: Bouchée de riz vinaigré formée à la main et surmontée de poisson.
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Un bon nigiri tient dans les doigts puis se défait sur la langue : le riz garde de petites poches d'air régulières. Trop serré, il forme un bloc inégal.

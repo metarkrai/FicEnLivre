@@ -23,6 +23,7 @@ resume: Son de riz grillé à sec, mélangé à de l'eau salée refroidie, parfu
 note_interne: Le manga insiste sur le riz et le son sans pesticide : chiffre de 6 à 7 fois plus de pesticide par surface qu'en Occident, non recoupé. Recettes japonaises : le son grillé n'est pas indispensable (certains préfèrent le son frais), mais le chapitre le fait griller.
 sources: chapitre ; macaro-ni.jp/88032 (son grillé, sel, eau tiède, kombu, piment, légumes d'amorçage) ; news.livedoor.com/article/detail/21234811 (2 à 3 semaines de légumes d'amorçage) ; getnavi.jp/cuisine/799890 (son frais, sans pesticide si possible)
 verification: Procédé relu dans le chapitre ; durées recoupées avec trois sources.
+conservation: se garde longtemps
 
 ## L'essentiel
 Le lit de son est la base du nukazuke. Dans le chapitre, on grille d'abord le son de riz à sec dans un wok, puis on verse dessus de l'eau bouillante salée refroidie, et on mélange à la main jusqu'à obtenir une pâte humide. Le goût dépend de deux choses : le son (le chapitre le veut issu d'un riz cultivé sans produit chimique) et les micro-organismes de la maison, qui varient d'un foyer à l'autre. Il faut environ deux semaines avant de pouvoir y mettre de vrais légumes.

@@ -1,0 +1,31 @@
+nom: Rouleau à pâtisserie
+japonais: 麺棒
+litteral: 
+romaji: menbō
+anglais: 
+francais: 
+en_clair: Rouleau de bois pour étaler pâtes et nouilles.
+autres_noms: 
+theme: 
+liens: soba, udon
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, pâte
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Rouleau de bois pour étaler pâtes et nouilles.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°45
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+De 30 cm à plusieurs mètres de long. Existe en marbre, plastique ou caoutchouc ; refroidi, le marbre empêche la pâte de coller.
+
+## Lexique
+- 麺棒 (めんぼう) rouleau

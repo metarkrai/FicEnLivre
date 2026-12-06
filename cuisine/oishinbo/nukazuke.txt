@@ -21,6 +21,7 @@ planches: ds-088.jpg |
 statut: à vérifier
 sources: 
 resume: Légumes fermentés dans le son de riz.
+conservation: se garde longtemps
 
 ## L'essentiel
 Un lit de son de riz salé, vivant, où l'on enfouit concombre, daikon, igname.

@@ -1,0 +1,33 @@
+nom: Poêle
+japonais: フライパン
+litteral: 
+romaji: furaipan
+anglais: frying pan
+francais: poêle
+en_clair: Poêle à manche, pour griller et sauter.
+autres_noms: 
+theme: 
+liens: saute-au-wok
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, poêle, casserole
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Poêle à manche, pour griller et sauter.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°2
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Casserole basse à manche, en fer ou en aluminium. Le fer demande de l'entretien ; l'aluminium domine à la maison mais accroche et brûle plus vite, d'où son revêtement antiadhésif en fluoropolymère (téflon), dont la friction est très faible.
+
+## Lexique
+- フライパン poêle
+- 鉄 (てつ) fer
+- テフロン téflon

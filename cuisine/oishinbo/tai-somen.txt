@@ -23,6 +23,7 @@ resume: Chair de daurade travaillée pour former de fins filaments, servie comme
 note_interne: 
 sources: 
 verification: 
+saison: printemps
 
 ## L'essentiel
 Les nouilles de daurade se préparent à partir d'une chair broyée et pressée en fins filaments, servis froids dans un bouillon clair comme des somen. Le plat montre la légèreté et la finesse de la [[tai-tomokawa]] et de la daurade en général.

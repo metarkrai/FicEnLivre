@@ -23,6 +23,7 @@ resume: Le séchage ne sert pas seulement à conserver : il concentre les goûts
 note_interne: Le chapitre fait de l'ormeau et du concombre de mer séchés des exemples : en Chine, on les sèche parce que leur saveur n'apparaît qu'après séchage puis cuisson, pas seulement pour les garder.
 sources: chapitre
 verification: Relu dans le chapitre.
+conservation: se garde longtemps
 
 ## L'essentiel
 Les kanbutsu sont les aliments séchés : kombu, bonite, champignons shiitake, ormeau, concombre de mer, daikon, etc. Le séchage concentre les saveurs, développe des arômes que le frais n'a pas et permet de les garder longtemps. Le chapitre insiste sur ce point : on sèche aussi pour faire apparaître un goût, pas seulement pour conserver.

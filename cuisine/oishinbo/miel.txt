@@ -19,6 +19,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Miels japonais.
+conservation: se garde longtemps
 
 ## L'essentiel
 Miels de néflier, de renge (astragale), de cerisier ; l'abeille japonaise donne des miels de fleurs mêlées.

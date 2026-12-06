@@ -1,0 +1,31 @@
+nom: Poisson vapeur à la chinoise
+japonais: 清蒸
+litteral: 
+romaji: qīngzhēng
+anglais: 
+francais: 
+en_clair: Poisson vapeur salé au vin, arrosé d'huile fumante.
+autres_noms: 
+theme: 
+liens: seiro
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, cuisson, chinois, poisson
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Poisson vapeur salé au vin, arrosé d'huile fumante.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Poisson très frais, assaisonné de sel et de vin de cuisine, cuit à la vapeur avec ciboule et gingembre, puis arrosé d'huile très chaude. Plat fait pour goûter le poisson lui-même : la fraîcheur est tout.
+
+## Lexique
+- 清蒸 (チンジョン) à la vapeur

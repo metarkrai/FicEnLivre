@@ -1,0 +1,33 @@
+nom: Bouillon de carcasse de poulet
+japonais: 鶏ガラスープ
+litteral: 
+romaji: torigara sūpu
+anglais: 
+francais: 
+en_clair: Bouillon de base de la cuisine chinoise : carcasses, oignon, carotte, céleri.
+autres_noms: 
+theme: 
+liens: consomme, dashi
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, bouillon, chinois
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Bouillon de base de la cuisine chinoise : carcasses, oignon, carotte, céleri.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Couvrir les carcasses d'eau, porter à ébullition et jeter cette première eau (yudekobosu), laver les carcasses, les remettre dans la casserole avec eau, oignon, carotte, céleri. Écumer et cuire environ 1 heure, puis filtrer. Pour une grande quantité, cuire plus longtemps.
+
+## Lexique
+- 鶏ガラ (とりがら) carcasse de poulet
+- スープ bouillon
+- 茹でこぼす bouillir et jeter l'eau

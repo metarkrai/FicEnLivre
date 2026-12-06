@@ -1,0 +1,33 @@
+nom: Wok
+japonais: 中華鍋
+litteral: 
+romaji: chūkanabe
+anglais: wok
+francais: wok
+en_clair: Wok rond en fer pour sauter, frire et mijoter.
+autres_noms: 
+theme: 
+liens: saute-au-wok
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, casserole, chinois
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Wok rond en fer pour sauter, frire et mijoter.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°8
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Fer à fond rond, utilisable pour sauter, frire, mijoter. Deux modèles : le pékinois, profond, à un manche ; le cantonais, plus plat, à deux anses.
+
+## Lexique
+- 中華鍋 (ちゅうかなべ) wok
+- 北京鍋 (ぺきんなべ) wok pékinois
+- 広東鍋 (かんとんなべ) wok cantonais

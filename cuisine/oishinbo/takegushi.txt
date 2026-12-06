@@ -1,0 +1,32 @@
+nom: Brochettes en bambou
+japonais: 竹串
+litteral: 
+romaji: takegushi
+anglais: 
+francais: 
+en_clair: Brochettes en bambou pour yakitori et fritures embrochées.
+autres_noms: 
+theme: 
+liens: gyu-kushiage
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, brochette
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Brochettes en bambou pour yakitori et fritures embrochées.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°30
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Lamelles de bambou affinées et taillées en pointe, utilisées pour yakitori et kushiage. Certains établissements les réutilisent : à l'usage, les échardes disparaissent et l'huile imprègne le bois, ce qui facilite l'embrochage.
+
+## Lexique
+- 竹串 (たけぐし) brochette de bambou
+- 焼き鳥 (やきとり) brochettes grillées

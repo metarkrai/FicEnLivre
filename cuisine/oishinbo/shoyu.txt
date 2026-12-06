@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Assaisonnement liquide de soja et de blé fermentés.
+conservation: se garde longtemps
 
 ## L'essentiel
 Soja, blé, sel et [[koji]] ; fermentation en saumure puis pressage.
@@ -29,3 +30,7 @@ Koikuchi : courante, foncée. Usukuchi : claire mais plus salée. Tamari : presq
 
 ## À savoir
 Les versions rapides ajoutent des protéines hydrolysées, du sucre ou des arômes : lire la liste des ingrédients (honjōzō = brassage).
+
+## Précisions du jeu DS
+Avis du jeu : deux familles, honjōzō (fermentation traditionnelle) et mélange avec des résidus de soja ou des additifs. Le shōyu de fermentation naturelle, mûri deux étés avec brassage quotidien du moromi, avec du soja japonais et sans additif, est le plus vrai.
+

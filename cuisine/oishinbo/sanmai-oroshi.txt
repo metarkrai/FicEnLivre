@@ -1,0 +1,33 @@
+nom: Lever les filets en trois
+japonais: 三枚おろし
+litteral: 
+romaji: sanmai oroshi
+anglais: 
+francais: 
+en_clair: Séparer un poisson en deux filets et une arête centrale.
+autres_noms: 
+theme: 
+liens: couteau-sashimi, sashimi
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, poisson, découpe
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Séparer un poisson en deux filets et une arête centrale.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+On détache la chair de l'arête : filet supérieur (côté gauche), arête, filet inférieur (côté droit). Le secret est l'angle : les couteaux japonais (deba, yanagiba) n'ont qu'un côté affûté, lame posée à plat elle regarde donc légèrement vers le haut. Si trop de chair reste sur l'arête, passer le plat de la lame à l'horizontale.
+
+## Lexique
+- 三枚おろし (さんまいおろし) lever en trois
+- 出刃 (でば) couteau à poisson
+- 柳刃 (やなぎば) couteau à sashimi

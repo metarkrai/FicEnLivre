@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Tranches de poisson cru.
+conservation: à consommer tout de suite
 
 ## L'essentiel
 La découpe fait la texture.

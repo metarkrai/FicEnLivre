@@ -23,6 +23,7 @@ resume: Soja cuit à la vapeur, mêlé au koji et au sel, tassé en cuve et lais
 note_interne: 
 sources: 
 verification: 
+conservation: se garde longtemps
 
 ## L'essentiel
 Un miso fait à l'ancienne part de soja cultivé sans pesticide, cuit à la vapeur, mélangé au [[koji]] et au sel dans des proportions strictes, puis tassé en cuve sous des pierres et laissé mûrir une année entière. Les misos industriels pressés vont plus vite, en un mois environ, en accélérant la fermentation par la technique ou par des additifs.

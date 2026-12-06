@@ -23,6 +23,7 @@ resume: Huîtres frites laquées, posées sur une boulette de riz et enroulées 
 note_interne: Fiche tirée du jeu DS (recette n°71) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°71
 verification: 
+saison: automne, hiver, printemps
 
 ## L'essentiel
 Même sauce et même lavage au daikon que le n°19. La partie épaisse de la tige de chou kimchi, coupée en biais très fin, sert d'enveloppe.

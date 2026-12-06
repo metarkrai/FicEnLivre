@@ -6,7 +6,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 FICHES, SITE = RACINE / "cuisine", RACINE / "docs" / "oishinbo"
 MANGAS = {"oishinbo": "Oishinbo", "yakitate": "Yakitate!! Japan"}   # dossier : titre de l'onglet
-LISTES = ("familles", "etiquettes", "pays", "saveur")
+LISTES = ("familles", "etiquettes", "pays", "saveur", "saison", "conservation")
 
 def lire(p):
     tete, *blocs = re.split(r"^## +", p.read_text(encoding="utf-8-sig"), flags=re.M)
@@ -79,7 +79,7 @@ def main():
         donnees.append({"cle": cle, "titre": titre, "recettes": fiches})
         print(f"{titre} : {len(fiches)} fiches")
     (SITE / "donnees.js").write_text("const MANGAS=" + json.dumps(donnees, ensure_ascii=False) + ";\n", encoding="utf-8")
-    for n in ("cuisine.css", "cuisine.js"):
+    for n in ("cuisine.css", "cuisine.js", "quiz.js", "quiz-donnees.js", "quiz.html"):
         shutil.copy(FICHES / "gabarit" / n, SITE / n)
     page = (FICHES / "gabarit" / "index.html").read_text(encoding="utf-8")
     for n in ("../assets/style.css", "cuisine.css", "donnees.js", "cuisine.js"):

@@ -20,6 +20,7 @@ image: t01-tai-tomokawa.jpg
 statut: à vérifier
 sources: 
 resume: Dorade assaisonnée avec sa peau.
+saison: printemps
 
 ## L'essentiel
 Entrée de restaurant traditionnel, avec une salade de fougère aigle (warabi ohitashi).

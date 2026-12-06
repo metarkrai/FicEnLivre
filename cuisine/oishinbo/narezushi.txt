@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Ancêtre fermenté du sushi.
+conservation: se garde longtemps
 
 ## L'essentiel
 Poisson salé conservé dans du riz qui fermente. Le funazushi du lac Biwa en est un exemple célèbre.

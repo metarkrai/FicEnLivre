@@ -1,0 +1,31 @@
+nom: Couper la baguette
+japonais: バゲット
+litteral: 
+romaji: baguetto
+anglais: 
+francais: 
+en_clair: Passer le couteau à la flamme pour couper net.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, pain, astuce
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Passer le couteau à la flamme pour couper net.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Un couteau à pain ordinaire émiette ; un couteau chauffé légèrement à la flamme glisse proprement.
+
+## Lexique
+- バゲット baguette

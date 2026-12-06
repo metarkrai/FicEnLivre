@@ -23,6 +23,7 @@ resume: Fines tranches de carpe vivante, lavées à l'eau glacée puis trempées
 note_interne: 
 sources: 
 verification: 
+conservation: à consommer tout de suite
 
 ## L'essentiel
 La carpe en [[arai]] se prépare avec un poisson tout juste tué : on écaille, on lève les filets, on tranche très fin, puis on rince à l'eau glacée pour raffermir la chair avant de la tremper dans un [[karashi-su-miso]]. Le poisson doit être très frais et sans odeur de vase, ce que seul un poisson gardé vivant garantit.

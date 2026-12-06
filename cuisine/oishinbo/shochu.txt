@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Eau-de-vie japonaise.
+conservation: se garde longtemps
 
 ## L'essentiel
 Distillée de patate douce, orge, riz, sucre brun ou sarrasin. Le honkaku (distillation simple) garde le goût de la matière.

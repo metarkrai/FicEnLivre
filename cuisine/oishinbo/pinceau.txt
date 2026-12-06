@@ -1,0 +1,32 @@
+nom: Pinceau de cuisine
+japonais: 刷毛
+litteral: 
+romaji: hake
+anglais: 
+francais: 
+en_clair: Pour badigeonner œuf, sauce soja bouillie, etc.
+autres_noms: 
+theme: 
+liens: nigirizushi, shoyu
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Pour badigeonner œuf, sauce soja bouillie, etc.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°46
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Dore le pain à l'œuf, enduit le sushi de shōyu réduit (nikiri).
+
+## Lexique
+- 刷毛 (はけ) pinceau
+- 煮切り醤油 (にきりしょうゆ) shōyu bouilli

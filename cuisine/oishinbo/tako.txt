@@ -23,6 +23,7 @@ resume: Poulpe commun, ferme et parfumé, qui se cuit rapidement ou très longue
 note_interne: Le manga affirme que la plupart des poulpes dits « d'Akashi » sont des produits congelés importés ; non vérifié. Le Japon consomme beaucoup de poulpe, la production nationale étant inférieure aux importations (surtout d'Afrique de l'Ouest, selon un article de 2018 relayé par Tsurinews).
 sources: 
 verification: 
+saison: été
 
 ## L'essentiel
 Le poulpe commun (madako) vit un à un an et demi et se capture surtout dans des pots (takotsubo) ou par des chaluts. Sa chair est ferme, corsée et un peu sucrée. Au Japon, le poulpe est un aliment du quotidien, dans le takoyaki, les salades vinaigrées (sunomono) ou le sashimi.
@@ -42,6 +43,9 @@ Un poulpe très frais se reconnaît à ses ventouses bien marquées, à une chai
 3. Laissez-le cuire ensuite 2 à 3 minutes selon sa taille, jusqu'à ce qu'il soit rouge, puis plongez-le dans de l'eau glacée.
 4. Séchez-le et coupez-le en tranches obliques de 5 mm environ.
 5. Servez avec du vinaigre de riz, de la sauce soja et un peu de wasabi.
+
+## Précisions du jeu DS
+Le poulpe d'Akashi, pris dans le détroit d'Akashi où crabes et crevettes abondent, a des tentacules épais, un goût riche, un parfum et une chair croquante. Il se pêche aujourd'hui cinq fois moins qu'avant : cher.
 
 ## Lexique
 - 蛸 (たこ) poulpe

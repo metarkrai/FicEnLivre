@@ -23,6 +23,7 @@ resume: Du soja cuit tassé, bien chaud, dans de la paille échaudée, maintenu 
 note_interne: Le manga affirme que la paille absorbe l'odeur d'ammoniac, que la moutarde réagit chimiquement avec elle et que le natto vieilli sent davantage : trois affirmations non recoupées, voir a-verifier. Le procédé, lui, correspond aux méthodes artisanales décrites par des sources japonaises.
 sources: chapitre ; cookpad.com/recipe/3863958 (soja chaud dans la paille, 24 h au chaud) ; gizmodo.jp/article/how-to-increase-natto (40 °C, une demi-journée à une journée) ; intojapanwaraku.com/?p=118004 (40-42 °C, 15 à 20 h)
 verification: Gestes relus dans le chapitre ; température et durée recoupées avec trois sources ; effets sur l'odeur non vérifiés.
+saison: printemps
 
 ## L'essentiel
 Le natto traditionnel se fait dans de la paille de riz qui porte naturellement la bactérie. On échaude d'abord la paille à l'eau bouillante pour tuer les autres germes, car la bactérie du natto survit sous forme de spore ; puis on ouvre le fagot et on y verse du soja tout juste cuit, bien chaud, ce qui réveille la spore. Le fagot est resserré par le haut et gardé à environ 40 °C pendant une journée. Le chapitre compare ce natto à celui des barquettes en polystyrène : à nourriture égale, les deux ont des odeurs différentes, ce qui fait dire au patron que le conditionnement compte autant que le soja.
@@ -49,6 +50,9 @@ Le natto traditionnel se fait dans de la paille de riz qui porte naturellement l
 
 ## Repères
 Le chapitre oppose le daitokuji natto (soja fermenté sec, sans fil) au natto filant du Kantō, deux fermentations de nature différente.
+
+## Précisions du jeu DS
+Selon le jeu : on ébouillante la paille pour la désinfecter, on y noue des fèves cuites encore chaudes, on referme et on laisse environ 40 °C pendant une journée.
 
 ## Lexique
 - 納豆菌 (なっとうきん) bactérie du natto

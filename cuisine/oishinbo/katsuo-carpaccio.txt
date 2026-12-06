@@ -23,6 +23,8 @@ resume: Pavé de bonite mariné 10 min au shoyu, en tranches de 3 mm, pesto de s
 note_interne: Fiche tirée du jeu DS (recette n°117) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°117
 verification: 
+saison: automne
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Pesto au suribachi : shiso vert, câpres, basilic, thym, ail.

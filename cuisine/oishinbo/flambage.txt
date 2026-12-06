@@ -1,0 +1,31 @@
+nom: Flamber
+japonais: フランベ
+litteral: 
+romaji: furanbe
+anglais: 
+francais: 
+en_clair: Verser un alcool fort en fin de cuisson et l'enflammer.
+autres_noms: 
+theme: 
+liens: steak-saisi
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, cuisson, alcool
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Verser un alcool fort en fin de cuisson et l'enflammer.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+À la fin de la cuisson, on verse brandy ou rhum, on enflamme pour évaporer l'alcool et laisser parfum et saveur. Usuel pour steak et crêpes.
+
+## Lexique
+- フランベ flamber

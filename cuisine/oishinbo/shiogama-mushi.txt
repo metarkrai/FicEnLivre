@@ -1,0 +1,31 @@
+nom: Cuit en croûte de sel
+japonais: 塩釜蒸し
+litteral: 
+romaji: shiogama-mushi
+anglais: 
+francais: 
+en_clair: Poisson enrobé de gros sel et de blanc d'œuf, cuit à la chaleur.
+autres_noms: 
+theme: 
+liens: awabi-shiogama
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, cuisson, poisson
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Poisson enrobé de gros sel et de blanc d'œuf, cuit à la chaleur.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Mélanger gros sel et blanc d'œuf, en recouvrir entièrement l'aliment et cuire. Casser la croûte au marteau : la vapeur et un parfum délicieux s'en échappent, la chair est tendre et moelleuse.
+
+## Lexique
+- 塩釜 (しおがま) croûte de sel

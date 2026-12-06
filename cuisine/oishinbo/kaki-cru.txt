@@ -23,6 +23,8 @@ resume: Huître ouverte au dernier moment, fraîcheur décisive : parfum de mer,
 note_interne: 
 sources: 
 verification: 
+saison: automne, hiver, printemps
+conservation: à consommer tout de suite
 
 ## L'essentiel
 L'huître crue se mange très peu de temps après la récolte : celles de la péninsule de Shima, mangées moins de cinq heures après avoir été sorties de l'eau, ont un parfum de mer frais et une douceur sans odeur de poisson, loin des huîtres du jour précédent. La fraîcheur est l'élément décisif du goût.
@@ -50,6 +52,9 @@ Pour comparer la fraîcheur, goûtez deux huîtres de lots différents : celle q
 
 ## Repères
 Le manga raconte que Yamaoka fait livrer les huîtres de Shima en moto, de la péninsule à Tokyo, en un temps record, pour que l'invité de la fête de départ goûte une vraie huître fraîche.
+
+## Précisions du jeu DS
+Proverbe : les mois où il y a un R, de septembre à avril. Le jeu précise que le meilleur moment est le printemps : à la fin de l'été, l'huître pond et est maigre ; elle reprend de la chair ensuite, et à la fonte des neiges, le plancton abonde.
 
 ## Lexique
 - 牡蠣 (かき) huître

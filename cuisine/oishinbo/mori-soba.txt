@@ -21,6 +21,7 @@ planches: t02-mori-soba-1.jpg | Nouilles crues ; t02-mori-soba-2.jpg | La passoi
 statut: à vérifier
 sources: 
 resume: Nouilles de sarrasin froides à tremper.
+conservation: à consommer tout de suite
 
 ## L'essentiel
 [[soba]] froides sur claie, avec wasabi, condiments et [[soba-tsuyu]]. Ici 100 % sarrasin, sans farine de blé, en farine japonaise.

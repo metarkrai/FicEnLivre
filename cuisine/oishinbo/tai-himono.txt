@@ -23,6 +23,8 @@ resume: Daurade ouverte, salée avec une eau de mer choisie puis séchée.
 note_interne: 
 sources: 
 verification: 
+saison: printemps
+conservation: se garde longtemps
 
 ## L'essentiel
 Le himono de daurade est un poisson ouvert en deux, salé puis séché à l'air, avant d'être grillé. Le sel doit être dosé avec précision : Yamaoka règle son salage sur l'eau de mer d'Akashi, puis sèche le poisson dans un lieu aéré à l'abri du soleil.

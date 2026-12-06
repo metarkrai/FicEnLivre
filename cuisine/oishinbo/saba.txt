@@ -21,6 +21,7 @@ planches: t02-saba-1.jpg | Le maquereau pris ; t02-saba-2.jpg | Chez le sushiya 
 statut: à vérifier
 sources: 
 resume: Poisson dit commun, superbe quand il est sédentaire.
+saison: été, automne
 
 ## L'essentiel
 Certains maquereaux restent près des rochers de Hayama au lieu de migrer : gras, parfumés, rarissimes. Pêche à la ligne avec de petits anchois vivants.

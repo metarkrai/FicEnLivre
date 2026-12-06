@@ -1,0 +1,34 @@
+nom: Chinchard de Seki
+japonais: 関アジ
+litteral: 
+romaji: seki aji
+anglais: 
+francais: 
+en_clair: Chinchard résident de la baie de Saganoseki (Ōita), très ferme.
+autres_noms: 
+theme: 
+liens: shima-aji
+pays: Japon
+saveur: 
+familles: poisson
+type: ingrédient
+etiquettes: jeu DS, poisson, Oita
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Chinchard résident de la baie de Saganoseki (Ōita), très ferme.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+saison: printemps, été
+
+## L'essentiel
+Naturellement migrateur, il s'est installé là où le courant de la mer intérieure rencontre le Pacifique : nourriture abondante, courant rapide, chair ferme, pêché à la ligne donc très frais. En sashimi : mâche et douceur. Spécialité d'Ōita, le ryūkyū : fines lanières trempées dans sésame moulu, shōyu et dashi, servies sur le riz.
+
+## Lexique
+- 関アジ (せきあじ) chinchard de Seki
+- 琉球 (りゅうきゅう) plat de poisson mariné d'Ōita
+- 佐賀関 (さがのせき) Saganoseki

@@ -21,6 +21,7 @@ planches: t01-katsuobushi-g1.jpg | Le rabot : vérifier la lame ; t01-katsuobush
 statut: à vérifier
 sources: maff.go.jp (arabushi : cuit et fumé à répétition, humidité ≤ 26 %) ; nippon.com/ja/japan-topics/c15310 (synergie inosinate et glutamate)
 resume: Bonite cuite, fumée et séchée.
+conservation: se garde longtemps
 
 ## L'essentiel
 Filets cuits, fumés à répétition ; les meilleurs (karebushi) sont ensuite ensemencés de moisissures et séchés au soleil.
@@ -49,6 +50,9 @@ Outils : un rabot posé sur sa boîte à tiroir et un petit maillet pour régler
 - Tête retirée à la machine, poisson levé en trois filets. Les petits poissons donnent deux filets entiers (kamebushi, 亀節) ; pour les gros, chaque côté est séparé en dos (雄節, osubushi, au goût plus net) et en ventre (雌節, mesubushi) : ces morceaux sont les honbushi (本節).
 - Cuisson à l'eau, puis fumage (焙乾, baikan) : les filets posés sur des claies reçoivent la fumée par en dessous, se reposent une nuit, et cela recommence 8 à 10 jours, jusqu'à 15 : on obtient l'arabushi (荒節), dur et fumé.
 - Séchage au soleil et parage, puis moisissure (カビ付け) : 10 à 14 jours de moisissure vert-bleu, brossée puis séchée au soleil, environ cinq fois ; le bloc brunit, la moisissure transforme les protéines en acides aminés et l'eau baisse. Le bloc sec sonne clair quand on le frappe. Compter environ 5 mois au total.
+
+## Précisions du jeu DS
+Le katsuobushi contient de l'acide inosinique et plusieurs acides aminés. L'acide inosinique s'amplifie avec le glutamate du kombu : l'association est donc très logique. Pour faire le bonite : cuire le filet, le fumer, le sécher, puis le moisir à répétition, pour environ six mois. Le dashi se fait en peu de temps, mais le katsuobushi a demandé beaucoup de travail.
 
 ## Lexique
 - 削る (けずる) raboter

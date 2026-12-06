@@ -19,6 +19,7 @@ image: t01-daikon-frais.jpg
 planches: t01-daikon-frais-g1.jpg | Arracher le daikon au dernier moment ; t01-daikon-frais-g2.jpg | Brosser dans un seau d’eau ; t01-daikon-frais-g3.jpg | Détailler les fanes ; t01-daikon-frais-g4.jpg | Trancher la racine ; t01-daikon-frais-g5.jpg | Servi aussitôt, en fines tranches
 statut: à vérifier
 resume: 
+saison: hiver
 
 ## L'essentiel
 Signes de fraîcheur : il casse net et sent fort. Un daikon lavé et stocké depuis des jours se dessèche, même au froid.

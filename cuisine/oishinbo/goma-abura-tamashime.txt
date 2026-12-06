@@ -1,0 +1,33 @@
+nom: Huile de sésame tamashime
+japonais: 玉締め法のごま油
+litteral: 
+romaji: tamashime-hō no goma abura
+anglais: 
+francais: 
+en_clair: Huile de sésame pressée lentement à la meule de granit.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: huile
+type: ingrédient
+etiquettes: jeu DS, huile, sésame
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Huile de sésame pressée lentement à la meule de granit.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Sésame torréfié lentement dans une marmite en fonte sur feu de bois, pressé tout doucement, seul le clair de la première pression étant gardé. La meule de granit ronde (tama) donne son nom. L'huile est légère et sucrée, un ingrédient à part entière. Très peu d'huileries japonaises le font encore.
+
+## Lexique
+- 玉締め (たまじめ) pressage à la meule
+- 胡麻油 (ごまあぶら) huile de sésame
+- 一番搾り première pression

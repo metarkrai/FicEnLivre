@@ -1,0 +1,32 @@
+nom: Dango maison
+japonais: 団子
+litteral: 
+romaji: dango
+anglais: 
+francais: 
+en_clair: Pâte de riz non gluant pétrie, cuite vapeur puis battue.
+autres_noms: 
+theme: 
+liens: mochi, seiro
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, riz, pâtisserie
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Pâte de riz non gluant pétrie, cuite vapeur puis battue.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Pétrir longuement la farine de riz (jōshinko), cuire à la vapeur jusqu'à obtenir une pâte comme du mochi, puis la battre : la texture devient lisse, collante et fine.
+
+## Lexique
+- 団子 (だんご) boulette de riz
+- 上新粉 (じょうしんこ) farine de riz

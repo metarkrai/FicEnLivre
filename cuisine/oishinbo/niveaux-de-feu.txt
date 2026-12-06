@@ -1,0 +1,33 @@
+nom: Niveaux de feu
+japonais: 火加減
+litteral: 
+romaji: hikagen
+anglais: 
+francais: 
+en_clair: Feu moyen : pointe des flammes qui effleure le fond de la casserole.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, cuisson
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Feu moyen : pointe des flammes qui effleure le fond de la casserole.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Le feu moyen n'est pas « à peu près moyen » : la pointe des flammes touche juste le fond. C'est le réglage par défaut quand la recette ne précise rien. Entre faible et moyen, moyen-faible ; entre moyen et fort, moyen-fort.
+
+## Lexique
+- 中火 (ちゅうび) feu moyen
+- 弱火 (よわび) feu doux
+- 強火 (つよび) feu vif

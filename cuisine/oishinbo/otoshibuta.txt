@@ -1,0 +1,32 @@
+nom: Couvercle flottant
+japonais: 落し蓋
+litteral: 
+romaji: otoshibuta
+anglais: 
+francais: 
+en_clair: Petit couvercle posé directement sur le mijoté.
+autres_noms: 
+theme: 
+liens: kanto-ni-tai, itoko-ni
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, mijoter
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Petit couvercle posé directement sur le mijoté.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°64
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Un peu plus petit que la casserole, il repose sur les aliments : le jus circule mieux de haut en bas, l'assaisonnement s'imprègne, et les morceaux, retenus, ne se défont pas. En bois, le mouiller avant pour éviter que ça colle ; un papier absorbant épais le remplace.
+
+## Lexique
+- 落し蓋 (おとしぶた) couvercle flottant
+- 煮崩れ (にくずれ) mijoté qui se défait

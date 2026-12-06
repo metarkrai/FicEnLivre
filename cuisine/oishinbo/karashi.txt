@@ -1,0 +1,32 @@
+nom: Moutarde japonaise
+japonais: 辛子
+litteral: 
+romaji: karashi
+anglais: 
+francais: 
+en_clair: Graines de karashina broyées : piquant qui monte au nez.
+autres_noms: 
+theme: 
+liens: karashi-su-miso, karashi-renkon
+pays: Japon
+saveur: 
+familles: condiment
+type: ingrédient
+etiquettes: jeu DS, moutarde
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Graines de karashina broyées : piquant qui monte au nez.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+La graine de karashina (crucifère), broyée, donne une forte odeur et un piquant. On trouve la graine séchée moulue : la délayer au moment de manger donne un parfum plus vif, un vrai piquant qui monte au nez.
+
+## Lexique
+- 辛子 (からし) moutarde
+- 練り辛子 (ねりがらし) pâte de moutarde

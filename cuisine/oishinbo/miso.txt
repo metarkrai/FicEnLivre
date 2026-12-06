@@ -20,9 +20,14 @@ image:
 statut: à vérifier
 sources: 
 resume: Pâte de soja fermentée et salée.
+conservation: se garde longtemps
 
 ## L'essentiel
 Soja cuit, sel et [[koji]] de riz, d'orge ou de soja.
 
 ## Technique
 Blanc : court, doux. Rouge : long, corsé. L'ajouter en fin de cuisson, hors ébullition, pour garder l'arôme.
+
+## Précisions du jeu DS
+Avis du jeu : soja japonais sans pesticide, trempé, bouilli ou cuit à la vapeur, refroidi, mélangé à du kōji et du sel, mis en cuve avec un poids, puis laissé plus d'un an. Un miso à maturation rapide et soja médiocre se gâte vite, malgré le rôle de conservation, et on y ajoute conservateurs et condiments.
+

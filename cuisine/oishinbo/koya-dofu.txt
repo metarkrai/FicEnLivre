@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Tofu congelé puis séché.
+conservation: se garde longtemps
 
 ## L'essentiel
 Se conserve longtemps ; texture d'éponge.

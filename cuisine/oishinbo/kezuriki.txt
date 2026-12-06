@@ -1,0 +1,34 @@
+nom: Rabot à katsuobushi
+japonais: 鰹節削り器
+litteral: 
+romaji: katsuobushi kezuriki
+anglais: 
+francais: 
+en_clair: Boîte à lame de rabot pour râper la bonite séchée.
+autres_noms: 
+theme: 
+liens: katsuobushi, dashi
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Boîte à lame de rabot pour râper la bonite séchée.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°50
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Une lame de rabot de menuisier montée lame en haut sur une boîte, qui recueille les copeaux. Attention aux doigts quand le bloc devient petit. Trois coupes : fils (itokezuri) pour décorer, épais (atsukezuri) pour le dashi, fin (usukezuri) pour les deux.
+
+## Lexique
+- 鰹節削り器 (かつおぶしけずりき) rabot
+- 糸削り copeaux en fils
+- 厚削り copeaux épais
+- 薄削り copeaux fins

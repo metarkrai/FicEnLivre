@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Œufs de mulet salés et séchés.
+conservation: se garde longtemps
 
 ## L'essentiel
 Proche de la poutargue méditerranéenne.

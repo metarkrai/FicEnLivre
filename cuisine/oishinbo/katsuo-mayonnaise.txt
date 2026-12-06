@@ -21,6 +21,7 @@ planches: t03-katsuo-mayonnaise-1.jpg | La tranche de bonite ; t03-katsuo-mayonn
 statut: à vérifier
 sources: 
 resume: 
+saison: automne
 
 ## L'essentiel
 Usage attribué aux pêcheurs partis au loin : la mayonnaise enveloppe l'odeur forte de la bonite et donne de la rondeur, à la place du gingembre.

@@ -23,6 +23,7 @@ resume: Pommes de terre qui remontent puis retombent pendant une cuisson de quat
 note_interne: Fiche tirée du jeu DS (recette n°80) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. Le jeu cite des durées (40 min, 2 h 30, 30 min, 4 h de repos) ; la quantité de dashi est estimée.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°80
 verification: 
+saison: printemps
 
 ## L'essentiel
 Très peu de sel et de sucre, beaucoup de dashi de bonite, beurre salé : après 40 min les pommes de terre remontent, retombent ; à 2 h 30 elles remontent encore. Repos de 4 h, meilleur le lendemain.

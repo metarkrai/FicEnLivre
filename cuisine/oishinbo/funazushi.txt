@@ -23,6 +23,7 @@ resume: Carassin du lac Biwa salé pendant des mois, puis fermenté dans le riz.
 note_interne: 
 sources: 
 verification: 
+conservation: se garde longtemps
 
 ## L'essentiel
 Le funazushi est un carassin (nigorobuna) du lac Biwa, pêché au printemps, plein d'œufs, qu'on sale quelques mois puis qu'on fait fermenter plusieurs mois ou plus dans du riz sous un poids. Il en résulte un poisson acide, parfumé comme un fromage, dont les arêtes sont devenues tendres.

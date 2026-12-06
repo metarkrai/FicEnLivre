@@ -1,0 +1,33 @@
+nom: Spatules
+japonais: ヘラ
+litteral: 
+romaji: hera
+anglais: 
+francais: spatule
+en_clair: Spatule en bois, en caoutchouc ou en métal.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Spatule en bois, en caoutchouc ou en métal.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°23
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Trois familles : la spatule en bois, pour mélanger et faire un roux sur le feu ; en caoutchouc (maryse), surtout en pâtisserie ; en métal (inox ou laiton), pour l'okonomiyaki.
+
+## Lexique
+- ヘラ spatule
+- 木ベラ (きべら) spatule en bois
+- お好み焼き okonomiyaki

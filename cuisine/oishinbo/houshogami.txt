@@ -1,0 +1,33 @@
+nom: Papier houshō
+japonais: 奉書紙
+litteral: 
+romaji: hōshogami
+anglais: 
+francais: 
+en_clair: Papier épais de kōzo, pour cuire en papillote.
+autres_noms: 
+theme: 
+liens: hojicha
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Papier épais de kōzo, pour cuire en papillote.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°62
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Papier épais de mûrier à papier, célèbre à Echizen. Son nom vient d'un usage officiel sous les Muromachi. On y enveloppe un aliment pour le cuire à l'étouffée (hōsho-yaki) afin que l'arôme reste, ou on s'en sert à la place du plat en terre pour torréfier le hōjicha.
+
+## Lexique
+- 奉書紙 (ほうしょがみ) papier houshō
+- 奉書焼き cuisson en papier
+- 楮 (こうぞ) mûrier à papier

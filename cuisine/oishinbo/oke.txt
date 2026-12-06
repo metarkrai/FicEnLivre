@@ -1,0 +1,32 @@
+nom: Baquet en bois
+japonais: 桶
+litteral: 
+romaji: oke
+anglais: 
+francais: 
+en_clair: Récipient en lames de bois pour les liquides.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Récipient en lames de bois pour les liquides.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°53
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+En bois de fil (planches assemblées) pour qu'il soit étanche. Selon une théorie, avec couvercle c'est une tonne (taru), sans couvercle un oke. Un grand bol peut le remplacer.
+
+## Lexique
+- 桶 (おけ) baquet
+- 樽 (たる) tonneau

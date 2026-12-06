@@ -23,6 +23,7 @@ resume: Natto battu en deux fois avec shoyu pour supprimer les fils, moutarde et
 note_interne: Fiche tirée du jeu DS (recette n°55) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°55
 verification: 
+saison: printemps
 
 ## L'essentiel
 On bat le natto sans shoyu jusqu'aux fils ; quand il durcit, on ajoute un peu de shoyu et on répète : le natto devient lisse, sans fils. Le thé se verse jusqu'à la base du natto.

@@ -1,0 +1,32 @@
+nom: Thon mariné au soja
+japonais: ヅケ
+litteral: 
+romaji: zuke
+anglais: 
+francais: 
+en_clair: Thon cru mariné quelques heures dans la sauce soja.
+autres_noms: 
+theme: 
+liens: tekka-don-zuke, shoyu
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, poisson, marinade
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Thon cru mariné quelques heures dans la sauce soja.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Trop longtemps, la chair durcit. De 2 à 3 heures, le goût est à point.
+
+## Lexique
+- ヅケ marinade de soja
+- 刺身 (さしみ) poisson cru

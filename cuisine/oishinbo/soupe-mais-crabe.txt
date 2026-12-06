@@ -23,6 +23,7 @@ resume: Velouté de maïs mixé dans un bouillon de volaille, servi avec de la c
 note_interne: Fiche tirée du jeu DS (recette n°8) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°8
 verification: 
+saison: été
 
 ## L'essentiel
 Le bouillon de carcasses blanchies est la base : on l'écume, on le mijote 1 h. Le maïs est cuit juste couvert de bouillon puis mixé froid ; le crabe, cuit à part, garnit le bol.

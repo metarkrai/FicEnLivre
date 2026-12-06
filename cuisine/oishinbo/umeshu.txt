@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Prunes ume macérées dans l’alcool et le sucre.
+conservation: se garde longtemps
 
 ## L'essentiel
 Prunes vertes, sucre candi, alcool.

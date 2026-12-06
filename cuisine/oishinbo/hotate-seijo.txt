@@ -23,6 +23,7 @@ resume: Saint-jacques sur leur coquille avec gingembre et ciboule, vapeur 3 minu
 note_interne: Fiche tirée du jeu DS (recette n°11) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°11
 verification: 
+saison: automne, hiver
 
 ## L'essentiel
 Trois minutes de vapeur, puis l'huile bouillante sur gingembre et ciboule : la chaleur libère les arômes. Coriandre en fin de cuisson.

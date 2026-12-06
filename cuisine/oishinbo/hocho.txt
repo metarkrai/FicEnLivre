@@ -1,0 +1,32 @@
+nom: Couteau de cuisine
+japonais: 包丁
+litteral: 
+romaji: hōchō
+anglais: 
+francais: 
+en_clair: Couteau à lame fine, à tirer ou pousser pour trancher.
+autres_noms: 
+theme: 
+liens: couteau-sashimi
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, couteau
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Couteau à lame fine, à tirer ou pousser pour trancher.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°1
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Le couteau japonais tranche d'un mouvement de tirage ; son nom désignait à l'origine le cuisinier, puis la lame qu'il maniait. Le jeu regrette que beaucoup de foyers n'en aient plus : savoir couper soi-même permet de voir ce que l'on mange, plutôt que de s'en remettre aux légumes déjà hachés ou aux barquettes.
+
+## Lexique
+- 包丁 (ほうちょう) couteau
+- 引き切り (ひきぎり) trancher en tirant

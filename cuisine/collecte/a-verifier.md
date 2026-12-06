@@ -92,3 +92,14 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - Recette 80 (pommes de terre au beurre, 4 h) : durées du jeu, dashi estimé.
 - Recette 33 (riz de Rosanjin) : proportion kombu/dashi du jeu, grammes estimés.
 - Plusieurs fiches courtes (boissons, confitures, pain de mie) sont très concises : le jeu donne peu de détail.
+
+## Jeu DS : ustensiles, savoirs, produits, saisons, quiz (6 décembre 2026)
+- Toutes les fiches `ustensile` (66), les 21 fiches techniques tirées des « savoirs » du jeu, les 23 fiches « produits authentiques » et leurs enrichissements viennent des textes d'aide du jeu, reformulés et non recoupés hors du jeu. Les jugements de qualité (vrai/faux produit) sont l'avis du manga.
+- Film alimentaire : le jeu dit que le film en PVC est évité parce qu'il serait source de dioxines ; non recoupé.
+- Kansui : le jeu dit que les polyphosphates affaiblissent os et dents et que la farine actuelle n'a plus besoin de kansui ; à vérifier (le kansui courant est surtout composé de carbonates).
+- Cuiseur à induction : l'avis « plus proche du kamado » est celui du jeu.
+- Seuils du jeu : plat résistant à la chaleur (120 °C, 150 °C, 200 à 400 °C) ; l'une des questions du quiz donne un seuil différent pour la flamme directe (150 à 200 °C), donc non repris dans le quiz.
+- Lait : « plus de 100 °C pendant quelques secondes » = affirmation du jeu, non vérifiée avec une source officielle.
+- Saisons : le jeu ne conseille que quelques produits par mois (échantillon) ; les étiquettes de saison des fiches reprennent ces conseils et ne sont pas exhaustives. Plusieurs plats sont étiquetés selon leur ingrédient principal.
+- Conservation : étiquettes « se garde longtemps » (conserves, salaisons, fermentés, séchés, alcools) et « à consommer tout de suite » (crus, friture, frais) posées à la main ; aucune durée n'est donnée.
+- Quiz : la première proposition du fichier est la bonne réponse (vérifié sur une douzaine de questions) ; Q3, Q20 et Q94 non repris (réponse discutable).

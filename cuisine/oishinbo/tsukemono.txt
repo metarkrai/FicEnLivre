@@ -20,6 +20,7 @@ image:
 statut: à vérifier
 sources: 
 resume: Légumes salés, fermentés ou marinés.
+conservation: se garde longtemps
 
 ## L'essentiel
 Accompagnent le riz. Grandes méthodes : sel, son de riz ([[nukazuke]]), prune salée ([[umeboshi]]), fumage ([[iburigakko]]).

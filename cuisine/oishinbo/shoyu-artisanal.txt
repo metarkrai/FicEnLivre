@@ -21,6 +21,7 @@ planches: t03-shoyu-artisanal-1.jpg | Torréfier le blé ; t03-shoyu-artisanal-2
 statut: à vérifier
 sources: 
 resume: 
+conservation: se garde longtemps
 
 ## L'essentiel
 Blé torréfié, soja entier cuit, [[koji|kōji]], sel et eau : rien d'autre. La brasserie visitée compte au moins deux ans et demi entre la mise en cuve et la vente.

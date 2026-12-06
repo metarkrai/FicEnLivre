@@ -1,0 +1,32 @@
+nom: Râpe
+japonais: おろし金
+litteral: 
+romaji: oroshigane
+anglais: 
+francais: râpe
+en_clair: Plaque à picots pour râper radis blanc et wasabi.
+autres_noms: 
+theme: 
+liens: wasabi-oroshi, wasabi
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, râpe
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Plaque à picots pour râper radis blanc et wasabi.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°26
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Plaque métallique hérissée de dents. Pour le wasabi, la râpe en peau de requin, aux minuscules aspérités serrées, donne une pâte très fine et libère mieux le piquant.
+
+## Lexique
+- おろし金 (おろしがね) râpe
+- 鮫皮 (さめがわ) peau de requin

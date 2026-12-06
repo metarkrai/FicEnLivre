@@ -1,0 +1,33 @@
+nom: Laver et faire gonfler le riz
+japonais: 米研ぎ
+litteral: 
+romaji: kome togi
+anglais: 
+francais: 
+en_clair: Frotter le riz, puis le laisser s'imbiber avant cuisson.
+autres_noms: 
+theme: 
+liens: riz-nature, hagama, gohan-kamado
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, riz, préparation
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Frotter le riz, puis le laisser s'imbiber avant cuisson.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Le son de surface contient du gras et part mal à l'eau simple : on lave en frottant. Puis on laisse tremper au moins 30 min l'été, plus d'une heure l'hiver, pour que l'eau atteigne le cœur du grain. Cuit, il ne doit pas rester au chaud dans l'appareil : il se dessèche, pâlit et perd son goût. Le transférer dans un ohitsu (cuve en bois).
+
+## Lexique
+- 米研ぎ (こめとぎ) laver le riz
+- おひつ cuve à riz en bois
+- 炊飯ジャー cuiseur à riz

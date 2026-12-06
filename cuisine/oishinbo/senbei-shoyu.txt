@@ -21,6 +21,7 @@ planches: t03-senbei-shoyu-1.jpg | Retourner sur le gril à charbon ; t03-senbei
 statut: à vérifier
 sources: 
 resume: 
+conservation: se garde longtemps
 
 ## L'essentiel
 Avec si peu d'ingrédients, la qualité de la sauce soja s'entend tout de suite : une bonne fait ressortir le goût du riz.

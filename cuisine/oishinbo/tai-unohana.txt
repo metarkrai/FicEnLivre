@@ -23,6 +23,7 @@ resume: Daurade marinée au kombu, mêlée d'okara.
 note_interne: 
 sources: 
 verification: 
+saison: printemps
 
 ## L'essentiel
 De fines tranches de daurade sont d'abord raffermies dans le kombu, puis mêlées à de l'[[okara]] (la pulpe du soja), qui leur apporte moelleux et saveur de soja. Le plat est présenté en petite portion avec une herbe verte.

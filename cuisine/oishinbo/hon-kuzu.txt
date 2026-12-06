@@ -1,0 +1,34 @@
+nom: Vraie fécule de kudzu
+japonais: 本葛粉
+litteral: 
+romaji: hon-kuzuko
+anglais: 
+francais: 
+en_clair: Fécule de pur kudzu, notamment de Yoshino.
+autres_noms: 
+theme: 
+liens: wasanbon
+pays: Japon
+saveur: 
+familles: féculent
+type: ingrédient
+etiquettes: jeu DS, fécule, Nara
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Fécule de pur kudzu, notamment de Yoshino.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+conservation: se garde longtemps
+
+## L'essentiel
+Kuzuko fait uniquement de kudzu. Celle de Yoshino (Nara) est célèbre. Le kudzu a tant de vertus qu'on en tire un remède (kakkontō). Boisson chaude de fécule : excellente pour reprendre des forces ; choisir du vrai kudzu, très supérieur aux imitations.
+
+## Lexique
+- 本葛粉 (ほんくずこ) fécule de kudzu
+- 葛湯 (くずゆ) boisson de kudzu
+- 吉野葛 kudzu de Yoshino

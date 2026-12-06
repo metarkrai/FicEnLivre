@@ -2,13 +2,14 @@
 const el=(t,txt,c)=>{const e=document.createElement(t);if(txt)e.textContent=txt;if(c)e.className=c;return e};
 const net=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const M=MANGAS.find(m=>m.cle===P.get('manga'))||MANGAS[0],R=[...M.recettes].sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
-const CHAMPS=[['pays','Tous les pays'],['saveur','Sucré et salé'],['familles','Toutes les familles'],['tome','Tous les tomes'],['episode','Tous les épisodes'],['type','Tous les types'],['etiquettes','Toutes les étiquettes']];
+const CHAMPS=[['pays','Tous les pays'],['saveur','Sucré et salé'],['familles','Toutes les familles'],['tome','Tous les tomes'],['episode','Tous les épisodes'],['type','Tous les types'],['etiquettes','Toutes les étiquettes'],['saison','Toutes les saisons'],['conservation','Conservation']];
 const val=(r,k)=>[].concat(r[k]||[]).filter(Boolean),sel={};
 $('titre').textContent=M.titre;$('bmenu').onclick=()=>document.body.classList.toggle('menu');
 $('theme').onclick=()=>{const r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=s?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
 for(const m of MANGAS){const a=el('a',m.titre,'btn'+(m===M?' on':''));a.href='?manga='+m.cle;$('onglets').append(a);
  const n=el('a',m.titre,m===M?'on':'');n.href=a.href;n.append(el('em',String(m.recettes.length)));$('nav').append(n)}
-for(const [k,tous] of CHAMPS){const v=[...new Set(R.flatMap(r=>val(r,k)))].sort((a,b)=>a.localeCompare(b,'fr',{numeric:true}));if(!v.length)continue;
+const SAISONS=['printemps','été','automne','hiver','toute l\'année'];
+for(const [k,tous] of CHAMPS){const v=[...new Set(R.flatMap(r=>val(r,k)))].sort(k==='saison'?(a,b)=>SAISONS.indexOf(a)-SAISONS.indexOf(b):(a,b)=>a.localeCompare(b,'fr',{numeric:true}));if(!v.length)continue;
  const s=el('select');s.setAttribute('aria-label',tous);s.add(new Option(tous,''));
  v.forEach(x=>s.add(new Option(k==='tome'?'Tome '+x:k==='episode'?'Épisode '+x+' (anime)':x,x)));s.onchange=()=>{sel[k]=s.value;liste()};$('filtres').append(s)}
 const lettre=r=>net(r.nom)[0].toUpperCase();
@@ -35,13 +36,13 @@ function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque
  h.append(el('b',r.nom),x);t.append(h);
  const ec=utile(r.nom,r.en_clair);if(ec)t.append(el('p',ec,'enclair'));
  if(r.theme){const f=el('p','Thème : ','surnom');f.append(lien(r.theme));t.append(f)}
- const tags=el('div');[...r.pays,...r.saveur,...r.familles,...r.etiquettes].forEach(v=>tags.append(el('span',v,'tag')));t.append(tags);
+ const tags=el('div');[...r.pays,...r.saveur,...r.familles,...(r.saison||[]),...(r.conservation||[]),...r.etiquettes].forEach(v=>tags.append(el('span',v,'tag')));t.append(tags);
  const ou=[r.tome.length&&'Tome '+r.tome.join(', '),r.chapitre&&'chapitre '+r.chapitre,r.episode.length&&'Épisode '+r.episode.join(', ')+' de l’anime'].filter(Boolean).join(', ');
  if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;t.append(im)}
  if(r.resume&&mots(r.resume).some(m=>!mots(r.nom+' '+r.en_clair).includes(m)))t.append(el('p',r.resume));
  for(const [nom,s] of Object.entries(r.sections)){if(nom==='Lexique')continue;if(nom==='Recette détaillée'){const d=el('details');d.append(el('summary','Pour aller plus loin'));texte(d,s);t.append(d)}
   else{const d=el('section','',nom==='Recette simple'?'simple':'');d.append(el('h3',nom==='Recette simple'?'La recette':nom));texte(d,s);t.append(d)}}
- if((r.planches||[]).length){const d=el('section','','planches');d.append(el('h3','En images'));r.planches.forEach((p,n)=>{const f=el('figure'),im=el('img');im.src=p.src;im.alt=p.legende;im.loading='lazy';f.append(im,el('figcaption',(n+1)+'. '+p.legende));d.append(f)});t.append(d)}
+ if((r.planches||[]).length){const d=el('section','','planches');d.append(el('h3','En images'));r.planches.forEach((p,n)=>{const f=el('figure'),im=el('img');im.src=p.src;im.alt=p.legende;im.loading='lazy';f.append(im);if(p.legende)f.append(el('figcaption',(n+1)+'. '+p.legende));d.append(f)});t.append(d)}
  renvois(t,'Dans ce thème',R.filter(x=>x.theme===r.id).map(x=>x.id));
  renvois(t,'Voir aussi',r.liens.filter(i=>i!==r.theme&&!R.some(x=>x.id===i&&x.theme===r.id)));renvois(t,'Fiches qui en parlent',R.filter(x=>x.liens.includes(r.id)&&!r.liens.includes(x.id)&&x.theme!==r.id&&x.id!==r.theme).map(x=>x.id));
  const jp=el('section','','japonais');jp.append(el('h3','Noms et japonais'));

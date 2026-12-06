@@ -23,6 +23,7 @@ resume: Un œuf frais se juge cassé sur une assiette : jaune bombé, blanc épa
 note_interne: Coquille rugueuse = œuf frais : affirmation du manga ; une page scolaire japonaise la présente comme un critère ancien, peu fiable aujourd'hui. Chalaze (カラザ) : bande qui centre le jaune, relâchée avec le temps. Poêle jamais lavée : conseil de la poêle en fer du manga.
 sources: pref.osaka.lg.jp/nanbukaho/tikusannsinkou/tamago.html ; city.meguro.tokyo.jp/seikatsueisei/kenkoufukushi/eisei/tamago.html
 verification: Critère du blanc épais et du jaune bombé recoupé avec deux préfectures.
+conservation: à consommer tout de suite
 
 ## L'essentiel
 Un œuf se juge cassé : sur une assiette, un œuf frais garde un jaune bombé, entouré d'un blanc épais qui reste groupé ; un œuf ancien s'étale, son jaune s'aplatit et son blanc devient aqueux. La poêle réservée aux œufs complète la règle : elle ne cuit que des œufs et ne sert jamais aux oignons, tomates, ail ou gingembre.
@@ -45,6 +46,9 @@ Une poêle réservée aux œufs ne doit sentir ni l'oignon ni l'ail : une odeur 
 1. Cassez chaque œuf sur une assiette distincte, du bord de l'assiette pour que le jaune ne s'ouvre pas.
 2. Comparez la hauteur du jaune et l'étendue du blanc en regardant l'assiette de côté, puis de dessus.
 3. Posez l'œuf le plus frais pour les préparations où il reste visible ([[omelette-nature]], œuf au plat), et l'autre pour la pâtisserie.
+
+## Précisions du jeu DS
+Des poules en cage étroite nourries d'aliments à antibiotiques, qui ne voient ni sol ni soleil, pondent des œufs à mauvaise odeur ; des poules libres, qui mangent vers, insectes et feuilles, donnent des œufs meilleurs (avis du jeu).
 
 ## Lexique
 - 新鮮 (しんせん) frais

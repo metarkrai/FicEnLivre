@@ -1,0 +1,31 @@
+nom: Camembert au four
+japonais: カマンベール
+litteral: 
+romaji: kamanbēru
+anglais: 
+francais: 
+en_clair: Ne pas trop cuire : la graisse s'écoule.
+autres_noms: 
+theme: 
+liens: camembert-calvados
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: jeu DS, fromage, four
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Ne pas trop cuire : la graisse s'écoule.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Au four, prudence : trop cuit, la matière grasse s'échappe et le goût se perd.
+
+## Lexique
+- カマンベール camembert

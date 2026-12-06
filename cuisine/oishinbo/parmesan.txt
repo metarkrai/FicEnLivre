@@ -1,0 +1,32 @@
+nom: Parmigiano Reggiano
+japonais: パルメザンチーズ
+litteral: 
+romaji: parumezan chīzu
+anglais: 
+francais: parmesan
+en_clair: Fromage de Parme à base de lait en partie écrémé.
+autres_noms: 
+theme: 
+liens: fromages
+pays: Italie
+saveur: 
+familles: fromage
+type: ingrédient
+etiquettes: jeu DS, fromage
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Fromage de Parme à base de lait en partie écrémé.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Nom officiel : Parmigiano Reggiano. Lait en partie écrémé, peu gras, riche en calcium, bien digéré. Le manga regrette qu'à cause du fromage râpé en poudre on ne le prenne pas pour un grand fromage ; c'est pourtant l'un des meilleurs du monde.
+
+## Lexique
+- パルメザン parmesan
+- 粉チーズ fromage râpé

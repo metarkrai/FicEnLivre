@@ -19,6 +19,7 @@ image: t01-iwashi-maruboshi.jpg
 planches: t01-iwashi-maruboshi-g1.jpg | La sardine séchée entière, grillée
 statut: à vérifier
 resume: Petites sardines salées, séchées entières puis grillées.
+conservation: se garde longtemps
 
 ## L'essentiel
 Référence : les maruboshi de Tosa, simplement grillées à point.
