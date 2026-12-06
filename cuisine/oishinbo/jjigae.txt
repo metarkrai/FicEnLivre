@@ -16,7 +16,8 @@ etiquettes:
 tome: 22
 chapitre: 
 episode: 
-image: 
+image: ds-082.jpg
+planches: ds-082.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 sources: 
 resume: Marmite coréenne relevée.
@@ -26,3 +27,7 @@ Base de pâte de soja (doenjang) ou de piment, ou kimchi.
 
 ## Technique
 Servi bouillonnant, avec du riz.
+
+## Version du jeu DS (recette n°82)
+Chigae de poisson du jeu : poisson blanc, daikon en lamelles de 5 mm, palourdes, piments, carotte, ail et piment pilés, gochujang ; huîtres ensuite, shungiku en dernier feu éteint.
+

@@ -16,7 +16,8 @@ etiquettes:
 tome: 23
 chapitre: 
 episode: 
-image: 
+image: ds-023.jpg
+planches: ds-023.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 sources: 
 resume: Bonite saisie en surface, crue au cœur.

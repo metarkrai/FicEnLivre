@@ -1,0 +1,45 @@
+nom: Ancêtre des tantanmen
+japonais: 坦々麺の原型
+litteral: 
+romaji: tantanmen no genkei
+anglais: 
+francais: 
+en_clair: nouilles à la sauce de cacahuètes, de sansho et de porc sauté
+autres_noms: 
+theme: nouilles
+liens: ramen, nouilles, miso, chine
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nouilles, cacahuètes
+tome: 
+chapitre: 
+episode: 
+image: ds-046.jpg
+planches: ds-046.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Sauce d'arachide à l'huile de soja, au sansho et aux crevettes séchées, nouilles garnies de porc.
+note_interne: Fiche tirée du jeu DS (recette n°46) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°46
+verification: 
+
+## L'essentiel
+La sauce vient de cacahuètes grillées légèrement et concassées, mêlées à de l'huile de soja jusqu'à consistance lisse, avec ail sauté, sansho, ciboule, crevettes séchées, zha cai, shoyu, huile pimentée, vinaigre et bouillon. Le porc est sauté puis assaisonné de tianmianjiang ou de miso Hatchō.
+
+## Recette simple
+### Ingrédients
+- 2 portions de nouilles chinoises
+- Sauce : 40 g de cacahuètes grillées concassées, 2 cuillères à soupe d'huile de soja, 1 gousse d'ail hachée, sansho écrasé, 1 ciboule, 1 cuillère à soupe de crevettes séchées réhydratées, 1 cuillère à soupe de zha cai haché, 1 cuillère à soupe de shoyu, 1 cuillère à café d'huile pimentée, 1 cuillère à café de vinaigre, 200 ml de bouillon
+- Garniture : 100 g de porc haché sauté à l'huile de sésame, 1 cuillère à soupe de tianmianjiang ou de miso Hatchō
+
+### Étapes
+1. Mêlez cacahuètes et huile de soja en pâte lisse.
+2. Sautez l'ail dans l'huile de soja, ajoutez sansho, ciboule, crevettes séchées, zha cai, mêlez aux cacahuètes ; assaisonnez de shoyu, huile pimentée, vinaigre, allongez de bouillon : la sauce.
+3. Sautez le porc à l'huile de sésame, assaisonnez.
+4. Mettez les nouilles dans la sauce, garnissez de porc et de ciboule.
+
+## Lexique
+- 担々麺 (たんたんめん) tantanmen
+- 花椒 (ほあじゃお) poivre de Sichuan
+- 山椒 (さんしょう) sansho

@@ -1,0 +1,45 @@
+nom: Riz aux saint-jacques
+japonais: ホタテめし
+litteral: 
+romaji: hotate-meshi
+anglais: 
+francais: 
+en_clair: riz cuit au dashi avec saint-jacques grillées en dernier
+autres_noms: 
+theme: 
+liens: dashi, kombu, katsuobushi, riz, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, riz cuit
+tome: 
+chapitre: 
+episode: 
+image: ds-034.jpg
+planches: ds-034.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Riz cuit à la vapeur au dashi léger au shoyu, couronné de saint-jacques laquées saké-shoyu.
+note_interne: Fiche tirée du jeu DS (recette n°34) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°34
+verification: 
+
+## L'essentiel
+Le riz égoutté une heure cuit dans un récipient à la vapeur avec dashi de kombu et de bonite. Les saint-jacques, badigeonnées de saké-shoyu et grillées, se posent 5 min avant la fin.
+
+## Recette simple
+### Ingrédients
+- 1 tasse de riz (150 g) égoutté 1 h
+- 200 ml de dashi (kombu + beaucoup de bonite), 1 cuillère à café de shoyu
+- 4 saint-jacques, 1 cuillère à café de saké + 1 cuillère à café de shoyu
+
+### Étapes
+1. Préparez le dashi : kombu retiré avant l'ébullition, bonite à feu éteint, filtrée.
+2. Cuisez le riz au dashi assaisonné à la vapeur.
+3. Badigeonnez les saint-jacques de saké-shoyu, grillez.
+4. Posez-les sur le riz cuit, finissez 5 min de vapeur.
+
+## Lexique
+- 帆立飯 (ほたてめし) riz aux saint-jacques
+- 蒸す (むす) cuire à la vapeur
+- 出汁 (だし) dashi

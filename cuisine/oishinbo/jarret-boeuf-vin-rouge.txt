@@ -1,0 +1,45 @@
+nom: Jarret de bœuf mijoté au vin rouge
+japonais: 牛すね肉の赤ワイン煮込み
+litteral: 
+romaji: gyū-sune-niku no akawain nikomi
+anglais: 
+francais: 
+en_clair: jarret mariné deux jours dans le vin puis mijoté quatre heures
+autres_noms: 
+theme: 
+liens: boeuf-choix
+pays: France
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, mijoté, marinade longue
+tome: 
+chapitre: 
+episode: 
+image: ds-007.jpg
+planches: ds-007.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Jarret entier mariné deux jours au vin, puis mijoté 4 h à feu doux avec ses légumes.
+note_interne: Fiche tirée du jeu DS (recette n°7) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. Le jeu ne donne pas la quantité de vin ; elle dépend du récipient (le vin doit couvrir).
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°7
+verification: 
+
+## L'essentiel
+Ni farine ni brunissage : le jarret trempe entier dans le vin avec les légumes, puis cuit doucement jusqu'à fondre. L'écumage à l'ébullition garde le jus net.
+
+## Recette simple
+### Ingrédients
+- 600 g de jarret de bœuf, en un morceau
+- 1 oignon en quartiers, 1 branche de céleri, 1 carotte, 2 gousses d'ail
+- 1 feuille de laurier, environ 500 ml de vin rouge, sel, poivre
+
+### Étapes
+1. Mettez le jarret avec les légumes et le laurier dans une marmite, versez le vin pour couvrir, couvrez et laissez 2 jours au réfrigérateur.
+2. Portez à feu fort et écumez à l'ébullition.
+3. Baissez le feu, mijotez 4 h à couvert.
+4. Salez et poivrez en fin de cuisson.
+
+## Lexique
+- すね肉 (すねにく) jarret
+- 赤ワイン (あかワイン) vin rouge
+- 煮込み (にこみ) mijoté

@@ -1,0 +1,41 @@
+nom: Thé aux pommes
+japonais: アップルティー
+litteral: 
+romaji: appuru tī
+anglais: 
+francais: 
+en_clair: peaux de pomme rouge infusées dans l'eau, rose pâle, avec le thé
+autres_noms: 
+theme: the
+liens: the-noir
+pays: Occident
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, thé
+tome: 
+chapitre: 
+episode: 
+image: ds-103.jpg
+planches: ds-103.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Eau parfumée aux peaux de pomme rouge, versée sur du thé.
+note_interne: Fiche tirée du jeu DS (recette n°103) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°103
+verification: 
+
+## L'essentiel
+On chauffe l'eau avec les peaux jusqu'au rose pâle avant de la verser sur la théière.
+
+## Recette simple
+### Ingrédients
+- peaux d'une pomme rouge, 300 ml d'eau
+- 1 cuillère à café de thé
+
+### Étapes
+1. Chauffez l'eau avec les peaux de pomme à feu moyen jusqu'au rose pâle.
+2. Mettez le thé dans la théière, versez l'eau.
+
+## Lexique
+- 林檎 pomme
+- 紅茶 (こうちゃ) thé noir

@@ -1,0 +1,41 @@
+nom: Caprese aux tomates séchées
+japonais: ドライトマトのカプレーゼ
+litteral: 
+romaji: dorai tomato no kapurēze
+anglais: 
+francais: 
+en_clair: tomates mi-sèches au four à 120 °C, sur mozzarella
+autres_noms: 
+theme: 
+liens: fromages
+pays: Italie
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, tomate
+tome: 
+chapitre: 
+episode: 
+image: ds-119.jpg
+planches: ds-119.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Tomates coupées en deux, séchées 4 h au four à 120 °C, sur mozzarella avec vinaigrette.
+note_interne: Fiche tirée du jeu DS (recette n°119) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°119
+verification: 
+
+## L'essentiel
+Séchage en four tiède.
+
+## Recette simple
+### Ingrédients
+- 4 tomates cerises coupées en deux, 100 g de mozzarella
+- Vinaigrette : oignon, ail, poivron, sel, poivre, huile d'olive
+
+### Étapes
+1. Four à 120 °C environ 4 h, refroidissez.
+2. Posez sur la mozzarella avec la vinaigrette.
+
+## Lexique
+- ドライトマト tomate séchée
+- カプレーゼ caprese

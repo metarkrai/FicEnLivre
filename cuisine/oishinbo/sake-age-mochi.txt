@@ -1,0 +1,47 @@
+nom: Mochi frit au saumon
+japonais: 鮭の揚げ餅
+litteral: 
+romaji: sake no age-mochi
+anglais: 
+francais: 
+en_clair: boule de pâte de farine et de riz gluant, farcie de saumon haché
+autres_noms: 
+theme: 
+liens: mochi
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture, pâte
+tome: 
+chapitre: 
+episode: 
+image: ds-015.jpg
+planches: ds-015.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Boulettes frites de pâte souple à la farine de blé et au shiratamako, farcies de saumon à la ciboule.
+note_interne: Fiche tirée du jeu DS (recette n°15) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°15
+verification: 
+
+## L'essentiel
+La pâte mêle deux pâtes : fécule de blé à l'eau chaude et shiratamako sucré, assouplies au saindoux (souples comme un lobe d'oreille). La farce de saumon cru haché est scellée entre deux galettes, puis frite à 170 °C.
+
+## Recette simple
+### Ingrédients
+- 80 g de saumon sans peau ni arêtes, haché
+- 1/2 ciboule hachée, sel, poivre, quelques gouttes d'huile de sésame
+- Pâte 1 : 40 g de fécule de blé et eau chaude ; pâte 2 : 40 g de shiratamako, 1 cuillère à café de sucre, eau
+- 1 cuillère à café de saindoux, huile d'arachide
+
+### Étapes
+1. Mêlez saumon, ciboule, sel, poivre, huile de sésame : la farce.
+2. Pétrissez chaque pâte, réunissez-les, ajoutez le saindoux, pétrissez jusqu'à souplesse du lobe d'oreille.
+3. Roulez en boudin, coupez en boulettes de la taille d'une balle de ping-pong, aplatissez à 5 mm.
+4. Enfermez la farce entre deux galettes, soudez bien.
+5. Frisez à 170 °C jusqu'à ce que les boules gonflent et brunissent légèrement.
+
+## Lexique
+- 鮭 (さけ) saumon
+- 白玉粉 (しらたまこ) farine de riz gluant
+- ラード saindoux

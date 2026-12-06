@@ -1,0 +1,45 @@
+nom: Spaghetti à l'ail
+japonais: ニンニクスパゲッティ
+litteral: 
+romaji: ninniku supagetti
+anglais: 
+francais: 
+en_clair: spaghettis sautés à l'ail, à l'oignon, au beurre et au basilic
+autres_noms: 
+theme: nouilles
+liens: 
+pays: Italie
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, pâtes
+tome: 
+chapitre: 
+episode: 
+image: ds-059.jpg
+planches: ds-059.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Ail doré à feu doux, oignon fondu, beurre, spaghettis et basilic éteint à la fin.
+note_interne: Fiche tirée du jeu DS (recette n°59) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°59
+verification: 
+
+## L'essentiel
+Eau salée à 1 %, ail haché à feu doux dans l'huile d'olive puis oignon jusqu'à translucidité, beurre, spaghettis égouttés vite mêlés ; basilic feu éteint.
+
+## Recette simple
+### Ingrédients
+- 160 g de spaghetti dans 1,5 l d'eau à 15 g de sel
+- 2 gousses d'ail, 1/2 oignon, 3 cuillères à soupe d'huile d'olive, 10 g de beurre
+- quelques feuilles de basilic, sel
+
+### Étapes
+1. Cuisez les spaghettis dans l'eau à 1 % de sel.
+2. Faites revenir l'ail à feu doux dans l'huile d'olive, puis l'oignon jusqu'à translucidité, le beurre.
+3. Mêlez les spaghettis égouttés vite.
+4. Feu éteint, ajoutez le basilic, salez.
+
+## Lexique
+- ニンニク ail
+- スパゲッティ spaghetti
+- バジル basilic

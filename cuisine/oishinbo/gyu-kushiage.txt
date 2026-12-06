@@ -1,0 +1,45 @@
+nom: Brochettes de bœuf frites en trois versions
+japonais: 牛肉の串揚げ
+litteral: 
+romaji: gyūniku no kushiage
+anglais: 
+francais: 
+en_clair: filet de bœuf en bâtons en tempura, pané ou en karaage
+autres_noms: 
+theme: 
+liens: tempura, tonkatsu, shoyu
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture, brochette
+tome: 
+chapitre: 
+episode: 
+image: ds-093.jpg
+planches: ds-093.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Bâtons de filet de bœuf de 2 cm, frits en trois façons : tempura, pané, karaage.
+note_interne: Fiche tirée du jeu DS (recette n°93) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°93
+verification: 
+
+## L'essentiel
+Sauce : shoyu, moutarde, jus de gingembre. Tempura : pâte eau glacée-œuf-farine mêlée à peine, huile de coton. Panée : farine légère, œuf, chapelure. Karaage : fécule.
+
+## Recette simple
+### Ingrédients
+- 300 g de filet de bœuf en bâtons de 2 cm, marinés 5 min
+- Tempura : eau glacée, œuf, farine ; panée : farine, œuf, chapelure ; karaage : fécule
+- huile de coton, brochettes de bambou
+- Sauce : shoyu, moutarde, jus de gingembre
+
+### Étapes
+1. Marinez le bœuf, embrochez.
+2. Frisez en tempura, en panure ou en karaage.
+3. Servez avec la sauce.
+
+## Lexique
+- 串揚げ (くしあげ) brochette frite
+- 天ぷら tempura
+- 唐揚げ karaage

@@ -1,0 +1,41 @@
+nom: Cocktail au matcha
+japonais: 抹茶のカクテル
+litteral: 
+romaji: matcha no kakuteru
+anglais: 
+francais: 
+en_clair: gin au matcha et miel, eau gazeuse, citron
+autres_noms: 
+theme: 
+liens: matcha, miel
+pays: Japon
+saveur: amer-sucré
+familles: 
+type: plat
+etiquettes: jeu DS, cocktail
+tome: 
+chapitre: 
+episode: 
+image: ds-107.jpg
+planches: ds-107.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Matcha dissous dans le gin, miel, tamisé, glace, eau gazeuse, rondelle de citron.
+note_interne: Fiche tirée du jeu DS (recette n°107) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°107
+verification: 
+
+## L'essentiel
+Le tamisage garde la boisson nette.
+
+## Recette simple
+### Ingrédients
+- 1 cuillère à café de matcha, 40 ml de gin
+- 1 cuillère à café de miel, glace, eau gazeuse, 1 rondelle de citron
+
+### Étapes
+1. Dissolvez le matcha dans le gin, ajoutez le miel, tamisez.
+2. Versez sur la glace, complétez d'eau gazeuse, rondelle de citron.
+
+## Lexique
+- 抹茶 matcha
+- ジン gin

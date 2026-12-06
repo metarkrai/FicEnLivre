@@ -1,0 +1,41 @@
+nom: Jus de carotte, gingembre et miel
+japonais: ニンジンとショウガと蜂蜜のジュース
+litteral: 
+romaji: ninjin to shōga to hachimitsu no jūsu
+anglais: 
+francais: 
+en_clair: jus frais pressé à la passoire, miel
+autres_noms: 
+theme: 
+liens: miel
+pays: Japon
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, jus
+tome: 
+chapitre: 
+episode: 
+image: ds-105.jpg
+planches: ds-105.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Carotte et gingembre râpés, pressés sur papier dans une passoire, miel.
+note_interne: Fiche tirée du jeu DS (recette n°105) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°105
+verification: 
+
+## L'essentiel
+Boire frais.
+
+## Recette simple
+### Ingrédients
+- 1 carotte râpée, 10 g de gingembre râpé
+- 1 cuillère à soupe de miel
+
+### Étapes
+1. Pressez carotte et gingembre sur un papier dans une passoire.
+2. Mêlez le miel, buvez frais.
+
+## Lexique
+- 人参 (にんじん) carotte
+- 蜂蜜 (はちみつ) miel

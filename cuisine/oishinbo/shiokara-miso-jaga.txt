@@ -1,0 +1,41 @@
+nom: Salaison de calmar au miso et pommes de terre
+japonais: 塩辛の味噌煮とジャガイモ
+litteral: 
+romaji: shiokara no miso-ni to jagaimo
+anglais: 
+francais: 
+en_clair: shiokara de calmar mijoté au miso sur pommes de terre
+autres_noms: 
+theme: 
+liens: ika-kimo-shiokara, miso, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, shiokara
+tome: 
+chapitre: 
+episode: 
+image: ds-118.jpg
+planches: ds-118.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Shiokara mijoté au saké et au miso, à peine, nappé sur des tranches de pomme de terre.
+note_interne: Fiche tirée du jeu DS (recette n°118) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°118
+verification: 
+
+## L'essentiel
+Calmar semi-cru, odeur marquée.
+
+## Recette simple
+### Ingrédients
+- 2 pommes de terre cuites, pelées, en tranches de 1 cm
+- 50 g de shiokara, 1 cuillère à soupe de saké, 1 cuillère à café de miso
+
+### Étapes
+1. Mijotez shiokara, saké et miso à feu doux.
+2. Nappez les pommes de terre.
+
+## Lexique
+- 塩辛 (しおから) salaison
+- じゃが芋 pomme de terre

@@ -1,0 +1,45 @@
+nom: Riz cuit au poulet et à l'oignon
+japonais: 鶏肉と玉ねぎの炊き込みご飯
+litteral: 
+romaji: toriniku to tamanegi no takikomi gohan
+anglais: 
+francais: 
+en_clair: riz cuit en marmite de terre avec cuisses de poulet et oignon en peigne
+autres_noms: 
+theme: 
+liens: riz, shoyu, sake, gohan-kamado
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, riz cuit
+tome: 
+chapitre: 
+episode: 
+image: ds-092.jpg
+planches: ds-092.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Riz, shoyu et saké en marmite de terre ; oignons et cuisses dessus ; poulet effilé et enrobé de sauce.
+note_interne: Fiche tirée du jeu DS (recette n°92) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°92
+verification: 
+
+## L'essentiel
+Feu fort jusqu'à la vapeur, puis doux 15 min, 15 min de repos. Le poulet est retiré, désossé, effiloché, enrobé de saké et de shoyu bouillis (sauce sans alcool).
+
+## Recette simple
+### Ingrédients
+- 2 tasses de riz (300 g), eau, 2 cuillères à soupe de shoyu, 2 de saké
+- 2 petits oignons en 6 quartiers, 2 cuisses de poulet
+- 1 cuillère à soupe de saké et 1 de shoyu pour la sauce
+
+### Étapes
+1. Mettez riz, eau, shoyu, saké dans la marmite de terre, oignons espacés, cuisses dessus.
+2. Feu fort ; dès que la vapeur sort, feu doux 15 min, puis 15 min de repos.
+3. Retirez le poulet, désossez, effilez.
+4. Bouillez saké et shoyu, enrobez le poulet, mêlez le riz à l'oignon.
+
+## Lexique
+- 炊き込みご飯 (たきこみごはん) riz cuit avec garniture
+- 玉葱 oignon
+- 土鍋 (どなべ) marmite de terre

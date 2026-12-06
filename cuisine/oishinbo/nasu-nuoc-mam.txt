@@ -1,0 +1,44 @@
+nom: Aubergine frite au nuoc-mam
+japonais: ナスのニョクマム風味揚げ
+litteral: 
+romaji: nasu no nyokumamu fūmi-age
+anglais: 
+francais: 
+en_clair: tranches d'aubergine enrobées de nuoc-mam et dorées à l'huile de sésame
+autres_noms: 
+theme: 
+liens: 
+pays: Vietnam
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture
+tome: 
+chapitre: 
+episode: 
+image: ds-058.jpg
+planches: ds-058.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Aubergines épluchées en bandes, enrobées de nuoc-mam sans les écraser, frites dans l'huile de sésame.
+note_interne: Fiche tirée du jeu DS (recette n°58) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°58
+verification: 
+
+## L'essentiel
+Le nuoc-mam donne sel et profondeur : il enrobe sans écraser, puis on éponge légèrement. Friture à feu vif.
+
+## Recette simple
+### Ingrédients
+- 2 aubergines épluchées en bandes, en tranches de 1 cm
+- 1 cuillère à soupe de nuoc-mam
+- 3 cuillères à soupe d'huile de sésame pour la friture
+
+### Étapes
+1. Retirez le calice, épluchez en bandes, tranchez à 1 cm.
+2. Enrobez délicatement de nuoc-mam sans écraser, épongez légèrement.
+3. Frisez à feu vif dans l'huile de sésame chaude jusqu'à dorure.
+
+## Lexique
+- 茄子 (なす) aubergine
+- ニョクマム nuoc-mam
+- 魚醤 sauce de poisson

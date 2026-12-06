@@ -1,0 +1,49 @@
+nom: Itoko-ni
+japonais: いとこ煮
+litteral: 
+romaji: itoko-ni
+anglais: 
+francais: 
+en_clair: mijoté d'azuki, taro, daikon et bardane au miso
+autres_noms: 
+theme: 
+liens: dashi, miso, sake, daikon-frais
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, mijoté, azuki
+tome: 
+chapitre: 
+episode: 
+image: ds-012.jpg
+planches: ds-012.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Mijoté de haricots azuki et de légumes racines, assaisonné de saké et de miso.
+note_interne: Fiche tirée du jeu DS (recette n°12) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°12
+verification: 
+
+## L'essentiel
+Les azuki sont blanchis (eau jetée après 5 min) puis cuits sans éclater. Les légumes mijotent sous couvercle flottant dans le dashi ; saké et miso arrivent seulement quand le daikon est tendre.
+
+## Recette simple
+### Ingrédients
+- 40 g d'azuki, 2 taros, 150 g de daikon, 1/2 bardane en morceaux
+- 300 ml de dashi
+- 1 cuillère à soupe de saké, 1 cuillère à soupe de miso, sel pour frotter le taro
+
+### Étapes
+1. Portez les azuki à ébullition, 5 min, jetez l'eau ; recouvrez d'eau et mijotez doucement jusqu'à tendreté sans les faire éclater.
+2. Épluchez le taro, frottez-le au sel pour ôter le gluant, précuisez.
+3. Coupez daikon et bardane en morceaux.
+4. Mettez légumes et azuki dans la marmite, dashi à hauteur, couvercle flottant, feu moyen.
+5. Quand le daikon est tendre, ajoutez saké et miso, mijotez encore.
+
+## Repères
+Plat de tradition, mijoté de légumes racines et de haricots rouges.
+
+## Lexique
+- 小豆 (あずき) azuki
+- 里芋 (さといも) taro
+- 牛蒡 (ごぼう) bardane

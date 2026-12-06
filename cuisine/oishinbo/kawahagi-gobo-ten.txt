@@ -1,0 +1,45 @@
+nom: Tempura de kawahagi et bardane
+japonais: カワハギのごぼう天
+litteral: 
+romaji: kawahagi no gobō-ten
+anglais: 
+francais: 
+en_clair: farce de poisson pilée autour d'un bâton de bardane mijotée, frite
+autres_noms: 
+theme: 
+liens: tempura, dashi, shoyu, mirin
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture, kawahagi
+tome: 
+chapitre: 
+episode: 
+image: ds-087.jpg
+planches: ds-087.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Bâtons de bardane mijotés, enrobés de farce de kawahagi pilée, frits à température moyenne.
+note_interne: Fiche tirée du jeu DS (recette n°87) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°87
+verification: 
+
+## L'essentiel
+Le kawahagi pilé avec sel et poivre devient pâte collante. La bardane (5 cm) passe 2 min à l'eau vinaigrée puis 5 min dans dashi-shoyu-mirin.
+
+## Recette simple
+### Ingrédients
+- 1 kawahagi dépouillé en trois filets, sel, poivre
+- 1/2 bardane en bâtons de 5 cm
+- 200 ml de dashi, 1 cuillère à soupe de shoyu, 1 de mirin, huile
+
+### Étapes
+1. Tapotez le poisson au couteau, pilez au suribachi avec sel et poivre.
+2. Bardane 2 min à l'eau vinaigrée, puis 5 min dans dashi, shoyu, mirin.
+3. Enveloppez de farce sur la main huilée.
+4. Frisez à température moyenne jusqu'à dorure.
+
+## Lexique
+- カワハギ kawahagi
+- 牛蒡 bardane
+- 天 (てん) friture à la pâte

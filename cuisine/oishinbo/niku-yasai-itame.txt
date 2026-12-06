@@ -1,0 +1,48 @@
+nom: Sauté de porc et chou chinois
+japonais: 肉野菜炒め
+litteral: 
+romaji: niku yasai itame
+anglais: 
+francais: 
+en_clair: porc et chou sautés au wok, porc d'abord passé à l'huile
+autres_noms: 
+theme: 
+liens: shoyu, saute-au-wok, sake, chine
+pays: Japon / Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, wok
+tome: 
+chapitre: 
+episode: 
+image: ds-004.jpg
+planches: ds-004.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Sauté simple dont le secret est de passer d'abord le porc mariné dans l'huile tiède, puis de le reprendre avec le chou à feu vif.
+note_interne: Fiche tirée du jeu DS (recette n°4) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°4
+verification: 
+
+## L'essentiel
+Le jeu insiste sur l'« abura-doshi » : le porc mariné passe une minute dans de l'huile à 120-140 °C, puis on jette l'huile. Le chou, ajouté ensuite, reste croquant et la viande tendre.
+
+## Recette simple
+### Ingrédients
+- 150 g de porc (cuisse) en tranches de 1 cm
+- Marinade : 1 cuillère à café de shoyu, 1 cuillère à café de jus de gingembre pressé, 1 cuillère à café d'huile, 1 cuillère à café de fécule
+- 200 g de chou chinois coupé grossièrement
+- Assaisonnement : 2 cuillères à café de shoyu, 1/2 cuillère à café de sel, 1 cuillère à café de sucre, 1 cuillère à soupe de saké
+- Huile pour le wok
+
+### Étapes
+1. Marinez le porc 10 min dans la marinade.
+2. Chauffez le wok, huile à 120-140 °C : passez le porc 1 min, égouttez-le.
+3. Jetez la plus grande partie de l'huile et chauffez le wok à fond.
+4. Huile fraîche : sautez le porc, ajoutez le chou à feu vif et mêlez vite.
+5. Quand le chou ramollit un peu, versez l'assaisonnement et mêlez rapidement.
+
+## Lexique
+- 炒める (いためる) sauter
+- 油通し (あぶらどおし) passage à l'huile
+- 白菜 (はくさい) chou chinois

@@ -17,7 +17,7 @@ tome: 8
 chapitre: 64, 65
 episode: 
 image: t08-cac-saute.jpg
-planches: t08-cac-saute.jpg | Sauter les cacahuètes avec le beurre ; t08-cac-beurre.jpg | Wok chaud et beurre ; t08-cac-papier.jpg | Étalées sur papier pour refroidir
+planches: t08-cac-saute.jpg | Sauter les cacahuètes avec le beurre ; t08-cac-beurre.jpg | Wok chaud et beurre ; t08-cac-papier.jpg | Étalées sur papier pour refroidir ; ds-022.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 resume: Des cacahuètes sans additifs, triées, sautées vite avec un peu de beurre et du sel : on les mange à froid, croquantes, le jour même.
 note_interne: Le patron cite une mise en garde de la FDA américaine contre les cacahuètes salées vieillies ; aucune source recoupée, voir a-verifier. L'histoire du bar de jazz (« straight, no chaser ») n'a pas de rapport avec la cuisine.

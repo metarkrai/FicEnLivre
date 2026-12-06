@@ -1,0 +1,46 @@
+nom: Croûtons basques à l'œuf frit
+japonais: バスク風クルトンのフライドエッグのせ
+litteral: 
+romaji: Basuku-fū kurutonn no furaido eggu nose
+anglais: 
+francais: 
+en_clair: dés de pain frits à l'huile d'olive, bacon, jambon cru et œuf frit
+autres_noms: 
+theme: 
+liens: oeuf-au-plat, jambon-cru
+pays: France / Espagne
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, œuf, pain frit
+tome: 
+chapitre: 
+episode: 
+image: ds-013.jpg
+planches: ds-013.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Dés de pain frits, parfumés à l'ail, bacon et jambon cru, couronnés d'un œuf frit dans l'huile d'olive.
+note_interne: Fiche tirée du jeu DS (recette n°13) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°13
+verification: 
+
+## L'essentiel
+Les croûtons sont frits à 180 °C, puis imprégnés d'huile d'olive à l'ail avec le bacon croustillant. L'œuf est cuit dans beaucoup d'huile d'olive chaude, arrosé jusqu'à ce que le blanc soit ferme.
+
+## Recette simple
+### Ingrédients
+- 2 tranches de pain de mie sans croûte coupées en dés de 2 cm
+- 2 tranches de bacon en lardons, 2 tranches de jambon cru en lanières, 1 gousse d'ail
+- Huile d'olive, huile de friture
+- 2 œufs
+
+### Étapes
+1. Frisez les dés de pain dans l'huile à 180 °C jusqu'à belle couleur.
+2. Faites croustiller le bacon à feu moyen-doux, retirez-le, essuyez la poêle.
+3. Faites revenir l'ail dans l'huile d'olive, remettez bacon, jambon cru et croûtons, mêlez, dressez.
+4. Chauffez beaucoup d'huile d'olive, cassez l'œuf, arrosez-le jusqu'à blanc ferme et jaune coulant, posez sur les croûtons.
+
+## Lexique
+- バスク Pays basque
+- クルトン croûton
+- 目玉焼き (めだまやき) œuf au plat

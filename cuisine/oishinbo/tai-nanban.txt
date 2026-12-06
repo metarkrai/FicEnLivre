@@ -1,0 +1,47 @@
+nom: Tête de daurade façon nanban
+japonais: 鯛の南蛮仕立て
+litteral: 
+romaji: tai no nanban jitate
+anglais: 
+francais: 
+en_clair: tête de daurade salée, ébouillantée, poêlée sous ciboule, nappée de dashi
+autres_noms: 
+theme: 
+liens: tai-sauvage-elevage, dashi, katsuobushi, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, daurade, tête
+tome: 
+chapitre: 
+episode: 
+image: ds-001.jpg
+planches: ds-001.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Tête de daurade salée, ébouillantée, cuite à l'étouffée sous du vert de ciboule puis redorée, nappée de dashi au shoyu.
+note_interne: Fiche tirée du jeu DS (recette n°1) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°1
+verification: 
+
+## L'essentiel
+Tout est dans le nettoyage : sel 10 min, eau bouillante (shimofuri) sur grille, écailles raclées au dos du couteau. La ciboule verte protège et parfume la première cuisson (8 min) puis est jetée avec l'huile.
+
+## Recette simple
+### Ingrédients
+- 1 tête de daurade, sel, poivre, 2 cuillères à soupe de farine faible, 2 ciboules
+- 2 cuillères à soupe d'huile
+- Sauce : 150 ml de dashi de bonite, 1 cuillère à café de shoyu clair, 1 cuillère à soupe de saké
+
+### Étapes
+1. Salez la tête, laissez reposer 10 min.
+2. Posez sur une grille, versez de l'eau bouillante sur les deux faces, raclez les écailles, lavez, épongez.
+3. Poivrez, farinez très légèrement.
+4. Poêle huilée garnie du vert de ciboule, posez la tête, couvrez de vert ; cuisez à couvert à feu moyen environ 8 min.
+5. Retirez la tête, jetez ciboule et huile ; huile neuve, redorez les deux faces ; dorez le blanc de ciboule au four.
+6. Napper de dashi assaisonné, ajoutez du blanc de ciboule en fils.
+
+## Lexique
+- 鯛 (たい) daurade
+- 南蛮 (なんばん) à la manière « barbares du Sud »
+- 霜降り (しもふり) ébouillanter

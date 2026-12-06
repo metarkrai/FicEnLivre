@@ -16,7 +16,8 @@ etiquettes:
 tome: 2, 8, 38, 70
 chapitre: 17
 episode: 24
-image: 
+image: ds-069.jpg
+planches: ds-069.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 sources: 
 resume: Nouilles en bouillon d’origine chinoise.
@@ -31,3 +32,7 @@ La mâche (koshi) vient de la farine, de l'eau et du [[kansui]].
 
 ## À savoir (tome 8)
 Le chapitre « Soupe et nouilles » juge les ramen de rue sur leurs nouilles seules : un bouillon chargé d'huile, d'épices et de condiments empêche de goûter le blé. Pour juger une nouille, on la mange avec un simple bouillon de katsuobushi. La version froide est décrite dans [[hiyashi-chuka]], avec des nouilles au bambou ([[zhusheng-mian]]).
+
+## Version du jeu DS (recette n°69)
+Ramen au miso façon Oishinbo (jeu) : niku-miso (ail à l'huile de sésame, oignon, porc, shiitake, ciboulette chinoise, miso Hatchō délayé au saké), dashi de bonite en abondance, nouilles dans le bol chaud.
+

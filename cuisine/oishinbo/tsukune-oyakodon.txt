@@ -1,0 +1,45 @@
+nom: Oyakodon aux tsukune
+japonais: つくね親子丼
+litteral: 
+romaji: tsukune oyakodon
+anglais: 
+francais: 
+en_clair: boulettes de blanc de poulet moelleuses au yamaimo, œuf versé
+autres_noms: 
+theme: 
+liens: dashi, mirin, sake, shoyu, riz, tororo-jiru
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, donburi
+tome: 
+chapitre: 
+episode: 
+image: ds-085.jpg
+planches: ds-085.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Boulettes moelleuses de poulet, yamaimo et œuf mijotées dans la sauce don, sur riz.
+note_interne: Fiche tirée du jeu DS (recette n°85) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°85
+verification: 
+
+## L'essentiel
+Le blanc de poulet haché est malaxé au sel jusqu'au collant, puis lié au yamaimo râpé et à l'œuf. Les boulettes se forment directement dans la sauce frémissante.
+
+## Recette simple
+### Ingrédients
+- 200 g de blanc de poulet haché, sel, 40 g de yamaimo râpé, 1/2 œuf
+- Sauce : 150 ml de dashi, 1 cuillère à soupe de mirin, 1 de saké, 1 de shoyu
+- 2 œufs, mitsuba, 3 bols de riz
+
+### Étapes
+1. Malaxez le poulet au sel jusqu'au collant, ajoutez yamaimo et œuf.
+2. Portez la sauce à frémissement, formez les boulettes directement dedans.
+3. À mi-cuisson, versez l'œuf battu.
+4. Servez sur le riz avec le mitsuba, jaune cru au centre si désiré.
+
+## Lexique
+- 親子丼 (おやこどん) oyakodon
+- つくね tsukune
+- 山芋 (やまいも) yamaimo

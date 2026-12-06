@@ -1,0 +1,46 @@
+nom: Donburi de bœuf sur riz à l'ail
+japonais: ガーリックライスの牛肉丼
+litteral: 
+romaji: gārikku raisu no gyūniku-don
+anglais: 
+francais: 
+en_clair: faux-filet rosé sur riz à l'ail au gras croustillant
+autres_noms: 
+theme: 
+liens: steak-saisi, steak-charbon-maturation, shoyu, riz
+pays: Occident
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, donburi, boeuf
+tome: 
+chapitre: 
+episode: 
+image: ds-073.jpg
+planches: ds-073.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Gras de faux-filet fondu, viande saisie miyuki, sauce au jus et beurre, riz à l'ail sauté.
+note_interne: Fiche tirée du jeu DS (recette n°73) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°73
+verification: 
+
+## L'essentiel
+Le gras en dés de 7 mm fond à feu moyen jusqu'à diminuer de moitié ; la viande saisie reste rosée (« miyuki », la surface dorée). Riz sauté à l'ail doré au beurre, avec le gras croustillant.
+
+## Recette simple
+### Ingrédients
+- 200 g de faux-filet avec son gras, sel, poivre
+- Sauce : jus de poêle, 10 g de beurre, 1 cuillère à soupe de shoyu
+- Riz à l'ail : 10 g de beurre, 2 gousses d'ail en tranches, 2 bols de riz, sel, poivre
+
+### Étapes
+1. Découpez le gras en dés de 7 mm, fondez-le à feu moyen jusqu'à réduire de moitié et blondir ; retirez, gardez la graisse.
+2. Saisissez la viande salée poivrée : surface dorée, cœur rosé.
+3. Sauce : jus restant, beurre, shoyu.
+4. Riz à l'ail : ail en tranches dans le beurre à feu doux ; remettez le gras croustillant, riz à feu vif, sel, poivre.
+5. Garnissez de viande en tranches de 1 cm, nappez de sauce.
+
+## Lexique
+- ガーリックライス riz à l'ail
+- サーロイン faux-filet
+- ステーキ steak

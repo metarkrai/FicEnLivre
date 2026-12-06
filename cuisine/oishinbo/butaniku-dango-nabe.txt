@@ -1,0 +1,45 @@
+nom: Marmite de boulettes de porc
+japonais: 豚肉団子鍋
+litteral: 
+romaji: butaniku dango-nabe
+anglais: 
+francais: 
+en_clair: marmite de boulettes de porc frites au shiitake, mijotées avec chou et aburaage
+autres_noms: 
+theme: 
+liens: dashi, kombu, katsuobushi, aburaage, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe
+tome: 
+chapitre: 
+episode: 
+image: ds-026.jpg
+planches: ds-026.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Boulettes de porc frites puis mijotées au dashi avec chou, shiitake et aburaage.
+note_interne: Fiche tirée du jeu DS (recette n°26) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°26
+verification: 
+
+## L'essentiel
+Les boulettes (porc haché, shiitake séchés, ciboule, jus de gingembre, œuf) sont frites à 170 °C avant d'aller dans le dashi de kombu et de bonite relevé de saké et de shoyu.
+
+## Recette simple
+### Ingrédients
+- 200 g de porc haché, 2 shiitake séchés réhydratés et hachés, 1/2 ciboule, 1 cuillère à café de jus de gingembre, sel, saké, 1/2 œuf
+- Légumes : 150 g de chou, 2 shiitake frais, 1 aburaage
+- 500 ml de dashi de kombu et bonite, 1 cuillère à soupe de saké, 1 cuillère à soupe de shoyu
+
+### Étapes
+1. Pétrissez le porc avec shiitake, ciboule, gingembre, sel, saké, puis liez à l'œuf.
+2. Façonnez des boulettes, frisez à 170 °C.
+3. Assaisonnez le dashi de saké et de shoyu, mijotez chou, shiitake et aburaage.
+4. Ajoutez les boulettes, mijotez à frémissement.
+
+## Lexique
+- 団子 (だんご) boulette
+- 鍋 (なべ) marmite
+- 椎茸 (しいたけ) shiitake

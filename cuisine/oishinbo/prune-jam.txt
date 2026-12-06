@@ -1,0 +1,40 @@
+nom: Confiture de pruneaux
+japonais: プルーンジャム
+litteral: 
+romaji: purūn jamu
+anglais: 
+francais: 
+en_clair: pruneaux dénoyautés, sucre, cinq minutes
+autres_noms: 
+theme: 
+liens: 
+pays: Occident
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, confiture
+tome: 
+chapitre: 
+episode: 
+image: ds-111.jpg
+planches: ds-111.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Pruneaux coupés en deux et sucrés, feu fort puis moyen, écumés.
+note_interne: Fiche tirée du jeu DS (recette n°111) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°111
+verification: 
+
+## L'essentiel
+Rapide et tenue.
+
+## Recette simple
+### Ingrédients
+- 200 g de pruneaux, 80 g de sucre
+
+### Étapes
+1. Coupez les pruneaux en deux, dénoyautez, mettez le sucre.
+2. Feu fort, puis moyen quand le sucre fond ; écumez la mousse blanche ; 5 min.
+
+## Lexique
+- プルーン pruneau
+- ジャム confiture

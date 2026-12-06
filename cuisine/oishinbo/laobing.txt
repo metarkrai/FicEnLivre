@@ -16,10 +16,15 @@ etiquettes:
 tome: 12
 chapitre: 
 episode: 
-image: 
+image: ds-049.jpg
+planches: ds-049.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Galette chinoise feuilletée à la ciboule et au sésame.
 
 ## L'essentiel
 Pâte de farine étalée, huile de sésame, sel et ciboule, roulée puis aplatie et cuite à la poêle.
+
+## Version du jeu DS (recette n°49)
+Le jeu : 180 ml d'eau pour la farine, pâte au lobe d'oreille reposée 1 h couverte, étalée très mince, huile de sésame, sel un peu fort, ciboule, roulée en boudin puis en spirale, aplatie, dorée à feu doux.
+

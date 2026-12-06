@@ -1,0 +1,46 @@
+nom: Beignets italiens au fromage
+japonais: イタリア風チーズ入りドーナツ
+litteral: 
+romaji: Itaria-fū chīzu-iri dōnatsu
+anglais: 
+francais: 
+en_clair: petits chaussons de pâte frits, farcis de mozzarella et parmesan
+autres_noms: 
+theme: 
+liens: fromages
+pays: Italie
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture
+tome: 
+chapitre: 
+episode: 
+image: ds-017.jpg
+planches: ds-017.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Disques de pâte levée à la levure chimique, collés par paires avec une farce de fromage, frits à 170 °C.
+note_interne: Fiche tirée du jeu DS (recette n°17) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°17
+verification: 
+
+## L'essentiel
+Une pâte à la poudre levante, abaissée à 3 mm, découpée en disques de 5-6 cm. La farce (mozzarella en dés, parmesan, persil, œuf) est scellée entre deux disques humidifiés à l'œuf.
+
+## Recette simple
+### Ingrédients
+- Pâte : 100 g de farine, 1 cuillère à café de levure chimique, 10 g de beurre fondu, 1/2 œuf, 40 ml de lait
+- Farce : 50 g de mozzarella en dés, 15 g de parmesan, persil haché, 1/2 œuf, sel, poivre
+- Huile de friture
+
+### Étapes
+1. Mêlez les ingrédients de la farce.
+2. Mêlez farine, levure, beurre fondu et œuf, ajoutez le lait, pétrissez.
+3. Étalez à 3 mm, découpez des disques de 5-6 cm.
+4. Badigeonnez le bord d'œuf battu, posez la farce, recouvrez d'un autre disque, scellez bien.
+5. Frisez à 170 °C jusqu'à dorure.
+
+## Lexique
+- チーズ fromage
+- ドーナツ beignet
+- 揚げる (あげる) frire

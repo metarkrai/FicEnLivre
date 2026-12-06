@@ -1,0 +1,45 @@
+nom: Riz de Rosanjin (kombu gluant)
+japonais: 魯山人のご飯
+litteral: 
+romaji: Rosanjin no gohan
+anglais: 
+francais: 
+en_clair: riz au bouillon de kombu battu au suribachi jusqu'à devenir gluant
+autres_noms: 
+theme: 
+liens: kombu, katsuobushi, dashi, shoyu, riz
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, kombu, dashi
+tome: 
+chapitre: 
+episode: 
+image: ds-033.jpg
+planches: ds-033.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Riz nappé d'un bouillon gluant de kombu broyé finement, assaisonné de shoyu foncé.
+note_interne: Fiche tirée du jeu DS (recette n°33) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. Proportions du jeu : « pour un mètre de kombu, 3 louches de dashi puis 2 puis 2 » ; la quantité en grammes est une estimation.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°33
+verification: 
+
+## L'essentiel
+Le dashi de bonite fraîchement râpée est versé en plusieurs fois sur du kombu coupé fin, que l'on brasse sans pause au suribachi jusqu'à ce qu'il soit gluant. Le bouillon se prépare pour la sortie du riz cuit.
+
+## Recette simple
+### Ingrédients
+- 1 bol de riz cuit chaud pour 1 personne, 40 cm de kombu (environ 5 g) coupé très fin aux ciseaux
+- dashi de bonite : 300 ml d'eau, 10 g de bonite fraîchement râpée
+- shoyu foncé
+
+### Étapes
+1. Écartez les parties sanglantes de la bonite, râpez le cœur parfumé.
+2. Versez la bonite dans l'eau bouillante, puis ajoutez de l'eau froide ; filtrez quand elle a coulé.
+3. Mettez le kombu dans un suribachi, mouillez de dashi en trois fois (3 louches, puis 2, puis 2), brassez vite aux baguettes sans pause jusqu'à consistance gluante.
+4. Assaisonnez de shoyu foncé et versez sur le riz.
+
+## Lexique
+- 魯山人 (ろさんじん) Rosanjin
+- すり鉢 (すりばち) suribachi
+- 昆布 (こんぶ) kombu

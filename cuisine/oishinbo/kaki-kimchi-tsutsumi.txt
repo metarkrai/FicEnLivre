@@ -1,0 +1,44 @@
+nom: Huîtres frites enveloppées de kimchi
+japonais: カキの唐揚げ、キムチ包み飯
+litteral: 
+romaji: kaki no karaage, kimuchi tsutsumi-meshi
+anglais: 
+francais: 
+en_clair: boulettes de riz coiffées d'une huître frite et enveloppées de kimchi
+autres_noms: 
+theme: 
+liens: kaki-cru, kimchi, riz, kaki-karaage-kimchi-don
+pays: Japon / Corée
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, huître, kimchi
+tome: 
+chapitre: 
+episode: 
+image: ds-071.jpg
+planches: ds-071.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Huîtres frites laquées, posées sur une boulette de riz et enroulées dans une tige de chou kimchi.
+note_interne: Fiche tirée du jeu DS (recette n°71) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°71
+verification: 
+
+## L'essentiel
+Même sauce et même lavage au daikon que le n°19. La partie épaisse de la tige de chou kimchi, coupée en biais très fin, sert d'enveloppe.
+
+## Recette simple
+### Ingrédients
+- 6 huîtres (lavées au daikon), farine, huile
+- Sauce : piment, sésame, huile de sésame, shoyu, mirin (1 cuillère à café chacun)
+- 6 boulettes de riz d'une bouchée, 6 tranches de tige de chou kimchi coupées en biais
+
+### Étapes
+1. Lavez les huîtres au daikon, farinez-les finement, frisez à feu vif.
+2. Enrobez les huîtres chaudes de sauce.
+3. Posez chaque huître sur une boulette de riz, enroulez de kimchi.
+
+## Lexique
+- 包み飯 (つつみめし) riz enveloppé
+- 白菜キムチ kimchi de chou chinois
+- 牡蠣 huître

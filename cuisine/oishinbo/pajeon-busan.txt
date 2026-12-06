@@ -1,0 +1,46 @@
+nom: Pajeon de Busan
+japonais: 釜山式ネギ焼き
+litteral: 
+romaji: Pusan-shiki negi-yaki
+anglais: 
+francais: 
+en_clair: galette de ciboulette aux crevettes et huîtres, avec pâte à la farine de riz
+autres_noms: 
+theme: 
+liens: kimchi, coree, kaki-cru
+pays: Corée
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, galette
+tome: 
+chapitre: 
+episode: 
+image: ds-077.jpg
+planches: ds-077.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Pâte de farine et de farine de riz (9:1), ciboulette, crevettes, huîtres, œuf versé en dernier.
+note_interne: Fiche tirée du jeu DS (recette n°77) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°77
+verification: 
+
+## L'essentiel
+Ciboulette alignée sur une plaque huilée, fruits de mer dessus, pâte versée, cuisson à couvert ; quand la surface sèche, œuf salé versé, galette retournée. Sauce au gochujang.
+
+## Recette simple
+### Ingrédients
+- Pâte : 90 g de farine faible, 10 g de farine de riz, sel, 1 œuf, 130 ml d'eau
+- Garniture : 100 g de ciboulette (wakegi) en 10 cm, 6 crevettes décortiquées salées et rincées, 4 huîtres lavées au daikon
+- 1 œuf supplémentaire salé, huile
+- Sauce : gochujang, saumure de petites crevettes, shoyu, alcool de riz, huile de sésame
+
+### Étapes
+1. Pâte : mêlez farines, sel, œuf ; ajoutez l'eau peu à peu, lisse.
+2. Plaque chaude huilée, alignez la ciboulette, posez crevettes et huîtres, versez la pâte, couvrez.
+3. Quand la surface sèche, versez l'œuf salé, retournez, finissez.
+4. Mêlez la sauce.
+
+## Lexique
+- ネギ焼き (ねぎやき) galette de ciboule
+- 釜山 (プサン) Busan
+- コチュジャン gochujang

@@ -1,0 +1,42 @@
+nom: Mayonnaises variées
+japonais: 変わりマヨネーズ
+litteral: 
+romaji: kawari mayonēzu
+anglais: 
+francais: 
+en_clair: mayonnaise maison et cinq variantes japonaises
+autres_noms: 
+theme: 
+liens: katsuo-mayonnaise, miso, su
+pays: Japon / France
+saveur: gras
+familles: 
+type: plat
+etiquettes: jeu DS, sauce
+tome: 
+chapitre: 
+episode: 
+image: ds-110.jpg
+planches: ds-110.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Mayonnaise à l'huile de coton et au vinaigre de riz, déclinée au curry, au miso, au sudachi, au shichimi, à l'ikura.
+note_interne: Fiche tirée du jeu DS (recette n°110) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°110
+verification: 
+
+## L'essentiel
+Base : mixeur plongeant dans un verre étroit avec huile, vinaigre de riz, œuf, sel, poivre. Variantes : curry torréfié à sec, miso Hatchō dissous au vin blanc, sudachi, shichimi, ikura.
+
+## Recette simple
+### Ingrédients
+- 1 œuf, 150 ml d'huile de coton, 1 cuillère à soupe de vinaigre de riz, sel, poivre
+- Au choix : curry torréfié à sec, miso Hatchō dissous au vin blanc, jus de sudachi, shichimi, ikura
+
+### Étapes
+1. Mixez œuf, huile, vinaigre, sel, poivre dans un verre étroit au mixeur plongeant, ou fouettez.
+2. Séparez en bols et ajoutez la variante choisie.
+
+## Lexique
+- マヨネーズ mayonnaise
+- 酢橘 (すだち) sudachi
+- 七味 (しちみ) shichimi

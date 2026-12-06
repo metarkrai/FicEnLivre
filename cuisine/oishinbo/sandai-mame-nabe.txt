@@ -1,0 +1,45 @@
+nom: Marmite aux trois soja
+japonais: 三代豆鍋
+litteral: 
+romaji: sandai-mame nabe
+anglais: 
+francais: 
+en_clair: marmite de lait de soja, tofu et yuba
+autres_noms: 
+theme: 
+liens: tofu, yuba, dashi, kombu, shoyu, mirin, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe, soja
+tome: 
+chapitre: 
+episode: 
+image: ds-027.jpg
+planches: ds-027.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Marmite douce de lait de soja et de dashi de kombu, avec tofu, yuba et légumes.
+note_interne: Fiche tirée du jeu DS (recette n°27) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°27
+verification: 
+
+## L'essentiel
+Le soja apparaît en trois états : lait, tofu et yuba (la peau du lait de soja). Lait et dashi à parts égales chauffent sans bouillir ; le yuba arrive quand ça frémit. Sauce de shoyu, saké, mirin et dashi.
+
+## Recette simple
+### Ingrédients
+- 250 ml de lait de soja nature et 250 ml de dashi de kombu
+- 1/2 bloc de tofu en bouchées, 40 g de yuba, 2 shiitake, 4 rondelles de carotte en fleur, ginkgo
+- gingembre en fils, nori ; sauce : 1 cuillère à soupe de shoyu, 1 de saké, 1 de mirin, 2 de dashi
+
+### Étapes
+1. Chauffez lait de soja et dashi à parts égales sans faire bouillir.
+2. Ajoutez shiitake, ginkgo, tofu, carotte.
+3. Quand ça frémit, ajoutez le yuba, gardez un feu doux.
+4. Servez avec gingembre en fils, nori et la sauce.
+
+## Lexique
+- 豆乳 (とうにゅう) lait de soja
+- 湯葉 (ゆば) yuba
+- 銀杏 (ぎんなん) ginkgo

@@ -1,0 +1,44 @@
+nom: Bacon fumé au charbon et œuf au bacon
+japonais: ベーコンサンド＆ベーコンエッグ
+litteral: 
+romaji: bēkon sando to bēkon eggu
+anglais: 
+francais: 
+en_clair: bacon grillé sur braise ou à la poêle, avec œufs au plat dans sa graisse
+autres_noms: 
+theme: 
+liens: oeuf-au-plat
+pays: Occident
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, sandwich, braise
+tome: 
+chapitre: 
+episode: 
+image: ds-062.jpg
+planches: ds-062.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Bacon fumé sur grille au-dessus de la braise, sandwich à la moutarde ; version poêle avec œufs dans la graisse.
+note_interne: Fiche tirée du jeu DS (recette n°62) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°62
+verification: 
+
+## L'essentiel
+Sur braise, la graisse tombe et la fumée imprègne ; le bacon est prêt quand il a un peu rétréci et que son gras est translucide. À la poêle : feu doux, retourner jusqu'à croustillant, puis cuire les œufs dans la graisse.
+
+## Recette simple
+### Ingrédients
+- 4 tranches de bacon épais, 4 tranches de pain grillé, moutarde en quantité
+- 2 œufs, sel, poivre
+
+### Étapes
+1. Braise : posez le bacon sur la grille chaude, retirez quand il a rétréci et que le gras est translucide.
+2. Poêle : feu doux, retournez jusqu'à croustillant.
+3. Cuisez les œufs au plat dans la graisse, jaune mi-cuit, sel et poivre.
+4. Montez en sandwich avec la moutarde.
+
+## Lexique
+- 燻製 (くんせい) fumage
+- ベーコン bacon
+- 炭火 (すみび) feu de charbon

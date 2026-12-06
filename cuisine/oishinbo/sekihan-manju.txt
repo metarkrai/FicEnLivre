@@ -1,0 +1,44 @@
+nom: Manju au riz rouge
+japonais: 赤飯まんじゅう
+litteral: 
+romaji: sekihan manjū
+anglais: 
+francais: 
+en_clair: pâte vapeur levée enrobant du riz gluant aux jujubes
+autres_noms: 
+theme: wagashi
+liens: mochi, wagashi
+pays: Chine / Japon
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, vapeur
+tome: 
+chapitre: 
+episode: 
+image: ds-052.jpg
+planches: ds-052.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Riz gluant cuit à la vapeur avec jujubes et sucre candi, enrobé d'une pâte levée, cuit 10 min à la vapeur.
+note_interne: Fiche tirée du jeu DS (recette n°52) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°52
+verification: 
+
+## L'essentiel
+Le riz gluant trempé une nuit cuit à la vapeur sur linge avec jujubes séchés et sucre candi. La pâte (farine, levure, sucre dans 30 ml d'eau chaude) est aplatie autour du riz.
+
+## Recette simple
+### Ingrédients
+- Garniture : 100 g de riz gluant trempé une nuit, 2 jujubes séchés, 1 cuillère à soupe de sucre candi
+- Pâte : 80 g de farine, 1/2 cuillère à café de levure, 1 cuillère à soupe de sucre, 30 ml d'eau chaude
+
+### Étapes
+1. Vapeur du riz sur linge avec jujubes et sucre candi.
+2. Dissolvez le sucre dans 30 ml d'eau chaude, pétrissez avec farine et levure.
+3. Aplatissez des disques, enveloppez le riz.
+4. Vapeur 10 min.
+
+## Lexique
+- 赤飯 (せきはん) riz rouge
+- 饅頭 (まんじゅう) brioche vapeur
+- 蒸す (むす) cuire à la vapeur

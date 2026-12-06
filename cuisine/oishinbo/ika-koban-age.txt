@@ -1,0 +1,46 @@
+nom: Calmar frit en forme de koban
+japonais: イカの小判揚げ
+litteral: 
+romaji: ika no koban-age
+anglais: 
+francais: 
+en_clair: galettes ovales de calmar haché, frites puis mijotées
+autres_noms: 
+theme: 
+liens: dashi, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture, calmar
+tome: 
+chapitre: 
+episode: 
+image: ds-016.jpg
+planches: ds-016.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Pâte de calmar à la ciboule, façonnée en ovale, frite à 170 °C puis mijotée brièvement au dashi avec du pak-choï.
+note_interne: Fiche tirée du jeu DS (recette n°16) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°16
+verification: 
+
+## L'essentiel
+Le calmar est mixé avec œuf, gingembre et saké en pâte lisse, additionnée de beaucoup de ciboule. Étalée sur une assiette huilée en forme de koban (pièce ovale), puis glissée dans l'huile.
+
+## Recette simple
+### Ingrédients
+- 150 g de calmar pelé et haché
+- 1 œuf, 1 cuillère à café de gingembre râpé, 1 cuillère à soupe de saké, sel
+- 2 ciboules hachées
+- 200 ml de dashi, 1 cuillère à soupe de saké, 1 cuillère à soupe de shoyu, 2 pak-choï
+
+### Étapes
+1. Mixez calmar, œuf, gingembre, saké et sel en pâte lisse ; ajoutez la ciboule sans trop mêler.
+2. Étalez en ovale sur une petite assiette huilée.
+3. Glissez dans l'huile à 170 °C, frisez jusqu'à dorure.
+4. Chauffez dashi, saké et shoyu, ajoutez pak-choï et koban, mijotez brièvement.
+
+## Lexique
+- 烏賊 (いか) calmar
+- 小判 (こばん) pièce ovale d'or
+- 青梗菜 (ちんげんさい) pak-choï

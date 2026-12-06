@@ -1,0 +1,46 @@
+nom: Shabu-shabu de porc, sauce à l'ume
+japonais: 豚のしゃぶしゃぶ
+litteral: 
+romaji: buta no shabu-shabu
+anglais: 
+francais: 
+en_clair: porc et épinards passés dans le dashi, sauce de saké réduit aux umeboshi et sésame
+autres_noms: 
+theme: 
+liens: umeboshi, kombu, dashi, shoyu, sake, riz, tofu
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe
+tome: 
+chapitre: 
+episode: 
+image: ds-076.jpg
+planches: ds-076.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Porc et épinards au dashi de kombu, avec une sauce ume préparée la veille.
+note_interne: Fiche tirée du jeu DS (recette n°76) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°76
+verification: 
+
+## L'essentiel
+Saké et umeboshi mijotés et réduits aux 7/10, laissés une nuit, passés, mêlés à du shoyu et à beaucoup de sésame broyé. En fin de repas : tofu et riz arrosé de sauce au dashi.
+
+## Recette simple
+### Ingrédients
+- 150 g de porc en fines tranches, 1 botte d'épinards
+- 500 ml de dashi de kombu, gingembre
+- Sauce : 50 ml de saké et 2 umeboshi réduits aux 7/10, 1 cuillère à soupe de shoyu, 2 cuillères à soupe de sésame broyé
+- tofu en cubes de 1 cm, 2 bols de riz
+
+### Étapes
+1. La veille : mijotez saké et umeboshi, réduisez aux 7/10, laissez une nuit.
+2. Passez, mêlez shoyu et sésame.
+3. Dashi de kombu et gingembre dans la marmite, passez porc et épinards.
+4. Finissez avec le tofu et le riz au dashi.
+
+## Lexique
+- しゃぶしゃぶ shabu-shabu
+- 梅干し umeboshi
+- 出汁 dashi

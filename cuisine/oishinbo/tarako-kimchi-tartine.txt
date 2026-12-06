@@ -1,0 +1,43 @@
+nom: Tartine de tarako et de kimchi
+japonais: タラコとキムチのオープンサンド
+litteral: 
+romaji: tarako to kimuchi no ōpun sandoitchi
+anglais: 
+francais: 
+en_clair: pain beurré tartiné de tarako et de kimchi haché
+autres_noms: 
+theme: 
+liens: kimchi, oeufs-de-poisson
+pays: Japon / Corée
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, tartine
+tome: 
+chapitre: 
+episode: 
+image: ds-040.jpg
+planches: ds-040.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Kimchi pressé et haché, mêlé au tarako sans peau, tartiné sur pain beurré ou baguette.
+note_interne: Fiche tirée du jeu DS (recette n°40) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°40
+verification: 
+
+## L'essentiel
+Le kimchi est pressé pour le rendre moins aqueux. Le tarako, sans peau, se mêle au kimchi : sel, piment et fermentation, en cinq minutes.
+
+## Recette simple
+### Ingrédients
+- 1 tarako (50 g) sans peau, 40 g de kimchi
+- 2 tranches de pain beurré ou baguette
+
+### Étapes
+1. Pressez et hachez le kimchi.
+2. Mêlez-le au tarako sans peau.
+3. Tartinez sur le pain.
+
+## Lexique
+- たらこ œufs de morue
+- キムチ kimchi
+- オープンサンド tartine

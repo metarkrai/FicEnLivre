@@ -17,6 +17,7 @@ tome: 8, 21, 41, 69
 chapitre: 71
 episode: 105
 image: t08-nuka-tonneau.jpg
+planches: ds-088.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 sources: 
 resume: Légumes fermentés dans le son de riz.
@@ -32,3 +33,7 @@ Odeur putride ou moisissures colorées : jeter.
 
 ## Repères (tome 8)
 Dans le chapitre, un cuisinier de tempura prépare un nukazuke maison pour rafraîchir le palais entre deux fritures : son aubergine marinée a une odeur de noisette et un goût doux, car le son vient d'un riz sans pesticide et d'un lit fermenté deux semaines. Voir [[nukadoko]] pour la fabrication du lit et [[tempura]] pour l'accompagnement.
+
+## Version du jeu DS (recette n°88)
+Riz au daikon râpé et nukazuke (jeu) : le daikon passe une nuit dans le nukadoko, est rincé de son son, râpé grossièrement ; sauce dashi concentré et shoyu sur le riz.
+

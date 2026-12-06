@@ -17,7 +17,7 @@ tome: 4
 chapitre: 27
 episode: 16
 image: t04-chahan-g1.jpg
-planches: t04-chahan-g1.jpg | Le riz lancé en l'air dans le wok ; t04-chahan-g2.jpg | Le riz traverse la flamme
+planches: t04-chahan-g1.jpg | Le riz lancé en l'air dans le wok ; t04-chahan-g2.jpg | Le riz traverse la flamme ; ds-061.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 resume: Riz sauté où chaque grain reste séparé, légèrement doré et enrobé d'huile.
 note_interne: Le geste de lancer le riz dans la flamme est spectaculaire en cuisine pro mais dangereux à la maison : on ne le reprend pas dans la recette.
@@ -47,6 +47,9 @@ Le riz de la veille, refroidi puis séparé à la main, a perdu de son humidité
 
 ## Recette détaillée
 Pour deux assiettes, cuire en deux fournées plutôt qu'en une : sur un feu domestique, une grande quantité de riz refroidit le wok et vapeur. Si le riz est tout juste cuit, étalez-le sur un plateau et laissez-le sécher une demi-heure à l'air avant de le sauter. Un riz trop humide donne un plat mou quelle que soit l'habileté du geste.
+
+## Version du jeu DS (recette n°61)
+Variante du jeu : salaison de bonite sautée avec la ciboule dans le wok chaud ; quand elle embaume, riz à feu vif, poussé de côté, œuf battu au fond mêlé à mi-cuisson.
 
 ## Lexique
 - 炒 (いた) sauter à feu vif

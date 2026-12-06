@@ -465,3 +465,8 @@ Pommes de terre cuites, pelées, tranches de 1 cm ; casserole : salaison de calm
 
 ### 119. Caprese aux tomates séchées (ドライトマトのカプレーゼ) — 1 pers., 15 min
 Tomates en deux, four à 120 °C environ 4 h ; refroidir ; mi-sec. Vinaigrette : oignon, ail, poivron, sel, poivre, huile d'olive ; poser sur mozzarella.
+
+## Images et fiches (fusion)
+Les photos de plats (Pictures/ryouri, 119 images 144×144 en 256 couleurs) suivent exactement l'ordre des recettes : pic_r0001 = recette 1, etc. Elles sont enregistrées en `cuisine/images/ds-NNN.jpg` (NNN = numéro de recette), filtrées et agrandies à 288 px. Les petites images (sryouri, 56×56) sont les mêmes plats en miniature. Les images « finish » et « manga » sont des cases de personnages avec bulles de texte : non utilisées.
+Fiches créées (95) : une fiche par recette du jeu sans fiche existante, étiquette « jeu DS », champ `tome` vide, source « jeu DS, recette n°N ». Fiches existantes enrichies avec photo (14) : aburaage, medamayaki-don, cacahuetes-beurre, katsuo-tataki, tai-chazuke, uzume-meshi, onigiri, natto, porc-whisky, gyoza, consomme, yuba + paragraphes « Version du jeu DS » pour udon-katsuobushi-umeboshi, laobing, ramen, chahan, tororo-jiru, jjigae, nukazuke.
+Quantités : reconstituées pour 2 personnes d'après des recettes japonaises courantes (sauce mitarashi, mul-kimchi, tonpōrō, shiruko recherchés) ; non vérifiées une à une.

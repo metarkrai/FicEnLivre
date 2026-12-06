@@ -1,0 +1,44 @@
+nom: Omelette fourrée au tofu sauté
+japonais: 豆腐の炒り煮オムレツ
+litteral: 
+romaji: tōfu no iri-ni omuretsu
+anglais: 
+francais: 
+en_clair: omelette repliée sur du tofu émietté mijoté, à la manière d'une omelette de riz
+autres_noms: 
+theme: 
+liens: tofu, dashi, shoyu, mirin, omelette-nature
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, omelette, tofu
+tome: 
+chapitre: 
+episode: 
+image: ds-074.jpg
+planches: ds-074.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Tofu émietté sauté jusqu'à évaporation au dashi, carotte et shiitake, replié dans une omelette.
+note_interne: Fiche tirée du jeu DS (recette n°74) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°74
+verification: 
+
+## L'essentiel
+Le tofu bien égoutté, émietté à la main, mijote avec carotte et shiitake en julienne dans dashi, shoyu, mirin à feu vif jusqu'à disparition du liquide. Œufs salés remués vite, garniture d'un côté, repli de l'autre.
+
+## Recette simple
+### Ingrédients
+- 1/2 bloc de tofu égoutté, 1/4 carotte et 1 shiitake séché en julienne
+- 3 cuillères à soupe de dashi, 1 cuillère à café de shoyu, 1 cuillère à café de mirin
+- 3 œufs, sel, huile
+
+### Étapes
+1. Mijotez carotte, shiitake et tofu émietté dans dashi, shoyu, mirin à feu vif jusqu'à ce que le liquide ait disparu.
+2. Versez les œufs salés dans la poêle huilée, remuez vite.
+3. À mi-cuisson, garniture d'un côté, repliez l'autre côté.
+
+## Lexique
+- 炒り煮 (いりに) mijoté à sec
+- 豆腐 tofu
+- オムレツ omelette

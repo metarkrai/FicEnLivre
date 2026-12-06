@@ -1,0 +1,44 @@
+nom: Filets de poulet marinés au miso
+japonais: ササミの味噌漬け
+litteral: 
+romaji: sasami no miso-zuke
+anglais: 
+francais: 
+en_clair: sasami grillés puis marinés une nuit au miso rouge et au myōga
+autres_noms: 
+theme: 
+liens: miso, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, marinade, miso
+tome: 
+chapitre: 
+episode: 
+image: ds-024.jpg
+planches: ds-024.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Filets de poulet grillés, marinés une nuit dans du miso rouge au saké avec du myōga.
+note_interne: Fiche tirée du jeu DS (recette n°24) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°24
+verification: 
+
+## L'essentiel
+Les filets sont grillés jusqu'à ce que la chaleur pénètre, puis plongés dans un miso rouge délayé au saké avec des myōga. Servis en fines lamelles le lendemain.
+
+## Recette simple
+### Ingrédients
+- 2 filets de poulet (sasami)
+- 3 cuillères à soupe de miso rouge, 2 cuillères à soupe de saké
+- 2 myōga
+
+### Étapes
+1. Grillez les filets jusqu'à ce que la chaleur les traverse.
+2. Délayez le miso avec le saké ; mariez-y filets et myōga une nuit au frais.
+3. Tranchez finement pour servir.
+
+## Lexique
+- ササミ filet de poulet
+- 茗荷 (みょうが) myōga
+- 赤味噌 (あかみそ) miso rouge

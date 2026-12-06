@@ -1,0 +1,45 @@
+nom: Boulettes de daurade frites, kantō-ni
+japonais: 鯛の揚げ団子のかんと煮
+litteral: 
+romaji: tai no age-dango no kantō-ni
+anglais: 
+francais: 
+en_clair: oden de boulettes de daurade, daikon, poulpe, chikuwa et tofu grillé
+autres_noms: 
+theme: 
+liens: tai-sauvage-elevage, oden, dashi, tako
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, oden, daurade
+tome: 
+chapitre: 
+episode: 
+image: ds-089.jpg
+planches: ds-089.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Boulettes de daurade frites mijotées longuement dans un dashi clair avec daikon, poulpe et chikuwa.
+note_interne: Fiche tirée du jeu DS (recette n°89) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°89
+verification: 
+
+## L'essentiel
+La daurade hachée au couteau puis broyée au suribachi jusqu'à pâte collante, avec jus de gingembre, sel, ciboulette. Boulettes de 4-5 cm, frites à 170 °C. Dashi de kombu et bonite au shoyu clair, mirin, saké, sel.
+
+## Recette simple
+### Ingrédients
+- 200 g de chair de daurade, 1 cuillère à café de jus de gingembre, sel, ciboulette
+- 500 ml de dashi, 1 cuillère à soupe de shoyu clair, 1 de mirin, 1 de saké, sel
+- daikon, 100 g de poulpe, 2 chikuwa, tofu grillé
+
+### Étapes
+1. Hachez la chair, broyez au suribachi, ajoutez gingembre, sel, ciboulette.
+2. Formez des boulettes de 4-5 cm, frisez à 170 °C.
+3. Mijotez daikon, poulpe, chikuwa, tofu grillé dans le dashi assaisonné.
+4. Ajoutez les boulettes, mijotez longuement.
+
+## Lexique
+- 関東煮 (かんとうに) oden
+- 団子 boulette
+- 竹輪 (ちくわ) chikuwa

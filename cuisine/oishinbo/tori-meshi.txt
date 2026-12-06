@@ -1,0 +1,46 @@
+nom: Riz au poulet
+japonais: 鶏めし
+litteral: 
+romaji: tori-meshi
+anglais: 
+francais: 
+en_clair: riz garni de poulet et de bardane sautés, mêlé au bol
+autres_noms: 
+theme: 
+liens: riz, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, riz
+tome: 
+chapitre: 
+episode: 
+image: ds-035.jpg
+planches: ds-035.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Garniture de peau et chair de cuisse sautées au wok avec la bardane, posée sur le riz et mêlée.
+note_interne: Fiche tirée du jeu DS (recette n°35) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°35
+verification: 
+
+## L'essentiel
+Peau et chair sont séparées : la peau rend sa graisse, la chair blanchit avec une pincée d'ail, puis la bardane (râpée en copeaux, trempée) est assaisonnée de saké, sucre, shoyu jusqu'à ce que le jus presque disparaisse.
+
+## Recette simple
+### Ingrédients
+- 1 cuisse de poulet (200 g), 1/2 bardane, 1 pincée d'ail râpé
+- 1 cuillère à soupe de saké, 1 cuillère à café de sucre, 1 cuillère à soupe de shoyu
+- 2 bols de riz cuit chaud
+
+### Étapes
+1. Séparez peau et chair, hachez grossièrement.
+2. Gratter la bardane, la râper en copeaux, la tremper dans l'eau.
+3. Au wok chaud, faites croustiller la peau, ajoutez ail et chair jusqu'à blanchissement, puis la bardane.
+4. Saké, sucre, puis shoyu jusqu'à ce que le jus ait presque disparu.
+5. Étalez sur le riz chaud, couvrez 1 min 30, laissez 15 min, mêlez.
+
+## Lexique
+- 鶏 (とり) poulet
+- 牛蒡 (ごぼう) bardane
+- 炊き込み (たきこみ) riz cuit avec garniture

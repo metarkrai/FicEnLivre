@@ -1,0 +1,44 @@
+nom: Galettes de riz au sésame
+japonais: 胡麻飯の小判焼き
+litteral: 
+romaji: goma-meshi no koban-yaki
+anglais: 
+francais: 
+en_clair: riz pilé au sésame noir, grillé et laqué de sauce miso-sésame blanc
+autres_noms: 
+theme: 
+liens: mochi, miso, sake, riz
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, riz, sésame
+tome: 
+chapitre: 
+episode: 
+image: ds-094.jpg
+planches: ds-094.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Riz mêlé au sésame noir moulu, pilé comme un mochi, grillé et laqué de sauce miso-sésame.
+note_interne: Fiche tirée du jeu DS (recette n°94) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°94
+verification: 
+
+## L'essentiel
+Sésame noir moulu au suribachi, riz ajouté et mouillé, pilé au pilon jusqu'à presque la texture du mochi. Sauce épaisse : sésame blanc, miso, saké. Formées en koban, grillées, laquées, regrillées.
+
+## Recette simple
+### Ingrédients
+- 2 bols de riz, 2 cuillères à soupe de sésame noir
+- Sauce : 1 cuillère à soupe de sésame blanc, 1 de miso, 1 de saké, épaisse
+
+### Étapes
+1. Moulez le sésame noir au suribachi.
+2. Ajoutez le riz, pilez-le en le mouillant jusqu'à texture quasi de mochi.
+3. Mêlez la sauce.
+4. Formez des koban, grillez des deux côtés, laquez, regrillez.
+
+## Lexique
+- 胡麻 (ごま) sésame
+- 小判 (こばん) forme ovale
+- すり鉢 suribachi

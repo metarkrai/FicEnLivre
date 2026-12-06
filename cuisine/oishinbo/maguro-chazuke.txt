@@ -1,0 +1,43 @@
+nom: Chazuke de thon
+japonais: マグロの茶漬け
+litteral: 
+romaji: maguro no chazuke
+anglais: 
+francais: 
+en_clair: tranches de thon sous le thé vert versé en arrosoir
+autres_noms: 
+theme: 
+liens: tai-chazuke, wasabi, shoyu, sencha, riz
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, chazuke
+tome: 
+chapitre: 
+episode: 
+image: ds-054.jpg
+planches: ds-054.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Thon en tranches de 1 cm sur du riz tiède, arrosé de thé juste avant que la chair ne blanchisse.
+note_interne: Fiche tirée du jeu DS (recette n°54) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°54
+verification: 
+
+## L'essentiel
+Le thé en poudre, rincé dans une passoire à thé, est versé en arrosant partout : la chaleur gagne le thon sans le cuire. Wasabi pour finir.
+
+## Recette simple
+### Ingrédients
+- 80 g de thon en tranches de 1 cm, 1 bol de riz tiède, shoyu, daikon râpé
+- thé en poudre, eau chaude, wasabi
+
+### Étapes
+1. Posez le thon sur le riz, arrosez de shoyu, daikon râpé à côté.
+2. Mettez le thé en poudre dans une passoire, rincez les feuilles à l'eau, puis versez le thé partout.
+3. Terminez au wasabi avant que le thon blanchisse.
+
+## Lexique
+- 鮪 (まぐろ) thon
+- 茶漬け (ちゃづけ) riz au thé
+- 山葵 (わさび) wasabi

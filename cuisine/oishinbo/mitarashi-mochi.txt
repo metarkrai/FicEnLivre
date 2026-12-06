@@ -1,0 +1,44 @@
+nom: Mitarashi mochi
+japonais: みたらし餅
+litteral: 
+romaji: mitarashi mochi
+anglais: 
+francais: 
+en_clair: mochi de farine de riz grillé au charbon, sauce épaisse au shoyu et au sucre
+autres_noms: 
+theme: wagashi
+liens: mochi, wagashi, shoyu
+pays: Japon
+saveur: sucré-salé
+familles: 
+type: plat
+etiquettes: jeu DS, mochi
+tome: 
+chapitre: 
+episode: 
+image: ds-102.jpg
+planches: ds-102.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Pâte de farine de riz cuite à la vapeur, pilée, grillée au charbon, nappée de sauce sucrée-salée.
+note_interne: Fiche tirée du jeu DS (recette n°102) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. Proportions de la sauce vérifiées sur des recettes japonaises : sucre 2, mirin 2, shoyu 1, eau 100 ml, fécule 2 cuillères à café.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°102
+verification: 
+
+## L'essentiel
+Sauce : 1 part de shoyu, 2 de sucre, 2 de mirin selon une source japonaise ; le jeu utilise eau, shoyu, sucre et fécule délayée. Farine de riz joshinko pétrie à 70 °C jusqu'à souplesse du lobe d'oreille, vapeur 20 min, piler, 2 min dans l'eau glacée.
+
+## Recette simple
+### Ingrédients
+- 100 g de farine de riz joshinko, 100 ml d'eau à 70 °C
+- Sauce : 100 ml d'eau, 2 cuillères à soupe de sucre, 1 cuillère à soupe de shoyu, 2 cuillères à café de fécule délayée
+
+### Étapes
+1. Pétrissez farine et eau à 70 °C jusqu'à souplesse du lobe d'oreille.
+2. Vapeur 20 min, pilez au suribachi, refroidissez 2 min à l'eau glacée, pétrissez.
+3. Formez des boules, grillez au charbon.
+4. Sauce : chauffez eau, shoyu, sucre ; liez à la fécule délayée.
+
+## Lexique
+- みたらし団子 mitarashi
+- 上新粉 (じょうしんこ) farine de riz
+- 餅 mochi

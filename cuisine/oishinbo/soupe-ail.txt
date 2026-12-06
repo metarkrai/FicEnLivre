@@ -1,0 +1,46 @@
+nom: Soupe à l'ail à la graisse de bœuf
+japonais: にんにくスープ
+litteral: 
+romaji: ninniku sūpu
+anglais: 
+francais: 
+en_clair: bouillon de wakame à l'ail doré dans la graisse de bœuf
+autres_noms: 
+theme: 
+liens: 
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, soupe
+tome: 
+chapitre: 
+episode: 
+image: ds-010.jpg
+planches: ds-010.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Bouillon court dont l'ail est doré dans du gras de bœuf avant d'y verser l'eau.
+note_interne: Fiche tirée du jeu DS (recette n°10) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°10
+verification: 
+
+## L'essentiel
+On fait fondre le gras de bœuf à feu doux, on y dore des tranches épaisses d'ail, puis on mouille. Wakame, sel, poivre, quelques gouttes d'huile de sésame.
+
+## Recette simple
+### Ingrédients
+- 1 tête d'ail, ou 4 grosses gousses en 3-4 tranches épaisses
+- 20 g de gras de bœuf
+- 400 ml de bouillon de volaille ou d'eau, 5 g de wakame réhydraté
+- sel, poivre, quelques gouttes d'huile de sésame, ciboule blanche en fils
+
+### Étapes
+1. Faites fondre le gras de bœuf à feu doux dans la casserole.
+2. Quand la graisse sort, ajoutez l'ail et faites dorer.
+3. Versez le bouillon ; à ébullition ajoutez le wakame, salez et poivrez.
+4. Terminez d'huile de sésame et de ciboule blanche en fils.
+
+## Lexique
+- にんにく ail
+- わかめ wakame
+- 牛脂 (ぎゅうし) graisse de bœuf

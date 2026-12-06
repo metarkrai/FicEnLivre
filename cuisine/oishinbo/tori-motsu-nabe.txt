@@ -1,0 +1,46 @@
+nom: Marmite d'abats de poulet
+japonais: 鶏のもつ鍋
+litteral: 
+romaji: tori no motsu-nabe
+anglais: 
+francais: 
+en_clair: abats de poulet saisis dans la graisse de la peau, mijotés au saké et au shoyu
+autres_noms: 
+theme: 
+liens: shoyu, sake, motsu-nikomi
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe, abats
+tome: 
+chapitre: 
+episode: 
+image: ds-030.jpg
+planches: ds-030.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Abats saisis dans la graisse de la peau de poulet, mijotés au saké, finis au shoyu.
+note_interne: Fiche tirée du jeu DS (recette n°30) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°30
+verification: 
+
+## L'essentiel
+Si l'odeur gêne, les abats trempent 30 min dans du lait. La peau croustillante rend sa graisse dans la fonte brûlante, qui saisit les abats.
+
+## Recette simple
+### Ingrédients
+- 200 g d'abats de poulet (foie, cœur, gésiers), 1 peau de poulet
+- 1 ciboule en tronçons
+- 2 cuillères à soupe de saké, 1 cuillère à soupe de shoyu
+- lait pour le trempage
+
+### Étapes
+1. Trempez les abats 30 min dans le lait si besoin, rincez.
+2. Marmite en fonte très chaude : faites croustiller la peau à feu vif.
+3. Quand la graisse sort, saisissez les abats, ajoutez la ciboule.
+4. Arrosez de saké, mijotez, terminez de shoyu.
+
+## Lexique
+- もつ abats
+- 鶏皮 (とりかわ) peau de poulet
+- 鉄鍋 (てつなべ) marmite en fonte

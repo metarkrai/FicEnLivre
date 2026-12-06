@@ -1,0 +1,44 @@
+nom: Mul-kimchi
+japonais: 水キムチ
+litteral: 
+romaji: mizu-kimuchi (mul-kimchi)
+anglais: 
+francais: 
+en_clair: kimchi à l'eau, doux et acidulé, aux lamelles de daikon et chou
+autres_noms: 
+theme: 
+liens: kimchi, daikon-frais
+pays: Corée
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, fermentation, légumes
+tome: 
+chapitre: 
+episode: 
+image: ds-025.jpg
+planches: ds-025.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Légumes salés une nuit, puis mis à mûrir dans leur eau salée avec de la poire.
+note_interne: Fiche tirée du jeu DS (recette n°25) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. Taux de sel 3 % donné par le jeu ; sources japonaises : 2-3 % du poids des légumes, fermentation quelques heures à 1-3 jours à température ambiante selon la saison.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°25
+verification: 
+
+## L'essentiel
+Le sel (3 % du poids des légumes) fait sortir l'eau, qui sert de saumure ; une poire en lanières apporte le sucre pour la fermentation. Des recettes japonaises récentes comptent 2-3 % de sel et de quelques jours de maturation à température ambiante avant le froid.
+
+## Recette simple
+### Ingrédients
+- 150 g de daikon et 150 g de chou chinois en lamelles
+- 1/2 poire en lanières, 3 brins de ciboulette (wakegi) à la même longueur
+- sel : 3 % du poids des légumes (soit environ 9 g), eau salée à 2 % pour compléter
+
+### Étapes
+1. Mêlez les légumes au sel, laissez une nuit : l'eau sort.
+2. Ajoutez la poire et la ciboulette, complétez d'eau salée.
+3. Gardez au frais pour une maturation lente.
+
+## Lexique
+- 水 (みず) eau
+- 梨 (なし) poire
+- 白菜 (はくさい) chou chinois

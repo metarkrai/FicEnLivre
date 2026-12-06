@@ -1,0 +1,43 @@
+nom: Toasts au tsukudani de kombu ou au nori grillé
+japonais: 昆布の佃煮トースト、焼き海苔トースト
+litteral: 
+romaji: kombu no tsukudani tōsuto, yaki-nori tōsuto
+anglais: 
+francais: 
+en_clair: pain beurré sous kombu mijoté, ou sous nori au shoyu
+autres_noms: 
+theme: 
+liens: kombu, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, toast
+tome: 
+chapitre: 
+episode: 
+image: ds-066.jpg
+planches: ds-066.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Deux toasts : kombu en lanières mijoté, ou feuille de nori grillée badigeonnée de shoyu.
+note_interne: Fiche tirée du jeu DS (recette n°66) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°66
+verification: 
+
+## L'essentiel
+Le kombu trempé 10 min cuit avec shoyu et saké à feu vif jusqu'à évaporation. Variante : nori grillé touché de shoyu et posé tout de suite sur le pain beurré.
+
+## Recette simple
+### Ingrédients
+- 10 g de kombu en lanières trempé 10 min, 1 cuillère à soupe de shoyu, 1 cuillère à soupe de saké
+- 2 tranches de pain grillé beurré, 1 feuille de nori grillé
+
+### Étapes
+1. Cuisez le kombu avec shoyu et saké à feu vif en remuant jusqu'à évaporation.
+2. Posez-le sur le pain grillé beurré.
+3. Variante : badigeonnez un côté du nori de shoyu, posez-le tout de suite sur le pain.
+
+## Lexique
+- 昆布 kombu
+- 佃煮 tsukudani
+- トースト toast

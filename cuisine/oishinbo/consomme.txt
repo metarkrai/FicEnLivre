@@ -17,7 +17,7 @@ tome: 6
 chapitre: 50
 episode: 
 image: t06-consomme-g0.jpg
-planches: t06-consomme-g0.jpg | Consommé clair dans une tasse
+planches: t06-consomme-g0.jpg | Consommé clair dans une tasse ; ds-091.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 resume: Bouillon de bœuf clarifié : gros morceau de viande maigre mijoté sans trouble, écumé et dégraissé.
 note_interne: Le chapitre le décrit en quelques mots par un convive : gros morceau de bœuf maigre, mijotage sans troubler, dégraissage ; il est opposé au suimono. La clarification au blanc d'œuf est la méthode classique, non montrée par le manga.

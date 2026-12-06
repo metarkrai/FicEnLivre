@@ -1,0 +1,40 @@
+nom: Hōjicha
+japonais: 焙じ茶
+litteral: 
+romaji: hōjicha
+anglais: 
+francais: 
+en_clair: bancha torréfié sur braise dans du papier
+autres_noms: 
+theme: the
+liens: the, sencha
+pays: Japon
+saveur: torréfié
+familles: 
+type: plat
+etiquettes: jeu DS, thé
+tome: 
+chapitre: 
+episode: 
+image: ds-106.jpg
+planches: ds-106.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Feuilles de bancha torréfiées sur braise, infusées vite.
+note_interne: Fiche tirée du jeu DS (recette n°106) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°106
+verification: 
+
+## L'essentiel
+Dans du papier de torréfaction au-dessus d'une braise, on secoue jusqu'à ce que l'odeur monte.
+
+## Recette simple
+### Ingrédients
+- 10 g de bancha, eau très chaude
+
+### Étapes
+1. Torréfiez les feuilles dans le papier au-dessus de la braise en secouant jusqu'à odeur.
+2. Infusez vite.
+
+## Lexique
+- 番茶 (ばんちゃ) thé ordinaire
+- 焙じる (ほうじる) torréfier

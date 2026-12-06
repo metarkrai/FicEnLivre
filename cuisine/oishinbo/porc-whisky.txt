@@ -17,7 +17,7 @@ tome: 6
 chapitre: 46
 episode: 68
 image: t06-porc-whisky-g1.jpg
-planches: t06-porc-whisky-g1.jpg | Porc sauté dans deux poêles
+planches: t06-porc-whisky-g1.jpg | Porc sauté dans deux poêles ; ds-067.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 resume: Porc sauté avec de la sauce soja et du whisky, accompagné d'oignon, de tomate et de shiitake.
 note_interne: Plat de l'apprenti du chapitre ; quantités et durée absentes du manga, proportions de départ à confirmer. Sert surtout d'exemple d'odeurs qui contaminent la poêle à œufs.

@@ -17,7 +17,7 @@ tome: 9
 chapitre: 81
 episode: 33
 image: t09-uzume-g1.jpg
-planches: t09-uzume-g1.jpg | Le bol terminé, nori et wasabi ; t09-uzume-g2.jpg | On verse le bouillon, puis le riz ; t09-uzume-g3.jpg | Dashi au kombu, au katsuobushi et à l'eau de trempage
+planches: t09-uzume-g1.jpg | Le bol terminé, nori et wasabi ; t09-uzume-g2.jpg | On verse le bouillon, puis le riz ; t09-uzume-g3.jpg | Dashi au kombu, au katsuobushi et à l'eau de trempage ; ds-032.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 resume: Petits dés de tofu, de shiitake et de carotte mijotés dans un dashi dense, couverts de riz chaud, parfumés au wasabi et au nori.
 note_interne: Version du chapitre : tofu en cubes de 1 cm, shiitake de 5 mm, carotte coupée plus fin, mijotés dans un dashi de kombu et de beaucoup de katsuobushi, allongé de l'eau de trempage des shiitake, assaisonné de shōyu et de saké ; le tout dans un bol, riz dessus, puis wasabi, nori et mitsuba. Version de Tsuwano : kamaboko ajouté, riz servi bien chaud, bouillon un peu plus relevé qu'un suimono. L'ordre exact riz-bouillon dans le manga est à confirmer.

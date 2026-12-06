@@ -1,0 +1,46 @@
+nom: Tofu farci à la caille et aux crevettes
+japonais: うずら肉と海老のひと口豆腐
+litteral: 
+romaji: uzura-niku to ebi no hitokuchi tōfu
+anglais: 
+francais: 
+en_clair: petits cubes de tofu creusés et fourrés, mijotés dans un dashi clair
+autres_noms: 
+theme: tofu
+liens: tofu, dashi, natto, shoyu
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, tofu farci, kuzu
+tome: 
+chapitre: 
+episode: 
+image: ds-009.jpg
+planches: ds-009.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Bouchées de tofu fourrées de caille hachée ou de crevettes au natto de Daitokuji, mijotées au dashi.
+note_interne: Fiche tirée du jeu DS (recette n°9) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°9
+verification: 
+
+## L'essentiel
+Deux farces : caille hachée au daikon râpé liée au kuzu, et crevettes hachées au natto de Daitokuji (fermenté, salé). Le tofu est creusé, farci, puis cuit à frémissement dans un dashi au shoyu clair.
+
+## Recette simple
+### Ingrédients
+- 1 bloc de tofu ferme coupé en 8 cubes d'une bouchée
+- Farce 1 : 60 g de chair de caille hachée, 40 g de daikon râpé grossièrement, 100 ml de dashi, shoyu clair, piment, 1 cuillère à café de kuzu délayée
+- Farce 2 : 60 g de crevettes hachées, 1 cuillère à café de natto de Daitokuji, un peu de dashi, kuzu
+- Dashi assaisonné de shoyu clair, 4 feuilles de mitsuba
+
+### Étapes
+1. Farce 1 : mijotez la caille et le daikon juste couverts de dashi ; à l'ébullition ajoutez shoyu clair et piment, liez au kuzu.
+2. Farce 2 : mijotez crevettes et natto dans du dashi, liez au kuzu.
+3. Creusez le centre de chaque cube de tofu, garnissez de l'une des deux farces, une feuille de mitsuba sur la seconde.
+4. Mijotez tous les cubes à frémissement dans un dashi au shoyu clair.
+
+## Lexique
+- 鶉 (うずら) caille
+- 葛 (くず) kuzu
+- 大徳寺納豆 (だいとくじなっとう) natto de Daitokuji

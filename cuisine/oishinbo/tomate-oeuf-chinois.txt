@@ -1,0 +1,45 @@
+nom: Sauté chinois de tomates et d'œufs
+japonais: トマトと卵の中華炒め
+litteral: 
+romaji: tomato to tamago no chūka itame
+anglais: 
+francais: 
+en_clair: œufs mi-pris et tomate au wok, assaisonnés de sucre et de sel
+autres_noms: 
+theme: 
+liens: saute-au-wok, chine
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, wok, œuf
+tome: 
+chapitre: 
+episode: 
+image: ds-056.jpg
+planches: ds-056.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Œuf cassé à mi-cuisson dans l'huile de sésame, puis tomates sautées jusqu'à ramollir les angles.
+note_interne: Fiche tirée du jeu DS (recette n°56) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°56
+verification: 
+
+## L'essentiel
+Beaucoup d'huile de sésame, ciboule à feu vif, œuf battu salé mêlé largement et cassé à mi-cuisson, tomate en 6-8 quartiers : sucre et sel en dernier.
+
+## Recette simple
+### Ingrédients
+- 2 tomates en 6-8 quartiers, 1 ciboule en tronçons
+- 2 œufs battus avec une pincée de sel
+- 2 cuillères à soupe d'huile de sésame, 1 cuillère à café de sucre, sel
+
+### Étapes
+1. Chauffez le wok, huile de sésame, ciboule à feu vif.
+2. Quand l'odeur monte, versez l'œuf, mêlez largement ; à mi-cuisson cassez-le en morceaux.
+3. Ajoutez la tomate, sautez jusqu'à ce que les angles ramollissent.
+4. Terminez de sucre et de sel.
+
+## Lexique
+- トマト tomate
+- 卵 (たまご) œuf
+- 中華 (ちゅうか) cuisine chinoise

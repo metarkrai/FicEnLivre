@@ -16,7 +16,8 @@ etiquettes:
 tome: 27, 53
 chapitre: 
 episode: 
-image: 
+image: ds-005.jpg
+planches: ds-005.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 sources: 
 resume: Pellicule formée sur le lait de soja chaud.

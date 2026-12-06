@@ -15,10 +15,15 @@ etiquettes:
 tome: 29
 chapitre: 
 episode: 
-image: 
+image: ds-045.jpg
+planches: ds-045.jpg | Photo du plat dans le jeu DS
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Udon, bonite, prune salée et eau chaude.
 
 ## L'essentiel
 Udon cuits, [[katsuobushi]] fraîchement râpé, [[umeboshi]], ciboule, shōyu, eau bouillante.
+
+## Version du jeu DS (recette n°45)
+Le jeu en fait un udon de nuit : dans le bol, ciboule hachée, umeboshi écrasée, nori grillé, bonite, gingembre en fils, beaucoup de tsukudani de kombu, sésame broyé ; udon rincés à l'eau courante pour les raffermir, puis eau chaude et shoyu.
+

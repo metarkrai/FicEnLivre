@@ -1,0 +1,43 @@
+nom: Chazuke de natto
+japonais: 納豆の茶漬け
+litteral: 
+romaji: nattō no chazuke
+anglais: 
+francais: 
+en_clair: natto battu sans fils, au thé vert sur riz tiède
+autres_noms: 
+theme: 
+liens: natto, tai-chazuke, shoyu, riz
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, chazuke
+tome: 
+chapitre: 
+episode: 
+image: ds-055.jpg
+planches: ds-055.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Natto battu en deux fois avec shoyu pour supprimer les fils, moutarde et ciboule, sur riz au thé.
+note_interne: Fiche tirée du jeu DS (recette n°55) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°55
+verification: 
+
+## L'essentiel
+On bat le natto sans shoyu jusqu'aux fils ; quand il durcit, on ajoute un peu de shoyu et on répète : le natto devient lisse, sans fils. Le thé se verse jusqu'à la base du natto.
+
+## Recette simple
+### Ingrédients
+- 1 sachet de natto (40 g), shoyu, moutarde, ciboule
+- 1 bol de riz tiède, thé en poudre rincé
+
+### Étapes
+1. Battez le natto sans shoyu jusqu'aux fils ; quand il durcit, ajoutez un peu de shoyu et recommencez.
+2. Ajoutez moutarde et ciboule, posez sur le riz tiède.
+3. Versez le thé jusqu'à la base du natto.
+
+## Lexique
+- 納豆 (なっとう) natto
+- 茶漬け chazuke
+- 辛子 (からし) moutarde

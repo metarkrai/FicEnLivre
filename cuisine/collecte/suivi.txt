@@ -66,3 +66,5 @@ Tome 8 (scan, 6 décembre 2026) : chapitres 62 à 71 lus en entier ; 11 nouvelle
 Tome 10 (scan, 6 décembre 2026) : chapitres 82 à 91 lus en entier ; 15 nouvelles fiches (ara-nabe, chanko-nabe, houtou, kuromame, osechi, jinenjo, tororo-jiru, lait-pasteurisation, habanori, budai, hoshi-awabi, kanbutsu, ubagai-zosui, kusu, poulet-croustillant) et 9 fiches complétées (awamori, kimchi, shochu, yamanashi, jidori, coree, chanko-udon, udon, petrissage-au-pied). Vignettes t10-* (54). Total : 261 fiches Oishinbo.
 
 Jeu Nintendo DS « 美味しんぼ DSレシピ集 » (extraction de la ROM, 6 décembre 2026) : 119 recettes lues et résumées dans cuisine/collecte/oishinbo/jeu-ds-recettes.md ; 12 fiches complétées par un paragraphe « Version du jeu DS » (cacahuetes-beurre, medamayaki-don, porc-whisky, katsuo-tataki, tai-chazuke, uzume-meshi, aburaage, consomme, onigiri, gyoza, natto, yuba).
+
+Jeu DS « 美味しんぼ DSレシピ集 » (6 décembre 2026) : 119 recettes lues ; 95 nouvelles fiches (étiquette jeu DS, images ds-NNN.jpg), 21 fiches existantes liées à une recette du jeu (14 avec photo, 7 avec paragraphe). Quantités reconstituées pour 2 personnes, à vérifier. Total : 357 fiches Oishinbo.

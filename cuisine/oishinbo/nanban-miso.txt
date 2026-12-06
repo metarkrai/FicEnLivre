@@ -1,0 +1,42 @@
+nom: Nanban-miso
+japonais: 南蛮味噌
+litteral: 
+romaji: nanban miso
+anglais: 
+francais: 
+en_clair: piments verts hachés sautés puis mêlés au miso et au sucre
+autres_noms: 
+theme: 
+liens: miso, katsuobushi
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, condiment
+tome: 
+chapitre: 
+episode: 
+image: ds-112.jpg
+planches: ds-112.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Piments verts sautés, sucrés, mêlés au miso, finis à la bonite.
+note_interne: Fiche tirée du jeu DS (recette n°112) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°112
+verification: 
+
+## L'essentiel
+Quand les graines éclatent, le sucre ; sans attacher ; miso à feu doux jusqu'à lisse ; bonite en fin.
+
+## Recette simple
+### Ingrédients
+- 4 piments verts hachés, 1 cuillère à soupe d'huile
+- 1 cuillère à soupe de sucre, 3 cuillères à soupe de miso, bonite
+
+### Étapes
+1. Sautez les piments dans l'huile à feu moyen.
+2. Quand les graines éclatent, ajoutez le sucre sans attacher, puis le miso à feu doux jusqu'à lisse.
+3. Finissez à la bonite.
+
+## Lexique
+- 南蛮 (なんばん) piment
+- 味噌 miso

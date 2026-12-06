@@ -1,0 +1,44 @@
+nom: Champignons teriyaki
+japonais: マッシュルームの照り焼き
+litteral: 
+romaji: masshurūmu no teriyaki
+anglais: 
+francais: 
+en_clair: champignons de Paris laqués shoyu-mirin-saké sur braise, zeste de yuzu
+autres_noms: 
+theme: 
+liens: shoyu, mirin, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, brochette, charbon
+tome: 
+chapitre: 
+episode: 
+image: ds-064.jpg
+planches: ds-064.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Champignons embrochés, laqués plusieurs fois et grillés au charbon, finis au zeste de yuzu.
+note_interne: Fiche tirée du jeu DS (recette n°64) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°64
+verification: 
+
+## L'essentiel
+Sauce : shoyu, mirin, saké. La surface se ride légèrement ; un zeste de yuzu râpé relève le tout.
+
+## Recette simple
+### Ingrédients
+- 6 champignons de Paris embrochés
+- 1 cuillère à soupe de shoyu, 1 de mirin, 1 de saké
+- zeste de yuzu
+
+### Étapes
+1. Mêlez shoyu, mirin et saké.
+2. Grillez les brochettes au charbon en les badigeonnant plusieurs fois.
+3. Quand la surface se ride légèrement, râpez du zeste de yuzu dessus.
+
+## Lexique
+- 照り焼き (てりやき) laqué
+- 柚子 yuzu
+- 串 (くし) brochette

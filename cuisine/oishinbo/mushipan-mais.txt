@@ -1,0 +1,43 @@
+nom: Pain vapeur au maïs et confiture de myrtilles
+japonais: トウモロコシの蒸しパン
+litteral: 
+romaji: tōmorokoshi no mushipan
+anglais: 
+francais: 
+en_clair: petit pain vapeur de semoule de maïs, avec confiture de myrtilles
+autres_noms: 
+theme: 
+liens: 
+pays: Japon / Occident
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, vapeur, pâtisserie
+tome: 
+chapitre: 
+episode: 
+image: ds-051.jpg
+planches: ds-051.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Pâte au lait et à la semoule de maïs cuite à la vapeur, accompagnée de confiture maison.
+note_interne: Fiche tirée du jeu DS (recette n°51) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°51
+verification: 
+
+## L'essentiel
+Farine, semoule de maïs, levure, sucre, sel ; lait ajouté peu à peu ; vapeur dans un moule garni de papier cuisson jusqu'à gonflement. Confiture : myrtilles, sucre, 50 ml d'eau, arrêtée avant que les fruits ne se défassent.
+
+## Recette simple
+### Ingrédients
+- Pâte : 60 g de farine, 40 g de semoule de maïs, 1 cuillère à café de levure chimique, 30 g de sucre, 1 pincée de sel, 100 ml de lait
+- Confiture : 100 g de myrtilles, 40 g de sucre, 50 ml d'eau
+
+### Étapes
+1. Mêlez les poudres, ajoutez le lait en petites quantités.
+2. Versez dans un moule garni de papier cuisson, vapeur jusqu'à gonflement.
+3. Mijotez les myrtilles avec sucre et eau à feu doux, arrêtez avant qu'elles ne se défassent.
+
+## Lexique
+- 蒸しパン (むしパン) pain vapeur
+- ブルーベリー myrtille
+- コーンミール semoule de maïs

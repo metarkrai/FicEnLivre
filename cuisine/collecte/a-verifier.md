@@ -85,3 +85,10 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - Le jeu ne contient pas de quantités dans ses textes ; seuls gestes, durées et températures sont repris (cuisine/collecte/oishinbo/jeu-ds-recettes.md).
 - Recettes du jeu parfois différentes des chapitres : tataki salé et frappé à la main, riz de Rosanjin (dashi de kombu au suribachi), tonpōrō à la vapeur 2 h, ormeau en croûte de sel (3 h à 100-110 °C), consommé clarifié au blanc d'œuf. À comparer avec les versions du manga avant de les mettre dans les fiches.
 - Titres de sections et références de volumes dans la fiche du jeu donnés par Wikipédia japonais, non recoupés.
+
+## Jeu DS (fiches « jeu DS »)
+- Toutes les quantités des 95 fiches sont reconstituées pour 2 personnes (le jeu n'en donne pas) : à vérifier.
+- Recette 97 (ormeau en croûte de sel, four à 100-110 °C pendant 3 h) : durée et température du jeu, non recoupées ; ne pas manger de poisson ou fruits de mer cuits à basse température sans règle de sécurité officielle.
+- Recette 80 (pommes de terre au beurre, 4 h) : durées du jeu, dashi estimé.
+- Recette 33 (riz de Rosanjin) : proportion kombu/dashi du jeu, grammes estimés.
+- Plusieurs fiches courtes (boissons, confitures, pain de mie) sont très concises : le jeu donne peu de détail.

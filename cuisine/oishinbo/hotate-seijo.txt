@@ -1,0 +1,45 @@
+nom: Saint-jacques vapeur à la chinoise
+japonais: ホタテの清蒸
+litteral: 
+romaji: hotate no chin-jō (qīng zhēng)
+anglais: 
+francais: 
+en_clair: noix de saint-jacques vapeur, arrosées d'huile fumante
+autres_noms: 
+theme: 
+liens: 
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, vapeur
+tome: 
+chapitre: 
+episode: 
+image: ds-011.jpg
+planches: ds-011.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Saint-jacques sur leur coquille avec gingembre et ciboule, vapeur 3 minutes, arrosées d'huile très chaude.
+note_interne: Fiche tirée du jeu DS (recette n°11) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°11
+verification: 
+
+## L'essentiel
+Trois minutes de vapeur, puis l'huile bouillante sur gingembre et ciboule : la chaleur libère les arômes. Coriandre en fin de cuisson.
+
+## Recette simple
+### Ingrédients
+- 6 saint-jacques sur coquille (parties noires retirées)
+- 1 ciboule en bâtonnets, 20 g de gingembre en fils
+- 2 cuillères à soupe d'huile, coriandre fraîche
+
+### Étapes
+1. Détachez les noix, retirez les parties noires, remettez-les dans la coquille.
+2. Répartissez ciboule et gingembre dessus.
+3. Vapeur 3 min.
+4. Chauffez l'huile à fumer, versez-la dessus, ajoutez la coriandre.
+
+## Lexique
+- 帆立 (ほたて) saint-jacques
+- 清蒸 (チンジョン) vapeur claire
+- 香菜 (シャンツァイ) coriandre

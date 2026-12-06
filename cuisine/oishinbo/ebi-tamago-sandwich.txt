@@ -1,0 +1,45 @@
+nom: Sandwich crevettes et œuf
+japonais: エビ・タマゴサンドイッチ
+litteral: 
+romaji: ebi tamago sandoitchi
+anglais: 
+francais: 
+en_clair: omelette ronde aux crevettes et shiitake entre deux tranches de pain
+autres_noms: 
+theme: 
+liens: omelette-nature
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, sandwich
+tome: 
+chapitre: 
+episode: 
+image: ds-078.jpg
+planches: ds-078.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Omelette aux crevettes, shiitake et ciboule, refroidie et glissée entre deux tranches de pain.
+note_interne: Fiche tirée du jeu DS (recette n°78) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°78
+verification: 
+
+## L'essentiel
+Les crevettes salées, lavées et tapotées au couteau sont mêlées à l'œuf, au shiitake et à la ciboule en biais ; l'omelette cuit ronde dans une poêle à l'huile de sésame.
+
+## Recette simple
+### Ingrédients
+- 4 crevettes décortiquées, 2 œufs, 1 shiitake, 1/2 ciboule en biais, sel, poivre
+- huile de sésame, persil
+- 4 tranches de pain
+
+### Étapes
+1. Salez les crevettes, lavez, tapotez au couteau.
+2. Mêlez à l'œuf, shiitake, ciboule ; salez, poivrez.
+3. Cuisez en omelette ronde à l'huile de sésame.
+4. Refroidissez, ajoutez le persil, glissez entre deux tranches de pain.
+
+## Lexique
+- 海老 (えび) crevette
+- 卵 œuf
+- サンドイッチ sandwich

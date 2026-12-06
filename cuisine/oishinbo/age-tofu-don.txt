@@ -1,0 +1,45 @@
+nom: Donburi de tofu frit
+japonais: 揚げ豆腐丼
+litteral: 
+romaji: age-tōfu-don
+anglais: 
+francais: 
+en_clair: tofu pressé et frit, mijoté dans une sauce don à l'œuf, sur riz
+autres_noms: 
+theme: 
+liens: tofu, dashi, kombu, katsuobushi, shoyu, mirin, sake, riz
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, donburi, tofu
+tome: 
+chapitre: 
+episode: 
+image: ds-070.jpg
+planches: ds-070.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Tofu pressé 2 h, frit à haute température, mijoté dans un dashi sucré-salé avec œuf et mitsuba.
+note_interne: Fiche tirée du jeu DS (recette n°70) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°70
+verification: 
+
+## L'essentiel
+Le tofu pressé sous poids est coupé en deux dans l'épaisseur, frit à l'huile d'arachide jusqu'à ce qu'il flotte et blondisse. La sauce don est dashi, shoyu, mirin, saké ; l'œuf est ajouté battu.
+
+## Recette simple
+### Ingrédients
+- 1 bloc de tofu pressé 2 h, huile d'arachide
+- 200 ml de dashi de kombu et de bonite, 1 cuillère à soupe de shoyu, 1 de mirin, 1 de saké
+- 2 œufs, mitsuba, 2 bols de riz, nori ciselé
+
+### Étapes
+1. Coupez le tofu en deux dans l'épaisseur, frisez à haute température jusqu'à ce qu'il flotte et blondisse.
+2. Portez la sauce don à frémissement, mettez le tofu à feu moyen-fort.
+3. Versez l'œuf battu, à mi-cuisson le mitsuba.
+4. Servez sur le riz avec le nori ciselé.
+
+## Lexique
+- 揚げ豆腐 (あげどうふ) tofu frit
+- 三つ葉 (みつば) mitsuba
+- 丼 donburi

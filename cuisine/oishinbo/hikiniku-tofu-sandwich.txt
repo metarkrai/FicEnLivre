@@ -1,0 +1,45 @@
+nom: Sandwich de galette de bœuf et tofu
+japonais: 挽き肉と豆腐のサンドイッチ
+litteral: 
+romaji: hikiniku to tōfu no sandoitchi
+anglais: 
+francais: 
+en_clair: galette ovale de bœuf haché et de tofu, sauce ketchup-shoyu
+autres_noms: 
+theme: 
+liens: tofu, shoyu
+pays: Japon / Occident
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, sandwich
+tome: 
+chapitre: 
+episode: 
+image: ds-038.jpg
+planches: ds-038.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Galette frite de bœuf haché et tofu émietté, nappée d'une sauce ketchup-shoyu, sur pain beurré.
+note_interne: Fiche tirée du jeu DS (recette n°38) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°38
+verification: 
+
+## L'essentiel
+On réserve la garniture sautée, on fait la sauce dans la graisse restante (ketchup, shoyu, saké réduits), puis on mêle viande, tofu égoutté, œuf et on frit des galettes de 1 cm.
+
+## Recette simple
+### Ingrédients
+- 100 g de bœuf haché, 1/2 oignon haché, 1/4 bloc de tofu bien égoutté, 1/2 œuf
+- ketchup, shoyu, saké (1 cuillère à soupe chacun), farine pour fariner
+- pain beurré
+
+### Étapes
+1. Sautez bœuf et oignon, retirez la garniture.
+2. Dans la graisse, ketchup, shoyu, saké : réduisez en sauce.
+3. Mêlez garniture, tofu émietté, œuf ; formez des galettes ovales de 1 cm, farinez légèrement.
+4. Frisez à 180 °C, glissez entre pain beurré, nappez de sauce.
+
+## Lexique
+- 挽き肉 (ひきにく) viande hachée
+- 豆腐 tofu
+- サンドイッチ sandwich

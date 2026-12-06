@@ -1,0 +1,44 @@
+nom: Marmite au bacon
+japonais: ベーコン鍋
+litteral: 
+romaji: bēkon nabe
+anglais: 
+francais: 
+en_clair: pot-au-feu rapide de bacon, pommes de terre et chou chinois
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe
+tome: 
+chapitre: 
+episode: 
+image: ds-029.jpg
+planches: ds-029.jpg | Photo du plat dans le jeu DS
+statut: à vérifier
+resume: Bouillon de bœuf aux pommes de terre, bacon et chou chinois, poivre noir à table.
+note_interne: Fiche tirée du jeu DS (recette n°29) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°29
+verification: 
+
+## L'essentiel
+Le bacon en fines tranches ajouté tard : quand son gras devient translucide, on met le chou. Poivre noir au moulin à table.
+
+## Recette simple
+### Ingrédients
+- 500 ml de bouillon de carcasses ou de bœuf maigre, 1 oignon en quartiers, 2 pommes de terre
+- 100 g de bacon en fines tranches, 4 feuilles de chou chinois
+- sel, poivre noir
+
+### Étapes
+1. Mijotez oignon et pommes de terre dans le bouillon salé.
+2. Ajoutez le bacon ; quand le gras devient translucide, les feuilles de chou.
+3. Servez avec du poivre noir.
+
+## Lexique
+- ベーコン bacon
+- 白菜 chou chinois
+- じゃが芋 pomme de terre
