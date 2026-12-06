@@ -80,3 +80,8 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Hōtō / udon** : dosages d'eau reconstitués d'après la ville de Kōfu ; bouillon du manga (bonite et kombu) diffère de la tradition (niboshi).
 - **Jinenjo** : démangeaisons de la chair crue et saison (mi-octobre à décembre) tirées de sites japonais.
 - **Kimchi** : liste d'ingrédients de la boutique contre l'hôtel prise telle qu'au chapitre.
+
+## Jeu DS (extraction de la ROM)
+- Le jeu ne contient pas de quantités dans ses textes ; seuls gestes, durées et températures sont repris (cuisine/collecte/oishinbo/jeu-ds-recettes.md).
+- Recettes du jeu parfois différentes des chapitres : tataki salé et frappé à la main, riz de Rosanjin (dashi de kombu au suribachi), tonpōrō à la vapeur 2 h, ormeau en croûte de sel (3 h à 100-110 °C), consommé clarifié au blanc d'œuf. À comparer avec les versions du manga avant de les mettre dans les fiches.
+- Titres de sections et références de volumes dans la fiche du jeu donnés par Wikipédia japonais, non recoupés.
