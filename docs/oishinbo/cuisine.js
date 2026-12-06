@@ -8,6 +8,7 @@ $('titre').textContent=M.titre;$('bmenu').onclick=()=>document.body.classList.to
 $('theme').onclick=()=>{const r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=s?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
 for(const m of MANGAS){const a=el('a',m.titre,'btn'+(m===M?' on':''));a.href='?manga='+m.cle;$('onglets').append(a);
  const n=el('a',m.titre,m===M?'on':'');n.href=a.href;n.append(el('em',String(m.recettes.length)));$('nav').append(n)}
+{const q=el('a','Quiz de cuisine');q.href='quiz.html';$('nav').append(q)}
 const SAISONS=['printemps','été','automne','hiver','toute l\'année'];
 for(const [k,tous] of CHAMPS){const v=[...new Set(R.flatMap(r=>val(r,k)))].sort(k==='saison'?(a,b)=>SAISONS.indexOf(a)-SAISONS.indexOf(b):(a,b)=>a.localeCompare(b,'fr',{numeric:true}));if(!v.length)continue;
  const s=el('select');s.setAttribute('aria-label',tous);s.add(new Option(tous,''));

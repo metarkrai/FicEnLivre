@@ -9,5 +9,5 @@ function question(){const z=$('zone');z.replaceChildren();if(i>=liste.length){z.
  const q=liste[i];z.append(el('p','Question '+(i+1)+' sur '+liste.length+' · '+q.c,'compte'),el('h2',q.q));
  const rep=el('div');rep.style.cssText='display:grid;gap:8px;margin:12px 0';
  mel([q.a,...q.w]).forEach(o=>{const b=el('button',o,'btn');b.type='button';b.style.textAlign='left';b.onclick=()=>{[...rep.children].forEach(x=>{x.disabled=true;if(x.textContent===q.a)x.classList.add('on')});if(o===q.a)score++;
-  z.append(el('p',o===q.a?'Bonne réponse.':'Non : la réponse est « '+q.a+' ».'));const s=el('button',i+1<liste.length?'Question suivante':'Voir le score','btn');s.type='button';s.onclick=()=>{i++;question()};z.append(s)};rep.append(b)});z.append(rep)}
+  z.append(el('p',o===q.a?'Bonne réponse.':'Non : la réponse est « '+q.a+' ».'));if(q.l){const f=(typeof MANGAS!=='undefined'?MANGAS.flatMap(m=>m.recettes):[]).find(r=>r.id===q.l);const a=el('a','Voir la fiche'+(f?' : '+f.nom:''));a.href='./?manga=oishinbo#'+q.l;a.style.display='block';a.style.margin='6px 0';z.append(a)}const s=el('button',i+1<liste.length?'Question suivante':'Voir le score','btn');s.type='button';s.onclick=()=>{i++;question()};z.append(s)};rep.append(b)});z.append(rep)}
 depart();

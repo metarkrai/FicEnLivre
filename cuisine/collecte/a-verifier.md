@@ -103,3 +103,9 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - Saisons : le jeu ne conseille que quelques produits par mois (échantillon) ; les étiquettes de saison des fiches reprennent ces conseils et ne sont pas exhaustives. Plusieurs plats sont étiquetés selon leur ingrédient principal.
 - Conservation : étiquettes « se garde longtemps » (conserves, salaisons, fermentés, séchés, alcools) et « à consommer tout de suite » (crus, friture, frais) posées à la main ; aucune durée n'est donnée.
 - Quiz : la première proposition du fichier est la bonne réponse (vérifié sur une douzaine de questions) ; Q3, Q20 et Q94 non repris (réponse discutable).
+
+## Jeu DS : fiches ingrédients, conseils et quiz (lot 3)
+
+- 22 fiches d'ingrédients groupées (boeuf-morceaux … thes-et-alcools) : les opinions du jeu sur le « vrai » et le « faux » (produits industriels, huiles, vinaigres de synthèse, kansui) sont rapportées comme avis du jeu ; à recouper avant de les présenter comme des faits.
+- Conseils du jeu (« ## Conseil du jeu DS », 114 fiches) : traduits du texte Advice ; quelques affirmations sont à vérifier (glace vendue « trop froide », piment coréen pour le mentaiko, laitue/saumon).
+- Quiz : 248 questions traduites ; réponses du jeu non recoupées une à une. Douteuses non retenues : baguette 350 g, cuisson de la poêle en fer (nombre de passages), types de woks, plusieurs « affirmation fausse » ambiguës.
