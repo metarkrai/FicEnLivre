@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, langouste, truffe
-tome: 
+tome: 86
 chapitre: 
 episode: 
 image: ds-095.jpg
@@ -58,6 +58,9 @@ Groupe B :
 3. Soupe : fumet, légumes, carcasses ; mijotez 20 min, pressez les têtes.
 4. Spaghettis en nappe, badigeonnés de sauce et de beurre, four 180 °C jusqu'à dorure ; enfilez avec la langouste.
 5. Sauce réduite au beurre et à la truffe.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 86, histoire n°1 du tome, « 究極のスパイ！？ ». Un jeune journaliste admire Kaibara de près ; il est soupçonné d'espionnage.
 
 ## Lexique
 - 伊勢海老 (いせえび) langouste

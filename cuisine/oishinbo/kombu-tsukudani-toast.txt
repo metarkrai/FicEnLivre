@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, toast
-tome: 
+tome: 18
 chapitre: 
 episode: 
 image: ds-066.jpg
@@ -47,6 +47,9 @@ Toast au nori grillé :
 1. Cuisez le kombu avec shoyu et saké à feu vif en remuant jusqu'à évaporation.
 2. Posez-le sur le pain grillé beurré.
 3. Variante : badigeonnez un côté du nori de shoyu, posez-le tout de suite sur le pain.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 18, histoire n°4 du tome, « 和洋中混淆料理自慢大会 ». Un couple de retour d'Europe, nostalgique de la cuisine japonaise, discute de miso et de baguette.
 
 ## Lexique
 - 昆布 kombu

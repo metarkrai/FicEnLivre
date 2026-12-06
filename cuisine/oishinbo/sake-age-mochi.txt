@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture, pâte
-tome: 
+tome: 76
 chapitre: 
 episode: 
 image: ds-015.jpg
@@ -46,6 +46,9 @@ La pâte mêle deux pâtes : fécule de blé à l'eau chaude et shiratamako sucr
 3. Roulez en boudin, coupez en boulettes de la taille d'une balle de ping-pong, aplatissez à 5 mm.
 4. Enfermez la farce entre deux galettes, soudez bien.
 5. Frisez à 170 °C jusqu'à ce que les boules gonflent et brunissent légèrement.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 76, histoire n°4 du tome, « 鮭勝負！！ » (partie centrale). Duel du saumon : Yamaoka le sert cru malgré le risque de parasites, Kaibara sépare peau et chair.
 
 ## Lexique
 - 鮭 (さけ) saumon

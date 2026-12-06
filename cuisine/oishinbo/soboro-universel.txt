@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, condiment
-tome: 
+tome: 80
 chapitre: 
 episode: 
 image: ds-113.jpg
@@ -37,6 +37,9 @@ Le repos de 2 jours au frais.
 ### Étapes
 1. Mijotez à feu moyen jusqu'à évaporation totale.
 2. Laissez reposer 2 jours au frais, mixez en poudre.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 80, histoire n°2 du tome, « 牛肉の未来 » (première partie). Après une dispute à cause de la rupture de bœuf américain, Yamaoka et ses collègues cuisinent du bœuf autrement.
 
 ## Lexique
 - そぼろ soboro

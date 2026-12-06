@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, riz, sésame
-tome: 
+tome: 92
 chapitre: 
 episode: 
 image: ds-094.jpg
@@ -40,6 +40,9 @@ Sésame noir moulu au suribachi, riz ajouté et mouillé, pilé au pilon jusqu'�
 2. Ajoutez le riz, pilez-le en le mouillant jusqu'à texture quasi de mochi.
 3. Mêlez la sauce.
 4. Formez des koban, grillez des deux côtés, laquez, regrillez.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 92, histoire n°3 du tome, « 胡麻豆腐を越えるゴマ！？ » (première partie). Pour sauver un ami, Yamaoka doit créer un plat de sésame supérieur au tofu de sésame.
 
 ## Lexique
 - 胡麻 (ごま) sésame

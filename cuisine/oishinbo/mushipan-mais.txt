@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, vapeur, pâtisserie
-tome: 
+tome: 62
 chapitre: 
 episode: 
 image: ds-051.jpg
@@ -41,6 +41,9 @@ Farine, semoule de maïs, levure, sucre, sel ; lait ajouté peu à peu ; vapeur 
 1. Mêlez les poudres, ajoutez le lait en petites quantités.
 2. Versez dans un moule garni de papier cuisson, vapeur jusqu'à gonflement.
 3. Mijotez les myrtilles avec sucre et eau à feu doux, arrêtez avant qu'elles ne se défassent.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 62, histoire n°5 du tome, « 家庭のおやつ自慢大会 ». Concours des goûters maison : Yamaoka présente le goûter que sa mère faisait pour les élèves de Kaibara.
 
 ## Lexique
 - 蒸しパン (むしパン) pain vapeur

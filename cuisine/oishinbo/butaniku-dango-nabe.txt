@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nabe
-tome: 
+tome: 50
 chapitre: 
 episode: 
 image: ds-026.jpg
@@ -47,6 +47,9 @@ Les boulettes (porc haché, shiitake séchés, ciboule, jus de gingembre, œuf) 
 2. Façonnez des boulettes, frisez à 170 °C.
 3. Assaisonnez le dashi de saké et de shoyu, mijotez chou, shiitake et aburaage.
 4. Ajoutez les boulettes, mijotez à frémissement.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 50, histoire n°1 du tome, « 待望の赤ちゃん！！ ». Chiyo aide un maître d'arts martiaux dont le repas après l'entraînement ne plaît pas aux enfants.
 
 ## Lexique
 - 団子 (だんご) boulette

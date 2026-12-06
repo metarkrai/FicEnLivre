@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture
-tome: 
+tome: 90
 chapitre: 
 episode: 
 image: ds-058.jpg
@@ -37,6 +37,9 @@ Le nuoc-mam donne sel et profondeur : il enrobe sans écraser, puis on éponge l
 1. Retirez le calice, épluchez en bandes, tranchez à 1 cm.
 2. Enrobez délicatement de nuoc-mam sans écraser, épongez légèrement.
 3. Frisez à feu vif dans l'huile de sésame chaude jusqu'à dorure.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 90, histoire n°5 du tome, « 胡麻豆腐を越えるゴマ！？ » (seconde partie). Un ami professeur d'une école de cuisine, à cause d'un chef français qui veut visiter le club de Kaibara, tente de se suicider ; Yamaoka va voir son père.
 
 ## Lexique
 - 茄子 (なす) aubergine

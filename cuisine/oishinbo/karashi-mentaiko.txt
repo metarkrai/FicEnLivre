@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, œufs de poisson
-tome: 
+tome: 92
 chapitre: 
 episode: 
 image: ds-114.jpg
@@ -38,6 +38,9 @@ Excès de piment secoué.
 1. Humectez le kombu de saké 30 min.
 2. Posez le tarako entre deux kombu, 2-3 jours au frais.
 3. Roulez dans le piment, secouez l'excédent.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 92, histoire n°3 du tome, « 辛し明太子 ». Le mentaiko épicé déclenche une dispute entre deux amis.
 
 ## Lexique
 - 辛子明太子 mentaiko

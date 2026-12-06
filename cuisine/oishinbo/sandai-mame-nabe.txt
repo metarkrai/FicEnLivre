@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nabe, soja
-tome: 
+tome: 68
 chapitre: 
 episode: 
 image: ds-027.jpg
@@ -47,6 +47,9 @@ Le soja apparaît en trois états : lait, tofu et yuba (la peau du lait de soja)
 2. Ajoutez shiitake, ginkgo, tofu, carotte.
 3. Quand ça frémit, ajoutez le yuba, gardez un feu doux.
 4. Servez avec gingembre en fils, nori et la sauce.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 68, histoire n°3 du tome, « 日本全県味巡り宮城編 » (épisode 1 de la série). Deuxième étape du tour du Japon (Miyagi), alors que Yuko est sur le point d'accoucher.
 
 ## Lexique
 - 豆乳 (とうにゅう) lait de soja

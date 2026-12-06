@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, tofu
-tome: 
+tome: 19
 chapitre: 
 episode: 
 image: ds-070.jpg
@@ -47,6 +47,9 @@ Sauce don :
 2. Portez la sauce don à frémissement, mettez le tofu à feu moyen-fort.
 3. Versez l'œuf battu, à mi-cuisson le mitsuba.
 4. Servez sur le riz avec le nori ciselé.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 19, histoire n°1 du tome, « 豆腐勝負！！ » (première partie). Duel du tofu : Yamaoka et ses amis cherchent à pousser le goût du tofu à l'extrême.
 
 ## Lexique
 - 揚げ豆腐 (あげどうふ) tofu frit

@@ -13,7 +13,7 @@ saveur: torréfié
 familles: 
 type: plat
 etiquettes: jeu DS, thé
-tome: 
+tome: 85
 chapitre: 
 episode: 
 image: ds-106.jpg
@@ -34,6 +34,9 @@ Dans du papier de torréfaction au-dessus d'une braise, on secoue jusqu'à ce qu
 ### Étapes
 1. Torréfiez les feuilles dans le papier au-dessus de la braise en secouant jusqu'à odeur.
 2. Infusez vite.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 85, histoire n°5 du tome, « 焙じ茶の心 ». Un romancier en panne d'inspiration est invité à boire un bon thé.
 
 ## Lexique
 - 番茶 (ばんちゃ) thé ordinaire

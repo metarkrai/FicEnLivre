@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, ormeau, croûte de sel
-tome: 
+tome: 41
 chapitre: 
 episode: 
 image: ds-097.jpg
@@ -49,6 +49,9 @@ Croûte de sel :
 2. Enveloppez de wakame, posez sur une plaque avec 2 cm de croûte, couvrez sans fissure.
 3. Four à 100-110 °C environ 3 h ; ouvrez la croûte.
 4. Foie : saké à feu vif, couvert 3 min jusqu'au vert vif, tamis ; jus de kabosu et shoyu à la bonite.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 41, histoire n°1 du tome, « 蒸し焼き勝負 » (seconde partie). Un poulet cuit à l'étouffée lors d'un anniversaire inspire un duel sur la cuisson à l'étuvée.
 
 ## Lexique
 - 鮑 (あわび) ormeau

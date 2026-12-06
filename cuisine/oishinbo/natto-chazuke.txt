@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, chazuke
-tome: 
+tome: 91
 chapitre: 
 episode: 
 image: ds-055.jpg
@@ -36,6 +36,9 @@ On bat le natto sans shoyu jusqu'aux fils ; quand il durcit, on ajoute un peu de
 1. Battez le natto sans shoyu jusqu'aux fils ; quand il durcit, ajoutez un peu de shoyu et recommencez.
 2. Ajoutez moutarde et ciboule, posez sur le riz tiède.
 3. Versez le thé jusqu'à la base du natto.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 91, histoire n°4 du tome, « 魯山人のお茶漬け ». Même épisode que le précédent : magie japonaise et plat léger de style japonais.
 
 ## Lexique
 - 納豆 (なっとう) natto

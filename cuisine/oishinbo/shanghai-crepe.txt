@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, crêpe
-tome: 
+tome: 85
 chapitre: 
 episode: 
 image: ds-047.jpg
@@ -49,6 +49,9 @@ Pâte à crêpes :
 2. Mêlez farine, œuf battu, lait, sel ; laissez reposer 1 h.
 3. Dans une poêle huilée au sésame, versez la pâte ; quand elle prend, cassez un œuf et étalez-le au couteau.
 4. Garnissez de soboro et de ciboule, roulez par un bord.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 85, histoire n°1 du tome, « 山岡の新人教育！？ ». Un jeune employé blasé ne s'émeut de rien ; Yamaoka cherche un stimulus nouveau.
 
 ## Lexique
 - クレープ crêpe

@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, alevins
-tome: 
+tome: 68
 chapitre: 
 episode: 
 image: ds-021.jpg
@@ -39,6 +39,9 @@ L'aburaage est grillé à sec jusqu'à coloration, coupé en bandes de 5 mm. Le 
 1. Grillez l'aburaage jusqu'à légère coloration, coupez en bandes de 5 mm.
 2. Réchauffez le shirasu sur une passoire au-dessus de la vapeur, mêlez à l'aburaage.
 3. Garnissez le riz, couvrez de daikon râpé, arrosez de shoyu.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 68, histoire n°5 du tome, « 新入社員のお手柄！？ ». Un nouvel employé insolent révèle une vraie habileté en cuisine.
 
 ## Lexique
 - 釜揚げ (かまあげ) cuit à l'eau salée

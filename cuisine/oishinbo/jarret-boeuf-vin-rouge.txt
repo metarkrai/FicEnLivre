@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, mijoté, marinade longue
-tome: 
+tome: 85
 chapitre: 
 episode: 
 image: ds-007.jpg
@@ -44,6 +44,9 @@ Ni farine ni brunissage : le jarret trempe entier dans le vin avec les légumes,
 2. Portez à feu fort et écumez à l'ébullition.
 3. Baissez le feu, mijotez 4 h à couvert.
 4. Salez et poivrez en fin de cuisson.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 85, histoire n°6 du tome, « 低予算披露宴対決！ » (épisode 1 de la série). Attaqué par une présentatrice, le « menu ultime » trouve sa réponse après un jarret mijoté au vin rouge préparé pour des voisins.
 
 ## Lexique
 - すね肉 (すねにく) jarret

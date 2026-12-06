@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, huître, lavage au daikon
-tome: 
+tome: 79
 chapitre: 
 episode: 
 image: ds-002.jpg
@@ -43,6 +43,9 @@ Le geste clé est le lavage : le daikon râpé attrape les saletés des huîtres
 3. Huilez la poêle, faites revenir ail et ciboule vite, puis ajoutez les huîtres.
 4. Quand la surface de la poêle est bien chaude, versez l'œuf en cercle et cuisez à feu moyen.
 5. Retirez à 70 % de cuisson (œuf mi-pris), badigeonnez de nuoc-mam au pinceau.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 79, histoire n°7 du tome, « 競馬で本年を占う！！ ». Une jeune parieuse, brillante, refuse un poste dans un journal de courses ; Yamaoka lui fait découvrir l'huître cuite avec une omelette.
 
 ## Lexique
 - 牡蛎 (かき) huître

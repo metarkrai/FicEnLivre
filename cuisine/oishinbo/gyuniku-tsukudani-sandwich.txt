@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, sandwich
-tome: 
+tome: 54
 chapitre: 
 episode: 
 image: ds-039.jpg
@@ -43,6 +43,9 @@ Le bœuf cuit dans shoyu, sucre et saké jusqu'à ce que le liquide ait disparu 
 1. Mijotez bœuf, gingembre, shoyu, sucre, saké jusqu'à évaporation.
 2. Pilez au suribachi, laissez refroidir, liez de mayonnaise.
 3. Garnissez le pain beurré de concombre et de bœuf.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 54, histoire n°4 du tome, « サンドイッチ作戦 ». Yamaoka demande Yuko en mariage, mais se brouille avec son oncle ; il tente de le gagner par la cuisine.
 
 ## Lexique
 - 佃煮 (つくだに) tsukudani

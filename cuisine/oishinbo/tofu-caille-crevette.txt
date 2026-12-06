@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, tofu farci, kuzu
-tome: 
+tome: 86
 chapitre: 
 episode: 
 image: ds-009.jpg
@@ -54,6 +54,9 @@ Farce aux crevettes :
 2. Farce 2 : mijotez crevettes et natto dans du dashi, liez au kuzu.
 3. Creusez le centre de chaque cube de tofu, garnissez de l'une des deux farces, une feuille de mitsuba sur la seconde.
 4. Mijotez tous les cubes à frémissement dans un dashi au shoyu clair.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 86, histoire n°8 du tome, « 新・豆腐勝負 » (première partie). Yamaoka annonce avoir mis au point le tofu ultime et le présente avec des plats qui exploitent sa douceur et sa force.
 
 ## Lexique
 - 鶉 (うずら) caille

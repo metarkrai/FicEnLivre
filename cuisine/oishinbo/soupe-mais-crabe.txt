@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, velouté
-tome: 
+tome: 62
 chapitre: 
 episode: 
 image: ds-008.jpg
@@ -41,6 +41,9 @@ Le bouillon de carcasses blanchies est la base : on l'écume, on le mijote 1 h. 
 3. Versez juste assez de bouillon pour couvrir le maïs ; cuisez jusqu'à tendreté, salez légèrement.
 4. Après refroidissement, mixez avec le liquide, passez, remettez dans la casserole en ajoutant du bouillon selon la consistance.
 5. Assaisonnez et servez avec le crabe effilé.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 62, histoire n°3 du tome, « 文豪のお好み ». Un écrivain grincheux critique chaque jour un restaurateur ; Yamaoka cuisine crabe et maïs pour lui.
 
 ## Lexique
 - トウモロコシ maïs

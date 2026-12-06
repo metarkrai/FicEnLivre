@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture, kawahagi
-tome: 
+tome: 22
 chapitre: 
 episode: 
 image: ds-087.jpg
@@ -43,6 +43,9 @@ Le kawahagi pilé avec sel et poivre devient pâte collante. La bardane (5 cm) p
 2. Bardane 2 min à l'eau vinaigrée, puis 5 min dans dashi, shoyu, mirin.
 3. Enveloppez de farce sur la main huilée.
 4. Frisez à température moyenne jusqu'à dorure.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 22, histoire n°3 du tome, « 盗作料理！？ ». Un apprenti d'Okaboshi est accusé d'espionnage culinaire.
 
 ## Lexique
 - カワハギ kawahagi

@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, tomate
-tome: 
+tome: 87
 chapitre: 
 episode: 
 image: ds-119.jpg
@@ -43,6 +43,9 @@ Séchage en four tiède.
 ### Étapes
 1. Four à 120 °C environ 4 h, refroidissez.
 2. Posez sur la mozzarella avec la vinaigrette.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 87, histoire n°1 du tome, « 太陽の味 ». Un journaliste malchanceux depuis dix ans reçoit la force de l'été.
 
 ## Lexique
 - ドライトマト tomate séchée

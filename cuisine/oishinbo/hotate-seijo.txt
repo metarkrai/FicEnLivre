@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, vapeur
-tome: 
+tome: 13
 chapitre: 
 episode: 
 image: ds-011.jpg
@@ -40,6 +40,9 @@ Trois minutes de vapeur, puis l'huile bouillante sur gingembre et ciboule : la c
 2. Répartissez ciboule et gingembre dessus.
 3. Vapeur 3 min.
 4. Chauffez l'huile à fumer, versez-la dessus, ajoutez la coriandre.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 13, histoire n°10 du tome, « 無理な注文 ». Pour retenir un rédacteur en chef qui veut démissionner, Yamaoka cuisine le saint-jacques de plusieurs manières.
 
 ## Lexique
 - 帆立 (ほたて) saint-jacques

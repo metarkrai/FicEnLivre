@@ -13,7 +13,7 @@ saveur: gras
 familles: 
 type: plat
 etiquettes: jeu DS, sauce
-tome: 
+tome: 69
 chapitre: 
 episode: 
 image: ds-110.jpg
@@ -52,6 +52,9 @@ Sauce à l'ikura :
 ### Étapes
 1. Mixez œuf, huile, vinaigre, sel, poivre dans un verre étroit au mixeur plongeant, ou fouettez.
 2. Séparez en bols et ajoutez la variante choisie.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 69, histoire n°2 du tome, « 究極ｖｓ至高サラダ勝負 » (épisode 4 de la série). Une jeune femme est critiquée pour avoir servi de la mayonnaise industrielle.
 
 ## Lexique
 - マヨネーズ mayonnaise

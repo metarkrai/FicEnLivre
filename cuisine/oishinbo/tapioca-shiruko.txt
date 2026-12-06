@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, azuki, dessert
-tome: 
+tome: 88
 chapitre: 
 episode: 
 image: ds-101.jpg
@@ -40,6 +40,9 @@ Azuki trempés une nuit, brouillés à l'eau à deux reprises, cuits jusqu'à é
 2. Ajoutez sucres et sel.
 3. Cuisez le tapioca dans beaucoup d'eau frémissante, retirez quand le cœur est encore blanc, rincez.
 4. Servez le shiruko chaud avec le tapioca égoutté.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 88, histoire n°3 du tome, « 恋とお汁粉 » (seconde partie). Yuko reçoit des demandes en mariage et ne parvient pas à parler à Yamaoka.
 
 ## Lexique
 - 汁粉 (しるこ) soupe d'azuki

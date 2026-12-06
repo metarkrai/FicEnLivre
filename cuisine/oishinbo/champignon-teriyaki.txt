@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, brochette, charbon
-tome: 
+tome: 22
 chapitre: 
 episode: 
 image: ds-064.jpg
@@ -39,6 +39,9 @@ Sauce : shoyu, mirin, saké. La surface se ride légèrement ; un zeste de yuzu 
 1. Mêlez shoyu, mirin et saké.
 2. Grillez les brochettes au charbon en les badigeonnant plusieurs fois.
 3. Quand la surface se ride légèrement, râpez du zeste de yuzu dessus.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 22, histoire n°2 du tome, « 和解の料理 » (première partie). À l'approche du mariage, Yamaoka propose de vivre séparés la moitié de la semaine ; une recette de champignons est servie chez Okaboshi.
 
 ## Lexique
 - 照り焼き (てりやき) laqué

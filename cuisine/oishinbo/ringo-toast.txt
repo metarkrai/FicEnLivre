@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, toast
-tome: 
+tome: 89
 chapitre: 
 episode: 
 image: ds-100.jpg
@@ -37,6 +37,9 @@ Il faut garder de la tenue : une cuisson courte.
 ### Étapes
 1. Sautez les pommes avec le sucre à feu moyen sans trop cuire.
 2. Disposez sur le pain grillé beurré.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 89, histoire n°3 du tome, « こだわり夜食自慢大会！ ». Yamaoka rencontre un homme du parti au supermarché ; ils échangent des dîners de nuit.
 
 ## Lexique
 - 林檎 (りんご) pomme

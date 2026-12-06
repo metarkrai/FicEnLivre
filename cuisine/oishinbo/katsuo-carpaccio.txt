@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, poisson cru
-tome: 
+tome: 73
 chapitre: 
 episode: 
 image: ds-117.jpg
@@ -47,6 +47,9 @@ Vinaigrette française :
 1. Badigeonnez la bonite de shoyu, 10 min.
 2. Tranchez à 3 mm.
 3. Pilez le pesto au suribachi, nappez de vinaigrette et de pesto.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 73, histoire n°1 du tome, « カツオのたたき ». Au Kōchi, Yamaoka et Kaibara se retrouvent dans un restaurant ; Kaibara invite au duel sur la bonite.
 
 ## Lexique
 - 鰹 (かつお) bonite

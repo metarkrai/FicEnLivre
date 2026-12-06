@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, sandwich
-tome: 
+tome: 54
 chapitre: 
 episode: 
 image: ds-079.jpg
@@ -40,6 +40,9 @@ Le tarako cuit sans la peau devient pâte parfumée au basilic ; moutarde sur le
 1. Cuisez le tarako à feu doux jusqu'au cœur, retirez la peau, émiettez.
 2. Mêlez mayonnaise et basilic.
 3. Tartinez le pain de beurre et de moutarde, ajoutez la pâte.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 54, histoire n°4 du tome, « 父のサンドイッチ ». Suite de l'histoire des sandwichs : chacun apporte ses idées.
 
 ## Lexique
 - たらこ tarako

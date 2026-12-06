@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, sandwich, braise
-tome: 
+tome: 72
 chapitre: 
 episode: 
 image: ds-062.jpg
@@ -46,6 +46,9 @@ Sandwich au bacon :
 2. Poêle : feu doux, retournez jusqu'à croustillant.
 3. Cuisez les œufs au plat dans la graisse, jaune mi-cuit, sel et poivre.
 4. Montez en sandwich avec la moutarde.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 72, histoire n°3 du tome, « 残されたベーコン » (première partie). Un ami de la grand-mère de Yuko disparaît après une dispute.
 
 ## Lexique
 - 燻製 (くんせい) fumage

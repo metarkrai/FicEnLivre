@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, pâtes
-tome: 
+tome: 86
 chapitre: 
 episode: 
 image: ds-059.jpg
@@ -42,6 +42,9 @@ Eau salée à 1 %, ail haché à feu doux dans l'huile d'olive puis oignon jusqu
 2. Faites revenir l'ail à feu doux dans l'huile d'olive, puis l'oignon jusqu'à translucidité, le beurre.
 3. Mêlez les spaghettis égouttés vite.
 4. Feu éteint, ajoutez le basilic, salez.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 86, histoire n°1 du tome, « 対決！！スパゲッティ » (seconde partie). Un cuisinier ouvre un restaurant de spaghettis ; Kaibara refuse même de goûter sa carbonara.
 
 ## Lexique
 - ニンニク ail

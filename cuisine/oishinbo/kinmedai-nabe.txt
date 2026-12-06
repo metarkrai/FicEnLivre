@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nabe, poisson
-tome: 
+tome: 78
 chapitre: 
 episode: 
 image: ds-031.jpg
@@ -39,6 +39,9 @@ Yu-biki : le poisson posé sur une passoire, peau en haut, reçoit de l'eau boui
 2. Posez sur une passoire peau en haut, arrosez d'eau bouillante.
 3. Chauffez le kombu dans l'eau froide, retirez avant l'ébullition.
 4. Cuisez le poisson à feu moyen dans le dashi, servez avec shoyu et yuzu.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 78, histoire n°4 du tome, « ３０年目のおせち料理 ». Le o-sechi d'un ami de la direction est gâché ; Yamaoka doit improviser un repas du Nouvel An.
 
 ## Lexique
 - 金目鯛 (きんめだい) kinmedai

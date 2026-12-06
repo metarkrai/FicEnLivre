@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, omelette, tofu
-tome: 
+tome: 46
 chapitre: 
 episode: 
 image: ds-074.jpg
@@ -43,6 +43,9 @@ Le tofu bien égoutté, émietté à la main, mijote avec carotte et shiitake en
 1. Mijotez carotte, shiitake et tofu émietté dans dashi, shoyu, mirin à feu vif jusqu'à ce que le liquide ait disparu.
 2. Versez les œufs salés dans la poêle huilée, remuez vite.
 3. À mi-cuisson, garniture d'un côté, repliez l'autre côté.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 46, histoire n°4 du tome, « 父の卵料理 ». Une employée d'un glacier présente son fiancé à son père.
 
 ## Lexique
 - 炒り煮 (いりに) mijoté à sec

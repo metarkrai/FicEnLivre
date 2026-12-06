@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, thé
-tome: 
+tome: 82
 chapitre: 
 episode: 
 image: ds-103.jpg
@@ -35,6 +35,9 @@ On chauffe l'eau avec les peaux jusqu'au rose pâle avant de la verser sur la th
 ### Étapes
 1. Chauffez l'eau avec les peaux de pomme à feu moyen jusqu'au rose pâle.
 2. Mettez le thé dans la théière, versez l'eau.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 82, histoire n°5 du tome, « 母なるりんご ». Un homme blessé par un abandon maternel peine à se marier ; un plat est la clé.
 
 ## Lexique
 - 林檎 pomme

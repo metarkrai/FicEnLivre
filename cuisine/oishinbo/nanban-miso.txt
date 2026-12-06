@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, condiment
-tome: 
+tome: 85
 chapitre: 
 episode: 
 image: ds-112.jpg
@@ -39,6 +39,9 @@ Quand les graines éclatent, le sucre ; sans attacher ; miso à feu doux jusqu'�
 1. Sautez les piments dans l'huile à feu moyen.
 2. Quand les graines éclatent, ajoutez le sucre sans attacher, puis le miso à feu doux jusqu'à lisse.
 3. Finissez à la bonite.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 85, histoire n°2 du tome, « 日本全県味巡り山梨編 » (épisode 2 de la série). Tour du Japon, Yamanashi : on teste si le vin japonais se marie à la cuisine japonaise.
 
 ## Lexique
 - 南蛮 (なんばん) piment

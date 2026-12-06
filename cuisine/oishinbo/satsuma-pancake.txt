@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, dessert
-tome: 
+tome: 78
 chapitre: 
 episode: 
 image: ds-099.jpg
@@ -38,6 +38,9 @@ On secoue la poêle à feu moyen-doux ; retourner quand les bords dorent.
 1. Mêlez patate râpée et lait.
 2. Beurre à feu moyen-doux, versez la pâte, secouez.
 3. Retournez quand les bords dorent, servez au kuromitsu.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 78, histoire n°6 du tome, « サツマイモキネマ ». Une actrice est photographiée en train de manger une patate douce rôtie.
 
 ## Lexique
 - 薩摩芋 (さつまいも) patate douce

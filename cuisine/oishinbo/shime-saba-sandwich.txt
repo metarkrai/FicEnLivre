@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, sandwich, poisson cru mariné
-tome: 
+tome: 71
 chapitre: 
 episode: 
 image: ds-037.jpg
@@ -43,6 +43,9 @@ Le maquereau est salé de tous côtés puis rincé vite à l'eau légèrement sa
 2. Marinez dans le vinaigre sucré jusqu'à ce que la surface blanchisse.
 3. Retirez la peau mince, tranchez.
 4. Posez sur le pain beurré avec le raifort.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 71, histoire n°1 du tome, « 花婿の父 » (épisode 1 de la série). Pour le banquet du mariage, une idée naît lors d'un jeu où l'on associe des ingrédients incompatibles.
 
 ## Lexique
 - 鯖 (さば) maquereau

@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture, calmar
-tome: 
+tome: 16
 chapitre: 
 episode: 
 image: ds-090.jpg
@@ -53,6 +53,9 @@ Mayonnaise :
 2. Façonnez des ovales ; farine, œuf, chapelure.
 3. Frisez à température moyenne jusqu'à dorure.
 4. Mayonnaise : mixez les ingrédients dans un gobelet étroit.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 16, histoire n°3 du tome, « 機械ぎらい ». Le médecin de Yuko refuse tout appareil à l'accouchement.
 
 ## Lexique
 - コロッケ croquette

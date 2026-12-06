@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, riz cuit
-tome: 
+tome: 41
 chapitre: 
 episode: 
 image: ds-092.jpg
@@ -44,6 +44,9 @@ Sauce :
 2. Feu fort ; dès que la vapeur sort, feu doux 15 min, puis 15 min de repos.
 3. Retirez le poulet, désossez, effilez.
 4. Bouillez saké et shoyu, enrobez le poulet, mêlez le riz à l'oignon.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 41, histoire n°3 du tome, « 凶器なお野菜 ». Un enfant jette des oignons hachés au visage de Yamaoka ; un détective retrouve son origine.
 
 ## Lexique
 - 炊き込みご飯 (たきこみごはん) riz cuit avec garniture

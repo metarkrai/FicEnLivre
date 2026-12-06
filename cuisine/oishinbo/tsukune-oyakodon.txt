@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi
-tome: 
+tome: 63
 chapitre: 
 episode: 
 image: ds-085.jpg
@@ -47,6 +47,9 @@ Le blanc de poulet haché est malaxé au sel jusqu'au collant, puis lié au yama
 2. Portez la sauce à frémissement, formez les boulettes directement dedans.
 3. À mi-cuisson, versez l'œuf battu.
 4. Servez sur le riz avec le mitsuba, jaune cru au centre si désiré.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 63, histoire n°4 du tome, « 東西新聞の危機 » (épisode 4 de la série). Un magnat attaque Kaibara, accusé de plagiat ; la fille du magnat adoucit la situation.
 
 ## Lexique
 - 親子丼 (おやこどん) oyakodon

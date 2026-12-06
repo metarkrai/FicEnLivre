@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, thé, Nouvel An
-tome: 
+tome: 14
 chapitre: 
 episode: 
 image: ds-104.jpg
@@ -36,6 +36,9 @@ Haricots noirs grillés à sec jusqu'à ce que la peau craque ; kombu de 2 cm no
 1. Grillez les haricots à sec jusqu'à ce que la peau craque.
 2. Grillez le kombu.
 3. Versez l'eau chaude sur le thé, un haricot et un nœud de kombu par tasse.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 14, histoire n°5 du tome, « 究極の披露宴 » (première partie). Le duel a lieu pendant un mariage ; le maître du marié est opposé aux banquets.
 
 ## Lexique
 - 福茶 (ふくちゃ) thé du bonheur

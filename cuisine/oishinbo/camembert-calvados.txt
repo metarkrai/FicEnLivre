@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, fromage
-tome: 
+tome: 91
 chapitre: 
 episode: 
 image: ds-116.jpg
@@ -37,6 +37,9 @@ Marinade au frais, 2-3 jours.
 1. Coupez le camembert en six, retirez la croûte.
 2. Marinez 2-3 jours au calvados au frais.
 3. Posez sur baguette, four quelques minutes.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 91, histoire n°5 du tome, « チーズ対決！！ » (épisode 5 de la série). Duel du fromage : Kaibara propose un menu complet de fromages ; l'équipe de Yamaoka passe en premier.
 
 ## Lexique
 - カマンベール camembert

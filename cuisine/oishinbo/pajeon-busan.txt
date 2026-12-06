@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, galette
-tome: 
+tome: 83
 chapitre: 
 episode: 
 image: ds-077.jpg
@@ -55,6 +55,9 @@ Sauce :
 2. Plaque chaude huilée, alignez la ciboulette, posez crevettes et huîtres, versez la pâte, couvrez.
 3. Quand la surface sèche, versez l'œuf salé, retournez, finissez.
 4. Mêlez la sauce.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 83, histoire n°2 du tome, « １５年ぶりの共同作業 ». Un couple divorcé depuis 15 ans est réuni par un repas lors du mariage de leur fils.
 
 ## Lexique
 - ネギ焼き (ねぎやき) galette de ciboule

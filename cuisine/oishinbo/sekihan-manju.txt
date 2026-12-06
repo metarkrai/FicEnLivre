@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, vapeur
-tome: 
+tome: 82
 chapitre: 
 episode: 
 image: ds-052.jpg
@@ -41,6 +41,9 @@ Le riz gluant trempé une nuit cuit à la vapeur sur linge avec jujubes séchés
 2. Dissolvez le sucre dans 30 ml d'eau chaude, pétrissez avec farine et levure.
 3. Aplatissez des disques, enveloppez le riz.
 4. Vapeur 10 min.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 82, histoire n°5 du tome, « いじめを許すな！ » (seconde partie). Un collégien harcelé est aidé par Yamaoka.
 
 ## Lexique
 - 赤飯 (せきはん) riz rouge

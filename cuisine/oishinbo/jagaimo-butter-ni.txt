@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, mijoté long
-tome: 
+tome: 54
 chapitre: 
 episode: 
 image: ds-080.jpg
@@ -40,6 +40,9 @@ Très peu de sel et de sucre, beaucoup de dashi de bonite, beurre salé : après
 2. Mettez-les dans le dashi avec sel, sucre, beurre.
 3. Mijotez à très petit feu : elles remontent après 40 min, retombent, remontent après environ 2 h 30.
 4. Encore 30 min à feu très doux ; laissez reposer 4 h.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 54, histoire n°4 du tome, « ジャガイモ嫌い！！ ». Un collègue est forcé de manger la pomme de terre qu'il déteste ; Yamaoka l'aide.
 
 ## Lexique
 - じゃが芋 pomme de terre

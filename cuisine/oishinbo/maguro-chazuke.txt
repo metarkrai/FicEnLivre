@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, chazuke
-tome: 
+tome: 82
 chapitre: 
 episode: 
 image: ds-054.jpg
@@ -40,6 +40,9 @@ Le thé en poudre, rincé dans une passoire à thé, est versé en arrosant part
 1. Posez le thon sur le riz, arrosez de shoyu, daikon râpé à côté.
 2. Mettez le thé en poudre dans une passoire, rincez les feuilles à l'eau, puis versez le thé partout.
 3. Terminez au wasabi avant que le thon blanchisse.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 82, histoire n°5 du tome, « 魯山人のお茶漬け ». Un illusionniste cherche une magie « très japonaise » ; en parallèle, un plat léger de style japonais est demandé.
 
 ## Lexique
 - 鮪 (まぐろ) thon

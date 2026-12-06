@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, marinade
-tome: 
+tome: 75
 chapitre: 
 episode: 
 image: ds-020.jpg
@@ -42,6 +42,9 @@ Le miso dilué au mirin et au saké imprègne le bœuf une nuit. À la poêle, l
 1. Délayez le miso avec mirin et saké, mariez-y la viande une nuit au frais.
 2. Saisissez à la poêle huilée en gardant le cœur rosé, coupez en bandes de 1 cm.
 3. Garnissez le riz de nori émietté, posez le bœuf en rayons, wasabi à côté.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 75, histoire n°4 du tome, « 父と子 » (première partie). Yamaoka craint de reproduire la relation avec son père ; une aide-cuisinière lui rappelle comment Kaibara adaptait les plats à ses goûts d'enfant.
 
 ## Lexique
 - 味噌漬け (みそづけ) mariné au miso

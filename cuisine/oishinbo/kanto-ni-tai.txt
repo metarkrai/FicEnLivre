@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, oden, daurade
-tome: 
+tome: 35
 chapitre: 
 episode: 
 image: ds-089.jpg
@@ -52,6 +52,9 @@ Dashi :
 2. Formez des boulettes de 4-5 cm, frisez à 170 °C.
 3. Mijotez daikon, poulpe, chikuwa, tofu grillé dans le dashi assaisonné.
 4. Ajoutez les boulettes, mijotez longuement.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 35, histoire n°5 du tome, « 鯛勝負！！ ». Les amis rencontrent Kaibara avec un historien d'art dans un oden.
 
 ## Lexique
 - 関東煮 (かんとうに) oden

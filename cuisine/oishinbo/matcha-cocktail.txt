@@ -13,7 +13,7 @@ saveur: amer-sucré
 familles: 
 type: plat
 etiquettes: jeu DS, cocktail
-tome: 
+tome: 18
 chapitre: 
 episode: 
 image: ds-107.jpg
@@ -38,6 +38,9 @@ Le tamisage garde la boisson nette.
 ### Étapes
 1. Dissolvez le matcha dans le gin, ajoutez le miel, tamisez.
 2. Versez sur la glace, complétez d'eau gazeuse, rondelle de citron.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 18, histoire n°8 du tome, « 浮気計画！？ » (première partie). Yamaoka, privé de ses plats préférés par la grossesse de Yuko, partage ses soucis conjugaux.
 
 ## Lexique
 - 抹茶 matcha

@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nabe
-tome: 
+tome: 82
 chapitre: 
 episode: 
 image: ds-076.jpg
@@ -49,6 +49,9 @@ Pour finir :
 2. Passez, mêlez shoyu et sésame.
 3. Dashi de kombu et gingembre dans la marmite, passez porc et épinards.
 4. Finissez avec le tofu et le riz au dashi.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 82, histoire n°6 du tome, « 最高の豚肉 » (première partie). Un peintre âgé malade demande un dernier repas de porc ; Yamaoka cuisine du vrai porc noir de Tanegashima.
 
 ## Lexique
 - しゃぶしゃぶ shabu-shabu

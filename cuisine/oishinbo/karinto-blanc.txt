@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, friture, confiserie
-tome: 
+tome: 58
 chapitre: 
 episode: 
 image: ds-053.jpg
@@ -40,6 +40,9 @@ La pâte (farine, levure, 100 ml d'eau, sirop de malt) est coupée en bâtonnets
 2. Façonnez des bâtonnets de 6 cm.
 3. Frisez à 160 °C jusqu'à gonflement.
 4. Égouttez et roulez dans le sucre encore chauds.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 58, histoire n°1 du tome, « 家庭のおやつ自慢大会 ». Après un buffet de gâteaux qui a fait malade un collègue, le service redécouvre le goûter fait maison.
 
 ## Lexique
 - かりんとう karintō

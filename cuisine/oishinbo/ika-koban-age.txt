@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture, calmar
-tome: 
+tome: 30
 chapitre: 
 episode: 
 image: ds-016.jpg
@@ -48,6 +48,9 @@ Mijoté :
 2. Étalez en ovale sur une petite assiette huilée.
 3. Glissez dans l'huile à 170 °C, frisez jusqu'à dorure.
 4. Chauffez dashi, saké et shoyu, ajoutez pak-choï et koban, mijotez brièvement.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 30, histoire n°5 du tome, « 出産のお祝い ». Après une agression, un ami de Yamaoka est consolé par un repas improvisé.
 
 ## Lexique
 - 烏賊 (いか) calmar

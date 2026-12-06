@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, petit-déjeuner
-tome: 
+tome: 12
 chapitre: 
 episode: 
 image: ds-050.jpg
@@ -40,6 +40,9 @@ On traite le pancake refroidi comme du pain perdu : sirop d'érable, bain d'œuf
 1. Arrosez les pancakes de sirop d'érable.
 2. Trempez-les dans l'œuf battu avec lait et sucre.
 3. Dorez des deux côtés dans le beurre.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 12, histoire n°8 du tome, « おばあちゃんの味 ». Une fillette cherche sa mère partie du foyer ; ses crêpes sont au cœur de l'histoire.
 
 ## Lexique
 - ホットケーキ pancake

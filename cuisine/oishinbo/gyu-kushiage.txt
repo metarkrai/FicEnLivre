@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture, brochette
-tome: 
+tome: 92
 chapitre: 
 episode: 
 image: ds-093.jpg
@@ -51,6 +51,9 @@ Enrobage de karaage :
 1. Marinez le bœuf, embrochez.
 2. Frisez en tempura, en panure ou en karaage.
 3. Servez avec la sauce.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 92, histoire n°4 du tome, « 牛肉の未来 » (seconde partie). Yamaoka explique la crise de la vache folle à des lycéens cuisiniers.
 
 ## Lexique
 - 串揚げ (くしあげ) brochette frite

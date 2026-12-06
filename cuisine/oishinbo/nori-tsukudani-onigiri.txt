@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, onigiri
-tome: 
+tome: 91
 chapitre: 
 episode: 
 image: ds-075.jpg
@@ -53,6 +53,9 @@ Sauce de marinade :
 1. Tsukudani : mijotez nori, shoyu et saké en remuant jusqu'à évaporation.
 2. Marinez le poulet 15 min, épongez, frisez à haute température.
 3. Salez le riz aux mains, farcissez, enveloppez de nori grillé ; poulet : saupoudrez de yukari.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 91, histoire n°3 du tome, « おむすび対決 » (seconde partie). Duel des onigiri (suite) : Kaibara présente passé, présent et avenir ; Yamaoka propose une cuisine fondée sur le terroir.
 
 ## Lexique
 - おむすび omusubi

@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, wok, œuf
-tome: 
+tome: 91
 chapitre: 
 episode: 
 image: ds-056.jpg
@@ -41,6 +41,9 @@ Beaucoup d'huile de sésame, ciboule à feu vif, œuf battu salé mêlé largeme
 2. Quand l'odeur monte, versez l'œuf, mêlez largement ; à mi-cuisson cassez-le en morceaux.
 3. Ajoutez la tomate, sautez jusqu'à ce que les angles ramollissent.
 4. Terminez de sucre et de sel.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 91, histoire n°4 du tome, « 料理人の幸福 ». Le chef de la cantine pourrait partir ; Yamaoka cherche la raison de son hésitation.
 
 ## Lexique
 - トマト tomate

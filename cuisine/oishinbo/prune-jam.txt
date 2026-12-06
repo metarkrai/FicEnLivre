@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, confiture
-tome: 
+tome: 34
 chapitre: 
 episode: 
 image: ds-111.jpg
@@ -35,6 +35,9 @@ Rapide et tenue.
 ### Étapes
 1. Coupez les pruneaux en deux, dénoyautez, mettez le sucre.
 2. Feu fort, puis moyen quand le sucre fond ; écumez la mousse blanche ; 5 min.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 34, histoire n°5 du tome, « 宝石のジャム ». Un conférencier cherche un goût de confiture d'enfance ; Yamaoka lui offre des pruneaux.
 
 ## Lexique
 - プルーン pruneau

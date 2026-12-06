@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, saumon
-tome: 
+tome: 67
 chapitre: 
 episode: 
 image: ds-081.jpg
@@ -50,6 +50,9 @@ Furikake de saumon :
 2. Enroulez dans la laitue.
 3. Furikake : mêlez saumon mixé, sésame, nori, sansho, shichimi, chenpi.
 4. Ajoutez le shiso en julienne juste avant de manger.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 67, histoire n°2 du tome, « 女子高生のお願い＠ ». Un collègue vend du saumon salé pour des réfugiés ; le chef de la cantine prépare les « olympiades ».
 
 ## Lexique
 - 鮭 saumon

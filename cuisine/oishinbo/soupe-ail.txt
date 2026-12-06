@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, soupe
-tome: 
+tome: 32
 chapitre: 
 episode: 
 image: ds-010.jpg
@@ -42,6 +42,9 @@ On fait fondre le gras de bœuf à feu doux, on y dore des tranches épaisses d'
 2. Quand la graisse sort, ajoutez l'ail et faites dorer.
 3. Versez le bouillon ; à ébullition ajoutez le wakame, salez et poivrez.
 4. Terminez d'huile de sésame et de ciboule blanche en fils.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 32, histoire n°6 du tome, « にんにくパワー ». Un joueur de base-ball en méforme mange de l'ail comme fortifiant ; Yamaoka montre que sa façon de le préparer est en cause.
 
 ## Lexique
 - にんにく ail

@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, jus
-tome: 
+tome: 27
 chapitre: 
 episode: 
 image: ds-105.jpg
@@ -36,6 +36,9 @@ Boire frais.
 ### Étapes
 1. Pressez carotte et gingembre sur un papier dans une passoire.
 2. Mêlez le miel, buvez frais.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 27, histoire n°2 du tome, « ショウガの効きめ ». Un collègue enrhumé guérit par une boisson de gingembre ; son chef juge cela superstitieux.
 
 ## Lexique
 - 人参 (にんじん) carotte

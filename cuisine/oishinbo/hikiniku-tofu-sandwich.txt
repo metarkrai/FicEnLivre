@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, sandwich
-tome: 
+tome: 47
 chapitre: 
 episode: 
 image: ds-038.jpg
@@ -48,6 +48,9 @@ On réserve la garniture sautée, on fait la sauce dans la graisse restante (ket
 2. Dans la graisse, ketchup, shoyu, saké : réduisez en sauce.
 3. Mêlez garniture, tofu émietté, œuf ; formez des galettes ovales de 1 cm, farinez légèrement.
 4. Frisez à 180 °C, glissez entre pain beurré, nappez de sauce.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 47, histoire n°1 du tome, « 父のサンドイッチ ». Une mère et sa fille préparent l'ouverture d'une boutique de sandwichs.
 
 ## Lexique
 - 挽き肉 (ひきにく) viande hachée

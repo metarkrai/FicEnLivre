@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, boeuf
-tome: 
+tome: 88
 chapitre: 
 episode: 
 image: ds-073.jpg
@@ -43,6 +43,9 @@ Le gras en dés de 7 mm fond à feu moyen jusqu'à diminuer de moitié ; la vian
 3. Sauce : jus restant, beurre, shoyu.
 4. Riz à l'ail : ail en tranches dans le beurre à feu doux ; remettez le gras croustillant, riz à feu vif, sel, poivre.
 5. Garnissez de viande en tranches de 1 cm, nappez de sauce.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 88, histoire n°3 du tome, « 究極の新居 » (première partie). Un propriétaire refuse de louer ; un repas dans un restaurant en dessous réconcilie tout le monde.
 
 ## Lexique
 - ガーリックライス riz à l'ail

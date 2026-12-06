@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, gratin, béchamel
-tome: 
+tome: 66
 chapitre: 
 episode: 
 image: ds-003.jpg
@@ -56,6 +56,9 @@ Gratin :
 3. Faites revenir bacon et oignon en dés ; quand le bacon rend sa graisse, mêlez la béchamel.
 4. Remplissez chaque chapeau d'une cuillère de chaque sauce, couvrez de fromage.
 5. Enfournez à 230 °C jusqu'à belle coloration (environ 10 min).
+
+## Repères
+Selon le jeu DS, la recette vient du tome 66, histoire n°6 du tome, « 対決再開！オーストラリア » (épisode 3 de la série). Pour affronter le menu ultime en Australie, l'équipe trouve des champignons de plus de 10 cm de chapeau et Yamaoka invente une recette qui en exploite la taille.
 
 ## Lexique
 - マッシュルーム champignon de Paris

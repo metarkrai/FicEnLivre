@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, kombu, dashi
-tome: 
+tome: 9
 chapitre: 
 episode: 
 image: ds-033.jpg
@@ -39,6 +39,9 @@ Le dashi de bonite fraîchement râpée est versé en plusieurs fois sur du komb
 2. Versez la bonite dans l'eau bouillante, puis ajoutez de l'eau froide ; filtrez quand elle a coulé.
 3. Mettez le kombu dans un suribachi, mouillez de dashi en trois fois (3 louches, puis 2, puis 2), brassez vite aux baguettes sans pause jusqu'à consistance gluante.
 4. Assaisonnez de shoyu foncé et versez sur le riz.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 9, histoire n°8 du tome, « 魯山人のご飯 ». Pour le lancement d'un magazine sur « le fondement de l'alimentation », Yamaoka invite sa hiérarchie dans une maison de Shimbashi.
 
 ## Lexique
 - 魯山人 (ろさんじん) Rosanjin

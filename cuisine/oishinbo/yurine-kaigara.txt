@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, lys, oursin
-tome: 
+tome: 21
 chapitre: 
 episode: 
 image: ds-115.jpg
@@ -55,6 +55,9 @@ Umeboshi passée :
 1. Séparez les pelures du lys, 10 s à l'eau bouillante, grillez légèrement.
 2. Disposez les garnitures sur le tofu.
 3. Posez les pelures en coquilles.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 21, histoire n°9 du tome, « 聖なる素材と料理と仕事 ». Un apprenti d'Okaboshi, fils de chrétiens stricts, doit faire accepter son métier.
 
 ## Lexique
 - 百合根 (ゆりね) bulbe de lys

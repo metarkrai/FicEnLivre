@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, soupe
-tome: 
+tome: 73
 chapitre: 
 episode: 
 image: ds-084.jpg
@@ -40,6 +40,9 @@ Les fèves cuites dans l'eau salée se pèlent, mijotent écumées, puis se pass
 2. Remettez-les dans l'eau bouillante, mijotez en écumant.
 3. Passez au tamis encore chaudes, gardez le liquide.
 4. Mêlez purée et liquide, ajoutez le lait peu à peu, sel, poivre, ciboulette.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 73, histoire n°1 du tome, « 東西新聞の危機 » (épisode 3 de la série). Un magnat des médias vexé par un maki au wasabi s'allie à un ennemi du journal.
 
 ## Lexique
 - 空豆 (そらまめ) fève

@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, wok
-tome: 
+tome: 59
 chapitre: 
 episode: 
 image: ds-004.jpg
@@ -52,6 +52,9 @@ Assaisonnement :
 3. Jetez la plus grande partie de l'huile et chauffez le wok à fond.
 4. Huile fraîche : sautez le porc, ajoutez le chou à feu vif et mêlez vite.
 5. Quand le chou ramollit un peu, versez l'assaisonnement et mêlez rapidement.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 59, histoire n°2 du tome, « 初恋の肉野菜炒め ». Une actrice et le fils d'un restaurant chinois se retrouvent autour de leur souvenir commun, un sauté de viande et de légumes.
 
 ## Lexique
 - 炒める (いためる) sauter

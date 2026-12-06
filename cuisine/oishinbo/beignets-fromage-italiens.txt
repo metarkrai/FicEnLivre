@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture
-tome: 
+tome: 66
 chapitre: 
 episode: 
 image: ds-017.jpg
@@ -50,6 +50,9 @@ Pâte :
 3. Étalez à 3 mm, découpez des disques de 5-6 cm.
 4. Badigeonnez le bord d'œuf battu, posez la farce, recouvrez d'un autre disque, scellez bien.
 5. Frisez à 170 °C jusqu'à dorure.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 66, histoire n°3 du tome, « 黒いマスコミ王 » (épisode 5 de la série). Pour contrer une prise de contrôle hostile, l'équipe s'inspire d'un plat servi chez Okaboshi.
 
 ## Lexique
 - チーズ fromage

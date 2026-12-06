@@ -13,7 +13,7 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, riz
-tome: 
+tome: 45
 chapitre: 
 episode: 
 image: ds-035.jpg
@@ -43,6 +43,9 @@ Peau et chair sont séparées : la peau rend sa graisse, la chair blanchit avec 
 3. Au wok chaud, faites croustiller la peau, ajoutez ail et chair jusqu'à blanchissement, puis la bardane.
 4. Saké, sucre, puis shoyu jusqu'à ce que le jus ait presque disparu.
 5. Étalez sur le riz chaud, couvrez 1 min 30, laissez 15 min, mêlez.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 45, histoire n°4 du tome, « 日本全県味巡り大分編 » (épisode 3 de la série). Au cours d'une enquête dans le Ōita, Yamaoka découvre le riz au poulet de Yoshino, composé de poulet et de bardane seulement.
 
 ## Lexique
 - 鶏 (とり) poulet

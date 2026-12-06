@@ -13,7 +13,7 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, glace
-tome: 
+tome: 20
 chapitre: 
 episode: 
 image: ds-098.jpg
@@ -42,6 +42,9 @@ Jaunes et sucre fouettés au bain-marie, lait chaud, vanille, refroidissement su
 2. Ajoutez le lait chaud, puis la vanille (graines).
 3. Refroidissez sur eau glacée en mêlant, incorporez la crème fouettée.
 4. Remplissez au huitième un moule cylindrique en métal, roulez dans la glace pilée salée.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 20, histoire n°4 du tome, « アイスクリームの原点 ». Yuko, épuisée, ne veut que de la glace ; Yamaoka cherche la meilleure.
 
 ## Lexique
 - バニラ vanille
