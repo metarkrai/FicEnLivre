@@ -1,27 +1,52 @@
 nom: Udon
 japonais: 饂飩
+litteral: 
 romaji: udon
 anglais: udon
 francais: udon
-en_clair: grosses nouilles de blé
+en_clair: grosses nouilles de blé, élastiques
 autres_noms: 
 theme: nouilles
-liens: shoyu, dashi
+liens: shoyu, dashi, petrissage-au-pied, chanko-udon
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 29, 53
-chapitre: 
-episode: 
+tome: 4, 29, 53
+chapitre: 32
+episode: 30
 image: 
+planches: 
 statut: à vérifier
+resume: Grosses nouilles de blé dont la qualité se mesure au koshi, leur fermeté élastique.
+note_interne: 
 sources: 
-resume: Grosses nouilles de blé.
+verification: 
 
 ## L'essentiel
-Pâte de farine, eau salée, longuement foulée.
+L'udon est une nouille épaisse de farine de blé, d'eau et de sel. Sa qualité tient au koshi : une mâche ferme et élastique, ni dure ni molle, sur une surface lisse presque translucide qui glisse dans la gorge. Pour l'obtenir, on pétrit longtemps, on laisse reposer la pâte et on la coupe régulièrement.
 
 ## Technique
-Bouillon sombre à la sauce soja koikuchi dans l'Est, clair à l'usukuchi dans l'Ouest.
+Le koshi vient du gluten, un réseau formé par deux protéines du blé, la gliadine et la gluténine, qui s'hydratent et s'organisent sous l'effet du pétrissage. Le sel resserre ce réseau : dans la pratique, on dissout un peu de sel dans l'eau de pétrissage (environ 46 à 48 % du poids de la farine en eau, salée à environ 10 %), avec moins de sel et un repos plus court en hiver, car la pâte durcit moins vite au froid. La pâte est foulée aux pieds ([[petrissage-au-pied]]), reposée environ deux heures, étalée au rouleau, pliée et coupée au couteau en lanières régulières. Le bouillon est sombre à la sauce soja koikuchi dans l'Est, clair à l'usukuchi dans l'Ouest.
+
+## À savoir
+Les sumōtori reconvertis du manga en font du [[chanko-udon]]. Le bouillon se prépare avec du [[dashi]] et du [[shoyu]] ; l'udon se mange chaud en soupe ou froid, trempé dans un bouillon.
+
+## Recette simple
+### Ingrédients
+- 300 g de farine de blé tendre, 140 ml d'eau et 15 g de sel
+- pour le bouillon : 600 ml de [[dashi]], 2 cuillères à soupe de [[shoyu]], 1 cuillère à soupe de mirin
+- ciboule hachée en garniture
+
+### Étapes
+1. Préparez la pâte selon la fiche [[petrissage-au-pied]] : pétrissage, repos de 2 heures, étalage à 4 mm.
+2. Coupez les nouilles en lanières de 5 mm de large et farinez-les pour qu'elles ne collent pas.
+3. Faites bouillir une grande casserole d'eau et plongez-y les nouilles 10 à 12 minutes en remuant au début.
+4. Rincez-les à l'eau froide en les frottant légèrement pour retirer l'amidon, puis égouttez.
+5. Chauffez le bouillon avec la sauce soja et le mirin, versez-le sur les nouilles réchauffées dans une louche d'eau chaude et garnissez de ciboule.
+
+## Lexique
+- 腰 (こし) fermeté élastique des nouilles
+- 饂飩 (うどん) udon
+- 足踏み (あしぶみ) pétrissage au pied

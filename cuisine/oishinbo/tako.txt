@@ -1,0 +1,48 @@
+nom: Tako (poulpe)
+japonais: 蛸
+litteral: 
+romaji: tako
+anglais: octopus
+francais: poulpe
+en_clair: poulpe commun, très consommé au Japon
+autres_noms: タコ, 真蛸 (madako)
+theme: 
+liens: takoyaki, poulpe-huile-olive
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: mollusque, céphalopode
+tome: 4
+chapitre: 35
+episode: 
+image: t04-tako-g1.jpg
+planches: t04-tako-g1.jpg | Frotter le poulpe ; t04-tako-g2.jpg | Le plonger peu à peu dans l'eau chaude
+statut: à vérifier
+resume: Poulpe commun, ferme et parfumé, qui se cuit rapidement ou très longuement.
+note_interne: Le manga affirme que la plupart des poulpes dits « d'Akashi » sont des produits congelés importés ; non vérifié. Le Japon consomme beaucoup de poulpe, la production nationale étant inférieure aux importations (surtout d'Afrique de l'Ouest, selon un article de 2018 relayé par Tsurinews).
+sources: 
+verification: 
+
+## L'essentiel
+Le poulpe commun (madako) vit un à un an et demi et se capture surtout dans des pots (takotsubo) ou par des chaluts. Sa chair est ferme, corsée et un peu sucrée. Au Japon, le poulpe est un aliment du quotidien, dans le takoyaki, les salades vinaigrées (sunomono) ou le sashimi.
+
+## Technique
+Un poulpe très frais se reconnaît à ses ventouses bien marquées, à une chair brillante et à une odeur de mer propre. Cru, il est ferme et croquant. On l'ébouillante en l'immergeant brièvement dans de l'eau chaude : les tentacules se resserrent et rougissent, et la chair reste tendre et croquante. À l'inverse, une cuisson longue à feu doux l'attendrit.
+
+## Recette simple
+### Ingrédients
+- 1 tentacule de poulpe frais d'environ 300 g, nettoyé
+- 1 poignée de gros sel pour frotter la peau, de l'eau
+- vinaigre de riz, sauce soja et wasabi pour servir
+
+### Étapes
+1. Frottez le tentacule au gros sel pendant quelques minutes pour retirer le mucus, puis rincez à l'eau claire.
+2. Portez à frémissement une casserole d'eau et plongez-y le tentacule par l'extrémité fine, puis retirez-le au bout de 20 secondes pour recommencer deux fois.
+3. Laissez-le cuire ensuite 2 à 3 minutes selon sa taille, jusqu'à ce qu'il soit rouge, puis plongez-le dans de l'eau glacée.
+4. Séchez-le et coupez-le en tranches obliques de 5 mm environ.
+5. Servez avec du vinaigre de riz, de la sauce soja et un peu de wasabi.
+
+## Lexique
+- 蛸 (たこ) poulpe
+- 焼 (や) griller, cuire

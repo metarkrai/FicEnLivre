@@ -1,0 +1,53 @@
+nom: Tonkatsu
+japonais: 豚カツ
+litteral: côtelette de porc
+romaji: tonkatsu
+anglais: pork cutlet
+francais: côtelette de porc panée
+en_clair: côtelette de porc panée et frite
+autres_noms: とんかつ
+theme: 
+liens: kurobuta, katsudon, shoyu, mirin
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: friture, panure, porc
+tome: 4
+chapitre: 31
+episode: 20
+image: t04-tonkatsu-g1.jpg
+planches: t04-tonkatsu-g1.jpg | Couper la côte de porc ; t04-tonkatsu-g2.jpg | L'huile de sésame versée dans la poêle ; t04-tonkatsu-g3.jpg | La friture
+statut: à vérifier
+resume: Côtelette de porc panée à la chapelure, frite et servie tranchée.
+note_interne: Le manga insiste sur une chapelure maison de pain et sur de la viande épaisse ; les mesures de panure lues sur la planche restent à revérifier.
+sources: 
+verification: 
+
+## L'essentiel
+Le tonkatsu est une côte de porc épaisse, panée et frite, servie tranchée avec du chou râpé et une sauce brune. Le plat est une adaptation japonaise de la côtelette européenne, popularisée à l'ère Meiji. Sa réussite tient à une viande juteuse sous une panure fine, croustillante et peu grasse.
+
+## Technique
+La viande est passée dans la farine, puis dans l'œuf battu, puis dans la chapelure : la farine fait adhérer l'œuf, l'œuf fixe la chapelure. Plus la chapelure est faite avec un pain frais, aéré, plus la panure reste légère. L'huile doit être chaude, mais pas au point de brunir la croûte avant que le cœur soit cuit ; on retourne la pièce une fois et on la laisse reposer quelques minutes avant de la trancher pour que les jus se répartissent. Le manga recommande une viande épaisse et une panure qui ne dépasse pas environ 5 mm : au-delà, elle écrase le goût de la viande. Il y associe de l'huile de sésame pour la friture, d'un goût plus riche, à la manière de la friture d'Edo.
+
+## À savoir
+Le porc vient de préférence d'une race à graisse fine, comme le [[kurobuta]] de Kagoshima. Le tonkatsu est servi avec du chou très finement émincé, du riz et de la soupe miso ; le même plat devient [[katsudon]] sur du riz avec de l'œuf.
+
+## Recette simple
+### Ingrédients
+- 2 côtes de porc de 1,5 cm d'épaisseur environ, avec leur gras
+- sel, poivre, 3 cuillères à soupe de farine, 1 œuf battu
+- 60 g de chapelure (de préférence faite avec du pain rassis mixé grossièrement)
+- huile de friture (environ 5 cm de hauteur) ; chou finement émincé et moutarde pour servir
+
+### Étapes
+1. Entaillez le gras et le nerf sur le bord des côtes en quelques endroits, pour éviter qu'elles se recroquevillent à la cuisson.
+2. Salez et poivrez des deux côtés, puis passez chaque côte dans la farine, en secouant l'excédent.
+3. Plongez-les dans l'œuf battu, puis dans la chapelure, en appuyant légèrement pour que la panure adhère bien.
+4. Faites frire à feu moyen dans l'huile chaude, 3 à 4 minutes par face, jusqu'à ce que la panure soit bien dorée et que les jus soient clairs.
+5. Égouttez sur une grille, laissez reposer 3 minutes, puis tranchez en bandes de 2 cm et servez avec le chou.
+
+## Lexique
+- 豚 (ぶた) porc
+- 黒豚 (くろぶた) porc noir
+- 揚 (あ) frire

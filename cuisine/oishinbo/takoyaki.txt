@@ -1,0 +1,52 @@
+nom: Takoyaki
+japonais: たこ焼き
+litteral: poulpe grillé
+romaji: takoyaki
+anglais: takoyaki
+francais: beignets de poulpe
+en_clair: boulettes de pâte liquide cuites avec un morceau de poulpe
+autres_noms: 蛸焼き
+theme: 
+liens: tako, dashi, shoyu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: rue, fête, poulpe, plaque
+tome: 4
+chapitre: 35
+episode: 
+image: t04-takoyaki-g1.jpg
+planches: t04-takoyaki-g1.jpg | Couper le poulpe ; t04-takoyaki-g2.jpg | Verser la pâte sur la plaque
+statut: à vérifier
+resume: Boulettes de pâte cuites dans une plaque à alvéoles hémisphériques, farcies de poulpe.
+note_interne: Le plat est associé à Osaka ; le manga oppose un poulpe frais pêché à des poulpes « d'Akashi » vendus comme tels, sans que l'origine soit vérifiée.
+sources: 
+verification: 
+
+## L'essentiel
+Le takoyaki est une boulette de pâte liquide cuite dans une plaque à demi-sphères, avec au centre un morceau de poulpe. Il est doré et croustillant dehors, mi-crémeux dedans. On le sert avec une sauce brune, de la mayonnaise, de l'algue vert (aonori) et des copeaux de [[katsuobushi]] qui ondulent sous la chaleur.
+
+## Technique
+La pâte est très liquide : farine de blé, [[dashi]] et œuf. Elle est versée à ras bord dans les alvéoles très chaudes et huilées, avec un morceau de [[tako]], de la ciboule et du gingembre confit. Quand le dessous prend, on retourne rapidement chaque boulette avec une pique pour former une sphère, en laissant la pâte coulante s'écouler dans le vide. Le poulpe doit être coupé en cubes de 2 cm et précuit pour rester tendre.
+
+## À savoir
+Dans l'histoire, la qualité du plat vient surtout du poulpe frais et du dashi, pas de l'étiquette « Akashi ». La plaque de fonte, bien huilée avant chaque tournée, permet d'obtenir une croûte légère.
+
+## Recette simple
+### Ingrédients
+- 100 g de farine de blé tendre, 300 ml de dashi froid, 1 œuf et 1 pincée de sel
+- 100 g de poulpe cuit coupé en cubes de 2 cm
+- ciboule émincée, gingembre confit haché
+- sauce brune épaisse, mayonnaise, copeaux de katsuobushi
+
+### Étapes
+1. Mélangez la farine, le dashi, l'œuf et le sel pour obtenir une pâte lisse très liquide.
+2. Chauffez la plaque à takoyaki huilée, puis remplissez chaque alvéole à ras bord.
+3. Déposez un cube de poulpe dans chaque alvéole, puis ajoutez ciboule et gingembre.
+4. Quand le bord commence à prendre, retournez chaque boule d'un quart de tour avec une pique, en repoussant la pâte vers le creux.
+5. Continuez de tourner pendant 5 minutes, jusqu'à ce que toute la surface soit dorée, puis nappez de sauce, de mayonnaise et de katsuobushi.
+
+## Lexique
+- 蛸 (たこ) poulpe
+- 焼 (や) cuit à la plaque

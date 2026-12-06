@@ -1,0 +1,53 @@
+nom: Katsudon
+japonais: カツ丼
+litteral: bol de côtelette
+romaji: katsudon
+anglais: pork cutlet rice bowl
+francais: bol de riz à la côtelette
+en_clair: bol de riz garni de porc pané et d'œuf
+autres_noms: かつ丼
+theme: 
+liens: tonkatsu, riz, dashi, mirin, shoyu, katsuobushi
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: donburi, œuf, porc
+tome: 4
+chapitre: 31
+episode: 20
+image: t04-katsudon-g2.jpg
+planches: t04-katsudon-g2.jpg | Glisser le tout sur le riz
+statut: à vérifier
+resume: Tonkatsu mijoté dans un bouillon sucré-salé, lié à l'œuf et posé sur du riz.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le katsudon pose un [[tonkatsu]] tranché sur du riz, après l'avoir fait mijoter avec des oignons dans un bouillon sucré-salé, puis lié à l'œuf à moitié pris. La panure s'imprègne du jus, la viande reste tendre et le riz absorbe l'ensemble. Le manga le présente comme un plat de réconfort, préparé avec soin et des produits simples.
+
+## Technique
+Le bouillon (tsuyu) est fait de [[dashi]] au katsuobushi, de [[mirin]] et de [[shoyu]], réduit un court instant dans la poêle. On y fait ramollir les oignons émincés fins, on pose le tonkatsu tranché, puis on verse l'œuf battu en deux fois : une première moitié qui prend, une seconde, versée quand le bouillon bout, qui reste crémeuse. Un couvercle posé 30 secondes finit la cuisson sans trop prendre l'œuf.
+
+## À savoir
+Le plat est servi dans un bol large (donburi) avec quelques feuilles de mitsuba, une herbe aromatique à la fraîcheur proche du persil et du céleri. On le fait avec un tonkatsu fraîchement frit, car un tonkatsu réchauffé a une panure molle.
+
+## Recette simple
+### Ingrédients
+- 1 tonkatsu prêt (voir [[tonkatsu]]), tranché en bandes de 2 cm
+- 1/2 oignon émincé finement
+- 120 ml de dashi, 1 cuillère à soupe de mirin, 1 cuillère à soupe de sauce soja, 1 cuillère à café de sucre
+- 2 œufs battus
+- 1 bol de [[riz]] chaud ; quelques feuilles de mitsuba ou de persil plat
+
+### Étapes
+1. Portez à frémissement le dashi, le mirin, la sauce soja et le sucre dans une petite poêle à bords bas.
+2. Ajoutez l'oignon et laissez-le cuire 2 minutes, jusqu'à ce qu'il soit translucide.
+3. Posez le tonkatsu tranché sur l'oignon, sans le retourner, puis versez environ les deux tiers de l'œuf battu en cercle.
+4. Quand le bord prend, versez le reste de l'œuf, couvrez 30 secondes à feu doux, puis éteignez : le centre doit rester coulant.
+5. Faites glisser le tout sur le riz chaud, ajoutez le mitsuba et servez aussitôt.
+
+## Lexique
+- 丼 (どん) bol de riz garni
+- 卵 (たまご) œuf

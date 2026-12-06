@@ -1,0 +1,54 @@
+nom: Chāhan
+japonais: チャーハン
+litteral: 
+romaji: chāhan
+anglais: Chinese-style fried rice
+francais: riz sauté à la chinoise
+en_clair: riz sauté au wok, grains détachés
+autres_noms: 炒飯 (chǎofàn)
+theme: riz
+liens: saute-au-wok, riz, shoyu
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: wok, feu vif, riz de la veille
+tome: 4
+chapitre: 27
+episode: 16
+image: t04-chahan-g1.jpg
+planches: t04-chahan-g1.jpg | Le riz lancé en l'air dans le wok ; t04-chahan-g2.jpg | Le riz traverse la flamme
+statut: à vérifier
+resume: Riz sauté où chaque grain reste séparé, légèrement doré et enrobé d'huile.
+note_interne: Le geste de lancer le riz dans la flamme est spectaculaire en cuisine pro mais dangereux à la maison : on ne le reprend pas dans la recette.
+sources: 
+verification: 
+
+## L'essentiel
+Le chāhan réussi ne colle pas : chaque grain est détaché, brillant d'un voile d'huile et parfumé par le feu. Un riz qui s'agglutine devient presque un pilaf, et c'est le défaut que le manga reproche au plat du jeune cuisinier. Tout se joue sur le riz (froid, sec), la chaleur et la rapidité.
+
+## Technique
+Le riz de la veille, refroidi puis séparé à la main, a perdu de son humidité de surface et se saute en grains. Le wok est chauffé jusqu'à fumer légèrement, l'huile en couvre la paroi, puis le riz est travaillé par petites quantités : plus la masse est grande, plus la température chute et plus le riz vapeur et colle. L'œuf, enrobé autour du riz, aide aussi à séparer les grains. Les chefs lancent le riz en l'air pour l'aérer ; le [[saute-au-wok]] détaille ce geste.
+
+## Recette simple
+### Ingrédients
+- 2 bols de [[riz]] japonais cuit la veille et refroidi (environ 300 g), émietté à la main pour séparer les grains
+- 2 œufs battus avec une pincée de sel
+- 2 cuillères à soupe d'huile neutre, ou d'huile de sésame non grillée
+- 1 tige de ciboule hachée finement et 80 g de jambon ou de poitrine de porc en petits dés
+- 1 pincée de sel, un peu de poivre et 1 cuillère à café de [[shoyu]] versée sur le bord du wok
+
+### Étapes
+1. Chauffez la poêle ou le wok à feu vif jusqu'à ce qu'il soit très chaud, puis versez l'huile et faites-la glisser sur toute la paroi.
+2. Versez les œufs et, dès qu'ils commencent à prendre, ajoutez tout de suite le riz avant qu'ils ne se figent en omelette.
+3. Écrasez le riz contre le fond avec le dos de la spatule, puis retournez-le sans cesse jusqu'à ce que les grains se détachent et sautent seuls.
+4. Ajoutez le porc ou le jambon, la ciboule, le sel et le poivre, et poursuivez 1 à 2 minutes pour dorer légèrement.
+5. Versez la sauce soja sur le bord du wok pour qu'elle caramélise et parfume, mélangez et servez aussitôt dans un bol chaud.
+
+## Recette détaillée
+Pour deux assiettes, cuire en deux fournées plutôt qu'en une : sur un feu domestique, une grande quantité de riz refroidit le wok et vapeur. Si le riz est tout juste cuit, étalez-le sur un plateau et laissez-le sécher une demi-heure à l'air avant de le sauter. Un riz trop humide donne un plat mou quelle que soit l'habileté du geste.
+
+## Lexique
+- 炒 (いた) sauter à feu vif
+- 飯 (めし) riz cuit, repas
+- 火 (ひ) feu, flamme

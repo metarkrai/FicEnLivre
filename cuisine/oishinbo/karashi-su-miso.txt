@@ -1,0 +1,48 @@
+nom: Karashi su-miso
+japonais: 辛子酢味噌
+litteral: miso vinaigré à la moutarde
+romaji: karashi-su-miso
+anglais: mustard vinegar miso sauce
+francais: sauce miso vinaigrée à la moutarde
+en_clair: sauce de miso, de vinaigre et de moutarde japonaise
+autres_noms: 
+theme: 
+liens: miso, su, tobiuo
+pays: Japon
+saveur: piquant
+familles: condiment
+type: ingrédient
+etiquettes: sauce, miso, moutarde
+tome: 4
+chapitre: 33
+episode: 22
+image: 
+planches: 
+statut: à vérifier
+resume: Sauce piquante de miso, de vinaigre et de moutarde japonaise qui accompagne le poisson cru.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le karashi su-miso est une sauce épaisse à base de [[miso]], de [[su]] (vinaigre de riz), de sucre et de moutarde japonaise (karashi). Piquante, acide et sucrée, elle accompagne les poissons crus au goût marqué, les coquillages et les légumes blanchis, comme les oignons nouveaux.
+
+## Technique
+Le miso (blanc ou rouge clair) est lissé avec le sucre et le vinaigre, puis relevé de pâte de moutarde au dernier moment car son piquant s'évapore. Une sauce plus piquante cache les odeurs de poisson ; mais une sauce trop forte écrase le goût du poisson.
+
+## Recette simple
+### Ingrédients
+- 3 cuillères à soupe de miso blanc
+- 1 cuillère à soupe de sucre, 2 cuillères à soupe de vinaigre de riz
+- 1 cuillère à café de pâte de moutarde japonaise
+
+### Étapes
+1. Mélangez le miso et le sucre dans un bol jusqu'à obtenir une crème lisse.
+2. Ajoutez le vinaigre en filet, en fouettant pour éviter les grumeaux.
+3. Incorporez la moutarde et goûtez ; ajoutez-en si le piquant ne suffit pas.
+4. Servez à côté de tranches de poisson ou de légumes blanchis.
+
+## Lexique
+- 辛子 (からし) moutarde
+- 酢 (す) vinaigre
+- 味噌 (みそ) miso

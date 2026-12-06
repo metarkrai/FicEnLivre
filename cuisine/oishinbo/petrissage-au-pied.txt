@@ -1,0 +1,49 @@
+nom: Pétrissage au pied
+japonais: 足踏み
+litteral: piétiner
+romaji: ashibumi
+anglais: foot kneading
+francais: pétrissage au pied
+en_clair: pétrissage de la pâte à udon en la piétinant
+autres_noms: 麺踏み (men-fumi)
+theme: udon
+liens: udon
+pays: Japon
+saveur: 
+familles: céréale
+type: technique
+etiquettes: nouilles, gluten, udon
+tome: 4
+chapitre: 32
+episode: 30
+image: t04-petrissage-au-pied-g1.jpg
+planches: t04-petrissage-au-pied-g1.jpg | Pétrir la pâte à la force des bras ; t04-petrissage-au-pied-g2.jpg | Fouler la pâte au pied
+statut: à vérifier
+resume: Pâte à udon piétinée avec tout le poids du corps pour former le gluten.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+On pétrit la pâte à udon en la piétinant : le poids du corps permet de travailler une pâte ferme, qu'on ne pétrirait pas à la main sans fatigue, et lui donne cette élasticité (le koshi) qui fait la mâche ferme et élastique des bonnes nouilles. Le manga montre trois sumōtori reconvertis qui pétrissent à la force des bras, preuve que la force compte pour la fermeté.
+
+## Technique
+La pâte, de farine de blé, d'eau et de sel, est placée dans un sac plastique propre, ou enveloppée dans un tissu, puis foulée par le talon, en tournant et en repliant la pâte plusieurs fois. Le gluten, formé par l'association de deux protéines du blé, la gliadine et la gluténine, devient plus organisé et élastique à mesure qu'il est tendu. On laisse reposer la boule environ deux heures sous un linge, pour que le réseau se détende, puis on étale la pâte au rouleau, on plie et on coupe au couteau.
+
+## Recette simple
+### Ingrédients
+- 300 g de farine de blé tendre (type 55) et 140 ml d'eau à température ambiante
+- 15 g de sel (soit environ 5 % du poids de la farine), dissous dans l'eau
+- farine pour étaler
+
+### Étapes
+1. Versez l'eau salée peu à peu sur la farine en mélangeant du bout des doigts, jusqu'à obtenir des miettes humides, puis réunissez-les en boule.
+2. Glissez la boule dans un sac de congélation propre, aplatissez-la et piétinez-la en tournant sur vous-même, pieds propres et nus ou en chaussettes, environ 5 minutes.
+3. Repliez la pâte en quatre, remettez-la dans le sac et piétinez à nouveau 5 minutes, puis refaites un pli.
+4. Laissez reposer 2 heures enveloppée, puis étalez la pâte sur 4 mm d'épaisseur, farinez, repliez et taillez en lanières de 5 mm au couteau.
+5. Plongez les nouilles 10 à 12 minutes dans l'eau bouillante, rincez-les à l'eau froide et servez-les.
+
+## Lexique
+- 足 (あし) pied
+- 踏 (ふ) piétiner
+- 腰 (こし) fermeté, élasticité

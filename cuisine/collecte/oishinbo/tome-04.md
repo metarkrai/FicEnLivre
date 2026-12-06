@@ -1,21 +1,18 @@
-# Oishinbo, tome 4
+# Oishinbo tome 4 « Naobi no chikara » (直火の威力) : petites infos
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-4/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Relu sur l'exemplaire japonais le 6 décembre 2026. Reformulations personnelles.
+Texte : Tetsu Kariya. Dessin : Akira Hanasaki. © Shōgakukan.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 直火の威力|Chāhan (riz sauté) : rôle du feu vif |
-| 女の華|Sushi ; approvisionnement au marché de Tsukiji ; préjugés contre les femmes cheffes de sushi |
-| 旅先の知恵|Hama-nabe (marmite de la mer) ; sashimi de pousse de bambou ; tonkatsu en remplacement |
-| 酒の効用|Vin et saké : connaître n'est pas goûter |
-| 食卓の広がり|Katsudon ; régime très répétitif (œufs brouillés, curry, steak haché, porc pané) |
-| うどんの腰|Udon : le koshi (fermeté élastique) ; shichimi (mélange sept épices) |
-| 板前の条件|L'odeur de tabac sur les aliments, défaut grave |
-| 茶の味わい|Thé ; gyokuro ; thé de qualité inférieure |
-| 縁日の賑わい|Takoyaki ; origine « poulpe d'Akashi » comme argument de vente |
+Chapitres 27 à 35 (épisodes de l'anime : 16, 44, 29, —, 20, 30, 22, —, —).
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- Gyokuro : thé vert ombré avant récolte, infusé à basse température.
-- Marché de Tsukiji : le marché de gros a déménagé à Toyosu en 2018.
+1. 直火の威力, la force de la flamme directe : chāhan à Kamata ; grains séparés, huilés, dorés ; wok lancé, riz qui traverse la flamme ; légumes chinois sautés, grenouille fraîche (pas congelée). → [[chahan]], [[saute-au-wok]]
+2. 女の華, la fleur féminine : marché de Tsukiji la nuit ; wasabi râpé sur peau de requin pour chaque pièce de sushi ; ris de veau et agneau dans un bistrot français. (relecture détaillée à faire)
+3. 旅先の知恵, la sagesse du voyage : hama-nabe de pêcheur (poissons de roche, miso maison, wakame) ; sashimi de pousse de bambou cueillie au petit matin. (relecture détaillée à faire)
+4. 酒の効用, l'effet de l'alcool : grands crus de Chablis ; saké bon marché allongé vs junmai ; accords avec huîtres, kuchiko, oursin, karasumi, escargots. (relecture détaillée à faire)
+5. 食卓の広がり, l'élargissement de la table : tonkatsu et katsudon ; kurobuta de Satsuma, chapelure maison, œufs fermiers, sauce soja de deux ans, vrai mirin, friture à l'huile de sésame. → [[tonkatsu]], [[katsudon]], [[kurobuta]], [[mirin]]
+6. うどんの腰, la fermeté de l'udon : restaurant de sumōtori ; pétrissage au pied, repos de deux heures, chanko-udon. → [[udon]], [[petrissage-au-pied]], [[chanko-udon]]
+7. 板前の条件, les conditions d'un cuisinier : arai de suzuki, effet du tabac sur le goût ; sashimi d'ayu, d'anago, de tobiuo au karashi su-miso ; hiryozu ; suppon ; fenpi vinaigré. → [[tabac-et-gout]], [[tobiuo]], [[karashi-su-miso]], [[fenpi]]
+8. 茶の味わい, le goût du thé : vrai et faux gyokuro, infusion à l'eau tiède, feuilles mangées après. → [[gyokuro]], [[faux-gyokuro]]
+9. 縁日の賑わい, l'animation de la fête : stands de takoyaki, poulpe frais ébouillanté en public ; « poulpe d'Akashi » surtout congelé importé selon le récit. → [[takoyaki]], [[tako]]
+
+Note : le marché de Tsukiji a déménagé à Toyosu en 2018.

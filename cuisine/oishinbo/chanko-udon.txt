@@ -1,0 +1,47 @@
+nom: Chanko-udon
+japonais: ちゃんこうどん
+litteral: udon du chanko
+romaji: chanko-udon
+anglais: chanko udon
+francais: 
+en_clair: udon cuites dans le bouillon d'un pot-au-feu de sumōtori
+autres_noms: 
+theme: udon
+liens: udon
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 4
+chapitre: 32
+episode: 30
+image: 
+planches: 
+statut: à vérifier
+resume: Udon plongées en fin de repas dans le bouillon du chanko-nabe des sumōtori.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le chanko-nabe est le grand pot-au-feu des lutteurs de sumō : viande, poisson, tofu et légumes mijotés dans un bouillon. En fin de repas, on cuit des udon dans ce bouillon enrichi de tous les sucs : ce sont les chanko-udon.
+
+## Technique
+Les udon, fraîches de préférence, sont plongées dans le bouillon bouillant, retirées dès qu'elles sont tendres puis servies dans le même bouillon ; on peut y casser un œuf ou ajouter de la ciboule. La mâche ferme de la nouille est ce qui permet de supporter plusieurs minutes de cuisson dans le pot.
+
+## Recette simple
+### Ingrédients
+- 1 litre de bouillon laissé par un pot-au-feu de poulet et de légumes
+- 400 g d'[[udon]] fraîches
+- 2 œufs, ciboule hachée, un trait de sauce soja
+
+### Étapes
+1. Portez le bouillon à ébullition et vérifiez son assaisonnement.
+2. Ajoutez les udon et laissez-les cuire 3 à 4 minutes, sans trop remuer.
+3. Cassez les œufs dans le bouillon, couvrez 1 minute puis éteignez le feu.
+4. Servez dans de grands bols avec la ciboule.
+
+## Lexique
+- 相撲 (すもう) sumō
+- 鍋 (なべ) marmite

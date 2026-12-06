@@ -1,0 +1,39 @@
+nom: Kurobuta de Kagoshima
+japonais: 黒豚
+litteral: porc noir
+romaji: kurobuta
+anglais: Kagoshima Berkshire pork
+francais: porc noir de Kagoshima
+en_clair: porc de race Berkshire élevé à Kagoshima
+autres_noms: 薩摩黒豚 (Satsuma kurobuta)
+theme: 
+liens: tonkatsu, katsudon
+pays: Japon
+saveur: 
+familles: viande
+type: ingrédient
+etiquettes: porc, Kagoshima, Berkshire
+tome: 4
+chapitre: 31
+episode: 20
+image: t04-kurobuta-g1.jpg
+planches: t04-kurobuta-g1.jpg | La longe de porc
+statut: à vérifier
+resume: Porc noir de race Berkshire élevé à Kagoshima, à la chair fine et à la graisse douce.
+note_interne: Le manga place l'arrivée de la race à l'époque d'Edo ; les sources actuelles parlent de porcs venus de Ryūkyū vers 1609 et de croisements avec des Berkshire plus tard. À simplifier sans citer de date unique.
+sources: 
+verification: 
+
+## L'essentiel
+Le kurobuta est un porc noir de race Berkshire, élevé dans la région de Kagoshima, dans le sud de Kyūshū, selon un cahier des charges qui garantit une croissance lente. Sa chair a une fibre fine, un goût marqué et une graisse blanche, douce et peu odorante. Il se vend plus cher qu'un porc ordinaire.
+
+## Technique
+L'élevage dure plus longtemps que celui du porc blanc : environ 230 à 270 jours avant l'abattage. En fin de croissance, l'alimentation comporte 10 à 20 % de patate douce sur 60 jours au moins, ce qui donne une graisse plus douce. L'élevage au sol, avec de l'espace, et le sevrage progressif de la patate douce en font la spécificité. Le manga s'oppose à l'élevage serré où des porcs sont engraissés en quatre mois avec des antibiotiques, vendus sous la même étiquette.
+
+## À savoir
+Le porc noir convient surtout aux cuissons où la viande se montre : [[tonkatsu]], tranches fines en shabu-shabu, poitrine braisée. Dans l'histoire locale, le porc est arrivé à Kagoshima par le royaume de Ryūkyū vers 1609, puis a été croisé avec le Berkshire d'Angleterre.
+
+## Lexique
+- 黒 (くろ) noir
+- 豚 (ぶた) porc
+- 鹿児島 (かごしま) Kagoshima

@@ -4,25 +4,48 @@ litteral: rosée de jade
 romaji: gyokuro
 anglais: gyokuro
 francais: 
-en_clair: thé vert d’ombre, très doux
+en_clair: thé vert d'ombre, très doux
 autres_noms: 
 theme: the
-liens: umami
+liens: umami, faux-gyokuro, sencha
 pays: Japon
 saveur: 
 familles: boisson
 type: ingrédient
-etiquettes: 
-tome: 29
-chapitre: 
+etiquettes: thé, ombrage
+tome: 4, 29
+chapitre: 34
 episode: 
-image: 
+image: t04-gyokuro-g1.jpg
+planches: t04-gyokuro-g1.jpg | Les feuilles de gyokuro ; t04-gyokuro-g2.jpg | Verser l'eau tiède sur les feuilles
 statut: à vérifier
+resume: Thé vert d'ombre, très doux, riche en théanine.
+note_interne: Le manga donne « moins de 60 °C » ; les consignes officielles japonaises donnent 50 °C pour une qualité supérieure et 60 °C pour une qualité ordinaire.
 sources: 
-resume: Thé vert d’ombre, très doux.
+verification: 
 
 ## L'essentiel
-Théiers ombragés avant la récolte : plus d'umami, moins d'amertume.
+Le gyokuro est un thé vert dont les théiers sont couverts d'un ombrage environ trois semaines avant la cueillette. Privés de lumière, ils accumulent de la théanine (source de l'umami) et produisent moins de catéchines amères. On le reconnaît à ses feuilles fines comme des aiguilles, vert foncé et brillantes, couvertes d'un fin duvet. Le goût est doux, sucré, marqué par un parfum marin.
 
 ## Technique
-Eau tiède, petite quantité ; peut aussi s'infuser à froid.
+Après la cueillette des jeunes pousses, les feuilles sont étuvées à la vapeur pour stopper l'oxydation, roulées puis séchées. Les meilleures sont cueillies à la main. La théanine est associée à l'umami, qui paraît sucré et ample, tandis que la chaleur excessive libère l'amertume : l'eau doit donc être tiède.
+
+## À savoir
+Le gyokuro se boit en petites quantités, dans de petites tasses ; on mange parfois les feuilles mouillées, assaisonnées de ponzu. Un thé vendu comme gyokuro à bas prix peut être un [[faux-gyokuro]].
+
+## Recette simple
+### Ingrédients
+- 10 g de feuilles de gyokuro (environ 2 cuillères à soupe bien rases) pour 3 personnes
+- 3 petites tasses d'eau (environ 20 ml chacune : on remplit la tasse aux 7/10)
+
+### Étapes
+1. Faites bouillir de l'eau, versez-la dans les tasses pour les chauffer, puis dans la théière afin de la refroidir.
+2. Pour une qualité supérieure, attendez que l'eau soit à environ 50 °C ; pour une qualité ordinaire, environ 60 °C.
+3. Mettez les feuilles dans la théière et versez l'eau refroidie ; laissez infuser environ 2 minutes.
+4. Servez en alternant entre les tasses pour que chacune ait la même concentration, et égouttez la dernière goutte, qui est la plus concentrée.
+5. Pour une seconde infusion, utilisez de l'eau refroidie et attendez environ 30 secondes seulement.
+
+## Lexique
+- 玉 (たま) perle, jade
+- 露 (つゆ) rosée
+- 茶 (ちゃ) thé

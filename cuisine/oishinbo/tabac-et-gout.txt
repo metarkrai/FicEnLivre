@@ -1,0 +1,35 @@
+nom: Tabac et goût
+japonais: 煙草
+litteral: tabac
+romaji: tabako
+anglais: tobacco and taste
+francais: tabac et goût
+en_clair: effet du tabac sur le goût et l'odorat
+autres_noms: 
+theme: 
+liens: arai, suzuki-arai
+pays: 
+saveur: 
+familles: 
+type: thème
+etiquettes: goût, cuisine, hygiène
+tome: 4
+chapitre: 33
+episode: 22
+image: 
+planches: 
+statut: à vérifier
+resume: Les fumeurs perçoivent moins finement les saveurs ; l'odeur de tabac sur les mains se transmet aux aliments.
+note_interne: Récupération du goût après arrêt du tabac : de quelques semaines à quelques mois selon les études.
+sources: 
+verification: 
+
+## L'essentiel
+Le tabac émousse la perception du goût et de l'odorat, et le goudron laisse sur les doigts une odeur qui passe aux aliments, surtout aux poissons crus. C'est pourquoi les cuisiniers de sashimi évitent de fumer. Le manga en fait une faute grave : un [[suzuki-arai]] a perdu toute finesse parce que le cuisinier fumait.
+
+## Technique
+Les fumeurs ont une sensibilité réduite aux saveurs ; elle se rétablit sur plusieurs semaines à quelques mois après l'arrêt. Dans la cuisine, on se lave les mains au savon puis à l'eau claire avant de toucher le poisson ; on évite de fumer pendant le service et on ne goûte pas avec une langue brûlée.
+
+## Lexique
+- 煙草 (たばこ) tabac
+- 舌 (した) langue
