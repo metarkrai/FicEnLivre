@@ -7,18 +7,19 @@ francais:
 en_clair: du grain de soja au bloc
 autres_noms: 
 theme: tofu
-liens: 
+liens: tofu, okara, nigari, tofu-momen, tofu-kinugoshi, yuba
 pays: Japon
 saveur: salé
 familles: soja
 type: fabrication
 etiquettes: 
-tome: 
-chapitre: 
-episode: 
-image: 
+tome: 7
+chapitre: 57
+episode: 42
+image: t07-tofu-g1.jpg
+planches: t07-tofu-g1.jpg | Soja moulu cuit avec l'eau ; t07-tofu-g2.jpg | Défoamant, broyeur et cuve : à éviter ; t07-tofu-g3.jpg | Filtrer le lait de soja dans une toile ; t07-tofu-g4.jpg | Verser le nigari dans le lait chaud ; t07-tofu-g5.jpg | Remuer au bâton dans la cuve ; t07-tofu-g6.jpg | Verser dans les moules ; t07-tofu-g7.jpg | Presser le caillé ; t07-tofu-g8.jpg | Découper en blocs ; t07-tofu-g9.jpg | Moules pressés sous poids
 statut: à vérifier
-sources: 
+sources: osaka-c.ed.jp (trempage et broyage) ; city.asahikawa.hokkaido.jp (5 kg de soja, 3 fois d'eau, 15 à 24 h de trempage) ; honda.co.jp/kids/jiyuu-kenkyu/pdf/mg_28.pdf (nigari prend vite, sulfate de calcium plus lentement)
 resume: Du grain de soja au bloc.
 
 ## L'essentiel
@@ -27,8 +28,31 @@ resume: Du grain de soja au bloc.
 3. Ajouter le coagulant au lait chaud.
 4. Mouler, presser ou non.
 
+## Boutique artisanale (chapitre 57)
+- Soja : grain entier, de culture sans pesticide, séché au soleil ; un soja séché à la machine se fend au trempage. L'eau du puits est tirée à plus de 100 m de profondeur.
+- Cuisson : le soja broyé avec de l'eau est cuit à surveiller pour éviter le débordement ; beaucoup de fabricants ajoutent un défoamant au broyat, ce qu'évite cette boutique.
+- Filtrage : on verse le tout sur une toile pour séparer le lait de soja de l'[[okara]].
+- Coagulation : le [[nigari]] (chlorure de magnésium) est versé dans le lait chaud en remuant doucement avec un bâton ; il coagule vite, ce qui demande un lait de soja bien concentré et du doigté, car sinon le caillé garde des trous.
+- Moulage et pressage : le caillé est versé dans des moules tapissés de toile, couvert, pressé sous poids jusqu'à ce que l'eau cesse de couler, puis démoulé dans l'eau et coupé en blocs au couteau.
+- Dégustation : encore tiède, sans sauce soja ni condiments, le tofu a une couleur crème et une saveur de soja marquée.
+
 ## Technique
 Le dosage du [[nigari]] et la température règlent la fermeté.
+
+## Recette simple
+### Ingrédients
+- 300 g de soja jaune sec, trempé 15 à 24 heures dans 3 fois son volume d'eau
+- 1,5 litre d'eau pour le broyage et 1 litre pour la cuisson
+- 1 cuillère à café rase de nigari (chlorure de magnésium) diluée dans 50 ml d'eau tiède
+- 1 petit moule percé garni d'une toile, 1 grande toile fine
+
+### Étapes
+1. Égouttez le soja, puis mixez-le avec 1,5 litre d'eau en trois fois, pour obtenir une bouillie fine (nama-go).
+2. Versez-la dans une casserole de 3 litres avec 1 litre d'eau, portez à ébullition en remuant, et laissez frémir 5 minutes en surveillant le débordement.
+3. Filtrez la bouillie sur la toile au-dessus d'une autre casserole, puis pressez fermement pour recueillir le lait de soja ; gardez l'okara.
+4. Chauffez le lait à 75 °C environ, hors du feu, puis versez le nigari en filet, en remuant lentement 3 tours, sans plus.
+5. Couvrez 10 minutes, jusqu'à ce que des flocons se forment, puis versez le caillé dans le moule garni de toile.
+6. Rabattez la toile, posez un poids de 1 kg pendant 15 minutes, puis démoulez le bloc dans l'eau froide.
 
 ## À savoir
 Le soja et son lait ne se consomment pas crus : ils doivent être bien cuits.

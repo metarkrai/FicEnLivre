@@ -7,13 +7,13 @@ francais:
 en_clair: sushi façonné à la main
 autres_noms: 握り寿司
 theme: poisson-cru
-liens: riz-nature
+liens: riz-nature, nigiri-quantite-riz
 pays: Japon
 saveur: salé
 familles: poisson, riz
 type: plat
 etiquettes: sushi, vinaigre, wasabi
-tome: 1
+tome: 1, 7
 chapitre: 3
 episode: 9
 image: t01-nigirizushi.jpg

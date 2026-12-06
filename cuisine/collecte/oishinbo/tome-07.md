@@ -1,22 +1,15 @@
-# Oishinbo, tome 7
+# Oishinbo tome 7 : petites infos
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-7/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Relu sur l'exemplaire japonais le 6 décembre 2026. Reformulations personnelles.
+Texte : Tetsu Kariya. Dessin : Akira Hanasaki. © Shōgakukan.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 大地の赤|Tomate : couleur mûre contre maturité réelle ; culture biologique traditionnelle |
-| 氷菓と恋|Glace : secret d'un glacier fréquenté |
-| 茶人といちご|Cérémonie du thé, wagashi ; fraise au lait sucré jugée déplacée ; Sen no Rikyū |
-| 手先の美|Sushi : l'élégance du geste influence la perception |
-| 大豆とにがり|Ankake-dōfu (tofu nappé de sauce liée) ; soja, nigari ; tofu authentique |
-| 天然の魚|Daurade sauvage contre élevage ; cuisine de bord de mer (iso-ryōri) |
-| 黄身と白身|Œuf au plat : une ou deux faces, cuisson du jaune, condiments, ordre de dégustation |
-| ボクサーの苦しみ（前後）|Perte de poids d'un boxeur ; menu français tout légumes, copieux sans faire grossir |
+Chapitres 53 à 61 (épisodes de l'anime : 62, 19, —, 51, 42, —, 47, 67, 67).
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- Nigari : surtout du chlorure de magnésium tiré de l'eau de mer ; autre coagulant courant : sulfate de calcium.
-
-## Notes internes
-- Régime de pesée : sujet santé, ne publier aucun protocole.
+1. A Red from The Earth : tomates mûries sur pied, culture à l'eau comptée sous serre, goût de fruit et parfum de pomme. → [[tomate-mure]]
+2. Ice Cream and Love : une glace artisanale lourde malgré de bons ingrédients ; l'air battu pendant le gel fait la légèreté. → [[glace-air]]
+3. The Tea Master and His Strawberries : fraises mûres mangées nature plutôt que sous du lait concentré ; service du thé en plein air, sans cuisine particulière.
+4. The Finesse in Fingers : le geste du sushiya qui prend d'un coup la bonne quantité de riz. → [[nigiri-quantite-riz]], [[nigirizushi]]
+5. Soybeans and Nigari : visite d'un artisan tofu, du soja au bloc. → [[fabrication-tofu]], [[nigari]], [[tofu]]
+6. A Fish from The Wild : daurade sauvage ou d'élevage, couleur, vessie natatoire, goût de l'aliment. → [[tai-sauvage-elevage]]
+7. Egg Yolks and Egg Whites : œuf au plat, côté seul ou retourné, cuisson sous couvercle. → [[oeuf-au-plat]]
+8. The Plight of The Boxer (parties 1 et 2) : menu de légumes sans huile pour un boxeur qui doit rester maigre. → [[menu-legumes-sans-huile]]

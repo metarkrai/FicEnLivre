@@ -1,0 +1,56 @@
+nom: Daurade sauvage ou d'élevage
+japonais: 天然鯛と養殖鯛
+litteral: daurade naturelle et daurade d'élevage
+romaji: tennen dai to yōshoku dai
+anglais: wild versus farmed sea bream
+francais: daurade royale sauvage ou d'élevage
+en_clair: comment reconnaître une daurade sauvage d'une daurade d'élevage, et pourquoi leur goût diffère
+autres_noms: 真鯛 (madai)
+theme: 
+liens: sashimi, tai-tomokawa, tai-chazuke, tai-unohana
+pays: Japon
+saveur: 
+familles: poisson
+type: notion
+etiquettes: daurade, sauvage, élevage, choix du poisson
+tome: 7
+chapitre: 58
+episode: 
+image: t07-tai-g1.jpg
+planches: t07-tai-g1.jpg | Daurade d'élevage à la robe sombre et daurade sauvage rose ; t07-tai-g2.jpg | Vessie natatoire gonflée par la remontée ; t07-tai-g3.jpg | Cages d'élevage flottantes ; t07-tai-g4.jpg | Daurade tranchée vivante dans son plat
+statut: à vérifier
+resume: Une daurade d'élevage est plus sombre et plus grasse ; la sauvage a un corps rose, une chair plus ferme et un goût de poisson blanc.
+note_interne: Épisode de l'anime non indiqué dans le tableau. Le tai du manga est le madai (Pagrus major). Critères du manga : couleur plus sombre, goût influencé par l'aliment (proche de la sériole d'élevage), gras apporté par un engraissement dense. Les sources donnent aussi la forme des nageoires et le nombre de narines (voir a-verifier.md).
+sources: osakana.suisankai.or.jp/wp/wp-content/uploads/2025/08/madai.pdf (nageoires pointues pour la sauvage et rondes pour l'élevage, couleur, yeux, narines) ; delishkitchen.tv/articles/1732 (gras 5,8 g contre 9,4 g aux 100 g) ; jetro.go.jp/agriportal/pickup/madai.html (élevage en cages dans les eaux peu profondes)
+verification: Critères du manga recoupés avec trois sources ; le manga dit « goût de sériole », non vérifié.
+
+## L'essentiel
+Le chapitre oppose deux daurades de même espèce. La sauvage vit en eau profonde, mange des crevettes et de la chair blanche de poisson : sa robe est rose (la « couleur cerisier »), sa chair ferme, son goût de poisson blanc net. La daurade d'élevage vit en cage près de la surface, soumise aux ultraviolets, ce qui fonce sa peau ; nourrie d'aliment concentré, elle grossit vite et prend du gras : sa chair, plus grasse, rappelle au manga le goût de la sériole d'élevage.
+
+## Technique
+Pour choisir au marché ou chez le poissonnier :
+- Couleur : rose clair pour la sauvage, plus sombre et brunâtre pour la daurade d'élevage.
+- Nageoires et queue : pointues, nettes pour la sauvage ; plus arrondies, abîmées par la cage pour l'élevage, d'après une source en ligne.
+- Chair : la sauvage a moins de gras (environ 6 g aux 100 g), l'élevage nettement plus (environ 9 g aux 100 g).
+- Prise en profondeur : le poisson remonté d'un coup de la profondeur a la vessie natatoire gonflée par la baisse de pression, qui peut sortir par la bouche, alors qu'un poisson d'élevage ne subit aucune remontée.
+
+## Recette simple
+### Ingrédients
+- 1 daurade entière vidée et écaillée de 800 g environ
+- 1 cuillère à soupe de sel fin et 1 citron
+- 2 tranches de citron pour servir
+
+### Étapes
+1. Salez la daurade de chaque côté et à l'intérieur, puis laissez-la reposer 20 minutes au froid.
+2. Essuyez l'humidité, puis incisez la peau en deux ou trois endroits sur chaque face.
+3. Faites griller le poisson 8 minutes par face sous un gril chaud, à 5 cm de la source de chaleur, jusqu'à ce que la peau soit dorée et la chair opaque.
+4. Servez avec les tranches de citron : le goût de chair blanche s'apprécie dans une cuisson simple, sans sauce lourde.
+
+## Recette détaillée
+Pour un sashimi, la daurade se tranche en lamelles fines et se sert froide ; pour une cuisson, voir les fiches [[tai-tomokawa]] et [[tai-chazuke]]. Le chapitre montre aussi une daurade servie vivante, tranchée en sashimi sur un plat, avec la tête et la queue dressées : elle sera ensuite finie en soupe.
+
+## Lexique
+- 鯛 (たい) daurade
+- 天然 (てんねん) sauvage, naturel
+- 養殖 (ようしょく) élevage
+- 浮袋 (うきぶくろ) vessie natatoire

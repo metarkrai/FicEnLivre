@@ -6,7 +6,7 @@ anglais: tofu
 francais: tofu
 en_clair: lait de soja caillé et moulé
 autres_noms: 
-liens: soupe-miso, mizutaki, eau, nigari
+liens: soupe-miso, mizutaki, eau, nigari, fabrication-tofu
 pays: Japon
 saveur: salé
 familles: soja

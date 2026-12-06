@@ -13,16 +13,20 @@ saveur: salé
 familles: légume
 type: ingrédient
 etiquettes: 
-tome: 1
-chapitre: 8
+tome: 1, 7
+chapitre: 8, 53
 episode: 3
 image: t01-tomate-mure.jpg
+planches: t07-tomate-g1.jpg | Tomate mûre coupée : chair douce, parfum de fruit
 statut: à vérifier
 sources: 
 resume: Tomate cueillie rouge, très parfumée.
 
 ## L'essentiel
 Cueillie verte, la tomate rougit pendant le transport sans retrouver parfum ni goût. Mûrie sur pied et mangée aussitôt, elle sent fort.
+
+## Culture à l'eau mesurée (chapitre 53)
+Le chapitre 53 montre une tomate de serre cultivée en eau comptée : on arrose très peu, juste assez pour que la plante ne flétrisse pas, de sorte que les feuilles se couvrent de poils fins qui captent l'humidité de l'air et que les racines s'étendent loin. Le cultivateur ajoute de l'engrais chimique à l'eau, très dilué, sur un sol pauvre, de la terre de montagne avec des cailloux. Résultat décrit : tomate d'un rouge profond, à la saveur d'un fruit et au parfum de pomme. Le manga lui attribue trente fois la vitamine C d'une tomate ordinaire et une plus grande récolte : chiffres non recoupés (voir a-verifier.md).
 
 ## Lexique
 - 完熟 (かんじゅく) mûri à point

@@ -38,3 +38,12 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Foie de calmar salé** : durée de maturation à confirmer ; choisir un calmar très frais (anisakis).
 - **Maturation du bœuf** : manga 10 jours à 2 semaines, sources 5 à 10 jours (courant) ou 10 à 15 jours sous vide ; âge d'abattage de 36 mois : avis du chapitre.
 - **Consommé, baguettes** : méthode du consommé classique non lue sur la page ; baguettes de Yoshino non recoupées en ligne.
+
+## Tome 7
+- **Tomate de serre à l'eau comptée** : le manga attribue 30 fois la vitamine C d'une tomate ordinaire et un rendement plus fort ; chiffres non recoupés. Culture minérale (engrais chimique dilué) contre culture biologique : deux discours opposés dans le chapitre.
+- **Glace et air** : pourcentages de foisonnement tirés de sources en ligne (60 à 100 % pour la glace, 20 à 40 % pour le gelato) ; recette maison et température de la crème anglaise (82 °C) non lues dans le manga.
+- **Nigiri** : poids de riz par pièce (15 à 20 g) non donné par le manga.
+- **Tofu** : rendements du manga (420 blocs avec nigari, 1 500 avec sulfate de calcium, 3 000 avec glucono-delta-lactone pour 60 kg de soja) ; affirmation sur le nigari naturel interdit à confirmer ; quantités et températures de la recette simple reconstituées.
+- **Daurade sauvage ou d'élevage** : couleur et goût de l'aliment (manga) ; nageoires, yeux et narines (sources en ligne) ; écart de gras entre sauvage et élevage varie selon les individus.
+- **Œuf au plat** : durée et eau de la cuisson sous couvercle tirées de recettes en ligne.
+- **Menu de légumes** : plats montrés par le manga, recettes reconstituées sans source.

@@ -12,8 +12,8 @@ saveur: salé
 familles: soja
 type: ingrédient
 etiquettes: 
-tome: 
-chapitre: 
+tome: 7
+chapitre: 57
 episode: 
 image: 
 statut: à vérifier
@@ -22,6 +22,8 @@ resume: Coagulant tiré de l’eau de mer.
 
 ## L'essentiel
 Liquide ou sel riche en chlorure de magnésium, restant après l'extraction du sel marin. Il fait cailler le lait de soja.
+
+Le manga précise que le nigari naturel n'est presque plus utilisé : le coagulant courant est le chlorure de magnésium extrait du sel de mer, ou, le plus souvent, le sulfate de calcium, qui coagule lentement et rapporte beaucoup plus de blocs par kilo de soja (voir [[fabrication-tofu]]).
 
 ## Technique
 Autre coagulant courant : le sulfate de calcium, plus doux et plus facile à doser.
