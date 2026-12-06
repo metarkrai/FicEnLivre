@@ -6,17 +6,17 @@ francais: kombu
 en_clair: grande algue séchée, source d’umami
 autres_noms: 
 theme: dashi
-liens: dashi
+liens: dashi, katsuobushi, umami, suimono
 pays: Japon
 saveur: salé
 familles: algue
 type: ingrédient
 etiquettes: 
-tome: 1
-chapitre: 7
+tome: 1, 6
+chapitre: 7, 50
 episode: 12
 image: t01-kombu.jpg
-planches: t01-kombu-g1.jpg | Rincer le kombu sous un filet d’eau ; t01-kombu-g2.jpg | Plonger le kombu dans l’eau chaude ; t01-kombu-g3.jpg | Le faire passer dans l’eau ; t01-kombu-g4.jpg | Le retirer aussitôt
+planches: t01-kombu-g1.jpg | Rincer le kombu sous un filet d’eau ; t01-kombu-g2.jpg | Plonger le kombu dans l’eau chaude ; t01-kombu-g3.jpg | Le faire passer dans l’eau ; t01-kombu-g4.jpg | Le retirer aussitôt ; t06-kombu-g1.jpg | Bateaux de récolte du kombu ; t06-kombu-g2.jpg | Arracher les racines avec une longue perche ; t06-kombu-g3.jpg | Kombu étalé en rangs sur la plage de galets ; t06-kombu-g4.jpg | Kombu vieilli, plié en plaques
 statut: à vérifier
 sources: 
 resume: Grande algue séchée, source d’umami.
@@ -33,6 +33,9 @@ Autre geste montré : rincer sous un filet d'eau, sans frotter fort. Hikidashi-k
 
 ## À savoir
 Très riche en iode : consommation modérée, prudence en cas de trouble de la thyroïde ou de grossesse.
+
+## Récolte et séchage
+Le ma-kombu du sud de Hokkaidō (Ofusabe, Shirakuchihama : « roi du kombu ») pousse sur des rochers à plus de 13 m de profondeur ; la saison commence fin juillet. On arrache les racines avec une longue perche, les algues, longues de 12 m, sont remontées en famille, étalées le jour même sur une plage de galets nettoyée, retournées pendant le séchage au soleil, rentrées le soir, et les plis sont lissés à la main. Le manga ajoute qu'elles vieillissent ensuite 2 à 3 ans, ce qui transforme les protéines en acide glutamique (durée à vérifier). Voir [[dashi]] et [[suimono]] pour l'usage.
 
 ## Recette simple
 ### Ingrédients

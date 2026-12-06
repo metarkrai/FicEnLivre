@@ -1,0 +1,46 @@
+nom: Porc sauté au whisky
+japonais: 豚肉のウイスキー炒め
+litteral: porc sauté au whisky
+romaji: butaniku no uisukī itame
+anglais: pork stir-fried with whisky
+francais: porc sauté au whisky
+en_clair: porc sauté au sauce soja et au whisky, avec oignon, tomate et champignons
+autres_noms: 
+theme: 
+liens: whisky, shoyu, omelette-nature
+pays: Japon
+saveur: salé
+familles: porc
+type: plat
+etiquettes: porc, whisky, sauté
+tome: 6
+chapitre: 46
+episode: 68
+image: t06-porc-whisky-g1.jpg
+planches: t06-porc-whisky-g1.jpg | Porc sauté dans deux poêles
+statut: à vérifier
+resume: Porc sauté avec de la sauce soja et du whisky, accompagné d'oignon, de tomate et de shiitake.
+note_interne: Plat de l'apprenti du chapitre ; quantités et durée absentes du manga, proportions de départ à confirmer. Sert surtout d'exemple d'odeurs qui contaminent la poêle à œufs.
+sources: 
+verification: Non recoupé en ligne : recette courte du manga, proportions de départ.
+
+## L'essentiel
+Du porc en tranches fines sauté vivement avec de l'oignon, de la tomate et des shiitake, assaisonné de sauce soja et de [[whisky]] : l'alcool parfume la viande et lie la sauce. Le plat dégage une forte odeur d'oignon et de tomate, ce qui explique que la poêle utilisée ne doit jamais servir aux œufs (voir [[oeuf-frais]]).
+
+## Recette simple
+### Ingrédients
+- 250 g de porc en tranches fines (échine ou longe)
+- 1 oignon émincé, 1 tomate en quartiers et 4 shiitake frais émincés
+- 1 cuillère à soupe de [[shoyu]] et 2 cuillères à soupe de [[whisky]]
+- 1 cuillère à soupe d'huile neutre
+
+### Étapes
+1. Chauffez l'huile à feu vif dans une grande poêle et saisissez le porc 2 minutes en le séparant avec des baguettes.
+2. Ajoutez l'oignon et les shiitake et faites-les sauter encore 2 minutes, jusqu'à ce que l'oignon devienne translucide.
+3. Versez le whisky, laissez-le s'évaporer en grattant le fond, puis ajoutez la sauce soja.
+4. Mettez la tomate en dernier, remuez 1 minute seulement pour qu'elle reste en morceaux, et servez aussitôt.
+
+## Lexique
+- 豚肉 (ぶたにく) porc
+- 炒める (いためる) sauter
+- 玉ねぎ (たまねぎ) oignon

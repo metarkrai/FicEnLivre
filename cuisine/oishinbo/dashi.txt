@@ -6,17 +6,17 @@ anglais: dashi (Japanese soup stock)
 francais: 
 en_clair: bouillon de base japonais, rôle proche de nos fonds
 autres_noms: 
-liens: soupe-miso, mizutaki, tempura
+liens: soupe-miso, mizutaki, tempura, suimono, kombu, katsuobushi, niboshi, ago-dashi, umami
 pays: Japon
 saveur: salé
 familles: poisson, algue
 type: thème
 etiquettes: bouillon, bonite, kombu, umami
-tome: 1, 2
-chapitre: 7, 12
+tome: 1, 2, 6
+chapitre: 7, 12, 50
 episode: 5, 12
 image: t01-dashi.jpg
-planches: t01-dashi-g1.jpg | Les copeaux tombent dans l’eau ; t01-dashi-g2.jpg | Au premier frémissement, on arrête ; t01-dashi-g3.jpg | Une grosse pincée de copeaux ; t01-dashi-g4.jpg | Filtrer sans attendre
+planches: t01-dashi-g1.jpg | Les copeaux tombent dans l’eau ; t01-dashi-g2.jpg | Au premier frémissement, on arrête ; t01-dashi-g3.jpg | Une grosse pincée de copeaux ; t01-dashi-g4.jpg | Filtrer sans attendre ; t06-dashi-g1.jpg | Kombu dans l'eau froide, chauffée doucement ; t06-dashi-g2.jpg | Retirer le kombu avant l'ébullition ; t06-dashi-g3.jpg | Bonite ajoutée juste avant l'ébullition ; t06-dashi-g4.jpg | Filtrer à travers une gaze
 statut: à vérifier
 resume: Le bouillon de base de la cuisine japonaise.
 
@@ -41,6 +41,8 @@ Pour la [[soba-tsuyu]], à l'inverse d'un bouillon clair : copeaux épais et lon
 
 ## Recette détaillée
 Les copeaux râpés au dernier moment sont plus parfumés. Garder kombu et bonite pour un second bouillon ou un furikake.
+
+Méthode d'un chef de restaurant (chapitre 50) : mettre le kombu dans l'eau froide et chauffer ; vers 10 minutes, avant l'ébullition, le retirer (sinon odeur d'algue) et couper le feu un instant. Relancer le feu et ajouter la bonite juste avant l'ébullition ; couper dès que les copeaux tournent, remontent puis commencent à couler (plus longtemps, le bouillon sent le poisson). Filtrer sur 2 à 3 couches de gaze posées sur une passoire, sans presser les copeaux ni remettre leur jus dans le bouillon. Assaisonner d'un peu de saké chauffé pour évaporer l'alcool, de sauce soja et de sel : voir [[suimono]]. Le goût vient de l'association du glutamate du kombu et de l'inosinate de la bonite.
 
 ## Lexique
 - 出汁 (だし) bouillon

@@ -1,0 +1,46 @@
+nom: Consommé
+japonais: コンソメスープ
+litteral: 
+romaji: konsome sūpu
+anglais: consommé
+francais: consommé de bœuf
+en_clair: bouillon de bœuf clarifié, limpide et très concentré
+autres_noms: 
+theme: 
+liens: suimono, dashi, umami, boeuf-choix
+pays: France
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bouillon, clarification, bœuf
+tome: 6
+chapitre: 50
+episode: 
+image: t06-consomme-g0.jpg
+planches: t06-consomme-g0.jpg | Consommé clair dans une tasse
+statut: à vérifier
+resume: Bouillon de bœuf clarifié : gros morceau de viande maigre mijoté sans trouble, écumé et dégraissé.
+note_interne: Le chapitre le décrit en quelques mots par un convive : gros morceau de bœuf maigre, mijotage sans troubler, dégraissage ; il est opposé au suimono. La clarification au blanc d'œuf est la méthode classique, non montrée par le manga.
+sources: 
+verification: Principe seul tiré du manga ; la méthode classique ci-dessous n'est pas relue sur la page.
+
+## L'essentiel
+Le consommé est un bouillon de bœuf rendu limpide : un gros morceau de viande maigre de qualité mijote longtemps sans que le bouillon se trouble, les graisses flottantes sont enlevées avec soin, et la matière première comme le temps comptent autant que le geste. Le chapitre l'oppose au [[suimono]], bouillon clair qui s'obtient en quelques minutes à partir du [[dashi]].
+
+## Recette simple
+### Ingrédients
+- 500 g de bœuf maigre (jarret ou gîte) haché, 1 blanc d'œuf, 1 poireau, 1 carotte et 1 oignon émincés
+- 1,5 litre de bouillon de bœuf froid et dégraissé
+- Du sel et du poivre en grains
+
+### Étapes
+1. Mélangez dans une casserole la viande hachée, le blanc d'œuf et les légumes, puis versez le bouillon froid en remuant.
+2. Portez doucement à frémissement en remuant de temps en temps, jusqu'à ce qu'une croûte (le « radeau ») se forme à la surface.
+3. Percez un trou dans le radeau et laissez mijoter 1 heure à très petits bouillons, sans remuer.
+4. Filtrez le bouillon au travers d'un linge propre posé sur une passoire, sans presser, puis dégraissez-le au papier absorbant.
+5. Salez à la fin et servez très chaud, dans une tasse à bords arrondis.
+
+## Lexique
+- コンソメ (こんそめ) consommé
+- 赤身 (あかみ) viande maigre
+- 灰汁 (あく) écume

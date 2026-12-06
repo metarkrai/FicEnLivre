@@ -7,19 +7,19 @@ francais: bonite séchée
 en_clair: bonite cuite, fumée et séchée
 autres_noms: 
 theme: dashi
-liens: dashi
+liens: dashi, kombu, umami, niboshi, suimono
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
-tome: 1
-chapitre: 7
+tome: 1, 6
+chapitre: 7, 50
 episode: 12
 image: t01-katsuobushi.jpg
-planches: t01-katsuobushi-g1.jpg | Le rabot : vérifier la lame ; t01-katsuobushi-g2.jpg | Régler la lame à petits coups ; t01-katsuobushi-g3.jpg | Racler le bloc avec un éclat de verre ; t01-katsuobushi-g4.jpg | Raboter la bonite
+planches: t01-katsuobushi-g1.jpg | Le rabot : vérifier la lame ; t01-katsuobushi-g2.jpg | Régler la lame à petits coups ; t01-katsuobushi-g3.jpg | Racler le bloc avec un éclat de verre ; t01-katsuobushi-g4.jpg | Raboter la bonite ; t06-katsuobushi-g1.jpg | Poissons alignés pour être levés en filets ; t06-katsuobushi-g2.jpg | Filet de bonite sur la planche ; t06-katsuobushi-g3.jpg | Fumage : filets sur claies, 8 à 15 jours ; t06-katsuobushi-g4.jpg | Sortir les claies du fumoir ; t06-katsuobushi-g5.jpg | Arabushi séché au soleil ; t06-katsuobushi-g6.jpg | Parer la chair autour de l'arabushi ; t06-katsuobushi-g7.jpg | Claies de filets sous moisissure ; t06-katsuobushi-g8.jpg | Coupe d'un filet de bonite
 statut: à vérifier
-sources: 
+sources: maff.go.jp (arabushi : cuit et fumé à répétition, humidité ≤ 26 %) ; nippon.com/ja/japan-topics/c15310 (synergie inosinate et glutamate)
 resume: Bonite cuite, fumée et séchée.
 
 ## L'essentiel
@@ -44,6 +44,11 @@ Outils : un rabot posé sur sa boîte à tiroir et un petit maillet pour régler
 2. Raclez la surface du bloc pour retirer la couche poudreuse et grasse avant de commencer à raboter.
 3. Tenez le bloc à pleine main et faites-le glisser à plat sur la lame, d’un geste long et régulier.
 4. Ouvrez le tiroir et utilisez aussitôt les copeaux, fins au point de laisser passer la lumière.
+
+## Fabrication
+- Tête retirée à la machine, poisson levé en trois filets. Les petits poissons donnent deux filets entiers (kamebushi, 亀節) ; pour les gros, chaque côté est séparé en dos (雄節, osubushi, au goût plus net) et en ventre (雌節, mesubushi) : ces morceaux sont les honbushi (本節).
+- Cuisson à l'eau, puis fumage (焙乾, baikan) : les filets posés sur des claies reçoivent la fumée par en dessous, se reposent une nuit, et cela recommence 8 à 10 jours, jusqu'à 15 : on obtient l'arabushi (荒節), dur et fumé.
+- Séchage au soleil et parage, puis moisissure (カビ付け) : 10 à 14 jours de moisissure vert-bleu, brossée puis séchée au soleil, environ cinq fois ; le bloc brunit, la moisissure transforme les protéines en acides aminés et l'eau baisse. Le bloc sec sonne clair quand on le frappe. Compter environ 5 mois au total.
 
 ## Lexique
 - 削る (けずる) raboter

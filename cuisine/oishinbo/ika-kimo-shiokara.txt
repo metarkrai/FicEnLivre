@@ -1,0 +1,56 @@
+nom: Foie de calmar salé
+japonais: イカの肝の塩辛
+litteral: salaison de foie de calmar
+romaji: ika no kimo no shiokara
+anglais: salted squid liver
+francais: foie de calmar salé
+en_clair: foie de calmar très frais salé en bocal, à la texture crémeuse
+autres_noms: 肝塩辛 (kimo shiokara) ; 肝漬け
+theme: karasumi
+liens: karasumi, ankimo, anisakis, sake, umami
+pays: Japon
+saveur: salé
+familles: mollusque
+type: plat
+etiquettes: calmar, foie, sel, conserve
+tome: 6
+chapitre: 48
+episode: 91
+image: t06-ika-kimo-g2.jpg
+planches: t06-ika-kimo-g2.jpg | Sortir le foie sans le percer ; t06-ika-kimo-g3.jpg | Foies salés égouttés sur une grille ; t06-ika-kimo-g4.jpg | Foies tassés debout dans le bocal ; t06-ika-kimo-g5.jpg | Saupoudrer de sel ; t06-ika-kimo-g6.jpg | Bocal fermé ; t06-ika-kimo-g8.jpg | Trancher le foie salé ; t06-ika-kimo-g7.jpg | Tranches de foie mûri ; t06-ika-kimo-g9.jpg | Couteau et foie sur la planche
+statut: à vérifier
+resume: Foie de calmar vivant extrait entier, salé, égoutté puis tassé en bocal : mûri, il devient ferme et crémeux.
+note_interne: Durée de maturation non lue sur la page : valeur à confirmer. Le manga le présente comme meilleur et moins cher que le karasumi de qualité moyenne ; ce n'est pas un jugement de goût général.
+sources: pref.chiba.lg.jp/suisan/sakana/kaimononikki/ika.html (foie roulé dans le sel, une nuit au frais, sec et ferme) ; pref.kanagawa.jp (traitement du foie pour limiter l'odeur)
+verification: Geste recoupé avec deux préfectures ; calmar à manger cru à choisir très frais (voir anisakis).
+
+## L'essentiel
+Le foie d'un calmar très frais, extrait entier sans le percer, se sale puis s'égoutte avant d'être tassé dans un bocal : en quelques jours, le sel le raffermit et il devient fondant, un peu plus mou qu'un camembert à point, au goût riche et parfumé. La saveur plus ronde que celle d'un karasumi de qualité moyenne en fait un substitut peu coûteux.
+
+## Technique
+Le foie doit être orange vif et sortir intact ; un foie percé ou ancien sent le poisson. On l'enrobe de sel et on le laisse égoutter dressé sur une grille ou une passoire, avec un bac dessous : l'eau qui suinte doit s'écouler, sinon le résultat sent le poisson. On le tasse ensuite à la verticale dans un bocal à large goulot et on le saupoudre encore de sel avant de fermer. Une fois mûr, on le coupe en tranches à la lame fine, qui ne l'écrase pas.
+
+## Recette simple
+### Ingrédients
+- 3 calmars très frais (surume-ika), avec leur foie entier
+- 40 g de gros sel environ, à doser selon le poids du foie
+- 1 bocal à large goulot, lavé et bien séché
+
+### Étapes
+1. Videz le calmar en tirant doucement la tête et les viscères, puis détachez le foie sans percer la poche d'encre ni le foie lui-même.
+2. Roulez chaque foie dans le sel, en secouant l'excès, puis posez-les debout sur une grille au-dessus d'un bac pendant 2 à 3 heures.
+3. Tassez les foies à la verticale dans le bocal, saupoudrez-les d'une pincée de sel et fermez.
+4. Laissez-les au réfrigérateur au moins une nuit, puis plusieurs jours : le foie se raffermit et devient crémeux.
+5. Tranchez-le fin et servez-le avec du saké ou du riz chaud.
+
+## Recette détaillée
+Choisir le calmar le plus frais possible, de saison, pour que le foie soit orange et non terne. Garder la chair du calmar pour un sashimi ou un autre plat : elle se mange cuite, ou crue après vérification de l'[[anisakis]]. Ne pas utiliser de poche d'encre ni de foie abîmé.
+
+## Repères
+Le manga dit que tout dépend de la saison : le karasumi tiré d'un mulet trop mûr perd face au foie de calmar en pleine saison.
+
+## Lexique
+- 肝 (きも) foie
+- 塩辛 (しおから) chair ou viscère salés
+- スルメイカ (するめいか) calmar volant du Japon
+- 唐墨 (からすみ) poutargue

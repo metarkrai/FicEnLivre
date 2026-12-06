@@ -1,0 +1,55 @@
+nom: Choisir un bon bœuf
+japonais: 牛肉の選び方
+litteral: comment choisir le bœuf
+romaji: gyūniku no erabikata
+anglais: choosing good beef
+francais: choisir le bœuf
+en_clair: âge, sexe, élevage et maturation qui font le goût de la viande
+autres_noms: 
+theme: 
+liens: steak-saisi, kochi, matsusaka, umami, kurobuta
+pays: Japon
+saveur: 
+familles: viande
+type: notion
+etiquettes: bœuf, maturation, élevage, génisse
+tome: 6
+chapitre: 51
+episode: 49
+image: 
+planches: 
+statut: à vérifier
+resume: Une génisse qui n'a pas vêlé, élevée au moins trois ans, abattue puis maturée dix à quinze jours : tel est le bœuf que le manga juge bon.
+note_interne: Âge d'abattage (36 mois), femelle jamais vêlée, mâle castré moins bon, aliment maison préféré à l'aliment composé : propos du chapitre, non recoupés. Durée de maturation : le manga dit 10 jours à 2 semaines, les sources officielles donnent 5 à 10 jours en usage courant (Ehime) ou 10 à 15 jours sous vide à 2 °C (Toyama).
+sources: pref.ehime.jp/uploaded/attachment/2084.pdf (5 à 10 jours de maturation courante) ; taffrc.pref.toyama.jp (10 à 15 jours sous vide à 2 °C)
+verification: Durée de maturation recoupée avec deux instituts préfectoraux ; le reste, avis du chapitre.
+
+## L'essentiel
+Le bon bœuf du chapitre est une femelle qui n'a jamais vêlé, élevée au moins trois ans avec soin ; la viande de mâle castré, ou d'une bête trop jeune, est moins bonne. Une bête abattue vers 18 mois après un engraissement rapide a une chair pâle et sans goût, proche du veau. La viande doit en outre être maturée : une fois la rigidité passée, ses protéines se décomposent en acides aminés, et le goût gagne en profondeur.
+
+## Technique
+- Avant l'abattage : on juge le veau à sa charpente, à son poil brillant, à l'éclat de l'œil et à son nez humide ; l'animal sain et vif donne la meilleure viande.
+- Aliment : des céréales et de la paille de riz préparées à la ferme donnent d'après le manga plus de goût que l'aliment composé industriel.
+- Maturation : le manga fixe 10 jours à 2 semaines après l'abattage ; en pratique courante, une maturation de 5 à 10 jours, ou de 10 à 15 jours sous vide à 2 °C pour la viande plus marquée.
+- Cuisson : une longe de bon bœuf se mange saignante, avec du sel et du poivre seulement (voir [[steak-saisi]]).
+
+## Recette simple
+### Ingrédients
+- 1 steak de longe (sirloin) de 2 cm d'épaisseur, de bœuf maturé
+- Du sel fin et du poivre du moulin
+- 1 cuillère à café d'huile neutre
+
+### Étapes
+1. Sortez la viande une heure avant la cuisson et séchez-la soigneusement au papier absorbant.
+2. Faites chauffer une poêle épaisse à feu très vif avec l'huile jusqu'à ce qu'elle fume légèrement.
+3. Saisissez le steak 2 minutes par face sans le toucher, pour obtenir une croûte brune.
+4. Laissez reposer 3 minutes sur une grille, salez et poivrez, puis servez saignant, sans sauce.
+
+## Repères
+Le bœuf de Miyazaki et le bœuf rouge de Tosa ([[kochi]]) sont les deux bœufs cités dans le chapitre, dans les camps d'entraînement de baseball.
+
+## Lexique
+- 牛肉 (ぎゅうにく) bœuf
+- 熟成 (じゅくせい) maturation
+- 雌牛 (めうし) vache, génisse
+- 去勢 (きょせい) castré

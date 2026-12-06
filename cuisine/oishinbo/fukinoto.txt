@@ -1,0 +1,51 @@
+nom: Fukinotō
+japonais: 蕗の薹
+litteral: bourgeon de pétasite
+romaji: fukinotō
+anglais: butterbur flower buds
+francais: bourgeon floral de pétasite
+en_clair: boutons de pétasite du Japon, récoltés sous la neige, au goût amer
+autres_noms: フキノトウ ; ふき味噌 (fuki-miso)
+theme: 
+liens: miso, yaki-miso, tempura, hoba-yaki
+pays: Japon
+saveur: amer
+familles: légume
+type: ingrédient
+etiquettes: plante sauvage, printemps, amer, dengaku
+tome: 6
+chapitre: 47
+episode: 
+image: t06-fukinoto-g1.jpg
+planches: t06-fukinoto-g1.jpg | Un fukinotō tenu à la main ; t06-fukinoto-dengaku-g1.jpg | Fukinotō en dengaku
+statut: à vérifier
+resume: Bourgeons de pétasite récoltés en fin d'hiver, amers, à blanchir puis à manger en dengaku, en fuki-miso ou en tempura.
+note_interne: Le texte relu ne donne pas de quantités : valeurs indicatives. Le dengaku du manga est servi sur une assiette plate avec une sauce miso sucrée.
+sources: macaro-ni.jp/11603 (blanchir 3 minutes, tremper, toxines) ; pref.kyoto.jp (décoller la première couche, tremper) ; all about (tempura)
+verification: Blanchiment recoupé avec deux sources ; une toxine naturelle (pyrrolizidines) impose de ne pas manger cru.
+
+## L'essentiel
+Le fukinotō est le bourgeon floral du pétasite (fuki), qui perce la neige à la fin de l'hiver : une petite boule vert pâle ou brun rouge, enveloppée d'écailles, au parfum frais et à l'amertume prononcée. Dans le manga, on le déterre de sous la neige en pleine saison froide et on le sert en dengaku, nappé de miso sucré.
+
+## Technique
+Retirer la base brune et les écailles abîmées, laver, puis blanchir 2 à 3 minutes dans l'eau salée bouillante et rafraîchir à l'eau froide : on le laisse ensuite tremper quelques minutes à une nuit pour doser l'amertume. Ne pas le manger cru. Le tempura adoucit l'amertume : on ouvre les écailles en fleur, on farine et on plonge dans une pâte légère.
+
+## Recette simple
+### Ingrédients
+- 8 fukinotō de belle taille
+- 3 cuillères à soupe de [[miso]] (roux ou blanc), 1 cuillère à soupe de [[mirin]], 1 cuillère à soupe de [[sake]] et 1 cuillère à café de sucre
+- 1 cuillère à café d'huile
+
+### Étapes
+1. Ôtez la base brune et les écailles flétries, lavez les bourgeons et blanchissez-les 3 minutes dans l'eau salée bouillante.
+2. Passez-les à l'eau froide, laissez-les tremper 15 minutes pour atténuer l'amertume, puis égouttez-les et séchez-les.
+3. Chauffez le miso, le mirin, le sake et le sucre dans une petite casserole en remuant, jusqu'à obtenir une sauce épaisse et brillante.
+4. Fendez chaque bourgeon en deux, nappez-le de sauce et passez-le 2 minutes sous un gril chaud, jusqu'à ce que le miso colore légèrement.
+
+## Recette détaillée
+Pour du fuki-miso à tartiner, hachez les bourgeons blanchis, faites-les revenir 1 minute dans l'huile, puis ajoutez le mélange miso, mirin, sake et sucre et laissez épaissir à feu doux. Il se conserve quelques jours au réfrigérateur et accompagne le riz, comme un [[yaki-miso]]. On le retrouve aussi grillé sur une feuille de magnolia ([[hoba-yaki]]).
+
+## Lexique
+- 蕗の薹 (ふきのとう) bourgeon de pétasite
+- 田楽 (でんがく) brochette ou plat grillé nappé de miso
+- 灰汁 (あく) amertume, écume

@@ -1,0 +1,56 @@
+nom: Wasabi
+japonais: 山葵
+litteral: mauve de montagne
+romaji: wasabi
+anglais: wasabi (Japanese horseradish)
+francais: wasabi
+en_clair: rhizome vert très piquant, râpé frais pour le sashimi et les sushis
+autres_noms: 本わさび (hon-wasabi) ; 沢わさび ; 水わさび
+theme: 
+liens: wasabi-oroshi, sashimi, nigirizushi, shoyu, poisson-cru
+pays: Japon
+saveur: piquant
+familles: condiment
+type: ingrédient
+etiquettes: wasabi, rhizome, piquant, volatil, culture en eau
+tome: 6
+chapitre: 49
+episode: 
+image: t06-wasabi-terrasses-g1.jpg
+planches: t06-wasabi-terrasses-g1.jpg | Champs de wasabi en terrasses de pierre ; t06-wasabi-plante-g1.jpg | Pied de wasabi et ses feuilles ; t06-wasabi-recolte-g1.jpg | Arracher le wasabi dans l'eau ; t06-wasabi-eau-g1.jpg | Eau claire sur un fond de petit gravier ; t06-wasabi-g1.jpg | Râper le wasabi sur une râpe à dents ; t06-wasabi-g3.jpg | Wasabi entier avec feuilles et racines ; t06-wasabi-sashimi-g1.jpg | Une tranche posée sur le wasabi, trempée côté poisson ; t06-wasabi-soja-g1.jpg | Le geste à éviter : remuer le wasabi dans le soja
+statut: à vérifier
+resume: Rhizome cultivé en eau claire, râpé très fin à la dernière minute ; son piquant s'évapore vite, surtout dans la sauce soja.
+note_interne: Manga : cinq ans pour une grosse racine de première qualité. La préfecture de Shizuoka donne 12 à 18 mois selon la variété (voir a-verifier.md). L'ordre « ne pas dissoudre dans le soja » est le conseil du manga : certains cuisiniers le dissolvent sans dommage.
+sources: pref.shizuoka.jp (Izu : 18 mois pour mazuma, 12 pour les autres ; eau à 13-15 °C) ; jetro.go.jp/agriportal/pickup/wasabi.html (eau à 10-15 °C, sable et gravier, raifort différent) ; maff.go.jp (giahs : terrasses de pierre, 1892)
+verification: Culture recoupée avec trois sources officielles ; usage avec la sauce soja : avis du manga.
+
+## L'essentiel
+Le wasabi (Eutrema japonicum) est une plante des torrents de montagne dont on râpe le rhizome vert. Le piquant n'existe pas dans la racine entière : il se forme quand les cellules sont écrasées au contact de l'air, d'où la râpe très fine, utilisée au dernier moment. Il est volatil : une fois dissous dans la sauce soja, il perd son parfum, et on le pose donc sur le poisson, sans le mélanger au [[shoyu]]. À ne pas confondre avec le raifort (seiyō-wasabi), une autre plante crucifère.
+
+## Culture
+Le wasabi de rivière (sawa-wasabi, mizu-wasabi) pousse dans une eau claire et fraîche, entre 10 et 15 °C, qui coule en continu sur un fond de gravier et de sable, sans boue : l'eau ne se trouble pas quand on y met la main. À Izu, les terrasses sont bâties en pierres (tatami-ishi) : c'est ce qui donne les images d'escaliers de pierre du manga. La récolte se fait à la main, en arrachant la plante entière, avec sa racine, hors de l'eau.
+
+## Recette simple
+### Ingrédients
+- 1 rhizome de wasabi frais, de 10 cm environ
+- 1 râpe très fine (peau de requin ou céramique), voir [[wasabi-oroshi]]
+- Du poisson cru frais, tranché (voir [[sashimi]])
+
+### Étapes
+1. Rincez le rhizome sous l'eau froide et coupez le haut des tiges, en gardant le rhizome intact.
+2. Pelez la base seulement, juste assez pour avoir une surface propre.
+3. Tenez le rhizome presque vertical contre la râpe et tracez de petits cercles lents et réguliers pendant 1 à 2 minutes.
+4. Rassemblez la pâte en petit tas avec un couteau et utilisez-la dans les minutes qui suivent.
+5. Posez une pincée de wasabi sur la tranche de poisson, trempez la tranche dans la sauce soja du côté poisson, puis mangez : on goûte d'abord la douceur du poisson, puis le piquant monte au nez.
+
+## Recette détaillée
+Le wasabi râpé perd son parfum en quelques minutes : râpez-en peu à la fois, et enveloppez le rhizome dans un linge humide au réfrigérateur entre deux usages. Une pâte plus fine et crémeuse (peau de requin, ou céramique) est plus piquante et plus parfumée qu'une purée grossière : la finesse écrase davantage de cellules. Dans un bol de [[nigirizushi]], une petite quantité suffit.
+
+## Repères
+La culture en terrasses de pierre d'Izu s'est mise en place vers la fin du XIXe siècle, et le wasabi de rivière de Shizuoka figure au patrimoine agricole mondial de la FAO.
+
+## Lexique
+- 山葵 (わさび) wasabi
+- 辛味 (からみ) piquant
+- 鮫皮 (さめがわ) peau de requin
+- 刺身 (さしみ) poisson cru tranché

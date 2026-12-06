@@ -26,3 +26,15 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Huître crue** : pour la France, vérifier les règles de vente des huîtres crues (étiquetage, température) avec une source officielle ; le chiffre « moins de 10 °C » vient d'une préfecture japonaise.
 - **Courge cireuse** (togan) et **kusaya** : recettes écrites de mémoire du manga, non lues en détail ; à recouper.
 - **Carpe en arai** : risque de parasites d'eau douce ; à préciser avec une source officielle avant de laisser la recette crue.
+
+## Tome 6
+- **Zōni d'Aomori** : le manga montre saumon et ikura ; les sources en ligne placent saumon et ikura à Hokkaidō et la baleine à Aomori. Poisson de Hakata : le manga cite ara/kue, les sources buri et katsuona.
+- **Kamaboko maison** : espèces de poissons (guchi, mutsu, okigisu, kawahagi, hamo), sel (2 à 4 %), durée de vapeur (20 minutes) et repos à confirmer en essai ; l'affirmation sur les polyphosphates n'est pas recoupée.
+- **Wasabi** : le manga dit cinq ans pour une grosse racine ; la préfecture de Shizuoka donne 12 à 18 mois selon la variété. Râpe de métal contre peau de requin, et « ne pas dissoudre dans le soja » : avis du manga, pratique discutée.
+- **Œuf frais** : coquille rugueuse = fraîcheur : critère ancien jugé peu fiable ; seul le test de l'œuf cassé est recoupé.
+- **Katsuobushi** : nombre de moisissures (manga environ 5, sources 4 ou plus) et durée totale (5 mois) à recouper.
+- **Kombu** : vieillissement de 2 à 3 ans pour transformer les protéines : à recouper (les sources officielles citent des durées plus longues).
+- **Œufs de poisson** : ikura de saumon pêché en mer plus fin que celui de rivière ; dates de pêche du mulet à Nagasaki et Taïwan : affirmations du manga.
+- **Foie de calmar salé** : durée de maturation à confirmer ; choisir un calmar très frais (anisakis).
+- **Maturation du bœuf** : manga 10 jours à 2 semaines, sources 5 à 10 jours (courant) ou 10 à 15 jours sous vide ; âge d'abattage de 36 mois : avis du chapitre.
+- **Consommé, baguettes** : méthode du consommé classique non lue sur la page ; baguettes de Yoshino non recoupées en ligne.

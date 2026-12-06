@@ -1,0 +1,41 @@
+nom: Œufs de poisson
+japonais: 魚卵
+litteral: œufs de poisson
+romaji: gyoran
+anglais: fish roe
+francais: œufs de poisson
+en_clair: les œufs de hareng, saumon, lieu et mulet vus dans un quiz de saison
+autres_noms: 数の子 (kazunoko, hareng) ; いくら (ikura, saumon) ; たらこ (tarako, lieu) ; このこ (konoko, concombre de mer)
+theme: karasumi
+liens: karasumi, kuchiko, ika-kimo-shiokara, zoni
+pays: Japon
+saveur: salé
+familles: poisson
+type: notion
+etiquettes: œufs, hareng, saumon, lieu, mulet
+tome: 6
+chapitre: 48
+episode: 91
+image: t06-tarako-g1.jpg
+planches: t06-tarako-g1.jpg | Poisson et poche d'œufs
+statut: à vérifier
+resume: Kazunoko (hareng), ikura (saumon), tarako (lieu) et karasumi (mulet) : ce qui les distingue et ce qui fait leur qualité.
+note_interne: Ikura du saumon pêché en mer plus fin que celui d'un saumon remonté en rivière : affirmation du manga, non recoupée. Mulet du karasumi pris en octobre-novembre à Nagasaki, novembre-décembre à Taïwan : à recouper.
+sources: 
+verification: Non recoupé en ligne ; définitions courantes.
+
+## L'essentiel
+- Kazunoko (数の子) : les œufs du hareng, vendus salés.
+- Ikura (いくら) : les œufs du saumon, gros, translucides et orange.
+- Tarako (たらこ) : les œufs du lieu de l'Alaska (suketōdara), plus petits que ceux du vrai cabillaud (madara).
+- Konoko (このこ) : les ovaires du concombre de mer (voir [[kuchiko]]).
+- [[karasumi]] : œufs de mulet salés et séchés, proches de la poutargue.
+
+## Technique
+Le choix du produit prime sur la recette. Pour le karasumi, le manga fait varier la qualité avec la date de pêche : un mulet pris en octobre-novembre (Nagasaki) ou en novembre-décembre (Taïwan) donne des œufs fins ; pris après la mi-janvier, ses œufs trop gros ont un grain rugueux et perdent leur onctuosité. L'ikura d'un saumon pêché en mer, avant la remontée, est d'après le manga plus fin que celui d'un saumon qui a remonté la rivière, dont la peau des œufs est épaissie et le grain grossier. Pour le karasumi, voir aussi [[ika-kimo-shiokara]], substitut proposé dans le manga.
+
+## Lexique
+- 数の子 (かずのこ) œufs de hareng
+- いくら (いくら) œufs de saumon
+- たらこ (たらこ) œufs de lieu
+- 海そうめん (うみそうめん) cordons d'œufs de lièvre de mer

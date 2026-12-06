@@ -7,14 +7,14 @@ francais: poutargue
 en_clair: œufs de mulet salés et séchés
 autres_noms: 
 theme: nagasaki
-liens: daikon-frais
+liens: daikon-frais, oeufs-de-poisson, ika-kimo-shiokara, kuchiko
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
-tome: 35, 98
-chapitre: 
+tome: 6, 35, 98
+chapitre: 48
 episode: 
 image: 
 statut: à vérifier
@@ -26,3 +26,6 @@ Proche de la poutargue méditerranéenne.
 
 ## Technique
 Tranches fines, avec daikon.
+
+## À savoir
+La qualité dépend de la date de pêche du mulet : les œufs des mulets pris en octobre-novembre (Nagasaki) ou novembre-décembre (Taïwan) sont fins, ceux d'un mulet trop mûr, plus gros et plus grossiers. Un substitut peu coûteux : [[ika-kimo-shiokara]], le foie de calmar salé. Voir aussi [[oeufs-de-poisson]].
