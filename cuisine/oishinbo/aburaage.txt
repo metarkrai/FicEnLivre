@@ -17,7 +17,7 @@ tome: 61, 64
 chapitre: 
 episode: 
 image: ds-014-sq.jpg
-planches: ds-014-large.jpg |
+planches: ds-014-large.jpg |; ds-etape-0490.jpg | Préparer le tofu pour l'aburaage, Préparer le tofu pour le nama-age; ds-etape-0491.jpg | Frire le tofu; ds-etape-0492.jpg | Frire à nouveau le tofu, Frire le tofu; ds-etape-0493.jpg | 
 statut: à vérifier
 sources: 
 resume: Tranche fine de tofu frite.

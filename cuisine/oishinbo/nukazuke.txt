@@ -17,7 +17,7 @@ tome: 8, 21, 41, 69
 chapitre: 71
 episode: 105
 image: t08-nuka-tonneau.jpg
-planches: ds-088-large.jpg |
+planches: ds-088-large.jpg |; ds-etape-0225.jpg | Mettre le radis dans le lit de son; ds-etape-0226.jpg | Râper le radis à l'oni-oroshi; ds-etape-0227.jpg | Préparer la sauce de dashi et de sauce soja; ds-etape-0224.jpg | Dresser
 statut: à vérifier
 sources: 
 resume: Légumes fermentés dans le son de riz.

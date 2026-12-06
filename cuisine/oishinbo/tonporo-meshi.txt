@@ -17,7 +17,7 @@ tome: 91
 chapitre: 
 episode: 
 image: ds-096-sq.jpg
-planches: ds-096-large.jpg |
+planches: ds-096-large.jpg |; ds-etape-0299.jpg | Saisir et mijoter la poitrine de porc; ds-etape-0300.jpg | ; ds-etape-0301.jpg | Mariner et griller la poitrine de porc; ds-etape-0302.jpg | ; ds-etape-0303.jpg | ; ds-etape-0305.jpg | Réunir et mélanger les ingrédients; ds-etape-0306.jpg | ; ds-etape-0307.jpg | Cuire à la vapeur la poitrine de porc et les ingrédients; ds-etape-0308.jpg | ; ds-etape-0304.jpg | ; ds-etape-0309.jpg | Cuire le riz dans le jus de la viande; ds-etape-0310.jpg | ; ds-etape-0311.jpg | Finir le riz; ds-etape-0312.jpg | 
 statut: à vérifier
 resume: Poitrine flambée, blanchie, saisie, cuite 2 h à la vapeur, puis servie avec un riz cuit au jus.
 note_interne: Fiche tirée du jeu DS (recette n°96) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 4 pers.) ; les étapes sont reformulées. Sources japonaises pour le tonpōrō : sauce environ 1 part d'alcool pour 1 de shoyu et de sucre, cuisson 30-120 min ; le jeu donne 2 h de vapeur.

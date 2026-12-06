@@ -17,7 +17,7 @@ tome: 86
 chapitre: 
 episode: 
 image: ds-034-sq.jpg
-planches: ds-034-large.jpg |
+planches: ds-034-large.jpg |; ds-etape-0546.jpg | Faire le dashi et le passer; ds-etape-0547.jpg | ; ds-etape-0549.jpg | ; ds-etape-0551.jpg | Cuire le riz à la vapeur, Mêler le riz et les Saint-Jacques; ds-etape-0550.jpg | Griller les Saint-Jacques
 statut: à vérifier
 resume: Riz cuit à la vapeur au dashi léger au shoyu, couronné de saint-jacques laquées saké-shoyu.
 note_interne: Fiche tirée du jeu DS (recette n°34) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

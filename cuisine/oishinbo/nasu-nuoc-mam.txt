@@ -17,7 +17,7 @@ tome: 90
 chapitre: 
 episode: 
 image: ds-058-sq.jpg
-planches: ds-058-large.jpg |
+planches: ds-058-large.jpg |; ds-etape-0025.jpg | Couper les aubergines; ds-etape-0026.jpg | ; ds-etape-0027.jpg | Mêler au nuoc-mam; ds-etape-0028.jpg | Frire les aubergines; ds-etape-0030.jpg | 
 statut: à vérifier
 resume: Aubergines épluchées en bandes, enrobées de nuoc-mam sans les écraser, frites dans l'huile de sésame.
 note_interne: Fiche tirée du jeu DS (recette n°58) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

@@ -17,7 +17,7 @@ tome: 92
 chapitre: 
 episode: 
 image: ds-114-sq.jpg
-planches: ds-114-large.jpg |
+planches: ds-114-large.jpg |; ds-etape-0399.jpg | Arroser le kombu de saké; ds-etape-0400.jpg | Envelopper le tarako et laisser reposer; ds-etape-0401.jpg | ; ds-etape-0402.jpg | Finir en karashi-mentaiko; ds-etape-0398.jpg | 
 statut: à vérifier
 resume: Tarako entre deux kombu humectés de saké, 2-3 jours au frais, roulé dans le piment coréen.
 note_interne: Fiche tirée du jeu DS (recette n°114) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

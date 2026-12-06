@@ -17,7 +17,7 @@ tome: 42
 chapitre: 
 episode: 
 image: ds-102-sq.jpg
-planches: ds-102-large.jpg |
+planches: ds-102-large.jpg |; ds-etape-0354.jpg | Préparer la pâte; ds-etape-0355.jpg | ; ds-etape-0356.jpg | Détacher la pâte et cuire à la vapeur; ds-etape-0357.jpg | Piler la pâte et la refroidir, Rassembler la pâte et griller; ds-etape-0353.jpg | Préparer la sauce et napper
 statut: à vérifier
 resume: Pâte de farine de riz cuite à la vapeur, pilée, grillée au charbon, nappée de sauce sucrée-salée.
 note_interne: Fiche tirée du jeu DS (recette n°102) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. Proportions de la sauce vérifiées sur des recettes japonaises : sucre 2, mirin 2, shoyu 1, eau 100 ml, fécule 2 cuillères à café.

@@ -17,7 +17,7 @@ tome: 72
 chapitre: 
 episode: 
 image: ds-062-sq.jpg
-planches: ds-062-large.jpg |
+planches: ds-062-large.jpg |; ds-etape-0052.jpg | Griller le bacon; ds-etape-0053.jpg | Garnir le pain de bacon; ds-etape-0054.jpg | Griller le bacon; ds-etape-0055.jpg | ; ds-etape-0056.jpg | Faire l'œuf au plat
 statut: à vérifier
 resume: Bacon fumé sur grille au-dessus de la braise, sandwich à la moutarde ; version poêle avec œufs dans la graisse.
 note_interne: Fiche tirée du jeu DS (recette n°62) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

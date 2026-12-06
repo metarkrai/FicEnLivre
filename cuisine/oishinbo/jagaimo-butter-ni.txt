@@ -17,7 +17,7 @@ tome: 54
 chapitre: 
 episode: 
 image: ds-080-sq.jpg
-planches: ds-080-large.jpg |
+planches: ds-080-large.jpg |; ds-etape-1406.jpg | Dégorger les pommes de terre; ds-etape-0166.jpg | Faire le dashi de katsuobushi; ds-etape-0167.jpg | Mijoter avec le beurre; ds-etape-0169.jpg | Mijoter encore; ds-etape-0168.jpg | 
 statut: à vérifier
 resume: Pommes de terre qui remontent puis retombent pendant une cuisson de quatre heures à très petit feu.
 note_interne: Fiche tirée du jeu DS (recette n°80) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. Le jeu cite des durées (40 min, 2 h 30, 30 min, 4 h de repos) ; la quantité de dashi est estimée.

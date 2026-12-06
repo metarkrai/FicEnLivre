@@ -17,7 +17,7 @@ tome: 10
 chapitre: 87
 episode: 80
 image: t10-tororo-bol.jpg
-planches: ds-072-large.jpg |; t10-tororo-bol.jpg | Bol de tororo servi sur du riz; t10-tororo-suribachi.jpg | Igname râpée dans le mortier
+planches: ds-072-large.jpg |; t10-tororo-bol.jpg | Bol de tororo servi sur du riz; t10-tororo-suribachi.jpg | Igname râpée dans le mortier; ds-etape-0119.jpg | Faire le dashi, Assaisonner le dashi; ds-etape-0120.jpg | Cuire les hiyamugi; ds-etape-0121.jpg | Porter les hiyamugi à ébullition; ds-etape-0122.jpg | Dresser; ds-etape-0117.jpg | 
 statut: à vérifier
 resume: La chair de l'igname se râpe lentement au mortier pour garder son parfum et sa consistance, puis se délaie au bouillon et se verse sur le riz chaud.
 note_interne: Le chapitre montre le geste (mortier, patience) et conclut qu'avec un jinenjo frais il ne faut pas raccourcir la préparation. Les proportions de bouillon et de miso viennent de recettes japonaises.

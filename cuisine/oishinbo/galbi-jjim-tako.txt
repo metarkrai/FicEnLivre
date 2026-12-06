@@ -17,7 +17,7 @@ tome: 63
 chapitre: 
 episode: 
 image: ds-086-sq.jpg
-planches: ds-086-large.jpg |
+planches: ds-086-large.jpg |; ds-etape-0208.jpg | Masser la poitrine de bœuf au beopju; ds-etape-0209.jpg | Laisser reposer la viande; ds-etape-0211.jpg | Couper le poulpe; ds-etape-0210.jpg | ; ds-etape-0213.jpg | Mijoter les ingrédients dans la marmite; ds-etape-0214.jpg | ; ds-etape-0215.jpg | ; ds-etape-0207.jpg | Finir avec ginkgo et châtaignes
 statut: à vérifier
 resume: Bœuf mariné et poulpe mijotés à couvert dans la marmite ; le poulpe rend l'eau qui cuit la viande.
 note_interne: Fiche tirée du jeu DS (recette n°86) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

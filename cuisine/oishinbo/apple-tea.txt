@@ -17,7 +17,7 @@ tome: 82
 chapitre: 
 episode: 
 image: ds-103-sq.jpg
-planches: ds-103-large.jpg |
+planches: ds-103-large.jpg |; ds-etape-0360.jpg | Infuser les peaux de pomme Kōgyoku; ds-etape-0361.jpg | Préparer le thé noir; ds-etape-0358.jpg | 
 statut: à vérifier
 resume: Eau parfumée aux peaux de pomme rouge, versée sur du thé.
 note_interne: Fiche tirée du jeu DS (recette n°103) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

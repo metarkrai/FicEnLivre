@@ -17,7 +17,7 @@ tome: 91
 chapitre: 
 episode: 
 image: ds-116-sq.jpg
-planches: ds-116-large.jpg |
+planches: ds-116-large.jpg |; ds-etape-0409.jpg | Retirer la croûte du camembert; ds-etape-0410.jpg | Verser le calvados; ds-etape-0411.jpg | Poser sur la baguette et cuire
 statut: à vérifier
 resume: Camembert en six, croûte retirée, mariné au calvados, posé sur baguette, quelques minutes au four.
 note_interne: Fiche tirée du jeu DS (recette n°116) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

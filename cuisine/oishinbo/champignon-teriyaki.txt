@@ -17,7 +17,7 @@ tome: 22
 chapitre: 
 episode: 
 image: ds-064-sq.jpg
-planches: ds-064-large.jpg |
+planches: ds-064-large.jpg |; ds-etape-0064.jpg | Embrocher les champignons; ds-etape-0065.jpg | Préparer la sauce; ds-etape-0066.jpg | Griller les champignons; ds-etape-0067.jpg | ; ds-etape-0068.jpg | Finir
 statut: à vérifier
 resume: Champignons embrochés, laqués plusieurs fois et grillés au charbon, finis au zeste de yuzu.
 note_interne: Fiche tirée du jeu DS (recette n°64) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

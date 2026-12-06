@@ -17,7 +17,7 @@ tome: 92
 chapitre: 
 episode: 
 image: ds-094-sq.jpg
-planches: ds-094-large.jpg |
+planches: ds-094-large.jpg |; ds-etape-0269.jpg | Piler le riz avec le sésame; ds-etape-0270.jpg | ; ds-etape-0271.jpg | ; ds-etape-0272.jpg | Préparer la sauce; ds-etape-0274.jpg | Façonner en ovales et griller
 statut: à vérifier
 resume: Riz mêlé au sésame noir moulu, pilé comme un mochi, grillé et laqué de sauce miso-sésame.
 note_interne: Fiche tirée du jeu DS (recette n°94) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

@@ -17,7 +17,7 @@ tome: 88
 chapitre: 
 episode: 
 image: ds-046-sq.jpg
-planches: ds-046-large.jpg |
+planches: ds-046-large.jpg |; ds-etape-0579.jpg | Préparer les cacahuètes; ds-etape-0580.jpg | Préparer les ingrédients; ds-etape-0581.jpg | Mélanger les ingrédients et préparer la sauce; ds-etape-0582.jpg | Cuire la viande hachée, Finir
 statut: à vérifier
 resume: Sauce d'arachide à l'huile de soja, au sansho et aux crevettes séchées, nouilles garnies de porc.
 note_interne: Fiche tirée du jeu DS (recette n°46) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

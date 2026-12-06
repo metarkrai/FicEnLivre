@@ -17,7 +17,7 @@ tome: 22
 chapitre: 
 episode: 
 image: ds-082-sq.jpg
-planches: ds-082-large.jpg |
+planches: ds-082-large.jpg |; ds-etape-1404.jpg | Cuire le poisson blanc, Couper le piment et la carotte; ds-etape-0177.jpg | Réduire l'ail en pâte; ds-etape-0178.jpg | Mettre le radis et le poisson dans la marmite; ds-etape-0179.jpg | ; ds-etape-0180.jpg | Ajouter les ingrédients et assaisonner; ds-etape-0181.jpg | ; ds-etape-0183.jpg | Finir; ds-etape-0184.jpg | 
 statut: à vérifier
 sources: 
 resume: Marmite coréenne relevée.

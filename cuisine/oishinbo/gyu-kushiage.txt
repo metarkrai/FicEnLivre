@@ -17,7 +17,7 @@ tome: 92
 chapitre: 
 episode: 
 image: ds-093-sq.jpg
-planches: ds-093-large.jpg |
+planches: ds-093-large.jpg |; ds-etape-0261.jpg | Préparer la sauce; ds-etape-0262.jpg | Couper la viande et la mariner; ds-etape-0263.jpg | Embrocher la viande en S; ds-etape-0264.jpg | Frire le bœuf en tempura; ds-etape-0267.jpg | ; ds-etape-0265.jpg | Frire le bœuf pané; ds-etape-0266.jpg | Frire le bœuf en karaage
 statut: à vérifier
 resume: Bâtons de filet de bœuf de 2 cm, frits en trois façons : tempura, pané, karaage.
 note_interne: Fiche tirée du jeu DS (recette n°93) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

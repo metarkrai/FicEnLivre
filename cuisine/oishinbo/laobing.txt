@@ -17,7 +17,7 @@ tome: 12
 chapitre: 
 episode: 
 image: ds-049-sq.jpg
-planches: ds-049-large.jpg |
+planches: ds-049-large.jpg |; ds-etape-0590.jpg | Préparer la pâte et la laisser reposer, Parsemer la pâte de poireau; ds-etape-0591.jpg | Façonner la pâte; ds-etape-0592.jpg | Aplanir la pâte; ds-etape-0593.jpg | Dorer la pâte
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Galette chinoise feuilletée à la ciboule et au sésame.

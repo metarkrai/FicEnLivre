@@ -17,7 +17,7 @@ tome: 46
 chapitre: 
 episode: 
 image: ds-074-sq.jpg
-planches: ds-074-large.jpg |
+planches: ds-074-large.jpg |; ds-etape-0131.jpg | Émietter le tofu, Couper les ingrédients; ds-etape-0132.jpg | Préparer l'iri-ni; ds-etape-0133.jpg | ; ds-etape-0134.jpg | Ajouter l'œuf; ds-etape-0136.jpg | Envelopper dans l'œuf
 statut: à vérifier
 resume: Tofu émietté sauté jusqu'à évaporation au dashi, carotte et shiitake, replié dans une omelette.
 note_interne: Fiche tirée du jeu DS (recette n°74) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

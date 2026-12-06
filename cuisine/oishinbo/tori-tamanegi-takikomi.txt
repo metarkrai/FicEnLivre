@@ -17,7 +17,7 @@ tome: 41
 chapitre: 
 episode: 
 image: ds-092-sq.jpg
-planches: ds-092-large.jpg |
+planches: ds-092-large.jpg |; ds-etape-0250.jpg | Couper les ingrédients; ds-etape-0253.jpg | Disposer dans la marmite et chauffer; ds-etape-0254.jpg | ; ds-etape-0255.jpg | Couper le poulet étuvé; ds-etape-0256.jpg | ; ds-etape-0257.jpg | Préparer la sauce et enrober la viande; ds-etape-0258.jpg | ; ds-etape-0259.jpg | Dresser
 statut: à vérifier
 resume: Riz, shoyu et saké en marmite de terre ; oignons et cuisses dessus ; poulet effilé et enrobé de sauce.
 note_interne: Fiche tirée du jeu DS (recette n°92) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

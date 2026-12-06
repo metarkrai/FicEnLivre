@@ -17,7 +17,7 @@ tome: 19
 chapitre: 
 episode: 
 image: ds-070-sq.jpg
-planches: ds-070-large.jpg |
+planches: ds-070-large.jpg |; ds-etape-0103.jpg | Égoutter le tofu; ds-etape-0104.jpg | Frire le tofu; ds-etape-0106.jpg | Préparer le bouillon du donburi; ds-etape-0107.jpg | ; ds-etape-0108.jpg | Finition; ds-etape-0102.jpg | 
 statut: à vérifier
 resume: Tofu pressé 2 h, frit à haute température, mijoté dans un dashi sucré-salé avec œuf et mitsuba.
 note_interne: Fiche tirée du jeu DS (recette n°70) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

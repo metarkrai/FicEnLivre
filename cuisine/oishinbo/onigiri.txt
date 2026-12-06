@@ -17,7 +17,7 @@ tome: 1, 26, 82
 chapitre: 3
 episode: 9
 image: t01-onigiri.jpg
-planches: ds-044-large.jpg |
+planches: ds-044-large.jpg |; ds-etape-0571.jpg | Mouler l'onigiri et le frire; ds-etape-0572.jpg | Verser le dashi et servir
 statut: à vérifier
 sources: 
 resume: Riz façonné à la main, nature ou garni.

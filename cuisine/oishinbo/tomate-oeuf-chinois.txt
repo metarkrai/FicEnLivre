@@ -17,7 +17,7 @@ tome: 91
 chapitre: 
 episode: 
 image: ds-056-sq.jpg
-planches: ds-056-large.jpg |
+planches: ds-056-large.jpg |; ds-etape-0010.jpg | Couper les ingrédients; ds-etape-0011.jpg | Sauter les ingrédients; ds-etape-0012.jpg | Cuire l'œuf; ds-etape-0014.jpg | ; ds-etape-0015.jpg | Sauter les tomates
 statut: à vérifier
 resume: Œuf cassé à mi-cuisson dans l'huile de sésame, puis tomates sautées jusqu'à ramollir les angles.
 note_interne: Fiche tirée du jeu DS (recette n°56) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

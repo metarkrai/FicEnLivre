@@ -17,7 +17,7 @@ tome: 62
 chapitre: 
 episode: 
 image: ds-008-sq.jpg
-planches: ds-008-large.jpg |
+planches: ds-008-large.jpg |; ds-etape-0464.jpg | Si l'on fait le bouillon d'os de poulet; ds-etape-0465.jpg | ; ds-etape-0461.jpg | Cuire le maïs; ds-etape-0462.jpg | Passer, puis recuire; ds-etape-0463.jpg | Finir
 statut: à vérifier
 resume: Velouté de maïs mixé dans un bouillon de volaille, servi avec de la chair de crabe.
 note_interne: Fiche tirée du jeu DS (recette n°8) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

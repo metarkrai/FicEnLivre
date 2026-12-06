@@ -17,7 +17,7 @@ tome: 18
 chapitre: 
 episode: 
 image: ds-018-sq.jpg
-planches: ds-018-large.jpg |
+planches: ds-018-large.jpg |; ds-etape-0508.jpg | Faire l'œuf au plat; ds-etape-0509.jpg | Servir dans le bol
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Œuf au plat coulant sur du riz.

@@ -17,7 +17,7 @@ tome: 85
 chapitre: 
 episode: 
 image: ds-106-sq.jpg
-planches: ds-106-large.jpg |
+planches: ds-106-large.jpg |; ds-etape-0368.jpg | Chauffer le bancha dans du papier hōsho; ds-etape-0369.jpg | ; ds-etape-0365.jpg | Mettre dans la théière et verser
 statut: à vérifier
 resume: Feuilles de bancha torréfiées sur braise, infusées vite.
 note_interne: Fiche tirée du jeu DS (recette n°106) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

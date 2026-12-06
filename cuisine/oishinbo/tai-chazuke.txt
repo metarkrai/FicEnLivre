@@ -17,7 +17,7 @@ tome: 6
 chapitre: 52
 episode: 50
 image: t06-tai-chazuke-g1.jpg
-planches: ds-036-large.jpg |; t06-tai-chazuke-g1.jpg | Bol de riz à la daurade, nori et thé
+planches: ds-036-large.jpg |; t06-tai-chazuke-g1.jpg | Bol de riz à la daurade, nori et thé; ds-etape-0556.jpg | Trancher la daurade; ds-etape-0557.jpg | Mariner la daurade dans la sauce, Servir dans le bol
 statut: à vérifier
 resume: Fin de repas : riz chaud, daurade en tranches fines, nori, wasabi, thé ou dashi chaud versé dessus.
 note_interne: Le manga montre le bol terminé sans détailler la préparation : recette courante recoupée en ligne. Verser un liquide bouillant cuit complètement le poisson : le baisser de température ou verser doucement.

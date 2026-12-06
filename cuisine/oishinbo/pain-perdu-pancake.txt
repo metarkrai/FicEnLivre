@@ -17,7 +17,7 @@ tome: 12
 chapitre: 
 episode: 
 image: ds-050-sq.jpg
-planches: ds-050-large.jpg |
+planches: ds-050-large.jpg |; ds-etape-0594.jpg | Imbiber de sirop; ds-etape-0595.jpg | Préparer l'appareil à l'œuf, Enrober d'appareil et cuire; ds-etape-0596.jpg | 
 statut: à vérifier
 resume: Pancake arrosé de sirop d'érable, trempé dans œuf, lait et sucre, doré au beurre.
 note_interne: Fiche tirée du jeu DS (recette n°50) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

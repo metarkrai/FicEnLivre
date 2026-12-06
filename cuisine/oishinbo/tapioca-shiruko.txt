@@ -17,7 +17,7 @@ tome: 88
 chapitre: 
 episode: 
 image: ds-101-sq.jpg
-planches: ds-101-large.jpg |
+planches: ds-101-large.jpg |; ds-etape-0349.jpg | Cuire les azuki et ôter l'âcreté, Préparer le shiruko; ds-etape-0350.jpg | ; ds-etape-0351.jpg | Cuire le tapioca; ds-etape-0352.jpg | ; ds-etape-0348.jpg | Dresser
 statut: à vérifier
 resume: Azuki cuits à feu doux, sucrés, servis chauds avec des perles de tapioca égouttées.
 note_interne: Fiche tirée du jeu DS (recette n°101) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. Sources japonaises : 100-150 g d'azuki pour 120-150 g de sucre ; ici dosé pour 2 personnes.

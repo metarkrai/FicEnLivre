@@ -17,7 +17,7 @@ tome: 83
 chapitre: 
 episode: 
 image: ds-077-sq.jpg
-planches: ds-077-large.jpg |
+planches: ds-077-large.jpg |; ds-etape-0150.jpg | Préparer la pâte, Préparer les crevettes; ds-etape-0110.jpg | Laver les huîtres; ds-etape-0151.jpg | Cuire la pâte; ds-etape-0152.jpg | ; ds-etape-0153.jpg | ; ds-etape-0154.jpg | Cuire; ds-etape-0157.jpg | Finition
 statut: à vérifier
 resume: Pâte de farine et de farine de riz (9:1), ciboulette, crevettes, huîtres, œuf versé en dernier.
 note_interne: Fiche tirée du jeu DS (recette n°77) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

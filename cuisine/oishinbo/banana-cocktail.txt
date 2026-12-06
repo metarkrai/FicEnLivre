@@ -17,7 +17,7 @@ tome: 86
 chapitre: 
 episode: 
 image: ds-109-sq.jpg
-planches: ds-109-large.jpg |
+planches: ds-109-large.jpg |; ds-etape-0377.jpg | Passer au mixeur; ds-etape-0378.jpg | Allonger au rhum et mélanger; ds-etape-0374.jpg | Finition
 statut: à vérifier
 resume: Banane et lait mixés avec rhum et glace, vanille.
 note_interne: Fiche tirée du jeu DS (recette n°109) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

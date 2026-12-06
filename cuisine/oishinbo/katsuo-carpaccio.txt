@@ -17,7 +17,7 @@ tome: 73
 chapitre: 
 episode: 
 image: ds-117-sq.jpg
-planches: ds-117-large.jpg |
+planches: ds-117-large.jpg |; ds-etape-0413.jpg | Assaisonner et trancher la bonite; ds-etape-0414.jpg | ; ds-etape-0415.jpg | Broyer les ingrédients; ds-etape-0416.jpg | Préparer la vinaigrette, Préparer la sauce et napper
 statut: à vérifier
 resume: Pavé de bonite mariné 10 min au shoyu, en tranches de 3 mm, pesto de shiso, câpres et basilic.
 note_interne: Fiche tirée du jeu DS (recette n°117) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

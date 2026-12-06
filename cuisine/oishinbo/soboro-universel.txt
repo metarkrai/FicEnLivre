@@ -17,7 +17,7 @@ tome: 80
 chapitre: 
 episode: 
 image: ds-113-sq.jpg
-planches: ds-113-large.jpg |
+planches: ds-113-large.jpg |; ds-etape-0395.jpg | Couper le bœuf et le gingembre; ds-etape-0396.jpg | Cuire les ingrédients et laisser reposer; ds-etape-0397.jpg | ; ds-etape-1405.jpg | Réduire le bœuf en poudre
 statut: à vérifier
 resume: Bœuf et gingembre en lamelles de 3 mm, mijotés au shoyu et saké jusqu'à évaporation, mixés en poudre.
 note_interne: Fiche tirée du jeu DS (recette n°113) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

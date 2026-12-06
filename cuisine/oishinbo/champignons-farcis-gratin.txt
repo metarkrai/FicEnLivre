@@ -17,7 +17,7 @@ tome: 66
 chapitre: 
 episode: 
 image: ds-003-sq.jpg
-planches: ds-003-large.jpg |
+planches: ds-003-large.jpg |; ds-etape-0436.jpg | Préparer la sauce tomate; ds-etape-0444.jpg | Préparer la sauce du gratin; ds-etape-0446.jpg | ; ds-etape-0448.jpg | ; ds-etape-0437.jpg | Monter le gratin; ds-etape-0438.jpg | Terminer
 statut: à vérifier
 resume: Chapeaux de champignons remplis de sauce tomate et de béchamel au bacon, gratinés au four.
 note_interne: Fiche tirée du jeu DS (recette n°3) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

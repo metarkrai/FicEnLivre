@@ -17,7 +17,7 @@ tome:
 chapitre: 
 episode: 
 image: ds-001-sq.jpg
-planches: ds-001-large.jpg |
+planches: ds-001-large.jpg |; ds-etape-0426.jpg | Saler; ds-etape-0427.jpg | Ébouillanter, Écailler; ds-etape-0428.jpg | Poivrer et fariner; ds-etape-0429.jpg | Cuire à l'étuvée, Dorer, Griller le poireau; ds-etape-0601.jpg | Dresser dans un bol
 statut: à vérifier
 resume: Tête de daurade salée, ébouillantée, cuite à l'étouffée sous du vert de ciboule puis redorée, nappée de dashi au shoyu.
 note_interne: Fiche tirée du jeu DS (recette n°1) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

@@ -17,7 +17,7 @@ tome: 87
 chapitre: 
 episode: 
 image: ds-119-sq.jpg
-planches: ds-119-large.jpg |
+planches: ds-119-large.jpg |; ds-etape-0422.jpg | Préparer les tomates séchées; ds-etape-0424.jpg | ; ds-etape-0423.jpg | Préparer la vinaigrette; ds-etape-0425.jpg | Laisser les tomates s'imprégner; ds-etape-0421.jpg | Finir
 statut: à vérifier
 resume: Tomates coupées en deux, séchées 4 h au four à 120 °C, sur mozzarella avec vinaigrette.
 note_interne: Fiche tirée du jeu DS (recette n°119) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

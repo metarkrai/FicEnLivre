@@ -17,7 +17,7 @@ tome: 76
 chapitre: 
 episode: 
 image: ds-015-sq.jpg
-planches: ds-015-large.jpg |
+planches: ds-015-large.jpg |; ds-etape-0494.jpg | Couper le saumon et préparer la farce; ds-etape-0495.jpg | Préparer l'enveloppe de mochi; ds-etape-0496.jpg | Envelopper la farce; ds-etape-0497.jpg | Frire
 statut: à vérifier
 resume: Boulettes frites de pâte souple à la farine de blé et au shiratamako, farcies de saumon à la ciboule.
 note_interne: Fiche tirée du jeu DS (recette n°15) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

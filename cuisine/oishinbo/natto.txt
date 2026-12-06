@@ -17,7 +17,7 @@ tome: 8, 27, 48
 chapitre: 66
 episode: 63
 image: t08-natto-bols.jpg
-planches: ds-055-large.jpg |
+planches: ds-055-large.jpg |; ds-etape-0006.jpg | Mélanger le natto; ds-etape-0007.jpg | Mélanger encore le natto; ds-etape-0008.jpg | Verser le thé
 statut: à vérifier
 sources: chapitre 66 (tome 8) ; voir [[natto-wara]]
 resume: Soja fermenté filant.

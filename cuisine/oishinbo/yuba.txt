@@ -17,7 +17,7 @@ tome: 27, 53
 chapitre: 
 episode: 
 image: ds-005-sq.jpg
-planches: ds-005-large.jpg |
+planches: ds-005-large.jpg |; ds-etape-0444.jpg | Préparer la sauce du gratin; ds-etape-0446.jpg | ; ds-etape-0448.jpg | ; ds-etape-0449.jpg | Ajuster la sauce; ds-etape-0450.jpg | Mélanger les ingrédients, Cuire au four
 statut: à vérifier
 sources: 
 resume: Pellicule formée sur le lait de soja chaud.

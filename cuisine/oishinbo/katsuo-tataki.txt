@@ -17,7 +17,7 @@ tome: 23
 chapitre: 
 episode: 
 image: ds-023-sq.jpg
-planches: ds-023-large.jpg |
+planches: ds-023-large.jpg |; ds-etape-0516.jpg | Saisir la bonite à la flamme, Saler en saupoudrant, Dresser
 statut: à vérifier
 sources: 
 resume: Bonite saisie en surface, crue au cœur.

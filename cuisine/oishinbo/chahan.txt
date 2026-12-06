@@ -17,7 +17,7 @@ tome: 4
 chapitre: 27
 episode: 16
 image: t04-chahan-g1.jpg
-planches: ds-061-large.jpg |; t04-chahan-g1.jpg | Le riz lancé en l'air dans le wok; t04-chahan-g2.jpg | Le riz traverse la flamme
+planches: ds-061-large.jpg |; t04-chahan-g1.jpg | Le riz lancé en l'air dans le wok; t04-chahan-g2.jpg | Le riz traverse la flamme; ds-etape-0045.jpg | Faire revenir la shiokara de bonite; ds-etape-0046.jpg | Sauter avec le riz; ds-etape-0047.jpg | ; ds-etape-0049.jpg | 
 statut: à vérifier
 resume: Riz sauté où chaque grain reste séparé, légèrement doré et enrobé d'huile.
 note_interne: Le geste de lancer le riz dans la flamme est spectaculaire en cuisine pro mais dangereux à la maison : on ne le reprend pas dans la recette.

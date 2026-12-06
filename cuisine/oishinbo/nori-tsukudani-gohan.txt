@@ -17,7 +17,7 @@ tome: 25
 chapitre: 
 episode: 
 image: ds-060-sq.jpg
-planches: ds-060-large.jpg |
+planches: ds-060-large.jpg |; ds-etape-0038.jpg | Cuire le nori; ds-etape-0039.jpg | Préparer le tsukudani; ds-etape-0040.jpg | ; ds-etape-0041.jpg | ; ds-etape-0042.jpg | Griller le tatami-iwashi; ds-etape-0037.jpg | Dressage
 statut: à vérifier
 resume: Tsukudani de nori fait en trois minutes à la casserole, sur riz avec sardines séchées grillées.
 note_interne: Fiche tirée du jeu DS (recette n°60) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

@@ -17,7 +17,7 @@ tome: 9
 chapitre: 
 episode: 
 image: ds-033-sq.jpg
-planches: ds-033-large.jpg |
+planches: ds-033-large.jpg |; ds-etape-0547.jpg | Faire le dashi de bonite; ds-etape-0548.jpg | ; ds-etape-0549.jpg | ; ds-etape-0543.jpg | Couper le kombu; ds-etape-0544.jpg | Mêler le kombu au dashi, Servir dans le bol
 statut: à vérifier
 resume: Riz nappé d'un bouillon gluant de kombu broyé finement, assaisonné de shoyu foncé.
 note_interne: Fiche tirée du jeu DS (recette n°33) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. Proportions du jeu : « pour un mètre de kombu, 3 louches de dashi puis 2 puis 2 » ; la quantité en grammes est une estimation.

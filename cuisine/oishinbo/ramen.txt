@@ -17,7 +17,7 @@ tome: 2, 8, 38, 70
 chapitre: 17
 episode: 24
 image: ds-069-sq.jpg
-planches: ds-069-large.jpg |
+planches: ds-069-large.jpg |; ds-etape-0095.jpg | Préparer le miso de viande; ds-etape-0097.jpg | ; ds-etape-0098.jpg | ; ds-etape-0099.jpg | Préparer la soupe; ds-etape-0100.jpg | ; ds-etape-0094.jpg | Dresser
 statut: à vérifier
 sources: 
 resume: Nouilles en bouillon d’origine chinoise.

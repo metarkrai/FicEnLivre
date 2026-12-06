@@ -17,7 +17,7 @@ tome: 82
 chapitre: 
 episode: 
 image: ds-025-sq.jpg
-planches: ds-025-large.jpg |
+planches: ds-025-large.jpg |; ds-etape-0515.jpg | Couper les ingrédients, Laisser reposer une nuit et finir
 statut: à vérifier
 resume: Légumes salés une nuit, puis mis à mûrir dans leur eau salée avec de la poire.
 note_interne: Fiche tirée du jeu DS (recette n°25) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. Taux de sel 3 % donné par le jeu ; sources japonaises : 2-3 % du poids des légumes, fermentation quelques heures à 1-3 jours à température ambiante selon la saison.

@@ -17,7 +17,7 @@ tome: 67
 chapitre: 
 episode: 
 image: ds-081-sq.jpg
-planches: ds-081-large.jpg |
+planches: ds-081-large.jpg |; ds-etape-0171.jpg | Griller et émietter le saumon salé, Préparer le saumon et les ingrédients; ds-etape-0172.jpg | Mêler à la mayonnaise; ds-etape-0173.jpg | Envelopper dans la laitue; ds-etape-0174.jpg | ; ds-etape-0175.jpg | Réduire en furikake; ds-etape-0170.jpg | 
 statut: à vérifier
 resume: Saumon salé grillé, émietté au suribachi et lié à la mayonnaise, roulé dans la laitue ; furikake de saumon au sésame et au sansho.
 note_interne: Fiche tirée du jeu DS (recette n°81) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

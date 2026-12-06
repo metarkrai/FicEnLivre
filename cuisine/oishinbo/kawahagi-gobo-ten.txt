@@ -17,7 +17,7 @@ tome: 22
 chapitre: 
 episode: 
 image: ds-087-sq.jpg
-planches: ds-087-large.jpg |
+planches: ds-087-large.jpg |; ds-etape-0218.jpg | Pétrir la chair de kawahagi; ds-etape-0219.jpg | ; ds-etape-0220.jpg | Cuire la bardane; ds-etape-0222.jpg | Envelopper la bardane dans la pâte de poisson; ds-etape-0223.jpg | Frire jusqu'à dorure
 statut: à vérifier
 resume: Bâtons de bardane mijotés, enrobés de farce de kawahagi pilée, frits à température moyenne.
 note_interne: Fiche tirée du jeu DS (recette n°87) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

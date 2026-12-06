@@ -27,3 +27,5 @@ Lot 3 (suite) : sections « Conseil » avec liens vers les fiches, fiche personn
 Photos larges du jeu DS (ds-NNN-large.jpg, 256x112, plus nettes) ajoutées en tête des planches de 114 fiches de recettes.
 
 Vignettes carrées des cartes remplacées par des recadrages des photos larges du jeu DS (ds-NNN-sq.jpg, 224 px).
+
+Photos d'étapes du jeu DS (Multi, 498 images) ajoutées aux planches de 115 fiches, légendes en français ; table image/étape trouvée dans DataBaseTezyun (fichiers 240 à 359).

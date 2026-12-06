@@ -17,7 +17,7 @@ tome: 13
 chapitre: 
 episode: 
 image: ds-011-sq.jpg
-planches: ds-011-large.jpg |
+planches: ds-011-large.jpg |; ds-etape-0479.jpg | Préparer les Saint-Jacques; ds-etape-0480.jpg | Cuire les Saint-Jacques à la vapeur; ds-etape-0481.jpg | Finir
 statut: à vérifier
 resume: Saint-jacques sur leur coquille avec gingembre et ciboule, vapeur 3 minutes, arrosées d'huile très chaude.
 note_interne: Fiche tirée du jeu DS (recette n°11) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

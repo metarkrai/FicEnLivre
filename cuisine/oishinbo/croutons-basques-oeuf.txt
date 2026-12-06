@@ -17,7 +17,7 @@ tome: 84
 chapitre: 
 episode: 
 image: ds-013-sq.jpg
-planches: ds-013-large.jpg |
+planches: ds-013-large.jpg |; ds-etape-0486.jpg | Frire le pain de mie; ds-etape-0487.jpg | Faire revenir le bacon; ds-etape-0488.jpg | Sauter ensemble, Finir avec l'œuf; ds-etape-0489.jpg | 
 statut: à vérifier
 resume: Dés de pain frits, parfumés à l'ail, bacon et jambon cru, couronnés d'un œuf frit dans l'huile d'olive.
 note_interne: Fiche tirée du jeu DS (recette n°13) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

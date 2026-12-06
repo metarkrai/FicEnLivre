@@ -17,7 +17,7 @@ tome: 30
 chapitre: 
 episode: 
 image: ds-016-sq.jpg
-planches: ds-016-large.jpg |
+planches: ds-016-large.jpg |; ds-etape-0498.jpg | Préparer la pâte de calmar; ds-etape-0499.jpg | ; ds-etape-0500.jpg | ; ds-etape-0501.jpg | Façonner et frire, Pour la version mijotée
 statut: à vérifier
 resume: Pâte de calmar à la ciboule, façonnée en ovale, frite à 170 °C puis mijotée brièvement au dashi avec du pak-choï.
 note_interne: Fiche tirée du jeu DS (recette n°16) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

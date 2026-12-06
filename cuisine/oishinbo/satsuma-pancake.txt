@@ -17,7 +17,7 @@ tome: 78
 chapitre: 
 episode: 
 image: ds-099-sq.jpg
-planches: ds-099-large.jpg |
+planches: ds-099-large.jpg |; ds-etape-0341.jpg | Préparer la pâte de patate douce et de lait; ds-etape-0342.jpg | ; ds-etape-0343.jpg | Cuire à la poêle; ds-etape-0344.jpg | 
 statut: à vérifier
 resume: Patate douce râpée avec sa peau mêlée de lait, cuite au beurre, arrosée de sirop de sucre noir.
 note_interne: Fiche tirée du jeu DS (recette n°99) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

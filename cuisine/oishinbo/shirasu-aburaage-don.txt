@@ -17,7 +17,7 @@ tome: 68
 chapitre: 
 episode: 
 image: ds-021-sq.jpg
-planches: ds-021-large.jpg |
+planches: ds-021-large.jpg |; ds-etape-0512.jpg | Griller et couper l'aburaage, Cuire les shirasu à la vapeur, Dresser
 statut: à vérifier
 resume: Shirasu (alevins) tièdes mêlés à l'aburaage grillé, sur riz chaud, sous un nuage de daikon râpé.
 note_interne: Fiche tirée du jeu DS (recette n°21) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

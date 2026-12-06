@@ -17,7 +17,7 @@ tome: 82
 chapitre: 
 episode: 
 image: ds-076-sq.jpg
-planches: ds-076-large.jpg |
+planches: ds-076-large.jpg |; ds-etape-0143.jpg | Préparer le nikiri; ds-etape-0144.jpg | Préparer la sauce; ds-etape-0146.jpg | Faire le dashi; ds-etape-0148.jpg | Façon de manger le shabu-shabu; ds-etape-0147.jpg | Le plaisir après le shabu-shabu
 statut: à vérifier
 resume: Porc et épinards au dashi de kombu, avec une sauce ume préparée la veille.
 note_interne: Fiche tirée du jeu DS (recette n°76) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

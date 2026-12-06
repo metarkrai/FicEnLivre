@@ -17,7 +17,7 @@ tome: 91
 chapitre: 
 episode: 
 image: ds-055-sq.jpg
-planches: ds-055-large.jpg |
+planches: ds-055-large.jpg |; ds-etape-0006.jpg | Mélanger le natto; ds-etape-0007.jpg | Mélanger encore le natto; ds-etape-0008.jpg | Verser le thé
 statut: à vérifier
 resume: Natto battu en deux fois avec shoyu pour supprimer les fils, moutarde et ciboule, sur riz au thé.
 note_interne: Fiche tirée du jeu DS (recette n°55) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 

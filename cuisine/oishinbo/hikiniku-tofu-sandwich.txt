@@ -17,7 +17,7 @@ tome: 47
 chapitre: 
 episode: 
 image: ds-038-sq.jpg
-planches: ds-038-large.jpg |
+planches: ds-038-large.jpg |; ds-etape-0563.jpg | Préparer la garniture et la sauce, Préparer la farce, Frire la farce, Garnir le pain de mie
 statut: à vérifier
 resume: Galette frite de bœuf haché et tofu émietté, nappée d'une sauce ketchup-shoyu, sur pain beurré.
 note_interne: Fiche tirée du jeu DS (recette n°38) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
