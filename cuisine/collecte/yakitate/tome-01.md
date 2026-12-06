@@ -18,9 +18,13 @@ Collecte des éléments de recette. Les affirmations du manga restent ici et ne 
 - Odeur forte de levure = sous-fermentation : non vérifié.
 
 ## Images (préfixe y01-)
-30 vignettes grises ≤ 480 px ; trois retirées (schéma à texte, doublon, détail trop petit).
+25 vignettes grises ≤ 480 px, uniquement des gestes et des pains réalisables.
 
 ## Écartés volontairement (éléments comiques du manga)
 - « Mains du soleil » : don fantaisiste, pas une technique.
-- Pain Mont Fuji cuit contre le plafond du four avec une boule de farine : dangereux et irréaliste, non repris.
+- Pain Mont Fuji (Ja-pan n° 16), cuit contre le plafond du four : trop risqué à la maison, fiche et images retirées du dépôt.
+- Test du poing sur une grosse miche : gag, seul le test du doigt sur la pâte est gardé.
 - Les fiches ne gardent que les gestes et notions de boulangerie réels ; la température de pâte est conservée dans [[fermentation]] et [[levure]].
+
+## Vérification en ligne (06/12/2026)
+Quantités et temps des recettes recoupés avec plusieurs recettes françaises (mercotte.fr, hachette.fr, boulanger.com, patissland.fr, iletaitungateau.com, cuisinedaubery.com) et, pour le hua juan, redhousespice.com et aheadofthyme.com. Les recettes restent à tester.

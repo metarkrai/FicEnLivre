@@ -1,11 +1,11 @@
 nom: Hua juan cuit à la vapeur
 japonais: 花巻
 litteral: « rouleau fleur »
-romaji: kamaki
+romaji: hanamaki
 anglais: steamed flower roll (huajuan)
 francais: petit pain roulé à la vapeur
 en_clair: petit pain chinois enroulé en spirale et cuit à la vapeur
-autres_noms: huājuǎn, petit pain fleur
+autres_noms: huājuǎn, hua juan, petit pain fleur
 theme: cuisson
 liens: pain-de-mie, fermentation, levure, gluten
 pays: Chine
@@ -21,14 +21,14 @@ image: y01-hua-juan-cuit.jpg
 statut: à vérifier
 resume: Petit pain roulé en spirale, cuit à la vapeur, sans four.
 note_interne: Vignette de la spirale p.86. Le tome 1 présente ce pain comme cuit à la vapeur ; aucune quantité donnée. Recette reconstituée d'après la pratique courante, non testée.
-sources: manga tome 1 (édition VIZ 2006) ; recette courante de huajuan (pâte levée, huile et sel roulés puis cuits 15 à 20 minutes à la vapeur)
+sources: redhousespice.com (250 g de farine, 130 ml d'eau) ; aheadofthyme.com (15 minutes de vapeur, puis 5 minutes feu éteint) ; chinasichuanfood.com (repos 15 à 20 minutes avant la vapeur) ; Wikipédia (huajuan, petit pain à la vapeur du nord de la Chine)
 verification: 06/12/2026, reconstitué
 
 ## L'essentiel
 Une pâte levée est abaissée, badigeonnée d'huile et saupoudrée de sel et d'oignon vert, puis roulée en boudin, coupée en tronçons et vaporisée. La cuisson à la vapeur donne une mie blanche, souple, sans croûte.
 
 ## Technique
-Le boudin est coupé en morceaux de quatre centimètres, puis chaque morceau est tordu ou pincé aux extrémités pour former une fleur. Le pain cuit sur du papier ou un linge humide dans un panier de bambou ou un cuit-vapeur. Il faut laisser lever les pâtons dix minutes dans le panier avant d'allumer le feu.
+Le boudin est coupé en morceaux de quatre centimètres, puis chaque morceau est tordu ou pincé aux extrémités pour former une fleur. Le pain cuit sur du papier ou un linge humide dans un panier de bambou ou un cuit-vapeur. Il faut laisser lever les pâtons quinze à vingt minutes dans le panier avant d'allumer le feu.
 
 ## À savoir
 Ouvrir le couvercle pendant la cuisson ou le retirer trop vite après l'arrêt du feu fait retomber le pain : attendez cinq minutes avant de soulever.
@@ -37,13 +37,13 @@ Ouvrir le couvercle pendant la cuisson ou le retirer trop vite après l'arrêt d
 ### Ingrédients
 - 300 g de farine de blé T55 et 160 g d'eau tiède
 - 3 g de levure sèche de boulanger, 20 g de sucre et 3 g de sel
-- 2 cuillères à soupe d'huile neutre, 1 cuillère à café de sel fin et 2 oignons verts émincés pour la garniture
+- Pour la garniture : 2 cuillères à soupe d'huile neutre ou d'huile de sésame, 1 cuillère à café de sel fin et 2 oignons verts émincés
 
 ### Étapes
 1. Mélangez farine, levure, sucre, sel et eau, pétrissez dix minutes jusqu'à une pâte lisse, puis laissez-la doubler de volume pendant une heure.
 2. Abaissez-la en rectangle de 3 mm d'épaisseur, badigeonnez d'huile, parsemez de sel et d'oignon vert.
 3. Roulez la pâte en boudin serré, coupez des tronçons de quatre centimètres, puis pincez ou tordez chacun pour former une fleur.
-4. Posez-les sur des carrés de papier cuisson dans un panier vapeur et laissez-les lever dix minutes.
+4. Posez-les sur des carrés de papier cuisson dans un panier vapeur et laissez-les lever quinze à vingt minutes.
 5. Mettez le panier sur de l'eau frémissante, couvrez, et cuisez quinze à vingt minutes.
 6. Éteignez le feu, attendez cinq minutes avant d'ouvrir le couvercle, puis servez chaud.
 

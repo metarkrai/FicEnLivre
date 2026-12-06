@@ -3,7 +3,7 @@ japonais:
 romaji: 
 anglais: poke test
 francais: test du doigt
-en_clair: appuyer sur la pâte ou la mie pour juger la pousse et l'élasticité
+en_clair: enfoncer un doigt dans la pâte pour juger si elle a assez levé
 autres_noms: test de l'empreinte
 theme: fermentation
 liens: fermentation, gluten, pain-de-mie, levure
@@ -17,21 +17,21 @@ chapitre: 3
 pages: 82-85
 episode: 
 image: y01-test-du-pouce.jpg
-planches: y01-test-du-pouce-g1.jpg | Appuyer du pouce sur le petit pain ; y01-test-du-pouce-g2.jpg | Enfoncer le poing dans une grosse miche ; y01-test-du-pouce-g3.jpg | La miche reprend sa forme
+planches: y01-test-du-pouce-g1.jpg | Appuyer du doigt sur la pâte
 statut: à vérifier
-resume: Appuyer du doigt sur la pâte ou sur la mie : la vitesse à laquelle elle reprend sa forme dit si la pousse est réussie.
+resume: Enfoncer un doigt dans la pâte : la vitesse à laquelle le creux se referme dit si elle est prête à cuire.
 note_interne: Dans le tome 1, l'examinateur juge un petit pain sans le goûter en appuyant du pouce (p.82-83), puis la miche d'un concurrent d'un coup de poing (p.84-85). Il relie une odeur de levure forte à une fermentation insuffisante : affirmation du manga non vérifiée, non reprise dans le texte. Le test du doigt dans le manga s'applique à du pain cuit ; en boulangerie il se fait surtout sur la pâte avant cuisson.
-sources: manga tome 1 (édition VIZ 2006) ; usage du test du doigt sur pâte : pratique courante de boulangerie, à recouper avec une source
-verification: 06/12/2026
+sources: coda.io, La boulangerie (creux qui se referme lentement = prêt, immédiatement = trop tôt, jamais = trop levé) ; manga tome 1 (édition VIZ 2006)
+verification: 06/12/2026, recoupé
 
 ## L'essentiel
-On juge une pâte levée en l'enfonçant doucement d'un doigt fariné, et un pain cuit en l'écrasant légèrement de la main. Un bon pain est élastique : la marque se referme progressivement, ni tout de suite, ni jamais.
+On juge qu'une pâte a assez levé en l'enfonçant doucement d'un doigt fariné. Quand elle est prête, le creux se referme lentement et en partie.
 
 ## Technique
-Sur la pâte avant cuisson, enfoncez un doigt fariné d'un centimètre. Si le creux se referme lentement et en partie, la pousse est à point ; s'il se referme aussitôt, la pâte doit encore lever ; s'il reste enfoncé ou si la pâte s'affaisse, elle a trop levé. Sur un pain cuit et refroidi, appuyez sur la mie : une mie fraîche et bien développée reprend sa forme.
+Sur la pâte avant cuisson, enfoncez un doigt fariné d'un centimètre. Si le creux se referme lentement et en partie, la pousse est à point ; s'il se referme aussitôt, la pâte doit encore lever ; s'il reste enfoncé ou si la pâte s'affaisse, elle a trop levé. 
 
 ## À savoir
-Une mie qui reste écrasée est dense et peu développée, souvent à cause d'une pousse trop courte ou d'un pétrissage insuffisant. Une pâte trop levée donne un pain plat et sec.
+Une pâte qui n'a pas assez levé donne un pain lourd et compact ; une pâte trop levée s'étale en galette à la cuisson. Dans ce cas, enfournez sans attendre pour sauver ce qui peut l'être.
 
 ## Recette simple
 ### Ingrédients
@@ -44,5 +44,5 @@ Une mie qui reste écrasée est dense et peu développée, souvent à cause d'un
 3. Observez le creux pendant quelques secondes pour savoir si la pâte a assez levé, puis enfournez ou attendez encore dix minutes.
 
 ## Lexique
-- 弾力 (だんりょく) élasticité
 - 発酵 (はっこう) fermentation
+- 生地 (きじ) pâte

@@ -22,7 +22,7 @@ planches: y01-pain-de-mie-g1.jpg | Les ingrédients sur le plan de travail ; y01
 statut: à vérifier
 resume: Pain de mie pétri à la main : farine, sucre, sel, beurre, levure et lait, deux pousses, quatre pâtons dans le moule.
 note_interne: Chiffres lus dans le tome 1 : pétrissage de 12 à 15 minutes, gluten formé en 5 minutes environ (p.17) ; pâte divisée en quatre pièces égales, deux fermentations, four à 425 °F soit environ 220 °C pendant environ 45 minutes (p.33). Aucune quantité d'ingrédient n'est donnée : la recette ci-dessous est reconstituée et non testée. Atelier réglé vers 86 °F soit 30 °C (p.40).
-sources: manga tome 1 (édition VIZ 2006) ; hydratation du pain de mie 58 à 65 % (miniwebtool, calculateur d'hydratation) ; température de pâte 23 à 25 °C en fin de pétrissage (nomadeducation.fr, CAP boulanger)
+sources: mercotte.fr (400 g de farine T55, 270 g de liquide, 6 g de sel, 20 g de sucre, 40 g de beurre) ; meilleurduchef.com (moule à couvercle, 220 puis 180 °C, 45 min) ; patissland.fr (sel écarté de la levure) ; manga tome 1 (édition VIZ 2006) ; hydratation du pain de mie 58 à 65 % (miniwebtool, calculateur d'hydratation) ; température de pâte 23 à 25 °C en fin de pétrissage (nomadeducation.fr, CAP boulanger)
 verification: 06/12/2026, reconstitué
 
 ## L'essentiel
@@ -50,10 +50,10 @@ Une pâte à pain de mie contient peu d'eau (environ 58 à 65 % du poids de fari
 4. Formez une boule, couvrez-la d'un linge humide et laissez-la pousser une heure environ, vers 25 à 28 °C, jusqu'à ce qu'elle ait doublé de volume.
 5. Dégazez la pâte d'un geste de la paume, divisez-la en quatre pâtons égaux, boulez-les, puis alignez-les dans le moule beurré sans écraser leur forme.
 6. Laissez pousser une seconde fois quarante à cinquante minutes, jusqu'à ce que la pâte arrive à un centimètre du bord du moule.
-7. Cuisez trente à trente-cinq minutes à 190 °C, démoulez tout de suite, puis laissez refroidir sur une grille avant de trancher.
+7. Cuisez trente-cinq à quarante minutes à 180 °C, démoulez tout de suite, puis laissez refroidir sur une grille avant de trancher.
 
 ## Recette détaillée
-Un grand moule de boulanger cuit autour de 220 °C pendant environ 45 minutes ; un moule à cake domestique dore plus vite, donc surveillez la couleur et couvrez le dessus d'une feuille d'aluminium s'il brunit trop. Pour vérifier la seconde pousse, enfoncez un doigt fariné dans la pâte : si le creux se remplit lentement, c'est le bon moment (voir [[test-du-pouce]]). Le même pain peut se faire avec du lait de soja (voir [[pain-lait-de-soja]]).
+Un moule de boulanger muni d'un couvercle donne la mie la plus serrée, celle du pain de mie industriel ; il cuit environ 45 minutes, d'abord vers 220 °C puis à 180 °C. Un moule à cake ouvert dore plus vite : surveillez la couleur et couvrez le dessus d'une feuille d'aluminium s'il brunit trop. Pour vérifier la seconde pousse, enfoncez un doigt fariné dans la pâte : si le creux se remplit lentement, c'est le bon moment (voir [[test-du-pouce]]). Le même pain peut se faire avec du lait de soja (voir [[pain-lait-de-soja]]).
 
 ## Lexique
 - 食パン (しょくパン) pain de mie, littéralement « pain à manger »

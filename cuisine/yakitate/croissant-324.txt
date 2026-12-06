@@ -5,7 +5,7 @@ romaji: kurowassan
 anglais: croissant
 francais: croissant
 en_clair: pâte levée feuilletée avec du beurre, façonnée en croissant
-autres_noms: croissant à 324 couches
+autres_noms: croissant au beurre
 theme: feuilletage
 liens: feuilletage, gluten, fermentation, levure
 pays: France
@@ -22,14 +22,14 @@ planches: y01-croissant-324-g1.jpg | Le pâton carré, prêt à être abaissé ;
 statut: à vérifier
 resume: Pâte levée feuilletée : beurre emprisonné dans la pâte, trois tours, froid constant, façonnage en croissant.
 note_interne: Le tome 1 annonce un croissant à 324 couches, obtenu par des tours simples et doubles (p.121-124) ; le calcul du manga ne correspond pas au décompte habituel (3 tours simples font 27 couches de pâte, 4 tours en font 81). À vérifier sur un tome japonais. Aucune quantité donnée : recette reconstituée, non testée.
-sources: manga tome 1 (édition VIZ 2006) ; 3 tours simples = 27 couches, 4 tours = 81 (La Libre, article sur le feuilletage) ; pâte détrempe froide, beurre froid mais souple : pratique générale
+sources: cuisinedaubery.com (pâte feuilletée levée : 3 tours simples) ; patissland.fr (pâte la veille, congélation crue, 125 g de beurre pour 250 g de farine) ; iletaitungateau.com (250 g de beurre de tourage pour 500 g de farine, 20 g de levure fraîche) ; manga tome 1 (édition VIZ 2006) ; 3 tours simples = 27 couches, 4 tours = 81 (La Libre, article sur le feuilletage) ; pâte détrempe froide, beurre froid mais souple : pratique générale
 verification: 06/12/2026, reconstitué
 
 ## L'essentiel
 Un croissant est une pâte levée dans laquelle on enferme du beurre, puis on plie et on étire plusieurs fois. À la cuisson, l'eau du beurre et de la pâte fait gonfler les couches et les sépare.
 
 ## Technique
-Le beurre doit être froid mais souple, de la même consistance que la pâte, sinon il se casse en morceaux ou se mélange à la pâte. Chaque tour consiste à abaisser la pâte en bande, à la plier en trois, puis à la remettre au frais vingt à trente minutes. Trois tours simples donnent 27 couches de pâte, quatre tours en donnent 81 ; au-delà, les couches se confondent.
+Le beurre doit être froid mais souple, de la même consistance que la pâte, sinon il se casse en morceaux ou se mélange à la pâte. Chaque tour consiste à abaisser la pâte en bande, à la plier en trois, puis à la remettre au frais vingt à trente minutes. Pour une pâte levée feuilletée, trois tours simples suffisent : ils donnent 27 couches de pâte, quatre tours en donnent 81 ; au-delà, les couches se confondent.
 
 ## À savoir
 Une pièce trop chaude fait fondre le beurre et la pâte devient grasse : travaillez vite, farinez peu et remettez la pâte au réfrigérateur dès qu'elle ramollit.
@@ -37,7 +37,7 @@ Une pièce trop chaude fait fondre le beurre et la pâte devient grasse : travai
 ## Recette simple
 ### Ingrédients
 - 500 g de farine T45 ou T55, 60 g de sucre, 10 g de sel
-- 10 g de levure sèche de boulanger, 150 ml d'eau et 100 ml de lait froids
+- 7 g de levure sèche de boulanger (ou 20 g de fraîche), 150 ml d'eau et 100 ml de lait froids
 - 250 g de beurre sec, de préférence à 82 % de matière grasse, bien froid
 - 1 jaune d'œuf et 1 cuillère de lait pour dorer
 
@@ -50,7 +50,7 @@ Une pièce trop chaude fait fondre le beurre et la pâte devient grasse : travai
 6. Laissez pousser deux heures à 25 °C, dorez au jaune d'œuf, puis cuisez 15 à 18 minutes à 190 °C.
 
 ## Recette détaillée
-Pour un croissant plus gonflé, laissez la pousse finale se faire dans une pièce à 26 °C sans dépasser 28 °C, où le beurre commence à fondre. Les croissants se congèlent crus après façonnage, puis lèvent avant cuisson (voir [[feuilletage]]).
+Pour un croissant plus gonflé, laissez la pousse finale se faire dans une pièce à 26 °C sans dépasser 28 °C, où le beurre commence à fondre. La pâte peut se préparer la veille et dormir une nuit au réfrigérateur, ce qui développe plus d'arômes. Les croissants se congèlent crus après façonnage, puis lèvent avant cuisson (voir [[feuilletage]]).
 
 ## Lexique
 - クロワッサン croissant

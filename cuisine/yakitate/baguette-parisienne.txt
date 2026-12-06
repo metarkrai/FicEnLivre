@@ -22,7 +22,7 @@ planches: y01-baguette-parisienne-g1.jpg | Les coups de lame ouverts à la cuiss
 statut: à vérifier
 resume: Baguette marquée de cinq coups de lame, cuite à four très chaud avec de la vapeur.
 note_interne: Le tome 1 montre plusieurs baguettes présentées en concours (p.156-159) ; aucune recette ou quantité n'est donnée. Recette reconstituée et non testée.
-sources: INAO (baguette de tradition : 50 à 60 cm, 250 à 280 g, 5 coups de lame) ; Wikipédia (la flûte ou parisienne fait environ deux fois la taille de la baguette) ; décret pain de 1993, nomadeducation.fr
+sources: hachette.fr (500 g de farine T65, 325 g d'eau, 10 g de sel, 3 baguettes de 300 g, cuisson 20 min) ; boulanger.com (240 °C, 25 min) ; cookidoo (4 g de levure sèche, 330 g d'eau) ; INAO (baguette de tradition : 50 à 60 cm, 250 à 280 g, 5 coups de lame) ; Wikipédia (la flûte ou parisienne fait environ deux fois la taille de la baguette) ; décret pain de 1993, nomadeducation.fr
 verification: 06/12/2026, reconstitué
 
 ## L'essentiel
@@ -36,7 +36,7 @@ Un coup de lame trop profond fait écraser la baguette ; trop léger, la croûte
 
 ## Recette simple
 ### Ingrédients
-- 500 g de farine T65 et 330 g d'eau tiède
+- 500 g de farine T65 et 325 g d'eau à 20 à 25 °C
 - 10 g de sel fin et 4 g de levure sèche de boulanger
 - un peu de farine pour fariner le linge
 

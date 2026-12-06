@@ -7,7 +7,7 @@ francais: pain au lait de soja
 en_clair: pain de mie moelleux fait avec du lait de soja à la place du lait de vache
 autres_noms: Ja-pan n° 1
 theme: fermentation
-liens: pain-de-mie, fermentation, natto, soupe-miso, miso, test-du-pouce
+liens: pain-de-mie, fermentation, test-du-pouce
 pays: Japon
 saveur: doux
 familles: pain, soja
@@ -46,11 +46,11 @@ Choisir un lait de soja nature, non sucré et sans arôme de vanille, qui ne fau
 2. Incorporez le beurre mou et pétrissez encore sept à dix minutes, jusqu'à une pâte lisse et élastique, puis formez une boule.
 3. Laissez-la pousser une heure environ dans un endroit tiède, jusqu'à ce qu'elle ait doublé de volume.
 4. Divisez-la en quatre pâtons égaux, alignez-les dans le moule beurré, puis laissez pousser quarante minutes jusqu'à un centimètre du bord.
-5. Cuisez trente à trente-cinq minutes à 190 °C, démoulez et laissez refroidir sur une grille.
+5. Cuisez trente-cinq à quarante minutes à 180 °C, démoulez et laissez refroidir sur une grille.
 6. Grillez une tranche, mélangez le nattō à la sauce soja jusqu'à ce qu'il devienne filant, étalez-le sur le pain et servez avec la soupe miso.
 
 ## Recette détaillée
-Pour une mie plus moelleuse, remplacez 20 % de la farine par de la farine de riz, qui retient l'eau. Le pain se conserve deux jours bien enveloppé et se congèle en tranches.
+Le pain se conserve deux jours bien enveloppé et se congèle en tranches.
 
 ## Lexique
 - 豆乳 (とうにゅう) lait de soja
