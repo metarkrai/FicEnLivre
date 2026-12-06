@@ -7,13 +7,13 @@ francais: pétrissage au pied
 en_clair: pétrissage de la pâte à udon en la piétinant
 autres_noms: 麺踏み (men-fumi)
 theme: udon
-liens: udon
+liens: udon, houtou
 pays: Japon
 saveur: 
 familles: céréale
 type: technique
 etiquettes: nouilles, gluten, udon
-tome: 4
+tome: 4, 10
 chapitre: 32
 episode: 30
 image: t04-petrissage-au-pied-g1.jpg

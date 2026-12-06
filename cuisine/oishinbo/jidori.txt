@@ -13,11 +13,11 @@ saveur: salé
 familles: volaille
 type: ingrédient
 etiquettes: 
-tome: 1
+tome: 1, 10
 chapitre: 9
 episode: 25
 image: t01-jidori.jpg
-planches: t01-jidori-g1.jpg | Poule élevée au sol ; t01-jidori-g2.jpg | Elle cherche sa nourriture ; t01-jidori-g3.jpg | Découpe de la volaille
+planches: t01-jidori-g1.jpg | Poule élevée au sol ; t01-jidori-g2.jpg | Elle cherche sa nourriture ; t01-jidori-g3.jpg | Découpe de la volaille ; t10-ferme-poules.jpg | Poules sous contrat ; t10-ferme-nids.jpg | Nids de ponte ; t10-ferme-coquilles.jpg | Coquilles broyées pour le calcium
 statut: à vérifier
 sources: https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000128335.pdf
 resume: Volaille qui court, au soleil, et mange varié.
@@ -30,6 +30,9 @@ Opposé au poulet d'élevage intensif (broiler), élevé serré dans la pénombr
 
 ## À savoir
 « Frais » ne veut pas dire sûr cru : poulet cuit à cœur, 75 °C au moins 1 minute.
+
+## Repères
+Dans le chapitre 91, une ferme travaille sous contrat avec des consommateurs : son de riz biologique, légumes et coquilles broyées pour le calcium dans l'alimentation, pas de maïs en excès (selon le manga, odeur étrange ; à vérifier) et aucun antibiotique dans l'aliment. Voir aussi [[poulet-croustillant]].
 
 ## Lexique
 - 地鶏 (じどり) poulet fermier

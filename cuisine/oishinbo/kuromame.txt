@@ -1,0 +1,59 @@
+nom: Kuromame (haricots noirs sucrés d'osechi)
+japonais: 黒豆
+litteral: haricots noirs
+romaji: kuromame
+anglais: sweet black soybeans (kuromame)
+francais: soja noir confit
+en_clair: soja noir cuit 5 jours dans un sirop de plus en plus sucré, pour rester gonflé et brillant
+autres_noms: 黒豆煮, 丹波黒豆 (variété de Tamba)
+theme: 
+liens: osechi, tofu, miso, su
+pays: Japon
+saveur: sucré
+familles: soja
+type: plat
+etiquettes: soja noir, osechi, nouvel an, sucre, fer, sirop
+tome: 10
+chapitre: 86
+episode: 88
+image: t10-kuro-cuisson.jpg
+planches: t10-kuro-cuisson.jpg | Haricots mijotés dans le pot ; t10-kuro-egoutter.jpg | Égouttage au tamis ; t10-kuro-refroidir.jpg | Eau ajoutée par petites quantités ; t10-kuro-sucre1.jpg | Haricots trempés dans le sirop ; t10-kuro-final.jpg | Haricots finis dans un sirop épais
+statut: à vérifier
+resume: Rester gonflé, lisse et noir brillant demande cinq jours : trempage, cuisson douce avec un fer, eau froide ajoutée en route, refroidissement lent et sirop de plus en plus dense.
+note_interne: La recette du chapitre dure cinq jours dans un restaurant. La coloration vient du pigment (anthocyanine) du tégument qui se fixe sur le fer ; le manga cite le fer ou la marmite de fonte. Les chiffres de temps sont ceux du chapitre.
+sources: chapitre ; furunavi.jp/discovery/?p=8215 (usage dans l'osechi, cuisson avec clou rouillé) ; media.jreast.co.jp/articles/3604 (trempage 10 h, fer, sucre en plusieurs fois) ; macaro-ni.jp/116006 (fer ou marmite en fonte pour la couleur)
+verification: Étapes relues page par page dans le chapitre ; usage du fer recoupé.
+
+## L'essentiel
+Le kuromame est le soja noir mijoté dans un sirop sucré, indispensable aux osechi du Nouvel An. La difficulté est qu'il doit rester gonflé, tendre, noir brillant et sans peau fripée. Dans le chapitre, une jeune femme a raté son plat deux années de suite ; le héros lui enseigne la méthode des cinq jours, où chaque étape évite que la peau se ride : le trempage, le fer, l'eau froide ajoutée pendant la cuisson, le refroidissement lent et le sirop de plus en plus sucré.
+
+## Technique
+- Trempage : une nuit dans l'eau froide ; on écarte les haricots à peau fendue, qui se défont à la cuisson et salissent le plat.
+- Couleur : cuire dans une marmite de fonte, ou avec quelques clous propres, car le pigment noir du haricot se fixe sur le fer et donne un noir profond.
+- Eau « de surprise » : quand l'eau bout, 20 à 30 minutes après, on verse un peu d'eau froide ; la peau se contracte et ne fait pas de plis.
+- Cuisson : à feu doux jusqu'au soir, puis on éteint, et le lendemain on cuit encore jusqu'à ce que haricot et peau s'écrasent à l'identique entre les doigts.
+- Refroidissement : quand le liquide est tiède, on ajoute de l'eau froide par petites quantités ; refroidir d'un coup ou exposer les haricots chauds à l'air fripe la peau.
+- Sucre : on trempe les haricots dans un sirop d'abord peu sucré puis de plus en plus dense, jusqu'au sirop voulu ; un sirop trop dense d'emblée tire l'eau de la graine et la plisse.
+
+## Recette simple
+### Ingrédients
+- 250 g de soja noir de Tamba (variété la plus réputée), 1 litre d'eau pour le trempage
+- 200 g de sucre blanc ou de sucre roux, 400 ml d'eau, 1 cuillère à soupe de [[shoyu]], 1 pincée de sel
+- 5 clous de fer propres (ou une marmite en fonte)
+
+### Étapes
+1. Rincez les haricots, retirez ceux qui sont fendus et trempez-les une nuit dans de l'eau froide.
+2. Faites bouillir les haricots avec leur eau de trempage et les clous, ajoutez une tasse d'eau froide quand l'ébullition reprend, puis cuisez 4 à 6 heures à feu très doux en écumant.
+3. Laissez refroidir dans le liquide en ajoutant de l'eau tiède par petites quantités, puis reprenez la cuisson le lendemain jusqu'à ce qu'ils soient tendres.
+4. Préparez un premier sirop faible (50 g de sucre pour 400 ml d'eau), trempez-y les haricots égouttés et laissez-les reposer une nuit.
+5. Chaque jour suivant, retirez les haricots, ajoutez du sucre dans le sirop, faites-le frémir, laissez refroidir et remettez les haricots ; le cinquième jour, finissez avec le sirop voulu et le shoyu.
+6. Conservez au frais dans le sirop jusqu'au Nouvel An.
+
+## Repères
+On offre le kuromame pour la santé et le travail (mame signifie à la fois « haricot » et « zèle, vigueur »). Le procédé en cinq jours du chapitre est celui d'une table de restaurant ; les recettes de ménage, bien plus courtes, donnent un résultat plus simple.
+
+## Lexique
+- 黒豆 (くろまめ) soja noir
+- びっくり水 (びっくりみず) eau froide versée dans l'eau bouillante
+- 浸透圧 (しんとうあつ) pression osmotique
+- 重箱 (じゅうばこ) boîte laquée à étages

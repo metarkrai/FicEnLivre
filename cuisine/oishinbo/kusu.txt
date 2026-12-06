@@ -1,0 +1,40 @@
+nom: Kūsu (awamori vieilli)
+japonais: 古酒
+litteral: vieil alcool
+romaji: kūsu
+anglais: aged awamori (kusu)
+francais: 
+en_clair: awamori de riz vieilli de nombreuses années en jarre, rond et parfumé
+autres_noms: クース
+theme: alcools
+liens: awamori, shochu, koji
+pays: Japon
+saveur: sucré, boisson
+familles: boisson
+type: notion
+etiquettes: awamori, okinawa, vieillissement, jarre, shōchū
+tome: 10
+chapitre: 85
+episode: 104
+image: t10-kusu-jarre.jpg
+planches: t10-kusu-jarre.jpg | Une jarre d'awamori ; t10-kusu-jarres.jpg | Rangée de jarres ; t10-kusu-40ans.jpg | Jarre de quarante ans ; t10-kusu-verser.jpg | Awamori versé
+statut: à vérifier
+resume: Awamori distillé de riz au koji noir, puis vieilli en jarre : arômes mûrs, rondeur et douceur à partir de plusieurs années.
+note_interne: Chiffres d'âge (20, 30, 40, 50, 100 ans) tirés du chapitre ; stocks anciens détruits pendant la guerre selon le texte. À vérifier : règle de l'âge sur l'étiquette.
+sources: chapitre
+verification: Relu dans le chapitre ; règle d'étiquetage à vérifier.
+
+## L'essentiel
+Le kūsu est un awamori vieilli en jarre au moins plusieurs années. L'awamori est un alcool d'Okinawa distillé de riz fermenté avec du koji noir ; en vieillissant, son goût s'arrondit, ses arômes mûrissent, il devient doux, presque épais, mais reste buvable. Dans le chapitre, des jarres couvertes de paille portent des âges de 20, 30, 40, 50 et même 100 ans ; les vieux stocks ont été détruits pendant la guerre.
+
+## Technique
+- Vieillissement : jarres en terre cuite, couvercle fermé de paille, à l'abri de la lumière.
+- Jaunissement : vers 30 ans, la liqueur prend une teinte jaune pâle.
+- Service : à température ambiante, sans glace, en petit verre.
+
+## Repères
+La mention d'âge sur l'étiquette obéit à des règles qui ont changé ; voir [[awamori]].
+
+## Lexique
+- 古酒 (くーす) awamori vieilli
+- 甕 (かめ) jarre

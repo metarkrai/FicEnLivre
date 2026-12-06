@@ -7,19 +7,23 @@ francais: kimchi
 en_clair: légumes fermentés coréens
 autres_noms: 
 theme: coree
-liens: 
+liens: coree
 pays: Corée
 saveur: salé
 familles: légume
 type: fabrication
 etiquettes: 
-tome: 50
-chapitre: 
-episode: 
-image: 
+tome: 50, 10
+chapitre: 84
+episode: 60
+image: t10-kimchi-bacs.jpg
 statut: à vérifier
 sources: 
 resume: Légumes fermentés coréens.
+planches: t10-kimchi-bacs.jpg | Bacs de salage du chou ; t10-kimchi-saumures.jpg | Saumures de poisson et crustacés ; t10-kimchi-piments.jpg | Piments coréens séchés ; t10-kimchi-nira.jpg | Ciboule chinoise ciselée ; t10-kimchi-bols.jpg | Kimchi servi en petits bols
 
 ## L'essentiel
 Chou salé puis fermenté avec piment, ail, gingembre, souvent saumure de poisson. Mul-kimchi : version en saumure claire, sans pâte pimentée épaisse.
+
+## Recette détaillée
+Le chapitre compare le kimchi d'une boutique et celui d'un hôtel. Celui du magasin est plus riche : huître crue, ormeau, poire, ciboule chinoise finement coupée et kombu, avec des fruits de mer salés (petites crevettes, petits poissons salés, pignons, crabe). Son goût vient de la fermentation lactique, de l'umami des légumes et des acides aminés du poisson. Le kimchi de l'hôtel ne contient qu'ail, sel et piment avec un assaisonnement chimique. Le piment doit venir de Corée : sa chaleur est ronde, alors que les mêmes graines semées au Japon donnent une chaleur piquante.

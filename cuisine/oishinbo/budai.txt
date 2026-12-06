@@ -1,0 +1,39 @@
+nom: Budai (poisson-perroquet)
+japonais: ブダイ
+litteral: 
+romaji: budai
+anglais: parrotfish (budai)
+francais: poisson-perroquet
+en_clair: poisson de roche d'Izu, brouteur d'algues, meilleur en hiver selon le chapitre
+autres_noms: 武鯛, 鸚哥魚
+theme: 
+liens: habanori, sashimi
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: poisson, izu, hiver, algue, sashimi, odeur
+tome: 10
+chapitre: 89
+episode: 81
+image: t10-budai-habanori.jpg
+planches: t10-budai-habanori.jpg | Budai et algue habanori
+statut: à vérifier
+resume: Poisson de récif qui sent fort en été mais devient délicat en hiver, quand, selon le chapitre, il se nourrit de habanori.
+note_interne: L'idée que le budai serait meilleur en hiver parce qu'il mange du habanori est présentée dans le chapitre comme un fait local ; non vérifiée par ailleurs, à garder en à vérifier.
+sources: chapitre ; sources japonaises sur le budai (poisson de récif, chair parfumée l'été)
+verification: Non vérifié au-delà du chapitre.
+
+## L'essentiel
+Le budai est un poisson de récif de la famille des poissons-perroquets, au bec dur, qui broute des algues. En été, sa chair sent fort et plaît peu ; en hiver, dit le chapitre, il est délicat. Les pêcheurs d'Izu l'attribuent à son régime : l'hiver, il mange du habanori. Le chapitre fait déguster un sashimi de budai hivernal et le compare à celui d'été.
+
+## Technique
+- Choix : budai de saison froide, frais, à chair ferme.
+- Préparation : écailler, vider, lever les filets et trancher finement en sashimi ; l'été, mieux vaut le cuire ou le griller.
+
+## Repères
+Le lien algue-saveur est une explication locale non vérifiée ; voir la fiche [[habanori]].
+
+## Lexique
+- ブダイ (ブダイ) poisson-perroquet
+- 刺身 (さしみ) tranches de poisson cru

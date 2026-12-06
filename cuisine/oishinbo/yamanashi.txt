@@ -6,13 +6,13 @@ francais:
 en_clair: montagne, vignes et nouilles
 autres_noms: 
 theme: regions
-liens: nouilles, miso
+liens: nouilles, miso, houtou
 pays: Japon
 saveur: salé
 familles: 
 type: région
 etiquettes: 
-tome: 80
+tome: 80, 10
 chapitre: 
 episode: 
 image: 
@@ -22,3 +22,6 @@ resume: Montagne, vignes et nouilles.
 
 ## L'essentiel
 Hōtō (larges nouilles mijotées au miso avec courge), vins de Kōshū, korogaki (kakis séchés).
+
+## Repères
+Le [[houtou]] est la spécialité majeure : nouilles plates cuites crues dans un bouillon au miso avec courge, taro et légumes.

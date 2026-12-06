@@ -1,0 +1,36 @@
+nom: Kanbutsu (produits séchés)
+japonais: 乾物
+litteral: chose séchée
+romaji: kanbutsu
+anglais: dried foods (kanbutsu)
+francais: produits séchés
+en_clair: aliments séchés au soleil ou au vent, dont la saveur se concentre et change
+autres_noms: 干物 (himono, séché de poisson)
+theme: 
+liens: hoshi-awabi, kombu, katsuobushi, ubagai-zosui
+pays: Japon
+saveur: umami
+familles: cuisine
+type: thème
+etiquettes: séchage, concentration, umami, chine, conservation
+tome: 10
+chapitre: 90
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Le séchage ne sert pas seulement à conserver : il concentre les goûts et les transforme, d'où la cuisine chinoise de produits secs réhydratés.
+note_interne: Le chapitre fait de l'ormeau et du concombre de mer séchés des exemples : en Chine, on les sèche parce que leur saveur n'apparaît qu'après séchage puis cuisson, pas seulement pour les garder.
+sources: chapitre
+verification: Relu dans le chapitre.
+
+## L'essentiel
+Les kanbutsu sont les aliments séchés : kombu, bonite, champignons shiitake, ormeau, concombre de mer, daikon, etc. Le séchage concentre les saveurs, développe des arômes que le frais n'a pas et permet de les garder longtemps. Le chapitre insiste sur ce point : on sèche aussi pour faire apparaître un goût, pas seulement pour conserver.
+
+## Technique
+- Principe : l'eau part, les sucres et acides aminés se concentrent ; la réhydratation et la cuisson les libèrent dans l'eau de trempage, à réutiliser.
+- Réhydratation : à froid et longuement pour les produits durs (ormeau), plus vite pour les légumes.
+
+## Lexique
+- 乾物 (かんぶつ) produits séchés
+- 戻し汁 (もどしじる) eau de trempage

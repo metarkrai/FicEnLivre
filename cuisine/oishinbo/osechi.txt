@@ -1,0 +1,41 @@
+nom: Osechi (repas du Nouvel An)
+japonais: おせち料理
+litteral: plats de fête
+romaji: osechi ryōri
+anglais: osechi (New Year dishes)
+francais: 
+en_clair: plats froids et conservables servis dans des boîtes laquées à étages pour le Nouvel An
+autres_noms: 御節料理
+theme: 
+liens: kuromame, zoni, mochi, kombu, marron
+pays: Japon
+saveur: sucré, salé
+familles: cuisine
+type: thème
+etiquettes: nouvel an, jūbako, conservation, fête
+tome: 10
+chapitre: 86
+episode: 88
+image: 
+planches: 
+statut: à vérifier
+resume: Plats préparés à l'avance, mijotés ou marinés, rangés dans des boîtes laquées : chacun porte un souhait pour l'année.
+note_interne: Le chapitre parle surtout du kuromame ; une scène montre un osechi « de daimyō d'Edo » fait de cuisse de grue et de tortue, évoqué à titre d'anecdote (viande de grue interdite aujourd'hui, d'après le personnage).
+sources: chapitre ; furunavi.jp/discovery/?p=8215 (voeux associés aux plats d'osechi, kuromame depuis l'époque Muromachi)
+verification: Anecdote relue dans le chapitre ; liste d'usages recoupée sur une source japonaise.
+
+## L'essentiel
+Les osechi sont les plats préparés avant le Nouvel An, entassés dans des boîtes laquées à étages (jūbako) pour qu'on n'ait pas à cuisiner pendant les premiers jours de l'année. Beaucoup sont fortement sucrés, salés ou vinaigrés pour se conserver : kuromame, œufs de hareng, crevettes, œufs de caille, marrons confits, poissons marinés. Le chapitre montre un grand ménage de plats en boîte, un osechi de maison et un osechi dit « d'ancien seigneur », et insiste sur le temps qu'exige chaque plat.
+
+## Technique
+- Conservation : sucre, sel, vinaigre et cuisson longue remplacent le froid ; on laisse refroidir complètement avant de fermer la boîte.
+- Rangement : les plats sont séparés par des feuilles de bambou ou des feuilles décoratives pour que les saveurs ne se mêlent pas.
+- Plat phare : le [[kuromame]], dont le procédé en cinq jours occupe le chapitre.
+
+## Repères
+Les osechi portent des souhaits (santé, abondance, longévité) selon les plats. On les accompagne généralement d'une soupe de [[zoni]] et de [[mochi]] le matin du Nouvel An.
+
+## Lexique
+- 重箱 (じゅうばこ) boîte laquée à étages
+- 正月 (しょうがつ) Nouvel An
+- 黒豆 (くろまめ) soja noir

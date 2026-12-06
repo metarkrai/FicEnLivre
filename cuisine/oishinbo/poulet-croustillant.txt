@@ -1,0 +1,53 @@
+nom: Poulet frit croustillant à la chinoise
+japonais: フライドチキン (中華風)
+litteral: 
+romaji: furaido chikin
+anglais: Chinese crispy fried chicken
+francais: poulet croustillant
+en_clair: poulet entier ébouillanté, enduit de maltose-vinaigre, séché puis arrosé d'huile chaude au wok
+autres_noms: 脆皮鶏, 炸子鶏
+theme: chine
+liens: chine, jidori
+pays: Chine
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: poulet, frit, peau croustillante, maltose, wok, huile
+tome: 10
+chapitre: 91
+episode: 
+image: t10-poulet-grille.jpg
+planches: t10-poulet-grille.jpg | Poulet grillé ; t10-poulet-autocuiseur.jpg | Autocuiseur du poulet du commerce ; t10-poulet-boite.jpg | Poulet dans sa boîte ; t10-poulet-prepare.jpg | Poulet préparé ; t10-poulet-passoire.jpg | Poulet sur la passoire au-dessus du wok ; t10-poulet-arrosage.jpg | Arrosage à l'huile ; t10-poulet-plat.jpg | Poulet servi
+statut: à vérifier
+resume: Le poulet entier est salé, ébouillanté, enduit de maltose dans du vinaigre et séché ; puis on l'arrose d'huile tiède puis très chaude, pour une peau craquante et une chair juteuse.
+note_interne: Dans le chapitre, le poulet frit du commerce est souvent précuit à l'autocuiseur : peau molle, odeur de poulet d'élevage. Procédé chinois proche du poulet croustillant cantonais (maltose + vinaigre) confirmé par les sources.
+sources: chapitre ; recettes cantonaises de poulet croustillant (maltose et vinaigre)
+verification: Relu dans le chapitre ; technique recoupée.
+
+## L'essentiel
+Dans le chapitre, le poulet frit du commerce est d'abord cuit à l'autocuiseur, puis frit : la peau devient molle et la chair garde une odeur de poulet d'élevage. La méthode chinoise garde la peau craquante et la chair tendre en arrosant le poulet entier, posé sur une passoire au-dessus d'un wok, avec de l'huile d'abord tiède puis très chaude.
+
+## Technique
+- Préparation : poulet vidé, frotté à l'intérieur de sel et poivre.
+- Peau : ébouillantée pour la raffermir, puis badigeonnée de maltose délayé dans du vinaigre et séchée à l'air.
+- Cuisson : huile d'arachide chauffée dans un wok ; poulet sur une passoire au-dessus ; on arrose d'abord à basse température pour que la chaleur atteigne le centre et que les jus restent.
+- Finition : une fois cuit à cœur, huile très chaude sur la peau pour la dorer et la rendre craquante.
+
+## Recette simple
+### Ingrédients
+- 1 poulet fermier de 1,2 kg, 2 cuillères à café de sel, du poivre
+- 1 cuillère à soupe de maltose, 1 cuillère à soupe de vinaigre, 1 litre d'huile d'arachide
+
+### Étapes
+1. Frottez l'intérieur du poulet avec le sel et le poivre.
+2. Ébouillantez la peau, puis badigeonnez-la de maltose délayé dans le vinaigre.
+3. Séchez le poulet à l'air frais pendant plusieurs heures.
+4. Chauffez l'huile dans le wok et arrosez d'abord à température modérée pendant 10 minutes.
+5. Montez la chaleur et arrosez encore jusqu'à ce que la peau soit dorée et craquante.
+
+## Repères
+Dans le chapitre, les poulets d'élevage sous contrat sont nourris de son de riz, de légumes et de coquilles broyées ; voir [[jidori]].
+
+## Lexique
+- 水飴 (みずあめ) maltose
+- 中華鍋 (ちゅうかなべ) wok

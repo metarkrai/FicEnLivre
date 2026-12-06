@@ -1,0 +1,57 @@
+nom: Ara-nabe (marmite de gros mérou)
+japonais: あら鍋
+litteral: marmite d'ara
+romaji: ara-nabe
+anglais: kue hot pot (ara nabe)
+francais: 
+en_clair: poisson du Kyūshū débité en gros morceaux, mijoté avec légumes et tofu
+autres_noms: クエ鍋 (kue-nabe), アラ鍋
+theme: 
+liens: kombu, dashi, tofu, fugu, ikejime, couteau-sashimi, chanko-nabe
+pays: Japon
+saveur: salé, umami
+familles: poisson
+type: plat
+etiquettes: mérou, kue, marmite, hiver, kyūshū, hakata, découpe
+tome: 10
+chapitre: 82
+episode: 14
+image: t10-ara-entier.jpg
+planches: t10-ara-entier.jpg | Le poisson entier posé sur la planche ; t10-ara-decoupe.jpg | Démontage du poisson au déba ; t10-ara-d3.jpg | Lames entre les os du poisson ; t10-ara-d4.jpg | Le poisson désossé sur la planche ; t10-ara-nabe.jpg | La marmite servie avec légumes et tofu
+statut: à vérifier
+resume: Au Kyūshū, « ara » désigne un gros poisson de la famille des mérous (kue) : on le découpe aux articulations et on le mijote avec des légumes, l'œil et les lèvres étant les morceaux les plus recherchés.
+note_interne: Dans le chapitre, un quiproquo : « ara » signifie aussi les parures de poisson (arêtes, tête) dans le langage courant, d'où la confusion des invités. Le propos « meilleur que le fugu » est celui d'un personnage et d'un restaurateur de Fukuoka, pas un constat général. La dégustation de l'œil et des lèvres est relue dans le chapitre, non vérifiée ailleurs.
+sources: chapitre ; mlit.go.jp/tagengo-db (クエ鍋 : chair ferme, bouillon de kombu, sauce ponzu, momiji-oroshi, ciboule) ; gendai.media/articles/-/61538 (« ara » = nom du kue au Kyūshū) ; blog d'un sushiya de Fukuoka (variétés vendues sous le nom ara)
+verification: Découpe et dégustation relues dans le chapitre ; nom et sauce recoupés avec des sources japonaises.
+
+## L'essentiel
+Au Kyūshū, « ara » est le nom d'un grand poisson de roche, le kue (Epinephelus bruneus, mérou à chair ferme et grasse). Ce poisson, rare et cher, se mange surtout en hiver, en marmite, en sashimi très fin ou en bouillon. Dans le chapitre, des invités croient d'abord qu'on va leur servir des parures de poisson, avant de découvrir le poisson entier posé sur la planche. Plusieurs poissons voisins (kijihata, akahata, etc.) se vendent aussi sous le nom d'ara, à des prix bien plus bas.
+
+## Technique
+- Découpe : un gros poisson se démonte à la lame d'un petit couteau déba, en cherchant les creux entre les articulations plutôt qu'en forçant à travers les os ; on obtient des morceaux à os, des joues, la tête et le ventre.
+- Mijotage : on cuit le poisson en gros morceaux avec chou, tofu et champignons dans un bouillon clair ; la chair reste ferme et juteuse même chauffée.
+- Morceaux d'élite : dans le chapitre, l'œil, riche et crémeux, et les lèvres, charnues, élastiques et sucrées, sont ceux qu'on s'arrache.
+- Accompagnement classique : sauce de ponzu relevée d'un peu de radis rouge pilé (momiji-oroshi) et de ciboule ciselée.
+
+## Recette simple
+### Ingrédients
+- 800 g de morceaux de kue ou de gros mérou à chair ferme, avec os, joue et tête si possible (4 personnes)
+- 1 morceau de [[kombu]] de 10 cm, 1,5 litre d'eau, 2 cuillères à soupe de [[sake]]
+- 1/4 de chou chinois, 1 bloc de [[tofu]] ferme, 6 champignons shiitake, 2 ciboules
+- du ponzu, du radis rouge pilé et de la ciboule ciselée pour la sauce
+
+### Étapes
+1. Ébouillantez les morceaux de poisson quelques secondes, rincez-les à l'eau froide en retirant écailles et sang, puis égouttez-les.
+2. Mettez le kombu dans l'eau froide du pot et chauffez-le doucement ; retirez-le juste avant l'ébullition et ajoutez le saké.
+3. Plongez les morceaux de tête et d'os en premier, puis laissez mijoter 10 minutes à feu moyen en écumant.
+4. Ajoutez le chou, le tofu et les champignons, puis cuisez encore 8 à 10 minutes jusqu'à ce que la chair se détache de l'os sans sécher.
+5. Servez chaque morceau avec du ponzu mêlé de radis pilé et de ciboule, et terminez par du riz ou des nouilles cuits dans le bouillon.
+
+## Repères
+Le kue est un poisson à croissance lente, pêché en peu de quantité, ce qui explique son prix : le manga souligne surtout qu'un poisson entier, bien découpé, reste meilleur que des parures.
+
+## Lexique
+- 荒 (あら) parures de poisson, aussi nom du kue au Kyūshū (あら)
+- 鍋 (なべ) marmite, plat mijoté
+- 出刃 (でば) couteau à découper le poisson
+- 目玉 (めだま) globe de l'œil

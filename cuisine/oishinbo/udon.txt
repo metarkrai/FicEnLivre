@@ -7,17 +7,17 @@ francais: udon
 en_clair: grosses nouilles de blé, élastiques
 autres_noms: 
 theme: nouilles
-liens: shoyu, dashi, petrissage-au-pied, chanko-udon
+liens: shoyu, dashi, petrissage-au-pied, chanko-udon, houtou
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 4, 29, 53
+tome: 4, 29, 53, 10
 chapitre: 32
 episode: 30
-image: 
-planches: 
+image: t10-udon-petrissage2.jpg
+planches: t10-udon-petrissage2.jpg | Lutteurs pétrissant la pâte à udon ; t10-udon-baquet.jpg | Udon servis dans un baquet
 statut: à vérifier
 resume: Grosses nouilles de blé dont la qualité se mesure au koshi, leur fermeté élastique.
 note_interne: 
@@ -45,6 +45,9 @@ Les sumōtori reconvertis du manga en font du [[chanko-udon]]. Le bouillon se pr
 3. Faites bouillir une grande casserole d'eau et plongez-y les nouilles 10 à 12 minutes en remuant au début.
 4. Rincez-les à l'eau froide en les frottant légèrement pour retirer l'amidon, puis égouttez.
 5. Chauffez le bouillon avec la sauce soja et le mirin, versez-le sur les nouilles réchauffées dans une louche d'eau chaude et garnissez de ciboule.
+
+## Leçon du chapitre 83
+Une pâte trop dure manque d'eau : la mâche devient excessive, grumeleuse, difficile. Une pâte un peu plus humide, comme celle de la grand-mère, donne une résistance douce : un faible écart d'eau change fortement le goût. Voir [[houtou]] pour les nouilles larges mijotées.
 
 ## Lexique
 - 腰 (こし) fermeté élastique des nouilles

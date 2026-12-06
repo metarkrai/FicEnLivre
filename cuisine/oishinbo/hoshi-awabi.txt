@@ -1,0 +1,40 @@
+nom: Hoshi-awabi (ormeau séché)
+japonais: 干し鮑
+litteral: ormeau séché
+romaji: hoshi-awabi
+anglais: dried abalone
+francais: ormeau séché
+en_clair: ormeau séché au soleil puis réhydraté, bien plus parfumé que frais
+autres_noms: 干鮑, 乾鮑, 明鮑
+theme: 
+liens: kanbutsu, awabi-mushi, tokobushi, sashimi
+pays: Japon
+saveur: salé, umami
+familles: coquillage
+type: ingrédient
+etiquettes: ormeau, séché, goto, nagasaki, chine, réhydratation
+tome: 10
+chapitre: 90
+episode: 
+image: t10-awabi-sec-plat.jpg
+planches: t10-awabi-sec-plat.jpg | Ormeaux séchés ; t10-awabi-namako-secs.jpg | Ormeaux et concombres de mer séchés ; t10-awabi-kimo.jpg | Foie d'ormeau
+statut: à vérifier
+resume: Séché puis longuement réhydraté, l'ormeau libère un parfum et une profondeur qu'il n'a pas frais, et se mange en soupe, en riz ou braisé.
+note_interne: Le chapitre cite les îles Gotō de Nagasaki comme zone de production d'ormeau séché pour la Chine. La chair fraîche est simplement croquante ; le séchage et la cuisson libèrent une saveur plus complexe.
+sources: chapitre ; sources japonaises sur l'ormeau séché (production à Nagasaki, exportation vers la Chine)
+verification: Relu dans le chapitre ; production non recoupée en détail.
+
+## L'essentiel
+L'ormeau séché (hoshi-awabi) est un produit chinois et japonais de luxe : ouvert, bouilli, salé puis séché longtemps au soleil. Réhydraté, il reste ferme, mais il a pris une saveur profonde et complexe que la chair fraîche, simplement croquante, n'a pas. Le chapitre le montre sur un plat à côté d'ormeaux et de concombres de mer séchés, produits typiques des îles Gotō.
+
+## Technique
+- Réhydratation : tremper plusieurs jours dans de l'eau froide, changée régulièrement, jusqu'à ce que la chair soit souple.
+- Cuisson : mijoter longuement doucement dans un bouillon ; le jus rendu se réutilise.
+- Emploi : tranché en soupe, braisé avec de la sauce de soja, ou ajouté au riz.
+
+## Repères
+Les mêmes séchés (ormeaux, concombres de mer) se font aussi en Chine ; voir [[kanbutsu]].
+
+## Lexique
+- 干し鮑 (ほしあわび) ormeau séché
+- 戻す (もどす) réhydrater

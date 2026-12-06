@@ -1,26 +1,17 @@
-# Oishinbo, tome 10
+# Oishinbo tome 10 : petites infos
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-10/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Relu sur l'exemplaire japonais le 6 décembre 2026. Reformulations personnelles.
+Texte : Tetsu Kariya. Dessin : Akira Hanasaki. © Shōgakukan.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 横綱の好物|Ara-nabe : marmite de parures (arêtes, tête) ou poisson ara : sens à trancher |
-| ペンションの名物|Hōtō de Yamanashi ; udon maison ; valeur des plats locaux jugés banals par les habitants |
-| キムチの精神|Kimchi ; usages coréens envers les aînés |
-| 古酒（クースー）|Awamori vieilli (kūsu), parfois des décennies |
-| おせちと花嫁|Kuromame (soja noir sucré) des osechi |
-| 根気と山芋|Tororo-jiru, tororo-gohan (igname râpée) |
-| 牛乳ぎらい|Refus du lait chez un enfant |
-| 潮風の贈り物|Habanori (algue) |
-| 乾物の滋味|Zōsui aux coquillages ubagai ; produits séchés |
-| フライドチキン|Poulet frit, poulet fermier |
+Chapitres 82 à 91 (épisodes de l'anime : 14, 77, 60, 104, 88, 80, —, 81, —, —).
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- Hōtō : larges nouilles sans sel mijotées directement dans une soupe miso à la courge.
-- Ara désigne aussi un grand poisson (famille des mérous) apprécié à Kyūshū : l'ambiguïté semble être le sujet (à confirmer).
-- Ubagai : mactre de Sakhaline, aussi appelée hokkigai.
-
-## Notes internes
-- Yamaimo cru : démangeaisons possibles.
+1. The Yokozuna's Request : chanko de poulet dans une écurie de sumō, ara du Kyūshū démonté aux articulations. → [[chanko-nabe]], [[ara-nabe]], [[chanko-udon]]
+2. The Specialty of the Resort House : concours d'udon entre lutteurs et grand-mère (eau de la pâte), hōtō au miso. → [[houtou]], [[udon]], [[yamanashi]], [[petrissage-au-pied]]
+3. The Spirit of Kimchi : kimchi de boutique aux fruits de mer et à la poire contre kimchi d'hôtel. → [[kimchi]], [[coree]]
+4. Kusu : boom du shōchū, types kō et otsu, awamori vieilli en jarre. → [[kusu]], [[awamori]], [[shochu]]
+5. The New Year's Meal and the New Bride : kuromame en cinq jours, osechi. → [[kuromame]], [[osechi]]
+6. Resolve and Mountain Yams : jinenjo déterré, tororo au mortier. → [[jinenjo]], [[tororo-jiru]]
+7. A Distaste for Milk : lait de cantine, UHT contre basse température. → [[lait-pasteurisation]]
+8. A Blessing from the Sea Breeze : habanori d'Izu, poisson budai. → [[habanori]], [[budai]]
+9. The Modesty of Dried Foods : ormeau et concombre de mer séchés, soupe de riz à la mactre. → [[hoshi-awabi]], [[kanbutsu]], [[ubagai-zosui]]
+10. Fried Chicken : poulet frit chinois, ferme sous contrat. → [[poulet-croustillant]], [[jidori]]

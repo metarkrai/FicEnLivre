@@ -1,0 +1,58 @@
+nom: Hōtō
+japonais: ほうとう
+litteral: 
+romaji: hōtō
+anglais: hōtō noodles (Yamanashi)
+francais: 
+en_clair: larges nouilles de blé mijotées avec légumes dans un bouillon au miso, spécialité de Yamanashi
+autres_noms: かぼちゃほうとう, 煮込みほうとう
+theme: nouilles
+liens: yamanashi, udon, miso, dashi, kombu, niboshi, katsuobushi, aburaage, konnyaku, riz
+pays: Japon
+saveur: salé
+familles: nouilles
+type: plat
+etiquettes: nouilles larges, miso, courge, marmite en fonte, yamanashi, hiver
+tome: 10
+chapitre: 83
+episode: 77
+image: t10-houtou-plat.jpg
+planches: t10-houtou-plat.jpg | Le pot de hōtō fumant ; t10-houtou-dashi.jpg | Bouillon de bonite et de kombu ; t10-houtou-legumes.jpg | Légumes avant découpe ; t10-houtou-pot.jpg | Légumes jetés dans le bouillon ; t10-houtou-udon.jpg | Nouilles jetées crues dans le pot
+statut: à vérifier
+resume: Nouilles plates et sans sel jetées crues dans un bouillon au miso : la farine épaissit le bouillon, et la courge, le taro et les légumes en font un plat complet.
+note_interne: Le manga prépare un hōtō avec bouillon de bonite et kombu (pas de dashi fort), sans précuire les nouilles ; la tradition de Yamanashi emploie plutôt du niboshi. Le chapitre dit aussi que les habitants de Yamanashi trouvent ce plat banal alors que les citadins le prisent.
+sources: chapitre ; maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/hoto.html (pâte sans sel, plat dans un pot au miso) ; city.kofu.yamanashi.jp (pâte 320 g de farine + 160 cc d'eau tiède, repos 30 min, bandes de 1 cm) ; delishkitchen.tv/articles/2309 (nouilles non précuites)
+verification: Préparation relue dans le chapitre ; pâte et traditions recoupées avec le ministère de l'agriculture et la ville de Kōfu.
+
+## L'essentiel
+Le hōtō est un plat de nouilles larges mijotées directement dans un bouillon au miso avec beaucoup de légumes : courge, taro, carotte, ciboule, konnyaku, tofu frit et champignons. Sa pâte, faite sans sel, est peu élastique ; les nouilles ne sont pas précuites, et leur farine épaissit le bouillon, qui devient moelleux et nourrissant. Le chapitre le met en scène dans une pension de Yamanashi, où le héros le prépare devant les hôtes : un plat chaud, local, qui change du repas de style européen de la veille.
+
+## Technique
+- Pâte : farine de blé et eau tiède seulement, sans sel ni repos long ; on l'étale finement, on la plie et on la coupe en bandes d'environ 1 cm.
+- Bouillon : kombu et bonite séchée, mijotés longtemps ; le bouillon n'a pas besoin d'être fin, la farine et les légumes le soutiennent.
+- Légumes : taro, carotte, courge, ciboule, konnyaku, tofu frit et shiitake coupés à taille moyenne et jetés dans le bouillon avant les nouilles.
+- Nouilles : ajoutées crues et sans rinçage dans le bouillon frémissant ; on cuit 10 à 15 minutes à couvert.
+- Assaisonnement : miso en majorité et un peu de shoyu en fin de cuisson, pour que le bouillon reste parfumé.
+
+## Recette simple
+### Ingrédients
+- 320 g de farine de blé, 160 ml d'eau tiède, un peu de fécule pour fariner
+- 1 litre d'eau, 10 cm de [[kombu]] et 15 g de [[katsuobushi]] ([[dashi]])
+- 250 g de courge kabocha, 2 taros, 1 carotte, 1 ciboule, 1/2 plaque de [[konnyaku]], 1 [[aburaage]], 4 shiitake
+- 4 cuillères à soupe de [[miso]], 1 cuillère à café de [[shoyu]]
+
+### Étapes
+1. Pétrissez la farine avec l'eau tiède jusqu'à une pâte ferme, laissez-la reposer 30 minutes sous un linge humide.
+2. Étalez-la en 3 mm, farinez-la, pliez-la, puis coupez des bandes de 1 cm de large.
+3. Portez le dashi à ébullition dans une marmite épaisse, ajoutez taro, carotte, courge et konnyaku, puis cuisez 10 minutes.
+4. Ajoutez les nouilles secouées de leur farine, les champignons et le tofu frit, puis mijotez 10 minutes en remuant doucement.
+5. Délayez le miso dans un peu de bouillon, versez-le en fin de cuisson avec le shoyu, ajoutez la ciboule et servez dans la marmite.
+
+## Repères
+Les mêmes nouilles existent ailleurs, du Kantō à Kyūshū, sous des formes proches (oikkomi, dagojiru). Le hōtō est classé parmi les plats traditionnels du ministère de l'Agriculture : à Yamanashi, on le mange surtout en hiver.
+
+## Lexique
+- ほうとう (ほうとう) nouilles plates au miso de Yamanashi
+- 南瓜 (かぼちゃ) courge
+- 打ち粉 (うちこ) fécule ou farine pour fariner la pâte
+- 里芋 (さといも) taro

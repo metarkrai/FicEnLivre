@@ -6,13 +6,13 @@ francais:
 en_clair: fermentations, piment, grillades, soupes
 autres_noms: 
 theme: 
-liens: 
+liens: kimchi
 pays: Corée
 saveur: salé
 familles: cuisine
 type: thème
 etiquettes: 
-tome: 22, 50
+tome: 22, 50, 10
 chapitre: 
 episode: 
 image: 
@@ -22,3 +22,6 @@ resume: Fermentations, piment, grillades, soupes.
 
 ## L'essentiel
 Voir [[kimchi]], [[jjigae]], [[samgyetang]], [[galbi]].
+
+## Repères
+Le chapitre 84 donne le kimchi de boutique, plus riche, pour référence ; voir [[kimchi]].

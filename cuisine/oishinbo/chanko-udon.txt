@@ -7,13 +7,13 @@ francais:
 en_clair: udon cuites dans le bouillon d'un pot-au-feu de sumōtori
 autres_noms: 
 theme: udon
-liens: udon
+liens: udon, chanko-nabe
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 4
+tome: 4, 10
 chapitre: 32
 episode: 30
 image: 
@@ -41,6 +41,9 @@ Les udon, fraîches de préférence, sont plongées dans le bouillon bouillant, 
 2. Ajoutez les udon et laissez-les cuire 3 à 4 minutes, sans trop remuer.
 3. Cassez les œufs dans le bouillon, couvrez 1 minute puis éteignez le feu.
 4. Servez dans de grands bols avec la ciboule.
+
+## Repères
+Voir aussi [[chanko-nabe]], marmite de base du chanko.
 
 ## Lexique
 - 相撲 (すもう) sumō

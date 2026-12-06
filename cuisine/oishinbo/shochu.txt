@@ -13,7 +13,7 @@ saveur:
 familles: boisson
 type: fabrication
 etiquettes: 
-tome: 95
+tome: 95, 10
 chapitre: 
 episode: 
 image: 
@@ -29,3 +29,6 @@ Sec, sur glace, allongé d'eau froide ou chaude.
 
 ## À savoir
 Alcool : modération.
+
+## Repères
+Le chapitre sépare le shōchū de type kō (alcool industriel obtenu en colonne continue, à partir de sucre ou de mélasse puis dilué) du type otsu (distillation simple de riz, patate douce ou orge, qui garde le goût de la matière). Voir [[awamori]].

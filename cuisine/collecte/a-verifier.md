@@ -69,3 +69,14 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Tempura d'ayu** : température d'huile et pâte reconstituées ; seule la préparation du héros est détaillée. Dosages des dim sum (taro, shumai, travers, boules de sésame) tirés de recettes en ligne.
 - **Yum cha** : transcriptions chinoises (pinyin) à confirmer, les noms cantonais courants (har gow, siu mai…) diffèrent.
 
+
+## Tome 10
+- **Lait** : le manga dit que le chauffage fort réduit l'absorption du calcium et que le carton donne l'odeur ; non recoupé. Valeurs 63 °C 30 min et UHT 120-150 °C à confirmer sur les textes officiels.
+- **Budai** : le poisson serait meilleur en hiver parce qu'il mange du habanori ; explication du chapitre non vérifiée.
+- **Mactre** : le manga distingue hokkigai (cru) et ubagai (séché) ; même coquillage d'après les sources.
+- **Poulet de ferme** : le maïs en excès donnerait une odeur ; non recoupé.
+- **Ara** : « meilleur que le fugu » est une opinion de personnage ; œil et lèvres comme meilleurs morceaux non recoupés.
+- **Kūsu** : âges (jusqu'à 100 ans) et règle d'étiquetage de l'époque à comparer avec les règles actuelles.
+- **Hōtō / udon** : dosages d'eau reconstitués d'après la ville de Kōfu ; bouillon du manga (bonite et kombu) diffère de la tradition (niboshi).
+- **Jinenjo** : démangeaisons de la chair crue et saison (mi-octobre à décembre) tirées de sites japonais.
+- **Kimchi** : liste d'ingrédients de la boutique contre l'hôtel prise telle qu'au chapitre.

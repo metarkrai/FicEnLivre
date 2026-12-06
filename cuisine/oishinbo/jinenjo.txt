@@ -1,0 +1,42 @@
+nom: Jinenjo (igname sauvage)
+japonais: 自然薯
+litteral: igname naturelle
+romaji: jinenjo
+anglais: wild Japanese yam (jinenjo)
+francais: igname sauvage japonaise
+en_clair: longue racine sauvage à chair très collante, râpée pour le tororo
+autres_noms: 山芋 (yamaimo, sens large), 自然生, 山のうなぎ
+theme: 
+liens: tororo-jiru, riz
+pays: Japon
+saveur: neutre
+familles: légume
+type: ingrédient
+etiquettes: igname, racine, sauvage, collant, automne, déterrer
+tome: 10
+chapitre: 87
+episode: 80
+image: t10-jinenjo-trou.jpg
+planches: t10-jinenjo-trou.jpg | Creuser sans briser la racine
+statut: à vérifier
+resume: Racine sauvage de Dioscorea japonica, très collante et parfumée, qu'il faut déterrer entière sans la briser avant de la râper pour en faire du tororo.
+note_interne: Le chapitre souligne qu'on la déterre en suivant la liane desséchée, sans la briser, et qu'elle peut atteindre presque 2 m. Selon des sources japonaises, la saison va de la mi-octobre à décembre ; la peau et la chair peuvent faire démanger les mains.
+sources: chapitre ; nippon.com/ja/japan-topics/c15313 (jinenjo : plante indigène, très collante) ; delishkitchen.tv/articles/514 (saison mi-octobre à décembre, « anguille de montagne ») ; macaro-ni.jp/32750 (râper au mortier ; irritation possible)
+verification: Déterrage relu dans le chapitre ; saison et nom recoupés.
+
+## L'essentiel
+Le jinenjo est l'igname sauvage du Japon : une racine longue et sinueuse, enfoncée profondément, à la chair très collante et d'un goût plus marqué que celui des ignames cultivées (nagaimo, yamatoimo). Dans le chapitre, un personnage en déterre un pour réconcilier un fils et sa mère : on repère la liane desséchée à la surface, on creuse avec soin autour de la racine sans la briser, car une racine cassée perd sa valeur. L'ouvrage insiste sur le fait que la fraîcheur de la racine déterrée du jour compte autant que la bonne mouture.
+
+## Technique
+- Repérage : en hiver, la liane sèche en surface indique la racine ; on creuse un large trou autour plutôt qu'au-dessus.
+- Déterrage : on dégage la terre autour sans choc ; une racine de près de 2 m se casse facilement.
+- Choix : plus elle est collante, plus on la râpe finement au mortier ; la chair se râpe jusqu'à la peau mince, qu'on garde en main pour tenir.
+- Précaution : le contact avec la chair crue peut démanger ; on se lave les mains après.
+
+## Repères
+Le jinenjo sauvage se vend aujourd'hui surtout cultivé, car les racines sauvages sont rares ; on le dit « anguille de la montagne » pour sa vigueur.
+
+## Lexique
+- 自然薯 (じねんじょ) igname sauvage
+- 山芋 (やまいも) nom courant des ignames collantes
+- 蔓 (つる) liane
