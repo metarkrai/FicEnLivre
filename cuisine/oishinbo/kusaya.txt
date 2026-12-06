@@ -1,0 +1,52 @@
+nom: Kusaya
+japonais: くさや
+litteral: (poisson) puant
+romaji: kusaya
+anglais: kusaya
+francais: kusaya
+en_clair: poisson séché dans une saumure fermentée, à l'odeur très forte
+autres_noms: 
+theme: poisson-cru
+liens: narezushi, fromages, livarot, funazushi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: poisson séché, fermenté, odeur forte
+tome: 5
+chapitre: 40
+episode: 
+image: t05-kusaya-g1.jpg
+planches: t05-kusaya-g1.jpg | Le kusaya sur l'assiette
+statut: à vérifier
+resume: Poisson séché dans une saumure fermentée, grillé avant de le manger.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le kusaya est un poisson ouvert et séché après un bain dans une saumure vieille de plusieurs années, qui lui donne une odeur très forte et un goût profond et salé. On le grille puis on l'effiloche à la main.
+
+## Technique
+La saumure (kusaya-jiru) est conservée et enrichie pendant des années, ce qui lui donne son odeur : le poisson y trempe une nuit, puis sèche au soleil. Il se grille à feu doux, au-dessus d'une braise, et se mange en filaments, avec du saké.
+
+## Recette simple
+### Ingrédients
+- 2 kusaya (poisson séché des îles Izu)
+- 1 cuillère à soupe de saké pour humecter, du citron vert ou du sudachi pour servir
+
+### Étapes
+1. Humectez légèrement le poisson avec du saké, sans le laver.
+2. Grillez-le à feu doux, 3 minutes de chaque côté, jusqu'à ce que la chair soit sèche et légèrement dorée, en aérant la cuisine.
+3. Détachez la chair en filaments à la main, ôtez la peau et les arêtes.
+4. Servez-la sur une assiette, avec un trait de citron vert, avec du saké ou du riz chaud.
+
+## Recette détaillée
+L'odeur est très forte : on grille à l'extérieur ou sous une hotte puissante. Le manga compare la force de ce poisson à celle du [[livarot]], sans préférence.
+
+## Repères
+Spécialité des îles d'Izu, à la saumure transmise de génération en génération.
+
+## Lexique
+- 臭い (くさい) qui sent fort
+- 干物 (ひもの) poisson séché

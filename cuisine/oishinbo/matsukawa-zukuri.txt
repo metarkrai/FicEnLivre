@@ -1,0 +1,55 @@
+nom: Matsukawa-zukuri
+japonais: 松皮造り
+litteral: tranché en écorce de pin
+romaji: matsukawa-zukuri
+anglais: matsukawa-zukuri (blanched-skin sashimi)
+francais: sashimi à la peau ébouillantée
+en_clair: sashimi dont la peau est ébouillantée puis refroidie
+autres_noms: 
+theme: poisson-cru
+liens: sashimi, tai-tomokawa, tai-unohana, tai-somen
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+etiquettes: daurade, peau, eau chaude, glace
+tome: 5
+chapitre: 38
+episode: 
+image: t05-tai-matsukawa-g1.jpg
+planches: t05-tai-matsukawa-g1.jpg | La peau resserrée ; t05-tai-matsukawa-g2.jpg | Le plateau de matsukawa-zukuri
+statut: à vérifier
+resume: Eau bouillante versée sur la peau seule, puis choc d'eau glacée : la peau se resserre.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le matsukawa-zukuri est un sashimi taillé sur un poisson dont on a gardé la peau, ébouillantée en surface puis refroidie à l'eau glacée. La peau, qui se resserre en une surface rugueuse comme l'écorce de pin, devient tendre et on y goûte le gras situé juste sous elle, très parfumé chez la daurade.
+
+## Technique
+On verse l'eau bouillante seulement sur la peau, jamais sur la chair, en passant d'un bout à l'autre ; la peau se rétracte et se recourbe. On plonge aussitôt le morceau dans l'eau glacée pour arrêter la cuisson, puis on l'essuie et on le laisse reposer.
+
+## Recette simple
+### Ingrédients
+- 1 filet (dos) de daurade ou de bar, avec la peau, écaillé et très frais
+- 1 litre d'eau portée à ébullition
+- Un grand bol d'eau avec beaucoup de glaçons
+- Du wasabi, du daikon râpé, de l'huile de sésame ou du soja pour servir
+
+### Étapes
+1. Posez le filet peau vers le haut sur une planche légèrement inclinée, en le recouvrant d'un papier absorbant.
+2. Versez l'eau bouillante sur le papier, de haut en bas, jusqu'à ce que la peau se resserre et se courbe vers le haut.
+3. Plongez immédiatement le filet dans l'eau glacée et laissez-le jusqu'à ce qu'il soit entièrement froid.
+4. Essuyez-le, enveloppez-le dans un papier frais et laissez-le reposer 20 à 30 minutes au frais pour qu'il raffermisse.
+5. Tranchez-le en lames de 1 à 1,5 cm d'épaisseur, côté peau en dessus, et servez avec le wasabi.
+
+## Recette détaillée
+Le geste doit être rapide : la durée d'eau chaude se compte en secondes, et un excès cuit la chair. On repose le filet pour que le gras sous la peau se stabilise et que les saveurs se concentrent.
+
+## Repères
+Appelé aussi shimofuri-zukuri (peau givrée), c'est une façon classique de préparer la daurade, la plie et le mérou, très présente dans les restaurants de kaiseki.
+
+## Lexique
+- 松皮 (まつかわ) écorce de pin
+- 湯引き (ゆびき) ébouillanter vite

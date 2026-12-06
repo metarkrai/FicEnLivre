@@ -1,0 +1,55 @@
+nom: Fabriquer le miso
+japonais: 味噌造り
+litteral: faire le miso
+romaji: miso-zukuri
+anglais: miso making
+francais: fabrication du miso
+en_clair: soja cuit, koji et sel mis en cuve, vieillis un an
+autres_noms: 
+theme: soja-fermente
+liens: miso, koji, soupe-miso, yaki-miso, soja-fermente
+pays: Japon
+saveur: salé
+familles: soja
+type: fabrication
+etiquettes: soja, koji, cuve, fermentation
+tome: 5
+chapitre: 36
+episode: 
+image: t05-miso-g1.jpg
+planches: t05-miso-g1.jpg | Le soja livré, vérifié à la main ; t05-miso-g2.jpg | Étaler le soja pour le refroidir ; t05-miso-g3.jpg | Mélanger soja, koji et sel en cuve ; t05-miso-g4.jpg | La cuve de miso en maturation
+statut: à vérifier
+resume: Soja cuit à la vapeur, mêlé au koji et au sel, tassé en cuve et laissé mûrir environ un an.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Un miso fait à l'ancienne part de soja cultivé sans pesticide, cuit à la vapeur, mélangé au [[koji]] et au sel dans des proportions strictes, puis tassé en cuve sous des pierres et laissé mûrir une année entière. Les misos industriels pressés vont plus vite, en un mois environ, en accélérant la fermentation par la technique ou par des additifs.
+
+## Technique
+Le soja est lavé puis trempé longuement avant la cuisson : un grain mal réhydraté reste dur au cœur. Après la vapeur, on l'étale sur une grande table pour le refroidir vite et à l'air libre, car un soja trop chaud ferait mourir le koji. On l'écrase, on y mêle le koji et le sel, puis on tasse la pâte dans la cuve en chassant l'air, que l'on couvre d'un poids de pierre.
+
+## Recette simple
+### Ingrédients
+- Du soja jaune entier, de préférence sans pesticide, lavé puis trempé une nuit dans beaucoup d'eau
+- Du [[koji]] de riz frais, de qualité, en proportion à peu près égale au soja pour un miso doux
+- Du sel fin non raffiné, en quantité mesurée à la balance, jamais à l'œil
+
+### Étapes
+1. Faites tremper le soja une nuit, puis cuisez-le à la vapeur ou à l'étouffée jusqu'à ce qu'il s'écrase entre le pouce et l'auriculaire.
+2. Étalez-le pour le laisser refroidir, puis écrasez-le encore tiède, sans le laisser devenir froid et sec.
+3. Mélangez à la main le soja écrasé, le koji émietté et le sel, jusqu'à obtenir une pâte homogène qui se tient en boule.
+4. Tassez la pâte en boules dans un pot propre en chassant l'air, lissez la surface et couvrez-la d'un film puis d'un poids.
+5. Laissez mûrir au frais et à l'abri de la lumière pendant au moins plusieurs mois ; un an donne un miso plus rond.
+
+## Recette détaillée
+Les proportions de soja, de koji et de sel ne sont pas lues sur la page du tome : le manga insiste seulement sur leur rigueur. Pour fixer les chiffres, voir [[miso]] et [[koji]], et recouper avec une source officielle avant de fabriquer chez soi.
+
+## Repères
+Le manga oppose ce miso paysan, d'un soja bio livré par un agriculteur sous contrat, au miso de fermentation éclair des usines, qu'il juge sans parfum.
+
+## Lexique
+- 味噌 (みそ) miso
+- 麹 (こうじ) koji
+- 重石 (おもし) poids de pierre

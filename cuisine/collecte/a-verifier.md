@@ -13,3 +13,16 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Râpe à wasabi** : la planche montre une râpe métallique à dents, pas une peau de requin ; vérifier l'outil réellement utilisé avant de garder l'accent sur la peau de requin.
 - **Bambou** : le manga montre bien la pointe crue, tranchée sur place, déterrée le matin ; la fiche garde la précuisson légère par prudence ; trancher plus tard.
 - **Kuchiko / konoko** : définitions tirées d'une note du manga ; à recouper avec une source de cuisine.
+
+## Tome 5
+- **Curry maison** (curry-maison) : liste d'épices du manga lue en partie seulement (curcuma 30 g, cardamome 10 g, poivre 7 g, thym 5 g, cacao 5 g, chenpi 5 g, cannelle 4 g, muscade 3 g, piment 1 g) ; relire les planches 89 à 94 pour les autres épices (coriandre, cumin, fenugrec ?).
+- **Daurade somen** (tai-somen) : le manga montre la chair passée dans des petits trous ; la méthode écrite est reconstituée, à confirmer avec une source de cuisine japonaise.
+- **Himono de daurade** (tai-himono) : sel dosé sur l'eau de mer d'Akashi ; chercher le taux de salinité et la durée de séchage dans une source officielle de conservation avant de garder les chiffres 3 à 4 %.
+- **Shabusuki** (shabusuki) : umeboshi dans le saké réduit à 7 go ; vérifier avec une source Rosanjin ou une école de cuisine, et les proportions du mélange final.
+- **Funazushi** : la préfecture de Shiga donne la méthode pas à pas (sel 2 mois au moins, mise en riz vers la canicule, poids du double) ; le manga dit « mangeable en hiver, plus vieux un an ». Vérifier la durée de maturation et le risque sanitaire (botulisme) avant de recommander la fabrication maison.
+- **Poulet du mendiant** : le four domestique (180 °C puis 160 °C, 3 h) vient d'une recette australienne ; la méthode chinoise à la braise est plus longue.
+- **Salade tiède** : le manga déconseille l'huile de colza ; point nutritionnel à vérifier avant de le garder.
+- **Riz au kamado** : durées de cuisson de la marmite domestique à recouper ; le tri des grains est la vraie différence selon le manga, pas la cuisson elle-même.
+- **Huître crue** : pour la France, vérifier les règles de vente des huîtres crues (étiquetage, température) avec une source officielle ; le chiffre « moins de 10 °C » vient d'une préfecture japonaise.
+- **Courge cireuse** (togan) et **kusaya** : recettes écrites de mémoire du manga, non lues en détail ; à recouper.
+- **Carpe en arai** : risque de parasites d'eau douce ; à préciser avec une source officielle avant de laisser la recette crue.

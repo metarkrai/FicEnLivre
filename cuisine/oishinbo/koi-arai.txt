@@ -1,0 +1,56 @@
+nom: Carpe en arai
+japonais: 鯉の洗い
+litteral: carpe lavée
+romaji: koi no arai
+anglais: carp arai
+francais: carpe en arai
+en_clair: tranches de carpe très fraîche, raffermies à l'eau glacée
+autres_noms: 
+theme: poisson-cru
+liens: arai, koikoku, karashi-su-miso, suzuki-arai, sashimi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: poisson d'eau douce, carpe, vinaigre-miso
+tome: 5
+chapitre: 36
+episode: 
+image: t05-koi-g1.jpg
+planches: t05-koi-g1.jpg | Écailler la carpe vivante ; t05-koi-g2.jpg | Le bol d'arai au vinaigre-miso
+statut: à vérifier
+resume: Fines tranches de carpe vivante, lavées à l'eau glacée puis trempées dans un vinaigre-miso.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+La carpe en [[arai]] se prépare avec un poisson tout juste tué : on écaille, on lève les filets, on tranche très fin, puis on rince à l'eau glacée pour raffermir la chair avant de la tremper dans un [[karashi-su-miso]]. Le poisson doit être très frais et sans odeur de vase, ce que seul un poisson gardé vivant garantit.
+
+## Technique
+Les tranches sont rincées à l'eau glacée jusqu'à devenir fermes et un peu translucides, puis égouttées sur un linge. La carpe vient d'eau douce : on la choisit de rivière claire, et on la laisse se purger plusieurs jours en eau propre avant l'abattage.
+
+## À savoir
+Les poissons d'eau douce crus peuvent porter des parasites. Ne servir cette recette que pour un poisson d'origine sûre et connue, ou la remplacer par une carpe cuite (voir [[koikoku]]).
+
+## Recette simple
+### Ingrédients
+- 1 petite carpe vivante de rivière claire, purgée plusieurs jours en eau propre (à défaut, un filet de poisson blanc très frais)
+- De la glace et de l'eau très froide
+- Pour tremper : du [[karashi-su-miso]], préparé d'avance
+
+### Étapes
+1. Écaillez le poisson sous l'eau froide, en insistant sur la base des nageoires, puis videz-le sans percer la vésicule biliaire.
+2. Levez les deux filets, retirez la peau et les arêtes, puis taillez en tranches très fines, en biais, d'un seul geste de lame.
+3. Plongez les tranches dans un grand bol d'eau glacée et remuez doucement jusqu'à ce qu'elles raffermissent et se recroquevillent.
+4. Égouttez-les sur un linge propre, dressez sur de la glace pilée et servez avec le vinaigre-miso.
+
+## Recette détaillée
+Le bol d'eau glacée doit rester très froid : ajoutez de la glace en cours de rinçage et ne laissez pas les tranches plus d'une minute dedans, sinon la chair se délave. Le karashi-su-miso (miso, vinaigre, moutarde) neutralise la légère odeur de la chair d'eau douce.
+
+## Repères
+Cuisine des auberges de rivière et de lac, où l'on garde la carpe vivante dans un vivier pour la préparer à la commande.
+
+## Lexique
+- 鯉 (こい) carpe
+- 洗い (あらい) tranches rincées à l'eau glacée

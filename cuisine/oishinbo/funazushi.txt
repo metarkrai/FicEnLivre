@@ -1,0 +1,60 @@
+nom: Funazushi
+japonais: 鮒寿司
+litteral: sushi de carassin
+romaji: funazushi
+anglais: funazushi
+francais: sushi de carassin fermenté
+en_clair: carassin salé puis fermenté dans le riz, au parfum de fromage
+autres_noms: 
+theme: poisson-cru
+liens: narezushi, kusaya, livarot, fromages
+pays: Japon
+saveur: acide
+familles: poisson
+type: fabrication
+etiquettes: fermentation, lac Biwa, nigorobuna
+tome: 5
+chapitre: 40
+episode: 
+image: t05-funazushi-g2.jpg
+planches: t05-funazushi-g2.jpg | Farcir de riz le poisson ; t05-funazushi-g3.jpg | Laver les poissons salés ; t05-funazushi-g4.jpg | Couches de riz et de poisson dans le fût
+statut: à vérifier
+resume: Carassin du lac Biwa salé pendant des mois, puis fermenté dans le riz.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le funazushi est un carassin (nigorobuna) du lac Biwa, pêché au printemps, plein d'œufs, qu'on sale quelques mois puis qu'on fait fermenter plusieurs mois ou plus dans du riz sous un poids. Il en résulte un poisson acide, parfumé comme un fromage, dont les arêtes sont devenues tendres.
+
+## Technique
+Les poissons sont salés tout de suite après la pêche, vidés sans abîmer les œufs. Vers la canicule d'été, on les lave pour ôter le sel, on les sèche à l'ombre puis on les farcit de riz cuit de la tête à la gorge. Ils sont ensuite rangés en couches avec le riz dans un tonneau, couverts d'une pierre et d'un peu d'eau que l'on renouvelle régulièrement.
+
+## À savoir
+Les sources officielles (préfecture de Shiga) recommandent de partir de poissons salés vendus par un poissonnier, de laver à fond, d'utiliser du riz refroidi et de peser le tout à environ le double de la masse. Plus la température est haute, plus la fermentation avance vite.
+
+## Recette simple
+### Ingrédients
+- 5 kg de nigorobuna (carassin) déjà salés depuis le printemps, vidés, avec les œufs
+- 3 sho 3 go (environ 6 kg) de riz cuit, refroidi à température ambiante
+- 1 go de saké (environ 180 ml) pour mouiller les mains et le riz, un peu de sel
+- Un tonneau ou un seau de pickle de 30 litres, des sacs plastique propres, 30 kg de poids
+
+### Étapes
+1. Rincez les poissons salés à l'eau courante, en versant l'eau par la bouche pour ôter le sel du ventre sans perdre les œufs.
+2. Frottez-les à la brosse pour retirer les écailles et les parties noires, essuyez-les puis suspendez-les à l'ombre quelques heures.
+3. Farcissez chaque poisson de riz depuis la tête jusqu'à la gorge, avec les doigts mouillés de saké.
+4. Tapissez le fût de riz, rangez les poissons sans les superposer, couvrez de riz, puis recommencez en couches serrées.
+5. Fermez avec un sac, posez le couvercle et le poids, puis laissez fermenter à l'ombre en chassant l'air et en gardant un peu d'eau en surface.
+6. Attendez plusieurs mois (autour du Nouvel An pour la version familiale) avant d'ouvrir, en tranchant en fines lamelles.
+
+## Recette détaillée
+La fermentation lactique rend les arêtes tendres : on mange le poisson avec son riz, que l'on laisse dans l'assiette ou que l'on met en ochazuke avec du thé chaud. Cette recette est une transposition de la méthode publiée par la préfecture ; ne la suivre qu'après avoir lu la source officielle complète.
+
+## Repères
+Produit traditionnel de la région du lac Biwa (Shiga), considéré comme l'ancêtre du sushi (voir [[narezushi]]), fabriqué depuis des siècles pour les fêtes.
+
+## Lexique
+- 鮒 (ふな) carassin
+- 飯漬け (いいづけ) mise en riz
+- 重石 (おもし) poids

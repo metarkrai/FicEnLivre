@@ -1,0 +1,55 @@
+nom: Bar cuit dans un bambou vert (aodake-yaki)
+japonais: 青竹焼き
+litteral: grillé en bambou vert
+romaji: aodake-yaki
+anglais: sea bass grilled in green bamboo
+francais: bar grillé en tube de bambou vert
+en_clair: poisson fermé dans un bambou vert, tourné sur la flamme
+autres_noms: 
+theme: 
+liens: suzuki-hoyaki, suzuki-arai, shoyu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: bambou, flamme, crépine
+tome: 5
+chapitre: 37
+episode: 
+image: t05-suzuki-aodake-g1.jpg
+planches: t05-suzuki-aodake-g1.jpg | Choisir et préparer le bambou ; t05-suzuki-aodake-g2.jpg | Le poisson et le sel ; t05-suzuki-aodake-g3.jpg | Envelopper de crépine ; t05-suzuki-aodake-g4.jpg | Tourner le bambou sur la flamme ; t05-suzuki-aodake-g5.jpg | Le tube noirci
+statut: à vérifier
+resume: Poisson enveloppé de crépine, enfilé dans un bambou vert et tourné sur la flamme.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Un poisson entier, salé et enveloppé de crépine de porc, est glissé dans un tronçon de bambou vert qu'on tourne sur la flamme jusqu'à ce que l'extérieur noircisse. Le bambou transmet son arôme frais, la crépine garde le jus et le goût du poisson.
+
+## Technique
+On choisit un bambou vert épais : on garde le nœud du bas, qui ferme le tube, et on retire les nœuds du haut pour faire passer le poisson. Le tube est tourné régulièrement sur une flamme vive, pour que la cuisson reste égale.
+
+## Recette simple
+### Ingrédients
+- 1 poisson entier de 300 à 400 g (bar, daurade), vidé et écaillé
+- 2 pincées de gros sel et quelques grains de sansho
+- 1 morceau de crépine de porc, rincée, ou de fines tranches de lard
+- 1 section de bambou vert assez large pour le poisson, ou à défaut un papier d'aluminium
+
+### Étapes
+1. Salez l'intérieur et l'extérieur du poisson, glissez quelques grains de sansho dans le ventre, puis laissez reposer 15 minutes.
+2. Enveloppez-le de crépine de porc, en la rabattant sous le poisson pour qu'elle le tienne bien.
+3. Poussez-le jusqu'au fond du tube de bambou, bouchez l'ouverture, puis tournez le tube sur la flamme douce.
+4. Continuez jusqu'à ce que l'extérieur du bambou noircisse et que la vapeur sorte, environ 20 à 25 minutes.
+5. Fendez le tube dans la longueur, sortez le poisson et la crépine, et servez avec du sel et un peu de citron.
+
+## Recette détaillée
+Le bambou vert doit rester humide à l'intérieur : s'il brûle trop vite, tournez-le plus haut au-dessus des flammes. Faute de bambou, on obtient un résultat proche avec une papillote d'aluminium cuite sur braise, mais l'arôme du bambou manque.
+
+## Repères
+Cuisson de plein air d'inspiration chinoise vue au tome 5, avec un chef qui cuit le poisson dans un bambou coupé le jour même.
+
+## Lexique
+- 青竹 (あおだけ) bambou vert
+- 網脂 (あみあぶら) crépine

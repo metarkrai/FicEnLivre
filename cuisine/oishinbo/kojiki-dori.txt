@@ -1,0 +1,55 @@
+nom: Poulet du mendiant
+japonais: 乞食鶏
+litteral: poulet du mendiant
+romaji: kojiki-dori
+anglais: beggar's chicken
+francais: poulet du mendiant
+en_clair: poulet farci, enveloppé de feuilles de lotus et d'argile, cuit lentement
+autres_noms: 
+theme: chine
+liens: chine, shoyu, sake
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: poulet, lotus, argile, four
+tome: 5
+chapitre: 40
+episode: 
+image: t05-kojiki-dori-g1.jpg
+planches: t05-kojiki-dori-g1.jpg | Casser la croûte au marteau ; t05-kojiki-dori-g2.jpg | Le poulet dans les feuilles de lotus
+statut: à vérifier
+resume: Poulet farci, enveloppé de feuilles de lotus et de glaise, cuit longuement puis cassé au marteau.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le poulet est farci, enveloppé de feuilles de lotus puis d'une croûte d'argile ou de pâte qui le scelle complètement ; il cuit lentement dans son propre jus et dans les parfums du lotus. À table, on casse la croûte au marteau.
+
+## Technique
+La croûte doit être parfaitement étanche, sans fissure, sinon le jus s'échappe ; on cuit à feu doux pendant plusieurs heures, la chair se détache de l'os et reste très humide. Aujourd'hui on remplace souvent l'argile par une pâte de farine et de sel, comestible ou non.
+
+## Recette simple
+### Ingrédients
+- 1 poulet fermier de 1,2 kg environ, désossé en partie ou entier
+- Farce : champignons, oignon, riz cuit ou viande hachée, assaisonnés de soja et de saké
+- 2 grandes feuilles de lotus séchées, ramollies à l'eau chaude
+- Croûte : 1 kg de farine et 400 g de gros sel, environ 500 ml d'eau
+
+### Étapes
+1. Frottez le poulet de sel, de saké et de soja, laissez-le mariner 1 heure, puis remplissez-le de farce.
+2. Enveloppez-le dans les feuilles de lotus, en les repliant bien, et ficelez le paquet.
+3. Pétrissez la farine, le sel et l'eau pour obtenir une pâte ferme, puis étalez-la en une couche de 5 mm autour du paquet, sans la déchirer.
+4. Enfournez à 180 °C pendant 30 minutes, puis baissez à 160 °C et poursuivez la cuisson environ 3 heures.
+5. Laissez reposer 15 minutes, cassez la croûte au marteau, retirez les feuilles et servez.
+
+## Recette détaillée
+Les durées viennent d'une recette de four domestique : à la braise, il faut compter plus de temps et de patience. La croûte de pâte n'est pas à manger (trop salée) : c'est un moule de cuisson.
+
+## Repères
+Plat d'origine chinoise (région de Hangzhou), dont la légende dit qu'un mendiant, ayant volé une poule, l'aurait cuite enrobée de boue et de feuilles de lotus.
+
+## Lexique
+- 乞食 (こじき) mendiant
+- 蓮の葉 (はすのは) feuille de lotus

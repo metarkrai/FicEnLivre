@@ -1,0 +1,55 @@
+nom: Daurade à l'unohana
+japonais: 鯛の卯の花和え
+litteral: daurade mêlée d'unohana
+romaji: tai no unohana-ae
+anglais: sea bream with okara
+francais: daurade marinée à l'okara
+en_clair: fines tranches de daurade mêlées d'okara
+autres_noms: 
+theme: 
+liens: okara, tai-tomokawa, matsukawa-zukuri, natto
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: daurade, okara, kombu
+tome: 5
+chapitre: 38
+episode: 
+image: t05-tai-unohana-g1.jpg
+planches: t05-tai-unohana-g1.jpg | Daurade au kombu mêlée d'okara ; t05-tai-unohana-g2.jpg | Daurade enveloppant du natto
+statut: à vérifier
+resume: Daurade marinée au kombu, mêlée d'okara.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+De fines tranches de daurade sont d'abord raffermies dans le kombu, puis mêlées à de l'[[okara]] (la pulpe du soja), qui leur apporte moelleux et saveur de soja. Le plat est présenté en petite portion avec une herbe verte.
+
+## Technique
+La daurade, tranchée mince, est enveloppée entre deux feuilles de [[kombu]] humides pour quelques heures : la chair devient ferme et prend le goût d'umami de l'algue. L'okara est cuit à sec dans une poêle puis assaisonné de vinaigre et d'un peu de sel.
+
+## Recette simple
+### Ingrédients
+- 150 g de filet de daurade très frais, sans peau
+- 2 feuilles de [[kombu]] d'environ 10 cm, essuyées avec un linge humide
+- 80 g d'[[okara]], 1 cuillère à soupe de vinaigre de riz, 1 pincée de sel et une pincée de sucre
+
+### Étapes
+1. Taillez le poisson en tranches fines de 3 mm environ et posez-les entre les deux feuilles de kombu.
+2. Laissez reposer 2 à 4 heures au réfrigérateur, couvert.
+3. Faites sécher l'okara 3 à 4 minutes à sec dans une poêle, sans le colorer, puis assaisonnez-le de vinaigre, de sucre et de sel.
+4. Mêlez doucement les tranches et l'okara, et servez frais.
+
+## Recette détaillée
+Plus le kombu reste longtemps, plus la chair est ferme et salée ; au-delà d'une nuit, elle devient trop sèche. L'okara se travaille juste avant de servir pour qu'il reste léger et non pâteux.
+
+Une variante du même défi enveloppe de la daurade autour d'un [[natto]] (celui du Daitoku-ji dans le manga), à servir en petits rouleaux.
+
+## Repères
+Le plat est présenté par Yamaoka lors d'un défi de plats de daurade au kaiseki de Kaibara.
+
+## Lexique
+- 卯の花 (うのはな) okara
+- 昆布締め (こぶじめ) poisson mariné au kombu

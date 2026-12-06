@@ -1,0 +1,53 @@
+nom: Daurade séchée (himono)
+japonais: 鯛の干物
+litteral: daurade séchée
+romaji: tai no himono
+anglais: dried sea bream
+francais: daurade séchée
+en_clair: daurade ouverte, salée puis séchée
+autres_noms: 
+theme: 
+liens: tai-tomokawa, matsukawa-zukuri, iwashi-maruboshi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: daurade, sel, séchage
+tome: 5
+chapitre: 38
+episode: 
+image: t05-tai-himono-g1.jpg
+planches: t05-tai-himono-g1.jpg | Daurade ouverte et séchée
+statut: à vérifier
+resume: Daurade ouverte, salée avec une eau de mer choisie puis séchée.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le himono de daurade est un poisson ouvert en deux, salé puis séché à l'air, avant d'être grillé. Le sel doit être dosé avec précision : Yamaoka règle son salage sur l'eau de mer d'Akashi, puis sèche le poisson dans un lieu aéré à l'abri du soleil.
+
+## Technique
+On ouvre le poisson par le dos, on le vide, on le rince bien, puis on le plonge dans une saumure ou on le sale à sec. On l'essuie, on le fait sécher à l'air quelques heures, jusqu'à ce que la surface devienne un peu collante et brillante, puis on le grille.
+
+## Recette simple
+### Ingrédients
+- 1 daurade de 500 g, très fraîche
+- 3 à 4 % du poids du poisson en sel, ou de l'eau de mer propre
+- 1 cuillère à soupe de saké pour la finition
+
+### Étapes
+1. Videz le poisson, ouvrez-le en deux par le dos en gardant la queue, et rincez bien la cavité.
+2. Plongez-le 30 à 60 minutes dans une saumure à 3 à 4 % de sel, ou salez-le à sec sur les deux côtés.
+3. Essuyez-le avec un linge propre et suspendez-le au vent à l'ombre, jusqu'à ce que la surface soit sèche au toucher.
+4. Grillez-le peau dessous puis peau dessus, à feu moyen, jusqu'à ce que la peau soit légèrement dorée.
+
+## Recette détaillée
+Un air sec et peu chaud donne le meilleur résultat ; au réfrigérateur, on sèche le poisson sur une grille, non couvert, pendant une nuit. Les proportions de sel et la durée sont à vérifier sur une source officielle de conservation.
+
+## Repères
+Akashi est un grand port de pêche à la daurade, à l'ouest de Kobe.
+
+## Lexique
+- 干物 (ひもの) poisson séché
+- 明石 (あかし) Akashi, port de pêche

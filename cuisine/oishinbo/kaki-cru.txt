@@ -1,0 +1,56 @@
+nom: Huître crue
+japonais: 生牡蠣
+litteral: huître crue
+romaji: nama-gaki
+anglais: raw oyster
+francais: huître crue
+en_clair: huître mangée vivante, juste ouverte
+autres_noms: 
+theme: poisson-cru
+liens: sashimi, poisson-cru
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: huître, fraîcheur, citron
+tome: 5
+chapitre: 44
+episode: 18
+image: t05-kaki-nama-g1.jpg
+planches: t05-kaki-nama-g1.jpg | Huîtres crues et citron
+statut: à vérifier
+resume: Huître ouverte au dernier moment, fraîcheur décisive : parfum de mer, sans odeur de poisson.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+L'huître crue se mange très peu de temps après la récolte : celles de la péninsule de Shima, mangées moins de cinq heures après avoir été sorties de l'eau, ont un parfum de mer frais et une douceur sans odeur de poisson, loin des huîtres du jour précédent. La fraîcheur est l'élément décisif du goût.
+
+## Technique
+L'huître, bien fermée, est conservée au froid à moins de 10 °C, creux vers le bas, et ouverte au dernier moment. On la sert sur de la glace, avec un peu de citron, sans assaisonnement qui cache son parfum.
+
+## À savoir
+Seules les huîtres vendues avec l'étiquette « 生食用 » (pour consommation crue) sont destinées à être mangées crues ; les huîtres « pour cuisson » doivent toujours être cuites. En France, on s'en tient aux huîtres fraîches de provenance contrôlée et à la date indiquée. Les personnes fragiles (enfants, femmes enceintes, personnes âgées ou immunodéprimées) s'abstiennent de coquillages crus.
+
+## Recette simple
+### Ingrédients
+- 6 huîtres très fraîches, fermées, vendues pour consommation crue
+- 1 citron, de la glace pilée
+- Du vinaigre de riz et un peu d'échalote hachée (facultatif)
+
+### Étapes
+1. Brossez les coquilles sous l'eau froide, puis essuyez-les.
+2. Ouvrez chaque huître avec un couteau à huîtres, en glissant la lame près de la charnière et en coupant le muscle sans abîmer la chair.
+3. Posez-les sur un lit de glace pilée et servez avec des quartiers de citron.
+4. Mangez-les dans les 10 minutes qui suivent l'ouverture.
+
+## Recette détaillée
+Pour comparer la fraîcheur, goûtez deux huîtres de lots différents : celle qui sent la mer et non le poisson est la plus fraîche. Une huître qui reste ouverte ou dont la chair est sèche est à jeter.
+
+## Repères
+Le manga raconte que Yamaoka fait livrer les huîtres de Shima en moto, de la péninsule à Tokyo, en un temps record, pour que l'invité de la fête de départ goûte une vraie huître fraîche.
+
+## Lexique
+- 牡蠣 (かき) huître
+- 生食用 (なましょくよう) pour consommation crue

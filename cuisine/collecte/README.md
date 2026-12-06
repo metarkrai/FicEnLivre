@@ -23,4 +23,5 @@ Aussi : `yakitate-tomes.md`.
 - Les informations culinaires passent avant tout : gestes, ingrédients, températures, durées, choix de produits, variantes.
 - Histoire et culture : de petites notes seulement (`note_interne`), pas de phrases dans le texte affiché.
 - En cas d'hésitation entre deux options (manga et sources actuelles), on les note dans `collecte/a-verifier.md` puis on tranche plus tard selon l'intérêt culinaire.
+- Histoire et origine (pays, date d'arrivée, légende) : section « Repères » en bas de la fiche, après la recette et avant le lexique ; elle est repliée sur le site (demande du 6 décembre 2026, tome 5).
 - Vignettes : recadrage serré sur le plat ou le geste, image réduite et légère pour en mettre davantage ; un bout de bulle ne gêne pas.

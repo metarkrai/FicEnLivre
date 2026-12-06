@@ -1,0 +1,54 @@
+nom: Daurade somen
+japonais: 鯛そうめん
+litteral: somen de daurade
+romaji: tai sōmen
+anglais: sea bream somen
+francais: nouilles de daurade
+en_clair: chair de daurade passée en fins filaments
+autres_noms: 
+theme: 
+liens: tai-tomokawa, matsukawa-zukuri, tai-himono, tai-unohana
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: daurade, nouilles de poisson
+tome: 5
+chapitre: 38
+episode: 
+image: t05-tai-somen-g1.jpg
+planches: t05-tai-somen-g1.jpg | La daurade somen
+statut: à vérifier
+resume: Chair de daurade travaillée pour former de fins filaments, servie comme des somen.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Les nouilles de daurade se préparent à partir d'une chair broyée et pressée en fins filaments, servis froids dans un bouillon clair comme des somen. Le plat montre la légèreté et la finesse de la [[tai-tomokawa]] et de la daurade en général.
+
+## Technique
+La chair très fraîche est râpée ou pilée, mêlée d'un peu de blanc d'œuf, puis poussée à travers une grille aux petits trous dans de l'eau frémissante. Les filaments se raffermissent et sont aussitôt refroidis dans de l'eau glacée avant de rejoindre un bouillon froid.
+
+## Recette simple
+### Ingrédients
+- 200 g de chair de daurade sans peau ni arêtes, très fraîche
+- 1 blanc d'œuf, 1 pincée de sel, 1 cuillère à café de fécule
+- 400 ml de [[dashi]] clair, refroidi, assaisonné d'un peu de sauce soja
+- De la ciboule, du gingembre râpé
+
+### Étapes
+1. Hachez la chair puis pilez-la au mortier avec le sel jusqu'à obtenir une pâte collante et lisse.
+2. Incorporez le blanc d'œuf et la fécule, puis passez la pâte au tamis pour la rendre fine.
+3. Poussez la pâte dans de l'eau frémissante à travers une passoire à gros trous ou une presse, en un fin filet.
+4. Retirez les filaments dès qu'ils remontent, plongez-les dans l'eau glacée, puis égouttez.
+5. Servez-les dans le dashi froid, avec la ciboule et un peu de gingembre.
+
+## Recette détaillée
+La pâte doit rester froide pendant tout le travail : posez le bol de pilage sur un bain de glace. Le manga ne donne pas la méthode détaillée : celle-ci est reconstituée à partir d'une préparation classique et reste à vérifier.
+
+## Repères
+Plat de restaurant raffiné, associé aux préparations de daurade du kaiseki de Kaibara.
+
+## Lexique
+- 素麺 (そうめん) nouilles fines de blé

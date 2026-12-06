@@ -1,0 +1,52 @@
+nom: Poudre de curry maison
+japonais: 自家製カレー粉
+litteral: poudre de curry faite maison
+romaji: jikasei karē-ko
+anglais: homemade curry powder
+francais: poudre de curry maison
+en_clair: mélange d'épices moulu soi-même, base d'un curry
+autres_noms: 
+theme: 
+liens: su, katsuobushi
+pays: Japon
+saveur: épicé
+familles: épice
+type: plat
+etiquettes: curry, épices, mortier, ghee
+tome: 5
+chapitre: 39
+episode: 41
+image: t05-curry-g1.jpg
+planches: t05-curry-g1.jpg | Les épices du mélange ; t05-curry-g2.jpg | Les épices du mélange, plan large ; t05-curry-g3.jpg | Oignons hachés très fin ; t05-curry-g4.jpg | Oignons dans la casserole ; t05-curry-g5.jpg | Le roux remué à la spatule
+statut: à vérifier
+resume: Mélange de curcuma, cardamome, poivre, cannelle et autres épices, moulu au mortier.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le curry du restaurant du tome 5 repose sur une poudre mélangée à la main : le curcuma en fait la base et la couleur, des épices douces (cardamome, cannelle, muscade) arrondissent, un peu de piment et de poivre donnent la force. Les oignons revenus au ghee forment le fond du plat.
+
+## Technique
+Les épices sont pesées à part, grillées à sec quelques instants pour réveiller leur parfum, puis pilées ensemble au mortier. Les oignons sont hachés très fin et revenus longtemps à feu doux dans du ghee (beurre clarifié) avant d'ajouter la poudre, les viandes ou les fruits de mer, puis l'eau.
+
+## Recette simple
+### Ingrédients
+- Pour la poudre : 30 g de curcuma, 10 g de cardamome, 7 g de poivre, 5 g de thym, 5 g de cacao, 5 g d'écorce séchée d'agrume, 4 g de cannelle, 3 g de noix de muscade, 1 g de piment rouge
+- Pour le curry : 3 gros oignons hachés très fin, 2 cuillères à soupe de ghee, 400 g de viande ou de fruits de mer, 600 ml d'eau ou de bouillon, du sel
+
+### Étapes
+1. Faites revenir les oignons au ghee à feu doux, jusqu'à ce qu'ils soient brun doré, en remuant souvent.
+2. Ajoutez 2 cuillères à soupe de la poudre et faites-la cuire 1 minute pour qu'elle libère son parfum.
+3. Ajoutez la viande, faites-la dorer, puis versez l'eau chaude et laissez mijoter doucement jusqu'à cuisson.
+4. Rectifiez le sel et servez avec du riz.
+
+## Recette détaillée
+La liste des épices est donnée de façon partielle dans le tome (d'autres épices s'y ajoutaient avant celles listées ici) : complétez avec de la coriandre et du cumin, qui sont la base de nombreux curries. Un curry moins piquant s'obtient en diminuant le piment ; plus de gras (ghee) rend la sauce plus ronde.
+
+## Repères
+Le ghee est le beurre clarifié utilisé dans la cuisine indienne ; le curry japonais est lui-même issu de la cuisine britannique du XIXe siècle.
+
+## Lexique
+- カレー粉 (カレーこ) poudre de curry
+- ギー (ギー) ghee, beurre clarifié
