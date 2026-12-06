@@ -15,7 +15,7 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Kuchiko / konoko** : définitions tirées d'une note du manga ; à recouper avec une source de cuisine.
 
 ## Tome 5
-- **Curry maison** (curry-maison) : liste d'épices du manga lue en partie seulement (curcuma 30 g, cardamome 10 g, poivre 7 g, thym 5 g, cacao 5 g, chenpi 5 g, cannelle 4 g, muscade 3 g, piment 1 g) ; relire les planches 89 à 94 pour les autres épices (coriandre, cumin, fenugrec ?).
+- **Curry maison** (curry-maison) : la liste est incomplète dans le manga lui-même (initiales seulement, plusieurs épices sautées dans le texte) ; compléter avec la suite d'Oishinbo, où le curry revient longuement. Intérêt prioritaire : variantes de curry selon les pays (Inde, Thaïlande, Japon, Royaume-Uni), à ajouter en fiches quand les tomes concernés arrivent.
 - **Daurade somen** (tai-somen) : le manga montre la chair passée dans des petits trous ; la méthode écrite est reconstituée, à confirmer avec une source de cuisine japonaise.
 - **Himono de daurade** (tai-himono) : sel dosé sur l'eau de mer d'Akashi ; chercher le taux de salinité et la durée de séchage dans une source officielle de conservation avant de garder les chiffres 3 à 4 %.
 - **Shabusuki** (shabusuki) : umeboshi dans le saké réduit à 7 go ; vérifier avec une source Rosanjin ou une école de cuisine, et les proportions du mélange final.
