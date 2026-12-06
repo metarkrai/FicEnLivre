@@ -1,23 +1,38 @@
 nom: Feuilletage
-japonais: 
-romaji: 
-anglais: 
-francais: 
-en_clair: couches de pâte et de beurre
-autres_noms: 
-theme: 
-liens: 
-pays: Japon
+japonais: 折り込み
+litteral: « pliage vers l'intérieur »
+romaji: orikomi
+anglais: lamination
+francais: feuilletage, tourage
+en_clair: alterner couches de pâte et de beurre en pliant et en abaissant
+autres_noms: tourage
+theme: feuilletage
+liens: croissant-324, gluten, fermentation, levure
+pays: France
 saveur: 
-familles: pain
-type: thème
-etiquettes: 
-tome: 
-chapitre: 
+familles: pain, viennoiserie, pâtisserie
+type: technique
+etiquettes: tours, beurre, froid, couches
+tome: 1
+chapitre: 5
+pages: 119-124
 episode: 
 image: 
 statut: à vérifier
-resume: Couches de pâte et de beurre.
+resume: Faire des couches de pâte et de beurre en pliant et abaissant plusieurs fois, au froid.
+note_interne: Décompte de couches du tome 1 (54, 108, 324) non confirmé : le décompte courant est 27 pour trois tours simples et 81 pour quatre (La Libre). À vérifier sur un tome japonais.
+sources: La Libre (article sur le feuilletage) ; manga tome 1 (édition VIZ 2006)
+verification: 06/12/2026
 
 ## L'essentiel
-Les tours multiplient les couches ; l'eau du beurre et de la pâte les sépare à la cuisson. Voir [[croissant-324]].
+Les tours multiplient les couches : une pâte enferme du beurre, on l'abaisse, on la plie en trois, on la remet au froid, et on recommence. À la cuisson, l'eau de la pâte et du beurre se transforme en vapeur et sépare les couches. Voir [[croissant-324]].
+
+## Technique
+Un tour simple replie la pâte en trois et multiplie le nombre de couches par trois ; un tour double la replie en quatre. Trois tours simples donnent 27 couches de pâte, quatre tours en donnent 81. Il faut garder le beurre à la même consistance que la pâte et attendre vingt à trente minutes au froid entre chaque tour.
+
+## À savoir
+Un tour fait sur une pâte trop chaude ou un beurre trop mou fait fondre le beurre dans la pâte : on perd les couches et le résultat est gras. Pour un croissant à la maison, trois tours suffisent.
+
+## Lexique
+- 折り込み (おりこみ) tourage
+- 生地 (きじ) pâte

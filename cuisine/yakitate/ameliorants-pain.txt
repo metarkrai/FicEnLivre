@@ -1,0 +1,39 @@
+nom: Améliorants du pain
+japonais: パン改良剤
+litteral: « améliorant du pain »
+romaji: pan kairyōzai
+anglais: bread improvers
+francais: améliorants, adjuvants
+en_clair: petites poudres ajoutées à la farine pour faciliter la levée et la tenue de la pâte
+autres_noms: adjuvants de panification
+theme: fermentation
+liens: gluten, farines, levure, fermentation, baguette-parisienne
+pays: France
+saveur: 
+familles: pain, notion
+type: notion
+etiquettes: malt, acide ascorbique, farine de fève, adjuvants
+tome: 1
+chapitre: 8
+pages: 150-154
+episode: 
+image: 
+statut: à vérifier
+resume: Malt, acide ascorbique et farines de fève ou de soja aident la pâte à lever et à tenir, en petites doses.
+note_interne: Le tome 1 évoque l'effet de ces additifs sur la pâte (p.150-154), sans chiffres. Doses du décret de 1993 reprises de sources générales. À vérifier sur le texte du décret.
+sources: décret pain de 1993 (pain de tradition sans additifs, adjuvants limités à 2 % de farine de fève, 0,5 % de soja et 0,3 % de malt) ; nomadeducation.fr
+verification: 06/12/2026
+
+## L'essentiel
+Un améliorant est une petite quantité de poudre ajoutée à la farine. Le malt (farine de grains germés) nourrit la levure et fait dorer la croûte. L'acide ascorbique (vitamine C) renforce le gluten, ce qui donne un pain mieux gonflé. Les farines de fève et de soja blanchissent la mie et aident la pâte à supporter le pétrissage.
+
+## Technique
+À la maison, on obtient l'effet du malt avec une pincée de farine de malt ou de sucre de malt dans la pâte, et celui de l'acide ascorbique avec un peu de poudre de vitamine C. Les doses sont minuscules : moins de 0,3 % du poids de farine pour le malt.
+
+## À savoir
+Le décret pain de 1993 interdit tout additif dans le pain « de tradition » et limite les adjuvants du pain courant à 2 % de farine de fève, 0,5 % de farine de soja et 0,3 % de farine de malt. Pour une recette maison, les améliorants ne sont pas indispensables : une bonne farine, un pétrissage correct et du temps de pousse suffisent.
+
+## Lexique
+- 麦芽 (ばくが) malt
+- 強力粉 (きょうりきこ) farine de force
+- ビタミンC vitamine C

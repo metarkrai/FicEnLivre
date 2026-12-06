@@ -1,26 +1,34 @@
 nom: Gluten
-japonais: 
-romaji: 
-anglais: 
-francais: 
+japonais: グルテン
+litteral: 
+romaji: guruten
+anglais: gluten
+francais: gluten
 en_clair: réseau élastique de la pâte de blé
 autres_noms: 
 theme: farines
-liens: 
+liens: farines, fermentation, levure, pain-de-mie, pate-tres-hydratee, ameliorants-pain, test-du-pouce
 pays: Japon
 saveur: 
 familles: pain
 type: notion
-etiquettes: 
-tome: 
-chapitre: 
+etiquettes: pétrissage, élasticité, protéines
+tome: 1
+chapitre: 1
+pages: 17-18
 episode: 
 image: 
 statut: à vérifier
-resume: Réseau élastique de la pâte de blé.
+resume: Réseau élastique formé par les protéines du blé quand on pétrit la pâte avec de l'eau.
+note_interne: Le tome 1 montre la formation du gluten au pétrissage à la main, en cinq minutes environ (p.17-18).
+sources: manga tome 1 (édition VIZ 2006)
+verification: 06/12/2026
 
 ## L'essentiel
-Formé par les protéines du blé au pétrissage ; il retient le gaz.
+Quand on mélange de la farine de blé et de l'eau, deux protéines s'unissent en un réseau élastique, le gluten. Il retient le gaz produit par la levure, ce qui fait gonfler la pâte. Plus la pâte est pétrie, plus le réseau est solide.
+
+## Technique
+Un pétrissage à la main prend environ dix à quinze minutes. Une pâte très hydratée forme son gluten par plis plutôt que par pétrissage (voir [[pate-tres-hydratee]]). Le test du doigt montre si le réseau est assez élastique (voir [[test-du-pouce]]).
 
 ## À savoir
-Exclu en cas de maladie cœliaque.
+Le gluten est exclu en cas de maladie cœliaque. Les farines de force en contiennent plus que les farines à gâteaux.

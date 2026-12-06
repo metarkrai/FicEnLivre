@@ -1,0 +1,54 @@
+nom: Pâte très hydratée
+japonais: 高加水生地
+litteral: « pâte à forte quantité d'eau »
+romaji: kōkasui kiji
+anglais: high hydration dough
+francais: pâte très hydratée
+en_clair: pâte contenant beaucoup d'eau, très collante, qui donne une mie alvéolée
+autres_noms: pâte collante
+theme: fermentation
+liens: gluten, fermentation, baguette-parisienne, farines
+pays: Italie
+saveur: 
+familles: pain, technique
+type: technique
+etiquettes: hydratation, plis, ciabatta, mie alvéolée
+tome: 1
+chapitre: 9
+pages: 160-163
+episode: 
+image: y01-pate-tres-hydratee.jpg
+planches: y01-pate-tres-hydratee-g1.jpg | Plier la pâte dans son bac ; y01-pate-tres-hydratee-g2.jpg | La pâte renversée sur un plan fariné ; y01-pate-tres-hydratee-g3.jpg | Travailler la pâte à la main, sans la pétrir
+statut: à vérifier
+resume: Une pâte contenant 75 à 85 % d'eau se travaille par plis successifs, pas par pétrissage.
+note_interne: Le tome 1 montre des gestes de travail sur une pâte collante (p.160-163) sans donner de pourcentage. Pourcentage donné ici d'après des sources générales : baguette 62 à 68 %, pain de mie 58 à 65 %, ciabatta 75 à 85 %.
+sources: miniwebtool (calculateur d'hydratation, fourchettes par type de pain) ; pratique courante de boulangerie pour les plis (stretch and fold)
+verification: 06/12/2026, reconstitué
+
+## L'essentiel
+Le taux d'hydratation est le poids d'eau divisé par le poids de farine. Une baguette est autour de 62 à 68 %, une ciabatta de 75 à 85 %. Plus la pâte contient d'eau, plus elle est collante et plus la mie est ouverte, avec de gros trous.
+
+## Technique
+Une pâte aussi molle ne se pétrit pas facilement à la main : on la laisse reposer dans un bac huilé, et toutes les trente minutes on la plie sur elle-même. On saisit un bord, on l'étire vers le haut, puis on le rabat vers le centre, et on répète sur les quatre côtés. Ces plis forment le gluten sans effort et aèrent la pâte. Avec les mains mouillées, la pâte ne colle plus.
+
+## À savoir
+Une pâte très hydratée demande une farine riche en gluten (T65 ou farine de force). Elle s'affaisse facilement : ne la dégazez pas au façonnage, et utilisez un tissu fariné et une plaque bien chaude.
+
+## Recette simple
+### Ingrédients
+- 400 g de farine de blé T65 et 320 g d'eau tiède, soit 80 % d'hydratation
+- 8 g de sel fin et 2 g de levure sèche de boulanger
+- un peu d'huile d'olive pour le bac
+
+### Étapes
+1. Mélangez farine, levure et eau à la main jusqu'à ce qu'il ne reste plus de farine sèche, puis laissez reposer trente minutes.
+2. Ajoutez le sel avec un peu d'eau, pincez la pâte pour l'incorporer, puis placez-la dans un bac huilé.
+3. Toutes les trente minutes, mouillez vos mains et rabattez les quatre côtés de la pâte vers le centre, quatre fois en tout.
+4. Laissez ensuite pousser une heure, jusqu'à ce que la pâte ait nettement gonflé et soit pleine de bulles.
+5. Renversez la pâte sur un plan fariné, divisez-la en deux rectangles sans la dégazer, puis posez-les sur du papier cuisson.
+6. Cuisez vingt-cinq minutes à 240 °C avec un plat d'eau chaude au fond du four.
+
+## Lexique
+- 加水 (かすい) ajout d'eau, hydratation
+- 生地 (きじ) pâte
+- チャバタ ciabatta

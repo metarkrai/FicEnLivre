@@ -1,37 +1,58 @@
 nom: Pain au lait de soja
-japonais: 
-romaji: 
+japonais: 豆乳パン
+litteral: « pain au lait de soja »
+romaji: tōnyū pan
 anglais: soy milk bread
 francais: pain au lait de soja
-en_clair: pain moelleux sans lait de vache
-autres_noms: 
-liens: pain-rustique
+en_clair: pain de mie moelleux fait avec du lait de soja à la place du lait de vache
+autres_noms: Ja-pan n° 1
+theme: fermentation
+liens: pain-de-mie, fermentation, natto, soupe-miso, miso, test-du-pouce
 pays: Japon
-saveur: sucré
+saveur: doux
 familles: pain, soja
 type: plat
-etiquettes: pain, lait de soja
-tome: 
-chapitre: 
+etiquettes: pain, lait de soja, sans lait de vache, petit déjeuner
+tome: 1
+chapitre: 1
+pages: 33-40
 episode: 1
-image: 
+image: y01-pain-lait-de-soja.jpg
 statut: à vérifier
-resume: Pain moelleux au lait de soja, pensé pour accompagner un repas japonais.
+resume: Pain de mie au lait de soja, servi grillé avec du nattō et une soupe miso.
+note_interne: Dans le tome 1, le lait de soja remplace le lait pour que le pain s'accorde avec le nattō et la soupe miso, deux aliments faits de soja (p.38). Le pain est présenté comme le « Ja-pan n° 1 » de Kazuma (p.42). Quantités non données : recette reconstituée, non testée.
+sources: manga tome 1 (édition VIZ 2006) ; accord soja : hypothèse du manga, non vérifiée
+verification: 06/12/2026, reconstitué
 
-## Dans le manga
-Azuma ajoute du lait de soja pour que son pain s'accorde avec le nattō et la soupe miso de son grand-père.
+## L'essentiel
+Remplacer le lait de vache par du lait de soja nature donne un pain de mie sans lactose animal, au goût de soja léger, qui s'accorde avec les aliments de la même famille : nattō (soja fermenté collant) et soupe miso. Servi grillé, il remplace le riz du petit déjeuner japonais.
+
+## Technique
+La pâte se travaille comme un [[pain-de-mie]] : pétrissage, première pousse jusqu'au doublement, mise en forme, seconde pousse dans le moule, puis cuisson. Le lait de soja se chauffe à peine, juste tiède, pour ne pas fatiguer la levure. Le nattō se pose sur le pain encore chaud, avec un peu de sauce soja.
+
+## À savoir
+Choisir un lait de soja nature, non sucré et sans arôme de vanille, qui ne fausse pas le goût salé du nattō. Ce pain contient du gluten et du soja : il ne convient pas aux personnes allergiques à l'un des deux.
 
 ## Recette simple
 ### Ingrédients
-- 500 g de farine T65
-- 320 ml de lait de soja nature tiède
-- 8 g de sel, 25 g de sucre, 6 g de levure sèche et 30 g de beurre
+- 350 g de farine de blé T65, une farine blanche pour pain
+- 220 g de lait de soja nature non sucré, tiédi vers 25 à 30 °C
+- 20 g de sucre, 6 g de sel fin et 4 g de levure sèche de boulanger
+- 25 g de beurre mou ou d'huile neutre, plus un peu pour le moule à cake de 25 cm
+- Pour servir : 1 boîte de nattō (haricots de soja fermentés, en rayon frais des épiceries asiatiques), un peu de sauce soja, de la soupe miso
 
 ### Étapes
-1. Réunissez la farine, la levure, le sucre, le sel et le lait de soja, puis pétrissez environ 12 minutes.
-2. Ajoutez le beurre mou en fin de pétrissage et travaillez la pâte jusqu'à ce qu'elle redevienne lisse.
-3. Couvrez et laissez doubler de volume pendant environ une heure dans un endroit tiède.
-4. Façonnez, laissez lever encore 45 minutes, puis cuisez 25 à 30 minutes à 190 °C.
+1. Mélangez la farine, le sucre et la levure dans un saladier, versez le lait de soja tiède, ajoutez le sel, puis pétrissez cinq minutes jusqu'à ce que la pâte se rassemble.
+2. Incorporez le beurre mou et pétrissez encore sept à dix minutes, jusqu'à une pâte lisse et élastique, puis formez une boule.
+3. Laissez-la pousser une heure environ dans un endroit tiède, jusqu'à ce qu'elle ait doublé de volume.
+4. Divisez-la en quatre pâtons égaux, alignez-les dans le moule beurré, puis laissez pousser quarante minutes jusqu'à un centimètre du bord.
+5. Cuisez trente à trente-cinq minutes à 190 °C, démoulez et laissez refroidir sur une grille.
+6. Grillez une tranche, mélangez le nattō à la sauce soja jusqu'à ce qu'il devienne filant, étalez-le sur le pain et servez avec la soupe miso.
 
 ## Recette détaillée
-Le lait de soja nature, sans arôme, donne une mie serrée et douce. Essayer 20 % de farine de riz pour se rapprocher du goût du riz.
+Pour une mie plus moelleuse, remplacez 20 % de la farine par de la farine de riz, qui retient l'eau. Le pain se conserve deux jours bien enveloppé et se congèle en tranches.
+
+## Lexique
+- 豆乳 (とうにゅう) lait de soja
+- 納豆 (なっとう) nattō, soja fermenté
+- 味噌汁 (みそしる) soupe miso

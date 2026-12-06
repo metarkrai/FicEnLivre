@@ -1,23 +1,31 @@
 nom: Fermentation
-japonais: 
-romaji: 
-anglais: 
-francais: 
+japonais: 発酵
+litteral: 
+romaji: hakkō
+anglais: fermentation
+francais: fermentation, pousse
 en_clair: faire lever la pâte
-autres_noms: 
+autres_noms: pousse
 theme: 
-liens: 
+liens: levure, levain, pousse-au-froid, pain-de-mie, test-du-pouce, gluten
 pays: Japon
 saveur: 
 familles: pain
 type: thème
-etiquettes: 
-tome: 
-chapitre: 
+etiquettes: température, pousse, levure
+tome: 1
+chapitre: 1
+pages: 17-18, 33-34, 40
 episode: 
 image: 
 statut: à vérifier
-resume: Faire lever la pâte.
+resume: Faire lever la pâte : la levure produit du gaz et des arômes, la température règle la vitesse.
+note_interne: Le tome 1 décrit deux pousses pour le pain de mie (p.33) et un atelier réglé vers 86 °F soit 30 °C (p.40).
+sources: manga tome 1 (édition VIZ 2006) ; dubocalalassiette.fr (optimum de la levure 27 à 28 °C)
+verification: 06/12/2026
 
 ## L'essentiel
-Les levures produisent gaz et arômes. Voir [[levure]], [[levain]], [[pousse-au-froid]].
+Les levures produisent du gaz et des arômes. Voir [[levure]], [[levain]], [[pousse-au-froid]].
+
+## Technique
+Une pâte à pain fait en général deux pousses : une première en masse jusqu'au doublement, puis une seconde après façonnage. La levure travaille mieux vers 27 à 28 °C ; plus froid, elle ralentit, ce qui développe plus d'arômes. Le test du doigt indique le bon moment pour enfourner (voir [[test-du-pouce]]).

@@ -1,0 +1,57 @@
+nom: Baguette parisienne
+japonais: パリジェンヌ
+litteral: « parisienne »
+romaji: parijenne
+anglais: Parisian baguette
+francais: baguette parisienne
+en_clair: baguette à croûte fine et mie alvéolée, marquée de coups de lame
+autres_noms: baguette de tradition
+theme: cuisson
+liens: baguettes, farines, fermentation, levure, pate-tres-hydratee, ameliorants-pain
+pays: France
+saveur: 
+familles: pain
+type: plat
+etiquettes: baguette, coups de lame, vapeur, croûte
+tome: 1
+chapitre: 9
+pages: 155-160
+episode: 
+image: y01-baguette-parisienne.jpg
+planches: y01-baguette-parisienne-g1.jpg | Les coups de lame ouverts à la cuisson ; y01-baguette-parisienne-g2.jpg | Une baguette cuite, grigne dorée ; y01-baguette-parisienne-g3.jpg | Détail du coup de lame
+statut: à vérifier
+resume: Baguette marquée de cinq coups de lame, cuite à four très chaud avec de la vapeur.
+note_interne: Le tome 1 montre plusieurs baguettes présentées en concours (p.156-159) ; aucune recette ou quantité n'est donnée. Recette reconstituée et non testée.
+sources: INAO (baguette de tradition : 50 à 60 cm, 250 à 280 g, 5 coups de lame) ; Wikipédia (la flûte ou parisienne fait environ deux fois la taille de la baguette) ; décret pain de 1993, nomadeducation.fr
+verification: 06/12/2026, reconstitué
+
+## L'essentiel
+Une baguette de tradition mesure 50 à 60 cm pour 250 à 280 g et porte cinq coups de lame, qui s'ouvrent à la cuisson et forment les grignes. Sa croûte est fine, sa mie alvéolée.
+
+## Technique
+La pâte contient environ 65 % d'eau par rapport à la farine, elle est donc souple et un peu collante. Après façonnage en boudin allongé, les pâtons lèvent sur un linge fariné, puis on les marque de coups de lame obliques, légèrement chevauchés. La cuisson se fait à four très chaud avec de la vapeur : elle garde la croûte souple assez longtemps pour que le pain gonfle avant de durcir.
+
+## À savoir
+Un coup de lame trop profond fait écraser la baguette ; trop léger, la croûte se déchire n'importe où. Le décret pain de 1993 interdit les additifs dans le pain « de tradition », mais permet de petites doses d'adjuvants dans le pain courant (voir [[ameliorants-pain]]).
+
+## Recette simple
+### Ingrédients
+- 500 g de farine T65 et 330 g d'eau tiède
+- 10 g de sel fin et 4 g de levure sèche de boulanger
+- un peu de farine pour fariner le linge
+
+### Étapes
+1. Mélangez farine, levure et eau, laissez reposer vingt minutes, ajoutez le sel, puis pétrissez dix minutes jusqu'à une pâte lisse et élastique.
+2. Laissez pousser une heure trente à température ambiante, jusqu'à ce que la pâte ait doublé de volume.
+3. Divisez en trois pâtons de 280 g, pliez-les en portefeuille, puis laissez-les reposer vingt minutes sous un linge.
+4. Allongez chaque pâton en boudin de 50 cm, posez-le sur un linge fariné, et laissez pousser quarante-cinq minutes.
+5. Préchauffez le four à 240 °C avec un plat vide au fond, puis incisez chaque pâton de cinq coups de lame obliques d'un geste franc.
+6. Versez un verre d'eau dans le plat chaud pour faire de la vapeur, enfournez les baguettes et cuisez 20 à 25 minutes jusqu'à une croûte bien dorée.
+
+## Recette détaillée
+Pour une mie plus alvéolée, remplacez les pliages par une pousse au réfrigérateur de douze heures dans un bac fermé (voir [[pate-tres-hydratee]]). Une baguette se mange le jour même ; le lendemain, passez-la quelques minutes au four.
+
+## Lexique
+- パリジェンヌ parisienne
+- クープ coups de lame, de l'anglais « coupe »
+- 皮 (かわ) croûte

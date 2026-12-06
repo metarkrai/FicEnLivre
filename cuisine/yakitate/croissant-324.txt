@@ -1,26 +1,58 @@
-nom: Croissant à 324 couches
-japonais: 
-romaji: 
-anglais: 
-francais: 
-en_clair: feuilletage poussé à 324 couches
-autres_noms: 
+nom: Croissant feuilleté
+japonais: クロワッサン
+litteral: « croissant »
+romaji: kurowassan
+anglais: croissant
+francais: croissant
+en_clair: pâte levée feuilletée avec du beurre, façonnée en croissant
+autres_noms: croissant à 324 couches
 theme: feuilletage
-liens: 
-pays: Japon
-saveur: 
-familles: pain
+liens: feuilletage, gluten, fermentation, levure
+pays: France
+saveur: beurré
+familles: pain, viennoiserie
 type: plat
-etiquettes: 
+etiquettes: feuilletage, tours, beurre, viennoiserie
 tome: 1
-chapitre: 
+chapitre: 5
+pages: 119-124
 episode: 3
-image: 
+image: y01-croissant-324.jpg
+planches: y01-croissant-324-g1.jpg | Le pâton carré, prêt à être abaissé ; y01-croissant-324-g2.jpg | Replier la pâte sur elle-même ; y01-croissant-324-g3.jpg | Abaisser au rouleau ; y01-croissant-324-g4.jpg | La bande de pâte abaissée ; y01-croissant-324-g5.jpg | Rouler la pâte avec le rouleau ; y01-croissant-324-g6.jpg | Rabattre en triangle ; y01-croissant-324-g8.jpg | Rouler le triangle sur lui-même
 statut: à vérifier
-resume: Feuilletage poussé à 324 couches.
+resume: Pâte levée feuilletée : beurre emprisonné dans la pâte, trois tours, froid constant, façonnage en croissant.
+note_interne: Le tome 1 annonce un croissant à 324 couches, obtenu par des tours simples et doubles (p.121-124) ; le calcul du manga ne correspond pas au décompte habituel (3 tours simples font 27 couches de pâte, 4 tours en font 81). À vérifier sur un tome japonais. Aucune quantité donnée : recette reconstituée, non testée.
+sources: manga tome 1 (édition VIZ 2006) ; 3 tours simples = 27 couches, 4 tours = 81 (La Libre, article sur le feuilletage) ; pâte détrempe froide, beurre froid mais souple : pratique générale
+verification: 06/12/2026, reconstitué
 
 ## L'essentiel
-Nombre obtenu en combinant des tours triples et doubles du beurre.
+Un croissant est une pâte levée dans laquelle on enferme du beurre, puis on plie et on étire plusieurs fois. À la cuisson, l'eau du beurre et de la pâte fait gonfler les couches et les sépare.
 
 ## Technique
-Tout garder bien froid : au-delà d'un certain nombre de couches, elles se confondent.
+Le beurre doit être froid mais souple, de la même consistance que la pâte, sinon il se casse en morceaux ou se mélange à la pâte. Chaque tour consiste à abaisser la pâte en bande, à la plier en trois, puis à la remettre au frais vingt à trente minutes. Trois tours simples donnent 27 couches de pâte, quatre tours en donnent 81 ; au-delà, les couches se confondent.
+
+## À savoir
+Une pièce trop chaude fait fondre le beurre et la pâte devient grasse : travaillez vite, farinez peu et remettez la pâte au réfrigérateur dès qu'elle ramollit.
+
+## Recette simple
+### Ingrédients
+- 500 g de farine T45 ou T55, 60 g de sucre, 10 g de sel
+- 10 g de levure sèche de boulanger, 150 ml d'eau et 100 ml de lait froids
+- 250 g de beurre sec, de préférence à 82 % de matière grasse, bien froid
+- 1 jaune d'œuf et 1 cuillère de lait pour dorer
+
+### Étapes
+1. Pétrissez farine, sucre, sel, levure, eau et lait dix minutes, formez un carré plat, filmez et laissez-le deux heures au réfrigérateur.
+2. Aplatissez le beurre entre deux feuilles de papier en un carré de 18 cm, puis remettez-le au froid.
+3. Abaissez la pâte en un carré de 30 cm, posez le beurre en losange au centre, puis rabattez les quatre coins pour l'enfermer.
+4. Abaissez en bande de 60 cm sur 20 cm, pliez en trois, filmez et mettez au froid trente minutes ; faites ainsi trois tours en tout.
+5. Abaissez la pâte à 4 mm, découpez des triangles de 10 cm de large à la base, puis roulez chacun de la base vers la pointe.
+6. Laissez pousser deux heures à 25 °C, dorez au jaune d'œuf, puis cuisez 15 à 18 minutes à 190 °C.
+
+## Recette détaillée
+Pour un croissant plus gonflé, laissez la pousse finale se faire dans une pièce à 26 °C sans dépasser 28 °C, où le beurre commence à fondre. Les croissants se congèlent crus après façonnage, puis lèvent avant cuisson (voir [[feuilletage]]).
+
+## Lexique
+- クロワッサン croissant
+- 折り込み (おりこみ) tourage, action d'enfermer le beurre dans la pâte
+- バター beurre
