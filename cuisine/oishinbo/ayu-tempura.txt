@@ -1,0 +1,58 @@
+nom: Tempura d'ayu
+japonais: 鮎の天ぷら
+litteral: tempura de poisson de rivière
+romaji: ayu no tenpura
+anglais: sweetfish tempura
+francais: tempura d'ayu
+en_clair: petits ayu entiers, frits dans une pâte très légère à l'huile de sésame
+autres_noms: 稚鮎の天ぷら
+theme: 
+liens: ayu, ayu-papillote, tempura
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: ayu, tempura, sésame, huile, rivière
+tome: 8
+chapitre: 67
+episode: 31
+image: t08-ayu-feuilles.jpg
+planches: t08-ayu-feuilles.jpg | Ayu sur la feuille ; t08-ayu-pate.jpg | Plongé dans la pâte ; t08-ayu-friture.jpg | Dans le bain d'huile ; t08-ayu-tempura.jpg | Tempura égoutté sur du papier ; t08-ayu-tempura2.jpg | Deuxième tempura d'ayu
+statut: à vérifier
+resume: Choisir un ayu d'environ 10 cm d'une bonne rivière et le frire dans une huile de sésame légère donne un tempura où l'amertume des entrailles reste douce.
+note_interne: Le chapitre met deux cuisiniers en concurrence, chacun avec ses ayu ; seule la préparation du héros est détaillée. La taille de 10 cm et le choix de la rivière sont dans le texte ; la température d'huile vient de sites de cuisine.
+sources: chapitre ; macaro-ni.jp/153509 (huile 170-180 °C, ne pas surcharger) ; serai.jp/gourmet/352317 (tempura de petits ayu au vinaigre de renouée, bière)
+verification: Choix du poisson et de l'huile relus dans le chapitre ; autres chiffres de cuisson recoupés.
+
+## L'essentiel
+L'ayu entier se mange avec ses os et ses entrailles, d'où l'importance de la taille : trop gros, la peau et l'arête durcissent ; trop petit, il n'a pas de goût. Le cuisinier choisit un ayu d'environ 10 cm, de la rivière Hozu, la plus favorable cette année-là, car l'eau, le courant et les algues des pierres changent chaque année. Il le fait frire dans une huile de sésame faite de graines blanches du pays grillées à petit feu puis pressées. Le sésame donne du parfum sans lourdeur ; l'ayu garde sa saveur d'herbe fraîche et sa petite amertume.
+
+## Technique
+- Choix : ayu de 10 cm environ, d'une rivière au courant vif, large, où il a mangé les algues des pierres.
+- Huile : sésame blanc grillé à feu doux puis pressé (pressage « tamejime » à la presse), moins aromatique que l'huile grillée, ce qui laisse le poisson parler.
+- Pâte : très légère, à l'eau glacée, mélangée à peine et jamais battue.
+- Température : environ 170-180 °C, quelques poissons à la fois pour garder l'huile chaude.
+- Dégustation : égoutter sur du papier, manger aussitôt, chaud et croquant.
+
+## Recette simple
+### Ingrédients
+- 8 petits ayu de 10 cm, vidés ou non (selon la taille), séchés au papier
+- 100 g de farine de blé tamisée, 150 ml d'eau glacée, quelques glaçons, 1 pincée de sel
+- de l'huile de sésame blanc non grillée ou de l'huile neutre mêlée de sésame
+- du sel de mer et de la moutarde ou du vinaigre pour tremper
+
+### Étapes
+1. Salez légèrement les ayu, séchez-les, puis farinez-les finement.
+2. Mêlez la farine tamisée, l'eau glacée et le sel avec des baguettes, en laissant quelques grumeaux, sans remuer.
+3. Chauffez l'huile à 175 °C et plongez le poisson tenu par la queue dans la pâte.
+4. Faites-les frire quatre ou cinq à la fois, environ 3 minutes en les retournant, jusqu'à ce que la pâte soit pâle et croquante.
+5. Égouttez-les sur du papier absorbant et servez aussitôt, avec du sel de mer.
+
+## À savoir
+Dans le chapitre, deux tempuras d'ayu de rivières différentes sont comparés par les convives, qui les jugent d'un niveau très proche ; la différence se perçoit surtout au parfum.
+
+## Lexique
+- 鮎 (あゆ) ayu, poisson de rivière
+- 胡麻油 (ごまあぶら) huile de sésame
+- 玉締め (たましめ) pressage à la presse
+- 衣 (ころも) pâte du tempura

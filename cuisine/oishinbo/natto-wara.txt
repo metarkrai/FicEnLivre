@@ -1,0 +1,57 @@
+nom: Natto fait dans la paille
+japonais: 藁納豆
+litteral: natto de paille
+romaji: wara-nattō
+anglais: straw-wrapped natto
+francais: 
+en_clair: natto fabriqué à l'ancienne dans un fagot de paille, avec la bactérie naturellement présente sur la paille
+autres_noms: わらづと納豆
+theme: soja-fermente
+liens: natto, riz-nature
+pays: Japon
+saveur: salé
+familles: soja
+type: fabrication
+etiquettes: natto, paille, fermentation, 40 degrés, bactérie
+tome: 8
+chapitre: 66
+episode: 63
+image: t08-natto-wara.jpg
+planches: t08-natto-wara.jpg | Fagot de paille et barquette de natto ; t08-natto-wara-ouvert.jpg | Fagot ouvert avec le soja chaud ; t08-natto-presse.jpg | Fagot resserré, gardé à 40 °C ; t08-natto-bols.jpg | Deux bols de natto ; t08-natto-types.jpg | Natto filant et daitokuji
+statut: à vérifier
+resume: Du soja cuit tassé, bien chaud, dans de la paille échaudée, maintenu à 40 °C environ une journée : la paille apporte la bactérie du natto.
+note_interne: Le manga affirme que la paille absorbe l'odeur d'ammoniac, que la moutarde réagit chimiquement avec elle et que le natto vieilli sent davantage : trois affirmations non recoupées, voir a-verifier. Le procédé, lui, correspond aux méthodes artisanales décrites par des sources japonaises.
+sources: chapitre ; cookpad.com/recipe/3863958 (soja chaud dans la paille, 24 h au chaud) ; gizmodo.jp/article/how-to-increase-natto (40 °C, une demi-journée à une journée) ; intojapanwaraku.com/?p=118004 (40-42 °C, 15 à 20 h)
+verification: Gestes relus dans le chapitre ; température et durée recoupées avec trois sources ; effets sur l'odeur non vérifiés.
+
+## L'essentiel
+Le natto traditionnel se fait dans de la paille de riz qui porte naturellement la bactérie. On échaude d'abord la paille à l'eau bouillante pour tuer les autres germes, car la bactérie du natto survit sous forme de spore ; puis on ouvre le fagot et on y verse du soja tout juste cuit, bien chaud, ce qui réveille la spore. Le fagot est resserré par le haut et gardé à environ 40 °C pendant une journée. Le chapitre compare ce natto à celui des barquettes en polystyrène : à nourriture égale, les deux ont des odeurs différentes, ce qui fait dire au patron que le conditionnement compte autant que le soja.
+
+## Technique
+- Paille : échaudée à l'eau bouillante (spores résistantes, autres microbes éliminés), puis fagot ouvert au milieu.
+- Soja : cuit puis versé chaud dans la paille, qu'on referme en serrant.
+- Température : environ 40 °C (la bactérie travaille entre 40 et 42 °C), pendant 15 à 24 heures.
+- Air : la bactérie a besoin d'oxygène ; le fagot respire à travers la paille.
+- Natto en barquette : le soja est ensemencé avec de la bactérie cultivée, sans paille.
+
+## Recette simple
+### Ingrédients
+- 200 g de soja sec, trempé une nuit
+- 1 fagot de paille de riz propre, non traitée, ou 3 poignées de paille hachée
+- de l'eau bouillante pour échauder
+
+### Étapes
+1. Cuisez le soja trempé jusqu'à ce qu'un grain s'écrase entre deux doigts, environ 1 heure en cocotte ou 20 minutes sous pression.
+2. Plongez la paille dans l'eau bouillante quelques minutes, puis égouttez-la.
+3. Ouvrez le fagot au milieu et versez-y le soja chaud, sans attendre, en le tassant à la cuillère.
+4. Resserrez le fagot par le haut, enveloppez-le dans un linge et gardez-le à 40 °C environ pendant une journée (glacière avec bouteille d'eau chaude).
+5. Le natto est prêt quand les grains filent en longs fils ; conservez-le au frais.
+
+## Repères
+Le chapitre oppose le daitokuji natto (soja fermenté sec, sans fil) au natto filant du Kantō, deux fermentations de nature différente.
+
+## Lexique
+- 納豆菌 (なっとうきん) bactérie du natto
+- 藁 (わら) paille de riz
+- 煮豆 (にまめ) soja cuit
+- 保温 (ほおん) garder au chaud

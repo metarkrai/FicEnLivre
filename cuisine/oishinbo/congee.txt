@@ -6,13 +6,13 @@ francais: congee
 en_clair: bouillie de riz chinoise
 autres_noms: 
 theme: chine
-liens: okayu
+liens: okayu, yum-cha
 pays: Chine
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 21
+tome: 8, 21
 chapitre: 
 episode: 
 image: 
@@ -22,3 +22,6 @@ resume: Bouillie de riz chinoise.
 
 ## L'essentiel
 Riz longuement cuit, souvent dans un bouillon, avec garnitures.
+
+## À savoir (tome 8)
+Au yum cha, la bouillie se sert au poisson : 魚片粥 (yú piàn zhōu), de fines tranches de poisson blanc posées dans la bouillie chaude, avec un beignet salé (油条) et de la coriandre. Voir [[yum-cha]].

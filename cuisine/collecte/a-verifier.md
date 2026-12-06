@@ -59,3 +59,13 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Steak maturé** : pic d'acide inosinique entre 7 et 10 jours : propos du chapitre, non recoupé. Salage après cuisson : pratique de la maison du récit, d'autres cuisiniers salent avant. Lecture de 三田 (Sanda, Hyōgo ?) à confirmer.
 - **Bouddha saute le mur** : manga 6 à 8 heures à la vapeur, sources 2 à 4 heures après préparation séparée des produits ; civette et queue de cerf retirées de la recette ; composition exacte des ingrédients cités (« hakubishin ») à relire.
 - **Uzume-meshi** : l'ordre exact riz et bouillon dans la version du manga à confirmer ; quantités reconstituées d'après la recette régionale de Tsuwano.
+
+## Tome 8
+- **Natto** : le manga dit que la paille absorbe l'ammoniac, que la moutarde réagit avec lui et que le natto vieux sent davantage ; aucune source recoupée. Durée et température de fabrication (40 °C, 15 à 24 h) tirées de sources japonaises.
+- **Cacahuètes salées** : mise en garde de la FDA américaine citée par le patron, non recoupée ; temps de sauté reconstitués d'après des recettes en ligne.
+- **Nouilles froides** : affirmations du manga sur les farines importées traitées (insecticide, antimoisissure), l'eau alcaline et les colorants non recoupées ; vinaigre rouge de Chine (étiquette « Zhejiang ») à identifier ; scène suivante où l'on demande des condiments chinois : lecture partielle.
+- **Nouilles au bambou** : le manga ne parle que de farine et d'œuf ; les sources parlent d'œufs de canard, non repris.
+- **Lit de son** : chiffre du manga sur les pesticides dans le riz non recoupé ; durée de l'amorçage tirée de sites japonais.
+- **Tempura d'ayu** : température d'huile et pâte reconstituées ; seule la préparation du héros est détaillée. Dosages des dim sum (taro, shumai, travers, boules de sésame) tirés de recettes en ligne.
+- **Yum cha** : transcriptions chinoises (pinyin) à confirmer, les noms cantonais courants (har gow, siu mai…) diffèrent.
+

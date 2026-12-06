@@ -1,0 +1,53 @@
+nom: Yum cha (dim sum au salon de thé)
+japonais: 飲茶
+litteral: boire du thé
+romaji: yamucha
+anglais: yum cha
+francais: 
+en_clair: repas cantonais de petites bouchées chaudes servies avec du thé
+autres_noms: 点心 (dim sum), ヤムチャ
+theme: chine
+liens: wugok, shumai, paigu-douchi, zhima-qiu, congee, chine, chinmi, natto
+pays: Chine
+saveur: salé, sucré
+familles: plat
+type: plat
+etiquettes: dim sum, vapeur, thé, chariots, canton, hong kong
+tome: 8
+chapitre: 62, 63
+episode: 56
+image: t08-yum-xianfen.jpg
+planches: t08-yum-xianfen.jpg | Raviolis vapeur au crabe dans leur panier ; t08-yum-chariots.jpg | Chariots de paniers vapeur ; t08-yum-youtiao.jpg | Beignet salé de la bouillie ; t08-yum-yupian.jpg | Chariot de plats chauds ; t08-yum-yuchi.jpg | Raviolis au requin
+statut: à vérifier
+resume: Le thé accompagne de petits plats vapeur ou frits, choisis sur des chariots : on picore et on change de goût à chaque panier.
+note_interne: Le chapitre est surtout un défilé de plats ; les recettes détaillées sont dans les fiches liées. Les noms chinois sont ceux du manga, transcrits en pinyin ; les prononciations cantonaises (har gow, siu mai…) diffèrent.
+sources: chapitre ; wikipedia (yum cha) ; recettes citées dans les fiches liées
+verification: Liste des plats relue sur l'exemplaire ; usages généraux de la table non recoupés point par point.
+
+## L'essentiel
+Le yum cha se prend à la cantonaise, autour d'une table ronde, avec du thé versé sans cesse et de petits paniers de bambou posés devant soi. Dans le chapitre, les serveuses poussent des chariots chargés de paniers vapeur ; chacun désigne ce qui l'intéresse. On alterne le salé (raviolis vapeur, travers, bouchées frites) et le sucré (boules de sésame, gâteau de riz glutineux), le thé nettoyant le palais entre deux plats. Chaque plat a une pâte, un geste de cuisson et une farce propres, d'où l'intérêt de goûter beaucoup de petites choses.
+
+## Technique
+- Pâtes translucides : fécule de blé (amidon sans gluten) mêlée d'eau bouillante, pour la peau des raviolis aux crevettes ou au crabe, souple et transparente après la vapeur.
+- Vapeur : paniers de bambou empilés sur une eau frémissante, 8 à 12 minutes selon la farce.
+- Friture : peau de taro écrasé, de riz glutineux ou de farine de riz, farcie puis plongée dans une huile moyennement chaude.
+- Farces : plusieurs ingrédients coupés petit (viande rôtie, champignon, volaille, crevette) pour une bouchée mêlée.
+
+## Plats croisés dans le chapitre
+- Raviolis vapeur au crabe : 鮮粉果 (xiān fěn guǒ), peau transparente, farce de chair et d'œufs de crabe.
+- [[wugok]] : 蜂巣荔芋角, chausson de taro frit à cinq garnitures.
+- [[shumai]] : 三星醸焼売, trois farces (porc rôti, champignon noir parfumé, volaille).
+- [[paigu-douchi]] : 豉汁蒸排骨, travers de porc vapeur aux haricots noirs fermentés.
+- Raviolis au requin : 魚翅餃 (yú chì jiǎo), filet de requin dans une peau fine, bouillon clair.
+- Bouillie au poisson : 魚片粥 (yú piàn zhōu), [[congee]] garni de fines tranches de poisson blanc, servi avec un beignet salé et de la coriandre.
+- [[zhima-qiu]] : 芝麻球, boules de sésame frites.
+- Gâteau de riz glutineux enrobé de feuille de shiso : 菓蓉櫃葉角, farce de noix de coco, kumquat confit, courge d'hiver confite et graines de pastèque.
+
+## Repères
+Le thé suit le service : on remplit la théière avec de l'eau chaude et on soulève le couvercle pour signaler qu'elle est vide. À Hong Kong et dans le Guangdong, le yum cha est un repas de matinée ou de midi, souvent en famille.
+
+## Lexique
+- 飲茶 (ヤムチャ) boire du thé, repas de dim sum
+- 点心 (てんしん) petites bouchées
+- 蒸籠 (せいろ) panier vapeur de bambou
+- 香菜 (シャンツァイ) coriandre

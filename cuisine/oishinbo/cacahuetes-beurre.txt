@@ -1,0 +1,55 @@
+nom: Cacahuètes au beurre salé
+japonais: バターピーナッツ
+litteral: cacahuètes beurre
+romaji: batā pīnattsu
+anglais: butter-fried salted peanuts
+francais: cacahuètes grillées au beurre salé
+en_clair: cacahuètes sautées au wok avec très peu de beurre, salées en fin de cuisson
+autres_noms: ソルトピーナッツ, salt peanuts
+theme: 
+liens: yum-cha
+pays: États-Unis
+saveur: salé
+familles: oléagineux
+type: plat
+etiquettes: cacahuète, beurre, sel, wok, apéritif
+tome: 8
+chapitre: 64, 65
+episode: 
+image: t08-cac-saute.jpg
+planches: t08-cac-saute.jpg | Sauter les cacahuètes avec le beurre ; t08-cac-beurre.jpg | Wok chaud et beurre ; t08-cac-papier.jpg | Étalées sur papier pour refroidir
+statut: à vérifier
+resume: Des cacahuètes sans additifs, triées, sautées vite avec un peu de beurre et du sel : on les mange à froid, croquantes, le jour même.
+note_interne: Le patron cite une mise en garde de la FDA américaine contre les cacahuètes salées vieillies ; aucune source recoupée, voir a-verifier. L'histoire du bar de jazz (« straight, no chaser ») n'a pas de rapport avec la cuisine.
+sources: chapitre ; delishkitchen.tv/recipes/300819076291232079 (落花生 + 10 g de beurre salé au poêle) ; macaro-ni.jp/61131 (cacahuètes sautées au beurre et au sel)
+verification: Geste relu dans le chapitre ; quantités indicatives.
+
+## L'essentiel
+Le plat du patron du café jazz repose sur trois choix : des cacahuètes non traitées, un tri soigné (on écarte les mauvaises) et très peu de beurre. Elles sautent à feu fort dans un wok, on ajoute le sel quand l'huile s'est répandue, puis on les étale sur du papier pour absorber le gras. Une fois refroidies, elles deviennent croquantes ; il faut les faire le jour même et ne pas les stocker.
+
+## Technique
+- Cacahuètes : sans pesticide ni herbicide, de bonne qualité, avec écartement des grains abîmés ou rances.
+- Beurre : une petite noix suffit ; il parfume sans brûler.
+- Feu : fort, gestes rapides, spatule en mouvement continu.
+- Signe de cuisson : l'huile s'est répandue, les grains ramollissent légèrement et prennent couleur.
+- Sel : saupoudré à la fin, en mélangeant pour enrober chaque grain.
+- Finition : étalées sur du papier absorbant, elles croustillent en refroidissant.
+
+## Recette simple
+### Ingrédients
+- 150 g de cacahuètes crues décortiquées, pelées ou non
+- 10 g de beurre salé (ou doux avec 1 pincée de sel)
+- 1 pincée de sel fin
+
+### Étapes
+1. Triez les cacahuètes et jetez celles qui sont tachées, ratatinées ou amères.
+2. Chauffez un wok ou une poêle large à feu fort, puis ajoutez le beurre et les cacahuètes.
+3. Remuez sans cesse 5 à 7 minutes, jusqu'à ce que les grains soient dorés et que le beurre les enrobe.
+4. Salez, mélangez 30 secondes et versez sur du papier absorbant.
+5. Laissez refroidir 10 minutes avant de servir : elles durcissent et deviennent croquantes en refroidissant.
+
+## Lexique
+- 落花生 (らっかせい) cacahuète
+- 無添加 (むてんか) sans additifs
+- 強火 (つよび) feu fort
+- 作り置き (つくりおき) préparé à l'avance

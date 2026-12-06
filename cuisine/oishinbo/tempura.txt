@@ -6,17 +6,17 @@ anglais: tempura
 francais: 
 en_clair: friture en pâte très légère
 autres_noms: 天麩羅
-liens: dashi, daikon-frais
+liens: dashi, daikon-frais, ayu-tempura, nukadoko
 pays: Japon
 saveur: salé
 familles: poisson, légume
 type: plat
 etiquettes: friture, crevette
-tome: 1
+tome: 1, 8
 chapitre: 6
 episode: 2
 image: t01-tempura.jpg
-planches: t01-tempura-g1.jpg | Le plan de travail avant friture ; t01-tempura-g2.jpg | Se rincer les mains ; t01-tempura-g3.jpg | Casser l’œuf dans le bol ; t01-tempura-g4.jpg | Battre la pâte, brièvement ; t01-tempura-g5.jpg | La friture dans la bassine de fonte
+planches: t01-tempura-g1.jpg | Le plan de travail avant friture ; t01-tempura-g2.jpg | Se rincer les mains ; t01-tempura-g3.jpg | Casser l’œuf dans le bol ; t01-tempura-g4.jpg | Battre la pâte, brièvement ; t01-tempura-g5.jpg | La friture dans la bassine de fonte ; t08-tempura-assiette.jpg | Plateau de tempura et bol de riz
 statut: à vérifier
 resume: Poissons, crustacés et légumes frits dans une pâte très légère.
 
@@ -42,6 +42,10 @@ On juge un cuisinier avant même la friture : mains, bouche, dents, absence de p
 
 ## Recette détaillée
 Le froid de la pâte et le peu de mélange limitent le gluten. Le crépitement change à mesure que l'eau s'échappe : il devient plus aigu et plus fin quand la friture est prête.
+
+## À savoir (tome 8)
+- Un tempura de poisson de rivière se fait avec une huile de sésame blanc pressée, légère (voir [[ayu-tempura]]).
+- Au tome 8, un jeune maître de tempura voit sa clientèle baisser : son tempura est un peu moins croquant et plus gras en bouche que celui de son père ; la pâte plus légère, une friture plus hardie et un bon [[nukazuke]] pour rafraîchir le palais l'aident à retrouver ses clients. Un bol de riz garni de kakiage (beignet de légumes) peut conclure le repas.
 
 ## Lexique
 - 油 (あぶら) huile

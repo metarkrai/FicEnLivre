@@ -1,0 +1,56 @@
+nom: Nouilles au bambou
+japonais: 竹昇麺
+litteral: nouilles du bambou qui monte
+romaji: chikushōmen
+anglais: jook-sing noodles (bamboo pole noodles)
+francais: nouilles pétries au bambou
+en_clair: nouilles cantonaises dont la pâte est écrasée par un cuisinier assis sur une perche de bambou
+autres_noms: 竹升麺, 竹昇麵 (zhúshēngmiàn)
+theme: nouilles
+liens: hiyashi-chuka, fabrication-chukamen, nouilles, chine
+pays: Chine
+saveur: neutre
+familles: nouilles
+type: fabrication
+etiquettes: nouilles, bambou, pâte, pétrissage, canard, oeuf
+tome: 8
+chapitre: 70
+episode: 36
+image: t08-zs-pate.jpg
+planches: t08-zs-pate.jpg | Perche de bambou fixée par une corde ; t08-zs-bambou.jpg | Écrasement de la pâte ; t08-zs-pate-plate.jpg | Pâte aplatie sous la perche ; t08-zs-plier.jpg | Pâte pliée à la main ; t08-zs-couches.jpg | Pâte pliée en 3 puis 6 couches ; t08-zs-bloc.jpg | Bloc plié ; t08-zs-coupe.jpg | Coupe au couteau
+statut: à vérifier
+resume: Une pâte ferme de farine et d'œufs écrasée par le poids du corps sur une perche de bambou, puis pliée, répétée, coupée.
+note_interne: Le manga ne parle que de farine et d'œuf. Les sources disent que les œufs sont traditionnellement des œufs de canard et que la pâte est ferme et peu hydratée ; non repris tels quels dans la recette.
+sources: wikipedia (Jook-sing noodles) ; theculturetrip.com (bambou, œufs de canard) ; atlasobscura.com (histoire, perche, 50 œufs) ; guide.michelin.com (hongkong, exemple de maison artisanale)
+verification: Gestes relus dans le chapitre ; recette artisanale d'après sources ; œufs de canard non utilisés par le manga.
+
+## L'essentiel
+Le cuisinier s'assoit à une extrémité d'une grosse perche de bambou posée sur la pâte et la fait osciller, comme sur une balançoire, avec le poids de son corps. La pâte, faite seulement de farine et d'œuf, est ferme, presque sans eau : l'écrasement répété la rend dense, lisse et élastique, avec une mâche qu'un laminoir ordinaire donne mal. Dans le chapitre, la même pâte est pliée en plusieurs couches puis coupée au couteau, donnant des nouilles fines et régulières.
+
+## Technique
+- Pâte : farine de blé et œufs seuls, peu d'eau ; on pétrit, puis on laisse reposer.
+- Écrasement : la perche, fixée à une extrémité par une corde, s'abaisse et se relève le long de la pâte, qu'on retourne et plie régulièrement.
+- Couches : la pâte aplatie est repliée en trois, puis encore, et les couches (3, puis 6, puis davantage) se superposent sans coller grâce à la farine de fleurage ; le chapitre explique que l'intérieur est ainsi formé de nombreuses couches fines.
+- Coupe : le bloc plié est coupé tel quel au couteau en lanières très fines qu'on secoue pour les séparer.
+- Cuisson : eau bouillante abondante, puis égouttage immédiat.
+
+## Recette simple
+### Ingrédients
+- 300 g de farine de blé à pain, 3 œufs, 1 pincée de sel
+- de la fécule ou de la farine pour fleurer
+
+### Étapes
+1. Mêlez farine, œufs et sel, puis pétrissez jusqu'à obtenir une pâte très ferme.
+2. Laissez-la reposer 30 minutes sous un linge.
+3. Écrasez-la au rouleau en galette fine en la pliant, farinez entre les couches et répétez plusieurs fois, jusqu'à ce qu'elle soit lisse.
+4. Pliez la galette en 6 couches, puis coupez des tranches fines de 2 mm au couteau.
+5. Secouez les nouilles pour les défaire, plongez-les 2 minutes dans l'eau bouillante, rincez et égouttez.
+
+## Repères
+Le métier se pratique encore à Hong Kong et au Guangdong, mais il est rare : la perche servait aussi aux marchands ambulants de Canton pour porter leurs charges, avant de devenir un outil.
+
+## Lexique
+- 竹昇麺 (ちくしょうめん) nouilles au bambou
+- 竹竿 (たけざお) perche de bambou
+- 打つ (うつ) pétrir, frapper la pâte
+- 腰 (こし) fermeté élastique des nouilles

@@ -1,0 +1,58 @@
+nom: Lit de son de riz (nukadoko)
+japonais: 糠床
+litteral: lit de son
+romaji: nukadoko
+anglais: rice bran pickling bed
+francais: lit de son de riz
+en_clair: pâte de son de riz salé, humide et fermentée, dans laquelle on enfouit les légumes à mariner
+autres_noms: ぬか床
+theme: tsukemono
+liens: nukazuke, tsukemono, riz, tempura
+pays: Japon
+saveur: salé, acide
+familles: céréale
+type: fabrication
+etiquettes: son, riz, fermentation, sel, lactique
+tome: 8
+chapitre: 71
+episode: 105
+image: t08-nuka-tonneau.jpg
+planches: t08-nuka-tonneau.jpg | Lit de son dans son tonneau ; t08-nuka-main.jpg | Brasser le son à la main ; t08-nuka-poele.jpg | Son grillé dans le wok ; t08-nuka-eau-sel.jpg | Eau salée refroidie versée sur le son ; t08-nuka-ajouts.jpg | Ajouts pour parfumer ; t08-nuka-tonneau2.jpg | Tonneau avec légumes
+statut: à vérifier
+resume: Son de riz grillé à sec, mélangé à de l'eau salée refroidie, parfumé de kombu, piment et fer ; il faut une quinzaine de jours pour qu'il fermente bien.
+note_interne: Le manga insiste sur le riz et le son sans pesticide : chiffre de 6 à 7 fois plus de pesticide par surface qu'en Occident, non recoupé. Recettes japonaises : le son grillé n'est pas indispensable (certains préfèrent le son frais), mais le chapitre le fait griller.
+sources: chapitre ; macaro-ni.jp/88032 (son grillé, sel, eau tiède, kombu, piment, légumes d'amorçage) ; news.livedoor.com/article/detail/21234811 (2 à 3 semaines de légumes d'amorçage) ; getnavi.jp/cuisine/799890 (son frais, sans pesticide si possible)
+verification: Procédé relu dans le chapitre ; durées recoupées avec trois sources.
+
+## L'essentiel
+Le lit de son est la base du nukazuke. Dans le chapitre, on grille d'abord le son de riz à sec dans un wok, puis on verse dessus de l'eau bouillante salée refroidie, et on mélange à la main jusqu'à obtenir une pâte humide. Le goût dépend de deux choses : le son (le chapitre le veut issu d'un riz cultivé sans produit chimique) et les micro-organismes de la maison, qui varient d'un foyer à l'autre. Il faut environ deux semaines avant de pouvoir y mettre de vrais légumes.
+
+## Technique
+- Son : grillé à sec, ou frais s'il est bien propre ; si possible issu d'un riz sans pesticide, car les résidus se concentrent dans le son.
+- Eau salée : faire bouillir l'eau avec le sel, laisser refroidir, puis la verser sur le son.
+- Aromates : kombu, piment (taka no tsume), gingembre ; des clous de fer enfouis gardent la couleur des aubergines.
+- Amorçage : des légumes sans valeur y sont changés tous les 3 ou 4 jours pour nourrir les ferments ; on peut aussi ajouter de la bière ou du yaourt pour accélérer.
+- Entretien : brasser à la main chaque jour du fond, en tassant bien pour chasser l'air.
+
+## Recette simple
+### Ingrédients
+- 1 kg de son de riz
+- 100 g de sel dans 1 litre d'eau
+- 1 morceau de kombu de 10 cm, 2 piments secs, 1 morceau de gingembre
+- quelques épluchures de chou ou de carotte pour l'amorçage
+
+### Étapes
+1. Faites griller le son à sec dans un wok 5 minutes à feu moyen, en remuant, puis laissez refroidir.
+2. Portez l'eau et le sel à ébullition, puis laissez refroidir complètement.
+3. Versez peu à peu l'eau sur le son et mélangez à la main jusqu'à une pâte humide, comme du miso.
+4. Ajoutez le kombu, les piments et le gingembre, enfouissez les légumes d'amorçage, tassez et fermez.
+5. Brassez chaque jour, changez les légumes tous les 3 jours pendant 2 semaines environ, puis commencez à mariner les vrais légumes.
+
+## Repères
+Le chapitre précise que la fermentation est lactique et que les bactéries diffèrent selon les maisons, ce qui explique les goûts différents.
+
+## Lexique
+- 糠 (ぬか) son de riz
+- 床 (どこ) lit
+- 昆布 (こんぶ) kombu
+- 鷹の爪 (たかのつめ) piment rouge séché

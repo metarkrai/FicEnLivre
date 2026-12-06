@@ -1,0 +1,57 @@
+nom: Travers de porc vapeur aux haricots noirs fermentés
+japonais: 豉汁蒸排骨
+litteral: travers de porc cuits à la vapeur avec jus de haricots fermentés
+romaji: shijū jō paikotsu (chǐ zhī zhēng pái gǔ)
+anglais: steamed spare ribs with black bean sauce
+francais: travers de porc vapeur aux haricots noirs
+en_clair: petits morceaux de travers de porc marinés avec des haricots de soja noirs fermentés, cuits à la vapeur
+autres_noms: 豆豉排骨, pàaih gwāt
+theme: chine
+liens: yum-cha, natto, miso, chine
+pays: Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: travers, douchi, vapeur, ail, dim sum
+tome: 8
+chapitre: 62
+episode: 56
+image: t08-yum-youtiao.jpg
+planches: t08-yum-youtiao.jpg | Plat de travers vapeur sur la table
+statut: à vérifier
+resume: Des morceaux de travers enrobés d'une pâte d'ail et de haricots noirs fermentés (douchi) fondent à la vapeur dans leur jus parfumé.
+note_interne: Le manga rapproche le douchi du daitokuji natto, un soja noir fermenté salé et sec du Japon. Durée et proportions : sites de cuisine cantonais.
+sources: redhousespice.com/steamed-ribs-with-black-beans ; global.hk01.com (ail, douchi, fécule, 10-12 min vapeur) ; madewithlau.com/recipes/steamed-spare-ribs
+verification: Plat relu dans le chapitre ; recette recoupée avec trois sources, temps à ajuster selon la taille des morceaux.
+
+## L'essentiel
+Le douchi (豆豉) est du soja noir salé et fermenté, très parfumé ; haché avec de l'ail, il donne aux travers de porc une saveur profonde, salée et un peu amère. Dans le chapitre, le personnage compare ce goût à celui du daitokuji natto, soja fermenté sec du temple de Daitoku-ji, qui n'est pas filant comme le natto ordinaire ([[natto]]). La viande est coupée en petits morceaux avec l'os, enrobée de la marinade, puis cuite à la vapeur.
+
+## Technique
+- Douchi : on le rince rapidement si trop salé, puis on le hache avec l'ail pour libérer son parfum.
+- Marinade : sauce soja, vin de riz, sucre, fécule et un peu d'huile ; la fécule enrobe la viande et épaissit le jus.
+- Vapeur : sur une assiette creuse (le jus coule), 10 à 12 minutes à feu fort pour des morceaux petits de 3 cm, davantage pour des morceaux plus gros.
+- Finition : piment frais haché et coriandre ou ciboule.
+
+## Recette simple
+### Ingrédients
+- 300 g de travers de porc coupés en morceaux de 3 cm
+- 3 cuillères à soupe de haricots noirs fermentés, 3 gousses d'ail
+- 1 cuillère à soupe de sauce soja, 1 cuillère à soupe de vin de riz, 1 cuillère à café de sucre, 1/2 cuillère à café de sel
+- 2 cuillères à soupe de fécule, 1 cuillère à soupe d'huile de sésame, 1 piment frais
+
+### Étapes
+1. Hachez ensemble le douchi et l'ail pour obtenir une pâte grossière.
+2. Mélangez les travers avec cette pâte, la sauce soja, le vin de riz, le sucre, le sel, la fécule et l'huile, puis laissez mariner 30 minutes.
+3. Étalez la viande en une couche sur une assiette creuse, parsemez de piment haché.
+4. Cuisez à la vapeur forte 12 minutes pour des morceaux de 3 cm, jusqu'à ce que la viande se détache de l'os.
+5. Servez bien chaud avec de la coriandre ou de la ciboule hachée.
+
+## Repères
+Ce plat figure presque toujours sur la carte du dim sum cantonais, servi en petits paniers.
+
+## Lexique
+- 豆豉 (とうち, ドウチ) haricots noirs fermentés
+- 排骨 (パイクー) travers de porc
+- 大徳寺納豆 (だいとくじなっとう) soja fermenté sec du Daitoku-ji
+- 蒸す (むす) cuire à la vapeur

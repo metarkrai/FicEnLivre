@@ -7,13 +7,13 @@ francais: ayu
 en_clair: poisson de rivière au parfum délicat
 autres_noms: 
 theme: 
-liens: 
+liens: ayu-tempura, ayu-papillote, tempura
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
-tome: 1
+tome: 1, 8
 chapitre: 4
 episode: 2
 image: t01-ayu.jpg
@@ -29,6 +29,9 @@ Grillé entier au sel.
 
 ## À savoir
 À manger bien cuit : les poissons d'eau douce peuvent porter des parasites.
+
+## À savoir (tome 8)
+Le goût de l'ayu dépend de la rivière : courant, largeur, algues des pierres changent d'une année à l'autre. Pour le tempura, on cherche un ayu d'environ 10 cm ; plus gros, la peau et les arêtes durcissent, plus petit, il manque de goût (voir [[ayu-tempura]]).
 
 ## Lexique
 - 鮎 (あゆ) ayu, poisson de rivière

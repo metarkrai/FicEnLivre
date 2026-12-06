@@ -7,13 +7,13 @@ francais: ramen
 en_clair: nouilles en bouillon d’origine chinoise
 autres_noms: 
 theme: nouilles
-liens: fabrication-chukamen
+liens: fabrication-chukamen, hiyashi-chuka, zhusheng-mian, kansui
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 2, 38, 70
+tome: 2, 8, 38, 70
 chapitre: 17
 episode: 24
 image: 
@@ -28,3 +28,6 @@ La nouille et sa cuisson comptent autant que le bouillon.
 
 ## Technique
 La mâche (koshi) vient de la farine, de l'eau et du [[kansui]].
+
+## À savoir (tome 8)
+Le chapitre « Soupe et nouilles » juge les ramen de rue sur leurs nouilles seules : un bouillon chargé d'huile, d'épices et de condiments empêche de goûter le blé. Pour juger une nouille, on la mange avec un simple bouillon de katsuobushi. La version froide est décrite dans [[hiyashi-chuka]], avec des nouilles au bambou ([[zhusheng-mian]]).

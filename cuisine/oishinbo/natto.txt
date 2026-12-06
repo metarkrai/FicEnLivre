@@ -7,18 +7,18 @@ francais:
 en_clair: soja fermenté filant
 autres_noms: 
 theme: soja-fermente
-liens: riz-nature
+liens: natto-wara, riz-nature, paigu-douchi
 pays: Japon
 saveur: salé
 familles: soja
 type: ingrédient
 etiquettes: 
-tome: 27, 48
-chapitre: 
-episode: 
-image: 
+tome: 8, 27, 48
+chapitre: 66
+episode: 63
+image: t08-natto-bols.jpg
 statut: à vérifier
-sources: 
+sources: chapitre 66 (tome 8) ; voir [[natto-wara]]
 resume: Soja fermenté filant.
 
 ## L'essentiel
@@ -29,3 +29,6 @@ Battre longuement, assaisonner de shōyu, moutarde, ciboule ; sur du riz chaud.
 
 ## À savoir
 Très riche en vitamine K : demander un avis médical sous anticoagulants.
+
+## À savoir (tome 8)
+Le chapitre compare un natto de barquette en polystyrène et un natto de paille, dont l'odeur paraît plus légère ; le mode de fabrication est détaillé dans [[natto-wara]]. Pour atténuer l'odeur, le patron conseille de choisir un natto récent, de le battre longuement avec de la moutarde (karashi) et de la sauce soja. Il distingue deux familles : le natto filant du Kantō et le daitokuji natto, soja fermenté sec et salé qui ne file pas, proche du douchi chinois (voir [[paigu-douchi]]). Les explications sur l'ammoniac et la moutarde ne sont pas vérifiées (voir a-verifier).
