@@ -7,7 +7,7 @@ francais:
 en_clair: saké bon marché dilué avec de l'alcool et des additifs
 autres_noms: 三増酒 (sanzōshu)
 theme: sake
-liens: sake, koji, riz
+liens: sake, koji, riz, kuchiko, karasumi
 pays: Japon
 saveur: sucré
 familles: boisson
@@ -32,6 +32,9 @@ Dans le junmai, le riz fournit tout le sucre qui devient alcool. Dans un saké a
 
 ## À savoir
 Pour choisir un saké, la mention « junmai » sur l'étiquette garantit qu'aucun alcool n'a été ajouté. Dans le manga, la bouteille de junmai est conservée enveloppée de papier, à l'abri de la lumière.
+
+## Dégustation comparative
+Pour comparer des sakés (ou des vins) sans être influencé, on enveloppe les bouteilles de papier pour cacher l'étiquette. On prend chaque gorgée en bouche puis on la crache dans un récipient placé à côté de chaque verre, car l'ivresse fausse le jugement. Dans le manga, les sakés junmai sont plus pleins, plus nets et plus parfumés que le saké ordinaire ; ils accompagnent bien les mets iodés ([[kuchiko]], oursin, [[karasumi]]), qui s'entendent mal avec un vin blanc.
 
 ## Lexique
 - 純米 (じゅんまい) pur riz

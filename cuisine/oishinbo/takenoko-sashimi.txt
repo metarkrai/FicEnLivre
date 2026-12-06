@@ -16,8 +16,8 @@ etiquettes: printemps, bambou, cru
 tome: 4
 chapitre: 29
 episode: 29
-image: 
-planches: 
+image: t04-takenoko-sashimi-g1.jpg
+planches: t04-takenoko-sashimi-g1.jpg | La pointe qui perce le sol ; t04-takenoko-sashimi-g2.jpg | Dégager la terre autour de la pousse ; t04-takenoko-sashimi-g3.jpg | Trancher la pointe
 statut: à vérifier
 resume: Pointe tendre d'une pousse de bambou tout juste déterrée, précuite très légèrement et tranchée comme un sashimi.
 note_interne: Dans le manga, la pousse est mangée juste après la récolte. Les sources actuelles recommandent une précuisson légère (20 à 30 minutes avec du son de riz) car l'âcreté augmente dès la récolte ; le cru strict n'est pas conseillé à la maison.
@@ -28,7 +28,7 @@ verification:
 Une pousse de bambou déterrée au petit matin, à peine sortie de terre, est si tendre et peu âcre qu'on peut la déguster en tranches fines. Le manga relève le signe qui trahit la pousse : la terre soulevée au pied des bambous. Quelques heures après la récolte, la chair durcit et l'âcreté augmente ; il faut alors la cuire plus longuement.
 
 ## Technique
-L'âcreté de la pousse (oxalates, homogentisate) croît dès la récolte et se concentre dans la pointe. Pour le sashimi, on ne garde que les parties tendres : la pointe, tranchée en lamelles minces. On la précuit 20 à 30 minutes dans de l'eau avec du son de riz, puis on laisse refroidir dans l'eau, avant de peler et de trancher juste avant de servir. Le son (ou l'eau de rinçage du riz) alcalinise l'eau et retient l'amertume.
+L'âcreté de la pousse (oxalates, homogentisate) croît dès la récolte et se concentre dans la pointe. Pour le sashimi, on ne garde que les quelques centimètres les plus tendres de la pointe, tranchés en lamelles minces ; la pousse se repère à la terre légèrement soulevée au pied des bambous, et se déterre le matin. On la précuit 20 à 30 minutes dans de l'eau avec du son de riz, puis on laisse refroidir dans l'eau, avant de peler et de trancher juste avant de servir. Le son (ou l'eau de rinçage du riz) alcalinise l'eau et retient l'amertume.
 
 ## Recette simple
 ### Ingrédients

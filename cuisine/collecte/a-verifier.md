@@ -10,3 +10,6 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Hama-nabe** : recette générique ; relire les planches du chapitre 29 pour les vraies étapes.
 - **Saké allongé** (sanbai-zojo) : composition des additifs citée par le manga non vérifiée ; sans intérêt culinaire direct, à garder en simple note.
 - **Kurobuta** : l'histoire de la race est une note seulement ; vérifier plutôt l'élevage (patate douce, durée) et les usages en cuisine.
+- **Râpe à wasabi** : la planche montre une râpe métallique à dents, pas une peau de requin ; vérifier l'outil réellement utilisé avant de garder l'accent sur la peau de requin.
+- **Bambou** : le manga montre bien la pointe crue, tranchée sur place, déterrée le matin ; la fiche garde la précuisson légère par prudence ; trancher plus tard.
+- **Kuchiko / konoko** : définitions tirées d'une note du manga ; à recouper avec une source de cuisine.

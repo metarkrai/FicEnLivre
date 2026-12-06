@@ -16,8 +16,8 @@ etiquettes: pêcheur, miso, marmite
 tome: 4
 chapitre: 29
 episode: 29
-image: 
-planches: 
+image: t04-hama-nabe-g1.jpg
+planches: t04-hama-nabe-g1.jpg | Verser les poissons coupés dans la marmite ; t04-hama-nabe-g2.jpg | Écumer et ajouter le bouillon
 statut: à vérifier
 resume: Marmite de pêcheur de poissons entiers coupés avec les arêtes, mijotée au miso et à l'algue.
 note_interne: Fiche à vérifier : relecture détaillée des planches du chapitre 29 à faire. Les proportions de la recette sont des suggestions, pas celles du manga.
@@ -29,6 +29,9 @@ Le hama-nabe est une marmite de pêcheur cuite à la plage, avec les poissons de
 
 ## Technique
 Les arêtes et les têtes libèrent de la gélatine et du goût, qui font un bouillon rond et parfumé. On saisit d'abord les poissons dans l'eau frémissante pour retirer l'écume, puis on délaye le miso hors du feu pour qu'il garde son parfum. Le wakame, ajouté en fin de cuisson, apporte son goût de mer.
+
+## À savoir
+Le miso est fait maison dans l'histoire, les poissons sont cuits avec leurs arêtes et une bonne quantité de wakame ; les légumes sont ajoutés quand le poisson est cuit.
 
 ## Recette simple
 ### Ingrédients
