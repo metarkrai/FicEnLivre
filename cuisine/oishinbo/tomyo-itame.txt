@@ -17,7 +17,7 @@ tome: 27
 chapitre: 
 episode: 
 image: ds-006.jpg
-planches: 
+planches: ds-006-large.jpg |
 statut: à vérifier
 resume: Sauté de dix secondes : les pousses restent croquantes, parfumées par l'ail, les crevettes séchées et le tofu fermenté.
 note_interne: Fiche tirée du jeu DS (recette n°6) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

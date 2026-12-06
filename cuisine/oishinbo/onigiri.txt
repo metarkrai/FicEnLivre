@@ -17,7 +17,7 @@ tome: 1, 26, 82
 chapitre: 3
 episode: 9
 image: t01-onigiri.jpg
-planches: ds-044.jpg |
+planches: ds-044-large.jpg |
 statut: à vérifier
 sources: 
 resume: Riz façonné à la main, nature ou garni.

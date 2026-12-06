@@ -17,7 +17,7 @@ tome: 18
 chapitre: 
 episode: 
 image: ds-018.jpg
-planches: ds-018.jpg |
+planches: ds-018-large.jpg |
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Œuf au plat coulant sur du riz.

@@ -17,7 +17,7 @@ tome: 66
 chapitre: 
 episode: 
 image: ds-017.jpg
-planches: 
+planches: ds-017-large.jpg |
 statut: à vérifier
 resume: Disques de pâte levée à la levure chimique, collés par paires avec une farce de fromage, frits à 170 °C.
 note_interne: Fiche tirée du jeu DS (recette n°17) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

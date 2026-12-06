@@ -17,7 +17,7 @@ tome: 23
 chapitre: 
 episode: 
 image: ds-023.jpg
-planches: ds-023.jpg |
+planches: ds-023-large.jpg |
 statut: à vérifier
 sources: 
 resume: Bonite saisie en surface, crue au cœur.

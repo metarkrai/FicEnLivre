@@ -17,7 +17,7 @@ tome: 75
 chapitre: 
 episode: 
 image: ds-020.jpg
-planches: 
+planches: ds-020-large.jpg |
 statut: à vérifier
 resume: Bœuf en tranches fines mariné au miso, mirin et saké, saisi, servi sur riz au nori avec wasabi.
 note_interne: Fiche tirée du jeu DS (recette n°20) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

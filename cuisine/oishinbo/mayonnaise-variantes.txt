@@ -17,7 +17,7 @@ tome: 69
 chapitre: 
 episode: 
 image: ds-110.jpg
-planches: 
+planches: ds-110-large.jpg |
 statut: à vérifier
 resume: Mayonnaise à l'huile de coton et au vinaigre de riz, déclinée au curry, au miso, au sudachi, au shichimi, à l'ikura.
 note_interne: Fiche tirée du jeu DS (recette n°110) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

@@ -17,7 +17,7 @@ tome: 91
 chapitre: 
 episode: 
 image: ds-055.jpg
-planches: 
+planches: ds-055-large.jpg |
 statut: à vérifier
 resume: Natto battu en deux fois avec shoyu pour supprimer les fils, moutarde et ciboule, sur riz au thé.
 note_interne: Fiche tirée du jeu DS (recette n°55) : gestes, ordre et proportions citées viennent du jeu ; quantités pour 2 personnes reconstituées d'après des recettes japonaises courantes, à vérifier. 

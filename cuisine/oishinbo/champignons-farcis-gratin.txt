@@ -17,7 +17,7 @@ tome: 66
 chapitre: 
 episode: 
 image: ds-003.jpg
-planches: 
+planches: ds-003-large.jpg |
 statut: à vérifier
 resume: Chapeaux de champignons remplis de sauce tomate et de béchamel au bacon, gratinés au four.
 note_interne: Fiche tirée du jeu DS (recette n°3) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

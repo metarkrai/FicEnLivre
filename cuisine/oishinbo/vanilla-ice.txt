@@ -17,7 +17,7 @@ tome: 20
 chapitre: 
 episode: 
 image: ds-098.jpg
-planches: 
+planches: ds-098-large.jpg |
 statut: à vérifier
 resume: Crème anglaise à la vanille refroidie sur glace, glacée en moule rouleau dans un bain de glace salée à -10 °C.
 note_interne: Fiche tirée du jeu DS (recette n°98) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

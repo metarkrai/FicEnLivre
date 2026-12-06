@@ -17,7 +17,7 @@ tome: 57
 chapitre: 
 episode: 
 image: ds-068.jpg
-planches: ds-068.jpg |
+planches: ds-068-large.jpg |
 statut: à vérifier
 sources: 
 resume: Raviolis d’origine chinoise.

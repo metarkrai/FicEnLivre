@@ -17,7 +17,7 @@ tome:
 chapitre: 
 episode: 
 image: ds-001.jpg
-planches: 
+planches: ds-001-large.jpg |
 statut: à vérifier
 resume: Tête de daurade salée, ébouillantée, cuite à l'étouffée sous du vert de ciboule puis redorée, nappée de dashi au shoyu.
 note_interne: Fiche tirée du jeu DS (recette n°1) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

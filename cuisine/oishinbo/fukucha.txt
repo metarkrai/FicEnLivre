@@ -17,7 +17,7 @@ tome: 14
 chapitre: 
 episode: 
 image: ds-104.jpg
-planches: 
+planches: ds-104-large.jpg |
 statut: à vérifier
 resume: Thé de Nouvel An : haricot noir grillé à sec et nœud de kombu dans la tasse.
 note_interne: Fiche tirée du jeu DS (recette n°104) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

@@ -17,7 +17,7 @@ tome: 91
 chapitre: 
 episode: 
 image: ds-075.jpg
-planches: 
+planches: ds-075-large.jpg |
 statut: à vérifier
 resume: Onigiri au nori mijoté (tsukudani) ou au poulet karaage, saupoudré de yukari.
 note_interne: Fiche tirée du jeu DS (recette n°75) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 

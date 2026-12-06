@@ -17,7 +17,7 @@ tome: 22
 chapitre: 
 episode: 
 image: ds-064.jpg
-planches: 
+planches: ds-064-large.jpg |
 statut: à vérifier
 resume: Champignons embrochés, laqués plusieurs fois et grillés au charbon, finis au zeste de yuzu.
 note_interne: Fiche tirée du jeu DS (recette n°64) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

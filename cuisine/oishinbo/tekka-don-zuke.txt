@@ -17,7 +17,7 @@ tome: 45
 chapitre: 
 episode: 
 image: ds-065.jpg
-planches: 
+planches: ds-065-large.jpg |
 statut: à vérifier
 resume: Thon en tranches posé dans le shoyu 2-3 h, sur deux couches de riz au nori émietté.
 note_interne: Fiche tirée du jeu DS (recette n°65) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

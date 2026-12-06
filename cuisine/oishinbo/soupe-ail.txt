@@ -17,7 +17,7 @@ tome: 32
 chapitre: 
 episode: 
 image: ds-010.jpg
-planches: 
+planches: ds-010-large.jpg |
 statut: à vérifier
 resume: Bouillon court dont l'ail est doré dans du gras de bœuf avant d'y verser l'eau.
 note_interne: Fiche tirée du jeu DS (recette n°10) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

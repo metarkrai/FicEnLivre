@@ -17,7 +17,7 @@ tome: 21
 chapitre: 
 episode: 
 image: ds-115.jpg
-planches: 
+planches: ds-115-large.jpg |
 statut: à vérifier
 resume: Pelures de lys bouillies 10 s, grillées, formant des coquilles garnies sur tofu.
 note_interne: Fiche tirée du jeu DS (recette n°115) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

@@ -17,7 +17,7 @@ tome: 12
 chapitre: 
 episode: 
 image: ds-049.jpg
-planches: ds-049.jpg |
+planches: ds-049-large.jpg |
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Galette chinoise feuilletée à la ciboule et au sésame.

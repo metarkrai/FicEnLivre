@@ -17,7 +17,7 @@ tome: 8, 27, 48
 chapitre: 66
 episode: 63
 image: t08-natto-bols.jpg
-planches: ds-055.jpg |
+planches: ds-055-large.jpg |
 statut: à vérifier
 sources: chapitre 66 (tome 8) ; voir [[natto-wara]]
 resume: Soja fermenté filant.

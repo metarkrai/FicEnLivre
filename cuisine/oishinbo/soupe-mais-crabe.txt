@@ -17,7 +17,7 @@ tome: 62
 chapitre: 
 episode: 
 image: ds-008.jpg
-planches: 
+planches: ds-008-large.jpg |
 statut: à vérifier
 resume: Velouté de maïs mixé dans un bouillon de volaille, servi avec de la chair de crabe.
 note_interne: Fiche tirée du jeu DS (recette n°8) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 

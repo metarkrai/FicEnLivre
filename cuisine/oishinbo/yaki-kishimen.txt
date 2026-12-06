@@ -17,7 +17,7 @@ tome: 65
 chapitre: 
 episode: 
 image: ds-057.jpg
-planches: 
+planches: ds-057-large.jpg |
 statut: à vérifier
 resume: Kishimen cuits, rincés en frottant, sautés à feu vif dans l'huile d'arachide avec une sauce shoyu-ail-gingembre.
 note_interne: Fiche tirée du jeu DS (recette n°57) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 

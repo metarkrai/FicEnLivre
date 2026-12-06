@@ -17,7 +17,7 @@ tome: 61, 64
 chapitre: 
 episode: 
 image: ds-014.jpg
-planches: ds-014.jpg |
+planches: ds-014-large.jpg |
 statut: à vérifier
 sources: 
 resume: Tranche fine de tofu frite.

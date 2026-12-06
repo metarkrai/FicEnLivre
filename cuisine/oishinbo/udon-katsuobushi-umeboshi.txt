@@ -16,7 +16,7 @@ tome: 29
 chapitre: 
 episode: 
 image: ds-045.jpg
-planches: ds-045.jpg |
+planches: ds-045-large.jpg |
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Udon, bonite, prune salée et eau chaude.

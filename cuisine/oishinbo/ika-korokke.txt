@@ -17,7 +17,7 @@ tome: 16
 chapitre: 
 episode: 
 image: ds-090.jpg
-planches: 
+planches: ds-090-large.jpg |
 statut: à vérifier
 resume: Pâte de calmar liée au riz cuit, panée à la chapelure fraîche, avec mayonnaise maison.
 note_interne: Fiche tirée du jeu DS (recette n°90) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
