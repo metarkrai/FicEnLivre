@@ -32,6 +32,8 @@ function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie
   cv.href=n.href=x.url;i.src=x.couverture;i.alt='';i.loading='lazy';cv.append(i);h.append(n);r.append(bouton('Ouvrir',x.url,'plein'));c.append(h,el('small',x.texte),r);d.append(cv,c);$('liste').append(d)});
  if(!l.length&&!X.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
 ['q','auteur','genre','univers','tri'].forEach(i=>$(i).addEventListener('input',afficher));
+const ouvrirF=o=>{$('filtres').hidden=!o;$('plusf').textContent=o?'−':'+';$('plusf').setAttribute('aria-expanded',o)};
+$('plusf').onclick=()=>ouvrirF($('filtres').hidden);ouvrirF(['auteur','genre','univers'].some(k=>$(k).value));
 $('q').form.onsubmit=e=>e.preventDefault();afficher();
 const TEXTES={};
 function charger(s){return TEXTES[s]?Promise.resolve():new Promise((ok,non)=>{const x=document.createElement('script');x.src='fictions/'+s+'/texte.js?v='+CATALOGUE.find(f=>f.slug===s).v;x.onload=ok;x.onerror=non;document.head.append(x)})}

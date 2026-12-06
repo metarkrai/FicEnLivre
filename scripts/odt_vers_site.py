@@ -548,10 +548,25 @@ def page(titre, corps, racine, attrs="", scripts=()):
             f'<link rel="stylesheet" href="{racine}assets/perso.css">'
             f'</head><body data-racine="{racine}" {attrs}>{rail}<div id="droite">{tete}<div id="page">{corps}</div></div>{js}</body></html>')
 
+def ecrire_listes():
+    """Pages Auteurs, Univers, Genres, PDF imprimables (remplies par listes.js d'après le catalogue)."""
+    pdf = FICHES / "pdf-imprimables.txt"
+    txt = "".join(f"<p>{html.escape(x.strip())}</p>" for x in pdf.read_text(encoding="utf-8-sig").split("\n\n") if x.strip()) if pdf.exists() \
+        else '<p class="attente">Explications à venir.</p>'
+    pages = (("auteurs", "Auteurs", "Les auteurs des fictions et leurs œuvres."),
+             ("univers", "Univers", "Les univers dont les fictions sont tirées."),
+             ("genres", "Genres", "Les fictions classées par genre."),
+             ("pdf", "PDF imprimables", ""))
+    for cle, titre, intro in pages:
+        corps = f'<div class="tete"><h1>{titre}</h1>' + (f"<p>{intro}</p>" if intro else "") + "</div>"
+        corps += f'<div class="texte-page">{txt}</div>' if cle == "pdf" else ""
+        corps += '<div id="contenu"></div>'
+        (SITE / f"{cle}.html").write_text(page(titre, corps, "", f'data-page="{cle}"', ["listes.js"]), encoding="utf-8")
+
 def versionner():
     """Ajoute ?v=empreinte aux fichiers d'assets : le navigateur recharge ceux qui changent."""
     v = {f.name: hashlib.sha1(f.read_bytes()).hexdigest()[:8] for f in (SITE / "assets").glob("*") if f.is_file()}
-    for p in [SITE / "index.html", *SITE.glob("fictions/*/*.html")]:
+    for p in [SITE / "index.html", *SITE.glob("*.html"), *SITE.glob("fictions/*/*.html")]:
         t = p.read_text(encoding="utf-8")
         n = re.sub(r'(assets/([\w.-]+\.(?:css|js)))(?:\?v=\w+)?"', lambda m: f'{m[1]}?v={v[m[2]]}"' if m[2] in v else m[0], t)
         if n != t:
@@ -559,6 +574,16 @@ def versionner():
 
 SOMBRE = "--bg:#0e1a1d;--surface:#15262a;--surface2:#1a2f33;--ink:#e6efec;--muted:#93a8a6;--line:#294045;--sea:#5cc6c4;--sea-soft:#17383c;--marker:#f26a80;--sand:#3a3524;--shadow:0 1px 2px #0006,0 8px 22px #0005;color-scheme:dark"
 CSS_PLUS = """
+.tbtn{display:none;min-height:40px;margin-top:8px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);font-weight:700}
+#voile{display:none}#recherche input{flex:1 1 7rem;min-width:0}#plusf{flex:0 0 auto;min-width:44px;justify-content:center;font-size:20px;line-height:1}
+@media(max-width:820px){#nav{position:fixed;left:8px;right:8px;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);z-index:60}
+body.menu #nav{display:flex}.pied-rail{display:none!important}.tbtn{display:flex;justify-content:center}body.menu #voile{display:block;position:fixed;inset:0;background:#0006;z-index:55}}
+.liste-cartes{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.auteur-carte{display:flex;gap:12px;align-items:flex-start}.auteur-carte .av{flex:0 0 72px;height:72px;border-radius:10px;background:var(--sea-soft);display:grid;place-items:center;overflow:hidden;font:700 28px var(--display);color:var(--sea)}.auteur-carte .av img{width:100%;height:100%;object-fit:contain}
+.auteur-carte h3{font-size:19px}.auteur-carte ul,.groupe ul{list-style:none;margin-top:6px;display:flex;flex-direction:column;gap:3px}.auteur-carte p{color:var(--muted);font-size:14px;margin-top:4px}
+.groupe{margin-bottom:22px}.groupe h2{font-size:22px;margin-bottom:6px}.groupe h2 small{font:400 14px var(--body);color:var(--muted)}
+.groupe li a,.auteur-carte li a{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);padding:4px 0}.groupe li img,.auteur-carte li img{width:34px;height:51px;object-fit:fill;border-radius:4px;flex:0 0 auto}.groupe li small,.auteur-carte li small{color:var(--muted)}
+.texte-page p{max-width:68ch;margin:0 0 12px}.attente{color:var(--muted);font-style:italic}
 .rang{display:flex;align-items:flex-end;width:100%}.rang img{min-width:0;height:auto;border-radius:0}
 main p.mosaique{min-height:0}main p.capture img{display:block;max-width:100%;height:auto;margin:0 auto;border-radius:0}
 main p.colle{margin-bottom:0}.lecture [hidden]{display:none}
@@ -798,18 +823,22 @@ if(d.chap){
 
 MENU = """(()=>{const R=document.body.dataset.racine,nav=document.getElementById('nav'),P=new URLSearchParams(location.search),moi=document.body.dataset.fic;
 document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('menu');
-function lien(ico,texte,url,actif,nb){const a=document.createElement('a'),i=document.createElement('span');a.href=R+url;i.textContent=ico;a.append(i,texte);
- if(nb){const e=document.createElement('em');e.textContent=nb;a.append(e)}if(actif)a.className='on';nav.append(a)}
+const voile=document.createElement('div');voile.id='voile';document.body.append(voile);
+const ferme=()=>document.body.classList.remove('menu');voile.onclick=ferme;addEventListener('keydown',e=>{if(e.key==='Escape')ferme()});
+document.getElementById('bmenu').onclick=()=>{nav.style.top=Math.max(8,64-scrollY)+'px';document.body.classList.toggle('menu')};
+function lien(ico,texte,url,actif){const a=document.createElement('a'),i=document.createElement('span');a.href=R+url;i.textContent=ico;a.append(i,texte);if(actif)a.className='on';nav.append(a)}
 function titre(t){const b=document.createElement('b');b.textContent=t;nav.append(b)}
-const libre=!moi&&!['auteur','genre','univers'].some(k=>P.get(k));
-lien('⌂','Bibliothèque','index.html',libre,CATALOGUE.length);
-lien('⌕','Recherche dans le texte','index.html#recherche');
+const page=document.body.dataset.page||(moi?'':(P.get('auteur')||P.get('genre')||P.get('univers')?'':'fictions'));
 const f=CATALOGUE.find(x=>x.slug===moi);
 if(f){titre('Cette fiction');lien('☰','Sommaire','fictions/'+moi+'/index.html',!document.body.dataset.chap);
- try{const d=JSON.parse(localStorage.getItem('fic:'+moi)).dernier;if(d)lien('▶','Reprendre','fictions/'+moi+'/'+d+'.html#reprise')}catch(x){}}
-for(const [nom,cle,ico,val] of [['Univers','univers','◎',x=>x.univers||[]],['Genres','genre','✦',x=>x.genres],['Auteurs','auteur','✎',x=>[x.auteur]]]){
- const n={};CATALOGUE.forEach(x=>val(x).forEach(v=>n[v]=(n[v]||0)+1));const l=Object.keys(n).sort((a,b)=>a.localeCompare(b,'fr'));
- if(l.length){titre(nom);l.forEach(v=>lien(ico,v,'index.html?'+cle+'='+encodeURIComponent(v),P.get(cle)===v,n[v]))}}
+ try{const d=JSON.parse(localStorage.getItem('fic:'+moi)).dernier;if(d)lien('▶','Reprendre','fictions/'+moi+'/'+d+'.html#reprise')}catch(x){}titre('Site')}
+lien('⌂','Fictions','index.html',page==='fictions');
+lien('✎','Auteurs','auteurs.html',page==='auteurs');
+lien('◎','Univers','univers.html',page==='univers');
+lien('✦','Genres','genres.html',page==='genres');
+lien('⎙','PDF imprimables','pdf.html',page==='pdf');
+lien('🍳','Extra : lectures culinaires','oishinbo/index.html');
+const tb=document.querySelector('.pied-rail button');if(tb){const c=tb.cloneNode(true);c.className='tbtn';nav.append(c)}
 })();
 """
 
@@ -847,6 +876,8 @@ function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie
   cv.href=n.href=x.url;i.src=x.couverture;i.alt='';i.loading='lazy';cv.append(i);h.append(n);r.append(bouton('Ouvrir',x.url,'plein'));c.append(h,el('small',x.texte),r);d.append(cv,c);$('liste').append(d)});
  if(!l.length&&!X.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
 ['q','auteur','genre','univers','tri'].forEach(i=>$(i).addEventListener('input',afficher));
+const ouvrirF=o=>{$('filtres').hidden=!o;$('plusf').textContent=o?'−':'+';$('plusf').setAttribute('aria-expanded',o)};
+$('plusf').onclick=()=>ouvrirF($('filtres').hidden);ouvrirF(['auteur','genre','univers'].some(k=>$(k).value));
 $('q').form.onsubmit=e=>e.preventDefault();afficher();
 const TEXTES={};
 function charger(s){return TEXTES[s]?Promise.resolve():new Promise((ok,non)=>{const x=document.createElement('script');x.src='fictions/'+s+'/texte.js?v='+CATALOGUE.find(f=>f.slug===s).v;x.onload=ok;x.onerror=non;document.head.append(x)})}
@@ -860,6 +891,30 @@ $('recherche').onsubmit=async e=>{e.preventDefault();const mot=$('mot').value.tr
  z.replaceChildren(el('p',total?total+' résultat(s)'+(total>60?', 60 affichés':''):'Aucun résultat.'),...r)};
 if(location.hash==='#recherche')$('mot').focus();
 addEventListener('hashchange',()=>{if(location.hash==='#recherche')$('mot').focus()});
+"""
+
+LISTES = r"""(()=>{const $=i=>document.getElementById(i),type=document.body.dataset.page,z=$('contenu'),A=typeof AUTEURS==='undefined'?{}:AUTEURS;
+function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
+function lien(x,t){const a=el('a',t);a.href=x;return a}
+const tri=l=>[...l].sort((a,b)=>a.localeCompare(b,'fr'));
+const ligne=f=>{const li=el('li'),a=lien('fictions/'+f.slug+'/index.html'),sp=el('span');if(f.couverture){const i=el('img');i.src=f.couverture;i.alt='';i.loading='lazy';a.append(i)}
+ sp.append(f.titre);if(type!=='auteurs'){sp.append(el('br'),el('small','par '+f.auteur))}a.append(sp);li.append(a);return li};
+if(type==='auteurs'){const g=new Map();CATALOGUE.forEach(f=>{if(!g.has(f.auteur))g.set(f.auteur,[]);g.get(f.auteur).push(f)});
+ const l=el('div','','liste-cartes');tri(g.keys()).forEach(n=>{const d=el('div','','panel auteur-carte'),av=el('div','','av'),a=A[n]||{},c=el('div'),ul=el('ul');
+  if(a.avatar){const i=el('img');i.src=a.avatar;i.alt='';i.loading='lazy';av.append(i)}else av.textContent=n.replace(/[^\p{L}\p{N}]/gu,'')[0]||'?';
+  const h=el('h3',n);c.append(h);if(a.infos)c.append(el('p',a.infos));
+  const fs=g.get(n);fs.sort((x,y)=>x.titre.localeCompare(y.titre,'fr'));fs.forEach(f=>ul.append(ligne(f)));c.append(ul);
+  if(a.lien){const p=el('p'),x=lien(a.lien,'Page JVFlux');x.target='_blank';x.rel='noopener';p.append(x);c.append(p)}
+  d.append(av,c);l.append(d)});z.append(l)}
+else if(type==='univers'||type==='genres'){const cle=type==='univers'?'univers':'genre',val=f=>type==='univers'?(f.univers||[]):f.genres,g=new Map();
+ CATALOGUE.forEach(f=>val(f).forEach(v=>{if(!g.has(v))g.set(v,[]);g.get(v).push(f)}));
+ if(!g.size)z.append(el('p','Aucun pour le moment.','attente'));
+ tri(g.keys()).forEach(n=>{const d=el('section','','groupe panel'),h=el('h2',n+' '),ul=el('ul'),fs=g.get(n);h.append(el('small','('+fs.length+')'));
+  fs.sort((x,y)=>x.titre.localeCompare(y.titre,'fr')).forEach(f=>ul.append(ligne(f)));
+  const p=el('p'),x=lien('index.html?'+cle+'='+encodeURIComponent(n),'Voir dans la bibliothèque');p.append(x);d.append(h,ul,p);z.append(d)})}
+else if(type==='pdf'){const l=CATALOGUE.filter(f=>f.pdf);
+ if(l.length){const d=el('section','','groupe panel'),ul=el('ul');d.append(el('h2','PDF disponibles'));l.forEach(f=>{const li=el('li'),a=lien(f.pdf,f.titre+' (PDF)');li.append(a);ul.append(li)});d.append(ul);z.append(d)}}
+})();
 """
 
 COLONNES = ["fichier", "titre", "surnom", "auteur", "univers", "genres", "synopsis", "couverture", "pdf"]
@@ -917,6 +972,21 @@ def liens_series():
     """fiches/liens-series.json : {"Nom de la série": {"texte": ..., "url": ...}}"""
     f = FICHES / "liens-series.json"
     return json.loads(f.read_text(encoding="utf-8-sig")) if f.exists() else {}
+
+def auteurs():
+    """Avatar (repris des fictions) et infos des auteurs ; fiches/auteurs.json complète ou remplace :
+    {"Pseudo": {"avatar": "img/..", "infos": "texte", "lien": "https://..."}}"""
+    res = {}
+    for m in sorted(SITE.glob("fictions/*/meta.json")):
+        d = json.loads(m.read_text(encoding="utf-8"))
+        a = re.search(r'<img [^>]*src="\.\./\.\./(img/[^"]+)"', d["fiche"]["avatar"])
+        if a and d["auteur"] not in res:
+            res[d["auteur"]] = {"avatar": a[1]}
+    f = FICHES / "auteurs.json"
+    if f.exists():
+        for k, v in json.loads(f.read_text(encoding="utf-8-sig")).items():
+            res.setdefault(k, {}).update(v)
+    return res
 
 def extras():
     """fiches/extras.json : entrées de l'accueil qui ne sont pas des fictions."""
@@ -1160,7 +1230,7 @@ def main():
     fichiers = [Path(a) for a in sys.argv[1:] if a != "--videos"] or sorted(ODT.rglob("*.odt"))
     if not fichiers:
         print("Aucun .odt dans", ODT, ": seul l'accueil est régénéré.")
-    for nom, texte in (("assets/style.css", CSS + CSS_PLUS + polices_site() + polices()), ("assets/perso.css", "/* vos retouches */\n"), ("assets/lecture.js", LECTURE), ("assets/accueil.js", ACCUEIL), ("assets/menu.js", MENU), (".nojekyll", "")):
+    for nom, texte in (("assets/style.css", CSS + CSS_PLUS + polices_site() + polices()), ("assets/perso.css", "/* vos retouches */\n"), ("assets/lecture.js", LECTURE), ("assets/accueil.js", ACCUEIL), ("assets/menu.js", MENU), ("assets/listes.js", LISTES), (".nojekyll", "")):
         f = SITE / nom
         if nom != "assets/perso.css" or not f.exists():   # seul perso.css est conservé
             f.write_text(texte, encoding="utf-8")
@@ -1181,18 +1251,19 @@ def main():
     livres = [json.loads(m.read_text(encoding="utf-8")) for m in SITE.glob("fictions/*/meta.json")]
     for l in livres:
         l.pop("fiche", None)        # sert à refaire la fiche, inutile à l'accueil
-    (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";\nconst EXTRAS=" + json.dumps(extras(), ensure_ascii=False) + ";", encoding="utf-8")
+    (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";\nconst EXTRAS=" + json.dumps(extras(), ensure_ascii=False) + ";\nconst AUTEURS=" + json.dumps(auteurs(), ensure_ascii=False) + ";", encoding="utf-8")
     corps = ('<img class="accueil-logo" src="assets/logo.webp" alt="FicEnLivre"><div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
              'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
-             '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Rechercher un mot ou une phrase dans les fictions">'
-             '<button class="btn">Rechercher</button></form><div id="trouves"></div></section>'
-             '<h2 class="sec">Fictions</h2><div class="filtres">'
+             '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Un mot ou une phrase">'
+             '<button class="btn">Rechercher</button><button type="button" class="btn" id="plusf" aria-expanded="false" aria-controls="filtres" title="Filtres">+</button></form><div id="trouves"></div></section>'
+             '<h2 class="sec">Fictions</h2><div class="filtres" id="filtres" hidden>'
              '<select id="auteur"><option value="">Tous les auteurs</option></select>'
              '<select id="univers"><option value="">Tous les univers</option></select>'
              '<select id="genre"><option value="">Tous les genres</option></select>'
              '<select id="tri"><option value="titre">Tri par titre</option><option value="auteur">Tri par auteur</option></select></div>'
              '<div id="liste"></div>')
-    (SITE / "index.html").write_text(page("Bibliothèque", corps, "", scripts=["accueil.js"]), encoding="utf-8")
+    (SITE / "index.html").write_text(page("Bibliothèque", corps, "", 'data-page="fictions"', scripts=["accueil.js"]), encoding="utf-8")
+    ecrire_listes()
     videos(forcer)
     logo()
     versionner()
