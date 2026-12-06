@@ -18,3 +18,9 @@ Rien ici ne doit passer dans les fiches sans vérification (voir le contexte du 
 
 Aussi : `oishinbo/complements.md`, `yakitate-japan-numeros.md`, `interdits.md`.
 Aussi : `yakitate-tomes.md`.
+
+## Priorité des informations (demande du 6 décembre 2026)
+- Les informations culinaires passent avant tout : gestes, ingrédients, températures, durées, choix de produits, variantes.
+- Histoire et culture : de petites notes seulement (`note_interne`), pas de phrases dans le texte affiché.
+- En cas d'hésitation entre deux options (manga et sources actuelles), on les note dans `collecte/a-verifier.md` puis on tranche plus tard selon l'intérêt culinaire.
+- Vignettes : recadrage serré sur le plat ou le geste, image réduite et légère pour en mettre davantage ; un bout de bulle ne gêne pas.
