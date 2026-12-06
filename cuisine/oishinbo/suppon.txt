@@ -7,23 +7,26 @@ francais: consommé de tortue à carapace molle
 en_clair: bouillon clair et riche de tortue d’eau douce
 autres_noms: 
 theme: 
-liens: 
+liens: consomme, glutamate-ajoute, umami, dashi
 pays: Japon
 saveur: salé
 familles: bouillon
 type: plat
 etiquettes: 
-tome: 2
+tome: 2, 9
 chapitre: 13
 episode: 
 image: t02-suppon-1.jpg
-planches: t02-suppon-1.jpg | La tortue en marmite
+planches: t02-suppon-1.jpg | La tortue en marmite ; t09-suppon-g1.jpg | Trois bols de bouillon clair marqués pour une dégustation à l'aveugle
 statut: à vérifier
 sources: 
 resume: Bouillon clair et riche de tortue d’eau douce.
 
 ## L'essentiel
 La tortue à carapace molle d'élevage donne un bouillon à la fois riche et élégant, tenu pour un mets rare. À ne pas confondre avec la tortue marine, protégée.
+
+## À savoir
+Le bouillon clair de suppon sert de base de dégustation à l'aveugle : à trois bols identiques, on ajoute une dose différente de poudre de glutamate, et l'on compare (voir [[glutamate-ajoute]]).
 
 ## Lexique
 - 亀 (かめ) tortue

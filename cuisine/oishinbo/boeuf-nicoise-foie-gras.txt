@@ -1,0 +1,61 @@
+nom: Filet de bœuf à la niçoise, foie gras et truffe
+japonais: ニース風牛ヒレのステーキ
+litteral: steak de filet de bœuf à la niçoise
+romaji: Nīsu-fū gyū hire no sutēki
+anglais: Niçoise-style beef fillet with foie gras and truffle
+francais: filet de bœuf, foie gras et truffe
+en_clair: tranches de filet de bœuf maigre en couches avec du foie gras poêlé et de la truffe, sauce brune
+autres_noms: proche du tournedos Rossini
+theme: 
+liens: foie-gras, boeuf-choix, steak-saisi, umami
+pays: France
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, foie gras, truffe, filet, sauce brune
+tome: 9
+chapitre: 74
+episode: 26
+image: t09-nicoise-g1.jpg
+planches: t09-nicoise-g1.jpg | Tour de tranches de bœuf et de foie gras ; t09-nicoise-g2.jpg | Assiette dressée, couronnée de truffe
+statut: à vérifier
+resume: Le filet maigre se marie au foie gras parce que son goût ne s'ajoute pas à celui du gras ; un bœuf persillé gâche l'accord.
+note_interne: Le plat du chapitre : fines tranches de filet poêlées, intercalées de foie gras cru poêlé, en plusieurs couches maintenues dans un rond, couronnées d'une épaisse couche de truffe ; sauce brune corsée mais non sucrée. La technique des couches et la sauce sont reconstituées à partir de recettes classiques de tournedos Rossini ; le détail exact de la sauce n'est pas indiqué dans le manga.
+sources: rte.ie/lifestyle/recipes/2012/0321/746077-tournedos-of-fillet-beef (filet, foie gras de canard 50 g, truffe, sauce au madère) ; foodnetwork.com (foie gras salé et poêlé environ 1 minute par face dans une poêle très chaude) ; sbs.com.au/food/recipes/classic-beef-rossini (125 ml de madère, 200 ml de jus de veau, truffe)
+verification: Accord filet maigre et foie gras relu sur l'exemplaire ; gestes et quantités tirés de recettes de tournedos Rossini.
+
+## L'essentiel
+Le chef niçois du chapitre pose en tour des tranches fines de filet de bœuf, poêlées, séparées par des tranches de foie gras cru poêlé, et coiffe le tout de truffe noire en gros morceaux, avec une sauce brune concentrée mais pas sucrée. Le filet est choisi sans gras : son goût sobre laisse parler la richesse du foie gras. Un bœuf persillé, dont le gras a un goût propre, ferait double emploi avec le foie gras ; les deux gras se gêneraient, et la viande paraîtrait lourde.
+
+## Technique
+- Viande : filet de bœuf rouge et sans veine de gras (voir [[boeuf-choix]]), coupé en tranches de 3 à 4 mm au couteau bien aiguisé, ou en médaillons épais pour la version simple.
+- Foie gras ([[foie-gras]]) : tranches de 1 cm bien froides, salées et poêlées environ 1 minute par face dans une poêle très chaude sans matière grasse ; elles fondent vite.
+- Truffe : tranchée fin ou en gros éclats posés au dernier moment sur le foie gras chaud, pour que la chaleur libère l'arôme.
+- Sauce : madère réduit de moitié, puis allongé de jus de veau et réduit jusqu'à napper la cuillère ; une noisette de beurre froid à la fin la rend brillante.
+- Les couches se montent dans un cercle de cuisine, au dernier moment : ce plat ne supporte pas d'attendre.
+
+## Recette simple
+### Ingrédients
+- 200 g de filet de bœuf bien maigre
+- 100 g de foie gras de canard cru en tranches de 1 cm
+- 20 g de truffe noire
+- 100 ml de madère, 200 ml de jus de veau, 20 g de beurre froid
+- Du sel et du poivre
+
+### Étapes
+1. Coupez le filet en 8 tranches fines et le foie gras en 4 tranches, gardez-les au froid jusqu'à la cuisson.
+2. Réduisez le madère de moitié dans une casserole, ajoutez le jus de veau et laissez réduire jusqu'à ce que la sauce nappe la cuillère.
+3. Chauffez une poêle très chaude, salez le foie gras et saisissez-le 1 minute par face, puis égouttez sur du papier.
+4. Dans la même poêle, saisissez les tranches de filet 20 secondes par face, salez et poivrez.
+5. Montez dans deux cercles : une tranche de filet, une de foie gras, et ainsi de suite, en finissant par du filet.
+6. Nappez de sauce montée au beurre, parsemez de truffe en éclats et servez aussitôt sur des assiettes chaudes.
+
+## Recette détaillée
+Le foie gras rend beaucoup de gras à la poêle : jetez-le avant de saisir le bœuf, ou la viande bouillira. Une version rapide et classique, le tournedos Rossini, pose un seul médaillon épais de filet sur un croûton, coiffé d'une escalope de foie gras et de truffe, avec la même sauce.
+
+## Lexique
+- 牛ヒレ (ぎゅうヒレ) filet de bœuf
+- フォアグラ foie gras
+- トリュフ truffe
+- 赤身 (あかみ) viande rouge, maigre
+- 霜降り (しもふり) viande persillée

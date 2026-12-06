@@ -1,24 +1,15 @@
-# Oishinbo, tome 9
+# Oishinbo tome 9 : petites infos
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-9/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Relu sur l'exemplaire japonais le 6 décembre 2026. Reformulations personnelles. Le tome 8 n'a pas été fourni.
+Texte : Tetsu Kariya. Dessin : Akira Hanasaki. © Shōgakukan.
 
-## Récits
-| titre | éléments |
-|---|---|
-| ハンバーガーの要素（前後）|Hamburger : comparaison d'enseignes ; le pain doit tenir tête à la viande |
-| 食べない理由（前後）|Excès d'expertise et plaisir ; soupe 佛跳牆 (Bouddha saute par-dessus le mur) |
-| 再会の丼|Gyūdon aux tendons de bœuf (gyūsuji), morceau méprisé devenu délicieux |
-| 黒い刺身|Sashimi de kawahagi (poisson-lime) : un « blanc » et un « noir » |
-| 5年目のパスタ|Pâtes transformant des restes |
-| 日米味決戦|Suimono de suppon ; un chef américain et la cuisine japonaise |
-| 最高の肉|Steak de bœuf |
-| 新妻の手料理|Cuisine familiale et couple |
+Chapitres 72 à 81 (épisodes de l'anime : 32, 32, 26, 26, 69, 74, 106, —, —, 33).
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- 佛跳牆 : soupe du Fujian longuement mijotée en jarre avec de nombreux ingrédients de prix.
-- Gyūsuji : demande blanchiment puis longue cuisson.
-- Kawahagi : le foie est très recherché ; piste possible pour le sashimi « noir » (hypothèse).
-
-## Notes internes
-- Nom lu « fatchūchon » rapproché de 佛跳牆 : à confirmer. Ailerons de requin possibles dans ce plat.
+1. The Essentials of Hamburgers (parties 1 et 2) : viande rouge maigre maturée, galettes du jour grillées au charbon, pain complet à levure de raisin, légumes sans pesticide. → [[hamburger]], [[pain-complet-levure-raisin]]
+2. His Reason for Not Eating (parties 1 et 2) : filet maigre en couches avec foie gras et truffe, puis soupe du Fujian aux produits séchés. → [[boeuf-nicoise-foie-gras]], [[fotiaoqiang]], [[foie-gras]]
+3. The Ricebowl of Reunion : tendon de bœuf blanchi, mijoté très doucement au saké, gingembre et shōyu, sur du riz. → [[gyudon-tendon]]
+4. A Black Sashimi : kawahagi en sashimi fin avec son foie. → [[kawahagi-kimo]]
+5. His Pasta After : macaronis farcis de moelle et de pâté de foie, plat de veau. → [[macaroni-farcis-moelle]]
+6. The Japan-America Palate Showdown : trois bols de bouillon clair de suppon, avec et sans glutamate ajouté. → [[glutamate-ajoute]], [[suppon]]
+7. Beef of The Highest Quality : steak de faux-filet maturé, grillé au charbon, salé après cuisson. → [[steak-charbon-maturation]], [[boeuf-choix]]
+8. The Homecooking of The Newlywed : uzume-meshi, dés de tofu, shiitake et carotte dans un dashi dense, couverts de riz. → [[uzume-meshi]]

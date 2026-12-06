@@ -7,13 +7,13 @@ francais: choisir le bœuf
 en_clair: âge, sexe, élevage et maturation qui font le goût de la viande
 autres_noms: 
 theme: 
-liens: steak-saisi, kochi, matsusaka, umami, kurobuta
+liens: steak-saisi, kochi, matsusaka, umami, kurobuta, steak-charbon-maturation, hamburger, boeuf-nicoise-foie-gras
 pays: Japon
 saveur: 
 familles: viande
 type: notion
 etiquettes: bœuf, maturation, élevage, génisse
-tome: 6
+tome: 6, 9
 chapitre: 51
 episode: 49
 image: 
@@ -31,6 +31,7 @@ Le bon bœuf du chapitre est une femelle qui n'a jamais vêlé, élevée au moin
 - Avant l'abattage : on juge le veau à sa charpente, à son poil brillant, à l'éclat de l'œil et à son nez humide ; l'animal sain et vif donne la meilleure viande.
 - Aliment : des céréales et de la paille de riz préparées à la ferme donnent d'après le manga plus de goût que l'aliment composé industriel.
 - Maturation : le manga fixe 10 jours à 2 semaines après l'abattage ; en pratique courante, une maturation de 5 à 10 jours, ou de 10 à 15 jours sous vide à 2 °C pour la viande plus marquée.
+- Usage : la viande rouge et maigre convient au [[hamburger]] et au foie gras ([[boeuf-nicoise-foie-gras]]) ; le bœuf persillé s'y prête mal ; pour le gril au charbon, voir [[steak-charbon-maturation]].
 - Cuisson : une longe de bon bœuf se mange saignante, avec du sel et du poivre seulement (voir [[steak-saisi]]).
 
 ## Recette simple

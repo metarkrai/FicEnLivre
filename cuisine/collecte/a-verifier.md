@@ -47,3 +47,15 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Daurade sauvage ou d'élevage** : couleur et goût de l'aliment (manga) ; nageoires, yeux et narines (sources en ligne) ; écart de gras entre sauvage et élevage varie selon les individus.
 - **Œuf au plat** : durée et eau de la cuisson sous couvercle tirées de recettes en ligne.
 - **Menu de légumes** : plats montrés par le manga, recettes reconstituées sans source.
+
+## Tome 9
+- **Hamburger** : poids, proportion de gras (10 % ajouté) et temps de cuisson reconstitués à partir de recettes en ligne ; température à cœur d'une viande hachée à confirmer avec une source officielle (aucune donnée de ce type n'est donnée dans le manga). Le manga utilise de la viande rouge maigre.
+- **Levure de raisin** : durées de levée et température du four tirées de recettes de levain ; à ajuster à l'essai selon la farine complète.
+- **Filet au foie gras** : technique des couches et sauce reconstituées d'après le tournedos Rossini ; le montage exact (enveloppe autour des couches) n'est pas détaillé dans le manga.
+- **Tendon de bœuf** : le manga demande deux à trois jours de frémissement ; les recettes en ligne donnent 20 à 30 minutes à l'autocuiseur ou quelques heures en cuisson ordinaire ; quantités reconstituées.
+- **Kawahagi** : foie cru possible si très frais selon des sources japonaises ; recommandation sanitaire officielle à vérifier. Nom français du poisson non établi : champ laissé vide.
+- **Macaronis à la moelle** : plat et farces non décrits en détail ; aucune source de recette recoupée ; cervelle de veau retirée de la recette (matière à risque réglementée à vérifier).
+- **Glutamate ajouté** : doses du test (un quart de petite cuillère, trois cuillères à oreille) venant du récit ; synergie glutamate et inosinate et date de 1908 à recouper avec une source officielle ; propos du chapitre sur le goût des Japonais non repris.
+- **Steak maturé** : pic d'acide inosinique entre 7 et 10 jours : propos du chapitre, non recoupé. Salage après cuisson : pratique de la maison du récit, d'autres cuisiniers salent avant. Lecture de 三田 (Sanda, Hyōgo ?) à confirmer.
+- **Bouddha saute le mur** : manga 6 à 8 heures à la vapeur, sources 2 à 4 heures après préparation séparée des produits ; civette et queue de cerf retirées de la recette ; composition exacte des ingrédients cités (« hakubishin ») à relire.
+- **Uzume-meshi** : l'ordre exact riz et bouillon dans la version du manga à confirmer ; quantités reconstituées d'après la recette régionale de Tsuwano.

@@ -1,0 +1,60 @@
+nom: Hamburger de bœuf maigre au pain complet
+japonais: ハンバーガー
+litteral: hamburger
+romaji: hanbāgā
+anglais: hamburger
+francais: hamburger
+en_clair: galette de bœuf haché maigre, grillée au charbon, dans un pain complet
+autres_noms: ゴールドバーガー (la maison du récit)
+theme: 
+liens: boeuf-choix, pain-complet-levure-raisin, steak-charbon-maturation, steak-saisi
+pays: États-Unis
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf haché, charbon, pain, tomate, oignon, grill
+tome: 9
+chapitre: 72, 73
+episode: 32
+image: t09-hamb-g1.jpg
+planches: t09-hamb-g1.jpg | Galettes du jour sur le plateau, jamais congelées ; t09-hamb-g2.jpg | Grill au charbon ; t09-hamb-g3.jpg | Galettes quadrillées sur la plaque ; t09-pain-g1.jpg | Le hamburger dans son pain complet
+statut: à vérifier
+resume: Un hamburger réussi repose sur trois choix : viande rouge maigre maturée, galette faite le jour même et grillée au charbon, pain complet assez ferme pour la porter.
+note_interne: Le manga ne donne ni poids ni proportions : tout ce qui est chiffré ci-dessous vient de sources de cuisine en ligne. Il utilise de la viande rouge maigre ; les cuisiniers professionnels y ajoutent un peu de gras de bœuf pour garder le jus, ce que la recette reprend (10 %). Cuisson à cœur : aucune température officielle recoupée, voir a-verifier.
+sources: macaro-ni.jp/177117 (sans liant, viande grossièrement hachée, travail rapide au froid) ; dime.jp/genre/622758 (gras de bœuf haché fin mêlé à la viande, oignon cru et cuit) ; chapitre : maturation de la viande environ deux semaines en chambre froide, galettes du jour jamais congelées, légumes de culture sans pesticide
+verification: Principes relus sur l'exemplaire ; poids et temps indicatifs, à confirmer.
+
+## L'essentiel
+Le hamburger du chapitre tient sur quelques choix simples. La viande est du bœuf rouge, sans gras visible, maturée environ deux semaines en chambre froide avant d'être hachée (voir [[boeuf-choix]]). Les galettes sont formées chaque jour pour le jour même et ne sont jamais congelées, car le froid dur fait perdre du goût. Elles cuisent sur un gril à charbon, qui les marque en quadrillage et les parfume. Le pain est complet, à levure naturelle, assez dense pour ne pas s'écraser sous la viande ([[pain-complet-levure-raisin]]). Oignon et tomate viennent de cultures sans pesticide, et chacun peut ajouter lui-même ketchup et moutarde.
+
+## Technique
+- Viande : un morceau rouge et ferme (rumsteck, tende de tranche, gîte), coupé en dés puis haché au couteau ou à la grille moyenne, pour garder des petits morceaux qui font la mâche.
+- Gras : la viande très maigre sèche vite ; environ 10 % de gras de bœuf haché fin garde le jus.
+- Pas de liant (ni œuf ni chapelure) : seulement du sel, malaxé peu de temps, bien froid, jusqu'à ce que la viande colle à elle-même.
+- Forme : galette plus large que le pain, un peu plus épaisse sur les bords, creusée au pouce au centre pour qu'elle reste plate à la cuisson.
+- Cuisson : sur les braises bien rouges, sans les écraser avec la spatule, une seule fois retournée ; le jus reste dans la galette.
+- Montage : pain toasté sur le gril, galette, tranche de tomate mûre et d'oignon doux, condiments à part.
+
+## Recette simple
+### Ingrédients
+- 450 g de [[boeuf-choix]] rouge et maigre (rumsteck ou tende de tranche), bien froid, et 50 g de gras de bœuf
+- 1 cuillère à café rase de sel fin et un peu de poivre
+- 4 pains à hamburger complets
+- 1 tomate mûre et 1 petit oignon doux coupés en rondelles fines, de la moutarde et du ketchup
+
+### Étapes
+1. Coupez la viande et le gras en petits dés, puis hachez-les grossièrement au couteau, en gardant le tout très froid.
+2. Ajoutez le sel et malaxez une minute dans un bol froid, jusqu'à ce que la viande devienne collante, sans trop la travailler.
+3. Formez quatre galettes de 11 cm de large et 2 cm d'épaisseur, creusez le centre du pouce et gardez-les au froid jusqu'à la cuisson.
+4. Allumez le charbon et attendez qu'il soit couvert de cendre blanche, puis posez les galettes et laissez 3 à 4 minutes sans les toucher, jusqu'à belle croûte et quadrillage.
+5. Retournez une seule fois et cuisez 3 minutes de plus, jusqu'à ce que la galette soit cuite à cœur et que le jus soit clair.
+6. Toastez les pains coupés 30 secondes sur le gril et montez avec la tomate, l'oignon et la moutarde.
+
+## Recette détaillée
+Sans barbecue, une poêle en fonte très chaude donne une croûte proche, mais pas le goût de braise ; une plancha préchauffée longtemps convient. Poivrez après la cuisson plutôt qu'avant. Le sel dans la viande, mêlé peu de temps, lie la galette ; salé tôt et longtemps, il la rend ferme et sèche.
+
+## Lexique
+- 赤身 (あかみ) viande rouge, maigre
+- 炭火 (すみび) feu de charbon
+- 全粒粉 (ぜんりゅうふん) farine complète
+- 冷凍 (れいとう) congélation

@@ -1,0 +1,57 @@
+nom: Steak maturé grillé au charbon
+japonais: 炭火焼きの熟成ステーキ
+litteral: steak mûri grillé au feu de charbon
+romaji: sumibi-yaki no jukusei sutēki
+anglais: aged steak grilled over charcoal
+francais: steak maturé grillé au charbon
+en_clair: bœuf laissé mûrir une dizaine de jours, grillé sur braise et salé seulement après
+autres_noms: サーロインステーキ
+theme: 
+liens: boeuf-choix, steak-saisi, hamburger, umami, boeuf-nicoise-foie-gras
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, maturation, charbon, sirloin, gril
+tome: 9
+chapitre: 80
+episode: 
+image: t09-steak-g4.jpg
+planches: t09-steak-g4.jpg | Steak sur sa plaque de fonte avec citron ; t09-steak-g2.jpg | Tranches de viande sur la grille ; t09-steak-g3.jpg | Coupe d'une viande maturée
+statut: à vérifier
+resume: Un très bon bœuf ne donne tout son goût que maturé environ dix jours ; sur braise, on le sale après la cuisson.
+note_interne: Le manga cuit le steak sur un gril à charbon, le sale et le poivre seulement une fois grillé « car le sel fait sortir le jus » ; c'est un usage de cette maison, d'autres cuisiniers salent bien avant. Pic d'acide inosinique entre une semaine et dix jours après l'abattage : propos du chapitre, non recoupé. Le steak est un faux-filet (sirloin) de bœuf de Sanda, province de Hyōgo, élevé au moins 36 mois ; lecture 三田 à confirmer.
+sources: pref.ehime.jp/uploaded/attachment/2084.pdf (maturation courante 5 à 10 jours, dry-aging plus long) ; taffrc.pref.toyama.jp (maturation sous vide 10 à 15 jours à 2 °C ; dry-aging environ 1 à 2 mois à 0 à 4 °C, humidité 75 à 80 %)
+verification: Gestes relus sur l'exemplaire ; durées de maturation recoupées avec deux instituts préfectoraux.
+
+## L'essentiel
+Un faux-filet de bœuf très soigné, élevé plus de trois ans, n'a pas encore son goût entier quand il vient d'être abattu : deux jours après, la viande est ferme et le goût discret. Une dizaine de jours de maturation au froid suffit pour que les protéines se transforment en acides aminés et en inosinate, et que la saveur s'épaississe (voir [[boeuf-choix]]). Le steak se grille ensuite sur un feu de charbon : la chaleur, forte et sèche, traverse la pièce épaisse et lui laisse un parfum de braise. Le sel et le poivre ne viennent qu'après, car le sel fait sortir le jus de la viande.
+
+## Technique
+- Maturation : sous vide ou en chambre froide à 2 °C environ ; 5 à 10 jours est l'usage courant, 10 à 15 jours pour une viande plus marquée ; la maturation à l'air sec (dry-aging) dure un mois ou deux et demande une chambre à humidité contrôlée.
+- Gril : braises couvertes de cendre blanche, grille bien chaude, viande sortie du froid une demi-heure avant.
+- Cuisson : saisir 2 à 3 minutes par face pour une belle croûte en quadrillage, retourner une seule fois, sans appuyer.
+- Repos : laisser reposer 3 à 5 minutes sur une grille pour que le jus se répartisse.
+- Assaisonnement : sel et poivre uniquement après la cuisson, sur la viande tranchée ou entière ; service sur une plaque en fonte chaude, avec un quartier de citron.
+
+## Recette simple
+### Ingrédients
+- 1 faux-filet de bœuf maturé 10 jours de 2,5 cm d'épaisseur (environ 250 g)
+- Du sel fin et du poivre du moulin
+- 1 quartier de citron et un peu de cresson
+
+### Étapes
+1. Sortez la viande du froid 30 minutes avant la cuisson et séchez-la au papier absorbant sans la saler.
+2. Préparez un gril à charbon : attendez les braises rouges couvertes de cendre blanche et huilez la grille.
+3. Posez la viande et saisissez-la 3 minutes sans la déplacer, jusqu'au quadrillage doré.
+4. Retournez, cuisez 2 à 3 minutes de l'autre côté et laissez reposer 4 minutes sur une grille.
+5. Salez et poivrez, posez sur une plaque chaude avec le citron et le cresson, et servez.
+
+## Recette détaillée
+À la poêle, saisir la viande salée au dernier moment donne aussi une bonne croûte ; le choix de saler avant ou après se juge à l'essai (voir [[steak-saisi]]). Un morceau persillé de wagyu cuit plus vite et donne plus de gras sur la braise : réduire le feu. Un steak plus fin, haché au besoin, se cuit comme le [[hamburger]].
+
+## Lexique
+- 熟成 (じゅくせい) maturation
+- サーロイン sirloin, faux-filet
+- 炭火焼き (すみびやき) grillé au charbon
+- イノシン酸 (イノシンさん) acide inosinique

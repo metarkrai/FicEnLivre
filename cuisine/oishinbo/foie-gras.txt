@@ -7,13 +7,13 @@ francais: foie gras
 en_clair: foie gras d’oie ou de canard
 autres_noms: 
 theme: 
-liens: ankimo
+liens: ankimo, boeuf-nicoise-foie-gras
 pays: France
 saveur: salé
 familles: volaille
 type: ingrédient
 etiquettes: 
-tome: 1
+tome: 1, 9
 chapitre: 2
 episode: 1
 image: t01-foie-gras.jpg
@@ -24,6 +24,9 @@ resume: Foie gras d’oie ou de canard.
 
 ## L'essentiel
 Foie engraissé par gavage (maïs cuit). Mis en balance avec le foie de lotte, [[ankimo]].
+
+## Technique
+Cru, en tranches de 1 cm bien froides, il se sale puis se saisit environ 1 minute par face dans une poêle très chaude sans matière grasse ; il fond vite. Il s'associe au filet de bœuf maigre et à la truffe (voir [[boeuf-nicoise-foie-gras]]).
 
 ## Lexique
 - 肝 (きも) foie

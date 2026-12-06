@@ -1,25 +1,63 @@
-nom: Uzume-meshi
+nom: Uzume-meshi (riz qui cache sa garniture)
 japonais: うずめ飯
-litteral: riz enfoui
+litteral: riz qui enfouit
 romaji: uzume-meshi
-anglais: 
-francais: 
-en_clair: bouillon et garnitures cachés sous le riz
+anglais: uzume-meshi (rice that buries its toppings)
+francais: riz sur garniture en bouillon
+en_clair: bol de petits dés mijotés dans un bouillon clair, recouverts de riz, avec wasabi et nori
 autres_noms: 
 theme: riz
-liens: 
+liens: dashi, kombu, katsuobushi, tofu, wasabi, riz, shimane, tai-chazuke
 pays: Japon
 saveur: salé
-familles: 
+familles: riz
 type: plat
-etiquettes: 
+etiquettes: riz, dashi, wasabi, tofu, shiitake, bol
 tome: 9
-chapitre: 
-episode: 
-image: 
+chapitre: 81
+episode: 33
+image: t09-uzume-g1.jpg
+planches: t09-uzume-g1.jpg | Le bol terminé, nori et wasabi ; t09-uzume-g2.jpg | On verse le bouillon, puis le riz ; t09-uzume-g3.jpg | Dashi au kombu, au katsuobushi et à l'eau de trempage
 statut: à vérifier
-sources: https://animatetimes.com/news/details.php?id=1796284328
-resume: Bouillon et garnitures cachés sous le riz.
+resume: Petits dés de tofu, de shiitake et de carotte mijotés dans un dashi dense, couverts de riz chaud, parfumés au wasabi et au nori.
+note_interne: Version du chapitre : tofu en cubes de 1 cm, shiitake de 5 mm, carotte coupée plus fin, mijotés dans un dashi de kombu et de beaucoup de katsuobushi, allongé de l'eau de trempage des shiitake, assaisonné de shōyu et de saké ; le tout dans un bol, riz dessus, puis wasabi, nori et mitsuba. Version de Tsuwano : kamaboko ajouté, riz servi bien chaud, bouillon un peu plus relevé qu'un suimono. L'ordre exact riz-bouillon dans le manga est à confirmer.
+sources: pref.shimane.lg.jp (version de Tsuwano : carotte et shiitake dans un dashi de kombu, puis tofu et kamaboko, assaisonnement un peu plus fort qu'un suimono) ; maff.go.jp/e (recette officielle de la cuisine régionale : taro, gobo, carotte, shiitake, poulet, tofu frit, dashi, mirin, shōyu, fécule, wasabi) ; westjr.co.jp (garniture enfouie sous le riz)
+verification: Version du chapitre relue ; recette de Tsuwano recoupée avec trois sources.
 
 ## L'essentiel
-Carotte, shiitake, tofu et mitsuba en petits dés, dans un [[dashi]] au shōyu et saké, recouverts de riz ; nori et wasabi. Spécialité de [[shimane]].
+Le bol se présente comme du riz blanc dans un bouillon ; en mélangeant, on découvre dessous des petits dés de tofu, de champignons et de carotte, avec du wasabi et du nori. La force du plat vient du dashi : kombu, beaucoup de katsuobushi et l'eau de trempage des shiitake séchés, dont l'umami s'additionne (voir [[dashi]] et [[umami]]). On le mange comme un thé sur riz, vite et en plusieurs bols : le bouillon chaud sur le riz relève le wasabi, le nori et la feuille de mitsuba, dont l'arôme monte à l'ouverture du couvercle.
+
+## Technique
+- Dashi : kombu et beaucoup de katsuobushi, plus l'eau de trempage filtrée des shiitake séchés (voir [[kombu]] et [[katsuobushi]]).
+- Découpe : tofu en cubes de 1 cm, shiitake en cubes de 5 mm, carotte plus fine, pour que tout cuise en même temps ; un tofu ferme tient mieux.
+- Cuisson : mijotage court (quelques minutes) dans le dashi assaisonné de shōyu et de saké ; le tofu ne doit pas bouillir.
+- Assaisonnement : un peu plus relevé qu'un suimono, car le riz le dilue.
+- Montage : garniture et bouillon dans un bol, riz chaud dessus, puis wasabi râpé, nori émietté et mitsuba au dernier moment.
+
+## Recette simple
+### Ingrédients
+- 5 g de [[kombu]], 15 g de [[katsuobushi]], 2 shiitake séchés
+- 1/4 de bloc de [[tofu]] ferme (100 g), 1/3 de carotte
+- 1 cuillère à soupe de [[shoyu]], 1 cuillère à soupe de [[sake]], une pincée de sel
+- 2 bols de [[riz]] chaud, 1/2 cuillère à café de [[wasabi]] râpé, du nori, quelques feuilles de mitsuba
+
+### Étapes
+1. Faites tremper les shiitake dans 100 ml d'eau 2 heures, puis coupez-les en cubes de 5 mm et filtrez l'eau de trempage.
+2. Chauffez 400 ml d'eau avec le kombu, retirez-le avant l'ébullition, jetez le katsuobushi, laissez 2 minutes puis filtrez, et ajoutez l'eau de trempage.
+3. Mettez les shiitake et la carotte en petits dés dans ce dashi, ajoutez le shōyu, le saké et le sel, et laissez frémir 5 minutes.
+4. Ajoutez le tofu en cubes de 1 cm et chauffez encore 2 minutes sans bouillir.
+5. Versez garniture et bouillon dans deux bols, recouvrez de riz chaud et ajoutez le wasabi, le nori émietté et le mitsuba.
+6. Servez couvert, et mélangez à table pour libérer l'arôme.
+
+## Recette détaillée
+La version de Tsuwano ajoute des dés de kamaboko et se prépare avec un riz tout juste cuit, dont la vapeur garde le parfum du wasabi jusqu'à l'ouverture du couvercle. Les tubercules, comme le taro, ou du poulet en dés, peuvent remplacer le tofu. Le wasabi s'ajoute toujours en dernier.
+
+## Repères
+Ce plat est une spécialité de la ville de Tsuwano, dans la préfecture de [[shimane]]. Son nom viendrait de la pratique de cacher les bonnes choses sous le riz, par discrétion devant les restrictions d'une époque.
+
+## Lexique
+- うずめる enfouir
+- 昆布 (こんぶ) algue kombu
+- 干し椎茸 (ほししいたけ) shiitake séché
+- 戻し汁 (もどしじる) eau de trempage
+- 三つ葉 (みつば) mitsuba

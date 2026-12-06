@@ -1,0 +1,57 @@
+nom: Sashimi de kawahagi à son foie
+japonais: カワハギの刺身とキモ
+litteral: sashimi de kawahagi et de son foie
+romaji: kawahagi no sashimi to kimo
+anglais: thread-sail filefish sashimi with liver
+francais: 
+en_clair: tranches fines d'un poisson blanc très frais avec son foie crémeux
+autres_noms: カワハギ肝和え, 肝醤油
+theme: 
+liens: sashimi, poisson-cru, ankimo, shoyu, wasabi, ikezukuri
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: poisson, foie, sashimi, kawahagi, shōyu
+tome: 9
+chapitre: 77
+episode: 74
+image: t09-kawahagi-g2.jpg
+planches: t09-kawahagi-g2.jpg | Kawahagi au filet ; t09-kawahagi-g3.jpg | Glacière pleine de kawahagi ; t09-kawahagi-g4.jpg | Tranches fines et foie au centre ; t09-kawahagi-g5.jpg | Foie pris aux baguettes
+statut: à vérifier
+resume: Le kawahagi vivant se mange en sashimi fin avec son foie, ou mêlé au shōyu en sauce ; la fraîcheur compte plus que tout.
+note_interne: Le chapitre fait servir le foie en tranche sur le poisson ; la sauce « foie au shōyu » est la manière courante. Le kawahagi est de la famille des fugus mais ne porte pas de toxine, aucune source officielle vérifiée sur ce point.
+sources: hugkum.sho.jp/548903 (saignée par la branchie, foie préparé sans l'abîmer) ; honda.co.jp/fishing/picture-book/kawahagi/recipe (foie au shōyu bien passé au tamis ; filets sans arête ventrale, sans peau fine, tranchés fin) ; oceans.tokyo.jp/article/detail/48461 (foie très frais cru, sinon une minute à l'eau chaude puis eau glacée) ; pref.aichi.jp (tranches fines)
+verification: Plat relu sur l'exemplaire ; gestes recoupés avec quatre sources japonaises.
+
+## L'essentiel
+Le kawahagi est un poisson à chair blanche, ferme et délicate. Son foie, volumineux en automne et en hiver, est un des plus recherchés des poissons. On le coupe en tranches très fines pour garder la mâche, et on le mange avec le foie, en tranche posée sur les filets ou écrasé avec du shōyu et du wasabi. L'un des deux, sans l'autre, perd son sens : le poisson maigre réclame la richesse du foie. Le plat ne tient que par la fraîcheur : le poisson doit être vivant ou tout juste pêché.
+
+## Technique
+- Saignée : couper la branchie dès la prise pour le garder net et plus frais.
+- Peau : le kawahagi se pèle en tirant la peau épaisse à la main, de la tête vers la queue, après avoir coupé la bouche et les épines.
+- Filets : lever deux filets, retirer les arêtes ventrales et la pellicule fine, puis trancher en lamelles très fines, légèrement en biais.
+- Foie : à retirer sans le percer, à rincer rapidement ; s'il est parfaitement frais, on le mange cru, sinon on le plonge une minute à l'eau chaude puis dans l'eau glacée.
+- Sauce : passer le foie au tamis fin avec du shōyu et un peu de wasabi, jusqu'à obtenir une crème lisse, qui évite toute odeur forte.
+
+## Recette simple
+### Ingrédients
+- 1 kawahagi de 25 cm très frais, avec son foie
+- 2 cuillères à soupe de [[shoyu]] et du [[wasabi]] frais
+- 1 cuillère à soupe de ciboule hachée fin
+
+### Étapes
+1. Videz le poisson en prenant garde de ne pas percer le foie, que vous mettez de côté au froid.
+2. Retirez la peau, levez les filets et ôtez les arêtes et la pellicule fine, puis tranchez très fin en biais.
+3. Rincez le foie à l'eau glacée, salez-le légèrement 5 minutes, passez-le 1 minute à l'eau chaude puis refroidissez-le dans l'eau glacée.
+4. Écrasez le foie au tamis fin avec le shōyu, puis ajoutez une pointe de wasabi.
+5. Disposez les tranches en rosace sur une assiette froide, posez un peu de foie au centre et servez avec la sauce et la ciboule.
+
+## Recette détaillée
+Pour un plat plus généreux, enroulez chaque tranche autour d'un peu de foie et de ciboule. Le foie se garde mal : le préparer juste avant de servir. Le même poisson peut aussi être mijoté (nitsuke) avec son foie, ce qui donne un plat très différent (voir [[sashimi]]).
+
+## Lexique
+- カワハギ kawahagi
+- 肝 (きも) foie de poisson
+- 薄造り (うすづくり) sashimi en tranches très fines
+- 肝醤油 (きもじょうゆ) shōyu au foie

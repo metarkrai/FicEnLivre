@@ -1,0 +1,57 @@
+nom: Pain complet à la levure de raisin
+japonais: 全粒粉パンと干しぶどう酵母
+litteral: pain de farine complète et levure de raisin sec
+romaji: zenryūfun pan to hoshibudō kōbo
+anglais: whole wheat bread with raisin yeast
+francais: pain complet au levain de raisin
+en_clair: pain fait avec toute la farine du grain et une levure cultivée à partir de raisins secs
+autres_noms: レーズン酵母, 天然酵母
+theme: 
+liens: hamburger, riz
+pays: Japon
+saveur: 
+familles: pain
+type: fabrication
+etiquettes: pain, levure, raisin, complet, fermentation
+tome: 9
+chapitre: 73
+episode: 32
+image: t09-pain-g3.jpg
+planches: t09-pain-g3.jpg | Pâte de farine complète dans le pétrin ; t09-pain-g4.jpg | Pains en sortie de four ; t09-pain-g2.jpg | Pain de la maison dans sa boîte
+statut: à vérifier
+resume: Farine moulue avec tout le grain et levure cultivée sur place à partir de raisins secs : un pain brun, dense, au goût plein.
+note_interne: Le manga critique la farine très blanchie et les poudres levantes industrielles du pain ordinaire ; seul l'usage de farine complète de blé du pays sans pesticide et de levure faite sur place est repris ici. Proportions et temps : repris de recettes de levure de raisin en ligne, à ajuster selon la farine.
+sources: macaro-ni.jp/76085 (raisins sans huile, eau non chlorée, récipient désinfecté, la levure se garde un mois au froid) ; delishkitchen.tv/recipes/394875119844983969 (raisins et eau en bocal, environ 27 °C) ; cookpad.com/jp/recipes/17577803 (levure prête quand le bocal pétille et sent l'alcool, puis levain à parts égales de levure et de farine)
+verification: Procédé du chapitre relu ; méthode de la levure de raisin recoupée avec trois recettes.
+
+## L'essentiel
+Le pain de la maison visitée est fait avec la farine de blé du pays moulue avec tout le grain, son et germe compris, et avec une levure cultivée à partir de raisins secs. La farine complète donne un pain brun, serré, qui se mâche et qui a du goût de blé ; la levure naturelle travaille lentement et apporte un parfum de fruit et de fermentation. Ce pain dense ne se déchire pas sous une galette de bœuf (voir [[hamburger]]).
+
+## Technique
+- Levure de raisin : on laisse macérer des raisins secs sans huile dans une eau non chlorée, dans un bocal désinfecté, à environ 27 °C ; quand le liquide pétille et sent un peu le vin, il est prêt.
+- Levain : on mêle la levure liquide à de la farine complète à parts égales, puis on renouvelle l'opération jusqu'à ce que la pâte double régulièrement.
+- Pâte : la farine complète boit beaucoup d'eau et lève moins ; on la mouille davantage qu'une farine blanche et on lui laisse plus de temps.
+- Conservation : la levure liquide se garde environ un mois au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 70 g de raisins secs sans huile et 200 ml d'eau non chlorée, pour la levure
+- 300 g de farine de blé complète et 6 g de sel
+- 190 g d'eau tiède
+
+### Étapes
+1. Mettez raisins et eau dans un bocal passé à l'eau bouillante, fermez et laissez 3 à 4 jours à 27 °C environ, en ouvrant le couvercle une fois par jour.
+2. Filtrez la levure : le liquide doit pétiller et sentir le raisin fermenté.
+3. Mélangez 50 g de levure et 50 g de farine complète, puis couvrez et attendez que ce levain double, environ 6 à 8 heures.
+4. Pétrissez 250 g de farine complète avec le levain, 190 g d'eau et le sel pendant 10 minutes, jusqu'à une pâte lisse et un peu collante.
+5. Laissez lever à 25 °C environ jusqu'à ce que la pâte ait doublé, de 6 à 10 heures, puis formez quatre petits pains.
+6. Faites lever 2 heures encore, puis cuisez 20 minutes à 220 °C avec un bol d'eau dans le four.
+
+## Recette détaillée
+La pâte à la levure naturelle monte lentement et peut demander plusieurs rafraîchissements du levain avant d'être régulière. Une pointe de miel dans la levure aide au démarrage. Toujours utiliser des contenants propres : une odeur aigre ou de moisi veut dire qu'il faut tout jeter et recommencer.
+
+## Lexique
+- 全粒粉 (ぜんりゅうふん) farine complète
+- 酵母 (こうぼ) levure
+- 干しぶどう (ほしぶどう) raisins secs
+- 培養 (ばいよう) culture

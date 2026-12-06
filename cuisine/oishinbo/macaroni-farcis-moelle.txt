@@ -1,0 +1,58 @@
+nom: Macaronis farcis à la moelle
+japonais: 骨髄入りマカロニ
+litteral: macaroni à la moelle
+romaji: kotsuzui-iri makaroni
+anglais: macaroni stuffed with bone marrow
+francais: macaronis farcis à la moelle
+en_clair: gros tubes de pâte garnis de moelle de bœuf, nappés de sauce brune et gratinés
+autres_noms: 
+theme: 
+liens: foie-gras, boeuf-choix, consomme
+pays: Italie
+saveur: salé
+familles: pâtes
+type: plat
+etiquettes: pâtes, macaroni, moelle, farce, four, veau
+tome: 9
+chapitre: 78
+episode: 106
+image: t09-macaroni-g1.jpg
+planches: t09-macaroni-g1.jpg | Plat de macaronis farcis ; t09-macaroni-g3.jpg | Farce brune au cœur du tube ; t09-veau-g1.jpg | Assiette de veau en côte avec légumes
+statut: à vérifier
+resume: Un plat de pâtes dont chaque tube est farci d'une garniture différente : moelle de bœuf, foie ou autre farce, cuit au four avec de la sauce brune.
+note_interne: Le chapitre montre des tubes farcis de moelle, d'une cervelle de veau et d'un pâté de foie. Il ne dit ni la pâte ni les temps de cuisson. La cervelle bovine est une matière à risque réglementée selon l'âge de l'animal : on ne la met pas dans la recette. Aucune source de recette recoupée : les gestes sont ceux de la farce de pâtes classique.
+sources: 
+verification: Plat relu sur l'exemplaire ; gestes et quantités à confirmer, aucune source recoupée.
+
+## L'essentiel
+Dans ce plat, chaque macaroni est un petit étui rempli : certains de moelle de bœuf, d'autres d'une farce de foie en pâté. La pâte, cuite très al dente, est farcie au cornet puis nappée de sauce brune et passée au four pour gratiner. À la bouche, la pâte ferme précède la crème de la moelle ou du foie.
+
+## Technique
+- Pâte : gros macaronis ou rigatoni, cuits 2 à 3 minutes de moins que le temps indiqué, puis refroidis à l'eau froide pour ne pas les briser.
+- Moelle : os à moelle trempés dans l'eau salée froide 12 à 24 heures pour la dégorger, puis moelle sortie de l'os et pochée très doucement.
+- Farce : moelle ou pâté de foie lissés à la fourchette, relevés de persil, de sel et de poivre, gardés au froid pour se piper facilement.
+- Garnissage : à la poche à douille fine ou à la petite cuillère, un tube à la fois, en veillant à les remplir de bout en bout.
+- Cuisson : tubes serrés dans un plat à four, nappés de sauce brune, quelques minutes à four chaud pour glacer.
+
+## Recette simple
+### Ingrédients
+- 200 g de gros macaronis
+- 100 g de moelle de bœuf dégorgée et 80 g de pâté de foie de volaille
+- 200 ml de sauce brune (fond de veau réduit)
+- Du persil, du sel et du poivre
+
+### Étapes
+1. Faites cuire les macaronis 8 minutes à l'eau salée, rafraîchissez et égouttez-les.
+2. Écrasez la moelle pochée avec un peu de persil, salez et poivrez ; faites de même avec le pâté de foie dans un second bol.
+3. Garnissez la moitié des tubes de moelle et l'autre moitié de pâté, à la poche.
+4. Rangez-les serrés dans un plat à gratin et nappez de sauce brune chaude.
+5. Enfournez 10 minutes à 200 °C, jusqu'à ce que la sauce glace, et servez aussitôt.
+
+## Recette détaillée
+Pour éviter que les tubes éclatent, ne les cuisez pas jusqu'au bout : la chaleur du four finit la cuisson. Le plat se prépare à l'avance : la farce reste au froid et le passage au four se fait au dernier moment.
+
+## Lexique
+- マカロニ makaroni
+- 骨髄 (こつずい) moelle osseuse
+- レバーのパテ pâté de foie
+- ブラウンソース sauce brune

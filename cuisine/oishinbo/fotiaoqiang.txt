@@ -1,28 +1,65 @@
-nom: Fotiaoqiang
-japonais: 佛跳牆
-litteral: Bouddha saute le mur
-romaji: fótiàoqiáng
+nom: Fotiaoqiang (le Bouddha saute le mur)
+japonais: 仏跳牆
+litteral: le Bouddha saute le mur
+romaji: fótiàoqiáng (butchōshō)
 anglais: Buddha Jumps Over the Wall
-francais: 
-en_clair: grande soupe du Fujian aux produits séchés
-autres_noms: 
+francais: le Bouddha saute le mur
+en_clair: grande soupe du Fujian aux produits séchés mijotée en jarre scellée
+autres_noms: 佛跳墙, ぶっちょうしょう
 theme: chine
-liens: 
+liens: chine, dashi, umami, glutamate-ajoute, boeuf-nicoise-foie-gras
 pays: Chine
 saveur: salé
 familles: soupe
 type: plat
-etiquettes: 
-tome: 9, 47
-chapitre: 
-episode: 
-image: 
+etiquettes: soupe, produits séchés, vin de Shaoxing, jarre, ormeau
+tome: 9
+chapitre: 75
+episode: 26
+image: t09-fotiao-g1.jpg
+planches: t09-fotiao-g1.jpg | La jarre scellée ; t09-fotiao-g2.jpg | Bouillon ambré à la cuillère ; t09-fotiao-g3.jpg | Ormeau, pétoncle séché, shiitake, concombre de mer ; t09-fotiao-g4.jpg | Poulet à os noirs
 statut: à vérifier
-sources: 
-resume: Grande soupe du Fujian aux produits séchés.
+resume: Soupe ambrée au parfum puissant, faite de produits séchés choisis un à un et cuits à la vapeur pendant plusieurs heures dans une jarre scellée.
+note_interne: Le chapitre cite : ormeau séché, pétoncle séché (noix de Saint-Jacques), shiitake, concombre de mer, vessie natatoire de poisson, queue de cerf de la province du Jilin, poulet à os noirs, ginseng de Corée, baies de goji, et une civette. La civette et le cerf sont retirés de la recette : civette déconseillée, cerf d'élevage rare ; on garde l'esprit du plat. Durée du chapitre : 6 à 8 heures à la vapeur dans une jarre fermée au papier. Les recettes en ligne donnent plutôt 2 à 4 heures après une préparation séparée de chaque produit.
+sources: fj.gov.cn/english (jarre à petite ouverture, scellée à la feuille de lotus) ; chinaculture.org (ormeau cuit à la vapeur, concombre de mer à part, puis tout dans la jarre de vin de Shaoxing, 2 heures sur braises) ; airasia.com (produits séchés trempés plus de 20 heures, préparés séparément) ; en.wikipedia.org/wiki/Buddha_Jumps_Over_the_Wall (de nombreux ingrédients, vin jaune important)
+verification: Liste et durée du chapitre relues ; méthode recoupée avec cinq sources.
 
 ## L'essentiel
-Produits séchés de prix mijotés longuement en jarre avec vin de Shaoxing.
+Le plat du chapitre est une soupe du Fujian dont le goût vient d'une quantité de produits secs de grande qualité : ormeau séché, noix de pétoncle séchée, concombre de mer, vessie natatoire, champignons, jambon, volaille. Mis ensemble dans une jarre, ils cuisent doucement des heures dans un jus qui devient d'un jaune ambré, limpide, d'un parfum puissant et complexe. Le manga ajoute des plantes tonifiantes de la médecine chinoise (ginseng, goji). La jarre se ferme avec du papier collé sur le couvercle, et la cuisson se fait à la seule vapeur.
 
 ## Technique
-Version sans espèces menacées : ormeaux d'élevage, pétoncles séchés, champignons, volaille, jambon.
+- Trempage : les produits secs (ormeau, concombre de mer, vessie natatoire) se réhydratent plusieurs jours à l'eau froide, renouvelée ; les pétoncles et les champignons une nuit.
+- Préparation séparée : chaque produit est blanchi, vapeur ou mijoté à part pour perdre son odeur et rester ferme.
+- Montage : on empile dans une jarre à petite ouverture, au fond ce qui doit donner du goût (volaille, jambon), au-dessus les produits fragiles.
+- Liquide : vin de Shaoxing et bouillon, en quantité à peine suffisante pour couvrir.
+- Fermeture : couvercle collé au papier ou à une feuille de lotus, jarre à la vapeur douce ; ne jamais soulever avant la fin.
+- Durée : de 3 à 4 heures en jarre pour une version moderne, jusqu'à 6 à 8 heures selon le chapitre.
+
+## Recette simple
+### Ingrédients
+- 2 ormeaux séchés ou en boîte, 6 grosses noix de pétoncle séchées, 4 shiitake secs
+- 100 g de concombre de mer réhydraté, 50 g de vessie natatoire réhydratée
+- 1 poulet fermier, ou poule à os noirs, de 1 kg, et 100 g de jambon sec
+- 10 g de ginseng, 10 g de baies de goji
+- 300 ml de vin de Shaoxing, 1 L de bouillon de poulet, du gingembre
+
+### Étapes
+1. Réhydratez les produits secs plusieurs jours à l'eau froide en la changeant, puis blanchissez-les 3 minutes avec du gingembre.
+2. Blanchissez le poulet coupé en gros morceaux et le jambon, puis rincez.
+3. Rangez poulet, jambon, champignons et pétoncles dans une jarre, puis ormeau, concombre de mer et vessie natatoire dessus.
+4. Ajoutez le ginseng, le goji, le vin de Shaoxing et le bouillon chaud presque à hauteur.
+5. Fermez la jarre avec du papier et cuisez à la vapeur douce 4 heures, sans ouvrir.
+6. Servez la soupe très chaude avec quelques morceaux de chaque produit, sans l'assaisonner de plus.
+
+## Recette détaillée
+À la maison, une cocotte en fonte fermée avec une bande de pâte ou de papier fait office de jarre ; on la met au four à 120 °C pour imiter la vapeur douce. Choisissez des ormeaux d'élevage et des produits d'une provenance contrôlée. La soupe est meilleure le lendemain.
+
+## Repères
+Le plat est une grande spécialité de la cuisine du Fujian, dont le nom évoque un parfum si fort qu'un moine bouddhiste aurait sauté un mur pour le goûter.
+
+## Lexique
+- 仏跳牆 (ぶっちょうしょう) Bouddha saute le mur
+- 干しアワビ (ほしアワビ) ormeau séché
+- 干し貝柱 (ほしかいばしら) noix de pétoncle séchée
+- ナマコ concombre de mer
+- 魚の浮袋 (さかなのうきぶくろ) vessie natatoire

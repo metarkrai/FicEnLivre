@@ -1,0 +1,57 @@
+nom: Bol de riz au tendon de bœuf
+japonais: スジ肉の牛丼
+litteral: bol de riz au bœuf tendineux
+romaji: suji-niku no gyūdon
+anglais: beef tendon rice bowl
+francais: bol de riz au tendon de bœuf
+en_clair: tendon de bœuf mijoté très longtemps jusqu'à devenir fondant, servi sur du riz
+autres_noms: 牛すじ煮込み丼
+theme: 
+liens: riz, shoyu, sake, mirin, katsudon
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, tendon, mijoté, riz, gyūdon
+tome: 9
+chapitre: 76
+episode: 69
+image: t09-gyudon-g1.jpg
+planches: t09-gyudon-g1.jpg | Tendons de bœuf dans la marmite ; t09-gyudon-g2.jpg | Bol de riz couvert de tendon mijoté ; t09-gyudon-g3.jpg | Bol fumant garni de tendon et de riz
+statut: à vérifier
+resume: Le tendon de bœuf, la viande la moins chère, devient fondant après un blanchiment puis une très longue cuisson douce au saké, au gingembre et au shōyu.
+note_interne: Durée du manga : deux jours à feu très doux, trois jours pour un résultat sans reproche. Alternatives courantes : autocuiseur ou cuisson ordinaire d'une heure ou plus, tirées de recettes en ligne. Le prix cité (30 yens les 100 g) est celui du récit.
+sources: delishkitchen.tv/recipes/427800037314003434 (tendon blanchi, lavé, puis autocuiseur ; 20 minutes environ) ; hugkum.sho.jp/451604 (tendon de bœuf, collagène, blanchiment avant cuisson) ; moneyforward.com/articles/6125 (pression 5 à 10 puis 30 minutes ; la gelée du collagène se fige au froid)
+verification: Méthode du chapitre relue ; temps d'autocuiseur recoupé avec trois recettes.
+
+## L'essentiel
+Le tendon de bœuf (suji-niku), viande dure et bon marché, devient avec le temps un morceau gélatineux et fondant. Il faut d'abord le faire bouillir à partir d'eau froide, jeter cette eau, puis le remettre dans de l'eau fraîche avec du saké, du gingembre et du shōyu. La cuisson doit rester très douce et sans jamais attacher au fond : le manga fait mijoter deux jours, trois pour que rien ne manque. Le résultat, posé sur du riz chaud, est plus fondant que du bœuf coûteux.
+
+## Technique
+- Blanchiment : tendons coupés en gros morceaux, couverts d'eau froide, portés à ébullition, bouillis une dizaine de minutes puis rincés à l'eau tiède ; le liquide du premier bouillon, chargé d'écume et d'odeur, est jeté.
+- Mijotage : eau fraîche, saké, gingembre en tranches, shōyu ; frémissement à peine visible, couvercle entrouvert, de l'eau ajoutée si le niveau baisse.
+- Autocuiseur : 20 à 30 minutes sous pression remplacent plusieurs heures de feu doux, avant une mijotée de saveur.
+- Texture : quand les tendons se laissent écraser à la langue, ils sont prêts ; refroidis, le collagène fait prendre la sauce en gelée, qui fond de nouveau à la chaleur.
+
+## Recette simple
+### Ingrédients
+- 500 g de tendon de bœuf (gîte avec tendon, ou plat de côtes)
+- 100 ml de [[sake]], 3 tranches de gingembre frais
+- 4 cuillères à soupe de [[shoyu]] et 1 cuillère à soupe de [[mirin]]
+- 2 bols de [[riz]] chaud et de la ciboule ciselée
+
+### Étapes
+1. Couvrez le tendon d'eau froide, portez à ébullition, laissez bouillir 10 minutes, égouttez, rincez soigneusement et coupez en morceaux de 3 cm.
+2. Remettez dans la casserole avec 800 ml d'eau, le saké et le gingembre, portez à ébullition et écumez.
+3. Baissez le feu au minimum, couvrez à demi et laissez frémir 3 heures environ, ou 30 minutes à l'autocuiseur puis 30 minutes à découvert.
+4. Ajoutez le shōyu et le mirin, puis laissez mijoter encore 30 minutes jusqu'à ce que la sauce soit courte et brillante.
+5. Servez sur du riz chaud, avec un peu de sauce et de la ciboule.
+
+## Recette détaillée
+La version du manga demande deux jours de frémissement très doux : on peut la reproduire dans une cocotte au four à 90 °C ou dans un cuiseur lent, en vérifiant le niveau d'eau. Faire un bouillon propre est essentiel : si l'on saute le blanchiment, le plat garde une odeur de viande. Le lendemain, le plat est meilleur, car la gelée a pris le parfum du gingembre.
+
+## Lexique
+- スジ肉 (スジにく) tendon de bœuf
+- 牛丼 (ぎゅうどん) bol de riz au bœuf
+- 弱火 (よわび) feu doux
+- 煮込む (にこむ) mijoter longuement
