@@ -113,3 +113,8 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 ## Yakitate tome 1
 - Quantités des recettes : toutes reconstituées, aucune testée.
 - Décompte des couches du croissant (54, 108, 324) à comparer avec un tome japonais.
+
+## Yakitate tome 2
+- Dosage du pain au cuiseur à riz : dosage Toshiba, durée des cycles de cuisson à tester selon l'appareil.
+- Caramel de soja du pain frit : proportions 1 : 3 : 4 reprises des karinto, non testées.
+- Levure de raisins : durée de 2 à 3 jours selon la température, à tester.

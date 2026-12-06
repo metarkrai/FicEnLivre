@@ -1,0 +1,53 @@
+nom: Kouign-amann
+japonais: クイニーアマン
+litteral: « gâteau au beurre » en breton
+romaji: kuinī aman
+anglais: kouign-amann
+francais: kouign-amann
+en_clair: gâteau breton en pâte à pain feuilletée avec beaucoup de beurre et de sucre
+autres_noms: gâteau au beurre
+theme: feuilletage
+liens: feuilletage, croissant-324, fermentation, levure, kouign-amann-pudding
+pays: France
+saveur: sucré
+familles: pain, pâtisserie
+type: plat
+etiquettes: Bretagne, Douarnenez, beurre demi-sel, caramel, feuilletage
+tome: 2
+chapitre: 11
+pages: 85-92, 108
+episode: 7
+image: y02-kouign-amann.jpg
+statut: à vérifier
+resume: Pâte à pain pliée avec du beurre demi-sel et du sucre, cuite jusqu'à ce que le sucre caramélise.
+note_interne: Le tome 2 présente un kouign-amann breton, riche en sucre et en beurre (p.87-88), puis une version à la crème (voir kouign-amann-pudding). L'affirmation du manga sur une douceur qui change en mâchant n'est pas reprise.
+sources: Morbihan Tourisme (180 g de farine, 165 g de beurre demi-sel, 165 g de sucre, 200 °C, 35 à 40 min) ; croq-kilos.com (250 g de farine, 5 g de levure sèche, 15 cl d'eau, 200 g de beurre demi-sel, 200 g de sucre, moule de 24 cm) ; demotivateur.fr (gâteau de Douarnenez, 250 g de farine, 250 g de beurre, 200 g de sucre) ; Leclerc, Mes recettes (250 g de farine, 200 g de beurre, 200 g de sucre)
+verification: 06/12/2026, recoupé
+
+## L'essentiel
+Le kouign-amann est un gâteau breton, né à Douarnenez, dont le nom veut dire « gâteau au beurre ». Une pâte à pain est abaissée, couverte de beurre demi-sel et de sucre, puis pliée plusieurs fois. À la cuisson, le sucre caramélise et la pâte devient croustillante dehors, fondante dedans.
+
+## Technique
+On compte à peu près autant de beurre que de sucre, un peu moins que le poids de la farine. Le beurre et le sucre sont répartis en trois fois, entre trois tours de pliage en trois. Le moule est beurré et sucré. Le gâteau est démoulé chaud, avant que le caramel ne fige.
+
+## À savoir
+Un gâteau qui rend beaucoup de beurre pendant la cuisson est normal : arrosez-le avec ce beurre. Trop peu de sucre fait perdre le côté caramélisé.
+
+## Recette simple
+### Ingrédients
+- 250 g de farine de blé T55 et 150 ml d'eau tiède
+- 5 g de levure sèche de boulanger et 3 g de sel fin
+- 200 g de beurre demi-sel mou et 200 g de sucre en poudre
+- un peu de beurre et de sucre pour le moule de 24 cm
+
+### Étapes
+1. Mélangez la farine, la levure, le sel et l'eau, pétrissez cinq minutes, puis laissez lever une heure et demie jusqu'au doublement.
+2. Abaissez la pâte en rectangle, étalez un tiers du beurre, saupoudrez un tiers du sucre, puis pliez en trois.
+3. Laissez reposer vingt minutes au frais, puis recommencez deux fois avec le reste du beurre et du sucre.
+4. Pliez la pâte en carré, déposez-la dans le moule beurré et sucré, et laissez-la lever quarante-cinq minutes.
+5. Cuisez 35 à 40 minutes à 200 °C jusqu'à ce que le dessus soit caramélisé, puis démoulez tout de suite.
+
+## Lexique
+- クイニーアマン kouign-amann
+- バター beurre
+- 砂糖 (さとう) sucre

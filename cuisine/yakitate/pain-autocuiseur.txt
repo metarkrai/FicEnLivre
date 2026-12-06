@@ -1,26 +1,61 @@
-nom: Pain à l’autocuiseur de riz
-japonais: 
-romaji: 
-anglais: 
-francais: 
-en_clair: pain cuit dans la cuve à riz
-autres_noms: 
+nom: Pain au cuiseur à riz
+japonais: 炊飯器パン
+litteral: « pain de cuiseur à riz »
+romaji: suihanki pan
+anglais: rice cooker bread
+francais: pain cuit dans la cuve du cuiseur à riz
+en_clair: pain moelleux cuit dans la cuve d'un cuiseur à riz, sans four
+autres_noms: pain au cuiseur de riz, pain à l'autocuiseur
 theme: cuisson
-liens: 
+liens: pain-de-mie, fermentation, levure, gluten, test-du-pouce
 pays: Japon
-saveur: 
+saveur: doux
 familles: pain
-type: technique
-etiquettes: 
-tome: 
-chapitre: 
-episode: 
-image: 
+type: plat
+etiquettes: cuiseur à riz, sans four, pain rond, deux pousses
+tome: 2
+chapitre: 13
+pages: 121-141, 190-191
+episode: 27
+image: y02-pain-cuiseur-riz.jpg
+planches: y02-pain-cuiseur-riz-g1.jpg | La pâte bouletée au fond de la cuve ; y02-pain-cuiseur-riz-g2.jpg | Après la première pousse, la pâte a gonflé ; y02-pain-cuiseur-riz-g3.jpg | Seconde pousse dans la cuve, couvercle fermé ; y02-pain-cuiseur-riz-g4.jpg | Le dessous du pain après le premier cycle de cuisson ; y02-pain-cuiseur-riz-g5.jpg | La pâte qui cuit au contact de la cuve
 statut: à vérifier
-resume: Pain cuit dans la cuve à riz.
+resume: Pain rond cuit dans la cuve du cuiseur à riz : deux pousses, puis un cycle de cuisson en retournant le pain.
+note_interne: Le tome 2 donne la recette du « Ja-pan n° 2 » (p.140 et 190) : 1 tasse et demie de farine, 1,5 c. à café de sel, 1 c. à café de levure sèche, 1,5 c. à soupe de beurre, 1,5 c. à soupe de sucre, environ 30 ml de lait et 170 ml d'eau ; deux pousses d'une heure, trois cuissons en retournant le pain deux fois. Ces quantités ne forment pas une pâte cohérente (trop d'eau, trop de sel) : elles sont remplacées ici par un dosage de recettes de fabricants. Fermentation à maintenir au-dessus de 86 °F soit 30 °C (p.191). Le manga explique que la cuve ne dépasse pas 230 °F alors qu'un four monte à 356 °F : non vérifié, non repris. Dégazage « en laissant tomber la pâte de 50 cm » non repris.
+sources: Toshiba (recette de pain au cuiseur : 180 g de farine, 1 c. à café de levure, 1 c. à soupe de sucre, 120 ml de lait, 16 g de beurre ; retirer le pain tout de suite après cuisson ; pâte qui retombe = trop fermentée) ; All About Japan (recette rapide : 300 g de farine, 210 à 220 ml d'eau, une seule pousse, 1 h 30 à 2 h en tout) ; manga tome 2 (édition VIZ 2006)
+verification: 06/12/2026, reconstitué
 
 ## L'essentiel
-La cuve chauffe par le fond et les côtés : mie moelleuse, croûte pâle.
+La cuve du cuiseur à riz chauffe par le fond et les côtés : le pain qui cuit à son contact a une mie moelleuse, dense, et une croûte pâle, sans coloration. On pétrit et on fait lever la pâte comme pour un pain de mie, puis on la cuit à la place du riz, en la retournant à mi-parcours.
+
+## Technique
+La pâte est boulée et placée dans la cuve huilée, légèrement aplatie, ce qui l'aide à lever. La température de pousse compte : il faut rester au-dessus de 30 °C, par exemple dans une pièce chaude ou avec la fonction de maintien au chaud de certains appareils. Après la seconde pousse, on lance le programme de cuisson normal du cuiseur ; quand il s'arrête, on retourne le pain à l'aide d'une spatule et on relance un cycle pour dorer l'autre face.
 
 ## À savoir
-Retourner le pain à mi-cuisson et vérifier que le cœur est cuit.
+Le pain se démoule dès la fin de la cuisson : laissé dans la cuve, le dessus devient collant. Une pâte qui s'affaisse pendant la pousse est trop fermentée ; raccourcissez le temps la fois suivante. Ne l'utilisez qu'avec une cuve en bon état, et respectez le mode d'emploi de votre appareil.
+
+## Recette simple
+### Ingrédients
+- 180 g de farine de blé T65, une farine blanche pour pain
+- 120 ml de lait tiède, vers 30 °C
+- 12 g de sucre et 3 g de sel fin
+- 3 g de levure sèche de boulanger, soit environ 1 cuillère à café
+- 16 g de beurre mou
+- un peu d'huile neutre pour la cuve
+
+### Étapes
+1. Mélangez la farine, le sucre et la levure dans un saladier, versez le lait tiède, puis ajoutez le sel et le beurre mou.
+2. Pétrissez environ dix minutes jusqu'à ce que la pâte ne colle plus aux mains, puis formez une boule lisse.
+3. Huilez la cuve, posez-y la boule, la fermeture dessous, aplatissez-la légèrement et couvrez la cuve.
+4. Laissez lever une heure environ dans un endroit chaud, entre 30 et 40 °C, jusqu'à ce que la pâte ait doublé.
+5. Dégazez doucement la pâte, reformez une boule, puis laissez-la lever une heure de plus dans la cuve.
+6. Lancez le programme de cuisson normal, retournez le pain à la fin du cycle, puis relancez un cycle pour dorer l'autre face.
+7. Vérifiez avec une pique plantée au centre qu'elle ressort sèche, puis démoulez tout de suite et laissez refroidir sur une grille.
+
+## Recette détaillée
+Pour gagner du temps, on peut sauter la seconde pousse : avec 300 g de farine et 210 à 220 ml d'eau, le pain est prêt en 1 h 30 à 2 h, un peu plus dense et plus mou. On peut ajouter un œuf à la pâte, ou une pincée de thé vert en poudre pour parfumer le pain.
+
+## Lexique
+- 炊飯器 (すいはんき) cuiseur à riz
+- 釜 (かま) cuve, marmite
+- 発酵 (はっこう) fermentation

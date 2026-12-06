@@ -7,7 +7,7 @@ francais: levure de boulanger
 en_clair: champignon qui fait lever la pâte
 autres_noms: levure sèche, levure fraîche
 theme: fermentation
-liens: fermentation, pain-de-mie, levain
+liens: fermentation, pain-de-mie, levain, levure-naturelle
 pays: Japon
 saveur: 
 familles: pain

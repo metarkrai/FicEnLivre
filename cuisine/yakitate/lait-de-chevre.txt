@@ -1,0 +1,39 @@
+nom: Lait de chèvre
+japonais: ヤギミルク
+litteral: « lait de chèvre »
+romaji: yagi miruku
+anglais: goat milk
+francais: lait de chèvre
+en_clair: lait de chèvre, qui remplace le lait de vache dans la pâte à pain
+autres_noms: 
+theme: farines
+liens: pain-beurre-chevre, pain-de-mie, pain-lait-de-soja
+pays: Japon
+saveur: acidulé
+familles: laitage
+type: ingrédient
+etiquettes: lait, chèvre, allergie, pâte
+tome: 2
+chapitre: 8
+pages: 41-44
+episode: 5
+image: 
+statut: à vérifier
+resume: Le lait de chèvre se substitue au lait de vache dans une pâte à pain, mais il n'est pas sûr en cas d'allergie au lait de vache.
+note_interne: Dans le tome 2, un pain au lait et au beurre de chèvre est présenté comme adapté aux personnes allergiques au lait de vache, avec des arguments sur les globules gras et la taurine (p.41-44). Affirmation non retenue : les protéines du lait de chèvre sont proches de celles du lait de vache. Les chiffres du manga (globules gras plus petits, 20 fois plus de taurine) ne sont pas vérifiés.
+sources: INRAE, Hazebrouck (90 à 95 % des allergiques au lait de vache réagissent aussi au lait de chèvre ou de brebis) ; sante.fr (allergie aux protéines du lait de vache) ; croq-kilos.com (lait de chèvre en cuisine : mêmes proportions que le lait de vache, goût plus marqué, texture inchangée)
+verification: 06/12/2026
+
+## L'essentiel
+Dans une pâte à pain, le lait de chèvre se met à la place du lait de vache, à quantité égale. La pâte reste souple, et le pain prend un léger goût acidulé.
+
+## Technique
+On le chauffe à peine, vers 30 °C, comme le lait de vache, pour ne pas fatiguer la levure. Le beurre de chèvre s'achète tout fait et s'incorpore à la fin du pétrissage (voir [[pain-beurre-chevre]]).
+
+## À savoir
+Le lait de chèvre n'est pas une alternative en cas d'allergie au lait de vache : ses protéines sont très proches, et 90 à 95 % des personnes allergiques au lait de vache réagissent aussi au lait de chèvre. L'intolérance au lactose est un autre problème que l'allergie. Pour une personne allergique, le pain se fait sans laitage, avec de l'eau et de l'huile, après avis d'un médecin.
+
+## Lexique
+- 山羊 (やぎ) chèvre
+- ミルク lait
+- バター beurre

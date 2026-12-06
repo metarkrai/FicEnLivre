@@ -1,0 +1,53 @@
+nom: Levure naturelle de raisins secs
+japonais: 天然酵母
+litteral: « levure naturelle »
+romaji: tennen kōbo
+anglais: raisin yeast water
+francais: eau de levure de raisins secs
+en_clair: eau où des raisins secs fermentent, qui remplace la levure de boulanger
+autres_noms: levure de raisin, eau de levure, levure de pomme
+theme: fermentation
+liens: levain, levure, fermentation, vieille-pate
+pays: Japon
+saveur: 
+familles: pain, fermentation
+type: fabrication
+etiquettes: levure naturelle, raisins secs, pomme, bocal, levain
+tome: 2
+chapitre: 8
+pages: 38-39
+episode: 
+image: y02-levure-naturelle.jpg
+statut: à vérifier
+resume: Des raisins secs non traités laissés dans l'eau fermentent en 2 à 3 jours : le liquide pétillant sert à lever la pâte.
+note_interne: Le tome 2 cite plusieurs levures naturelles (type pomme, raisin, riz brun germé dit « type saké », seigle dit « type acide ») avec des planches de présentation (p.39). Les bienfaits attribués au riz germé dans le manga ne sont pas repris. Dosage de départ pris sur des recettes en ligne, non testé.
+sources: Cookpad (100 g de raisins, 200 ml d'eau, bocal stérilisé, 2 à 3 jours, prêt quand le liquide pétille) ; drivemehungry.com (100 g de raisins, 250 g d'eau, 4 g de sucre, 3 jours) ; cuisinedaubery.com (jus de raisins secs non lavés ou de pommes non épluchées, levain à 20-30 % de la farine) ; Kyoto University via yumda.com (les raisins du commerce huilés ne fermentent pas)
+verification: 06/12/2026, reconstitué
+
+## L'essentiel
+Des raisins secs et de l'eau, laissés quelques jours au chaud dans un bocal, démarrent une fermentation. Quand le liquide pétille et que les raisins remontent à la surface, on le filtre : il sert à lever la pâte à la place de la levure de boulanger. Le même principe marche avec des pommes non épluchées.
+
+## Technique
+Les levures vivent naturellement sur la peau des fruits. Il faut des raisins secs non traités, sans huile : l'huile dont sont enduits la plupart des raisins du commerce empêche la fermentation. Le bocal est stérilisé à l'eau bouillante, fermé sans serrer, et on le remue une ou deux fois par jour. Le liquide filtré remplace l'eau de la recette de pain, et on le laisse lever plus longtemps qu'avec de la levure de boulanger.
+
+## À savoir
+Si le liquide sent mauvais ou si de la moisissure apparaît, jetez tout et recommencez. Le liquide prêt se conserve au réfrigérateur quelques jours.
+
+## Recette simple
+### Ingrédients
+- 100 g de raisins secs non huilés, de préférence bio
+- 200 ml d'eau filtrée ou non chlorée
+- 1 cuillère à soupe de sucre ou de miel, facultative
+- 1 bocal en verre avec couvercle, ébouillanté
+
+### Étapes
+1. Ébouillantez le bocal et la cuillère, puis versez les raisins secs et l'eau dans le bocal.
+2. Ajoutez le sucre ou le miel, mélangez, puis fermez le couvercle sans serrer.
+3. Laissez le bocal dans un endroit tiède, ouvrez-le et remuez une à deux fois par jour.
+4. Attendez deux à trois jours, jusqu'à ce que des bulles se forment, que les raisins remontent à la surface et que le liquide pétille.
+5. Filtrez le liquide ; il sent le vin doux. Utilisez-le tout de suite à la place de l'eau dans une recette de pain, ou mettez-le au frais.
+
+## Lexique
+- 天然酵母 (てんねんこうぼ) levure naturelle
+- 干しぶどう (ほしぶどう) raisins secs
+- りんご (りんご) pomme

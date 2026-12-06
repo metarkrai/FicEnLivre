@@ -1,37 +1,53 @@
 nom: Pain au beurre de chèvre
 japonais: 
+litteral: 
 romaji: 
 anglais: goat butter bread
 francais: pain au beurre de chèvre
-en_clair: pain enrichi au beurre de chèvre
+en_clair: pain enrichi au lait et au beurre de chèvre
 autres_noms: 
-liens: 
-pays: Japon
-saveur: salé
+theme: farines
+liens: lait-de-chevre, pain-de-mie, fermentation, levure
+pays: France
+saveur: acidulé
 familles: pain, laitage
 type: plat
-etiquettes: chèvre, beurre maison
-tome: 
-chapitre: 
+etiquettes: chèvre, beurre, pain enrichi
+tome: 2
+chapitre: 8
+pages: 27-30
 episode: 5
 image: 
 statut: à vérifier
-resume: Pain enrichi d'un beurre fait à partir de lait de chèvre.
+resume: Pain enrichi de lait de chèvre et de beurre de chèvre, au goût plus marqué qu'un pain au lait de vache.
+note_interne: Dans le tome 2, Azuma fait un beurre à partir de lait de chèvre et le pétrit dans le pain (p.28-30), présenté comme sans risque pour les allergiques : non retenu, voir lait-de-chevre. Recette de base conservée de l'ancienne fiche, temps de cuisson corrigé.
+sources: croq-kilos.com (lait de chèvre : mêmes proportions que le lait de vache) ; recettes de pain de mie recoupées (voir pain-de-mie)
+verification: 06/12/2026, à tester
 
-## Dans le manga
-Azuma transforme du lait de chèvre en beurre pour son pain.
+## L'essentiel
+On remplace le lait de vache et le beurre d'un pain enrichi par leurs équivalents de chèvre. La mie est souple et le goût, plus acidulé, rappelle le fromage de chèvre frais.
+
+## Technique
+Le beurre est ajouté en dernier, par petits morceaux, quand la pâte est déjà lisse et élastique : il se mélange mieux et ne gêne pas la formation du gluten.
+
+## À savoir
+Ce pain contient des protéines de lait : il ne convient pas aux personnes allergiques au lait de vache (voir [[lait-de-chevre]]).
 
 ## Recette simple
 ### Ingrédients
-- 500 g de farine de blé
-- 300 ml de lait de chèvre tiède et 40 g de beurre de chèvre
+- 500 g de farine de blé T65
+- 300 ml de lait de chèvre tiède et 40 g de beurre de chèvre mou
 - 9 g de sel, 20 g de sucre et 6 g de levure sèche
 
 ### Étapes
 1. Mélangez la farine, la levure, le sucre, le sel et le lait, puis pétrissez jusqu'à ce que la pâte soit élastique.
 2. Incorporez le beurre de chèvre en dernier, par petits morceaux, et pétrissez jusqu'à ce qu'il disparaisse.
 3. Laissez pointer 1 h 15 sous un linge, puis dégazez et façonnez le pain à la forme voulue.
-4. Laissez de nouveau lever 45 minutes, puis cuisez 25 minutes à 200 °C jusqu'à ce que la croûte soit dorée.
+4. Laissez de nouveau lever 45 minutes, puis cuisez 30 à 35 minutes à 200 °C jusqu'à ce que la croûte soit dorée.
 
 ## Recette détaillée
 Le beurre de chèvre s'achète tout prêt ; le baratter soi-même demande de la crème de chèvre, rare.
+
+## Lexique
+- 山羊 (やぎ) chèvre
+- バター beurre

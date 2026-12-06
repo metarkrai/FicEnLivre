@@ -1,26 +1,34 @@
-nom: Kouign-amann au flan
+nom: Kouign-amann à la crème
 japonais: 
+litteral: 
 romaji: 
-anglais: kouign-amann with custard
-francais: kouign-amann au flan
-en_clair: gâteau breton au beurre, garni de crème
-autres_noms: 
+anglais: custard-filled kouign-amann
+francais: kouign-amann fourré à la crème
+en_clair: petits kouign-amann garnis de crème pâtissière
+autres_noms: kouign-amann au flan
 theme: feuilletage
-liens: 
+liens: kouign-amann, feuilletage, croissant-324
 pays: France
 saveur: sucré
 familles: pain, laitage
 type: plat
-etiquettes: Bretagne, feuilletage, flan
-tome: 
-chapitre: 
+etiquettes: Bretagne, feuilletage, crème pâtissière
+tome: 2
+chapitre: 11
+pages: 85-92, 108
 episode: 7
 image: 
 statut: à vérifier
-resume: Kouign-amann breton garni de crème façon flan.
+resume: Petits kouign-amann carrés, garnis d'une cuillère de crème pâtissière.
+note_interne: Le tome 2 présente un kouign-amann « au pudding » (p.88-92). Le côté « sucre transparent » et les prix de la scène 12 ne sont pas repris. Recette de l'ancienne fiche conservée, non testée.
+sources: voir kouign-amann (quantités et cuisson de la version de base)
+verification: 06/12/2026, à tester
 
-## Dans le manga
-Mokoyama propose un kouign-amann fourré au pudding.
+## L'essentiel
+On prépare un kouign-amann (voir [[kouign-amann]]), puis on le façonne en petits carrés dont on referme les coins sur une cuillère de crème pâtissière épaisse.
+
+## Technique
+Travaillez bien froid, et démoulez tant que le caramel est chaud.
 
 ## Recette simple
 ### Ingrédients
@@ -33,6 +41,3 @@ Mokoyama propose un kouign-amann fourré au pudding.
 2. Découpez des carrés, posez une cuillère de crème pâtissière au centre et rabattez les coins pour l'enfermer.
 3. Placez les gâteaux dans des cercles beurrés et laissez-les lever 30 minutes à température ambiante.
 4. Cuisez 30 minutes à 190 °C, puis démoulez tant que le caramel est encore chaud.
-
-## Recette détaillée
-Travailler bien froid et démouler chaud, avant que le caramel ne fige.

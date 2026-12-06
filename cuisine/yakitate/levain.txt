@@ -6,7 +6,7 @@ francais:
 en_clair: culture de levures et de bactéries
 autres_noms: 
 theme: fermentation
-liens: 
+liens: levure, fermentation, levure-naturelle, vieille-pate
 pays: Japon
 saveur: 
 familles: pain

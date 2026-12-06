@@ -7,7 +7,7 @@ francais: fermentation, pousse
 en_clair: faire lever la pâte
 autres_noms: pousse
 theme: 
-liens: levure, levain, pousse-au-froid, pain-de-mie, test-du-pouce, gluten
+liens: levure, levain, levure-naturelle, pousse-au-froid, pain-de-mie, test-du-pouce, gluten, pain-autocuiseur
 pays: Japon
 saveur: 
 familles: pain

@@ -1,23 +1,51 @@
-nom: Pain dur frit façon kabukiage
+nom: Pain rassis frit et glacé
 japonais: 
+litteral: 
 romaji: 
-anglais: 
-francais: 
-en_clair: pain rassis frit et glacé au soja sucré
-autres_noms: 
+anglais: fried stale bread
+francais: pain rassis frit au caramel de soja
+en_clair: morceaux de pain sec frits, enrobés d'un caramel sucré-salé au soja
+autres_noms: pain frit
 theme: cuisson
-liens: 
+liens: pain-de-mie, fermentation
 pays: Japon
-saveur: 
-familles: pain
+saveur: sucré, salé
+familles: pain, friture
 type: plat
-etiquettes: 
-tome: 
-chapitre: 
-episode: 
+etiquettes: pain rassis, friture, caramel, anti-gaspillage
+tome: 2
+chapitre: 11
+pages: 93-97
+episode: 7
 image: 
 statut: à vérifier
-resume: Pain rassis frit et glacé au soja sucré.
+resume: Du pain sec en dés, frit, puis enrobé d'un caramel de sauce soja : un en-cas croquant.
+note_interne: Le tome 2 présente un pain frit enrobé d'une sauce saké-soja, rappelant les crackers de riz kabuki-age (p.93-96). La glace est reconstituée d'après le caramel des karinto (voir sources) : dosage non testé.
+sources: préfecture de Shiga, recettes anti-gaspillage (croûtes de pain frites à 180 °C, sucre et kinako ajoutés à chaud) ; Delish Kitchen (frire à 170 °C, 30 secondes par face) ; ville de Tomakomai (caramel de karinto : 1 part de sauce soja, 3 de sucre roux, 4 d'eau)
+verification: 06/12/2026, reconstitué
 
 ## L'essentiel
-Le pain invendu, sec, est frit puis enrobé d'une sauce sucrée-salée, comme les crackers de riz kabukiage.
+Le pain rassis, qui n'est plus bon en tranche, devient un en-cas croquant : on le coupe en petits dés, on le fait frire brièvement, puis on l'enrobe d'un caramel de sauce soja et de sucre. Le résultat se rapproche des karinto, ces bâtonnets frits glacés.
+
+## Technique
+L'huile doit être vers 170 à 180 °C : le pain dore en une minute. Le caramel se prépare à part, dans une poêle : on fait bouillir le soja, le sucre et l'eau jusqu'à ce que les bulles soient grosses et que le sirop épaississe, puis on y roule les dés encore chauds. On étale ensuite sur du papier cuisson pour que le caramel prenne.
+
+## À savoir
+Surveillez toujours l'huile chaude, et épongez le pain avant de le plonger pour éviter les projections.
+
+## Recette simple
+### Ingrédients
+- 100 g de pain de mie ou de baguette rassis, en dés de 2 cm
+- Huile neutre pour la friture, sur 3 cm de hauteur
+- 30 g de sucre roux, 10 g de sauce soja et 40 g d'eau
+
+### Étapes
+1. Chauffez l'huile à 170 °C, puis plongez les dés de pain et faites-les frire une minute en les retournant, jusqu'à ce qu'ils soient dorés.
+2. Égouttez-les sur du papier absorbant, puis laissez-les tiédir.
+3. Portez le sucre, la sauce soja et l'eau à ébullition dans une poêle, jusqu'à ce que le sirop épaississe et mousse.
+4. Ajoutez les dés de pain, mélangez vite pour bien les enrober, puis étalez-les sur du papier cuisson et laissez-les refroidir.
+
+## Lexique
+- 揚げ (あげ) frit
+- 醤油 (しょうゆ) sauce soja
+- かりんとう karinto, bâtonnets frits glacés
