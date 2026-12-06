@@ -16,7 +16,7 @@ etiquettes: jeu DS, oden, daurade
 tome: 35
 chapitre: 
 episode: 
-image: ds-089.jpg
+image: ds-089-sq.jpg
 planches: ds-089-large.jpg |
 statut: à vérifier
 resume: Boulettes de daurade frites mijotées longuement dans un dashi clair avec daikon, poulpe et chikuwa.

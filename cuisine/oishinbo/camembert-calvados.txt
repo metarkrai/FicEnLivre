@@ -16,7 +16,7 @@ etiquettes: jeu DS, fromage
 tome: 91
 chapitre: 
 episode: 
-image: ds-116.jpg
+image: ds-116-sq.jpg
 planches: ds-116-large.jpg |
 statut: à vérifier
 resume: Camembert en six, croûte retirée, mariné au calvados, posé sur baguette, quelques minutes au four.

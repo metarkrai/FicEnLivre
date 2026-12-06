@@ -16,7 +16,7 @@ etiquettes: jeu DS, donburi, alevins
 tome: 68
 chapitre: 
 episode: 
-image: ds-021.jpg
+image: ds-021-sq.jpg
 planches: ds-021-large.jpg |
 statut: à vérifier
 resume: Shirasu (alevins) tièdes mêlés à l'aburaage grillé, sur riz chaud, sous un nuage de daikon râpé.

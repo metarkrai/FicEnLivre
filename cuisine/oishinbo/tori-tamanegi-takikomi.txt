@@ -16,7 +16,7 @@ etiquettes: jeu DS, riz cuit
 tome: 41
 chapitre: 
 episode: 
-image: ds-092.jpg
+image: ds-092-sq.jpg
 planches: ds-092-large.jpg |
 statut: à vérifier
 resume: Riz, shoyu et saké en marmite de terre ; oignons et cuisses dessus ; poulet effilé et enrobé de sauce.

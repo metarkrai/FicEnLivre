@@ -16,7 +16,7 @@ etiquettes: jeu DS, mijoté long
 tome: 54
 chapitre: 
 episode: 
-image: ds-080.jpg
+image: ds-080-sq.jpg
 planches: ds-080-large.jpg |
 statut: à vérifier
 resume: Pommes de terre qui remontent puis retombent pendant une cuisson de quatre heures à très petit feu.

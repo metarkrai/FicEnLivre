@@ -16,7 +16,7 @@ etiquettes: jeu DS, nabe, soja
 tome: 68
 chapitre: 
 episode: 
-image: ds-027.jpg
+image: ds-027-sq.jpg
 planches: ds-027-large.jpg |
 statut: à vérifier
 resume: Marmite douce de lait de soja et de dashi de kombu, avec tofu, yuba et légumes.

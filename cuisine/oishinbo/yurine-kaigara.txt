@@ -16,7 +16,7 @@ etiquettes: jeu DS, lys, oursin
 tome: 21
 chapitre: 
 episode: 
-image: ds-115.jpg
+image: ds-115-sq.jpg
 planches: ds-115-large.jpg |
 statut: à vérifier
 resume: Pelures de lys bouillies 10 s, grillées, formant des coquilles garnies sur tofu.

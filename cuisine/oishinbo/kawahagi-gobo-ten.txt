@@ -16,7 +16,7 @@ etiquettes: jeu DS, friture, kawahagi
 tome: 22
 chapitre: 
 episode: 
-image: ds-087.jpg
+image: ds-087-sq.jpg
 planches: ds-087-large.jpg |
 statut: à vérifier
 resume: Bâtons de bardane mijotés, enrobés de farce de kawahagi pilée, frits à température moyenne.

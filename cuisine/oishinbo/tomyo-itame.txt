@@ -16,7 +16,7 @@ etiquettes: jeu DS, wok, tofu fermenté
 tome: 27
 chapitre: 
 episode: 
-image: ds-006.jpg
+image: ds-006-sq.jpg
 planches: ds-006-large.jpg |
 statut: à vérifier
 resume: Sauté de dix secondes : les pousses restent croquantes, parfumées par l'ail, les crevettes séchées et le tofu fermenté.

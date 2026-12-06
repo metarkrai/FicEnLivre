@@ -16,7 +16,7 @@ etiquettes: jeu DS, vapeur
 tome: 13
 chapitre: 
 episode: 
-image: ds-011.jpg
+image: ds-011-sq.jpg
 planches: ds-011-large.jpg |
 statut: à vérifier
 resume: Saint-jacques sur leur coquille avec gingembre et ciboule, vapeur 3 minutes, arrosées d'huile très chaude.

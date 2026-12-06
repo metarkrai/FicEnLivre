@@ -16,7 +16,7 @@ etiquettes: jeu DS, nouilles, Nagoya
 tome: 80
 chapitre: 
 episode: 
-image: ds-048.jpg
+image: ds-048-sq.jpg
 planches: ds-048-large.jpg |
 statut: à vérifier
 resume: Nouilles plates précuites mijotées dans un bouillon de volaille au miso Hatchō, avec mizuna.

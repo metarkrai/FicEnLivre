@@ -16,7 +16,7 @@ etiquettes:
 tome: 2, 8, 38, 70
 chapitre: 17
 episode: 24
-image: ds-069.jpg
+image: ds-069-sq.jpg
 planches: ds-069-large.jpg |
 statut: à vérifier
 sources: 

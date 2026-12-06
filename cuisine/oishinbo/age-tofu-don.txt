@@ -16,7 +16,7 @@ etiquettes: jeu DS, donburi, tofu
 tome: 19
 chapitre: 
 episode: 
-image: ds-070.jpg
+image: ds-070-sq.jpg
 planches: ds-070-large.jpg |
 statut: à vérifier
 resume: Tofu pressé 2 h, frit à haute température, mijoté dans un dashi sucré-salé avec œuf et mitsuba.

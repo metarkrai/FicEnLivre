@@ -16,7 +16,7 @@ etiquettes: jeu DS, huître, lavage au daikon
 tome: 79
 chapitre: 
 episode: 
-image: ds-002.jpg
+image: ds-002-sq.jpg
 planches: ds-002-large.jpg |
 statut: à vérifier
 resume: Huîtres lavées au daikon râpé, sautées vite avec ail et ciboule, enrobées d'un œuf à peine pris.

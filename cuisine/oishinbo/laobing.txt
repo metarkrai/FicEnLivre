@@ -16,7 +16,7 @@ etiquettes:
 tome: 12
 chapitre: 
 episode: 
-image: ds-049.jpg
+image: ds-049-sq.jpg
 planches: ds-049-large.jpg |
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328

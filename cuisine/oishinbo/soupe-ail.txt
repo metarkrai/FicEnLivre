@@ -16,7 +16,7 @@ etiquettes: jeu DS, soupe
 tome: 32
 chapitre: 
 episode: 
-image: ds-010.jpg
+image: ds-010-sq.jpg
 planches: ds-010-large.jpg |
 statut: à vérifier
 resume: Bouillon court dont l'ail est doré dans du gras de bœuf avant d'y verser l'eau.

@@ -16,7 +16,7 @@ etiquettes:
 tome: 57
 chapitre: 
 episode: 
-image: ds-068.jpg
+image: ds-068-sq.jpg
 planches: ds-068-large.jpg |
 statut: à vérifier
 sources: 

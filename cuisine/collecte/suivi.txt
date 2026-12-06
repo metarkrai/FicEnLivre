@@ -76,3 +76,5 @@ Lot 3 (jeu DS) : 22 fiches d'ingrédients groupées, conseils du jeu ajoutés à
 Lot 3 (suite) : sections « Conseil » avec liens vers les fiches, fiche personnages (jeu DS). Total : 490 fiches Oishinbo.
 
 Photos larges du jeu DS (ds-NNN-large.jpg, 256x112, plus nettes) ajoutées en tête des planches de 114 fiches de recettes.
+
+Vignettes carrées des cartes remplacées par des recadrages des photos larges du jeu DS (ds-NNN-sq.jpg, 224 px).

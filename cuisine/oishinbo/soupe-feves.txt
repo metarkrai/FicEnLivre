@@ -16,7 +16,7 @@ etiquettes: jeu DS, soupe
 tome: 73
 chapitre: 
 episode: 
-image: ds-084.jpg
+image: ds-084-sq.jpg
 planches: ds-084-large.jpg |
 statut: à vérifier
 resume: Fèves cuites à l'eau salée, pelées, passées au tamis encore chaudes, allongées de lait.

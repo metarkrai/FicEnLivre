@@ -16,7 +16,7 @@ etiquettes: jeu DS, glace
 tome: 20
 chapitre: 
 episode: 
-image: ds-098.jpg
+image: ds-098-sq.jpg
 planches: ds-098-large.jpg |
 statut: à vérifier
 resume: Crème anglaise à la vanille refroidie sur glace, glacée en moule rouleau dans un bain de glace salée à -10 °C.

@@ -16,7 +16,7 @@ etiquettes: jeu DS, thé, Nouvel An
 tome: 14
 chapitre: 
 episode: 
-image: ds-104.jpg
+image: ds-104-sq.jpg
 planches: ds-104-large.jpg |
 statut: à vérifier
 resume: Thé de Nouvel An : haricot noir grillé à sec et nœud de kombu dans la tasse.

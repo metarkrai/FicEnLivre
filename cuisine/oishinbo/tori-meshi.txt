@@ -16,7 +16,7 @@ etiquettes: jeu DS, riz
 tome: 45
 chapitre: 
 episode: 
-image: ds-035.jpg
+image: ds-035-sq.jpg
 planches: ds-035-large.jpg |
 statut: à vérifier
 resume: Garniture de peau et chair de cuisse sautées au wok avec la bardane, posée sur le riz et mêlée.

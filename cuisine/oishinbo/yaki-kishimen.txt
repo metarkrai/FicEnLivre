@@ -16,7 +16,7 @@ etiquettes: jeu DS, nouilles, sauté
 tome: 65
 chapitre: 
 episode: 
-image: ds-057.jpg
+image: ds-057-sq.jpg
 planches: ds-057-large.jpg |
 statut: à vérifier
 resume: Kishimen cuits, rincés en frottant, sautés à feu vif dans l'huile d'arachide avec une sauce shoyu-ail-gingembre.

@@ -16,7 +16,7 @@ etiquettes: jeu DS, thé
 tome: 85
 chapitre: 
 episode: 
-image: ds-106.jpg
+image: ds-106-sq.jpg
 planches: ds-106-large.jpg |
 statut: à vérifier
 resume: Feuilles de bancha torréfiées sur braise, infusées vite.

@@ -16,7 +16,7 @@ etiquettes: jeu DS, saumon
 tome: 67
 chapitre: 
 episode: 
-image: ds-081.jpg
+image: ds-081-sq.jpg
 planches: ds-081-large.jpg |
 statut: à vérifier
 resume: Saumon salé grillé, émietté au suribachi et lié à la mayonnaise, roulé dans la laitue ; furikake de saumon au sésame et au sansho.

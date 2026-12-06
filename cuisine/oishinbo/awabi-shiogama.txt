@@ -16,7 +16,7 @@ etiquettes: jeu DS, ormeau, croûte de sel
 tome: 41
 chapitre: 
 episode: 
-image: ds-097.jpg
+image: ds-097-sq.jpg
 planches: ds-097-large.jpg |
 statut: à vérifier
 resume: Ormeau frotté au sel, enveloppé de wakame, cuit 3 h dans une croûte de sel dans un four à 100-110 °C.

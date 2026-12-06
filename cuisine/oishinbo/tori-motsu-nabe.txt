@@ -16,7 +16,7 @@ etiquettes: jeu DS, nabe, abats
 tome: 
 chapitre: 
 episode: 
-image: ds-030.jpg
+image: ds-030-sq.jpg
 planches: ds-030-large.jpg |
 statut: à vérifier
 resume: Abats saisis dans la graisse de la peau de poulet, mijotés au saké, finis au shoyu.

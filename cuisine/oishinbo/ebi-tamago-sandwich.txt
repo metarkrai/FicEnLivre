@@ -16,7 +16,7 @@ etiquettes: jeu DS, sandwich
 tome: 62
 chapitre: 
 episode: 
-image: ds-078.jpg
+image: ds-078-sq.jpg
 planches: ds-078-large.jpg |
 statut: à vérifier
 resume: Omelette aux crevettes, shiitake et ciboule, refroidie et glissée entre deux tranches de pain.

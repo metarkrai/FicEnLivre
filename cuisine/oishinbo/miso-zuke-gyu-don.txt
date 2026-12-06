@@ -16,7 +16,7 @@ etiquettes: jeu DS, donburi, marinade
 tome: 75
 chapitre: 
 episode: 
-image: ds-020.jpg
+image: ds-020-sq.jpg
 planches: ds-020-large.jpg |
 statut: à vérifier
 resume: Bœuf en tranches fines mariné au miso, mirin et saké, saisi, servi sur riz au nori avec wasabi.

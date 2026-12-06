@@ -16,7 +16,7 @@ etiquettes: jeu DS, petit-déjeuner
 tome: 12
 chapitre: 
 episode: 
-image: ds-050.jpg
+image: ds-050-sq.jpg
 planches: ds-050-large.jpg |
 statut: à vérifier
 resume: Pancake arrosé de sirop d'érable, trempé dans œuf, lait et sucre, doré au beurre.

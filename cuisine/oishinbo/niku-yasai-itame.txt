@@ -16,7 +16,7 @@ etiquettes: jeu DS, wok
 tome: 59
 chapitre: 
 episode: 
-image: ds-004.jpg
+image: ds-004-sq.jpg
 planches: ds-004-large.jpg |
 statut: à vérifier
 resume: Sauté simple dont le secret est de passer d'abord le porc mariné dans l'huile tiède, puis de le reprendre avec le chou à feu vif.

@@ -16,7 +16,7 @@ etiquettes: jeu DS, vapeur
 tome: 82
 chapitre: 
 episode: 
-image: ds-052.jpg
+image: ds-052-sq.jpg
 planches: ds-052-large.jpg |
 statut: à vérifier
 resume: Riz gluant cuit à la vapeur avec jujubes et sucre candi, enrobé d'une pâte levée, cuit 10 min à la vapeur.

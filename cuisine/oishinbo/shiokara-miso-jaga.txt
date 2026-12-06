@@ -16,7 +16,7 @@ etiquettes: jeu DS, shiokara
 tome: 23
 chapitre: 
 episode: 
-image: ds-118.jpg
+image: ds-118-sq.jpg
 planches: ds-118-large.jpg |
 statut: à vérifier
 resume: Shiokara mijoté au saké et au miso, à peine, nappé sur des tranches de pomme de terre.

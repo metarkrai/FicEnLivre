@@ -16,7 +16,7 @@ etiquettes:
 tome: 22
 chapitre: 
 episode: 
-image: ds-082.jpg
+image: ds-082-sq.jpg
 planches: ds-082-large.jpg |
 statut: à vérifier
 sources: 

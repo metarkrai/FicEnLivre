@@ -16,7 +16,7 @@ etiquettes:
 tome: 27, 53
 chapitre: 
 episode: 
-image: ds-005.jpg
+image: ds-005-sq.jpg
 planches: ds-005-large.jpg |
 statut: à vérifier
 sources: 

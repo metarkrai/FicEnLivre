@@ -16,7 +16,7 @@ etiquettes: jeu DS, friture, riz
 tome: 22
 chapitre: 
 episode: 
-image: ds-083.jpg
+image: ds-083-sq.jpg
 planches: ds-083-large.jpg |
 statut: à vérifier
 resume: Risotto refroidi, façonné en boules autour de mozzarella, pané et frit.

@@ -16,7 +16,7 @@ etiquettes: jeu DS, sandwich
 tome: 47
 chapitre: 
 episode: 
-image: ds-038.jpg
+image: ds-038-sq.jpg
 planches: ds-038-large.jpg |
 statut: à vérifier
 resume: Galette frite de bœuf haché et tofu émietté, nappée d'une sauce ketchup-shoyu, sur pain beurré.

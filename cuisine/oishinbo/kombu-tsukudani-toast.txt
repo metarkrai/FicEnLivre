@@ -16,7 +16,7 @@ etiquettes: jeu DS, toast
 tome: 18
 chapitre: 
 episode: 
-image: ds-066.jpg
+image: ds-066-sq.jpg
 planches: ds-066-large.jpg |
 statut: à vérifier
 resume: Deux toasts : kombu en lanières mijoté, ou feuille de nori grillée badigeonnée de shoyu.

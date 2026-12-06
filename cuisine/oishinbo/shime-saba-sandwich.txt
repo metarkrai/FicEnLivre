@@ -16,7 +16,7 @@ etiquettes: jeu DS, sandwich, poisson cru mariné
 tome: 71
 chapitre: 
 episode: 
-image: ds-037.jpg
+image: ds-037-sq.jpg
 planches: ds-037-large.jpg |
 statut: à vérifier
 resume: Maquereau salé 30 min à 1 h, vinaigré, pelé, servi sur pain grillé avec raifort.

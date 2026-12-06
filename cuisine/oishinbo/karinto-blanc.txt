@@ -16,7 +16,7 @@ etiquettes: jeu DS, friture, confiserie
 tome: 58
 chapitre: 
 episode: 
-image: ds-053.jpg
+image: ds-053-sq.jpg
 planches: ds-053-large.jpg |
 statut: à vérifier
 resume: Bâtonnets de pâte à la farine et au sirop de malt, frits à 160 °C puis roulés dans le sucre blanc.

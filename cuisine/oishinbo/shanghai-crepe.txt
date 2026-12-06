@@ -16,7 +16,7 @@ etiquettes: jeu DS, crêpe
 tome: 85
 chapitre: 
 episode: 
-image: ds-047.jpg
+image: ds-047-sq.jpg
 planches: ds-047-large.jpg |
 statut: à vérifier
 resume: Crêpe salée à l'œuf étalé, garnie de bœuf mijoté émietté et de ciboule.

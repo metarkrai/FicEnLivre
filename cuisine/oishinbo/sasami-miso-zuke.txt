@@ -16,7 +16,7 @@ etiquettes: jeu DS, marinade, miso
 tome: 87
 chapitre: 
 episode: 
-image: ds-024.jpg
+image: ds-024-sq.jpg
 planches: ds-024-large.jpg |
 statut: à vérifier
 resume: Filets de poulet grillés, marinés une nuit dans du miso rouge au saké avec du myōga.

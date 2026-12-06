@@ -16,7 +16,7 @@ etiquettes: jeu DS, riz cuit
 tome: 86
 chapitre: 
 episode: 
-image: ds-034.jpg
+image: ds-034-sq.jpg
 planches: ds-034-large.jpg |
 statut: à vérifier
 resume: Riz cuit à la vapeur au dashi léger au shoyu, couronné de saint-jacques laquées saké-shoyu.

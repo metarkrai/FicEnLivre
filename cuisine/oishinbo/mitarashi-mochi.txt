@@ -16,7 +16,7 @@ etiquettes: jeu DS, mochi
 tome: 42
 chapitre: 
 episode: 
-image: ds-102.jpg
+image: ds-102-sq.jpg
 planches: ds-102-large.jpg |
 statut: à vérifier
 resume: Pâte de farine de riz cuite à la vapeur, pilée, grillée au charbon, nappée de sauce sucrée-salée.

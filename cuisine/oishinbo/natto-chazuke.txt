@@ -16,7 +16,7 @@ etiquettes: jeu DS, chazuke
 tome: 91
 chapitre: 
 episode: 
-image: ds-055.jpg
+image: ds-055-sq.jpg
 planches: ds-055-large.jpg |
 statut: à vérifier
 resume: Natto battu en deux fois avec shoyu pour supprimer les fils, moutarde et ciboule, sur riz au thé.

@@ -16,7 +16,7 @@ etiquettes: jeu DS, mijoté, azuki
 tome: 42
 chapitre: 
 episode: 
-image: ds-012.jpg
+image: ds-012-sq.jpg
 planches: ds-012-large.jpg |
 statut: à vérifier
 resume: Mijoté de haricots azuki et de légumes racines, assaisonné de saké et de miso.

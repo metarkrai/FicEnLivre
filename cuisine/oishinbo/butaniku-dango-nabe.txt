@@ -16,7 +16,7 @@ etiquettes: jeu DS, nabe
 tome: 50
 chapitre: 
 episode: 
-image: ds-026.jpg
+image: ds-026-sq.jpg
 planches: ds-026-large.jpg |
 statut: à vérifier
 resume: Boulettes de porc frites puis mijotées au dashi avec chou, shiitake et aburaage.

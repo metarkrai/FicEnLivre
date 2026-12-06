@@ -16,7 +16,7 @@ etiquettes: jeu DS, cocktail
 tome: 69
 chapitre: 
 episode: 
-image: ds-108.jpg
+image: ds-108-sq.jpg
 planches: ds-108-large.jpg |
 statut: à vérifier
 resume: Tomates ébouillantées 10 s, pelées, épépinées, mixées ; vodka versée, complétée de jus.

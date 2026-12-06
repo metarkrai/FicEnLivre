@@ -16,7 +16,7 @@ etiquettes: jeu DS, wok, œuf
 tome: 91
 chapitre: 
 episode: 
-image: ds-056.jpg
+image: ds-056-sq.jpg
 planches: ds-056-large.jpg |
 statut: à vérifier
 resume: Œuf cassé à mi-cuisson dans l'huile de sésame, puis tomates sautées jusqu'à ramollir les angles.

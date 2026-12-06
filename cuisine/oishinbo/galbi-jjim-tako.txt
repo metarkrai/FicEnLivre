@@ -16,7 +16,7 @@ etiquettes: jeu DS, mijoté
 tome: 63
 chapitre: 
 episode: 
-image: ds-086.jpg
+image: ds-086-sq.jpg
 planches: ds-086-large.jpg |
 statut: à vérifier
 resume: Bœuf mariné et poulpe mijotés à couvert dans la marmite ; le poulpe rend l'eau qui cuit la viande.

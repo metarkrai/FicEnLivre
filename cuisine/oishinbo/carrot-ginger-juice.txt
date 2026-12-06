@@ -16,7 +16,7 @@ etiquettes: jeu DS, jus
 tome: 27
 chapitre: 
 episode: 
-image: ds-105.jpg
+image: ds-105-sq.jpg
 planches: ds-105-large.jpg |
 statut: à vérifier
 resume: Carotte et gingembre râpés, pressés sur papier dans une passoire, miel.

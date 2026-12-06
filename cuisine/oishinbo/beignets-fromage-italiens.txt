@@ -16,7 +16,7 @@ etiquettes: jeu DS, friture
 tome: 66
 chapitre: 
 episode: 
-image: ds-017.jpg
+image: ds-017-sq.jpg
 planches: ds-017-large.jpg |
 statut: à vérifier
 resume: Disques de pâte levée à la levure chimique, collés par paires avec une farce de fromage, frits à 170 °C.

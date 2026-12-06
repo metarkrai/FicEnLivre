@@ -16,7 +16,7 @@ etiquettes: jeu DS, donburi, boeuf
 tome: 88
 chapitre: 
 episode: 
-image: ds-073.jpg
+image: ds-073-sq.jpg
 planches: ds-073-large.jpg |
 statut: à vérifier
 resume: Gras de faux-filet fondu, viande saisie miyuki, sauce au jus et beurre, riz à l'ail sauté.

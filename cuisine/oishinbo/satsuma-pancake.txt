@@ -16,7 +16,7 @@ etiquettes: jeu DS, dessert
 tome: 78
 chapitre: 
 episode: 
-image: ds-099.jpg
+image: ds-099-sq.jpg
 planches: ds-099-large.jpg |
 statut: à vérifier
 resume: Patate douce râpée avec sa peau mêlée de lait, cuite au beurre, arrosée de sirop de sucre noir.

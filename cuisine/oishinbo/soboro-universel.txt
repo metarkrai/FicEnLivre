@@ -16,7 +16,7 @@ etiquettes: jeu DS, condiment
 tome: 80
 chapitre: 
 episode: 
-image: ds-113.jpg
+image: ds-113-sq.jpg
 planches: ds-113-large.jpg |
 statut: à vérifier
 resume: Bœuf et gingembre en lamelles de 3 mm, mijotés au shoyu et saké jusqu'à évaporation, mixés en poudre.

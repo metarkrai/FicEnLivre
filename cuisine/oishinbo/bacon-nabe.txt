@@ -16,7 +16,7 @@ etiquettes: jeu DS, nabe
 tome: 57
 chapitre: 
 episode: 
-image: ds-029.jpg
+image: ds-029-sq.jpg
 planches: ds-029-large.jpg |
 statut: à vérifier
 resume: Bouillon de bœuf aux pommes de terre, bacon et chou chinois, poivre noir à table.

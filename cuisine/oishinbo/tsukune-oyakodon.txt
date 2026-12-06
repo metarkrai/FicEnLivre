@@ -16,7 +16,7 @@ etiquettes: jeu DS, donburi
 tome: 63
 chapitre: 
 episode: 
-image: ds-085.jpg
+image: ds-085-sq.jpg
 planches: ds-085-large.jpg |
 statut: à vérifier
 resume: Boulettes moelleuses de poulet, yamaimo et œuf mijotées dans la sauce don, sur riz.

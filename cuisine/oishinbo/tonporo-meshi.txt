@@ -16,7 +16,7 @@ etiquettes: jeu DS, porc, vapeur
 tome: 91
 chapitre: 
 episode: 
-image: ds-096.jpg
+image: ds-096-sq.jpg
 planches: ds-096-large.jpg |
 statut: à vérifier
 resume: Poitrine flambée, blanchie, saisie, cuite 2 h à la vapeur, puis servie avec un riz cuit au jus.

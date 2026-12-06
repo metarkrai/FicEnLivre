@@ -16,7 +16,7 @@ etiquettes: jeu DS, friture, calmar
 tome: 30
 chapitre: 
 episode: 
-image: ds-016.jpg
+image: ds-016-sq.jpg
 planches: ds-016-large.jpg |
 statut: à vérifier
 resume: Pâte de calmar à la ciboule, façonnée en ovale, frite à 170 °C puis mijotée brièvement au dashi avec du pak-choï.

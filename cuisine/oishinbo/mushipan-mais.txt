@@ -16,7 +16,7 @@ etiquettes: jeu DS, vapeur, pâtisserie
 tome: 62
 chapitre: 
 episode: 
-image: ds-051.jpg
+image: ds-051-sq.jpg
 planches: ds-051-large.jpg |
 statut: à vérifier
 resume: Pâte au lait et à la semoule de maïs cuite à la vapeur, accompagnée de confiture maison.

@@ -16,7 +16,7 @@ etiquettes: jeu DS, cocktail
 tome: 86
 chapitre: 
 episode: 
-image: ds-109.jpg
+image: ds-109-sq.jpg
 planches: ds-109-large.jpg |
 statut: à vérifier
 resume: Banane et lait mixés avec rhum et glace, vanille.

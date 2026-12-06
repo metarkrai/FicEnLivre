@@ -16,7 +16,7 @@ etiquettes: jeu DS, riz, tsukudani
 tome: 25
 chapitre: 
 episode: 
-image: ds-060.jpg
+image: ds-060-sq.jpg
 planches: ds-060-large.jpg |
 statut: à vérifier
 resume: Tsukudani de nori fait en trois minutes à la casserole, sur riz avec sardines séchées grillées.

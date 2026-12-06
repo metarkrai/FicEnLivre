@@ -16,7 +16,7 @@ etiquettes: jeu DS, friture, calmar
 tome: 16
 chapitre: 
 episode: 
-image: ds-090.jpg
+image: ds-090-sq.jpg
 planches: ds-090-large.jpg |
 statut: à vérifier
 resume: Pâte de calmar liée au riz cuit, panée à la chapelure fraîche, avec mayonnaise maison.

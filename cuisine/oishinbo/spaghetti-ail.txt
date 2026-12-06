@@ -16,7 +16,7 @@ etiquettes: jeu DS, pâtes
 tome: 86
 chapitre: 
 episode: 
-image: ds-059.jpg
+image: ds-059-sq.jpg
 planches: ds-059-large.jpg |
 statut: à vérifier
 resume: Ail doré à feu doux, oignon fondu, beurre, spaghettis et basilic éteint à la fin.

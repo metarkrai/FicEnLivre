@@ -16,7 +16,7 @@ etiquettes: jeu DS, friture, brochette
 tome: 92
 chapitre: 
 episode: 
-image: ds-093.jpg
+image: ds-093-sq.jpg
 planches: ds-093-large.jpg |
 statut: à vérifier
 resume: Bâtons de filet de bœuf de 2 cm, frits en trois façons : tempura, pané, karaage.

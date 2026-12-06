@@ -16,7 +16,7 @@ etiquettes: jeu DS, œufs de poisson
 tome: 92
 chapitre: 
 episode: 
-image: ds-114.jpg
+image: ds-114-sq.jpg
 planches: ds-114-large.jpg |
 statut: à vérifier
 resume: Tarako entre deux kombu humectés de saké, 2-3 jours au frais, roulé dans le piment coréen.

@@ -16,7 +16,7 @@ etiquettes: jeu DS, œuf, pain frit
 tome: 84
 chapitre: 
 episode: 
-image: ds-013.jpg
+image: ds-013-sq.jpg
 planches: ds-013-large.jpg |
 statut: à vérifier
 resume: Dés de pain frits, parfumés à l'ail, bacon et jambon cru, couronnés d'un œuf frit dans l'huile d'olive.

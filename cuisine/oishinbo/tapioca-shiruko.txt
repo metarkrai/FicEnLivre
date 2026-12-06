@@ -16,7 +16,7 @@ etiquettes: jeu DS, azuki, dessert
 tome: 88
 chapitre: 
 episode: 
-image: ds-101.jpg
+image: ds-101-sq.jpg
 planches: ds-101-large.jpg |
 statut: à vérifier
 resume: Azuki cuits à feu doux, sucrés, servis chauds avec des perles de tapioca égouttées.

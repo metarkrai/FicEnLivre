@@ -16,7 +16,7 @@ etiquettes: jeu DS, galette
 tome: 83
 chapitre: 
 episode: 
-image: ds-077.jpg
+image: ds-077-sq.jpg
 planches: ds-077-large.jpg |
 statut: à vérifier
 resume: Pâte de farine et de farine de riz (9:1), ciboulette, crevettes, huîtres, œuf versé en dernier.

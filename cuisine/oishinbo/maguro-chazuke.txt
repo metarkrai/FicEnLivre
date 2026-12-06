@@ -16,7 +16,7 @@ etiquettes: jeu DS, chazuke
 tome: 82
 chapitre: 
 episode: 
-image: ds-054.jpg
+image: ds-054-sq.jpg
 planches: ds-054-large.jpg |
 statut: à vérifier
 resume: Thon en tranches de 1 cm sur du riz tiède, arrosé de thé juste avant que la chair ne blanchisse.

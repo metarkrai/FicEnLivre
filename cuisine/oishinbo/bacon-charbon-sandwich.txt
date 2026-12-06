@@ -16,7 +16,7 @@ etiquettes: jeu DS, sandwich, braise
 tome: 72
 chapitre: 
 episode: 
-image: ds-062.jpg
+image: ds-062-sq.jpg
 planches: ds-062-large.jpg |
 statut: à vérifier
 resume: Bacon fumé sur grille au-dessus de la braise, sandwich à la moutarde ; version poêle avec œufs dans la graisse.

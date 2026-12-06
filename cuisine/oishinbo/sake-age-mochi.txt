@@ -16,7 +16,7 @@ etiquettes: jeu DS, friture, pâte
 tome: 76
 chapitre: 
 episode: 
-image: ds-015.jpg
+image: ds-015-sq.jpg
 planches: ds-015-large.jpg |
 statut: à vérifier
 resume: Boulettes frites de pâte souple à la farine de blé et au shiratamako, farcies de saumon à la ciboule.

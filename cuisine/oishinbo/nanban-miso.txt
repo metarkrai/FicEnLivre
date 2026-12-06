@@ -16,7 +16,7 @@ etiquettes: jeu DS, condiment
 tome: 85
 chapitre: 
 episode: 
-image: ds-112.jpg
+image: ds-112-sq.jpg
 planches: ds-112-large.jpg |
 statut: à vérifier
 resume: Piments verts sautés, sucrés, mêlés au miso, finis à la bonite.

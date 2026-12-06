@@ -16,7 +16,7 @@ etiquettes: jeu DS, poisson cru
 tome: 73
 chapitre: 
 episode: 
-image: ds-117.jpg
+image: ds-117-sq.jpg
 planches: ds-117-large.jpg |
 statut: à vérifier
 resume: Pavé de bonite mariné 10 min au shoyu, en tranches de 3 mm, pesto de shiso, câpres et basilic.

@@ -16,7 +16,7 @@ etiquettes: jeu DS, nouilles, cacahuètes
 tome: 88
 chapitre: 
 episode: 
-image: ds-046.jpg
+image: ds-046-sq.jpg
 planches: ds-046-large.jpg |
 statut: à vérifier
 resume: Sauce d'arachide à l'huile de soja, au sansho et aux crevettes séchées, nouilles garnies de porc.

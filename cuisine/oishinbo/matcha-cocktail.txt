@@ -16,7 +16,7 @@ etiquettes: jeu DS, cocktail
 tome: 18
 chapitre: 
 episode: 
-image: ds-107.jpg
+image: ds-107-sq.jpg
 planches: ds-107-large.jpg |
 statut: à vérifier
 resume: Matcha dissous dans le gin, miel, tamisé, glace, eau gazeuse, rondelle de citron.

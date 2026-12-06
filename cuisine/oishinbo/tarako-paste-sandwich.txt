@@ -16,7 +16,7 @@ etiquettes: jeu DS, sandwich
 tome: 54
 chapitre: 
 episode: 
-image: ds-079.jpg
+image: ds-079-sq.jpg
 planches: ds-079-large.jpg |
 statut: à vérifier
 resume: Tarako cuit à cœur à feu doux, émietté, mêlé à la mayonnaise et au basilic, avec moutarde.

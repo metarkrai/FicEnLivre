@@ -16,7 +16,7 @@ etiquettes: jeu DS, huître, kimchi
 tome: 22
 chapitre: 
 episode: 
-image: ds-071.jpg
+image: ds-071-sq.jpg
 planches: ds-071-large.jpg |
 statut: à vérifier
 resume: Huîtres frites laquées, posées sur une boulette de riz et enroulées dans une tige de chou kimchi.

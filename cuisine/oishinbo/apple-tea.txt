@@ -16,7 +16,7 @@ etiquettes: jeu DS, thé
 tome: 82
 chapitre: 
 episode: 
-image: ds-103.jpg
+image: ds-103-sq.jpg
 planches: ds-103-large.jpg |
 statut: à vérifier
 resume: Eau parfumée aux peaux de pomme rouge, versée sur du thé.

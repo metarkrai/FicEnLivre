@@ -16,7 +16,7 @@ etiquettes: jeu DS, daurade, tête
 tome: 
 chapitre: 
 episode: 
-image: ds-001.jpg
+image: ds-001-sq.jpg
 planches: ds-001-large.jpg |
 statut: à vérifier
 resume: Tête de daurade salée, ébouillantée, cuite à l'étouffée sous du vert de ciboule puis redorée, nappée de dashi au shoyu.

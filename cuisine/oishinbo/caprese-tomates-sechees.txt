@@ -16,7 +16,7 @@ etiquettes: jeu DS, tomate
 tome: 87
 chapitre: 
 episode: 
-image: ds-119.jpg
+image: ds-119-sq.jpg
 planches: ds-119-large.jpg |
 statut: à vérifier
 resume: Tomates coupées en deux, séchées 4 h au four à 120 °C, sur mozzarella avec vinaigrette.

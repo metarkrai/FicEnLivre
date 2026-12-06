@@ -16,7 +16,7 @@ etiquettes: jeu DS, brochette, charbon
 tome: 22
 chapitre: 
 episode: 
-image: ds-064.jpg
+image: ds-064-sq.jpg
 planches: ds-064-large.jpg |
 statut: à vérifier
 resume: Champignons embrochés, laqués plusieurs fois et grillés au charbon, finis au zeste de yuzu.

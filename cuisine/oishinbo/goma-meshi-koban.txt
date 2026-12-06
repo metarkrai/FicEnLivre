@@ -16,7 +16,7 @@ etiquettes: jeu DS, riz, sésame
 tome: 92
 chapitre: 
 episode: 
-image: ds-094.jpg
+image: ds-094-sq.jpg
 planches: ds-094-large.jpg |
 statut: à vérifier
 resume: Riz mêlé au sésame noir moulu, pilé comme un mochi, grillé et laqué de sauce miso-sésame.

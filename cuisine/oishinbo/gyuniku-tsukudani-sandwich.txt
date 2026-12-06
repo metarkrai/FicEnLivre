@@ -16,7 +16,7 @@ etiquettes: jeu DS, sandwich
 tome: 54
 chapitre: 
 episode: 
-image: ds-039.jpg
+image: ds-039-sq.jpg
 planches: ds-039-large.jpg |
 statut: à vérifier
 resume: Bœuf mijoté au gingembre jusqu'à évaporation, émietté, lié à la mayonnaise sur pain beurré avec concombre.

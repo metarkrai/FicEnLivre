@@ -16,7 +16,7 @@ etiquettes: jeu DS, donburi, poisson cru
 tome: 45
 chapitre: 
 episode: 
-image: ds-065.jpg
+image: ds-065-sq.jpg
 planches: ds-065-large.jpg |
 statut: à vérifier
 resume: Thon en tranches posé dans le shoyu 2-3 h, sur deux couches de riz au nori émietté.

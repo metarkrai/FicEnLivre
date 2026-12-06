@@ -16,7 +16,7 @@ etiquettes: jeu DS, langouste, truffe
 tome: 86
 chapitre: 
 episode: 
-image: ds-095.jpg
+image: ds-095-sq.jpg
 planches: ds-095-large.jpg |
 statut: à vérifier
 resume: Chair de langouste et nappe de spaghettis dorés enfilées en brochette, sauce de fumet réduite à la truffe.

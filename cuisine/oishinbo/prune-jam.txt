@@ -16,7 +16,7 @@ etiquettes: jeu DS, confiture
 tome: 34
 chapitre: 
 episode: 
-image: ds-111.jpg
+image: ds-111-sq.jpg
 planches: ds-111-large.jpg |
 statut: à vérifier
 resume: Pruneaux coupés en deux et sucrés, feu fort puis moyen, écumés.

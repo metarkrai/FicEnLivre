@@ -16,7 +16,7 @@ etiquettes: jeu DS, kombu, dashi
 tome: 9
 chapitre: 
 episode: 
-image: ds-033.jpg
+image: ds-033-sq.jpg
 planches: ds-033-large.jpg |
 statut: à vérifier
 resume: Riz nappé d'un bouillon gluant de kombu broyé finement, assaisonné de shoyu foncé.

@@ -16,7 +16,7 @@ etiquettes: jeu DS, donburi, friture
 tome: 18
 chapitre: 
 episode: 
-image: ds-019.jpg
+image: ds-019-sq.jpg
 planches: ds-019-large.jpg |
 statut: à vérifier
 resume: Huîtres frites enrobées chaudes d'une sauce au piment et sésame, posées sur du riz au kimchi.

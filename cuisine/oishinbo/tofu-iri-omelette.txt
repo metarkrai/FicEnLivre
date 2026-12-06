@@ -16,7 +16,7 @@ etiquettes: jeu DS, omelette, tofu
 tome: 46
 chapitre: 
 episode: 
-image: ds-074.jpg
+image: ds-074-sq.jpg
 planches: ds-074-large.jpg |
 statut: à vérifier
 resume: Tofu émietté sauté jusqu'à évaporation au dashi, carotte et shiitake, replié dans une omelette.

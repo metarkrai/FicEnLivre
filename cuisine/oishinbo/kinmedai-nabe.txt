@@ -16,7 +16,7 @@ etiquettes: jeu DS, nabe, poisson
 tome: 78
 chapitre: 
 episode: 
-image: ds-031.jpg
+image: ds-031-sq.jpg
 planches: ds-031-large.jpg |
 statut: à vérifier
 resume: Kinmedai en morceaux, ébouillantés pour retirer l'odeur, cuits dans du dashi de kombu, sauce au yuzu.

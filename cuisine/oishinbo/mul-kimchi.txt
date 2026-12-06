@@ -16,7 +16,7 @@ etiquettes: jeu DS, fermentation, légumes
 tome: 82
 chapitre: 
 episode: 
-image: ds-025.jpg
+image: ds-025-sq.jpg
 planches: ds-025-large.jpg |
 statut: à vérifier
 resume: Légumes salés une nuit, puis mis à mûrir dans leur eau salée avec de la poire.

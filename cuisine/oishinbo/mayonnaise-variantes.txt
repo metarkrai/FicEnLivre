@@ -16,7 +16,7 @@ etiquettes: jeu DS, sauce
 tome: 69
 chapitre: 
 episode: 
-image: ds-110.jpg
+image: ds-110-sq.jpg
 planches: ds-110-large.jpg |
 statut: à vérifier
 resume: Mayonnaise à l'huile de coton et au vinaigre de riz, déclinée au curry, au miso, au sudachi, au shichimi, à l'ikura.

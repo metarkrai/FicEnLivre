@@ -16,7 +16,7 @@ etiquettes: jeu DS, tofu farci, kuzu
 tome: 86
 chapitre: 
 episode: 
-image: ds-009.jpg
+image: ds-009-sq.jpg
 planches: ds-009-large.jpg |
 statut: à vérifier
 resume: Bouchées de tofu fourrées de caille hachée ou de crevettes au natto de Daitokuji, mijotées au dashi.

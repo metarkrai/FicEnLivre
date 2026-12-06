@@ -16,7 +16,7 @@ etiquettes: jeu DS, friture
 tome: 90
 chapitre: 
 episode: 
-image: ds-058.jpg
+image: ds-058-sq.jpg
 planches: ds-058-large.jpg |
 statut: à vérifier
 resume: Aubergines épluchées en bandes, enrobées de nuoc-mam sans les écraser, frites dans l'huile de sésame.

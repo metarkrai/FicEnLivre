@@ -16,7 +16,7 @@ etiquettes: jeu DS, toast
 tome: 89
 chapitre: 
 episode: 
-image: ds-100.jpg
+image: ds-100-sq.jpg
 planches: ds-100-large.jpg |
 statut: à vérifier
 resume: Pommes en lamelles de 5 à 7 mm, sautées au sucre à feu moyen, sans les cuire trop, sur pain grillé.

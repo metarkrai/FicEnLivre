@@ -16,7 +16,7 @@ etiquettes: jeu DS, velouté
 tome: 62
 chapitre: 
 episode: 
-image: ds-008.jpg
+image: ds-008-sq.jpg
 planches: ds-008-large.jpg |
 statut: à vérifier
 resume: Velouté de maïs mixé dans un bouillon de volaille, servi avec de la chair de crabe.

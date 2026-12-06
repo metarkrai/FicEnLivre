@@ -16,7 +16,7 @@ etiquettes: jeu DS, tartine
 tome: 43
 chapitre: 
 episode: 
-image: ds-040.jpg
+image: ds-040-sq.jpg
 planches: ds-040-large.jpg |
 statut: à vérifier
 resume: Kimchi pressé et haché, mêlé au tarako sans peau, tartiné sur pain beurré ou baguette.

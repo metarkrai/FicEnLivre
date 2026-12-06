@@ -16,7 +16,7 @@ etiquettes:
 tome: 61, 64
 chapitre: 
 episode: 
-image: ds-014.jpg
+image: ds-014-sq.jpg
 planches: ds-014-large.jpg |
 statut: à vérifier
 sources: 

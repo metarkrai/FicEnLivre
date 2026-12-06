@@ -16,7 +16,7 @@ etiquettes: jeu DS, onigiri
 tome: 91
 chapitre: 
 episode: 
-image: ds-075.jpg
+image: ds-075-sq.jpg
 planches: ds-075-large.jpg |
 statut: à vérifier
 resume: Onigiri au nori mijoté (tsukudani) ou au poulet karaage, saupoudré de yukari.

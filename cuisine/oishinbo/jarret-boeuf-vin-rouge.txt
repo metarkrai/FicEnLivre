@@ -16,7 +16,7 @@ etiquettes: jeu DS, mijoté, marinade longue
 tome: 85
 chapitre: 
 episode: 
-image: ds-007.jpg
+image: ds-007-sq.jpg
 planches: ds-007-large.jpg |
 statut: à vérifier
 resume: Jarret entier mariné deux jours au vin, puis mijoté 4 h à feu doux avec ses légumes.

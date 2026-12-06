@@ -16,7 +16,7 @@ etiquettes: jeu DS, nabe
 tome: 82
 chapitre: 
 episode: 
-image: ds-076.jpg
+image: ds-076-sq.jpg
 planches: ds-076-large.jpg |
 statut: à vérifier
 resume: Porc et épinards au dashi de kombu, avec une sauce ume préparée la veille.
