@@ -1,0 +1,38 @@
+nom: Saké allongé (sanbai-zōjō)
+japonais: 三倍増醸清酒
+litteral: saké à vinification triplée
+romaji: sanbai-zōjō seishu
+anglais: tripled sake
+francais: 
+en_clair: saké bon marché dilué avec de l'alcool et des additifs
+autres_noms: 三増酒 (sanzōshu)
+theme: sake
+liens: sake, koji, riz
+pays: Japon
+saveur: sucré
+familles: boisson
+type: notion
+etiquettes: saké, alcool, additifs, histoire
+tome: 4
+chapitre: 30
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Saké dont le moût est allongé jusqu'à trois fois avec de l'alcool et du sucre, inventé à la pénurie de riz de l'après-guerre.
+note_interne: Le manga cite un mélange d'alcool industriel, de sirop d'amidon, de glucose et de glutamate. Depuis la révision de la loi sur les alcools en 2006, le volume ne peut plus être triplé. À relire sur les planches : les pages détaillées de ce chapitre n'ont pas encore été revues.
+sources: 
+verification: 
+
+## L'essentiel
+Le sanbai-zōjō est un saké né de la pénurie de riz d'après-guerre : on brasse un moût de saké, puis on le triple en ajoutant de l'alcool de brasserie, de l'eau et des sucres ou acides. La boisson coûte peu de riz, mais elle est plus sucrée et moins nuancée. Le manga l'oppose au [[sake]] pur riz (junmai), fait de riz, de [[koji]] et d'eau seulement.
+
+## Technique
+Dans le junmai, le riz fournit tout le sucre qui devient alcool. Dans un saké allongé, l'alcool ajouté prolonge le volume ; les additifs (sucres, acides, acides aminés comme le glutamate) rendent l'ensemble plus rond et masquent le manque de corps. Depuis la révision de la loi sur l'alcool de 2006, cette pratique ne permet plus de tripler le volume. Le « honjōzō » actuel, lui, ne contient qu'une petite quantité d'alcool ajouté (au plus 10 % du poids du riz) et aucun sucre ajouté.
+
+## À savoir
+Pour choisir un saké, la mention « junmai » sur l'étiquette garantit qu'aucun alcool n'a été ajouté. Dans le manga, la bouteille de junmai est conservée enveloppée de papier, à l'abri de la lumière.
+
+## Lexique
+- 純米 (じゅんまい) pur riz
+- 増醸 (ぞうじょう) allonger la fabrication

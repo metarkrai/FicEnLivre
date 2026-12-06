@@ -1,0 +1,48 @@
+nom: Hama-nabe
+japonais: 浜鍋
+litteral: marmite de plage
+romaji: hama-nabe
+anglais: fisherman's beach pot
+francais: marmite de pêcheur
+en_clair: bouillon de poissons de roche, de miso et d'algues
+autres_noms: 
+theme: 
+liens: miso, dashi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: pêcheur, miso, marmite
+tome: 4
+chapitre: 29
+episode: 29
+image: 
+planches: 
+statut: à vérifier
+resume: Marmite de pêcheur de poissons entiers coupés avec les arêtes, mijotée au miso et à l'algue.
+note_interne: Fiche à vérifier : relecture détaillée des planches du chapitre 29 à faire. Les proportions de la recette sont des suggestions, pas celles du manga.
+sources: 
+verification: 
+
+## L'essentiel
+Le hama-nabe est une marmite de pêcheur cuite à la plage, avec les poissons de roche pêchés le jour même. Ceux-ci, plus ordinaires que la dorade ou le hirame, donnent un bouillon plus riche car ils sont cuits entiers, coupés en tronçons avec leur peau et leurs arêtes. Le bouillon est lié au miso de la maison et parfumé de wakame et de légumes.
+
+## Technique
+Les arêtes et les têtes libèrent de la gélatine et du goût, qui font un bouillon rond et parfumé. On saisit d'abord les poissons dans l'eau frémissante pour retirer l'écume, puis on délaye le miso hors du feu pour qu'il garde son parfum. Le wakame, ajouté en fin de cuisson, apporte son goût de mer.
+
+## Recette simple
+### Ingrédients
+- 800 g de poissons de roche entiers (rascasse, grondin, petite daurade), écaillés et vidés
+- 1 litre d'eau, 4 cuillères à soupe de [[miso]], une poignée de wakame réhydraté
+- 1 poireau ou des oignons nouveaux, et du tofu en cubes
+
+### Étapes
+1. Coupez les poissons en tronçons de 4 cm en gardant les arêtes, et rincez-les rapidement.
+2. Portez l'eau à frémissement, plongez les poissons et écumez pendant 5 minutes.
+3. Ajoutez les légumes et laissez cuire 5 minutes de plus à frémissement léger.
+4. Délayez le miso dans une louche de bouillon, versez-le dans la marmite hors du feu, puis ajoutez le wakame.
+5. Servez très chaud, directement dans la marmite.
+
+## Lexique
+- 浜 (はま) plage, rivage
+- 鍋 (なべ) marmite

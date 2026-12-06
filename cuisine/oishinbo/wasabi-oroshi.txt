@@ -1,0 +1,47 @@
+nom: Râpe à peau de requin
+japonais: 鮫皮おろし
+litteral: râpe en peau de requin
+romaji: same-gawa oroshi
+anglais: sharkskin wasabi grater
+francais: râpe à wasabi en peau de requin
+en_clair: planchette recouverte de peau de requin pour râper le wasabi frais
+autres_noms: サメ皮おろし
+theme: 
+liens: nigirizushi, sashimi
+pays: Japon
+saveur: piquant
+familles: condiment
+type: technique
+etiquettes: wasabi, sushi, outil
+tome: 4
+chapitre: 28
+episode: 44
+image: 
+planches: 
+statut: à vérifier
+resume: Le wasabi frais se râpe à la minute sur une peau de requin, qui le réduit en crème fine et parfumée.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le wasabi frais se râpe au dernier moment, pièce par pièce, sur une petite planche recouverte de peau de requin (parfois de raie). Les minuscules aspérités de la peau broient très finement la racine, ce qui libère l'arôme et le piquant en une crème fine et un peu collante. Dans le manga, le sushiya râpe ainsi le wasabi pour chaque nigiri.
+
+## Technique
+On coupe l'extrémité de la racine, on la pèle, puis on la frotte sans appuyer en traçant de petits cercles, pour obtenir une crème fine ; le piquant naît quand les cellules sont brisées et se perd en quelques minutes. Une râpe en métal laisse une purée plus grossière et peut altérer la saveur. Après usage, on lave la râpe à l'eau, sans eau chaude, et on la laisse sécher à l'ombre. On râpe en commençant par l'extrémité de la tige et on conserve le reste enveloppé dans un papier humide, au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 1 racine de wasabi frais (rhizome)
+- 1 petite râpe fine en céramique ou en peau de requin
+
+### Étapes
+1. Retirez les tiges, lavez le rhizome et coupez la base abîmée.
+2. Pelez sans retirer trop de chair, à la manière d'un crayon que l'on taille.
+3. Appuyez le rhizome à plat sur la râpe et tracez de petits cercles réguliers, sans forcer.
+4. Rassemblez la crème en boule avec un petit couteau et utilisez-la dans les 15 minutes.
+
+## Lexique
+- 鮫 (さめ) requin
+- 皮 (かわ) peau
+- 山葵 (わさび) wasabi

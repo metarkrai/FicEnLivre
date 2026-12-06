@@ -6,9 +6,9 @@ Texte : Tetsu Kariya. Dessin : Akira Hanasaki. © Shōgakukan.
 Chapitres 27 à 35 (épisodes de l'anime : 16, 44, 29, —, 20, 30, 22, —, —).
 
 1. 直火の威力, la force de la flamme directe : chāhan à Kamata ; grains séparés, huilés, dorés ; wok lancé, riz qui traverse la flamme ; légumes chinois sautés, grenouille fraîche (pas congelée). → [[chahan]], [[saute-au-wok]]
-2. 女の華, la fleur féminine : marché de Tsukiji la nuit ; wasabi râpé sur peau de requin pour chaque pièce de sushi ; ris de veau et agneau dans un bistrot français. (relecture détaillée à faire)
-3. 旅先の知恵, la sagesse du voyage : hama-nabe de pêcheur (poissons de roche, miso maison, wakame) ; sashimi de pousse de bambou cueillie au petit matin. (relecture détaillée à faire)
-4. 酒の効用, l'effet de l'alcool : grands crus de Chablis ; saké bon marché allongé vs junmai ; accords avec huîtres, kuchiko, oursin, karasumi, escargots. (relecture détaillée à faire)
+2. 女の華, la fleur féminine : marché de Tsukiji la nuit ; wasabi râpé sur peau de requin pour chaque pièce de sushi ; ris de veau et agneau dans un bistrot français. → [[wasabi-oroshi]]
+3. 旅先の知恵, la sagesse du voyage : hama-nabe de pêcheur (poissons de roche, miso maison, wakame) ; sashimi de pousse de bambou cueillie au petit matin. → [[hama-nabe]], [[takenoko-sashimi]]
+4. 酒の効用, l'effet de l'alcool : grands crus de Chablis ; saké bon marché allongé vs junmai ; accords avec huîtres, kuchiko, oursin, karasumi, escargots. → [[sanbai-zojo]]
 5. 食卓の広がり, l'élargissement de la table : tonkatsu et katsudon ; kurobuta de Satsuma, chapelure maison, œufs fermiers, sauce soja de deux ans, vrai mirin, friture à l'huile de sésame. → [[tonkatsu]], [[katsudon]], [[kurobuta]], [[mirin]]
 6. うどんの腰, la fermeté de l'udon : restaurant de sumōtori ; pétrissage au pied, repos de deux heures, chanko-udon. → [[udon]], [[petrissage-au-pied]], [[chanko-udon]]
 7. 板前の条件, les conditions d'un cuisinier : arai de suzuki, effet du tabac sur le goût ; sashimi d'ayu, d'anago, de tobiuo au karashi su-miso ; hiryozu ; suppon ; fenpi vinaigré. → [[tabac-et-gout]], [[tobiuo]], [[karashi-su-miso]], [[fenpi]]

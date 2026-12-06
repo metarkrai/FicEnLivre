@@ -7,7 +7,7 @@ francais: saké
 en_clair: boisson fermentée de riz
 autres_noms: 
 theme: alcools
-liens: koji, riz
+liens: koji, riz, sanbai-zojo
 pays: Japon
 saveur: salé
 familles: boisson

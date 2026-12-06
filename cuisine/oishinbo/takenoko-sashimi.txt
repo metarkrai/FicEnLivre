@@ -1,0 +1,47 @@
+nom: Sashimi de pousse de bambou
+japonais: 筍の刺身
+litteral: sashimi de bambou
+romaji: takenoko no sashimi
+anglais: bamboo shoot sashimi
+francais: pousse de bambou en sashimi
+en_clair: pousse de bambou fraîche, à peine précuite, tranchée finement
+autres_noms: 
+theme: 
+liens: shoyu, wasabi-oroshi
+pays: Japon
+saveur: doux
+familles: légume
+type: plat
+etiquettes: printemps, bambou, cru
+tome: 4
+chapitre: 29
+episode: 29
+image: 
+planches: 
+statut: à vérifier
+resume: Pointe tendre d'une pousse de bambou tout juste déterrée, précuite très légèrement et tranchée comme un sashimi.
+note_interne: Dans le manga, la pousse est mangée juste après la récolte. Les sources actuelles recommandent une précuisson légère (20 à 30 minutes avec du son de riz) car l'âcreté augmente dès la récolte ; le cru strict n'est pas conseillé à la maison.
+sources: 
+verification: 
+
+## L'essentiel
+Une pousse de bambou déterrée au petit matin, à peine sortie de terre, est si tendre et peu âcre qu'on peut la déguster en tranches fines. Le manga relève le signe qui trahit la pousse : la terre soulevée au pied des bambous. Quelques heures après la récolte, la chair durcit et l'âcreté augmente ; il faut alors la cuire plus longuement.
+
+## Technique
+L'âcreté de la pousse (oxalates, homogentisate) croît dès la récolte et se concentre dans la pointe. Pour le sashimi, on ne garde que les parties tendres : la pointe, tranchée en lamelles minces. On la précuit 20 à 30 minutes dans de l'eau avec du son de riz, puis on laisse refroidir dans l'eau, avant de peler et de trancher juste avant de servir. Le son (ou l'eau de rinçage du riz) alcalinise l'eau et retient l'amertume.
+
+## Recette simple
+### Ingrédients
+- 1 pousse de bambou très fraîche (environ 400 g), déterrée le jour même
+- 1 poignée de son de riz (ou eau de lavage du riz) et 1 piment sec
+- sauce soja et wasabi frais pour servir
+
+### Étapes
+1. Lavez la pousse, coupez la pointe en biais et fendez la peau en long sur un côté.
+2. Mettez-la dans une casserole avec le son de riz, le piment et de l'eau à hauteur, puis laissez frémir 20 à 30 minutes.
+3. Éteignez le feu et laissez la pousse refroidir dans l'eau de cuisson.
+4. Retirez les écailles, coupez la pointe en lamelles fines et servez aussitôt avec la sauce soja et le wasabi.
+
+## Lexique
+- 筍 (たけのこ) pousse de bambou
+- 刺身 (さしみ) tranches de poisson ou de légume à manger crues
