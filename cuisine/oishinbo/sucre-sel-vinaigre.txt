@@ -1,0 +1,73 @@
+nom: Sucres, sel, vinaigres, miel
+japonais: 砂糖・塩・酢
+litteral: 
+romaji: satō, shio, su
+anglais: 
+francais: 
+en_clair: Sucre, wasanbon, candi, zarame, sel gemme, vinaigres, balsamique, sirops.
+autres_noms: 
+theme: 
+liens: wasanbon, sel-naturel, su, miel, umeshu
+pays: Japon
+saveur: 
+familles: condiment
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, assaisonnement
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Sucre, wasanbon, candi, zarame, sel gemme, vinaigres, balsamique, sirops.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les assaisonnements de base.
+
+## Détail
+### Sucre
+Arrivé à l'ère Nara avec Ganjin en très petite quantité ; fabriqué au Japon dès le début du XVIIe siècle ; répandu à Meiji. Le wasanbon, meilleur sucre, était réservé aux shoguns et seigneurs. Voir sa fiche.
+
+### Sucre candi (kōri-zatō)
+Sucre pur redissous puis recristallisé lentement ; saveur nette qui ne couvre pas le fruit ; fond lentement, ne colle pas au fond du bocal : idéal pour les liqueurs de fruits (umeshu).
+
+### Zarame
+Gros cristaux de saccharose, incolores, haute pureté ; pâtisserie, liqueurs. Même composition que le sucre cristallisé, mais plus de finesse selon le jeu.
+
+### Sel
+« Anbai » (bon équilibre) vient de « sel-prune » : le dosage du sel. Monopole supprimé en 1997. Voir la fiche sur le sel naturel.
+
+### Sel gemme
+Eau de mer ancienne cristallisée, comprimée sous terre. Presque pur chlorure de sodium : les minéraux ont été lessivés. Mongolie, Himalaya… parfois rose.
+
+### Vinaigre
+Alcool de céréales ou de fruits fermenté en acide acétique ; vinaigres de fermentation, ou de synthèse. Parmi ceux de fermentation : de céréales (riz) ou de fruits (pomme). Antibactérien.
+
+### Vinaigre de riz
+Acidité douce et parfum léger ; « pur riz » s'il n'y a que du riz. Le vinaigre de vin ou de pomme occidental convient à la salade mais donne un goût de poisson aux produits de la mer : le vinaigre de riz leur va.
+
+### Vinaigre balsamique
+Italie : moût de raisin blanc cuit, vieilli en fût ; brun, sirupeux, parfumé, doux. Pour parfumer, assaisonner, sauces de viande et de poisson.
+
+### Miel
+Nectar de fleurs récolté et stocké par les abeilles.
+
+### Sirop d'érable
+Sève concentrée de l'érable à sucre, plutôt du Québec.
+
+### Kuromitsu
+Sirop de sucre noir dissous et réduit.
+
+### Mizuame
+Riz gluant cuit à la vapeur mêlé à de la poudre de malt : l'amidon se transforme en sirop.
+
+## Lexique
+- 砂糖 (さとう) sucre
+- 塩 (しお) sel
+- 酢 (す) vinaigre
+- 氷砂糖 (こおりざとう) sucre candi
+- 黒蜜 (くろみつ) sirop noir
+- 水飴 (みずあめ) sirop de malt

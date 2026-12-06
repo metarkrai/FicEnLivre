@@ -1,0 +1,57 @@
+nom: Bœuf : les morceaux
+japonais: 牛肉の部位
+litteral: 
+romaji: gyūniku no bui
+anglais: 
+francais: 
+en_clair: Les morceaux du bœuf et la cuisine qui leur convient.
+autres_noms: 
+theme: 
+liens: steak-saisi, gyudon-tendon, boeuf-choix, galbi
+pays: Japon
+saveur: 
+familles: viande
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, bœuf
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Les morceaux du bœuf et la cuisine qui leur convient.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Le ministère japonais de l'agriculture a fixé neuf découpes : filet, poitrine/flanchet (bara), épaule, épaule-faux-filet, entrecôte (ribu-rōsu), aloyau (sāloin), cuisse, gîte et croupe, plus le collier et le jarret. Le bœuf est riche en protéines, fer et vitamines ; en excès, les protéines en trop se transforment en graisse.
+
+## Détail
+### Poitrine (bara)
+Couches alternées de maigre et de gras, assez ferme, facilement persillée. Pour mijotés (curry), sukiyaki, grillades, sautés en fines tranches. « Karubi » est le mot coréen pour les côtes, donc la poitrine.
+
+### Dos : rōsu
+Pièce de base du steak et du sukiyaki. Le rōsu d'épaule est savoureux mais un peu nerveux : en tranches fines. L'entrecôte est à grain fin, épaisse, peu nerveuse, bien persillée : pour goûter la viande elle-même.
+
+### Cuisse
+Le gîte intérieur est le plus maigre, polyvalent (steak, mijoté). La noix (shintama) est riche en protéines et se mange parfois crue. La cuisse externe, plus musclée, est à grain plus grossier et plus dure.
+
+### Filet
+Très tendre, maigre, rare : steak, rosbif, sauté. Surtout ne pas trop cuire, il durcit ; le laisser un peu saignant.
+
+### Jarret (sune)
+Dur, nerveux, bon marché, mais idéal pour mijotés et soupes : à feu doux longtemps, les tendons deviennent gélatineux et fondants tout en gardant des fibres. Un gyūdon fait avec du jarret mijoté patiemment est très fin.
+
+### Haché
+Fait de jarret ou de cuisse ; plutôt pour la cuisine occidentale (hamburger), alors que le porc haché sert en cuisine chinoise. Se gâte vite, car beaucoup de surface touche l'air : rouge vif au début, rouge-brun ensuite. Acheter frais, idéalement haché sur place.
+
+### Graisse (gyūshi, heddo)
+Graisse comestible du bœuf, blanche à froid, de point de fusion plus haut que le saindoux. Astuce du jeu : faire revenir de la graisse avec du bœuf en morceaux, assaisonner de shōyu et de saké, servir sur du riz : très bon, doux.
+
+## Lexique
+- 牛バラ (ぎゅうバラ) poitrine
+- ロース faux-filet
+- ヒレ filet
+- すね jarret
+- 挽き肉 (ひきにく) viande hachée

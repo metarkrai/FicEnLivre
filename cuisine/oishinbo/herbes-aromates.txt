@@ -1,0 +1,71 @@
+nom: Herbes et aromates frais
+japonais: 香草・薬味
+litteral: 
+romaji: kōsō, yakumi
+anglais: 
+francais: 
+en_clair: Shiso, gingembre, coriandre, basilic, persil, thym, ciboulette, raifort, wasabi.
+autres_noms: 
+theme: 
+liens: wasabi, wasabi-oroshi, gingembre-rape
+pays: Japon
+saveur: 
+familles: herbe
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, herbe
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Shiso, gingembre, coriandre, basilic, persil, thym, ciboulette, raifort, wasabi.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les herbes et aromates.
+
+## Détail
+### Shiso
+Le shiso vert (ōba) parfume de nombreux plats ; le rouge colore les umeboshi. Son arôme (périlla-aldéhyde) ouvre l'appétit et conserve, d'où son rôle de garniture de sashimi.
+
+### Gingembre
+Racine très aromatique ; en tisane quand on s'enrhume. Pour le râper, voir la fiche sur la technique.
+
+### Coriandre (xiāngcài, pakuchi)
+Odeur forte qui divise. Les graines séchées, plus douces, sont indispensables au curry.
+
+### Basilic
+Originaire d'Asie tropicale, vif et frais ; s'allie à huile d'olive, tomate, ail : indispensable en cuisine italienne. Il existait au Japon sous le nom de « mebōki » (ses graines gonflent en gelée dans l'eau).
+
+### Persil
+Méditerranéen ; au Japon surtout garniture ou hachis en finition. Plat : persil italien ; frisé : le persil classique, arrivé au Japon par les Hollandais (« oranda-zeri »).
+
+### Thym
+Parfum puissant ; antiseptique ; accompagne viandes et soupes ; il résiste à la longue cuisson, d'où son rôle dans la cuisine française.
+
+### Ciboulette (chive)
+Odeur proche du négi, dans les œufs ou en finition. Appelée aussi asatsuki d'Occident.
+
+### Raifort (horseradish)
+Racine blanche râpée, pour les viandes en Occident, et c'est lui qu'on appelle « wasabi-daikon » : la base du wasabi en poudre.
+
+### Wasabi
+Aromate japonais : le vrai wasabi se râpe ; les poudres et tubes contiennent du raifort et des additifs. Son piquant est volatil : dilué dans le shōyu, il s'évapore.
+
+### Poireau (poireau occidental)
+Plus gros, parfum doux ; cuit, il devient fondant et sucré : soupes, mijotés, salades.
+
+### Câpres
+Boutons de fleur confits au sel d'un câprier méditerranéen.
+
+## Lexique
+- 紫蘇 (しそ) shiso
+- 生姜 (しょうが) gingembre
+- 香菜 (こうさい) coriandre
+- バジリコ basilic
+- パセリ persil
+- タイム thym
+- ワサビ wasabi

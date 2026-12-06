@@ -1,0 +1,47 @@
+nom: Champignons : shiitaké, truffe, champignon de Paris
+japonais: きのこ
+litteral: 
+romaji: kinoko
+anglais: 
+francais: 
+en_clair: Shiitaké, truffe, champignon de Paris et sa version géante.
+autres_noms: 
+theme: 
+liens: champignons-farcis-gratin, soupe-champignons, champignon-teriyaki, ise-ebi-truffe
+pays: Japon
+saveur: 
+familles: champignon
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, champignon
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Shiitaké, truffe, champignon de Paris et sa version géante.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les champignons.
+
+## Détail
+### Shiitaké
+Un des meilleurs champignons. Frais, simplement grillé au charbon, il est excellent ; séché, il est ferme, plus fort en goût et parfum. Son guanylate, associé à la bonite ou au kombu, multiplie l'umami par dix et plus. Il donne aussi un dashi. Autrefois récolte aléatoire, aujourd'hui cultivé toute l'année.
+
+### Truffe
+Champignon qui pousse au pied des arbres, très parfumé ; récolté dans des zones limitées comme le Périgord, culture difficile : l'un des trois mets les plus rares. On la râpe crue, l'insère dans un foie gras, la farcit, l'ajoute à un sandwich ou à un beurre doux non salé.
+
+### Champignon de Paris
+« Mushroom » désigne en anglais tous les champignons ; au Japon c'est le tsukuritake. En français : champignon. Il donne le meilleur avec de l'huile ou du lait et de la chaleur : texture lisse, parfum qui monte.
+
+### Champignon de Paris géant
+Le champignon courant est un « jeune » : laissé sur place, le chapeau s'ouvre, le goût et l'arôme s'intensifient. Charnu et tendre, très agréable à mâcher, grain fin.
+
+## Lexique
+- 椎茸 (しいたけ) shiitaké
+- トリュフ truffe
+- マッシュルーム champignon de Paris
+- グアニル酸 guanylate

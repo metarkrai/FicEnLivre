@@ -1,0 +1,72 @@
+nom: Soja, haricots et légumineuses
+japonais: 大豆・豆類
+litteral: 
+romaji: daizu, mamerui
+anglais: 
+francais: 
+en_clair: Tofu, aburaage, lait de soja, yaki-dōfu, yuba, natto, azuki, kuromame, fèves, cacahuètes.
+autres_noms: 
+theme: 
+liens: tofu, aburaage, yuba, natto, natto-wara, fabrication-tofu, kuromame, cacahuetes-beurre
+pays: Japon
+saveur: 
+familles: légumineuse
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, soja
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Tofu, aburaage, lait de soja, yaki-dōfu, yuba, natto, azuki, kuromame, fèves, cacahuètes.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur le soja et les autres légumineuses.
+
+## Détail
+### Tofu
+Les protéines du lait de soja coagulées. On cuit et écrase le soja, filtre, ajoute le nigari puis égoutte. Momen : pressé dans un moule, égoutté. Kinugoshi : le lait coagulé tel quel dans le contenant.
+
+### Aburaage
+Tofu à lait de soja plus dilué, découpé en tranches, frit : d'abord à basse température (l'eau se transforme en vapeur et le gonfle), puis à haute température (la surface croustille, il ne se dégonfle pas). Il s'ouvre en poche.
+
+### Lait de soja
+Soja trempé, broyé, allongé d'eau, cuit et filtré. Protéines végétales de qualité, plus digestes sous cette forme.
+
+### Yaki-dōfu
+Tofu ferme pressé puis grillé : oden, sukiyaki, dengaku. Celui du commerce est souvent seulement coloré en surface ; grillé au charbon de bois, le tofu dégage une très bonne odeur de brûlé.
+
+### Yuba
+La peau qui se forme sur le lait de soja chauffé : protéines coagulées. Dessus lisse, dessous collant, goût riche sans caractère : va avec tout.
+
+### Natto
+Soja bouilli fermenté par le bacille du natto ; l'odeur d'ammoniac vient de la décomposition des protéines. Pour les non-habitués, le natto en paille (wara-zuto) est plus agréable ; la moutarde japonaise aide aussi. Contient de la nattokinase.
+
+### Tera-natto (shiokara-natto)
+Soja bouilli fermenté avec du koji d'orge et de soja et du sel ; souvent fabriqué dans les temples. Daitoku-ji, Tenryū-ji (Kyōto), Hamana-natto (Hamamatsu) : salé, astringent, proche du miso.
+
+### Azuki
+Cité dans le Kojiki ; base de l'an (pâte sucrée) des wagashi. Goût puissant et noble, arôme sans odeur de haricot.
+
+### Kuromame
+Variété noire du soja, pour le nimame du Nouvel An. Sa couleur vient de l'anthocyane (polyphénol).
+
+### Fèves (soramame)
+Gousses dressées vers le ciel (d'où le nom). Originaires du nord de l'Afrique et d'Asie occidentale ; au Japon vers le VIIIe siècle (moine Gyōki).
+
+### Cacahuète
+Fruit qui mûrit sous terre après la chute de la fleur ; Chiba produit les trois quarts du total.
+
+## Lexique
+- 豆腐 (とうふ) tofu
+- 油揚げ (あぶらあげ) aburaage
+- 湯葉 (ゆば) yuba
+- 納豆 (なっとう) natto
+- 寺納豆 (てらなっとう) tera-natto
+- 小豆 (あずき) azuki
+- 黒豆 (くろまめ) haricots noirs
+- 空豆 (そらまめ) fèves

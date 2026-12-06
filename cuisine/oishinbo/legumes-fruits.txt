@@ -1,0 +1,58 @@
+nom: Légumes-fruits : concombre, aubergine, tomate, poivron, maïs
+japonais: 果菜
+litteral: 
+romaji: kasai
+anglais: 
+francais: 
+en_clair: Concombre, aubergine, tomate, tomate pelée, paprika, maïs, ginkgo.
+autres_noms: 
+theme: 
+liens: mais-doux, tomate-mure, nasu-nuoc-mam, concombre-bloom, hoba-yaki
+pays: Japon
+saveur: 
+familles: légume
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, légume
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Concombre, aubergine, tomate, tomate pelée, paprika, maïs, ginkgo.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les légumes-fruits.
+
+## Détail
+### Concombre
+Légume d'été par excellence, au parfum frais et croquant. Les verrues (ibo) piquantes sont signe de fraîcheur. Voir la fiche sur le bloom.
+
+### Aubergine (nasu)
+S'accorde avec l'huile. Sautée avec de la viande, de l'oignon, du poivron : bon, mais seule elle montre mieux son goût. Une bonne aubergine est souple, élastique, à peau fine et chair homogène ; sa légèreté inattendue pour sa taille signale une chair spongieuse.
+
+### Tomate
+À l'origine dans les Andes. Les tomates sont souvent cueillies vertes pour éviter qu'elles ne s'abîment : arôme et goût en pâtissent. La tomate mûre à point a le vrai goût. Le lycopène, antioxydant, est abondant dans les tomates rouges.
+
+### Tomates pelées en boîte
+Boîte de tomates entières pelées au jus (« whole » = entières). Une conserve peut être bonne ; choisir si possible des tomates bio.
+
+### Paprika
+Poivron doux coloré, sans piquant, mais au parfum proche du piment. Amélioré en Hongrie (le mot est hongrois, « poivre »). Chair épaisse, douce.
+
+### Maïs
+L'une des trois grandes céréales. Maïs doux (sucré), maïs à éclater (pop-corn), maïs dur (farine). Longtemps céréale de substitution, d'où une mauvaise réputation injustifiée.
+
+### Ginkgo (ginnan)
+Graine du ginkgo ; la pulpe sent très mauvais. Se met dans le chawanmushi, les nabe, le hōba-yaki, ou en kakiage. Léger toxique à dose excessive, surtout pour les enfants : modération.
+
+## Lexique
+- 胡瓜 (きゅうり) concombre
+- 茄子 (なす) aubergine
+- トマト tomate
+- パプリカ paprika
+- 玉蜀黍 (とうもろこし) maïs
+- 銀杏 (ぎんなん) ginkgo

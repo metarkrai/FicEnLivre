@@ -1,0 +1,59 @@
+nom: Huiles et graisses de cuisson
+japonais: 食用油
+litteral: 
+romaji: shokuyōyu
+anglais: 
+francais: 
+en_clair: Huile de sésame, olive, soja, coton, arachide, colza, ra-yu.
+autres_noms: 
+theme: 
+liens: huile-olive, goma-abura-tamashime, tempura, porc-morceaux
+pays: Japon
+saveur: 
+familles: huile
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, huile
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Huile de sésame, olive, soja, coton, arachide, colza, ra-yu.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les huiles.
+
+## Détail
+### Japon : huile à tempura ou à salade
+Autrefois on séparait « huile à tempura » (friture) et « huile à salade » (plus raffinée, haut de gamme) sans se demander de quelles huiles elles étaient faites : signe, selon le jeu, du peu d'attention portée aux huiles.
+
+### Olive
+Voir la fiche sur l'huile d'olive. L'acide oléique ferait baisser le mauvais cholestérol ; les régions qui en consomment beaucoup auraient moins de maladies cardiaques (affirmations du jeu).
+
+### Sésame
+Le sésame contient environ 50 % d'huile. L'huile de première pression tamashime est la meilleure. Riche en acides oléique et linoléique, elle vieillit lentement.
+
+### Soja
+Fabriquée au Japon depuis longtemps, comme le colza ; légère, neutre, c'est l'huile de cuisson la plus produite au monde.
+
+### Graines de coton
+Goût rond et léger, stable à la chaleur, riche en vitamine E, s'oxyde peu ; friture, sauté, assaisonnement ; sert aussi pour étirer les sōmen à la main.
+
+### Arachide
+Légère et nette malgré l'image grasse de la cacahuète ; résiste bien à la chaleur : sautés et fritures.
+
+### Ra-yu
+Huile de sésame ou végétale chauffée avec du piment pour en extraire piquant et couleur. En Chine, on ne l'utilise pas pour les gyōza ; l'usage est né après la guerre au Japon.
+
+### Saindoux et graisse de bœuf
+Voir les fiches sur le porc et le bœuf.
+
+## Lexique
+- 油 (あぶら) huile
+- 胡麻油 (ごまあぶら) huile de sésame
+- 落花生油 (らっかせいゆ) huile d'arachide
+- ラー油 ra-yu

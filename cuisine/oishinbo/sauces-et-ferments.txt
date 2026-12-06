@@ -1,0 +1,73 @@
+nom: Sauces et condiments fermentés
+japonais: 調味料
+litteral: 
+romaji: chōmiryō
+anglais: 
+francais: 
+en_clair: Shōyu, miso (riz, orge, soja, rouge, blanc, Hatchō), nuka, dashi, mirin, mayonnaise, ketchup, nuoc-mâm, kochujang, tianmianjiang, furu.
+autres_noms: 
+theme: 
+liens: shoyu, miso, dashi, mirin, mayonnaise-variantes, nukadoko, kusaya
+pays: Japon
+saveur: 
+familles: condiment
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, condiment, fermenté
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Shōyu, miso (riz, orge, soja, rouge, blanc, Hatchō), nuka, dashi, mirin, mayonnaise, ketchup, nuoc-mâm, kochujang, tianmianjiang, furu.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les condiments, avec les points pratiques.
+
+## Détail
+### Shōyu
+Koji de soja et blé dans de l'eau salée, fermenté et mûri. Origine rapportée par le jeu : un moine de l'époque de Kamakura aurait trouvé le liquide au fond d'un tonneau de miso. Types : koikuchi (courant), usukuchi (clair), tamari, shiro.
+
+### Miso
+Trois familles selon le koji : de riz (le plus répandu : miso blanc de Kyōto, Sendai), d'orge, de soja. Rouge (aka) : riz foncé, soja cuit à la vapeur à haute température, brunit ; goût dense et sec. Blanc (shiro) : beaucoup de koji de riz, mûrit vite, reste clair, peu salé : ne se garde pas longtemps, donc plat d'hiver, ozōni du Kansai. Hatchō : miso de soja du Chūbu, longue maturation, très foncé, astringent, peu sucré.
+
+### Nuka-miso
+Son de riz, sel et eau fermentés : la matière des nukazuke. Le son, produit de l'usinage du riz, est riche en nutriments.
+
+### Dashi
+Katsuobushi : voir la fiche ; dashi de katsuo et de kombu : base de la cuisine japonaise. Les copeaux préemballés donnent moins de parfum : râper juste avant. Kombu et katsuo ensemble : l'inosinate et le glutamate se renforcent. Katsuo : le plus produit à Kagoshima (Makurazaki). Au Kansai, le goût est celui du kombu, arrivé par bateau depuis Hokkaidō via Ōsaka.
+
+### Mirin
+Shōchū, riz gluant et koji, saccharifié : doux. Pour cuisiner (pas à boire) ; shirozake et otoso en sont faits. Le « hon-mirin » se distingue des imitations ; il ajoute douceur et profondeur, aide l'assaisonnement à pénétrer, évite que les aliments se défassent.
+
+### Mayonnaise
+Huile, vinaigre, œuf ; née en France ; japonaise depuis la fin de l'ère Taishō. Le jaune enrobe des gouttes d'huile, le tout en acidité. Voir la fiche sur la mayonnaise.
+
+### Ketchup
+« Ketchup » viendrait d'un mot chinois (dialecte) pour la sauce de poisson, passé en Asie du Sud-Est puis en Europe, avant de désigner une sauce de légumes.
+
+### Nuoc-mâm (nyokumamu)
+Sauce de poisson salé fermenté du Vietnam, base du goût ; l'umami vient du glutamate comme pour le shōyu. Voir aussi le nam pla (Thaïlande) et le shottsuru (Japon).
+
+### Kochujang
+Pâte coréenne de koji de riz et de poudre de piment ; rouge, sucrée et piquante ; bibimbap, bulgogi.
+
+### Tianmianjiang
+Pâte chinoise de farine et sel fermentée avec un koji spécial, « miso doux chinois » ; noire, brillante, douce ; sautés, sauce du canard de Pékin.
+
+### Furu (fǔrǔ)
+Tofu fermenté au koji. L'odeur est très forte, comme le kusaya ; une fois le goût acquis, on y revient. Des protéines décomposées donnent une saveur profonde.
+
+## Lexique
+- 醤油 (しょうゆ) shōyu
+- 味噌 (みそ) miso
+- 糠味噌 (ぬかみそ) nuka-miso
+- みりん mirin
+- マヨネーズ mayonnaise
+- ニョクマム nuoc-mâm
+- コチュジャン kochujang
+- 甜面醤 (てんめんじゃん) tianmianjiang
+- 腐乳 (ふにゅう) furu

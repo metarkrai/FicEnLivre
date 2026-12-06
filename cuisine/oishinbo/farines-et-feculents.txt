@@ -1,0 +1,66 @@
+nom: Farines et fécules
+japonais: 粉類
+litteral: 
+romaji: konarui
+anglais: 
+francais: 
+en_clair: Farine forte, moyenne, faible, ukiko, katakuriko, kudzu, kinako, riz, maïs, tapioca, levure.
+autres_noms: 
+theme: 
+liens: hon-kuzu, tempura, mochi, dango-maison
+pays: Japon
+saveur: 
+familles: farine
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, farine
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Farine forte, moyenne, faible, ukiko, katakuriko, kudzu, kinako, riz, maïs, tapioca, levure.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les farines et amidons.
+
+## Détail
+### Farines de blé
+Amidon et protéines forment le gluten avec l'eau. Forte (kyōriki-ko) : plus de protéines, blé dur d'Amérique ou du Canada ; pour pain et nouilles chinoises ; trop dure pour les pâtisseries. Faible (hakuriki-ko) : blé tendre, peu collante ; gâteaux et pâte à tempura, que l'on garde au frais pour éviter qu'elle devienne collante. « Meriken-ko » vient de « American ».
+
+### Ukiko
+Amidon de blé (gluten retiré), qui ne durcit pas à la cuisson ; wagashi, akashiyaki, pâtes frites chinoises. Un « hon-ukiko » est le vrai, par opposition à la fécule de patate douce.
+
+### Katakuriko
+À l'origine l'amidon de la racine d'une plante sauvage (katakuri), devenue rare ; aujourd'hui surtout de pomme de terre. Épaissit les sauces, entre dans les wagashi. Pareil pour la fécule de fougère (warabi-ko).
+
+### Kudzu
+Amidon de racine de kudzu, pour sauces (an) et wagashi. Beaucoup de poudres « kuzuko » sont en fait de la fécule de pomme de terre ; chercher la mention « hon-kuzuko ».
+
+### Kinako
+Soja grillé moulu ; sert pour le wagashi, ou mélangé au sucre pour enrober un mochi.
+
+### Farines de riz
+Terme général (kokuko). Jōshinko : riz non gluant poli moulu ; plus gros : nami-shinko ; plus fin : jōyō-ko. Absorbe mal l'eau, sans gluten : pour des dango, pétrir à l'eau bouillante. Shiratamako : riz gluant moulu, lavé et séché (« kanzarashi », exposé au froid de l'hiver) ; le moelleux ne se retrouve qu'avec du pur riz gluant.
+
+### Tapioca
+Amidon de racine de manioc ; la racine, toxique, est écrasée et rincée pour en retirer le poison. Goût raffiné, texture élastique.
+
+### Farine de maïs
+Albumen du maïs sans peau ni germe, par taille de grain. Le maïs dur convient le mieux. Les gros grains (corn grits) sont croquants ; plus fins, le corn meal se mélange à la farine de blé.
+
+### Levure chimique
+Agent levant : le bicarbonate libère du gaz carbonique au contact de l'eau puis de la chaleur ; des acides (acide tartrique…) règlent le moment de libération.
+
+## Lexique
+- 薄力粉 (はくりきこ) farine faible
+- 強力粉 (きょうりきこ) farine forte
+- 浮粉 (うきこ) fécule de blé
+- 片栗粉 (かたくりこ) fécule
+- 本葛粉 (ほんくずこ) vrai kudzu
+- きな粉 kinako
+- 上新粉 (じょうしんこ) farine de riz
+- 白玉粉 (しらたまこ) farine de riz gluant

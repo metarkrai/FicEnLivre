@@ -1,0 +1,74 @@
+nom: Riz, nouilles, pains et pâtes
+japonais: 米・麺・パン
+litteral: 
+romaji: kome, men, pan
+anglais: 
+francais: 
+en_clair: Riz, riz gluant, mochi, udon, kishimen, spaghetti, nouilles chinoises, hiyamugi, peaux de gyōza, pains.
+autres_noms: 
+theme: 
+liens: riz-nature, hagama, laver-riz, mochi, udon, nouilles, kansui
+pays: Japon
+saveur: 
+familles: céréale
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, céréale
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Riz, riz gluant, mochi, udon, kishimen, spaghetti, nouilles chinoises, hiyamugi, peaux de gyōza, pains.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les féculents de base.
+
+## Détail
+### Riz
+Le riz japonais est presque entièrement à grain court : riche en amylopectine, donc collant. Idéalement cuit en marmite hagama au fourneau à bois ; à la maison, le cuiseur à induction s'en approche (avis du jeu). Pour la cuisson, voir la fiche sur le lavage du riz.
+
+### Riz gluant (mochi-gome)
+Opaque, blanc laiteux, très riche en amylopectine : il colle fortement cuit à la vapeur. Pour le mochi, l'okowa (riz gluant cuit), ou broyé en shiratamako et dōmyōji-ko.
+
+### Mochi
+Un mochi pilé à la main au mortier est lisse et élastique ; celui du commerce, fait avec un riz médiocre et extrudé, n'a ni le goût ni la texture.
+
+### Udon
+Nouille ancienne du Japon, faite de farine à amidon collant : l'amidon, avec l'eau et la chaleur, forme une pâte qui donne le moelleux. Au Kantō, bouillon sombre et fort ; au Kansai, bouillon léger.
+
+### Kishimen
+Nouille plate de Nagoya, plus fine que l'udon : cuit très vite, attention.
+
+### Spaghetti
+Faits de semoule de blé dur (durum), très riche en gluten : la farine ordinaire ne donnerait pas cette texture ferme et élastique.
+
+### Nouilles chinoises
+Plus fines que l'udon et fermes : farine forte. Beaucoup contiennent du kansui ; le jeu conseille de choisir des nouilles sans kansui (voir la fiche kansui).
+
+### Hiyamugi
+Nouille de blé comme l'udon et le sōmen ; mangée froide, trempée dans un tsuyu. Vient de « kirimugi » (nouilles coupées) servies froides.
+
+### Peau de gyōza
+Farine, eau, sel, reposée. Pour les raviolis de crevette cantonais, une pâte translucide à base d'amidon. Ce n'est pas un simple emballage : la peau fait la moitié du goût ; l'idéal est de la faire soi-même.
+
+### Pain de mie et baguette
+Le pain est arrivé à la fin du shogunat par la France, puis l'Angleterre à l'ère Meiji (d'où le shokupan). La baguette (« bâton ») n'a que farine, sel, levure, eau, avec une croûte croquante.
+
+### Hot cake
+Farine, levure chimique, œuf, sucre, lait ; cuit épais et moelleux, beurre et sirop. Le mot est japonais : « pancake » ailleurs.
+
+### Pain râpé (panko)
+Chapelure : à gros grains, elle boit un peu d'huile et croustille ; à grains fins, l'huile s'égoutte mieux. Mixer du pain frais donne de la chapelure fraîche maison.
+
+## Lexique
+- 米 (こめ) riz
+- 餅 (もち) mochi
+- うどん udon
+- きしめん kishimen
+- 冷や麦 (ひやむぎ) hiyamugi
+- 餃子の皮 (ぎょうざのかわ) peau de gyōza
+- パン粉 (パンこ) chapelure

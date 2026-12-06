@@ -1,0 +1,64 @@
+nom: Poulet : morceaux et abats
+japonais: 鶏肉の部位
+litteral: 
+romaji: toriniku no bui
+anglais: 
+francais: 
+en_clair: Cuisse, blanc, aiguillette, peau, foie, gésier, cœur, carcasse, caille.
+autres_noms: 
+theme: 
+liens: bouillon-poule, jidori, nagoya-cochin, tsukune-oyakodon
+pays: Japon
+saveur: 
+familles: viande
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, volaille
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Cuisse, blanc, aiguillette, peau, foie, gésier, cœur, carcasse, caille.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Chaque morceau a sa cuisine ; plus un abat est frais, meilleur il est (éviter noirâtre ou suintant).
+
+## Détail
+### Cuisse
+Muscle très sollicité : ferme, goûteuse, juteuse. Avec l'os, mijotée entière, elle donne plus de goût ; garder la peau enferme le jus. Choisir de la viande rose et luisante, sans mauvaise odeur.
+
+### Blanc (mune)
+Sans peau, presque aussi léger que l'aiguillette ; doux. Maigre, donc elle sèche si on la cuit trop : rester moelleux.
+
+### Aiguillette (sasami)
+Tendre, peu grasse, saveur douce, nom venu de sa forme de feuille de bambou. Un bref passage à l'eau chaude (yubiki) la rend moelleuse dehors, ferme dedans, plus goûteuse.
+
+### Peau
+Sa graisse contient de l'acide linoléique ; riche en collagène et vitamine A. Le meilleur est le cou (seseri), mince, tendre, peu gras.
+
+### Foie
+Le plus tendre des abats, riche en fer, vitamine A et folates, peu calorique. Bien dégorgé de son sang et très frais, il n'a plus d'odeur et se mange même cru.
+
+### Gésier (sunagimo)
+Muscle qui recouvre l'estomac ; les oiseaux, sans dents, broient avec du gravier. Croquant, riche en protéines, peu calorique. Frais, il est bleuté ; à sauter, frire ou mijoter, ou même cru (croquant).
+
+### Cœur (hatsu)
+Petit muscle rond, croquant, discret en goût ; une bonne entrée pour ceux qui n'aiment pas le foie.
+
+### Carcasse (toriGara)
+Os restants : bouillon léger, économique, base des soupes familiales et des ramen. Riche en glutamate, moins en collagène que l'os de porc, donc bouillon clair, non trouble.
+
+### Caille
+Petit oiseau de 15 cm de la famille des faisans. Viande plus forte que le poulet, sans excès. Hachée avec l'os en boulettes, frite, rôtie. Ses œufs sont plus nutritifs que ceux de poule.
+
+## Lexique
+- 鶏もも (とりもも) cuisse
+- ささみ aiguillette
+- 砂肝 (すなぎも) gésier
+- ハツ cœur
+- 鶏ガラ (とりがら) carcasse
+- せせり peau du cou

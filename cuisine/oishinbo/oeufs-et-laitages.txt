@@ -1,0 +1,60 @@
+nom: Œufs, lait, crème, beurre, fromages
+japonais: 卵・乳製品
+litteral: 
+romaji: tamago, nyūseihin
+anglais: 
+francais: 
+en_clair: Œuf frais, lait, crème, beurre, fromages (camembert, mozzarella, parmesan).
+autres_noms: 
+theme: 
+liens: oeuf-frais, lait-pasteurisation, fromages, parmesan, camembert-four
+pays: Japon
+saveur: 
+familles: produit laitier
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, œuf, lait
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Œuf frais, lait, crème, beurre, fromages (camembert, mozzarella, parmesan).
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les œufs et les produits laitiers.
+
+## Détail
+### Œuf
+Toujours frais. Un œuf frais a une coquille rugueuse, et cassé il reste bombé ; un blanc qui s'étale est vieux, car les chalazes se sont affaiblies et ne soutiennent plus le jaune. Voir la fiche sur l'œuf frais.
+
+### Lait
+Riche en calcium, protéines et lipides. Le lait pasteurisé à basse température, sans rien d'ajouté, est le meilleur selon le jeu ; choisir aussi l'emballage avec soin.
+
+### Crème fraîche (nama-kurīmu)
+Au sens strict, matière grasse du lait séparée ; sinon la mention est « aliment à base de produits laitiers ». En pratique, les imitations (additifs) sont toutes appelées « crème ».
+
+### Beurre
+Matière grasse du lait malaxée, indispensable à la cuisine française avec la crème. Salé ou non salé ; en Europe, le beurre fermenté existe aussi.
+
+### Fromages
+Deux catégories : naturel (le vrai fromage) et fondu (mélange de naturels chauffé), voir la fiche sur les fromages.
+
+### Fromage râpé
+Tout fromage en poudre n'est pas du parmesan, même s'il en porte le nom : à vérifier. Voir la fiche sur le parmesan.
+
+### Camembert
+Fromage à croûte fleurie de lait de vache, du village de Camembert (nord-ouest de la France) ; fabrication très encadrée : température de chauffe, nombre de moulages…
+
+### Mozzarella
+De Campanie, près de Naples ; à l'origine lait de bufflonne (aujourd'hui aussi de vache). Doux, peu odorant ; c'est le fromage de la pizza.
+
+## Lexique
+- 卵 (たまご) œuf
+- 牛乳 (ぎゅうにゅう) lait
+- バター beurre
+- 生クリーム crème
+- チーズ fromage

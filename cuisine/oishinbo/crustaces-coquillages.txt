@@ -1,0 +1,65 @@
+nom: Crustacés, coquillages, oursin
+japonais: 甲殻類・貝・ウニ
+litteral: 
+romaji: kōkakurui, kai, uni
+anglais: 
+francais: 
+en_clair: Crevettes, langouste, crabe, palourde, ormeau, huître, oursin, pétoncle.
+autres_noms: 
+theme: 
+liens: kaki-cru, ise-ebi-truffe, awabi-mushi, hotate-meshi, tako, ika-frais, shumai
+pays: Japon
+saveur: 
+familles: fruits de mer
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, fruits de mer
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Crevettes, langouste, crabe, palourde, ormeau, huître, oursin, pétoncle.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Les Japonais mangent environ le quart des crevettes pêchées dans le monde, les deux tiers des poulpes et près de la moitié des calmars. La fraîcheur décide du goût.
+
+## Détail
+### Crevettes
+Les longues moustaches et le dos courbé symbolisent la longévité. La meilleure est la kuruma-ebi (aussi élevée) ; la amaebi vit en eau profonde. L'odeur « de crevette » est en fait celle de la décomposition : fraîche, elle ne sent pas. La shiba-ebi (15 cm environ, jaune pâle tacheté de bleu) sert pour tempura et sushi ; son nom vient de Shibaura (Tokyo).
+
+### Crevettes séchées
+Réhydratées, utilisées en cuisine chinoise (sautés, soupes) ; riches en calcium, parfument tout d'un arôme grillé.
+
+### Langouste (ise-ebi)
+Jusqu'à 30 cm ; en sashimi, chair ferme et sucrée ; grillée, parfumée. La coupe en deux et le grill vif dans la carapace (onigawara-yaki) sont recommandés. Celle d'Ise est la meilleure.
+
+### Crabe hanasaki
+Parent du crabe royal, vivant seulement près de Nemuro (Hokkaidō) ; techniquement un bernard-l'ermite. Il rougit à la cuisson comme une fleur. Chair très tendre, élastique et sucrée.
+
+### Palourde (asari)
+Coquille bien fermée, motif net = frais. Ne pas trop cuire : la chair durcit. La plupart de celles du marché sont importées de Chine et de Corée : plus grosses, mais moins parfumées que les locales.
+
+### Ormeau (awabi)
+Cru, net et vif ; en mijoté salé ; séché, il devient bien plus complexe. Le foie est un grand mets.
+
+### Huître (kaki)
+Cuite, l'odeur marine disparaît, le goût se renforce ; trop cuite, tout est perdu. Saison de septembre à avril, meilleure au printemps.
+
+### Oursin (uni)
+Printemps à début d'été. Rouge-orangé, goût fort = femelle (ovaire) ; plus pâle et léger = mâle. Le murasaki-uni a un caractère marqué, le bafun-uni (épines courtes) est plus doux. L'oursin du commerce, lavé à l'eau salée et à l'acide borique, perd son parfum.
+
+### Pétoncle (hotate)
+Goût doux à l'origine ; cuit, il se raffermit et gagne en goût. Séché, très prisé en cuisine chinoise (soupes, sautés), avec un goût complexe.
+
+## Lexique
+- 海老 (えび) crevette
+- 伊勢エビ langouste
+- 浅蜊 (あさり) palourde
+- 鮑 (あわび) ormeau
+- 牡蠣 (かき) huître
+- 雲丹 (うに) oursin
+- 帆立 (ほたて) pétoncle

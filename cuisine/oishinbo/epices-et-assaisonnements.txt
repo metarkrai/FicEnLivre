@@ -1,0 +1,72 @@
+nom: Épices et assaisonnements
+japonais: 香辛料
+litteral: 
+romaji: kōshinryō
+anglais: 
+francais: 
+en_clair: Poivre, sansho, piment, shichimi, curry, câpres, moutarde, badiane, laurier, chinpi, yuzu-kosho.
+autres_noms: 
+theme: 
+liens: karashi, moutarde-dijon, karashi-mentaiko, unagi-kabayaki
+pays: Japon
+saveur: 
+familles: épice
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, épice
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Poivre, sansho, piment, shichimi, curry, câpres, moutarde, badiane, laurier, chinpi, yuzu-kosho.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les épices.
+
+## Détail
+### Poivre
+« Roi des épices », utilisé du début à la fin. Trois types : vert (fruit vert frais, vif, pour le steak au poivre), noir (fruit entier séché, parfum et piquant forts), blanc (graine seule du fruit mûr).
+
+### Sansho
+Épice japonaise ancienne : fruit piquant, peau, jeunes feuilles parfumées (kinome, décor). La peau séchée en poudre accompagne l'anguille kabayaki. En cuisine du Sichuan, la baie séchée est le huajiao (poivre du Sichuan).
+
+### Piment
+Originaire d'Amérique latine, arrivé au Japon vers le XVIe siècle puis en Corée, où il s'est répandu ; vert quand immature, rouge mûr. Cultivé au froid, il est moins piquant : le piment coréen est doux et rond, ce qui permet un karashi-mentaiko parfumé et peu piquant.
+
+### Ichimi et shichimi
+Ichimi : poudre de piments forts séchés (takanotsume…). Shichimi : ichimi plus sansho, sésame, chinpi, shiso, etc. (sept éléments), pour l'udon.
+
+### Curry en poudre
+Né en Angleterre, pas en Inde : là-bas on compose les épices par plat. Les Anglais, peu habitués, ont fait un mélange qui leur plaise.
+
+### Câpres
+Boutons de câprier confits au sel ou au vinaigre : séchés, ils perdraient leur goût ; la fermentation retire l'amertume. Avec le saumon fumé.
+
+### Moutarde japonaise (karashi)
+Graines de karashina en pâte. Le tube vaut moins que la pâte faite maison. L'huile essentielle d'allyle transforme l'ammoniac : bon pour masquer l'odeur du natto. La moutarde occidentale est différente (graines blanches ou noires) ; celle de Dijon en est l'exemple.
+
+### Badiane (hakkaku)
+Fruit sec d'un arbre chinois, huit branches ; parfum et anti-odeur en cuisine chinoise.
+
+### Laurier
+Feuille séchée du laurier-sauce ; peu amère, atténue l'odeur des viandes ; indispensable aux mijotés.
+
+### Chinpi
+Peau de mandarine mûre séchée (surtout du mikan Unshū) ; plus il est vieux, mieux c'est ; dans le curry et le shichimi.
+
+### Yuzu-kosho
+Piment broyé avec du yuzu, né à Ōita ; ici « kosho » veut dire piment (au Kyūshū le poivre se dit « yō-koshō »). Pour nabe, sashimi et sauce de gyōza à l'eau.
+
+## Lexique
+- 胡椒 (こしょう) poivre
+- 山椒 (さんしょう) sansho
+- 唐辛子 (とうがらし) piment
+- 七味 (しちみ) shichimi
+- カレー粉 curry
+- 八角 (はっかく) badiane
+- 陳皮 (ちんぴ) chinpi
+- 柚子胡椒 (ゆずこしょう) yuzu-kosho
