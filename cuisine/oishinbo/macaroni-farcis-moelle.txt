@@ -12,7 +12,7 @@ pays: Italie
 saveur: salé
 familles: pâtes
 type: plat
-etiquettes: pâtes, macaroni, moelle, farce, four, veau
+etiquettes: pâtes, macaroni, moelle, farce, four, veau, insolite
 tome: 9
 chapitre: 78
 episode: 106

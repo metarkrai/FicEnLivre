@@ -12,7 +12,7 @@ pays: France
 saveur: sucré
 familles: pain, pâtisserie
 type: plat
-etiquettes: Bretagne, Douarnenez, beurre demi-sel, caramel, feuilletage
+etiquettes: Bretagne, Douarnenez, beurre demi-sel, caramel, feuilletage, viennoiserie
 tome: 2
 chapitre: 11
 pages: 85-92, 108

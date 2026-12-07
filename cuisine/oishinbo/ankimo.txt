@@ -11,7 +11,7 @@ pays: Japon
 saveur: salé
 familles: poisson
 type: plat
-etiquettes: abats, saké, vapeur, ponzu
+etiquettes: abats, saké, vapeur, ponzu, insolite
 tome: 1
 chapitre: 2
 episode: 1

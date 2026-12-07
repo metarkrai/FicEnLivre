@@ -12,7 +12,7 @@ pays: France
 saveur: sucré
 familles: pain, laitage
 type: plat
-etiquettes: Bretagne, feuilletage, crème pâtissière
+etiquettes: Bretagne, feuilletage, crème pâtissière, viennoiserie
 tome: 2
 chapitre: 11
 pages: 85-92, 108

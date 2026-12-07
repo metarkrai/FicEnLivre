@@ -12,7 +12,7 @@ pays: Chine
 saveur: salé
 familles: viande
 type: plat
-etiquettes: travers, douchi, vapeur, ail, dim sum
+etiquettes: travers, douchi, vapeur, ail, dim sum, insolite
 tome: 8
 chapitre: 62
 episode: 56

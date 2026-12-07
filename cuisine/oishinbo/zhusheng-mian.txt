@@ -12,7 +12,7 @@ pays: Chine
 saveur: neutre
 familles: nouilles
 type: fabrication
-etiquettes: nouilles, bambou, pâte, pétrissage, canard, oeuf
+etiquettes: nouilles, bambou, pâte, pétrissage, canard, oeuf, insolite
 tome: 8
 chapitre: 70
 episode: 36

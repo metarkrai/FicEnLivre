@@ -12,7 +12,7 @@ pays: France
 saveur: 
 familles: pain, viennoiserie, pâtisserie
 type: technique
-etiquettes: tours, beurre, froid, couches
+etiquettes: tours, beurre, froid, couches, viennoiserie
 tome: 1
 chapitre: 5
 pages: 119-124

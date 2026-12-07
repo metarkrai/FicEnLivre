@@ -12,7 +12,7 @@ pays: France
 saveur: acidulé
 familles: pain, laitage
 type: plat
-etiquettes: chèvre, beurre, pain enrichi
+etiquettes: chèvre, beurre, pain enrichi, viennoiserie
 tome: 2
 chapitre: 8
 pages: 27-30

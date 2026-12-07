@@ -13,10 +13,32 @@ const SAISONS=['printemps','été','automne','hiver','toute l\'année'];
 for(const [k,tous] of CHAMPS){const v=[...new Set(R.flatMap(r=>val(r,k)))].sort(k==='saison'?(a,b)=>SAISONS.indexOf(a)-SAISONS.indexOf(b):(a,b)=>a.localeCompare(b,'fr',{numeric:true}));if(!v.length)continue;
  const s=el('select');s.setAttribute('aria-label',tous);s.add(new Option(tous,''));
  v.forEach(x=>s.add(new Option(k==='tome'?'Tome '+x:k==='episode'?'Épisode '+x+' (anime)':x,x)));s.onchange=()=>{sel[k]=s.value;liste()};$('filtres').append(s)}
+const tousTxt=r=>net([r.nom,r.en_clair,r.resume,r.japonais,r.romaji,...val(r,'etiquettes'),...val(r,'familles')].join(' '));
+const etapes=r=>{const s=r.sections['Recette simple'];if(!s)return null;const e=(s.split('### Étapes')[1]||'');return e.split('\n').filter(x=>/^\d+\./.test(x)).length||null};
+const nbIngr=r=>{const s=r.sections['Recette simple'];if(!s)return 99;return (s.split('### Étapes')[0].match(/^- /gm)||[]).length};
+const minutes=r=>{const s=(r.sections['Recette simple']||'').split('### Étapes')[1];if(!s)return null;if(/(\d|une?|deux)\s*(heures?|h\b|jours?|nuits?|semaines?|mois)|toute la nuit|une nuit/i.test(s))return 999;let t=0;for(const m of s.matchAll(/(\d+)(?:\s*(?:à|-|ou)\s*(\d+))?\s*min/gi))t+=+(m[2]||m[1]);return t};
+const pa=r=>val(r,'pays').flatMap(p=>p.split('/').map(x=>x.trim()));
+const EUROPE=['France','Italie','Allemagne','Grèce','Écosse','Occident','Espagne'],ASIE=['Chine','Corée','Vietnam','Inde','Sri Lanka'];
+const estPlat=r=>r.type==='plat'||r.type==='fabrication';
+const eti=(r,...m)=>val(r,'etiquettes').some(x=>m.includes(x))||val(r,'familles').some(x=>m.includes(x));
+const vienn=r=>eti(r,'viennoiserie','feuilletage');
+const PRETS={oishinbo:[['',"Tout le dictionnaire",null],
+ ['Plats par origine',[['europe','Plats européens',r=>estPlat(r)&&pa(r).some(p=>EUROPE.includes(p))],['japon','Plats japonais',r=>estPlat(r)&&pa(r).includes('Japon')],['coree','Plats coréens',r=>estPlat(r)&&pa(r).includes('Corée')],['chine','Plats chinois',r=>estPlat(r)&&pa(r).includes('Chine')],['asie',"Plats d’Asie (hors Japon)",r=>estPlat(r)&&pa(r).some(p=>ASIE.includes(p))],['autres','Autres plats (Amériques, Océanie…)',r=>estPlat(r)&&pa(r).length&&!pa(r).some(p=>['Japon',...EUROPE,...ASIE].includes(p))],['insolite','Plats insolites',r=>eti(r,'insolite')]]],
+ ['Petites recettes',[['courte','Préparation courte (30 min ou moins)',r=>estPlat(r)&&minutes(r)!==null&&minutes(r)<=30],['peu','Très peu d’étapes (3 ou moins)',r=>estPlat(r)&&etapes(r)&&etapes(r)<=3],['simples','Simples : 4 étapes max, peu d’ingrédients',r=>estPlat(r)&&etapes(r)&&etapes(r)<=4&&nbIngr(r)<=7],['sechage','À sécher, fermenter ou conserver',r=>(estPlat(r)||r.type==='technique')&&r.sections['Recette simple']&&eti(r,'fermentation','fermenté','séchage','séché','produits séchés','conservation','conserve','zuke','tsukudani','salaison','maturation')]]],
+ ['Savoir-faire',[['tech','Techniques',r=>r.type==='technique'||r.type==='fabrication'||eti(r,'technique')],['uste','Ustensiles et accessoires',r=>r.type==='ustensile'],['ingr','Ingrédients',r=>r.type==='ingrédient'],['them','Thèmes et notions',r=>r.type==='thème'||r.type==='notion'||r.type==='région']]]],
+ yakitate:[['',"Tout le dictionnaire",null],
+ ['Boulangerie',[['pain','Pains',r=>estPlat(r)&&!vienn(r)],['vienn','Viennoiseries',r=>estPlat(r)&&vienn(r)],['jp','Pains japonais (Ja-pan)',r=>estPlat(r)&&pa(r).includes('Japon')],['fr','Pains d’inspiration française',r=>estPlat(r)&&pa(r).includes('France')]]],
+ ['Petites recettes',[['peu','Très peu d’étapes (4 ou moins)',r=>estPlat(r)&&etapes(r)&&etapes(r)<=4]]],
+ ['Savoir-faire',[['tech','Techniques de boulangerie',r=>r.type==='technique'||r.type==='fabrication'],['ingr','Farines, levures et ingrédients',r=>r.type==='ingrédient'],['them','Thèmes et notions',r=>r.type==='thème'||r.type==='notion']]]]};
+const PR=PRETS[M.cle]||PRETS[Object.keys(PRETS)[0]],pret={};
+{const s=$('rapide');for(const g of PR){if(g[2]===null){s.add(new Option(g[1],g[0]));continue}const o=document.createElement('optgroup');o.label=g[0];for(const [k,t,f] of g[1]){o.append(new Option(t,k));pret[k]=f}s.append(o)}
+ s.value=PR.flatMap(g=>g[2]===null?[]:g[1]).some(x=>x[0]===P.get('p'))?P.get('p'):'';s.onchange=()=>{liste();const u=new URL(location);s.value?u.searchParams.set('p',s.value):u.searchParams.delete('p');history.replaceState('','',u)}}
+const ouvrirF=o=>{$('filtres').hidden=!o;$('plusf').textContent=o?'−':'+';$('plusf').setAttribute('aria-expanded',o)};
+$('plusf').onclick=()=>ouvrirF($('filtres').hidden);
 const lettre=r=>net(r.nom)[0].toUpperCase();
-function liste(){const q=net($('q').value.trim()),l=R.filter(r=>Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
+function liste(){const q=net($('q').value.trim()),pf=pret[$('rapide').value],l=R.filter(r=>(!pf||pf(r))&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
  $('compte').textContent=l.length+' fiche'+(l.length>1?'s':'');$('liste').replaceChildren();$('lettres').replaceChildren();let c,g;
- const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois');th.forEach(r=>d.append(lien(r.id,r.nom)));$('liste').append(el('h2','Grands thèmes'),d)}
+ const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!pf&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois');th.forEach(r=>d.append(lien(r.id,r.nom)));$('liste').append(el('h2','Grands thèmes'),d)}
  for(const r of l){if(lettre(r)!==c){c=lettre(r);const h=el('h2',c);h.id='l-'+c;g=el('div','','grille');$('liste').append(h,g);const b=el('button',c);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}
   const b=el('button','','carte'),v=el('div',r.image?'':(r.japonais||r.nom).slice(0,2),'cv'),i=el('div','','infos'),t=el('div');
   if(r.image){const im=el('img');im.src=r.image;im.alt='';v.append(im)}
@@ -51,5 +73,5 @@ function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque
  if(noms.children.length)jp.append(noms);if(r.sections.Lexique){jp.append(el('h4','Petit lexique'));texte(jp,r.sections.Lexique)}if(jp.children.length>1)t.append(jp);
  if(r.statut)t.append(el('p','Fiche non vérifiée, recette non testée.','surnom'));
  fond.append(t);document.body.append(fond);document.body.classList.add('bloque');x.focus()}
-$('q').oninput=liste;addEventListener('hashchange',fiche);addEventListener('popstate',fiche);addEventListener('keydown',e=>{if(e.key==='Escape'&&fond){history.pushState('',document.title,location.pathname+location.search);fiche()}});
+$('q').oninput=liste;$('recherche').onsubmit=e=>{e.preventDefault();liste()};addEventListener('hashchange',fiche);addEventListener('popstate',fiche);addEventListener('keydown',e=>{if(e.key==='Escape'&&fond){history.pushState('',document.title,location.pathname+location.search);fiche()}});
 liste();fiche()})();

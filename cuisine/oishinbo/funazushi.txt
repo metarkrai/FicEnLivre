@@ -12,7 +12,7 @@ pays: Japon
 saveur: acide
 familles: poisson
 type: fabrication
-etiquettes: fermentation, lac Biwa, nigorobuna
+etiquettes: fermentation, lac Biwa, nigorobuna, insolite
 tome: 5
 chapitre: 40
 episode: 

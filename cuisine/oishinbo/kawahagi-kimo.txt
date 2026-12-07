@@ -12,7 +12,7 @@ pays: Japon
 saveur: salé
 familles: poisson
 type: plat
-etiquettes: poisson, foie, sashimi, kawahagi, shōyu
+etiquettes: poisson, foie, sashimi, kawahagi, shōyu, insolite
 tome: 9
 chapitre: 77
 episode: 74

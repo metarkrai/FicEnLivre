@@ -12,7 +12,7 @@ pays: Japon
 saveur: salé
 familles: 
 type: plat
-etiquettes: jeu DS, daurade, tête
+etiquettes: jeu DS, daurade, tête, insolite
 tome: 
 chapitre: 
 episode: 

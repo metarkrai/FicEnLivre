@@ -12,7 +12,7 @@ pays: Japon
 saveur: 
 familles: pain
 type: plat
-etiquettes: 
+etiquettes: viennoiserie
 tome: 
 chapitre: 
 episode: 

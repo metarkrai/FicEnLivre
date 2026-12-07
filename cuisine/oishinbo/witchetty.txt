@@ -11,7 +11,7 @@ pays: Australie
 saveur: salé
 familles: insecte
 type: ingrédient
-etiquettes: 
+etiquettes: insolite
 tome: 35, 59
 chapitre: 
 episode: 

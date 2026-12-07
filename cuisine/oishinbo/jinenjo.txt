@@ -12,7 +12,7 @@ pays: Japon
 saveur: neutre
 familles: légume
 type: ingrédient
-etiquettes: igname, racine, sauvage, collant, automne, déterrer
+etiquettes: igname, racine, sauvage, collant, automne, déterrer, insolite
 tome: 10
 chapitre: 87
 episode: 80

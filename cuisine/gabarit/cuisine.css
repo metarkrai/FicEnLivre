@@ -21,3 +21,4 @@ details{border:1px solid var(--line);border-radius:10px;padding:10px 14px}summar
 .japonais{margin-top:1.5em;border-top:1px solid #8884;font-size:.92em}
 #merci{margin:3em 0 1em;padding-top:1em;border-top:1px solid #8884;font-size:.9em;text-align:center}
 .planches img,.photo{max-height:320px;width:auto;max-width:100%}
+#rapide{flex:0 1 19rem;min-width:12rem}.chercher .btn{white-space:nowrap}#recherche-zone{margin-bottom:12px}#filtres{margin:12px 0 0}

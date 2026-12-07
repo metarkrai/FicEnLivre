@@ -12,7 +12,7 @@ pays: Japon
 saveur: salé
 familles: mollusque
 type: plat
-etiquettes: calmar, foie, sel, conserve
+etiquettes: calmar, foie, sel, conserve, insolite
 tome: 6
 chapitre: 48
 episode: 91

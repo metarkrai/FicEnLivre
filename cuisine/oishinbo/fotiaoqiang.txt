@@ -12,7 +12,7 @@ pays: Chine
 saveur: salé
 familles: soupe
 type: plat
-etiquettes: soupe, produits séchés, vin de Shaoxing, jarre, ormeau
+etiquettes: soupe, produits séchés, vin de Shaoxing, jarre, ormeau, insolite
 tome: 9
 chapitre: 75
 episode: 26

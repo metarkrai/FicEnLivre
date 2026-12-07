@@ -12,7 +12,7 @@ pays: Japon
 saveur: salé
 familles: volaille
 type: plat
-etiquettes: poulet, lotus, argile, four
+etiquettes: poulet, lotus, argile, four, insolite
 tome: 5
 chapitre: 40
 episode: 

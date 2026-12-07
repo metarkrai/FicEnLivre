@@ -12,7 +12,7 @@ pays: Japon
 saveur: salé
 familles: 
 type: plat
-etiquettes: jeu DS, nabe, abats
+etiquettes: jeu DS, nabe, abats, insolite
 tome: 
 chapitre: 
 episode: 

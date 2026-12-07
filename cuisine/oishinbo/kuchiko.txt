@@ -12,7 +12,7 @@ pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
-etiquettes: abats, séché, accompagnement du saké
+etiquettes: abats, séché, accompagnement du saké, insolite
 tome: 4
 chapitre: 30
 episode: 

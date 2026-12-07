@@ -12,7 +12,7 @@ pays: Japon
 saveur: salé
 familles: soja
 type: fabrication
-etiquettes: natto, paille, fermentation, 40 degrés, bactérie
+etiquettes: natto, paille, fermentation, 40 degrés, bactérie, insolite
 tome: 8
 chapitre: 66
 episode: 63

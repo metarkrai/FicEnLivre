@@ -12,7 +12,7 @@ pays: Japon
 saveur: salé
 familles: poisson
 type: plat
-etiquettes: bambou, flamme, crépine
+etiquettes: bambou, flamme, crépine, insolite
 tome: 5
 chapitre: 37
 episode: 
