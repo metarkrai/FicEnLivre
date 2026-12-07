@@ -17,7 +17,7 @@ tome: 1
 chapitre: 5
 pages: 119-124
 episode: 
-image: 
+image: y05-croissant-info.jpg
 statut: à vérifier
 resume: Faire des couches de pâte et de beurre en pliant et abaissant plusieurs fois, au froid.
 note_interne: Décompte de couches du tome 1 (54, 108, 324) non confirmé : le décompte courant est 27 pour trois tours simples et 81 pour quatre (La Libre). À vérifier sur un tome japonais.

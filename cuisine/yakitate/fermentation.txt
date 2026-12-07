@@ -17,7 +17,7 @@ tome: 1
 chapitre: 1
 pages: 17-18, 33-34, 40
 episode: 
-image: 
+image: y01-pate-qui-pousse.jpg
 statut: à vérifier
 resume: Faire lever la pâte : la levure produit du gaz et des arômes, la température règle la vitesse.
 note_interne: Le tome 1 décrit deux pousses pour le pain de mie (p.33) et un atelier réglé vers 86 °F soit 30 °C (p.40).

@@ -15,7 +15,7 @@ etiquettes:
 tome: 
 chapitre: 
 episode: 44
-image: 
+image: y01-fontaine-farine.jpg
 statut: à vérifier
 resume: Pain à base de riz.
 

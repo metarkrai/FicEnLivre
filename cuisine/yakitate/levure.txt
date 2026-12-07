@@ -17,7 +17,7 @@ tome: 1
 chapitre: 1
 pages: 17, 40
 episode: 
-image: 
+image: y02-levures-naturelles.jpg
 statut: à vérifier
 resume: Champignon microscopique qui produit du gaz dans la pâte et la fait lever.
 note_interne: Le tome 1 relie la qualité du pain à la température de la pâte et de l'atelier (p.40).

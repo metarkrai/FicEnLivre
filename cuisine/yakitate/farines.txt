@@ -15,7 +15,7 @@ etiquettes:
 tome: 
 chapitre: 
 episode: 
-image: 
+image: y01-fontaine-farine.jpg
 statut: à vérifier
 resume: Blé, seigle, riz, sarrasin.
 

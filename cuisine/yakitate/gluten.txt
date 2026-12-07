@@ -17,7 +17,7 @@ tome: 1
 chapitre: 1
 pages: 17-18
 episode: 
-image: 
+image: y01-fontaine-farine.jpg
 statut: à vérifier
 resume: Réseau élastique formé par les protéines du blé quand on pétrit la pâte avec de l'eau.
 note_interne: Le tome 1 montre la formation du gluten au pétrissage à la main, en cinq minutes environ (p.17-18).

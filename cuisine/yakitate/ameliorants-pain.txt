@@ -17,7 +17,7 @@ tome: 1
 chapitre: 8
 pages: 150-154
 episode: 
-image: 
+image: y01-ingredients-pate.jpg
 statut: à vérifier
 resume: Malt, acide ascorbique et farines de fève ou de soja aident la pâte à lever et à tenir, en petites doses.
 note_interne: Le tome 1 évoque l'effet de ces additifs sur la pâte (p.150-154), sans chiffres. Doses du décret de 1993 reprises de sources générales. À vérifier sur le texte du décret.

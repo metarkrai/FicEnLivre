@@ -15,7 +15,7 @@ etiquettes:
 tome: 3
 chapitre: 
 episode: 
-image: 
+image: y03-pain-de-mie-kawachi.jpg
 statut: à vérifier
 resume: Conserver le pain sans additif.
 

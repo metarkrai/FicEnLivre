@@ -16,7 +16,7 @@ etiquettes:
 tome: 
 chapitre: 
 episode: 
-image: 
+image: y01-pate-qui-pousse.jpg
 statut: à vérifier
 resume: Un reste de pâte de la veille.
 

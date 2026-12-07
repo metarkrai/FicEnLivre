@@ -15,7 +15,7 @@ etiquettes:
 tome: 
 chapitre: 
 episode: 
-image: 
+image: y02-levures-naturelles.jpg
 statut: à vérifier
 resume: Culture de levures et de bactéries.
 

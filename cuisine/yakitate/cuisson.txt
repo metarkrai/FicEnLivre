@@ -15,7 +15,7 @@ etiquettes: four, chaleur tournante, chaleur statique, chaleur pulsée, conversi
 tome: 
 chapitre: 
 episode: 
-image: 
+image: y01-pain-moule-pousse.jpg
 statut: à vérifier
 resume: Statique ou tournante : règle de conversion (environ 20 °C de moins, un peu moins de temps) et choix du mode selon la pâte.
 note_interne: Fiche de rappel ajoutée au tome 4 : les recettes des fiches Yakitate donnent les deux réglages. Les valeurs sont des repères de fabricants et de sites de cuisine, à ajuster au four réel.
