@@ -1,21 +1,12 @@
-# Oishinbo, tome 11
+# Oishinbo tome 11 : petites infos
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-11/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Relu sur l'exemplaire japonais le 7 décembre 2026. Reformulations personnelles. Texte : Tetsu Kariya. Dessin : Akira Hanasaki. © Shōgakukan.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 真夏の氷|Qualité de l'eau d'un bar ; kakigōri (glace pilée) |
-| 魚の醍醐味（前後）|Laitance de fugu contre laitance de morue ; cervelles d'agneau et de veau frites |
-| 香港味勝負（前中後）|Desserts chinois ; lait de coco ; graisse de grenouille ; ishoku dōgen (médecine et nourriture de même source) ; marché aux produits de la mer ; lèvres et yeux d'un poisson |
-| お菓子と夢|Additifs dans les confiseries pour enfants ; gâteau sûr, bon, abordable |
-| トンカツ慕情|Tonkatsu d'autrefois |
-| フォン・ド・ヴォー（前後）|Fond de veau fait entièrement ; filet de bœuf |
+Chapitres 92 à 101 (épisodes de l'anime : 40, 52, 52, 45, 45, 46, 53, 35, 57, 57)
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- Graisse de grenouille (hasma) : dessert chinois, en réalité tissu des oviductes d'une grenouille.
-- Nezumibata : probablement un poisson (mérou à bosse), à confirmer.
-
-## Notes internes
-- Cervelles et abats : réglementation à vérifier. « Sūkō » : nom de dessert non identifié.
+1. Glace d'été, eau et whisky (ch. 92) : glace claire, mizuwari. Notes seulement, pas de fiche.
+2. Laitance de morue (ch. 93-94) → [[shirako-tara]], [[fugu]]
+3. Concours de cuisine de Hong Kong (ch. 95-97) → [[poisson-vapeur-cantonais]], [[nuoc-mam]], [[xianyu-poisson-sale]], [[lap-cheong]], [[cochon-de-lait-canton]], [[fotiaoqiang]]
+4. Desserts et rêve (ch. 98) : pâtisserie et additifs, notes seulement. Nid d'hirondelle et xuehama (ch. 96-97) → [[dessert-nid-hirondelle]]
+5. Nostalgie du tonkatsu (ch. 99) → [[saindoux-maison]], [[tonkatsu]]
+6. Fond de veau (ch. 100-101) → [[fond-de-veau]]

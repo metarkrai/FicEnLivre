@@ -1,0 +1,57 @@
+nom: Poisson entier à la vapeur (style cantonais)
+japonais: 清蒸
+litteral: 
+romaji: qīngzhēng (seijō)
+anglais: Cantonese steamed fish
+francais: poisson vapeur
+en_clair: poisson entier cuit à la vapeur, nappé de gingembre et de ciboule
+autres_noms: 
+theme: chine
+liens: nuoc-mam, chine, gingembre-rape
+pays: Chine
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: vapeur, poisson, nuoc-mam
+tome: 11
+chapitre: 95, 96, 97
+episode: 45, 46
+image: t11-poisson-vapeur-cantonais-g1.jpg
+planches: t11-poisson-vapeur-cantonais-g1.jpg | Poisson entier à la vapeur, gingembre en aiguilles ; t11-poisson-vapeur-cantonais-g2.jpg | Lèvres et joues, seuls morceaux servis ; t11-poisson-vapeur-cantonais-g3.jpg | La sauce de poisson, à part
+statut: à vérifier
+resume: Gros poisson cuit à la vapeur juste à point ; le manga sert aussi les seules lèvres et joues, à tremper dans un nuoc-mam.
+note_interne: Le chapitre vante un gros mérou rare cuit quasi sans reste de sang le long de l'arête ; par prudence on écrit cuit à cœur. Le deuxième plat : lèvres et joues du poisson, vapeur, sauce nuoc-mam, coriandre et piment vert. Aucun temps ni quantité dans le chapitre.
+sources: 
+verification: 
+
+## L'essentiel
+Un poisson entier cuit à la vapeur : l'art est de le cuire exactement à point, juste jusqu'à l'arête. Plus le poisson est gros, plus c'est difficile. Les morceaux les plus tendres sont les joues, les lèvres et le tour des yeux : le chapitre les sert seuls, avec un nuoc-mam.
+
+## Technique
+- Le poisson doit être très frais, entier, vidé, avec un peu de sel à l'intérieur.
+- On le pose sur une assiette creuse, au-dessus d'une eau en pleine vapeur, avec du gingembre en lamelles.
+- La chair est cuite quand elle se détache nettement de l'arête et n'a plus de trace rosée près d'elle.
+- Au sortir, on le couvre de gingembre et de ciboule coupés en aiguilles très fines, qu'on arrose d'huile chaude.
+
+## Recette simple
+### Ingrédients
+- Un poisson entier de 800 g à 1 kg, très frais, vidé et écaillé (bar, dorade, mérou)
+- Un morceau de gingembre frais de 4 cm et 3 tiges de ciboule
+- 2 cuillères à soupe d'huile neutre, 1 cuillère à soupe de sauce soja
+- Pour tremper : un peu de nuoc-mam, de la coriandre fraîche et un piment vert émincé
+
+### Étapes
+1. Rincez le poisson, essuyez-le, entaillez les flancs et glissez quelques lamelles de gingembre dans le ventre.
+2. Posez-le sur une assiette creuse et placez-la dans un cuiseur vapeur déjà chaud, bien fumant.
+3. Cuisez à couvert jusqu'à ce que la chair se détache de l'arête et soit bien cuite à cœur.
+4. Disposez dessus le gingembre et la ciboule en aiguilles, versez la sauce soja, puis arrosez d'huile très chaude.
+5. Servez aussitôt, avec le nuoc-mam relevé de coriandre et de piment vert pour tremper les joues.
+
+
+## Repères
+Le poisson du chapitre est un mérou rare des mers du sud, devenu très cher à Hong Kong.
+
+## Lexique
+- 清蒸 (せいじょう) vapeur nature
+- 魚 (さかな) poisson
+- 蒸す (むす) cuire à la vapeur

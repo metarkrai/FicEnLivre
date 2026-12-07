@@ -7,7 +7,7 @@ francais: côtelette de porc panée
 en_clair: côtelette de porc panée et frite
 autres_noms: とんかつ
 theme: 
-liens: kurobuta, katsudon, shoyu, mirin
+liens: kurobuta, katsudon, shoyu, mirin, saindoux-maison
 pays: Japon
 saveur: salé
 familles: viande

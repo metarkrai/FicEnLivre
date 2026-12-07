@@ -7,7 +7,7 @@ francais:
 en_clair: tranches d'aubergine enrobées de nuoc-mam et dorées à l'huile de sésame
 autres_noms: 
 theme: 
-liens: 
+liens: nuoc-mam
 pays: Vietnam
 saveur: salé
 familles: 

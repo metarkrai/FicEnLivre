@@ -137,3 +137,12 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - Lavage du gluten : quantité d'eau (environ 300 ml pour 500 g) et temps de repos tirés de sites de seitan, non testés.
 - Pierre à pain : préchauffage de 45 minutes tiré d'un seul site, à recouper selon la pierre.
 - Pâtes de pâtisserie (brisée, sablée, sucrée, feuilletée rapide, choux) : doses recoupées sur plusieurs sites mais cuissons non testées, conversion tournante à ajuster.
+
+## Tome 11
+- **Fond de veau** : durée « plus de dix heures » lue sur la planche, non recoupée ; vérifier durée, température, hygiène du refroidissement.
+- **Saindoux maison** : aucune température dans le manga ; vérifier tenue en conservation.
+- **Poisson vapeur** : sang près de l'arête toléré dans le manga ; la fiche dit cuit à cœur.
+- **Laitance de morue** : cuisson à peine tiède dans le manga, fiche cuite à cœur ; laitance crue non retenue. Laitance de fugu : professionnels agréés seulement.
+- **Cervelle d'agneau** servie en substitut : pas de recette.
+- **Nid d'hirondelle, xuehama** : provenance et règles d'importation à vérifier.
+- **Saucisse chinoise, viande importée** : règles douanières actuelles à vérifier.

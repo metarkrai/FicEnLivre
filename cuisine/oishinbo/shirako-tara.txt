@@ -1,0 +1,56 @@
+nom: Laitance de morue
+japonais: 鱈の白子
+litteral: 
+romaji: tara no shirako
+anglais: cod milt
+francais: laitance de morue
+en_clair: laitance blanche de morue, cuite à peine, qui fond en bouche
+autres_noms: 
+theme: 
+liens: fugu, tarako-kimchi-tartine, nabe
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: abats de poisson, nabe, ponzu
+tome: 11
+chapitre: 93, 94
+episode: 52
+image: t11-shirako-tara-g2.jpg
+planches: t11-shirako-tara-g1.jpg | La morue entière ; t11-shirako-tara-g2.jpg | La laitance de morue ; t11-shirako-tara-g3.jpg | Marmite d'eau et morceaux de laitance ; t11-shirako-tara-g5.jpg | Laitance cuite, servie en bol
+statut: à vérifier
+resume: La laitance de morue, très crémeuse, se mange cuite dans une eau frémissante avec ponzu, ou pochée en sauce occidentale.
+note_interne: Le chapitre oppose la laitance de morue (tara, « madara ») aux œufs de lieu (tarako) et à la laitance de fugu, plus rare. Version au consommé et sauce moutarde et beurre ; version en bol cru avec ponzu, ciboulette et daikon râpé au piment ; version nabe en eau seule. Cuisson à peine tiède au centre dans le manga ; laitance crue non retenue. La cervelle d'agneau panée, servie comme substitut dans le chapitre, n'est pas reprise.
+sources: 
+verification: 
+
+## L'essentiel
+Poisson d'hiver. La laitance (shirako) est la partie blanche, crémeuse, de la morue mâle. Elle est très périssable : elle doit venir d'un poisson très frais. Ne la confondez pas avec les œufs (tarako), qui sont granuleux.
+
+## Technique
+- **Nabe** : eau pure dans la marmite, sans bouillon. On y plonge la laitance coupée en morceaux et on la sort dès qu'elle est cuite, quand elle est encore moelleuse au centre : si on la cuit trop, elle durcit.
+- **Au ponzu** : citron et sauce soja (ponzu) avec ciboulette et daikon râpé au piment (momiji-oroshi).
+- **Façon française** : brièvement chauffée dans un consommé chaud, puis servie nappée de beurre fondu et de moutarde.
+
+## Recette simple
+### Ingrédients
+- 300 g de laitance de morue très fraîche, rincée à l'eau salée
+- 1 L d'eau, 1 pincée de sel
+- Sauce ponzu du commerce, ciboulette ciselée, 4 cm de daikon râpé avec 1 piment rouge
+
+### Étapes
+1. Rincez la laitance dans de l'eau salée froide, retirez les petites veines et coupez-la en morceaux réguliers.
+2. Portez l'eau salée à frémissement dans une marmite, sans bouillon.
+3. Glissez les morceaux dans l'eau et laissez-les cuire jusqu'à ce qu'ils soient fermes à cœur, sans excès.
+4. Égouttez-les, mettez-les dans de petits bols avec la ciboulette et le daikon pimenté.
+5. Assaisonnez de ponzu et servez aussitôt, très chaud.
+
+
+## Repères
+Un cuisinier a servi cette laitance à une cliente en la comparant à celle du fugu, introuvable ce jour-là. Le fugu, poisson toxique, ne se prépare que par des professionnels agréés.
+
+## Lexique
+- 鱈 (たら) morue
+- 白子 (しらこ) laitance
+- 鍋 (なべ) marmite
+- 紅葉おろし (もみじおろし) daikon râpé au piment

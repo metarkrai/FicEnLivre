@@ -1,0 +1,36 @@
+nom: Nuoc-mam
+japonais: ニョクマム
+litteral: 
+romaji: nyokumamu
+anglais: fish sauce (nước mắm)
+francais: sauce de poisson
+en_clair: sauce salée de petits poissons fermentés au sel, du Vietnam
+autres_noms: 
+theme: 
+liens: poisson-vapeur-cantonais, nasu-nuoc-mam, shoyu
+pays: Vietnam
+saveur: salé
+familles: condiment
+type: ingrédient
+etiquettes: fermenté, poisson, condiment
+tome: 11
+chapitre: 96, 97
+episode: 46
+image: t11-nuoc-mam-g1.jpg
+planches: t11-nuoc-mam-g1.jpg | La sauce de poisson, au creux d'une petite coupelle
+statut: à vérifier
+resume: Liquide ambré tiré de petits poissons salés et fermentés, qui assaisonne sans masquer le poisson frais.
+note_interne: Le manga la présente comme un assaisonnement « fait de poisson », choisi pour accompagner du poisson ; un personnage la rapproche de la sauce japonaise shottsuru. Rien d'autre dans le chapitre.
+sources: 
+verification: 
+
+## L'essentiel
+Le nuoc-mam est fait de petits poissons salés puis fermentés longtemps ; on récupère le liquide. Il est très salé et parfumé : quelques gouttes assaisonnent un plat, comme le sel ou la sauce soja.
+
+## Technique
+Pour tremper un poisson cuit : le verser dans une coupelle avec coriandre fraîche et piment vert émincé. Il se marie bien avec le poisson parce qu'il en a lui-même le goût.
+
+## Lexique
+- 魚醤 (ぎょしょう) sauce de poisson
+- 香菜 (しゃんつぁい) coriandre
+- 青唐辛子 (あおとうがらし) piment vert

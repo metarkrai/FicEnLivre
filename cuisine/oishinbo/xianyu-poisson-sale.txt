@@ -1,0 +1,46 @@
+nom: Poisson salé cantonais
+japonais: 咸魚
+litteral: 
+romaji: xiányú (kamuyu)
+anglais: Chinese salted fish
+francais: poisson salé
+en_clair: poisson conservé sous le sel, grillé en fines tranches pour accompagner le riz
+autres_noms: 
+theme: chine
+liens: chine, riz-nature
+pays: Chine
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: salaison, poisson, riz
+tome: 11
+chapitre: 95
+episode: 45
+image: t11-xianyu-poisson-sale-g2.jpg
+planches: t11-xianyu-poisson-sale-g1.jpg | Le poisson salé, en tas sur l'étal ; t11-xianyu-poisson-sale-g2.jpg | Tranches de 5 mm, poêlées à l'huile
+statut: à vérifier
+resume: Poisson conservé sous le sel, qui sent fort mais, coupé en tranches de 5 mm et poêlé, donne un plat très goûteux pour le riz.
+note_interne: Le chapitre : poisson sorti de la mer et enterré sous le sel sur le bateau ; tranches de 5 mm dorées à l'huile dans un wok ; une tranche suffit pour un bol de riz. Aucun temps ni poids.
+sources: 
+verification: 
+
+## L'essentiel
+Poisson mis sous le sel, d'odeur marquée, vendu sur les marchés de Hong Kong. Très salé : une seule tranche de 5 mm suffit pour un bol de riz. Dans les pays chauds, le sel est aussi un moyen de garder le poisson sur le bateau.
+
+## Recette simple
+### Ingrédients
+- 2 tranches de poisson salé (marchés asiatiques), de 5 mm d'épaisseur
+- 1 cuillère à soupe d'huile neutre
+- Du riz blanc cuit, bien chaud, et de la ciboule émincée
+
+### Étapes
+1. Coupez le poisson en tranches de 5 mm environ avec un couteau bien aiguisé.
+2. Chauffez l'huile dans une poêle large et posez les tranches côte à côte.
+3. Dorez-les des deux côtés jusqu'à ce qu'elles soient bien croustillantes.
+4. Servez-en un petit morceau sur chaque bol de riz chaud, avec de la ciboule ; le sel suffit à assaisonner.
+
+
+## Lexique
+- 咸魚 (かんぎょ) poisson salé
+- 塩漬け (しおづけ) salaison
+- 臭い (くさい) qui sent fort
