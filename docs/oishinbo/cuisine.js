@@ -28,6 +28,7 @@ const PRETS={oishinbo:[['',"Tout le dictionnaire",null],
  ['Savoir-faire',[['tech','Techniques',r=>r.type==='technique'||r.type==='fabrication'||eti(r,'technique')],['uste','Ustensiles et accessoires',r=>r.type==='ustensile'],['ingr','Ingrédients',r=>r.type==='ingrédient'],['them','Thèmes et notions',r=>r.type==='thème'||r.type==='notion'||r.type==='région']]]],
  yakitate:[['',"Tout le dictionnaire",null],
  ['Boulangerie',[['pain','Pains',r=>estPlat(r)&&!vienn(r)],['vienn','Viennoiseries',r=>estPlat(r)&&vienn(r)],['jp','Pains japonais (Ja-pan)',r=>estPlat(r)&&pa(r).includes('Japon')],['fr','Pains d’inspiration française',r=>estPlat(r)&&pa(r).includes('France')]]],
+ ['Pâtisserie',[['pates','Pâtes de pâtisserie (brisée, sablée, feuilletée, choux…)',r=>eti(r,'pâte de pâtisserie')]]],
  ['Petites recettes',[['peu','Très peu d’étapes (4 ou moins)',r=>estPlat(r)&&etapes(r)&&etapes(r)<=4]]],
  ['Savoir-faire',[['tech','Techniques de boulangerie',r=>r.type==='technique'||r.type==='fabrication'],['ingr','Farines, levures et ingrédients',r=>r.type==='ingrédient'],['them','Thèmes et notions',r=>r.type==='thème'||r.type==='notion']]]]};
 const PR=PRETS[M.cle]||PRETS[Object.keys(PRETS)[0]],pret={};

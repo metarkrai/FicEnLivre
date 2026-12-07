@@ -1,0 +1,53 @@
+nom: Pâte sablée
+japonais: パートサブレ
+litteral: 
+romaji: pāto sabure
+anglais: sablé pastry
+francais: Pâte sablée
+en_clair: pâte à tarte friable et sucrée, à base de beurre, de sucre glace et d'œuf
+autres_noms: 
+theme: pates-patisserie
+liens: pate-brisee, pate-sucree, melon-pan
+pays: France
+saveur: sucré
+familles: pâtisserie
+type: fabrication
+etiquettes: pâte de pâtisserie, tarte, sablage, biscuit, sucre glace
+tome: 
+chapitre: 
+pages: 
+episode: 
+image: 
+statut: à vérifier
+resume: pâte à tarte friable et sucrée, à base de beurre, de sucre glace et d'œuf
+note_interne: Fiche ajoutée à la demande de l'utilisateur (pâtes de pâtisserie), hors manga. Quantités recoupées en ligne le 07/12/2026, cuisson à tester.
+sources: Michelin Guide (différence brisée/sablée) ; Une plume dans la cuisine (250/125/50/1 jaune) ; unidivers.fr (250/125/90-100/1 œuf, sablés 170 °C statique 10-12 min)
+verification: 07/12/2026
+
+## L'essentiel
+Une pâte très friable qui fond en bouche : beaucoup de beurre, du sucre glace, un œuf. On l'utilise pour les fonds de tarte sucrés et les biscuits sablés. Plus fragile à manier que la [[pate-brisee]].
+
+## Technique
+On « sable » farine, sucre glace, sel et beurre froid en dés du bout des doigts jusqu'à une poudre fine, puis on ajoute l'œuf et on rassemble. Une autre méthode, le crémage, part d'un beurre pommade (mou, non fondu) crémé avec le sucre. Repos 1 heure au froid indispensable.
+
+## À savoir
+Le sucre glace donne une texture plus fondante que le sucre semoule. La pâte se casse facilement : l'étaler entre deux feuilles de papier cuisson. Biscuits : 170 °C en chaleur statique, 10 à 12 minutes, à peine dorés ; en chaleur tournante, environ 150 °C. Les recettes varient : 90 à 100 g de sucre glace dans une version sucrée, 50 g dans une pâte moins sucrée.
+
+## Recette simple
+### Ingrédients (pour 1 fond de tarte de 28 cm ou environ 25 biscuits)
+- 250 g de farine
+- 125 g de beurre doux très froid, en dés
+- 90 g de sucre glace
+- 1 œuf
+- 1 pincée de sel
+
+### Étapes
+1. Mélangez farine, sucre glace et sel, ajoutez le beurre et sablez du bout des doigts jusqu'à obtenir une poudre fine.
+2. Ajoutez l'œuf et rassemblez en boule sans trop travailler.
+3. Aplatissez, filmez et laissez reposer 1 heure au réfrigérateur.
+4. Étalez entre deux feuilles de papier cuisson sur 3 à 4 mm.
+5. Cuisez à 170 °C en chaleur statique (environ 150 °C en chaleur tournante) : 10 à 12 minutes pour des biscuits, 20 minutes environ pour un fond de tarte.
+
+## Lexique
+- サブレ sablé (biscuit)
+- 粉糖 (ふんとう) sucre glace

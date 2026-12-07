@@ -1,0 +1,54 @@
+nom: Pâte sucrée
+japonais: パートシュクレ
+litteral: 
+romaji: pāto shukure
+anglais: sweet shortcrust pastry
+francais: Pâte sucrée
+en_clair: pâte à tarte sucrée, faite avec un beurre pommade crémé au sucre glace
+autres_noms: 
+theme: pates-patisserie
+liens: pate-sablee, pate-brisee
+pays: France
+saveur: sucré
+familles: pâtisserie
+type: fabrication
+etiquettes: pâte de pâtisserie, tarte, crémage, amande
+tome: 
+chapitre: 
+pages: 
+episode: 
+image: 
+statut: à vérifier
+resume: pâte à tarte sucrée, faite avec un beurre pommade crémé au sucre glace
+note_interne: Fiche ajoutée à la demande de l'utilisateur (pâtes de pâtisserie), hors manga. Quantités recoupées en ligne le 07/12/2026, cuisson à tester.
+sources: Cookidoo (fiche pâte sucrée) ; fiche pâtes à pâtisserie (méthode par crémage) ; Michelin Guide
+verification: 07/12/2026
+
+## L'essentiel
+Cousine de la [[pate-sablee]], un peu plus solide : le beurre est crémé avec le sucre glace, on ajoute l'œuf, la poudre d'amande, puis la farine. Elle se manie plus facilement et tient bien sous une garniture humide.
+
+## Technique
+Méthode par crémage : fouetter le beurre pommade avec le sucre glace jusqu'à une consistance homogène sans l'éclaircir, ajouter la poudre d'amande et l'œuf, puis incorporer la farine d'un coup. Former une boule, aplatir et laisser reposer au moins 1 heure au froid.
+
+## À savoir
+La poudre d'amande rend la pâte plus tendre et plus parfumée ; on peut s'en passer. Cuire à blanc comme la pâte sablée : 170 à 180 °C en chaleur statique (environ 160 °C en chaleur tournante), 20 à 25 minutes. Quantités proches de la pâte sablée ; la différence est la méthode (crémage, pas sablage).
+
+## Recette simple
+### Ingrédients (pour 1 fond de tarte de 28 cm)
+- 250 g de farine
+- 125 g de beurre pommade (mou, non fondu)
+- 90 g de sucre glace
+- 25 g de poudre d'amande (facultatif)
+- 1 œuf
+- 1 pincée de sel
+
+### Étapes
+1. Fouettez le beurre pommade avec le sucre glace et le sel jusqu'à obtenir une crème lisse.
+2. Ajoutez la poudre d'amande, puis l'œuf, et mélangez.
+3. Incorporez la farine d'un coup, juste le temps d'obtenir une pâte homogène.
+4. Formez une boule, aplatissez-la, filmez et laissez reposer 1 heure au froid.
+5. Étalez sur 3 mm, foncez le moule et cuisez à blanc 20 à 25 minutes à 170-180 °C en statique (environ 160 °C en tournante).
+
+## Lexique
+- シュクレ sucrée
+- アーモンドパウダー poudre d'amande

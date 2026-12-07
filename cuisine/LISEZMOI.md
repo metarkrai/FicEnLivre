@@ -24,3 +24,16 @@ Grand thème : `type: thème`. Petite fiche : `theme: identifiant-du-parent` (pl
 
 ## Sens littéral
 `litteral:` sens mot à mot du nom d'origine, affiché entre guillemets. Étymologie incertaine : le dire.
+
+## Recherche du site (page /oishinbo/)
+Menu déroulant de recherches prêtes + barre « Rechercher » + bouton « + » pour les autres filtres. Les recherches sont définies dans `gabarit/cuisine.js` (objet `PRETS`, par manga) ; le menu se règle aussi par l'adresse (`?manga=yakitate&p=vienn`).
+Elles s'appuient sur les champs des fiches, rien à ajouter en général :
+- origine : `pays` (Europe, Japon, Corée, Chine, Asie hors Japon, autres) ;
+- `type` : plat/fabrication, technique, ustensile, ingrédient, thème/notion ;
+- étapes et durée : calculées d'après « Recette simple » (≤ 3 étapes, ≤ 4 étapes avec peu d'ingrédients, durée ≤ 30 min lue dans les étapes) : écrire les durées en minutes (« 20 minutes »), et « heure », « nuit », « jour » pour une préparation longue ;
+- étiquette `insolite` : plats vraiment hors du commun (choisie à la main) ;
+- étiquettes `fermentation`, `séchage`, `conservation`… : recherche « À sécher, fermenter ou conserver » ;
+- Yakitate : étiquette `viennoiserie` (ou `feuilletage`) pour classer en viennoiserie, sinon pain ; étiquette `pâte de pâtisserie` pour le menu des pâtes.
+
+## Cuissons au four
+Toujours donner la chaleur statique d'abord, puis la chaleur tournante entre parenthèses (environ 20 °C de moins, durée un peu plus courte). Chaleur pulsée = tournante. Détail dans `yakitate/cuisson.txt`.
