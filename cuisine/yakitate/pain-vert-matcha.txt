@@ -1,0 +1,54 @@
+nom: Pain vert au matcha
+japonais: 抹茶パン
+litteral: « pain au thé vert en poudre »
+romaji: matcha pan
+anglais: matcha bread
+francais: pain au matcha
+en_clair: petit pain moelleux coloré en vert par du thé vert en poudre
+autres_noms: pain au thé vert
+theme: fermentation
+liens: cuisson, fermentation, levure, farines, petits-pains-au-beurre
+pays: Japon
+saveur: doux
+familles: pain
+type: plat
+etiquettes: matcha, thé vert, pain coloré, brioché, cuisson douce
+tome: 5
+chapitre: 33
+pages: 5-27
+episode: 
+image: 
+statut: à vérifier
+resume: Pâte brioche légère colorée par 1 à 3 % de matcha en poudre par rapport à la farine, cuite à coloration claire pour garder le vert.
+note_interne: Ouverture du tome 5 (p.5-27) : un pain vert qui reste vert à la sortie du four, présenté comme de la « magie ». Le manga l'explique par une cuisson « ultra-basse température et longue durée » (environ 300 °F, soit 150 °C, au lieu de 400 à 425 °F), qui évite le brunissage mais dessèche la mie et fait perdre la saveur (p.7, 18, 20, 26). Il montre aussi un pain tortue et un enrobage de sirop de malt façon pomme d'amour (p.27) : gags non repris. Aucune quantité n'est donnée.
+sources: Allabout, recette de pain au matcha (200 g de farine de force, 4 g de levure sèche, 24 g de sucre, 2 g de sel, 2 g de matcha, 20 g de beurre, 20 g d'œuf, 40 g de crème, 110 g de lait, 7 pains) ; Panasonic (250 g de farine, 6 g de matcha ; coloration « claire » pour certains modèles de machine à pain) ; Delish Kitchen (250 g de farine, 1 c. à soupe de matcha) ; Mamapan (200 g de farine, 10 g de matcha) ; Cookidoo (melon pan au matcha, 2 c. à soupe de matcha pour 490 g de farine)
+verification: 07/12/2026, recoupé
+
+## L'essentiel
+Le matcha est du thé vert réduit en poudre fine : mélangé à la farine, il donne une pâte verte et un goût végétal légèrement amer. Les recettes japonaises en mettent de 1 à 5 % du poids de la farine, souvent autour de 1 à 3 %. Pour la cuisine, on choisit un matcha de qualité culinaire, plus robuste et moins cher qu'un matcha de cérémonie.
+
+## Technique
+Le matcha se mélange à sec avec la farine, le sucre et le sel, ce qui évite les grumeaux. La pâte est une pâte au lait enrichie de beurre, d'œuf et de crème, comme pour des petits pains moelleux (voir [[petits-pains-au-beurre]]). Le vert ternit à la cuisson : la croûte brunit et vire au kaki. Une cuisson à coloration claire, avec un four modéré et une durée courte, garde un vert plus franc. Les machines à pain proposent aussi un réglage de croûte claire pour ce type de pain.
+
+## À savoir
+Une cuisson très longue à basse température garde la couleur, mais dessèche la mie : mieux vaut une cuisson courte à température modérée. Le matcha jaunit avec l'âge : un vert vif sans teinte jaune indique une poudre bien conservée. Une garniture sucrée, comme les haricots rouges confits (amanatto), équilibre l'amertume.
+
+## Recette simple
+### Ingrédients
+Pour 7 petits pains :
+- 200 g de farine de blé T55 ou de force et 2 à 4 g de matcha de cuisine
+- 24 g de sucre et 2 g de sel
+- 4 g de levure sèche de boulanger
+- 20 g de beurre mou et 20 g d'œuf battu
+- 40 g de crème liquide et 110 g de lait tiède
+
+### Étapes
+1. Mélangez la farine, le matcha, le sucre, le sel et la levure (sans poser le sel sur la levure), puis ajoutez le lait, l'œuf et la crème.
+2. Pétrissez dix minutes, incorporez le beurre mou, pétrissez encore cinq minutes, puis laissez lever environ une heure jusqu'au doublement.
+3. Divisez en 7 pâtons, boulez, laissez reposer 15 minutes, puis façonnez et laissez gonfler 45 minutes.
+4. Cuisez environ 15 minutes à 170 °C en chaleur statique (150 °C en chaleur tournante), jusqu'à ce que le dessous soit doré et le dessus encore vert. Les temps varient selon le four.
+
+## Lexique
+- 抹茶 (まっちゃ) matcha
+- 緑茶 (りょくちゃ) thé vert
+- 甘納豆 (あまなっとう) haricots rouges confits

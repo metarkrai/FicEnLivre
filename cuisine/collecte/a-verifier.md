@@ -128,3 +128,7 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - Quantités du yakisoba pan reconstituées d'après des recettes de sites de cuisine, non testées.
 - Conversion statique / tournante : repère de moins 20 °C appliqué partout, variable selon les fabricants (10 à 40 °C) ; durées à ajuster au four réel. Les cuissons à la vapeur (240 °C) n'ont pas de repère propre pour la chaleur tournante.
 - Melon pan : 190 °C 12 min (macaro-ni, mode non précisé) contre 150 °C 11 à 16 min (petits fours Toshiba), cohérents seulement si le four japonais est un modèle à ventilateur.
+
+## Yakitate tome 5
+- Pain vert au matcha : proportions de matcha (1 à 5 % de la farine) tirées de recettes de sites et fabricants ; température 170 °C statique (150 °C tournante) et 15 minutes estimées, non sourcées.
+- Les études citées sur l'actinidine et la papaïne portent sur la digestion simulée, pas sur la panification.

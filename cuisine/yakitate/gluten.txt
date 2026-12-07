@@ -21,8 +21,8 @@ image:
 statut: à vérifier
 resume: Réseau élastique formé par les protéines du blé quand on pétrit la pâte avec de l'eau.
 note_interne: Le tome 1 montre la formation du gluten au pétrissage à la main, en cinq minutes environ (p.17-18).
-sources: manga tome 1 (édition VIZ 2006)
-verification: 06/12/2026
+sources: manga tome 1 (édition VIZ 2006) ; PubMed (actinidine du kiwi, hydrolyse des protéines du gluten en digestion simulée) ; Vidal (papaïne, comme la bromélaïne, digère les protéines)
+verification: 07/12/2026
 
 ## L'essentiel
 Quand on mélange de la farine de blé et de l'eau, deux protéines s'unissent en un réseau élastique, le gluten. Il retient le gaz produit par la levure, ce qui fait gonfler la pâte. Plus la pâte est pétrie, plus le réseau est solide.
@@ -32,3 +32,4 @@ Un pétrissage à la main prend environ dix à quinze minutes. Une pâte très h
 
 ## À savoir
 Le gluten est exclu en cas de maladie cœliaque. Les farines de force en contiennent plus que les farines à gâteaux.
+Certaines enzymes végétales, comme la papaïne de la papaye ou la bromélaïne de l'ananas, digèrent les protéines ; l'actinidine du kiwi hydrolyse aussi les protéines du gluten en laboratoire. Ce sont des essais de digestion simulée : cela ne rend pas un pain sans danger pour une personne cœliaque.

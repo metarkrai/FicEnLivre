@@ -6,21 +6,22 @@ francais: pain aux algues
 en_clair: petit pain au goût marin
 autres_noms: 
 theme: fermentation
-liens: 
+liens: levure-naturelle, cuisson, fermentation
 pays: Japon
 saveur: salé
 familles: pain, algue
 type: plat
 etiquettes: levure, mer
-tome: 
-chapitre: 
+tome: 5
+chapitre: 39
+pages: 119-126
 episode: 20
-image: 
+note_interne: Tome 5 (p.119-126) : la « levure marine » cultivée à partir d'algues est présentée comme un pain français (« pan au algue ») dont le goût rappelle la mer. Aucune quantité ni température dans le manga. La levure marine n'est pas reproductible chez soi : la recette ci-dessous la remplace par une levure ordinaire et des algues séchées.
+sources: recette adaptée ; cuisson : voir la fiche cuisson
+verification: 07/12/2026, adaptation maison
+image: y05-pain-algues.jpg
 statut: à vérifier
 resume: Petit pain français évoquant la mer.
-
-## Dans le manga
-Kanmuri utilise une levure d'origine marine.
 
 ## Recette simple
 ### Ingrédients

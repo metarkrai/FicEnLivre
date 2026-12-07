@@ -18,10 +18,10 @@ chapitre: 5
 pages: 119-124
 episode: 3
 image: y01-croissant-324.jpg
-planches: y01-croissant-324-g1.jpg | Le pâton carré, prêt à être abaissé ; y01-croissant-324-g2.jpg | Replier la pâte sur elle-même ; y01-croissant-324-g3.jpg | Abaisser au rouleau ; y01-croissant-324-g4.jpg | La bande de pâte abaissée ; y01-croissant-324-g5.jpg | Rouler la pâte avec le rouleau ; y01-croissant-324-g6.jpg | Rabattre en triangle ; y01-croissant-324-g8.jpg | Rouler le triangle sur lui-même
+planches: y01-croissant-324-g1.jpg | Le pâton carré, prêt à être abaissé ; y01-croissant-324-g2.jpg | Replier la pâte sur elle-même ; y01-croissant-324-g3.jpg | Abaisser au rouleau ; y01-croissant-324-g4.jpg | La bande de pâte abaissée ; y01-croissant-324-g5.jpg | Rouler la pâte avec le rouleau ; y01-croissant-324-g6.jpg | Rabattre en triangle ; y01-croissant-324-g8.jpg | Rouler le triangle sur lui-même ; y05-croissant-info.jpg | Deux croissants vus de côté
 statut: à vérifier
 resume: Pâte levée feuilletée : beurre emprisonné dans la pâte, trois tours, froid constant, façonnage en croissant.
-note_interne: Le tome 1 annonce un croissant à 324 couches, obtenu par des tours simples et doubles (p.121-124) ; le calcul du manga ne correspond pas au décompte habituel (3 tours simples font 27 couches de pâte, 4 tours en font 81). À vérifier sur un tome japonais. Aucune quantité donnée : recette reconstituée, non testée.
+note_interne: Tome 5 (p.158-166, p.189) : une version à 648 couches cuite à 400 °C après un choc de froid à moins 20 °C est un récit de combat non repris ; la page d'information du tome 5 rappelle qu'un nombre extrême de couches (plus de 8 000 selon le manga) donne un pain brûlé et sans goût. Le tome 1 annonce un croissant à 324 couches, obtenu par des tours simples et doubles (p.121-124) ; le calcul du manga ne correspond pas au décompte habituel (3 tours simples font 27 couches de pâte, 4 tours en font 81). À vérifier sur un tome japonais. Aucune quantité donnée : recette reconstituée, non testée.
 sources: cuisinedaubery.com (pâte feuilletée levée : 3 tours simples) ; patissland.fr (pâte la veille, congélation crue, 125 g de beurre pour 250 g de farine) ; iletaitungateau.com (250 g de beurre de tourage pour 500 g de farine, 20 g de levure fraîche) ; manga tome 1 (édition VIZ 2006) ; 3 tours simples = 27 couches, 4 tours = 81 (La Libre, article sur le feuilletage) ; pâte détrempe froide, beurre froid mais souple : pratique générale
 verification: 06/12/2026, reconstitué
 
