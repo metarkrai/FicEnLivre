@@ -1,0 +1,57 @@
+nom: Pain aux nouilles sautées (yakisoba pan)
+japonais: 焼きそばパン
+litteral: « pain de nouilles sautées »
+romaji: yakisoba pan
+anglais: yakisoba bread, fried noodle roll
+francais: pain aux nouilles sautées
+en_clair: petit pain allongé ouvert et garni de nouilles sautées à la sauce
+autres_noms: koppe pan aux nouilles
+theme: fermentation
+liens: cuisson, fermentation, farines, panini-yakisoba, melon-pan
+pays: Japon
+saveur: salé
+familles: pain, nouilles
+type: plat
+etiquettes: yakisoba, koppe pan, nouilles, sandwich, boulangerie japonaise
+tome: 4
+chapitre: 28
+pages: 88-119
+episode: 
+image: y04-yakisoba-pan.jpg
+planches: y04-yakisoba-pan-g1.jpg | Assiette de yakisoba, la garniture du pain ; y04-yakisoba-pan-g2.jpg | Petits pains allongés prêts à garnir
+statut: à vérifier
+resume: Petit pain allongé fendu, garni de nouilles sautées à la sauce brune, de chou et de porc, relevé de gingembre rouge et d'algue.
+note_interne: Chapitres 28 à 30 du tome 4 (p.87-149) : un concours impose de garnir des petits pains allongés avec du yakisoba. Le manga insiste sur une garniture plus riche que pour un plat de nouilles car le pain l'atténue, sur la sauce de Nagoya (poulet cochin et sauce komi, p.102-103) et sur la rotation de la poêle pour répartir la vapeur de bouillon (p.132). Les nouilles « mondiales », la poêle à technique secrète et le pain aplati façon okonomiyaki (voir panini-yakisoba) sont des éléments de récit non repris. Aucune quantité n'est donnée.
+sources: Sudachi Recipes (le koppe pan est le petit pain tendre, fendu, type hot-dog ; nouilles chinoises précuites) ; Delish Kitchen (nouilles à la vapeur 1 min au micro-ondes à 600 W, porc et légumes, sauce Worcestershire, gingembre rouge, algue aonori, pain grillé 2 à 3 min) ; Cookpad (nouilles 90 s au micro-ondes à 500 W, légumes saisis environ 2 min à feu vif, nouilles légèrement humides) ; macaro-ni.jp (variante avec une saucisse dans le pain)
+verification: 07/12/2026, recoupé
+
+## L'essentiel
+Le yakisoba pan est un classique des boulangeries et des supérettes japonaises : un petit pain allongé et tendre, fendu dans la longueur, garni de nouilles sautées à la sauce brune. On le termine avec du gingembre mariné rouge et de l'algue en poudre.
+
+## Technique
+Les nouilles précuites à la vapeur sont chauffées une minute au micro-ondes pour se démêler sans se casser, puis sautées à la poêle avec le porc et le chou. Les légumes sont saisis à feu vif deux minutes environ, puis le feu est baissé pour lier avec la sauce. Les nouilles doivent rester un peu humides mais sans jus, sinon le pain se détrempe. Le pain est fendu sans être coupé en deux et peut être passé quelques minutes au grille-pain avant d'être garni.
+
+## À savoir
+Une saucisse posée dans le pain avant les nouilles est une variante courante. Mangez-le dans la journée : l'humidité des nouilles ramollit le pain.
+
+## Recette simple
+### Ingrédients
+Pour 4 petits pains :
+- 4 petits pains allongés tendres (pains à hot-dog)
+- 300 g de nouilles chinoises précuites à la vapeur (type yakisoba)
+- 150 g de poitrine de porc en fines tranches et 200 g de chou émincé
+- 4 c. à soupe de sauce yakisoba ou de sauce Worcestershire
+- gingembre mariné rouge et algue aonori, un peu d'huile
+
+### Étapes
+1. Chauffez les nouilles une minute au micro-ondes, séparez-les à la main.
+2. Saisissez le porc dans un peu d'huile à feu moyen, puis le chou à feu vif environ deux minutes.
+3. Ajoutez les nouilles et la sauce, mélangez à feu moyen jusqu'à ce que le mélange soit presque sec.
+4. Fendez les petits pains sans les séparer et passez-les 2 à 3 minutes au grille-pain.
+5. Garnissez de nouilles, puis finissez avec le gingembre rouge et l'algue.
+
+## Lexique
+- 焼きそば yakisoba
+- コッペパン koppe pan
+- 紅しょうが (べにしょうが) gingembre mariné rouge
+- 青のり (あおのり) algue aonori

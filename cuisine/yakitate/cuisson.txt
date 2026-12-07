@@ -1,23 +1,43 @@
-nom: Cuisson du pain
+nom: Cuisson du pain au four
 japonais: 
 romaji: 
-anglais: 
-francais: 
-en_clair: four, vapeur, pierre
-autres_noms: 
+anglais: oven baking, convection oven
+francais: cuisson au four, chaleur statique, chaleur tournante, chaleur pulsée
+en_clair: four, vapeur, pierre ; réglages statique, tournante et pulsée
+autres_noms: convection naturelle, chaleur brassée, chaleur pulsée
 theme: 
-liens: 
+liens: fermentation, melon-pan, petits-pains-au-beurre, pain-de-mie, baguette-parisienne
 pays: Japon
 saveur: 
 familles: pain
 type: thème
-etiquettes: 
+etiquettes: four, chaleur tournante, chaleur statique, chaleur pulsée, conversion, température
 tome: 
 chapitre: 
 episode: 
 image: 
 statut: à vérifier
-resume: Four, vapeur, pierre.
+resume: Statique ou tournante : règle de conversion (environ 20 °C de moins, un peu moins de temps) et choix du mode selon la pâte.
+note_interne: Fiche de rappel ajoutée au tome 4 : les recettes des fiches Yakitate donnent les deux réglages. Les valeurs sont des repères de fabricants et de sites de cuisine, à ajuster au four réel.
+sources: Bosch (retirer 20 °C en chaleur tournante, 200 °C statique pour 180 °C tournante) ; Electroguide (20 °C de moins, définition de la chaleur brassée et de la chaleur pulsée, durée réduite d'environ 25 % selon sa FAQ) ; Selectra (notice Bosch : petits pains briochés à 180 à 200 °C en statique et 150 à 170 °C en tournante) ; 24matins.fr (10 à 20 °C de moins) ; dubocalalassiette.fr (statique : prévoir 5 à 10 minutes de plus) ; Boulanger (chaleur statique transmise verticalement par les résistances) ; letribunaldunet.fr (porte ouverte : 20 à 30 °C perdus)
+verification: 07/12/2026, recoupé
 
 ## L'essentiel
-La buée retarde la croûte et favorise le développement. Voir [[petalite]], [[taiyaki]].
+Un four a en général deux grands modes. En chaleur statique (ou convection naturelle), deux résistances, une en haut et une en bas, chauffent l'air sans le brasser. En chaleur tournante, un ventilateur à l'arrière brasse l'air chaud : la cuisson est plus régulière et la montée en température plus rapide. La chaleur pulsée est une chaleur tournante où une résistance circulaire entoure le ventilateur : l'air est déjà chaud quand il est soufflé. La chaleur brassée garde les deux résistances et ajoute le ventilateur, ce qui donne une cuisson plus douce.
+
+## Technique
+Règle de conversion : pour passer d'une recette en statique à la chaleur tournante, retirez environ 20 °C (200 °C en statique, 180 °C en tournante). Certains fabricants retirent seulement 10 °C, d'autres jusqu'à 40 °C ; suivez la notice de votre four. Comptez un temps un peu plus court en tournante, de l'ordre de 10 à 25 %. Dans le sens inverse, en statique, prévoyez plutôt 5 à 10 minutes de plus. Exemple d'un fabricant : des petits pains briochés cuisent à 180 à 200 °C en statique et à 150 à 170 °C en tournante.
+
+Les fiches de cette base donnent le réglage statique d'abord, puis la chaleur tournante entre parenthèses. Le pulsé se règle comme la chaleur tournante.
+
+## À savoir
+- La chaleur tournante convient quand on veut une croûte dorée et croustillante ou quand on cuit plusieurs plaques à la fois ; retournez la plaque à mi-cuisson pour une dorure uniforme.
+- La chaleur statique donne une croûte plus tendre : elle convient mieux aux brioches, petits pains au lait et pains de mie.
+- La chaleur tournante dessèche plus vite : surveillez la coloration quelques minutes avant la fin.
+- Préchauffez le four vide : la chaleur tournante y arrive en environ deux fois moins de temps. Chaque ouverture de porte fait perdre 20 à 30 °C.
+- La buée retarde la croûte et favorise le développement. Voir [[petalite]], [[taiyaki]].
+
+## Lexique
+- オーブン four
+- 予熱 (よねつ) préchauffage
+- 焼き色 (やきいろ) coloration à la cuisson

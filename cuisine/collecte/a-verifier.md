@@ -123,3 +123,8 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - Quantités des trois fiches reconstituées d'après des recettes de fabricants et de sites de cuisine, aucune testée.
 - Melon pan : temps de cuisson variables selon le four (150 °C 11 à 16 min en petit four, 170 à 180 °C estimé en four classique).
 - Teneur en matière grasse du beurre (82, 84, 99,8 %) : à recouper avec le règlement européen sur les matières grasses laitières.
+
+## Yakitate tome 4
+- Quantités du yakisoba pan reconstituées d'après des recettes de sites de cuisine, non testées.
+- Conversion statique / tournante : repère de moins 20 °C appliqué partout, variable selon les fabricants (10 à 40 °C) ; durées à ajuster au four réel. Les cuissons à la vapeur (240 °C) n'ont pas de repère propre pour la chaleur tournante.
+- Melon pan : 190 °C 12 min (macaro-ni, mode non précisé) contre 150 °C 11 à 16 min (petits fours Toshiba), cohérents seulement si le four japonais est un modèle à ventilateur.

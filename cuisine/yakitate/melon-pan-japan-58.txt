@@ -6,21 +6,22 @@ francais:
 en_clair: brioche à croûte biscuitée
 autres_noms: melon pan, メロンパン
 theme: fermentation
-liens: 
+liens: melon-pan, cuisson
 pays: Japon
 saveur: sucré
 familles: pain
 type: plat
 etiquettes: melon pan, biscuit, melon
 tome: 4
-chapitre: 
+chapitre: 26
+pages: 41-62
 episode: 13
-image: 
+note_interne: Tome 4 (p.41-62) : Azuma cuit la pâte à biscuit et la pâte à pain séparément (deux fours, p.52-53), puis les assemble avec une crème à la couleur du melon, « comme un sushi » (p.58, 62). Le jus de melon de luxe, la couleur et le rapport de temps de cuisson avancés par le manga ne sont pas repris. Aucune quantité n'est donnée ; les proportions ci-dessous sont reconstituées.
+sources: Hitachi et Toshiba (proportions de pâte à biscuit et de pain) ; voir la fiche melon-pan
+verification: 07/12/2026, reconstitué
+image: y04-melon-pan-g1.jpg
 statut: à vérifier
 resume: Pain brioché et croûte biscuitée cuits à part puis assemblés avec une pâte de melon.
-
-## Dans le manga
-Azuma présente son Ja-pan n° 58.
 
 ## Recette simple
 ### Ingrédients
@@ -30,7 +31,7 @@ Azuma présente son Ja-pan n° 58.
 
 ### Étapes
 1. Mélangez le beurre et le sucre, ajoutez le demi-œuf puis la farine, et formez une pâte sablée.
-2. Étalez-la, découpez des disques de la taille des pains, tracez un quadrillage et cuisez-les jusqu'à légère coloration.
+2. Étalez-la, découpez des disques de la taille des pains, tracez un quadrillage et cuisez-les à 170 °C en chaleur statique (150 °C en chaleur tournante) jusqu'à légère coloration, une dizaine de minutes.
 3. Ouvrez ou nappez le dessus des pains briochés avec une couche de confiture de melon.
 4. Posez un disque de biscuit refroidi sur chaque pain et servez tant qu'il reste croustillant.
 

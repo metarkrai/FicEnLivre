@@ -6,21 +6,22 @@ anglais: yakisoba panini
 francais: panini yakisoba
 en_clair: sandwich pressé aux nouilles sautées
 autres_noms: 焼きそばパン
-liens: 
+liens: yakisoba-pan, cuisson
 pays: Japon
 saveur: salé
 familles: pain, nouilles
 type: plat
 etiquettes: yakisoba, sandwich
-tome: 
-chapitre: 
+tome: 4
+chapitre: 30
+pages: 141-148
 episode: 15
+note_interne: Tome 4 (p.141-148) : Azuma écrase ses petits pains avec les nouilles et la sauce façon okonomiyaki, puis les presse à chaud ; on le compare à un panini (p.147). Quantités et températures absentes du manga. Voir yakisoba-pan pour la version classique.
+sources: Delish Kitchen (yakisoba pan, nouilles à la vapeur, sauce Worcestershire, pain grillé) ; Sudachi Recipes (koppe pan)
+verification: 07/12/2026, recoupé
 image: 
 statut: à vérifier
 resume: Pain aux nouilles sautées, écrasé et grillé comme un okonomiyaki.
-
-## Dans le manga
-Azuma aplatit son pain au yakisoba sur un wok brûlant.
 
 ## Recette simple
 ### Ingrédients

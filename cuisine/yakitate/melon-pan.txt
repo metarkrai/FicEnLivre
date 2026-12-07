@@ -18,11 +18,11 @@ chapitre: 25
 pages: 177-178
 episode: 
 image: y03-melon-pan-g1.jpg
-planches: y03-melon-pan-coupe.jpg | Coupe : la pâte à biscuit forme une fine couche sur la pâte à pain
+planches: y03-melon-pan-coupe.jpg | Coupe : la pâte à biscuit forme une fine couche sur la pâte à pain ; y04-melon-pan-g1.jpg | Un melon pan fini, vu de profil ; y04-melon-pan-feuillete.jpg | Variante : dessus en pâte feuilletée au lieu de la pâte à biscuit
 statut: à vérifier
 resume: Pâte à pain moelleuse coiffée d'une pâte à biscuit sucrée, quadrillée, roulée dans le sucre et cuite ensemble.
-note_interne: Le tome 3 (p.177-178) montre la coupe d'un melon pan et affirme que la pâte à biscuit demande trois fois plus de cuisson que la pâte à pain, ce qui expliquerait qu'on laisse le biscuit « mi-cuit » (humide et collant après quelques heures). Ce rapport de 3 n'est pas repris : les recettes de fabricants cuisent les deux ensemble en 11 à 29 minutes. L'idée d'un jus de melon ajouté à la pâte n'est pas reprise. Aucune quantité n'est donnée dans le manga.
-sources: Toshiba, Ishigama Dome (125 g de farine de force, 20 g de sucre, 3 g de levure, 2 g de sel, 13 g de beurre, 28 g d'œuf, 50 g de lait ; biscuit 30 g de beurre, 30 g de sucre, 14 g d'œuf, 100 g de farine faible, levée à 35 °C 50 à 60 min, cuisson à 150 °C) ; Hitachi (pâte à pain 150 g de farine, 100 ml d'eau tiède ; biscuit 50 g de beurre, 40 g de sucre, ½ œuf, 110 g de farine, stries au coupe-pâte, 150 °C 23 à 29 min, surface à ne pas laisser sécher) ; macaro-ni (fermentation 2 fois, bench de 15 min)
+note_interne: Tome 4 (p.57-71) : le melon pan est refait avec biscuit et pain cuits à part puis assemblés avec une crème au melon (p.58), et une variante remplace la pâte à biscuit par une pâte feuilletée croustillante mêlée à la pâte à pain (p.71) ; l'idée d'un jus de melon de luxe ajouté en grande quantité n'est pas reprise. Aucune quantité ni température n'est donnée. Tome 3 (p.177-178) montre la coupe d'un melon pan et affirme que la pâte à biscuit demande trois fois plus de cuisson que la pâte à pain, ce qui expliquerait qu'on laisse le biscuit « mi-cuit » (humide et collant après quelques heures). Ce rapport de 3 n'est pas repris : les recettes de fabricants cuisent les deux ensemble en 11 à 29 minutes. L'idée d'un jus de melon ajouté à la pâte n'est pas reprise. Aucune quantité n'est donnée dans le manga.
+sources: macaro-ni.jp (four préchauffé à 190 °C, environ 12 min, mode non précisé, donc supposé statique ; farine de force 150 g, farine faible 100 g pour 6 pains) ; Toshiba, Ishigama Dome (125 g de farine de force, 20 g de sucre, 3 g de levure, 2 g de sel, 13 g de beurre, 28 g d'œuf, 50 g de lait ; biscuit 30 g de beurre, 30 g de sucre, 14 g d'œuf, 100 g de farine faible, levée à 35 °C 50 à 60 min, cuisson à 150 °C) ; Hitachi (pâte à pain 150 g de farine, 100 ml d'eau tiède ; biscuit 50 g de beurre, 40 g de sucre, ½ œuf, 110 g de farine, stries au coupe-pâte, 150 °C 23 à 29 min, surface à ne pas laisser sécher) ; macaro-ni (fermentation 2 fois, bench de 15 min)
 verification: 07/12/2026, recoupé
 
 ## L'essentiel
@@ -32,6 +32,7 @@ Le melon pan est un petit pain japonais en deux couches : une pâte à pain moel
 La pâte à biscuit se prépare comme une pâte sablée : beurre mou, sucre, œuf, puis farine faible et un peu de levure chimique, mélangés juste assez pour rassembler. On la garde au frais, car elle devient collante en se réchauffant. Elle est étalée en disque d'environ 10 cm, posée sur le pâton rond, puis le côté biscuit est passé dans du sucre cristallisé. Le quadrillage est tracé avec un couteau ou un coupe-pâte, juste assez profond pour s'ouvrir à la cuisson. Le biscuit est laissé sur le dessus et on laisse un peu de pâte à pain visible en dessous.
 
 ## À savoir
+Variante : remplacer la pâte à biscuit par un disque de pâte feuilletée donne un dessus plus croustillant et en écailles (idée du manga, non testée). Une pâte à biscuit et un pain cuits à part, puis réunis avec de la crème ou de la confiture, existent aussi : le biscuit reste sec, mais il faut une garniture pour les coller.
 Une surface sèche gêne la levée : couvrez les pâtons ou brumisez-les pendant le repos et la préchauffe. Le biscuit absorbe l'humidité de la mie : mangé le jour même, le melon pan est plus croustillant. Si le dessus brunit avant le dessous, abaissez la température ou couvrez de papier d'aluminium en fin de cuisson.
 
 ## Recette simple
@@ -47,7 +48,7 @@ Pour 5 petits pains :
 3. Divisez la pâte à pain en cinq, boulez, couvrez et laissez reposer quinze minutes.
 4. Étalez chaque boule de biscuit en disque de 10 cm, couvrez-en un pâton en laissant le dessous libre, puis passez le dessus dans le sucre.
 5. Tracez un quadrillage en diagonale, posez sur une plaque garnie de papier cuisson et laissez gonfler 50 à 60 minutes à environ 35 °C.
-6. Cuisez à 150 °C pendant 11 à 16 minutes dans un petit four à chaleur tournante, ou à 170 à 180 °C de 15 à 20 minutes dans un four plus grand, jusqu'à ce que le biscuit soit doré. Les temps varient selon l'appareil.
+6. Cuisez à 190 °C en chaleur statique pendant environ 12 minutes, ou à 170 °C en chaleur tournante pendant 10 à 12 minutes. Les petits fours japonais à ventilateur indiquent 150 °C pendant 11 à 16 minutes (23 à 29 minutes pour des pains un peu plus gros). Le biscuit doit être doré ; surveillez dès la dixième minute.
 
 ## Lexique
 - メロンパン meron pan
