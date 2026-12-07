@@ -1,0 +1,58 @@
+nom: Petits pains au beurre
+japonais: バターロール
+litteral: « rouleau au beurre »
+romaji: batā rōru
+anglais: butter roll
+francais: petit pain au beurre
+en_clair: petit pain moelleux roulé, pâte au lait enrichie de beurre
+autres_noms: petits pains au lait, bun
+theme: fermentation
+liens: cuisson, fermentation, levure, farines, pain-de-mie-carre
+pays: Japon
+saveur: doux
+familles: pain
+type: plat
+etiquettes: beurre, petit pain, pain au lait, repas scolaire, choix du beurre
+tome: 3
+chapitre: 21
+pages: 101-116
+episode: 
+image: 
+statut: à vérifier
+resume: Petit pain moelleux à la pâte au lait enrichie de beurre, façonné en rouleau ; le choix du beurre fait la différence.
+note_interne: Le chapitre 21 du tome 3 (p.101-116) est un concours sur un butter roll, présenté comme un pain servi au moins deux fois par mois dans les cantines japonaises. Le manga donne une comparaison de huit beurres lettrés (A à H) sans valeurs ; le verdict du manga sur le « mauvais » beurre C et le four qui cuit en quelques secondes ne sont pas repris. Aucune quantité n'est donnée.
+sources: ales.fr (360 g de farine T45, 7 g de sel, 45 g de sucre, 80 g de beurre, 1 œuf, 175 à 180 °C pendant 20 min) ; consoglobe.com (250 g de farine, 20 g de sucre, 5 g de levure sèche, 17 cl de lait, 30 g de beurre, 1 œuf, 10 à 15 min) ; Le Cordon Bleu (500 g de farine, 325 g de lait, 125 g de beurre, 145 °C chaleur tournante 15 min) ; beurre français à 82 % de matière grasse, beurre sec ou de tourage jusqu'à 84 %, beurre concentré à 99,8 % (sources de la filière laitière, recoupées en ligne)
+verification: 07/12/2026, recoupé
+
+## L'essentiel
+Le petit pain au beurre est un petit pain moelleux à pâte enrichie de lait, de sucre, d'un œuf et de beurre, que l'on roule sur lui-même avant la cuisson. Sa mie est douce et légèrement sucrée, sa croûte fine et dorée.
+
+## Technique
+Le beurre est ajouté en dernier, une fois le gluten bien développé, et pétri jusqu'à ce que la pâte soit lisse et ne colle plus. Le pâton est étalé en triangle puis roulé, pointe en dessous, ce qui donne les plis visibles sur le dessus. La dorure à l'œuf ou au lait donne la couleur. Le goût du beurre compte ici autant que la farine : un beurre standard contient 82 % de matière grasse et environ 16 % d'eau, un beurre sec (de tourage) peut monter à 84 % avec moins d'eau et reste plus souple au froid. Un beurre plus gras apporte plus de goût et de moelleux, un beurre plus aqueux donne une pâte un peu plus humide.
+
+## À savoir
+Mettre le beurre trop tôt ralentit la formation du gluten. Le lait tiède active la levure, mais au-dessus de 50 °C elle meurt. Évitez les graisses allégées à tartiner, qui contiennent trop d'eau et changent la pâte.
+
+## Recette simple
+### Ingrédients
+Pour 8 petits pains :
+- 250 g de farine de blé T45 ou T55
+- 20 g de sucre et 5 g de sel
+- 5 g de levure sèche de boulanger
+- 150 g de lait tiède
+- 1 œuf (une moitié dans la pâte, l'autre pour dorer)
+- 40 g de beurre mou
+
+### Étapes
+1. Mélangez farine, sucre, sel et levure, puis ajoutez le lait et la moitié de l'œuf battu.
+2. Pétrissez dix minutes, incorporez le beurre mou et pétrissez encore cinq minutes, jusqu'à une pâte lisse.
+3. Laissez lever une heure environ dans un endroit tiède, jusqu'au doublement.
+4. Divisez en 8 pâtons de 50 g, boulez et laissez reposer 15 minutes.
+5. Roulez chaque pâton en goutte, étalez-le en triangle, puis roulez-le sur lui-même de la base vers la pointe.
+6. Déposez sur une plaque, laissez lever 45 minutes, dorez avec le reste de l'œuf.
+7. Cuisez environ 15 à 20 minutes à 180 °C, jusqu'à dorure, puis laissez refroidir sur une grille.
+
+## Lexique
+- バターロール batā rōru
+- バター beurre
+- 牛乳 (ぎゅうにゅう) lait

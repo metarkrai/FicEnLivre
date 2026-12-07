@@ -1,0 +1,40 @@
+nom: Pain de mie carré ou pain anglais
+japonais: 角食パン / イギリスパン
+litteral: « pain carré » / « pain anglais »
+romaji: kakushoku pan / igirisu pan
+anglais: Pullman loaf / English bread
+francais: pain de mie carré, pain anglais
+en_clair: pain de mie cuit dans un moule fermé (carré) ou ouvert (dessus bombé)
+autres_noms: pain Pullman, pain en boîte
+theme: fermentation
+liens: pain-de-mie, cuisson, farines, fermentation, levure
+pays: Japon
+saveur: doux
+familles: pain
+type: notion
+etiquettes: pain de mie, Pullman, moule à couvercle, pain anglais, mie serrée
+tome: 3
+chapitre: 25
+pages: 191
+episode: 
+image: y03-pain-de-mie-carre.jpg
+statut: à vérifier
+resume: Moule fermé : pain carré à mie serrée et humide. Moule ouvert : pain à dessus bombé, mie plus aérée.
+note_interne: Encadré d'information du tome 3 (p.191) : les pains au dessus rond sont dits « pain anglais » et existent depuis longtemps ; les pains carrés ont été créés pour être empilés plus facilement. Les pages de l'encadré ne donnent aucune quantité.
+sources: macaro-ni.jp (carré = pain Pullman, du nom des wagons Pullman ; dessus bombé = pain anglais) ; Delish Kitchen (carré : couvercle, plus de moelleux et d'humidité ; bombé : sans couvercle, plus aéré) ; tsuji.ac.jp (pain bombé : farine riche en protéines ; pain carré : farine moins forte, mie plus fine et régulière) ; macaro-ni (pain anglais : peu de beurre et de crème, mie plus grossière)
+verification: 07/12/2026, recoupé
+
+## L'essentiel
+Le même pain de mie peut être cuit dans un moule ouvert ou fermé. Sans couvercle, la pâte pousse librement et le dessus se bombe : c'est le pain anglais, à la mie aérée et à la croûte plus croustillante. Avec le couvercle, la pâte remplit tout le moule : on obtient un pain carré, la mie est serrée, humide et moelleuse. Les deux formes se tranchent facilement, mais le carré s'empile mieux.
+
+## Technique
+Pour un moule fermé, on laisse la pâte lever jusqu'à environ un centimètre sous le bord, puis on pose le couvercle avant la cuisson. Pour un moule ouvert, on laisse monter la pâte au-dessus du bord. Une farine moyennement forte convient au pain carré, une farine plus riche en protéines au pain bombé. Le pain carré se démoule dès la sortie du four.
+
+## À savoir
+Un moule à couvercle trop plein fait déborder la pâte et le pain devient dense. Laissez toujours un peu de place à la levée. Tranchez le pain bombé couché sur le côté, car il est plus tendre.
+
+## Lexique
+- 角食パン (かくしょくパン) pain de mie carré
+- 山型食パン (やまがたしょくパン) pain de mie bombé
+- イギリスパン pain anglais
+- 食パン (しょくパン) pain de mie

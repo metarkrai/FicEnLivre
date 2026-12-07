@@ -118,3 +118,8 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - Dosage du pain au cuiseur à riz : dosage Toshiba, durée des cycles de cuisson à tester selon l'appareil.
 - Caramel de soja du pain frit : proportions 1 : 3 : 4 reprises des karinto, non testées.
 - Levure de raisins : durée de 2 à 3 jours selon la température, à tester.
+
+## Yakitate tome 3
+- Quantités des trois fiches reconstituées d'après des recettes de fabricants et de sites de cuisine, aucune testée.
+- Melon pan : temps de cuisson variables selon le four (150 °C 11 à 16 min en petit four, 170 à 180 °C estimé en four classique).
+- Teneur en matière grasse du beurre (82, 84, 99,8 %) : à recouper avec le règlement européen sur les matières grasses laitières.
