@@ -1,4 +1,5 @@
 nom: Sandwich façon okonomiyaki
+pages: 141-148
 japonais: 
 romaji: 
 anglais: 
@@ -12,10 +13,10 @@ saveur:
 familles: pain
 type: plat
 etiquettes: 
-tome: 
+tome: 4
 chapitre: 
 episode: 
-image: 
+image: y04-sando-okonomiyaki.jpg
 statut: à vérifier
 resume: Pain pressé à chaud, goût d’okonomiyaki.
 

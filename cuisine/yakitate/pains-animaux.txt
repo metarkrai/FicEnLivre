@@ -15,7 +15,7 @@ etiquettes:
 tome: 5
 chapitre: 
 episode: 
-image: 
+image: y05-pain-tortue.jpg
 statut: à vérifier
 resume: Façonnage et couleurs.
 

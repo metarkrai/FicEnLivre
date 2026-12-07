@@ -1,4 +1,5 @@
 nom: Pain au wasabi
+pages: 19-39
 japonais: 
 romaji: 
 anglais: wasabi bread
@@ -11,10 +12,10 @@ saveur: salé
 familles: pain
 type: plat
 etiquettes: wasabi, piquant
-tome: 
+tome: 3
 chapitre: 
 episode: 9
-image: 
+image: y03-wasabi.jpg
 statut: à vérifier
 resume: Pain relevé au wasabi.
 

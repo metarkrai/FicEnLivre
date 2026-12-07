@@ -1,4 +1,5 @@
 nom: Pain au gluten ajouté
+pages: 81-86
 japonais: 
 romaji: 
 anglais: 
@@ -12,10 +13,10 @@ saveur:
 familles: pain
 type: technique
 etiquettes: 
-tome: 
+tome: 6
 chapitre: 
 episode: 
-image: 
+image: y06-lavage-gluten.jpg
 statut: à vérifier
 resume: Mie très élastique.
 

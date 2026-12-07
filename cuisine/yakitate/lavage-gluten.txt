@@ -17,7 +17,7 @@ tome: 6
 chapitre: 
 pages: 116-118
 episode: 
-image: y01-pate-qui-pousse.jpg
+image: y06-lavage-gluten.jpg
 statut: à vérifier
 resume: Rincer une pâte d'eau et de farine sous l'eau jusqu'à ne garder que le gluten.
 note_interne: Tome 6 : le procédé est montré (p.116) puis utilisé dans une scène de combat. Les proportions viennent des sites de cuisine (seitan maison), pas du manga. Sources : Grand Québec, Consoglobe, Saveur.
