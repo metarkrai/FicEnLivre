@@ -132,3 +132,8 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 ## Yakitate tome 5
 - Pain vert au matcha : proportions de matcha (1 à 5 % de la farine) tirées de recettes de sites et fabricants ; température 170 °C statique (150 °C tournante) et 15 minutes estimées, non sourcées.
 - Les études citées sur l'actinidine et la papaïne portent sur la digestion simulée, pas sur la panification.
+
+## Yakitate tome 6
+- Lavage du gluten : quantité d'eau (environ 300 ml pour 500 g) et temps de repos tirés de sites de seitan, non testés.
+- Pierre à pain : préchauffage de 45 minutes tiré d'un seul site, à recouper selon la pierre.
+- Pâtes de pâtisserie (brisée, sablée, sucrée, feuilletée rapide, choux) : doses recoupées sur plusieurs sites mais cuissons non testées, conversion tournante à ajuster.

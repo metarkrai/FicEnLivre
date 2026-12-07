@@ -1,26 +1,34 @@
-nom: Plaque de pétalite
-japonais: 
-romaji: 
-anglais: 
-francais: 
-en_clair: cuisson sur pierre
-autres_noms: 
+nom: Plaque de pétalite (cuisson sur pierre)
+japonais: ペタライト
+litteral: 
+romaji: petaraito
+anglais: petalite plate, baking stone
+francais: pierre à pain
+en_clair: plaque de pierre posée dans le four pour cuire le pain
+autres_noms: pierre réfractaire, yochoseki (selon le manga)
 theme: cuisson
-liens: 
+liens: cuisson, pain-rustique
 pays: Japon
 saveur: 
 familles: pain
 type: technique
-etiquettes: 
+etiquettes: pierre, four, préchauffage
 tome: 5, 6
 chapitre: 
+pages: 29-30, 189
 episode: 21
-image: 
+image: y06-four-pierre.jpg
 statut: à vérifier
-resume: Cuisson sur pierre.
+resume: Une plaque de pierre posée dans le four stocke la chaleur et la rend au pain.
+note_interne: Tome 6 p.29-30 et p.189 : le manga attribue au four de pierre des « infrarouges lointains » et dit que la pétalite en émet dix fois plus que n'importe quel métal : affirmation non vérifiée, non reprise. Retenu : le principe de la pierre posée dans le four, qui est réel. Préchauffage 45 minutes tiré d'un site de boulangerie.
+sources: manga tomes 5-6 (VIZ) ; coda.io, la boulangerie (préchauffage 45 minutes de la pierre à pain, four 250 à 270 °C)
+verification: 07/12/2026
 
 ## L'essentiel
-Minéral qui supporte les chocs thermiques, utilisé dans des céramiques de cuisson.
+Une pierre épaisse (pétalite, pierre réfractaire ou à pizza) posée sur la grille du four garde la chaleur. Le pain, posé dessus, reçoit un coup de chaleur par le dessous : il gonfle bien et la croûte est plus croustillante. Voir [[cuisson]].
+
+## Technique
+La pierre se place sur la grille du bas et se préchauffe avec le four, au moins 45 minutes à la température maximale (250 °C ou plus), sans quoi elle n'a pas stocké assez de chaleur. On enfourne le pain dessus avec une pelle ou sur une feuille de papier cuisson, et on peut ajouter de la vapeur (récipient d'eau chaude au fond du four).
 
 ## À savoir
-N'utiliser que des pierres et plats vendus pour l'usage alimentaire.
+N'utiliser que des pierres et plats vendus pour l'usage alimentaire. Une pierre froide qu'on met dans un four chaud, ou une pierre mouillée chauffée, peut se fissurer : toujours la chauffer avec le four. Elle se nettoie à sec, sans savon.

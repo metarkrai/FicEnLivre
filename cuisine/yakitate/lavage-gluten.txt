@@ -1,0 +1,51 @@
+nom: Lavage de la pâte (gluten)
+japonais: 
+litteral: 
+romaji: 
+anglais: washing dough to extract gluten
+francais: lavage de la pâte
+en_clair: rincer une pâte de farine pour ne garder que le gluten
+autres_noms: extraction du gluten, base du seitan
+theme: farines
+liens: gluten, farines, pain-rustique
+pays: Chine
+saveur: neutre
+familles: pain
+type: technique
+etiquettes: gluten, amidon, seitan, rinçage
+tome: 6
+chapitre: 
+pages: 116-118
+episode: 
+image: y01-pate-qui-pousse.jpg
+statut: à vérifier
+resume: Rincer une pâte d'eau et de farine sous l'eau jusqu'à ne garder que le gluten.
+note_interne: Tome 6 : le procédé est montré (p.116) puis utilisé dans une scène de combat. Les proportions viennent des sites de cuisine (seitan maison), pas du manga. Sources : Grand Québec, Consoglobe, Saveur.
+sources: Grand Québec (seitan, fabrication) ; Consoglobe (seitan) ; Saveur (how to make seitan)
+verification: 07/12/2026
+
+## L'essentiel
+En pétrissant farine et eau, on forme le gluten (voir [[gluten]]). Si on rince ensuite cette pâte sous l'eau, l'amidon et le son partent avec l'eau et il ne reste que le gluten, une masse élastique qui ressemble à du chewing-gum. C'est la base du seitan.
+
+## Technique
+Pétrir énergiquement : le pétrissage lie les molécules de gluten pour qu'elles restent ensemble quand l'amidon s'en va. Laisser la pâte reposer 45 à 60 minutes recouverte d'eau tiède raccourcit le rinçage. Puis malaxer la pâte sous l'eau, en changeant l'eau plusieurs fois, jusqu'à ce qu'elle reste claire.
+
+## À savoir
+L'eau de rinçage laiteuse contient l'amidon : on peut la laisser décanter pour le récupérer. Ne convient pas aux personnes cœliaques. Un gluten de blé en poudre dispense de cette étape.
+
+## Recette simple
+### Ingrédients (une boule de gluten)
+- 500 g de farine de blé (de préférence une farine de force)
+- 1 pincée de sel
+- environ 300 ml d'eau (assez pour une pâte ferme, facile à pétrir)
+
+### Étapes
+1. Mélangez farine, sel et eau, puis pétrissez 10 minutes jusqu'à une pâte lisse et ferme.
+2. Laissez-la reposer 45 à 60 minutes recouverte d'eau tiède.
+3. Rincez-la sous l'eau en la malaxant dans un saladier : l'eau devient laiteuse, changez-la régulièrement.
+4. Continuez jusqu'à ce que l'eau reste presque claire et que la pâte devienne élastique et collante.
+5. Utilisez ce gluten cru pour le seitan : cuisez-le ensuite dans un bouillon assaisonné.
+
+## Lexique
+- グルテン gluten
+- 麩 (ふ) gluten cuit, fu

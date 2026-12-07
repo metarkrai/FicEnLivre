@@ -19,9 +19,6 @@ image:
 statut: à vérifier
 resume: Pain rustique aux flocons d'avoine.
 
-## Dans le manga
-Kawachi prépare un pain à l'avoine.
-
 ## Recette simple
 ### Ingrédients
 - 400 g de farine T65 et 100 g de flocons d'avoine
@@ -35,4 +32,5 @@ Kawachi prépare un pain à l'avoine.
 4. Cuisez 35 minutes à 220 °C en chaleur statique (200 °C en chaleur tournante), jusqu'à ce que le dessous sonne creux quand vous le tapotez.
 
 ## Recette détaillée
+Pour une mie plus haute avec des flocons, on peut ajouter une cuillère à soupe de gluten de blé en poudre (voir [[gluten]]).
 Torréfier les flocons avant trempage renforce le goût de noisette.

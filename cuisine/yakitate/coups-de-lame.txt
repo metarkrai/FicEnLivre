@@ -1,0 +1,49 @@
+nom: Coups de lame
+japonais: クープ
+litteral: 
+romaji: kūpu
+anglais: scoring
+francais: grigne, coups de lame
+en_clair: entailles faites sur le pain avant la cuisson
+autres_noms: coupes, grignes
+theme: cuisson
+liens: baguette-parisienne, cuisson, pain-rustique
+pays: France
+saveur: 
+familles: pain
+type: technique
+etiquettes: coups de lame, croûte, baguette, forme
+tome: 6
+chapitre: 
+pages: 177
+episode: 
+image: y06-coups-de-lame.jpg
+statut: à vérifier
+resume: Entailler la pâte pour guider son gonflement au four.
+note_interne: Tome 6 p.177 : schéma des coupes qui empêchent la pâte d'éclater à la chaleur du four. Le manga y ajoute des propos sur le nombre de coupes de la baguette (règles « fixées par Napoléon ») : non retenus, non vérifiés. Conseils de geste (lame tranchante, coups inclinés) : savoir courant, à recouper.
+sources: manga tome 6 (VIZ), p.177
+verification: 07/12/2026
+
+## L'essentiel
+Au four, la pâte gonfle vite et la vapeur cherche à sortir. Des entailles, les coups de lame (ou grignes), indiquent à la pâte où s'ouvrir, au lieu de la laisser éclater au hasard. Elles décident aussi de l'aspect du pain.
+
+## Technique
+Une lame très tranchante, un geste rapide et franc, peu profond, légèrement incliné sur la pâte pour que la lèvre se soulève en « oreille ». Les coups se font juste avant d'enfourner, sur une pâte bien levée mais pas affaissée. La forme et le nombre des coups sont libres.
+
+## À savoir
+Une lame qui accroche déchire la pâte et la dégonfle. On peut fariner légèrement le dessus pour mieux voir les entailles, qui se garnissent d'une croûte plus claire.
+
+## Recette simple
+### Ingrédients (pour une boule d'essai)
+- 1 pâton de pâte à pain prête à cuire, d'environ 400 g
+- un peu de farine
+- 1 lame de rasoir ou un couteau très tranchant
+
+### Étapes
+1. Farinez légèrement le dessus de la boule et posez-la sur une plaque.
+2. Tracez 3 à 5 entailles de 0,5 cm de profondeur, d'un geste rapide et incliné.
+3. Enfournez aussitôt avec de la vapeur et cuisez comme la recette du pain choisi.
+
+## Lexique
+- クープ coup de lame
+- 切り込み (きりこみ) entaille

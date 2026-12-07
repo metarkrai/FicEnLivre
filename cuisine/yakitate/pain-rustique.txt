@@ -6,21 +6,22 @@ francais: pain rustique
 en_clair: pain peu façonné, mie ouverte
 autres_noms: 
 theme: farines
-liens: 
+liens: gluten, lavage-gluten, petalite, coups-de-lame
+pages: 121-133
 pays: France
 saveur: salé
 familles: pain
 type: plat
 etiquettes: blé, Soissons, gluten
-tome: 
+tome: 6
 chapitre: 
 episode: 24
-image: 
+image: y06-pain-rustique-four.jpg
 statut: à vérifier
 resume: Pain peu façonné à mie ouverte.
-
-## Dans le manga
-Kanmuri emploie du blé venu de Soissons ; Azuma ajoute du gluten extrait d'une première pâte.
+note_interne: Tome 6 p.121-133 : pain très hydraté, à la mie collante comme un gâteau de riz ; blé de Soissons (variété française) moulu en moulin. Levure marine « RAS » du manga : non reproductible, non retenue. Le gluten ajouté vient d'une première pâte lavée (voir lavage-gluten).
+sources: manga tome 6 (VIZ)
+verification: 07/12/2026
 
 ## Recette simple
 ### Ingrédients

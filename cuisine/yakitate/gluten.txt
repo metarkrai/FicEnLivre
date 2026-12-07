@@ -7,21 +7,21 @@ francais: gluten
 en_clair: réseau élastique de la pâte de blé
 autres_noms: 
 theme: farines
-liens: farines, fermentation, levure, pain-de-mie, pate-tres-hydratee, ameliorants-pain, test-du-pouce
+liens: farines, fermentation, levure, pain-de-mie, pate-tres-hydratee, ameliorants-pain, test-du-pouce, lavage-gluten
 pays: Japon
 saveur: 
 familles: pain
 type: notion
 etiquettes: pétrissage, élasticité, protéines
-tome: 1
+tome: 1, 6
 chapitre: 1
-pages: 17-18
+pages: 17-18, 116-118, 145
 episode: 
 image: y01-fontaine-farine.jpg
 statut: à vérifier
 resume: Réseau élastique formé par les protéines du blé quand on pétrit la pâte avec de l'eau.
-note_interne: Le tome 1 montre la formation du gluten au pétrissage à la main, en cinq minutes environ (p.17-18).
-sources: manga tome 1 (édition VIZ 2006) ; PubMed (actinidine du kiwi, hydrolyse des protéines du gluten en digestion simulée) ; Vidal (papaïne, comme la bromélaïne, digère les protéines)
+note_interne: Tome 6 : lavage de la pâte pour garder le gluten (p.116-118, vrai procédé) et gluten vital ajouté aux céréales autres que le blé (p.145). Les effets de croustillance sur la croûte et le « gluten vital » de Harvard sont des affirmations du manga, non retenues. Le tome 1 montre la formation du gluten au pétrissage à la main, en cinq minutes environ (p.17-18).
+sources: manga tomes 1 et 6 (édition VIZ) ; Greenweez (gluten de blé : remplacer 15 % de la farine) ; Consoglobe et Grand Québec (extraction du gluten) ; PubMed (actinidine du kiwi, hydrolyse des protéines du gluten en digestion simulée) ; Vidal (papaïne, comme la bromélaïne, digère les protéines)
 verification: 07/12/2026
 
 ## L'essentiel
@@ -31,5 +31,6 @@ Quand on mélange de la farine de blé et de l'eau, deux protéines s'unissent e
 Un pétrissage à la main prend environ dix à quinze minutes. Une pâte très hydratée forme son gluten par plis plutôt que par pétrissage (voir [[pate-tres-hydratee]]). Le test du doigt montre si le réseau est assez élastique (voir [[test-du-pouce]]).
 
 ## À savoir
+On peut isoler le gluten en lavant une pâte sous l'eau : l'amidon part, il reste une boule élastique (voir [[lavage-gluten]]). Le gluten de blé vendu en poudre (gluten vital) sert à renforcer les pâtes faites de farines pauvres en gluten, comme l'avoine ou le seigle ; un repère du commerce est de remplacer environ 15 % de la farine par du gluten de blé.
 Le gluten est exclu en cas de maladie cœliaque. Les farines de force en contiennent plus que les farines à gâteaux.
 Certaines enzymes végétales, comme la papaïne de la papaye ou la bromélaïne de l'ananas, digèrent les protéines ; l'actinidine du kiwi hydrolyse aussi les protéines du gluten en laboratoire. Ce sont des essais de digestion simulée : cela ne rend pas un pain sans danger pour une personne cœliaque.
