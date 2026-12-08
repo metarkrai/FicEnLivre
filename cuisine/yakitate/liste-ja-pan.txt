@@ -1,0 +1,68 @@
+nom: Liste de tous les Ja-pan
+japonais: ジャぱん一覧
+litteral: 
+romaji: japan ichiran
+anglais: list of Ja-pan
+francais: liste des Ja-pan
+en_clair: tous les pains numérotés d'Azuma et les pains des matchs
+autres_noms: 
+theme: 
+liens: pain-lait-de-soja, pain-autocuiseur, pain-micro-ondes, pain-vert-matcha, taiyaki, ja-pan-10, choco-cornet, pain-castella, pain-kamaboko, pain-beurre-chevre, pain-wasabi, croissant-324, ja-pan-44, ja-pan-51, anpan, kabukiage-pain, melon-pan-japan-58, sando-okonomiyaki, panini-yakisoba, pain-double-gluten, pain-a-la-creme, pain-oursin, pain-poireau, pain-sasa, tarte-biwa, pain-miso, pain-takoyaki
+pays: Japon
+saveur: 
+familles: pain
+type: notion
+etiquettes: liste, Ja-pan
+tome: 1-22
+pages: 
+episode: 
+image: 
+statut: à vérifier
+resume: Liste de référence de tous les Ja-pan numérotés (1 à 61) et des pains des matchs, y compris les pains trop fantaisistes pour avoir une vraie recette.
+note_interne: Établie le 08/12/2026 en croisant la liste du wiki japonais (Wikipédia), le recueil de recettes japan.nusutto.jp (29 recettes, numéros 1 à 61) et le wiki Fandom (24 entrées). Le plus haut numéro est 61. Les numéros absents de la liste (4 à 7, 11, 13 à 15, 18 à 20, 23, 25 à 27, 29 à 31, 33 à 42, 45 à 50, 52, 53) n'ont pas de recette connue : ils sont cités dans le texte sans que le pain soit montré, ou n'existent pas. Aux tomes d'Azuma s'ajoutent des pains de rivaux (Pierrot, Kirisaki, Shadow, jusqu'au « Gopan 97 ») non repris ici. Les cases « tome » viennent des scans lus ; « à voir » = tome pas encore lu.
+sources: Wikipédia japonais (焼きたて!!ジャぱん, section 登場パン) ; japan.nusutto.jp/recipes ; yakitate.fandom.com (liste Ja-pan) ; manga VIZ tomes 1 à 7, 18, 21
+verification: 08/12/2026
+
+## L'essentiel
+Les Ja-pan sont les pains « japonais » inventés par Azuma, numérotés. Les ※ ont été vendus par la boulangerie industrielle Yamazaki. Les pains « gags » (naan en montagne, pain « détruit », pain au chanvre) ont une ligne ici mais pas de recette.
+
+## Technique
+Les Ja-pan numérotés, dans l'ordre :
+- 1 : pain de mie au lait de soja ※ — [[pain-lait-de-soja]] (tome 1)
+- 2 : pain cuit dans un cuiseur à riz — [[pain-autocuiseur]] (tome 2)
+- 3 : pain au micro-ondes, au sésame — [[pain-micro-ondes]] (à voir)
+- 8 : pain tortue vert (épinard, matcha, armoise), glacé au sirop d'amidon ※ — [[pain-vert-matcha]] (tome 5)
+- 9 : taiyaki en pain — [[taiyaki]] (à voir)
+- 10 : pain diététique aux grains durs trempés — [[ja-pan-10]] (tome 7)
+- 12 : choco-cornet à la pâte chaude ※ — [[choco-cornet]] (à voir)
+- 15 : pain au millet autodigéré (non détaillé)
+- 16 : pain sans fermentation, naan en forme de mont Fuji (gag, sans fiche) (tome 1)
+- 17 : petit pain à la margarine (rouleau)
+- 21 : castella en pain ※ — [[pain-castella]] (à voir)
+- 22 : pain au kamaboko — [[pain-kamaboko]] (tome 22)
+- 24 / 24 « kai » : baguette au beurre de chèvre, sans lait de vache — [[pain-beurre-chevre]] (tome 2)
+- 28 : pain à la crème à la pâte chaude — [[pain-a-la-creme]] (à voir)
+- 32 : pain de mie au wasabi, contre les moisissures — [[pain-wasabi]] (tome 3)
+- 43 : croissant 324 couches ※ — [[croissant-324]] (tome 1)
+- 44 : pain « le plus fort de tous », cuit sur pétalite — [[ja-pan-44]] (tomes 5-6)
+- 51 : pain à l'ail à la poudre de soie — [[ja-pan-51]] (tome 12) ; 51 « kai » : pain à l'anguille, nori, soja noir (non détaillé)
+- 54 : anpan ; 55 : anpan à la pâte chaude et à l'anko de la grand-mère — [[anpan]] (tome 1)
+- 56 : croissant au son de riz (anime seulement) ; 56 « kai » : croissant au charbon de bambou ※ (anime seulement)
+- 57 : pain « kabukiage », fait de pain dur invendu frit — [[kabukiage-pain]] (tome 2)
+- 58 : pain melon façon sushi (pâte à biscuit à part) ; 58 « kai » : melon aux pépites de chocolat ou à la fraise ※ — [[melon-pan-japan-58]] (tomes 3-4)
+- 59 : sandwich okonomiyaki pressé sur plaque (idée du panini) — [[sando-okonomiyaki]], [[panini-yakisoba]] (tome 4)
+- 60 : pain mochi à double gluten (pâte lavée) — [[pain-double-gluten]] (tome 6)
+- 61 : pain au chanvre ※ (gag, sans fiche)
+
+## À savoir
+Pains des matchs « Yakitate!! 25 » (un par région) :
+- Ōma : pain à l'oursin façon chawanmushi — [[pain-oursin]]
+- Saito : pain haniwa à la mangue, au sel de mer et à la gaufre (sans fiche)
+- Ōmagari : pain tordu au poireau, blanc de poireau et double fondue — [[pain-poireau]]
+- Uppurui (Shimane) : pain au nori, perdu par Azuma — [[nori-cola]], [[rouleau-printemps-nori]] (tome 18)
+- Gero : pain aux feuilles de bambou nain, trois fois — [[pain-sasa]]
+- Iyo : gâteau au miel de bibace (version d'origine) — [[pancake-shiratamako]] (tome 21)
+- Chitose : pain takoyaki — [[pain-takoyaki]] (tome 21)
+- Tomiura : tarte à la nèfle du Japon — [[tarte-biwa]]
+- Nōu : pain au miso — [[pain-miso]]
+Les pains du tome 21 (pizza serpent, pancakes, galettes) ne portent pas de numéro de Ja-pan dans le manga lu.
