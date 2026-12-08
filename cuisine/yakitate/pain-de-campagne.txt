@@ -1,0 +1,54 @@
+nom: Pain de campagne
+japonais: パン・ド・カンパーニュ
+litteral: « pain de campagne »
+romaji: pan do kanpānyu
+anglais: country bread
+francais: pain de campagne
+en_clair: grosse miche à croûte épaisse et mie dense, souvent mêlée de farine complète ou de seigle
+autres_noms: miche
+theme: cuisson
+liens: vapeur-four, levain, farines, coups-de-lame, pain-rustique
+pays: France
+saveur: acidulée
+familles: pain
+type: plat
+etiquettes: pain de campagne, miche, levain, seigle, croûte
+tome: 7
+chapitre: 
+pages: 133
+episode: 
+image: y07-pain-campagne.jpg
+statut: à vérifier
+resume: Miche rustique de farine T80 et d'un peu de seigle, croûte épaisse, mie dense qui se garde plusieurs jours.
+note_interne: Tome 7 p.133-134 : le personnage présente un pain de campagne « pain de la campagne française » à goûter ; un pain français peut paraître sec à un Japonais, mais la salive plus abondante des Occidentaux rend cette sécheresse agréable (affirmation du manga, non vérifiée). Recette reconstituée, quantités non données par le manga, non testée.
+sources: dubocalalassiette.fr (farine T80 semi-complète avec 10 % de T150 ou de seigle ; 450 g de farine de blé, 50 g de seigle, 10 g de sel) ; cuisinedaubery.com (1 pain : 372 g de T65, 42 g de seigle, 280 g d'eau, 250 g de levain, 10 g de sel ; eau ou glaçons sur la lèchefrite) ; cookidoo (T80 et seigle, levure) ; PDF Pain de campagne au levain (hydratation d'environ 69 %, 1,8 % de sel, vapeur par glace ou casserole)
+verification: 08/12/2026, reconstitué
+
+## L'essentiel
+Le pain de campagne est une grosse miche ronde ou ovale à la croûte épaisse, foncée, et à la mie dense et un peu acidulée. La farine est une T80 semi-complète, souvent avec 10 % de seigle ou de T150. Il se conserve plusieurs jours.
+
+## Technique
+La pâte est un peu plus ferme et la pousse plus longue que pour une baguette. Le levain donne l'acidité et la conservation ; avec de la levure, on obtient une version plus rapide. La miche est incisée de quelques coups de lame et cuite avec de la vapeur (voir [[vapeur-four]] et [[coups-de-lame]]).
+
+## À savoir
+Le pain de campagne se tranche épais et se prête aux tartines et aux soupes. Il rassit moins vite qu'une baguette. Une farine complète absorbe plus d'eau : ajoutez-en au besoin.
+
+## Recette simple
+### Ingrédients (1 miche d'environ 800 g)
+- 400 g de farine T80 et 50 g de farine de seigle
+- 300 g d'eau tiède
+- 9 g de sel fin
+- 5 g de levure sèche de boulanger (ou 15 g de levure fraîche)
+- un peu de farine pour fariner
+
+### Étapes
+1. Mélangez les farines, la levure et l'eau, laissez reposer 20 minutes, ajoutez le sel, puis pétrissez 10 minutes.
+2. Laissez pousser 1 h 30 à 2 h à température ambiante, jusqu'à doubler de volume.
+3. Dégazez, façonnez une boule serrée et posez-la, fermeture dessus, dans un panier fariné.
+4. Laissez lever 1 heure, retournez sur une plaque et incisez en croisillon.
+5. Préchauffez le four à 230 °C en chaleur statique (210 °C en chaleur tournante) avec un plat vide au fond. Versez un verre d'eau dans le plat à l'enfournement.
+6. Cuisez 40 à 45 minutes en statique (35 à 40 minutes en tournante) jusqu'à une croûte foncée ; la miche sonne creux quand on la tapote dessous. Laissez refroidir sur une grille.
+
+## Lexique
+- パン・ド・カンパーニュ pain de campagne
+- ライ麦 (らいむぎ) seigle

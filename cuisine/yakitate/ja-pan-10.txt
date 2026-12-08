@@ -1,0 +1,53 @@
+nom: Ja-pan 10, pain aux grains durs
+japonais: ジャパン10号
+litteral: « Ja-pan n° 10 »
+romaji: japan jūgō
+anglais: whole-grain bread with soaked hard grains
+francais: pain aux grains durs trempés
+en_clair: pain où des grains et des fibres dures sont trempés pour devenir tendres
+autres_noms: 
+theme: farines
+liens: trempage-grains, farines, gluten, fermentation, pain-rustique
+pays: Japon
+saveur: céréalé
+familles: pain
+type: plat
+etiquettes: grains, trempage, céréales, pain complet, fibres
+tome: 7
+chapitre: 53
+pages: 79-81
+episode: 
+image: y07-ja-pan-10.jpg
+statut: à vérifier
+resume: Pain mêlé de grains durs et de fibres, rendu moelleux par un trempage préalable des grains.
+note_interne: Tome 7 p.79 : le Ja-pan 10 est cité comme un pain mêlé de grains durs, sec et difficile à pétrir ; p.79-81, le trempage dans l'eau au réfrigérateur est expliqué comme moyen de le rendre tendre. La variété exacte de grains n'est pas donnée. Le blé « indigeste » spécial est une invention, non repris. Les autres Ja-pan évoqués p.86 (12, 15) viennent d'un tome suivant. Recette reconstituée, non testée.
+sources: chainbaker.com (soaker : grains ou graines trempés plusieurs heures dans l'eau, rend le pain plus nourrissant et le garde frais) ; thefreshloaf.com (soaker à 100 % d'eau à l'eau bouillante, 100 g de grains pour 100 g d'eau, ou 125 % pour la nuit) ; thefreshloaf.com (trois ou quatre heures suffisent pour du son et du germe de blé, la nuit au réfrigérateur avec une pincée de sel)
+verification: 08/12/2026, reconstitué
+
+## L'essentiel
+Un pain aux grains durs (millet, avoine, seigle concassé, son) est riche en fibres mais sec et lourd si les grains sont ajoutés tels quels. Le trempage dans l'eau les ramollit avant de les mêler à la pâte (voir [[trempage-grains]]).
+
+## Technique
+Versez de l'eau sur les grains et laissez tremper plusieurs heures, ou une nuit au réfrigérateur ; les grains absorbent l'eau, gonflent et s'attendrissent. Mêlez ensuite ce mélange à la pâte en comptant son eau dans l'hydratation totale.
+
+## À savoir
+Les grains non trempés prennent l'eau de la pâte et la dessèchent. Un pain très riche en fibres lève moins haut : gardez au moins les deux tiers de farine de blé pour le gluten (voir [[gluten]]).
+
+## Recette simple
+### Ingrédients (1 pain d'environ 800 g)
+- 100 g de grains mélangés (flocons d'avoine, millet, seigle concassé, son de blé)
+- 100 g d'eau bouillante
+- 300 g de farine T80 ou T65
+- 190 g d'eau tiède
+- 9 g de sel et 4 g de levure sèche de boulanger
+
+### Étapes
+1. Versez l'eau bouillante sur les grains, couvrez et laissez gonfler au moins 3 heures (ou une nuit au réfrigérateur).
+2. Mélangez la farine, l'eau et la levure, laissez reposer 20 minutes, ajoutez le sel, puis les grains trempés ; pétrissez 10 minutes.
+3. Laissez pousser 1 h 30 à température ambiante, puis façonnez un pain dans un moule à cake.
+4. Laissez lever 45 minutes, incisez dessus.
+5. Cuisez 40 minutes à 220 °C en chaleur statique (200 °C en chaleur tournante).
+
+## Lexique
+- 雑穀 (ざっこく) céréales diverses, grains
+- 食物繊維 (しょくもつせんい) fibres alimentaires

@@ -1,17 +1,18 @@
-# Ja-pan numérotés : tome, pages et image (état au 07/12/2026)
+# Ja-pan numérotés : tome, pages et image (état au 08/12/2026)
 
-Les numéros ont été cherchés dans le texte (OCR) des tomes 1 à 6 (édition VIZ). Un Ja-pan absent de ces six tomes vient d'un tome suivant : le tome est alors à trouver à l'arrivée du scan. Chaque Ja-pan se voit à l'image : une vignette est rangée dans `cuisine/images/` quand la page montre le pain.
+Les numéros ont été cherchés dans le texte (OCR) des tomes 1 à 7 (édition VIZ). Un Ja-pan absent de ces sept tomes vient d'un tome suivant : le tome est alors à trouver à l'arrivée du scan. Chaque Ja-pan se voit à l'image : une vignette est rangée dans `cuisine/images/` quand la page montre le pain.
 
 | Ja-pan | pain | tome et pages | fiche | image |
 |---|---|---|---|---|
 | 1 | pain de mie au lait de soja | t1 | pain-lait-de-soja | y01 |
 | 2 | pain au cuiseur à riz | t2, chap. 13 (p.103 et suiv.) | pain-autocuiseur | y02 |
-| 3 | pain au micro-ondes | pas dans t1-6 | pain-micro-ondes | à venir |
+| 3 | pain au micro-ondes | pas dans t1-7 | pain-micro-ondes | à venir |
 | 8 | tortue verte (matcha) | t5 p.5-27 (annoncé t4 p.176) | pain-vert-matcha, pains-animaux | y05-pain-tortue |
-| 9 | taiyaki | pas dans t1-6 | taiyaki | à venir |
-| 10, 12, 15 | millet, choco cornet | pas dans t1-6 | choco-cornet | à venir |
+| 9 | taiyaki | pas dans t1-7 | taiyaki | à venir |
+| 10 | pain aux grains durs trempés | t7 p.79-81 | ja-pan-10, trempage-grains | y07-ja-pan-10 |
+| 12, 15 | millet, choco cornet | pas dans t1-7 (cités t7 p.86) | choco-cornet | à venir |
 | 16 | pain « mont Fuji » au curry (naan) | t1 p.88-94 | aucune (retiré, gag) | non |
-| 21 | castella | pas dans t1-6 | pain-castella | à venir |
+| 21 | castella | pas dans t1-7 | pain-castella | à venir |
 | 22 | kamaboko | t22 (liste des tomes) | pain-kamaboko | à venir |
 | 24 | beurre de chèvre, baguette | t2 p.29-44 | pain-beurre-chevre, lait-de-chevre | y02-chevre-traite |
 | 32 | pain au wasabi | t3 p.19-39 | pain-wasabi | y03-wasabi |
@@ -24,7 +25,7 @@ Les numéros ont été cherchés dans le texte (OCR) des tomes 1 à 6 (édition 
 | 58 | melon pan façon sushi | t3-4 | melon-pan-japan-58 | y04 |
 | 59 | sandwich okonomiyaki / panini yakisoba | t4 p.141-148 | sando-okonomiyaki, panini-yakisoba | y04-sando-okonomiyaki, y04-panini |
 | 60 | pain collant (gluten lavé) | t6 p.81-86 | pain-double-gluten, lavage-gluten | y06-lavage-gluten |
-| 61 | donut au chanvre | pas dans t1-6 | aucune | à venir |
+| 61 | donut au chanvre | pas dans t1-7 | aucune | à venir |
 
 ## Remarques
 - Anpan (54-55 d'après le wiki) : le tome 1 ne montre qu'une galette brune à grains (n° 55, p.5-6) ; le lien avec l'anpan reste à vérifier, la fiche anpan n'a donc pas d'image.

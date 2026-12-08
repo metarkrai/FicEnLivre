@@ -1,0 +1,40 @@
+nom: Croissant au beurre ou ordinaire
+japonais: バタークロワッサン
+litteral: « croissant au beurre »
+romaji: bata kurowassan
+anglais: butter croissant, ordinary croissant
+francais: croissant au beurre, croissant ordinaire
+en_clair: le croissant au beurre est fait de beurre pur, l'ordinaire contient de la margarine
+autres_noms: croissant nature
+theme: feuilletage
+liens: croissant-324, feuilletage
+pays: France
+saveur: beurré
+familles: viennoiserie
+type: notion
+etiquettes: croissant, beurre, margarine, viennoiserie
+tome: 7
+chapitre: 
+pages: 133
+episode: 
+image: y07-croissant-beurre-margarine.jpg
+statut: à vérifier
+resume: En boulangerie française, un croissant droit est d'ordinaire au beurre, un croissant courbé à la margarine.
+note_interne: Tome 7 p.133 : deux croissants légendés « margarine » (courbé) et « beurre » (droit) ; le personnage dit qu'un Français arrivant au Japon croit n'y trouver que des croissants à la margarine, et que le croissant droit est au beurre, la tradition locale. L'usage de la forme est une convention de boulangerie, pas une règle légale.
+sources: thetakeout.com (au beurre : beurre pur ; ordinaire : graisses végétales ou margarine ; au beurre généralement droit, ordinaire courbé, usage non officiel) ; Britannica (à cause du prix du beurre, beaucoup de boulangers utilisent des substituts : deux sortes de croissants en France) ; connexionfrance.com (margarine : courbé, beurre : droit) ; cooksinfo.com (l'appellation « au beurre » suppose du beurre) ; letribunaldunet.fr (beurre d'environ 25 % du poids de la pâte feuilletée)
+verification: 08/12/2026, recoupé
+
+## L'essentiel
+Une boulangerie française propose souvent deux croissants. Le croissant au beurre est fait avec du beurre pur ; le croissant « ordinaire » contient de la margarine ou d'autres matières grasses. La forme aide à les distinguer : droit pour le beurre, courbé en croissant pour l'ordinaire. C'est un usage, pas une obligation.
+
+## Technique
+La matière grasse est celle du tourage, le beurre enfermé dans la pâte levée puis replié en tours (voir [[croissant-324]] et [[feuilletage]]). Le beurre donne un goût plus riche et fond en bouche ; la margarine est moins chère et plus facile à travailler, car elle reste souple à plus de températures.
+
+## À savoir
+- « Ordinaire » ne veut pas dire moins gras : seul le type de matière grasse change.
+- Le nom « croissant au beurre » suppose du beurre. Demandez en cas de doute.
+- Pour un croissant maison, choisissez un beurre de tourage ou un beurre sec, plus ferme, qui se lamine mieux.
+
+## Lexique
+- バター beurre
+- マーガリン margarine

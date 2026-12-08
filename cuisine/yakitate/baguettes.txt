@@ -1,23 +1,37 @@
-nom: Baguettes d’exception
-japonais: 
-romaji: 
-anglais: 
-francais: 
-en_clair: mie alvéolée et croûte qui craque
-autres_noms: 
+nom: Baguette à croûte craquante
+japonais: バゲット
+litteral: « baguette »
+romaji: bagetto
+anglais: crusty baguette
+francais: baguette croustillante
+en_clair: baguette à mie alvéolée dont la croûte craque en refroidissant
+autres_noms: chant du pain
 theme: cuisson
-liens: 
-pays: Japon
+liens: baguette-parisienne, vapeur-four, coups-de-lame, pate-tres-hydratee
+pays: France
 saveur: 
 familles: pain
 type: plat
-etiquettes: 
+etiquettes: baguette, croûte, vapeur
 tome: 7
-chapitre: 
+chapitre: 51
+pages: 9-10, 16, 23-26
 episode: 
-image: 
+image: y07-baguettes-vapeur-four.jpg
 statut: à vérifier
-resume: Mie alvéolée et croûte qui craque.
+resume: La croûte fine d'une baguette craque et se fendille en refroidissant, grâce à la vapeur de cuisson.
+note_interne: Tome 7 : concours de baguettes ; la baguette qui « chante » (p.26) renvoie au crépitement de la croûte au refroidissement. Les épisodes de baguette suspendue, percée de baguettes en bois ou dansante, et les récits sur Napoléon et Louis XIV sont comiques ou non vérifiés, non repris. Aucune quantité donnée.
+sources: voir baguette-parisienne et vapeur-four
+verification: 08/12/2026
 
 ## L'essentiel
-La croûte « chante » en refroidissant : elle se fendille.
+Une bonne baguette a une croûte mince et dorée, une mie alvéolée. En sortant du four, la croûte se refroidit plus vite que la mie et se fendille avec un léger crépitement : on appelle cela « chanter ».
+
+## Technique
+La croûte fine vient d'une cuisson à four très chaud avec de la vapeur (voir [[vapeur-four]]). Pour la recette, voir [[baguette-parisienne]].
+
+## À savoir
+Posez les baguettes debout ou sur une grille, jamais dans un sac fermé : la vapeur ramollirait la croûte. Elles se mangent le jour même.
+
+## Lexique
+- バゲット baguette

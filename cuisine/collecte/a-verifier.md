@@ -146,3 +146,9 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Cervelle d'agneau** servie en substitut : pas de recette.
 - **Nid d'hirondelle, xuehama** : provenance et règles d'importation à vérifier.
 - **Saucisse chinoise, viande importée** : règles douanières actuelles à vérifier.
+
+## Yakitate tome 7
+- ja-pan-10, trempage-grains : quantités du soaker (100 g de grains pour 100 g d'eau) recoupées sur des sites anglophones ; recette de pain reconstituée, non testée.
+- pain-de-campagne : farine, eau et sel reconstitués d'après plusieurs recettes ; temps de cuisson à tester.
+- vapeur-four : un verre d'eau (environ 20 cl) est un repère courant, à ajuster au four.
+- croissant-beurre-margarine : l'usage droit/courbé est une convention de boulangerie, non légale.

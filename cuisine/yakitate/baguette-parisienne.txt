@@ -7,7 +7,7 @@ francais: baguette parisienne
 en_clair: baguette à croûte fine et mie alvéolée, marquée de coups de lame
 autres_noms: baguette de tradition
 theme: cuisson
-liens: baguettes, farines, fermentation, levure, pate-tres-hydratee, ameliorants-pain
+liens: baguettes, vapeur-four, farines, fermentation, levure, pate-tres-hydratee, ameliorants-pain
 pays: France
 saveur: 
 familles: pain

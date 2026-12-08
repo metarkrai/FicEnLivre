@@ -1,0 +1,41 @@
+nom: Trempage des grains (soaker)
+japonais: 浸水
+litteral: « trempage »
+romaji: shinsui
+anglais: soaker
+francais: trempage des grains, soaker
+en_clair: faire gonfler grains, son ou graines dans l'eau avant de les ajouter à la pâte
+autres_noms: soaker, pré-trempage
+theme: farines
+liens: ja-pan-10, farines, fermentation, gluten
+pays: 
+saveur: 
+familles: pain
+type: technique
+etiquettes: trempage, grains, fibres, son, hydratation
+tome: 7
+chapitre: 53
+pages: 79-81
+episode: 
+image: 
+statut: à vérifier
+resume: Grains et fibres durs trempés dans l'eau, de quelques heures à une nuit, avant d'être mêlés à la pâte.
+note_interne: Tome 7 p.79-81 : le personnage explique que des grains durs gardés dans l'eau à basse température, par exemple au réfrigérateur, ramollissent en sécrétant leurs propres enzymes qui lancent une fermentation ; il appelle ce phénomène une « auto-digestion ». Le trempage est réel ; l'explication par les enzymes des grains est plausible mais le terme du manga n'est pas un terme de boulangerie courant. Un autre personnage compare avec des restaurants qui font tremper des légumes riches en fibres. Quantités recoupées en ligne.
+sources: chainbaker.com (soaker : plusieurs heures dans l'eau, le pain garde l'humidité plus longtemps ; trempage à froid possible en 30 minutes pour des flocons, plusieurs heures sinon) ; thefreshloaf.com (3 à 4 heures suffisent pour du son et du germe de blé, la nuit avec une pincée de sel ; 100 g de grains pour 100 g d'eau bouillante, ou 125 % d'eau) ; thefreshloaf.com (plus de son par rapport à l'eau et une eau très chaude donnent de meilleurs résultats)
+verification: 08/12/2026, recoupé
+
+## L'essentiel
+Un soaker est un mélange de grains, son ou graines et d'eau, laissé gonfler avant d'entrer dans la pâte. Les grains deviennent tendres, ne volent plus l'eau de la pâte et le pain reste moelleux plus longtemps.
+
+## Technique
+- Soaker à froid : flocons et graines tendres, eau froide, 30 minutes à plusieurs heures.
+- Soaker à chaud : grains plus durs, eau bouillante versée dessus, couvert.
+- Quantité : environ 100 g d'eau pour 100 g de grains, jusqu'à 125 g pour une nuit.
+- Une nuit au réfrigérateur : ajoutez une pincée de sel pour éviter que le mélange ne fermente.
+- Comptez l'eau du soaker dans l'hydratation totale de la pâte.
+
+## À savoir
+Les grains plus durs (seigle entier, blé concassé) demandent plus de temps que le son ou les flocons. Un soaker trop épais se mélange mal : égouttez ou ajoutez l'eau en comptant. Voir [[ja-pan-10]] pour une recette.
+
+## Lexique
+- 浸水 (しんすい) trempage dans l'eau
