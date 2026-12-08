@@ -20,10 +20,13 @@ image: y21-pizza-takoyaki.jpg
 planches: y21-pizza-takoyaki.jpg | Pizza takoyaki Ja-pan d'Azuma, fin du tome 21
 statut: à vérifier
 resume: Boule à deux couches de pâte.
+sources: yakitate.fandom.com, page Ja-pan (liste des Ja-pan)
 
 ## L'essentiel
 Deux pâtes plates cuites ensemble ; défaut : la forme retombe.
 
 ## À savoir
 Au tome 21 (p.193-194), Azuma prépare deux pâtes séparées, l'une de bonne épaisseur et l'autre très fine. Il garnit la croûte du dessous, puis pose l'autre pâte dessus. La suite est au tome 22.
+
+Selon le wiki des fans, la pizza takoyaki de Chitose a une base de pâte où l'on a mélangé de la pomme de terre pour absorber l'eau, et un « ballon » doublé de chips de pomme de terre posé sur la base, pour qu'il ne retombe pas quand l'air chaud refroidit (à confirmer au tome 22).
 

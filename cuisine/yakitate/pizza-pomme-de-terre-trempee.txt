@@ -20,7 +20,7 @@ image: y21-eau-bien-dosee.jpg
 planches: y21-eau-bien-dosee.jpg | Plus ou moins d'eau peut être délicieux, si c'est voulu
 statut: à vérifier
 resume: Idée d'Azuma : ajouter beaucoup d'eau à la pâte, avec de la pomme de terre, pour qu'elle reste moelleuse sur l'étagère.
-sources: Yakitate!! Japan t.21 p.149-160, 188-193 (principes) ; pain à la purée de pommes de terre (Démotivateur) pour l'ordre de grandeur
+sources: yakitate.fandom.com (page Ja-pan) ; Yakitate!! Japan t.21 p.149-160, 188-193 (principes) ; pain à la purée de pommes de terre (Démotivateur) pour l'ordre de grandeur
 verification: 08/12/2026, principes du manga vérifiés, quantités d'adaptation à tester
 
 ## L'essentiel
@@ -32,6 +32,7 @@ Au lieu de sécher la pâte comme Marco, Azuma la gorge d'eau, comme le riz gonf
 - Pomme de terre cuite et écrasée dans la pâte : elle retient l'humidité et garde la mie moelleuse.
 
 ## À savoir
+- Selon le wiki des fans (yakitate.fandom.com), la pomme de terre est mélangée à la pâte de base pour absorber l'eau.
 - Consigne du match : une pizza qui doit se vendre en boulangerie, donc rester sur l'étagère sans ramollir ni se dessécher.
 - Garniture choisie par l'équipe d'Azuma : poivrons (vert), salami de Hokkaido (rouge) et fromage (jaune). Les fruits de mer sont écartés car ils tourneraient sur l'étagère.
 - Dans le manga, la méthode est présentée sans technique précise (« une idée de ce moment ») ; je donne une adaptation d'usage.
