@@ -173,3 +173,9 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 ## Tome 21 (quantités d'adaptation)
 - pancake-shiratamako : 30 g de shiratamako pour 150 g de mélange, lait ajouté à tester.
 - pizza-serpent et pizza-pomme-de-terre-trempee : hydratation et temps estimés, à comparer à d'autres recettes.
+
+## Sources demandées par l'utilisateur (08/12/2026)
+- yakitate.fandom.com : inaccessible depuis cette session (erreur de chargement), à consulter à la main ou depuis une autre session.
+- aus2usa.wordpress.com : seule la recette du Ja-pan 2 (cuiseur à riz, 350 g) a été trouvée ; elle est dans la fiche pain-autocuiseur. Autres articles possibles (pancakes matcha au cuiseur).
+- pepperbento.wordpress.com : seule la recette du Ja-pan 3 (micro-ondes) a été trouvée ; elle est dans la fiche pain-micro-ondes. Les deux recettes sont celles de l'anime, pas du manga.
+- Autre blogs cités par la recherche : laughcryhurl (Ja-pan 2), bdieseldorff (Ja-pan 2 : 3 tasses de farine, 4 c. à c. de beurre...).

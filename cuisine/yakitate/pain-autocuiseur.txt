@@ -22,7 +22,7 @@ planches: y02-pain-cuiseur-riz-g1.jpg | La pâte bouletée au fond de la cuve ; 
 statut: à vérifier
 resume: Pain rond cuit dans la cuve du cuiseur à riz : deux pousses, puis un cycle de cuisson en retournant le pain.
 note_interne: Le tome 2 donne la recette du « Ja-pan n° 2 » (p.140 et 190) : 1 tasse et demie de farine, 1,5 c. à café de sel, 1 c. à café de levure sèche, 1,5 c. à soupe de beurre, 1,5 c. à soupe de sucre, environ 30 ml de lait et 170 ml d'eau ; deux pousses d'une heure, trois cuissons en retournant le pain deux fois. Ces quantités ne forment pas une pâte cohérente (trop d'eau, trop de sel) : elles sont remplacées ici par un dosage de recettes de fabricants. Fermentation à maintenir au-dessus de 86 °F soit 30 °C (p.191). Le manga explique que la cuve ne dépasse pas 230 °F alors qu'un four monte à 356 °F : non vérifié, non repris. Dégazage « en laissant tomber la pâte de 50 cm » non repris.
-sources: Toshiba (recette de pain au cuiseur : 180 g de farine, 1 c. à café de levure, 1 c. à soupe de sucre, 120 ml de lait, 16 g de beurre ; retirer le pain tout de suite après cuisson ; pâte qui retombe = trop fermentée) ; All About Japan (recette rapide : 300 g de farine, 210 à 220 ml d'eau, une seule pousse, 1 h 30 à 2 h en tout) ; manga tome 2 (édition VIZ 2006) ; japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 2, quantités reprises et traduites
+sources: Toshiba (recette de pain au cuiseur : 180 g de farine, 1 c. à café de levure, 1 c. à soupe de sucre, 120 ml de lait, 16 g de beurre ; retirer le pain tout de suite après cuisson ; pâte qui retombe = trop fermentée) ; All About Japan (recette rapide : 300 g de farine, 210 à 220 ml d'eau, une seule pousse, 1 h 30 à 2 h en tout) ; manga tome 2 (édition VIZ 2006) ; japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 2, quantités reprises et traduites ; aus2usa.wordpress.com (Invidiaz Eats, « Rice cooker bread at home », 17/11/2014, version testée à 350 g de farine)
 verification: 06/12/2026, reconstitué
 
 ## L'essentiel
@@ -62,3 +62,5 @@ Version du site de fans (une cuve) : 350 g de farine à pain, 130 g d'eau plus 5
 - 炊飯器 (すいはんき) cuiseur à riz
 - 釜 (かま) cuve, marmite
 - 発酵 (はっこう) fermentation
+
+Version testée par une blogueuse (aus2usa, 2014) : 350 g de farine à pain (50 g de plus pour raffermir si la pâte colle), 21 g de sucre, 5 g de levure sèche dans 1 cuillère à soupe d'eau tiède, 2 cuillères à café de sel, 180 ml d'eau tiède, 35 ml de lait et 20 g de beurre mou. Deux pousses d'une heure, puis trois cuissons au cuiseur d'environ 1 heure avec deux retournements (à vérifier : durées longues), refroidissement sur grille. Conseils : pétrir plus longtemps, eau tiède, surveiller la pousse ; sans grille, la croûte est moins croustillante.
