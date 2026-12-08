@@ -169,3 +169,7 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 
 ## Yakitate, quantités du site de fans (08/12/2026)
 Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'une seule source (japan.nusutto.jp) et n'ont pas été recoupées ni testées. Incohérences relevées : Ja-pan 12/28/55, rendement 12 ou 9 pièces selon la page ; Ja-pan 32, deux quantités de beurre (8 g et 20 g) ; Ja-pan 60, eau du gluten (100 g ou 60 g).
+
+## Tome 21 (quantités d'adaptation)
+- pancake-shiratamako : 30 g de shiratamako pour 150 g de mélange, lait ajouté à tester.
+- pizza-serpent et pizza-pomme-de-terre-trempee : hydratation et temps estimés, à comparer à d'autres recettes.

@@ -1,0 +1,52 @@
+nom: Pâte à pizza trempée à la pomme de terre
+japonais: 
+romaji: 
+anglais: soaked potato pizza dough
+francais: 
+en_clair: pâte à pizza très humide, avec pomme de terre
+autres_noms: 
+theme: farines
+liens: pate-tres-hydratee, farines, trempage-grains, pizza-serpent, calzone, mozzarella-bufflonne
+pays: Italie
+saveur: 
+familles: pain
+type: fabrication
+etiquettes: 
+tome: 21
+chapitre: 
+episode: 
+pages: 149-160, 188-193
+image: y21-eau-bien-dosee.jpg
+planches: y21-eau-bien-dosee.jpg | Plus ou moins d'eau peut être délicieux, si c'est voulu
+statut: à vérifier
+resume: Idée d'Azuma : ajouter beaucoup d'eau à la pâte, avec de la pomme de terre, pour qu'elle reste moelleuse sur l'étagère.
+sources: Yakitate!! Japan t.21 p.149-160, 188-193 (principes) ; pain à la purée de pommes de terre (Démotivateur) pour l'ordre de grandeur
+verification: 08/12/2026, principes du manga vérifiés, quantités d'adaptation à tester
+
+## L'essentiel
+Au lieu de sécher la pâte comme Marco, Azuma la gorge d'eau, comme le riz gonflé en bouillie ou le pain trempé dans la soupe. Avec une pâte très hydratée, un peu d'humidité en plus de la sauce ne la gâche pas. Il y mêle des pommes de terre de Hokkaido, qui retiennent l'eau et apportent du goût.
+
+## Technique
+- Une quantité d'eau n'est pas bonne ou mauvaise en soi : elle l'est pour un produit précis (riz, bouillie, galette de riz).
+- Pâte très hydratée : pétrir plus longtemps, ou plier avec mains mouillées.
+- Pomme de terre cuite et écrasée dans la pâte : elle retient l'humidité et garde la mie moelleuse.
+
+## À savoir
+- Consigne du match : une pizza qui doit se vendre en boulangerie, donc rester sur l'étagère sans ramollir ni se dessécher.
+- Garniture choisie par l'équipe d'Azuma : poivrons (vert), salami de Hokkaido (rouge) et fromage (jaune). Les fruits de mer sont écartés car ils tourneraient sur l'étagère.
+- Dans le manga, la méthode est présentée sans technique précise (« une idée de ce moment ») ; je donne une adaptation d'usage.
+- Les gags (poussière d'or, pomme de terre « légendaire ») ne sont pas repris.
+
+## Recette simple
+### Ingrédients (1 grande pizza, adaptation à tester)
+- 300 g de farine, 150 g de purée de pommes de terre tiède, 130 g d'eau
+- 4 g de levure sèche, 8 g de sel et 1 cuillère à soupe d'huile d'olive
+
+### Étapes
+1. Cuisez les pommes de terre à l'eau, pelez-les et écrasez-les.
+2. Mélangez tout et pétrissez 10 minutes ; la pâte reste collante.
+3. Laissez lever 1 h 30, étalez avec les mains huilées sur une plaque.
+4. Garnissez et cuisez 20 minutes à 230 °C en chaleur statique (210 °C en chaleur tournante, 15 à 18 minutes).
+
+## Lexique
+- **Hydratation** : poids d'eau par rapport à la farine.

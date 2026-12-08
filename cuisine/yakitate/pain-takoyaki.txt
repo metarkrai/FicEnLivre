@@ -12,12 +12,18 @@ saveur:
 familles: pain
 type: plat
 etiquettes: 
-tome: 22
+tome: 21
+pages: 193-194
 chapitre: 
 episode: 
-image: 
+image: y21-pizza-takoyaki.jpg
+planches: y21-pizza-takoyaki.jpg | Pizza takoyaki Ja-pan d'Azuma, fin du tome 21
 statut: à vérifier
 resume: Boule à deux couches de pâte.
 
 ## L'essentiel
 Deux pâtes plates cuites ensemble ; défaut : la forme retombe.
+
+## À savoir
+Au tome 21 (p.193-194), Azuma prépare deux pâtes séparées, l'une de bonne épaisseur et l'autre très fine. Il garnit la croûte du dessous, puis pose l'autre pâte dessus. La suite est au tome 22.
+

@@ -1,0 +1,54 @@
+nom: Pizza serpent
+japonais: 
+romaji: 
+anglais: snake pizza
+francais: 
+en_clair: pizza à pâte très sèche, roulée en spirale
+autres_noms: 
+theme: cuisson
+liens: pate-tres-hydratee, cuisson, calzone
+pays: Italie
+saveur: 
+familles: pain
+type: fabrication
+etiquettes: 
+tome: 21
+chapitre: 
+episode: 
+pages: 173-186
+image: y21-pizza-serpent-sauce.jpg
+planches: y21-pizza-serpent-sauce.jpg | Sauce plus réduite au centre qu'aux bords
+statut: à vérifier
+resume: Pizza à pâte peu hydratée, en longue bande roulée en spirale, qui reste croustillante même posée sur une étagère.
+sources: Yakitate!! Japan t.21 p.173-186 (principes) ; recettes de pâte à pizza et de réduction de sauce tomate usuelles
+verification: 08/12/2026, principes du manga vérifiés, quantités d'adaptation à tester
+
+## L'essentiel
+Pizza pensée pour attendre en boulangerie sans ramollir. La pâte contient très peu d'eau, car elle boira l'humidité de la sauce. Une pâte sèche casse facilement quand elle est ronde, donc on la façonne en longue bande, on la plie sur la garniture comme un chausson, puis on l'enroule en spirale.
+
+## Technique
+- Pâte peu hydratée : elle absorbe la sauce au lieu de devenir détrempée.
+- Bande longue et étroite : la pâte sèche casse moins.
+- Garniture enfermée dans la bande pliée : elle ne se dessèche pas.
+- Sauce tomate réduite plus fortement au centre de la spirale et moins aux bords. Le centre est le plus dur à chauffer, il reçoit la sauce la moins chargée en eau ; la cuisson devient plus uniforme.
+
+## À savoir
+- Dans le manga, c'est la méthode de Marco, trop exigeante pour les pizzerias actuelles qui cuisent à la commande.
+- Marco avait d'abord présenté un calzone « spécial » (p.145-146), pour garder l'arôme du fromage.
+- Réduire une sauce tomate : la mijoter à découvert jusqu'à ce qu'elle épaississe, en la remuant.
+
+## Recette simple
+### Ingrédients (1 pizza serpent, adaptation à tester)
+- 250 g de farine, 120 g d'eau, 5 g de sel, 3 g de levure sèche et 1 cuillère à soupe d'huile d'olive
+- 150 g de sauce tomate : la moitié mijotée jusqu'à épaississement, l'autre moitié seulement chauffée
+- 100 g de mozzarella et du basilic
+
+### Étapes
+1. Pétrissez la pâte 10 minutes (elle est ferme), laissez-la lever 1 heure.
+2. Étalez en une bande d'environ 15 × 60 cm.
+3. Étalez le long du bord intérieur la sauce épaisse, puis vers l'extérieur la sauce plus fluide. Ajoutez fromage et basilic sur une moitié de la largeur.
+4. Repliez la bande sur la garniture, soudez, puis enroulez en spirale en plaçant la sauce épaisse au centre.
+5. Laissez reposer 20 minutes et cuisez 25 minutes à 220 °C en chaleur statique (200 °C en chaleur tournante, 20 minutes).
+
+## Lexique
+- **Réduire** : faire évaporer l'eau d'une sauce en la mijotant.

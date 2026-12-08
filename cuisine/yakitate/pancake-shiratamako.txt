@@ -1,0 +1,47 @@
+nom: Pancake à la farine de riz gluant
+japonais: 白玉粉
+romaji: 
+anglais: shiratamako pancake
+francais: 
+en_clair: pancake moelleux qui se réchauffe bien
+autres_noms: 
+theme: farines
+liens: farine-de-riz, galette-sarrasin, pancake-galette-feuilletee
+pays: Japon
+saveur: 
+familles: pain
+type: fabrication
+etiquettes: 
+tome: 21
+episode: 
+chapitre: 185-187
+pages: 32-47, 81-92
+image: y21-shiratamako-absorbe.jpg
+planches: y21-shiratamako-absorbe.jpg | Le shiratamako absorbe l'eau superflue
+statut: à vérifier
+resume: Pancake fait avec un mélange du commerce et du shiratamako, qui reste moelleux, même réchauffé.
+sources: Yakitate!! Japan t.21 p.32-35 ; recettes de pancake japonais au mélange hotcake (Niji Spiral, Morinaga)
+verification: 08/12/2026, principes du manga vérifiés, quantités d'adaptation à tester
+
+## L'essentiel
+Azuma mélange de la farine de riz gluant (shiratamako) à un mélange à hotcake. Le shiratamako absorbe l'eau en trop et empêche l'humidité de s'échapper : le pancake reste moelleux, comme le jijimi coréen, même réchauffé au micro-ondes.
+
+## Technique
+- **Surface croustillante** : Azuma fait griller des flocons de sarrasin (comme des corn flakes), puis les ajoute pour obtenir une croûte croquante. Le sarrasin cuit comme du riz donnerait une bouillie, d'où l'idée de le garder en flocons.
+- **Yakiage** : on cuit avec un peu plus d'huile que d'habitude, pour sécher la surface en gardant l'humidité à l'intérieur. Selon le manga, des chaînes de takoyaki l'utilisent pour garder leur saveur à emporter.
+- **Miel de bibace** (loquat) versé sur le dessus.
+
+## À savoir
+- Le shiratamako est la farine de riz gluant des boulettes shiratama.
+- Dans le manga, le principe est présenté comme simple, accessible à tous.
+- Les gags autour des boulettes sont ignorés.
+
+## Recette simple
+### Ingrédients (4 pancakes, adaptation à tester)
+- 150 g de mélange à hotcake (type Morinaga), 1 œuf, 100 ml de lait
+- 30 g de shiratamako, avec un peu de lait en plus (environ 30 ml) car il absorbe l'eau
+
+### Étapes
+1. Mélangez œuf et lait, ajoutez le mélange et le shiratamako, sans trop mélanger.
+2. Laissez reposer 5 minutes.
+3. Cuisez à la poêle antiadhésive à feu doux, 2 à 3 minutes par face. Réchauffez au micro-ondes si besoin.

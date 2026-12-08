@@ -1,0 +1,40 @@
+nom: Galette de sarrasin
+japonais: ガレット
+romaji: 
+anglais: buckwheat galette
+francais: 
+en_clair: crêpe de sarrasin croustillante
+autres_noms: 
+theme: farines
+liens: pancake-galette-feuilletee
+pays: France
+saveur: 
+familles: crêpe
+type: plat
+etiquettes: 
+tome: 21
+chapitre: 186
+episode: 
+pages: 56-58
+image: y21-galette-sarrasin.jpg
+planches: y21-galette-sarrasin.jpg | Galette, crêpe de farine de sarrasin
+statut: à vérifier
+resume: Crêpe de sarrasin croustillante, utilisée comme enveloppe qui retient l'humidité.
+sources: Yakitate!! Japan t.21 p.56-58 ; recettes de galettes bretonnes usuelles
+verification: 08/12/2026, principes du manga vérifiés, quantités d'adaptation à tester
+
+## L'essentiel
+Crêpe de farine de sarrasin, originaire de Bretagne. Dans le manga, van der Hesselink s'en sert comme enveloppe : une galette croustillante empêche l'humidité de s'échapper de ce qu'elle entoure.
+
+## À savoir
+- Le manga rappelle qu'on faisait autrefois des crêpes de sarrasin, d'où le nom de galette ; plus tard le blé a pris la place du sarrasin pour la crêpe.
+- Une galette de sarrasin est plus croustillante qu'une crêpe de blé, et le sarrasin retient l'eau.
+- Le sarrasin n'a pas de gluten.
+
+## Recette simple
+### Ingrédients (6 galettes, adaptation à tester)
+- 150 g de farine de sarrasin, 300 ml d'eau, 3 g de sel et 1 œuf (facultatif)
+
+### Étapes
+1. Fouettez farine, sel et œuf, ajoutez l'eau en filet, laissez reposer 1 heure.
+2. Cuisez à la poêle ou à la crêpière bien chaude, légèrement huilée, 1 à 2 minutes par face.

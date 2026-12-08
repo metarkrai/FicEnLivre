@@ -1,0 +1,46 @@
+nom: Calzone
+japonais: 
+romaji: 
+anglais: calzone
+francais: 
+en_clair: pizza repliée, garniture à l'intérieur
+autres_noms: 
+theme: cuisson
+liens: pizza-serpent, mozzarella-bufflonne
+pays: Italie
+saveur: 
+familles: pizza
+type: plat
+etiquettes: 
+tome: 21
+chapitre: 190
+episode: 
+pages: 143-150
+image: y21-calzone.jpg
+planches: y21-calzone.jpg | Calzone : garniture enfermée dans la pâte
+statut: à vérifier
+resume: Pizza repliée en demi-lune qui garde fromage et garniture à l'intérieur.
+sources: Yakitate!! Japan t.21 p.143-150 ; recettes de calzone usuelles
+verification: 08/12/2026, principes du manga vérifiés, quantités d'adaptation à tester
+
+## L'essentiel
+Pizza repliée en demi-lune, garniture enfermée dans la pâte. Dans le manga, Marco la choisit pour une pizza qui doit attendre en boulangerie : le fromage garde son arôme (il ne s'évente pas) et sa texture, et la pâte ne boit pas la sauce.
+
+## Technique
+- Garniture déposée sur une moitié du disque, l'autre moitié repliée dessus, bord soudé.
+- Fromage et sauce enfermés : pas d'air, pas de dessèchement.
+- Version « spéciale » de Marco : la pâte est plus sèche (voir [[pizza-serpent]]).
+
+## À savoir
+- Le fromage râpé perd arôme et goût s'il reste à l'air.
+- Le manga la compare à un gyoza.
+
+## Recette simple
+### Ingrédients (2 calzones, adaptation à tester)
+- 250 g de farine, 140 g d'eau, 5 g de sel, 3 g de levure sèche, 1 cuillère à soupe d'huile d'olive
+- 100 g de mozzarella, 80 g de sauce tomate épaisse, du basilic
+
+### Étapes
+1. Pétrissez, laissez lever 1 heure, divisez en 2 et étalez en disques.
+2. Garnissez une moitié en laissant 2 cm de bord, repliez et soudez en pressant avec une fourchette.
+3. Cuisez 20 minutes à 230 °C en chaleur statique (210 °C en chaleur tournante, 15 à 18 minutes).

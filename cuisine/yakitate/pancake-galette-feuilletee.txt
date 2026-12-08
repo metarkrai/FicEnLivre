@@ -1,0 +1,48 @@
+nom: Pancake à la galette feuilletée
+japonais: 
+romaji: 
+anglais: galette-wrapped pancake
+francais: 
+en_clair: pancake entouré de couches de galette, avec une gelée de miel
+autres_noms: 
+theme: farines
+liens: galette-sarrasin, pancake-shiratamako
+pays: Pays-Bas
+saveur: 
+familles: crêpe
+type: plat
+etiquettes: 
+tome: 21
+chapitre: 186-187
+episode: 
+pages: 56-67, 81-91
+image: y21-gelee-miel-dedans.jpg
+planches: y21-couches-galette.jpg | Trois couches de galette autour de la pâte ; y21-gelee-miel-dedans.jpg | Gelée de miel enfermée au centre
+statut: à vérifier
+resume: Pancake de van der Hesselink : pâte entourée de couches de galette de sarrasin, avec de la gelée de miel au centre.
+sources: Yakitate!! Japan t.21 p.56-67, 81-91 (principes) ; recettes de galette de sarrasin et de gelée au miel usuelles
+verification: 08/12/2026, principes du manga vérifiés, quantités d'adaptation à tester
+
+## L'essentiel
+Le pancake de van der Hesselink est une pâte à pancake enveloppée dans trois couches de galette. Les couches font barrière à l'évaporation : l'humidité reste dans la pâte, même quand le produit attend en magasin. Au centre, il a glissé du miel de bibace (loquat) transformé en gelée, de sorte que chacun en a la même quantité, et il fond en bouche.
+
+## Technique
+- Le pancake cuit enveloppé par des galettes de sarrasin croustillantes.
+- Miel transformé en gelée, puis placé entre les couches de galette, au centre du pancake.
+
+## À savoir
+- Dans le manga, Azuma gagne : son pancake est simple (shika : simple et facile à réaliser), alors que celui de van der Hesselink demande un grand savoir-faire.
+- Azuma verse simplement le miel de bibace sur le dessus ; van der Hesselink l'enferme en gelée au centre (p.68-69).
+- Le manga le critique : il demande un grand savoir-faire et n'est pas reproductible par tous, donc moins vendeur que le pancake d'Azuma.
+- Le miel est transformé en gelée pour ne pas faire de tache et pour qu'on ne verse pas des doses inégales.
+
+## Recette simple
+### Ingrédients (2 pancakes, adaptation à tester)
+- 1 pâte à pancake (150 g de mélange à hotcake, 1 œuf, 100 ml de lait)
+- 6 galettes fines de sarrasin (voir [[galette-sarrasin]])
+- 30 g de miel et 1 g d'agar-agar (ou 1 feuille de gélatine) pour gélifier
+
+### Étapes
+1. Chauffez le miel avec 20 ml d'eau et l'agar-agar, portez à ébullition 1 minute, laissez prendre au frais.
+2. Étalez un peu de pâte sur une galette, posez la gelée au centre, couvrez de deux galettes et de pâte.
+3. Cuisez à la poêle à feu doux, 3 minutes par face.

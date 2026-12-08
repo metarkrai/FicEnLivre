@@ -1,0 +1,31 @@
+nom: Mozzarella de bufflonne
+japonais: 
+romaji: 
+anglais: buffalo mozzarella
+francais: 
+en_clair: mozzarella au lait de bufflonne
+autres_noms: 
+theme: cuisson
+liens: calzone
+pays: Italie
+saveur: 
+familles: pizza
+type: ingrédient
+etiquettes: 
+tome: 21
+chapitre: 189
+episode: 
+pages: 122-123
+image: y21-mozzarella-bufflonne.jpg
+planches: y21-mozzarella-bufflonne.jpg | Bufflonne Murrah et mozzarella
+statut: à vérifier
+resume: Mozzarella au lait de bufflonne, fromage frais très périssable.
+sources: Yakitate!! Japan t.21 p.122-123
+verification: 08/12/2026, principes du manga vérifiés, quantités d'adaptation à tester
+
+## L'essentiel
+Mozzarella faite avec du lait de bufflonne (race Murrah) et non de vache. Le manga rappelle qu'en Italie seul le fromage au lait de bufflonne peut s'appeler mozzarella. C'est un fromage frais, très périssable, donc les mozzarellas importées contiennent souvent des conservateurs.
+
+## À savoir
+- Dans le manga, la ferme de Hakone à Chitose (Hokkaido) fait de la mozzarella de bufflonne à l'italienne, sans conservateur. Le propriétaire a importé des bufflonnes et envoyé son fils apprendre en Italie.
+- Le fromage qui reste à l'air perd son arôme.
