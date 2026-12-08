@@ -19,6 +19,20 @@ episode:
 image: y06-lavage-gluten.jpg
 statut: à vérifier
 resume: Mie très élastique.
+sources: japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 60, quantités reprises et traduites
+verification: 08/12/2026, quantités du site de fans
 
 ## L'essentiel
 Du [[gluten]] extrait en rinçant une pâte sous l'eau est réincorporé dans une pâte neuve : texture très rebondie.
+
+## Recette simple
+### Ingrédients (1 petit pain)
+- Gluten lavé : 100 g de farine à pain et environ 100 g d'eau
+- Pâte : 100 g de farine à pain, 60 g d'eau, 1,2 g de levure sèche, 5 g de sucre, 1,5 g de sel, 2 g de lait en poudre, 7 g de beurre
+
+### Étapes
+1. Pétrissez la farine avec l'eau, puis rincez la pâte sous l'eau pour éliminer l'amidon et garder le gluten (voir [[lavage-gluten]]).
+2. Mélangez farine, sucre, sel, lait en poudre et levure, ajoutez le gluten en petits morceaux et l'eau peu à peu, puis le beurre. Pétrissez jusqu'à une surface lisse.
+3. Laissez pousser jusqu'à doubler ou tripler, dégazez, reposez 20 minutes sous un linge humide et façonnez en boule.
+4. Laissez lever 50 à 65 minutes à 38 °C en brumisant d'eau.
+5. Brumisez largement et cuisez 35 à 40 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante, 30 à 35 minutes), en couvrant d'aluminium si le dessus dore trop vite.

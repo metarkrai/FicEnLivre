@@ -18,6 +18,8 @@ episode: 9
 image: y03-wasabi.jpg
 statut: à vérifier
 resume: Pain relevé au wasabi.
+sources: japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 32, quantités reprises et traduites
+verification: 08/12/2026, quantités du site de fans
 
 ## Dans le manga
 Azuma prépare un pain au wasabi.
@@ -36,3 +38,6 @@ Azuma prépare un pain au wasabi.
 
 ## Recette détaillée
 Le piquant s'évapore à la cuisson : ajouter un peu de beurre au wasabi à la sortie du four.
+
+## Recette détaillée
+Version du site de fans pour un moule de 1,5 « pain » avec couvercle, en deux temps. Pâte de départ : 266 g de farine à pain, 4 g de levure, 161 g d'eau, pétrie puis levée jusqu'à tripler (environ 2 heures à 23 °C). Pâte finale : 114 g de farine, 23 g de sucre, 7 g de sel, 7 g de lait en poudre, 38 g de wasabi frais râpé, 38 g d'œuf, 30 g d'eau à ajuster et 20 g de beurre ajouté en fin de pétrissage. Après une seconde pousse, divisez en 3 pâtons, façonnez-les et laissez lever dans le moule à 38 °C 45 à 60 minutes. Cuisez 10 minutes à 160 °C puis 30 à 40 minutes à 200 °C en chaleur statique (140 °C puis 180 °C en chaleur tournante, un peu moins longtemps).

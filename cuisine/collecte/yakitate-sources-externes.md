@@ -16,3 +16,9 @@
 
 ## À faire ensuite
 Si tu veux : lire les recettes de nusutto.jp pour les Ja-pan déjà vus (1, 2, 3, 12, 28, 32, 55, 56, 57, 59, 60) et compléter les fiches correspondantes, ou créer les fiches manquantes avec ces quantités, en citant la source.
+
+## Mise à jour du 08/12/2026
+Quantités du site de fans appliquées aux fiches : pain-lait-de-soja (1), pain-autocuiseur (2), pain-micro-ondes (3), choco-cornet (12, recette complète), pain-a-la-creme (28, nouvelle), anpan (55, recette complète : Ja-pan 55 = anpan aux azuki en grains), pain-wasabi (32), kabukiage-pain (57), sando-okonomiyaki (59), pain-double-gluten (60). Ja-pan 56 : seules les quantités sont données (160 g de farine, 40 g de son de riz, 100 g de beurre de tourage), pas d'étapes : non repris.
+
+## À retrouver : pain très mou gardé en sac fermé, garni d'un appareil puis cuit
+Demandé par l'utilisateur ; pas trouvé dans les tomes 1 à 7 (aucun « sac fermé » dans l'OCR). Pistes : les pains à pâte chaude (yudane) des Ja-pan 12, 28 et 55 se gardent 8 à 24 heures en sacs fermés au froid, et le 28 se garnit de crème pâtissière avant cuisson. À vérifier dans les tomes suivants. Le « pain écrasé » du tome 7 p.113 est autre chose : un pain sec écrasé et pressé à chaud, scène d'avion, qui n'est pas retenue.

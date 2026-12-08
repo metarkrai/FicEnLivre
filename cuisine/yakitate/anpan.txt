@@ -19,6 +19,22 @@ episode:
 image: 
 statut: à vérifier
 resume: Petit pain à la pâte de haricot rouge.
+sources: japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 55, quantités reprises et traduites
+verification: 08/12/2026, quantités du site de fans
 
 ## L'essentiel
 Brioche douce fourrée d'anko, le grand classique des boulangeries japonaises.
+
+## Recette simple
+### Ingrédients (9 petits pains)
+- Pâte chaude (yudane) : 60 g de farine à pain, 90 g de farine ordinaire, 150 g d'eau bouillante
+- Pâte : 150 g de farine à pain, 6 g de levure sèche, 30 g de sucre, 6 g de sel, 10 g de lait en poudre, 50 g d'œuf, 25 g d'eau, 30 g de beurre, un œuf pour dorer
+- Pâte de haricots rouges en grains (tsubuan) : 300 g de haricots azuki, 200 g de sucre, 2 g de sel
+
+### Étapes
+1. La veille, mélangez les deux farines et l'eau bouillante en une masse, fermez-la et gardez-la au moins 8 heures au réfrigérateur.
+2. Préparez la pâte comme pour le [[choco-cornet]], puis laissez-la 8 à 24 heures au réfrigérateur dans deux sacs fermés.
+3. Cuisez les azuki avec le sucre et le sel jusqu'à obtenir une pâte épaisse, puis laissez refroidir.
+4. Dégazez, divisez en 9 boules, reposez 20 minutes, puis aplatissez chacune, garnissez-la de pâte de haricots et fermez.
+5. Laissez lever 55 minutes à 38 °C, dorez à l'œuf.
+6. Cuisez 10 à 12 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante, 9 à 10 minutes).

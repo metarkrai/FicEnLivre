@@ -22,7 +22,7 @@ planches: y02-pain-cuiseur-riz-g1.jpg | La pâte bouletée au fond de la cuve ; 
 statut: à vérifier
 resume: Pain rond cuit dans la cuve du cuiseur à riz : deux pousses, puis un cycle de cuisson en retournant le pain.
 note_interne: Le tome 2 donne la recette du « Ja-pan n° 2 » (p.140 et 190) : 1 tasse et demie de farine, 1,5 c. à café de sel, 1 c. à café de levure sèche, 1,5 c. à soupe de beurre, 1,5 c. à soupe de sucre, environ 30 ml de lait et 170 ml d'eau ; deux pousses d'une heure, trois cuissons en retournant le pain deux fois. Ces quantités ne forment pas une pâte cohérente (trop d'eau, trop de sel) : elles sont remplacées ici par un dosage de recettes de fabricants. Fermentation à maintenir au-dessus de 86 °F soit 30 °C (p.191). Le manga explique que la cuve ne dépasse pas 230 °F alors qu'un four monte à 356 °F : non vérifié, non repris. Dégazage « en laissant tomber la pâte de 50 cm » non repris.
-sources: Toshiba (recette de pain au cuiseur : 180 g de farine, 1 c. à café de levure, 1 c. à soupe de sucre, 120 ml de lait, 16 g de beurre ; retirer le pain tout de suite après cuisson ; pâte qui retombe = trop fermentée) ; All About Japan (recette rapide : 300 g de farine, 210 à 220 ml d'eau, une seule pousse, 1 h 30 à 2 h en tout) ; manga tome 2 (édition VIZ 2006)
+sources: Toshiba (recette de pain au cuiseur : 180 g de farine, 1 c. à café de levure, 1 c. à soupe de sucre, 120 ml de lait, 16 g de beurre ; retirer le pain tout de suite après cuisson ; pâte qui retombe = trop fermentée) ; All About Japan (recette rapide : 300 g de farine, 210 à 220 ml d'eau, une seule pousse, 1 h 30 à 2 h en tout) ; manga tome 2 (édition VIZ 2006) ; japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 2, quantités reprises et traduites
 verification: 06/12/2026, reconstitué
 
 ## L'essentiel
@@ -54,6 +54,9 @@ Le pain se démoule dès la fin de la cuisson : laissé dans la cuve, le dessus 
 
 ## Recette détaillée
 Pour gagner du temps, on peut sauter la seconde pousse : avec 300 g de farine et 210 à 220 ml d'eau, le pain est prêt en 1 h 30 à 2 h, un peu plus dense et plus mou. On peut ajouter un œuf à la pâte, ou une pincée de thé vert en poudre pour parfumer le pain.
+
+## Recette détaillée
+Version du site de fans (une cuve) : 350 g de farine à pain, 130 g d'eau plus 50 g d'eau pour délayer 5 g de levure, 35 g de lait, 21 g de sucre, 6,5 g de sel, 21 g de beurre. Après la première pousse (50 à 90 minutes), laissez tomber la pâte de 50 cm de haut pour la dégazer, reformez une boule, puis laissez lever à nouveau 50 à 90 minutes. Lancez la cuisson 60 minutes, retournez le pain, relancez 60 minutes, retournez encore et relancez 60 minutes : trois heures en tout. Le cuiseur ne dépasse pas environ 110 °C, la chaleur passe par contact avec la cuve. Variante au thé vert : 343 g de farine et 7 g de matcha.
 
 ## Lexique
 - 炊飯器 (すいはんき) cuiseur à riz

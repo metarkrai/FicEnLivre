@@ -21,7 +21,7 @@ image: y01-pain-lait-de-soja.jpg
 statut: à vérifier
 resume: Pain de mie au lait de soja, servi grillé avec du nattō et une soupe miso.
 note_interne: Dans le tome 1, le lait de soja remplace le lait pour que le pain s'accorde avec le nattō et la soupe miso, deux aliments faits de soja (p.38). Le pain est présenté comme le « Ja-pan n° 1 » de Kazuma (p.42). Quantités non données : recette reconstituée, non testée.
-sources: manga tome 1 (édition VIZ 2006) ; accord soja : hypothèse du manga, non vérifiée
+sources: manga tome 1 (édition VIZ 2006) ; accord soja : hypothèse du manga, non vérifiée ; japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 1, quantités reprises et traduites
 verification: 06/12/2026, reconstitué
 
 ## L'essentiel
@@ -51,6 +51,9 @@ Choisir un lait de soja nature, non sucré et sans arôme de vanille, qui ne fau
 
 ## Recette détaillée
 Le pain se conserve deux jours bien enveloppé et se congèle en tranches.
+
+## Recette détaillée
+Version du site de fans pour un moule à pain de mie de 1,5 « pain » avec couvercle (environ 25 cm) : 380 g de farine à pain, 180 g de lait de soja, 55 g d'eau à ajuster, 38 g d'œuf, 23 g de sucre, 7 g de sel, 8 g de lait écrémé en poudre, 4 g de levure sèche, 20 g de beurre. Pétrissez jusqu'à ce qu'une fine lame de pâte laisse passer la lumière, laissez pousser environ 70 minutes jusqu'à doubler ou tripler, divisez en 3 pâtons, reposez 20 minutes, façonnez en rouleaux, puis laissez lever dans le moule à 38 °C pendant 45 à 60 minutes, jusqu'à 1 cm sous le bord. Fermez le couvercle et cuisez 45 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante, 40 minutes). Laissez tomber le moule de 30 cm de haut en sortant le pain pour que la mie ne s'affaisse pas.
 
 ## Lexique
 - 豆乳 (とうにゅう) lait de soja

@@ -37,8 +37,17 @@ const PR=PRETS[M.cle]||PRETS[Object.keys(PRETS)[0]],pret={};
 const ouvrirF=o=>{$('filtres').hidden=!o;$('plusf').textContent=o?'−':'+';$('plusf').setAttribute('aria-expanded',o)};
 $('plusf').onclick=()=>ouvrirF($('filtres').hidden);
 const lettre=r=>net(r.nom)[0].toUpperCase();
-function liste(){const q=net($('q').value.trim()),pf=pret[$('rapide').value],l=R.filter(r=>(!pf||pf(r))&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
+function techniques(l){const gs={};l.forEach(r=>(gs[r.theme||'']=gs[r.theme||'']||[]).push(r));
+ const ks=Object.keys(gs).sort((a,b)=>a===''?1:b===''?-1:nomDe(a).localeCompare(nomDe(b),'fr'));$('liste').append(el('p','Techniques regroupées par thème : ouvrez une section, puis une technique.','surnom'));
+ for(const k of ks){const g=el('details','','groupe');g.open=ks.length===1||!!$('q').value.trim();g.append(el('summary',(k?nomDe(k):'Autres techniques')+' ('+gs[k].length+')'));
+  for(const r of gs[k]){const d=el('details','','tech'),s=el('summary');s.append(el('b',r.nom));const ec=utile(r.nom,r.en_clair||r.resume);if(ec)s.append(el('span',' — '+ec,'surnom'));d.append(s);
+   if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;im.loading='lazy';d.append(im)}
+   for(const n of ["L'essentiel",'Technique','À savoir']){if(r.sections[n]){d.append(el('h3',n));texte(d,r.sections[n])}}
+   const a=lien(r.id,'Fiche complète');a.className='btn';d.append(a);g.append(d)}
+  $('liste').append(g)}}
+function liste(){const q=net($('q').value.trim()),pf=pret[$('rapide').value],l=R.filter(r=>(!pf||pf(r))&&(pf||q||r.type!=='technique')&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
  $('compte').textContent=l.length+' fiche'+(l.length>1?'s':'');$('liste').replaceChildren();$('lettres').replaceChildren();let c,g;
+ if($('rapide').value==='tech'){techniques(l);return}
  const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!pf&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois');th.forEach(r=>d.append(lien(r.id,r.nom)));$('liste').append(el('h2','Grands thèmes'),d)}
  for(const r of l){if(lettre(r)!==c){c=lettre(r);const h=el('h2',c);h.id='l-'+c;g=el('div','','grille');$('liste').append(h,g);const b=el('button',c);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}
   const b=el('button','','carte'),v=el('div',r.image?'':(r.japonais||r.nom).slice(0,2),'cv'),i=el('div','','infos'),t=el('div');

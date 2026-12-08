@@ -1,0 +1,49 @@
+nom: Pain à la crème (Ja-pan 28)
+japonais: クリームパン
+litteral: « pain à la crème »
+romaji: kurīmu pan
+anglais: cream bun
+francais: pain à la crème pâtissière
+en_clair: petit pain moelleux fourré de crème pâtissière
+autres_noms: 
+theme: fermentation
+liens: choco-cornet, anpan, pates-patisserie
+pays: Japon
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: yudane, crème pâtissière, pain fourré
+tome: 
+chapitre: 
+pages: 
+episode: 
+image: 
+statut: à vérifier
+resume: Pain très moelleux préparé avec une pâte chaude (yudane), fourré de crème pâtissière.
+note_interne: Ja-pan 28 : tome non encore vu dans les scans (tomes 1 à 7), image à ajouter. Quantités du site de fans, non testées.
+sources: japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 28
+verification: 08/12/2026, quantités du site de fans
+
+## L'essentiel
+Un petit pain très moelleux grâce à une pâte chaude, la yudane, où une partie de la farine est ébouillantée la veille. Il est fourré de crème pâtissière. La pâte est la même que celle du [[choco-cornet]] et de l'[[anpan]].
+
+## Technique
+La farine ébouillantée retient davantage d'eau : la mie reste souple et humide. La pâte se repose ensuite 8 à 24 heures au froid dans des sacs fermés avant le façonnage.
+
+## Recette simple
+### Ingrédients (9 pains)
+- Pâte chaude (yudane) : 60 g de farine à pain, 90 g de farine ordinaire, 150 g d'eau bouillante
+- Pâte : 150 g de farine à pain, 6 g de levure sèche, 30 g de sucre, 6 g de sel, 10 g de lait en poudre, 50 g d'œuf, 25 g d'eau, 30 g de beurre, un œuf pour dorer
+- Crème pâtissière : 300 g de lait, 75 g de sucre, 30 g de farine, 3 jaunes (60 g), 15 g de beurre, un peu de vanille
+
+### Étapes
+1. La veille, versez l'eau bouillante sur les deux farines, mélangez en une masse et gardez-la fermée 8 heures au réfrigérateur.
+2. Préparez la pâte comme pour le [[choco-cornet]], puis laissez-la 8 à 24 heures au réfrigérateur dans deux sacs fermés.
+3. Crème : battez les jaunes avec le sucre, ajoutez la farine, puis le lait chauffé juste avant l'ébullition. Cuisez en remuant jusqu'à épaississement, ajoutez le beurre, laissez refroidir et parfumez à la vanille.
+4. Dégazez, divisez en 9, reposez 20 minutes, aplatissez chaque pâton, garnissez de crème et fermez.
+5. Laissez lever 55 minutes à 38 °C, dorez à l'œuf.
+6. Cuisez 10 à 12 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante, 9 à 10 minutes).
+
+## Lexique
+- 湯種 (ゆだね) pâte chaude, yudane
+- クリーム crème

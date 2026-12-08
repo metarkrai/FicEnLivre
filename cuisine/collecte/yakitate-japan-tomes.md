@@ -10,7 +10,10 @@ Les numéros ont été cherchés dans le texte (OCR) des tomes 1 à 7 (édition 
 | 8 | tortue verte (matcha) | t5 p.5-27 (annoncé t4 p.176) | pain-vert-matcha, pains-animaux | y05-pain-tortue |
 | 9 | taiyaki | pas dans t1-7 | taiyaki | à venir |
 | 10 | pain aux grains durs trempés | t7 p.79-81 | ja-pan-10, trempage-grains | y07-ja-pan-10 |
-| 12, 15 | millet, choco cornet | pas dans t1-7 (cités t7 p.86) | choco-cornet | à venir |
+| 12 | chocolat cornet (pâte chaude, yudane) | pas dans t1-7 | choco-cornet | à venir |
+| 15 | pain au millet (cité t7 p.86) | pas dans t1-7 | aucune | à venir |
+| 28 | pain à la crème (yudane) | pas dans t1-7 | pain-a-la-creme | à venir |
+| 56 | croissant au son de riz | pas dans t1-7 | aucune (le site de fans ne donne que les quantités) | à venir |
 | 16 | pain « mont Fuji » au curry (naan) | t1 p.88-94 | aucune (retiré, gag) | non |
 | 21 | castella | pas dans t1-7 | pain-castella | à venir |
 | 22 | kamaboko | t22 (liste des tomes) | pain-kamaboko | à venir |
@@ -19,7 +22,7 @@ Les numéros ont été cherchés dans le texte (OCR) des tomes 1 à 7 (édition 
 | 43 | croissant 324 couches | t1 p.119-124 (cité t5 p.185) | croissant-324 | y01 |
 | 44 | pain sur pétalite | t5 p.168-170 ; t6 p.4-35, 79 | ja-pan-44, petalite | y05-ja-pan-44 |
 | 51 | pain de sportif, « Kai » | t12 (liste des tomes) | ja-pan-51 | à venir |
-| 55 | galette brune aux grains | t1 p.5-6 (« c'est le Ja-pan 55 ») | aucune : nature du pain non confirmée | y01-ja-pan-55 (non utilisée) |
+| 55 | anpan aux azuki en grains, pâte chaude (selon le site de fans) | t1 p.5-6 (galette brune, à confirmer) | anpan | y01-ja-pan-55 (non utilisée) |
 | 56 | pain détruit par sabotage | t6 p.74 (cité seulement) | aucune | non |
 | 57 | kabukiage, pain rassis frit | t2 p.84-97 | kabukiage-pain | y02-friture-kabukiage |
 | 58 | melon pan façon sushi | t3-4 | melon-pan-japan-58 | y04 |

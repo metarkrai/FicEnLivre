@@ -18,9 +18,25 @@ episode:
 image: 
 statut: à vérifier
 resume: Accélérer la pousse avec le micro-ondes.
+sources: japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 3, quantités reprises et traduites
+verification: 08/12/2026, quantités du site de fans
 
 ## L'essentiel
 De très courtes impulsions à faible puissance tiédissent la pâte, entrecoupées de repos.
 
 ## À savoir
 Trop de chaleur tue la [[levure]].
+
+## Recette simple
+### Ingrédients (4 petits pains)
+- 100 g de farine à pain
+- 75 g de lait et 8 g de beurre
+- 9 g de sucre, 1 g de sel et 4 g de levure sèche
+- un peu de sésame noir pour le dessus
+
+### Étapes
+1. Chauffez le lait et le beurre 30 secondes au micro-ondes à 600 W, ajoutez le sel, le sucre et 35 g de farine, puis la levure et le reste de la farine. Pétrissez jusqu'à une pâte lisse.
+2. Mettez la pâte dans un récipient adapté et passez-la 30 secondes au micro-ondes à faible puissance (170 W). Surélevez le récipient avec des baguettes ou une grille.
+3. Divisez en 4 boules, couvrez d'un linge humide essoré et laissez reposer 10 minutes.
+4. Dégazez, reformez les boules, posez-les sur du papier cuisson et passez-les 30 secondes à 170 W, puis laissez-les 10 minutes à l'air jusqu'à ce qu'elles aient gonflé d'une fois et demie.
+5. Brumisez d'eau, parsemez de sésame et cuisez 10 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante, 8 à 9 minutes). Couvrez de papier aluminium si le dessus dore trop vite.

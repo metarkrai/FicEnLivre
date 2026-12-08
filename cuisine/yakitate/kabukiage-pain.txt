@@ -21,7 +21,7 @@ image: y02-friture-kabukiage.jpg
 statut: à vérifier
 resume: Du pain sec en dés, frit, puis enrobé d'un caramel de sauce soja : un en-cas croquant.
 note_interne: Le tome 2 présente un pain frit enrobé d'une sauce saké-soja, rappelant les crackers de riz kabuki-age (p.93-96). La glace est reconstituée d'après le caramel des karinto (voir sources) : dosage non testé.
-sources: préfecture de Shiga, recettes anti-gaspillage (croûtes de pain frites à 180 °C, sucre et kinako ajoutés à chaud) ; Delish Kitchen (frire à 170 °C, 30 secondes par face) ; ville de Tomakomai (caramel de karinto : 1 part de sauce soja, 3 de sucre roux, 4 d'eau)
+sources: préfecture de Shiga, recettes anti-gaspillage (croûtes de pain frites à 180 °C, sucre et kinako ajoutés à chaud) ; Delish Kitchen (frire à 170 °C, 30 secondes par face) ; ville de Tomakomai (caramel de karinto : 1 part de sauce soja, 3 de sucre roux, 4 d'eau) ; japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 57, quantités reprises et traduites
 verification: 06/12/2026, reconstitué
 
 ## L'essentiel
@@ -44,6 +44,9 @@ Surveillez toujours l'huile chaude, et épongez le pain avant de le plonger pour
 2. Égouttez-les sur du papier absorbant, puis laissez-les tiédir.
 3. Portez le sucre, la sauce soja et l'eau à ébullition dans une poêle, jusqu'à ce que le sirop épaississe et mousse.
 4. Ajoutez les dés de pain, mélangez vite pour bien les enrober, puis étalez-les sur du papier cuisson et laissez-les refroidir.
+
+## Recette détaillée
+Version du site de fans (4 pièces) : laissez 4 morceaux de pain d'environ 50 g sécher 24 à 48 heures jusqu'à ce que la surface soit dure. Faites chauffer doucement, sans bouillir, 90 g de sauce soja au dashi, 60 g de mirin et 30 g de sucre, puis laissez reposer 24 heures à l'abri de la lumière. Mélangez 40 g de farine, 20 g d'œuf et 40 g d'eau. Trempez le pain environ 4 minutes dans la sauce, égouttez, passez-le dans la pâte puis dans 20 g de chapelure, et faites frire environ 5 minutes dans de l'huile de sésame à 180 °C, jusqu'à dorer.
 
 ## Lexique
 - 揚げ (あげ) frit
