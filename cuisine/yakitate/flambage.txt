@@ -1,0 +1,36 @@
+nom: Flambage
+japonais: フランベ
+litteral: 
+romaji: furanbe
+anglais: flambé
+francais: flambage
+en_clair: enflammer un alcool fort sur le plat
+autres_noms: flambé
+theme: cuisson
+liens: confiture-pain, cuisson
+pays: France
+saveur: 
+familles: 
+type: notion
+etiquettes: alcool, calvados, arôme
+tome: 18
+chapitre: 153
+pages: 22-23, 58-59
+episode: 
+image: y18-flambe-glace.jpg
+planches: y18-flambe-glace.jpg | Le flambé : apparence et arôme (p.22-23)
+statut: à vérifier
+resume: Verser un alcool fort sur un plat chaud et l'enflammer, pour la vue et l'arôme.
+note_interne: Le manga (p.22-23, 58-59) présente le flambage comme une méthode de glace ou de confiture arrosée d'alcool concentré puis enflammée ; deux avantages : l'apparence et l'arôme. Pas de quantité.
+sources: manga tome 18 (édition VIZ 2009) ; Wikipédia (alcool à 40 % pour flamber, vins et bières trop faibles) ; croq-kilos.com (flamber : alcool fort sur plat chaud, calvados, rhum, whisky)
+verification: 08/12/2026
+
+## L'essentiel
+Flamber, c'est ajouter un alcool fort à un plat chaud et l'enflammer. Le manga en donne deux intérêts : l'aspect, qui ouvre l'appétit, et l'arôme que la flamme donne au plat (p.23).
+
+## Technique
+Il faut un alcool d'environ 40 % : cognac, rhum, calvados, whisky. Le vin et la bière sont trop faibles pour s'enflammer. Le calvados va avec les pommes.
+Pour flamber sans risque : éloigner le visage et les cheveux, verser l'alcool hors du feu, approcher l'allumette ou incliner la poêle vers la flamme, garder un couvercle à portée et laisser la flamme s'éteindre seule.
+
+## À savoir
+Dans le manga, la flamme brûle aussi une partie de l'alcool. Le plat reste chaud après le flambage, ce qui aide à servir une confiture tiède (voir [[confiture-pain]]).

@@ -1,0 +1,35 @@
+nom: Pain roulé façon rouleau de printemps au nori
+japonais: 生春巻き
+litteral: 
+romaji: nama harumaki
+anglais: fresh spring roll
+francais: rouleau de printemps frais
+en_clair: galette de riz roulée autour d'un nori mijoté
+autres_noms: 
+theme: cuisson
+liens: nori-cola, pate-moelleuse-riz, cuisson
+pays: Japon
+saveur: salé
+familles: pain, algue
+type: plat
+etiquettes: nori, papier de riz, cola
+tome: 18
+chapitre: 160-161
+pages: 150, 182-185
+episode: 
+image: y18-rouleau-printemps.jpg
+planches: y18-rouleau-printemps.jpg | Rouleau de printemps frais : idée d'Azuma (p.183)
+statut: à vérifier
+resume: Du nori mijoté au cola est enveloppé dans du papier de riz, puis entouré de pâte à pain.
+note_interne: Lu page par page. Le manga explique (p.183-185) : le nori cuit au cola posé directement dans la pâte la rendrait collante par l'humidité ; l'envelopper d'abord dans du papier de riz protège la pâte, qui s'enroule ensuite autour. Aucune forme ni quantité de pain visible au-delà de la silhouette (p.172). Il s'agit du Ja-pan du tome 18, mais je n'ai pas le numéro officiel (à chercher sur le wiki).
+sources: manga tome 18 (édition VIZ 2009)
+verification: 08/12/2026
+
+## L'essentiel
+Azuma enveloppe le nori mijoté dans du papier de riz, comme un rouleau de printemps frais, puis entoure ce rouleau de pâte moelleuse (p.183-185). Le papier de riz empêche l'humidité du nori de rendre la pâte collante ; à la cuisson, tout tient ensemble.
+
+## Technique
+Poser une cuillère de [[nori-cola]] bien réduit sur un papier de riz humidifié, rouler serré en boudin. Étaler la pâte, envelopper le boudin, bien souder, puis laisser lever et cuire comme un pain ordinaire (voir [[cuisson]]). La pâte moelleuse du manga est décrite dans [[pate-moelleuse-riz]].
+
+## À savoir
+Cuisson du manga : seconde pousse puis four, sans température ni durée indiquées (p.171). Pour un petit pain de cette taille, 200 °C statique (180 °C chaleur tournante) pendant 15 à 20 minutes sont un ordre de grandeur courant, à ajuster.

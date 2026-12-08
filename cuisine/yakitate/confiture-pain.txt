@@ -1,23 +1,52 @@
-nom: Confitures pour le pain
-japonais: 
-romaji: 
-anglais: 
-francais: 
-en_clair: fruits cuits au sucre
+nom: Confitures pour le pain (tiède, flambée, fumée)
+japonais: ジャム
+litteral: 
+romaji: jamu
+anglais: jam
+francais: confiture
+en_clair: fruits cuits au sucre, ici servis tièdes, flambés ou fumés
 autres_noms: 
-theme: 
-liens: 
+theme: cuisson
+liens: flambage, fumage-a-chaud, cuisson
 pays: Japon
-saveur: 
-familles: pain
+saveur: sucré
+familles: fruit
 type: plat
-etiquettes: 
+etiquettes: confiture, calvados, pomme, rhubarbe, tiède
 tome: 18
-chapitre: 
+chapitre: 153-158
+pages: 5-12, 18-23, 56-62, 73-78, 87-95
 episode: 
-image: 
+image: y18-sucre-temperature.jpg
+planches: y18-lave-infrarouge.jpg | Pot en pierre de lave : rayons infrarouges lointains (p.6) ; y18-sucre-temperature.jpg | Courbe du sucré selon la température (p.57)
 statut: à vérifier
-resume: Fruits cuits au sucre.
+resume: Duel de confitures au tome 18 : une confiture servie tiède, un vin de pourriture noble, un flambage au calvados et un fumage au bois de pommier.
+note_interne: Lu page par page (p.0-200). Aucune quantité dans le manga pour les confitures. Les confitures « ultimes » de Tsutsumi (pot en lave, flambage) et de Kanmuri (fumée de pommier, vin kifu) sont des idées mises en scène ; je n'en tire que les techniques réelles : servir tiède, flamber à un alcool de 40 %, fumer à tiède avec du bois fruitier.
+sources: manga tome 18 (édition VIZ 2009) ; Alimentarium (fumage à chaud jusqu'à 80 °C) ; Wikipédia (alcool à 40 % pour flamber)
+verification: 08/12/2026
 
 ## L'essentiel
-Variantes au calvados ou à un vin liquoreux.
+Au tome 18, deux frères se disputent avec une confiture. Tsutsumi la sert tiède (p.5-6, 56-57), cuite dans un pot en pierre de lave puis flambée au calvados. Kanmuri choisit un vin liquoreux du Japon (vin de raisins à pourriture noble, p.12-14), puis fume sa confiture à tiède avec du bois de pommier (p.73-78).
+
+## Technique
+Une confiture tiède est plus parfumée : le manga explique que la confiture du commerce se garde au froid pour se conserver, mais qu'elle se goûte mieux tiède, avec une courbe du sucré en cloche, maximale vers la température du corps (p.57). C'est l'idée du manga, pas une mesure.
+Pour la servir tiède chez soi : réchauffer le pot au bain-marie doux ou quelques secondes au four à micro-ondes, sans bouillir.
+Flamber une confiture : voir [[flambage]]. Fumer une confiture : voir [[fumage-a-chaud]].
+
+## À savoir
+Le vin de pourriture noble (kifu au Japon) est fait avec des raisins touchés par le champignon Botrytis cinerea, ce qui le rend très parfumé et sucré (p.13-14). Le manga cite trois régions productrices : Tokaj, Rheingau et Sauternes.
+Une rhubarbe et une pomme sont citées avec le calvados pour la confiture de Tsutsumi (p.48).
+
+## Recette simple
+### Ingrédients
+- 1 pot de confiture de pomme ou de rhubarbe
+- 1 cuillère à soupe de calvados (facultatif)
+
+### Étapes
+1. Réchauffer la confiture doucement jusqu'à ce qu'elle soit tiède.
+2. Ajouter le calvados hors du feu et goûter.
+3. Servir sur du pain ou des tartines.
+
+## Lexique
+- ジャム (jamu) confiture
+- 貴腐ワイン (kifu wain) vin de pourriture noble

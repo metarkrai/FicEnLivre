@@ -1,0 +1,54 @@
+nom: Nori bouilli au cola (tsukudani)
+japonais: 海苔の佃煮
+litteral: nori mijoté (à la manière de Tsukuda)
+romaji: nori no tsukudani
+anglais: nori tsukudani, cola-boiled nori
+francais: nori mijoté, confit d'algue nori
+en_clair: pâte d'algue nori mijotée, au goût de sauce soja sucrée
+autres_noms: 
+theme: cuisson
+liens: pain-algues, rouleau-printemps-nori, cuisson
+pays: Japon
+saveur: salé, sucré
+familles: algue
+type: plat
+etiquettes: nori, cola, tsukudani, Shimane, Uppurui
+tome: 18
+chapitre: 159-160
+pages: 127-137, 183-185
+episode: 
+image: y18-nori-cola.jpg
+planches: y18-nori-cola.jpg | Bouillir le nori dans du cola : p.134-135
+statut: à vérifier
+resume: L'algue nori est mijotée jusqu'à devenir une pâte molle ; Azuma la fait bouillir dans du cola.
+note_interne: Lu page par page. Le manga donne l'idée (nori d'Uppurui, p.131-135 ; confiture de nori du commerce « Gohan desuyo », p.121) mais aucune quantité. L'effet adoucissant « de l'acide carbonique » (p.135) est une affirmation du manga, non vérifiée ici ; le cola contient surtout du sucre et de l'acide phosphorique. La recette ci-dessous est la recette classique du tsukudani de nori ; la variante au cola est une adaptation à tester.
+sources: manga tome 18 (édition VIZ 2009) ; Yamamotoyama (5 feuilles, 150 ml de dashi, 1 c. à soupe de sauce soja, mirin et sucre) ; Saveur (nori tsukudani, 15 minutes à feu doux) ; Hiroko Liston (Momoya « Gohan desuyo »)
+verification: 08/12/2026
+
+## L'essentiel
+Le tsukudani de nori est une algue nori coupée en morceaux et mijotée dans de la sauce soja, du mirin et du sucre, jusqu'à devenir une pâte noire, salée-sucrée, qui se mange avec du riz (p.121, 131). Au tome 18, Azuma remplace le liquide par du cola, une méthode de cuisine citée comme assouplissante (p.134-135).
+
+## Technique
+Déchirer les feuilles de nori en petits morceaux. Chauffer les liquides et assaisonnements, ajouter le nori, cuire à feu doux en remuant jusqu'à ce que presque tout le liquide soit évaporé. Un feu trop fort fait brûler le nori.
+
+## À savoir
+Le manga montre le « It's a Meal! » (Edo Murasaki Gohan desuyo!, de Momoya), une pâte de nori à tartiner : sur du pain grillé tiède avec du beurre, ou en mayonnaise sur une tranche épaisse de pain non grillé passée 2 à 3 minutes au grille-pain (p.121).
+Le nori d'Uppurui (Shimane) est vanté comme un des meilleurs du Japon (p.114-115, 131).
+
+## Recette simple
+### Ingrédients
+- 5 feuilles de nori grillé
+- 150 ml de dashi (eau + 1 cuillère à café de dashi en granulés)
+- 1 cuillère à soupe de sauce soja
+- 1 cuillère à soupe de mirin
+- 1 cuillère à soupe de sucre
+
+### Étapes
+1. Déchirer le nori en petits morceaux.
+2. Chauffer le dashi, la sauce soja, le mirin et le sucre jusqu'à ébullition, baisser le feu.
+3. Ajouter le nori et remuer à feu doux environ 10 minutes, jusqu'à obtenir une pâte.
+4. Variante à tester : remplacer le dashi par du cola, et réduire le sucre.
+
+## Lexique
+- 海苔 (nori) algue séchée en feuilles
+- 佃煮 (tsukudani) aliment mijoté dans la sauce soja et le sucre

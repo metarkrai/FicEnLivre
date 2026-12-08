@@ -179,3 +179,9 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - aus2usa.wordpress.com : seule la recette du Ja-pan 2 (cuiseur à riz, 350 g) a été trouvée ; elle est dans la fiche pain-autocuiseur. Autres articles possibles (pancakes matcha au cuiseur).
 - pepperbento.wordpress.com : seule la recette du Ja-pan 3 (micro-ondes) a été trouvée ; elle est dans la fiche pain-micro-ondes. Les deux recettes sont celles de l'anime, pas du manga.
 - Autre blogs cités par la recherche : laughcryhurl (Ja-pan 2), bdieseldorff (Ja-pan 2 : 3 tasses de farine, 4 c. à c. de beurre...).
+
+## Tome 18
+- Numéro Ja-pan du pain au nori d'Azuma (rouleau de printemps) : à trouver.
+- Nori au cola : quantités à tester (aucune dans le manga).
+- Remixage (double pétrissage) : effet « ultime » non vérifié.
+- Pain-récipient (sac fermé, appareil cuit dedans) : toujours pas trouvé, ni au tome 21 ni au 18.

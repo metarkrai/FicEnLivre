@@ -1,0 +1,36 @@
+nom: Pâte moelleuse comme du riz (crémage et double pétrissage)
+japonais: 再ミキシング
+litteral: 
+romaji: sai mikishingu
+anglais: remixing, twice-kneading method, creaming method
+francais: rebattre la pâte après la première pousse
+en_clair: pétrir une seconde fois après la première pousse
+autres_noms: remixage, double pétrissage
+theme: fermentation
+liens: gluten, fermentation, rouleau-printemps-nori, cuisson
+pays: Japon
+saveur: 
+familles: pain
+type: notion
+etiquettes: pétrissage, beurre, moelleux, gluten
+tome: 18
+chapitre: 160-161
+pages: 143-171
+episode: 
+image: y18-remixage.jpg
+planches: y18-gluten-casse.jpg | Le gluten cassé après la première pousse (p.166) ; y18-remixage.jpg | Le remixage : pétrir de nouveau après la fermentation (p.168)
+statut: à vérifier
+resume: Deux idées du manga pour une pâte très moelleuse : battre le beurre avant de le mêler, et pétrir de nouveau après la première pousse.
+note_interne: Lu page par page (p.143-171). Le « pain moelleux comme du riz fraîchement cuit » (p.164, 181-182) vient de ces deux techniques. Le manga affirme que le remixage donne un gluten « encore plus fort » et une pâte plus moelleuse (p.168-169), et que personne ne l'utilise plus ; réalité : rebattre et dégazer la pâte après la première pousse est une étape courante (elle répartit le gaz) mais l'effet « ultime » n'est pas vérifié. Le pain « récipient » n'est pas dans ce tome. Aucune quantité.
+sources: manga tome 18 (édition VIZ 2009) ; dubocalalassiette.fr (retravailler la pâte après la première pousse répartit le gaz) ; Cordon Bleu (pâte bien pétrie : lisse, brillante, élastique)
+verification: 08/12/2026
+
+## L'essentiel
+Mr Miki (adversaire d'Azuma) bat le beurre en crème avant de le mélanger à la pâte : c'est la méthode du crémage, qui donne un pain tendre (p.153-164). Azuma pétrit sa pâte une seconde fois après la première pousse : le manga appelle cela le remixage, ou méthode du double pétrissage (p.166-169).
+
+## Technique
+Ordre classique : pétrir, première pousse (le gaz se dégage), seconde pousse, cuisson. Le manga explique que pétrir de nouveau après la première pousse casse le gluten en morceaux (p.166), mais qu'il se reforme, ce qui donne une pâte plus moelleuse (p.168). Il prévient que, si l'on se trompe, le gluten est écrasé et le pain devient dur (p.169).
+En pratique : après la première pousse, dégazer la pâte, la replier et la pétrir brièvement avant de la mettre en forme. Ne pas la pétrir longuement.
+
+## À savoir
+Le beurre « en pommade » ou battu se mêle plus facilement à la pâte. Pour le gluten, voir [[gluten]] ; pour les pousses, voir [[fermentation]].

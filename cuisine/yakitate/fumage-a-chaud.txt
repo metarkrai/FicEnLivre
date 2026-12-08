@@ -1,0 +1,36 @@
+nom: Fumage à tiède et bois de pommier
+japonais: 温燻
+litteral: 
+romaji: onkun
+anglais: warm smoking
+francais: fumage à tiède
+en_clair: parfumer à la fumée sans cuire fort
+autres_noms: fumage à chaud
+theme: cuisson
+liens: confiture-pain, cuisson
+pays: Japon
+saveur: fumé
+familles: 
+type: notion
+etiquettes: fumée, bois, pommier
+tome: 18
+chapitre: 155-156
+pages: 73-78
+episode: 
+image: y18-bois-pommier.jpg
+planches: y18-bois-pommier.jpg | Le bois de pommier pour fumer un produit sucré (p.74)
+statut: à vérifier
+resume: Fumer à une température modérée avec un bois fruitier, comme le pommier pour une confiture.
+note_interne: Le manga indique (note p.73) : fumage tiède entre 30 °C et 80 °C ; il cite aussi le fumage à froid (15 à 30 °C) et à chaud (120 à 140 °C). Les ordres de grandeur du fumage à chaud de la littérature varient (60 à 120 °C selon la source).
+sources: manga tome 18 (édition VIZ 2009) ; Alimentarium (froid : max 30 °C, chaud : jusqu'à 80 °C par paliers) ; Weber (chaud : 60 à 120 °C) ; Réussir (pommier, cerisier, hêtre en copeaux)
+verification: 08/12/2026
+
+## L'essentiel
+Kanmuri fume sa confiture dans un fût percé avec du bois de pommier (p.73-78). Le bois choisi doit donner un fini sucré : cerisier, hêtre, noyer, et surtout pommier, dont la fumée sent la pomme (p.74).
+
+## Technique
+On distingue trois fumages : à froid (jusqu'à environ 30 °C), à tiède (environ 30 à 80 °C selon le manga) et à chaud (plus de 80 °C, jusqu'à 120 °C ou plus). Les sources varient sur la limite entre tiède et chaud.
+Brûler un bois fruitier lentement, à basse température, pour parfumer sans cuire le produit.
+
+## À savoir
+Un bois résineux (pin, sapin) donne un goût amer et âcre : il faut des bois secs de feuillus non traités. Le manga montre un fût, mais un fumoir de cuisine ou une cocotte fermée avec quelques copeaux de pommier fait l'affaire pour parfumer un fromage ou une confiture.
