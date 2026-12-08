@@ -185,3 +185,8 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - Nori au cola : quantités à tester (aucune dans le manga).
 - Remixage (double pétrissage) : effet « ultime » non vérifié.
 - Pain-récipient (sac fermé, appareil cuit dedans) : toujours pas trouvé, ni au tome 21 ni au 18.
+
+## Tome 19
+- Quantités de farine et d'eau du lukewarm bun : manga seulement en proportions ; poids reconstitués.
+- « Trois explosions » du pain vapeur : invention du manga, non vérifiée.
+- Numéros Ja-pan des pains de Gero non relevés.

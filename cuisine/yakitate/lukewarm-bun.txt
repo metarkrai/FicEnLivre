@@ -1,0 +1,58 @@
+nom: Petit pain à la viande tiède (« lukewarm bun »)
+japonais: ぬるまん
+litteral: « petit pain tiède »
+romaji: nurumanju
+anglais: lukewarm bun
+francais: petit pain à la viande refroidi
+en_clair: petit pain fourré cuit à la vapeur puis refroidi au réfrigérateur, qui reste moelleux même froid
+autres_noms: nikuman froid
+theme: farines
+liens: pain-vapeur-levure-chimique, farines, gluten, hua-juan-cuit, pain-micro-ondes
+pays: Japon
+saveur: salé
+familles: pain, vapeur
+type: plat
+etiquettes: vapeur, farine de force, froid, nikuman, Gero
+tome: 19
+chapitre: 
+pages: 158-182
+episode: 
+image: y19-ingredients-lukewarm.jpg
+planches: y19-ingredients-lukewarm.jpg | Farine de force et farine ordinaire : p.158; y19-eau-1-5-fois.jpg | On verse une fois et demie la quantité d'eau habituelle : p.160; y19-refrigerateur.jpg | Refroidir exprès au réfrigérateur : p.165; y19-soba-froid-eau.jpg | La farine de force retient plus d'eau, donc pas de durcissement : p.182
+statut: à vérifier
+resume: Nikuman à 80 % de farine de force et 20 % de farine ordinaire, avec 1,5 fois l'eau, servi froid.
+note_interne: Lu page par page (tome 19, p.158-182). Le manga donne les proportions de farine (80/20) et une fois et demie l'eau habituelle d'un nikuman, mais pas de poids ; garniture « comme un nikuman ordinaire » (p.162), vapeur après la levée. Les poids ci-dessous sont reconstitués (nikuman habituel : environ 50 % d'eau, soit 75 % ici), à tester. L'explication « la farine de force retient plus d'eau » est celle du manga.
+sources: manga tome 19 (VIZ 2009) ; Kikkoman (nikuman : 200 g de farine, vapeur 15 minutes) ; Just One Cookbook (300 g de farine, 10 à 15 minutes de vapeur selon la taille) ; norecipes (500 g de farine, 1 tasse d'eau, 15 minutes de vapeur)
+verification: 08/12/2026, reconstitué
+
+## L'essentiel
+Un petit pain à la viande normal durcit en refroidissant. Azuma le conçoit pour être mangé froid : 80 % de farine de force et 20 % de farine ordinaire (p.160), avec une fois et demie la quantité d'eau d'un nikuman (p.160). La farine de force, qui peut absorber plus d'eau, garde le pain souple une fois refroidi (p.182), comme les nouilles de sarrasin ou chinoises vendues froides. Après la vapeur, les petits pains sont mis exprès au réfrigérateur (p.165).
+
+## Technique
+Mélangez les deux farines, ajoutez l'eau (plus que d'habitude) : la pâte est plus molle et collante, ne rajoutez pas de farine. Garnissez comme un nikuman, laissez lever, cuisez à la vapeur, puis refroidissez au réfrigérateur.
+
+## À savoir
+Un pain à pâte très hydratée est plus tendre mais plus difficile à façonner : farinez légèrement le plan de travail et fermez la garniture avec les doigts humides. Pour le réchauffer, vapeur 3 à 5 minutes ou micro-ondes (voir [[pain-micro-ondes]]).
+
+## Recette simple
+### Ingrédients
+- 240 g de farine de force (T65 ou « farine à pain ») et 60 g de farine ordinaire T55
+- 225 ml d'eau tiède
+- 30 g de sucre, 1 pincée de sel
+- 4 g de levure sèche de boulanger
+- 1 cuillère à soupe d'huile neutre
+- 200 g de garniture : porc haché, oignon vert, un peu de sauce soja et d'huile de sésame, cuits d'avance
+
+### Étapes
+1. Mélangez les farines, le sucre, le sel et la levure, puis l'eau et l'huile.
+2. Pétrissez 10 minutes (pâte collante, c'est normal). Laissez lever 1 heure, couvert.
+3. Divisez en 8 pâtons, aplatissez chacun en disque, garnissez et fermez en pinçant.
+4. Posez sur des carrés de papier cuisson, laissez lever 15 à 20 minutes.
+5. Cuisez 13 à 15 minutes à la vapeur.
+6. Laissez refroidir, puis placez au réfrigérateur au moins 1 heure avant de servir.
+
+## Lexique
+- ぬるい tiède
+- 肉まん (にくまん) petit pain vapeur à la viande
+- 強力粉 (きょうりきこ) farine de force
+- 薄力粉 (はくりきこ) farine faible

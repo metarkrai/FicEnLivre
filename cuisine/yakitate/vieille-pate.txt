@@ -13,12 +13,20 @@ saveur:
 familles: pain
 type: technique
 etiquettes: 
-tome: 
 chapitre: 
 episode: 
 image: y01-pate-qui-pousse.jpg
+tome: 1, 19
+pages: 102-103 (tome 19)
+planches: y19-roumen-schema.jpg | Le roumen : mettre de côté un quart de la pâte, l'ajouter à la fournée suivante : p.102; y19-roumen-anguille.jpg | Comme la sauce d'une maison d'anguille, qu'on complète sans la renouveler : p.103
 statut: à vérifier
 resume: Un reste de pâte de la veille.
 
 ## L'essentiel
 Un morceau de pâte déjà levée, ajouté à la nouvelle, apporte arômes et force.
+
+## Technique
+Le roumen (老麺, « vieille pâte ») se pratique ainsi (tome 19, p.102) : on prépare la pâte, mais au lieu de tout cuire on met de côté le quart de la pâte levée. À la fournée suivante, ce morceau est mélangé à la pâte neuve, puis un quart de la nouvelle pâte est de nouveau mis de côté, et ainsi de suite. Le manga le compare (p.103) à la sauce d'un restaurant d'anguille, qu'on complète sans la vider jamais, si bien que le goût s'approfondit avec les années.
+
+## À savoir
+Le manga dit la méthode transmise depuis la Chine ancienne. Conservez le morceau au réfrigérateur, bien couvert, et utilisez-le sous deux ou trois jours.

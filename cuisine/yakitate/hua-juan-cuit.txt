@@ -18,6 +18,7 @@ chapitre: 4
 pages: 86-88
 episode: 
 image: y01-hua-juan-cuit.jpg
+planches: y19-hua-juan-cuit.jpg | Cuire au four après la vapeur chasse l'odeur de levure : p.69
 statut: à vérifier
 resume: Petit pain roulé en spirale, cuit à la vapeur, sans four.
 note_interne: Vignette de la spirale p.86. Le tome 1 présente ce pain comme cuit à la vapeur ; aucune quantité donnée. Recette reconstituée d'après la pratique courante, non testée.
@@ -31,6 +32,8 @@ Une pâte levée est abaissée, badigeonnée d'huile et saupoudrée de sel et d'
 Le boudin est coupé en morceaux de quatre centimètres, puis chaque morceau est tordu ou pincé aux extrémités pour former une fleur. Le pain cuit sur du papier ou un linge humide dans un panier de bambou ou un cuit-vapeur. Il faut laisser lever les pâtons quinze à vingt minutes dans le panier avant d'allumer le feu.
 
 ## À savoir
+Au tome 19 (p.69), Azuma explique que la vapeur, plus froide qu'un four, laisse l'odeur de levure dans un pain fait avec de la seule levure. Kawachi avait déjà passé un hua juan au four après la vapeur, non pour le goût mais pour chasser cette odeur : l'extérieur devient croustillant et l'intérieur reste moelleux.
+
 Ouvrir le couvercle pendant la cuisson ou le retirer trop vite après l'arrêt du feu fait retomber le pain : attendez cinq minutes avant de soulever.
 
 ## Recette simple
