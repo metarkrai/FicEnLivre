@@ -1,0 +1,55 @@
+nom: Feuille d'or alimentaire
+japonais: 金箔
+litteral: feuille d'or
+romaji: kinpaku
+anglais: edible gold leaf
+francais: feuille d'or
+en_clair: feuille d'or pur, sans goût, posée sur un plat ou une boisson pour le décor
+autres_noms: 
+theme: 
+liens: sake, tai-tomokawa
+pays: Japon
+saveur: neutre
+familles: décor
+type: ingrédient
+etiquettes: décor, luxe, sake, sashimi, daurade
+tome: 12
+chapitre: 104
+episode: 
+image: t12-kinpaku-g1.jpg
+planches: t12-kinpaku-g1.jpg | Wakame et pousses de bambou mijotés à la feuille d'or ; t12-kinpaku-g2.jpg | Sashimi de daurade à la feuille d'or ; t12-kinpaku-g3.jpg | Sushi décoré de pivoines en feuille d'or
+statut: à vérifier
+resume: Feuille d'or pur, sans goût ni réaction : on la pose sur le saké, le sashimi ou une daurade vapeur pour l'éclat.
+note_interne: Chapitre : exposition sur l'or dans un grand magasin. Plats dorés servis dans un restaurant de dégustation : saké à la feuille d'or, wakame et pousses de bambou mijotés avec de la feuille d'or, sashimi et daurade (tai) à la vapeur. L'idée d'une bouilloire à thé en or (Ieyasu Tokugawa) : le fer de la bouilloire en fer se mêle au tanin et noircit le thé, alors que l'or ne change pas l'eau. Le chapitre ajoute que l'or ne se dissout que dans l'eau régale ; usage dentaire cité. Noms de plats non lus avec certitude.
+sources: 
+verification: Qualité alimentaire de la feuille d'or (pureté, carats) et usage en France à vérifier ; noms exacts de plats du chapitre non confirmés.
+
+## L'essentiel
+L'or pur ne réagit avec presque rien : il n'a ni goût ni odeur, et passe dans le corps sans le changer. On l'emploie donc pour l'éclat, sur un plat, un dessert ou un verre de saké. La feuille est si fine qu'elle se déchire au moindre souffle.
+
+## Technique
+- On manipule la feuille avec une pince de bambou ou un pinceau sec, sans toucher avec les doigts mouillés.
+- On la pose sur un aliment légèrement humide ou huilé : elle accroche et se déchire en éclats.
+- Sur un sashimi, on la dépose sur la tranche de poisson juste avant de servir ; dans une soupe ou un mijoté, on la parsème en dernier pour qu'elle reste brillante.
+- Sur le saké : quelques éclats flottent à la surface, ce qui donne un effet de paillettes.
+
+## Recette simple
+### Ingrédients
+- 1 petite feuille d'or alimentaire (vendue en magasin de pâtisserie ou en confiserie japonaise)
+- 6 tranches de daurade fraîche pour sashimi, un peu de wasabi, de la shiso
+- Du saké froid pour la boisson
+
+### Étapes
+1. Dressez les tranches de daurade en éventail sur une assiette noire, avec une feuille de shiso et un peu de wasabi.
+2. Prenez la feuille d'or avec une pince en bambou, posez-la sur le papier de transport, puis déchirez-la en éclats du bout du pinceau.
+3. Déposez les éclats sur chaque tranche de poisson, sans appuyer.
+4. Servez le saké froid dans un petit verre et laissez tomber quelques éclats d'or à la surface au dernier moment.
+
+
+## Repères
+Le chapitre présente aussi, en note, l'idée d'une bouilloire d'or : le fer d'une bouilloire courante donne un thé plus sombre, alors que l'or laisse l'eau intacte.
+
+## Lexique
+- 金箔 (きんぱく) feuille d'or
+- 鯛 (たい) daurade
+- 日本酒 (にほんしゅ) saké

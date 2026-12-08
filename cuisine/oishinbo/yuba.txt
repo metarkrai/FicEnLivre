@@ -7,17 +7,17 @@ francais: peau de lait de soja
 en_clair: pellicule formée sur le lait de soja chaud
 autres_noms: 
 theme: tofu
-liens: 
+liens: gojiru, soja-et-legumineuses
 pays: Japon
 saveur: salé
 familles: soja
 type: ingrédient
 etiquettes: 
-tome: 27, 53
-chapitre: 
-episode: 
+tome: 12, 27, 53
+chapitre: 107
+episode: 73
 image: ds-005-sq.jpg
-planches: ds-005-large.jpg |; ds-etape-0444.jpg | Préparer la sauce du gratin; ds-etape-0446.jpg | ; ds-etape-0448.jpg | ; ds-etape-0449.jpg | Ajuster la sauce; ds-etape-0450.jpg | Mélanger les ingrédients, Cuire au four
+planches: ds-005-large.jpg |; ds-etape-0444.jpg | Préparer la sauce du gratin; ds-etape-0446.jpg | ; ds-etape-0448.jpg | ; ds-etape-0449.jpg | Ajuster la sauce; ds-etape-0450.jpg | Mélanger les ingrédients, Cuire au four ; t12-yuba-g2.jpg | Lever la peau aux baguettes ; t12-yuba-g3.jpg | Une marmite de soja, sur le feu doux
 statut: à vérifier
 sources: 
 resume: Pellicule formée sur le lait de soja chaud.
@@ -27,6 +27,21 @@ On soulève la peau qui se forme à la surface. Fraîche ou séchée.
 
 ## Technique
 Frais : avec wasabi et shōyu. Séché : réhydraté en soupe ou mijoté. Spécialité de Kyōto et Nikkō.
+
+## Recette simple
+### Ingrédients
+- 500 ml de lait de soja nature, sans sucre, le plus frais possible
+- De la sauce soja et du wasabi frais ou en tube
+
+### Étapes
+1. Versez le lait de soja dans une petite casserole large et peu profonde, et chauffez tout doucement, sans jamais bouillir.
+2. Laissez frémir à peine : une peau se forme à la surface au bout de quelques minutes.
+3. Glissez des baguettes sous un bord de la peau et soulevez-la d'un geste lent, en la laissant égoutter.
+4. Posez-la dans un petit bol avec un peu de sauce soja et de wasabi, et mangez-la aussitôt, tant qu'elle est tiède.
+5. Recommencez avec le lait restant : chaque nouvelle peau est un peu plus fine.
+
+## À savoir
+Au chapitre 107, la peau est levée à la baguette d'un lait de soja chaud, fait de soja trempé une nuit puis broyé, sur un petit réchaud. Un lait de soja déjà refroidi puis réchauffé forme mal la peau : il faut du lait tout juste fait.
 
 ## Version du jeu DS
 Le jeu sert le yuba en gratin : béchamel liée à la farine (lait réchauffé à 60 °C ajouté peu à peu), oignon et champignons étuvés, yuba en bouchées, fromage râpé, gratiné au four jusqu'à belle couleur. Une marmite « aux trois soja » mêle aussi lait de soja et dashi de kombu à parts égales, tofu, yuba et ginkgo.

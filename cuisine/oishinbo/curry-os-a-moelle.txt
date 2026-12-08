@@ -1,0 +1,56 @@
+nom: Curry à la moelle de bœuf
+japonais: 骨髄カレー
+litteral: curry de moelle osseuse
+romaji: kotsuzui karē
+anglais: beef bone marrow curry
+francais: curry à l'os à moelle
+en_clair: curry de bœuf où la moelle est ajoutée en fin de cuisson, pour un bouillon très riche
+autres_noms: 
+theme: 
+liens: curry-japonais, boeuf-morceaux, macaroni-farcis-moelle
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: curry, os, moelle, bœuf
+tome: 12
+chapitre: 109
+episode: 15
+image: t12-curry-os-a-moelle-g1.jpg
+planches: t12-curry-os-a-moelle-g1.jpg | Os à moelle coupés en tronçons ; t12-curry-os-a-moelle-g3.jpg | Le curry servi sur le riz
+statut: à vérifier
+resume: Curry où l'on fait mijoter des tronçons d'os de bœuf avec les légumes et les épices, puis où l'on pousse la moelle dans la sauce en fin de cuisson.
+note_interne: Chapitre 109 : réponse du restaurateur au défi du curry sans viande ordinaire. Jarret ou fémur de bœuf coupé en tronçons, cuit avec légumes et épices ; roux ajouté ensuite ; à la fin, la moelle seule est poussée hors de l'os et ajoutée. Le chapitre décrit un goût riche, comparable à un consommé. Pas de durée ni de dose lue.
+sources: 
+verification: Durée de cuisson et choix de l'os (jarret ou fémur) : recoupement avec une source de cuisine à faire.
+
+## L'essentiel
+Au lieu de viande, on fait cuire des os à moelle de bœuf, coupés en tronçons, avec les légumes et les épices. La moelle, poussée hors de l'os juste avant la fin, fond dans la sauce et lui donne le corps et la profondeur d'un bouillon riche.
+
+## Technique
+- **L'os** : du jarret ou du fémur de bœuf, coupé par le boucher en tronçons de la hauteur d'un pouce ou plus.
+- **La cuisson** : l'os mijote doucement avec les légumes et les épices, avant l'ajout du roux.
+- **La moelle** : on la pousse hors de l'os du bout du doigt ou d'une cuillère, juste avant de servir, et on la remue dans la sauce : elle fond et apporte un goût rond.
+
+## Recette simple
+### Ingrédients
+- 4 tronçons d'os à moelle de bœuf (jarret ou fémur)
+- 2 oignons, 2 carottes, 1 branche de céleri, 3 gousses d'ail, du gingembre
+- 3 cuillères à soupe de poudre de curry, 50 g de roux de farine grillée (voir curry-japonais)
+- 1 litre d'eau, sel, 1 feuille de laurier
+
+### Étapes
+1. Mettez les tronçons d'os dans une grande marmite avec les légumes coupés en gros morceaux, l'ail, le gingembre, le laurier et l'eau, puis portez à frémissement en écumant.
+2. Laissez cuire doucement à couvert pendant deux heures environ, jusqu'à ce que l'os soit tendre et que la sauce soit parfumée.
+3. Ajoutez la poudre de curry et le roux délayé avec un peu de bouillon, puis continuez à mijoter dix minutes en remuant.
+4. Retirez les os, poussez la moelle hors de chaque tronçon avec une cuillère et remettez-la dans la sauce.
+5. Remuez pour la faire fondre, salez, et servez le curry sur du riz chaud.
+
+
+## Repères
+Le chapitre propose ce curry après plusieurs essais de poisson, de tofu frit et de gluten de blé.
+
+## Lexique
+- 骨髄 (こつずい) moelle osseuse
+- 牛 (うし) bœuf
+- スネ jarret

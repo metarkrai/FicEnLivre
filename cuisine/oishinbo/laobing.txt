@@ -7,23 +7,46 @@ francais:
 en_clair: galette chinoise feuilletée à la ciboule et au sésame
 autres_noms: 
 theme: chine
-liens: 
-pays: Japon
+liens: chine, farines-et-feculents, huiles
+pays: Chine
 saveur: salé
 familles: 
 type: plat
 etiquettes: 
 tome: 12
-chapitre: 
-episode: 
+chapitre: 111
+episode: 61
 image: ds-049-sq.jpg
-planches: ds-049-large.jpg |; ds-etape-0590.jpg | Préparer la pâte et la laisser reposer, Parsemer la pâte de poireau; ds-etape-0591.jpg | Façonner la pâte; ds-etape-0592.jpg | Aplanir la pâte; ds-etape-0593.jpg | Dorer la pâte
+planches: ds-049-large.jpg |; ds-etape-0590.jpg | Préparer la pâte et la laisser reposer, Parsemer la pâte de poireau; ds-etape-0591.jpg | Façonner la pâte; ds-etape-0592.jpg | Aplanir la pâte; ds-etape-0593.jpg | Dorer la pâte ; t12-laobing-g1.jpg | Farine, ciboule et huile de sésame ; t12-laobing-g2.jpg | La pâte repose sous un linge ; t12-laobing-g3.jpg | Étaler la pâte au rouleau, très mince ; t12-laobing-g4.jpg | Huile de sésame étalée ; t12-laobing-g5.jpg | Une pincée de sel ; t12-laobing-g6.jpg | Ciboule hachée finement ; t12-laobing-g7.jpg | Rouler en boudin serré ; t12-laobing-g8.jpg | Enrouler en escargot ; t12-laobing-g9.jpg | Aplatir au rouleau, à la taille de la poêle ; t12-laobing-g10.jpg | Dans la poêle chaude, à feu doux ; t12-laobing-g11.jpg | La galette dorée, coupée en parts ; t12-laobing-g12.jpg | Coupe : les couches en spirale
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Galette chinoise feuilletée à la ciboule et au sésame.
 
 ## L'essentiel
 Pâte de farine étalée, huile de sésame, sel et ciboule, roulée puis aplatie et cuite à la poêle.
+
+## Technique
+- **La pâte** : farine de blé et eau, pétrie jusqu'à la fermeté du lobe d'oreille, puis couverte d'un linge et laissée une heure pour reposer : elle s'assouplit et se laisse étaler très mince.
+- **Le feuilletage** : sur la pâte étalée très fin, on étale de l'huile de sésame, puis du sel, puis de la ciboule hachée finement (plus il y en a, meilleur c'est). On roule en boudin serré depuis un bord, puis on enroule le boudin en escargot.
+- **La cuisson** : on aplatit l'escargot au rouleau à la taille de la poêle et on le cuit sur feu doux, à couvert, puis on retourne quand la face est couleur renard.
+- **À table** : surface croustillante, intérieur moelleux ; le goût du sésame mêlé à celui de la ciboule fait penser à un pâté chinois (pai). On le sert en parts, comme une galette de canard laqué.
+
+## Recette simple
+### Ingrédients
+- 300 g de farine de blé, environ 180 ml d'eau
+- 2 ciboules (poireaux japonais) hachées très fin
+- Un peu de sel, 3 cuillères à soupe d'huile de sésame
+- Un peu d'huile pour la poêle
+
+### Étapes
+1. Mêlez la farine et l'eau et pétrissez jusqu'à obtenir une pâte à la fermeté d'un lobe d'oreille, puis couvrez d'un linge et laissez reposer une heure.
+2. Divisez la pâte en morceaux de la taille de deux poings d'adulte et étalez chacun au rouleau, le plus mince possible.
+3. Étalez l'huile de sésame sur toute la surface, saupoudrez de sel, puis parsemez abondamment de ciboule hachée finement.
+4. Roulez la pâte bien serrée, en partant d'un bord, pour obtenir un boudin, puis enroulez ce boudin en escargot sur lui-même.
+5. Aplatissez l'escargot au rouleau jusqu'à la taille de la poêle, en gardant les couches en spirale.
+6. Posez la galette dans une poêle bien chaude légèrement huilée, couvrez, baissez à feu doux et cuisez jusqu'à ce que le dessous soit couleur renard.
+7. Retournez la galette, cuisez l'autre face à découvert jusqu'à belle couleur, puis coupez en parts et servez tiède.
+
 
 ## Version du jeu DS (recette n°49)
 Le jeu : 180 ml d'eau pour la farine, pâte au lobe d'oreille reposée 1 h couverte, étalée très mince, huile de sésame, sel un peu fort, ciboule, roulée en boudin puis en spirale, aplatie, dorée à feu doux.
@@ -39,3 +62,11 @@ Selon le jeu DS, la recette vient du tome 81, histoire n°5 du tome, « 非常�
 ## Conseil
 Pour le laobing, bien cuire à cœur. Faire la spirale de pâte pas trop épaisse et ajuster l'épaisseur à la taille de la poêle.
 
+## Repères
+Dans le chapitre, un groupe d'amis bloqué par la neige dans un chalet sans provisions se tire d'affaire grâce à de la farine, de l'huile de sésame et des ciboules restées dans la cave.
+
+## Lexique
+- 撈餅 (ローピン) galette frite (forme du manga)
+- 長ネギ (ながネギ) poireau japonais
+- 胡麻油 (ごまあぶら) huile de sésame
+- 小麦粉 (こむぎこ) farine de blé

@@ -147,6 +147,20 @@ Règle : les informations culinaires (gestes, ingrédients, températures, propo
 - **Nid d'hirondelle, xuehama** : provenance et règles d'importation à vérifier.
 - **Saucisse chinoise, viande importée** : règles douanières actuelles à vérifier.
 
+## Tome 12
+- **Okayu** : proportions 1 pour 5 et durée de quarante minutes recoupées avec l'usage courant, pas lues dans le manga.
+- **Polissage du riz, riz d'été** : affirmations du manga (chaleur de la polisseuse, séchage au soleil) à confirmer ; pas reprises comme faits.
+- **Riz complet** (ch. 105-106) : arguments de santé et d'agriculture biologique du chapitre, laissés hors fiches.
+- **Gojiru** : le soja cru doit être bien cuit ; durée de cuisson à confirmer. Dosage reconstitué.
+- **Yuba frais** : température du lait de soja (sans bouillir) à confirmer.
+- **Curry japonais** : seul le tiers de la poudre grillé avec la farine est lu sur la planche ; doses reconstituées.
+- **Curry à la moelle** : durée de cuisson et choix de l'os (jarret ou fémur) à recouper ; règles sur la moelle de bœuf à vérifier.
+- **Feuille d'or** : qualité alimentaire (carats, pureté) et usage à vérifier ; la bouilloire d'or d'Ieyasu est une remarque de personnage.
+- **Caviar** : cuillère en nacre ou en corne, à confirmer.
+- **Xiaolongbao** : vapeur environ huit minutes, gélatine pour la gelée : recette reconstituée, non testée.
+- **Ichigo daifuku** : cuisson du mochi au micro-ondes à tester.
+- **Laobing** : le chapitre ne donne ni quantité ni durée de cuisson ; recette fidèle aux étapes lues.
+
 ## Yakitate tome 7
 - ja-pan-10, trempage-grains : quantités du soaker (100 g de grains pour 100 g d'eau) recoupées sur des sites anglophones ; recette de pain reconstituée, non testée.
 - pain-de-campagne : farine, eau et sel reconstitués d'après plusieurs recettes ; temps de cuisson à tester.

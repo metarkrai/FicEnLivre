@@ -7,17 +7,17 @@ francais: galettes de riz au soja
 en_clair: grillées au charbon et badigeonnées au pinceau
 autres_noms: 
 theme: 
-liens: shoyu-artisanal
+liens: shoyu-artisanal, ichigo-daifuku
 pays: Japon
 saveur: salé
 familles: riz
 type: plat
 etiquettes: 
-tome: 3
-chapitre: 22
+tome: 3, 12
+chapitre: 22, 103
 episode: 
 image: t03-senbei-shoyu-1.jpg
-planches: t03-senbei-shoyu-1.jpg | Retourner sur le gril à charbon ; t03-senbei-shoyu-2.jpg | Badigeonner de shōyu
+planches: t03-senbei-shoyu-1.jpg | Retourner sur le gril à charbon ; t03-senbei-shoyu-2.jpg | Badigeonner de shōyu ; t12-senbei-shoyu-g1.jpg | Le gril à charbon, retourner un à un ; t12-senbei-shoyu-g2.jpg | Autres goûts : algue, shiso, arare ; t12-senbei-shoyu-g3.jpg | Corbeille de senbei à la vitrine
 statut: à vérifier
 sources: 
 resume: 
@@ -25,6 +25,9 @@ conservation: se garde longtemps
 
 ## L'essentiel
 Avec si peu d'ingrédients, la qualité de la sauce soja s'entend tout de suite : une bonne fait ressortir le goût du riz.
+
+## À savoir
+Dans la boutique du chapitre 103, chaque senbei est grillé un à un à la main et vendu dans la journée, emballé séparément pour le protéger de l'humidité. D'autres goûts sont possibles : senbei enroulé d'algue nori, senbei à la shiso, arare (petits biscuits de riz) ; le propriétaire préfère garder seulement le shōyu.
 
 ## Recette simple
 ### Ingrédients

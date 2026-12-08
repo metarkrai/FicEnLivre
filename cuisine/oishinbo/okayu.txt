@@ -6,16 +6,17 @@ francais: bouillie de riz
 en_clair: riz cuit dans beaucoup d’eau
 autres_noms: 
 theme: riz
-liens: 
+liens: riz-nature, chine
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 21, 63, 65
-chapitre: 
-episode: 
-image: 
+tome: 12, 21, 63, 65
+chapitre: 102
+episode: 39
+image: t12-okayu-g1.jpg
+planches: t12-okayu-g1.jpg | Okayu en marmite de terre ; t12-okayu-g2.jpg | Moulin à eau pour polir le riz ; t12-okayu-g3.jpg | Riz stocké en chambre froide
 statut: à vérifier
 sources: 
 resume: Riz cuit dans beaucoup d’eau.
@@ -25,3 +26,27 @@ Doux et digeste. Cousin chinois : le congee (粥).
 
 ## Technique
 Cuire à feu très doux sans trop remuer.
+
+## À savoir
+En été, le riz stocké se dégrade vite et prend une odeur de vieux ; il est conservé au froid, ou on prend du riz de la dernière récolte. Un riz frais donne un okayu plus clair et plus parfumé. Un riz poli lentement, à la meule d'un moulin à eau, chauffe moins qu'un riz poli en machine rapide : l'amidon est mieux préservé. Quand l'estomac est fatigué, on mange chaud, mou et en petite quantité, pas de plats forts ni gras.
+
+## Recette simple
+### Ingrédients
+- 1 tasse (180 ml) de riz rond de bonne qualité
+- 5 tasses d'eau
+- 1 pincée de sel, éventuellement une prune salée (umeboshi)
+
+### Étapes
+1. Lavez le riz à l'eau claire jusqu'à ce que l'eau soit presque limpide, puis égouttez-le.
+2. Mettez-le dans une marmite en terre avec l'eau, laissez reposer vingt minutes, puis portez à ébullition à feu moyen.
+3. Remuez une seule fois pour décoller les grains du fond, couvrez en laissant un petit passage pour la vapeur et baissez à feu très doux.
+4. Laissez cuire environ quarante minutes sans remuer, jusqu'à ce que les grains soient gonflés et fondants.
+5. Salez à peine, servez très chaud dans un bol, avec une prune salée à côté.
+
+## Repères
+Le chapitre commence par la fatigue de l'été et par un riz de Miyagi, polissage lent au moulin à eau, séché au soleil.
+
+## Lexique
+- 粥 (かゆ) bouillie de riz
+- 土鍋 (どなべ) marmite en terre
+- 水車 (すいしゃ) moulin à eau

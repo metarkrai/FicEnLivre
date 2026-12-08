@@ -1,0 +1,58 @@
+nom: Gojiru
+japonais: 呉汁
+litteral: soupe de soja broyé
+romaji: gojiru
+anglais: ground soybean miso soup
+francais: soupe de soja broyé
+en_clair: soupe miso où l'on verse du soja trempé puis broyé, qui monte en grumeaux légers
+autres_noms: 
+theme: tofu
+liens: tofu, miso, yuba, soja-et-legumineuses, kombu
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: soupe, soja, miso, wakame, marmite
+tome: 12
+chapitre: 107
+episode: 73
+image: t12-gojiru-g1.jpg
+planches: t12-gojiru-g1.jpg | Verser le soja broyé dans la soupe ; t12-gojiru-g2.jpg | Les grumeaux montent à la surface ; t12-gojiru-g3.jpg | Sur le réchaud, à la limite de l'ébullition ; t12-gojiru-g4.jpg | Gojiru au wakame dans un bol
+statut: à vérifier
+resume: Soupe miso au wakame où l'on verse du soja trempé et broyé (go) : les protéines montent à la surface en grumeaux légers, comme un tofu soufflé.
+note_interne: Chapitre : même soja trempé et broyé que pour le yuba, mais mêlé à une soupe miso chaude, hors du feu à la limite de l'ébullition. Aucune durée ni quantité dans le chapitre. Ce que le chapitre dit des vertus nutritives du soja n'est pas repris.
+sources: 
+verification: Cuisson du soja cru : le go doit être bien cuit avant de servir ; durée à vérifier.
+
+## L'essentiel
+Le gojiru est une soupe miso où l'on verse du « go » (呉), du soja trempé et broyé avec son eau. À la chaleur, les protéines se rassemblent et montent en grumeaux légers à la surface : un tofu tout juste fait, nuageux et moelleux. Le goût est celui du soja, sucré et profond. Cuit dans un petit pot sur un réchaud de table, il se mange aussitôt, à la louche.
+
+## Technique
+- **Le go** : on trempe le soja une nuit dans de l'eau, puis on le broie avec cette eau.
+- **La soupe** : un bouillon à l'algue et au miso, avec du wakame. On verse le go dans la soupe chaude en remuant doucement.
+- **Le feu** : on chauffe sans trop remuer, tout près de l'ébullition, puis on retire du feu : la chaleur restante fait gonfler les grumeaux, qui montent à la surface. Si on remue trop ou qu'on bout fort, la texture est détruite.
+- Le go cru doit toujours être bien cuit : le laisser frémir quelques minutes très doucement avant de servir.
+
+## Recette simple
+### Ingrédients
+- 100 g de soja jaune sec, trempé toute une nuit dans de l'eau froide
+- 500 ml de dashi (kombu et bonite)
+- 1 cuillère à soupe et demie de miso, 1 poignée de wakame réhydraté
+- Un peu de ciboule émincée
+
+### Étapes
+1. Égouttez le soja trempé, puis broyez-le au mixeur avec 300 ml d'eau fraîche jusqu'à obtenir une pâte fine : c'est le go.
+2. Faites chauffer le dashi dans une petite marmite, ajoutez le wakame et délayez le miso avec une louche de bouillon avant de le verser.
+3. Versez le go dans la marmite en filet, en remuant très doucement une ou deux fois.
+4. Laissez chauffer à très petit feu, sans remuer, jusqu'à la limite de l'ébullition : les grumeaux se forment et montent à la surface.
+5. Retirez du feu, laissez frémir encore deux à trois minutes à couvert, puis servez dans des bols avec un peu de ciboule.
+
+
+## Repères
+Le chapitre sert le gojiru à un humoriste hospitalisé, qui ne supportait plus les soupes à l'occidentale.
+
+## Lexique
+- 呉 (ご) soja trempé et broyé
+- 大豆 (だいず) soja jaune
+- 汁 (しる) soupe
+- 若布 (わかめ) wakame

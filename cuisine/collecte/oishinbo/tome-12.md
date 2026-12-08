@@ -1,21 +1,14 @@
-# Oishinbo, tome 12
+# Oishinbo tome 12 : petites infos
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-12/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Relu sur l'exemplaire japonais le 8 décembre 2026. Reformulations personnelles. Texte : Tetsu Kariya. Dessin : Akira Hanasaki. © Shōgakukan.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 暑中の味|Okayu après un coup de chaleur |
-| 老舗の身上|Senbei à la seule sauce soja ; ichigo daifuku ; risques de l'expansion |
-| 黄金の意味|Caviar ; feuille d'or et cuillère en or sans apport gustatif |
-| 玄米VS白米（前後）|Riz complet contre blanc chez des sportifs ; analyse ; méthodes bio mal appliquées |
-| 豆腐の花|Yuba maison ; gojiru (soupe au soja broyé et miso) pour petit appétit |
-| 日本風カレー（前後）|Curry de morue ; curry à la moelle de bœuf |
-| 熱烈小籠包|Ce qui fait un vrai xiaolongbao |
-| 非常食|Galette domestique chinoise : farine, huile de sésame, poireau |
+Chapitres 102 à 111 (épisodes de l'anime : 39, -, -, 70, 70, 73, 15, 15, -, 61)
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- La galette lue « rōbin » correspond sans doute au 烙餅 (laobing).
-- Xiaolongbao : bouillon en gelée dans la farce, fondu à la vapeur.
-- Yuba : peau formée à la surface du lait de soja chauffé.
+1. Fatigue d'été et okayu (ch. 102) → [[okayu]] ; riz stocké en été, polissage lent au moulin à eau (notes dans la fiche).
+2. Senbei grillés à la main (ch. 103) → [[senbei-shoyu]], [[ichigo-daifuku]]
+3. Le sens de l'or (ch. 104) → [[kinpaku]], [[caviar-service-russe]]
+4. Riz complet contre riz blanc (ch. 105-106) → [[hama-nabe]] (repas sur la plage). Les arguments de santé et d'agriculture du chapitre : notes seulement, pas de fiche.
+5. La fleur du tofu (ch. 107) → [[yuba]], [[gojiru]]
+6. Le curry japonais (ch. 108-109) → [[curry-japonais]], [[curry-os-a-moelle]], [[curry-maison]]
+7. Xiaolongbao (ch. 110) → [[xiaolongbao]]
+8. Nourriture d'urgence (ch. 111) → [[laobing]]
