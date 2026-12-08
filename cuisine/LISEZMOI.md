@@ -9,8 +9,9 @@ Les scans eux-mêmes ne vont jamais sur GitHub.
 ## Règles de travail pour chaque tome (obligatoires)
 1. **Lecture propre** : « proprement » veut dire lire le tome en entier, page par page, de la première à la dernière, en regardant chaque planche (feuilles de contact, puis agrandissement si besoin). L'OCR, la recherche de mots-clés et le survol de quelques pages ne comptent pas comme une lecture : l'OCR des bandes dessinées est mauvais et rate des scènes. Ne jamais conclure « ce n'est pas dans ce tome » sans avoir vu toutes les pages. Utiliser la table des matières (numéros de chapitres) pour vérifier qu'aucun chapitre n'a été sauté, et le noter dans la note de collecte (« lu page par page, p.1-N »).
 2. **Si un tome a déjà été traité** sans cette lecture complète, le relire proprement avant de le déclarer fini.
-3. **Sources externes obligatoires** pour chaque recette : consulter, pour chaque Ja-pan et pour les pains des annexes, ces sites et reprendre leurs grammages, conseils et photos : yakitate.fandom.com, aus2usa.wordpress.com, pepperbento.wordpress.com, et le site de fans japan.nusutto.jp. Les citer dans `sources:`.
-4. Les chapitres du manga ne coïncident pas avec les numéros de Ja-pan : une indication « Ja-pan n° X, chapitres Y » reçue d'ailleurs se vérifie dans le tome contenant ces chapitres.
+3. **Accès à yakitate.fandom.com à trouver** : il est bloqué pour Claude en session cloud (erreur de chargement, archive.org bloqué). Pistes : Claude in Chrome (navigateur de l'utilisateur), export XML via Special:Export, pages enregistrées en PDF/HTML ou collées dans la conversation. Tant qu'il n'est pas accessible, le dire.
+4. **Sources externes obligatoires** pour chaque recette : consulter, pour chaque Ja-pan et pour les pains des annexes, ces sites et reprendre leurs grammages, conseils et photos : yakitate.fandom.com, aus2usa.wordpress.com, pepperbento.wordpress.com, et le site de fans japan.nusutto.jp. Les citer dans `sources:`.
+5. Les chapitres du manga ne coïncident pas avec les numéros de Ja-pan : une indication « Ja-pan n° X, chapitres Y » reçue d'ailleurs se vérifie dans le tome contenant ces chapitres.
 
 ## Remplir des fiches à partir de scans
 Donner à Claude les pages d'un tome avec cette consigne :
