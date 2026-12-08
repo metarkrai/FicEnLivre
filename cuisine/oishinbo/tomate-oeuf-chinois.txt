@@ -7,7 +7,7 @@ francais:
 en_clair: œufs mi-pris et tomate au wok, assaisonnés de sucre et de sel
 autres_noms: 
 theme: 
-liens: saute-au-wok, chine
+liens: cuissons-et-feu, chine
 pays: Chine
 saveur: salé
 familles: 

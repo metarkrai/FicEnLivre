@@ -7,7 +7,7 @@ francais:
 en_clair: Couteau à lame fine, à tirer ou pousser pour trancher.
 autres_noms: 
 theme: 
-liens: couteau-sashimi
+liens: poisson-decoupe
 pays: Japon
 saveur: 
 familles: ustensile

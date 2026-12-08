@@ -7,7 +7,7 @@ francais: daurade royale sauvage ou d'élevage
 en_clair: comment reconnaître une daurade sauvage d'une daurade d'élevage, et pourquoi leur goût diffère
 autres_noms: 真鯛 (madai)
 theme: 
-liens: sashimi, tai-tomokawa, tai-chazuke, tai-unohana
+liens: poisson-decoupe, tai-tomokawa, tai-chazuke, tai-unohana
 pays: Japon
 saveur: 
 familles: poisson

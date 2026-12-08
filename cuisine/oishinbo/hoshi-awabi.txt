@@ -7,7 +7,7 @@ francais: ormeau séché
 en_clair: ormeau séché au soleil puis réhydraté, bien plus parfumé que frais
 autres_noms: 干鮑, 乾鮑, 明鮑
 theme: 
-liens: kanbutsu, awabi-mushi, tokobushi, sashimi
+liens: kanbutsu, awabi-mushi, tokobushi, poisson-decoupe
 pays: Japon
 saveur: salé, umami
 familles: coquillage

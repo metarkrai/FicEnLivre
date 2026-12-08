@@ -7,7 +7,7 @@ francais:
 en_clair: poisson du Kyūshū débité en gros morceaux, mijoté avec légumes et tofu
 autres_noms: クエ鍋 (kue-nabe), アラ鍋
 theme: 
-liens: kombu, dashi, tofu, fugu, ikejime, couteau-sashimi, chanko-nabe
+liens: kombu, dashi, tofu, fugu, poisson-decoupe, chanko-nabe
 pays: Japon
 saveur: salé, umami
 familles: poisson

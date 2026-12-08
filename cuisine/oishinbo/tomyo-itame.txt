@@ -7,7 +7,7 @@ francais:
 en_clair: pousses de pois sautées à l'ail, aux crevettes séchées et au furu
 autres_noms: 
 theme: 
-liens: tofu, saute-au-wok, chine
+liens: tofu, cuissons-et-feu, chine
 pays: Chine
 saveur: salé
 familles: 

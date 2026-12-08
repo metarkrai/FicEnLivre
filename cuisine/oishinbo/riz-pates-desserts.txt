@@ -1,0 +1,134 @@
+nom: Riz, pâtes et desserts maison
+japonais: ご飯・麺・デザートの基本
+litteral: 
+romaji: gohan men dezāto no kihon
+anglais: 
+francais: 
+en_clair: laver le riz, doser le nigiri, piétiner l'udon, dango, glaces et lait
+autres_noms: 
+theme: 
+liens: riz-nature, hagama, gohan-kamado, nigirizushi, riz, poisson-decoupe, wasabi, udon, houtou, mochi, seiro, oeuf-frais, beurre-fermier, vanilla-ice, cylindre-glace, eau
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: riz, préparation, sushi, geste, dosage, nouilles, gluten, udon, pâtisserie, glace, crème, air, texture, sorbetière, lait, pasteurisation, uht, cuisson, école, odeur
+tome: 4, 7, 10
+chapitre: 32, 54, 56, 88
+episode: 19, 30, 51
+image: t07-nigiri-g1.jpg
+planches: t07-nigiri-g1.jpg | Doser le riz du nigiri : Prendre le riz et la garniture ; t07-nigiri-g2.jpg | Doser le riz du nigiri : Former le dôme de riz ; t07-nigiri-g3.jpg | Doser le riz du nigiri : Poser le riz sur le poisson ; t07-nigiri-g4.jpg | Doser le riz du nigiri : Presser et retourner la pièce ; t07-nigiri-g5.jpg | Doser le riz du nigiri : Gestes du sushiya vus de près ; t04-petrissage-au-pied-g1.jpg | Pétrissage au pied : Pétrir la pâte à la force des bras ; t04-petrissage-au-pied-g2.jpg | Pétrissage au pied : Fouler la pâte au pied ; t07-glace-g1.jpg | La glace et l'air incorporé : Coupe d'une glace légère et d'une glace dense ; t07-glace-g2.jpg | La glace et l'air incorporé : Glace dense, sans air, au goût lourd ; t10-lait-briques.jpg | Pasteurisation du lait (chauffage doux ou fort) : Cartons de lait de cantine
+statut: à vérifier
+resume: Gestes de base du riz, des nouilles et des desserts.
+note_interne: Fiche regroupant 7 anciennes fiches techniques (laver-riz, nigiri-quantite-riz, petrissage-au-pied, dango-maison, glace-air, glace-sans-machine, lait-pasteurisation). Laver et faire gonfler le riz : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Doser le riz du nigiri : Chiffres en grammes : le manga n'en donne pas, on indique la valeur courante (environ 15 à 20 g par pièce) à confirmer. Épisode lié : un photographe qui juge un sushiya à la forme de ses gestes. Dango maison : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. La glace et l'air incorporé : Le manga montre la coupe d'une glace légère (aspect d'éponge) et d'une glace dense (fissurée comme de la terre sèche). Pourcentages et sorbetière : sources en ligne, non lus dans le manga. Glace maison : coucher le cylindre : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Pasteurisation du lait (chauffage doux ou fort) : Le chapitre explique que le lait de cantine est détesté à cause du chauffage fort ; il avance que la chaleur ruinerait goût et absorption du calcium, et que le carton donne une odeur. Ces affirmations sont placées en « à vérifier » : le manga présente un parti pris, les sources officielles indiquent seulement les couples température-durée.
+sources: Laver et faire gonfler le riz : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Doser le riz du nigiri : ja.wikid.org (riz roulé d'une main, wasabi puis garniture, poisson trop grand par rapport au riz mal vu) ; macaro-ni.jp/77020 (environ 20 g de riz par pièce) ; Dango maison : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; La glace et l'air incorporé : ocw.nagoya-u.jp/files/56/ice.pdf (foisonnement 60 à 100 % pour la glace, 20 à 40 % pour le gelato) ; dairyprocessinghandbook.tetrapak.com (environ 50 % d'air, bulles entourées d'une fine membrane de gras) ; Glace maison : coucher le cylindre : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Pasteurisation du lait (chauffage doux ou fort) : chapitre ; mhlw.go.jp (norme de la loi sur l'hygiène alimentaire : 63 °C 30 min ou équivalent ; UHT 120-150 °C 1 à 3 s) ; maff.go.jp (lait de pâturage : pasteurisation basse température)
+verification: regroupement du 08/12/2026, contenus d'origine non revérifiés
+
+## L'essentiel
+Cette fiche réunit : laver et faire gonfler le riz, doser le riz du nigiri, pétrissage de l'udon au pied, dango maison, glace et air incorporé, glace sans machine et pasteurisation du lait.
+
+## Technique
+### Laver et faire gonfler le riz
+Le son de surface contient du gras et part mal à l'eau simple : on lave en frottant. Puis on laisse tremper au moins 30 min l'été, plus d'une heure l'hiver, pour que l'eau atteigne le cœur du grain. Cuit, il ne doit pas rester au chaud dans l'appareil : il se dessèche, pâlit et perd son goût. Le transférer dans un ohitsu (cuve en bois).
+
+### Doser le riz du nigiri
+Le sushiya du chapitre prend le riz d'une main, d'un coup, avec la quantité qui convient à la taille de la garniture : il ne retire jamais de riz après coup, à l'inverse des autres cuisiniers qui en prennent trop puis arrachent l'excédent pour le jeter. Moins on manipule le riz, plus il garde l'air entre les grains, et plus la pièce se défait en douceur dans la bouche. Une garniture épaisse reçoit un peu de riz, une garniture mince un peu plus : toutes les pièces ont ainsi la même grosseur.
+
+- La main gauche tient le poisson, la droite prend le riz : la bonne dose se juge au toucher, par entraînement.
+- Poser une pointe de wasabi sur le poisson, déposer le riz dessus, puis serrer par petits mouvements : on forme le dôme du riz et on aplatit le poisson autour, sans écraser les grains.
+- Le tout se retourne et se presse en quelques gestes seulement ; la pièce garde un cœur aéré.
+- Une garniture épaisse (thon gras, anguille, daurade en gros morceau) demande moins de riz, une garniture fine (seiche, poisson blanc maigre, œuf) un peu plus.
+
+Recette simple :
+Ingrédients :
+- 150 g de [[riz]] à sushi cuit et assaisonné de vinaigre, tiède
+- 8 tranches de poisson cru très frais de 25 g chacune, dans un même poisson (voir [[poisson-decoupe|Sashimi]])
+- 1/2 cuillère à café de wasabi frais râpé et un bol d'eau vinaigrée pour les mains
+
+Étapes :
+1. Mouillez les mains d'eau vinaigrée et essuyez l'excès : elles doivent être humides sans être mouillées.
+2. Prenez d'une main une petite boule de riz d'environ 18 g, sans la tasser, et formez-la à peine.
+3. Posez la tranche de poisson sur la main gauche, ajoutez une pointe de wasabi, déposez le riz dessus.
+4. Pressez deux fois avec le pouce et le médius, retournez la pièce, pressez encore deux fois puis posez-la sur le plateau.
+5. Mangez-la dans les minutes qui suivent, avant que le riz ne durcisse.
+
+### Pétrissage au pied
+On pétrit la pâte à udon en la piétinant : le poids du corps permet de travailler une pâte ferme, qu'on ne pétrirait pas à la main sans fatigue, et lui donne cette élasticité (le koshi) qui fait la mâche ferme et élastique des bonnes nouilles. Le manga montre trois sumōtori reconvertis qui pétrissent à la force des bras, preuve que la force compte pour la fermeté.
+
+La pâte, de farine de blé, d'eau et de sel, est placée dans un sac plastique propre, ou enveloppée dans un tissu, puis foulée par le talon, en tournant et en repliant la pâte plusieurs fois. Le gluten, formé par l'association de deux protéines du blé, la gliadine et la gluténine, devient plus organisé et élastique à mesure qu'il est tendu. On laisse reposer la boule environ deux heures sous un linge, pour que le réseau se détende, puis on étale la pâte au rouleau, on plie et on coupe au couteau.
+
+Recette simple :
+Ingrédients :
+- 300 g de farine de blé tendre (type 55) et 140 ml d'eau à température ambiante
+- 15 g de sel (soit environ 5 % du poids de la farine), dissous dans l'eau
+- farine pour étaler
+
+Étapes :
+1. Versez l'eau salée peu à peu sur la farine en mélangeant du bout des doigts, jusqu'à obtenir des miettes humides, puis réunissez-les en boule.
+2. Glissez la boule dans un sac de congélation propre, aplatissez-la et piétinez-la en tournant sur vous-même, pieds propres et nus ou en chaussettes, environ 5 minutes.
+3. Repliez la pâte en quatre, remettez-la dans le sac et piétinez à nouveau 5 minutes, puis refaites un pli.
+4. Laissez reposer 2 heures enveloppée, puis étalez la pâte sur 4 mm d'épaisseur, farinez, repliez et taillez en lanières de 5 mm au couteau.
+5. Plongez les nouilles 10 à 12 minutes dans l'eau bouillante, rincez-les à l'eau froide et servez-les.
+
+### Dango maison
+Pétrir longuement la farine de riz (jōshinko), cuire à la vapeur jusqu'à obtenir une pâte comme du mochi, puis la battre : la texture devient lisse, collante et fine.
+
+### La glace et l'air incorporé
+Une glace qui fond vite et sans lourdeur sur la langue est faite de petites bulles d'air, de cristaux de glace très fins et de crème : coupée, elle ressemble à une éponge. Une glace dont la coupe est lisse et fissurée est dense : le gras et le sucre restent en bouche, le goût paraît lourd et gras, même avec de la crème, des œufs et du chocolat de qualité. L'air est donc un ingrédient à part entière, battu pendant le refroidissement.
+
+La glace se bat pendant qu'elle gèle, en continu : la pale de la sorbetière racle les cristaux sur la paroi froide et mêle de l'air au mélange. Si la sorbetière est mal utilisée (trop lente, trop de mélange à la fois, mélange pas assez froid), peu d'air entre et les cristaux grossissent. Le foisonnement, c'est le volume d'air ajouté : à 100 %, un litre de mélange donne deux litres de glace ; une glace de commerce se situe entre 60 et 100 %, un gelato bien plus bas (20 à 40 %), donc plus dense. Trop d'air donne au contraire une glace sèche qui s'effrite.
+
+Recette simple :
+Ingrédients :
+- 500 ml de crème liquide entière et 250 ml de lait entier
+- 5 jaunes d'œuf et 120 g de sucre
+- 1 gousse de vanille fendue
+
+Étapes :
+1. Chauffez le lait, la crème et la vanille jusqu'au frémissement, puis laissez infuser 10 minutes.
+2. Fouettez les jaunes avec le sucre jusqu'à ce que le mélange blanchisse, puis versez le lait chaud en filet en fouettant.
+3. Remettez sur feu doux et remuez en raclant le fond jusqu'à 82 °C environ, quand la crème nappe la cuillère, puis filtrez.
+4. Laissez refroidir la crème au froid au moins 4 heures : un mélange très froid fait entrer plus d'air et fait de petits cristaux.
+5. Turbinez dans la sorbetière jusqu'à ce que la glace gonfle et épaississe, environ 25 minutes, puis mettez-la une heure au congélateur.
+
+Recette détaillée :
+À la maison, sans sorbetière, on peut battre la glace à la main : sortir le bac du congélateur toutes les 45 minutes, battre la glace très vigoureusement au fouet ou au mixeur, et remettre au froid, trois à quatre fois. Le résultat reste moins aéré qu'avec une machine, mais plus léger que sans battage. On peut aussi monter la crème avant de la mêler à la base de crème anglaise refroidie pour introduire de l'air.
+
+### Glace maison : coucher le cylindre
+Debout, la préparation reste au fond et gèle mal. Couchée, elle touche une plus grande surface froide de la paroi et prend plus vite.
+
+### Pasteurisation du lait (chauffage doux ou fort)
+Le lait cru doit être chauffé avant d'être vendu. Au Japon, on distingue deux familles : la pasteurisation basse température (LTLT, environ 63 °C pendant 30 minutes) et la stérilisation à ultra-haute température (UHT, 120 à 130 °C pendant 2 à 3 secondes), de loin la plus répandue pour le lait de laiterie industrielle et de cantine. Le chapitre est parti d'une classe d'enfants qui détestent le lait de l'école : leur lait a une odeur de cuit et une amertume que n'a pas un lait de ferme tiède.
+
+- Basse température : lait chauffé à 63 °C et tenu 30 minutes puis refroidi vite ; le goût de lait frais reste mais la durée de conservation est courte.
+- UHT : chauffage bref à 120-130 °C puis conditionnement stérile ; le goût devient plus cuit mais le lait se garde plus longtemps.
+- Test du chapitre : le même lait versé d'un carton et d'une bouteille de verre ou plastique donne deux odeurs différentes ; l'enfant sent l'odeur du carton.
+- Lecture pratique : l'étiquette indique la température et la durée, ce qui permet de choisir le lait voulu.
+
+Repères :
+Le chapitre avance deux thèses non vérifiées : le chauffage fort réduirait l'absorption du calcium, et le carton donnerait une odeur au lait.
+
+Précisions du jeu DS :
+Selon le jeu : la plupart des laits sont stérilisés à plus de 100 °C pendant quelques secondes, par rendement ; le goût et l'arôme baissent. Le lait pasteurisé à basse température est plus parfumé, plus corsé, plus doux.
+
+## Lexique
+- 米研ぎ (こめとぎ) laver le riz
+- おひつ cuve à riz en bois
+- 炊飯ジャー cuiseur à riz
+- 握り (にぎり) nigiri
+- 酢飯 (すめし) riz vinaigré
+- シャリ (しゃり) riz de sushi
+- ネタ (ねた) garniture, poisson
+- 足 (あし) pied
+- 踏 (ふ) piétiner
+- 腰 (こし) fermeté, élasticité
+- 団子 (だんご) boulette de riz
+- 上新粉 (じょうしんこ) farine de riz
+- アイスクリーム (あいすくりーむ) glace
+- 空気 (くうき) air
+- 攪拌 (かくはん) brassage, battage
+- 製造機 (せいぞうき) sorbetière industrielle
+- アイスクリーム glace
+- 殺菌 (さっきん) stérilisation
+- 低温殺菌 (ていおんさっきん) pasteurisation basse température
+- 牛乳 (ぎゅうにゅう) lait de vache

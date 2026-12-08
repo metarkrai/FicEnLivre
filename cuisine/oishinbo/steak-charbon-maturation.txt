@@ -7,7 +7,7 @@ francais: steak maturé grillé au charbon
 en_clair: bœuf laissé mûrir une dizaine de jours, grillé sur braise et salé seulement après
 autres_noms: サーロインステーキ
 theme: 
-liens: boeuf-choix, steak-saisi, hamburger, umami, boeuf-nicoise-foie-gras
+liens: boeuf-choix, cuissons-et-feu, hamburger, umami, boeuf-nicoise-foie-gras
 pays: Japon
 saveur: salé
 familles: viande
@@ -48,7 +48,7 @@ Un faux-filet de bœuf très soigné, élevé plus de trois ans, n'a pas encore 
 5. Salez et poivrez, posez sur une plaque chaude avec le citron et le cresson, et servez.
 
 ## Recette détaillée
-À la poêle, saisir la viande salée au dernier moment donne aussi une bonne croûte ; le choix de saler avant ou après se juge à l'essai (voir [[steak-saisi]]). Un morceau persillé de wagyu cuit plus vite et donne plus de gras sur la braise : réduire le feu. Un steak plus fin, haché au besoin, se cuit comme le [[hamburger]].
+À la poêle, saisir la viande salée au dernier moment donne aussi une bonne croûte ; le choix de saler avant ou après se juge à l'essai (voir [[cuissons-et-feu|Steak saisi, reposé puis couvert]]). Un morceau persillé de wagyu cuit plus vite et donne plus de gras sur la braise : réduire le feu. Un steak plus fin, haché au besoin, se cuit comme le [[hamburger]].
 
 ## Lexique
 - 熟成 (じゅくせい) maturation

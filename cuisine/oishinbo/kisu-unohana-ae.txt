@@ -7,7 +7,7 @@ francais: sillago à l'okara
 en_clair: poisson blanc délicat mêlé à de l'okara assaisonné
 autres_noms: 白身の卯の花和え
 theme: okara
-liens: tai-unohana, okara, kombu, sashimi, hashi
+liens: tai-unohana, okara, kombu, poisson-decoupe, hashi
 pays: Japon
 saveur: salé
 familles: poisson

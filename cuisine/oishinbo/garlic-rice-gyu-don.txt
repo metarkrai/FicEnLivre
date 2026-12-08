@@ -7,7 +7,7 @@ francais:
 en_clair: faux-filet rosé sur riz à l'ail au gras croustillant
 autres_noms: 
 theme: 
-liens: steak-saisi, steak-charbon-maturation, shoyu, riz
+liens: cuissons-et-feu, steak-charbon-maturation, shoyu, riz
 pays: Occident
 saveur: salé
 familles: 

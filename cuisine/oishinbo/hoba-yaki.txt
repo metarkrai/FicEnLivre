@@ -7,7 +7,7 @@ francais: miso grillé sur feuille de magnolia
 en_clair: miso aromatisé grillé sur une grande feuille de magnolia posée sur un réchaud
 autres_noms: 朴葉味噌 (hōba-miso)
 theme: miso
-liens: miso, yaki-miso, fukinoto, riz
+liens: miso, cuissons-et-feu, fukinoto, riz
 pays: Japon
 saveur: salé
 familles: soja

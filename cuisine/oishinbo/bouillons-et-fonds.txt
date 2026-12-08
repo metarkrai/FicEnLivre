@@ -1,0 +1,45 @@
+nom: Bouillons et fonds : dashi, poulet, veau
+japonais: だしとスープ
+litteral: 
+romaji: dashi to sūpu
+anglais: 
+francais: 
+en_clair: dashi japonais, bouillon de poulet, fond de veau
+autres_noms: 
+theme: dashi
+liens: dashi, fond-de-veau, consomme, glutamate-ajoute, niboshi, ago-dashi, kombu, katsuobushi, umami
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: bouillon, chinois
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Les bouillons de base : dashi, carcasse de poulet, fond de veau.
+note_interne: Fiche regroupant 1 anciennes fiches techniques (bouillon-poule). Bouillon de carcasse de poulet : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: Bouillon de carcasse de poulet : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: regroupement du 08/12/2026, contenus d'origine non revérifiés
+
+## L'essentiel
+Cette fiche réunit les bouillons de base : le dashi japonais (bref), le bouillon de carcasse de poulet et le fond brun de veau (longs).
+
+## Technique
+### Dashi (kombu et bonite)
+Pour 1 litre d'eau : 10 g de kombu et 20 g de katsuobushi. Laissez le kombu tremper 30 minutes dans l'eau froide, chauffez à feu doux et retirez-le avant l'ébullition. Portez à frémissement, jetez les copeaux de bonite, coupez le feu et attendez 2 minutes, puis filtrez sans presser. Le dashi se fait en quelques minutes : kombu et bonite sont déjà séchés. Variantes : [[niboshi]] (petits poissons séchés), [[ago-dashi]] (poisson volant), shiitake séché. Fiche complète : [[dashi]].
+
+### Fond brun de veau
+Les os crus n'ont subi aucune transformation : on les fait rôtir seuls avant de les mouiller, avec des légumes en gros morceaux retournés pour ne pas brûler, puis on mouille, on écume souvent et on laisse frémir plusieurs heures (plus de dix dans le manga). Filtrez sans presser. Le fond de veau est le plus neutre des fonds et apporte surtout de la gélatine. Fiche complète : [[fond-de-veau]]. Voir aussi le [[consomme]] et [[glutamate-ajoute]].
+
+### Bouillon de carcasse de poulet
+Couvrir les carcasses d'eau, porter à ébullition et jeter cette première eau (yudekobosu), laver les carcasses, les remettre dans la casserole avec eau, oignon, carotte, céleri. Écumer et cuire environ 1 heure, puis filtrer. Pour une grande quantité, cuire plus longtemps.
+
+## Lexique
+- 出汁 (だし) bouillon
+- 骨 (ほね) os
+- 鶏ガラ (とりがら) carcasse de poulet
+- スープ bouillon
+- 茹でこぼす bouillir et jeter l'eau

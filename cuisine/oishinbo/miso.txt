@@ -7,7 +7,7 @@ francais: miso
 en_clair: pâte de soja fermentée et salée
 autres_noms: 
 theme: soja-fermente
-liens: soupe-miso, koji, fabrication-miso, yaki-miso, shijimi-misoshiru
+liens: soupe-miso, koji, fabrication-miso, cuissons-et-feu, shijimi-misoshiru
 pays: Japon
 saveur: salé
 familles: soja

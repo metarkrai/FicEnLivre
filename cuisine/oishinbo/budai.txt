@@ -7,7 +7,7 @@ francais: poisson-perroquet
 en_clair: poisson de roche d'Izu, brouteur d'algues, meilleur en hiver selon le chapitre
 autres_noms: 武鯛, 鸚哥魚
 theme: 
-liens: habanori, sashimi
+liens: habanori, poisson-decoupe
 pays: Japon
 saveur: salé
 familles: poisson

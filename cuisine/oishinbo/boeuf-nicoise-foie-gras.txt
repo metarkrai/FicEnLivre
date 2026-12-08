@@ -7,7 +7,7 @@ francais: filet de bœuf, foie gras et truffe
 en_clair: tranches de filet de bœuf maigre en couches avec du foie gras poêlé et de la truffe, sauce brune
 autres_noms: proche du tournedos Rossini
 theme: 
-liens: foie-gras, boeuf-choix, steak-saisi, umami
+liens: foie-gras, boeuf-choix, cuissons-et-feu, umami
 pays: France
 saveur: salé
 familles: viande

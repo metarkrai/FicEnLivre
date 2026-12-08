@@ -38,8 +38,8 @@ const ouvrirF=o=>{$('filtres').hidden=!o;$('plusf').textContent=o?'−':'+';$('p
 $('plusf').onclick=()=>ouvrirF($('filtres').hidden);
 const lettre=r=>net(r.nom)[0].toUpperCase();
 function techniques(l){const gs={};l.forEach(r=>(gs[r.theme||'']=gs[r.theme||'']||[]).push(r));
- const ks=Object.keys(gs).sort((a,b)=>a===''?1:b===''?-1:nomDe(a).localeCompare(nomDe(b),'fr'));$('liste').append(el('p','Techniques regroupées par thème : ouvrez une section, puis une technique.','surnom'));
- for(const k of ks){const g=el('details','','groupe');g.open=ks.length===1||!!$('q').value.trim();g.append(el('summary',(k?nomDe(k):'Autres techniques')+' ('+gs[k].length+')'));
+ const ks=Object.keys(gs).sort((a,b)=>a===''?-1:b===''?1:nomDe(a).localeCompare(nomDe(b),'fr'));$('liste').append(el('p','Techniques regroupées par thème : ouvrez une section, puis une technique.','surnom'));
+ for(const k of ks){const g=k===''?el('div'):el('details','','groupe');if(k){g.open=ks.length===1||!!$('q').value.trim();g.append(el('summary',nomDe(k)+' ('+gs[k].length+')'))}
   for(const r of gs[k]){const d=el('details','','tech'),s=el('summary');s.append(el('b',r.nom));const ec=utile(r.nom,r.en_clair||r.resume);if(ec)s.append(el('span',' — '+ec,'surnom'));d.append(s);
    if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;im.loading='lazy';d.append(im)}
    for(const n of ["L'essentiel",'Technique','À savoir']){if(r.sections[n]){d.append(el('h3',n));texte(d,r.sections[n])}}

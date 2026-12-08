@@ -7,7 +7,7 @@ francais:
 en_clair: Farine forte, moyenne, faible, ukiko, katakuriko, kudzu, kinako, riz, maïs, tapioca, levure.
 autres_noms: 
 theme: 
-liens: hon-kuzu, tempura, mochi, dango-maison
+liens: hon-kuzu, tempura, mochi, riz-pates-desserts
 pays: Japon
 saveur: 
 familles: farine

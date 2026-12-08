@@ -7,7 +7,7 @@ francais: poisson vapeur
 en_clair: poisson entier cuit à la vapeur, nappé de gingembre et de ciboule
 autres_noms: 
 theme: chine
-liens: nuoc-mam, chine, gingembre-rape
+liens: nuoc-mam, chine, decoupes-et-outils
 pays: Chine
 saveur: salé
 familles: poisson

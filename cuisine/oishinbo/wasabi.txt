@@ -7,7 +7,7 @@ francais: wasabi
 en_clair: rhizome vert très piquant, râpé frais pour le sashimi et les sushis
 autres_noms: 本わさび (hon-wasabi) ; 沢わさび ; 水わさび
 theme: 
-liens: wasabi-oroshi, sashimi, nigirizushi, shoyu, poisson-cru
+liens: decoupes-et-outils, poisson-decoupe, nigirizushi, shoyu, poisson-cru
 pays: Japon
 saveur: piquant
 familles: condiment
@@ -33,8 +33,8 @@ Le wasabi de rivière (sawa-wasabi, mizu-wasabi) pousse dans une eau claire et f
 ## Recette simple
 ### Ingrédients
 - 1 rhizome de wasabi frais, de 10 cm environ
-- 1 râpe très fine (peau de requin ou céramique), voir [[wasabi-oroshi]]
-- Du poisson cru frais, tranché (voir [[sashimi]])
+- 1 râpe très fine (peau de requin ou céramique), voir [[decoupes-et-outils|Râpe à peau de requin]]
+- Du poisson cru frais, tranché (voir [[poisson-decoupe|Sashimi]])
 
 ### Étapes
 1. Rincez le rhizome sous l'eau froide et coupez le haut des tiges, en gardant le rhizome intact.

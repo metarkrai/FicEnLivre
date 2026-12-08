@@ -7,7 +7,7 @@ francais: daurade marinée à l'okara
 en_clair: fines tranches de daurade mêlées d'okara
 autres_noms: 
 theme: 
-liens: okara, tai-tomokawa, matsukawa-zukuri, natto
+liens: okara, tai-tomokawa, poisson-decoupe, natto
 pays: Japon
 saveur: salé
 familles: poisson

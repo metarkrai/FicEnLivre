@@ -7,7 +7,7 @@ francais:
 en_clair: Les morceaux du bœuf et la cuisine qui leur convient.
 autres_noms: 
 theme: 
-liens: steak-saisi, gyudon-tendon, boeuf-choix, galbi
+liens: cuissons-et-feu, gyudon-tendon, boeuf-choix, galbi
 pays: Japon
 saveur: 
 familles: viande

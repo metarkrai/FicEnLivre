@@ -7,7 +7,7 @@ francais: tabac et goût
 en_clair: effet du tabac sur le goût et l'odorat
 autres_noms: 
 theme: 
-liens: arai, suzuki-arai
+liens: poisson-decoupe, suzuki-arai
 pays: 
 saveur: 
 familles: 

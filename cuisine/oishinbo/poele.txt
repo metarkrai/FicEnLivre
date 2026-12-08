@@ -7,7 +7,7 @@ francais: poêle
 en_clair: Poêle à manche, pour griller et sauter.
 autres_noms: 
 theme: 
-liens: saute-au-wok
+liens: cuissons-et-feu
 pays: Japon
 saveur: 
 familles: ustensile

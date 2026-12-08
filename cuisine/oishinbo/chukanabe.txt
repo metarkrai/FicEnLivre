@@ -7,7 +7,7 @@ francais: wok
 en_clair: Wok rond en fer pour sauter, frire et mijoter.
 autres_noms: 
 theme: 
-liens: saute-au-wok
+liens: cuissons-et-feu
 pays: Japon
 saveur: 
 familles: ustensile

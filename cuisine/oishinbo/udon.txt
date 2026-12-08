@@ -7,7 +7,7 @@ francais: udon
 en_clair: grosses nouilles de blé, élastiques
 autres_noms: 
 theme: nouilles
-liens: shoyu, dashi, petrissage-au-pied, chanko-udon, houtou
+liens: shoyu, dashi, riz-pates-desserts, chanko-udon, houtou
 pays: Japon
 saveur: salé
 familles: céréale
@@ -28,7 +28,7 @@ verification:
 L'udon est une nouille épaisse de farine de blé, d'eau et de sel. Sa qualité tient au koshi : une mâche ferme et élastique, ni dure ni molle, sur une surface lisse presque translucide qui glisse dans la gorge. Pour l'obtenir, on pétrit longtemps, on laisse reposer la pâte et on la coupe régulièrement.
 
 ## Technique
-Le koshi vient du gluten, un réseau formé par deux protéines du blé, la gliadine et la gluténine, qui s'hydratent et s'organisent sous l'effet du pétrissage. Le sel resserre ce réseau : dans la pratique, on dissout un peu de sel dans l'eau de pétrissage (environ 46 à 48 % du poids de la farine en eau, salée à environ 10 %), avec moins de sel et un repos plus court en hiver, car la pâte durcit moins vite au froid. La pâte est foulée aux pieds ([[petrissage-au-pied]]), reposée environ deux heures, étalée au rouleau, pliée et coupée au couteau en lanières régulières. Le bouillon est sombre à la sauce soja koikuchi dans l'Est, clair à l'usukuchi dans l'Ouest.
+Le koshi vient du gluten, un réseau formé par deux protéines du blé, la gliadine et la gluténine, qui s'hydratent et s'organisent sous l'effet du pétrissage. Le sel resserre ce réseau : dans la pratique, on dissout un peu de sel dans l'eau de pétrissage (environ 46 à 48 % du poids de la farine en eau, salée à environ 10 %), avec moins de sel et un repos plus court en hiver, car la pâte durcit moins vite au froid. La pâte est foulée aux pieds ([[riz-pates-desserts|Pétrissage au pied]]), reposée environ deux heures, étalée au rouleau, pliée et coupée au couteau en lanières régulières. Le bouillon est sombre à la sauce soja koikuchi dans l'Est, clair à l'usukuchi dans l'Ouest.
 
 ## À savoir
 Les sumōtori reconvertis du manga en font du [[chanko-udon]]. Le bouillon se prépare avec du [[dashi]] et du [[shoyu]] ; l'udon se mange chaud en soupe ou froid, trempé dans un bouillon.
@@ -40,7 +40,7 @@ Les sumōtori reconvertis du manga en font du [[chanko-udon]]. Le bouillon se pr
 - ciboule hachée en garniture
 
 ### Étapes
-1. Préparez la pâte selon la fiche [[petrissage-au-pied]] : pétrissage, repos de 2 heures, étalage à 4 mm.
+1. Préparez la pâte selon la fiche [[riz-pates-desserts|Pétrissage au pied]] : pétrissage, repos de 2 heures, étalage à 4 mm.
 2. Coupez les nouilles en lanières de 5 mm de large et farinez-les pour qu'elles ne collent pas.
 3. Faites bouillir une grande casserole d'eau et plongez-y les nouilles 10 à 12 minutes en remuant au début.
 4. Rincez-les à l'eau froide en les frottant légèrement pour retirer l'amidon, puis égouttez.

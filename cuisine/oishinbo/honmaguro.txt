@@ -7,7 +7,7 @@ francais: thon rouge
 en_clair: Le meilleur thon, sans odeur de poisson, chaque morceau a son goût.
 autres_noms: 
 theme: 
-liens: maguro-chazuke, sashimi
+liens: maguro-chazuke, poisson-decoupe
 pays: Japon
 saveur: 
 familles: poisson

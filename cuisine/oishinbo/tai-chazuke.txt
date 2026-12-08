@@ -7,7 +7,7 @@ francais: riz à la daurade et au thé
 en_clair: riz chaud sous des tranches de daurade, arrosé de thé ou de dashi chaud
 autres_noms: 
 theme: 
-liens: riz, sashimi, wasabi, dashi, kisu-unohana-ae
+liens: riz, poisson-decoupe, wasabi, dashi, kisu-unohana-ae
 pays: Japon
 saveur: salé
 familles: riz

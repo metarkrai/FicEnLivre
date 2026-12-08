@@ -7,7 +7,7 @@ francais: carangue
 en_clair: carangue très recherchée en sashimi
 autres_noms: 
 theme: poisson-cru
-liens: ikejime
+liens: poisson-decoupe
 pays: Japon
 saveur: salé
 familles: poisson

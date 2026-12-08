@@ -7,7 +7,7 @@ francais:
 en_clair: Riz, riz gluant, mochi, udon, kishimen, spaghetti, nouilles chinoises, hiyamugi, peaux de gyōza, pains.
 autres_noms: 
 theme: 
-liens: riz-nature, hagama, laver-riz, mochi, udon, nouilles, kansui
+liens: riz-nature, hagama, riz-pates-desserts, mochi, udon, nouilles, kansui
 pays: Japon
 saveur: 
 familles: céréale

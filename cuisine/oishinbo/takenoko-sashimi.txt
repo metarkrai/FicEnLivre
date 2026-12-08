@@ -7,7 +7,7 @@ francais: pousse de bambou en sashimi
 en_clair: pousse de bambou fraîche, à peine précuite, tranchée finement
 autres_noms: 
 theme: 
-liens: shoyu, wasabi-oroshi
+liens: shoyu, decoupes-et-outils
 pays: Japon
 saveur: doux
 familles: légume

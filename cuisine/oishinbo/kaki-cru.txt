@@ -7,7 +7,7 @@ francais: huître crue
 en_clair: huître mangée vivante, juste ouverte
 autres_noms: 
 theme: poisson-cru
-liens: sashimi, poisson-cru
+liens: poisson-decoupe, poisson-cru
 pays: Japon
 saveur: salé
 familles: coquillage

@@ -7,7 +7,7 @@ francais:
 en_clair: Shiso, gingembre, coriandre, basilic, persil, thym, ciboulette, raifort, wasabi.
 autres_noms: 
 theme: 
-liens: wasabi, wasabi-oroshi, gingembre-rape
+liens: wasabi, decoupes-et-outils
 pays: Japon
 saveur: 
 familles: herbe

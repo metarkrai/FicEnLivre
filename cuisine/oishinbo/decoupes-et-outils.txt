@@ -1,0 +1,81 @@
+nom: Découpes, râpes et gestes de coupe
+japonais: 切り方と下ごしらえ
+litteral: 
+romaji: kirikata to shitagoshirae
+anglais: 
+francais: 
+en_clair: coupes de légumes, katsuramuki, râpes et coupe du pain
+autres_noms: 
+theme: 
+liens: poisson-decoupe, hocho, suimono, osechi, daikon-frais, oroshigane, nigirizushi, wasabi, shoyu
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: coupe, préparation, wasabi, sushi, outil, pain, astuce
+tome: 2, 4, 6
+chapitre: 14, 28, 49
+episode: 21, 44
+image: t02-katsuramuki-1.jpg
+planches: t02-katsuramuki-1.jpg | Katsuramuki : Le ruban ; t02-katsuramuki-2.jpg | Katsuramuki : La feuille fine ; t06-wasabi-same-g1.jpg | Râpe à peau de requin : Râper à la peau de requin ; t06-wasabi-same-g2.jpg | Râpe à peau de requin : Pâte verte, fine et collante ; t06-wasabi-rape-metal-g1.jpg | Râpe à peau de requin : Râpe en métal, wasabi non pelé ; t06-wasabi-rape-metal-g2.jpg | Râpe à peau de requin : Pâte grossière et plus terne
+statut: à vérifier
+resume: Les coupes et râpes, réunies.
+note_interne: Fiche regroupant 5 anciennes fiches techniques (decoupes-legumes, katsuramuki, gingembre-rape, wasabi-oroshi, couper-baguette). Coupes de légumes japonaises : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Râper le gingembre : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Couper la baguette : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: Coupes de légumes japonaises : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Râper le gingembre : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Couper la baguette : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: regroupement du 08/12/2026, contenus d'origine non revérifiés
+
+## L'essentiel
+Cette fiche réunit les coupes de légumes japonaises, le katsuramuki (dérouler un légume), le gingembre et le wasabi râpés, et la coupe de la baguette.
+
+## Technique
+### Coupes de légumes japonaises
+Lames tirées, matière tenue de l'autre main. Fin : usuzukuri (tranches minces), sengiri (aiguilles ; pour la feuille, empiler les moitiés plutôt que rouler), mijin (1-2 mm, souvent en hachant des fils de sengiri ; en « grossier » pour l'oignon et la carotte qu'on fait revenir avant mijotage). Moyen : hosogiri (bâtonnets, pointe du couteau), tanzaku (4-5 cm de long, 1-1,5 cm de large : salades, plats au vinaigre), koguchi (rondelles de la tranche, pour ciboule et bardane), wagiri (rondelles régulières ; tronçons longs = tsutsugiri, aussi pour carpe et maquereau), ichōgiri (quarts de rondelles, « feuille de ginkgo »), kushigata (quartiers radiaux, 4 à 8, tomate et oignon). Pour la cuisson : zakugiri (gros morceaux de chou et de chou chinois), rangiri (morceaux obliques en tournant : plus de surface, le goût s'imprègne, pour mijotés et ragoûts), sogigiri (en biais, plat : cuit vite et uniformément ; en sashimi : sogizukuri), sasagaki (copeaux de bardane ou carotte comme on taille un crayon, avec 5 à 7 entailles dans la longueur), hanagiri (carotte en fleur, pour soupes claires et osechi).
+
+### Katsuramuki
+L'exercice de base du couteau japonais : dérouler un tronçon de [[daikon-frais]] en une feuille très fine. Objectif cité : plus de 3 mètres sans rupture.
+
+Le pouce guide l'épaisseur ; c'est le légume qui tourne vers la lame.
+
+À savoir :
+Lame très affûtée, avancer lentement : risque de coupure.
+
+### Râper le gingembre
+Les fibres sont longitudinales : en couchant la racine on les coupe en petits tronçons, la pâte est plus fine et libère plus de principes actifs.
+
+### Râpe à peau de requin
+Le wasabi frais se râpe au dernier moment, pièce par pièce, sur une petite planche recouverte de peau de requin (parfois de raie). Les minuscules aspérités de la peau broient très finement la racine, ce qui libère l'arôme et le piquant en une crème fine et un peu collante. Dans le manga, le sushiya râpe ainsi le wasabi pour chaque nigiri.
+
+On coupe l'extrémité de la racine, on la pèle, puis on la frotte sans appuyer en traçant de petits cercles, pour obtenir une crème fine ; le piquant naît quand les cellules sont brisées et se perd en quelques minutes. Une râpe en métal laisse une purée plus grossière et peut altérer la saveur. Après usage, on lave la râpe à l'eau, sans eau chaude, et on la laisse sécher à l'ombre. On râpe en commençant par l'extrémité de la tige et on conserve le reste enveloppé dans un papier humide, au réfrigérateur.
+
+Peau de requin ou râpe en métal :
+Le chapitre 49 compare le même wasabi, râpé pelé sur peau de requin (pâte d'un vert vif, fine, collante, très piquante) et non pelé sur râpe de métal (pâte plus sombre, grossière, douce). Le piquant se forme quand les cellules sont brisées et que l'enzyme rencontre son composé au contact de l'air (isothiocyanate d'allyle) : plus la râpe est fine, plus il est fort. Pelez, râpez finement et lentement, et préparez peu à la fois (voir [[wasabi]]).
+
+Recette simple :
+Ingrédients :
+- 1 racine de wasabi frais (rhizome)
+- 1 petite râpe fine en céramique ou en peau de requin
+
+Étapes :
+1. Retirez les tiges, lavez le rhizome et coupez la base abîmée.
+2. Pelez sans retirer trop de chair, à la manière d'un crayon que l'on taille.
+3. Appuyez le rhizome à plat sur la râpe et tracez de petits cercles réguliers, sans forcer.
+4. Rassemblez la crème en boule avec un petit couteau et utilisez-la dans les 15 minutes.
+
+### Couper la baguette
+Un couteau à pain ordinaire émiette ; un couteau chauffé légèrement à la flamme glisse proprement.
+
+## Lexique
+- 薄切り (うすぎり) tranches fines
+- 千切り (せんぎり) aiguilles
+- みじん切り hachis fin
+- 輪切り (わぎり) rondelles
+- 乱切り (らんぎり) morceaux obliques
+- ささがき copeaux
+- 大根 (だいこん) radis blanc
+- 剥く (むく) peler
+- 修練 (しゅうれん) entraînement
+- 生姜 (しょうが) gingembre
+- 鮫 (さめ) requin
+- 皮 (かわ) peau
+- 山葵 (わさび) wasabi
+- バゲット baguette

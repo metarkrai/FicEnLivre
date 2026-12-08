@@ -7,7 +7,7 @@ francais: hamburger
 en_clair: galette de bœuf haché maigre, grillée au charbon, dans un pain complet
 autres_noms: ゴールドバーガー (la maison du récit)
 theme: 
-liens: boeuf-choix, pain-complet-levure-raisin, steak-charbon-maturation, steak-saisi
+liens: boeuf-choix, pain-complet-levure-raisin, steak-charbon-maturation, cuissons-et-feu
 pays: États-Unis
 saveur: salé
 familles: viande

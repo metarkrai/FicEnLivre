@@ -7,7 +7,7 @@ francais:
 en_clair: glace maison turbinée à la main dans un bain de glace pilée et de sel
 autres_noms: 
 theme: 
-liens: glace-air
+liens: riz-pates-desserts
 pays: Occident
 saveur: sucré
 familles: 

@@ -7,7 +7,7 @@ francais:
 en_clair: fines tranches de bar raffermies à l’eau glacée
 autres_noms: 
 theme: poisson-cru
-liens: arai, couteau-sashimi, anisakis
+liens: poisson-decoupe, anisakis
 pays: Japon
 saveur: salé
 familles: poisson

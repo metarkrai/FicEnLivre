@@ -7,7 +7,7 @@ francais: fabrication du miso
 en_clair: soja cuit, koji et sel mis en cuve, vieillis un an
 autres_noms: 
 theme: soja-fermente
-liens: miso, koji, soupe-miso, yaki-miso, soja-fermente
+liens: miso, koji, soupe-miso, cuissons-et-feu, soja-fermente
 pays: Japon
 saveur: salé
 familles: soja

@@ -23,7 +23,7 @@ resume: Fraîcheur, découpe et sécurité.
 conservation: à consommer tout de suite
 
 ## L'essentiel
-La qualité dépend de la mise à mort ([[ikejime]]), du froid et de la découpe ([[sashimi]]). La sécurité passe d'abord par le risque de parasites ([[anisakis]]).
+La qualité dépend de la mise à mort ([[poisson-decoupe|Ikejime]]), du froid et de la découpe ([[poisson-decoupe|Sashimi]]). La sécurité passe d'abord par le risque de parasites ([[anisakis]]).
 
 ## Technique
 Autres préparations : [[katsuo-tataki]], [[nigirizushi]], [[kohada]].

@@ -7,7 +7,7 @@ francais: nouilles de daurade
 en_clair: chair de daurade passée en fins filaments
 autres_noms: 
 theme: 
-liens: tai-tomokawa, matsukawa-zukuri, tai-himono, tai-unohana
+liens: tai-tomokawa, poisson-decoupe, tai-himono, tai-unohana
 pays: Japon
 saveur: salé
 familles: poisson

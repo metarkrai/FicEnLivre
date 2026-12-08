@@ -7,7 +7,7 @@ francais:
 en_clair: porc et chou sautés au wok, porc d'abord passé à l'huile
 autres_noms: 
 theme: 
-liens: shoyu, saute-au-wok, sake, chine
+liens: shoyu, cuissons-et-feu, sake, chine
 pays: Japon / Chine
 saveur: salé
 familles: 
@@ -57,7 +57,7 @@ Assaisonnement :
 Selon le jeu DS, la recette vient du tome 59, histoire n°2 du tome, « 初恋の肉野菜炒め ». Une actrice et le fils d'un restaurant chinois se retrouvent autour de leur souvenir commun, un sauté de viande et de légumes.
 
 ## Conseil
-Pour un sauté chinois : assaisonner la viande, la passer à l'huile ([[abura-doshi|abura-doshi]]), mélanger les assaisonnements à l'avance, puis sauter d'un trait à feu vif.
+Pour un sauté chinois : assaisonner la viande, la passer à l'huile ([[cuissons-et-feu|abura-doshi]]), mélanger les assaisonnements à l'avance, puis sauter d'un trait à feu vif.
 
 ## Lexique
 - 炒める (いためる) sauter

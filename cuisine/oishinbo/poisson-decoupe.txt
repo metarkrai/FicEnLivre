@@ -1,0 +1,118 @@
+nom: Poisson : abattage, découpe et sashimi
+japonais: 刺身と魚の下ごしらえ
+litteral: 
+romaji: sashimi to sakana no shitagoshirae
+anglais: 
+francais: 
+en_clair: du poisson vivant au sashimi : tuer, lever les filets, trancher, mariner
+autres_noms: 
+theme: poisson-cru
+liens: suzuki-arai, decoupes-et-outils, eau, tai-tomokawa, tai-unohana, tai-somen, tekka-don-zuke, shoyu
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: poisson, découpe, daurade, peau, eau chaude, glace, crevette, préparation, marinade
+tome: 2, 5, 40, 60, 62
+chapitre: 11, 14, 38
+episode: 4, 21
+image: t02-ikejime-1.jpg
+planches: t02-ikejime-1.jpg | Ikejime : La pointe à la tête ; t02-ikejime-2.jpg | Ikejime : Entaille à la queue ; t02-ikejime-3.jpg | Ikejime : Saignée ; t02-ikezukuri-1.jpg | Ikezukuri (sashimi sur poisson vif) : Sashimis comparés ; t02-ikezukuri-2.jpg | Ikezukuri (sashimi sur poisson vif) : Levée des filets ; t02-couteau-sashimi-1.jpg | Couper le sashimi (yanagiba) : Lame tirée : coupe nette ; t02-couteau-sashimi-2.jpg | Couper le sashimi (yanagiba) : Lame poussée : coupe écrasée ; t05-tai-matsukawa-g1.jpg | Matsukawa-zukuri : La peau resserrée ; t05-tai-matsukawa-g2.jpg | Matsukawa-zukuri : Le plateau de matsukawa-zukuri
+statut: à vérifier
+resume: Toutes les techniques de poisson cru et de découpe, réunies.
+note_interne: Fiche regroupant 9 anciennes fiches techniques (ikejime, ikezukuri, sanmai-oroshi, couteau-sashimi, sashimi, arai, matsukawa-zukuri, devider-crevette, zuke). Lever les filets en trois : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Retirer le boyau de la crevette : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Thon mariné au soja : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: Lever les filets en trois : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Retirer le boyau de la crevette : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Thon mariné au soja : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: regroupement du 08/12/2026, contenus d'origine non revérifiés
+
+## L'essentiel
+Cette fiche réunit les gestes du poisson : abattage (ikejime), sashimi sur poisson vif, levée en trois filets, coupe du sashimi, lavage à l'eau glacée (arai), peau ébouillantée (matsukawa-zukuri), boyau de la crevette et thon mariné au soja.
+
+## Technique
+### Ikejime
+Le poisson est tué net puis saigné : chair plus ferme, meilleure conservation. Son contraire, nojime : mort lente à l'air ou sur glace.
+
+Geste montré au marché : choc ou pointe à la tête, entaille à la queue, saignée dans l'eau, puis glace.
+
+Souvent suivi d'un repos au froid qui développe la saveur.
+
+À savoir :
+Ne supprime pas le risque d'[[anisakis]].
+
+### Ikezukuri (sashimi sur poisson vif)
+Présentation spectaculaire : les tranches sont dressées sur le poisson. L'effet visuel ne garantit pas le goût : un poisson resté une semaine en vivier jeûne, stresse et maigrit.
+
+À savoir :
+Poisson cru ou saisi à la glace : risque d’[[anisakis]]. La glace, le vinaigre et le sel ne le tuent pas.
+
+### Lever les filets en trois
+On détache la chair de l'arête : filet supérieur (côté gauche), arête, filet inférieur (côté droit). Le secret est l'angle : les couteaux japonais (deba, yanagiba) n'ont qu'un côté affûté, lame posée à plat elle regarde donc légèrement vers le haut. Si trop de chair reste sur l'arête, passer le plat de la lame à l'horizontale.
+
+### Couper le sashimi (yanagiba)
+Tirer la lame sur toute sa longueur : surface lisse, cellules nettes. Pousser avec un couteau ordinaire écrase les cellules : la chair s'oxyde plus vite et perd son goût.
+
+Lame sans ébréchure, un seul mouvement vers soi.
+
+### Sashimi
+La découpe fait la texture.
+
+Couteau long très affûté, coupe en tirant d'un seul geste. Chair ferme (daurade, [[fugu]]) : tranches fines ; chair tendre (thon) : épaisses. Arai : tranches raffermies dans l'eau glacée.
+
+À savoir :
+Choisir un poisson destiné au cru et traité contre l'[[anisakis]].
+
+### Arai
+Très fines tranches de poisson très frais, rincées à l'eau froide : chair ferme et nette.
+
+À savoir :
+Poisson cru : voir [[anisakis]] ; les poissons d'eau douce portent d'autres parasites.
+
+### Matsukawa-zukuri
+Le matsukawa-zukuri est un sashimi taillé sur un poisson dont on a gardé la peau, ébouillantée en surface puis refroidie à l'eau glacée. La peau, qui se resserre en une surface rugueuse comme l'écorce de pin, devient tendre et on y goûte le gras situé juste sous elle, très parfumé chez la daurade.
+
+On verse l'eau bouillante seulement sur la peau, jamais sur la chair, en passant d'un bout à l'autre ; la peau se rétracte et se recourbe. On plonge aussitôt le morceau dans l'eau glacée pour arrêter la cuisson, puis on l'essuie et on le laisse reposer.
+
+Recette simple :
+Ingrédients :
+- 1 filet (dos) de daurade ou de bar, avec la peau, écaillé et très frais
+- 1 litre d'eau portée à ébullition
+- Un grand bol d'eau avec beaucoup de glaçons
+- Du wasabi, du daikon râpé, de l'huile de sésame ou du soja pour servir
+
+Étapes :
+1. Posez le filet peau vers le haut sur une planche légèrement inclinée, en le recouvrant d'un papier absorbant.
+2. Versez l'eau bouillante sur le papier, de haut en bas, jusqu'à ce que la peau se resserre et se courbe vers le haut.
+3. Plongez immédiatement le filet dans l'eau glacée et laissez-le jusqu'à ce qu'il soit entièrement froid.
+4. Essuyez-le, enveloppez-le dans un papier frais et laissez-le reposer 20 à 30 minutes au frais pour qu'il raffermisse.
+5. Tranchez-le en lames de 1 à 1,5 cm d'épaisseur, côté peau en dessus, et servez avec le wasabi.
+
+Recette détaillée :
+Le geste doit être rapide : la durée d'eau chaude se compte en secondes, et un excès cuit la chair. On repose le filet pour que le gras sous la peau se stabilise et que les saveurs se concentrent.
+
+Repères :
+Appelé aussi shimofuri-zukuri (peau givrée), c'est une façon classique de préparer la daurade, la plie et le mérou, très présente dans les restaurants de kaiseki.
+
+### Retirer le boyau de la crevette
+Décortiquée, piquer un cure-dent dans le dos et le sortir lentement : le boyau vient. Resté, il craque sous la dent et rend la chair plus odorante : à ne jamais sauter.
+
+### Thon mariné au soja
+Trop longtemps, la chair durcit. De 2 à 3 heures, le goût est à point.
+
+## Lexique
+- 締める (しめる) abattre, raffermir
+- 血抜き (ちぬき) saignée
+- 氷 (こおり) glace
+- 活ける (いける) garder vivant
+- 造り (つくり) sashimi, préparation
+- 水槽 (すいそう) aquarium
+- 三枚おろし (さんまいおろし) lever en trois
+- 出刃 (でば) couteau à poisson
+- 柳刃 (やなぎば) couteau à sashimi
+- 包丁 (ほうちょう) couteau de cuisine
+- 刺身 (さしみ) sashimi
+- 切断面 (せつだんめん) surface de coupe
+- 松皮 (まつかわ) écorce de pin
+- 湯引き (ゆびき) ébouillanter vite
+- 背ワタ (せわた) boyau dorsal
+- 海老 (えび) crevette
+- ヅケ marinade de soja
+- 刺身 (さしみ) poisson cru

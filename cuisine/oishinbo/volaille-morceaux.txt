@@ -7,7 +7,7 @@ francais:
 en_clair: Cuisse, blanc, aiguillette, peau, foie, gésier, cœur, carcasse, caille.
 autres_noms: 
 theme: 
-liens: bouillon-poule, jidori, nagoya-cochin, tsukune-oyakodon
+liens: bouillons-et-fonds, jidori, nagoya-cochin, tsukune-oyakodon
 pays: Japon
 saveur: 
 familles: viande

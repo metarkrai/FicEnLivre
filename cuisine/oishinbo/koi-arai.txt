@@ -7,7 +7,7 @@ francais: carpe en arai
 en_clair: tranches de carpe très fraîche, raffermies à l'eau glacée
 autres_noms: 
 theme: poisson-cru
-liens: arai, koikoku, karashi-su-miso, suzuki-arai, sashimi
+liens: poisson-decoupe, koikoku, karashi-su-miso, suzuki-arai
 pays: Japon
 saveur: salé
 familles: poisson
@@ -26,7 +26,7 @@ verification:
 conservation: à consommer tout de suite
 
 ## L'essentiel
-La carpe en [[arai]] se prépare avec un poisson tout juste tué : on écaille, on lève les filets, on tranche très fin, puis on rince à l'eau glacée pour raffermir la chair avant de la tremper dans un [[karashi-su-miso]]. Le poisson doit être très frais et sans odeur de vase, ce que seul un poisson gardé vivant garantit.
+La carpe en [[poisson-decoupe|Arai]] se prépare avec un poisson tout juste tué : on écaille, on lève les filets, on tranche très fin, puis on rince à l'eau glacée pour raffermir la chair avant de la tremper dans un [[karashi-su-miso]]. Le poisson doit être très frais et sans odeur de vase, ce que seul un poisson gardé vivant garantit.
 
 ## Technique
 Les tranches sont rincées à l'eau glacée jusqu'à devenir fermes et un peu translucides, puis égouttées sur un linge. La carpe vient d'eau douce : on la choisit de rivière claire, et on la laisse se purger plusieurs jours en eau propre avant l'abattage.

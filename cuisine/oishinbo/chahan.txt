@@ -7,7 +7,7 @@ francais: riz sauté à la chinoise
 en_clair: riz sauté au wok, grains détachés
 autres_noms: 炒飯 (chǎofàn)
 theme: riz
-liens: saute-au-wok, riz, shoyu
+liens: cuissons-et-feu, riz, shoyu
 pays: Japon
 saveur: salé
 familles: céréale
@@ -28,7 +28,7 @@ verification:
 Le chāhan réussi ne colle pas : chaque grain est détaché, brillant d'un voile d'huile et parfumé par le feu. Un riz qui s'agglutine devient presque un pilaf, et c'est le défaut que le manga reproche au plat du jeune cuisinier. Tout se joue sur le riz (froid, sec), la chaleur et la rapidité.
 
 ## Technique
-Le riz de la veille, refroidi puis séparé à la main, a perdu de son humidité de surface et se saute en grains. Le wok est chauffé jusqu'à fumer légèrement, l'huile en couvre la paroi, puis le riz est travaillé par petites quantités : plus la masse est grande, plus la température chute et plus le riz vapeur et colle. L'œuf, enrobé autour du riz, aide aussi à séparer les grains. Les chefs lancent le riz en l'air pour l'aérer ; le [[saute-au-wok]] détaille ce geste.
+Le riz de la veille, refroidi puis séparé à la main, a perdu de son humidité de surface et se saute en grains. Le wok est chauffé jusqu'à fumer légèrement, l'huile en couvre la paroi, puis le riz est travaillé par petites quantités : plus la masse est grande, plus la température chute et plus le riz vapeur et colle. L'œuf, enrobé autour du riz, aide aussi à séparer les grains. Les chefs lancent le riz en l'air pour l'aérer ; le [[cuissons-et-feu|Sauté au wok]] détaille ce geste.
 
 ## Recette simple
 ### Ingrédients

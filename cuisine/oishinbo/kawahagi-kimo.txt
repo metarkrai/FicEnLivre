@@ -7,7 +7,7 @@ francais:
 en_clair: tranches fines d'un poisson blanc très frais avec son foie crémeux
 autres_noms: カワハギ肝和え, 肝醤油
 theme: 
-liens: sashimi, poisson-cru, ankimo, shoyu, wasabi, ikezukuri
+liens: poisson-decoupe, poisson-cru, ankimo, shoyu, wasabi
 pays: Japon
 saveur: salé
 familles: poisson
@@ -48,7 +48,7 @@ Le kawahagi est un poisson à chair blanche, ferme et délicate. Son foie, volum
 5. Disposez les tranches en rosace sur une assiette froide, posez un peu de foie au centre et servez avec la sauce et la ciboule.
 
 ## Recette détaillée
-Pour un plat plus généreux, enroulez chaque tranche autour d'un peu de foie et de ciboule. Le foie se garde mal : le préparer juste avant de servir. Le même poisson peut aussi être mijoté (nitsuke) avec son foie, ce qui donne un plat très différent (voir [[sashimi]]).
+Pour un plat plus généreux, enroulez chaque tranche autour d'un peu de foie et de ciboule. Le foie se garde mal : le préparer juste avant de servir. Le même poisson peut aussi être mijoté (nitsuke) avec son foie, ce qui donne un plat très différent (voir [[poisson-decoupe|Sashimi]]).
 
 ## Lexique
 - カワハギ kawahagi

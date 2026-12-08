@@ -7,7 +7,7 @@ francais: exocet
 en_clair: poisson volant, à la chair maigre et fine
 autres_noms: トビウオ, あご (ago)
 theme: 
-liens: sashimi, karashi-su-miso, ago-dashi
+liens: poisson-decoupe, karashi-su-miso, ago-dashi
 pays: Japon
 saveur: salé
 familles: poisson
@@ -28,7 +28,7 @@ verification:
 Le tobiuo, ou poisson volant, est un poisson de surface aux grandes nageoires pectorales. Sa chair blanche est maigre, ferme et légèrement sucrée. Il se mange en sashimi, grillé, en kamaboko, ou séché pour faire le bouillon [[ago-dashi]], parfumé et très clair.
 
 ## Technique
-Il s'écaille, se vide et se lève en filets, puis la peau est retirée. En sashimi, la chair est coupée en tranches fines, lavée parfois à l'eau froide comme pour un [[arai]], puis servie avec une sauce piquante, comme le [[karashi-su-miso]], qui masque son léger goût d'iode.
+Il s'écaille, se vide et se lève en filets, puis la peau est retirée. En sashimi, la chair est coupée en tranches fines, lavée parfois à l'eau froide comme pour un [[poisson-decoupe|Arai]], puis servie avec une sauce piquante, comme le [[karashi-su-miso]], qui masque son léger goût d'iode.
 
 ## Lexique
 - 飛 (と) voler

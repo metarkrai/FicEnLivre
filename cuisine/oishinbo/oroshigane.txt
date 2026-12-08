@@ -7,7 +7,7 @@ francais: râpe
 en_clair: Plaque à picots pour râper radis blanc et wasabi.
 autres_noms: 
 theme: 
-liens: wasabi-oroshi, wasabi
+liens: decoupes-et-outils, wasabi
 pays: Japon
 saveur: 
 familles: ustensile

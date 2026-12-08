@@ -7,7 +7,7 @@ francais:
 en_clair: Œuf frais, lait, crème, beurre, fromages (camembert, mozzarella, parmesan).
 autres_noms: 
 theme: 
-liens: oeuf-frais, lait-pasteurisation, fromages, parmesan, camembert-four
+liens: oeuf-frais, riz-pates-desserts, fromages, parmesan, cuissons-et-feu
 pays: Japon
 saveur: 
 familles: produit laitier

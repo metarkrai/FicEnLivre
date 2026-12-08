@@ -7,7 +7,7 @@ francais: daurade séchée
 en_clair: daurade ouverte, salée puis séchée
 autres_noms: 
 theme: 
-liens: tai-tomokawa, matsukawa-zukuri, iwashi-maruboshi
+liens: tai-tomokawa, poisson-decoupe, iwashi-maruboshi
 pays: Japon
 saveur: salé
 familles: poisson

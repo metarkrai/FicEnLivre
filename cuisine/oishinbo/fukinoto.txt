@@ -7,7 +7,7 @@ francais: bourgeon floral de pétasite
 en_clair: boutons de pétasite du Japon, récoltés sous la neige, au goût amer
 autres_noms: フキノトウ ; ふき味噌 (fuki-miso)
 theme: 
-liens: miso, yaki-miso, tempura, hoba-yaki
+liens: miso, cuissons-et-feu, tempura, hoba-yaki
 pays: Japon
 saveur: amer
 familles: légume
@@ -44,7 +44,7 @@ Retirer la base brune et les écailles abîmées, laver, puis blanchir 2 à 3 mi
 4. Fendez chaque bourgeon en deux, nappez-le de sauce et passez-le 2 minutes sous un gril chaud, jusqu'à ce que le miso colore légèrement.
 
 ## Recette détaillée
-Pour du fuki-miso à tartiner, hachez les bourgeons blanchis, faites-les revenir 1 minute dans l'huile, puis ajoutez le mélange miso, mirin, sake et sucre et laissez épaissir à feu doux. Il se conserve quelques jours au réfrigérateur et accompagne le riz, comme un [[yaki-miso]]. On le retrouve aussi grillé sur une feuille de magnolia ([[hoba-yaki]]).
+Pour du fuki-miso à tartiner, hachez les bourgeons blanchis, faites-les revenir 1 minute dans l'huile, puis ajoutez le mélange miso, mirin, sake et sucre et laissez épaissir à feu doux. Il se conserve quelques jours au réfrigérateur et accompagne le riz, comme un [[cuissons-et-feu|Miso grillé (yaki-miso)]]. On le retrouve aussi grillé sur une feuille de magnolia ([[hoba-yaki]]).
 
 ## Lexique
 - 蕗の薹 (ふきのとう) bourgeon de pétasite

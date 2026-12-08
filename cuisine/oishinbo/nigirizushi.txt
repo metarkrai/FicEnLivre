@@ -7,7 +7,7 @@ francais:
 en_clair: sushi façonné à la main
 autres_noms: 握り寿司
 theme: poisson-cru
-liens: riz-nature, nigiri-quantite-riz
+liens: riz-nature, riz-pates-desserts
 pays: Japon
 saveur: salé
 familles: poisson, riz

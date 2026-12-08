@@ -37,3 +37,6 @@ Elles s'appuient sur les champs des fiches, rien à ajouter en général :
 
 ## Cuissons au four
 Toujours donner la chaleur statique d'abord, puis la chaleur tournante entre parenthèses (environ 20 °C de moins, durée un peu plus courte). Chaleur pulsée = tournante. Détail dans `yakitate/cuisson.txt`.
+
+## Grandes fiches de techniques (08/12/2026)
+Les petites fiches techniques d'Oishinbo ont été regroupées en cinq grandes fiches (`type: technique`), une section `###` par ancienne fiche : `poisson-decoupe`, `cuissons-et-feu`, `decoupes-et-outils`, `riz-pates-desserts`, `bouillons-et-fonds`. Les anciens identifiants sont redirigés dans les liens `[[id|nom]]`. Les techniques n'apparaissent plus dans la liste générale mais dans la recherche « Techniques » (menus déroulants). Pour une nouvelle technique, ajouter une section à l'une de ces fiches plutôt que créer une fiche. Pas encore de fiche sur la découpe de la viande : à créer en section de `decoupes-et-outils` ou en nouvelle grande fiche quand le sujet apparaîtra.
