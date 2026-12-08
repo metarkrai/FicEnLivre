@@ -18,7 +18,7 @@ chapitre: 153
 pages: 22-23, 58-59
 episode: 
 image: y18-flambe-glace.jpg
-planches: y18-flambe-glace.jpg | Le flambé : apparence et arôme (p.22-23)
+planches: y18-flambe-glace.jpg | Le flambé : apparence et arôme (p.22-23); y18-flambe-glace-creme.jpg | Un flambé : de l'alcool fort enflammé sur une glace : p.23; y18-flambe-flammes.jpg | Les flammes sur le bol : p.59
 statut: à vérifier
 resume: Verser un alcool fort sur un plat chaud et l'enflammer, pour la vue et l'arôme.
 note_interne: Le manga (p.22-23, 58-59) présente le flambage comme une méthode de glace ou de confiture arrosée d'alcool concentré puis enflammée ; deux avantages : l'apparence et l'arôme. Pas de quantité.

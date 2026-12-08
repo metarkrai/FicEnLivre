@@ -18,6 +18,7 @@ chapitre:
 pages: 177
 episode: 
 image: y06-coups-de-lame.jpg
+planches: y06-coupes-chaleur.jpg | La chaleur fait éclater la croûte, les coups de lame la dirigent : p.177
 statut: à vérifier
 resume: Entailler la pâte pour guider son gonflement au four.
 note_interne: Tome 6 p.177 : schéma des coupes qui empêchent la pâte d'éclater à la chaleur du four. Le manga y ajoute des propos sur le nombre de coupes de la baguette (règles « fixées par Napoléon ») : non retenus, non vérifiés. Conseils de geste (lame tranchante, coups inclinés) : savoir courant, à recouper.

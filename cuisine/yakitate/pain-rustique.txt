@@ -17,6 +17,7 @@ tome: 6
 chapitre: 
 episode: 24
 image: y06-pain-rustique-four.jpg
+planches: y06-rustique-four.jpg | Les pains rustiques au four : p.121; y06-rustique-mie.jpg | Un pain rustique doré : p.124; y06-farine-secrete.jpg | Une farine moulue en meule : p.133
 statut: à vérifier
 resume: Pain peu façonné à mie ouverte.
 note_interne: Tome 6 p.121-133 : pain très hydraté, à la mie collante comme un gâteau de riz ; blé de Soissons (variété française) moulu en moulin. Levure marine « RAS » du manga : non reproductible, non retenue. Le gluten ajouté vient d'une première pâte lavée (voir lavage-gluten).

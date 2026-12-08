@@ -18,7 +18,7 @@ chapitre: 4
 pages: 86-88
 episode: 
 image: y01-hua-juan-cuit.jpg
-planches: y19-hua-juan-cuit.jpg | Cuire au four après la vapeur chasse l'odeur de levure : p.69
+planches: y19-hua-juan-cuit.jpg | Cuire au four après la vapeur chasse l'odeur de levure : p.69; y01-hua-juan-four.jpg | Le hua juan passé au four après la vapeur : p.87
 statut: à vérifier
 resume: Petit pain roulé en spirale, cuit à la vapeur, sans four.
 note_interne: Vignette de la spirale p.86. Le tome 1 présente ce pain comme cuit à la vapeur ; aucune quantité donnée. Recette reconstituée d'après la pratique courante, non testée.

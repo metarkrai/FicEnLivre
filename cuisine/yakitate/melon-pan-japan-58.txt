@@ -20,6 +20,7 @@ note_interne: Tome 4 (p.41-62) : Azuma cuit la pâte à biscuit et la pâte à p
 sources: Hitachi et Toshiba (proportions de pâte à biscuit et de pain) ; voir la fiche melon-pan
 verification: 07/12/2026, reconstitué
 image: y04-melon-pan-g1.jpg
+planches: y04-melon-mixeur.jpg | Le melon passé au mixeur : p.50; y04-melon-pate-fouet.jpg | Mélanger la pâte et le jus de melon : p.53; y04-deux-fours.jpg | Deux fours pour deux pâtes aux cuissons différentes : p.62
 statut: à vérifier
 resume: Pain brioché et croûte biscuitée cuits à part puis assemblés avec une pâte de melon.
 

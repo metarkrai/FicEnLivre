@@ -18,6 +18,7 @@ chapitre: 11
 pages: 85-92, 108
 episode: 7
 image: 
+planches: y02-pains-pudding.jpg | Trois pains de formes différentes, même intérieur : p.92; y02-creme-interieur.jpg | Un flan au centre, sans sucre ajouté : p.89
 statut: à vérifier
 resume: Petits kouign-amann carrés, garnis d'une cuillère de crème pâtissière.
 note_interne: Le tome 2 présente un kouign-amann « au pudding » (p.88-92). Le côté « sucre transparent » et les prix de la scène 12 ne sont pas repris. Recette de l'ancienne fiche conservée, non testée.

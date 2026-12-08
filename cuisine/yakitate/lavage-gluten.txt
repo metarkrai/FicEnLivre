@@ -18,6 +18,7 @@ chapitre:
 pages: 116-118
 episode: 
 image: y06-lavage-gluten.jpg
+planches: y06-lavage-pate.jpg | Laver la pâte sous l'eau : p.85; y06-gluten-reste.jpg | Seul le gluten reste après le lavage : p.116
 statut: à vérifier
 resume: Rincer une pâte d'eau et de farine sous l'eau jusqu'à ne garder que le gluten.
 note_interne: Tome 6 : le procédé est montré (p.116) puis utilisé dans une scène de combat. Les proportions viennent des sites de cuisine (seitan maison), pas du manga. Sources : Grand Québec, Consoglobe, Saveur.

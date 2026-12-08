@@ -17,6 +17,7 @@ tome: 4
 chapitre: 
 episode: 
 image: y04-sando-okonomiyaki.jpg
+planches: y04-sandwich-okonomiyaki.jpg | Le sandwich okonomiyaki : p.141; y04-koppe-ecrase.jpg | Le pain koppe écrasé, coupé ou évidé : p.146
 statut: à vérifier
 resume: Pain pressé à chaud, goût d’okonomiyaki.
 sources: japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 59, quantités reprises et traduites

@@ -18,6 +18,7 @@ chapitre: 21
 pages: 101-116
 episode: 
 image: 
+planches: y03-petit-pain-beurre.jpg | Le petit pain au beurre (consigne du concours) : p.101; y03-beurre-g-peu-d-eau.jpg | Choisir le beurre le moins riche en eau : p.113; y03-petits-pains-sortis.jpg | Petits pains sortis du four : p.116
 statut: à vérifier
 resume: Petit pain moelleux à la pâte au lait enrichie de beurre, façonné en rouleau ; le choix du beurre fait la différence.
 note_interne: Le chapitre 21 du tome 3 (p.101-116) est un concours sur un butter roll, présenté comme un pain servi au moins deux fois par mois dans les cantines japonaises. Le manga donne une comparaison de huit beurres lettrés (A à H) sans valeurs ; le verdict du manga sur le « mauvais » beurre C et le four qui cuit en quelques secondes ne sont pas repris. Aucune quantité n'est donnée.

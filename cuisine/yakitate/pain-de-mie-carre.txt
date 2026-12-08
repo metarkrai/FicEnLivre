@@ -18,6 +18,7 @@ chapitre: 25
 pages: 191
 episode: 
 image: y03-pain-de-mie-carre.jpg
+planches: y03-pain-de-mie-info.jpg | Pain de mie carré et pain bombé : p.191
 statut: à vérifier
 resume: Moule fermé : pain carré à mie serrée et humide. Moule ouvert : pain à dessus bombé, mie plus aérée.
 note_interne: Encadré d'information du tome 3 (p.191) : les pains au dessus rond sont dits « pain anglais » et existent depuis longtemps ; les pains carrés ont été créés pour être empilés plus facilement. Les pages de l'encadré ne donnent aucune quantité.

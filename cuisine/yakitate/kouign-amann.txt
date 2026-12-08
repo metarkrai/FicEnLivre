@@ -18,6 +18,7 @@ chapitre: 11
 pages: 85-92, 108
 episode: 7
 image: y02-kouign-amann.jpg
+planches: y02-kouign-amann-trois.jpg | Les kouign-amann servis aux juges : p.87
 statut: à vérifier
 resume: Pâte à pain pliée avec du beurre demi-sel et du sucre, cuite jusqu'à ce que le sucre caramélise.
 note_interne: Le tome 2 présente un kouign-amann breton, riche en sucre et en beurre (p.87-88), puis une version à la crème (voir kouign-amann-pudding). L'affirmation du manga sur une douceur qui change en mâchant n'est pas reprise.

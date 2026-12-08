@@ -18,6 +18,7 @@ chapitre: 53
 pages: 79-81
 episode: 
 image: y07-ja-pan-10.jpg
+planches: y07-ja-pan-10-seche.jpg | Un pain de grains secs, difficile à pétrir : p.79; y07-grains-frigo.jpg | Le pain filmé au réfrigérateur puis trempé : p.79
 statut: à vérifier
 resume: Pain mêlé de grains durs et de fibres, rendu moelleux par un trempage préalable des grains.
 note_interne: Tome 7 p.79 : le Ja-pan 10 est cité comme un pain mêlé de grains durs, sec et difficile à pétrir ; p.79-81, le trempage dans l'eau au réfrigérateur est expliqué comme moyen de le rendre tendre. La variété exacte de grains n'est pas donnée. Le blé « indigeste » spécial est une invention, non repris. Les autres Ja-pan évoqués p.86 (12, 15) viennent d'un tome suivant. Recette reconstituée, non testée.

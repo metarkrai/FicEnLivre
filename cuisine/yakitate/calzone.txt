@@ -17,7 +17,7 @@ chapitre: 190
 episode: 
 pages: 143-150
 image: y21-calzone.jpg
-planches: y21-calzone.jpg | Calzone : garniture enfermée dans la pâte
+planches: y21-calzone.jpg | Calzone : garniture enfermée dans la pâte; y21-calzone.jpg | Le calzone : une pizza farcie repliée sur elle-même : p.143
 statut: à vérifier
 resume: Pizza repliée en demi-lune qui garde fromage et garniture à l'intérieur.
 sources: Yakitate!! Japan t.21 p.143-150 ; recettes de calzone usuelles
