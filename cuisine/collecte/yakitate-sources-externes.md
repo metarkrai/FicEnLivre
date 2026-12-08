@@ -22,3 +22,5 @@ Quantités du site de fans appliquées aux fiches : pain-lait-de-soja (1), pain-
 
 ## À retrouver : pain très mou gardé en sac fermé, garni d'un appareil puis cuit
 Demandé par l'utilisateur ; pas trouvé dans les tomes 1 à 7 (aucun « sac fermé » dans l'OCR). Pistes : les pains à pâte chaude (yudane) des Ja-pan 12, 28 et 55 se gardent 8 à 24 heures en sacs fermés au froid, et le 28 se garnit de crème pâtissière avant cuisson. À vérifier dans les tomes suivants. Le « pain écrasé » du tome 7 p.113 est autre chose : un pain sec écrasé et pressé à chaud, scène d'avion, qui n'est pas retenue.
+
+Précision de l'utilisateur (08/12/2026) : le pain très mou en sac fermé, garni d'un appareil puis cuit, se trouve dans le **tome 21**. À traiter quand ce tome sera envoyé, en le cherchant en priorité (Azuma demande à Kawachi de le préparer). Les pistes ci-dessus (Ja-pan 12, 28, 55) ne sont plus à chercher plus tôt.
