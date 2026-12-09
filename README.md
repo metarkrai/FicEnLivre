@@ -18,3 +18,22 @@ Settings > Pages > branche `main`, dossier `/docs`.
 
 Les valeurs `#[Modif]` de `FicEnLivre-SansDoc.py` se remplissent sur votre PC.
 Ne jamais envoyer ici cookie, identifiants Google ou chemins personnels.
+
+## Sommaires (structure lue dans l'ODT)
+Le **sommaire de l'ODT** (table des matières) fait foi : seuls ses titres entrent dans le sommaire du site,
+avec sa hiérarchie (niveau 1 = arc, niveau 2 = segment / partie, niveau 3 = chapitre). Un titre absent de ce
+sommaire reste dans le texte, en intertitre gras. Les titres « Chapitre N » / « Épisode N » s'affichent « N ».
+Sans sommaire dans l'ODT, les titres de niveau 1 à 3 sont repris ; deux titres de groupe de suite sans texte
+(Arc puis Segment) sont emboîtés. Un titre commençant par « Annexe » placé avant le dernier chapitre numéroté
+reste dans son chapitre. Le script affiche un avertissement si le sommaire de l'ODT ne correspond pas au texte.
+
+## Liens entre chapitres (spin-offs, pavés)
+`fiches/liens-chapitres.csv` (`;`) : `fiction ; chapitre ; vers_fiction ; vers_chapitre ; libelle`.
+fiction : nom de fichier du catalogue ; chapitre : numéro du titre (`92`), `#12` (page) ou titre exact ;
+vers_chapitre peut rester vide (ouvre le sommaire). Le lien inverse est créé automatiquement.
+Le chapitre affiche « À lire aussi » (à droite sur grand écran) ; la cible affiche « Retour ».
+
+## Autres réglages
+`fiches/auteurs-fictions.json` (facultatif) : `{"Fic Paderi Pavés": ["MasskoDeter", "AutreAuteur", "XXX"]}`.
+Sans lui, un recueil « Collectif » reprend l'auteur principal des autres tomes de sa série + XXX.
+La recherche de l'accueil ne porte que sur les titres (fictions, arcs, parties, chapitres).

@@ -3,7 +3,7 @@ document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('men
 const voile=document.createElement('div');voile.id='voile';document.body.append(voile);
 const ferme=()=>document.body.classList.remove('menu');voile.onclick=ferme;addEventListener('keydown',e=>{if(e.key==='Escape')ferme()});
 document.getElementById('bmenu').onclick=()=>{nav.style.top=Math.max(8,64-scrollY)+'px';document.body.classList.toggle('menu')};
-function lien(ico,texte,url,actif){const a=document.createElement('a'),i=document.createElement('span');a.href=R+url;i.textContent=ico;a.append(i,texte);if(actif)a.className='on';nav.append(a)}
+function lien(ico,texte,url,actif){const a=document.createElement('a'),i=document.createElement('span');a.href=R+url;if(ico[0]==='<')i.innerHTML=ico;else i.textContent=ico;a.append(i,texte);if(actif)a.className='on';nav.append(a)}
 function titre(t){const b=document.createElement('b');b.textContent=t;nav.append(b)}
 const page=document.body.dataset.page||(moi?'':(P.get('auteur')||P.get('genre')||P.get('univers')?'':'fictions'));
 const f=CATALOGUE.find(x=>x.slug===moi);
@@ -14,6 +14,6 @@ lien('✎','Auteurs','auteurs.html',page==='auteurs');
 lien('◎','Univers','univers.html',page==='univers');
 lien('✦','Genres','genres.html',page==='genres');
 lien('⎙','PDF imprimables','pdf.html',page==='pdf');
-lien('🍳','Extra : lectures culinaires','oishinbo/index.html');
+lien('<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a2 2 0 0 0 4 0V3M8 11v10M17 21V3c-2.5 1-4 4-4 8 0 2 1 3 4 3"/></svg>','Extra : lectures culinaires','oishinbo/index.html');
 const tb=document.querySelector('.pied-rail button');if(tb){const c=tb.cloneNode(true);c.className='tbtn';nav.append(c)}
 })();

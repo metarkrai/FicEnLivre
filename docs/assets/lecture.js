@@ -3,6 +3,15 @@ function lire(c,def){try{return JSON.parse(localStorage.getItem(c))??def}catch(x
 function noter(c,v){try{localStorage.setItem(c,JSON.stringify(v))}catch(x){}}
 function etat(){return {lus:[],pos:{},marques:[],...lire(k,{})}}
 function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
+// retour vers la fiction d'où l'on vient (liens entre chapitres, fiches/liens-chapitres.csv)
+try{const r=JSON.parse(sessionStorage.getItem('retour')||'null');if(r&&r.s===d.fic)sessionStorage.removeItem('retour');
+ else if(r){const b=el('div','','retour'),a=el('a','← Retour : '+r.t);a.href='../'+r.s+'/'+r.n+'.html#reprise';
+  a.onclick=()=>sessionStorage.removeItem('retour');b.append(a,bouton('✕',()=>{sessionStorage.removeItem('retour');b.remove()}));document.body.append(b)}}catch(x){}
+function liensCh(a){const L=(typeof LIENSCH==='undefined'?{}:LIENSCH)[d.fic],l=L&&L[a.dataset.n];if(!l||a.querySelector('.liens-ch'))return;
+ const z=el('aside','','liens-ch'),f0=CATALOGUE.find(y=>y.slug===d.fic)||{},nom=a.querySelector('header h2')?.textContent||'';z.append(el('b','À lire aussi :'));
+ l.forEach(x=>{if(!CATALOGUE.find(y=>y.slug===x.s))return;const b=el('a',x.t);b.href='../'+x.s+'/'+(x.n?x.n+'.html':'index.html');
+  b.onclick=()=>{try{sessionStorage.setItem('retour',JSON.stringify({s:d.fic,n:+a.dataset.n,t:((f0.titre||'').split(' – ')[1]||f0.titre||'')+' · '+nom}))}catch(e){}};z.append(b)});
+ if(z.childElementCount>1)a.querySelector('header').after(z)}
 function bouton(t,f,c){const b=el('button',t,c);b.type='button';b.onclick=()=>f(b);return b}
 let taille=lire('taille',100),sansFond=lire('sansfond',false);
 function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
@@ -56,7 +65,7 @@ document.addEventListener('click',v=>{const b=v.target.closest('.musique button'
 if(d.chap){
  const total=(CATALOGUE.find(f=>f.slug===d.fic)||{}).n||+d.chap,page=document.getElementById('page'),pied=page.querySelector('nav.pied');
  const flux=el('div'),haut=el('div','','haut'),bas=el('div','','bas'),premier=page.querySelector('article.lecture');
- premier.dataset.n=d.chap;premier.before(haut,flux,bas);flux.append(premier);stickers(premier);
+ premier.dataset.n=d.chap;premier.before(haut,flux,bas);flux.append(premier);stickers(premier);liensCh(premier);
  let courant=+d.chap,occupe=false,continu=true,pret=false,minuteur;
  const barre=el('div','','outils'),ou=el('span','','ou'),jauge=el('div','','jauge'),trait=el('i');jauge.append(trait);
  const art=n=>flux.querySelector('article[data-n="'+n+'"]');
@@ -75,7 +84,7 @@ if(d.chap){
   ou.textContent=nom;document.title=nom;trait.style.width=100*(n-1+f)/total+'%'}
  async function chercher(n){const r=await fetch(n+'.html');if(!r.ok)throw new Error(r.status);
   const doc=new DOMParser().parseFromString(await r.text(),'text/html'),a=document.importNode(doc.querySelector('article.lecture'),true);
-  a.dataset.n=n;stickers(a);return a}
+  a.dataset.n=n;stickers(a);liensCh(a);return a}
  function bords(){const a=+flux.firstElementChild.dataset.n,b=+flux.lastElementChild.dataset.n;
   haut.replaceChildren();if(continu&&a>1)haut.append(bouton('↑ Chapitre précédent',avant,'btn'));
   if(!continu)return;pied.hidden=true;bas.replaceChildren();
@@ -123,7 +132,12 @@ if(d.chap){
   setTimeout(()=>{pret=true;suivre();const e=etat();e.dernier=courant;if(!e.lus.includes(courant))e.lus.push(courant);noter(k,e);remplir()},100)});
  addEventListener('scroll',()=>{if(!pret)return;suivre();remplir();clearTimeout(minuteur);minuteur=setTimeout(garder,250)},{passive:true});
  addEventListener('pagehide',()=>{if(pret)garder()});
-}else{regler(0);stickers(document);const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
+}else{regler(0);stickers(document);
+ {const f0=CATALOGUE.find(x=>x.slug===d.fic),S=f0&&f0.titre.split(' – ')[0],fr=f0?CATALOGUE.filter(x=>x.slug!==d.fic&&x.titre.split(' – ')[0]===S):[],
+  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+  if(fr.length){const z=el('div','','autres');z.append(el('b','Autres tomes :'));fr.sort((a,b)=>rg(a)-rg(b)).forEach(f=>{const a=el('a',f.titre.split(' – ')[1]||f.titre,'btn');a.href='../'+f.slug+'/index.html';z.append(a)});
+   document.querySelector('.fiche .texte')?.append(z)}}
+const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
  e.lus.forEach(n=>document.getElementById('c'+n)?.classList.add('lu'));
  if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false;document.getElementById('debut').classList.remove('plein')}
  listeMarques(document.getElementById('marques'));addEventListener('pageshow',v=>{if(v.persisted)location.reload()})}

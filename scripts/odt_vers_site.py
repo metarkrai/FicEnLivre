@@ -423,7 +423,7 @@ def titres_en_plus(chs):
             l = lignes[0].strip().replace("Chapitre VXI ", "Chapitre XVI ")
             if h.startswith("<p") and NUMEROTE.match(l) and len(l) <= 100 and (len(lignes) == 1 or l.endswith(":")):
                 if all(vide(x) for x in cour["html"]) and not NUMEROTE.match(cour["titre"]):
-                    cour = {**cour, "arc": cour["arc"] or ("" if cour["titre"] == "Début" else cour["titre"]),
+                    cour = {**cour, "groupes": cour["groupes"] or ([] if cour["titre"] == "Avant-propos" else [[cour["titre"], ""]]),
                             "titre": propre(l), "html": []}
                 else:
                     res.append(cour)
@@ -448,30 +448,106 @@ def provisoire(couv, nom):
     ecart = ImageChops.difference(mini(SITE / couv), mini(modele)).histogram()
     return sum(i * n for i, n in enumerate(ecart)) / (32 * 48) < 4
 
+def largeur_cm(cadre):
+    m = re.match(r"([\d.]+)(cm|mm|in|pt)", cadre.get(q("svg", "width"), ""))
+    return float(m[1]) * EN_PT[m[2]] * 2.54 / 72 if m else 0
+
+def page_cm(racines):
+    """Largeur de la page (cm) d'après le style de page, sinon None."""
+    for r in racines:
+        for e in r.iter(q("style", "page-layout-properties")):
+            m = re.match(r"([\d.]+)(cm|mm|in|pt)", e.get(q("fo", "page-width"), ""))
+            if m:
+                return float(m[1]) * EN_PT[m[2]] * 2.54 / 72
+
+def norme(t):
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "", t)
+
+def texte_toc(e):
+    t = e.text or ""
+    for f in e:
+        if f.tag == q("text", "tab"): t += "\t"
+        elif f.tag not in (q("text", "note"), q("office", "annotation")): t += texte_toc(f)
+        t += f.tail or ""
+    return t
+
+def sommaire_odt(corps, racines):
+    """[(niveau, titre normalisé)] lus dans le sommaire (table des matières) de l'ODT : c'est lui qui
+    dit quels titres sont des entrées du sommaire du site."""
+    parents = {e.get(q("style", "name")): e.get(q("style", "parent-style-name")) for r in racines for e in r.iter(q("style", "style"))}
+    def niveau(nom):
+        vus = set()
+        while nom and nom not in vus:
+            vus.add(nom)
+            m = re.fullmatch(r"Contents_(?:20_)?(\d+)", nom)
+            if m: return int(m[1])
+            nom = parents.get(nom)
+        return 1
+    res = []
+    for toc in corps.iter(q("text", "table-of-content")):
+        for corps_toc in toc.iter(q("text", "index-body")):
+            for p in corps_toc:
+                if p.tag != q("text", "p"): continue
+                t = texte_toc(p)
+                bout = t.rsplit("\t", 1)
+                if len(bout) == 2 and bout[1].strip().isdigit(): t = bout[0]
+                if norme(t): res.append((niveau(p.get(q("text", "style-name"))), norme(t)))
+    return res
+
+def apparier(ps, toc):
+    """{rang du titre: niveau dans le sommaire} pour les titres de l'ODT présents dans son sommaire, dans l'ordre."""
+    res, k = {}, 0
+    for i, p in enumerate(ps):
+        if p.tag != q("text", "h"): continue
+        t = norme(texte_brut(p))
+        for j in range(k, min(len(toc), k + 4)):
+            if toc[j][1] == t:
+                res[i], k = toc[j][0], j + 1
+                break
+    return res
+
+NUM = re.compile(r"^(?:chapitre|[ée]pisode)\s+(\d+|[IVXLC]+)\s*(?::\s*(.*))?$", re.I)
+
+def court(titre):
+    """(libellé du sommaire, numéro) : "Chapitre 38" -> "38" ; les autres titres restent entiers."""
+    m = NUM.match(titre.strip())
+    if not m: return titre, ""
+    sous = (m[2] or "").strip()
+    return m[1] + (" · " + sous if sous else ""), m[1]
+
 def chapitres(z):
     contenu = ET.fromstring(z.read("content.xml"))
     preparer_images(z, contenu)
     racines = [ET.fromstring(z.read("styles.xml")), contenu]
     styles = lire_styles(racines)
-    police, base = police_dominante(racines, contenu.find(q("office", "body")))
-    ps = list(blocs(contenu.find(q("office", "body"))))
+    corps = contenu.find(q("office", "body"))
+    police, base = police_dominante(racines, corps)
+    ps = list(blocs(corps))
     debut = debut_numerote(racines, ps)
-    extra = {"couverture": None, "avatar": ""}
-    res = [{"titre": "Avant-propos" if debut is not None else "Début", "niveau": 3, "html": []}]
+    # titres retenus : ceux du sommaire de l'ODT s'il y en a un (et qu'il correspond au texte)
+    toc = sommaire_odt(corps, racines)
+    niv_toc = apparier(ps, toc) if toc else {}
+    mode_toc = bool(toc) and len(niv_toc) >= max(1, len(toc) * .5)
+    if toc and not mode_toc:
+        print("  sommaire de l'ODT non reconnu (%d entrées, %d retrouvées) : titres lus dans le texte" % (len(toc), len(niv_toc)))
+    dernier_num = max([i for i, p in enumerate(ps) if p.tag == q("text", "h") and NUMEROTE.match(" ".join(texte_brut(p).split()))] or [-1])
+    pc = page_cm(racines)
+    seuil = (pc or 15) * .7
+    extra = {"couverture": None, "avatar": "", "couvs": []}
+    res = [{"titre": "Avant-propos", "niveau": 3, "html": []}]
     apres_sep = False
     for i, p in enumerate(ps):
         avant = debut is not None and i < debut
-        # sans grand titre reconnu : une image pleine page tout au début est aussi la couverture
-        en_tete = avant or (debut is None and i < 5 and not extra["couverture"])
-        if en_tete:     # une image pleine page est la couverture
+        # sans grand titre reconnu : une image pleine page tout au début est aussi une couverture
+        en_tete = avant or (debut is None and i < 5)
+        fin = i >= len(ps) - 3 and not "".join(texte_brut(p).split())      # 4e de couverture en fin de livre
+        if en_tete or fin:     # image pleine page = couverture (1re, 4e...)
             for cadre in p.iter(q("draw", "frame")):
-                m = re.match(r"([\d.]+)cm", cadre.get(q("svg", "width"), ""))
                 img = cadre.find(q("draw", "image"))
-                if m and float(m[1]) > 15 and img is not None:
-                    extra["couverture"] = extra["couverture"] or posixpath.normpath(img.get(HREF))
+                if largeur_cm(cadre) >= (seuil if en_tete else (pc or 99) * .95) and img is not None:
+                    extra["couvs"].append(posixpath.normpath(img.get(HREF)))
                     cadre.clear()
-                    if debut is None:
-                        break
         brut = " ".join(texte_brut(p).split())
         if i == debut:
             res.append({"titre": "", "niveau": 0, "html": []})    # page de titre
@@ -486,44 +562,64 @@ def chapitres(z):
             apres_sep = True
             res[-1]["html"].append("<hr>")
             continue
-        titre, niveau = None, 3
+        titre, niveau, inter = None, 3, False
         if p.tag == q("text", "h") and brut and int(p.get(q("text", "outline-level"), "1")) < 4:
-            titre, niveau = propre(brut), int(p.get(q("text", "outline-level"), "1"))
-        elif apres_sep and brut.endswith(":") and len(brut) <= 150:
+            niveau = int(p.get(q("text", "outline-level"), "1"))
+            if mode_toc:
+                if i in niv_toc: titre, niveau = propre(brut), niv_toc[i]
+                else: inter = True
+            elif niveau >= 2 and ANNEXE.match(brut) and i < dernier_num:
+                inter = True        # annexe d'un chapitre : reste dans le chapitre
+            else:
+                titre = propre(brut)
+        elif apres_sep and NUMEROTE.match(brut) and brut.endswith(":") and len(brut) <= 150:
             titre = propre(brut)
         if brut or "<img" in h:
             apres_sep = False
         if titre:
             res.append({"titre": titre, "niveau": niveau, "html": [], "images": re.findall(r"<img[^>]*>", h)})
             continue
+        if inter:
+            cl = cl | {"inter", "g"}
         c = " ".join(sorted(cl - {"saut-avant", "saut-apres"}))
         res[-1]["html"].append('<p%s>%s</p>' % (' class="%s"' % c if c else "", h or "<br>"))
         if "saut-apres" in cl:
             res[-1]["html"].append(SAUT)
-    final, arc, arc_images, attente = [], "", [], []
-    for c in res:   # arcs, annexes ; pas d'espace inutile au début ou à la fin
+    extra["couverture"] = extra["couvs"][0] if extra["couvs"] else None
+    # contenu propre, puis hiérarchie : arc > segment > chapitre
+    for c in res:
         while c["html"] and vide(c["html"][0]): c["html"].pop(0)
         while c["html"] and vide(c["html"][-1]): c["html"].pop()
-        plein = bool(re.search(r"<img|>[^<]*\w", "".join(c["html"])))
+        c["plein"] = bool(re.search(r"<img|>[^<]*\w", "".join(c["html"])))
+    titres = [j for j, c in enumerate(res) if j and c["niveau"] > 0]
+    eff = {j: res[j]["niveau"] for j in titres}
+    for a, b in zip(titres, titres[1:]):    # deux titres de groupe de suite, sans texte : le second est dans le premier
+        if not res[a]["plein"] and eff[a] <= 2 and eff[b] <= eff[a]:
+            eff[b] = eff[a] + 1
+    groupes = {a for a, b in zip(titres, titres[1:]) if eff[b] > eff[a]}
+    final, pile, attente = [], [], []
+    for j, c in enumerate(res):
         if c["niveau"] == 0:
             m = re.search(r"<img[^>]*>", "".join(c["html"]))
             extra["avatar"] = m[0] if m else ""
             continue
-        images = c.get("images", [])
-        if c["niveau"] == 1:
-            arc = "" if plein and SEULS.match(c["titre"]) else c["titre"]
-            arc_images = images if arc else []
-            if arc:
-                images = []
+        if j == 0:
+            if c["plein"]: final.append({**c, "groupes": []})
+            continue
+        images, niveau = c.get("images", []), eff[j]
+        if niveau == 1:
             attente = []
-        if ANNEXE.match(c["titre"]):
-            arc, arc_images = "Annexes", []
-        if plein:      # l'image d'un grand titre reste sur celui-ci, pas sur chaque chapitre
-            c["arc"], c["arc_images"], c["images"] = arc, arc_images, attente + images
-            attente = []
-            final.append(c)
-        else:
+        while pile and pile[-1][0] >= niveau:
+            pile.pop()
+        if j in groupes:
+            pile.append((niveau, c["titre"], "".join(images)))
+            images = []
+        elif not c["plein"]:
             attente += images
+            continue
+        if c["plein"]:      # l'image d'un grand titre reste sur celui-ci, pas sur chaque chapitre
+            final.append({**c, "groupes": [[t, im] for _, t, im in pile], "images": attente + images})
+            attente = []
     return final, police, extra
 
 THEME = ("<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}"
@@ -592,6 +688,24 @@ main p.colle{margin-bottom:0}.lecture [hidden]{display:none}
 .serie{display:flex;flex-direction:column;gap:8px;min-width:0}.serie>.carte{flex:0 0 auto}.serie .plus{align-self:flex-start}
 .suite{display:flex;flex-direction:column;gap:10px;padding-left:14px;border-left:3px solid var(--sea)}.suite:empty{display:none}
 p.lien-serie{text-align:center}.lien-serie{color:var(--sea);font-weight:700}
+.ltoc h4,.ltoc h5{margin:12px 0 6px 10px;font:700 13px var(--body);color:var(--muted)}.ltoc h5{margin-left:20px}
+.couvs{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:0 0 22px}.couvs figure{flex:1 1 260px;max-width:430px;margin:0}
+.couvs img{display:block;width:100%;height:auto;border:1px solid var(--line)}.couvs figcaption{text-align:center;color:var(--muted);font-size:.8em;margin-top:4px}
+main p.inter{margin-top:1.6em}
+.autres{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.autres b{color:var(--muted)}.autres .btn{min-height:34px;padding:3px 12px}
+.auteur-carte .gauche{flex:0 0 116px;display:flex;flex-direction:column;align-items:center;gap:8px}.auteur-carte .gauche .av{flex:0 0 72px;width:72px}
+.minis{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}.minis img{width:34px;height:51px;object-fit:cover;border-radius:3px;display:block}
+.auteur-carte li{margin-bottom:5px}.auteur-carte li a.t{display:inline-block;padding:1px 9px;margin:2px 4px 2px 0;border:1px solid var(--line);border-radius:6px;background:var(--surface2)}
+.auteur-carte li b{display:block}.auteur-carte li a.seul{display:inline;padding:0}
+.liens-ch{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 14px;font-size:14px}.liens-ch b{color:var(--muted)}
+.liens-ch a{padding:3px 11px;border:1px solid var(--sea);border-radius:999px;text-decoration:none;color:var(--sea);background:var(--sea-soft)}
+@media(min-width:1380px){.liens-ch{position:absolute;left:calc(100% + 18px);top:0;width:190px;flex-direction:column;align-items:flex-start}.lecture{position:relative}}
+.retour{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:45;display:flex;gap:8px;align-items:center;padding:6px 8px 6px 14px;background:var(--surface);border:1px solid var(--sea);border-radius:999px;box-shadow:var(--shadow)}
+.retour a{font-weight:700;text-decoration:none}.retour button{border:0;background:none;font-size:16px}
+.carte.extra{grid-column:1/-1}.extra-duo{display:flex;gap:10px}.extra-duo .cv{flex:0 0 92px}
+#nav a span svg{display:block;margin:auto}
+#resultats-titres a{display:block;padding:8px 12px;margin-top:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);text-decoration:none;color:var(--ink)}
+#resultats-titres a b{display:block;font-size:14px;color:var(--sea)}#resultats-titres>p{margin-top:8px;color:var(--muted)}
 """
 
 CSS = """:root{--bg:#eef3ee;--surface:#fff;--surface2:#f5f8f4;--ink:#16282b;--muted:#566869;--line:#d3ddd5;--sea:#17757c;--sea-soft:#dbeeec;--marker:#c22f47;--sand:#f2e6c4;--shadow:0 1px 2px #16282b14,0 6px 18px #16282b0f;--display:"Outfit","Trebuchet MS",Verdana,sans-serif;--body:"Atkinson Hyperlegible","Segoe UI",Roboto,Helvetica,Arial,sans-serif;color-scheme:light}
@@ -695,6 +809,15 @@ function lire(c,def){try{return JSON.parse(localStorage.getItem(c))??def}catch(x
 function noter(c,v){try{localStorage.setItem(c,JSON.stringify(v))}catch(x){}}
 function etat(){return {lus:[],pos:{},marques:[],...lire(k,{})}}
 function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
+// retour vers la fiction d'où l'on vient (liens entre chapitres, fiches/liens-chapitres.csv)
+try{const r=JSON.parse(sessionStorage.getItem('retour')||'null');if(r&&r.s===d.fic)sessionStorage.removeItem('retour');
+ else if(r){const b=el('div','','retour'),a=el('a','← Retour : '+r.t);a.href='../'+r.s+'/'+r.n+'.html#reprise';
+  a.onclick=()=>sessionStorage.removeItem('retour');b.append(a,bouton('✕',()=>{sessionStorage.removeItem('retour');b.remove()}));document.body.append(b)}}catch(x){}
+function liensCh(a){const L=(typeof LIENSCH==='undefined'?{}:LIENSCH)[d.fic],l=L&&L[a.dataset.n];if(!l||a.querySelector('.liens-ch'))return;
+ const z=el('aside','','liens-ch'),f0=CATALOGUE.find(y=>y.slug===d.fic)||{},nom=a.querySelector('header h2')?.textContent||'';z.append(el('b','À lire aussi :'));
+ l.forEach(x=>{if(!CATALOGUE.find(y=>y.slug===x.s))return;const b=el('a',x.t);b.href='../'+x.s+'/'+(x.n?x.n+'.html':'index.html');
+  b.onclick=()=>{try{sessionStorage.setItem('retour',JSON.stringify({s:d.fic,n:+a.dataset.n,t:((f0.titre||'').split(' – ')[1]||f0.titre||'')+' · '+nom}))}catch(e){}};z.append(b)});
+ if(z.childElementCount>1)a.querySelector('header').after(z)}
 function bouton(t,f,c){const b=el('button',t,c);b.type='button';b.onclick=()=>f(b);return b}
 let taille=lire('taille',100),sansFond=lire('sansfond',false);
 function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
@@ -748,7 +871,7 @@ document.addEventListener('click',v=>{const b=v.target.closest('.musique button'
 if(d.chap){
  const total=(CATALOGUE.find(f=>f.slug===d.fic)||{}).n||+d.chap,page=document.getElementById('page'),pied=page.querySelector('nav.pied');
  const flux=el('div'),haut=el('div','','haut'),bas=el('div','','bas'),premier=page.querySelector('article.lecture');
- premier.dataset.n=d.chap;premier.before(haut,flux,bas);flux.append(premier);stickers(premier);
+ premier.dataset.n=d.chap;premier.before(haut,flux,bas);flux.append(premier);stickers(premier);liensCh(premier);
  let courant=+d.chap,occupe=false,continu=true,pret=false,minuteur;
  const barre=el('div','','outils'),ou=el('span','','ou'),jauge=el('div','','jauge'),trait=el('i');jauge.append(trait);
  const art=n=>flux.querySelector('article[data-n="'+n+'"]');
@@ -767,7 +890,7 @@ if(d.chap){
   ou.textContent=nom;document.title=nom;trait.style.width=100*(n-1+f)/total+'%'}
  async function chercher(n){const r=await fetch(n+'.html');if(!r.ok)throw new Error(r.status);
   const doc=new DOMParser().parseFromString(await r.text(),'text/html'),a=document.importNode(doc.querySelector('article.lecture'),true);
-  a.dataset.n=n;stickers(a);return a}
+  a.dataset.n=n;stickers(a);liensCh(a);return a}
  function bords(){const a=+flux.firstElementChild.dataset.n,b=+flux.lastElementChild.dataset.n;
   haut.replaceChildren();if(continu&&a>1)haut.append(bouton('↑ Chapitre précédent',avant,'btn'));
   if(!continu)return;pied.hidden=true;bas.replaceChildren();
@@ -815,7 +938,12 @@ if(d.chap){
   setTimeout(()=>{pret=true;suivre();const e=etat();e.dernier=courant;if(!e.lus.includes(courant))e.lus.push(courant);noter(k,e);remplir()},100)});
  addEventListener('scroll',()=>{if(!pret)return;suivre();remplir();clearTimeout(minuteur);minuteur=setTimeout(garder,250)},{passive:true});
  addEventListener('pagehide',()=>{if(pret)garder()});
-}else{regler(0);stickers(document);const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
+}else{regler(0);stickers(document);
+ {const f0=CATALOGUE.find(x=>x.slug===d.fic),S=f0&&f0.titre.split(' – ')[0],fr=f0?CATALOGUE.filter(x=>x.slug!==d.fic&&x.titre.split(' – ')[0]===S):[],
+  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+  if(fr.length){const z=el('div','','autres');z.append(el('b','Autres tomes :'));fr.sort((a,b)=>rg(a)-rg(b)).forEach(f=>{const a=el('a',f.titre.split(' – ')[1]||f.titre,'btn');a.href='../'+f.slug+'/index.html';z.append(a)});
+   document.querySelector('.fiche .texte')?.append(z)}}
+const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
  e.lus.forEach(n=>document.getElementById('c'+n)?.classList.add('lu'));
  if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false;document.getElementById('debut').classList.remove('plein')}
  listeMarques(document.getElementById('marques'));addEventListener('pageshow',v=>{if(v.persisted)location.reload()})}
@@ -826,7 +954,7 @@ document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('men
 const voile=document.createElement('div');voile.id='voile';document.body.append(voile);
 const ferme=()=>document.body.classList.remove('menu');voile.onclick=ferme;addEventListener('keydown',e=>{if(e.key==='Escape')ferme()});
 document.getElementById('bmenu').onclick=()=>{nav.style.top=Math.max(8,64-scrollY)+'px';document.body.classList.toggle('menu')};
-function lien(ico,texte,url,actif){const a=document.createElement('a'),i=document.createElement('span');a.href=R+url;i.textContent=ico;a.append(i,texte);if(actif)a.className='on';nav.append(a)}
+function lien(ico,texte,url,actif){const a=document.createElement('a'),i=document.createElement('span');a.href=R+url;if(ico[0]==='<')i.innerHTML=ico;else i.textContent=ico;a.append(i,texte);if(actif)a.className='on';nav.append(a)}
 function titre(t){const b=document.createElement('b');b.textContent=t;nav.append(b)}
 const page=document.body.dataset.page||(moi?'':(P.get('auteur')||P.get('genre')||P.get('univers')?'':'fictions'));
 const f=CATALOGUE.find(x=>x.slug===moi);
@@ -837,7 +965,7 @@ lien('✎','Auteurs','auteurs.html',page==='auteurs');
 lien('◎','Univers','univers.html',page==='univers');
 lien('✦','Genres','genres.html',page==='genres');
 lien('⎙','PDF imprimables','pdf.html',page==='pdf');
-lien('🍳','Extra : lectures culinaires','oishinbo/index.html');
+lien('<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a2 2 0 0 0 4 0V3M8 11v10M17 21V3c-2.5 1-4 4-4 8 0 2 1 3 4 3"/></svg>','Extra : lectures culinaires','oishinbo/index.html');
 const tb=document.querySelector('.pied-rail button');if(tb){const c=tb.cloneNode(true);c.className='tbtn';nav.append(c)}
 })();
 """
@@ -846,19 +974,19 @@ ACCUEIL = """const $=i=>document.getElementById(i);
 function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
 function options(s,v){[...new Set(v)].sort((a,b)=>a.localeCompare(b,'fr')).forEach(x=>s.add(new Option(x,x)))}
 function lus(f){try{return JSON.parse(localStorage.getItem('fic:'+f.slug)).lus.filter(n=>n<=f.n).length}catch(x){return 0}}
-options($('auteur'),CATALOGUE.map(f=>f.auteur));options($('genre'),CATALOGUE.flatMap(f=>f.genres));options($('univers'),CATALOGUE.flatMap(f=>f.univers||[]));
+const auts=f=>f.auteurs||[f.auteur];options($('auteur'),CATALOGUE.flatMap(f=>auts(f).filter(a=>a!=='XXX')));options($('genre'),CATALOGUE.flatMap(f=>f.genres));options($('univers'),CATALOGUE.flatMap(f=>f.univers||[]));
 const P=new URLSearchParams(location.search);for(const k of ['q','auteur','genre','univers'])if(P.get(k))$(k).value=P.get(k);
 const plat=t=>t.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/’/g,"'");
 function filtrees(){const t=plat($('q').value),a=$('auteur').value,g=$('genre').value,u=$('univers').value,tri=$('tri').value;
- return CATALOGUE.filter(f=>(!a||f.auteur===a)&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+f.auteur).includes(t))
+ return CATALOGUE.filter(f=>(!a||auts(f).includes(a))&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(t))
  .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))}
 function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url;return a}
 const serie=f=>f.titre.split(' – ')[0],ouvertes=new Set();
 const rang=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
 function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie(f)))G.set(serie(f),[]);G.get(serie(f)).push(f)});
  const carte=f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
-  cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.couverture;i.alt='';i.loading='lazy';cv.append(i)}h.append(n);
-  c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
+  cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';cv.append(i)}h.append(n);
+  c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur+(auts(f).length>1||auts(f)[0]!==f.auteur?' ('+auts(f).join(', ')+')':'')),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
   (f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
   const j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
   const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
@@ -872,23 +1000,26 @@ function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie
   return z}));
  // entrées hors fictions (fiches/extras.json), toujours en dernier
  const X=(typeof EXTRAS==='undefined'?[]:EXTRAS).filter(x=>!$('auteur').value&&!$('genre').value&&!$('univers').value&&plat(x.titre+' '+x.texte).includes(plat($('q').value)));
- X.forEach(x=>{const d=el('div','','carte'),cv=el('a','','cv'),i=el('img'),c=el('div','','infos'),h=el('h3'),n=el('a',x.titre),r=el('div','','row');
-  cv.href=n.href=x.url;i.src=x.couverture;i.alt='';i.loading='lazy';cv.append(i);h.append(n);r.append(bouton('Ouvrir',x.url,'plein'));c.append(h,el('small',x.texte),r);d.append(cv,c);$('liste').append(d)});
+ X.forEach(x=>{const d=el('div','','carte extra'),duo=el('div','','extra-duo'),c=el('div','','infos'),h=el('h3',x.titre),r=el('div','','row');
+  (x.liens||[{nom:'Ouvrir',url:x.url,couverture:x.couverture}]).forEach(l=>{const cv=el('a','','cv'),i=el('img');cv.href=l.url;cv.title=l.nom;i.src=l.couverture;i.alt=l.nom;i.loading='lazy';cv.append(i);duo.append(cv);r.append(bouton(l.nom,l.url,'plein'))});
+  c.append(h,el('small',x.texte),r);d.append(duo,c);$('liste').append(d)});
  if(!l.length&&!X.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
 ['q','auteur','genre','univers','tri'].forEach(i=>$(i).addEventListener('input',afficher));
 const ouvrirF=o=>{$('filtres').hidden=!o;$('plusf').textContent=o?'−':'+';$('plusf').setAttribute('aria-expanded',o)};
 $('plusf').onclick=()=>ouvrirF($('filtres').hidden);ouvrirF(['auteur','genre','univers'].some(k=>$(k).value));
 $('q').form.onsubmit=e=>e.preventDefault();afficher();
-const TEXTES={};
-function charger(s){return TEXTES[s]?Promise.resolve():new Promise((ok,non)=>{const x=document.createElement('script');x.src='fictions/'+s+'/texte.js?v='+CATALOGUE.find(f=>f.slug===s).v;x.onload=ok;x.onerror=non;document.head.append(x)})}
-$('recherche').onsubmit=async e=>{e.preventDefault();const mot=$('mot').value.trim(),m=plat(mot),z=$('trouves');
- if(m.length<3){z.replaceChildren(el('p','Tapez au moins 3 caractères.'));return}
- z.replaceChildren(el('p','Recherche…'));const r=[];let total=0;
- for(const f of filtrees()){try{await charger(f.slug)}catch(x){continue}
-  for(const [n,titre,ps] of TEXTES[f.slug])for(const t of ps){const i=plat(t).indexOf(m);if(i<0)continue;total++;if(r.length>=60)continue;
-   const a=el('a'),p=el('span'),d=Math.max(0,i-60);a.href='fictions/'+f.slug+'/'+n+'.html#q='+encodeURIComponent(mot);
-   p.append((d?'…':'')+t.slice(d,i),el('mark',t.slice(i,i+m.length)),t.slice(i+m.length,i+m.length+80)+'…');a.append(el('b',(f.surnom||f.titre)+' · '+titre),p);r.push(a)}}
- z.replaceChildren(el('p',total?total+' résultat(s)'+(total>60?', 60 affichés':''):'Aucun résultat.'),...r)};
+let titres;
+function chargerTitres(){return titres||(titres=new Promise((ok,non)=>{const x=document.createElement('script');x.src='assets/titres.js';x.onload=ok;x.onerror=non;document.head.append(x)}))}
+// recherche sur les titres seulement : fictions, arcs, parties, chapitres (pas dans le texte)
+function chercherTitres(){const m=plat($('mot').value.trim()),z=$('trouves');if(m.length<2){z.replaceChildren();return}
+ chargerTitres().then(()=>{const r=[];let total=0;
+  for(const f of filtrees())for(const [n,titre,gs] of TITRES[f.slug]||[]){
+   const g=gs.find(x=>plat(x).includes(m)),t=plat(titre).includes(m);if(!t&&!g)continue;
+   if(!t&&r.some(y=>y.f===f&&y.g===g))continue;
+   total++;if(r.length<80)r.push({f,n,g,lib:t?titre:g,ctx:t?gs.join(' › '):gs.slice(0,gs.indexOf(g)).join(' › ')})}
+  z.replaceChildren(el('p',total?total+' résultat(s)'+(total>80?', 80 affichés':''):'Aucun résultat.'),...r.map(y=>{const a=el('a'),p=el('span',(y.ctx?y.ctx+' › ':'')+y.lib);a.href='fictions/'+y.f.slug+'/'+y.n+'.html';a.append(el('b',y.f.surnom||y.f.titre),p);return a}))
+ }).catch(()=>z.replaceChildren(el('p','Recherche indisponible.')))}
+$('recherche').onsubmit=e=>{e.preventDefault();chercherTitres()};$('mot').addEventListener('input',chercherTitres);
 if(location.hash==='#recherche')$('mot').focus();
 addEventListener('hashchange',()=>{if(location.hash==='#recherche')$('mot').focus()});
 """
@@ -897,15 +1028,23 @@ LISTES = r"""(()=>{const $=i=>document.getElementById(i),type=document.body.data
 function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
 function lien(x,t){const a=el('a',t);a.href=x;return a}
 const tri=l=>[...l].sort((a,b)=>a.localeCompare(b,'fr'));
-const ligne=f=>{const li=el('li'),a=lien('fictions/'+f.slug+'/index.html'),sp=el('span');if(f.couverture){const i=el('img');i.src=f.couverture;i.alt='';i.loading='lazy';a.append(i)}
+const ligne=f=>{const li=el('li'),a=lien('fictions/'+f.slug+'/index.html'),sp=el('span');if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';a.append(i)}
  sp.append(f.titre);if(type!=='auteurs'){sp.append(el('br'),el('small','par '+f.auteur))}a.append(sp);li.append(a);return li};
-if(type==='auteurs'){const g=new Map();CATALOGUE.forEach(f=>{if(!g.has(f.auteur))g.set(f.auteur,[]);g.get(f.auteur).push(f)});
- const l=el('div','','liste-cartes');tri(g.keys()).forEach(n=>{const d=el('div','','panel auteur-carte'),av=el('div','','av'),a=A[n]||{},c=el('div'),ul=el('ul');
+if(type==='auteurs'){const g=new Map();CATALOGUE.forEach(f=>(f.auteurs||[f.auteur]).filter(a=>a!=='XXX').forEach(a=>{if(!g.has(a))g.set(a,[]);g.get(a).push(f)}));
+ const rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+ const l=el('div','','liste-cartes');tri(g.keys()).forEach(n=>{const d=el('div','','panel auteur-carte'),gc=el('div','','gauche'),av=el('div','','av'),mi=el('div','','minis'),a=A[n]||{},c=el('div'),ul=el('ul');
   if(a.avatar){const i=el('img');i.src=a.avatar;i.alt='';i.loading='lazy';av.append(i)}else av.textContent=n.replace(/[^\p{L}\p{N}]/gu,'')[0]||'?';
   const h=el('h3',n);c.append(h);if(a.infos)c.append(el('p',a.infos));
-  const fs=g.get(n);fs.sort((x,y)=>x.titre.localeCompare(y.titre,'fr'));fs.forEach(f=>ul.append(ligne(f)));c.append(ul);
+  const fs=g.get(n),S=new Map();fs.sort((x,y)=>x.titre.localeCompare(y.titre,'fr'));
+  fs.forEach(f=>{const k=f.titre.split(' – ')[0];if(!S.has(k))S.set(k,[]);S.get(k).push(f)});
+  S.forEach((v,k)=>{v.sort((x,y)=>rg(x)-rg(y));const li=el('li');
+   if(v.length===1&&!v[0].titre.includes(' – ')){const x=lien('fictions/'+v[0].slug+'/index.html',v[0].titre);x.className='seul';li.append(x)}
+   else{li.append(el('b',k));v.forEach(f=>{const x=lien('fictions/'+f.slug+'/index.html',f.titre.split(' – ')[1]||f.titre);x.className='t';li.append(x)})}
+   ul.append(li)});
+  fs.forEach(f=>{if(f.couverture){const x=lien('fictions/'+f.slug+'/index.html'),i=el('img');i.src=f.mini||f.couverture;i.alt=f.titre;i.title=f.titre;i.loading='lazy';x.append(i);mi.append(x)}});
+  c.append(ul);
   if(a.lien){const p=el('p'),x=lien(a.lien,'Page JVFlux');x.target='_blank';x.rel='noopener';p.append(x);c.append(p)}
-  d.append(av,c);l.append(d)});z.append(l)}
+  gc.append(av,mi);d.append(gc,c);l.append(d)});z.append(l)}
 else if(type==='univers'||type==='genres'){const cle=type==='univers'?'univers':'genre',val=f=>type==='univers'?(f.univers||[]):f.genres,g=new Map();
  CATALOGUE.forEach(f=>val(f).forEach(v=>{if(!g.has(v))g.set(v,[]);g.get(v).push(f)}));
  if(!g.size)z.append(el('p','Aucun pour le moment.','attente'));
@@ -997,6 +1136,29 @@ def lien_serie(titre):
     l = liens_series().get(titre.split(" – ")[0])
     return '<p class="lien-serie"><a href="%s" target="_blank" rel="noopener">%s</a></p>' % (html.escape(l["url"]), html.escape(l["texte"])) if l else ""
 
+IMG = re.compile(r"<img[^>]*>")
+
+def entree(n, titre, groupes, images=""):
+    lib, num = court(titre)
+    return {"n": n, "titre": titre, "court": lib, "num": num, "g": groupes, "img": images}
+
+def sommaire_html(es):
+    """Liste du sommaire : groupes (arc, segment...) en titres, chapitres en pastilles (numéro seul si "Chapitre N")."""
+    out, ouvert = "", None
+    for e in es:
+        g = e["g"]
+        if g != ouvert:
+            if ouvert is not None:
+                out += "</ul>"
+            d0 = next((d for d, (a, b) in enumerate(zip(g, ouvert or [])) if a[0] != b[0]), min(len(g), len(ouvert or [])))
+            for d in range(d0, len(g)):
+                out += f'<h{min(6, 3 + d)}>{html.escape(g[d][0])}{g[d][1] and " " + g[d][1]}</h{min(6, 3 + d)}>'
+            out += "<ul>"
+            ouvert = g
+        tip = f' title="{html.escape(e["titre"])}"' if e["court"] != e["titre"] else ""
+        out += f'<li id="c{e["n"]}"><a href="{e["n"]}.html"{tip}>{html.escape(e["court"])}{e["img"] and " " + e["img"]}</a></li>'
+    return out + ("</ul>" if es else "")
+
 def ecrire_fiche(meta, ligne):
     """Page de présentation d'une fiction, d'après sa ligne du catalogue ; complète meta."""
     s, couv, f = meta["slug"], meta["couverture"], meta["fiche"]
@@ -1015,18 +1177,56 @@ def ecrire_fiche(meta, ligne):
              f'<p class="auteur">par {html.escape(ligne["auteur"])}</p><div>{tags}</div>{synopsis}<p class="avatar">{f["avatar"]}</p>'
              f'<progress max="{meta["n"]}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
              f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div></div></section>'
-             f'{lien_serie(titre)}<div id="marques"></div><section class="panel ltoc"><h2 class="sec">Sommaire</h2>{f["liste"]}</section>')
+             f'{lien_serie(titre)}<div id="marques"></div><section class="panel ltoc"><h2 class="sec">Sommaire</h2>{sommaire_html(f["sommaire"])}</section>')
     d = SITE / "fictions" / s
     (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["videos.js", "lecture.js"]), encoding="utf-8")
     meta.update(titre=titre, surnom=ligne["surnom"], auteur=ligne["auteur"], univers=univers, genres=genres, pdf=lien_pdf)
+
+def migrer(meta):
+    """Fictions converties avant la structure en arbre : sommaire reconstruit d'après l'ancienne liste."""
+    f, d = meta["fiche"], SITE / "fictions" / meta["slug"]
+    if "sommaire" not in f:
+        txt = lambda x: " ".join(html.unescape(re.sub(r"<[^>]*>", "", x)).split())
+        es, g = [], []
+        for m in re.finditer(r'<h3>(.*?)</h3>|<li id="c(\d+)"><a href="\d+\.html">(.*?)</a></li>', f.pop("liste", ""), re.S):
+            if m[1] is not None:
+                g = [[txt(m[1]), " ".join(IMG.findall(m[1]))]] if txt(m[1]) else []
+            else:
+                es.append(entree(int(m[2]), txt(m[3]), g, " ".join(IMG.findall(m[3]))))
+        f["sommaire"] = es
+    if f["sommaire"] and f["sommaire"][0]["titre"] == "Début":
+        f["sommaire"][0] = entree(1, "Avant-propos", f["sommaire"][0]["g"], f["sommaire"][0]["img"])
+        p = d / "1.html"
+        if p.exists():
+            t = p.read_text(encoding="utf-8")
+            p.write_text(t.replace("<h2>Début</h2>", "<h2>Avant-propos</h2>").replace("<title>Début</title>", "<title>Avant-propos</title>"), encoding="utf-8")
+    (d / "texte.js").unlink(missing_ok=True)      # la recherche ne porte plus que sur les titres
 
 def refaire_fiches(catalogue):
     """Reporte les changements du catalogue sur les fictions déjà converties."""
     for m in SITE.glob("fictions/*/meta.json"):
         meta = json.loads(m.read_text(encoding="utf-8"))
         if "fiche" in meta and meta.get("fichier") in catalogue:
+            migrer(meta)
+            meta.pop("v", None)
             ecrire_fiche(meta, catalogue[meta["fichier"]])
             m.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+
+def couverture_grande(z, chemin):
+    """Couverture du livre en grand (lecture) -> img/cv/<empreinte>.webp ; chemin relatif au site, ou None."""
+    try:
+        data = z.read(chemin)
+        cle = hashlib.sha1(data).hexdigest()[:16]
+        dest = SITE / "img" / "cv" / (cle + ".webp")
+        if not dest.exists():
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            with Image.open(io.BytesIO(data)) as im:
+                im = im.convert("RGB")
+                im.thumbnail((1100, 1100))
+                im.save(dest, "WEBP", quality=82)
+        return "img/cv/" + cle + ".webp"
+    except Exception as e:
+        print("  couverture ignorée :", chemin, e)
 
 def convertir(odt, catalogue):
     nom = re.sub(r"_images$", "", odt.stem)
@@ -1043,6 +1243,11 @@ def convertir(odt, catalogue):
                 couv = enregistrer_couverture(io.BytesIO(z.read(extra["couverture"])), s)
             except Exception as e:
                 print("  couverture du livre ignorée :", e)
+        grandes = []
+        for c in extra["couvs"]:
+            g = couverture_grande(z, c)
+            if g and g not in grandes:
+                grandes.append(g)
     if provisoire(couv, nom):
         (SITE / couv).unlink()
         couv = ""
@@ -1051,6 +1256,12 @@ def convertir(odt, catalogue):
     liste_titres = FICHES / "titres-en-plus.txt"
     if liste_titres.exists() and nom in liste_titres.read_text(encoding="utf-8-sig").splitlines():
         chs = titres_en_plus(chs)
+    if grandes:     # première (et quatrième) de couverture, en grand, au début du livre
+        noms = ["Couverture"] if len(grandes) == 1 else ["Première de couverture"] + ["Couverture"] * (len(grandes) - 2) + ["Quatrième de couverture"]
+        bloc = '<div class="couvs">' + "".join(f'<figure><img src="../../{g}" alt="{n}" loading="lazy"><figcaption>{n}</figcaption></figure>' for g, n in zip(grandes, noms)) + "</div>"
+        if not chs or chs[0]["titre"] != "Avant-propos" or chs[0]["groupes"]:
+            chs.insert(0, {"titre": "Avant-propos", "niveau": 3, "html": [], "groupes": [], "images": [], "plein": True})
+        chs[0]["html"].insert(0, bloc)
     police_css = re.sub(r"[^\w -]", "", re.split(r"[;,]", police)[0]).strip()
     print("  police :", police_css)
     ecrire_pages(s, nom, titre, couv, chs, extra["avatar"], police_css, fiche)
@@ -1065,38 +1276,115 @@ def ecrire_pages(s, nom, titre, couv, chs, avatar, police_css, fiche):
     d.mkdir(parents=True, exist_ok=True)
     for vieux in d.glob("*.html"):
         vieux.unlink()
+    (d / "texte.js").unlink(missing_ok=True)
+    es, prec_g = [], []
     for n, c in enumerate(chs, 1):
         prec = f'<a class="btn" href="{n-1}.html">← Précédent</a>' if n > 1 else "<span></span>"
         suiv = f'<a class="btn plein" href="{n+1}.html">Suivant →</a>' if n < len(chs) else '<a class="btn" href="index.html">Sommaire</a>'
         nav = f'<nav class="pied">{prec}{suiv}</nav>'
-        debut_arc = n == 1 or chs[n-2]["arc"] != c["arc"]
-        ia = "".join(c.get("arc_images", [])) if debut_arc else ""
-        sur = f'<p class="arc">{html.escape(c["arc"])}{ia and " " + ia}</p>' if c["arc"] and c["arc"] != c["titre"] else ""
+        g, etiquettes = c["groupes"], []
+        for k, (t, im) in enumerate(g):
+            if k == len(g) - 1 and t == c["titre"]:
+                continue        # le chapitre porte le nom de son groupe
+            nouveau = g[:k + 1] != prec_g[:k + 1]
+            etiquettes.append(html.escape(t) + (" " + im if im and nouveau else ""))
+        prec_g = g
+        sur = f'<p class="arc">{" › ".join(etiquettes)}</p>' if etiquettes else ""
         corps = (style_police + f'<article class="lecture"><header>{sur}<h2>{html.escape(c["titre"])}{images_titre(c)}</h2></header><main>'
                  + "\n".join(c["html"]) + "</main></article>" + nav)
         (d / f"{n}.html").write_text(page(c["titre"], corps, "../../", f'data-fic="{s}" data-chap="{n}"', ["videos.js", "lecture.js"]), encoding="utf-8")
-    liste, arc = "", None
-    for n, c in enumerate(chs, 1):
-        if c["arc"] != arc:
-            liste += "</ul>" if arc is not None else ""
-            arc = c["arc"]
-            ia = "".join(c.get("arc_images", []))
-            liste += (f'<h3>{html.escape(arc)}{ia and " " + ia}</h3>' if arc else "") + "<ul>"
-        liste += f'<li id="c{n}"><a href="{n}.html">{html.escape(c["titre"])}{images_titre(c)}</a></li>'
-    liste += "</ul>" if chs else ""
+        es.append(entree(n, c["titre"], g, "".join(c.get("images", []))))
     # tout ce qu'il faut pour refaire la fiche sans l'ODT, quand le catalogue change
     meta = {"slug": s, "fichier": nom, "titre": titre, "couverture": couv, "n": len(chs),
-            "fiche": {"liste": liste, "avatar": avatar, "police": police_css}}
+            "fiche": {"sommaire": es, "avatar": avatar, "police": police_css}}
     ecrire_fiche(meta, fiche)
-    textes = []
-    for n, c in enumerate(chs, 1):
-        ps = [" ".join(html.unescape(re.sub(r"<[^>]*>", "", re.sub(r'<span class="musique">.*?</span>', "", h))).split()) for h in c["html"]]
-        textes.append([n, " · ".join(x for x in (c["arc"] if c["arc"] != c["titre"] else "", c["titre"]) if x), [t for t in ps if t]])
-    js = f"TEXTES[{json.dumps(s)}]=" + json.dumps(textes, ensure_ascii=False, separators=(",", ":")) + ";"
-    (d / "texte.js").write_text(js, encoding="utf-8")
-    meta["v"] = hashlib.sha1(js.encode()).hexdigest()[:8]
     (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
     print(f"  {len(chs)} chapitre(s)")
+
+def miniatures(livres):
+    """Petites couvertures (couvertures/mini/) pour les listes : bien plus légères que l'originale."""
+    for l in livres:
+        c = l.get("couverture")
+        if not c or not (SITE / c).exists():
+            continue
+        mini = "couvertures/mini/" + Path(c).name
+        src, dest = SITE / c, SITE / mini
+        if not dest.exists() or dest.stat().st_mtime < src.stat().st_mtime:
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            with Image.open(src) as im:
+                im = im.convert("RGB")
+                im.thumbnail((150, 225))
+                im.save(dest, "WEBP", quality=75)
+        l["mini"] = mini
+
+COLLECTIFS = {"collectif", "collectifs", "divers", "inconnu", ""}
+
+def serie_de(titre):
+    return titre.split(" – ")[0]
+
+def attribuer_auteurs(livres):
+    """"auteurs" de chaque fiction. Un recueil collectif reprend l'auteur principal des autres tomes de sa série,
+    puis "XXX" pour les auteurs non listés. fiches/auteurs-fictions.json (optionnel) donne la liste exacte :
+    {"Fic Paderi Pavés": ["MasskoDeter", "AuteurB", "XXX"]}"""
+    f = FICHES / "auteurs-fictions.json"
+    voulus = json.loads(f.read_text(encoding="utf-8-sig")) if f.exists() else {}
+    principaux = {}
+    for l in livres:
+        if l["auteur"].strip().lower() not in COLLECTIFS:
+            principaux.setdefault(serie_de(l["titre"]), [])
+            if l["auteur"] not in principaux[serie_de(l["titre"])]:
+                principaux[serie_de(l["titre"])].append(l["auteur"])
+    for l in livres:
+        if l["fichier"] in voulus:
+            l["auteurs"] = voulus[l["fichier"]]
+        elif l["auteur"].strip().lower() in COLLECTIFS and principaux.get(serie_de(l["titre"])):
+            l["auteurs"] = principaux[serie_de(l["titre"])] + ["XXX"]
+        else:
+            l["auteurs"] = [l["auteur"]]
+
+def liens_chapitres(metas):
+    """fiches/liens-chapitres.csv (;) : fiction ; chapitre ; vers_fiction ; vers_chapitre ; libelle
+    Relie un chapitre à un spin-off, un pavé... (le lien inverse est créé tout seul).
+    fiction : nom de fichier du catalogue ; chapitre : numéro du titre (92), ou #page, ou titre exact."""
+    f = FICHES / "liens-chapitres.csv"
+    if not f.exists():
+        return {}
+    brut = f.read_bytes()
+    try: texte = brut.decode("utf-8-sig")
+    except UnicodeDecodeError: texte = brut.decode("cp1252")
+    sep = max(";,\t", key=texte.split("\n")[0].count)
+    par = {}
+    for m in metas:
+        par[m["fichier"].lower()] = par[m["slug"]] = m
+    def trouver(nom):
+        m = par.get(nom.strip().lower()) or par.get(slug(nom))
+        if not m: print("  liens-chapitres : fiction inconnue :", nom)
+        return m
+    def page_de(m, ref):
+        ref = ref.strip()
+        if not ref: return 0
+        es = m["fiche"]["sommaire"]
+        if ref.startswith("#") and ref[1:].isdigit() and int(ref[1:]) <= len(es): return int(ref[1:])
+        for e in es:
+            if ref in (e["num"], e["titre"]) or ref.lower() == e["titre"].lower(): return e["n"]
+        print("  liens-chapitres : chapitre introuvable :", m["fichier"], ref)
+    def nom(m, n):
+        e = next((e for e in m["fiche"]["sommaire"] if e["n"] == n), None)
+        suite = m["titre"].split(" – ", 1)[1] if " – " in m["titre"] else m["titre"]
+        return suite + (" · " + e["court"] if e else "")
+    res = {}
+    def ajouter(m, n, cible, ncible, t):
+        l = res.setdefault(m["slug"], {}).setdefault(str(n), [])
+        if not any(x["s"] == cible["slug"] and x["n"] == ncible for x in l):
+            l.append({"s": cible["slug"], "n": ncible, "t": t})
+    for l in csv.DictReader(io.StringIO(texte, newline=""), delimiter=sep):
+        a, b = trouver(l.get("fiction") or ""), trouver(l.get("vers_fiction") or "")
+        if not a or not b: continue
+        na, nb = page_de(a, l.get("chapitre") or ""), page_de(b, l.get("vers_chapitre") or "")
+        if na is None or nb is None or not na: continue
+        ajouter(a, na, b, nb or 1, (l.get("libelle") or "").strip() or nom(b, nb))
+        if nb: ajouter(b, nb, a, na, nom(a, na))
+    return res
 
 def nettoyer_images():
     """Supprime les images qui ne sont plus utilisées par aucun chapitre."""
@@ -1248,13 +1536,18 @@ def main():
     if fichiers and not erreurs:
         nettoyer_images()
     refaire_fiches(catalogue)
-    livres = [json.loads(m.read_text(encoding="utf-8")) for m in SITE.glob("fictions/*/meta.json")]
-    for l in livres:
-        l.pop("fiche", None)        # sert à refaire la fiche, inutile à l'accueil
-    (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";\nconst EXTRAS=" + json.dumps(extras(), ensure_ascii=False) + ";\nconst AUTEURS=" + json.dumps(auteurs(), ensure_ascii=False) + ";", encoding="utf-8")
+    metas = [json.loads(m.read_text(encoding="utf-8")) for m in sorted(SITE.glob("fictions/*/meta.json"))]
+    metas = [m for m in metas if "sommaire" in m.get("fiche", {})]
+    titres = {m["slug"]: [[e["n"], e["titre"], [g[0] for g in e["g"]]] for e in m["fiche"]["sommaire"]] for m in metas}
+    (SITE / "assets/titres.js").write_text("const TITRES=" + json.dumps(titres, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
+    liens_ch = liens_chapitres(metas)
+    livres = [{k: v for k, v in m.items() if k != "fiche"} for m in metas]       # la fiche sert à refaire la page, inutile à l'accueil
+    miniatures(livres)
+    attribuer_auteurs(livres)
+    (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";\nconst EXTRAS=" + json.dumps(extras(), ensure_ascii=False) + ";\nconst AUTEURS=" + json.dumps(auteurs(), ensure_ascii=False) + ";\nconst LIENSCH=" + json.dumps(liens_ch, ensure_ascii=False) + ";", encoding="utf-8")
     corps = ('<img class="accueil-logo" src="assets/logo.webp" alt="FicEnLivre"><div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
              'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
-             '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Un mot ou une phrase">'
+             '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Titre de fiction, arc, partie ou chapitre">'
              '<button class="btn">Rechercher</button><button type="button" class="btn" id="plusf" aria-expanded="false" aria-controls="filtres" title="Filtres">+</button></form><div id="trouves"></div></section>'
              '<h2 class="sec">Fictions</h2><div class="filtres" id="filtres" hidden>'
              '<select id="auteur"><option value="">Tous les auteurs</option></select>'

@@ -1,1 +1,18 @@
-[{"titre": "Extra : Lectures culinaires", "texte": "Oishinbo : dictionnaire de recettes", "url": "oishinbo/index.html", "couverture": "couvertures/extra-lectures-culinaires.webp"}]
+[
+ {
+  "titre": "Extra : Lectures culinaires",
+  "texte": "Oishinbo et Yakitate!! Japan : dictionnaires de recettes",
+  "liens": [
+   {
+    "nom": "Oishinbo",
+    "url": "oishinbo/index.html?manga=oishinbo",
+    "couverture": "couvertures/extra-lectures-culinaires.webp"
+   },
+   {
+    "nom": "Yakitate!! Japan",
+    "url": "oishinbo/index.html?manga=yakitate",
+    "couverture": "couvertures/extra-yakitate.webp"
+   }
+  ]
+ }
+]
