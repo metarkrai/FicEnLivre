@@ -17,7 +17,7 @@ chapitre:
 episode: 
 pages: 149-160, 188-193
 image: y21-eau-bien-dosee.jpg
-planches: y21-eau-bien-dosee.jpg | Plus ou moins d'eau peut être délicieux, si c'est voulu
+planches: 
 statut: à vérifier
 resume: Idée d'Azuma : ajouter beaucoup d'eau à la pâte, avec de la pomme de terre, pour qu'elle reste moelleuse sur l'étagère.
 sources: yakitate.fandom.com (page Ja-pan) ; Yakitate!! Japan t.21 p.149-160, 188-193 (principes) ; pain à la purée de pommes de terre (Démotivateur) pour l'ordre de grandeur

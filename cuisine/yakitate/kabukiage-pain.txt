@@ -18,7 +18,7 @@ chapitre: 11
 pages: 93-97
 episode: 7
 image: y02-friture-kabukiage.jpg
-planches: y02-kabukiage-croustille.jpg | Le pain frit croustille comme un kabukiage : p.93; y02-pain-rassis-frit.jpg | Pain invendu trempé dans une sauce puis frit : p.95
+planches: 
 statut: à vérifier
 resume: Du pain sec en dés, frit, puis enrobé d'un caramel de sauce soja : un en-cas croquant.
 note_interne: Le tome 2 présente un pain frit enrobé d'une sauce saké-soja, rappelant les crackers de riz kabuki-age (p.93-96). La glace est reconstituée d'après le caramel des karinto (voir sources) : dosage non testé.

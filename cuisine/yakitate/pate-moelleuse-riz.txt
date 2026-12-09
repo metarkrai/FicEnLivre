@@ -18,7 +18,7 @@ chapitre: 160-161
 pages: 143-171
 episode: 
 image: y18-remixage.jpg
-planches: y18-gluten-casse.jpg | Le gluten cassé après la première pousse (p.166) ; y18-remixage.jpg | Le remixage : pétrir de nouveau après la fermentation (p.168)
+planches: 
 statut: à vérifier
 resume: Deux idées du manga pour une pâte très moelleuse : battre le beurre avant de le mêler, et pétrir de nouveau après la première pousse.
 note_interne: Lu page par page (p.143-171). Le « pain moelleux comme du riz fraîchement cuit » (p.164, 181-182) vient de ces deux techniques. Le manga affirme que le remixage donne un gluten « encore plus fort » et une pâte plus moelleuse (p.168-169), et que personne ne l'utilise plus ; réalité : rebattre et dégazer la pâte après la première pousse est une étape courante (elle répartit le gaz) mais l'effet « ultime » n'est pas vérifié. Le pain « récipient » n'est pas dans ce tome. Aucune quantité.

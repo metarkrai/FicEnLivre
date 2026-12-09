@@ -18,7 +18,7 @@ chapitre: 8
 pages: 41-44
 episode: 5
 image: y02-chevre-traite.jpg
-planches: y02-globules-gras.jpg | Les globules gras du lait de chèvre sont plus petits : p.44; y02-traite-chevre.jpg | Traite d'une chèvre : p.41
+planches: 
 statut: à vérifier
 resume: Le lait de chèvre se substitue au lait de vache dans une pâte à pain, mais il n'est pas sûr en cas d'allergie au lait de vache.
 note_interne: Dans le tome 2, un pain au lait et au beurre de chèvre est présenté comme adapté aux personnes allergiques au lait de vache, avec des arguments sur les globules gras et la taurine (p.41-44). Affirmation non retenue : les protéines du lait de chèvre sont proches de celles du lait de vache. Les chiffres du manga (globules gras plus petits, 20 fois plus de taurine) ne sont pas vérifiés.

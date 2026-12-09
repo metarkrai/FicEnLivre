@@ -18,7 +18,7 @@ chapitre: 13
 pages: 121-141, 190-191
 episode: 27
 image: y02-pain-cuiseur-riz.jpg
-planches: y02-pain-cuiseur-riz-g1.jpg | La pâte bouletée au fond de la cuve ; y02-pain-cuiseur-riz-g2.jpg | Après la première pousse, la pâte a gonflé ; y02-pain-cuiseur-riz-g3.jpg | Seconde pousse dans la cuve, couvercle fermé ; y02-pain-cuiseur-riz-g4.jpg | Le dessous du pain après le premier cycle de cuisson ; y02-pain-cuiseur-riz-g5.jpg | La pâte qui cuit au contact de la cuve
+planches: y02-pain-cuiseur-riz-g1.jpg | La pâte bouletée au fond de la cuve; y02-pain-cuiseur-riz-g3.jpg | Seconde pousse dans la cuve, couvercle fermé; y02-pain-cuiseur-riz-g4.jpg | Le dessous du pain après le premier cycle de cuisson; y02-pain-cuiseur-riz-g5.jpg | La pâte qui cuit au contact de la cuve
 statut: à vérifier
 resume: Pain rond cuit dans la cuve du cuiseur à riz : deux pousses, puis un cycle de cuisson en retournant le pain.
 note_interne: Le tome 2 donne la recette du « Ja-pan n° 2 » (p.140 et 190) : 1 tasse et demie de farine, 1,5 c. à café de sel, 1 c. à café de levure sèche, 1,5 c. à soupe de beurre, 1,5 c. à soupe de sucre, environ 30 ml de lait et 170 ml d'eau ; deux pousses d'une heure, trois cuissons en retournant le pain deux fois. Ces quantités ne forment pas une pâte cohérente (trop d'eau, trop de sel) : elles sont remplacées ici par un dosage de recettes de fabricants. Fermentation à maintenir au-dessus de 86 °F soit 30 °C (p.191). Le manga explique que la cuve ne dépasse pas 230 °F alors qu'un four monte à 356 °F : non vérifié, non repris. Dégazage « en laissant tomber la pâte de 50 cm » non repris.

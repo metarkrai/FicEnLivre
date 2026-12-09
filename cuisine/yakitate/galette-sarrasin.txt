@@ -17,7 +17,7 @@ chapitre: 186
 episode: 
 pages: 56-58
 image: y21-galette-sarrasin.jpg
-planches: y21-galette-sarrasin.jpg | Galette, crêpe de farine de sarrasin; y21-galette-sarrasin.jpg | La galette de farine de sarrasin : p.57; y21-galette-pliee.jpg | Galette pliée en carré : p.57; y21-galette-couches.jpg | L'humidité reste retenue par la seconde couche : p.58
+planches: y21-galette-couches.jpg | L'humidité reste retenue par la seconde couche : p.58
 statut: à vérifier
 resume: Crêpe de sarrasin croustillante, utilisée comme enveloppe qui retient l'humidité.
 sources: Yakitate!! Japan t.21 p.56-58 ; recettes de galettes bretonnes usuelles

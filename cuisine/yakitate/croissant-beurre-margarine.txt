@@ -18,7 +18,7 @@ chapitre:
 pages: 133
 episode: 
 image: y07-croissant-beurre-margarine.jpg
-planches: y07-croissant-margarine-beurre.jpg | Croissant à la margarine (courbe) et au beurre (droit) : p.133; y07-croissant-coupe.jpg | Couper le pain pour le comparer : p.133
+planches: y01-croissant-cru.jpg | Croissant façonné, prêt pour le four : p.122; y01-croissant-cuit.jpg | Croissant cuit présenté à l'examen : p.126; y05-croissants-four.jpg | Croissants à la cuisson : p.164; y05-croissant-brillant.jpg | Croissant doré et brillant : p.166
 statut: à vérifier
 resume: En boulangerie française, un croissant droit est d'ordinaire au beurre, un croissant courbé à la margarine.
 note_interne: Tome 7 p.133 : deux croissants légendés « margarine » (courbé) et « beurre » (droit) ; le personnage dit qu'un Français arrivant au Japon croit n'y trouver que des croissants à la margarine, et que le croissant droit est au beurre, la tradition locale. L'usage de la forme est une convention de boulangerie, pas une règle légale.

@@ -18,7 +18,7 @@ chapitre:
 pages: 133
 episode: 
 image: y07-pain-campagne.jpg
-planches: y07-pain-campagne-gout.jpg | Goûter un pain de campagne : p.133
+planches: 
 statut: à vérifier
 resume: Miche rustique de farine T80 et d'un peu de seigle, croûte épaisse, mie dense qui se garde plusieurs jours.
 note_interne: Tome 7 p.133-134 : le personnage présente un pain de campagne « pain de la campagne française » à goûter ; un pain français peut paraître sec à un Japonais, mais la salive plus abondante des Occidentaux rend cette sécheresse agréable (affirmation du manga, non vérifiée). Recette reconstituée, quantités non données par le manga, non testée.

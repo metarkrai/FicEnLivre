@@ -18,7 +18,7 @@ chapitre:
 pages: 46, 60, 124-126
 episode: 
 image: y19-super-baking-powder.jpg
-planches: y19-super-baking-powder.jpg | La levure chimique (« baking powder ») : p.46; y19-baking-powder-composition.jpg | Bicarbonate, acide tartrique, acide citrique : p.46; y19-vapeur-vs-pain-normal.jpg | Le pain vapeur gonfle d'un coup, le pain à la levure lentement : p.60; y19-explosions-123.jpg | Trois zones qui gonflent l'une après l'autre : p.124; y19-moule-froid.jpg | Les zones froides gonflent plus tard : p.126; y19-kuri-kinton-gele.jpg | Le kuri kinton glacé dans la pâte liquide : p.126
+planches: y19-explosions-123.jpg | Trois zones qui gonflent l'une après l'autre : p.124; y19-moule-froid.jpg | Les zones froides gonflent plus tard : p.126
 statut: à vérifier
 resume: Pain cuit à la vapeur en 10 à 15 minutes, gonflé par la levure chimique ; le manga y ajoute une astuce de zones de température.
 note_interne: Lu page par page (tome 19). Le manga ne donne aucune quantité. L'astuce des « trois explosions » (p.124-126, pâte liquide en moule, kuri kinton gelé sur les côtés) est présentée comme une invention de Kuroyan et du panda : l'idée de zones de température est plausible mais la mise en pratique n'est pas vérifiée. Recette reconstituée d'après des recettes courantes (cookpad Japon : 10 minutes de vapeur ; Kikkoman : farine 200 g, levure chimique 2 c. à café, sucre 3 c. à soupe).

@@ -17,7 +17,7 @@ pages: 193-194
 chapitre: 
 episode: 
 image: y21-pizza-takoyaki.jpg
-planches: y21-pizza-takoyaki.jpg | Pizza takoyaki Ja-pan d'Azuma, fin du tome 21
+planches: 
 statut: à vérifier
 resume: Boule à deux couches de pâte.
 sources: yakitate.fandom.com, page Ja-pan (liste des Ja-pan)

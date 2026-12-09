@@ -17,7 +17,7 @@ chapitre: 189
 episode: 
 pages: 122-123
 image: y21-mozzarella-bufflonne.jpg
-planches: y21-mozzarella-bufflonne.jpg | Bufflonne Murrah et mozzarella; y21-bufflonne.jpg | La bufflonne et la mozzarella : p.122; y21-mozzarella-memo.jpg | Mozzarella du Japon et mozzarella d'Italie : p.123
+planches: 
 statut: à vérifier
 resume: Mozzarella au lait de bufflonne, fromage frais très périssable.
 sources: Yakitate!! Japan t.21 p.122-123

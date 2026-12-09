@@ -17,7 +17,7 @@ episode:
 chapitre: 185-187
 pages: 32-47, 81-92
 image: y21-shiratamako-absorbe.jpg
-planches: y21-shiratamako-absorbe.jpg | Le shiratamako absorbe l'eau superflue
+planches: 
 statut: à vérifier
 resume: Pancake fait avec un mélange du commerce et du shiratamako, qui reste moelleux, même réchauffé.
 sources: Yakitate!! Japan t.21 p.32-35 ; recettes de pancake japonais au mélange hotcake (Niji Spiral, Morinaga)

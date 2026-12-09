@@ -18,7 +18,7 @@ chapitre:
 pages: 158-182
 episode: 
 image: y19-ingredients-lukewarm.jpg
-planches: y19-ingredients-lukewarm.jpg | Farine de force et farine ordinaire : p.158; y19-eau-1-5-fois.jpg | On verse une fois et demie la quantité d'eau habituelle : p.160; y19-refrigerateur.jpg | Refroidir exprès au réfrigérateur : p.165; y19-soba-froid-eau.jpg | La farine de force retient plus d'eau, donc pas de durcissement : p.182
+planches: 
 statut: à vérifier
 resume: Nikuman à 80 % de farine de force et 20 % de farine ordinaire, avec 1,5 fois l'eau, servi froid.
 note_interne: Lu page par page (tome 19, p.158-182). Le manga donne les proportions de farine (80/20) et une fois et demie l'eau habituelle d'un nikuman, mais pas de poids ; garniture « comme un nikuman ordinaire » (p.162), vapeur après la levée. Les poids ci-dessous sont reconstitués (nikuman habituel : environ 50 % d'eau, soit 75 % ici), à tester. L'explication « la farine de force retient plus d'eau » est celle du manga.

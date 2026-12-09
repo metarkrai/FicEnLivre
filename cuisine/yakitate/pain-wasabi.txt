@@ -16,7 +16,7 @@ tome: 3
 chapitre: 
 episode: 9
 image: y03-wasabi.jpg
-planches: y03-wasabi-racine.jpg | La racine de wasabi et son effet antibactérien : p.21; y03-wasabi-raifort-pain.jpg | Raifort ou wasabi sur du pain : p.21
+planches: 
 statut: à vérifier
 resume: Pain relevé au wasabi.
 sources: japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 32, quantités reprises et traduites

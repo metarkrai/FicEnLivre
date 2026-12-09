@@ -18,7 +18,7 @@ chapitre: 155-156
 pages: 73-78
 episode: 
 image: y18-bois-pommier.jpg
-planches: y18-bois-pommier.jpg | Le bois de pommier pour fumer un produit sucré (p.74); y18-fut-fumage.jpg | Un fût et du bois de pommier pour fumer la confiture : p.73; y18-confiture-fumee.jpg | La confiture fumée terminée : p.77
+planches: y18-bois-pommier.jpg | Le bois de pommier pour fumer un produit sucré (p.74); y18-confiture-fumee.jpg | La confiture fumée terminée : p.77
 statut: à vérifier
 resume: Fumer à une température modérée avec un bois fruitier, comme le pommier pour une confiture.
 note_interne: Le manga indique (note p.73) : fumage tiède entre 30 °C et 80 °C ; il cite aussi le fumage à froid (15 à 30 °C) et à chaud (120 à 140 °C). Les ordres de grandeur du fumage à chaud de la littérature varient (60 à 120 °C selon la source).

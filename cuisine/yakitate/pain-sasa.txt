@@ -17,7 +17,7 @@ chapitre:
 pages: 139-140, 126
 episode: 
 image: y19-the-bambou.jpg
-planches: y19-the-bambou.jpg | Le sasa sert aussi, séché et moulu, à faire du thé : p.139; y19-vapeur-bambou.jpg | Feuilles de bambou dans l'eau thermale de la vapeur : p.140; y19-kuri-kinton-gele.jpg | Le kuri kinton glacé posé dans la pâte liquide : p.126
+planches: y19-vapeur-bambou.jpg | Feuilles de bambou dans l'eau thermale de la vapeur : p.140
 statut: à vérifier
 resume: Parfum de sasa et châtaigne.
 

@@ -18,7 +18,7 @@ chapitre: 33
 pages: 5-27
 episode: 
 image: y05-pain-tortue.jpg
-planches: y05-pain-tortue-vert.jpg | Le pain tortue à la croûte verte : p.5; y05-cuisson-basse-temperature.jpg | Cuisson longue à basse température : p.20
+planches: y05-pain-tortue-vert.jpg | Le pain tortue à la croûte verte : p.5
 statut: à vérifier
 resume: Pâte brioche légère colorée par 1 à 3 % de matcha en poudre par rapport à la farine, cuite à coloration claire pour garder le vert.
 note_interne: Ouverture du tome 5 (p.5-27) : un pain vert qui reste vert à la sortie du four, présenté comme de la « magie ». Le manga l'explique par une cuisson « ultra-basse température et longue durée » (environ 300 °F, soit 150 °C, au lieu de 400 à 425 °F), qui évite le brunissage mais dessèche la mie et fait perdre la saveur (p.7, 18, 20, 26). Il montre aussi un pain tortue et un enrobage de sirop de malt façon pomme d'amour (p.27) : gags non repris. Aucune quantité n'est donnée.

@@ -18,7 +18,7 @@ chapitre: 153-158
 pages: 5-12, 18-23, 56-62, 73-78, 87-95
 episode: 
 image: y18-sucre-temperature.jpg
-planches: y18-lave-infrarouge.jpg | Pot en pierre de lave : rayons infrarouges lointains (p.6) ; y18-sucre-temperature.jpg | Courbe du sucré selon la température (p.57)
+planches: y18-lave-infrarouge.jpg | Pot en pierre de lave : rayons infrarouges lointains (p.6)
 statut: à vérifier
 resume: Duel de confitures au tome 18 : une confiture servie tiède, un vin de pourriture noble, un flambage au calvados et un fumage au bois de pommier.
 note_interne: Lu page par page (p.0-200). Aucune quantité dans le manga pour les confitures. Les confitures « ultimes » de Tsutsumi (pot en lave, flambage) et de Kanmuri (fumée de pommier, vin kifu) sont des idées mises en scène ; je n'en tire que les techniques réelles : servir tiède, flamber à un alcool de 40 %, fumer à tiède avec du bois fruitier.

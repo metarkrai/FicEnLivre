@@ -18,7 +18,7 @@ episode:
 image: y01-pate-qui-pousse.jpg
 tome: 1, 19
 pages: 102-103 (tome 19)
-planches: y19-roumen-schema.jpg | Le roumen : mettre de côté un quart de la pâte, l'ajouter à la fournée suivante : p.102; y19-roumen-anguille.jpg | Comme la sauce d'une maison d'anguille, qu'on complète sans la renouveler : p.103
+planches: 
 statut: à vérifier
 resume: Un reste de pâte de la veille.
 

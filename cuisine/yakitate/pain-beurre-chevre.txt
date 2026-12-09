@@ -18,7 +18,7 @@ chapitre: 8
 pages: 27-30
 episode: 5
 image: y02-chevre-traite.jpg
-planches: y02-baguette-beurre-chevre.jpg | Baguette pétrie au beurre de chèvre : p.28; y02-beurre-de-chevre.jpg | Le beurre de lait de chèvre : p.29; y02-baguette-kawachi.jpg | Baguette sans produit laitier : p.27
+planches: y02-baguette-beurre-chevre.jpg | Baguette pétrie au beurre de chèvre : p.28
 statut: à vérifier
 resume: Pain enrichi de lait de chèvre et de beurre de chèvre, au goût plus marqué qu'un pain au lait de vache.
 note_interne: Dans le tome 2, Azuma fait un beurre à partir de lait de chèvre et le pétrit dans le pain (p.28-30), présenté comme sans risque pour les allergiques : non retenu, voir lait-de-chevre. Recette de base conservée de l'ancienne fiche, temps de cuisson corrigé.

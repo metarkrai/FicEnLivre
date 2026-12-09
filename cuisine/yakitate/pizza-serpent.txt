@@ -17,7 +17,7 @@ chapitre:
 episode: 
 pages: 173-186
 image: y21-pizza-serpent-sauce.jpg
-planches: y21-pizza-serpent-sauce.jpg | Sauce plus réduite au centre qu'aux bords
+planches: 
 statut: à vérifier
 resume: Pizza à pâte peu hydratée, en longue bande roulée en spirale, qui reste croustillante même posée sur une étagère.
 sources: Yakitate!! Japan t.21 p.173-186 (principes) ; recettes de pâte à pizza et de réduction de sauce tomate usuelles
