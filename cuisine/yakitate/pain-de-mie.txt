@@ -18,7 +18,7 @@ chapitre: 1
 pages: 17-18, 33-34
 episode: 1
 image: y01-pain-de-mie.jpg
-planches: y01-pain-de-mie-g1.jpg | Les ingrédients sur le plan de travail ; y01-pain-de-mie-g2.jpg | Pétrir à la main, pâte encore collante ; y01-pain-de-mie-g3.jpg | La pâte rassemblée en boule ; y01-pain-de-mie-g4.jpg | Diviser la pâte en quatre pâtons égaux
+planches: y01-pain-de-mie-g1.jpg | Les ingrédients sur le plan de travail; y01-pain-de-mie-g2.jpg | Pétrir à la main, pâte encore collante; y01-pain-de-mie-g3.jpg | La pâte rassemblée en boule; y01-pain-de-mie-g4.jpg | Diviser la pâte en quatre pâtons égaux
 statut: à vérifier
 resume: Pain de mie pétri à la main : farine, sucre, sel, beurre, levure et lait, deux pousses, quatre pâtons dans le moule.
 note_interne: Chiffres lus dans le tome 1 : pétrissage de 12 à 15 minutes, gluten formé en 5 minutes environ (p.17) ; pâte divisée en quatre pièces égales, deux fermentations, four à 425 °F soit environ 220 °C pendant environ 45 minutes (p.33). Aucune quantité d'ingrédient n'est donnée : la recette ci-dessous est reconstituée et non testée. Atelier réglé vers 86 °F soit 30 °C (p.40).

@@ -18,7 +18,7 @@ chapitre: 51
 pages: 9-10, 16, 23-26
 episode: 
 image: y07-baguettes-vapeur-four.jpg
-planches: 
+planches: y07-baguette-louis-xiv.jpg | Les longues baguettes à la cour de Louis XIV : p.23; y07-baguette-napoleon.jpg | Longueur de la baguette fixée sous Napoléon : p.23
 statut: à vérifier
 resume: La croûte fine d'une baguette craque et se fendille en refroidissant, grâce à la vapeur de cuisson.
 note_interne: Tome 7 : concours de baguettes ; la baguette qui « chante » (p.26) renvoie au crépitement de la croûte au refroidissement. Les épisodes de baguette suspendue, percée de baguettes en bois ou dansante, et les récits sur Napoléon et Louis XIV sont comiques ou non vérifiés, non repris. Aucune quantité donnée.

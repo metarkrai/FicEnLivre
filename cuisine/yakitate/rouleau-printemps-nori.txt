@@ -18,7 +18,7 @@ chapitre: 160-161
 pages: 150, 182-185
 episode: 
 image: y18-rouleau-printemps.jpg
-planches: y18-rouleau-printemps.jpg | Rouleau de printemps frais : idée d'Azuma (p.183)
+planches: 
 statut: à vérifier
 resume: Du nori mijoté au cola est enveloppé dans du papier de riz, puis entouré de pâte à pain.
 note_interne: Lu page par page. Le manga explique (p.183-185) : le nori cuit au cola posé directement dans la pâte la rendrait collante par l'humidité ; l'envelopper d'abord dans du papier de riz protège la pâte, qui s'enroule ensuite autour. Aucune forme ni quantité de pain visible au-delà de la silhouette (p.172). Il s'agit du Ja-pan du tome 18, mais je n'ai pas le numéro officiel (à chercher sur le wiki).

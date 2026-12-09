@@ -17,7 +17,7 @@ tome: 6
 chapitre: 
 episode: 
 image: y06-lavage-gluten.jpg
-planches: y06-pate-etiree.jpg | La pâte s'étire comme un gâteau de riz : p.118
+planches: y06-pate-collante.jpg | Une pâte très collante, soulevée à deux mains : p.86; y06-pate-etiree.jpg | La pâte s'étire comme un gâteau de riz : p.118; y06-pate-elastique.jpg | Pâte élastique à forte teneur en eau : p.117
 statut: à vérifier
 resume: Mie très élastique.
 sources: japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 60, quantités reprises et traduites

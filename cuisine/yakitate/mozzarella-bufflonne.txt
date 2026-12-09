@@ -17,7 +17,7 @@ chapitre: 189
 episode: 
 pages: 122-123
 image: y21-mozzarella-bufflonne.jpg
-planches: 
+planches: y21-bufflonne.jpg | La bufflonne et la mozzarella : p.122
 statut: à vérifier
 resume: Mozzarella au lait de bufflonne, fromage frais très périssable.
 sources: Yakitate!! Japan t.21 p.122-123

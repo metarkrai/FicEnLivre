@@ -20,7 +20,7 @@ note_interne: Tome 5 (p.119-126) : la « levure marine » cultivée à partir d'
 sources: recette adaptée ; cuisson : voir la fiche cuisson
 verification: 07/12/2026, adaptation maison
 image: y05-pain-algues.jpg
-planches: y05-pain-algues-levure-mer.jpg | Le pain aux algues et la levure marine : p.119; y05-pain-algues-main.jpg | Le pain aux algues, forme finale : p.122
+planches: y05-pain-algues-levure-mer.jpg | Le pain aux algues et la levure marine : p.119; y05-pate-sous-la-chaleur.jpg | Pétrir la pâte dans une salle surchauffée : p.121; y05-pain-algues-main.jpg | Le pain aux algues, forme finale : p.122; y05-levure-oceanique.jpg | La levure marine, rare et difficile à cultiver : p.123
 statut: à vérifier
 resume: Petit pain français évoquant la mer.
 

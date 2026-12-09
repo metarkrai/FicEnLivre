@@ -18,7 +18,7 @@ chapitre: 51
 pages: 9-10
 episode: 
 image: y07-baguettes-vapeur-four.jpg
-planches: y07-seau-vapeur.jpg | Un grand seau d'eau pour régler la vapeur : p.10
+planches: y07-vapeur-four-eau.jpg | Les fines gouttes d'eau sur la pâte : p.10; y07-seau-eau-four.jpg | De l'eau versée dans un récipient pour fabriquer la vapeur : p.9; y07-seau-vapeur.jpg | Un grand seau d'eau pour régler la vapeur : p.10
 statut: à vérifier
 resume: Un peu d'eau versée dans le four chaud au moment d'enfourner garde la croûte souple le temps que le pain gonfle, puis la rend fine et craquante.
 note_interne: Tome 7 p.9-10 : le personnage explique que la croûte de la baguette est croustillante grâce aux fines gouttes d'eau déposées sur la pâte et séchées à haute température, et que les fours professionnels ont un injecteur de vapeur ; il verse un grand seau d'eau pour régler la quantité. La version du manga (baguette chantante, baguette percée de baguettes en bois, vapeur passant dans la pâte, p.38-40) est une invention comique, non reprise. Quantité d'eau reconstituée à partir de recettes courantes.

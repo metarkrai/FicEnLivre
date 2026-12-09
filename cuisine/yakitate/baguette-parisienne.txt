@@ -18,7 +18,7 @@ chapitre: 9
 pages: 155-160
 episode: 
 image: y01-baguette-parisienne.jpg
-planches: y01-baguette-parisienne-g1.jpg | Les coups de lame ouverts à la cuisson ; y01-baguette-parisienne-g2.jpg | Une baguette cuite, grigne dorée ; y01-baguette-parisienne-g3.jpg | Détail du coup de lame
+planches: y01-baguette-parisienne-g1.jpg | Les coups de lame ouverts à la cuisson; y01-baguette-parisienne-g2.jpg | Une baguette cuite, grigne dorée; y01-baguette-parisienne-g3.jpg | Détail du coup de lame
 statut: à vérifier
 resume: Baguette marquée de cinq coups de lame, cuite à four très chaud avec de la vapeur.
 note_interne: Le tome 1 montre plusieurs baguettes présentées en concours (p.156-159) ; aucune recette ou quantité n'est donnée. Recette reconstituée et non testée.

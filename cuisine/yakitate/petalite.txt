@@ -18,7 +18,7 @@ chapitre:
 pages: 29-30, 189
 episode: 21
 image: y06-four-pierre.jpg
-planches: 
+planches: y06-four-pierre-infos.jpg | Un four en pierre et ses infrarouges lointains : p.189
 statut: à vérifier
 resume: Une plaque de pierre posée dans le four stocke la chaleur et la rend au pain.
 note_interne: Tome 6 p.29-30 et p.189 : le manga attribue au four de pierre des « infrarouges lointains » et dit que la pétalite en émet dix fois plus que n'importe quel métal : affirmation non vérifiée, non reprise. Retenu : le principe de la pierre posée dans le four, qui est réel. Préchauffage 45 minutes tiré d'un site de boulangerie.

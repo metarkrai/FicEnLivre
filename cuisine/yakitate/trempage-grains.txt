@@ -18,7 +18,7 @@ chapitre: 53
 pages: 79-81
 episode: 
 image: 
-planches: 
+planches: y07-autodigestion.jpg | Les grains sécrètent leurs enzymes dans l'eau froide : p.80; y07-celeri-trempe.jpg | Tremper les fibres dures pour les ramollir : p.81
 statut: à vérifier
 resume: Grains et fibres durs trempés dans l'eau, de quelques heures à une nuit, avant d'être mêlés à la pâte.
 note_interne: Tome 7 p.79-81 : le personnage explique que des grains durs gardés dans l'eau à basse température, par exemple au réfrigérateur, ramollissent en sécrétant leurs propres enzymes qui lancent une fermentation ; il appelle ce phénomène une « auto-digestion ». Le trempage est réel ; l'explication par les enzymes des grains est plausible mais le terme du manga n'est pas un terme de boulangerie courant. Un autre personnage compare avec des restaurants qui font tremper des légumes riches en fibres. Quantités recoupées en ligne.

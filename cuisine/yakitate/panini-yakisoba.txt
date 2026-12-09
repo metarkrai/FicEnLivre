@@ -20,7 +20,7 @@ note_interne: Tome 4 (p.141-148) : Azuma écrase ses petits pains avec les nouil
 sources: Delish Kitchen (yakisoba pan, nouilles à la vapeur, sauce Worcestershire, pain grillé) ; Sudachi Recipes (koppe pan)
 verification: 07/12/2026, recoupé
 image: y04-panini.jpg
-planches: y04-panini-okonomiyaki.jpg | Un pain pressé à chaud, comme un panini : p.147
+planches: y04-panini-okonomiyaki.jpg | Un pain pressé à chaud, comme un panini : p.147; y04-panini-presse.jpg | Panini pressé et grillé : p.147
 statut: à vérifier
 resume: Pain aux nouilles sautées, écrasé et grillé comme un okonomiyaki.
 

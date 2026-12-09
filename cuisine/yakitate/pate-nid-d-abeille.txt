@@ -18,7 +18,7 @@ chapitre: 129, 132
 pages: 90-93, 132, 149-158, 176-179
 episode: 
 image: y15-nid-d-abeille.jpg
-planches: y15-tarte-thon-poeles.jpg | Lanières de thon gras saisies sur la tarte : p.150; y15-tarte-etapes.jpg | Fond cuit d'abord, thon posé, retour au four très chaud : p.150
+planches: y15-deux-pates.jpg | Une pâte dense comme une pâte brisée : p.132; y15-tarte-thon-poeles.jpg | Lanières de thon gras saisies sur la tarte : p.150; y15-tarte-etapes.jpg | Fond cuit d'abord, thon posé, retour au four très chaud : p.150; y15-choux-dans-pate.jpg | Ajouter de la pâte à choux dans la pâte brisée : p.157; y15-nid-d-abeille-schema.jpg | Croustillant de la pâte et moelleux du chou : p.158
 statut: à vérifier
 resume: Idée du manga : mélanger de la pâte à choux à une pâte dense pour obtenir des alvéoles ; le thon gras est posé dessus et saisi.
 note_interne: Lu page par page (tome 15). Adversaire d'Azuma au match d'Ōma : la tarte « super seared tuna tart » (p.150-158). Le manga ne donne aucune quantité ni technique de mélange ; les proportions ci-dessous sont à tester. Le thon toro cru doit être de qualité sushi. Les gags (cheveux de Kuroyanagi, etc.) sont écartés.

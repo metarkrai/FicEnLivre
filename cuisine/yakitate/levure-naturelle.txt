@@ -18,7 +18,7 @@ chapitre: 8
 pages: 38-39
 episode: 
 image: y02-levure-naturelle.jpg
-planches: 
+planches: y02-levures-naturelles.jpg | Levures naturelles : pomme, raisin, saké, yaourt : p.39
 statut: à vérifier
 resume: Des raisins secs non traités laissés dans l'eau fermentent en 2 à 3 jours : le liquide pétillant sert à lever la pâte.
 note_interne: Le tome 2 cite plusieurs levures naturelles (type pomme, raisin, riz brun germé dit « type saké », seigle dit « type acide ») avec des planches de présentation (p.39). Les bienfaits attribués au riz germé dans le manga ne sont pas repris. Dosage de départ pris sur des recettes en ligne, non testé.

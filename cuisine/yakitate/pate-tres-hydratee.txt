@@ -18,7 +18,7 @@ chapitre: 9
 pages: 160-163
 episode: 
 image: y01-pate-tres-hydratee.jpg
-planches: y01-pate-tres-hydratee-g1.jpg | Plier la pâte dans son bac ; y01-pate-tres-hydratee-g2.jpg | La pâte renversée sur un plan fariné ; y01-pate-tres-hydratee-g3.jpg | Travailler la pâte à la main, sans la pétrir
+planches: y01-pate-tres-hydratee-g1.jpg | Plier la pâte dans son bac; y01-pate-tres-hydratee-g2.jpg | La pâte renversée sur un plan fariné; y01-pate-tres-hydratee-g3.jpg | Travailler la pâte à la main, sans la pétrir
 statut: à vérifier
 resume: Une pâte contenant 75 à 85 % d'eau se travaille par plis successifs, pas par pétrissage.
 note_interne: Le tome 1 montre des gestes de travail sur une pâte collante (p.160-163) sans donner de pourcentage. Pourcentage donné ici d'après des sources générales : baguette 62 à 68 %, pain de mie 58 à 65 %, ciabatta 75 à 85 %.

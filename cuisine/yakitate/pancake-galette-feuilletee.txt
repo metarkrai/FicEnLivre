@@ -17,7 +17,7 @@ chapitre: 186-187
 episode: 
 pages: 56-67, 81-91
 image: y21-gelee-miel-dedans.jpg
-planches: 
+planches: y21-couches-galette.jpg | Trois couches de galette autour de la pâte
 statut: à vérifier
 resume: Pancake de van der Hesselink : pâte entourée de couches de galette de sarrasin, avec de la gelée de miel au centre.
 sources: Yakitate!! Japan t.21 p.56-67, 81-91 (principes) ; recettes de galette de sarrasin et de gelée au miel usuelles

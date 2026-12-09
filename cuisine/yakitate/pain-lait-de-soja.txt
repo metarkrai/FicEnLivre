@@ -18,7 +18,7 @@ chapitre: 1
 pages: 33-40
 episode: 1
 image: y01-pain-lait-de-soja.jpg
-planches: y01-pain-natto.jpg | Le pain servi avec du natto : p.34
+planches: y01-lait-soja-pate-divisee.jpg | Diviser la pâte en quatre parts égales : p.33; y01-pain-natto.jpg | Le pain servi avec du natto : p.34
 statut: à vérifier
 resume: Pain de mie au lait de soja, servi grillé avec du nattō et une soupe miso.
 note_interne: Dans le tome 1, le lait de soja remplace le lait pour que le pain s'accorde avec le nattō et la soupe miso, deux aliments faits de soja (p.38). Le pain est présenté comme le « Ja-pan n° 1 » de Kazuma (p.42). Quantités non données : recette reconstituée, non testée.
