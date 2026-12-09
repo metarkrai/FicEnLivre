@@ -1,0 +1,55 @@
+nom: Pâte nid d'abeille et tarte au thon saisi
+japonais: ハニカムペストリー
+litteral: « pâte en nid d'abeille »
+romaji: hanikamu pesutorī
+anglais: honeycomb pastry
+francais: pâte brisée alvéolée par ajout de pâte à choux
+en_clair: pâte à la fois croustillante comme une brisée et moelleuse comme un chou, dont la mie présente des alvéoles
+autres_noms: tarte au thon grillé de Tsubozuka
+theme: pates-patisserie
+liens: pate-a-choux, pate-sablee, pain-oursin, liste-ja-pan
+pays: France
+saveur: salé
+familles: tarte, pâtisserie
+type: fabrication
+etiquettes: pâte brisée, pâte à choux, thon, toro, avocat, saisie, Tsubozuka, Yakitate 25
+tome: 15
+chapitre: 129, 132
+pages: 90-93, 132, 149-158, 176-179
+episode: 
+image: y15-nid-d-abeille.jpg
+planches: y15-deux-pates.jpg | Une pâte dense comme une pâte brisée : p.132; y15-pate-a-choux.jpg | Et une pâte à choux : p.132; y15-tarte-thon-poeles.jpg | Lanières de thon gras saisies sur la tarte : p.150; y15-tarte-etapes.jpg | Fond cuit d'abord, thon posé, retour au four très chaud : p.150; y15-nid-d-abeille.jpg | La mie en nid d'abeille : p.155; y15-choux-dans-pate.jpg | Ajouter de la pâte à choux dans la pâte brisée : p.157; y15-nid-d-abeille-schema.jpg | Croustillant de la pâte et moelleux du chou : p.158
+statut: à vérifier
+resume: Idée du manga : mélanger de la pâte à choux à une pâte dense pour obtenir des alvéoles ; le thon gras est posé dessus et saisi.
+note_interne: Lu page par page (tome 15). Adversaire d'Azuma au match d'Ōma : la tarte « super seared tuna tart » (p.150-158). Le manga ne donne aucune quantité ni technique de mélange ; les proportions ci-dessous sont à tester. Le thon toro cru doit être de qualité sushi. Les gags (cheveux de Kuroyanagi, etc.) sont écartés.
+sources: manga tome 15 (VIZ 2009) ; fiche pate-a-choux du site (quantités courantes)
+verification: 09/12/2026, reconstitué
+
+## L'essentiel
+Dans le tome 15 (p.132, 154-158), la pâte de la tarte de Tsubozuka est une pâte dense, proche d'une pâte brisée, à laquelle on ajoute une pâte à choux, très souple et aérée. Des cavités se forment à l'intérieur, comme un nid d'abeille. La pâte reste croustillante tout en étant moelleuse comme un chou, ce qui rend le thon cru gras facile à mordre (p.156-158). Le manga précise qu'elle perd facilement sa forme si les deux pâtes ne sont pas équilibrées.
+
+## Technique
+- Pâte de base cuite d'abord (p.150), puis sortie du four.
+- Des lanières de thon gras (toro) sont posées dessus, collées par de l'avocat écrasé (p.150, 178).
+- La tarte repart dans un four très chaud pour saisir le dessus : la graisse du toro sort et donne un goût plus profond que le toro cru.
+- Au sushi, Tsubozuka coupe le thon dans le sens des tendons pour que ceux-ci n'apparaissent pas (p.90-93).
+
+## À savoir
+- Thon cru : qualité sushi, tenu au froid.
+- Une pâte à choux ajoutée à une pâte brisée est une idée du manga : testez en petite quantité.
+
+## Recette simple
+### Ingrédients
+- 150 g de pâte brisée (farine, beurre froid, eau) et 75 g de pâte à choux (voir [[pate-a-choux]])
+- 150 g de thon gras de qualité sushi, 1/2 avocat, sel, un filet d'huile d'olive
+
+### Étapes
+1. Incorporez la pâte à choux refroidie à la pâte brisée, mélangez rapidement sans trop travailler. Étalez en rond de 3 mm, piquez.
+2. Cuisez à blanc à 180 °C en chaleur statique (tournante : 160 °C), 15 à 20 minutes (tournante : 12 à 16 minutes).
+3. Écrasez l'avocat en purée fine et étalez-la en couche mince sur le fond.
+4. Posez les tranches de thon, salez.
+5. Passez 3 à 5 minutes sous le gril à 250 °C (ou au chalumeau) jusqu'à ce que le thon soit juste saisi. Servez aussitôt.
+
+## Lexique
+- 大トロ (おおとろ) ventre de thon très gras
+- アボカド avocat

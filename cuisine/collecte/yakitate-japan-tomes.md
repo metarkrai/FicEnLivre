@@ -33,3 +33,5 @@ Les numéros ont été cherchés dans le texte (OCR) des tomes 1 à 7 (édition 
 ## Remarques
 - Anpan (54-55 d'après le wiki) : le tome 1 ne montre qu'une galette brune à grains (n° 55, p.5-6) ; le lien avec l'anpan reste à vérifier, la fiche anpan n'a donc pas d'image.
 - Taille des scans : tomes 1 à 5 en 933 x 1400 px, tome 6 en 800 x 1200 px (compression variable selon les tomes). Les vignettes sont réduites à 480 px au plus et les coordonnées de recadrage se calculent page par page.
+
+| ? | pain à l'oursin chawanmushi (Ōma) | t15 p.116-188 (n° Ja-pan non relevé) | pain-oursin | y15 |

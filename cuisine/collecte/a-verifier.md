@@ -190,3 +190,8 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - Quantités de farine et d'eau du lukewarm bun : manga seulement en proportions ; poids reconstitués.
 - « Trois explosions » du pain vapeur : invention du manga, non vérifiée.
 - Numéros Ja-pan des pains de Gero non relevés.
+
+## Tome 15
+- Pain à l'oursin chawanmushi : quantités reconstituées (baguette 80 %, flan 1:3), cuisson du flan dans le pain non précisée par le manga.
+- Pâte nid d'abeille : proportions pâte brisée / choux inconnues.
+- Numéro Ja-pan d'Ōma non relevé.

@@ -1,26 +1,65 @@
-nom: Pain à l’oursin façon chawanmushi
-japonais: 
-romaji: 
-anglais: 
-francais: 
-en_clair: flan salé à l’oursin dans un bol de pain
-autres_noms: 
+nom: Pain à l'oursin façon chawanmushi
+japonais: 雲丹茶碗蒸しパン
+litteral: « pain chawanmushi à l'oursin »
+romaji: uni chawanmushi pan
+anglais: uni chawanmushi bread
+francais: pain-récipient garni d'un flan à l'œuf et à l'oursin
+en_clair: baguette courte très hydratée, laissée dans un sac fermé, évidée, martelée puis remplie d'un flan salé à l'oursin
+autres_noms: Ja-pan d'Ōma, bread bowl au chawanmushi
 theme: cuisson
-liens: 
+liens: baguettes, pate-a-choux, pate-nid-d-abeille, pate-tres-hydratee, panini-yakisoba, liste-ja-pan
 pays: Japon
-saveur: 
-familles: pain
+saveur: iodé
+familles: pain, œuf
 type: plat
-etiquettes: 
-tome: 
-chapitre: 
+etiquettes: pain-récipient, chawanmushi, oursin, uni, Ōma, flan, baguette collante, marteau, sac fermé, Yakitate 25
+tome: 15
+chapitre: 129-133
+pages: 116-117, 121-123, 129, 136-146, 160-165, 171-177, 185-188
 episode: 
-image: 
+image: y15-chawanmushi-oursin.jpg
+planches: y15-oursin-violet-blanc.jpg | L'oursin violet à chair blanche d'Ōma : p.116; y15-azuma-chawanmushi.jpg | Le pain chawanmushi d'Azuma : p.116; y15-baguette-kawachi.jpg | La baguette collante de Kawachi : p.121; y15-sac-poubelle.jpg | Le pain dans un sac poubelle fermé : p.136; y15-sac-vapeur.jpg | Le pain reprend la vapeur dans le sac et devient plus collant : p.142; y15-pain-evide.jpg | Couper le pain en deux et en retirer la mie : p.143; y15-marteau.jpg | Marteler la croûte pour la rendre dense : p.144; y15-croute-martelee.jpg | La croûte martelée : p.146; y15-chawanmushi-oursin.jpg | Le pain chawanmushi à l'oursin : p.160; y15-pain-contenant.jpg | Un pain qui sert de contenant : p.161; y15-pain-oursin-dessus.jpg | L'oursin posé sur le flan : p.162; y15-pas-de-friture.jpg | Sans friture, la croûte ne se détrempe pas : p.163; y15-marteau-pate.jpg | La croûte martelée retient le liquide : p.164; y15-sac-vapeur-2.jpg | Le sac poubelle laisse le pain absorber la vapeur : p.164; y15-croute-epaisse.jpg | Beaucoup d'eau, une croûte plus épaisse : p.165; y15-panini-chawanmushi.jpg | Même technique que le panini, puis le flan dans le pain : p.175; y15-oeufs.jpg | Les oeufs, base du chawanmushi : p.177; y15-mie-coupee.jpg | La mie retirée est coupée en petits dés : p.186; y15-croutons-oursin.jpg | Dés de pain sautés avec de l'oursin : p.186; y15-croutons-dans-pain.jpg | Les croûtons d'oursin dans le contenant : p.187
 statut: à vérifier
-resume: Flan salé à l’oursin dans un bol de pain.
+resume: Le pain-récipient du manga : une baguette collante est enfermée dans un sac, évidée, martelée, puis remplie d'un chawanmushi à l'oursin.
+note_interne: Lu page par page (tome 15, p.0-192). C'est le pain-récipient cherché (Ja-pan d'Ōma, match « Yakitate!! 25 » contre Tsubozuka). Le manga donne la méthode, aucune quantité : proportions du flan (œuf:dashi 1:3) et de la baguette reconstituées d'après des recettes courantes, à tester. Le « sac poubelle » est un gag local (sac officiel d'Ōma) : à la maison, utiliser un sac alimentaire propre ou un récipient fermé, jamais un vrai sac poubelle. L'oursin violet à chair blanche (p.114-116) est jugé plus doux que le bafun ; l'alun, conservateur des oursins expédiés, donne de l'amertume (p.112). L'œuf « Shindo Fuji » (Aomori) est cité p.176-177.
+sources: manga tome 15 (VIZ 2009) ; Just One Cookbook (chawanmushi : œuf:dashi 1:2,5, cuisson au four 180 °C au bain-marie) ; Sudachi Recipes (ratio 1:3) ; RecipeTin Japan (œuf:dashi 1:2,5 à 1:3 ; vapeur 15-18 min)
+verification: 09/12/2026, reconstitué
 
 ## L'essentiel
-Un pain creusé sert de récipient à un flan au dashi garni d'oursin violet, avec des croûtons.
+Ōma (Aomori) est connue pour son thon, ses oursins, ses calmars et ses algues. Le thon « super tuna » étant épuisé, Azuma choisit l'oursin violet. Son pain est un contenant : une baguette volontairement collante (trop d'eau), enfermée dans un sac, évidée, dont la croûte est martelée, puis remplie d'un flan salé d'œuf et d'oursin (p.160-165). La croûte martelée devient dense : elle retient le liquide sans friture et sans se fendre (p.163-165).
+
+## Technique
+1. **Une baguette trop humide** (p.121-123, 129) : courte, aux bouts arrondis, avec des coupes peu profondes, pétrie avec plus d'eau que d'habitude. Une pâte très hydratée met plus longtemps à cuire, donc la croûte devient plus épaisse (p.165).
+2. **Dans un sac fermé** (p.136-142) : le pain cuit est enfermé tout chaud. La vapeur qu'il dégage est reprise par la croûte, qui devient encore plus collante.
+3. **Évider** (p.143) : le pain est coupé en deux, la mie est retirée à la cuillère.
+4. **Marteler la croûte** (p.144-146, 164) : un petit marteau la tasse. La croûte devient dense et ne se fend pas, alors qu'une croûte de baguette ordinaire éclaterait (p.164). Le manga rapproche cette idée du panini (p.174-175).
+5. **Le flan** (p.175-177) : un chawanmushi à l'œuf. Le pain est ensuite repassé au four (p.171).
+6. **La mie récupérée** (p.185-187) : coupée en petits dés, sautée avec de l'oursin, elle devient des croûtons placés dans le contenant.
 
 ## À savoir
-Oursin très frais, au froid.
+- Pas de vrai sac poubelle à la maison : un sac alimentaire propre ou une boîte fermée suffit pour reprendre la vapeur du pain.
+- Ratio œuf:dashi : 1:3 pour un flan très tendre, 1:2,5 pour un flan plus ferme (recettes courantes).
+- Un flan cru dans une croûte : posez le pain sur une plaque et ne le remplissez qu'au moment de cuire.
+- Oursin très frais, gardé au froid. Allergènes : œuf, poisson, crustacés/mollusques selon l'assaisonnement du dashi.
+
+## Recette simple
+### Ingrédients
+- Pour 2 pains-récipients : 250 g de farine T65, 200 g d'eau (80 %), 5 g de sel, 2 g de levure de boulanger sèche
+- Flan : 1 œuf (environ 55 g), 165 g de dashi tiède, 1/4 de c. à café de sauce soja claire, 1 pincée de sel
+- 40 g d'oursin (langues d'oursin) pour la garniture et les croûtons, un peu de beurre pour les sauter
+
+### Étapes
+1. Mélangez farine, sel, levure et eau, étirez-pliez la pâte à plusieurs reprises (elle est collante). Laissez lever 1 h 30 à 2 h.
+2. Façonnez 2 pains courts aux bouts arrondis. Laissez lever 45 minutes. Incisez légèrement, enfournez à 240 °C en chaleur statique avec de la vapeur (tournante : 220 °C), 22 à 25 minutes (tournante : 18 à 22 minutes).
+3. Sortez les pains et fermez-les tout chauds dans un sac alimentaire pendant 10 minutes.
+4. Coupez chaque pain en deux, retirez la mie à la cuillère (gardez-la), martelez légèrement la croûte de l'intérieur et du dehors avec un petit marteau ou un rouleau.
+5. Coupez la mie en dés, faites-les sauter au beurre avec un peu d'oursin.
+6. Battez l'œuf avec le dashi, la sauce soja et le sel, passez au tamis.
+7. Posez les récipients de pain dans un plat, ajoutez les croûtons au fond, versez le flan à 1 cm du bord. Versez de l'eau chaude dans le plat à mi-hauteur des récipients.
+8. Cuisez à 180 °C en chaleur statique (tournante : 160 °C), 20 minutes environ (tournante : 15 à 18 minutes), jusqu'à ce que le flan tremble sans être liquide. Posez l'oursin dessus et servez.
+
+## Lexique
+- 雲丹 (うに) oursin, ici ses gonades
+- 茶碗蒸し (ちゃわんむし) flan salé à l'œuf cuit à la vapeur
+- 紫雲丹 (むらさきうに) oursin violet, chair blanche
+- 馬糞雲丹 (ばふんうに) oursin bafun, chair rouge
