@@ -1,0 +1,58 @@
+nom: Hiyashi chūka fait maison
+japonais: 冷やし中華
+litteral: nouilles chinoises glacées
+romaji: hiyashi chūka
+anglais: cold Chinese noodles
+francais: nouilles chinoises froides
+en_clair: nouilles de blé froides, servies avec un bouillon de poulet vinaigré et des garnitures en lanières
+autres_noms: 冷麺, 五色涼拌麺, 涼拌麺 (liángbàn miàn)
+theme: nouilles
+liens: zhusheng-mian, ramen, kansui, jidori, kurobuta, shoyu, mirin, sake, su, nouilles, chine
+pays: Japon
+saveur: salé, acide
+familles: nouilles
+type: plat
+etiquettes: nouilles, froid, bouillon, poulet, vinaigre, été
+tome: 8
+chapitre: 68, 69, 70
+episode: 36
+image: t08-hc-paquets.jpg
+planches: t08-hc-paquets.jpg | Quatre nouilles du commerce ; t08-hc-eau.jpg | Casserole d'eau bouillante ; t08-hc-rincage.jpg | Nouilles rincées à l'eau froide ; t08-hc-soupe.jpg | Bouillon clair ; t08-hc-assaisonnement.jpg | Sauce soja, saké et mirin de qualité ; t08-hc-vinaigre.jpg | Vinaigre rouge de Chine ; t08-hc-verser.jpg | Bouillon versé sur les nouilles ; t08-hc-plat.jpg | Nouilles en rayons sur le plat
+statut: à vérifier
+resume: Nouilles de farine d'œuf froides, bouillon de poulet entier, sauce de soja et de vinaigre, garnitures simples : tout est fait avec de bons produits.
+note_interne: Dans les premières pages, le manga affirme que les nouilles vendues sont de mauvais goût à cause de la farine importée traitée, de l'eau de kansui et de colorants ; je n'ai pas retrouvé de source pour ces chiffres, voir a-verifier. Le récit ajoute plus loin qu'un convive voudrait des condiments chinois pour un plat chinois : à relire (lecture partielle).
+sources: chapitre ; rurubu.jp/andmore/article/14420 (origine à Sendai, 1937, restaurant Ryūtei) ; dime.jp/genre/912668 ; hugkum.sho.jp/703819 (Yōsukō Saikan à Tokyo, 1933, présentation en montagne) ; theculturetrip.com (nouilles au bambou)
+verification: Recette et gestes relus dans le chapitre ; histoire du plat recoupée avec trois sources ; affirmations sur les farines non vérifiées.
+
+## L'essentiel
+Le plat est un bol de nouilles lavées à l'eau froide, nappées d'un bouillon vinaigré et de fines garnitures (porc rôti, omelette en lanières, concombre salé). Dans le chapitre, l'idée vient de goûter les nouilles seules, avec un simple bouillon de katsuobushi, pour juger leur saveur ; les nouilles du commerce paraissent dures sans être élastiques, sans parfum d'œuf ni de blé. Le cuisinier décide donc de tout refaire : farine du pays sans traitement, nouilles pétries au bambou ([[zhusheng-mian]]), bouillon de poulet entier de deux ans, sauce soja de pleine fève et vinaigre de Chine.
+
+## Technique
+- Nouilles : farine et œufs seulement, sans eau alcaline ajoutée ; une pâte ferme et élastique, travaillée au bambou, puis laissée reposer avant de couper.
+- Cuisson : à gros bouillons ; on lave et on frotte les nouilles sous l'eau froide, puis on les presse pour enlever l'amidon et on les raffermit.
+- Bouillon : deux poules de deux ans, vidées et cuites entières (cuisson longue, viande ferme mais bouillon plein), filtré.
+- Assaisonnement : sauce soja de fèves entières et de blé du pays, saké et mirin ajoutés, puis chauffé un instant pour calmer l'odeur crue de la sauce soja ; un peu de vinaigre rouge de Chine pour la couleur et le parfum.
+- Garnitures : porc noir en rôti, coupé fin ; omelette très fine en lanières ; concombre salé.
+- Montage : nouilles en cercle sur un grand plat, rayonnant du centre comme une montagne, bouillon froid versé autour.
+
+## Recette simple
+### Ingrédients
+- 4 poignées de nouilles fines à l'œuf (environ 400 g)
+- 800 ml de bouillon de poulet filtré et refroidi, 4 cuillères à soupe de [[shoyu]], 1 cuillère à soupe de [[sake]], 1 cuillère à soupe de [[mirin]], 4 cuillères à soupe de vinaigre, 1 cuillère à café de sucre
+- 100 g de rôti de porc ([[kurobuta]]), 2 œufs, 1 concombre, du sel
+
+### Étapes
+1. Faites bouillir le bouillon avec la sauce soja, le saké et le mirin 1 minute, laissez refroidir, puis ajoutez le vinaigre et le sucre.
+2. Battez les œufs avec une pincée de sel et faites cuire de fines crêpes dans une poêle huilée ; coupez-les en lanières.
+3. Salez le concombre, laissez-le dégorger 10 minutes, pressez-le, puis coupez-le en bâtonnets.
+4. Cuisez les nouilles à grande eau selon l'indication du paquet, rincez-les à l'eau froide en les frottant doucement, puis égouttez-les bien.
+5. Disposez les nouilles sur un grand plat, rangez en rayons le porc, l'omelette et le concombre, et versez le bouillon froid.
+
+## Repères
+Le hiyashi chūka est une invention japonaise, apparue dans les années 1930 : le restaurant Ryūtei de Sendai revendique 1937, le Yōsukō Saikan de Tokyo, 1933 avec une présentation en forme de montagne.
+
+## Lexique
+- 冷やし (ひやし) rafraîchi
+- 中華麺 (ちゅうかめん) nouilles chinoises
+- 錦糸卵 (きんしたまご) omelette en fils
+- 焼豚 (やきぶた) porc rôti

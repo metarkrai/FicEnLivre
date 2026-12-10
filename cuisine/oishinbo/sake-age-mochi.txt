@@ -1,0 +1,59 @@
+nom: Mochi frit au saumon
+japonais: 鮭の揚げ餅
+litteral: 
+romaji: sake no age-mochi
+anglais: 
+francais: 
+en_clair: boule de pâte de farine et de riz gluant, farcie de saumon haché
+autres_noms: 
+theme: 
+liens: mochi
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture, pâte
+tome: 76
+chapitre: 
+episode: 
+image: ds-015-sq.jpg
+planches: ds-015-large.jpg |; ds-etape-0494.jpg | Couper le saumon et préparer la farce; ds-etape-0495.jpg | Préparer l'enveloppe de mochi; ds-etape-0496.jpg | Envelopper la farce; ds-etape-0497.jpg | Frire
+statut: à vérifier
+resume: Boulettes frites de pâte souple à la farine de blé et au shiratamako, farcies de saumon à la ciboule.
+note_interne: Fiche tirée du jeu DS (recette n°15) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°15
+verification: 
+
+## L'essentiel
+La pâte mêle deux pâtes : fécule de blé à l'eau chaude et shiratamako sucré, assouplies au saindoux (souples comme un lobe d'oreille). La farce de saumon cru haché est scellée entre deux galettes, puis frite à 170 °C.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- saumon : 3 tranche(s)
+- ciboule (négi) : 2/3 pièce(s)
+- sel : 1 c. à café
+- poivre : un peu
+- huile de sésame : 1 c. à soupe
+- huile d'arachide : selon le goût
+- fécule de blé (fuko) : 100 g
+- shiratamako : 200 g
+- sucre : 50 g
+- saindoux : 50 g
+
+### Étapes
+1. Mêlez saumon, ciboule, sel, poivre, huile de sésame : la farce.
+2. Pétrissez chaque pâte, réunissez-les, ajoutez le saindoux, pétrissez jusqu'à souplesse du lobe d'oreille.
+3. Roulez en boudin, coupez en boulettes de la taille d'une balle de ping-pong, aplatissez à 5 mm.
+4. Enfermez la farce entre deux galettes, soudez bien.
+5. Frisez à 170 °C jusqu'à ce que les boules gonflent et brunissent légèrement.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 76, histoire n°4 du tome, « 鮭勝負！！ » (partie centrale). Duel du saumon : Yamaoka le sert cru malgré le risque de parasites, Kaibara sépare peau et chair.
+
+## Conseil
+N'utiliser que la chair rouge : la peau et le ventre gras donnent une odeur de poisson. À accompagner de coriandre ou de liseron d'eau.
+
+## Lexique
+- 鮭 (さけ) saumon
+- 白玉粉 (しらたまこ) farine de riz gluant
+- ラード saindoux

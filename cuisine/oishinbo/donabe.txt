@@ -1,0 +1,33 @@
+nom: Marmite en terre
+japonais: 土鍋
+litteral: 
+romaji: donabe
+anglais: 
+francais: 
+en_clair: Marmite en terre cuite pour fondues, riz et mijotés doux.
+autres_noms: 
+theme: 
+liens: okayu, oden, mizutaki
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, casserole, terre
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Marmite en terre cuite pour fondues, riz et mijotés doux.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°4
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Terre cuite qui garde de l'eau en elle : la chaleur y est douce et la température se tient longtemps. Elle convient aux plats mijotés à feu doux (nabe, riz, bouillie, oden). Elle craint les chocs thermiques : ne jamais la poser sur le feu avec des gouttes d'eau sous le fond, sous peine de fêlure. Le jeu ajoute qu'elle se « forme » avec les années.
+
+## Lexique
+- 土鍋 (どなべ) marmite en terre
+- お粥 (おかゆ) bouillie de riz
+- おでん oden

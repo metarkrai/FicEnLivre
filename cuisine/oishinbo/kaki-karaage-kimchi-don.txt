@@ -1,0 +1,62 @@
+nom: Huîtres frites sur riz au kimchi
+japonais: 牡蛎の唐揚げとキムチ丼
+litteral: 
+romaji: kaki no karaage to kimchi-don
+anglais: 
+francais: 
+en_clair: huîtres farinées et frites, laquées d'une sauce pimentée, sur riz et kimchi
+autres_noms: 
+theme: 
+liens: kaki-cru, kimchi, mirin, shoyu, riz, kaki-omelette
+pays: Japon / Corée
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, donburi, friture
+tome: 18
+chapitre: 
+episode: 
+image: ds-019-sq.jpg
+planches: ds-019-large.jpg |; ds-etape-0431.jpg | Laver les huîtres; ds-etape-0510.jpg | Préparer la sauce, Frire les huîtres, Enrober de sauce; ds-etape-0619.jpg | Dresser
+statut: à vérifier
+resume: Huîtres frites enrobées chaudes d'une sauce au piment et sésame, posées sur du riz au kimchi.
+note_interne: Fiche tirée du jeu DS (recette n°19) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°19
+verification: 
+saison: automne, hiver, printemps
+
+## L'essentiel
+Même lavage au daikon que pour l'omelette (n°2). Enrobées de sauce tout de suite après la friture, les huîtres chaudes absorbent la sauce. Le kimchi se coupe en lanières.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- huîtres : 6 pièce(s)
+- kimchi : selon le goût
+- farine de blé : 1 c. à soupe
+- huile : selon le goût
+- riz cuit : 200–250 g
+- sésame moulu : 1 c. à soupe
+- piment : un peu
+- shoyu : 1 c. à soupe
+- mirin : 1 c. à soupe
+- huile de sésame : 2 c. à café
+- daikon : selon le goût
+
+### Étapes
+1. Lavez les huîtres au daikon râpé, rincez, épongez.
+2. Mêlez les ingrédients de la sauce.
+3. Farinez finement les huîtres, frisez à 170 °C.
+4. Égouttez et enrobez tout de suite de sauce.
+5. Servez sur le riz avec le kimchi.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 18, histoire n°5 du tome, « 命名騒動！？ » (seconde partie). Naissance de jumeaux : dispute sur les prénoms, et l'idée d'y mettre le caractère « jouer ».
+Selon le jeu DS, la recette vient du tome 18, histoire n°5 du tome, « 命名騒動！？ » (seconde partie). Naissance de jumeaux : dispute sur les prénoms, et l'idée d'y mettre le caractère « jouer ».
+
+## Conseil
+Bien préparer les huîtres : les laver en les frottant doucement et bien les essuyer. Trop frites, elles durcissent et perdent leur goût.
+
+## Lexique
+- 唐揚げ (からあげ) friture sans pâte
+- キムチ kimchi
+- 丼 (どんぶり) bol de riz garni

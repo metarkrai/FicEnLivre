@@ -1,0 +1,65 @@
+nom: Boulettes de daurade frites, kantō-ni
+japonais: 鯛の揚げ団子のかんと煮
+litteral: 
+romaji: tai no age-dango no kantō-ni
+anglais: 
+francais: 
+en_clair: oden de boulettes de daurade, daikon, poulpe, chikuwa et tofu grillé
+autres_noms: 
+theme: 
+liens: tai-sauvage-elevage, oden, dashi, tako
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, oden, daurade
+tome: 35
+chapitre: 
+episode: 
+image: ds-089-sq.jpg
+planches: ds-089-large.jpg |; ds-etape-0229.jpg | Hacher et broyer la daurade; ds-etape-0230.jpg | Assaisonner et préparer la farce; ds-etape-0231.jpg | ; ds-etape-0232.jpg | Frire la farce; ds-etape-0233.jpg | Ajuster le dashi, Réduire les ingrédients; ds-etape-0228.jpg | 
+statut: à vérifier
+resume: Boulettes de daurade frites mijotées longuement dans un dashi clair avec daikon, poulpe et chikuwa.
+note_interne: Fiche tirée du jeu DS (recette n°89) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°89
+verification: 
+
+## L'essentiel
+La daurade hachée au couteau puis broyée au suribachi jusqu'à pâte collante, avec jus de gingembre, sel, ciboulette. Boulettes de 4-5 cm, frites à 170 °C. Dashi de kombu et bonite au shoyu clair, mirin, saké, sel.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- daurade : 600 g
+- ciboulette (asatsuki) : 1/2 botte(s)
+- gingembre : 1 pièce(s)
+- sel : 2 c. à café
+- huile : selon le goût
+- daikon : selon le goût
+- poulpe : selon le goût
+- chikuwa : selon le goût
+- tofu grillé : selon le goût
+
+Dashi :
+- bonite séchée (katsuobushi) : 32 g
+- kombu : 16 cm de côté1 feuille(s)
+- shoyu clair : 2 c. à soupe
+- mirin : 3 c. à soupe
+- sel : 1 c. à café
+- saké : 1 c. à soupe
+
+### Étapes
+1. Hachez la chair, broyez au suribachi, ajoutez gingembre, sel, ciboulette.
+2. Formez des boulettes de 4-5 cm, frisez à 170 °C.
+3. Mijotez daikon, poulpe, chikuwa, tofu grillé dans le dashi assaisonné.
+4. Ajoutez les boulettes, mijotez longuement.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 35, histoire n°5 du tome, « 鯛勝負！！ ». Les amis rencontrent Kaibara avec un historien d'art dans un oden.
+
+## Conseil
+La chair ferme de la daurade met longtemps à se broyer. La hacher d'abord au couteau, puis la broyer au [[suribachi|suribachi]] jusqu'à ce qu'elle devienne collante : plus on prend de temps, plus la texture est agréable.
+
+## Lexique
+- 関東煮 (かんとうに) oden
+- 団子 boulette
+- 竹輪 (ちくわ) chikuwa

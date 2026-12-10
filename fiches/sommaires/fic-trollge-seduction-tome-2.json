@@ -1,0 +1,94 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Episode 1",
+   "niveaux": [
+    "JOUR 1"
+   ]
+  },
+  {
+   "n": 10,
+   "debut": "Episode 8",
+   "niveaux": [
+    "SOIR 1"
+   ]
+  },
+  {
+   "n": 15,
+   "debut": "Episode 13",
+   "niveaux": [
+    "JOUR 2"
+   ]
+  },
+  {
+   "n": 18,
+   "debut": "Episode 16",
+   "niveaux": [
+    "SOIR 2"
+   ]
+  },
+  {
+   "n": 25,
+   "debut": "Episode 23",
+   "niveaux": [
+    "JOUR 3"
+   ]
+  },
+  {
+   "n": 30,
+   "debut": "Episode 28",
+   "niveaux": [
+    "SOIR 3"
+   ]
+  },
+  {
+   "n": 34,
+   "debut": "Episode 32",
+   "niveaux": [
+    "JOUR 4"
+   ]
+  },
+  {
+   "n": 37,
+   "debut": "Episode 1",
+   "niveaux": [
+    "JOUR 1"
+   ]
+  },
+  {
+   "n": 44,
+   "debut": "Episode 6",
+   "niveaux": [
+    "SOIR 1"
+   ]
+  },
+  {
+   "n": 51,
+   "debut": "Episode 13",
+   "niveaux": [
+    "JOUR 2"
+   ]
+  },
+  {
+   "n": 57,
+   "debut": "Episode 18",
+   "niveaux": [
+    "SOIR 2"
+   ]
+  },
+  {
+   "n": 71,
+   "debut": "Episode 32",
+   "niveaux": [
+    "JOUR 3"
+   ]
+  }
+ ]
+}

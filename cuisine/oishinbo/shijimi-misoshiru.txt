@@ -1,0 +1,56 @@
+nom: Soupe de miso aux shijimi
+japonais: しじみの味噌汁
+litteral: soupe de miso aux petites palourdes d'eau douce
+romaji: shijimi no misoshiru
+anglais: shijimi clam miso soup
+francais: soupe de miso aux shijimi
+en_clair: soupe de miso aux petites palourdes d'eau douce, miso broyé avec un pilon de sansho
+autres_noms: 
+theme: soupe-miso
+liens: soupe-miso, miso, dashi, katsuobushi, gohan-kamado
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: miso, shijimi, sansho, dashi
+tome: 5
+chapitre: 43
+episode: 
+image: t05-shijimi-misoshiru-g1.jpg
+planches: t05-shijimi-misoshiru-g1.jpg | Un bol de soupe aux shijimi ; t05-suribachi-sansho-g1.jpg | Le miso broyé au pilon de sansho ; t05-shijimi-tri-g1.jpg | Trier les shijimi par taille
+statut: à vérifier
+resume: Dashi de katsuobushi mâle, miso broyé au pilon de sansho, shijimi triés par taille.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+La version gagnante du concours de Hakone se compose d'un dashi riche de katsuobushi mâle de Makurazaki, d'un miso de soja bio vieilli deux ans, de shijimi de Matsue triés par taille et d'un miso broyé dans un suribachi avec un pilon taillé dans une branche de sansho. Les shijimi, de même taille, s'ouvrent ensemble et n'ont aucune odeur de vase.
+
+## Technique
+Les coquillages sont laissés plusieurs heures dans de l'eau légèrement salée, à l'obscurité, pour rendre leur sable, puis brossés. On les cuit à feu doux dans le dashi jusqu'à ce qu'ils s'ouvrent ; le miso, broyé avant dans le suribachi avec un peu de bouillon, est ajouté en fin de cuisson sans bouillir.
+
+## Recette simple
+### Ingrédients
+- 300 g de shijimi (ou à défaut de petites palourdes)
+- 600 ml de [[dashi]] (katsuobushi mâle)
+- 45 g de [[miso]] de bonne qualité
+- Un pilon en bois de sansho ou, à défaut, une pointe de poudre de sansho
+
+### Étapes
+1. Laissez dégorger les shijimi 3 à 4 heures dans de l'eau très légèrement salée, dans l'obscurité, puis brossez-les.
+2. Triez-les par taille et écartez les coquilles ouvertes ou cassées.
+3. Portez le dashi à frémissement, ajoutez les shijimi et couvrez ; retirez l'écume qui se forme.
+4. Dès que toutes les coquilles sont ouvertes, éteignez le feu.
+5. Broyez le miso dans un suribachi avec une louche de bouillon, ajoutez-le à la soupe, mélangez, puis servez immédiatement.
+
+## Recette détaillée
+Les shijimi s'ouvrent à 70 à 80 °C : ne laissez pas le bouillon bouillir, sinon la chair devient dure et la soupe trouble. Le pilon de sansho coupé quelques jours avant (séché à l'air) parfume le miso au moment où l'on le broie.
+
+## Repères
+Les shijimi de Matsue, au bord du lac Shinji, sont réputés. Le katsuobushi mâle (osubushi) est la moitié dorsale du filet de bonite séchée.
+
+## Lexique
+- 蜆 (しじみ) shijimi
+- 山椒 (さんしょう) sansho
+- 擂粉木 (すりこぎ) pilon

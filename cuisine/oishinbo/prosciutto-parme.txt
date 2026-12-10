@@ -1,0 +1,33 @@
+nom: Prosciutto de Parme
+japonais: パルマ・プロシュート
+litteral: 
+romaji: parma puroshūto
+anglais: 
+francais: jambon cru de Parme
+en_clair: Jambon cru de Parme, salé seulement au sel et affiné longuement.
+autres_noms: 
+theme: 
+liens: jambon-cru
+pays: Italie
+saveur: salé
+familles: charcuterie
+type: ingrédient
+etiquettes: jeu DS, jambon
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Jambon cru de Parme, salé seulement au sel et affiné longuement.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+conservation: se garde longtemps
+
+## L'essentiel
+Fabriqué à Parme, sans autre ingrédient que le sel, affiné longtemps à l'air du lieu ; ni conservateur ni additif. Le goût animal disparaît : saveur nette, ni lourde ni grasse. Le jeu note que la méthode n'a pas changé depuis 2000 ans.
+
+## Lexique
+- パルマ Parme
+- 生ハム (なまハム) jambon cru

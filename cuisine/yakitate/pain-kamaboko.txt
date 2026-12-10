@@ -1,0 +1,27 @@
+nom: Pain au kamaboko
+japonais: かまぼこ
+litteral: le mot kamaboko évoquerait un épi de massette (origine discutée)
+romaji: kamaboko
+anglais: 
+francais: 
+en_clair: pâte de poisson dans la pâte à pain
+autres_noms: 
+theme: farines
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Pâte de poisson dans la pâte à pain.
+
+## L'essentiel
+Le kamaboko, pâte de poisson cuite, est incorporé à la pâte et apporte sel et umami.
+
+## À savoir
+Se garde au froid.

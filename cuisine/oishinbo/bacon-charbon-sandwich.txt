@@ -1,0 +1,59 @@
+nom: Bacon fumé au charbon et œuf au bacon
+japonais: ベーコンサンド＆ベーコンエッグ
+litteral: 
+romaji: bēkon sando to bēkon eggu
+anglais: 
+francais: 
+en_clair: bacon grillé sur braise ou à la poêle, avec œufs au plat dans sa graisse
+autres_noms: 
+theme: 
+liens: oeuf-au-plat
+pays: Occident
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, sandwich, braise
+tome: 72
+chapitre: 
+episode: 
+image: ds-062-sq.jpg
+planches: ds-062-large.jpg |; ds-etape-0052.jpg | Griller le bacon; ds-etape-0053.jpg | Garnir le pain de bacon; ds-etape-0054.jpg | Griller le bacon; ds-etape-0055.jpg | ; ds-etape-0056.jpg | Faire l'œuf au plat
+statut: à vérifier
+resume: Bacon fumé sur grille au-dessus de la braise, sandwich à la moutarde ; version poêle avec œufs dans la graisse.
+note_interne: Fiche tirée du jeu DS (recette n°62) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°62
+verification: 
+
+## L'essentiel
+Sur braise, la graisse tombe et la fumée imprègne ; le bacon est prêt quand il a un peu rétréci et que son gras est translucide. À la poêle : feu doux, retourner jusqu'à croustillant, puis cuire les œufs dans la graisse.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+
+Sandwich au bacon :
+- bacon : 3 tranche(s)
+- moutarde : selon le goût
+- pain de mie : 2 tranche(s)
+
+Œufs au bacon :
+- bacon : 6 tranche(s)
+- œufs : 1 pièce(s)
+- sel : un peu
+- poivre : un peu
+
+### Étapes
+1. Braise : posez le bacon sur la grille chaude, retirez quand il a rétréci et que le gras est translucide.
+2. Poêle : feu doux, retournez jusqu'à croustillant.
+3. Cuisez les œufs au plat dans la graisse, jaune mi-cuit, sel et poivre.
+4. Montez en sandwich avec la moutarde.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 72, histoire n°3 du tome, « 残されたベーコン » (première partie). Un ami de la grand-mère de Yuko disparaît après une dispute.
+
+## Conseil
+Le secret du charbon est de ne pas avoir de flammes : elles brûlent les aliments et gaspillent l'effet des infrarouges lointains. Éteindre les flammes à l'éventail et griller à la fumée. Le [[bacon-nabe|bacon]] croustillant se fait à feu doux, en attendant patiemment que la graisse sorte sans brûler.
+
+## Lexique
+- 燻製 (くんせい) fumage
+- ベーコン bacon
+- 炭火 (すみび) feu de charbon

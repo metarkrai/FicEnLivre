@@ -1,0 +1,45 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Pavé Marlou Cotovol",
+   "niveaux": [
+    "Pavés du Tome 1"
+   ]
+  },
+  {
+   "n": 3,
+   "debut": "Pavé Marlou Réveillon de Noël",
+   "niveaux": [
+    "Pavés du Tome 2"
+   ]
+  },
+  {
+   "n": 18,
+   "debut": "Mini-pavé Popol VLT",
+   "niveaux": [
+    "Pavés du Tome 3"
+   ]
+  },
+  {
+   "n": 52,
+   "debut": "Mini-pavé CASH Bourger",
+   "niveaux": [
+    "Pavés du Tome 4"
+   ]
+  },
+  {
+   "n": 93,
+   "debut": "Stickopavé Lana VLT",
+   "niveaux": [
+    "Pavés des Tomes Spin-offs"
+   ]
+  }
+ ]
+}

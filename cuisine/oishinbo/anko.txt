@@ -1,0 +1,31 @@
+nom: Anko
+japonais: 餡
+litteral: farce (de pâtisserie)
+romaji: anko
+anglais: sweet bean paste
+francais: pâte de haricot rouge
+en_clair: haricots sucrés en pâte
+autres_noms: 
+theme: wagashi
+liens: wagashi
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: ingrédient
+etiquettes: 
+tome: 56
+chapitre: 
+episode: 
+statut: à vérifier
+sources: 
+resume: Haricots sucrés en pâte.
+
+## L'essentiel
+Le plus souvent d'azuki. Tsubuan : grains gardés. Koshian : lisse, peaux retirées.
+
+## Technique
+Cuire les haricots, jeter la première eau, sucrer une fois tendres.
+
+## Lexique
+- 餡 (あん) pâte de haricot sucrée
+- 小豆 (あずき) haricot azuki

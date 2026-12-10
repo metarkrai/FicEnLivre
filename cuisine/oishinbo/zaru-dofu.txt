@@ -1,0 +1,26 @@
+nom: Zaru-dōfu
+japonais: ざる豆腐
+litteral: tofu en panier
+romaji: zaru-dōfu
+anglais: basket tofu
+francais: 
+en_clair: tofu égoutté dans un panier
+autres_noms: 
+theme: tofu
+liens: tofu-momen, tofu-kinugoshi
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 22
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Tofu égoutté dans un panier.
+conservation: à consommer tout de suite
+
+## L'essentiel
+Le caillé frais est déposé dans un panier et s'égoutte seul : texture entre le soyeux et le ferme.

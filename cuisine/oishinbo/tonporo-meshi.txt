@@ -1,0 +1,63 @@
+nom: Riz au porc tonpōrō
+japonais: 豚バラ飯
+litteral: 
+romaji: buta-bara meshi (tonpōrō)
+anglais: 
+francais: 
+en_clair: poitrine de porc mijotée à la vapeur 2 h, effilochée dans le riz
+autres_noms: 
+theme: 
+liens: dongpo-rou, shoyu, mirin, sake, riz
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, porc, vapeur
+tome: 91
+chapitre: 
+episode: 
+image: ds-096-sq.jpg
+planches: ds-096-large.jpg |; ds-etape-0299.jpg | Saisir et mijoter la poitrine de porc; ds-etape-0300.jpg | ; ds-etape-0301.jpg | Mariner et griller la poitrine de porc; ds-etape-0302.jpg | ; ds-etape-0303.jpg | ; ds-etape-0305.jpg | Réunir et mélanger les ingrédients; ds-etape-0306.jpg | ; ds-etape-0307.jpg | Cuire à la vapeur la poitrine de porc et les ingrédients; ds-etape-0308.jpg | ; ds-etape-0304.jpg | ; ds-etape-0309.jpg | Cuire le riz dans le jus de la viande; ds-etape-0310.jpg | ; ds-etape-0311.jpg | Finir le riz; ds-etape-0312.jpg | 
+statut: à vérifier
+resume: Poitrine flambée, blanchie, saisie, cuite 2 h à la vapeur, puis servie avec un riz cuit au jus.
+note_interne: Fiche tirée du jeu DS (recette n°96) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 4 pers.) ; les étapes sont reformulées. Sources japonaises pour le tonpōrō : sauce environ 1 part d'alcool pour 1 de shoyu et de sucre, cuisson 30-120 min ; le jeu donne 2 h de vapeur.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°96
+verification: 
+
+## L'essentiel
+Marinade shoyu-saké 10 min, saisie, assaisonnement shoyu-mirin-sucre-bouillon-saké-ciboule-anis étoilé-gingembre ; vapeur 2 h en marmite fermée. Le riz cuit dans le jus dilué ; porc émietté mêlé au riz.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 4 personnes)
+- poitrine de porc : 800 g
+- ciboule (négi) : 1 pièce(s)
+- gingembre : 1 pièce(s)
+- anis étoilé : 2–3 pièce(s)
+- grains de poivre noir : 15 grain(s)
+- shoyu : 150 ml
+- shoyu : 130 ml
+- sucre : 3 c. à soupe
+- mirin : 2 c. à soupe
+- saké : 50 ml
+- saké : 3 c. à soupe
+- bouillon chinois : 300 ml
+- huile : 1 c. à soupe
+- riz cru : 2 gō (180 ml de riz)
+
+### Étapes
+1. Embrochez la poitrine en éventail, flambez la peau, blanchissez.
+2. Marinez 10 min dans shoyu et saké, saisissez à l'huile.
+3. Mettez avec l'assaisonnement, vapeur 2 h en marmite fermée.
+4. Cuisez le riz dans le jus dilué, posez des tranches de 3 cm ; feu fort puis doux 15 min, éteignez 15 min.
+5. Émiettez le porc, mêlez au riz, gingembre et ciboule.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 91, histoire n°8 du tome, « 内助の手 ». Pour réconforter l'épouse d'un dignitaire, Yamaoka l'emmène au marché de Tsukiji.
+
+## Conseil
+Avec du riz cuit au dongpo-rou (poitrine de porc braisée), le goût du riz se perd. Utiliser le jus de cuisson de la viande à la vapeur pour assaisonner le riz un peu plus fortement.
+
+## Lexique
+- 豚バラ (ぶたばら) poitrine de porc
+- 東坡肉 (トンポーロー) tonpōrō
+- 八角 (はっかく) anis étoilé

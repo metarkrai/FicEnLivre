@@ -1,0 +1,36 @@
+nom: Umeboshi
+japonais: 梅干し
+litteral: prune ume séchée
+romaji: umeboshi
+anglais: pickled plum
+francais: prune salée
+en_clair: prune japonaise salée et séchée
+autres_noms: 
+theme: tsukemono
+liens: 
+pays: Japon
+saveur: salé
+familles: fruit
+type: ingrédient
+etiquettes: 
+tome: 23, 35, 63
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Prune japonaise salée et séchée.
+conservation: se garde longtemps
+
+## L'essentiel
+Fruit de l'ume (proche de l'abricot), salé, parfois coloré au shiso, séché au soleil.
+
+## Technique
+Sur le riz, en onigiri, en ochazuke.
+
+## À savoir
+Les versions peu salées moisissent plus facilement : au froid.
+
+## Précisions du jeu DS
+Traditionnellement, plus de 20 % du poids des prunes en sel : la chair atteint 20 à 25 % de sel, très salée. Les versions peu salées sont devenues courantes. Mangées avec modération, la teneur d'autrefois ne pose pas de problème (avis du jeu).
+

@@ -1,0 +1,69 @@
+nom: Champignons farcis gratinés à la sauce tomate
+japonais: マッシュルームのトマトソースグラタン詰め
+litteral: 
+romaji: masshurūmu no tomato sōsu guratan-zume
+anglais: 
+francais: 
+en_clair: gros champignons de Paris garnis de sauce tomate et de béchamel gratinée
+autres_noms: 
+theme: 
+liens: 
+pays: France / Italie
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, gratin, béchamel
+tome: 66
+chapitre: 
+episode: 
+image: ds-003-sq.jpg
+planches: ds-003-large.jpg |; ds-etape-0436.jpg | Préparer la sauce tomate; ds-etape-0444.jpg | Préparer la sauce du gratin; ds-etape-0446.jpg | ; ds-etape-0448.jpg | ; ds-etape-0437.jpg | Monter le gratin; ds-etape-0438.jpg | Terminer
+statut: à vérifier
+resume: Chapeaux de champignons remplis de sauce tomate et de béchamel au bacon, gratinés au four.
+note_interne: Fiche tirée du jeu DS (recette n°3) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°3
+verification: 
+
+## L'essentiel
+Deux sauces sont préparées à part, tomate et béchamel au bacon, puis versées côte à côte dans chaque chapeau : fromage dessus, four très chaud. La béchamel se fait roux blond, lait tiède versé peu à peu.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- gros champignons de Paris : 8 pièce(s)
+- fromage : 100 g
+
+Sauce tomate :
+- tomates pelées en boîte : 1 boîte(s)
+- oignon : 1/2 pièce(s)
+- ail : 1 gousse(s)
+- sel : 1/2 c. à café
+- poivre : un peu
+- huile d'olive : 1/2 c. à soupe
+
+Gratin :
+- bacon : 2 tranche(s)
+- oignon : 1/2 pièce(s)
+- sel : 1/2 c. à café
+- poivre : un peu
+- huile d'olive : 1/2 c. à soupe
+- beurre : 50 g
+- farine de blé : 140 g
+- lait : 400 ml
+
+### Étapes
+1. Sauce tomate : faites revenir ail et oignon hachés dans l'huile d'olive, ajoutez les tomates, mijotez 10 min, salez, poivrez.
+2. Béchamel : fondez le beurre, ajoutez la farine d'un coup ; quand le mélange devient granuleux, versez le lait tiède en petites quantités en fouettant, puis réduisez à feu doux jusqu'à consistance un peu épaisse.
+3. Faites revenir bacon et oignon en dés ; quand le bacon rend sa graisse, mêlez la béchamel.
+4. Remplissez chaque chapeau d'une cuillère de chaque sauce, couvrez de fromage.
+5. Enfournez à 230 °C jusqu'à belle coloration (environ 10 min).
+
+## Repères
+Selon le jeu DS, la recette vient du tome 66, histoire n°6 du tome, « 対決再開！オーストラリア » (épisode 3 de la série). Pour affronter le menu ultime en Australie, l'équipe trouve des champignons de plus de 10 cm de chapeau et Yamaoka invente une recette qui en exploite la taille.
+
+## Conseil
+Les gros champignons ont le chapeau ouvert : il suffit d'y verser la sauce et de cuire. La chair épaisse libère un jus abondant.
+
+## Lexique
+- マッシュルーム champignon de Paris
+- グラタン gratin
+- ホワイトソース béchamel

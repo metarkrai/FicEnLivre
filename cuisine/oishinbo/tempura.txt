@@ -1,0 +1,54 @@
+nom: Tempura
+japonais: 天ぷら
+litteral: probablement du portugais, lié aux jours maigres
+romaji: tenpura
+anglais: tempura
+francais: 
+en_clair: friture en pâte très légère
+autres_noms: 天麩羅
+liens: dashi, daikon-frais, ayu-tempura, nukadoko
+pays: Japon
+saveur: salé
+familles: poisson, légume
+type: plat
+etiquettes: friture, crevette
+tome: 1, 8
+chapitre: 6
+episode: 2
+image: t01-tempura.jpg
+planches: t01-tempura-g1.jpg | Le plan de travail avant friture ; t01-tempura-g2.jpg | Se rincer les mains ; t01-tempura-g3.jpg | Casser l’œuf dans le bol ; t01-tempura-g4.jpg | Battre la pâte, brièvement ; t01-tempura-g5.jpg | La friture dans la bassine de fonte ; t08-tempura-assiette.jpg | Plateau de tempura et bol de riz
+statut: à vérifier
+resume: Poissons, crustacés et légumes frits dans une pâte très légère.
+conservation: à consommer tout de suite
+
+## L'essentiel
+On juge un cuisinier avant même la friture : mains, bouche, dents, absence de parfum ou de tabac.
+
+## Technique
+Œufs froids, farine sortie du froid, eau glacée. Mélanger vite et peu pour ne pas développer le gluten. À l'oreille : les bulles deviennent plus petites et le crépitement monte quand la friture est prête.
+
+## Recette simple
+### Ingrédients
+- 100 g de farine pauvre en gluten (farine à pâtisserie), gardée au frais
+- 1 œuf et 160 ml d'eau glacée
+- 8 crevettes décortiquées et des légumes en tranches fines, bien essuyés
+- De l'huile de friture neutre et un peu de farine pour enrober
+
+### Étapes
+1. Battez l'œuf dans l'eau glacée, versez la farine et mélangez à peine, en laissant volontairement des grumeaux.
+2. Chauffez l'huile à 170-180 °C dans une casserole large sans la remplir plus qu'à moitié.
+3. Farinez légèrement chaque ingrédient, trempez-le dans la pâte, puis glissez-le doucement dans l'huile chaude.
+4. Faites frire par petites quantités jusqu'à ce que le crépitement devienne fin et que l'enrobage soit croustillant.
+5. Égouttez sur une grille et mangez tout de suite, avec du sel ou une sauce à tremper.
+
+## Recette détaillée
+Le froid de la pâte et le peu de mélange limitent le gluten. Le crépitement change à mesure que l'eau s'échappe : il devient plus aigu et plus fin quand la friture est prête.
+
+## À savoir (tome 8)
+- Un tempura de poisson de rivière se fait avec une huile de sésame blanc pressée, légère (voir [[ayu-tempura]]).
+- Au tome 8, un jeune maître de tempura voit sa clientèle baisser : son tempura est un peu moins croquant et plus gras en bouche que celui de son père ; la pâte plus légère, une friture plus hardie et un bon [[nukazuke]] pour rafraîchir le palais l'aident à retrouver ses clients. Un bol de riz garni de kakiage (beignet de légumes) peut conclure le repas.
+
+## Lexique
+- 油 (あぶら) huile
+- 揚げる (あげる) frire
+- 衣 (ころも) pâte d’enrobage

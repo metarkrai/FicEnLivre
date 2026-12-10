@@ -1,0 +1,31 @@
+nom: Papier sulfurisé
+japonais: クッキングシート
+litteral: 
+romaji: kukkingu shīto
+anglais: 
+francais: papier cuisson
+en_clair: Papier de cuisson résistant jusqu'à environ 250 °C.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, four
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Papier de cuisson résistant jusqu'à environ 250 °C.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°34
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Posé sur la plaque, il évite que l'aliment colle. Résiste à la graisse et à l'eau, jusque vers 250 °C.
+
+## Lexique
+- クッキングシート papier cuisson

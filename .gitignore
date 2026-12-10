@@ -1,0 +1,10 @@
+odt/*
+!odt/LISEZMOI.txt
+*.odt
+*.pdf
+credentials.json
+token*.json
+cache_messages/
+cache_images/
+livres/
+__pycache__/

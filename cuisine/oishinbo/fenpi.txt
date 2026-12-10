@@ -1,0 +1,48 @@
+nom: Fenpi
+japonais: 粉皮
+litteral: peau de farine
+romaji: fenpi
+anglais: mung bean sheets
+francais: galette de fécule de haricot mungo
+en_clair: grandes feuilles translucides de fécule de haricot mungo
+autres_noms: 拉皮 (lāpí), ふんぴ
+theme: 
+liens: chine, su
+pays: Chine
+saveur: neutre
+familles: légume
+type: ingrédient
+etiquettes: fécule, froid, vinaigre
+tome: 4
+chapitre: 33
+episode: 22
+image: 
+planches: 
+statut: à vérifier
+resume: Feuilles de fécule de haricot mungo, translucides et glissantes, servies souvent en salade vinaigrée.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le fenpi est une grande feuille translucide faite de fécule de haricot mungo, séchée en disques ou en rubans. Réhydratée, elle est souple, glissante et légèrement élastique. Elle sert dans les plats froids, les fondues et les sautés avec de la viande, du poisson ou des légumes. Les plus connus viennent de Tianjin et du Shandong.
+
+## Technique
+Les feuilles se réhydratent dans de l'eau très chaude environ 30 minutes, puis se coupent en lanières ; fraîchement trempées, elles ont leur meilleure texture, et elles durcissent si on les met au réfrigérateur. Dans le manga, un plat froid s'assaisonne de vinaigre fort et de peu de sel : l'acidité masque la faiblesse d'un goût de poisson ou d'un manque de saveur.
+
+## Recette simple
+### Ingrédients
+- 100 g de fenpi sec
+- 1 concombre en julienne
+- 3 cuillères à soupe de vinaigre noir, 1 cuillère à soupe de sauce soja, 1 cuillère à café de sucre
+- 1 cuillère à café d'huile de sésame grillé, ail râpé
+
+### Étapes
+1. Couvrez le fenpi d'eau bouillante et laissez-le ramollir environ 30 minutes, jusqu'à ce qu'il soit souple.
+2. Égouttez, rincez à l'eau froide et coupez en lanières larges.
+3. Mélangez le vinaigre, la sauce soja, le sucre, l'huile de sésame et l'ail.
+4. Mélangez le fenpi et le concombre avec la sauce et servez frais.
+
+## Lexique
+- 粉 (こな) farine, fécule
+- 皮 (かわ) peau

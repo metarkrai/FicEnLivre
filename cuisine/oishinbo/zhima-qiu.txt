@@ -1,0 +1,52 @@
+nom: Boules de sésame frites
+japonais: 芝麻球
+litteral: boule de sésame
+romaji: chīmākyū (zhī má qiú)
+anglais: sesame balls
+francais: boules de sésame
+en_clair: boule de pâte de riz glutineux couverte de sésame blanc, farcie de pâte de sésame noir ou de haricots rouges, frite
+autres_noms: ごま団子, 煎堆 (jiān duī)
+theme: chine
+liens: yum-cha, anko, chine
+pays: Chine
+saveur: sucré
+familles: dessert
+type: plat
+etiquettes: sésame, riz glutineux, friture, dessert, dim sum
+tome: 8
+chapitre: 63
+episode: 56
+image: t08-yum-zhima.jpg
+planches: t08-yum-zhima.jpg | Boules de sésame en assiette ; t08-yum-shiso.jpg | Gâteau de riz glutineux enrobé de shiso ; t08-yum-nian.jpg | Farce du gâteau coupé en deux
+statut: à vérifier
+resume: Sésame blanc à l'extérieur, pâte de sésame noir à l'intérieur : la boule gonfle à la friture et se mange brûlante.
+note_interne: Température d'huile et dosages : recettes japonaises de ごま団子, la farce de sésame noir est la version décrite dans le chapitre.
+sources: macaro-ni.jp/141247 (pâte à farine de riz glutineux + fécule ébouillantée, 160 °C) ; delishkitchen.tv (ごま団子, 160 °C 5-6 min, éviter l'air sous la pâte) ; kadenfan.hitachi.co.jp (départ à 140 °C puis 170 °C)
+verification: Plat vu dans le chapitre ; recette recoupée avec trois sources.
+
+## L'essentiel
+La boule est faite de pâte de riz glutineux (shiratamako) mêlée de sucre et d'eau, fourrée d'une pâte de sésame noir et couverte de sésame blanc. À la friture, elle gonfle et sa croûte devient fine et croquante. Dans le chapitre, le convive la mange brûlante, juste sortie de l'huile, et note le contraste entre l'extérieur blanc et le cœur noir.
+
+## Technique
+- Pâte : farine de riz glutineux, sucre et eau tiède, pétrie jusqu'à la souplesse d'un lobe d'oreille ; un peu de saindoux ou d'huile de sésame empêche de craqueler.
+- Farce : pâte de sésame noir ou purée de haricots rouges sucrée ; on chasse l'air autour pour éviter l'éclatement.
+- Enrobage : humidifier la boule avant de la rouler dans les graines.
+- Friture : huile à 140-160 °C, boules roulées doucement ; trop chaud, la pâte éclate et la farce jaillit.
+
+## Recette simple
+### Ingrédients
+- 100 g de farine de riz glutineux (shiratamako), 30 g de sucre, 80 ml d'eau
+- 100 g de pâte de haricots rouges lissée (anko) ou 30 g de pâte de sésame noir mêlée à 70 g de sucre
+- 30 g de sésame blanc grillé, de l'huile pour friture
+
+### Étapes
+1. Mélangez la farine et le sucre, ajoutez l'eau en plusieurs fois et pétrissez jusqu'à une pâte lisse et souple.
+2. Divisez en 10 morceaux, aplatissez chacun, garnissez de farce, refermez en chassant l'air et roulez en boule.
+3. Passez les boules sous l'eau, puis roulez-les dans le sésame jusqu'à ce qu'elles en soient recouvertes.
+4. Chauffez l'huile à 150 °C, plongez les boules et faites-les rouler pendant 5 à 6 minutes, jusqu'à ce qu'elles flottent et soient dorées.
+5. Égouttez et servez aussitôt, car elles ramollissent en refroidissant.
+
+## Lexique
+- 芝麻 (ゴマ) sésame
+- 白玉粉 (しらたまこ) farine de riz glutineux
+- 黒ごま (くろごま) sésame noir

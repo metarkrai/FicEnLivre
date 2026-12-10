@@ -1,0 +1,55 @@
+nom: Le glutamate ajouté dans le bouillon
+japonais: 化学調味料
+litteral: assaisonnement chimique
+romaji: kagaku chōmiryō
+anglais: added MSG (monosodium glutamate)
+francais: glutamate ajouté
+en_clair: poudre de glutamate qui renforce le goût salé-savoureux d'un bouillon
+autres_noms: うま味調味料, グルタミン酸ナトリウム, 味の素
+theme: umami
+liens: umami, dashi, kombu, katsuobushi, suppon, consomme
+pays: Japon
+saveur: umami
+familles: condiment
+type: notion
+etiquettes: umami, glutamate, dégustation, bouillon, test
+tome: 9
+chapitre: 79
+episode: 
+image: t09-suppon-g1.jpg
+planches: t09-suppon-g1.jpg | Les trois bols marqués イ, ロ et ハ ; t09-suppon-g2.jpg | Bol de bouillon clair vu de près
+statut: à vérifier
+resume: Un bouillon clair auquel on ajoute plus ou moins de glutamate se goûte à l'aveugle ; une dose forte écrase les nuances.
+note_interne: Le test est montré avec trois bols de bouillon de tortue clair marqués イ, ロ, ハ : イ avec un quart de petite cuillère de poudre, ロ avec trois cuillères à oreille, ハ sans rien. Sur trente dégustateurs, 24 préfèrent イ et 25 donnent ハ pour le moins bon ; deux Américains répondent à l'inverse. Les proportions sont du récit, non vérifiées ; le glutamate de sodium est un additif autorisé et sans danger aux doses d'usage, nous ne reprenons pas ici les propos du manga sur la santé. Aucune source officielle consultée : voir a-verifier.
+sources: 
+verification: Test relu sur l'exemplaire ; aucune dose recoupée.
+
+## L'essentiel
+Le glutamate de sodium est la forme en poudre de l'un des goûts umami, celui que l'on tire aussi de l'algue [[kombu]] et des légumes mûrs. L'inosinate, lui, vient du poisson et de la viande : le [[katsuobushi]] en contient beaucoup. Un bon [[dashi]] réunit les deux. Ajouté en trop grande quantité à un bouillon clair, le glutamate donne un goût plein mais plat, qui recouvre les autres saveurs fines ; ajouté très peu, il se remarque à peine.
+
+## Technique
+Faire le test chez soi, à l'aveugle : préparer trois bols du même bouillon clair ([[dashi]] ou [[consomme]]), l'un sans rien, l'un avec une pincée à peine perceptible de poudre, l'autre avec une dose plus forte. Marquer les bols sous le plateau, goûter chacun à température égale, avec de l'eau entre deux, et noter l'ordre de préférence avant de regarder les marques.
+
+## Recette simple
+### Ingrédients
+- 600 ml de dashi clair, tiède
+- 1 pincée de poudre de glutamate
+- 3 bols identiques et de quoi les marquer
+
+### Étapes
+1. Répartissez le dashi dans les trois bols, en parts égales.
+2. Ajoutez la pincée de poudre dans le deuxième bol et trois pincées dans le troisième, et mélangez bien.
+3. Marquez les bols sous la soucoupe, mélangez les bols et goûtez-les.
+4. Notez l'ordre de préférence, puis levez les marques pour savoir lesquels vous avez choisis.
+
+## Recette détaillée
+Le test se fait avec un bouillon clair, comme le [[suppon]] ou un consommé : sans graisse ni garniture, rien ne masque la différence entre les bols.
+
+## Repères
+Le glutamate a été isolé de l'algue kombu en 1908 par le chimiste japonais Kikunae Ikeda, qui a nommé ce goût umami.
+
+## Lexique
+- 化学調味料 (かがくちょうみりょう) assaisonnement chimique
+- 旨味 (うまみ) saveur savoureuse
+- グルタミン酸 (グルタミンさん) acide glutamique
+- イノシン酸 (イノシンさん) acide inosinique

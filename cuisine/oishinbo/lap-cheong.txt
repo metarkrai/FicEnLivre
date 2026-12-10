@@ -1,0 +1,45 @@
+nom: Saucisse chinoise (lap cheong)
+japonais: 中国風の腸詰め
+litteral: 
+romaji: chūgokufū no chōzume (lạp xưởng)
+anglais: Chinese sausage (lap cheong)
+francais: saucisse chinoise
+en_clair: saucisse sèche de porc, sucrée-salée, que l'on réchauffe à l'eau chaude
+autres_noms: 
+theme: chine
+liens: chine, riz-nature
+pays: Chine
+saveur: salé
+familles: charcuterie
+type: ingrédient
+etiquettes: charcuterie, porc, riz
+tome: 11
+chapitre: 95
+episode: 45
+image: t11-lap-cheong-g1.jpg
+planches: t11-lap-cheong-g1.jpg | Saucisses chinoises au marché
+statut: à vérifier
+resume: Saucisse de porc séchée du marché de Hong Kong, bouillie, coupée en rondelles et mangée avec du poireau cru.
+note_interne: Mention rapide : bouillie pour la réchauffer, rondelles de 5 mm, accompagnée de ciboule tranchée. Le chapitre ajoute que la viande animale ne passe pas à la douane japonaise sans quarantaine : voir règles actuelles.
+sources: 
+verification: 
+
+## L'essentiel
+Saucisse sèche de porc, un peu sucrée, vendue en chapelets. Elle se mange cuite : on la plonge dans l'eau chaude, on la coupe en rondelles et on la sert avec de la ciboule fine.
+
+## Recette simple
+### Ingrédients
+- 2 saucisses chinoises (lap cheong) du commerce asiatique
+- 1 longue ciboule ou 2 tiges de poireau jeune
+- Du riz blanc pour servir
+
+### Étapes
+1. Faites bouillir un petit volume d'eau et plongez les saucisses pour les réchauffer et les assouplir.
+2. Égouttez-les et coupez-les en rondelles d'environ 5 millimètres, en biais.
+3. Émincez la ciboule en lamelles très fines, comme une aiguille.
+4. Servez les rondelles tièdes avec la ciboule et un bol de riz blanc.
+
+
+## Lexique
+- 腸詰め (ちょうづめ) saucisse
+- 長ネギ (ながネギ) poireau japonais

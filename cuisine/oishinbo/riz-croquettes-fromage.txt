@@ -1,0 +1,62 @@
+nom: Croquettes de riz au fromage
+japonais: チーズ入りライスコロッケ
+litteral: 
+romaji: chīzu-iri raisu korokke
+anglais: 
+francais: 
+en_clair: arancini de risotto au parmesan, cœur de mozzarella
+autres_noms: 
+theme: 
+liens: fromages
+pays: Italie
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture, riz
+tome: 22
+chapitre: 
+episode: 
+image: ds-083-sq.jpg
+planches: ds-083-large.jpg |; ds-etape-0186.jpg | Faire revenir l'oignon et le riz; ds-etape-0187.jpg | Verser le bouillon et mijoter; ds-etape-0188.jpg | Préparer le risotto; ds-etape-0190.jpg | ; ds-etape-0191.jpg | Former des boules de risotto, Frire le risotto; ds-etape-0192.jpg | ; ds-etape-0193.jpg | 
+statut: à vérifier
+resume: Risotto refroidi, façonné en boules autour de mozzarella, pané et frit.
+note_interne: Fiche tirée du jeu DS (recette n°83) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°83
+verification: 
+
+## L'essentiel
+Le riz non lavé est sauté, mouillé au vin blanc réduit, puis au bouillon chaud en 4-5 fois sur 20 min ; il reste un peu ferme, lié de parmesan et de persil. Panure à l'anglaise.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- riz cru : 2 gō (180 ml de riz)
+- parmesan : 150 g
+- oignon : 1/2 pièce(s)
+- persil plat : 2 c. à soupe
+- vin blanc : 160 ml
+- bouillon de carcasses de poulet : 900 ml
+- sel : un peu
+- beurre : 40 g
+- mozzarella : 100 g
+- œufs : selon le goût
+- farine de blé : selon le goût
+- chapelure : selon le goût
+- huile d'olive : selon le goût
+
+### Étapes
+1. Beurre, oignon ; sautez le riz non lavé à feu moyen.
+2. Vin blanc réduit, bouillon en 4-5 fois, 20 min, riz un peu ferme ; parmesan et persil ; refroidissez.
+3. Boulettes avec mozzarella au cœur.
+4. Farine, œuf, chapelure, œuf, chapelure ; frisez à feu doux à moyen dans l'huile d'olive.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 22, histoire n°3 du tome, « チーズ対決！！ » (épisode 4 de la série). Duel du fromage : Yamaoka cherche comment faire apprécier le fromage à un judoka qui n'aime pas la cuisine occidentale.
+Selon le jeu DS, la recette vient du tome 22, histoire n°3 du tome, « チーズ対決！！ » (épisode 4 de la série). Duel du fromage : Yamaoka cherche comment faire apprécier le fromage à un judoka qui n'aime pas la cuisine occidentale.
+
+## Conseil
+Le risotto se cuit en ajoutant le bouillon peu à peu : le garder chaud à feu doux dans une autre casserole. Pour des croquettes de riz qui n'éclatent pas, paner deux fois, avec de la chapelure de baguette séchée très fine.
+
+## Lexique
+- ライスコロッケ croquette de riz
+- チーズ fromage
+- リゾット risotto

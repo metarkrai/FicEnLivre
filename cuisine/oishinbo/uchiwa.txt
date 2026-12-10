@@ -1,0 +1,32 @@
+nom: Éventail
+japonais: 団扇
+litteral: 
+romaji: uchiwa
+anglais: 
+francais: 
+en_clair: Pour activer le charbon ou refroidir vite le riz à sushi.
+autres_noms: 
+theme: 
+liens: nigirizushi
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Pour activer le charbon ou refroidir vite le riz à sushi.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°49
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+En cuisine : attiser le charbon, ou refroidir rapidement le riz de sushi pendant qu'on le mélange au vinaigre.
+
+## Lexique
+- 団扇 (うちわ) éventail
+- 酢飯 (すめし) riz à sushi

@@ -1,0 +1,26 @@
+.marque b{display:block!important;text-align:center}
+#onglets{margin-bottom:16px}#onglets .btn.on{background:var(--sea);border-color:var(--sea);color:var(--surface)}
+#compte{color:var(--muted);margin-bottom:8px}#lettres{gap:4px;margin-bottom:8px}#lettres button{min-width:36px;min-height:36px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+#liste{display:block}
+#liste h2{margin:18px 0 10px;color:var(--sea);scroll-margin-top:70px}
+.grille{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+.grille .carte{text-align:left;font:inherit;color:inherit;width:100%}
+.infos p{font-size:.93rem}.cv{font-size:22px}
+.tiroir{width:min(640px,100%)}.tiroir h2{margin:6px 0}.tiroir h3{margin:14px 0 6px;font-size:17px}.tiroir p{margin-bottom:8px}.tiroir ul,.tiroir ol{margin:0 0 8px 1.4em}
+.tiroir .photo{display:block;margin:8px auto;border-radius:8px}
+.simple{background:var(--sand);border-radius:10px;padding:4px 16px 10px;margin:14px 0}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px}summary{cursor:pointer;font-weight:700}
+.alerte{font-size:.85rem;color:var(--muted)}
+.noms{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:8px 0}.noms dt{opacity:.6}.noms dd{margin:0}
+.enclair{font-style:italic}
+.renvois a{display:inline-block;margin:0 10px 6px 0}
+#liste>.renvois a{border:1px solid currentColor;border-radius:20px;padding:4px 12px;margin:0 8px 8px 0;text-decoration:none}
+.litteral{font-weight:600;margin:2px 0}
+.planches figure{margin:10px 0;text-align:center}.planches img{max-width:100%;border-radius:8px;border:1px solid var(--line)}.planches figcaption{font-size:.9rem}
+
+.japonais{margin-top:1.5em;border-top:1px solid #8884;font-size:.92em}
+#merci{margin:3em 0 1em;padding-top:1em;border-top:1px solid #8884;font-size:.9em;text-align:center}
+.planches img,.photo{max-height:320px;width:auto;max-width:100%}
+#rapide{flex:0 1 19rem;min-width:12rem}.chercher .btn{white-space:nowrap}#recherche-zone{margin-bottom:12px}#filtres{margin:12px 0 0}
+
+.groupe{margin:.6rem 0;border:1px solid var(--bord,#8884);border-radius:8px;padding:.3rem .8rem}.groupe>summary{font-weight:700;cursor:pointer;padding:.4rem 0}.tech{border-top:1px solid var(--bord,#8883);padding:.3rem 0}.tech>summary{cursor:pointer;padding:.3rem 0}.tech .photo{max-width:100%;max-height:220px;display:block;margin:.4rem 0}

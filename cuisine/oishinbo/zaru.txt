@@ -1,0 +1,32 @@
+nom: Passoire en bambou
+japonais: ザル
+litteral: 
+romaji: zaru
+anglais: 
+francais: passoire
+en_clair: Panier de bambou tressé pour égoutter.
+autres_noms: 
+theme: 
+liens: zaru-dofu, soba
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Panier de bambou tressé pour égoutter.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°20
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Vannerie de lamelles de bambou ; existe en métal et en plastique. Sert à égoutter.
+
+## Lexique
+- ザル passoire
+- 竹 (たけ) bambou

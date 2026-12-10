@@ -1,0 +1,36 @@
+nom: Cochon de lait rôti de Canton
+japonais: 仔豚の丸焼き
+litteral: 
+romaji: kobuta no maruyaki (rǔzhū)
+anglais: Cantonese roast suckling pig
+francais: cochon de lait rôti
+en_clair: petit porc rôti entier, peau croustillante servie seule
+autres_noms: 
+theme: chine
+liens: chine, tonkatsu
+pays: Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: rôti, porc, peau croustillante
+tome: 11
+chapitre: 95
+episode: 45
+image: t11-cochon-de-lait-canton-g1.jpg
+planches: t11-cochon-de-lait-canton-g1.jpg | Cochon de lait rôti entier ; t11-cochon-de-lait-canton-g2.jpg | La peau seule, comme le canard laqué
+statut: à vérifier
+resume: Cochon de lait rôti entier : on mange la peau croustillante, comme celle du canard laqué ; le gras est bien parti.
+note_interne: Le chapitre oppose deux versions : peau croustillante mais avec trop de gras restant, contre une peau sans gras restant, qui donne une texture « sablée ». Un personnage dit que la graisse partie, la peau craque ; avis de cuisinier, non chiffré.
+sources: 
+verification: 
+
+## L'essentiel
+Le cochon de lait est rôti entier. On sert d'abord la peau seule, en tranches, comme celle du canard laqué : enroulée avec de la sauce douce et du poireau en fines lamelles.
+
+## Technique
+Le secret d'une peau craquante est la patience : cuite avec soin, la couche de gras sous la peau fond et sort, il ne reste qu'une peau fine, légère, qui croque. Si la cuisson est grossière, du gras reste et la peau est lourde.
+
+## Lexique
+- 仔豚 (こぶた) cochon de lait
+- 丸焼き (まるやき) rôti entier
+- 皮 (かわ) peau

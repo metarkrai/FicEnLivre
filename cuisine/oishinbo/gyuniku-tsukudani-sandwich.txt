@@ -1,0 +1,56 @@
+nom: Sandwich au bœuf tsukudani
+japonais: 牛肉の佃煮サンドイッチ
+litteral: 
+romaji: gyūniku no tsukudani sandoitchi
+anglais: 
+francais: 
+en_clair: bœuf mijoté réduit, émietté, mêlé à la mayonnaise, avec concombre
+autres_noms: 
+theme: 
+liens: shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, sandwich
+tome: 54
+chapitre: 
+episode: 
+image: ds-039-sq.jpg
+planches: ds-039-large.jpg |; ds-etape-0564.jpg | Laisser mijoter le bœuf dans la sauce, Préparer le soboro, Garnir le pain de mie
+statut: à vérifier
+resume: Bœuf mijoté au gingembre jusqu'à évaporation, émietté, lié à la mayonnaise sur pain beurré avec concombre.
+note_interne: Fiche tirée du jeu DS (recette n°39) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°39
+verification: 
+
+## L'essentiel
+Le bœuf cuit dans shoyu, sucre et saké jusqu'à ce que le liquide ait disparu (tsukudani), puis se pile au suribachi. Refroidi, il est lié de mayonnaise.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- bœuf : 200 g
+- concombre : 2 pièce(s)
+- mayonnaise : 2 c. à soupe
+- pain de mie : 6 tranche(s)
+- beurre : selon le goût
+- gingembre râpé : 1 c. à café
+- shoyu : 2 c. à soupe
+- sucre : 3 c. à soupe
+- saké : 1 c. à soupe
+
+### Étapes
+1. Mijotez bœuf, gingembre, shoyu, sucre, saké jusqu'à évaporation.
+2. Pilez au suribachi, laissez refroidir, liez de mayonnaise.
+3. Garnissez le pain beurré de concombre et de bœuf.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 54, histoire n°4 du tome, « サンドイッチ作戦 ». Yamaoka demande Yuko en mariage, mais se brouille avec son oncle ; il tente de le gagner par la cuisine.
+
+## Conseil
+Le tsukudani de bœuf se garde très longtemps et s'emploie de mille façons. Après cuisson, le laisser reposer deux jours : goût et parfum s'améliorent.
+
+## Lexique
+- 佃煮 (つくだに) tsukudani
+- きゅうり concombre
+- マヨネーズ mayonnaise

@@ -1,0 +1,52 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 3,
+   "debut": "Chapitre 1 : Couleurs et Changements",
+   "niveaux": [
+    "Interlude"
+   ]
+  },
+  {
+   "n": 17,
+   "debut": "Chapitre 15",
+   "niveaux": [
+    "Arc : Une folle soirée"
+   ]
+  },
+  {
+   "n": 25,
+   "debut": "Chapitre 23 : Le jour suivant",
+   "niveaux": [
+    "Interlude"
+   ]
+  },
+  {
+   "n": 28,
+   "debut": "Chapitre 26",
+   "niveaux": [
+    "Arc : Chacun de son côté"
+   ]
+  },
+  {
+   "n": 33,
+   "debut": "Chapitre 31 : Bourgeon",
+   "niveaux": [
+    "Interlude"
+   ]
+  },
+  {
+   "n": 37,
+   "debut": "Chapitre 35",
+   "niveaux": [
+    "Arc : La nuit la plus longue de notre vie"
+   ]
+  }
+ ]
+}

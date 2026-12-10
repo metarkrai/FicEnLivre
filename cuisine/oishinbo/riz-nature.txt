@@ -1,0 +1,47 @@
+nom: Riz blanc nature
+litteral: 
+japonais: ご飯
+romaji: gohan
+anglais: steamed rice
+francais: riz blanc
+en_clair: riz cuit à l'eau, sans assaisonnement
+autres_noms: 白飯
+theme: riz
+liens: soupe-miso, nigirizushi, iwashi-maruboshi
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: repas simple, cuisson
+tome: 1
+chapitre: 4
+episode: 2
+image: t01-riz-nature.jpg
+planches: t01-riz-nature-g1.jpg | Le plateau : riz, miso, sardine séchée
+statut: à vérifier
+resume: Un bol de riz parfaitement cuit.
+
+## L'essentiel
+Exemple d'excellence : riz Sasanishiki de la région de Shōnai (Amarume, Yamagata), séché au soleil.
+
+## Technique
+Polir juste avant de laver. Laver pour ôter le son sans emporter le goût. Cuisson au fourneau à bois (kamado), avec une poignée de paille avant le repos à couvert.
+
+## Recette simple
+### Ingrédients
+- 300 g de riz rond japonais, le plus récent possible
+- Environ 360 ml d'eau
+
+### Étapes
+1. Rincez le riz dans plusieurs eaux en le remuant du bout des doigts, jusqu'à ce que l'eau soit presque claire.
+2. Laissez-le tremper 30 minutes dans l'eau de cuisson pour que les grains s'hydratent jusqu'au centre.
+3. Couvrez, portez à ébullition, puis baissez à feu doux et laissez cuire 12 minutes sans soulever le couvercle.
+4. Laissez reposer 10 minutes hors du feu, puis aérez délicatement avec une spatule sans écraser les grains.
+
+## Recette détaillée
+Choisir un riz récent. Ne pas soulever le couvercle pendant la cuisson ni pendant le repos.
+
+## Lexique
+- 米 (こめ) riz cru
+- 炊く (たく) cuire le riz
+- 飯 (めし) riz cuit, repas

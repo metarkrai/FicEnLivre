@@ -1,0 +1,31 @@
+nom: Céleri ancien
+japonais: セロリ
+litteral: 
+romaji: serori
+anglais: 
+francais: céleri
+en_clair: Le céleri qui verdit seul est plus parfumé que le blanc d'emblée.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: légume
+type: ingrédient
+etiquettes: jeu DS, légume
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Le céleri qui verdit seul est plus parfumé que le blanc d'emblée.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Les deux se ressemblent, mais le véritable céleri devient vert foncé à la longue ; l'autre est blanc dès le départ. Le premier a plus d'arôme et de goût, mais plus de travail, donc le second domine (point de vue du manga).
+
+## Lexique
+- セロリ céleri

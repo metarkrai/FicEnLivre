@@ -1,0 +1,53 @@
+nom: Marmite de kinmedai
+japonais: キンメダイの鍋
+litteral: 
+romaji: kinmedai no nabe
+anglais: 
+francais: 
+en_clair: poisson de profondeur ébouillanté (yubiki) puis cuit dans un dashi de kombu
+autres_noms: 
+theme: 
+liens: kombu, dashi, shoyu
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe, poisson
+tome: 78
+chapitre: 
+episode: 
+image: ds-031-sq.jpg
+planches: ds-031-large.jpg |; ds-etape-0539.jpg | Préparer; ds-etape-0540.jpg | Faire le dashi de kombu, Finir
+statut: à vérifier
+resume: Kinmedai en morceaux, ébouillantés pour retirer l'odeur, cuits dans du dashi de kombu, sauce au yuzu.
+note_interne: Fiche tirée du jeu DS (recette n°31) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°31
+verification: 
+saison: automne, hiver
+
+## L'essentiel
+Yu-biki : le poisson posé sur une passoire, peau en haut, reçoit de l'eau bouillante. Le kombu, retiré juste avant l'ébullition, donne un dashi propre.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- kinmedai : 1 poisson(s)
+- kombu : 60 g
+- jus de yuzu : 60 ml
+- shoyu : 100 ml
+
+### Étapes
+1. Écaillez, levez en trois filets, coupez en bouchées.
+2. Posez sur une passoire peau en haut, arrosez d'eau bouillante.
+3. Chauffez le kombu dans l'eau froide, retirez avant l'ébullition.
+4. Cuisez le poisson à feu moyen dans le dashi, servez avec shoyu et yuzu.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 78, histoire n°4 du tome, « ３０年目のおせち料理 ». Le o-sechi d'un ami de la direction est gâché ; Yamaoka doit improviser un repas du Nouvel An.
+
+## Conseil
+Seulement un [[dashi|dashi]] de [[kombu|kombu]] et des tranches échaudées : un plat simple. Ne pas trop cuire la chair, la faire nager en petites quantités à la fois.
+
+## Lexique
+- 金目鯛 (きんめだい) kinmedai
+- 湯引き (ゆびき) ébouillanter
+- 柚子 (ゆず) yuzu

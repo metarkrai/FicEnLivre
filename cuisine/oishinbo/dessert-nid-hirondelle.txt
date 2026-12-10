@@ -1,0 +1,54 @@
+nom: Nid d'hirondelle et xuehama au lait de coco
+japonais: 燕の巣と雪蛤のココナツミルク
+litteral: 
+romaji: tsubame no su to sekkō (xuěhā)
+anglais: bird's nest and snow frog dessert
+francais: soupe sucrée au nid d'hirondelle
+en_clair: dessert tiède de nid séché et de gelée de grenouille, au lait de coco
+autres_noms: 
+theme: chine
+liens: chine, tofu
+pays: Chine
+saveur: sucré
+familles: dessert
+type: plat
+etiquettes: dessert, lait de coco, produit séché
+tome: 11
+chapitre: 96, 97
+episode: 45, 46
+image: t11-dessert-nid-hirondelle-g2.jpg
+planches: t11-dessert-nid-hirondelle-g2.jpg | Nid d'hirondelle au lait de coco ; t11-dessert-nid-hirondelle-g3.jpg | Xuehama : ventre de grenouille séché ; t11-dessert-nid-hirondelle-g4.jpg | Une bouchée à la cuillère
+statut: à vérifier
+resume: Dessert sucré de Hong Kong : produit gélatineux séché, réhydraté, servi tiède dans un lait de coco sucré, léger sans être gras.
+note_interne: Chapitre : nid d'hirondelle fait de salive d'oiseaux marins mêlée d'algues, xuehama = tissu gras de grenouille des neiges séché, réhydraté. Sert à l'argument « desserts chinois = aliments nourrissants et peu gras ». Aucun dosage ni temps lu. Provenance sérieuse du nid (rareté, importation) non traitée.
+sources: 
+verification: 
+
+## L'essentiel
+Deux produits séchés rares, vendus réhydratés ou à réhydrater, donnent des desserts à la texture lisse, presque sans goût, qui prennent celui de ce qui les accompagne : lait de coco et sucre.
+- **Nid d'hirondelle** : bâti par certains oiseaux marins avec leur salive, mêlée d'algues ; après trempage, il devient des brins gélatineux ressemblant à du vermicelle transparent.
+- **Xuehama** : tissu gras de grenouille des neiges, séché ; il gonfle à l'eau et glisse en petites boules gélatineuses sous la dent.
+
+## Technique
+Les deux produits se trempent dans de l'eau froide, puis se rincent. Selon le chapitre, le lait de coco est sucré et servi tiède : un dessert léger qui laisse l'estomac tranquille.
+
+## Recette simple
+### Ingrédients
+- 10 g de xuehama séché, ou de nid d'hirondelle séché, de bonne provenance
+- 25 cl de lait de coco, 40 g de sucre en poudre et 10 cl d'eau
+- Quelques baies de goji pour décorer (facultatif)
+
+### Étapes
+1. Trempez le produit séché dans l'eau froide jusqu'à ce qu'il gonfle entièrement (comptez plusieurs heures, selon l'emballage), puis rincez et triez.
+2. Chauffez le lait de coco avec l'eau et le sucre sans faire bouillir, jusqu'à dissolution.
+3. Répartissez le produit réhydraté dans des petits bols et versez le lait de coco tiède dessus.
+4. Servez aussitôt à la petite cuillère.
+
+
+## Repères
+Un personnage reproche d'abord aux desserts chinois d'être trop simples ; un autre répond que le dessert chinois cherche aussi à faire du bien au corps.
+
+## Lexique
+- 燕の巣 (つばめのす) nid d'hirondelle
+- 雪蛤 (すうこう) xuehama
+- 椰子 (やし) noix de coco

@@ -1,0 +1,49 @@
+nom: Camembert au calvados
+japonais: カルバドス風味のカマンベール
+litteral: 
+romaji: karubadosu fūmi no kamanbēru
+anglais: 
+francais: 
+en_clair: camembert mariné 2-3 jours au calvados, passé au four sur baguette
+autres_noms: 
+theme: 
+liens: fromages, alcools
+pays: France
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, fromage
+tome: 91
+chapitre: 
+episode: 
+image: ds-116-sq.jpg
+planches: ds-116-large.jpg |; ds-etape-0409.jpg | Retirer la croûte du camembert; ds-etape-0410.jpg | Verser le calvados; ds-etape-0411.jpg | Poser sur la baguette et cuire
+statut: à vérifier
+resume: Camembert en six, croûte retirée, mariné au calvados, posé sur baguette, quelques minutes au four.
+note_interne: Fiche tirée du jeu DS (recette n°116) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°116
+verification: 
+
+## L'essentiel
+Marinade au frais, 2-3 jours.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- camembert : 1 pièce(s)
+- calvados : selon le goût
+- baguette : 6 tranche(s)
+
+### Étapes
+1. Coupez le camembert en six, retirez la croûte.
+2. Marinez 2-3 jours au calvados au frais.
+3. Posez sur baguette, four quelques minutes.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 91, histoire n°5 du tome, « チーズ対決！！ » (épisode 5 de la série). Duel du fromage : Kaibara propose un menu complet de fromages ; l'équipe de Yamaoka passe en premier.
+
+## Conseil
+En cuisant au four le pain garni de fromage, ne pas trop cuire : sinon la graisse du camembert coule et le goût s'abîme.
+
+## Lexique
+- カマンベール camembert
+- カルバドス calvados

@@ -1,0 +1,33 @@
+nom: Calmar fraîchement pêché
+japonais: イカ
+litteral: 
+romaji: ika
+anglais: 
+francais: calmar
+en_clair: Un calmar très frais est ferme, net, sans odeur.
+autres_noms: 
+theme: 
+liens: ika-kimo-shiokara
+pays: Japon
+saveur: 
+familles: poisson, céphalopode
+type: ingrédient
+etiquettes: jeu DS, calmar
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Un calmar très frais est ferme, net, sans odeur.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+conservation: à consommer tout de suite
+
+## L'essentiel
+Tout juste pêché : aucune odeur, texture ferme et lisse, qui ne colle pas à la langue. Un calmar frais n'a presque aucun goût fort. Meilleure façon d'après le manga : le plonger dès la pêche dans un tonneau de shōyu embarqué sur le bateau (oki-zuke).
+
+## Lexique
+- イカ calmar
+- 沖漬け (おきづけ) mariné en mer

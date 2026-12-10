@@ -1,0 +1,158 @@
+nom: Cuissons et gestes de feu
+japonais: 火の使い方
+litteral: 
+romaji: hi no tsukaikata
+anglais: 
+francais: 
+en_clair: niveaux de feu, sauté, friture, flambage, vapeur, sel, gril
+autres_noms: 
+theme: 
+liens: chahan, riz, zaren, papier-absorbant, tempura, katsuo-tataki, poisson-decoupe, tai-tomokawa, horokunabe, hojicha, seiro, awabi-shiogama, matsusaka, roti-boeuf-soja, camembert-calvados, miso, fabrication-miso, soupe-miso, koji
+pays: Japon
+saveur: 
+familles: technique
+type: technique
+etiquettes: cuisson, wok, feu vif, huile, chinois, friture, alcool, préparation, poisson, fromage, four, miso, grill, test
+tome: 3, 4, 5
+chapitre: 25, 27, 36
+episode: 16
+image: t04-saute-au-wok-g1.jpg
+planches: t04-saute-au-wok-g1.jpg | Sauté au wok : Légumes sautés servis dans l'assiette ; t03-steak-saisi-1.jpg | Steak saisi, reposé puis couvert : Poêle très chaude ; t03-steak-saisi-2.jpg | Steak saisi, reposé puis couvert : Frotter avec le gras de bœuf ; t03-steak-saisi-3.jpg | Steak saisi, reposé puis couvert : Saisir à feu vif ; t03-steak-saisi-4.jpg | Steak saisi, reposé puis couvert : Poêle sur torchon mouillé ; t03-steak-saisi-5.jpg | Steak saisi, reposé puis couvert : Couvrir à feu doux ; t03-steak-saisi-6.jpg | Steak saisi, reposé puis couvert : La coupe, rosée et chaude
+statut: à vérifier
+resume: Les cuissons et gestes de feu, réunis.
+note_interne: Fiche regroupant 14 anciennes fiches techniques (niveaux-de-feu, saute-au-wok, abura-doshi, friture-nature, aburi, flambage, blanchir-surface, ecumer-et-degorger, karairi, qingzheng, shiogama-mushi, steak-saisi, camembert-four, yaki-miso). Niveaux de feu : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Passage à l'huile : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Friture sans pâte : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Saisir à la flamme : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Flamber : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Blanchir en surface : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Écumer et dégorger : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Torréfaction à sec : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Poisson vapeur à la chinoise : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Cuit en croûte de sel : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu. Camembert au four : Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: Niveaux de feu : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Passage à l'huile : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Friture sans pâte : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Saisir à la flamme : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Flamber : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Blanchir en surface : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Écumer et dégorger : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Torréfaction à sec : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Poisson vapeur à la chinoise : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Cuit en croûte de sel : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Steak saisi, reposé puis couvert : https://www.city.machida.tokyo.jp/iryo/hokenjo/syokuhin/oshirase/tabemonomimiyori01.files/mimiyori56.pdf ; Camembert au four : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
+verification: regroupement du 08/12/2026, contenus d'origine non revérifiés
+
+## L'essentiel
+Cette fiche réunit : niveaux de feu, sauté au wok, passage à l'huile, friture sans pâte, saisir à la flamme, flambage, blanchiment de surface, écumage et dégorgement, torréfaction à sec, poisson vapeur à la chinoise, cuisson en croûte de sel, steak saisi, camembert au four et miso grillé.
+
+## Technique
+### Niveaux de feu
+Le feu moyen n'est pas « à peu près moyen » : la pointe des flammes touche juste le fond. C'est le réglage par défaut quand la recette ne précise rien. Entre faible et moyen, moyen-faible ; entre moyen et fort, moyen-fort.
+
+### Sauté au wok
+Le sauté au wok est une cuisson courte, très chaude et en mouvement : les aliments touchent le métal brûlant un instant, puis retombent, ce qui les saisit sans les faire bouillir dans leur eau. Le manga y voit un duel avec le feu : la flamme doit toucher les aliments autant que le fer.
+
+Le wok doit être chauffé à vide avant l'huile, qui ne reste jamais longtemps sur le fond. Les aliments sont coupés petits et réguliers, sont cuits par petites quantités pour ne pas faire chuter la température, et sont secoués en faisant sauter le wok d'un mouvement de poignet. Quand les aliments passent un court instant dans la flamme, l'huile s'enflamme brièvement et laisse un parfum de grillé (le fameux « souffle du wok »). La quantité d'huile est faible : un excès retombe en gras dans l'assiette au lieu d'enrober.
+
+À savoir :
+Sur une cuisinière domestique, bien moins puissante qu'un brûleur de restaurant, le plus sûr est de cuire en petites fournées, avec une poêle large à fond épais et sans lancer les aliments dans les flammes : l'huile chaude qui s'enflamme peut brûler. Un sauté raté vapeur plus qu'il ne dore ; si de l'eau se forme au fond, la fournée est trop grande ou le feu trop faible.
+
+Recette simple :
+Ingrédients :
+- 200 g de légumes verts (chou chinois, poivron, haricots) taillés en morceaux réguliers
+- 1 cuillère à soupe d'huile neutre
+- 1 gousse d'ail finement hachée
+- 1 cuillère à café de sauce soja et une pincée de sel
+
+Étapes :
+1. Séchez bien les légumes après lavage : l'eau qui reste fait vapeur et empêche de dorer.
+2. Chauffez largement la poêle ou le wok à vide jusqu'à ce qu'une légère fumée apparaisse, puis versez l'huile.
+3. Ajoutez l'ail une seconde, puis les légumes les plus durs, et remuez sans arrêt à feu vif.
+4. Ajoutez les légumes tendres, salez, remuez encore 1 à 2 minutes, puis versez la sauce soja sur le bord de la poêle.
+5. Servez immédiatement : les légumes doivent rester fermes et brillants.
+
+### Passage à l'huile
+Base chinoise : on passe l'aliment dans une huile tiède à la passoire percée (zāren). La surface prend, ce qui garde le jus dans le sauté.
+
+### Friture sans pâte
+Bien sécher l'aliment au papier absorbant avant de le plonger : l'eau fait éclabousser l'huile, risque de brûlure.
+
+### Saisir à la flamme
+Approcher directement du feu pour brunir légèrement : l'arôme grillé s'ajoute, et la surface se fige en retenant le goût.
+
+### Flamber
+À la fin de la cuisson, on verse brandy ou rhum, on enflamme pour évaporer l'alcool et laisser parfum et saveur. Usuel pour steak et crêpes.
+
+### Blanchir en surface
+Shimofuri : verser de l'eau bouillante sur poisson ou viande pour la blanchir (« givre ») ; retire écume, mucus, odeur, graisse en excès, et fige la surface pour garder le goût. Yubiki : passer brièvement dans l'eau chaude puis à l'eau froide pour raffermir la chair (thon, congre) ; la peau de daurade ainsi traitée est excellente. En cuisine chinoise, plonger une volaille pour arracher les plumes porte le même nom. Yudekobosu : bouillir puis jeter l'eau, pour le goût amer ou le gras ; attendrit aussi les muscles nerveux. Remarque du jeu : « shimofuri » désigne aussi le persillé du bœuf ; cru, la graisse de bœuf fond mal à basse température et le goût ne vient pas.
+
+### Écumer et dégorger
+L'aku (écume brun clair ou blanche qui remonte en mijotant) donne de l'âpreté : l'enlever à la louche à mesure. Pour les légumes qui noircissent ou restent amers, les plonger dans l'eau dès qu'ils sont coupés (aubergine, bardane).
+
+### Torréfaction à sec
+Pour faire monter l'arôme et évaporer l'eau en trop. Pour le thé ou le café, on dit plutôt baisen (torréfaction). Voir aussi iri-ni : sauter à l'huile (sésame de préférence) puis mijoter, pour un goût grillé.
+
+### Poisson vapeur à la chinoise
+Poisson très frais, assaisonné de sel et de vin de cuisine, cuit à la vapeur avec ciboule et gingembre, puis arrosé d'huile très chaude. Plat fait pour goûter le poisson lui-même : la fraîcheur est tout.
+
+### Cuit en croûte de sel
+Mélanger gros sel et blanc d'œuf, en recouvrir entièrement l'aliment et cuire. Casser la croûte au marteau : la vapeur et un parfum délicieux s'en échappent, la chair est tendre et moelleuse.
+
+### Steak saisi, reposé puis couvert
+Un steak saignant n'est pas froid au centre : le gras persillé doit fondre pour donner du goût, sans que les protéines se resserrent.
+
+La graisse de bœuf donne le parfum grillé, mieux qu'une huile neutre. Le torchon mouillé arrête net la poêle, puis le couvercle à feu doux chauffe l'intérieur. L'oreille aide à juger la cuisson.
+
+À savoir :
+Repère de sécurité officiel japonais : 75 °C à cœur 1 minute, ou 63 °C 30 minutes. En dessous, un risque subsiste, surtout pour les enfants, les femmes enceintes et les personnes âgées ; jamais saignant pour une viande hachée ou attendrie.
+
+Recette simple :
+Ingrédients :
+- 1 pièce de bœuf épaisse et persillée, entrecôte ou faux-filet
+- Un morceau de gras de bœuf et du sel
+
+Étapes :
+1. Sortez la viande un peu avant, séchez-la avec du papier absorbant et salez-la juste avant la cuisson.
+2. Chauffez fortement une poêle épaisse et frottez-la avec le morceau de gras jusqu’à ce qu’il fume légèrement.
+3. Saisissez la première face jusqu’à une belle croûte, retournez et colorez rapidement la seconde.
+4. Posez aussitôt la poêle sur un torchon mouillé pour stopper la montée brutale de la chaleur.
+5. Remettez sur feu très doux sous un couvercle et contrôlez la cuisson à cœur avec un thermomètre.
+
+### Camembert au four
+Au four, prudence : trop cuit, la matière grasse s'échappe et le goût se perd.
+
+### Miso grillé (yaki-miso)
+Griller un peu de [[miso]] sur le feu est le test le plus simple de sa qualité : un bon miso artisanal dégage un parfum de noisette et de soja grillé, un miso industriel sent plus plat ou chimique. Le geste sert aussi à préparer un amuse-gueule à servir avec le saké.
+
+On étale une petite quantité de miso sur une louche ou une palette de bois propre, puis on la tient au-dessus d'une flamme douce en la tournant, sans la laisser noircir. La surface se colore et bulle légèrement, et le parfum monte avant que le sucre ne brûle.
+
+Recette simple :
+Ingrédients :
+- 2 cuillères à soupe de [[miso]] de bonne qualité
+- 1 cuillère à café de mirin ou de saké, pour l'assouplir
+- 1 cuillère à café de graines de sésame et un peu de ciboule hachée
+
+Étapes :
+1. Délayez le miso avec le mirin ou le saké pour obtenir une pâte épaisse qui se tient sur la louche.
+2. Étalez-la sur une louche en métal ou sur une palette de bois humidifiée, en couche mince et régulière.
+3. Passez-la au-dessus d'une flamme douce en tournant, jusqu'à ce que la surface soit dorée et très parfumée.
+4. Parsemez de sésame et de ciboule, et servez tout de suite avec du saké ou du riz chaud.
+
+Recette détaillée :
+Pour juger deux misos, grillez-en la même quantité sur deux palettes à côté : celui qui garde un parfum franc après coloration est le meilleur. Attention à la flamme : le miso brûle vite, et un goût amer indique un grillage trop poussé et non un défaut du miso.
+
+Repères :
+Le manga s'en sert pour opposer le miso fait à l'ancienne, bon à la flamme, au miso industriel qui ne tient pas le test.
+
+## Lexique
+- 中火 (ちゅうび) feu moyen
+- 弱火 (よわび) feu doux
+- 強火 (つよび) feu vif
+- 炒 (いた) sauter
+- 鍋 (なべ) casserole, marmite, wok
+- 油通し (あぶらどおし) passage à l'huile
+- ザーレン écumoire chinoise
+- 素揚げ (すあげ) friture nue
+- 炙る (あぶる) griller légèrement
+- 焼き目 (やきめ) coloration
+- フランベ flamber
+- 霜降り (しもふり) blanchi de surface
+- 湯引き (ゆびき) ébouillanter
+- 茹でこぼす (ゆでこぼす) bouillir et jeter l'eau
+- アク écume
+- アクを抜く (あくをぬく) dégorger
+- ナス aubergine
+- ごぼう bardane
+- 乾煎り (からいり) griller à sec
+- 焙煎 (ばいせん) torréfier
+- 炒り煮 (いりに) sauter puis mijoter
+- 清蒸 (チンジョン) à la vapeur
+- 塩釜 (しおがま) croûte de sel
+- 肉 (にく) viande
+- 脂 (あぶら) graisse
+- 焼く (やく) cuire, griller
+- カマンベール camembert
+- 焼く (やく) griller
+- 杓子 (しゃくし) louche

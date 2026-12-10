@@ -1,0 +1,48 @@
+nom: Daikon (variété de radis)
+japonais: 大根
+litteral: 
+romaji: daikon
+anglais: daikon radish
+francais: daikon
+en_clair: long radis blanc japonais, juteux : reconnaître sa fraîcheur
+autres_noms: 
+liens: ankimo, mizutaki, tempura
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: radis, fraîcheur
+tome: 1
+chapitre: 8
+episode: 3
+image: t01-daikon-frais.jpg
+planches: t01-daikon-frais-g1.jpg | Arracher le daikon au dernier moment ; t01-daikon-frais-g2.jpg | Brosser dans un seau d’eau ; t01-daikon-frais-g3.jpg | Détailler les fanes ; t01-daikon-frais-g4.jpg | Trancher la racine ; t01-daikon-frais-g5.jpg | Servi aussitôt, en fines tranches
+statut: à vérifier
+resume: 
+saison: hiver
+
+## L'essentiel
+Signes de fraîcheur : il casse net et sent fort. Un daikon lavé et stocké depuis des jours se dessèche, même au froid.
+
+## Technique
+Servi à peine sorti de terre, brossé et tranché sur place, comme un sashimi de légume : sucré, croquant, parfumé.
+
+Geste montré, comme pour un poisson préparé vivant : arracher au dernier moment, brosser dans un seau, trancher les fanes puis la racine, servir tout de suite.
+
+## Recette simple
+### Ingrédients
+- Un demi-daikon bien ferme et lourd, avec ses fanes vertes si possible
+- Une demi-cuillère à café de sel
+- 2 cuillères à soupe de vinaigre de riz et 1 cuillère à café de sucre
+
+### Étapes
+1. Brossez le daikon sous l'eau, pelez-le si la peau est épaisse, puis coupez-le en fines lamelles.
+2. Mélangez les lamelles avec le sel, attendez 10 minutes, puis pressez-les entre vos mains pour retirer l'eau.
+3. Arrosez de vinaigre sucré, mélangez bien et servez rapidement tant que le légume reste croquant.
+
+## Recette détaillée
+Le haut est plus doux (cru), la pointe plus piquante (râpée). Les fanes se font sauter au sésame.
+
+## Lexique
+- 新鮮 (しんせん) frais
+- 野菜 (やさい) légume

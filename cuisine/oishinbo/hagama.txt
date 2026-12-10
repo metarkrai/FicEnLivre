@@ -1,0 +1,33 @@
+nom: Marmite à riz à rebord
+japonais: 羽釜
+litteral: 
+romaji: hagama
+anglais: 
+francais: 
+en_clair: Grande marmite à riz à collerette, pour le fourneau à bois.
+autres_noms: 
+theme: 
+liens: gohan-kamado, riz
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, riz, cuisson
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Grande marmite à riz à collerette, pour le fourneau à bois.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°18
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Pour le jeu, le meilleur riz se cuit au fourneau à bois (kamado) dans un hagama, car toute la marmite chauffe d'un coup. À la maison, il recommande un cuiseur à induction : il chauffe toute la cuve, comme le kamado, d'où un riz brillant, moelleux et plus sucré qu'avec un cuiseur dont seul le fond chauffe (avis du jeu).
+
+## Lexique
+- 羽釜 (はがま) marmite à collerette
+- かまど fourneau à bois
+- IH炊飯器 cuiseur à induction

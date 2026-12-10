@@ -1,0 +1,61 @@
+nom: Calmar frit en forme de koban
+japonais: イカの小判揚げ
+litteral: 
+romaji: ika no koban-age
+anglais: 
+francais: 
+en_clair: galettes ovales de calmar haché, frites puis mijotées
+autres_noms: 
+theme: 
+liens: dashi, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture, calmar
+tome: 30
+chapitre: 
+episode: 
+image: ds-016-sq.jpg
+planches: ds-016-large.jpg |; ds-etape-0498.jpg | Préparer la pâte de calmar; ds-etape-0499.jpg | ; ds-etape-0500.jpg | ; ds-etape-0501.jpg | Façonner et frire, Pour la version mijotée
+statut: à vérifier
+resume: Pâte de calmar à la ciboule, façonnée en ovale, frite à 170 °C puis mijotée brièvement au dashi avec du pak-choï.
+note_interne: Fiche tirée du jeu DS (recette n°16) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°16
+verification: 
+
+## L'essentiel
+Le calmar est mixé avec œuf, gingembre et saké en pâte lisse, additionnée de beaucoup de ciboule. Étalée sur une assiette huilée en forme de koban (pièce ovale), puis glissée dans l'huile.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- calmar : 3 pièce(s)
+- ciboule (négi) : 2 pièce(s)
+- œufs : 1 pièce(s)
+- gingembre : 1 morceau(x)
+- saké : 2 c. à soupe
+- sel : 1.5 c. à café
+- huile : selon le goût
+
+Mijoté :
+- pak-choï : 1 pied(s)
+- dashi de bonite : 400 ml
+- shoyu : 1.5 c. à soupe
+- saké : 1 c. à soupe
+
+### Étapes
+1. Mixez calmar, œuf, gingembre, saké et sel en pâte lisse ; ajoutez la ciboule sans trop mêler.
+2. Étalez en ovale sur une petite assiette huilée.
+3. Glissez dans l'huile à 170 °C, frisez jusqu'à dorure.
+4. Chauffez dashi, saké et shoyu, ajoutez pak-choï et koban, mijotez brièvement.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 30, histoire n°5 du tome, « 出産のお祝い ». Après une agression, un ami de Yamaoka est consolé par un repas improvisé.
+
+## Conseil
+Prendre un calmar assez frais pour le manger cru et ne pas trop le frire, pour qu'il reste moelleux. Délicieux frit à l'instant comme mijoté.
+
+## Lexique
+- 烏賊 (いか) calmar
+- 小判 (こばん) pièce ovale d'or
+- 青梗菜 (ちんげんさい) pak-choï

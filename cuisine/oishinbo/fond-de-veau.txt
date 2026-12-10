@@ -1,0 +1,62 @@
+nom: Fond de veau
+japonais: フォン・ド・ヴォー
+litteral: 
+romaji: fon do vō
+anglais: veal stock (fond de veau)
+francais: fond brun de veau
+en_clair: bouillon brun d'os de veau rôtis, base des sauces françaises
+autres_noms: 
+theme: dashi
+liens: dashi, katsuobushi, kombu, umami
+pays: France
+saveur: salé
+familles: sauce
+type: fabrication
+etiquettes: fond, os, veau, sauce, mijotage
+tome: 11
+chapitre: 100, 101
+episode: 57
+image: t11-fond-de-veau-g4.jpg
+planches: t11-fond-de-veau-g1.jpg | Os de veau crus ; t11-fond-de-veau-g2.jpg | Surtout les articulations ; t11-fond-de-veau-g3.jpg | Les os seuls au four ; t11-fond-de-veau-g4.jpg | Légumes taillés en gros morceaux ; t11-fond-de-veau-g5.jpg | Légumes glissés entre les os ; t11-fond-de-veau-g6.jpg | Retourner les légumes, sans les brûler ; t11-fond-de-veau-g8.jpg | Écumer à chaque frémissement ; t11-fond-de-veau-g9.jpg | Tomate pelée en conserve ; t11-fond-de-veau-g10.jpg | Le bouquet garni ficelé ; t11-fond-de-veau-g11.jpg | Remouillage : os et légumes repris ; t11-fond-de-veau-g12.jpg | Un morceau gélatineux en renfort
+statut: à vérifier
+resume: Bouillon brun d'os de veau rôtis avec des légumes, mijoté très longtemps et écumé : le « dashi » de la cuisine française.
+note_interne: Chapitre : fond du manga comparé au dashi (ingrédients déjà transformés pour le dashi : séchés, fumés ; os crus pour le fond, d'où le rôtissage). Durée de plus de 10 heures lue sur la planche ; non recoupée. Types de veau : lait seul (os fins, fond léger), lait et aliments, veau d'herbe d'Australie importé, veau de réforme. Aucun chiffre de température ou de quantité dans le chapitre.
+sources: 
+verification: 
+
+## L'essentiel
+Le fond est au chef français ce que le dashi est au cuisinier japonais : un liquide de base, goûteux, qui porte la sauce. Le fond de veau est le plus neutre des fonds : il n'a presque pas de goût propre, mais les os de veau donnent beaucoup de gélatine, qui fait un jus onctueux et soutient le goût des autres ingrédients. On fait aussi des fonds de poisson, de canard ou de gibier, selon le plat.
+
+## Technique
+- **Os** : on choisit surtout les articulations, riches en gélatine. Les os crus n'ont subi aucune transformation, contrairement à la bonite ou au kombu séchés du dashi : il faut donc les travailler avant de les mouiller, d'où le rôtissage.
+- **Rôtir les os seuls** d'abord, jusqu'à belle coloration. Ajouter ensuite oignon, carotte, échalote, ail, gingembre et herbes, coupés en gros morceaux et glissés entre les os.
+- **Retourner les légumes** de temps en temps : roussis, ils donnent un fond sucré et parfumé ; brûlés, ils le rendent amer.
+- **Mouiller** dans une marmite haute avec de l'eau, porter à frémissement, écumer très souvent, puis garder à feu doux. Ajouter céleri, poireau, tomate pelée en conserve et un bouquet garni (feuilles de laurier et herbes ficelées).
+- **Remouillage** : les os et légumes restés dans la marmite se remouillent avec de l'eau pour un second fond, plus léger. On l'emploie à la place de l'eau pour mouiller le premier lors d'une nouvelle fabrication, ce qui l'enrichit.
+- **Compléter** avec un peu de morceau gélatineux (jarret, parures) ou un fond de volaille, sans excès : trop de matières troublent le goût.
+
+## Recette simple
+### Ingrédients
+- 2 kg d'os de veau, surtout des articulations, concassés par le boucher
+- 2 oignons, 2 carottes, 1 échalote, 4 gousses d'ail et un morceau de gingembre, en gros morceaux
+- 1 branche de céleri, 1 blanc de poireau et 1 cuillère à soupe de concentré de tomate
+- Un bouquet garni : feuilles de laurier, thym et queues de persil ficelés
+- Environ 5 litres d'eau froide
+
+### Étapes
+1. Faites rôtir les os seuls dans un grand plat au four chaud, en les retournant, jusqu'à ce qu'ils soient bien colorés.
+2. Ajoutez les légumes en gros morceaux entre les os et continuez la cuisson, en les remuant de temps en temps pour qu'ils dorent sans noircir.
+3. Transférez le tout dans une marmite haute, déglacez le plat avec un peu d'eau chaude, versez dans la marmite et couvrez largement d'eau froide.
+4. Portez à frémissement et retirez l'écume qui se forme en surface avec une écumoire, aussi souvent que nécessaire.
+5. Ajoutez le céleri, le poireau, le concentré de tomate et le bouquet garni, puis laissez frémir tout doucement pendant plusieurs heures (le manga en compte plus de dix).
+6. Filtrez à travers une passoire garnie d'un linge sans presser, puis refroidissez vite avant de réfrigérer ou de congeler.
+
+
+## Repères
+Le chapitre s'ouvre sur un mariage d'amis et sur le goût d'une sauce de cuisinier, jugée trop plate à cause d'un fond mal fait.
+
+## Lexique
+- 骨 (ほね) os
+- 仔牛 (こうし) veau
+- 出汁 (だし) bouillon
+- 灰汁 (あく) écume

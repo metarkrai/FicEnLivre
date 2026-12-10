@@ -1,0 +1,40 @@
+nom: Pain à la levure marine
+japonais: 
+romaji: 
+anglais: seaweed bread
+francais: pain aux algues
+en_clair: petit pain au goût marin
+autres_noms: 
+theme: fermentation
+liens: levure-naturelle, cuisson, fermentation
+pays: Japon
+saveur: salé
+familles: pain, algue
+type: plat
+etiquettes: levure, mer
+tome: 5
+chapitre: 39
+pages: 119-126
+episode: 20
+note_interne: Tome 5 (p.119-126) : la « levure marine » cultivée à partir d'algues est présentée comme un pain français (« pan au algue ») dont le goût rappelle la mer. Aucune quantité ni température dans le manga. La levure marine n'est pas reproductible chez soi : la recette ci-dessous la remplace par une levure ordinaire et des algues séchées.
+sources: recette adaptée ; cuisson : voir la fiche cuisson
+verification: 07/12/2026, adaptation maison
+image: y05-pain-algues.jpg
+planches: y05-pain-algues-levure-mer.jpg | Le pain aux algues et la levure marine : p.119; y05-pate-sous-la-chaleur.jpg | Pétrir la pâte dans une salle surchauffée : p.121; y05-pain-algues-main.jpg | Le pain aux algues, forme finale : p.122; y05-levure-oceanique.jpg | La levure marine, rare et difficile à cultiver : p.123
+statut: à vérifier
+resume: Petit pain français évoquant la mer.
+
+## Recette simple
+### Ingrédients
+- 500 g de farine T65 et 340 ml d'eau
+- 9 g de sel et 4 g de levure sèche
+- 8 g d'algues séchées en paillettes (une levure classique remplace ici la levure marine)
+
+### Étapes
+1. Mélangez la farine, l'eau, la levure et le sel, puis incorporez les paillettes d'algues jusqu'à répartition régulière.
+2. Laissez pointer 2 heures, en rabattant la pâte sur elle-même une fois à mi-parcours.
+3. Divisez, façonnez des petits pains sans trop les serrer et laissez-les lever encore une heure.
+4. Cuisez 20 minutes à 240 °C en chaleur statique (220 °C en chaleur tournante) avec de la vapeur pour obtenir une croûte fine et croustillante.
+
+## Recette détaillée
+Adaptation maison : le goût iodé vient ici des algues et non de la levure.

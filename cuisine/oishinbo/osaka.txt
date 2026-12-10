@@ -1,0 +1,24 @@
+nom: Cuisine d’Ōsaka
+japonais: 大阪料理
+romaji: Ōsaka ryōri
+anglais: Osaka cuisine
+francais: 
+en_clair: ville du dashi et de la farine
+autres_noms: 
+theme: regions
+liens: dashi, kombu
+pays: Japon
+saveur: salé
+familles: 
+type: région
+etiquettes: 
+tome: 77
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Ville du dashi et de la farine.
+
+## L'essentiel
+Dashi de kombu et bonite, takoyaki, hamo, anguille ouverte par le ventre et grillée sans vapeur, harihari-nabe.

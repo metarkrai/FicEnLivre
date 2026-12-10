@@ -1,0 +1,52 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Épisode 1",
+   "niveaux": [
+    "BOUCLE ZERO : Découverte"
+   ]
+  },
+  {
+   "n": 10,
+   "debut": "Épisode 9",
+   "niveaux": [
+    "BOUCLE UN : Annabelle"
+   ]
+  },
+  {
+   "n": 21,
+   "debut": "Épisode 19",
+   "niveaux": [
+    "BOUCLE DEUX : Mika et Luna"
+   ]
+  },
+  {
+   "n": 28,
+   "debut": "Épisode 25",
+   "niveaux": [
+    "BOUCLE TROIS"
+   ]
+  },
+  {
+   "n": 46,
+   "debut": "Réveil",
+   "niveaux": [
+    "FIN"
+   ]
+  },
+  {
+   "n": 47,
+   "debut": "Prologue",
+   "niveaux": [
+    "What-if : Oswalbroad"
+   ]
+  }
+ ]
+}

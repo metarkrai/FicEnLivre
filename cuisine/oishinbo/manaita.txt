@@ -1,0 +1,32 @@
+nom: Planche à découper
+japonais: まな板
+litteral: 
+romaji: manaita
+anglais: 
+francais: planche
+en_clair: Planche pour trancher les aliments.
+autres_noms: 
+theme: 
+liens: hocho
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Planche pour trancher les aliments.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°55
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Autrefois le plat d'accompagnement se disait « na » ; le plat principal, « mana », et la planche pour le couper, « mana-ita ».
+
+## Lexique
+- まな板 (まないた) planche à découper
+- 真菜 (まな) plat principal ancien

@@ -1,0 +1,74 @@
+nom: Agrumes, fruits et fruits secs
+japonais: 果物・柑橘
+litteral: 
+romaji: kudamono, kankitsu
+anglais: 
+francais: 
+en_clair: Kabosu, sudachi, yuzu, citron, poire, pomme, châtaigne, noix, myrtille, pruneau, jujube, banane.
+autres_noms: 
+theme: 
+liens: kogyoku, banana-cocktail, prune-jam, kuromame
+pays: Japon
+saveur: 
+familles: fruit
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, fruit
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Kabosu, sudachi, yuzu, citron, poire, pomme, châtaigne, noix, myrtille, pruneau, jujube, banane.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les fruits utilisés en cuisine.
+
+## Détail
+### Kabosu
+Agrume d'Ōita, cultivé depuis plus de 300 ans ; jus très acide au parfum particulier, pour sashimi, poissons grillés, ponzu, plats au vinaigre ; très riche en acide citrique.
+
+### Sudachi
+Agrume très acide de Tokushima, parent du yuzu ; pas pour le cru ; indispensable avec le matsutake (dobin-mushi) ; zeste en condiment de nabe, jus sur le poisson grillé.
+
+### Yuzu
+Parfum frais, jus très acide. Chair, jus et zeste en condiment ; vinaigre de yuzu, miso au yuzu, thé au yuzu. Évidé, rempli de miso, sésame, farine de riz et sansho puis cuit : yubeshi.
+
+### Citron
+Originaire de l'Himalaya ; arbuste à feuillage persistant.
+
+### Poire
+Cultivée depuis longtemps (déjà dans le Nihon Shoki). Elle décompose les protéines et attendrit la viande : d'où son emploi dans la sauce du yakiniku. Les variétés dures (Nijisseiki) cèdent la place aux variétés tendres (Kōsui, Hōsui).
+
+### Pomme
+Voir la fiche sur la Kōgyoku.
+
+### Châtaigne
+Pour le kinton du Nouvel An, le riz aux marrons, les marrons grillés, la pâtisserie. Éplucher puis cuire aussitôt : le goût baisse sinon. « Marron » désignait à l'origine le fruit du marronnier.
+
+### Noix (kurumi)
+Plus ancien fruit à coque cultivé ; lipides et protéines de qualité. Le caractère 胡 (étranger de l'Ouest) se retrouve dans concombre, poivre, sésame.
+
+### Myrtille
+Originaire d'Amérique ; parfum et acidité douce, en confiture ou jus.
+
+### Pruneau
+Au Japon, on pense au séché ; riche en fibres et en fer. Bon frais, et la confiture est remarquable.
+
+### Jujube séchée (natsume)
+Fruit séché ; pâtisserie ; en Chine l'un des cinq fruits de base, avec pêche et châtaigne. Doux, parfum aigre-doux.
+
+### Banane
+Fraîche ou à cuire. La petite banane « singe » (« señorita »), d'Asie du Sud-Est, mesure environ 8 cm, avec une peau fine ; chair tendre et douce, bonne en dessert.
+
+## Lexique
+- 柚子 (ゆず) yuzu
+- 酢橘 (すだち) sudachi
+- 栗 (くり) châtaigne
+- 胡桃 (くるみ) noix
+- 梨 (なし) poire
+- 棗 (なつめ) jujube
+- カボス kabosu

@@ -1,0 +1,31 @@
+nom: Tamis à purée
+japonais: 裏ごし器
+litteral: 
+romaji: uragoshiki
+anglais: 
+francais: 
+en_clair: Passe pour affiner la texture.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Passe pour affiner la texture.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°47
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Retire impuretés et grains. Pour les aliments durs, on les presse sur la maille avec une spatule. La texture sort lisse.
+
+## Lexique
+- 裏ごし器 (うらごしき) tamis

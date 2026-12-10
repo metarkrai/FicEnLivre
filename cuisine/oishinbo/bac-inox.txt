@@ -1,0 +1,31 @@
+nom: Bac plat
+japonais: バット
+litteral: 
+romaji: batto
+anglais: 
+francais: 
+en_clair: Plat rectangulaire en inox pour ranger et fariner.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Plat rectangulaire en inox pour ranger et fariner.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°21
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Plat à fond plat et rebord, en inox. Sert à disposer les aliments ou à les passer dans la farine avant cuisson.
+
+## Lexique
+- バット bac plat

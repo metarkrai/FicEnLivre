@@ -1,0 +1,62 @@
+nom: Zōni
+japonais: 雑煮
+litteral: mélange mijoté
+romaji: zōni
+anglais: zoni (New Year mochi soup)
+francais: 
+en_clair: soupe de mochi du Nouvel An dont la recette change selon la région
+autres_noms: お雑煮 (ozōni)
+theme: 
+liens: mochi, dashi, ago-dashi, katsuobushi, miso, kamaboko-maison, oeufs-de-poisson, aomori
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: Nouvel An, mochi, régions, soupe
+tome: 6
+chapitre: 45
+episode: 54
+image: t06-zoni-edo-g1.jpg
+planches: t06-zoni-edo-g1.jpg | Zōni d'Edo : bouillon clair, canard et komatsuna ; t06-zoni-kyoto-g1.jpg | Zōni de Kyoto au miso blanc ; t06-zoni-aomori-g1.jpg | Zōni au saumon et ikura (Aomori selon le manga) ; t06-zoni-hakata-g1.jpg | Zōni de Hakata
+statut: à vérifier
+resume: Soupe de mochi du Nouvel An : bouillon clair à Edo, miso blanc à Kyoto, poisson et ago-dashi à Hakata.
+note_interne: Aomori : le manga montre un zōni au saumon et ikura ; les sources en ligne placent plutôt saumon et ikura à Hokkaidō et la baleine à Aomori (voir a-verifier.md). À Hakata, le manga cite un poisson (ara/kue), les sources le buri et le katsuona.
+sources: delishkitchen.tv/articles/1353 (Kansai, Aomori, Hiroshima) ; kinarino.jp/cat4/7676 (liste par région) ; gendai.media/articles/-/78864 (mochi rond ou carré, frontière de Sekigahara)
+verification: Quatre zōni du manga relus ; formes de mochi et dashi recoupés en ligne.
+
+## L'essentiel
+Le zōni est une soupe de [[mochi]] servie au Nouvel An ; sa base et sa garniture changent d'une région à l'autre, et c'est le mochi lui-même qui trace la première frontière : mochi rond à l'ouest, carré à l'est. Les quatre versions du chapitre se distinguent par le bouillon, le mochi et la garniture.
+
+- Edo (Tokyo) : bouillon clair de [[katsuobushi]], mochi carrés grillés, komatsuna, canard, deux tranches de [[kamaboko-maison]].
+- Kyoto : miso blanc sucré, mochi ronds simplement bouillis, taro (yatsugashira ou tête de taro).
+- Hakata (Fukuoka) : [[ago-dashi]] (bouillon d'ago, le poisson-volant séché et grillé) et un poisson.
+- Nord (Aomori selon le manga) : saumon avec ses œufs ([[oeufs-de-poisson]]), champignons, poulet et légumes.
+
+## Technique
+Pour un zōni clair, le mochi carré est d'abord grillé jusqu'à ce qu'il gonfle et se tachette de brun, puis posé dans le bol et recouvert de bouillon chaud. Pour un zōni au miso blanc, le mochi rond est bouilli dans l'eau, puis plongé dans le bouillon où le [[miso]] a été délayé hors du feu, afin qu'il garde son parfum. La garniture (canard, légumes verts, taro) est cuite à part pour ne pas troubler le bouillon.
+
+## Recette simple
+### Ingrédients
+- 800 ml de [[dashi]] à la bonite et au kombu
+- 4 mochi carrés (environ 50 g chacun)
+- 150 g de komatsuna, ou d'épinards, et 100 g de poulet ou de canard en tranches fines
+- 1 cuillère à café de sauce soja claire, 1 pincée de sel et quelques tranches de kamaboko
+
+### Étapes
+1. Faites bouillir le komatsuna 1 minute dans l'eau salée, passez-le sous l'eau froide, pressez-le et coupez-le en tronçons de 4 cm.
+2. Pochez le poulet ou le canard 3 minutes dans le dashi chaud, retirez-le et écumez le bouillon avant de l'assaisonner de sauce soja claire et de sel.
+3. Grillez les mochi au four ou à la poêle sèche jusqu'à ce qu'ils soient dorés et gonflés, en les retournant pour qu'ils ne brûlent pas.
+4. Mettez un mochi par bol, ajoutez le poulet, le komatsuna et le kamaboko, puis versez le bouillon bien chaud.
+
+## Recette détaillée
+Pour la version de Kyoto, comptez 100 ml de dashi par bol et 2 cuillères à soupe de miso blanc pour 400 ml, délayées dans un peu de bouillon tiède avant de les verser dans la casserole, hors du feu. Le mochi rond y est bouilli à part 5 minutes environ, jusqu'à ce qu'il soit tendre. Pour Hakata, remplacez le bouillon de bonite par de l'ago-dashi et mettez un poisson gras de saison (voir les notes du manga). Le mochi des bols du manga (deux par bol à Edo) peut être réduit à un seul.
+
+## Repères
+Le mochi rond domine à l'ouest de Sekigahara et le mochi carré à l'est. Le zōni garde sa place dans le repas du Nouvel An dans tout le pays, avec des variantes locales presque à chaque préfecture.
+
+## Lexique
+- 雑煮 (ぞうに) soupe de mochi du Nouvel An
+- 餅 (もち) mochi, galette de riz gluant
+- 丸餅 (まるもち) mochi rond
+- 角餅 (かくもち) mochi carré
+- 白味噌 (しろみそ) miso blanc sucré

@@ -1,0 +1,49 @@
+nom: Suppon nabe et son zōsui
+japonais: すっぽん鍋
+litteral: 
+romaji: suppon nabe, maru nabe
+anglais: soft-shelled turtle hot pot
+francais: marmite de tortue à carapace molle
+en_clair: bouillon de tortue en pot de terre, puis soupe de riz
+autres_noms: 
+theme: 
+liens: suppon, shoyu, riz-nature
+pays: Japon
+saveur: salé
+familles: bouillon
+type: plat
+etiquettes: 
+tome: 3
+chapitre: 20
+episode: 
+image: t03-suppon-nabe-1.jpg
+planches: t03-suppon-nabe-1.jpg | La marmite sur feu très vif ; t03-suppon-nabe-2.jpg | La marmite imprégnée ; t03-suppon-nabe-3.jpg | Eau et shōyu à ébullition ; t03-suppon-nabe-4.jpg | Le riz cuit ajouté
+statut: à vérifier
+sources: 
+resume: 
+
+## L'essentiel
+Cuite sur un feu de coke très vif, jusqu'à faire rougir le fond du pot. Le bord gélatineux de la carapace et le cou sont des morceaux recherchés.
+
+## Technique
+Un pot de terre utilisé pendant des années s'imprègne : avec seulement de l'eau, du shōyu et du riz cuit, il redonne un goût de tortue. Peu de pots résistent à ce traitement.
+
+## À savoir
+N'achetez que de la tortue d'élevage alimentaire autorisé, préparée par un professionnel. Ne chauffez pas un pot de terre ordinaire à vide sur feu vif.
+
+## Recette simple
+### Ingrédients
+- Le reste de bouillon d’une marmite (tortue, ou poulet à défaut)
+- Un bol de riz déjà cuit et rincé
+- Un peu de shōyu, un œuf et de la ciboule
+
+### Étapes
+1. Portez à ébullition le bouillon resté dans le pot de terre et allongez-le avec un peu d’eau.
+2. Assaisonnez avec quelques gouttes de shōyu, puis versez le riz cuit en l’émiettant dans la marmite.
+3. Couvrez et laissez le riz gonfler quelques minutes à petits bouillons en surveillant le fond.
+4. Versez l’œuf battu en filet, coupez le feu, attendez un instant et parsemez de ciboule.
+
+## Lexique
+- 鍋 (なべ) marmite
+- 土鍋 (どなべ) pot en terre
+- 雑炊 (ぞうすい) soupe de riz

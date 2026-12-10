@@ -1,0 +1,31 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Chapitre 1",
+   "niveaux": [
+    "Arc 1 : Partir faire son aventure"
+   ]
+  },
+  {
+   "n": 23,
+   "debut": "Chapitre 21",
+   "niveaux": [
+    "Arc 2 : Deux camps opposés"
+   ]
+  },
+  {
+   "n": 32,
+   "debut": "Chapitre 29",
+   "niveaux": [
+    "Arc 3 : Retrouver le passé"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+nom: Maquereau de Hayama
+japonais: 葉山の根つきのサバ
+litteral: 
+romaji: Hayama no netsuki saba
+anglais: 
+francais: maquereau de roche
+en_clair: Maquereau resté près de la roche au large de Hayama, rare et doré.
+autres_noms: 
+theme: 
+liens: saba
+pays: Japon
+saveur: 
+familles: poisson
+type: ingrédient
+etiquettes: jeu DS, poisson, Kanagawa
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Maquereau resté près de la roche au large de Hayama, rare et doré.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+saison: été, automne
+
+## L'essentiel
+D'habitude migrateur, il s'est fixé à la roche (ne) au large de Hayama : très peu pêché, d'où le nom de « poisson fantôme ». Peau dorée, chair épaisse et grasse ; il mange des crevettes, d'où un goût différent du maquereau du large. Fondant, complexe, profond.
+
+## Lexique
+- 根つき (ねつき) fixé à la roche
+- 葉山 (はやま) Hayama

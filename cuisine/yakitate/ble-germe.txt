@@ -1,0 +1,26 @@
+nom: Blé germé
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: grain germé, plus sucré
+autres_noms: 
+theme: farines
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 33
+image: 
+statut: à vérifier
+resume: Grain germé, plus sucré.
+
+## L'essentiel
+La germination libère des enzymes qui transforment l'amidon en sucres.
+
+## À savoir
+Germination maison : risque microbien, bien cuire.

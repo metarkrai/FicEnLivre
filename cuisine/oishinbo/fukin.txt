@@ -1,0 +1,31 @@
+nom: Torchon
+japonais: 布巾
+litteral: 
+romaji: fukin
+anglais: 
+francais: 
+en_clair: Torchon : essuyer la vaisselle, envelopper le tofu, tapisser le panier-vapeur.
+autres_noms: 
+theme: 
+liens: seiro, tofu
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Torchon : essuyer la vaisselle, envelopper le tofu, tapisser le panier-vapeur.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°66
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+À l'origine pour essuyer la vaisselle ; sert aussi à tapisser le panier-vapeur sous le riz gluant, ou à envelopper le tofu pour l'égoutter.
+
+## Lexique
+- 布巾 (ふきん) torchon

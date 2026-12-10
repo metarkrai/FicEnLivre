@@ -1,0 +1,54 @@
+nom: Omelette nature
+japonais: プレーンオムレツ
+litteral: 
+romaji: purēn omuretsu
+anglais: plain omelette
+francais: omelette nature
+en_clair: omelette baveuse cuite au beurre mousseux dans une poêle réservée aux œufs
+autres_noms: オムレツ
+theme: oeuf-frais
+liens: oeuf-frais, beurre-fermier, riz
+pays: Japon
+saveur: salé
+familles: œuf
+type: plat
+etiquettes: œuf, beurre, poêle, geste
+tome: 6
+chapitre: 46
+episode: 68
+image: t06-omelette-hanamori-g3.jpg
+planches: t06-omelette-hanamori-g3.jpg | Verser tous les œufs d'un coup ; t06-omelette-hanamori-g2.jpg | Le beurre mousse dans la poêle ; t06-omelette-hanamori-g4.jpg | Remuer aux baguettes ; t06-omelette-hanamori-g5.jpg | L'omelette glisse sur l'assiette ; t06-omelette-ueda-g1.jpg | Brouillé fait aux baguettes (à éviter) ; t06-omelette-ueda-g2.jpg | Retourner d'un coup de poignet ; t06-omelette-ueda-g3.jpg | Résultat irrégulier, cru qui coule
+statut: à vérifier
+resume: Œufs battus longuement, versés d'un coup dans un beurre mousseux, remués puis repliés : intérieur crémeux, extérieur gonflé.
+note_interne: Dans le manga, l'élève cuisinier fait un brouillé à la margarine et le cuisinier de métier une omelette au beurre ; la leçon est surtout sur le battage, le beurre et la poêle. Tailles du moule et température non montrées.
+sources: pref.osaka.lg.jp/nanbukaho/tikusannsinkou/tamago.html (œuf frais)
+verification: Geste relu sur l'exemplaire ; quantités indicatives, hors manga.
+
+## L'essentiel
+Une omelette réussie est gonflée à l'extérieur, à peine prise à l'intérieur et crémeuse sans que rien ne coule. Trois choses la font : des œufs battus longuement au fouet jusqu'à devenir mousseux, un vrai beurre qui mousse dans la poêle chaude, et une poêle réservée aux œufs. Le manga y oppose un brouillé fait aux baguettes avec de la margarine, qui prend de façon irrégulière et laisse couler du cru.
+
+## Technique
+Les œufs sont battus longuement au fouet, jusqu'à devenir mousseux, plutôt qu'avec des baguettes. Le beurre fond dans la poêle chaude jusqu'à mousser, sans brunir ; on verse alors tous les œufs d'un seul coup. On remue aussitôt avec des baguettes, en rassemblant les parties prises vers le centre, tandis que la poêle tourne, puis on replie l'omelette vers la poignée et on la fait glisser sur l'assiette. Le beurre apporte le parfum, que la margarine ne donne pas.
+
+## Recette simple
+### Ingrédients
+- 3 œufs très frais (voir [[oeuf-frais]])
+- 15 g de beurre doux ([[beurre-fermier]] de préférence)
+- 1 pincée de sel fin
+- Une poêle antiadhésive ou en fer de 20 cm, réservée aux œufs
+
+### Étapes
+1. Battez les œufs au fouet pendant une bonne minute, avec le sel, jusqu'à ce qu'ils soient homogènes et mousseux.
+2. Faites chauffer la poêle à feu moyen à vif, ajoutez le beurre et attendez qu'il mousse sans brunir.
+3. Versez tous les œufs d'un seul coup et remuez tout de suite avec des baguettes, en ramenant les bords pris vers le centre.
+4. Quand les œufs sont à moitié pris et encore crémeux, repliez-les vers la poignée et faites glisser l'omelette sur l'assiette en la retournant.
+5. Servez-la aussitôt : l'intérieur reste mi-cuit, et l'omelette continue de cuire dans sa chaleur.
+
+## Recette détaillée
+Trois œufs conviennent à une poêle de 20 cm ; une grande quantité d'œufs refroidit la poêle et prend de façon irrégulière. Un feu trop faible donne une omelette plate et sèche, un feu trop vif la fait brunir avant qu'elle ne se replie. Si l'omelette s'accroche, vérifiez d'abord l'état de la poêle (voir [[oeuf-frais]] pour l'entretien).
+
+## Lexique
+- オムレツ (おむれつ) omelette
+- 卵 (たまご) œuf
+- 泡立てる (あわだてる) battre en mousse
+- バター (ばたー) beurre

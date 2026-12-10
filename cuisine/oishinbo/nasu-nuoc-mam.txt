@@ -1,0 +1,51 @@
+nom: Aubergine frite au nuoc-mam
+japonais: ナスのニョクマム風味揚げ
+litteral: 
+romaji: nasu no nyokumamu fūmi-age
+anglais: 
+francais: 
+en_clair: tranches d'aubergine enrobées de nuoc-mam et dorées à l'huile de sésame
+autres_noms: 
+theme: 
+liens: nuoc-mam
+pays: Vietnam
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture
+tome: 90
+chapitre: 
+episode: 
+image: ds-058-sq.jpg
+planches: ds-058-large.jpg |; ds-etape-0025.jpg | Couper les aubergines; ds-etape-0026.jpg | ; ds-etape-0027.jpg | Mêler au nuoc-mam; ds-etape-0028.jpg | Frire les aubergines; ds-etape-0030.jpg | 
+statut: à vérifier
+resume: Aubergines épluchées en bandes, enrobées de nuoc-mam sans les écraser, frites dans l'huile de sésame.
+note_interne: Fiche tirée du jeu DS (recette n°58) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°58
+verification: 
+saison: été, automne
+
+## L'essentiel
+Le nuoc-mam donne sel et profondeur : il enrobe sans écraser, puis on éponge légèrement. Friture à feu vif.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- aubergine : 3 pièce(s)
+- nuoc-mam : 1 c. à soupe
+- huile de sésame : selon le goût
+
+### Étapes
+1. Retirez le calice, épluchez en bandes, tranchez à 1 cm.
+2. Enrobez délicatement de nuoc-mam sans écraser, épongez légèrement.
+3. Frisez à feu vif dans l'huile de sésame chaude jusqu'à dorure.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 90, histoire n°5 du tome, « 胡麻豆腐を越えるゴマ！？ » (seconde partie). Un ami professeur d'une école de cuisine, à cause d'un chef français qui veut visiter le club de Kaibara, tente de se suicider ; Yamaoka va voir son père.
+
+## Conseil
+Une première pression d'huile de sésame de qualité est d'un or lumineux et sent aussitôt le sésame fraîchement moulu quand on la chauffe. Pour préserver ce parfum, ne pas trop assaisonner l'aubergine au départ et la frire croustillante.
+
+## Lexique
+- 茄子 (なす) aubergine
+- ニョクマム nuoc-mam
+- 魚醤 sauce de poisson

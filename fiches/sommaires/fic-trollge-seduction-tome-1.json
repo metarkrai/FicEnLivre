@@ -1,0 +1,115 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 3,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 1"
+   ]
+  },
+  {
+   "n": 7,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 2"
+   ]
+  },
+  {
+   "n": 10,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 3"
+   ]
+  },
+  {
+   "n": 16,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 4"
+   ]
+  },
+  {
+   "n": 21,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 5"
+   ]
+  },
+  {
+   "n": 33,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 6"
+   ]
+  },
+  {
+   "n": 39,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 7"
+   ]
+  },
+  {
+   "n": 74,
+   "debut": "Introduction",
+   "niveaux": [
+    "Run 8"
+   ]
+  },
+  {
+   "n": 82,
+   "debut": "Episode 1",
+   "niveaux": [
+    "JOUR 1"
+   ]
+  },
+  {
+   "n": 90,
+   "debut": "Episode 9",
+   "niveaux": [
+    "SOIR 1"
+   ]
+  },
+  {
+   "n": 99,
+   "debut": "Episode 18",
+   "niveaux": [
+    "JOUR 2"
+   ]
+  },
+  {
+   "n": 106,
+   "debut": "Episode 25",
+   "niveaux": [
+    "SOIR 2"
+   ]
+  },
+  {
+   "n": 111,
+   "debut": "Episode 30",
+   "niveaux": [
+    "JOUR 3"
+   ]
+  },
+  {
+   "n": 119,
+   "debut": "Episode 38",
+   "niveaux": [
+    "SOIR 3"
+   ]
+  },
+  {
+   "n": 127,
+   "debut": "Episode 46",
+   "niveaux": [
+    "JOUR 4"
+   ]
+  }
+ ]
+}

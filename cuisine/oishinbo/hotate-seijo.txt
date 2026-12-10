@@ -1,0 +1,54 @@
+nom: Saint-jacques vapeur à la chinoise
+japonais: ホタテの清蒸
+litteral: 
+romaji: hotate no chin-jō (qīng zhēng)
+anglais: 
+francais: 
+en_clair: noix de saint-jacques vapeur, arrosées d'huile fumante
+autres_noms: 
+theme: 
+liens: 
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, vapeur
+tome: 13
+chapitre: 
+episode: 
+image: ds-011-sq.jpg
+planches: ds-011-large.jpg |; ds-etape-0479.jpg | Préparer les Saint-Jacques; ds-etape-0480.jpg | Cuire les Saint-Jacques à la vapeur; ds-etape-0481.jpg | Finir
+statut: à vérifier
+resume: Saint-jacques sur leur coquille avec gingembre et ciboule, vapeur 3 minutes, arrosées d'huile très chaude.
+note_interne: Fiche tirée du jeu DS (recette n°11) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°11
+verification: 
+saison: automne, hiver
+
+## L'essentiel
+Trois minutes de vapeur, puis l'huile bouillante sur gingembre et ciboule : la chaleur libère les arômes. Coriandre en fin de cuisson.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- saint-jacques : 3 pièce(s)
+- ciboule (négi) : 1/4 pièce(s)
+- coriandre : selon le goût
+- gingembre : 1 morceau(x)
+- huile : 30 ml
+
+### Étapes
+1. Détachez les noix, retirez les parties noires, remettez-les dans la coquille.
+2. Répartissez ciboule et gingembre dessus.
+3. Vapeur 3 min.
+4. Chauffez l'huile à fumer, versez-la dessus, ajoutez la coriandre.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 13, histoire n°10 du tome, « 無理な注文 ». Pour retenir un rédacteur en chef qui veut démissionner, Yamaoka cuisine le saint-jacques de plusieurs manières.
+
+## Conseil
+Cuire les Saint-Jacques à la vapeur, puis les arroser d'huile chaude : l'huile apporte sa douceur et concentre l'umami, tout en avivant les aromates. Aucun assaisonnement n'est nécessaire.
+
+## Lexique
+- 帆立 (ほたて) saint-jacques
+- 清蒸 (チンジョン) vapeur claire
+- 香菜 (シャンツァイ) coriandre

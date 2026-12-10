@@ -1,0 +1,55 @@
+nom: Œuf au plat
+japonais: 目玉焼き
+litteral: œil frit
+romaji: medamayaki
+anglais: fried egg
+francais: œuf au plat
+en_clair: œuf cuit à la poêle, d'un côté (sunny-side up) ou des deux (turnover)
+autres_noms: サニーサイドアップ (sunny-side up) ; ターンオーバー (turn over) ; 蒸し焼き目玉
+theme: oeuf-frais
+liens: oeuf-frais, omelette-nature, beurre-fermier, riz
+pays: Japon
+saveur: salé
+familles: œuf
+type: plat
+etiquettes: œuf, poêle, vapeur, couvercle, beurre
+tome: 7
+chapitre: 59
+episode: 47
+image: t07-oeuf-g3.jpg
+planches: t07-oeuf-g3.jpg | Œufs au plat vus de dessus ; t07-oeuf-g1.jpg | Beurre, œuf cassé, couvercle ; t07-oeuf-g2.jpg | Feu très doux : le dessus blanchit sous couvercle
+statut: à vérifier
+resume: Œuf cuit un côté ou deux ; dans le chapitre, une variante sous couvercle cuit le dessus à la vapeur sans retourner.
+note_interne: Dans le manga, un participant à un faux congrès international propose la cuisson sous couvercle ; quantité d'eau, durée et feu : chiffres tirés d'autres recettes. Détails de la discussion sur la manière de manger omis (affaire de goût).
+sources: macaro-ni.jp/42027 (cuisson à couvercle, feu doux 2 min 30 à 3 min) ; lifehacker.jp/article/130601egg_fried (beurre, un peu d'eau, couvercle 30 s) ; macaro-ni.jp/41243 (retourner puis cuire peu)
+verification: Technique du manga relue ; durées recoupées avec trois recettes japonaises.
+
+## L'essentiel
+Un œuf au plat se cuit d'un côté (le jaune reste visible, « soleil levant ») ou des deux (turnover) : au Japon, c'est le côté seul qui domine, deux œufs en Occident. Le turnover règle librement la cuisson du jaune, de coulant à dur, mais il est difficile : au retournement, le jaune se crève. Le chapitre propose une troisième voie, la cuisson à la vapeur sous couvercle : on couvre aussitôt, on baisse le feu, le dessus blanchit sans que l'œuf soit retourné.
+
+## Technique
+- Une poêle bien culottée (huilée et chauffée avant usage) évite que l'œuf accroche, ce qui compte surtout pour le retournement.
+- Beurre dans la poêle chaude, œuf cassé dessus au moment où le beurre a fini de fondre, puis couvercle immédiatement et feu très doux.
+- En cuisson à deux faces, on cuit la première face moins longtemps que la seconde, afin que le jaune garde sa forme.
+- Un œuf très frais (voir [[oeuf-frais]]) garde un blanc épais qui ne s'étale pas dans la poêle.
+
+## Recette simple
+### Ingrédients
+- 2 œufs très frais, cassés d'abord dans une tasse
+- 10 g de beurre doux et 1 pincée de sel
+- Un couvercle qui ferme bien la poêle (20 cm)
+
+### Étapes
+1. Faites fondre le beurre à feu moyen dans la poêle, sans qu'il brunisse.
+2. Faites glisser les œufs de la tasse, puis couvrez immédiatement, et baissez le feu au minimum.
+3. Cuisez 2 minutes 30 à 3 minutes, jusqu'à ce que le blanc soit pris et que le jaune soit recouvert d'un voile blanc, mais encore souple.
+4. Salez à la sortie de la poêle et servez aussitôt, seul ou sur du [[riz]] ou une tranche de pain grillé.
+
+## Recette détaillée
+Pour un œuf retourné : cuire d'abord à feu moyen environ 1 minute, glisser une spatule large sous l'œuf en soutenant le jaune, le retourner et cuire encore 20 secondes pour un jaune coulant, 1 minute pour un jaune dur. Une version plus rapide ajoute une cuillère à soupe d'eau avant de couvrir, pour une cuisson à la vapeur. Contrairement à l'[[omelette-nature]], le jaune reste entier et ne se mélange pas au blanc.
+
+## Lexique
+- 目玉焼き (めだまやき) œuf au plat
+- 蒸し焼き (むしやき) cuit à la vapeur dans la poêle
+- 黄身 (きみ) jaune
+- 白身 (しろみ) blanc

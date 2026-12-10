@@ -1,0 +1,48 @@
+nom: Nattō
+japonais: 納豆
+litteral: haricots mis en réserve (étymologie discutée)
+romaji: nattō
+anglais: natto
+francais: 
+en_clair: soja fermenté filant
+autres_noms: 
+theme: soja-fermente
+liens: natto-wara, riz-nature, paigu-douchi
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 8, 27, 48
+chapitre: 66
+episode: 63
+image: t08-natto-bols.jpg
+planches: ds-055-large.jpg |; ds-etape-0006.jpg | Mélanger le natto; ds-etape-0007.jpg | Mélanger encore le natto; ds-etape-0008.jpg | Verser le thé
+statut: à vérifier
+sources: chapitre 66 (tome 8) ; voir [[natto-wara]]
+resume: Soja fermenté filant.
+saison: printemps
+
+## L'essentiel
+Grains cuits fermentés par Bacillus subtilis var. natto. Odeur forte, texture collante.
+
+## Technique
+Battre longuement, assaisonner de shōyu, moutarde, ciboule ; sur du riz chaud.
+
+## À savoir
+Très riche en vitamine K : demander un avis médical sous anticoagulants.
+
+## À savoir (tome 8)
+Le chapitre compare un natto de barquette en polystyrène et un natto de paille, dont l'odeur paraît plus légère ; le mode de fabrication est détaillé dans [[natto-wara]]. Pour atténuer l'odeur, le patron conseille de choisir un natto récent, de le battre longuement avec de la moutarde (karashi) et de la sauce soja. Il distingue deux familles : le natto filant du Kantō et le daitokuji natto, soja fermenté sec et salé qui ne file pas, proche du douchi chinois (voir [[paigu-douchi]]). Les explications sur l'ammoniac et la moutarde ne sont pas vérifiées (voir a-verifier).
+
+## Version du jeu DS
+Le jeu bat le natto sans shoyu jusqu'à ce qu'il fasse des fils, puis ajoute un peu de shoyu quand il durcit et recommence : il devient lisse et ne file plus. On y ajoute moutarde et ciboule, puis on le pose sur du riz tiède et on verse un thé en poudre rincé (chazuke). Autre recette : natto haché très fin au couteau avec des dés de tofu et un peu de shoyu.
+
+### Quantités du jeu DS (recette n°55, pour 1 personne)
+- natto : 50 g
+- ciboule (négi) : 1 c. à soupe
+- shoyu : 1 c. à café
+- moutarde japonaise en pâte : selon le goût
+- thé en poudre : 1 c. à soupe
+- riz cuit : 100 g
+

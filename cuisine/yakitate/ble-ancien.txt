@@ -1,0 +1,26 @@
+nom: Blé ancien
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: variétés d’avant la sélection moderne
+autres_noms: 
+theme: farines
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: ingrédient
+etiquettes: 
+tome: 25
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Variétés d’avant la sélection moderne.
+
+## L'essentiel
+Goûts marqués, gluten souvent plus fragile : hydrater et pétrir avec douceur.
+
+## À savoir
+Contient du gluten.

@@ -1,0 +1,31 @@
+nom: Papier absorbant
+japonais: ペーパータオル
+litteral: 
+romaji: pēpā taoru
+anglais: 
+francais: 
+en_clair: Pour égoutter l'huile, éponger, ou faire office de couvercle flottant.
+autres_noms: 
+theme: 
+liens: otoshibuta
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Pour égoutter l'huile, éponger, ou faire office de couvercle flottant.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°35
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Sert à égoutter les fritures, essuyer l'eau des aliments et, à défaut d'otoshibuta, à couvrir un mijoté.
+
+## Lexique
+- ペーパータオル papier absorbant

@@ -1,0 +1,46 @@
+nom: Bonite en tataki
+japonais: 鰹のたたき
+litteral: bonite « tapée »
+romaji: katsuo no tataki
+anglais: seared bonito
+francais: bonite mi-cuite
+en_clair: bonite saisie en surface, crue au cœur
+autres_noms: 
+theme: poisson-cru
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 
+episode: 
+image: ds-023-sq.jpg
+planches: ds-023-large.jpg |; ds-etape-0516.jpg | Saisir la bonite à la flamme, Saler en saupoudrant, Dresser
+statut: à vérifier
+sources: 
+resume: Bonite saisie en surface, crue au cœur.
+saison: automne
+conservation: à consommer tout de suite
+
+## L'essentiel
+Spécialité de Kōchi.
+
+## Technique
+Saisir à flamme vive (paille), refroidir, trancher épais ; sel ou ponzu, ail, ciboule.
+
+## À savoir
+La saisie de surface ne détruit pas l'[[anisakis]] à cœur.
+
+## Version du jeu DS
+Le jeu propose une version « au sel » : pavé de bonite piqué de brochettes et saisi à feu vif en surface, tranché épais encore chaud, salé, puis frappé à la main pour faire entrer le sel, nappé de jus de gingembre pressé. Une autre recette du jeu badigeonne le pavé de shoyu 10 min avant de le trancher à 3 mm (carpaccio).
+
+### Quantités du jeu DS (recette n°23, pour 1 personne)
+- bonite : 1 pavé(s)
+- sel : 1/2 c. à café
+- gingembre : 1 morceau(x)
+
+## Conseil
+Saisir la bonite à la flamme : peau croustillante, intérieur cru. À manger encore tiède, juste après préparation.
+

@@ -1,0 +1,68 @@
+nom: Poissons courants : notes du jeu
+japonais: 魚
+litteral: 
+romaji: sakana
+anglais: 
+francais: 
+en_clair: Aïnamé, chinchard, bonite, thon, saumon, maquereau, daurade…
+autres_noms: 
+theme: 
+liens: katsuobushi, seki-aji, sakeji, honmaguro, hayama-saba, tai-sauvage-elevage, kinmedai-nabe, kawahagi-kimo
+pays: Japon
+saveur: 
+familles: poisson
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, poisson
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Aïnamé, chinchard, bonite, thon, saumon, maquereau, daurade…
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes courtes sur les poissons les plus utilisés dans le jeu ; voir les fiches détaillées liées.
+
+## Détail
+### Aïnamé (ainame)
+Poisson blanc d'été, gras mais sans caractère fort : friture, mijoté, sashimi. Sa peau épaisse devient excellente après yubiki. Il s'abîme vite : branchies encore rouges, ventre ferme.
+
+### Chinchard (aji)
+On dit « aji, c'est le goût » ; on le reconnaît à ses zeigo, plaques épineuses sur les flancs. Toute l'année. Séché, salé-grillé, tartare (namerō), sashimi. Le séché grillé est le classique du petit-déjeuner japonais.
+
+### Bonite (katsuo)
+Poisson de l'ordre des Perciformes, base du katsuobushi, aussi en sashimi et tataki. Selon le jeu, celle du début d'été est maigre : la meilleure est la bonite de retour d'automne, grasse. Du shōyu mélangé à de la mayonnaise l'accompagne étonnamment bien : elle enrobe l'odeur de sang.
+
+### Poisson-lime (kawahagi)
+Petite bouche, lèvres épaisses ; peau rêche, qu'on retire facilement en incisant la bouche. En sashimi, on l'accompagne de son foie (tomoae) ou d'un shōyu au foie : très riche.
+
+### Kinmedai (béryx)
+Poisson rouge aux gros yeux dorés, parfois servi à la place de la daurade aux fêtes ; sans rapport avec la daurade. Mijoté sucré-salé ; en sashimi, gras léger et fin ; en nabe, l'âcreté disparaît.
+
+### Saumon
+Rien à jeter. Le plus pêché est le chum (shirozake). En mer il est argenté (ginke) ; au frai, il est taché rouge-noir (buna) et moins bon, car il a dépensé ses forces à remonter la rivière. Le sakeji est un jeune rare.
+
+### Saumon salé (shiozake)
+Éviscéré et salé (shake salé, arasake). Avant, très salé ; aujourd'hui, versions peu salées. Le sel conserve et fait mûrir : le goût devient plus profond, et grillé, il fait manger plusieurs bols de riz.
+
+### Maquereau (saba)
+Il se gâte vite : on le sale, le fait au vinaigre (shime-saba), en sushi. L'expression « lire le maquereau » (tricher sur un compte) vient, dit-on, de ventes sans compter. Celui de Hayama, doré, est hors norme.
+
+### Daurade (tai)
+Poisson de fête (couleur, nom). Plus de la moitié de la daurade au marché est d'élevage : trop grasse. Le « tai no tai » est l'os à la base de la nageoire pectorale, en forme de daurade : double chance.
+
+### Thon (maguro)
+Genre Thunnus ; le thon rouge (kuro-maguro) est le « hon-maguro ». Autrefois poisson commun, il a pris son essor en zuke dans les sushis. Le « negitoro » vient de la chair raclée sur la peau, très grasse comme du toro.
+
+## Lexique
+- 鰹 (かつお) bonite
+- 鯵 (あじ) chinchard
+- 鮭 (さけ) saumon
+- 鯖 (さば) maquereau
+- 鯛 (たい) daurade
+- 鮪 (まぐろ) thon
+- ねぎとろ hachis de thon gras

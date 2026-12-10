@@ -1,0 +1,43 @@
+nom: Sardines séchées entières
+japonais: 鰯の丸干し
+litteral: 
+romaji: iwashi no maruboshi
+anglais: whole dried sardines
+francais: 
+en_clair: petites sardines salées et séchées entières
+autres_noms: 
+liens: riz-nature
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: séchage, grillade, sardine
+tome: 1
+chapitre: 4
+episode: 2
+image: t01-iwashi-maruboshi.jpg
+planches: t01-iwashi-maruboshi-g1.jpg | La sardine séchée entière, grillée
+statut: à vérifier
+resume: Petites sardines salées, séchées entières puis grillées.
+conservation: se garde longtemps
+
+## L'essentiel
+Référence : les maruboshi de Tosa, simplement grillées à point.
+
+## Recette simple
+### Ingrédients
+- 8 petites sardines entières, très fraîches, à l'œil brillant et au ventre ferme
+- Pour la saumure : 1 litre d'eau froide et 100 g de sel
+
+### Étapes
+1. Préparez la saumure en dissolvant complètement le sel, puis immergez les sardines entières pendant 1 heure au frais.
+2. Rincez-les rapidement sous l'eau froide et épongez-les une par une avec du papier absorbant.
+3. Posez-les sur une grille et laissez-les sécher au réfrigérateur 1 à 2 jours, en les retournant à mi-temps.
+4. Grillez-les quelques minutes de chaque côté, jusqu'à ce que la peau dore et que la chair soit cuite à cœur.
+
+## Recette détaillée
+Le séchage au froid et ventilé est le plus sûr à la maison. Consommer rapidement ou congeler.
+
+## Lexique
+- 鰯 (いわし) sardine
+- 丸干し (まるぼし) séché entier

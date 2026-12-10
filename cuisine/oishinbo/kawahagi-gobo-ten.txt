@@ -1,0 +1,56 @@
+nom: Tempura de kawahagi et bardane
+japonais: カワハギのごぼう天
+litteral: 
+romaji: kawahagi no gobō-ten
+anglais: 
+francais: 
+en_clair: farce de poisson pilée autour d'un bâton de bardane mijotée, frite
+autres_noms: 
+theme: 
+liens: tempura, dashi, shoyu, mirin
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, friture, kawahagi
+tome: 22
+chapitre: 
+episode: 
+image: ds-087-sq.jpg
+planches: ds-087-large.jpg |; ds-etape-0218.jpg | Pétrir la chair de kawahagi; ds-etape-0219.jpg | ; ds-etape-0220.jpg | Cuire la bardane; ds-etape-0222.jpg | Envelopper la bardane dans la pâte de poisson; ds-etape-0223.jpg | Frire jusqu'à dorure
+statut: à vérifier
+resume: Bâtons de bardane mijotés, enrobés de farce de kawahagi pilée, frits à température moyenne.
+note_interne: Fiche tirée du jeu DS (recette n°87) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°87
+verification: 
+
+## L'essentiel
+Le kawahagi pilé avec sel et poivre devient pâte collante. La bardane (5 cm) passe 2 min à l'eau vinaigrée puis 5 min dans dashi-shoyu-mirin.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- kawahagi : 3 poisson(s)
+- bardane : 1/2 pièce(s)
+- dashi de kombu et de bonite : 200 ml
+- shoyu : 1 c. à soupe
+- mirin : 1 c. à soupe
+- sel : un peu
+- vinaigre : un peu
+- huile : selon le goût
+
+### Étapes
+1. Tapotez le poisson au couteau, pilez au suribachi avec sel et poivre.
+2. Bardane 2 min à l'eau vinaigrée, puis 5 min dans dashi, shoyu, mirin.
+3. Enveloppez de farce sur la main huilée.
+4. Frisez à température moyenne jusqu'à dorure.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 22, histoire n°3 du tome, « 盗作料理！？ ». Un apprenti d'Okaboshi est accusé d'espionnage culinaire.
+
+## Conseil
+Le kawahagi (« qui se dépouille ») a une peau dure qu'on retire. Tirer la peau depuis le bout du museau ou depuis une incision sous les ouïes : elle part étonnamment proprement.
+
+## Lexique
+- カワハギ kawahagi
+- 牛蒡 bardane
+- 天 (てん) friture à la pâte

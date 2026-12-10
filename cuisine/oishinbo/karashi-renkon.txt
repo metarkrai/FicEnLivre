@@ -1,0 +1,46 @@
+nom: Karashi renkon et hitomoji guruguru
+japonais: 辛子蓮根・一文字ぐるぐる
+litteral: 
+romaji: karashi renkon, hitomoji guruguru
+anglais: mustard-stuffed lotus root; wrapped scallions
+francais: racine de lotus à la moutarde
+en_clair: spécialités piquantes de Kumamoto
+autres_noms: 
+theme: 
+liens: regions, shochu
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 3
+chapitre: 26
+episode: 
+image: t03-karashi-renkon-1.jpg
+planches: t03-karashi-renkon-1.jpg | La boîte-repas de Kumamoto ; t03-karashi-renkon-2.jpg | Une rondelle croquante ; t03-karashi-renkon-3.jpg | Hitomoji guruguru
+statut: à vérifier
+sources: https://www.mhlw.go.jp/shingi/2007/06/dl/s0626-8j.pdf
+resume: 
+
+## L'essentiel
+Racine de lotus aux trous remplis de moutarde au miso, enrobée de pâte et frite. Le hitomoji guruguru est une ciboule pochée, enroulée sur son blanc et mangée avec une sauce miso vinaigrée. Accord local : le shōchū de riz de Kuma.
+
+## À savoir
+Produit fragile : en 1984, un karashi renkon industriel emballé a causé un grave botulisme. Gardez-le au froid, ne le mettez pas sous vide à la maison et mangez-le vite.
+
+## Recette simple
+### Ingrédients
+- 10 ciboules ou cébettes longues
+- 50 g de miso blanc, 1 cuillère à soupe de vinaigre de riz et 1 cuillère à café de sucre
+- Un peu de moutarde forte
+
+### Étapes
+1. Plongez les ciboules dans l’eau bouillante salée, le blanc d’abord, jusqu’à ce qu’elles s’assouplissent.
+2. Égouttez-les, laissez-les refroidir et pressez-les doucement pour chasser l’eau des feuilles.
+3. Pliez le blanc, puis enroulez la partie verte autour de lui en serrant pour former un petit rouleau.
+4. Mélangez le miso, le vinaigre, le sucre et la moutarde, et servez cette sauce à côté.
+
+## Lexique
+- 辛子 (からし) moutarde
+- 蓮根 (れんこん) racine de lotus
+- 一文字 (ひともじ) ciboule (mot ancien)

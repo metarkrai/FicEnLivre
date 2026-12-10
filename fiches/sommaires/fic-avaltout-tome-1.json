@@ -1,0 +1,45 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 7,
+   "debut": "Chapitre 5",
+   "niveaux": [
+    "Arc 1 : Des débuts difficiles"
+   ]
+  },
+  {
+   "n": 21,
+   "debut": "Chapitre 18",
+   "niveaux": [
+    "Arc 2 : La capitale"
+   ]
+  },
+  {
+   "n": 51,
+   "debut": "Chapitre 48",
+   "niveaux": [
+    "Arc 3 : Le désert Spouri"
+   ]
+  },
+  {
+   "n": 66,
+   "debut": "Chapitre 63",
+   "niveaux": [
+    "Arc 4 : Une étrange ville"
+   ]
+  },
+  {
+   "n": 81,
+   "debut": "Chapitre 78",
+   "niveaux": [
+    "Arc 5 : Un mystérieux fléau"
+   ]
+  }
+ ]
+}

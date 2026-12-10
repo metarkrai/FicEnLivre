@@ -1,0 +1,65 @@
+nom: Sauté de porc et chou chinois
+japonais: 肉野菜炒め
+litteral: 
+romaji: niku yasai itame
+anglais: 
+francais: 
+en_clair: porc et chou sautés au wok, porc d'abord passé à l'huile
+autres_noms: 
+theme: 
+liens: shoyu, cuissons-et-feu, sake, chine
+pays: Japon / Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, wok
+tome: 59
+chapitre: 
+episode: 
+image: ds-004-sq.jpg
+planches: ds-004-large.jpg |; ds-etape-0440.jpg | Préparer, Préparer l'assaisonnement; ds-etape-0441.jpg | Passer à l'huile; ds-etape-0442.jpg | Finir
+statut: à vérifier
+resume: Sauté simple dont le secret est de passer d'abord le porc mariné dans l'huile tiède, puis de le reprendre avec le chou à feu vif.
+note_interne: Fiche tirée du jeu DS (recette n°4) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°4
+verification: 
+
+## L'essentiel
+Le jeu insiste sur l'« abura-doshi » : le porc mariné passe une minute dans de l'huile à 120-140 °C, puis on jette l'huile. Le chou, ajouté ensuite, reste croquant et la viande tendre.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- chou chinois : 1/4 pied(s)
+- cuisse de porc : 200 g
+- huile : 500 ml
+- huile : selon le goût
+
+Sauce :
+- shoyu : 1 c. à café
+- gingembre : 1 morceau(x)
+- fécule : 2/3 c. à soupe
+- huile : 3 c. à soupe
+
+Assaisonnement :
+- shoyu : 1.5 c. à soupe
+- sel : un peu
+- sucre : 1 c. à soupe
+- saké : 1 c. à soupe
+
+### Étapes
+1. Marinez le porc 10 min dans la marinade.
+2. Chauffez le wok, huile à 120-140 °C : passez le porc 1 min, égouttez-le.
+3. Jetez la plus grande partie de l'huile et chauffez le wok à fond.
+4. Huile fraîche : sautez le porc, ajoutez le chou à feu vif et mêlez vite.
+5. Quand le chou ramollit un peu, versez l'assaisonnement et mêlez rapidement.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 59, histoire n°2 du tome, « 初恋の肉野菜炒め ». Une actrice et le fils d'un restaurant chinois se retrouvent autour de leur souvenir commun, un sauté de viande et de légumes.
+
+## Conseil
+Pour un sauté chinois : assaisonner la viande, la passer à l'huile ([[cuissons-et-feu|abura-doshi]]), mélanger les assaisonnements à l'avance, puis sauter d'un trait à feu vif.
+
+## Lexique
+- 炒める (いためる) sauter
+- 油通し (あぶらどおし) passage à l'huile
+- 白菜 (はくさい) chou chinois

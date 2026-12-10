@@ -1,0 +1,80 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Première partie",
+   "niveaux": [
+    "Introduction"
+   ]
+  },
+  {
+   "n": 7,
+   "debut": "Chapitre 1",
+   "niveaux": [
+    "Septembre"
+   ]
+  },
+  {
+   "n": 13,
+   "debut": "Chapitre 6",
+   "niveaux": [
+    "Octobre"
+   ]
+  },
+  {
+   "n": 20,
+   "debut": "Chapitre 12",
+   "niveaux": [
+    "Novembre"
+   ]
+  },
+  {
+   "n": 26,
+   "debut": "Chapitre 17",
+   "niveaux": [
+    "Décembre"
+   ]
+  },
+  {
+   "n": 33,
+   "debut": "Chapitre 23",
+   "niveaux": [
+    "Janvier"
+   ]
+  },
+  {
+   "n": 39,
+   "debut": "Chapitre 28",
+   "niveaux": [
+    "Février"
+   ]
+  },
+  {
+   "n": 46,
+   "debut": "Chapitre 34",
+   "niveaux": [
+    "Mars"
+   ]
+  },
+  {
+   "n": 52,
+   "debut": "Chapitre 39",
+   "niveaux": [
+    "Avril"
+   ]
+  },
+  {
+   "n": 59,
+   "debut": "Chapitre 45",
+   "niveaux": [
+    "Mai"
+   ]
+  }
+ ]
+}

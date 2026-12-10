@@ -1,0 +1,50 @@
+nom: Cocktail au matcha
+japonais: 抹茶のカクテル
+litteral: 
+romaji: matcha no kakuteru
+anglais: 
+francais: 
+en_clair: gin au matcha et miel, eau gazeuse, citron
+autres_noms: 
+theme: 
+liens: matcha, miel
+pays: Japon
+saveur: amer-sucré
+familles: 
+type: plat
+etiquettes: jeu DS, cocktail
+tome: 18
+chapitre: 
+episode: 
+image: ds-107-sq.jpg
+planches: ds-107-large.jpg |; ds-etape-0371.jpg | Ajouter gin et miel au matcha; ds-etape-0372.jpg | Filtrer et verser dans le verre
+statut: à vérifier
+resume: Matcha dissous dans le gin, miel, tamisé, glace, eau gazeuse, rondelle de citron.
+note_interne: Fiche tirée du jeu DS (recette n°107) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°107
+verification: 
+
+## L'essentiel
+Le tamisage garde la boisson nette.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- matcha : 2–3 c. à café
+- miel : 1 c. à soupe
+- citron : 1 feuille(s)
+- gin : 30–50 ml
+- eau gazeuse : 150 ml
+
+### Étapes
+1. Dissolvez le matcha dans le gin, ajoutez le miel, tamisez.
+2. Versez sur la glace, complétez d'eau gazeuse, rondelle de citron.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 18, histoire n°8 du tome, « 浮気計画！？ » (première partie). Yamaoka, privé de ses plats préférés par la grossesse de Yuko, partage ses soucis conjugaux.
+
+## Conseil
+Cocktail dont la saveur nette du [[matcha|matcha]] et l'arrière-goût frais rafraîchissent la gorge. Prendre un citron bio du Japon.
+
+## Lexique
+- 抹茶 matcha
+- ジン gin

@@ -1,0 +1,59 @@
+nom: Xiaolongbao
+japonais: 小籠包
+litteral: petit panier de bambou, brioche
+romaji: shōronpō (xiǎolóngbāo)
+anglais: soup dumpling, xiaolongbao
+francais: 
+en_clair: petit chausson de pâte, farci de viande et de bouillon, cuit à la vapeur dans un panier de bambou
+autres_noms: 
+theme: chine
+liens: chine, gyoza, shoyu
+pays: Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: vapeur, bouillon, gelée, panier de bambou, pâte
+tome: 12
+chapitre: 110
+episode: 
+image: t12-xiaolongbao-g1.jpg
+planches: t12-xiaolongbao-g1.jpg | Les paniers de bambou ; t12-xiaolongbao-g2.jpg | Un panier de xiaolongbao à la vapeur ; t12-xiaolongbao-g3.jpg | Tremper dans le vinaigre, la sauce soja et le gingembre ; t12-xiaolongbao-g4.jpg | Le bao saisi aux baguettes ; t12-xiaolongbao-g5.jpg | Le bao lourd de bouillon ; t12-xiaolongbao-g6.jpg | Le haut du bao à la bouche ; t12-xiaolongbao-g7.jpg | Des bao industriels, congelés en plateau
+statut: à vérifier
+resume: Le vrai xiaolongbao cache un bouillon chaud dans la farce : on le fait avec une gelée de bouillon mêlée à la viande, qui fond à la vapeur.
+note_interne: Chapitre : deux restaurants de la même rue. Dans le premier, les « xiaolongbao » sont de petits nikuman sans bouillon, et le restaurant garde sa pâte congelée en grande série. Dans le second, le bouillon coule à la morsure. Le principe de la gelée de bouillon (nikogori) est expliqué à la fin. Aucune quantité ni durée de vapeur dans le chapitre ; la recette est reconstituée.
+sources: 
+verification: Durée de vapeur et dosage de la gelée à tester (recette reconstituée, non vérifiée).
+
+## L'essentiel
+Un xiaolongbao se reconnaît à son bouillon : si l'on mord dans une boule de viande sans soupe, ce n'est qu'un petit chausson à la viande (nikuman). Ici le bouillon est pris dans une gelée, qu'on mélange à la viande hachée : à la vapeur, la gelée fond, et le bouillon reste enfermé dans la pâte.
+
+## Technique
+- **La gelée de bouillon** (nikogori) : un bouillon riche en gélatine, pris au froid. Haché en petits dés, il se mêle à la farce encore froide : le bouillon est ainsi « solide » le temps de former les chaussons.
+- **La pâte** : une pâte de farine et d'eau, fine, qui doit rester assez solide pour porter le bouillon. Les grandes maisons fabriquent des xiaolongbao en grande série et les congèlent : à la décongélation, l'eau de la pâte a gelé, gonflé, puis fondu en laissant de minuscules fentes, et la pâte laisse alors fuir le bouillon à la cuisson. Il vaut mieux les faire frais, ou les cuire encore congelés.
+- **La sauce** : vinaigre noir, sauce soja et fines lanières de gingembre.
+- **Manger** : poser le bao dans une cuillère, le tremper dans la sauce, puis le mettre entier en bouche, pointe en bas, de sorte que la partie pointue tombe sur la langue. On mord : le bouillon brûlant sort, on aspire de l'air pour le refroidir et on roule le bao dans la bouche.
+
+## Recette simple
+### Ingrédients
+- 200 g de farine de blé et 100 ml d'eau pour la pâte
+- 300 g de poitrine de porc hachée, 1 cuillère à café de gingembre râpé, 1 cuillère à soupe de saké, 1 cuillère à soupe de sauce soja, 1 pincée de sel, 1 cuillère à café d'huile de sésame
+- 250 g de gelée de bouillon : 250 ml de bouillon de volaille corsé et 5 g de gélatine en poudre, pris au réfrigérateur toute une nuit
+- Pour tremper : vinaigre noir, sauce soja et gingembre en fines lanières
+
+### Étapes
+1. Mêlez la farine et l'eau, pétrissez cinq minutes jusqu'à une pâte lisse, couvrez d'un linge et laissez reposer trente minutes.
+2. Faites dissoudre la gélatine dans le bouillon chaud, versez dans un plat et laissez prendre au froid jusqu'à ce qu'il soit ferme, puis coupez-le en petits dés.
+3. Mélangez le porc haché avec le gingembre, le saké, la sauce soja, le sel et l'huile de sésame en le malaxant jusqu'à ce qu'il soit collant, puis incorporez les dés de gelée sans les écraser, en gardant le tout bien froid.
+4. Divisez la pâte en petites boules, étalez chacune en un rond fin, bien plus mince sur les bords qu'au centre, posez une cuillère de farce et plissez les bords en remontant vers le haut, puis pincez pour fermer.
+5. Posez les xiaolongbao dans un panier de bambou tapissé de papier ou de feuilles de chou, sans qu'ils se touchent, et cuisez à la vapeur à gros bouillons environ huit minutes.
+6. Servez aussitôt avec la sauce de vinaigre, de sauce soja et de gingembre, et laissez refroidir un instant avant de croquer : le bouillon est brûlant.
+
+
+## Repères
+Le chapitre commence par un match de baseball entre deux journaux, puis oppose deux restaurants de xiaolongbao.
+
+## Lexique
+- 小籠包 (しょうろんぽう) petit chausson au bouillon
+- 肉饅 (にくまん) chausson cuit à la vapeur à la viande
+- 煮こごり (にこごり) bouillon pris en gelée
+- 蒸籠 (せいろ) panier de cuisson à la vapeur

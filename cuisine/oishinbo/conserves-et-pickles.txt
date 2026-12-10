@@ -1,0 +1,51 @@
+nom: Salaisons, pickles et condiments secs
+japonais: 漬物・保存食
+litteral: 
+romaji: tsukemono, hozonshoku
+anglais: 
+francais: 
+en_clair: Umeboshi, kimchi, zhacai, sésame, yukari.
+autres_noms: 
+theme: 
+liens: umeboshi, kimchi, tsukemono
+pays: Japon
+saveur: 
+familles: conserve
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, conserve
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Umeboshi, kimchi, zhacai, sésame, yukari.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les conserves.
+
+## Détail
+### Umeboshi
+Longue à faire : prunes salées puis séchées au soleil en pleine canicule (doyō-boshi). Un umeboshi traditionnel est antibactérien (selon le jeu, il protège contre les intoxications) et contient de l'acide citrique naturel.
+
+### Kimchi
+Terme général coréen pour des légumes salés (chou chinois, radis), avec salaisons de fruits de mer, piment, ail. Vient de « chimchae » (légumes salés). Se mange tel quel, sauté, en nabe.
+
+### Zhacai (zāsai)
+Tubercule d'une variété de moutarde confit au piment et au sel : dans la bouillie, les nouilles, les gyōza, en ochazuke. En Chine on le prend comme ingrédient, non comme pickle à manger seul.
+
+### Sésame
+Plante africaine passée par la Chine, cultivée dès l'époque Jōmon. Le sésame cru est dur et sans arôme : on le grille. Ingrédient, assaisonnement, épice ; voir aussi l'huile.
+
+### Yukari
+Feuilles de shiso rouge salées, séchées et hachées, en furikake. Le pigment du shiso rouge (shisonine) est antioxydant, selon le jeu. Le mot ancien « yukari » désignait la couleur violette.
+
+## Lexique
+- 梅干し (うめぼし) umeboshi
+- キムチ kimchi
+- ザーサイ zhacai
+- 胡麻 (ごま) sésame
+- ゆかり yukari

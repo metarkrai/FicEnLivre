@@ -1,0 +1,58 @@
+nom: Itoko-ni
+japonais: いとこ煮
+litteral: 
+romaji: itoko-ni
+anglais: 
+francais: 
+en_clair: mijoté d'azuki, taro, daikon et bardane au miso
+autres_noms: 
+theme: 
+liens: dashi, miso, sake, daikon-frais
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, mijoté, azuki
+tome: 42
+chapitre: 
+episode: 
+image: ds-012-sq.jpg
+planches: ds-012-large.jpg |; ds-etape-0483.jpg | Cuire les haricots; ds-etape-0484.jpg | Préparer le taro, Préparer les ingrédients; ds-etape-0485.jpg | Finir en mijotant; ds-etape-0486.jpg | 
+statut: à vérifier
+resume: Mijoté de haricots azuki et de légumes racines, assaisonné de saké et de miso.
+note_interne: Fiche tirée du jeu DS (recette n°12) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°12
+verification: 
+
+## L'essentiel
+Les azuki sont blanchis (eau jetée après 5 min) puis cuits sans éclater. Les légumes mijotent sous couvercle flottant dans le dashi ; saké et miso arrivent seulement quand le daikon est tendre.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- azuki : 200 g
+- taro : 8 pièce(s)
+- daikon : 8 cm
+- bardane : 1 pièce(s)
+- dashi de bonite : 800 ml
+- miso : 3 c. à soupe
+- saké : 2 c. à soupe
+- sel : selon le goût
+
+### Étapes
+1. Portez les azuki à ébullition, 5 min, jetez l'eau ; recouvrez d'eau et mijotez doucement jusqu'à tendreté sans les faire éclater.
+2. Épluchez le taro, frottez-le au sel pour ôter le gluant, précuisez.
+3. Coupez daikon et bardane en morceaux.
+4. Mettez légumes et azuki dans la marmite, dashi à hauteur, couvercle flottant, feu moyen.
+5. Quand le daikon est tendre, ajoutez saké et miso, mijotez encore.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 42, histoire n°5 du tome, « 日本全県味巡り富山編 » (épisode 6 de la série). Cinquième étape du tour du Japon : le Toyama, où Kaibara met en avant les repas de la cérémonie bouddhique « o-kō ».
+Plat de tradition, mijoté de légumes racines et de haricots rouges.
+
+## Conseil
+Les produits se trouvent toute l'année, mais ce plat de saison de récolte est meilleur en automne. Assaisonner au [[miso|miso]], plutôt léger, pour garder le goût des produits.
+
+## Lexique
+- 小豆 (あずき) azuki
+- 里芋 (さといも) taro
+- 牛蒡 (ごぼう) bardane

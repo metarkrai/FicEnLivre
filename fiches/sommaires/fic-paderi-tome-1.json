@@ -1,0 +1,45 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Chapitre 1",
+   "niveaux": [
+    "Arc 0 : Introduction"
+   ]
+  },
+  {
+   "n": 8,
+   "debut": "Chapitre 7",
+   "niveaux": [
+    "Arc 1 : L’académie de Trilius"
+   ]
+  },
+  {
+   "n": 40,
+   "debut": "Chapitre 39",
+   "niveaux": [
+    "Arc 2 : Le conseil des nobles"
+   ]
+  },
+  {
+   "n": 59,
+   "debut": "Chapitre 58",
+   "niveaux": [
+    "Arc 3 : Le fugitif dream en terre orc"
+   ]
+  },
+  {
+   "n": 65,
+   "debut": "Annexe : Liste des techniques",
+   "niveaux": [
+    "Annexes"
+   ]
+  }
+ ]
+}

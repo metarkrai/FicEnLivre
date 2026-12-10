@@ -1,0 +1,64 @@
+nom: Personnages d'Oishinbo
+japonais: 登場人物
+litteral: 
+romaji: tōjō jinbutsu
+anglais: characters
+francais: personnages
+en_clair: Qui est qui dans le manga, en quelques lignes.
+autres_noms: 
+theme: 
+liens: dashi, tofu, tai-sauvage-elevage, katsuo-tataki, gohan-kamado, tororo-jiru
+pays: Japon
+saveur: 
+familles: repères
+type: notion
+etiquettes: jeu DS, personnages
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Les principaux personnages d'Oishinbo, résumés d'après les fiches de présentation du jeu DS.
+note_interne: Résumés reformulés des fiches de personnages du jeu DS. Dans le jeu, les noms figurent dans des images non lues : seuls les noms cités dans les textes sont donnés, les autres personnages sont désignés par leur rôle. Orthographe des noms à vérifier.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiches de personnages
+verification: Non recoupé avec le manga.
+
+## L'essentiel
+Le manga suit deux rivaux, un fils et son père, qui s'affrontent à coups de plats. Voici les personnages que le jeu présente, en quelques lignes. La cuisine reste l'affaire des fiches de plats et d'ingrédients ; ceci n'est qu'un repère.
+
+## Le duo central
+- **Shirō Yamaoka** : journaliste à la rubrique culturelle de Tōzai Shimbun, d'abord indolent, mais doté d'un savoir très profond sur la cuisine ; chargé du « menu ultime ». Il a rompu avec son père et fini par épouser Yūko ; ils ont des jumeaux, Yōji et Yumi.
+- **Yūko Kurita** : même rubrique ; son palais exceptionnel lui a valu d'être choisie pour le « menu ultime » dès son arrivée. Elle garde son nom de jeune fille au travail et a repris son poste après la naissance des jumeaux.
+- **Yūzan Kaibara** : père de Yamaoka, gastronome et artiste (calligraphie, céramique), maître du club très fermé « Bishoku Kurabu » et auteur du « menu suprême » face au « menu ultime ». Père et fils sont brouillés ; Yamaoka l'estime responsable de la mort précoce de sa mère.
+
+## À la rédaction de Tōzai Shimbun
+- Le sous-chef de la rubrique culturelle : flatteur avec ses chefs, dur avec ses subordonnés, mais bon et facilement ému ; très craintif envers sa femme, et son caractère change quand il boit.
+- Le patron du journal (Ōhara) : vaniteux mais fiable au besoin ; c'est lui qui a lancé le « menu ultime » et qui a servi de témoin de mariage aux Yamaoka.
+- Le chef de la rubrique culturelle : protège ses subordonnés des ordres déraisonnables et est aimé de tous.
+- Le directeur de la rédaction (Koizumi) : longtemps en poste en Europe, têtu, courbé devant le patron ; amoureux de son chat de race japonaise.
+- Deux journalistes de la rubrique (dont une ancienne « sukeban ») : fortes têtes, mariées au photographe Arakawa et à un marchand de senbei.
+- Un jeune journaliste de la rubrique, ardent, admirateur de Kaibara, qui fréquente tous les jours le Bishoku Kurabu.
+- Un journaliste de la rubrique politique, venu d'Osaka, parlant le dialecte du Kansai ; et un autre, grand reporter, marié à une Américaine (Mary).
+- Le photographe Arakawa : très investi dans ses sujets, même Kaibara admire ses photos.
+
+## Autour de Kaibara
+- Chiyo et son mari Tokuo Nakagawa : la première veille sur Yamaoka depuis l'enfance, le second est chef de cuisine du Bishoku Kurabu. Tous deux espèrent la réconciliation du père et du fils.
+- Le cadet du patron d'Okahoshi, apprenti au Bishoku Kurabu, un temps menacé de renvoi à cause de sa cigarette, aujourd'hui responsable des soupes (wankata).
+- Un riche négociant en riz de Kōchi, grand connaisseur de riz et collectionneur d'art, ami de nombreux artistes.
+- Un potier classé « trésor national » vivant, maître de Kaibara en céramique, très exigeant en art et marié à une femme bien plus jeune.
+
+## Amis et connaissances
+- **Seiichi Okahoshi** : tient le petit restaurant Okahoshi à Ginza, talent parfois qualifié de génie ; marié à Fuyumi.
+- Le directeur du magazine « Weekly Time » (Daikensha) : jeune entrepreneur à succès, jadis rival de Yamaoka pour Yūko, aujourd'hui son ami ; il organise le duel « ultime » contre « suprême ».
+- Un Américain de Los Angeles venu étudier le tofu et devenu apprenti conteur de rakugo, marié à une humoriste ; représentant à la « conférence mondiale de l'œuf au plat ».
+- Les inspecteurs de police Nakamatsu et Ōishi : amis de Yamaoka, rivaux au sabre (iaidō) ; l'un a une épouse qui tient une boutique de glaces, l'autre s'est marié après une idylle avec une employée.
+- Un sans-abri qui se dit libre, connaisseur des restaurants de Ginza et compagnon de boisson de Yamaoka.
+- Le patron des grands magasins New Ginza, parti de rien, droit et bon commerçant.
+- Haru, qui tient le restaurant « Haru » au rez-de-chaussée de l'immeuble des Yamaoka et passe à la télévision pour transmettre les plats du quotidien ; et le propriétaire de l'immeuble, bourru mais sincère, qu'elle a épousé.
+
+## Lexique
+- 山岡士郎 (Yamaoka Shirō) : héros du manga.
+- 海原雄山 (Kaibara Yūzan) : son père et rival.
+- 究極のメニュー (kyūkyoku no menyū) : le « menu ultime ».
+- 至高のメニュー (shikō no menyū) : le « menu suprême ».

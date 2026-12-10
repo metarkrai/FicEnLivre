@@ -1,0 +1,31 @@
+nom: Levure de boulanger
+japonais: イースト
+litteral: 
+romaji: īsuto
+anglais: baker's yeast
+francais: levure de boulanger
+en_clair: champignon qui fait lever la pâte
+autres_noms: levure sèche, levure fraîche
+theme: fermentation
+liens: fermentation, pain-de-mie, levain, levure-naturelle
+pays: Japon
+saveur: 
+familles: pain
+type: ingrédient
+etiquettes: levure, température
+tome: 1
+chapitre: 1
+pages: 17, 40
+episode: 
+image: y02-levures-naturelles.jpg
+statut: à vérifier
+resume: Champignon microscopique qui produit du gaz dans la pâte et la fait lever.
+note_interne: Le tome 1 relie la qualité du pain à la température de la pâte et de l'atelier (p.40).
+sources: dubocalalassiette.fr (optimum 27 à 28 °C, mort à 50 °C ou plus)
+verification: 06/12/2026
+
+## L'essentiel
+Saccharomyces cerevisiae. Fraîche, sèche active ou instantanée.
+
+## Technique
+L'eau trop chaude la tue : elle meurt vers 50 °C et son optimum est vers 27 à 28 °C. Le sel la freine, donc on ne le pose pas au contact direct de la levure dans le saladier. La levure sèche pèse environ trois fois moins que la fraîche : 4 g de sèche remplacent 10 à 12 g de fraîche.

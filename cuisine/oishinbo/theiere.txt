@@ -1,0 +1,32 @@
+nom: Théière à bec
+japonais: ポット
+litteral: 
+romaji: potto
+anglais: 
+francais: pot
+en_clair: Récipient à bec pour thé ou lait.
+autres_noms: 
+theme: 
+liens: the-noir
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, thé
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Récipient à bec pour thé ou lait.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°61
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Pour une théière de thé noir, l'important est la taille : les feuilles doivent pouvoir monter et descendre dans l'eau. Une forme arrondie y aide.
+
+## Lexique
+- ポット pot
+- 紅茶 (こうちゃ) thé noir

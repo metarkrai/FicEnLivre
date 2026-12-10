@@ -1,0 +1,31 @@
+nom: Bol creux
+japonais: 鉢
+litteral: 
+romaji: hachi
+anglais: 
+francais: bol
+en_clair: Récipient plus creux qu'une assiette, à bord ouvert.
+autres_noms: 
+theme: 
+liens: kobachi
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, vaisselle
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Récipient plus creux qu'une assiette, à bord ouvert.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°14
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Plus profond qu'une assiette, avec une bouche large ; en général rond, mais les formes varient. Le mot vient du sanskrit : c'est le bol d'aumône des moines.
+
+## Lexique
+- 鉢 (はち) bol

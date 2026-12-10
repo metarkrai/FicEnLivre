@@ -1,0 +1,62 @@
+nom: Carpaccio de bonite
+japonais: カツオのカルパッチョ
+litteral: 
+romaji: katsuo no karupatcho
+anglais: 
+francais: 
+en_clair: bonite en tranches de 3 mm au pesto de shiso et vinaigrette
+autres_noms: 
+theme: 
+liens: katsuo-tataki, katsuobushi, shoyu
+pays: Italie / Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, poisson cru
+tome: 73
+chapitre: 
+episode: 
+image: ds-117-sq.jpg
+planches: ds-117-large.jpg |; ds-etape-0413.jpg | Assaisonner et trancher la bonite; ds-etape-0414.jpg | ; ds-etape-0415.jpg | Broyer les ingrédients; ds-etape-0416.jpg | Préparer la vinaigrette, Préparer la sauce et napper
+statut: à vérifier
+resume: Pavé de bonite mariné 10 min au shoyu, en tranches de 3 mm, pesto de shiso, câpres et basilic.
+note_interne: Fiche tirée du jeu DS (recette n°117) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°117
+verification: 
+saison: automne
+conservation: à consommer tout de suite
+
+## L'essentiel
+Pesto au suribachi : shiso vert, câpres, basilic, thym, ail.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- bonite : 1/2 pavé(s)
+- shoyu : selon le goût
+- basilic : 1 brin(s)
+- shiso vert : 5 feuille(s)
+- câpres : 1 c. à soupe
+- thym : 1/2 feuille(s)
+- ail : 1 gousse(s)
+
+Vinaigrette française :
+- huile : 3 c. à soupe
+- vinaigre : 1 c. à soupe
+- sel : un peu
+- poivre : un peu
+
+### Étapes
+1. Badigeonnez la bonite de shoyu, 10 min.
+2. Tranchez à 3 mm.
+3. Pilez le pesto au suribachi, nappez de vinaigrette et de pesto.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 73, histoire n°1 du tome, « カツオのたたき ». Au Kōchi, Yamaoka et Kaibara se retrouvent dans un restaurant ; Kaibara invite au duel sur la bonite.
+
+## Conseil
+Même une bonite sans gras (type hatsugatsuo) prend la richesse d'une bonite d'automne avec une sauce grasse. Ne pas mélanger la vinaigrette à l'avance : l'assaisonner juste avant de servir, une fois la bonite prête.
+
+## Lexique
+- 鰹 (かつお) bonite
+- カルパッチョ carpaccio
+- 紫蘇 shiso

@@ -1,0 +1,34 @@
+nom: Kansui
+japonais: かん水
+litteral: eau alcaline
+romaji: kansui
+anglais: alkaline water (kansui)
+francais: 
+en_clair: sels alcalins des nouilles ramen
+autres_noms: 
+theme: nouilles
+liens: ramen, fabrication-chukamen
+pays: Japon
+saveur: salé
+familles: additif
+type: ingrédient
+etiquettes: 
+tome: 2, 38
+chapitre: 17
+episode: 24
+image: 
+statut: à vérifier
+sources: 
+resume: Sels alcalins des nouilles ramen.
+
+## L'essentiel
+Carbonates de sodium et de potassium, parfois phosphates. Donnent couleur jaune, élasticité et parfum.
+
+Il favorise la formation du gluten. Trop dosé : nouilles trop jaunes, odeur de bicarbonate, tenue perdue.
+
+## Technique
+À doser avec précision ; produit alimentaire uniquement.
+
+## Précisions du jeu DS
+Avis du jeu : le kansui (polyphosphates) servait à donner du corps quand la farine était mal raffinée ; la farine actuelle n'en a plus besoin avec du sel seul. Il donne une odeur de bicarbonate et affaiblirait os et dents. À vérifier : le kansui usuel est surtout composé de carbonates.
+

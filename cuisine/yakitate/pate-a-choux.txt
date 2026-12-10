@@ -1,0 +1,56 @@
+nom: Pâte à choux
+japonais: シュー生地
+litteral: 
+romaji: shū kiji
+anglais: choux pastry
+francais: Pâte à choux
+en_clair: pâte cuite sur le feu puis enrichie d'œufs, qui gonfle et se creuse au four
+autres_noms: 
+theme: pates-patisserie
+liens: pate-sablee, pate-feuilletee-rapide
+pays: France
+saveur: neutre
+familles: pâtisserie
+type: fabrication
+etiquettes: pâte de pâtisserie, choux, éclair, vapeur, œufs
+tome: 
+chapitre: 
+pages: 
+episode: 
+image: 
+statut: à vérifier
+resume: pâte cuite sur le feu puis enrichie d'œufs, qui gonfle et se creuse au four
+note_interne: Fiche ajoutée à la demande de l'utilisateur (pâtes de pâtisserie), hors manga. Quantités recoupées en ligne le 07/12/2026, cuisson à tester.
+sources: Plusieurs recettes françaises : 250 ml d'eau, 100 g de beurre, 150 g de farine, 4 œufs (StudySmarter), 80 à 100 g de beurre selon les recettes ; Meilleur du Chef (cuisson 180 °C)
+verification: 07/12/2026
+
+## L'essentiel
+Une pâte qui gonfle seule : l'eau de la pâte devient vapeur au four et creuse le chou. Elle sert pour les choux à la crème, éclairs, chouquettes et gougères (version salée).
+
+## Technique
+On porte à ébullition eau, beurre et sel, on verse la farine d'un coup hors du feu, puis on dessèche la pâte quelques instants sur feu doux. Hors du feu, on incorpore les œufs un à un jusqu'à obtenir une pâte lisse qui forme un ruban. On dresse à la poche ou à la cuillère.
+
+## À savoir
+Ne jamais ouvrir le four pendant la cuisson : les choux retomberaient. Beaucoup de pâtissiers préfèrent la chaleur statique, vers 180 °C après un départ plus chaud (200 °C pendant 5 à 10 minutes), 25 à 30 minutes. En chaleur tournante, comptez environ 160-170 °C et un peu moins de temps. Laisser sécher 10 minutes four éteint, porte entrouverte. Les doses varient : 80 à 100 g de beurre, 125 à 150 g de farine pour 250 ml de liquide.
+
+## Recette simple
+### Ingrédients (pour environ 20 petits choux)
+- 250 ml d'eau (ou 125 ml d'eau et 125 ml de lait)
+- 100 g de beurre
+- 150 g de farine
+- 4 œufs
+- 1 pincée de sel
+- 1 cuillère à café de sucre
+
+### Étapes
+1. Portez à ébullition l'eau, le beurre en morceaux, le sel et le sucre.
+2. Hors du feu, versez la farine d'un coup et mélangez vivement jusqu'à former une boule.
+3. Desséchez la pâte 1 à 2 minutes sur feu doux en remuant.
+4. Hors du feu, incorporez les œufs un à un en battant bien après chaque ajout.
+5. Dressez de petits tas sur une plaque avec du papier cuisson.
+6. Cuisez 5 à 10 minutes à 200 °C, puis 20 minutes à 180 °C en chaleur statique (environ 160-170 °C en chaleur tournante), sans ouvrir le four.
+7. Laissez sécher 10 minutes four éteint et porte entrouverte.
+
+## Lexique
+- シュークリーム chou à la crème
+- 生地 (きじ) pâte

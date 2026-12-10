@@ -1,0 +1,83 @@
+nom: Calendrier des saisons
+japonais: 旬
+litteral: 
+romaji: shun
+anglais: 
+francais: saison
+en_clair: Les produits à leur meilleur chaque saison, selon le jeu DS.
+autres_noms: 
+theme: 
+liens: daikon-frais, epinard-japonais, tofu, natto, tai-chazuke, mais-doux, tomate-mure, saba, katsuo-tataki, sakeji, honmaguro, kaki-cru
+pays: Japon
+saveur: 
+familles: calendrier
+type: notion
+etiquettes: jeu DS, saison
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Quels produits manger à quelle saison, selon le jeu DS.
+note_interne: Recoupe les conseils mensuels du jeu (un échantillon par mois, donc non exhaustif). Les jugements de goût viennent du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), conseils mensuels
+verification: Non recoupé en ligne.
+
+## L'essentiel
+Le jeu DS recommande chaque mois quelques produits à leur meilleur, avec la raison. Regroupés par saison ci-dessous ; un produit apparaît dans plusieurs saisons quand le jeu le conseille à plusieurs moments. Les fiches ont aussi un filtre « saison » (printemps, été, automne, hiver).
+
+## Hiver (décembre à février)
+- Daikon (radis blanc) : tendre et sucré en cette saison ; [[daikon-frais]].
+- Chou chinois : le froid freine sa croissance, les sucres s'accumulent.
+- Poireau japonais (naga-negi) : plus sucré, plus parfumé.
+- Épinard : goût plus concentré, plus sucré ; [[epinard-japonais]].
+- Tofu : le soja frais de la saison donne un tofu bien plus lisse ; [[tofu]].
+- Nori : tendre et très parfumé ; [[asakusa-nori]].
+- Haricots azuki : cuisent uniformément et gardent leur goût.
+- Kinmedai (béryx) : sa graisse est à son maximum ; [[kinmedai-nabe]].
+- Langouste (ise-ebi) : chair ferme ; [[ise-ebi-truffe]].
+- Œufs de colin d'Alaska (tarako) : saison de ponte, donc frais ; [[tarako-paste-sandwich]].
+- Œufs de poule : disponibles toute l'année, mais plus nombreux et meilleurs de février à avril.
+- Mozzarella : le lait est de meilleure qualité en hiver ; [[fromages]].
+
+## Printemps (mars à mai)
+- Natto : les soja ayant passé l'hiver sont plus fermes, donc meilleur natto ; [[natto]].
+- Pomme de terre : récoltée à l'automne, elle sucre en repos ; [[jagaimo-butter-ni]].
+- Daurade (sakura-dai) : chair tendre et moelleuse ; [[tai-chazuke]].
+- Ciboulette chinoise (nira) : feuilles épaisses et tendres.
+- Shirasu de printemps : plus aqueux, texture ferme ; [[shirasu-aburaage-don]].
+- Bardane nouvelle : plus tendre et plus parfumée qu'en hiver.
+- Oignon nouveau : peu piquant, gorgé d'eau.
+- Chinchard : avant la ponte, gras ; [[seki-aji]].
+- Huître : le meilleur moment est le printemps, quand la fonte des neiges nourrit le plancton ; [[kaki-cru]].
+
+## Été (juin à août)
+- Fèves : à leur meilleur environ deux mois après la floraison des cerisiers.
+- Maïs : bien plus sucré ; [[mais-doux]].
+- Tomate : acidité et douceur à point ; [[tomate-mure]].
+- Poulpe d'été (natsu-dako) : tendre ; [[tako]].
+- Ail : fraîchement récolté, juteux.
+- Kombu : meilleur à la saison de récolte ; [[kombu]].
+- Ormeau : il stocke avant la ponte, donc gros ; [[awabi-mushi]].
+- Maquereau : le plus gras en août ; [[saba]].
+- Aubergine d'automne (aki-nasu) : chair ferme, peau tendre dès août ; [[nasu-nuoc-mam]].
+
+## Automne (septembre à novembre)
+- Cacahuètes : fraîchement récoltées, plus parfumées ; [[cacahuetes-beurre]].
+- Bonite de retour (modori-gatsuo) : très grasse ; [[katsuo-tataki]].
+- Shiitake : charnu, riche en goût et parfum.
+- Saumon d'automne (aki-sake) : le plus gras ; [[sakeji]].
+- Mizuna : tendre et bon.
+- Thon : très gras ; [[honmaguro]].
+- Pétoncle (hotate) : chair épaisse et goût riche ; [[hotate-meshi]].
+- Patate douce : très sucrée à la récolte.
+- Carotte : plus sucrée ; [[carotte-bio]].
+- Igname : plus collante et plus sucrée quand on la récolte tard ; [[tororo-jiru]].
+- Bardane : saveur plus profonde.
+
+## Lexique
+- 旬 (しゅん) pleine saison
+- 戻り鰹 (もどりがつお) bonite de retour
+- 秋鮭 (あきざけ) saumon d'automne
+- 桜鯛 (さくらだい) daurade de printemps
