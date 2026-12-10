@@ -1,0 +1,38 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Introduction"
+   ]
+  },
+  {
+   "n": 6,
+   "debut": "Episode 5",
+   "niveaux": [
+    "Chapitre 1 : Wake-up Samouraï"
+   ]
+  },
+  {
+   "n": 19,
+   "debut": "Episode 18",
+   "niveaux": [
+    "Chapitre 2 : Don't fear the Reaper doc"
+   ]
+  },
+  {
+   "n": 36,
+   "debut": "Episode 35",
+   "niveaux": [
+    "Chapitre 3 - Never Looking Back"
+   ]
+  }
+ ]
+}

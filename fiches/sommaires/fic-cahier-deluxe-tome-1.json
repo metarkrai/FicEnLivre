@@ -1,0 +1,31 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Chapitre 1",
+   "niveaux": [
+    "Introduction : Seul à la fac"
+   ]
+  },
+  {
+   "n": 11,
+   "debut": "Chapitre 9",
+   "niveaux": [
+    "Arc 1 : Le Jeu de la Vie et de la Mort"
+   ]
+  },
+  {
+   "n": 28,
+   "debut": "Chapitre 21",
+   "niveaux": [
+    "Arc 2 : Une soirée mortelle"
+   ]
+  }
+ ]
+}

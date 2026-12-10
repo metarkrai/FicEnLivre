@@ -1,0 +1,45 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 3,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Chapitre 1"
+   ]
+  },
+  {
+   "n": 19,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Chapitre 2 : Babylone"
+   ]
+  },
+  {
+   "n": 48,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Chapitre 3 : Call of Alters"
+   ]
+  },
+  {
+   "n": 58,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Chapitre 4 : La soirée"
+   ]
+  },
+  {
+   "n": 71,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Chapitre 5 : Le grand Final"
+   ]
+  }
+ ]
+}

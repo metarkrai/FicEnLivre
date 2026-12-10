@@ -1159,6 +1159,45 @@ def sommaire_html(es):
         out += f'<li id="c{e["n"]}"><a href="{e["n"]}.html"{tip}>{html.escape(e["court"])}{e["img"] and " " + e["img"]}</a></li>'
     return out + ("</ul>" if es else "")
 
+def ligne_arc(g, prec_g, titre):
+    """Ligne « Arc › Segment » affichée au-dessus du titre d'un chapitre ('' s'il n'y a pas de groupe)."""
+    etiquettes = []
+    for k, (t, im) in enumerate(g):
+        if k == len(g) - 1 and t == titre:
+            continue        # le chapitre porte le nom de son groupe
+        nouveau = g[:k + 1] != prec_g[:k + 1]
+        etiquettes.append(html.escape(t) + (" " + im if im and nouveau else ""))
+    return f'<p class="arc">{" › ".join(etiquettes)}</p>' if etiquettes else ""
+
+def appliquer_structure(meta):
+    """Structure du sommaire (arcs, segments, parties) lue dans fiches/sommaires/<slug>.json, SÉPARÉE du texte :
+    elle ne change que les groupes affichés dans le sommaire et au-dessus des chapitres, jamais le texte.
+    Fichier absent : rien ne change. Renvoie True si la structure a été appliquée."""
+    p = FICHES / "sommaires" / (meta["slug"] + ".json")
+    if not p.exists():
+        return False
+    marques = {m["n"]: m for m in json.loads(p.read_text(encoding="utf-8"))["groupes"]}
+    es = meta["fiche"]["sommaire"]
+    images = {t: im for e in es for t, im in e["g"] if im}
+    pile = []
+    for e in es:
+        m = marques.get(e["n"])
+        if m:
+            if m.get("debut") and m["debut"] != e["titre"]:
+                print(f"  ! {meta['slug']} : l'entrée {e['n']} s'appelle « {e['titre']} » (structure : « {m['debut']} »)")
+            pile = [[t, images.get(t, "")] for t in m["niveaux"]]
+        e["g"] = [list(x) for x in pile]
+    d, prec = SITE / "fictions" / meta["slug"], []
+    for e in es:
+        page_ = d / f"{e['n']}.html"
+        if page_.exists():
+            h = page_.read_text(encoding="utf-8")
+            h2 = re.sub(r'<header>(?:<p class="arc">.*?</p>)?<h2>', lambda _: "<header>" + ligne_arc(e["g"], prec, e["titre"]) + "<h2>", h, count=1, flags=re.S)
+            if h2 != h:
+                page_.write_text(h2, encoding="utf-8")
+        prec = e["g"]
+    return True
+
 def ecrire_fiche(meta, ligne):
     """Page de présentation d'une fiction, d'après sa ligne du catalogue ; complète meta."""
     s, couv, f = meta["slug"], meta["couverture"], meta["fiche"]
@@ -1208,6 +1247,7 @@ def refaire_fiches(catalogue):
         meta = json.loads(m.read_text(encoding="utf-8"))
         if "fiche" in meta and meta.get("fichier") in catalogue:
             migrer(meta)
+            appliquer_structure(meta)
             meta.pop("v", None)
             ecrire_fiche(meta, catalogue[meta["fichier"]])
             m.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
@@ -1282,14 +1322,9 @@ def ecrire_pages(s, nom, titre, couv, chs, avatar, police_css, fiche):
         prec = f'<a class="btn" href="{n-1}.html">← Précédent</a>' if n > 1 else "<span></span>"
         suiv = f'<a class="btn plein" href="{n+1}.html">Suivant →</a>' if n < len(chs) else '<a class="btn" href="index.html">Sommaire</a>'
         nav = f'<nav class="pied">{prec}{suiv}</nav>'
-        g, etiquettes = c["groupes"], []
-        for k, (t, im) in enumerate(g):
-            if k == len(g) - 1 and t == c["titre"]:
-                continue        # le chapitre porte le nom de son groupe
-            nouveau = g[:k + 1] != prec_g[:k + 1]
-            etiquettes.append(html.escape(t) + (" " + im if im and nouveau else ""))
+        g = c["groupes"]
+        sur = ligne_arc(g, prec_g, c["titre"])
         prec_g = g
-        sur = f'<p class="arc">{" › ".join(etiquettes)}</p>' if etiquettes else ""
         corps = (style_police + f'<article class="lecture"><header>{sur}<h2>{html.escape(c["titre"])}{images_titre(c)}</h2></header><main>'
                  + "\n".join(c["html"]) + "</main></article>" + nav)
         (d / f"{n}.html").write_text(page(c["titre"], corps, "../../", f'data-fic="{s}" data-chap="{n}"', ["videos.js", "lecture.js"]), encoding="utf-8")
@@ -1297,6 +1332,7 @@ def ecrire_pages(s, nom, titre, couv, chs, avatar, police_css, fiche):
     # tout ce qu'il faut pour refaire la fiche sans l'ODT, quand le catalogue change
     meta = {"slug": s, "fichier": nom, "titre": titre, "couverture": couv, "n": len(chs),
             "fiche": {"sommaire": es, "avatar": avatar, "police": police_css}}
+    appliquer_structure(meta)
     ecrire_fiche(meta, fiche)
     (d / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
     print(f"  {len(chs)} chapitre(s)")

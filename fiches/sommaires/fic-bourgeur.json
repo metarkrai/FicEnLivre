@@ -1,0 +1,52 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Chapitre 1",
+   "niveaux": [
+    "Arc 1"
+   ]
+  },
+  {
+   "n": 6,
+   "debut": "Chapitre 5",
+   "niveaux": [
+    "Arc 2"
+   ]
+  },
+  {
+   "n": 15,
+   "debut": "Chapitre 14",
+   "niveaux": [
+    "Arc 3"
+   ]
+  },
+  {
+   "n": 30,
+   "debut": "Chapitre 29",
+   "niveaux": [
+    "Arc 4"
+   ]
+  },
+  {
+   "n": 40,
+   "debut": "VLT fait le choix 4 IRL",
+   "niveaux": [
+    "Annexe : Pavés et spin-offs"
+   ]
+  },
+  {
+   "n": 49,
+   "debut": "Bonne nuit Bolosse-kun",
+   "niveaux": [
+    "Spin-off : Bolosse-kun par HistoireDrBan"
+   ]
+  }
+ ]
+}

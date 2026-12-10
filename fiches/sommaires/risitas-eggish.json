@@ -1,0 +1,40 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "L'ENFER DE LA RANDONNÉE",
+   "niveaux": [
+    "Pavés Œufés"
+   ]
+  },
+  {
+   "n": 23,
+   "debut": "L'ENFER DU WATER CHICKEN, ET DU GORMOUTH",
+   "niveaux": [
+    "Pavés Œufés",
+    "L'ENFER DU WATER CHICKEN, ET DU GORMOUTH"
+   ]
+  },
+  {
+   "n": 46,
+   "debut": "L'ENFER DES PETS CADMIUMÉS",
+   "niveaux": [
+    "Pavés Œufés",
+    "L'ENFER DES PETS CADMIUMÉS"
+   ]
+  },
+  {
+   "n": 65,
+   "debut": "Pavé demande polie",
+   "niveaux": [
+    "Annexes"
+   ]
+  }
+ ]
+}
