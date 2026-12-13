@@ -55,5 +55,38 @@
     "Spin-off Et si.. par xXD4rkMarlouXx"
    ]
   }
+ ],
+ "masquer": [
+  7,
+  13,
+  15,
+  17,
+  19,
+  21,
+  23,
+  27,
+  29,
+  31,
+  34
+ ],
+ "renommer": {
+  "2": "Legends : Pokémon à l'âge de pierre par Scogolined",
+  "35": "Spin-off Les aventures de Lévy par AkiMinoriko",
+  "37": "Spin-off Point de vue : ??? par AkiMinoriko",
+  "40": "Spin-off (dramatisé ?) du jour où Willy faillit mourir par PubliusOvidius",
+  "47": "Spin-off Rémi Chelin’s Bizarre Adventures par Rémi Chelin",
+  "49": "Le trio kalosien par AiméeDeSaint",
+  "53": "Spin-off Et si.. par xXD4rkMarlouXx"
+ },
+ "court": {
+  "2": "Introduction",
+  "35": "Introduction",
+  "37": "Introduction",
+  "40": "Introduction",
+  "47": "Introduction",
+  "53": "Introduction"
+ },
+ "sans_titre": [
+  23
  ]
 }

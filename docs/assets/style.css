@@ -75,7 +75,7 @@ main img.sf,.avatar img.sf{border-radius:0}
 .lecture{max-width:72ch;margin:0 auto;font-size:calc(18px * var(--z,1))}
 .lecture header{margin-bottom:18px}.lecture h2{font-size:1.5em}
 .arc{font:700 13px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--sea);margin-bottom:4px}
-main{line-height:1.7}main p{margin:0 0 .6em;min-height:1em}main img{border-radius:6px}
+main{line-height:1.7}.image-debut{text-align:center}.image-debut img{max-width:min(100%,520px)}main p{margin:0 0 .6em;min-height:1em}main img{border-radius:6px}
 hr{border:0;border-top:1px solid var(--line);margin:1.5em 22%}
 .g{font-weight:bold}.i{font-style:italic}.s{text-decoration:underline}.b{text-decoration:line-through}.centre{text-align:center}
 main .cit{margin:0 0 .3em 1em;padding:.35em .8em;background:var(--surface2);border-left:3px solid var(--muted);border-radius:0 6px 6px 0;font-size:.93em}
@@ -111,7 +111,7 @@ main p.colle{margin-bottom:0}.lecture [hidden]{display:none}
 .serie{display:flex;flex-direction:column;gap:8px;min-width:0}.serie>.carte{flex:0 0 auto}.serie .plus{align-self:flex-start}
 .suite{display:flex;flex-direction:column;gap:10px;padding-left:14px;border-left:3px solid var(--sea)}.suite:empty{display:none}
 p.lien-serie{text-align:center}.lien-serie{color:var(--sea);font-weight:700}
-.ltoc h4,.ltoc h5{margin:12px 0 6px 10px;font:700 13px var(--body);color:var(--muted)}.ltoc h5{margin-left:20px}
+.ltoc h4,.ltoc h5{margin:12px 0 6px 10px;font:700 13px var(--body);color:var(--muted)}.ltoc h5{margin-left:20px}.ltoc.petit h4,.ltoc.petit h5{font-size:11px}
 .couvs{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:0 0 22px}.couvs figure{flex:1 1 260px;max-width:430px;margin:0}
 .couvs img{display:block;width:100%;height:auto;border:1px solid var(--line)}.couvs figcaption{text-align:center;color:var(--muted);font-size:.8em;margin-top:4px}
 main p.inter{margin-top:1.6em}

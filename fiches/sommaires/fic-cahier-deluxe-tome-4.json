@@ -10,6 +10,7 @@
    "n": 2,
    "debut": "Chapitre 96",
    "niveaux": [
+    "Seconde partie - La Vie, la Mort, et tout ce qu'il y a entre les deux",
     "Arc final : Gagner ou Perdre, Vivre ou Mourir"
    ]
   },
@@ -17,6 +18,7 @@
    "n": 37,
    "debut": "Chapitre 126",
    "niveaux": [
+    "Seconde partie - La Vie, la Mort, et tout ce qu'il y a entre les deux",
     "Epilogue : Le temps qui fait son œuvre"
    ]
   },
@@ -24,6 +26,7 @@
    "n": 39,
    "debut": "Chapitre 127",
    "niveaux": [
+    "Seconde partie - La Vie, la Mort, et tout ce qu'il y a entre les deux",
     "Chapitres bonus"
    ]
   },
@@ -33,6 +36,51 @@
    "niveaux": [
     "Remerciements"
    ]
+  },
+  {
+   "n": 43,
+   "debut": "Hall of fame",
+   "niveaux": [
+    "Hall of fame"
+   ]
   }
+ ],
+ "masquer": [
+  8,
+  26,
+  28,
+  34,
+  35,
+  41,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72
  ]
 }

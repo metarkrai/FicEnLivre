@@ -1,0 +1,44 @@
+{
+ "source": "retouches utilisateur",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Épisode 341",
+   "niveaux": [
+    "Arc 6 : Consolidation",
+    "Segment 3 : Reprise du parcours de Dresseur"
+   ]
+  },
+  {
+   "n": 18,
+   "debut": "Épisode 356",
+   "niveaux": [
+    "Arc 6 : Consolidation",
+    "Segment 4 : Expédition chez les adorateurs des Ténèbres"
+   ]
+  },
+  {
+   "n": 29,
+   "debut": "Épisode 367",
+   "niveaux": [
+    "Arc 6 : Consolidation",
+    "Segment 5 : Sus aux Enfants de Lumière"
+   ]
+  },
+  {
+   "n": 59,
+   "debut": "Equipes de Célestin et de ses partenaires",
+   "niveaux": [
+    "Annexes"
+   ]
+  }
+ ],
+ "masquer": [
+  9
+ ]
+}

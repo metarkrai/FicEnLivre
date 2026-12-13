@@ -10,6 +10,7 @@
    "n": 2,
    "debut": "Chapitre 243",
    "niveaux": [
+    "Arc final",
     "Arc 11 : Les plus puissants de ce monde"
    ]
   },
@@ -17,6 +18,7 @@
    "n": 16,
    "debut": "Chapitre 257",
    "niveaux": [
+    "Arc final",
     "FIN - La seule vie qui comptait vraiment."
    ]
   },
@@ -24,6 +26,7 @@
    "n": 37,
    "debut": "Chapitre 257",
    "niveaux": [
+    "Arc final",
     "FIN – L’aube nouvelle de Paderi."
    ]
   },
@@ -34,5 +37,6 @@
     "Annexes"
    ]
   }
- ]
+ ],
+ "masquer": []
 }

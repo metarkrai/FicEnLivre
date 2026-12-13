@@ -1,0 +1,45 @@
+{
+ "source": "retouches utilisateur",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Spin-off Point de vue de Sam Deterpar MasskoDeter",
+   "niveaux": [
+    "Spin-off Point de vue de Sam Deter par MasskoDeter"
+   ]
+  },
+  {
+   "n": 28,
+   "debut": "Spin-off la PIRE escouade de tout Kalos-Sudpar MasskoDeter",
+   "niveaux": [
+    "Spin-off la PIRE escouade de tout Kalos-Sud par MasskoDeter"
+   ]
+  },
+  {
+   "n": 31,
+   "debut": "Spin-off La Dream Teampar BestBroAlolien",
+   "niveaux": [
+    "Spin-off La Dream Team par BestBroAlolien"
+   ]
+  }
+ ],
+ "masquer": [],
+ "renommer": {
+  "2": "Spin-off Point de vue de Sam Deter par MasskoDeter",
+  "28": "Spin-off la PIRE escouade de tout Kalos-Sud par MasskoDeter",
+  "31": "Spin-off La Dream Team par BestBroAlolien"
+ },
+ "court": {
+  "2": "Introduction",
+  "28": "Introduction",
+  "31": "Introduction"
+ },
+ "image_debut": {
+  "1": "img/80/80bcf759b0705c4e.webp"
+ }
+}
