@@ -688,7 +688,7 @@ main p.colle{margin-bottom:0}.lecture [hidden]{display:none}
 .serie{display:flex;flex-direction:column;gap:8px;min-width:0}.serie>.carte{flex:0 0 auto}.serie .plus{align-self:flex-start}
 .suite{display:flex;flex-direction:column;gap:10px;padding-left:14px;border-left:3px solid var(--sea)}.suite:empty{display:none}
 p.lien-serie{text-align:center}.lien-serie{color:var(--sea);font-weight:700}
-.ltoc h4,.ltoc h5{margin:12px 0 6px 10px;font:700 13px var(--body);color:var(--muted)}.ltoc h5{margin-left:20px}
+.ltoc h4,.ltoc h5{margin:12px 0 6px 10px;font:700 13px var(--body);color:var(--muted)}.ltoc h5{margin-left:20px}.ltoc.petit h4,.ltoc.petit h5{font-size:11px}
 .couvs{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:0 0 22px}.couvs figure{flex:1 1 260px;max-width:430px;margin:0}
 .couvs img{display:block;width:100%;height:auto;border:1px solid var(--line)}.couvs figcaption{text-align:center;color:var(--muted);font-size:.8em;margin-top:4px}
 main p.inter{margin-top:1.6em}
@@ -785,7 +785,7 @@ main img.sf,.avatar img.sf{border-radius:0}
 .lecture{max-width:72ch;margin:0 auto;font-size:calc(18px * var(--z,1))}
 .lecture header{margin-bottom:18px}.lecture h2{font-size:1.5em}
 .arc{font:700 13px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--sea);margin-bottom:4px}
-main{line-height:1.7}main p{margin:0 0 .6em;min-height:1em}main img{border-radius:6px}
+main{line-height:1.7}.image-debut{text-align:center}.image-debut img{max-width:min(100%,520px)}main p{margin:0 0 .6em;min-height:1em}main img{border-radius:6px}
 hr{border:0;border-top:1px solid var(--line);margin:1.5em 22%}
 .g{font-weight:bold}.i{font-style:italic}.s{text-decoration:underline}.b{text-decoration:line-through}.centre{text-align:center}
 main .cit{margin:0 0 .3em 1em;padding:.35em .8em;background:var(--surface2);border-left:3px solid var(--muted);border-radius:0 6px 6px 0;font-size:.93em}
@@ -1143,18 +1143,26 @@ def entree(n, titre, groupes, images=""):
     return {"n": n, "titre": titre, "court": lib, "num": num, "g": groupes, "img": images}
 
 def sommaire_html(es):
-    """Liste du sommaire : groupes (arc, segment...) en titres, chapitres en pastilles (numéro seul si "Chapitre N")."""
+    """Liste du sommaire : groupes (arc, segment...) en titres, chapitres en pastilles (numéro seul si "Chapitre N").
+    Une entrée masquée (e["cache"]) reste lisible mais n'est pas listée ; si elle porte le nom de son groupe,
+    c'est le titre du groupe qui devient le lien vers elle."""
     out, ouvert = "", None
-    for e in es:
+    for i, e in enumerate(es):
         g = e["g"]
         if g != ouvert:
             if ouvert is not None:
                 out += "</ul>"
             d0 = next((d for d, (a, b) in enumerate(zip(g, ouvert or [])) if a[0] != b[0]), min(len(g), len(ouvert or [])))
             for d in range(d0, len(g)):
-                out += f'<h{min(6, 3 + d)}>{html.escape(g[d][0])}{g[d][1] and " " + g[d][1]}</h{min(6, 3 + d)}>'
+                h = min(6, 3 + d)
+                nom = html.escape(g[d][0])
+                if d == len(g) - 1 and e.get("cache") and e["titre"] == g[d][0]:
+                    nom = f'<a href="{e["n"]}.html">{nom}</a>'
+                out += f'<h{h}>{nom}{g[d][1] and " " + g[d][1]}</h{h}>'
             out += "<ul>"
             ouvert = g
+        if e.get("cache"):
+            continue
         tip = f' title="{html.escape(e["titre"])}"' if e["court"] != e["titre"] else ""
         out += f'<li id="c{e["n"]}"><a href="{e["n"]}.html"{tip}>{html.escape(e["court"])}{e["img"] and " " + e["img"]}</a></li>'
     return out + ("</ul>" if es else "")
@@ -1170,29 +1178,60 @@ def ligne_arc(g, prec_g, titre):
     return f'<p class="arc">{" › ".join(etiquettes)}</p>' if etiquettes else ""
 
 def appliquer_structure(meta):
-    """Structure du sommaire (arcs, segments, parties) lue dans fiches/sommaires/<slug>.json, SÉPARÉE du texte :
-    elle ne change que les groupes affichés dans le sommaire et au-dessus des chapitres, jamais le texte.
-    Fichier absent : rien ne change. Renvoie True si la structure a été appliquée."""
+    """Retouches du sommaire lues dans fiches/sommaires/<slug>.json, SÉPARÉES du texte de la fiction.
+    Clés : "groupes" (partie/arc/segment : pile complète à partir de la page n), "masquer" (pages lisibles mais
+    absentes du sommaire), "renommer" ({n: titre}, sommaire + page de lecture), "court" ({n: libellé du lien}),
+    "sans_titre" (pages dont le titre n'est pas affiché en lecture), "image_debut" ({n: image}), "segments_petits".
+    Fichier absent : rien ne change. Renvoie True si des retouches ont été appliquées."""
     p = FICHES / "sommaires" / (meta["slug"] + ".json")
     if not p.exists():
         return False
-    marques = {m["n"]: m for m in json.loads(p.read_text(encoding="utf-8"))["groupes"]}
+    cfg = json.loads(p.read_text(encoding="utf-8"))
     es = meta["fiche"]["sommaire"]
-    images = {t: im for e in es for t, im in e["g"] if im}
-    pile = []
+    d = SITE / "fictions" / meta["slug"]
+    if cfg.get("groupes"):
+        marques = {m["n"]: m for m in cfg["groupes"]}
+        images = {t: im for e in es for t, im in e["g"] if im}
+        pile = []
+        for e in es:
+            m = marques.get(e["n"])
+            if m:
+                if m.get("debut") and m["debut"] != e["titre"]:
+                    print(f"  ! {meta['slug']} : l'entrée {e['n']} s'appelle « {e['titre']} » (structure : « {m['debut']} »)")
+                pile = [[t, images.get(t, "")] for t in m["niveaux"]]
+            e["g"] = [list(x) for x in pile]
+    par_n = {e["n"]: e for e in es}
+    cache = set(cfg.get("masquer", [])) | set(cfg.get("sans_titre", []))
     for e in es:
-        m = marques.get(e["n"])
-        if m:
-            if m.get("debut") and m["debut"] != e["titre"]:
-                print(f"  ! {meta['slug']} : l'entrée {e['n']} s'appelle « {e['titre']} » (structure : « {m['debut']} »)")
-            pile = [[t, images.get(t, "")] for t in m["niveaux"]]
-        e["g"] = [list(x) for x in pile]
-    d, prec = SITE / "fictions" / meta["slug"], []
+        e.pop("cache", None)
+        if e["n"] in cache:
+            e["cache"] = True
+    for n, t in cfg.get("renommer", {}).items():
+        e = par_n.get(int(n))
+        if e:
+            e["titre"] = t
+            e["court"], e["num"] = court(t)
+    for n, t in cfg.get("court", {}).items():
+        e = par_n.get(int(n))
+        if e:
+            e["court"] = t
+    if cfg.get("segments_petits"):
+        meta["fiche"]["segments_petits"] = True
+    else:
+        meta["fiche"].pop("segments_petits", None)
+    sans = set(cfg.get("sans_titre", []))
+    prec = []
     for e in es:
         page_ = d / f"{e['n']}.html"
         if page_.exists():
             h = page_.read_text(encoding="utf-8")
-            h2 = re.sub(r'<header>(?:<p class="arc">.*?</p>)?<h2>', lambda _: "<header>" + ligne_arc(e["g"], prec, e["titre"]) + "<h2>", h, count=1, flags=re.S)
+            titre_h = "" if e["n"] in sans else f'<h2>{html.escape(e["titre"])}{(" " + e["img"]) if e["img"] else ""}</h2>'
+            h2 = re.sub(r'<header>(?:<p class="arc">.*?</p>)?<h2>.*?</h2></header>',
+                        lambda _: "<header>" + ligne_arc(e["g"], prec, e["titre"]) + titre_h + "</header>", h, count=1, flags=re.S)
+            h2 = re.sub(r"<title>.*?</title>", lambda _: "<title>" + html.escape(e["titre"]) + "</title>", h2, count=1, flags=re.S) if "renommer" in cfg and str(e["n"]) in cfg["renommer"] else h2
+            img = cfg.get("image_debut", {}).get(str(e["n"]))
+            if img and img not in h2:
+                h2 = h2.replace("<main>", f'<main><p class="centre g s image-debut"><img src="../../{img}" loading="lazy" alt="" style="width:40em;max-width:100%"></p>\n', 1)
             if h2 != h:
                 page_.write_text(h2, encoding="utf-8")
         prec = e["g"]
@@ -1216,7 +1255,7 @@ def ecrire_fiche(meta, ligne):
              f'<p class="auteur">par {html.escape(ligne["auteur"])}</p><div>{tags}</div>{synopsis}<p class="avatar">{f["avatar"]}</p>'
              f'<progress max="{meta["n"]}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
              f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div></div></section>'
-             f'{lien_serie(titre)}<div id="marques"></div><section class="panel ltoc"><h2 class="sec">Sommaire</h2>{sommaire_html(f["sommaire"])}</section>')
+             f'{lien_serie(titre)}<div id="marques"></div><section class="panel ltoc{" petit" if f.get("segments_petits") else ""}"><h2 class="sec">Sommaire</h2>{sommaire_html(f["sommaire"])}</section>')
     d = SITE / "fictions" / s
     (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["videos.js", "lecture.js"]), encoding="utf-8")
     meta.update(titre=titre, surnom=ligne["surnom"], auteur=ligne["auteur"], univers=univers, genres=genres, pdf=lien_pdf)
@@ -1574,7 +1613,7 @@ def main():
     refaire_fiches(catalogue)
     metas = [json.loads(m.read_text(encoding="utf-8")) for m in sorted(SITE.glob("fictions/*/meta.json"))]
     metas = [m for m in metas if "sommaire" in m.get("fiche", {})]
-    titres = {m["slug"]: [[e["n"], e["titre"], [g[0] for g in e["g"]]] for e in m["fiche"]["sommaire"]] for m in metas}
+    titres = {m["slug"]: [[e["n"], e["titre"], [g[0] for g in e["g"]]] for e in m["fiche"]["sommaire"] if not e.get("cache")] for m in metas}
     (SITE / "assets/titres.js").write_text("const TITRES=" + json.dumps(titres, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
     liens_ch = liens_chapitres(metas)
     livres = [{k: v for k, v in m.items() if k != "fiche"} for m in metas]       # la fiche sert à refaire la page, inutile à l'accueil

@@ -10,7 +10,7 @@
    "n": 2,
    "debut": "Épisode 1",
    "niveaux": [
-    "Arc 1 : Bienvenue à Kalos-Sud \\!",
+    "Arc 1 : Bienvenue à Kalos-Sud !",
     "Segment 1 : Célestin applique le \"Bah Sors\""
    ]
   },
@@ -18,7 +18,7 @@
    "n": 19,
    "debut": "Épisode 18",
    "niveaux": [
-    "Arc 1 : Bienvenue à Kalos-Sud \\!",
+    "Arc 1 : Bienvenue à Kalos-Sud !",
     "Segment 2 : Seul, on ne survit pas toujours"
    ]
   },
@@ -77,5 +77,6 @@
     "Annexes"
    ]
   }
- ]
+ ],
+ "masquer": []
 }

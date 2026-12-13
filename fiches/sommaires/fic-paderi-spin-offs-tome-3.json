@@ -7,11 +7,23 @@
    "niveaux": []
   },
   {
+   "n": 2,
+   "debut": "Spin-off de Qualitaient -Les contes et légendes de Padérie par Dark-63",
+   "niveaux": [
+    "Spin-off de Qualitaient -Les contes et légendes de Padérie par Dark-63"
+   ]
+  },
+  {
    "n": 27,
    "debut": "Epilogue",
    "niveaux": [
+    "Spin-off de Qualitaient -Les contes et légendes de Padérie par Dark-63",
     "Epilogue"
    ]
   }
- ]
+ ],
+ "masquer": [],
+ "court": {
+  "2": "Spin-off"
+ }
 }

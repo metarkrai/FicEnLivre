@@ -1,0 +1,35 @@
+{
+ "source": "retouches utilisateur",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Chapitre 1",
+   "niveaux": [
+    "Saison 1",
+    "PARTIE 1 : Oxygène"
+   ]
+  },
+  {
+   "n": 21,
+   "debut": "Résumé de la Saison 1",
+   "niveaux": [
+    "Saison 2",
+    "PARTIE 1 : Oxygène"
+   ]
+  },
+  {
+   "n": 29,
+   "debut": "Chapitre 27",
+   "niveaux": [
+    "Saison 2",
+    "PARTIE 2 : BRANATE"
+   ]
+  }
+ ],
+ "masquer": []
+}

@@ -10,6 +10,7 @@
    "n": 2,
    "debut": "Chapitre 64",
    "niveaux": [
+    "Partie 1 : Trouver sa place dans un nouveau monde",
     "Arc 3 : Le fugitif dream en terre orc"
    ]
   },
@@ -17,6 +18,7 @@
    "n": 13,
    "debut": "Chapitre 75",
    "niveaux": [
+    "Partie 1 : Trouver sa place dans un nouveau monde",
     "Arc 4 : Le temps des complots"
    ]
   },
@@ -24,6 +26,7 @@
    "n": 41,
    "debut": "Chapitre 103",
    "niveaux": [
+    "Partie 1 : Trouver sa place dans un nouveau monde",
     "Arc 5 : Assaut sur l’académie"
    ]
   },
@@ -34,5 +37,6 @@
     "Annexes"
    ]
   }
- ]
+ ],
+ "masquer": []
 }

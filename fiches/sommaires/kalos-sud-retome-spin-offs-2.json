@@ -10,7 +10,7 @@
    "n": 2,
    "debut": "Spin-off Mordudor's Adventurespar 1_2Bluetech",
    "niveaux": [
-    "Spin-off Mordudor's Adventures par 1\\_2Bluetech"
+    "Spin-off Mordudor's Adventures par 1_2Bluetech"
    ]
   },
   {
@@ -24,7 +24,7 @@
    "n": 46,
    "debut": "Spin-off Marloumonpar Jules_Cigogne",
    "niveaux": [
-    "Spin-off Marloumon par Jules\\_Cigogne"
+    "Spin-off Marloumon par Jules_Cigogne"
    ]
   },
   {
@@ -66,8 +66,32 @@
    "n": 73,
    "debut": "Spin-off Expédition au FLPpar Jules_Cigogne",
    "niveaux": [
-    "Spin-off Expédition au FLP par Jules\\_Cigogne"
+    "Spin-off Expédition au FLP par Jules_Cigogne"
    ]
   }
- ]
+ ],
+ "masquer": [],
+ "renommer": {
+  "2": "Spin-off Mordudor's Adventures par 1_2Bluetech",
+  "38": "Spin-off Point de vue : Tristan Darcenne/Dark par Dark-63",
+  "46": "Spin-off Marloumon par Jules_Cigogne",
+  "51": "Spin-off Marlone par xXd4rkMarlouXx",
+  "55": "Spin-off Phaonce par frodonsakouil",
+  "61": "Spin-off Les aventures de Biochaos par Cadozo",
+  "64": "Spin-off Les aventures de Jacques par PifouLeChien",
+  "70": "Spin-off La jeunesse de Bourger par Hambourger",
+  "73": "Spin-off Expédition au FLP par Jules_Cigogne",
+  "32": "Épisode 29 : à lire conjointement avec l’épisode 324 de la fiction"
+ },
+ "court": {
+  "2": "Introduction",
+  "38": "Introduction",
+  "46": "Introduction",
+  "51": "Introduction",
+  "55": "Introduction",
+  "61": "Introduction",
+  "64": "Introduction",
+  "70": "Introduction",
+  "73": "Introduction"
+ }
 }

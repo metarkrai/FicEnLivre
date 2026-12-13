@@ -10,6 +10,7 @@
    "n": 2,
    "debut": "Chapitre 1",
    "niveaux": [
+    "Première partie : Perdu dans le théâtre des illusions",
     "Introduction : Seul à la fac"
    ]
   },
@@ -17,6 +18,7 @@
    "n": 11,
    "debut": "Chapitre 9",
    "niveaux": [
+    "Première partie : Perdu dans le théâtre des illusions",
     "Arc 1 : Le Jeu de la Vie et de la Mort"
    ]
   },
@@ -24,8 +26,39 @@
    "n": 28,
    "debut": "Chapitre 21",
    "niveaux": [
+    "Première partie : Perdu dans le théâtre des illusions",
     "Arc 2 : Une soirée mortelle"
    ]
+  },
+  {
+   "n": 59,
+   "debut": "Règles du Jeu de la Vie et de la Mort : The Rulebook.",
+   "niveaux": [
+    "Règles du Jeu de la Vie et de la Mort : The Rulebook."
+   ]
   }
+ ],
+ "masquer": [
+  10,
+  14,
+  21,
+  22,
+  24,
+  27,
+  32,
+  37,
+  39,
+  40,
+  41,
+  45,
+  46,
+  47,
+  51,
+  52,
+  53,
+  54,
+  57,
+  58,
+  59
  ]
 }
