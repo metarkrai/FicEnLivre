@@ -28,5 +28,18 @@
    ]
   }
  ],
- "masquer": []
+ "masquer": [],
+ "renommer": {
+  "3": "Chapitre 1 : L’ouverture 🌅",
+  "4": "Chapitre 2 : Émeraude. 💚",
+  "5": "Chapitre 3 : Diffusion 💭",
+  "7": "Chapitre 4 : Collaboration 🤝",
+  "8": "Chapitre 5 : Noir ⚫️",
+  "9": "Chapitre 6 : Dehors 🚪",
+  "10": "Chapitre 7 : Fourmi 🐜",
+  "11": "Chapitre 8 : Nelson 🧩",
+  "12": "Chapitre 9 : Forme 🪞",
+  "13": "Chapitre 10 : Poker 🃏",
+  "16": "Chapitre 11 : Terrasse 🍹"
+ }
 }
