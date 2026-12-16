@@ -772,6 +772,12 @@ input,select{padding:9px 12px;border:1px solid var(--line);border-radius:8px;bac
 .detail{margin:8px 0;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}.detail summary{cursor:pointer;font-weight:700}
 img.stk{width:68px;vertical-align:middle;border-radius:4px}img.smiley{vertical-align:middle}
 .photo img{width:150px;height:150px;object-fit:cover;margin:0 4px 8px 0;border-radius:8px}
+.nom-auteur{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--sea);text-decoration:underline;cursor:pointer}
+.tiroir .auteur-carte{display:block;margin:0}.tiroir .auteur-carte .gauche{margin-bottom:12px}
+.site-carte{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0}
+.site-carte h3{margin:0}.site-carte p{margin:4px 0 0}.site-carte .par{color:var(--muted)}
+.site-icone{flex:none;position:relative;display:flex;align-items:center;justify-content:center;width:56px;height:56px;overflow:hidden;border-radius:12px;background:var(--surface2);font:700 22px var(--display)}
+.site-icone img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
 .auteur-liens{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
 .menu-liens>summary{list-style:none;cursor:pointer}.menu-liens>summary::-webkit-details-marker{display:none}
 .menu-liens>div{display:flex;flex-direction:column;margin-top:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);overflow:hidden}
@@ -968,10 +974,37 @@ if(d.chap){
 const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
  e.lus.forEach(n=>document.getElementById('c'+n)?.classList.add('lu'));
  if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false;document.getElementById('debut').classList.remove('plein')}
+ // nom de l'auteur : sa fiche par-dessus la page
+ {const f0=CATALOGUE.find(x=>x.slug===d.fic),p=document.querySelector('.fiche .auteur'),noms=f0?(f0.auteurs||[f0.auteur]).filter(a=>a!=='XXX'):[];
+  let masque;const fermer=()=>{if(masque){masque.remove();masque=null;document.body.classList.remove('bloque')}};
+  const ouvrir=n=>{fermer();masque=el('div','','masque');const f=el('div','','tiroir'),t=el('div','','entete');
+   t.append(el('b','Auteur'),bouton('✕ Fermer',fermer,'btn'));
+   f.append(t,carteAuteur(n,CATALOGUE.filter(x=>(x.auteurs||[x.auteur]).includes(n)),'../../'));
+   masque.append(f);masque.onclick=v=>{if(v.target===masque)fermer()};document.body.append(masque);document.body.classList.add('bloque')};
+  if(p&&noms.length){p.textContent='par ';noms.forEach((n,i)=>{if(i)p.append(i===noms.length-1?' et ':', ');p.append(bouton(n,()=>ouvrir(n),'nom-auteur'))})}
+  addEventListener('keydown',v=>{if(v.key==='Escape')fermer()})}
  listeMarques(document.getElementById('marques'));addEventListener('pageshow',v=>{if(v.persisted)location.reload()})}
 """
 
-MENU = """(()=>{const R=document.body.dataset.racine,nav=document.getElementById('nav'),P=new URLSearchParams(location.search),moi=document.body.dataset.fic;
+MENU = r"""// fiche d'un auteur : page « Auteurs » et fenêtre ouverte depuis une fiction
+function carteAuteur(n,fs,R){const A=typeof AUTEURS==='undefined'?{}:AUTEURS;
+ const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e},lien=(x,t)=>{const a=el('a',t);a.href=x;return a},
+  chez=x=>/^(https?:|data:)/.test(x)?x:R+x,fiche=f=>chez('fictions/'+f.slug+'/index.html'),
+  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+ const d=el('div','','panel auteur-carte'),gc=el('div','','gauche'),av=el('div','','av'),mi=el('div','','minis'),a=A[n]||{},c=el('div'),ul=el('ul');
+ if(a.avatar){const i=el('img');i.src=chez(a.avatar);i.alt='';i.loading='lazy';av.append(i)}else av.textContent=n.replace(/[^\p{L}\p{N}]/gu,'')[0]||'?';
+ c.append(el('h3',n));if(a.infos)c.append(el('p',a.infos));
+ const S=new Map();fs=[...fs].sort((x,y)=>x.titre.localeCompare(y.titre,'fr'));
+ fs.forEach(f=>{const k=f.titre.split(' – ')[0];if(!S.has(k))S.set(k,[]);S.get(k).push(f)});
+ S.forEach((v,k)=>{v.sort((x,y)=>rg(x)-rg(y));const li=el('li');
+  if(v.length===1&&!v[0].titre.includes(' – ')){const x=lien(fiche(v[0]),v[0].titre);x.className='seul';li.append(x)}
+  else{li.append(el('b',k));v.forEach(f=>{const x=lien(fiche(f),f.titre.split(' – ')[1]||f.titre);x.className='t';li.append(x)})}
+  ul.append(li)});
+ fs.forEach(f=>{if(f.couverture){const x=lien(fiche(f)),i=el('img');i.src=chez(f.mini||f.couverture);i.alt=f.titre;i.title=f.titre;i.loading='lazy';x.append(i);mi.append(x)}});
+ c.append(ul);
+ if(a.lien){const p=el('p'),x=lien(a.lien,'Page JVFlux');x.target='_blank';x.rel='noopener';p.append(x);c.append(p)}
+ gc.append(av,mi);d.append(gc,c);return d}
+""" + """(()=>{const R=document.body.dataset.racine,nav=document.getElementById('nav'),P=new URLSearchParams(location.search),moi=document.body.dataset.fic;
 document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('menu');
 const voile=document.createElement('div');voile.id='voile';document.body.append(voile);
 const ferme=()=>document.body.classList.remove('menu');voile.onclick=ferme;addEventListener('keydown',e=>{if(e.key==='Escape')ferme()});
@@ -1054,20 +1087,7 @@ const tri=l=>[...l].sort((a,b)=>a.localeCompare(b,'fr'));
 const ligne=f=>{const li=el('li'),a=lien('fictions/'+f.slug+'/index.html'),sp=el('span');if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';a.append(i)}
  sp.append(f.titre);if(type!=='auteurs'){sp.append(el('br'),el('small','par '+f.auteur))}a.append(sp);li.append(a);return li};
 if(type==='auteurs'){const g=new Map();CATALOGUE.forEach(f=>(f.auteurs||[f.auteur]).filter(a=>a!=='XXX').forEach(a=>{if(!g.has(a))g.set(a,[]);g.get(a).push(f)}));
- const rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
- const l=el('div','','liste-cartes');tri(g.keys()).forEach(n=>{const d=el('div','','panel auteur-carte'),gc=el('div','','gauche'),av=el('div','','av'),mi=el('div','','minis'),a=A[n]||{},c=el('div'),ul=el('ul');
-  if(a.avatar){const i=el('img');i.src=a.avatar;i.alt='';i.loading='lazy';av.append(i)}else av.textContent=n.replace(/[^\p{L}\p{N}]/gu,'')[0]||'?';
-  const h=el('h3',n);c.append(h);if(a.infos)c.append(el('p',a.infos));
-  const fs=g.get(n),S=new Map();fs.sort((x,y)=>x.titre.localeCompare(y.titre,'fr'));
-  fs.forEach(f=>{const k=f.titre.split(' – ')[0];if(!S.has(k))S.set(k,[]);S.get(k).push(f)});
-  S.forEach((v,k)=>{v.sort((x,y)=>rg(x)-rg(y));const li=el('li');
-   if(v.length===1&&!v[0].titre.includes(' – ')){const x=lien('fictions/'+v[0].slug+'/index.html',v[0].titre);x.className='seul';li.append(x)}
-   else{li.append(el('b',k));v.forEach(f=>{const x=lien('fictions/'+f.slug+'/index.html',f.titre.split(' – ')[1]||f.titre);x.className='t';li.append(x)})}
-   ul.append(li)});
-  fs.forEach(f=>{if(f.couverture){const x=lien('fictions/'+f.slug+'/index.html'),i=el('img');i.src=f.mini||f.couverture;i.alt=f.titre;i.title=f.titre;i.loading='lazy';x.append(i);mi.append(x)}});
-  c.append(ul);
-  if(a.lien){const p=el('p'),x=lien(a.lien,'Page JVFlux');x.target='_blank';x.rel='noopener';p.append(x);c.append(p)}
-  gc.append(av,mi);d.append(gc,c);l.append(d)});z.append(l)}
+ const l=el('div','','liste-cartes');tri(g.keys()).forEach(n=>l.append(carteAuteur(n,g.get(n),'')));z.append(l)}
 else if(type==='univers'||type==='genres'){const cle=type==='univers'?'univers':'genre',val=f=>type==='univers'?(f.univers||[]):f.genres,g=new Map();
  CATALOGUE.forEach(f=>val(f).forEach(v=>{if(!g.has(v))g.set(v,[]);g.get(v).push(f)}));
  if(!g.size)z.append(el('p','Aucun pour le moment.','attente'));

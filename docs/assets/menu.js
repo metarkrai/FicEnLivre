@@ -1,3 +1,21 @@
+// fiche d'un auteur : page « Auteurs » et fenêtre ouverte depuis une fiction
+function carteAuteur(n,fs,R){const A=typeof AUTEURS==='undefined'?{}:AUTEURS;
+ const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e},lien=(x,t)=>{const a=el('a',t);a.href=x;return a},
+  chez=x=>/^(https?:|data:)/.test(x)?x:R+x,fiche=f=>chez('fictions/'+f.slug+'/index.html'),
+  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+ const d=el('div','','panel auteur-carte'),gc=el('div','','gauche'),av=el('div','','av'),mi=el('div','','minis'),a=A[n]||{},c=el('div'),ul=el('ul');
+ if(a.avatar){const i=el('img');i.src=chez(a.avatar);i.alt='';i.loading='lazy';av.append(i)}else av.textContent=n.replace(/[^\p{L}\p{N}]/gu,'')[0]||'?';
+ c.append(el('h3',n));if(a.infos)c.append(el('p',a.infos));
+ const S=new Map();fs=[...fs].sort((x,y)=>x.titre.localeCompare(y.titre,'fr'));
+ fs.forEach(f=>{const k=f.titre.split(' – ')[0];if(!S.has(k))S.set(k,[]);S.get(k).push(f)});
+ S.forEach((v,k)=>{v.sort((x,y)=>rg(x)-rg(y));const li=el('li');
+  if(v.length===1&&!v[0].titre.includes(' – ')){const x=lien(fiche(v[0]),v[0].titre);x.className='seul';li.append(x)}
+  else{li.append(el('b',k));v.forEach(f=>{const x=lien(fiche(f),f.titre.split(' – ')[1]||f.titre);x.className='t';li.append(x)})}
+  ul.append(li)});
+ fs.forEach(f=>{if(f.couverture){const x=lien(fiche(f)),i=el('img');i.src=chez(f.mini||f.couverture);i.alt=f.titre;i.title=f.titre;i.loading='lazy';x.append(i);mi.append(x)}});
+ c.append(ul);
+ if(a.lien){const p=el('p'),x=lien(a.lien,'Page JVFlux');x.target='_blank';x.rel='noopener';p.append(x);c.append(p)}
+ gc.append(av,mi);d.append(gc,c);return d}
 (()=>{const R=document.body.dataset.racine,nav=document.getElementById('nav'),P=new URLSearchParams(location.search),moi=document.body.dataset.fic;
 document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('menu');
 const voile=document.createElement('div');voile.id='voile';document.body.append(voile);

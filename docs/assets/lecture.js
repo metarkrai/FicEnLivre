@@ -140,4 +140,13 @@ if(d.chap){
 const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
  e.lus.forEach(n=>document.getElementById('c'+n)?.classList.add('lu'));
  if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false;document.getElementById('debut').classList.remove('plein')}
+ // nom de l'auteur : sa fiche par-dessus la page
+ {const f0=CATALOGUE.find(x=>x.slug===d.fic),p=document.querySelector('.fiche .auteur'),noms=f0?(f0.auteurs||[f0.auteur]).filter(a=>a!=='XXX'):[];
+  let masque;const fermer=()=>{if(masque){masque.remove();masque=null;document.body.classList.remove('bloque')}};
+  const ouvrir=n=>{fermer();masque=el('div','','masque');const f=el('div','','tiroir'),t=el('div','','entete');
+   t.append(el('b','Auteur'),bouton('✕ Fermer',fermer,'btn'));
+   f.append(t,carteAuteur(n,CATALOGUE.filter(x=>(x.auteurs||[x.auteur]).includes(n)),'../../'));
+   masque.append(f);masque.onclick=v=>{if(v.target===masque)fermer()};document.body.append(masque);document.body.classList.add('bloque')};
+  if(p&&noms.length){p.textContent='par ';noms.forEach((n,i)=>{if(i)p.append(i===noms.length-1?' et ':', ');p.append(bouton(n,()=>ouvrir(n),'nom-auteur'))})}
+  addEventListener('keydown',v=>{if(v.key==='Escape')fermer()})}
  listeMarques(document.getElementById('marques'));addEventListener('pageshow',v=>{if(v.persisted)location.reload()})}
