@@ -654,17 +654,19 @@ def page(titre, corps, racine, attrs="", scripts=()):
             f'</head><body data-racine="{racine}" {attrs}>{rail}<div id="droite">{tete}<div id="page">{corps}</div></div>{js}</body></html>')
 
 def ecrire_listes():
-    """Pages Auteurs, Univers, Genres, PDF imprimables (remplies par listes.js d'après le catalogue)."""
-    pdf = FICHES / "pdf-imprimables.txt"
-    txt = "".join(f"<p>{html.escape(x.strip())}</p>" for x in pdf.read_text(encoding="utf-8-sig").split("\n\n") if x.strip()) if pdf.exists() \
-        else '<p class="attente">Explications à venir.</p>'
-    pages = (("auteurs", "Auteurs", "Les auteurs des fictions et leurs œuvres."),
-             ("univers", "Univers", "Les univers dont les fictions sont tirées."),
-             ("genres", "Genres", "Les fictions classées par genre."),
-             ("pdf", "PDF imprimables", ""))
-    for cle, titre, intro in pages:
+    """Pages Introduction, Auteurs, Univers, Genres, PDF imprimables. Le texte libre vient de
+    fiches/introduction.html et fiches/pdf-imprimables.html ; les listes sont remplies par listes.js."""
+    def libre(nom):
+        f = FICHES / nom
+        return f.read_text(encoding="utf-8-sig") if f.exists() else '<p class="attente">Explications à venir.</p>'
+    pages = (("introduction", "Introduction", "", "introduction.html"),
+             ("auteurs", "Auteurs", "Les auteurs des fictions et leurs œuvres.", ""),
+             ("univers", "Univers", "Les univers dont les fictions sont tirées.", ""),
+             ("genres", "Genres", "Les fictions classées par genre.", ""),
+             ("pdf", "PDF imprimables", "", "pdf-imprimables.html"))
+    for cle, titre, intro, texte in pages:
         corps = f'<div class="tete"><h1>{titre}</h1>' + (f"<p>{intro}</p>" if intro else "") + "</div>"
-        corps += f'<div class="texte-page">{txt}</div>' if cle == "pdf" else ""
+        corps += f'<div class="texte-page">{libre(texte)}</div>' if texte else ""
         corps += '<div id="contenu"></div>'
         (SITE / f"{cle}.html").write_text(page(titre, corps, "", f'data-page="{cle}"', ["listes.js"]), encoding="utf-8")
 
@@ -763,6 +765,17 @@ input,select{padding:9px 12px;border:1px solid var(--line);border-radius:8px;bac
 .cv img{width:100%;height:100%;object-fit:fill}
 .infos{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1}.infos h3{font-size:21px}.infos small{color:var(--muted)}
 .tag{display:inline-block;border:1px solid var(--line);background:var(--surface2);color:var(--muted);border-radius:999px;padding:0 .7em;margin:0 4px 4px 0;font-size:.8rem}
+.tag.statut{color:#fff;font-weight:700;border-color:transparent}.tag.terminee{background:#1e7a46}.tag.en-cours{background:#1f65b7}.tag.hiatus{background:#9a5700}.tag.arretee{background:#b3261e}
+.texte-page h2:not(.sec){margin:22px 0 8px;font-size:1.3em}.texte-page p,.texte-page ul{margin-bottom:.8em}.texte-page ul{padding-left:1.3em}.texte-page hr{margin:1.2em 22%}
+.deroulant{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);margin-bottom:12px}
+.deroulant>summary{padding:14px 18px;cursor:pointer;font:700 18px var(--display)}.deroulant>div{padding:4px 18px 10px;border-top:1px dashed var(--line)}.deroulant>div>p:first-child{margin-top:10px}
+.detail{margin:8px 0;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}.detail summary{cursor:pointer;font-weight:700}
+img.stk{width:68px;vertical-align:middle;border-radius:4px}img.smiley{vertical-align:middle}
+.photo img{width:150px;height:150px;object-fit:cover;margin:0 4px 8px 0;border-radius:8px}
+.auteur-liens{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.menu-liens>summary{list-style:none;cursor:pointer}.menu-liens>summary::-webkit-details-marker{display:none}
+.menu-liens>div{display:flex;flex-direction:column;margin-top:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);overflow:hidden}
+.menu-liens .choix{padding:8px 14px;text-decoration:none;font-weight:700}.menu-liens .choix+.choix{border-top:1px solid var(--line)}.menu-liens .choix:hover{background:var(--sea-soft)}
 .jauge{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:auto}.jauge i{display:block;height:100%;background:var(--sea)}
 .tag.univers{background:var(--sea-soft);border-color:var(--sea);color:var(--sea);font-weight:700}
 .fiche{display:flex;flex-wrap:wrap;gap:18px}.fiche .couv{width:min(220px,60%);aspect-ratio:2/3;object-fit:fill;height:auto;border-radius:8px;border:1px solid var(--line);margin:0 auto}
@@ -970,6 +983,7 @@ const f=CATALOGUE.find(x=>x.slug===moi);
 if(f){titre('Cette fiction');lien('☰','Sommaire','fictions/'+moi+'/index.html',!document.body.dataset.chap);
  try{const d=JSON.parse(localStorage.getItem('fic:'+moi)).dernier;if(d)lien('▶','Reprendre','fictions/'+moi+'/'+d+'.html#reprise')}catch(x){}titre('Site')}
 lien('⌂','Fictions','index.html',page==='fictions');
+lien('ⓘ','Introduction','introduction.html',page==='introduction');
 lien('✎','Auteurs','auteurs.html',page==='auteurs');
 lien('◎','Univers','univers.html',page==='univers');
 lien('✦','Genres','genres.html',page==='genres');
@@ -996,7 +1010,7 @@ function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie
  const carte=f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
   cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';cv.append(i)}h.append(n);
   c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur+(auts(f).length>1||auts(f)[0]!==f.auteur?' ('+auts(f).join(', ')+')':'')),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
-  (f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
+  if(f.statut)tags.append(el('span',f.statut_nom,'tag statut '+f.statut));(f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
   const j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
   const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
   r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'),pdf);c.append(j,r);d.append(cv,c);return d};
@@ -1246,6 +1260,55 @@ def appliquer_structure(meta):
         prec = e["g"]
     return True
 
+STATUTS = {"terminee": "Terminée", "en-cours": "En cours", "hiatus": "Hiatus", "arretee": "Arrêtée"}
+
+def cle_infos(titre, auteur):
+    return slug(titre.replace("’", "'")), slug(auteur)
+
+def lire_infos():
+    """fiches/infos-fictions.txt : blocs « [Titre | Auteur] » suivis de lignes « Statut : », « Topic : »,
+    « Sommaire : » (lien, ou « Nom = lien » ; lignes répétées pour plusieurs liens).
+    Le titre sans « – Tome N » vaut pour toute la série ; un bloc au titre complet d'un tome l'emporte."""
+    f, res, bloc = FICHES / "infos-fictions.txt", {}, None
+    if not f.exists():
+        return res
+    brut = f.read_bytes()
+    try: texte = brut.decode("utf-8-sig")
+    except UnicodeDecodeError: texte = brut.decode("cp1252")
+    for l in texte.splitlines():
+        l = l.strip()
+        if not l or l.startswith("#"):
+            continue
+        if l.startswith("[") and l.endswith("]") and "|" in l:
+            titre, auteur = l[1:-1].rsplit("|", 1)
+            bloc = res.setdefault(cle_infos(titre.strip(), auteur.strip()), {})
+            continue
+        cle, _, val = (x.strip() for x in l.partition(":"))
+        cle = slug(cle)
+        if bloc is None or not val:
+            continue
+        if cle == "statut":
+            if slug(val) in STATUTS:
+                bloc["statut"] = slug(val)
+            else:
+                print("  statut inconnu, ignoré :", val)
+        elif cle in ("topic", "sommaire") and re.search(r"https?://\S+", val):
+            m = re.search(r"https?://\S+", val)
+            bloc.setdefault(cle, []).append((val[:m.start()].strip(" =:-"), m[0]))
+        else:
+            print("  ligne non comprise, ignorée :", l)
+    return res
+
+def bouton_liens(liens, seul, plusieurs):
+    """Un lien : un bouton ; plusieurs : un menu déroulant."""
+    a = lambda u, t, c: f'<a class="{c}" href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(t)}</a>'
+    if not liens:
+        return ""
+    if len(liens) == 1:
+        return a(liens[0][1], seul, "btn")
+    l = "".join(a(u, nom or f"Lien {n}", "choix") for n, (nom, u) in enumerate(liens, 1))
+    return f'<details class="menu-liens"><summary class="btn">{plusieurs} ▾</summary><div>{l}</div></details>'
+
 def ecrire_fiche(meta, ligne):
     """Page de présentation d'une fiction, d'après sa ligne du catalogue ; complète meta."""
     s, couv, f = meta["slug"], meta["couverture"], meta["fiche"]
@@ -1254,20 +1317,26 @@ def ecrire_fiche(meta, ligne):
     univers = [u.strip() for u in ligne["univers"].split(",") if u.strip()]
     lien_pdf = ligne["pdf"] if ligne["pdf"].startswith("https://") else ""
     img = f'<img class="couv" src="../../{couv}" alt="Couverture">' if couv else ""
-    tags = "".join(f'<span class="tag univers">Univers : {html.escape(u)}</span>' for u in univers)
+    toutes = lire_infos()
+    infos = {**toutes.get(cle_infos(serie_de(titre), ligne["auteur"]), {}), **toutes.get(cle_infos(titre, ligne["auteur"]), {})}
+    statut = infos.get("statut")
+    liens = (bouton_liens(infos.get("topic"), "Topic original", "Consulter les topics")
+             + bouton_liens(infos.get("sommaire"), "Sommaire original", "Consulter les sommaires"))
+    tags = f'<span class="tag statut {statut}">{STATUTS[statut]}</span>' if statut else ""
+    tags += "".join(f'<span class="tag univers">Univers : {html.escape(u)}</span>' for u in univers)
     tags += "".join(f'<span class="tag">{html.escape(g)}</span>' for g in genres)
     synopsis = "".join(f"<p>{html.escape(l)}</p>" for l in ligne["synopsis"].splitlines() if l.strip())
     pdf = f'<a class="btn" href="{html.escape(lien_pdf)}">Télécharger le PDF</a>' if lien_pdf else ""
     surnom = f'<p class="surnom"><i>{html.escape(ligne["surnom"])}</i></p>' if ligne["surnom"] else ""
     style_police = "<style>main,.avatar{font-family:'%s',Arial,Helvetica,sans-serif}</style>" % f["police"]
     corps = (style_police + f'<section class="panel fiche">{img}<div class="texte"><h1>{html.escape(titre)}</h1>{surnom}'
-             f'<p class="auteur">par {html.escape(ligne["auteur"])}</p><div>{tags}</div>{synopsis}<p class="avatar">{f["avatar"]}</p>'
+             f'<p class="auteur">par {html.escape(ligne["auteur"])}</p><div>{tags}</div>{synopsis}<div class="auteur-liens"><p class="avatar">{f["avatar"]}</p>{liens}</div>'
              f'<progress max="{meta["n"]}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
              f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div></div></section>'
              f'{lien_serie(titre)}<div id="marques"></div><section class="panel ltoc{" petit" if f.get("segments_petits") else ""}"><h2 class="sec">Sommaire</h2>{sommaire_html(f["sommaire"])}</section>')
     d = SITE / "fictions" / s
     (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["videos.js", "lecture.js"]), encoding="utf-8")
-    meta.update(titre=titre, surnom=ligne["surnom"], auteur=ligne["auteur"], univers=univers, genres=genres, pdf=lien_pdf)
+    meta.update(titre=titre, statut=statut or "", statut_nom=STATUTS.get(statut, ""), surnom=ligne["surnom"], auteur=ligne["auteur"], univers=univers, genres=genres, pdf=lien_pdf)
 
 def migrer(meta):
     """Fictions converties avant la structure en arbre : sommaire reconstruit d'après l'ancienne liste."""

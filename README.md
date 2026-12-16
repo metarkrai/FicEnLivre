@@ -37,3 +37,9 @@ Le chapitre affiche « À lire aussi » (à droite sur grand écran) ; la cible 
 `fiches/auteurs-fictions.json` (facultatif) : `{"Fic Paderi Pavés": ["MasskoDeter", "AutreAuteur", "XXX"]}`.
 Sans lui, un recueil « Collectif » reprend l'auteur principal des autres tomes de sa série + XXX.
 La recherche de l'accueil ne porte que sur les titres (fictions, arcs, parties, chapitres).
+
+## Textes libres et statuts
+`fiches/introduction.html` et `fiches/pdf-imprimables.html` : texte des pages « Introduction » et « PDF imprimables ».
+`fiches/infos-fictions.txt` : par fiction, statut (étiquette sur la fiche et l'accueil), liens du topic original et du sommaire
+(boutons sur la fiche ; menu déroulant s'il y en a plusieurs). Mode d'emploi en tête du fichier.
+Relancer `python scripts/odt_vers_site.py` après modification.
