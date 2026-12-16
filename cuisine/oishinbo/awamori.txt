@@ -1,0 +1,29 @@
+nom: Awamori
+japonais: 泡盛
+litteral: mousse accumulée (origine discutée)
+romaji: awamori
+anglais: awamori
+francais: awamori
+en_clair: eau-de-vie de riz d’Okinawa
+autres_noms: 
+theme: alcools
+liens: tofuyo, koji, kusu, shochu
+pays: Japon
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: 
+tome: 28, 10
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Eau-de-vie de riz d’Okinawa.
+conservation: se garde longtemps
+
+## L'essentiel
+Riz (souvent long, thaï) fermenté au kōji noir puis distillé. Vieilli, il devient kūsu.
+
+## Repères
+Distillé de riz fermenté au koji noir, l'awamori peut être vieilli en jarre pendant des années : on parle alors de [[kusu]].

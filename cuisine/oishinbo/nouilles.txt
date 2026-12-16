@@ -1,0 +1,27 @@
+nom: Nouilles
+japonais: 麺
+romaji: men
+anglais: noodles
+francais: nouilles
+en_clair: soba, udon, ramen
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: céréale
+type: thème
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Soba, udon, ramen.
+
+## L'essentiel
+Trois grandes familles : [[soba]] (sarrasin), [[udon]] (blé, épaisses), [[ramen]] (blé et [[kansui]]).
+
+## Technique
+Cuire à grande eau, rincer à froid selon le plat pour raffermir.

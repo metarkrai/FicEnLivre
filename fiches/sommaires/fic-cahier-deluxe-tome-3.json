@@ -1,0 +1,49 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Chapitre 63",
+   "niveaux": [
+    "Seconde partie - La Vie, La Mort, et tout ce qu'il y a entre les deux",
+    "Arc 5 : Seules au milieu des croix"
+   ]
+  },
+  {
+   "n": 27,
+   "debut": "Chapitre 79",
+   "niveaux": [
+    "Seconde partie - La Vie, La Mort, et tout ce qu'il y a entre les deux",
+    "Arc 6 : Un sourire sur un masque à deux visages"
+   ]
+  },
+  {
+   "n": 48,
+   "debut": "Règles du Jeu de la Vie et de la Mort : The Rulebook.",
+   "niveaux": [
+    "Règles du Jeu de la Vie et de la Mort : The Rulebook."
+   ]
+  }
+ ],
+ "masquer": [
+  3,
+  6,
+  7,
+  11,
+  12,
+  14,
+  18,
+  25,
+  26,
+  28,
+  44,
+  45,
+  47,
+  48
+ ]
+}

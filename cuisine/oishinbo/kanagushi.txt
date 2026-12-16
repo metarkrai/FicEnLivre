@@ -1,0 +1,32 @@
+nom: Broche en métal
+japonais: 金串
+litteral: 
+romaji: kanagushi
+anglais: 
+francais: 
+en_clair: Longue broche pour griller poisson, viande et anguille.
+autres_noms: 
+theme: 
+liens: unagi-kabayaki
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, brochette
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Longue broche pour griller poisson, viande et anguille.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°31
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Ne brûle pas et se réutilise. La longue broche ronde sert à donner au poisson sa forme ondulée au grill ou à cuire l'anguille laquée (kabayaki). Le métal conduit la chaleur au cœur de la chair. Pour la retirer sans abîmer, la tourner en tirant.
+
+## Lexique
+- 金串 (かなぐし) broche métallique
+- 蒲焼き (かばやき) anguille grillée laquée

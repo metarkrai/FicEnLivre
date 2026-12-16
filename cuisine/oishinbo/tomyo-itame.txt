@@ -1,0 +1,55 @@
+nom: Pousses de pois sautées au tofu fermenté
+japonais: 豆苗の炒め物
+litteral: 
+romaji: tōmyō no itamemono
+anglais: 
+francais: 
+en_clair: pousses de pois sautées à l'ail, aux crevettes séchées et au furu
+autres_noms: 
+theme: 
+liens: tofu, cuissons-et-feu, chine
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, wok, tofu fermenté
+tome: 27
+chapitre: 
+episode: 
+image: ds-006-sq.jpg
+planches: ds-006-large.jpg |; ds-etape-0452.jpg | Préparer; ds-etape-0451.jpg | ; ds-etape-0453.jpg | Finir en sautant; ds-etape-0455.jpg | ; ds-etape-0457.jpg | 
+statut: à vérifier
+resume: Sauté de dix secondes : les pousses restent croquantes, parfumées par l'ail, les crevettes séchées et le tofu fermenté.
+note_interne: Fiche tirée du jeu DS (recette n°6) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°6
+verification: 
+
+## L'essentiel
+Le furu (tofu fermenté, 腐乳) apporte un goût de fromage salé : une petite cuillère par botte suffit. Les crevettes séchées sont réhydratées 15 min dans très peu d'eau.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- pousses de pois (tōmyō) : 150 g
+- crevettes séchées : 3 c. à soupe
+- ail : 1 gousse(s)
+- tofu fermenté (furu) : 1 c. à café
+- sel : un peu
+- huile : 1.5 c. à soupe
+
+### Étapes
+1. Hachez les crevettes réhydratées, gardez l'eau pour une soupe.
+2. Coupez la base des pousses.
+3. Au wok, huile et ail ; quand l'odeur monte, ajoutez crevettes et furu, mêlez.
+4. Ajoutez les pousses, sautez 10 secondes seulement, salez à la fin.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 27, histoire n°6 du tome, « 父と子のエンドウ豆 ». Un collègue peine à se rapprocher du fils de sa future épouse ; Yamaoka, à travers plusieurs plats, explique la phrase du père défunt sur les pois.
+Selon le jeu DS, la recette vient du tome 27, histoire n°6 du tome, « 父と子のエンドウ豆 ». Un collègue peine à se rapprocher du fils de sa future épouse ; Yamaoka, à travers plusieurs plats, explique la phrase du père défunt sur les pois.
+
+## Conseil
+Les crevettes séchées et l'ail donnent le parfum ; le fūrū ([[tofu|tofu]] fermenté) donne l'umami et le caractère. Les pousses de pois cuisent vite : les passer d'un trait.
+
+## Lexique
+- 豆苗 (とうみょう) pousses de pois
+- 腐乳 (ふにゅう) tofu fermenté
+- 干しエビ (ほしえび) crevettes séchées

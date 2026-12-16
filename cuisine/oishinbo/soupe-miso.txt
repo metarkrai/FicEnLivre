@@ -1,0 +1,43 @@
+nom: Soupe miso
+japonais: 味噌汁
+romaji: misoshiru
+anglais: miso soup
+francais: soupe miso
+en_clair: bouillon au soja fermenté
+autres_noms: お味噌汁
+theme: miso
+liens: dashi, tofu, riz-nature
+pays: Japon
+saveur: salé
+familles: soja, poisson
+type: plat
+etiquettes: miso, dashi
+tome: 1
+chapitre: 4
+episode: 2
+image: t01-soupe-miso.jpg
+planches: t01-soupe-miso-g1.jpg | Le bol de soupe au tofu
+statut: à vérifier
+resume: Bouillon dashi lié au miso.
+
+## L'essentiel
+Le bouillon est un [[dashi]] ; la garniture la plus courante est le [[tofu]].
+
+Version de référence : miso de soja japonais et sel naturel, dashi du cœur de [[katsuobushi]] mâle (Makurazaki), [[tofu]] au vrai nigari.
+
+## Recette simple
+### Ingrédients
+- 800 ml de dashi
+- 50 à 60 g de miso, une pâte de soja fermentée et salée
+- 150 g de tofu, une pincée de wakame séché et un peu de ciboule
+
+### Étapes
+1. Chauffez le dashi avec le wakame et le tofu coupé en petits dés, jusqu'au frémissement.
+2. Baissez le feu, mettez le miso dans une louche et délayez-le petit à petit avec un peu de bouillon.
+3. Ajoutez la ciboule et servez aussitôt dans des bols, sans laisser la soupe bouillir de nouveau.
+
+## Recette détaillée
+Ne jamais faire bouillir après le miso, qui perd son parfum. Mélanger deux misos donne plus de profondeur.
+
+## Lexique
+- 味噌汁 (みそしる) soupe miso

@@ -1,0 +1,32 @@
+nom: Brosse végétale
+japonais: たわし
+litteral: 
+romaji: tawashi
+anglais: 
+francais: 
+en_clair: Brosse à fibres pour nettoyer, et ôter la terre des légumes.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, nettoyage
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Brosse à fibres pour nettoyer, et ôter la terre des légumes.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°37
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Usage de longue date pour décrotter les légumes ; certains foyers gardent encore une brosse dédiée.
+
+## Lexique
+- たわし brosse
+- 泥 (どろ) terre

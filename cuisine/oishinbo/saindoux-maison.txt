@@ -1,0 +1,53 @@
+nom: Saindoux maison pour friture
+japonais: 自家製ラード
+litteral: 
+romaji: jika-sei rādo
+anglais: homemade lard
+francais: saindoux
+en_clair: graisse de porc fondue chez soi, pour frire un tonkatsu
+autres_noms: 
+theme: 
+liens: tonkatsu, porc-morceaux, huiles
+pays: Japon
+saveur: salé
+familles: viande
+type: fabrication
+etiquettes: friture, porc, graisse, tonkatsu
+tome: 11
+chapitre: 99
+episode: 35
+image: t11-saindoux-maison-g6.jpg
+planches: t11-saindoux-maison-g1.jpg | Couper le gras en dés ; t11-saindoux-maison-g2.jpg | Jeter les dés dans la marmite d'eau ; t11-saindoux-maison-g4.jpg | Filtrer le gras fondu à la passoire ; t11-saindoux-maison-g5.jpg | Découper la côtelette ; t11-saindoux-maison-g6.jpg | Friture dans le saindoux : des bulles fines
+statut: à vérifier
+resume: On fait fondre des dés de gras de porc avec un peu d'eau pour obtenir un saindoux pur, qui donne au tonkatsu une friture nette et croustillante.
+note_interne: Le chapitre montre : dés de gras, un peu d'eau au fond de la marmite, ébullition, l'eau s'évapore, ne reste que la graisse. Aucune température ni quantité lue. Porc noir de Tanegashima nourri de patates douces cité pour la viande. Le chapitre dit que de la mauvaise huile « colle » et sèche mal ; avis du personnage.
+sources: 
+verification: 
+
+## L'essentiel
+Le saindoux se fait à la maison avec le gras de dos du porc. La graisse fondue frit très net : l'enrobage devient croustillant, sans goût d'huile, et le porc garde son jus.
+
+## Technique
+On met un peu d'eau au fond de la marmite avant le gras. Au début, l'eau protège les dés de gras et les empêche de brûler ; en bouillant, elle libère la graisse, puis s'évapore en entier : il ne reste que le saindoux pur et des petits morceaux croustillants. On filtre à la passoire. On frit ensuite dans cette graisse : les bulles sont fines, la surface sort croustillante.
+
+## Recette simple
+### Ingrédients
+- 500 g de gras de dos de porc (lard gras), pris chez le boucher
+- 10 cl d'eau
+- Pour le tonkatsu : côtelettes de porc épaisses, farine, œuf battu, chapelure
+
+### Étapes
+1. Découpez le gras en petits dés d'un centimètre environ, en gardant un couteau bien aiguisé.
+2. Versez l'eau dans une marmite épaisse, ajoutez les dés de gras et chauffez à feu moyen.
+3. Laissez bouillir : l'eau s'évapore peu à peu et la graisse fond. Remuez de temps en temps et baissez le feu si le gras prend trop vite de la couleur.
+4. Quand les petits morceaux sont dorés et que le bruit de l'eau a cessé, filtrez la graisse chaude à la passoire dans un récipient résistant.
+5. Laissez-la refroidir pour la garder au frais, ou utilisez-la tout de suite pour frire une côtelette panée.
+
+
+## Repères
+Le chapitre raconte un homme revenu d'Amérique qui cherche le tonkatsu de son enfance, et trouve que le goût de la graisse lui manque.
+
+## Lexique
+- ラード saindoux
+- 脂身 (あぶらみ) gras du porc
+- 豚カツ (とんカツ) côtelette panée

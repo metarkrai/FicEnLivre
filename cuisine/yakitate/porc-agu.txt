@@ -1,0 +1,23 @@
+nom: Porc agū
+japonais: アグー
+romaji: agū
+anglais: 
+francais: 
+en_clair: アグー : porc local d’Okinawa
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: ingrédient
+etiquettes: 
+tome: 20
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: アグー : porc local d’Okinawa.
+
+## L'essentiel
+Race locale, gras fondant.

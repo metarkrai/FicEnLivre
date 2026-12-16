@@ -1,0 +1,53 @@
+nom: Courge d'hiver à la vapeur (tōgan)
+japonais: 冬瓜の蒸しスープ
+litteral: soupe de courge d'hiver à la vapeur
+romaji: tōgan no mushi-sūpu
+anglais: steamed winter melon soup
+francais: courge cireuse à la vapeur
+en_clair: courge évidée, remplie de bouillon et de garniture, cuite à la vapeur
+autres_noms: 
+theme: chine
+liens: chine, dashi
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: courge, vapeur, soupe, chinois
+tome: 5
+chapitre: 40
+episode: 
+image: t05-togan-g1.jpg
+planches: t05-togan-g1.jpg | La courge servie
+statut: à vérifier
+resume: Courge d'hiver évidée, garnie et cuite à la vapeur avec sa soupe.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+La courge d'hiver (tōgan, Benincasa hispida) est évidée, remplie d'un bouillon et de sa garniture (viande, champignons, fruits de mer), puis cuite à la vapeur entière : la chair de la courge, très tendre, se mêle au bouillon. La courge sert à la fois de récipient et d'ingrédient.
+
+## Technique
+La courge cuit à la vapeur à feu moyen pendant 1 à 2 heures, jusqu'à ce que sa chair soit translucide ; on la sert entière à table. Son goût est très doux : le bouillon et la garniture doivent donc être bien assaisonnés.
+
+## Recette simple
+### Ingrédients
+- 1 petite courge cireuse (1 à 1,5 kg), ou à défaut une petite courge d'hiver à chair tendre
+- 600 ml de bouillon de poulet ou de dashi
+- 100 g de poulet, 3 champignons, 1 cuillère à soupe de saké, du sel
+
+### Étapes
+1. Coupez le haut de la courge, retirez les graines et la peau intérieure à la cuillère.
+2. Remplissez-la du poulet en dés, des champignons émincés, du saké et du bouillon chaud.
+3. Remettez le chapeau, posez la courge dans une marmite à vapeur et cuisez à feu moyen 1 heure 30.
+4. Vérifiez que la chair est translucide et tendre, salez le bouillon et servez la courge entière.
+
+## Recette détaillée
+La durée dépend de la taille ; vérifiez en piquant la chair à la pointe d'un couteau. On peut servir la soupe à la louche en grattant la chair de la courge dans chaque bol.
+
+## Repères
+Plat de la cuisine chinoise de banquet, vu dans le manga au restaurant chinois du tome 5.
+
+## Lexique
+- 冬瓜 (とうがん) courge cireuse
+- 蒸す (むす) cuire à la vapeur

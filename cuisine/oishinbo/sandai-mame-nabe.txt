@@ -1,0 +1,60 @@
+nom: Marmite aux trois soja
+japonais: 三代豆鍋
+litteral: 
+romaji: sandai-mame nabe
+anglais: 
+francais: 
+en_clair: marmite de lait de soja, tofu et yuba
+autres_noms: 
+theme: 
+liens: tofu, yuba, dashi, kombu, shoyu, mirin, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe, soja
+tome: 68
+chapitre: 
+episode: 
+image: ds-027-sq.jpg
+planches: ds-027-large.jpg |; ds-etape-0522.jpg | Chauffer le dashi et le lait de soja; ds-etape-0523.jpg | Couper et cuire les ingrédients; ds-etape-0627.jpg | Servir dans le bol, Façon de manger
+statut: à vérifier
+resume: Marmite douce de lait de soja et de dashi de kombu, avec tofu, yuba et légumes.
+note_interne: Fiche tirée du jeu DS (recette n°27) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°27
+verification: 
+
+## L'essentiel
+Le soja apparaît en trois états : lait, tofu et yuba (la peau du lait de soja). Lait et dashi à parts égales chauffent sans bouillir ; le yuba arrive quand ça frémit. Sauce de shoyu, saké, mirin et dashi.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- tofu : 1 bloc(s)
+- yuba : 200 g
+- lait de soja : 800 ml
+- shiitake : 4 pièce(s)
+- carotte : 4 tranche(s)
+- ginkgo : 8 pièce(s)
+- dashi de kombu : 800 ml
+- gingembre : 1 morceau(x)
+- nori : selon le goût
+- shoyu : 2 c. à soupe
+- mirin : 1 c. à soupe
+- saké : 1 c. à soupe
+
+### Étapes
+1. Chauffez lait de soja et dashi à parts égales sans faire bouillir.
+2. Ajoutez shiitake, ginkgo, tofu, carotte.
+3. Quand ça frémit, ajoutez le yuba, gardez un feu doux.
+4. Servez avec gingembre en fils, nori et la sauce.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 68, histoire n°3 du tome, « 日本全県味巡り宮城編 » (épisode 1 de la série). Deuxième étape du tour du Japon (Miyagi), alors que Yuko est sur le point d'accoucher.
+
+## Conseil
+Ne pas faire bouillir le [[dashi|dashi]], juste le chauffer doucement pour garder l'arôme. La qualité du [[tofu|tofu]], du [[yuba|yuba]] et du lait de soja se goûte directement : les choisir bons.
+
+## Lexique
+- 豆乳 (とうにゅう) lait de soja
+- 湯葉 (ゆば) yuba
+- 銀杏 (ぎんなん) ginkgo

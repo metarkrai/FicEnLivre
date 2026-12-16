@@ -1,0 +1,58 @@
+nom: Pain à la levure marine
+japonais: 
+romaji: 
+anglais: seaweed bread
+francais: pain aux algues
+en_clair: pain français salé aux algues, au goût de mer
+autres_noms: 
+theme: fermentation
+liens: levure-naturelle, cuisson, fermentation
+pays: France
+saveur: salé
+familles: pain, algue
+type: plat
+etiquettes: levure, mer
+tome: 5
+chapitre: 39
+pages: 119-126, t8 p.178
+episode: 20
+note_interne: Tome 5 (p.119-126) : Kuroyanagi présente le « pan au algue », pain français qui utilise des algues pour renforcer la puissance de la levure océanique (p.122), levure marine rare, difficile à cultiver, que la note de bas de page p.123 attribue à Sankyo. Tome 8 (p.178) : Kinoshita fabrique à son tour un pain aux algues « à sa façon ». Le pain aux algues existe vraiment (recettes courantes en France, notamment bretonnes). Le manga ne donne aucune quantité ; la recette ci-dessous vient de recettes publiées. La levure marine du manga ne se trouve pas dans le commerce : la levure de boulanger ordinaire convient, sel et algues sont simplement dosés avec mesure.
+sources: Cookidoo « Pain aux algues » (500 g de farine, 15 g d'algues, 15 g de levure fraîche, 2 c. à café de sel) ; lesextra-ordinaires.fr (600 g T65, 310 ml d'eau, 1 c. à café de sel) ; 750g.com et ptitchef.com (500 g de farine, 280-300 ml d'eau) ; manga p.122-123
+verification: 13/12/2026, quantités recoupées sur cinq recettes publiées
+image: y05-pain-algues.jpg
+planches: y05-pain-algues-levure-mer.jpg | Le pain aux algues et la levure marine : p.119; y05-pate-sous-la-chaleur.jpg | Pétrir la pâte dans une salle surchauffée : p.121; y05-pain-algues-main.jpg | Le pain aux algues, forme finale : p.122; y05-levure-oceanique.jpg | La levure marine, rare et difficile à cultiver : p.123
+statut: à vérifier
+resume: Pain français salé parsemé d'algues séchées ; dans le manga, une levure marine résiste au sel.
+
+## L'essentiel
+- Le pain aux algues est une vraie recette française : une pâte à pain classique dans laquelle on mélange des algues séchées en paillettes (laitue de mer, dulse, nori), ce qui donne un goût iodé qui rappelle la mer.
+- L'idée du manga : un pain plus salé que la normale, avec une levure qui supporte le sel. Les algues apportent du sel et des minéraux, la levure marine du manga est censée y résister.
+- Kuroyanagi le présente comme le pain français « pan au algue » (p.122). Kinoshita le refait à sa façon au tome 8 (p.178).
+
+## À savoir
+- Le sel freine la levure : plus la pâte est salée, plus elle lève lentement. Avec des algues, on garde donc le sel de la recette (2 % de la farine) sans le forcer, et on laisse lever un peu plus longtemps.
+- Les algues séchées absorbent de l'eau : on les réhydrate 10 minutes dans une partie de l'eau de la recette, ou on les met en paillettes fines directement dans la farine.
+- Les paillettes de « salade du pêcheur » (laitue de mer, dulse, nori) sont les plus faciles à trouver en magasin bio.
+
+## Recette simple
+### Ingrédients
+- 500 g de farine T65 (ou 300 g de T110 et 200 g de T45)
+- 330 ml d'eau tiède
+- 10 g de sel (2 c. à café)
+- 15 g de levure fraîche de boulanger (ou 5 g de levure sèche)
+- 15 g d'algues séchées en paillettes (laitue de mer, dulse, nori)
+- 1 c. à soupe d'huile d'olive et 1 c. à café de miel (facultatif)
+
+### Étapes
+1. Délayez la levure dans l'eau tiède. Mettez la farine et le sel dans un grand saladier, versez l'eau, mélangez.
+2. Ajoutez les algues, puis pétrissez 8 à 10 minutes jusqu'à ce que la pâte soit lisse et élastique.
+3. Laissez pousser 1 h 30 à 2 h à température ambiante, jusqu'à ce que la pâte double de volume.
+4. Dégazez, façonnez un pain ou des petits pains, déposez sur une plaque et laissez lever encore 45 minutes. Entaillez le dessus.
+5. Cuisez à 240 °C en chaleur statique (220 °C en chaleur tournante) pendant 25 à 30 minutes pour un pain, 15 à 20 minutes pour de petits pains, avec un bol d'eau chaude au fond du four pour la vapeur.
+
+## Recette détaillée
+Les recettes publiées varient : de 15 g à 50 g d'algues pour 500 g de farine, de 280 à 330 ml d'eau selon la farine, 10 g de sel pour 500 g. Commencez avec 15 g d'algues, c'est déjà bien marqué.
+
+## Lexique
+- **Pan au algue** : orthographe du manga pour « pain aux algues ».
+- **Levure marine** : dans le manga, levure cultivée à partir d'organismes marins, résistante au sel.

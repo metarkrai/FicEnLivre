@@ -1,0 +1,51 @@
+nom: Nanban-miso
+japonais: 南蛮味噌
+litteral: 
+romaji: nanban miso
+anglais: 
+francais: 
+en_clair: piments verts hachés sautés puis mêlés au miso et au sucre
+autres_noms: 
+theme: 
+liens: miso, katsuobushi
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, condiment
+tome: 85
+chapitre: 
+episode: 
+image: ds-112-sq.jpg
+planches: ds-112-large.jpg |; ds-etape-0390.jpg | Préparer les ingrédients; ds-etape-0391.jpg | Faire revenir les piments; ds-etape-0392.jpg | Remettre sur le feu; ds-etape-0393.jpg | Ajouter le katsuobushi
+statut: à vérifier
+resume: Piments verts sautés, sucrés, mêlés au miso, finis à la bonite.
+note_interne: Fiche tirée du jeu DS (recette n°112) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°112
+verification: 
+
+## L'essentiel
+Quand les graines éclatent, le sucre ; sans attacher ; miso à feu doux jusqu'à lisse ; bonite en fin.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- piments verts : 15 pièce(s)
+- miso : 3–4 c. à soupe
+- sucre : 2 c. à soupe
+- bonite séchée (katsuobushi) : 3 c. à soupe
+- huile : 1/2 c. à soupe
+
+### Étapes
+1. Sautez les piments dans l'huile à feu moyen.
+2. Quand les graines éclatent, ajoutez le sucre sans attacher, puis le miso à feu doux jusqu'à lisse.
+3. Finissez à la bonite.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 85, histoire n°2 du tome, « 日本全県味巡り山梨編 » (épisode 2 de la série). Tour du Japon, Yamanashi : on teste si le vin japonais se marie à la cuisine japonaise.
+
+## Conseil
+Le nanban-miso aux piments verts est piquant et délicieux. Il sert de garniture d'onigiri ou de condiment pour les nouilles.
+
+## Lexique
+- 南蛮 (なんばん) piment
+- 味噌 miso

@@ -1,0 +1,33 @@
+nom: Épinard japonais ancien
+japonais: 在来種のほうれん草
+litteral: 
+romaji: zairaishu no hōrensō
+anglais: 
+francais: 
+en_clair: Feuilles longues pointues, tige fine, racine très rouge.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: légume
+type: ingrédient
+etiquettes: jeu DS, légume
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Feuilles longues pointues, tige fine, racine très rouge.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+saison: hiver
+
+## L'essentiel
+L'épinard ancien : feuilles longues et pointues, tiges fines, racine bien rouge. L'épinard occidental, aujourd'hui dominant : feuilles rondes, tiges épaisses, racine pâle. Le premier est moins âpre et plus croquant ; le second se cultive toute l'année et rapporte plus, donc il l'a remplacé.
+
+## Lexique
+- ほうれん草 épinard
+- 在来種 (ざいらいしゅ) variété locale

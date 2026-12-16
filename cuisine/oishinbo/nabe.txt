@@ -1,0 +1,33 @@
+nom: Casserole japonaise
+japonais: 鍋
+litteral: 
+romaji: nabe
+anglais: 
+francais: casserole
+en_clair: Terme général pour tout récipient de cuisson à feu.
+autres_noms: yukihira
+theme: 
+liens: oden
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, casserole
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Terme général pour tout récipient de cuisson à feu.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°3
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Mot qui couvre tous les récipients de cuisson : poêle, marmite à friture, casserole basse, marmite à oden… en fer, en terre, ou en alliage cuivre-étain. En cuisine japonaise, la plus utile est la yukihira : casserole à une anse avec bec verseur, qui sert à mijoter, frire et bouillir.
+
+## Lexique
+- 鍋 (なべ) casserole, marmite
+- 雪平鍋 (ゆきひらなべ) casserole à bec verseur
+- 寸胴鍋 (ずんどうなべ) marmite haute

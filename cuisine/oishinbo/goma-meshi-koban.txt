@@ -1,0 +1,53 @@
+nom: Galettes de riz au sésame
+japonais: 胡麻飯の小判焼き
+litteral: 
+romaji: goma-meshi no koban-yaki
+anglais: 
+francais: 
+en_clair: riz pilé au sésame noir, grillé et laqué de sauce miso-sésame blanc
+autres_noms: 
+theme: 
+liens: mochi, miso, sake, riz
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, riz, sésame
+tome: 92
+chapitre: 
+episode: 
+image: ds-094-sq.jpg
+planches: ds-094-large.jpg |; ds-etape-0269.jpg | Piler le riz avec le sésame; ds-etape-0270.jpg | ; ds-etape-0271.jpg | ; ds-etape-0272.jpg | Préparer la sauce; ds-etape-0274.jpg | Façonner en ovales et griller
+statut: à vérifier
+resume: Riz mêlé au sésame noir moulu, pilé comme un mochi, grillé et laqué de sauce miso-sésame.
+note_interne: Fiche tirée du jeu DS (recette n°94) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°94
+verification: 
+
+## L'essentiel
+Sésame noir moulu au suribachi, riz ajouté et mouillé, pilé au pilon jusqu'à presque la texture du mochi. Sauce épaisse : sésame blanc, miso, saké. Formées en koban, grillées, laquées, regrillées.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- riz cuit : 300 g
+- sésame noir : 3 c. à soupe
+- sésame blanc : 3 c. à soupe
+- miso : 2 c. à soupe
+- saké : 1.5 c. à soupe
+
+### Étapes
+1. Moulez le sésame noir au suribachi.
+2. Ajoutez le riz, pilez-le en le mouillant jusqu'à texture quasi de mochi.
+3. Mêlez la sauce.
+4. Formez des koban, grillez des deux côtés, laquez, regrillez.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 92, histoire n°3 du tome, « 胡麻豆腐を越えるゴマ！？ » (première partie). Pour sauver un ami, Yamaoka doit créer un plat de sésame supérieur au tofu de sésame.
+
+## Conseil
+Le riz pilé à moitié (hanzuki) : collant mais avec des grains encore visibles, moelleux comme un ohagi et agréable à mordre. Griller la surface avant d'y passer la sauce : croustillant et parfum doublé.
+
+## Lexique
+- 胡麻 (ごま) sésame
+- 小判 (こばん) forme ovale
+- すり鉢 suribachi

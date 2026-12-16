@@ -1,0 +1,32 @@
+nom: Cylindre à glace maison
+japonais: 金属の筒
+litteral: 
+romaji: kinzoku no tsutsu
+anglais: 
+francais: 
+en_clair: Boîte métallique fermée plongée dans de la glace salée.
+autres_noms: 
+theme: 
+liens: vanilla-ice
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Boîte métallique fermée plongée dans de la glace salée.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°54
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Pour une glace maison : boîte métallique hermétique (même une boîte de thé ou de café) contenant la préparation, qu'on fait rouler dans de la glace salée ; le froid forme la crème glacée à l'intérieur. Autrefois, un luxe de patience.
+
+## Lexique
+- 金属の筒 (きんぞくのつつ) cylindre métallique
+- アイスクリーム glace

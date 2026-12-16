@@ -1,0 +1,31 @@
+nom: Boîte hermétique en plastique
+japonais: 密封容器
+litteral: 
+romaji: mippū yōki
+anglais: 
+francais: 
+en_clair: Boîte étanche pour la conservation.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, conservation
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Boîte étanche pour la conservation.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°16
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Inventée aux États-Unis en 1946 ; étanche, souple, résistante aux écarts de température : très utile pour conserver les aliments.
+
+## Lexique
+- 密封容器 (みっぷうようき) boîte hermétique

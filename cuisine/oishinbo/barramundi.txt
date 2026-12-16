@@ -1,0 +1,27 @@
+nom: Barramundi
+japonais: バラマンディ
+romaji: baramandi
+anglais: barramundi
+francais: barramundi
+en_clair: grand poisson des eaux tropicales
+autres_noms: 
+theme: australie
+liens: 
+pays: Australie
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 37, 44
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Grand poisson des eaux tropicales.
+
+## L'essentiel
+Chair blanche, ferme.
+
+## Technique
+En papillote d'écorce (paperbark), à la vapeur ou grillé.

@@ -1,0 +1,31 @@
+nom: Tamis
+japonais: ふるい
+litteral: 
+romaji: furui
+anglais: 
+francais: 
+en_clair: Pour trier les grains ou aérer la farine.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Pour trier les grains ou aérer la farine.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°48
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Sépare le riz selon sa taille et ameublit la farine. À défaut, une passoire fait l'affaire.
+
+## Lexique
+- ふるい tamis

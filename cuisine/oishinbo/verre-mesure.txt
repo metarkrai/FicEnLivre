@@ -1,0 +1,32 @@
+nom: Verre doseur
+japonais: 計量カップ
+litteral: 
+romaji: keiryō kappu
+anglais: 
+francais: 
+en_clair: Un verre vaut 200 cc ; le riz se mesure en gō de 180 ml.
+autres_noms: 
+theme: 
+liens: riz
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, mesure
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Un verre vaut 200 cc ; le riz se mesure en gō de 180 ml.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°60
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+1 cup = 200 cc ; le riz se compte en gō (180 ml).
+
+## Lexique
+- 計量カップ verre doseur
+- 合 (ごう) unité de 180 ml

@@ -1,0 +1,53 @@
+nom: Dashi
+japonais: だし
+litteral: (jus) tiré
+romaji: dashi
+anglais: dashi (Japanese soup stock)
+francais: 
+en_clair: bouillon de base japonais, rôle proche de nos fonds
+autres_noms: 
+liens: soupe-miso, mizutaki, tempura, suimono, kombu, katsuobushi, niboshi, ago-dashi, umami
+pays: Japon
+saveur: salé
+familles: poisson, algue
+type: thème
+etiquettes: bouillon, bonite, kombu, umami
+tome: 1, 2, 6
+chapitre: 7, 12, 50
+episode: 5, 12
+image: t01-dashi.jpg
+planches: t01-dashi-g1.jpg | Les copeaux tombent dans l’eau ; t01-dashi-g2.jpg | Au premier frémissement, on arrête ; t01-dashi-g3.jpg | Une grosse pincée de copeaux ; t01-dashi-g4.jpg | Filtrer sans attendre ; t06-dashi-g1.jpg | Kombu dans l'eau froide, chauffée doucement ; t06-dashi-g2.jpg | Retirer le kombu avant l'ébullition ; t06-dashi-g3.jpg | Bonite ajoutée juste avant l'ébullition ; t06-dashi-g4.jpg | Filtrer à travers une gaze
+statut: à vérifier
+resume: Le bouillon de base de la cuisine japonaise.
+
+## L'essentiel
+Bouillon bref, base des soupes, sauces et mijotés. Ses sources : [[kombu]], [[katsuobushi]], [[niboshi]], shiitake séché. Sa saveur : [[umami]].
+
+Choisir le bouillon selon le plat : [[kombu]] seul pour un poisson, kombu et [[katsuobushi]] pour un bouillon clair.
+
+Pour la [[soba-tsuyu]], à l'inverse d'un bouillon clair : copeaux épais et longue réduction.
+
+## Recette simple
+### Ingrédients
+- 1 litre d'eau, douce de préférence
+- 10 g de kombu, une grande algue séchée vendue en épicerie japonaise
+- 20 g de katsuobushi, les copeaux de bonite séchée et fumée
+
+### Étapes
+1. Essuyez doucement le kombu sans le frotter, puis laissez-le tremper 30 minutes dans l'eau froide.
+2. Chauffez à feu doux et retirez l'algue avant l'ébullition, quand de petites bulles apparaissent au fond.
+3. Portez à frémissement, jetez les copeaux de bonite en pluie dans la casserole et coupez aussitôt le feu.
+4. Après 2 minutes, filtrez dans une passoire garnie d'un linge, sans presser les copeaux pour éviter l'amertume.
+
+## Recette détaillée
+Les copeaux râpés au dernier moment sont plus parfumés. Garder kombu et bonite pour un second bouillon ou un furikake.
+
+Méthode d'un chef de restaurant (chapitre 50) : mettre le kombu dans l'eau froide et chauffer ; vers 10 minutes, avant l'ébullition, le retirer (sinon odeur d'algue) et couper le feu un instant. Relancer le feu et ajouter la bonite juste avant l'ébullition ; couper dès que les copeaux tournent, remontent puis commencent à couler (plus longtemps, le bouillon sent le poisson). Filtrer sur 2 à 3 couches de gaze posées sur une passoire, sans presser les copeaux ni remettre leur jus dans le bouillon. Assaisonner d'un peu de saké chauffé pour évaporer l'alcool, de sauce soja et de sel : voir [[suimono]]. Le goût vient de l'association du glutamate du kombu et de l'inosinate de la bonite.
+
+## Précisions du jeu DS
+Gestes de bonite (jeu DS) : tirer l'umami sans l'odeur de poisson, vite. Raper le katsuobushi aussi fin que possible, le mettre dans la casserole, couper le feu juste avant l'ébullition. Quand les copeaux tournent et montent et descendent, filtrer à travers une passoire garnie de gaze superposée. Repère du jeu : environ 20 g de bonite et un carré de kombu de 10 cm pour 1 litre d'eau.
+
+## Lexique
+- 出汁 (だし) bouillon
+- 昆布 (こんぶ) algue kombu
+- 鰹節 (かつおぶし) bonite séchée

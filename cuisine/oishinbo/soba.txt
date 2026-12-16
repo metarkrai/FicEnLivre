@@ -1,0 +1,33 @@
+nom: Soba
+japonais: 蕎麦
+litteral: sarrasin
+romaji: soba
+anglais: buckwheat noodles
+francais: nouilles de sarrasin
+en_clair: nouilles de sarrasin, froides ou chaudes
+autres_noms: 
+theme: nouilles
+liens: mori-soba, soba-tsuyu
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 2, 21, 23, 43
+chapitre: 12
+episode: 5
+image: 
+statut: à vérifier
+sources: 
+resume: Nouilles de sarrasin, froides ou chaudes.
+
+## L'essentiel
+Souvent mêlées de blé comme liant. Le sarrasin récemment récolté et moulu est le plus parfumé.
+
+Référence montrée : farine japonaise, 100 % sarrasin.
+
+## Technique
+Sobagaki : farine travaillée à l'eau bouillante, sans découpe.
+
+## À savoir
+Allergie au sarrasin parfois grave.

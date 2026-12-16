@@ -1,0 +1,31 @@
+nom: Grille à griller
+japonais: 焼網
+litteral: 
+romaji: yakiami
+anglais: 
+francais: 
+en_clair: Grille pour griller poisson et viande.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, cuisson, grill
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Grille pour griller poisson et viande.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°41
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+En inox, fer, zinc ou fil de fer plaqué. Le cuivre, très bon conducteur, est trop mou pour faire une grille.
+
+## Lexique
+- 焼網 (やきあみ) grille

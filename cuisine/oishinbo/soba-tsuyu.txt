@@ -1,0 +1,50 @@
+nom: Sauce à soba (tsuyu)
+japonais: そばツユ
+litteral: «jus pour sarrasin»
+romaji: soba-tsuyu
+anglais: soba dipping sauce
+francais: 
+en_clair: sauce-bouillon corsée pour tremper les soba
+autres_noms: 
+theme: nouilles
+liens: kaeshi, soba, katsuobushi
+pays: Japon
+saveur: salé
+familles: bouillon
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 12
+episode: 5
+image: t02-soba-tsuyu-1.jpg
+planches: t02-soba-tsuyu-1.jpg | Copeaux épais ; t02-soba-tsuyu-2.jpg | Filtrer ; t02-soba-tsuyu-3.jpg | Ajouter le kaeshi ; t02-soba-tsuyu-4.jpg | En pot de terre ; t02-soba-tsuyu-5.jpg | Bain-marie
+statut: à vérifier
+sources: 
+resume: Sauce-bouillon corsée pour tremper les soba.
+
+## L'essentiel
+[[kaeshi]] + [[dashi]] de bonite très réduit + mirin. Sa force doit suivre la nouille : légère pour une farine blanche du cœur du grain (sarashina), corsée pour le grain broyé entier (hikigurumi).
+
+## Technique
+Style Yabu : copeaux de bonite **épais** bouillis environ 90 minutes, volume réduit de plus de moitié (7 mesures d'eau pour 3 de bouillon), filtré.
+
+## À savoir
+La maison laisse reposer la sauce deux fois 24 heures, avec un bain-marie entre les deux. Chez soi, faire ces repos au réfrigérateur et consommer vite.
+
+## Recette simple
+### Ingrédients
+- 80 g de copeaux épais de bonite séchée, plus longs à infuser que les copeaux fins
+- 1,4 litre d'eau
+- 20 cl de kaeshi et 5 cl de mirin, un vin de riz doux
+
+### Étapes
+1. Portez l'eau à ébullition, ajoutez les copeaux épais et laissez réduire longuement, environ 90 minutes, jusqu'à moins de la moitié.
+2. Filtrez le bouillon à travers un linge posé dans une passoire pour obtenir un liquide net et concentré.
+3. Ajoutez le kaeshi et le mirin, puis chauffez doucement sans jamais laisser la sauce bouillir.
+4. Refroidissez-la vite dans un bain d'eau glacée, puis laissez-la reposer 24 heures au réfrigérateur.
+5. Réchauffez-la 45 minutes au bain-marie, refroidissez-la de nouveau rapidement et attendez encore 24 heures au froid.
+
+## Lexique
+- 出汁 (だし) bouillon
+- 煮詰める (につめる) réduire
+- 鰹節 (かつおぶし) bonite séchée

@@ -1,0 +1,34 @@
+{
+ "source": "retouches utilisateur",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Introduction",
+   "niveaux": [
+    "Introduction"
+   ]
+  },
+  {
+   "n": 3,
+   "debut": "Chapitre 1",
+   "niveaux": [
+    "Saison 1"
+   ]
+  },
+  {
+   "n": 32,
+   "debut": "Chapitre 30",
+   "niveaux": [
+    "Saison 2"
+   ]
+  }
+ ],
+ "masquer": [
+  2
+ ]
+}

@@ -1,0 +1,58 @@
+nom: Porc Dongpo
+japonais: 東坡肉
+litteral: «viande de (Su) Dongpo», poète chinois
+romaji: tonpōrō
+anglais: Dongpo pork
+francais: porc Dongpo
+en_clair: poitrine de porc avec couenne, confite à la vapeur
+autres_noms: 
+theme: 
+liens: chine
+pays: Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 10
+episode: 13
+image: t02-dongpo-rou-9.jpg
+planches: t02-dongpo-rou-1.jpg | Poitrine avec couenne ; t02-dongpo-rou-2.jpg | Raser la couenne ; t02-dongpo-rou-3.jpg | Flamber ; t02-dongpo-rou-4.jpg | Pocher ; t02-dongpo-rou-5.jpg | Frire la surface ; t02-dongpo-rou-6.jpg | Couenne en bas dans le plat ; t02-dongpo-rou-7.jpg | Soja, saké, gingembre, bouillon ; t02-dongpo-rou-8.jpg | Anis étoilé ; t02-dongpo-rou-9.jpg | Résultat
+statut: à vérifier
+sources: https://www.city.machida.tokyo.jp/iryo/hokenjo/syokuhin/oshirase/tabemonomimiyori01.files/mimiyori56.pdf
+resume: Poitrine de porc avec couenne, confite à la vapeur.
+
+## L'essentiel
+Plat chinois de poitrine **avec la couenne**. Réussi, il donne trois textures : couenne gélatineuse, gras fondant, maigre qui s'effiloche.
+
+## Technique
+Le secret est le temps : une cuisson vapeur trop courte laisse la viande dure.
+
+## À savoir
+Viande cuite à cœur : repère officiel japonais 75 °C pendant 1 minute au moins, ou 63 °C pendant 30 minutes.
+
+## Recette simple
+### Ingrédients
+- 1 kg de poitrine de porc en un seul bloc, avec sa couenne et des couches de gras régulières
+- 8 cl de sauce soja et 15 cl de saké ou de vin de riz de Shaoxing
+- 30 cl de bouillon de volaille, quelques tranches de gingembre frais et 2 étoiles d'anis étoilé
+- De l'huile neutre pour frire la surface
+
+### Étapes
+1. Rasez les poils restés sur la couenne, passez-la rapidement à la flamme, puis grattez et rincez la pièce.
+2. Plongez le bloc quelques minutes dans l'eau bouillante pour le raffermir et le débarrasser des impuretés.
+3. Séchez-le, enrobez-le de soja et de saké, puis faites-le frire pour colorer et parfumer la surface.
+4. Posez la viande dans un plat creux, la couenne tournée vers le bas pour qu'elle baigne dans le jus.
+5. Ajoutez la sauce soja, le saké, le bouillon, le gingembre et l'anis étoilé autour de la pièce.
+6. Cuisez le plat à la vapeur un peu plus de 2 heures, en remettant de l'eau chaude dans le cuiseur.
+7. Retournez la viande sur un plat de service, couenne au-dessus, coupez-la en gros morceaux et nappez de jus.
+
+## Recette détaillée
+Sécher soigneusement la viande avant la friture : l’huile projette. Surveiller le niveau d’eau du cuit-vapeur.
+
+## Lexique
+- 東坡肉 (トンポーロー) porc Dongpo
+- 皮 (かわ) peau, couenne
+- 豚 (ぶた) porc
+- 蒸す (むす) cuire à la vapeur
+- 八角 (はっかく) anis étoilé

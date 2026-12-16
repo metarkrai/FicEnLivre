@@ -1,0 +1,54 @@
+nom: Caviar à la russe
+japonais: キャビア
+litteral: 
+romaji: kyabia
+anglais: caviar, served Russian style
+francais: caviar
+en_clair: œufs d'esturgeon salés, servis frais sur du pain noir, avec de la vodka glacée
+autres_noms: 
+theme: 
+liens: sake
+pays: Russie
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: œufs de poisson, vodka, pain noir, conserve
+tome: 12
+chapitre: 104
+episode: 
+image: t12-caviar-service-russe-g1.jpg
+planches: t12-caviar-service-russe-g1.jpg | Le caviar à la cuillère, sur le pain noir ; t12-caviar-service-russe-g2.jpg | La boîte ouverte, le pain en tranches fines
+statut: à vérifier
+resume: Le caviar se sert très frais, avec une cuillère qui ne le fausse pas, sur du pain noir en tranches fines, avec de la vodka glacée.
+note_interne: Chapitre : exposition sur l'or ; le caviar est servi à la russe avec une cuillère en or (manche en forme d'esturgeon), parce que les autres métaux changent le goût. Esturgeons de la mer Caspienne. Vodka et pain noir en fines tranches. Le chapitre insiste sur le tas généreux de caviar sur le pain. Pas de quantité, pas de marque retenue.
+sources: 
+verification: Cuillère : nacre, corne ou os plutôt que métal courant, à confirmer avec une source d'épicerie fine.
+
+## L'essentiel
+Le caviar, ce sont les œufs de l'esturgeon, salés doucement et vendus en boîte. À la russe, on le sert glacé avec de la vodka, sur de fines tranches de pain noir : le goût salé et fin du caviar ressort d'autant mieux que le pain est neutre et ferme.
+
+## Technique
+- **La cuillère** : les métaux comme le fer ou l'argent donnent un goût métallique au caviar. On le prélève avec une cuillère de nacre, de corne ou d'or, jamais en métal ordinaire.
+- **Le pain** : du pain noir de seigle, coupé en tranches très fines. Le caviar se pose en couche épaisse et généreuse, sans écraser les œufs.
+- **La boisson** : de la vodka très froide, bue en petite gorgée entre deux bouchées.
+- **Le froid** : la boîte reste sur de la glace jusqu'au dernier moment.
+
+## Recette simple
+### Ingrédients
+- 50 g de caviar d'esturgeon, en boîte, très frais
+- 4 tranches de pain noir de seigle, coupées très fines
+- De la vodka bien glacée
+- De la glace pilée pour poser la boîte
+
+### Étapes
+1. Posez la boîte fermée sur un lit de glace pilée une demi-heure avant de servir.
+2. Coupez le pain noir en tranches très fines, puis en carrés ou en triangles.
+3. Ouvrez la boîte au dernier moment, sans remuer le caviar, et prélevez-le avec une cuillère de nacre ou de corne.
+4. Posez une grosse cuillerée de caviar sur chaque tranche de pain, sans l'écraser.
+5. Servez aussitôt avec un petit verre de vodka glacée.
+
+
+## Lexique
+- キャビア caviar
+- 黒パン (くろパン) pain noir
+- ウォッカ vodka

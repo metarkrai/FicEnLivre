@@ -1,0 +1,37 @@
+nom: Baguettes
+japonais: 箸
+litteral: baguettes
+romaji: hashi
+anglais: chopsticks
+francais: baguettes
+en_clair: les deux bâtonnets de table et leur usage correct
+autres_noms: お箸 (ohashi)
+theme: 
+liens: kisu-unohana-ae, tai-chazuke, suimono
+pays: Japon
+saveur: 
+familles: ustensile
+type: notion
+etiquettes: baguettes, table, manières, cèdre
+tome: 6
+chapitre: 52
+episode: 50
+image: 
+planches: 
+statut: à vérifier
+resume: Baguettes de bois, de bambou, laquées ou de cèdre de Yoshino ; seul le bout doit être mouillé.
+note_interne: Chapitre surtout sur les manières de table et l'artisanat des baguettes (Yoshino, Nara), sans recette : fiche courte. « Seul le premier centimètre du bout doit être humide » : consigne du manga.
+sources: 
+verification: Non recoupé en ligne (usage et artisanat).
+
+## L'essentiel
+Les baguettes japonaises existent en bois (nanten, ébène, santal, cèdre, cyprès), en bambou, en métal, en ivoire ou laquées ; chacune a sa matière, sa couleur, son toucher. Le chapitre insiste sur les baguettes de cèdre rouge de Yoshino (Nara), taillées dans le cœur du bois à fil droit sur les quatre faces ; douces aux lèvres, elles ne donnent pas la sensation froide du métal. Pour manger, on ne mouille que le bout de 1 cm environ : plonger les baguettes de 4 ou 5 cm dans le bol est un défaut de manières.
+
+## Technique
+Chez l'artisan, les chutes de poutres de cèdre sont débitées en fines planches dans le sens du fil, puis recoupées en bâtonnets ; chaque baguette est amincie aux deux bouts, laissée plus épaisse au centre, puis les arêtes sont abattues une à une au rabot à la main pour que la surface soit lisse.
+
+## Lexique
+- 箸 (はし) baguettes
+- 吉野杉 (よしのすぎ) cèdre de Yoshino
+- 塗り箸 (ぬりばし) baguettes laquées
+- 作法 (さほう) manières de table

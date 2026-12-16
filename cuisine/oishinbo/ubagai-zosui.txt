@@ -1,0 +1,50 @@
+nom: Ubagai-zōsui (soupe de riz à la mactre séchée)
+japonais: 姥貝雑炊
+litteral: soupe de riz à l'ubagai
+romaji: ubagai zōsui
+anglais: dried surf clam rice porridge
+francais: 
+en_clair: soupe de riz parfumée au bouillon de grosses mactres séchées, à la saveur proche de l'ormeau
+autres_noms: 姥貝, 北寄貝 (hokkigai)
+theme: riz
+liens: hoshi-awabi, kanbutsu, sake, shoyu, riz, okayu
+pays: Japon
+saveur: salé, umami
+familles: coquillage
+type: plat
+etiquettes: riz, mactre, ubagai, séché, soupe, mitsuba
+tome: 10
+chapitre: 90
+episode: 
+image: t10-ubagai-casserole.jpg
+planches: t10-ubagai-casserole.jpg | Mactres dans la casserole ; t10-ubagai-panier.jpg | Mactres séchées au panier ; t10-ubagai-riz.jpg | Riz rincé à la passoire ; t10-ubagai-riz2.jpg | Riz versé dans le bouillon ; t10-ubagai-bol.jpg | Soupe servie au bol ; t10-hokki-sushi.jpg | Sushi de hokkigai frais
+statut: à vérifier
+resume: Les mactres séchées, mises à mijoter seules avec saké et shoyu, donnent un bouillon profond qui cuit le riz rincé ; mitsuba en finition.
+note_interne: Le manga distingue hokkigai (cru, sushi) et ubagai (séché), alors qu'il s'agit du même coquillage, Pseudocardium sachalinense ; la différence est l'état (frais ou séché). À mettre en à vérifier dans le fichier.
+sources: chapitre ; sources japonaises : ubagai = Pseudocardium sachalinense
+verification: Recette relue dans le chapitre ; naming recoupé.
+
+## L'essentiel
+Le chapitre fait une soupe de riz avec des mactres séchées : le coquillage, mis dans le pot sans autre bouillon, libère une saveur proche de celle de l'ormeau. Avec un peu de saké et de shoyu, puis du riz rincé pour ôter l'amidon collant, le plat se fait en peu de minutes et se termine par un brin de mitsuba.
+
+## Technique
+- Quantité : un à un coquillage et demi par personne.
+- Bouillon : eau, mactres, saké et un peu de shoyu ; laisser infuser jusqu'à ce que le goût soit bien sorti.
+- Riz : cuit puis rincé sur une passoire à l'eau pour ôter le collant, ajouté quand le bouillon est bien extrait ; la soupe est prête quand les grains éclatent.
+- Finition : mitsuba haché sur le dessus.
+
+## Recette simple
+### Ingrédients
+- 4 mactres séchées (ubagai), 1 litre d'eau, 2 cuillères à soupe de [[sake]], 1 cuillère à soupe de [[shoyu]]
+- 300 g de [[riz]] cuit, un peu de mitsuba
+
+### Étapes
+1. Faites tremper les mactres dans l'eau quelques heures puis portez-les doucement à frémissement avec le saké.
+2. Quand le bouillon a bien pris le goût, ajoutez le shoyu.
+3. Rincez le riz cuit sur une passoire sous l'eau pour ôter son collant, puis versez-le dans le bouillon.
+4. Mijotez jusqu'à ce que les grains éclatent, puis ajoutez le mitsuba et servez.
+
+## Lexique
+- 姥貝 (うばがい) mactre de Sakhaline séchée
+- 北寄貝 (ほっきがい) même coquillage, frais
+- 雑炊 (ぞうすい) soupe de riz

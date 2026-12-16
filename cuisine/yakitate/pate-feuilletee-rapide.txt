@@ -1,0 +1,53 @@
+nom: Pâte feuilletée rapide
+japonais: 簡易パイ生地
+litteral: 
+romaji: kan'i pai kiji
+anglais: rough puff pastry
+francais: Pâte feuilletée rapide
+en_clair: pâte feuilletée simplifiée : on mélange tout, puis trois ou quatre tours au lieu d'enfermer un bloc de beurre
+autres_noms: 
+theme: pates-patisserie
+liens: feuilletage, croissant-324, pate-brisee
+pays: France
+saveur: beurré
+familles: pâtisserie
+type: fabrication
+etiquettes: pâte de pâtisserie, feuilletage, tours, beurre froid
+tome: 
+chapitre: 
+pages: 
+episode: 
+image: 
+statut: à vérifier
+resume: pâte feuilletée simplifiée : on mélange tout, puis trois ou quatre tours au lieu d'enfermer un bloc de beurre
+note_interne: Fiche ajoutée à la demande de l'utilisateur (pâtes de pâtisserie), hors manga. Quantités recoupées en ligne le 07/12/2026, cuisson à tester.
+sources: dubocalalassiette.fr et 24matins (250 g de farine, 200 g de beurre, 12 cl d'eau) ; sweetlycakes (250/200, 6 tours en version classique) ; Thermomix (200/200/90)
+verification: 07/12/2026
+
+## L'essentiel
+Le feuilletage maison sans détrempe séparée : farine, beurre froid en gros dés, sel et eau mélangés grossièrement, puis plusieurs tours (voir [[feuilletage]]). Moins régulière que la pâte feuilletée classique, mais très proche à la cuisson.
+
+## Technique
+Le beurre reste en morceaux visibles dans la pâte : c'est normal. On étale en rectangle, on plie en trois (un tour simple), on tourne d'un quart de tour, on recommence. Reposer 30 minutes au froid entre deux séries de tours. La pâte classique demande 5 à 6 tours, la version rapide se contente de 3 à 4.
+
+## À savoir
+Beurre bien froid, de préférence un beurre sec à 82 % de matière grasse ; pâte et plan de travail froids. Cuisson vers 200 °C en chaleur statique (environ 180 °C en chaleur tournante), 20 à 25 minutes selon l'épaisseur, jusqu'à belle coloration. Se garde environ 3 jours au réfrigérateur ou 3 mois au congélateur.
+
+## Recette simple
+### Ingrédients (pour environ 450 g de pâte)
+- 250 g de farine T45 ou T55
+- 200 g de beurre très froid, en dés de 2 cm
+- 5 g de sel
+- 12 cl d'eau glacée
+
+### Étapes
+1. Mélangez farine et sel, ajoutez le beurre en dés et l'eau glacée, rassemblez sans écraser les morceaux de beurre.
+2. Formez un rectangle, filmez et laissez reposer 30 minutes au froid.
+3. Étalez en rectangle de 3 fois sa largeur et pliez en trois : premier tour.
+4. Tournez d'un quart de tour, étalez et pliez à nouveau : deuxième tour. Reposez 30 minutes au froid.
+5. Faites un troisième, puis un quatrième tour, reposez 30 minutes et utilisez.
+6. Cuisez vers 200 °C en chaleur statique (environ 180 °C en chaleur tournante), 20 à 25 minutes.
+
+## Lexique
+- パイ生地 (きじ) pâte feuilletée
+- 折り込み (おりこみ) tourage

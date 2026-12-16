@@ -1,0 +1,56 @@
+nom: Chanko-nabe (marmite des lutteurs de sumō)
+japonais: ちゃんこ鍋
+litteral: marmite du chanko
+romaji: chanko-nabe
+anglais: chanko nabe (sumo stew)
+francais: 
+en_clair: grande marmite mijotée de viande ou poisson, tofu et légumes, mangée en commun par les lutteurs de sumō
+autres_noms: ソップ炊き (soppu-daki, bouillon de poulet), 塩ちゃんこ, 味噌ちゃんこ
+theme: 
+liens: chanko-udon, dashi, miso, shoyu, tofu, ara-nabe
+pays: Japon
+saveur: salé
+familles: bouillon
+type: plat
+etiquettes: sumō, marmite, poulet, boulettes, bouillon
+tome: 10
+chapitre: 82
+episode: 14
+image: t10-chanko.jpg
+planches: t10-chanko.jpg | La marmite de chanko servie
+statut: à vérifier
+resume: Pot-au-feu des écuries de sumō : bouillon généreux de volaille, boulettes de poulet et beaucoup de légumes, relevé au sel, au shoyu ou au miso.
+note_interne: Le chapitre sert de point de départ (chanko aux boulettes de poulet dans une écurie) ; la recette détaillée vient de sources japonaises. L'usage de la volaille « parce qu'elle ne touche pas le sol avec les mains » est une explication de coutume, pas un fait de cuisine.
+sources: chapitre ; bunshun.jp/articles/-/85402 (bouillon de carcasses de poulet dit « soppu », volaille de bon augure) ; jprime.jp/articles/print/39264 (trois bases : shoyu, sel, miso) ; macaro-ni.jp/158128 (tsukune, chou, tofu, champignons)
+verification: Contenu du pot relu dans le chapitre ; bouillon et bases recoupés avec des sources japonaises.
+
+## L'essentiel
+Le chanko-nabe est le repas commun des écuries de sumō, cuit dans une grande marmite où l'on met viande ou poisson, tofu, champignons et légumes en abondance. Sa base la plus classique est un bouillon de carcasses de poulet mijoté très longtemps, appelé « soppu », sur lequel on ajoute sel, shoyu ou miso selon l'écurie. Dans le chapitre, la marmite contient des boulettes de poulet, des légumes et du tofu, servis dans un grand pot en fonte au centre de la table.
+
+## Technique
+- Bouillon : carcasses de poulet mijotées à petit feu avec parures de légumes jusqu'à ce que les os se défassent, puis filtrées.
+- Boulettes : poulet haché malaxé avec gingembre, ciboule, un peu de miso ou de sel et de la fécule, puis détaché à la cuillère dans le bouillon frémissant.
+- Ordre de cuisson : boulettes et légumes durs d'abord, tofu et légumes feuilles ensuite, pour que rien ne se défasse.
+- Fin de repas : on cuit des nouilles ou du riz dans le bouillon enrichi (voir [[chanko-udon]]).
+
+## Recette simple
+### Ingrédients
+- 1 litre de bouillon de poulet (carcasses cuites 1 h 30), 1 cuillère à soupe de sel, 2 cuillères à soupe de [[sake]]
+- 300 g de poulet haché, 1 cm de gingembre râpé, 1 ciboule hachée, 1 cuillère à soupe de fécule, 1 cuillère à café de [[miso]]
+- 1/4 de chou chinois, 1 bloc de [[tofu]], 100 g de champignons shimeji, 1/2 carotte en rondelles
+
+### Étapes
+1. Malaxez le poulet avec gingembre, ciboule, fécule et miso jusqu'à obtenir une pâte collante et homogène.
+2. Portez le bouillon à frémissement avec le saké et le sel, puis détachez la pâte en boulettes avec deux cuillères.
+3. Ajoutez la carotte et le chou, puis laissez cuire 8 minutes à petit bouillon.
+4. Ajoutez le tofu et les champignons, cuisez encore 5 minutes, goûtez et rectifiez le sel.
+5. Servez directement dans la marmite et gardez le bouillon pour des nouilles ou du riz.
+
+## Repères
+Les trois saveurs de base sont le shoyu (dit soppu, souvent légèrement sucré), le sel (plus clair, avec poivre et huile de sésame) et le miso (souvent avec du porc).
+
+## Lexique
+- ちゃんこ (ちゃんこ) repas des lutteurs
+- 鶏団子 (とりだんご) boulettes de poulet
+- 土俵 (どひょう) ring de sumō
+- ソップ (ソップ) bouillon de poulet de carcasses

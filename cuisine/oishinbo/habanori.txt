@@ -1,0 +1,41 @@
+nom: Habanori (algue de roche grillée)
+japonais: ハバノリ
+litteral: algue de largeur
+romaji: habanori
+anglais: habanori (Endarachne)
+francais: 
+en_clair: algue brune hivernale d'Izu, hachée, séchée en feuilles et grillée
+autres_noms: 幅海苔, 磯の香
+theme: 
+liens: budai, kombu
+pays: Japon
+saveur: salé, iodé
+familles: algue
+type: ingrédient
+etiquettes: algue, izu, hiver, grillé, roche, séchage
+tome: 10
+chapitre: 89
+episode: 81
+image: t10-habanori-epais.jpg
+planches: t10-habanori-epais.jpg | Algue épaisse sur les rochers ; t10-habanori-hache.jpg | Algue hachée au couteau ; t10-habanori-seche.jpg | Feuilles étalées pour sécher
+statut: à vérifier
+resume: Algue de rocher récoltée en hiver, hachée au couteau, étalée à sécher puis grillée sur la braise : forte odeur de mer.
+note_interne: Dans le chapitre, les habanori sont cueillis sur les rochers à Izu, hachés finement, étalés sur des cadres (beaucoup de paniers donnent peu de feuilles), séchés puis grillés au charbon. D'après les sources japonaises, la dessiccation puis le passage au feu les fait virer au vert vif.
+sources: chapitre ; sources japonaises sur le habanori (récolte d'hiver, séchage, grillage jusqu'au vert vif)
+verification: Gestes relus dans le chapitre ; couleur et saison recoupées.
+
+## L'essentiel
+Le habanori est une algue brune qui pousse sur les rochers battus par les vagues en hiver, sur la côte d'Izu et d'autres régions. On la cueille à la main, on la hache menu au couteau sur une planche, puis on l'étale en fine couche sur un cadre pour qu'elle sèche en feuille ; il faut beaucoup de paniers pour peu de feuilles. Grillées sur braise, les feuilles dégagent une forte odeur de mer et prennent une couleur vert vif ; on les émiette sur du riz ou on les mange telles quelles.
+
+## Technique
+- Récolte : à marée basse en hiver, sur les rochers, à la main ou avec une lame plate.
+- Hachage : au couteau, pour obtenir une pâte fibreuse qui reste liée lors du séchage.
+- Séchage : en couche mince sur un cadre ou une natte exposée au vent froid, une journée ou plus.
+- Grillage : sur du charbon de bois, quelques secondes de chaque côté, jusqu'à odeur forte et vert vif.
+
+## Repères
+Le habanori est une récolte locale de petite quantité ; c'est la nourriture du poisson budai selon le chapitre.
+
+## Lexique
+- ハバノリ (ハバノリ) algue brune
+- 磯 (いそ) rivage rocheux

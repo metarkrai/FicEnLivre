@@ -1,0 +1,55 @@
+nom: Spaghetti à l'ail
+japonais: ニンニクスパゲッティ
+litteral: 
+romaji: ninniku supagetti
+anglais: 
+francais: 
+en_clair: spaghettis sautés à l'ail, à l'oignon, au beurre et au basilic
+autres_noms: 
+theme: nouilles
+liens: 
+pays: Italie
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, pâtes
+tome: 86
+chapitre: 
+episode: 
+image: ds-059-sq.jpg
+planches: ds-059-large.jpg |; ds-etape-0032.jpg | Cuire les spaghettis; ds-etape-0033.jpg | Faire revenir l'ail; ds-etape-0034.jpg | ; ds-etape-0036.jpg | Finir
+statut: à vérifier
+resume: Ail doré à feu doux, oignon fondu, beurre, spaghettis et basilic éteint à la fin.
+note_interne: Fiche tirée du jeu DS (recette n°59) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°59
+verification: 
+
+## L'essentiel
+Eau salée à 1 %, ail haché à feu doux dans l'huile d'olive puis oignon jusqu'à translucidité, beurre, spaghettis égouttés vite mêlés ; basilic feu éteint.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- spaghetti : 180 g
+- ail : 2 gousse(s)
+- oignon : 1/4 pièce(s)
+- basilic : 1 brin(s)
+- sel : selon le goût
+- beurre : 20 g
+- huile d'olive : 2–3 c. à soupe
+
+### Étapes
+1. Cuisez les spaghettis dans l'eau à 1 % de sel.
+2. Faites revenir l'ail à feu doux dans l'huile d'olive, puis l'oignon jusqu'à translucidité, le beurre.
+3. Mêlez les spaghettis égouttés vite.
+4. Feu éteint, ajoutez le basilic, salez.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 86, histoire n°1 du tome, « 対決！！スパゲッティ » (seconde partie). Un cuisinier ouvre un restaurant de spaghettis ; Kaibara refuse même de goûter sa carbonara.
+
+## Conseil
+L'ail brûle facilement ; à peine brûlé, il gâte tout d'odeur et d'amertume. Le mettre dans la poêle avec l'huile, à feu doux, pour tirer son parfum doucement.
+
+## Lexique
+- ニンニク ail
+- スパゲッティ spaghetti
+- バジル basilic

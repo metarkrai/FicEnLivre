@@ -1,0 +1,21 @@
+{
+ "source": "retouches utilisateur",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Introduction",
+   "niveaux": [
+    "Saison 1"
+   ]
+  }
+ ],
+ "masquer": [
+  25,
+  31
+ ]
+}

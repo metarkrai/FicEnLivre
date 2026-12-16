@@ -1,0 +1,28 @@
+nom: Pâtes de pâtisserie
+japonais: 
+litteral: 
+romaji: 
+anglais: pastry doughs
+francais: pâtes de pâtisserie
+en_clair: les pâtes de base pour tartes, biscuits, choux et feuilletés
+autres_noms: 
+theme: 
+liens: pate-brisee, pate-sablee, pate-sucree, pate-feuilletee-rapide, pate-a-choux, feuilletage
+pays: France
+saveur: 
+familles: pâtisserie
+type: thème
+etiquettes: pâte de pâtisserie
+tome: 
+chapitre: 
+pages: 
+episode: 
+image: 
+statut: à vérifier
+resume: Les cinq pâtes de base de la pâtisserie maison.
+note_interne: Thème ajouté à la demande de l'utilisateur, hors manga.
+sources: 
+verification: 07/12/2026
+
+## L'essentiel
+Cinq pâtes couvrent la plupart des desserts maison : la [[pate-brisee]] (tarte ferme), la [[pate-sablee]] (friable et sucrée), la [[pate-sucree]] (crémée, plus solide), la [[pate-feuilletee-rapide]] (feuilletée) et la [[pate-a-choux]] (qui gonfle). Les trois premières se préparent en 10 minutes avec un repos au froid.

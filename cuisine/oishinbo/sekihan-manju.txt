@@ -1,0 +1,54 @@
+nom: Manju au riz rouge
+japonais: 赤飯まんじゅう
+litteral: 
+romaji: sekihan manjū
+anglais: 
+francais: 
+en_clair: pâte vapeur levée enrobant du riz gluant aux jujubes
+autres_noms: 
+theme: wagashi
+liens: mochi, wagashi
+pays: Chine / Japon
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, vapeur
+tome: 82
+chapitre: 
+episode: 
+image: ds-052-sq.jpg
+planches: ds-052-large.jpg |; ds-etape-0600.jpg | Faire tremper le riz gluant, Cuire le riz gluant à la vapeur, Préparer la pâte de l'enveloppe, Envelopper le riz et cuire à la vapeur
+statut: à vérifier
+resume: Riz gluant cuit à la vapeur avec jujubes et sucre candi, enrobé d'une pâte levée, cuit 10 min à la vapeur.
+note_interne: Fiche tirée du jeu DS (recette n°52) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°52
+verification: 
+
+## L'essentiel
+Le riz gluant trempé une nuit cuit à la vapeur sur linge avec jujubes séchés et sucre candi. La pâte (farine, levure, sucre dans 30 ml d'eau chaude) est aplatie autour du riz.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- riz gluant : 2 gō (180 ml de riz)
+- sucre candi : 120 g
+- jujubes séchés : 10 pièce(s)
+- levure chimique : 1 g
+- sucre : 75 g
+- farine de blé : 150 g
+
+### Étapes
+1. Vapeur du riz sur linge avec jujubes et sucre candi.
+2. Dissolvez le sucre dans 30 ml d'eau chaude, pétrissez avec farine et levure.
+3. Aplatissez des disques, enveloppez le riz.
+4. Vapeur 10 min.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 82, histoire n°5 du tome, « いじめを許すな！ » (seconde partie). Un collégien harcelé est aidé par Yamaoka.
+
+## Conseil
+Pour un résultat plus tendre que le sekihan ordinaire, laisser le riz gluant s'imbiber d'eau. Du sucre candi (kōri-zatō) plutôt que du sucre ordinaire donne une douceur légère.
+
+## Lexique
+- 赤飯 (せきはん) riz rouge
+- 饅頭 (まんじゅう) brioche vapeur
+- 蒸す (むす) cuire à la vapeur

@@ -1,0 +1,54 @@
+nom: Chazuke de thon
+japonais: マグロの茶漬け
+litteral: 
+romaji: maguro no chazuke
+anglais: 
+francais: 
+en_clair: tranches de thon sous le thé vert versé en arrosoir
+autres_noms: 
+theme: 
+liens: tai-chazuke, wasabi, shoyu, sencha, riz
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, chazuke
+tome: 82
+chapitre: 
+episode: 
+image: ds-054-sq.jpg
+planches: ds-054-large.jpg |; ds-etape-0002.jpg | Poser le thon; ds-etape-0003.jpg | ; ds-etape-0004.jpg | Verser le thé; ds-etape-0005.jpg | ; ds-etape-1407.jpg | 
+statut: à vérifier
+resume: Thon en tranches de 1 cm sur du riz tiède, arrosé de thé juste avant que la chair ne blanchisse.
+note_interne: Fiche tirée du jeu DS (recette n°54) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°54
+verification: 
+saison: automne, hiver
+
+## L'essentiel
+Le thé en poudre, rincé dans une passoire à thé, est versé en arrosant partout : la chaleur gagne le thon sans le cuire. Wasabi pour finir.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- thon : 3 tranche(s)
+- daikon râpé : 2 c. à soupe
+- shoyu : 1 c. à café
+- wasabi : selon le goût
+- thé en poudre : 1 c. à soupe
+- riz cuit : 100 g
+
+### Étapes
+1. Posez le thon sur le riz, arrosez de shoyu, daikon râpé à côté.
+2. Mettez le thé en poudre dans une passoire, rincez les feuilles à l'eau, puis versez le thé partout.
+3. Terminez au wasabi avant que le thon blanchisse.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 82, histoire n°5 du tome, « 魯山人のお茶漬け ». Un illusionniste cherche une magie « très japonaise » ; en parallèle, un plat léger de style japonais est demandé.
+
+## Conseil
+Base du chazuke à la Rosanjin : thé en poudre, rincé une fois à l'eau pour laver les feuilles. Le riz ne doit être ni trop chaud ni trop froid : tiède, c'est la sagesse de Rosanjin.
+
+## Lexique
+- 鮪 (まぐろ) thon
+- 茶漬け (ちゃづけ) riz au thé
+- 山葵 (わさび) wasabi

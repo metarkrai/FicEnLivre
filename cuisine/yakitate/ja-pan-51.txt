@@ -1,0 +1,23 @@
+nom: Ja-pan n° 51 « Kai »
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: pain de sportif
+autres_noms: 
+theme: farines
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 12
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+resume: Pain de sportif.
+
+## L'essentiel
+Ingrédients pour l'endurance et la vue : anguille, nori, haricots noirs, poudre de soie.

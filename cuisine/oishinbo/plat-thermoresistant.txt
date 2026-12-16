@@ -1,0 +1,32 @@
+nom: Plat résistant à la chaleur
+japonais: 耐熱容器
+litteral: 
+romaji: tainetsu yōki
+anglais: 
+francais: 
+en_clair: Plat conçu pour supporter les chocs thermiques.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, vaisselle, four
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Plat conçu pour supporter les chocs thermiques.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°17
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Verre, céramique ou résine à faible dilatation. Repères du jeu : 120 °C et plus pour l'eau bouillante ou le micro-ondes, 150 °C et plus pour la flamme directe, 200-400 °C pour le four. Certains plats « super résistants » passent du congélateur au feu ou au four.
+
+## Lexique
+- 耐熱容器 (たいねつようき) plat résistant à la chaleur
+- 電子レンジ micro-ondes

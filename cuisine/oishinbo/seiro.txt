@@ -1,0 +1,33 @@
+nom: Panier-vapeur
+japonais: 蒸籠
+litteral: 
+romaji: seirō
+anglais: 
+francais: panier-vapeur
+en_clair: Panier en bois ou bambou posé sur un récipient pour cuire à la vapeur.
+autres_noms: 
+theme: 
+liens: sekihan-manju, shumai
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, cuisson vapeur
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Panier en bois ou bambou posé sur un récipient pour cuire à la vapeur.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°11
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Se pose sur une marmite d'eau frémissante ; la vapeur monte à travers. Pour le riz gluant (sekihan), le chawanmushi, les brioches farcies (manju) et les dim sum, souvent servis dans leur petit panier. Convient aussi à la viande ou au poisson sur assiette.
+
+## Lexique
+- 蒸籠 (せいろ) panier-vapeur
+- 赤飯 (せきはん) riz gluant aux haricots rouges
+- 茶碗蒸し (ちゃわんむし) flan salé vapeur

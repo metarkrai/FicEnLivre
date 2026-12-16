@@ -1,0 +1,132 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 12 : Neige et chocolat chaud (run 2)",
+    "Essai 1 - SHIFT 1"
+   ]
+  },
+  {
+   "n": 8,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 12 : Neige et chocolat chaud (run 2)",
+    "Essai 2 - SHIFT 1"
+   ]
+  },
+  {
+   "n": 13,
+   "debut": "Episode 6",
+   "niveaux": [
+    "Run 12 : Neige et chocolat chaud (run 2)",
+    "REPOS 1"
+   ]
+  },
+  {
+   "n": 16,
+   "debut": "Episode 9",
+   "niveaux": [
+    "Run 12 : Neige et chocolat chaud (run 2)",
+    "SHIFT 2"
+   ]
+  },
+  {
+   "n": 21,
+   "debut": "Episode 14",
+   "niveaux": [
+    "Run 12 : Neige et chocolat chaud (run 2)",
+    "REPOS 2"
+   ]
+  },
+  {
+   "n": 29,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 13 : Douleur en service continu",
+    "Première journée"
+   ]
+  },
+  {
+   "n": 34,
+   "debut": "Episode 6",
+   "niveaux": [
+    "Run 13 : Douleur en service continu",
+    "Deuxième journée"
+   ]
+  },
+  {
+   "n": 42,
+   "debut": "Episode 14",
+   "niveaux": [
+    "Run 13 : Douleur en service continu",
+    "Troisième journée"
+   ]
+  },
+  {
+   "n": 47,
+   "debut": "Episode 19",
+   "niveaux": [
+    "Run 13 : Douleur en service continu",
+    "Troisième nuit"
+   ]
+  },
+  {
+   "n": 51,
+   "debut": "Episode 23",
+   "niveaux": [
+    "Run 13 : Douleur en service continu",
+    "Quatrième journée"
+   ]
+  },
+  {
+   "n": 57,
+   "debut": "Episode 29",
+   "niveaux": [
+    "Run 13 : Douleur en service continu",
+    "La pure soirée, première partie (21h00 – 00h00)"
+   ]
+  },
+  {
+   "n": 64,
+   "debut": "Episode 36",
+   "niveaux": [
+    "Run 13 : Douleur en service continu",
+    "La pure soirée, deuxième partie (1h00-3h30)"
+   ]
+  },
+  {
+   "n": 72,
+   "debut": "Episode 44",
+   "niveaux": [
+    "Run 13 : Douleur en service continu",
+    "La pure soirée, troisième et dernière partie (3h30-5h00)"
+   ]
+  },
+  {
+   "n": 79,
+   "debut": "Episode 51",
+   "niveaux": [
+    "Run 13 : Douleur en service continu",
+    "Endgame"
+   ]
+  },
+  {
+   "n": 91,
+   "debut": "Fin choisie",
+   "niveaux": [
+    "Run 13 : Douleur en service continu",
+    "Epilogue"
+   ]
+  }
+ ],
+ "masquer": [],
+ "segments_petits": true
+}

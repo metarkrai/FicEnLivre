@@ -1,0 +1,32 @@
+nom: Huile d'olive extra vierge
+japonais: エクストラ・バージン・オイル
+litteral: 
+romaji: ekusutora bājin oiru
+anglais: 
+francais: huile d'olive
+en_clair: Huile d'olive de première pression à froid.
+autres_noms: 
+theme: 
+liens: poulpe-huile-olive
+pays: Italie
+saveur: 
+familles: huile
+type: ingrédient
+etiquettes: jeu DS, huile
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Huile d'olive de première pression à froid.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Contrairement à bien des huiles de graines chauffées, l'huile d'olive s'obtient en pressant le fruit. L'extra vierge est la plus haute qualité de première pression. Douce, parfumée, légère. Bon avec du vinaigre balsamique pour tremper du pain.
+
+## Lexique
+- オリーブオイル huile d'olive
+- バルサミコ酢 vinaigre balsamique

@@ -1,0 +1,55 @@
+nom: Pain vapeur au maïs et confiture de myrtilles
+japonais: トウモロコシの蒸しパン
+litteral: 
+romaji: tōmorokoshi no mushipan
+anglais: 
+francais: 
+en_clair: petit pain vapeur de semoule de maïs, avec confiture de myrtilles
+autres_noms: 
+theme: 
+liens: 
+pays: Japon / Occident
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, vapeur, pâtisserie
+tome: 62
+chapitre: 
+episode: 
+image: ds-051-sq.jpg
+planches: ds-051-large.jpg |; ds-etape-0598.jpg | Préparer la pâte du pain vapeur, Verser dans les moules et cuire à la vapeur, Préparer la confiture
+statut: à vérifier
+resume: Pâte au lait et à la semoule de maïs cuite à la vapeur, accompagnée de confiture maison.
+note_interne: Fiche tirée du jeu DS (recette n°51) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°51
+verification: 
+saison: été
+
+## L'essentiel
+Farine, semoule de maïs, levure, sucre, sel ; lait ajouté peu à peu ; vapeur dans un moule garni de papier cuisson jusqu'à gonflement. Confiture : myrtilles, sucre, 50 ml d'eau, arrêtée avant que les fruits ne se défassent.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- semoule de maïs : 100 g
+- farine de blé : 100 g
+- levure chimique : 20 g
+- lait : 250 ml
+- sel : un peu
+- myrtilles : 500 g
+- sucre : 200 g
+
+### Étapes
+1. Mêlez les poudres, ajoutez le lait en petites quantités.
+2. Versez dans un moule garni de papier cuisson, vapeur jusqu'à gonflement.
+3. Mijotez les myrtilles avec sucre et eau à feu doux, arrêtez avant qu'elles ne se défassent.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 62, histoire n°5 du tome, « 家庭のおやつ自慢大会 ». Concours des goûters maison : Yamaoka présente le goûter que sa mère faisait pour les élèves de Kaibara.
+
+## Conseil
+La confiture maison est plus franche et plus fine que du commerce : elle va bien au petit pain vapeur au maïs. La cuire légèrement avec du sucre sans trop réduire.
+
+## Lexique
+- 蒸しパン (むしパン) pain vapeur
+- ブルーベリー myrtille
+- コーンミール semoule de maïs

@@ -1,0 +1,35 @@
+nom: Saké
+japonais: 日本酒
+litteral: 
+romaji: nihonshu
+anglais: sake
+francais: saké
+en_clair: boisson fermentée de riz
+autres_noms: 
+theme: alcools
+liens: koji, riz, sanbai-zojo
+pays: Japon
+saveur: salé
+familles: boisson
+type: fabrication
+etiquettes: 
+tome: 54
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Boisson fermentée de riz.
+
+## L'essentiel
+Riz poli, eau, [[koji]], levures. Junmai : sans alcool ajouté. Ginjō et daiginjō : riz plus poli, arômes fins.
+
+## Technique
+Se boit frais, tempéré ou chaud selon le type. À table, accorder l'intensité au plat.
+
+## À savoir
+Alcool : à consommer avec modération.
+
+## Précisions du jeu DS
+Le junmai ne contient que riz, koji et eau. Parfum doux et frais, goût ferme mais pas lourd, s'accorde à de nombreux plats : il n'a pas ces sels organiques qui accentuent l'odeur de poisson, et ses sucres restants ajoutent du goût (avis du jeu).
+

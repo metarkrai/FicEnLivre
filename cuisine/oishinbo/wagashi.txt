@@ -1,0 +1,26 @@
+nom: Wagashi
+image: t03-wagashi-1.jpg
+planches: t03-wagashi-1.jpg | Assortiment de saison
+japonais: 和菓子
+litteral: douceur japonaise
+romaji: wagashi
+anglais: Japanese sweets
+francais: 
+en_clair: pâtisseries japonaises
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: thème
+etiquettes: 
+tome: 26, 56
+chapitre: 
+episode: 
+statut: à vérifier
+sources: 
+resume: Pâtisseries japonaises.
+
+## L'essentiel
+Souvent à base de [[anko]], riz, agar et sucres fins. Voir [[yokan]], [[monaka]], [[wasanbon]], [[kanten]], [[konpeito]].

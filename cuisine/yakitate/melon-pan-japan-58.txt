@@ -1,0 +1,40 @@
+nom: Melon pan sushi (Ja-pan n° 58)
+japonais: 
+romaji: meron pan
+anglais: melon bread
+francais: 
+en_clair: brioche à croûte biscuitée
+autres_noms: melon pan, メロンパン
+theme: fermentation
+liens: melon-pan, cuisson
+pays: Japon
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: melon pan, biscuit, melon
+tome: 4
+chapitre: 26
+pages: 41-62
+episode: 13
+note_interne: Tome 4 (p.41-62) : Azuma cuit la pâte à biscuit et la pâte à pain séparément (deux fours, p.52-53), puis les assemble avec une crème à la couleur du melon, « comme un sushi » (p.58, 62). Le jus de melon de luxe, la couleur et le rapport de temps de cuisson avancés par le manga ne sont pas repris. Aucune quantité n'est donnée ; les proportions ci-dessous sont reconstituées.
+sources: Hitachi et Toshiba (proportions de pâte à biscuit et de pain) ; voir la fiche melon-pan
+verification: 07/12/2026, reconstitué
+image: y04-melon-pan-g1.jpg
+planches: y04-melon-mixeur.jpg | Le melon passé au mixeur : p.50; y04-melon-pate-fouet.jpg | Mélanger la pâte et le jus de melon : p.53
+statut: à vérifier
+resume: Pain brioché et croûte biscuitée cuits à part puis assemblés avec une pâte de melon.
+
+## Recette simple
+### Ingrédients
+- Quelques petits pains briochés déjà cuits
+- Pour le biscuit : 100 g de farine, 40 g de beurre, 50 g de sucre et un demi-œuf
+- De la confiture ou de la pâte de melon
+
+### Étapes
+1. Mélangez le beurre et le sucre, ajoutez le demi-œuf puis la farine, et formez une pâte sablée.
+2. Étalez-la, découpez des disques de la taille des pains, tracez un quadrillage et cuisez-les à 170 °C en chaleur statique (150 °C en chaleur tournante) jusqu'à légère coloration, une dizaine de minutes.
+3. Ouvrez ou nappez le dessus des pains briochés avec une couche de confiture de melon.
+4. Posez un disque de biscuit refroidi sur chaque pain et servez tant qu'il reste croustillant.
+
+## Recette détaillée
+La cuisson séparée garde le biscuit croustillant et la mie moelleuse.

@@ -1,0 +1,40 @@
+nom: Panini yakisoba
+japonais: 
+litteral: nouilles sautées
+romaji: 
+anglais: yakisoba panini
+francais: panini yakisoba
+en_clair: sandwich pressé aux nouilles sautées
+autres_noms: 焼きそばパン
+liens: yakisoba-pan, cuisson
+pays: Japon
+saveur: salé
+familles: pain, nouilles
+type: plat
+etiquettes: yakisoba, sandwich
+tome: 4
+chapitre: 30
+pages: 141-148
+episode: 15
+note_interne: Tome 4 (p.141-148) : Azuma écrase ses petits pains avec les nouilles et la sauce façon okonomiyaki, puis les presse à chaud ; on le compare à un panini (p.147). Quantités et températures absentes du manga. Voir yakisoba-pan pour la version classique.
+sources: Delish Kitchen (yakisoba pan, nouilles à la vapeur, sauce Worcestershire, pain grillé) ; Sudachi Recipes (koppe pan)
+verification: 07/12/2026, recoupé
+image: y04-panini.jpg
+planches: y04-panini-okonomiyaki.jpg | Un pain pressé à chaud, comme un panini : p.147; y04-panini-presse.jpg | Panini pressé et grillé : p.147
+statut: à vérifier
+resume: Pain aux nouilles sautées, écrasé et grillé comme un okonomiyaki.
+
+## Recette simple
+### Ingrédients
+- 4 pains à hot-dog moelleux
+- 300 g de nouilles yakisoba précuites
+- Du chou, 150 g de porc émincé et de la sauce yakisoba (brune, douce et salée)
+
+### Étapes
+1. Faites revenir le porc dans une poêle chaude jusqu'à cuisson complète, puis ajoutez le chou émincé.
+2. Ajoutez les nouilles et la sauce, et laissez sauter jusqu'à ce que le mélange soit presque sec.
+3. Ouvrez les pains, garnissez-les généreusement de nouilles en tassant un peu avec une cuillère.
+4. Pressez fortement chaque pain dans la poêle et faites-le dorer des deux côtés avant de servir.
+
+## Recette détaillée
+Laisser réduire la sauce pour que le pain ne détrempe pas. Finir avec aonori et gingembre mariné.

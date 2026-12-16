@@ -1,0 +1,57 @@
+nom: Ramen
+japonais: ラーメン
+litteral: nouilles étirées (du chinois lamian)
+romaji: rāmen
+anglais: ramen
+francais: ramen
+en_clair: nouilles en bouillon d’origine chinoise
+autres_noms: 
+theme: nouilles
+liens: fabrication-chukamen, hiyashi-chuka, zhusheng-mian, kansui
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 2, 8, 38, 70
+chapitre: 17
+episode: 24
+image: ds-069-sq.jpg
+planches: ds-069-large.jpg |; ds-etape-0095.jpg | Préparer le miso de viande; ds-etape-0097.jpg | ; ds-etape-0098.jpg | ; ds-etape-0099.jpg | Préparer la soupe; ds-etape-0100.jpg | ; ds-etape-0094.jpg | Dresser
+statut: à vérifier
+sources: 
+resume: Nouilles en bouillon d’origine chinoise.
+
+## L'essentiel
+Quatre éléments : bouillon, assaisonnement de base, nouilles, garnitures.
+
+La nouille et sa cuisson comptent autant que le bouillon.
+
+## Technique
+La mâche (koshi) vient de la farine, de l'eau et du [[kansui]].
+
+## À savoir (tome 8)
+Le chapitre « Soupe et nouilles » juge les ramen de rue sur leurs nouilles seules : un bouillon chargé d'huile, d'épices et de condiments empêche de goûter le blé. Pour juger une nouille, on la mange avec un simple bouillon de katsuobushi. La version froide est décrite dans [[hiyashi-chuka]], avec des nouilles au bambou ([[zhusheng-mian]]).
+
+## Version du jeu DS (recette n°69)
+Ramen au miso façon Oishinbo (jeu) : niku-miso (ail à l'huile de sésame, oignon, porc, shiitake, ciboulette chinoise, miso Hatchō délayé au saké), dashi de bonite en abondance, nouilles dans le bol chaud.
+
+### Quantités du jeu DS (recette n°69, pour 2 personnes)
+- nouilles chinoises : 2 pièce(s)
+- porc haché : 200 g
+- oignon : 40 g
+- shiitake : 2 feuille(s)
+- ciboulette chinoise : 6 pièce(s)
+- ail : 2 gousse(s)
+- ciboule (négi) : 1/2 pièce(s)
+- miso Hatchō : 2 c. à soupe
+- saké : 1.5 c. à soupe
+- huile de sésame : 2 c. à soupe
+- bonite séchée (katsuobushi) : 20 g
+- shoyu clair : 3 c. à soupe
+
+Selon le jeu DS, la recette vient du tome 75, histoire n°4 du tome, « 対決！村おこし » (seconde partie). Duel pour relancer un village : Yamaoka propose d'élever volailles, porcs et bœufs en sécurité ; Kaibara pense à réconcilier deux villages.
+
+## Conseil
+Au sauté, tout préparer avant de commencer. Les ingrédients rendent de l'eau : cuire à feu vif pour l'évaporer et obtenir un hachis au [[miso|miso]] concentré. Ce ramen tient au miso de viande : lui donner un goût bien marqué.
+

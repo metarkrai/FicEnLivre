@@ -1,0 +1,53 @@
+nom: Salade tiède
+japonais: 温野菜サラダ
+litteral: salade de légumes tièdes
+romaji: on-yasai sarada
+anglais: warm salad
+francais: salade tiède
+en_clair: légumes blanchis servis tièdes avec une vinaigrette fraîche
+autres_noms: 
+theme: 
+liens: su, shoyu
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: légumes, vinaigrette, blanchi
+tome: 5
+chapitre: 42
+episode: 64
+image: t05-salade-tiede-g1.jpg
+planches: t05-salade-tiede-g1.jpg | Blanchir les légumes ; t05-salade-tiede-g2.jpg | Goûter la vinaigrette ; t05-salade-tiede-g3.jpg | Alternatives : ohitashi et wakame
+statut: à vérifier
+resume: Légumes blanchis servis tièdes, avec une vinaigrette faite juste avant.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+La salade tiède du tome 5 est faite de légumes brièvement blanchis, qui diminuent de volume et se mangent en plus grande quantité, avec une vinaigrette fraîche préparée au dernier moment. Le manga défend les assaisonnements faits maison plutôt que les sauces de bouteille.
+
+## Technique
+Les légumes sont cuits dans une eau très salée juste le temps de ramollir, puis égouttés sans les rincer à l'eau froide. L'huile et le vinaigre sont émulsionnés dans un bol, avec du sel, au moment de servir.
+
+## Recette simple
+### Ingrédients
+- 300 g de légumes variés : brocoli, carottes, haricots verts, petits choux
+- 2 cuillères à soupe d'huile d'olive ou de tournesol, 1 cuillère à soupe de [[su]] ou de jus de citron
+- 1 pincée de sel, un peu de poivre
+
+### Étapes
+1. Coupez les légumes en morceaux réguliers, du plus dur au plus tendre.
+2. Plongez-les dans de l'eau bouillante salée, en commençant par les carottes, puis le brocoli et les haricots.
+3. Égouttez-les après 1 à 3 minutes selon leur épaisseur, et laissez refroidir un instant.
+4. Mélangez l'huile, le vinaigre et le sel, versez sur les légumes encore tièdes et servez.
+
+## Recette détaillée
+Le manga mentionne plusieurs huiles (tournesol, coton, maïs, olive) et déconseille le colza : ce point reste à vérifier. En alternative, des komatsuna, des carottes et des haricots sautés à l'eau puis servis en ohitashi, ou du wakame au vinaigre.
+
+## Repères
+Le chapitre relie ce plat au thème de la beauté et de la santé par la salade.
+
+## Lexique
+- 温野菜 (おんやさい) légumes cuits servis tièdes
+- 油 (あぶら) huile

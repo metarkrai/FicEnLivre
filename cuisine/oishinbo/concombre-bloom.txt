@@ -1,0 +1,33 @@
+nom: Concombre à fleur de cire
+japonais: きゅうり
+litteral: 
+romaji: kyūri
+anglais: 
+francais: concombre
+en_clair: Poudre blanche de cire : un signe de naturel.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: légume
+type: ingrédient
+etiquettes: jeu DS, légume
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Poudre blanche de cire : un signe de naturel.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+saison: été
+
+## L'essentiel
+Le concombre sécrète une poudre blanche (bloom) contre l'évaporation. Des consommateurs la rejetant, on a créé des concombres sans bloom, mais leur peau est plus dure et la mâche moins bonne. Mieux vaut un concombre naturel.
+
+## Lexique
+- ブルーム bloom
+- きゅうり concombre

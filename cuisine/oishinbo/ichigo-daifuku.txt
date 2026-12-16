@@ -1,0 +1,55 @@
+nom: Ichigo daifuku
+japonais: いちご大福
+litteral: grand bonheur à la fraise
+romaji: ichigo daifuku
+anglais: strawberry daifuku
+francais: mochi à la fraise
+en_clair: fraise entière dans une boule de pâte de haricots rouges, enrobée de mochi
+autres_noms: 
+theme: wagashi
+liens: anko, mochi
+pays: Japon
+saveur: sucré
+familles: dessert
+type: plat
+etiquettes: wagashi, mochi, anko, fraise
+tome: 12
+chapitre: 103
+episode: 
+image: t12-ichigo-daifuku-g1.jpg
+planches: t12-ichigo-daifuku-g1.jpg | Coupé en deux : la fraise entière dans l'anko
+statut: à vérifier
+resume: Fraise entière enrobée d'anko puis de mochi : l'acidité du fruit relève le sucre du haricot rouge.
+note_interne: Dans le chapitre, un client apporte ces daifuku à une confiserie de senbei pour illustrer une nouveauté qui a plu ; la boutique garde finalement ses senbei au shōyu. Le chapitre dit que l'idée est née dans une boutique de Tokyo avant de se répandre. Aucune quantité.
+sources: 
+verification: Cuisson du mochi au micro-ondes ou à la vapeur : temps à vérifier.
+
+## L'essentiel
+Une fraise entière est enrobée d'anko, la pâte sucrée de haricots rouges, puis d'une fine couche de mochi. À la coupe, on voit la fraise au centre. L'acidité du fruit équilibre la douceur de l'anko.
+
+## Technique
+La fraise doit être bien mûre, lavée et parfaitement séchée, sinon l'eau fait glisser l'anko. L'anko est de préférence lisse (koshian). Le mochi se prépare avec de la farine de riz gluant, étalé et saupoudré de fécule pour ne pas coller.
+
+## Recette simple
+### Ingrédients
+- 6 fraises moyennes, bien mûres, queues retirées
+- 200 g d'anko lisse
+- 100 g de farine de riz gluant (shiratamako), 120 ml d'eau et 40 g de sucre
+- De la fécule de pomme de terre pour saupoudrer
+
+### Étapes
+1. Séchez soigneusement les fraises, puis divisez l'anko en six parts égales et aplatissez chaque part dans la main.
+2. Enveloppez chaque fraise dans une part d'anko, pointe vers le haut ou le bas selon la présentation, en fermant bien.
+3. Délayez la farine de riz gluant dans l'eau avec le sucre, couvrez et cuisez au micro-ondes en deux fois, en remuant au milieu, jusqu'à ce que la pâte soit translucide et collante.
+4. Versez la pâte chaude sur un plateau saupoudré de fécule, laissez tiédir et divisez-la en six morceaux.
+5. Étirez chaque morceau en rond, posez dessus une fraise enrobée d'anko et refermez en pinçant le dessous.
+6. Servez dans la journée, de préférence frais.
+
+
+## Repères
+Le dessert est une invention de pâtissier-confiseur qui s'est répandue dans tout le pays.
+
+## Lexique
+- 苺 (いちご) fraise
+- 大福 (だいふく) mochi fourré
+- 餡 (あん) pâte de haricots rouges

@@ -1,0 +1,48 @@
+nom: Confiture de pruneaux
+japonais: プルーンジャム
+litteral: 
+romaji: purūn jamu
+anglais: 
+francais: 
+en_clair: pruneaux dénoyautés, sucre, cinq minutes
+autres_noms: 
+theme: 
+liens: 
+pays: Occident
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, confiture
+tome: 34
+chapitre: 
+episode: 
+image: ds-111-sq.jpg
+planches: ds-111-large.jpg |; ds-etape-0385.jpg | Ouvrir et couper les prunes, Ajouter le sucre et chauffer; ds-etape-0386.jpg | ; ds-etape-0387.jpg | Écumer et finir; ds-etape-0384.jpg | 
+statut: à vérifier
+resume: Pruneaux coupés en deux et sucrés, feu fort puis moyen, écumés.
+note_interne: Fiche tirée du jeu DS (recette n°111) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°111
+verification: 
+conservation: se garde longtemps
+
+## L'essentiel
+Rapide et tenue.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- pruneaux : 300 g
+- sucre : 100 g
+
+### Étapes
+1. Coupez les pruneaux en deux, dénoyautez, mettez le sucre.
+2. Feu fort, puis moyen quand le sucre fond ; écumez la mousse blanche ; 5 min.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 34, histoire n°5 du tome, « 宝石のジャム ». Un conférencier cherche un goût de confiture d'enfance ; Yamaoka lui offre des pruneaux.
+
+## Conseil
+Au Japon, la prune est surtout connue séchée et les prunes fraîches sont rares, mais c'est la fraîche qu'il faut. En confiture, elle est très bonne ; ne pas trop réduire pour garder la forme et la texture du fruit.
+
+## Lexique
+- プルーン pruneau
+- ジャム confiture

@@ -1,0 +1,24 @@
+nom: Cuisine de Miyagi
+japonais: 宮城の郷土料理
+romaji: Miyagi
+anglais: Miyagi cuisine
+francais: 
+en_clair: Nord-Est : mer riche, riz et mochi
+autres_noms: 
+theme: regions
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: région
+etiquettes: 
+tome: 75
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Nord-Est : mer riche, riz et mochi.
+
+## L'essentiel
+Hoya (ascidie), hokki-meshi (riz à la palourde), nombreux mochi dont le zunda aux edamame, hatto-jiru.

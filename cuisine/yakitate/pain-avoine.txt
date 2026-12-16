@@ -1,0 +1,36 @@
+nom: Pain à l'avoine
+japonais: 
+romaji: 
+anglais: oat bread
+francais: pain à l'avoine
+en_clair: pain rustique aux flocons
+autres_noms: 
+theme: farines
+liens: 
+pays: Japon
+saveur: salé
+familles: pain, céréale
+type: plat
+etiquettes: avoine
+tome: 
+chapitre: 
+episode: 5
+image: 
+statut: à vérifier
+resume: Pain rustique aux flocons d'avoine.
+
+## Recette simple
+### Ingrédients
+- 400 g de farine T65 et 100 g de flocons d'avoine
+- 350 ml d'eau
+- 10 g de sel, 15 g de miel et 5 g de levure sèche
+
+### Étapes
+1. Versez une partie de l'eau bien chaude sur les flocons d'avoine et laissez-les gonfler 30 minutes.
+2. Ajoutez la farine, le reste d'eau, le miel, le sel et la levure, puis pétrissez le tout.
+3. Laissez lever une première fois, façonnez le pain, puis laissez-le lever une seconde fois sous un linge.
+4. Cuisez 35 minutes à 220 °C en chaleur statique (200 °C en chaleur tournante), jusqu'à ce que le dessous sonne creux quand vous le tapotez.
+
+## Recette détaillée
+Pour une mie plus haute avec des flocons, on peut ajouter une cuillère à soupe de gluten de blé en poudre (voir [[gluten]]).
+Torréfier les flocons avant trempage renforce le goût de noisette.

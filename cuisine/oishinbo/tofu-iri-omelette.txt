@@ -1,0 +1,56 @@
+nom: Omelette fourrée au tofu sauté
+japonais: 豆腐の炒り煮オムレツ
+litteral: 
+romaji: tōfu no iri-ni omuretsu
+anglais: 
+francais: 
+en_clair: omelette repliée sur du tofu émietté mijoté, à la manière d'une omelette de riz
+autres_noms: 
+theme: 
+liens: tofu, dashi, shoyu, mirin, omelette-nature
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, omelette, tofu
+tome: 46
+chapitre: 
+episode: 
+image: ds-074-sq.jpg
+planches: ds-074-large.jpg |; ds-etape-0131.jpg | Émietter le tofu, Couper les ingrédients; ds-etape-0132.jpg | Préparer l'iri-ni; ds-etape-0133.jpg | ; ds-etape-0134.jpg | Ajouter l'œuf; ds-etape-0136.jpg | Envelopper dans l'œuf
+statut: à vérifier
+resume: Tofu émietté sauté jusqu'à évaporation au dashi, carotte et shiitake, replié dans une omelette.
+note_interne: Fiche tirée du jeu DS (recette n°74) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°74
+verification: 
+
+## L'essentiel
+Le tofu bien égoutté, émietté à la main, mijote avec carotte et shiitake en julienne dans dashi, shoyu, mirin à feu vif jusqu'à disparition du liquide. Œufs salés remués vite, garniture d'un côté, repli de l'autre.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- œufs : 3 pièce(s)
+- tofu : 1/2 bloc(s)
+- carotte : 1/3 pièce(s)
+- shiitake séchés : 2 pièce(s)
+- dashi de kombu et de bonite : 2/3 tasse(s) de 200 ml
+- shoyu : 1.5 c. à soupe
+- mirin : 1.5 c. à soupe
+- sel : 1 pincée
+- huile : 2/3 c. à soupe
+
+### Étapes
+1. Mijotez carotte, shiitake et tofu émietté dans dashi, shoyu, mirin à feu vif jusqu'à ce que le liquide ait disparu.
+2. Versez les œufs salés dans la poêle huilée, remuez vite.
+3. À mi-cuisson, garniture d'un côté, repliez l'autre côté.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 46, histoire n°4 du tome, « 父の卵料理 ». Une employée d'un glacier présente son fiancé à son père.
+
+## Conseil
+Le [[tofu|tofu]] de l'iri-ni se met à la fin pour une bonne texture. L'omelette est baveuse ; l'enrouler autour de l'iri-ni et manger chaud.
+
+## Lexique
+- 炒り煮 (いりに) mijoté à sec
+- 豆腐 tofu
+- オムレツ omelette

@@ -1,0 +1,55 @@
+nom: Menu de légumes sans huile
+japonais: 野菜のフルコース
+litteral: plein repas de légumes
+romaji: yasai no furu kōsu
+anglais: vegetable course menu without oil
+francais: menu de légumes sans matière grasse
+en_clair: repas de huit plats de légumes cuisinés sans huile, beurre ni crème, pour qui doit rester maigre
+autres_noms: 
+theme: 
+liens: consomme, daikon-frais, boeuf-choix, kisu-unohana-ae
+pays: France
+saveur: salé
+familles: légume
+type: plat
+etiquettes: légumes, sans huile, menu, cuisine française, régime
+tome: 7
+chapitre: 60-61
+episode: 67
+image: t07-legumes-g9.jpg
+planches: t07-legumes-g9.jpg | Endives à la sauce d'herbes ; t07-legumes-g1.jpg | Tomates à la provençale ; t07-legumes-g2.jpg | Courgettes grillées à l'estragon ; t07-legumes-g3.jpg | Julienne de céleri au vinaigre ; t07-legumes-g4.jpg | Carotte et luzerne au citron vert ; t07-legumes-g5.jpg | Pois gourmands, sauce de poivron rouge ; t07-legumes-g6.jpg | Daikon au consommé ; t07-legumes-g7.jpg | Kaiware et tomate fraîche ; t07-legumes-g8.jpg | Tartare de bœuf maigre sans huile
+statut: à vérifier
+resume: Huit plats de légumes cuits sans corps gras, dont de la viande maigre crue, pour concilier plaisir et faible apport en calories.
+note_interne: Le manga ne donne pas de quantités : la fiche reprend les plats montrés et leur assaisonnement. Le plat de viande (60 g de bœuf maigre hachée) et le fait que le menu soit sans huile sont dans le texte ; les recettes ci-dessous sont reconstituées. Épisode 67 de l'anime : tableau de référence.
+sources: 
+verification: Plats relus sur l'exemplaire ; recettes reconstituées, non recoupées en ligne.
+
+## L'essentiel
+Le chef d'un restaurant français prépare à un boxeur un repas de légumes, sans huile, sans beurre et sans crème : la richesse vient des herbes, des acidités (vinaigre, citron vert) et de la cuisson à feu doux. Le chapitre conclut que la cuisine française, riche en matières grasses, manque de légumes en plat principal, alors que les cuisines japonaise et chinoise leur laissent la première place.
+
+## Technique
+Pour tenir sans matière grasse : cuire les légumes au bouillon ou à la vapeur, relever avec des herbes fraîches (estragon, cerfeuil), du vinaigre, du jus de citron vert, des tomates fraîches et des légumes amers, dresser croquant et chaud. Le plat de viande est un tartare de bœuf maigre sans huile, hachée finement, assaisonné d'herbes et de condiments, servi en petite portion (environ 60 g).
+
+## Recette simple
+### Ingrédients
+- 2 endives, 4 petites tomates, 2 courgettes, 1 branche de céleri, 1 carotte, 100 g de pois gourmands
+- 1 poireau, 1/2 radis noir ou daikon, 1 petite poignée de germes de luzerne
+- Estragon frais, 2 citrons verts, 2 cuillères à soupe de vinaigre, bouillon de bœuf dégraissé
+- 60 g de bœuf maigre haché pour le tartare
+
+### Étapes
+1. Taillez la branche de céleri et la carotte en fine julienne, assaisonnez-les d'un trait de vinaigre seulement, sans huile.
+2. Grillez les courgettes en lamelles sur une poêle sèche antiadhésive, puis parfumez-les d'estragon haché.
+3. Faites cuire les tomates 10 minutes au four à 160 °C avec de l'ail et des herbes de Provence, sans huile.
+4. Pochez les endives 10 minutes dans un bouillon dégraissé, servez-les avec une sauce d'herbes fraîches mixées.
+5. Faites mijoter le poireau et le daikon en rondelles dans le consommé ([[consomme]]) jusqu'à ce qu'ils soient fondants.
+6. Mélangez le bœuf haché avec des herbes, du vinaigre et un peu de sel, sans huile, et servez-le en boule avec une feuille de salade.
+
+## Recette détaillée
+Les huit plats du menu : endives (sauce d'herbes d'Antibes), tomates à la provençale, courgettes grillées à l'estragon, julienne de céleri au vinaigre, salade de carotte et de luzerne au citron vert, pois gourmands et sauce au poivron rouge, asperges vertes et citron, tartare de bœuf maigre ; suivis d'un daikon au consommé et de poireaux en bouillon, avec des germes de radis (kaiware) en sauce de tomate fraîche.
+
+## Lexique
+- 野菜 (やさい) légume
+- フルコース (ふるこーす) menu complet
+- 油 (あぶら) huile, graisse
+- 酢 (す) vinaigre

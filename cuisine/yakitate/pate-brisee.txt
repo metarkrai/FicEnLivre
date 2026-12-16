@@ -1,0 +1,52 @@
+nom: Pâte brisée
+japonais: パートブリゼ
+litteral: 
+romaji: pāto burize
+anglais: shortcrust pastry
+francais: Pâte brisée
+en_clair: pâte à tarte salée ou peu sucrée, faite de farine, beurre et un peu d'eau
+autres_noms: 
+theme: pates-patisserie
+liens: pate-sablee, pate-sucree, pate-feuilletee-rapide
+pays: France
+saveur: neutre
+familles: pâtisserie
+type: fabrication
+etiquettes: pâte de pâtisserie, tarte, beurre froid, fraisage
+tome: 
+chapitre: 
+pages: 
+episode: 
+image: 
+statut: à vérifier
+resume: pâte à tarte salée ou peu sucrée, faite de farine, beurre et un peu d'eau
+note_interne: Fiche ajoutée à la demande de l'utilisateur (pâtes de pâtisserie), hors manga. Quantités recoupées en ligne le 07/12/2026, cuisson à tester.
+sources: Michelin Guide (Relaxnews, 2020, 250 g de farine, 125 g de beurre) ; Thermomix (150/75/50)
+verification: 07/12/2026
+
+## L'essentiel
+La plus simple des pâtes à tarte : farine, beurre froid, sel, un peu d'eau. Elle sert pour les tartes et quiches. Elle est plus ferme que la [[pate-sablee]], moins friable.
+
+## Technique
+Le beurre froid en dés est enrobé par la farine du bout des doigts (sablage), puis on lie avec l'eau froide et on « fraise » : on écrase la pâte du talon de la main pour la rendre homogène sans la pétrir. Repos au frais 30 minutes avant d'étaler.
+
+## À savoir
+Trop travaillée, la pâte devient élastique et se rétracte à la cuisson. Piquer le fond à la fourchette ; pour une tarte garnie de crème, cuire à blanc 15 à 20 minutes à 180 °C en chaleur statique (160 °C en chaleur tournante).
+
+## Recette simple
+### Ingrédients (pour 1 fond de tarte de 28 à 30 cm)
+- 250 g de farine
+- 125 g de beurre froid en dés
+- 5 g de sel (1 cuillère à café rase)
+- 5 à 6 cl d'eau froide (environ 50 à 60 ml)
+
+### Étapes
+1. Mélangez la farine et le sel, ajoutez le beurre et frottez du bout des doigts jusqu'à obtenir un sable grossier.
+2. Versez l'eau froide en une fois et rassemblez la pâte sans la pétrir.
+3. Fraisez la pâte une ou deux fois du talon de la main, formez une boule aplatie et filmez.
+4. Laissez reposer 30 minutes au réfrigérateur, puis étalez sur 3 mm.
+5. Garnissez ou cuisez à blanc 15 à 20 minutes à 180 °C (160 °C en chaleur tournante).
+
+## Lexique
+- パート・ブリゼ pâte brisée
+- 生地 (きじ) pâte

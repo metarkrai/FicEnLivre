@@ -1,0 +1,55 @@
+nom: Bar en papier hōsho (hōsho-yaki)
+japonais: 鱸の奉書焼き
+litteral: bar grillé dans du papier hōsho
+romaji: suzuki no hōsho-yaki
+anglais: sea bass in hōsho paper
+francais: bar en papillote de papier hōsho
+en_clair: bar cuit à l'étuvée dans un papier japonais mouillé
+autres_noms: 
+theme: shimane
+liens: shimane, suzuki-arai, sake, shoyu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: poisson, papillote, papier, Matsue
+tome: 5
+chapitre: 37
+episode: 43
+image: t05-suzuki-hosho-g1.jpg
+planches: t05-suzuki-hosho-g1.jpg | Le bar enveloppé dans le papier ; t05-suzuki-hosho-g2.jpg | Ouvrir le paquet à table
+statut: à vérifier
+resume: Bar enveloppé de papier hōsho mouillé et cuit sans perdre ses arômes, servi au ponzu.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Dans le hōsho-yaki, le bar est enveloppé dans plusieurs feuilles de papier japonais hōsho, mouillées, et cuit à chaleur douce : le papier retient la vapeur et tous les arômes, et le poisson se cuit à l'étuvée dans son propre jus. On sert le poisson à table, en ouvrant le papier, avec un ponzu.
+
+## Technique
+Le papier mouillé ne brûle pas tant qu'il garde son humidité, ce qui permet de cuire au grill ou au four sans rien dessécher. Le bar d'été de Kantō est de bonne qualité, mais le manga préfère celui de l'hiver de Matsue, plus gras.
+
+## Recette simple
+### Ingrédients
+- 2 filets de bar de 150 g avec la peau, très frais, ou un poisson blanc de même texture
+- 1 cuillère à soupe de saké et 1 pincée de sel
+- 4 feuilles de papier sulfurisé, ou de papier hōsho si l'on en trouve, plus de l'eau pour les mouiller
+- Pour servir : du ponzu (soja et agrumes), du daikon râpé
+
+### Étapes
+1. Salez légèrement les filets des deux côtés, puis arrosez-les de saké et laissez-les reposer 10 minutes.
+2. Mouillez les feuilles de papier, essorez-les un peu et posez un filet au centre de deux feuilles superposées.
+3. Repliez les bords en serrant bien pour faire un paquet étanche, côté pli dessous.
+4. Faites cuire le paquet au four à 200 °C ou au grill moyen pendant 12 à 15 minutes, sans faire sécher le papier.
+5. Ouvrez à table et servez le poisson avec du ponzu et du daikon râpé.
+
+## Recette détaillée
+Plus le papier est mouillé, plus la cuisson est douce ; si le papier commence à roussir, arrosez-le d'un peu d'eau. Le bar de lagune garde parfois une odeur de vase : choisissez-le très frais, et videz-le sans attendre.
+
+## Repères
+Spécialité de Matsue (Shimane), cuite pour le seigneur Matsudaira Fumai selon la légende : les pêcheurs lui auraient servi un poisson dans du papier pour ne pas lui donner du poisson couvert de cendres.
+
+## Lexique
+- 奉書 (ほうしょ) papier japonais épais
+- 蒸し焼き (むしやき) cuit à l'étuvée

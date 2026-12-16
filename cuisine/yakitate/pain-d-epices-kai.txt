@@ -1,0 +1,63 @@
+nom: Pain d'épices Kai (Lu-Pan 3)
+japonais: 
+litteral: 
+romaji: 
+anglais: spice bread
+francais: pain d'épices
+en_clair: pain d'épices au miel, avec fruits secs, noix et fruits broyés
+autres_noms: Lu-Pan numéro 3, pain d'épices de Suwabara
+theme: pates-patisserie
+liens: ble-germe
+pays: France
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: pain d'épices, miel, épices, fruits secs, Monaco
+tome: 8
+chapitre: 64-67
+pages: 81-151
+episode: 
+image: y08-pain-epices.jpg
+planches: y08-liste-34.jpg | Les 34 ingrédients de la seconde épreuve : p.105; y08-medailles.jpg | Les médailles d'ingrédients de la machine à sous : p.105; y08-pomme-ecrasee.jpg | Kai écrase une pomme à main nue : p.116; y08-ingredients-planche.jpg | Les ingrédients de Kayser (planche de fruits, bouteille) : p.109
+statut: à vérifier
+resume: Pain d'épices de Suwabara (Lu-Pan 3) fait avec les 34 ingrédients tirés à la machine à sous, tous broyés à la main.
+note_interne: Tome 8 lu page par page. Seconde épreuve de la Monaco Cup (p.81-151) : machine à sous ; chaque équipe reçoit des médailles portant un nom d'ingrédient et doit tous les utiliser, sous peine de disqualification (p.97-99). Suwabara tire 300 médailles, environ 34 sortes (p.104-105). Il choisit un pain d'épices, le « Lu-Pan numéro 3 » (p.115-117, 118-119) : le miel, les épices, les fruits et les noix se fondent dans une pâte brune. Il écrase les ingrédients avec la force de ses mains (pomme écrasée à main nue p.116, 151). Le Pierrot ne trouve pas la pomme (p.134-137), puis la goûte et note 5 sur 5 (p.148-149). Il est décrit comme « pain épicé au jus mixte, rehaussé par le croquant des noix » (p.151). Un mixeur est conseillé p.152. Le manga ne donne aucune quantité. La France (Kayser) fait un kouglof au miel (p.110), sans détail.
+sources: recette de pain d'épices au miel de sapin (ideoz.fr : 350 g de miel, 125 g de farine de blé, 125 g de farine de seigle, 40 g de sucre roux, 10 g de levure chimique, 2 œufs, 10 cl de lait, environ 1 h au four) ; recette de pain d'épices (les-calories.com : four à 160 °C, 45 à 60 minutes) ; recette de Christophe Felder (e-sante.fr : 135 ml de lait, 360 g de miel, 40 g de farine T45, 225 g de farine de seigle, 15 g de levure chimique)
+verification: 13/12/2026, base recoupée sur plusieurs recettes ; ajouts de fruits et de noix de ma propre adaptation, non testés
+
+## L'essentiel
+Le pain d'épices est un gâteau de miel et de farine (souvent de seigle) parfumé aux épices : cannelle, gingembre, anis, girofle, cardamome. Dans le manga, Suwabara doit utiliser 34 ingrédients de la machine à sous (beurre, sucre, œuf, miel, sel, raisin, écorces d'orange et de cédrat, pruneau, cacao, amandes, cannelle, muscade, cardamome, rhum, cognac, cerise, myrtille, ananas, xérès, anis, fenouil, macadamia, poire, abricot, figue, noix, noisette, vin rouge, vin blanc, pomme). Le pain d'épices, déjà riche en saveurs, absorbe bien ce mélange, alors qu'un pain ordinaire s'y perdrait.
+
+## Technique
+- Pour un pain d'épices tendre, on fait tiédir le miel pour le fluidifier, puis on le mélange aux œufs, au lait et à la farine tamisée avec les épices et la levure.
+- Les fruits frais (pomme, poire) apportent de l'eau : on réduit un peu le lait. Les fruits secs et les noix se hachent finement pour ne pas couler au fond du moule.
+- Cuisson douce pour sécher sans brûler le miel. Le pain d'épices est meilleur après un ou deux jours, enveloppé.
+- Dans le manga, les ingrédients sont écrasés à la main ; à la maison, un mixeur ou un couteau fait mieux et plus sûr.
+
+## À savoir
+- Contient gluten, œufs, lait, fruits à coque (amande, noix, noisette, macadamia) et, selon les ingrédients, alcool et sulfites.
+- Ce n'est pas un Ja-pan : c'est un « Lu-Pan », le pain créé par Suwabara (Kai) au cours du tournoi de Monaco.
+- Le manga ne donne aucune quantité ; ne cherchez pas à employer vraiment les 34 ingrédients, la version ci-dessous en garde une dizaine.
+
+## Recette simple
+Pour un moule à cake de 22 cm, une dizaine de tranches.
+
+### Ingrédients
+- 350 g de miel (de sapin ou de fleurs) et 40 g de sucre roux
+- 125 g de farine de blé et 125 g de farine de seigle
+- 10 g de levure chimique
+- 2 œufs et 10 cl de lait
+- 2 c. à café d'épices à pain d'épices (cannelle, gingembre, anis, girofle), 1 pincée de cardamome
+- Adaptation « Kai » : 1 pomme râpée fine, 40 g de fruits secs hachés (raisins, figues, abricots, pruneaux), 40 g de noix et de noisettes concassées, 30 g d'écorces d'orange confites, 1 c. à soupe de rhum (facultatif)
+
+### Étapes
+1. Préchauffez le four à 160 °C en chaleur statique (140 °C en chaleur tournante) ; beurrez le moule ou chemisez-le.
+2. Faites tiédir le miel avec le sucre, laissez presque refroidir, puis ajoutez les œufs et le lait.
+3. Mélangez les farines, la levure et les épices, versez sur le liquide et mélangez sans insister.
+4. Incorporez la pomme, les fruits secs, les noix, les écorces et le rhum.
+5. Versez dans le moule et cuisez 45 à 60 minutes (40 à 50 minutes en chaleur tournante), jusqu'à ce que la lame d'un couteau en ressorte sèche.
+6. Laissez refroidir, démoulez et enveloppez ; laissez reposer au moins une nuit avant de servir.
+
+## Lexique
+- pain d'épices : « spice bread » en anglais ; « pain d'épice » est la forme courante en Bourgogne et à Dijon
+- kouglof : brioche alsacienne à la forme de bonnet d'archevêque (Kugelhopf), cité p.110

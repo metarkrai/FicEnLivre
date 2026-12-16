@@ -1,0 +1,52 @@
+nom: Livarot
+japonais: リヴァロ
+litteral: 
+romaji: rivaro
+anglais: Livarot
+francais: livarot
+en_clair: fromage normand à croûte lavée, très odorant
+autres_noms: 
+theme: fromages
+liens: fromages, kusaya, funazushi
+pays: Japon
+saveur: salé
+familles: laitage
+type: ingrédient
+etiquettes: fromage, croûte lavée, Normandie
+tome: 5
+chapitre: 40
+episode: 
+image: t05-livarot-g1.jpg
+planches: t05-livarot-g1.jpg | Tranches de livarot
+statut: à vérifier
+resume: Fromage normand de lait de vache à croûte lavée, ceinturé de lisières.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le livarot est un fromage de lait de vache de Normandie, à croûte lavée orangée, à l'odeur très prononcée mais à la pâte souple et douce. Le tome 5 le met en parallèle avec le [[kusaya]] et le [[funazushi]] comme exemples d'odeurs fortes qui cachent des saveurs fines.
+
+## Technique
+Le fromage est affiné en cave humide pendant plusieurs semaines, brossé et lavé à l'eau salée ; on le sert à température ambiante, en tranches, avec du pain et du cidre. Il se conserve enveloppé dans du papier, au bac à légumes.
+
+## Recette simple
+### Ingrédients
+- 1 livarot bien affiné, sorti du réfrigérateur 1 heure avant
+- 4 tranches de pain de campagne
+- 1 verre de cidre brut ou de vin blanc sec
+
+### Étapes
+1. Sortez le fromage 1 heure à l'avance, pour que la pâte devienne souple.
+2. Coupez-le en lamelles, croûte comprise, ou retirez la croûte si son goût est trop fort.
+3. Servez avec le pain et le cidre.
+
+## Recette détaillée
+La croûte se mange, mais son goût est plus marqué : il est possible de la retirer. On évite de couper le fromage trop longtemps à l'avance, car l'odeur se développe à l'air.
+
+## Repères
+Fromage AOP de la région du Pays d'Auge, en Normandie.
+
+## Lexique
+- チーズ (ちーず) fromage
+- 洗いチーズ (あらいちーず) fromage à croûte lavée

@@ -1,0 +1,33 @@
+nom: Nori d'Asakusa
+japonais: 浅草海苔
+litteral: 
+romaji: Asakusa nori
+anglais: 
+francais: 
+en_clair: Nori historiquement cultivé près d'Asakusa.
+autres_noms: 
+theme: 
+liens: nori-tsukudani-gohan
+pays: Japon
+saveur: 
+familles: algue
+type: ingrédient
+etiquettes: jeu DS, algue, Tokyo
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Nori historiquement cultivé près d'Asakusa.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+saison: hiver
+
+## L'essentiel
+Le nom vient de l'élevage de nori près de la côte d'Asakusa. Aujourd'hui il n'y en a plus dans la baie de Tokyo et la variété a été remplacée par d'autres qui poussent vite, plus grandes et plus productives, mais moins bonnes. Le vrai est devenu rare.
+
+## Lexique
+- 浅草海苔 (あさくさのり) nori d'Asakusa
+- 海苔 (のり) algue nori

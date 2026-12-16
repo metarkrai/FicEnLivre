@@ -1,0 +1,32 @@
+nom: Presse-purée
+japonais: マッシャー
+litteral: 
+romaji: masshā
+anglais: 
+francais: 
+en_clair: Presse à pommes de terre.
+autres_noms: 
+theme: 
+liens: jagaimo-butter-ni
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Presse à pommes de terre.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°25
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+La pomme de terre ressort par les petits trous quand on appuie dessus ; essayer plusieurs pressions pour trouver sa texture préférée.
+
+## Lexique
+- マッシャー presse-purée
+- マッシュポテト purée

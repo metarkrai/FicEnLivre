@@ -1,0 +1,33 @@
+nom: Carotte biologique
+japonais: 有機栽培の人参
+litteral: 
+romaji: yūki saibai no ninjin
+anglais: 
+francais: carotte
+en_clair: Une carotte bio est douce et parfumée, selon le jeu.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: légume
+type: ingrédient
+etiquettes: jeu DS, légume, bio
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Une carotte bio est douce et parfumée, selon le jeu.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+saison: automne, hiver
+
+## L'essentiel
+Sans pesticides, elle est sucrée, parfumée, juteuse, proche d'un fruit. Une carotte ordinaire serait verte au goût, âpre et amère, ce qui expliquerait que des enfants la rejettent. Le jeu estime que trop de pesticides abîme déjà le goût avant toute question de sécurité.
+
+## Lexique
+- 有機栽培 (ゆうきさいばい) culture bio
+- 人参 (にんじん) carotte

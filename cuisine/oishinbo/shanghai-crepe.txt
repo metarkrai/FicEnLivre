@@ -1,0 +1,62 @@
+nom: Crêpe de Shanghai
+japonais: 上海風クレープ
+litteral: 
+romaji: Shanhai-fū kurēpu
+anglais: 
+francais: 
+en_clair: crêpe d'œuf garnie de soboro de bœuf et de ciboule, roulée
+autres_noms: 
+theme: 
+liens: shoyu, sake, chine
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, crêpe
+tome: 85
+chapitre: 
+episode: 
+image: ds-047-sq.jpg
+planches: ds-047-large.jpg |; ds-etape-0583.jpg | Préparer le soboro de bœuf, Préparer la pâte à crêpe, Cuire la pâte; ds-etape-0584.jpg | ; ds-etape-0586.jpg | Garnir et rouler la crêpe
+statut: à vérifier
+resume: Crêpe salée à l'œuf étalé, garnie de bœuf mijoté émietté et de ciboule.
+note_interne: Fiche tirée du jeu DS (recette n°47) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°47
+verification: 
+
+## L'essentiel
+Le bœuf haché mijote avec gingembre, saké, shoyu et sucre jusqu'à évaporation (soboro). La pâte repose 1 h ; un œuf est cassé et étalé sur la crêpe qui prend, puis garni et roulé.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- bœuf haché : 100 g
+- œufs : 2 pièce(s)
+- ciboule (négi) : 1 pièce(s)
+- gingembre : 1 morceau(x)
+- shoyu : 1 c. à soupe
+- sucre : 1.5 c. à soupe
+- saké : 1/2 c. à soupe
+- huile de sésame : 2 c. à café
+
+Pâte à crêpes :
+- farine de blé : 100 g
+- œufs : 1 pièce(s)
+- lait : 200 ml
+- sel : un peu
+
+### Étapes
+1. Mijotez le bœuf avec gingembre, saké, shoyu et sucre jusqu'à évaporation.
+2. Mêlez farine, œuf battu, lait, sel ; laissez reposer 1 h.
+3. Dans une poêle huilée au sésame, versez la pâte ; quand elle prend, cassez un œuf et étalez-le au couteau.
+4. Garnissez de soboro et de ciboule, roulez par un bord.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 85, histoire n°1 du tome, « 山岡の新人教育！？ ». Un jeune employé blasé ne s'émeut de rien ; Yamaoka cherche un stimulus nouveau.
+
+## Conseil
+Superposer l'œuf à la pâte pour une crêpe moelleuse. Quand l'œuf est presque pris, poser le soboro et rouler vite. Le piquant croquant du poireau ressort.
+
+## Lexique
+- クレープ crêpe
+- そぼろ soboro
+- 上海 (シャンハイ) Shanghai

@@ -1,0 +1,49 @@
+nom: Fukucha
+japonais: 福茶
+litteral: 
+romaji: fuku-cha
+anglais: 
+francais: 
+en_clair: thé de bon augure : haricot noir grillé et nœud de kombu
+autres_noms: 
+theme: the
+liens: kuromame, kombu, the, osechi
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, thé, Nouvel An
+tome: 14
+chapitre: 
+episode: 
+image: ds-104-sq.jpg
+planches: ds-104-large.jpg |; ds-etape-0362.jpg | Torréfier à sec les haricots noirs, Griller le kombu; ds-etape-0363.jpg | Préparer le fukucha; ds-etape-0359.jpg | 
+statut: à vérifier
+resume: Thé de Nouvel An : haricot noir grillé à sec et nœud de kombu dans la tasse.
+note_interne: Fiche tirée du jeu DS (recette n°104) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°104
+verification: 
+
+## L'essentiel
+Haricots noirs grillés à sec jusqu'à ce que la peau craque ; kombu de 2 cm noué ; eau chaude versée dans la théière.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- haricots noirs : 50 g
+- kombu : 2 cm de côté×4 feuille(s)
+
+### Étapes
+1. Grillez les haricots à sec jusqu'à ce que la peau craque.
+2. Grillez le kombu.
+3. Versez l'eau chaude sur le thé, un haricot et un nœud de kombu par tasse.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 14, histoire n°5 du tome, « 究極の披露宴 » (première partie). Le duel a lieu pendant un mariage ; le maître du marié est opposé aux banquets.
+
+## Conseil
+Griller le [[kombu|kombu]] à la flamme ôte l'excès de goût de mer. Y ajouter des haricots noirs grillés renforce parfum et goût : le fukucha devient une vraie boisson et pas seulement un porte-bonheur.
+
+## Lexique
+- 福茶 (ふくちゃ) thé du bonheur
+- 黒豆 (くろまめ) haricot noir
+- 昆布 kombu

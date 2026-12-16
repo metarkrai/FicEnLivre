@@ -1,0 +1,32 @@
+nom: Moutarde de Dijon
+japonais: ディジョンマスタード
+litteral: 
+romaji: dijon masutādo
+anglais: 
+francais: moutarde de Dijon
+en_clair: Moutarde douce et piquante de Dijon.
+autres_noms: 
+theme: 
+liens: 
+pays: France
+saveur: 
+familles: condiment
+type: ingrédient
+etiquettes: jeu DS, moutarde
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Moutarde douce et piquante de Dijon.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Dijon (centre-est de la France) est une ville célèbre de la moutarde ; sa moutarde est douce en arôme avec un piquant net. On y vend de nombreuses variantes, avec des herbes par exemple.
+
+## Lexique
+- ディジョン Dijon
+- マスタード moutarde

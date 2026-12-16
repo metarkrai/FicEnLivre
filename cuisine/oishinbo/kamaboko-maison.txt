@@ -1,0 +1,60 @@
+nom: Kamaboko maison
+japonais: 蒲鉾
+litteral: épi de massette (d'après la forme d'origine)
+romaji: kamaboko
+anglais: kamaboko (steamed fish cake)
+francais: 
+en_clair: pâte de poisson blanc broyée au sel, moulée puis cuite à la vapeur
+autres_noms: かまぼこ ; 練り製品 (nerimono)
+theme: zoni
+liens: zoni, sake, mirin, dashi, katsuobushi
+pays: Japon
+saveur: salé
+familles: poisson
+type: fabrication
+etiquettes: surimi, poisson blanc, suribachi, vapeur, fête
+tome: 6
+chapitre: 45
+episode: 54
+image: t06-kamaboko-g0.jpg
+planches: t06-kamaboko-g0.jpg | Poissons blancs frais ; t06-kamaboko-g1.jpg | Lever les filets ; t06-kamaboko-g2.jpg | Hacher la chair trois fois ; t06-kamaboko-g3.jpg | Pâte dans le suribachi ; t06-kamaboko-g4.jpg | Pétrir au pilon avec le sel ; t06-kamaboko-g5.jpg | Verser dans les moules ; t06-kamaboko-g6.jpg | Planter des aiguilles de pin ; t06-kamaboko-g7.jpg | Cuire à la vapeur ; t06-kamaboko-g8.jpg | Arroser d'eau froide ; t06-kamaboko-g9.jpg | Bloc de kamaboko démoulé
+statut: à vérifier
+resume: Chair de poisson blanc hachée, pétrie au sel dans un suribachi, moulée et cuite à la vapeur.
+note_interne: Polyphosphates et goût chimique du kamaboko industriel : affirmation du manga, non vérifiée. Les noms de poissons (guchi, mutsu, okigisu, kawahagi, hamo) sont ceux de la page ; recoupement des espèces voir a-verifier.md. Étymologie (épi de massette) : explication courante, non vérifiée ici.
+sources: pref.mie.lg.jp/suigi (poisson très frais, matière froide, poissons blancs) ; ja.wikid.org (broyage au sel, texture « ashi ») ; cookpad 4884780 (vapeur 20 minutes, repos, eau glacée) ; brevet JPH0341143B2 (sel 2 à 4 % de la chair)
+verification: Étapes du manga relues sur l'exemplaire ; sel et durée de vapeur recoupés en ligne ; à confirmer en essai.
+
+## L'essentiel
+Le kamaboko maison se fait avec la seule chair d'un poisson blanc frais, de la saveur de la pâte au sel et rien d'autre : pas d'amidon, pas d'amélioreur. On ne garde que la meilleure chair de trois filets, sans partie rouge ni sanglante, qu'on broie trois fois, qu'on pétrit dans un suribachi avec du sel jusqu'à ce qu'elle devienne collante, qu'on assaisonne de saké et de mirin, puis qu'on cuit à la vapeur dans un moule. La texture ferme et élastique vient du pétrissage au sel, pas d'un additif.
+
+## Technique
+Le poisson doit être très frais et la pâte rester froide pendant tout le travail, sinon elle se relâche et perd son élasticité. Plus on pétrit après le sel, plus la pâte devient collante et plus le kamaboko sera ferme à la cuisson. Le manga choisit des poissons blancs maigres et à chair ferme : au Kantō le guchi, le mutsu, l'okigisu, avec du kawahagi pour le collant ; au Kansai le hamo. Les aiguilles de pin plantées dans la pâte brunissent à la cuisson et indiquent qu'elle est prise ; la même pâte peut aussi se modeler à la main sur une planchette.
+
+## Recette simple
+### Ingrédients
+- 3 filets de poisson blanc très frais et maigre (environ 400 g de chair nette, après avoir ôté la peau, les arêtes et les parties foncées)
+- 8 g de sel fin environ, soit 2 % du poids de chair
+- 1 cuillère à soupe de [[sake]] et 1 cuillère à café de [[mirin]]
+- Un petit moule à pain en métal ou une planchette de bois, et un suribachi avec son pilon
+
+### Étapes
+1. Levez les filets, ôtez la peau et les arêtes puis raclez la chair à la cuillère, en écartant toute zone rouge ou sanglante.
+2. Passez la chair trois fois au hachoir à viande, en la gardant froide, pour obtenir une pâte très fine.
+3. Mettez la pâte dans le suribachi et pétrissez-la au pilon avec le sel jusqu'à ce qu'elle devienne lisse, brillante et collante.
+4. Ajoutez le saké et le mirin en pétrissant, puis versez la pâte dans le moule et lissez la surface à la spatule mouillée.
+5. Piquez quelques aiguilles de pin dans la pâte, couvrez et faites cuire à la vapeur environ 20 minutes, à feu doux à moyen, en laissant un petit jour sous le couvercle.
+6. Arrosez aussitôt d'eau froide pour raffermir le bloc, puis laissez-le refroidir, démoulez-le et coupez-le en tranches.
+
+## Recette détaillée
+Plusieurs recettes domestiques laissent reposer la pâte environ une heure à température fraîche avant la vapeur, pour que la chair prenne mieux ; le manga ne montre pas ce repos. La quantité de sel est une valeur de départ (2 à 3 % de la chair) à ajuster au goût. Une pâte de poisson unique donne un goût discret : mêler deux poissons blancs rend le résultat plus parfumé. Avant d'ajouter un moule, vérifiez que la pâte atteint bien le fond et les angles, sans bulle d'air.
+
+Le kamaboko de ce chapitre se mange en tranches fines dans le [[zoni]], mais aussi nature avec un peu de [[shoyu]] et de [[wasabi]].
+
+## Repères
+Dans le manga, un vieux pompier rejette le kamaboko industriel qu'il juge trop blanc, trop dur et chimique, et le prépare lui-même pour son zōni du Nouvel An.
+
+## Lexique
+- 蒲鉾 (かまぼこ) pâte de poisson cuite à la vapeur
+- 擂り鉢 (すりばち) mortier cannelé
+- 擂る (する) broyer, piler
+- 松葉 (まつば) aiguille de pin

@@ -1,0 +1,35 @@
+nom: Faux gyokuro
+japonais: 偽玉露
+litteral: faux gyokuro
+romaji: nise-gyokuro
+anglais: fake gyokuro
+francais: faux gyokuro
+en_clair: thé ordinaire déguisé en gyokuro
+autres_noms: 
+theme: the
+liens: gyokuro, sencha
+pays: Japon
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: fraude, thé
+tome: 4
+chapitre: 34
+episode: 
+image: t04-faux-gyokuro-g1.jpg
+planches: t04-faux-gyokuro-g1.jpg | Feuilles fausses et vraies côte à côte
+statut: à vérifier
+resume: Sencha bon marché relevé d'additifs pour imiter le goût et la couleur du gyokuro.
+note_interne: Le manga décrit un glutamate et un colorant ajoutés à du sencha ; ces pratiques n'ont pas été vérifiées par une source officielle et sont données comme dans l'histoire.
+sources: 
+verification: 
+
+## L'essentiel
+Dans l'histoire, un faux gyokuro est un thé ordinaire de type [[sencha]] auquel on ajoute du glutamate pour imiter l'umami et du colorant pour la couleur verte ; il est vendu au prix du vrai. L'infusion révèle la tromperie : les feuilles ne se déroulent pas comme celles d'un vrai thé d'ombre, et le goût se dissipe vite.
+
+## Technique
+Pour distinguer un vrai gyokuro : feuilles fines comme des aiguilles, vert foncé, brillantes, sans poussière, avec un fin duvet sur les jeunes pousses ; elles se déroulent à l'infusion et donnent un liquide doux, sucré, sans amertume dominante. Un prix très bas, une odeur artificielle ou un vert trop vif sont des signaux d'alerte.
+
+## Lexique
+- 偽 (にせ) faux
+- 玉露 (ぎょくろ) gyokuro

@@ -1,0 +1,31 @@
+nom: Verre à mélange
+japonais: ミキシンググラス
+litteral: 
+romaji: mikishingu gurasu
+anglais: 
+francais: 
+en_clair: Gros verre épais pour touiller un cocktail sans le troubler.
+autres_noms: 
+theme: 
+liens: banana-cocktail
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, bar
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Gros verre épais pour touiller un cocktail sans le troubler.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°63
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Verre épais à bec ; fond arrondi pour mélanger et nettoyer plus facilement ; sert aux cocktails limpides.
+
+## Lexique
+- ミキシンググラス verre à mélange

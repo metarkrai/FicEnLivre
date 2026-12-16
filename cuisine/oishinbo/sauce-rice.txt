@@ -1,0 +1,25 @@
+nom: Sauce rice
+japonais: ソーライス
+litteral: riz à la sauce
+romaji: sōraisu
+anglais: 
+francais: 
+en_clair: riz chaud arrosé de sauce Worcestershire japonaise
+autres_noms: 
+theme: riz
+liens: 
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: 
+tome: 30
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: https://animatetimes.com/news/details.php?id=1796284328
+resume: Riz chaud arrosé de sauce Worcestershire japonaise.
+
+## L'essentiel
+Un bol de riz chaud et un filet de sauce : plat de fortune.

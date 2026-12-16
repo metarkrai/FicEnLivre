@@ -1,0 +1,33 @@
+nom: Marmite en fer
+japonais: 鉄鍋
+litteral: 
+romaji: tetsunabe
+anglais: 
+francais: poêle en fer, sukiyaki
+en_clair: Marmite en fer pour le sukiyaki, chaleur régulière.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, casserole, entretien
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Marmite en fer pour le sukiyaki, chaleur régulière.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°6
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Utilisée pour le sukiyaki, elle répartit la chaleur sur tout l'aliment et la maintient constante. Neuve, elle a une odeur de fer : la laver, l'enduire d'une fine couche d'huile et chauffer jusqu'à fumée, éteindre quand la fumée diminue, laisser refroidir ; répéter 5 à 6 fois, puis faire revenir des épluchures de légumes à l'huile d'olive.
+
+## Lexique
+- 鉄鍋 (てつなべ) marmite en fer
+- すき焼き sukiyaki
+- 鉄臭さ (てつくささ) odeur de fer

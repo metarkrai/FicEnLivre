@@ -1,0 +1,61 @@
+nom: Curry japonais
+japonais: カレーライス
+litteral: curry-riz
+romaji: karē raisu
+anglais: Japanese curry rice
+francais: curry japonais
+en_clair: curry épais lié à la farine, servi sur du riz rond collant
+autres_noms: 
+theme: 
+liens: curry-maison, curry-os-a-moelle, riz, farines-et-feculents
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: curry, roux, riz, oignon, pomme de terre
+tome: 12
+chapitre: 108, 109
+episode: 15
+image: t12-curry-japonais-g2.jpg
+planches: t12-curry-japonais-g1.jpg | Le curry japonais : riz et sauce épaisse ; t12-curry-japonais-g2.jpg | La sauce, épaisse, tient à la louche ; t12-curry-japonais-g3.jpg | Une louche de curry sur le riz ; t12-curry-japonais-g4.jpg | Un morceau de gluten de blé dans le curry
+statut: à vérifier
+resume: Curry épais lié à un roux de farine bien grillé, avec de la poudre de curry, servi sur du riz rond collant ; c'est la sauce, épaisse, qui l'oppose aux currys d'Inde ou de Java.
+note_interne: Chapitres 108-109 : un vieux maître de judo veut ouvrir un stand de curry à Ginza. Le manga définit le curry japonais par son roux, fait de farine bien grillée, qui lie une sauce épaisse sur un riz rond collant ; en Asie du Sud-Est, le curry est fluide et le riz long, sec, cuit en deux eaux. Essais de curry sans viande : morue (en dehors de saison, sans graisse, trop de goût de poisson), atsuage (bon corps mais déjà vu), nama-fu (gluten de blé cru, vu dans la cuisine végétarienne des temples) revenu à l'huile. Baleine et sanglier cités comme trop chers ou difficiles à trouver. Aucune dose lue ; la recette est celle d'un curry maison courant.
+sources: 
+verification: Dosage de la recette reconstitué, non testé. Trucs lus sur planche : seulement le tiers de la poudre torréfié, le reste ajouté cru.
+
+## L'essentiel
+Le curry japonais se reconnaît à sa sauce épaisse, onctueuse, liée par un roux de farine grillée, qui enrobe chaque grain d'un riz rond collant. Les currys d'Inde, de Java ou de Thaïlande sont fluides : leur sauce détrempe le riz, d'où l'usage d'un riz long, sec et non collant.
+
+## Technique
+- **Le roux** : de la farine grillée longtemps à feu doux avec du beurre ou de l'huile, jusqu'à belle couleur noisette et odeur de pain grillé : plus la farine est cuite, plus le goût est profond.
+- **La poudre de curry** : on ne fait griller qu'un tiers de la poudre avec la farine, ce qui donne un parfum torréfié ; on ajoute les deux autres tiers crus en fin de préparation. Griller tout chasse les arômes les plus fins.
+- **Les légumes** : oignon à fondre longuement, carotte, pomme de terre ; ail et gingembre en bonne quantité, un peu de pomme râpée pour la douceur.
+- **La viande** : porc, bœuf, mouton ou poulet, ou une alternative : gluten de blé frais (nama-fu) vite saisi à l'huile, tofu frit épais, ou un os à moelle.
+- **Le riz** : rond et collant pour la sauce épaisse. Pour un curry fluide à l'indienne, on prend du riz long : on le fait bouillir, on jette l'eau à mi-cuisson puis on le remet à cuire dans de l'eau fraîche pour qu'il soit bien sec.
+
+## Recette simple
+### Ingrédients
+- 400 g de viande de porc ou de bœuf en cubes, 2 oignons, 2 carottes, 2 pommes de terre
+- 3 gousses d'ail, un morceau de gingembre de la taille d'un pouce, la moitié d'une pomme râpée
+- 50 g de beurre, 50 g de farine, 3 cuillères à soupe de poudre de curry (une pour le roux, deux pour la fin)
+- 800 ml d'eau ou de bouillon, sel, un filet de sauce soja
+- Du riz rond cuit
+
+### Étapes
+1. Faites revenir les oignons émincés dans un peu d'huile à feu moyen, longuement, jusqu'à ce qu'ils soient bien dorés et fondants.
+2. Ajoutez la viande, l'ail et le gingembre hachés, puis la carotte et la pomme de terre en morceaux, et faites-les saisir quelques minutes.
+3. Mouillez avec l'eau ou le bouillon, portez à frémissement et laissez cuire doucement jusqu'à ce que les légumes soient tendres, en écumant.
+4. Pendant ce temps, faites fondre le beurre dans une petite casserole, ajoutez la farine et une cuillère de poudre de curry, et faites griller à feu doux en remuant sans cesse, jusqu'à belle couleur brune.
+5. Délayez ce roux avec une louche de bouillon chaud, versez-le dans la marmite, puis ajoutez les deux dernières cuillères de poudre de curry crues, la pomme râpée, le sel et la sauce soja.
+6. Laissez mijoter encore dix à quinze minutes en remuant jusqu'à ce que la sauce épaississe et nappe la louche, puis servez sur le riz chaud.
+
+
+## Repères
+Le chapitre raconte la quête d'un vrai curry de comptoir à Ginza ; le roux de farine grillée y est présenté comme ce qui fait la différence avec les currys d'Asie.
+
+## Lexique
+- カレー curry
+- 小麦粉 (こむぎこ) farine de blé
+- 生麩 (なまふ) gluten de blé frais
+- 厚揚げ (あつあげ) tofu épais frit

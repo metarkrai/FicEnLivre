@@ -1,0 +1,32 @@
+nom: Cuillères doseuses
+japonais: 計量スプーン
+litteral: 
+romaji: keiryō supūn
+anglais: 
+francais: 
+en_clair: Grande cuillère 15 cc, petite 5 cc.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, mesure
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Grande cuillère 15 cc, petite 5 cc.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°59
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Grande = 15 cc, petite = 5 cc ; trois petites font une grande.
+
+## Lexique
+- 大さじ (おおさじ) grande cuillère 15 ml
+- 小さじ (こさじ) petite cuillère 5 ml

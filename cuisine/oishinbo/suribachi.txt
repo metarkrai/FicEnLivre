@@ -1,0 +1,32 @@
+nom: Mortier japonais
+japonais: すり鉢
+litteral: 
+romaji: suribachi
+anglais: 
+francais: mortier
+en_clair: Mortier conique strié pour réduire en pâte.
+autres_noms: 
+theme: 
+liens: goma-dofu
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, mortier
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Mortier conique strié pour réduire en pâte.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°28
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Fond conique, stries verticales à l'intérieur : les ingrédients s'y accrochent et se broient sans forcer. Le verbe « suru » (frotter) sonnant comme « perdre de l'argent » aux jeux, on l'appelle aussi atari-bachi (« bol qui gagne »), et broyer se dit « ataru ».
+
+## Lexique
+- すり鉢 (すりばち) mortier
+- 当たり鉢 (あたりばち) bol porte-bonheur

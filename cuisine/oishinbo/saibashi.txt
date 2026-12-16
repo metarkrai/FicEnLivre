@@ -1,0 +1,31 @@
+nom: Baguettes de cuisine
+japonais: 菜箸
+litteral: 
+romaji: saibashi
+anglais: 
+francais: 
+en_clair: Longues baguettes pour cuire, retourner et dresser.
+autres_noms: 
+theme: 
+liens: hashi, tempura
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Longues baguettes pour cuire, retourner et dresser.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°13
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Longues baguettes de bambou ou de bois, résistantes à la chaleur, pour la friture, le sauté, les mijotés et le dressage.
+
+## Lexique
+- 菜箸 (さいばし) baguettes de cuisine

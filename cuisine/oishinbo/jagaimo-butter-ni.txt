@@ -1,0 +1,54 @@
+nom: Pommes de terre mijotées au beurre
+japonais: ジャガイモのバター煮
+litteral: 
+romaji: jagaimo no bataa-ni
+anglais: 
+francais: 
+en_clair: pommes de terre mijotées 4 h au dashi et au beurre salé
+autres_noms: 
+theme: 
+liens: dashi, katsuobushi
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, mijoté long
+tome: 54
+chapitre: 
+episode: 
+image: ds-080-sq.jpg
+planches: ds-080-large.jpg |; ds-etape-1406.jpg | Dégorger les pommes de terre; ds-etape-0166.jpg | Faire le dashi de katsuobushi; ds-etape-0167.jpg | Mijoter avec le beurre; ds-etape-0169.jpg | Mijoter encore; ds-etape-0168.jpg | 
+statut: à vérifier
+resume: Pommes de terre qui remontent puis retombent pendant une cuisson de quatre heures à très petit feu.
+note_interne: Fiche tirée du jeu DS (recette n°80) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. Le jeu cite des durées (40 min, 2 h 30, 30 min, 4 h de repos) ; la quantité de dashi est estimée.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°80
+verification: 
+saison: printemps
+
+## L'essentiel
+Très peu de sel et de sucre, beaucoup de dashi de bonite, beurre salé : après 40 min les pommes de terre remontent, retombent ; à 2 h 30 elles remontent encore. Repos de 4 h, meilleur le lendemain.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- pommes de terre : 10 pièce(s)
+- beurre : 200–225 g
+- bonite séchée (katsuobushi) : 150 g
+- sucre : un peu
+- sel : un peu
+
+### Étapes
+1. Trempez les pommes de terre pelées pour ôter l'amidon.
+2. Mettez-les dans le dashi avec sel, sucre, beurre.
+3. Mijotez à très petit feu : elles remontent après 40 min, retombent, remontent après environ 2 h 30.
+4. Encore 30 min à feu très doux ; laissez reposer 4 h.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 54, histoire n°4 du tome, « ジャガイモ嫌い！！ ». Un collègue est forcé de manger la pomme de terre qu'il déteste ; Yamaoka l'aide.
+
+## Conseil
+Les pommes de terre mijotent longtemps : feu très doux dès le début, sans les piquer aux baguettes. Une grande casserole et assez de [[dashi|dashi]] pour qu'elles y nagent.
+
+## Lexique
+- じゃが芋 pomme de terre
+- バター beurre
+- 煮る (にる) mijoter

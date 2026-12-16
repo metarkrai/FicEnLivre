@@ -1,0 +1,24 @@
+nom: Ja-pan n° 44
+pages: 5 : 168-170 ; 6 : 4-35, 79
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: pain cuit sur pétalite
+autres_noms: 
+theme: cuisson
+liens: petalite
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 5, 6
+chapitre: 
+episode: 
+image: y05-ja-pan-44.jpg
+statut: à vérifier
+resume: Pain cuit sur pétalite.
+
+## L'essentiel
+Cuisson qui s'appuie sur le rayonnement de la pierre.

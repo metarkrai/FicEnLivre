@@ -1,0 +1,33 @@
+nom: Sel naturel
+japonais: 天然の塩
+litteral: 
+romaji: tennen no shio
+anglais: 
+francais: sel de mer
+en_clair: Sel de mer qui garde ses minéraux.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: condiment
+type: ingrédient
+etiquettes: jeu DS, sel
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Sel de mer qui garde ses minéraux.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+conservation: se garde longtemps
+
+## L'essentiel
+Le sel produit par voie électrochimique est presque du chlorure de sodium pur ; il perd les autres éléments de l'eau de mer. Le sel naturel donne, en plus du salé, de la rondeur grâce aux traces d'autres minéraux, qu'aucun autre assaisonnement ne remplace.
+
+## Lexique
+- 塩 (しお) sel
+- 天然 (てんねん) naturel

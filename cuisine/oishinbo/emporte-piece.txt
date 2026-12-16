@@ -1,0 +1,31 @@
+nom: Emporte-pièces
+japonais: 型抜き
+litteral: 
+romaji: katanuki
+anglais: 
+francais: 
+en_clair: Pour découper des formes dans les aliments.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Pour découper des formes dans les aliments.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°65
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Les formes variées amusent enfants et adultes.
+
+## Lexique
+- 型抜き (かたぬき) emporte-pièce

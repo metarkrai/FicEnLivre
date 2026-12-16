@@ -1,0 +1,54 @@
+nom: Shabusuki
+japonais: しゃぶすき
+litteral: mélange de shabu-shabu et de sukiyaki
+romaji: shabusuki
+anglais: shabusuki
+francais: shabusuki
+en_clair: viande en fines tranches mijotée dans un bouillon, trempée dans une sauce à l'umeboshi
+autres_noms: 
+theme: 
+liens: umeboshi, dashi, sake, shoyu
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: boeuf, tare, umeboshi
+tome: 5
+chapitre: 41
+episode: 41
+image: t05-shabusuki-g1.jpg
+planches: t05-shabusuki-g1.jpg | La marmite de shabusuki
+statut: à vérifier
+resume: Viande de boeuf en tranches fines cuite dans un dashi frémissant, avec une sauce à l'umeboshi.
+note_interne: 
+sources: 
+verification: 
+
+## L'essentiel
+Le shabusuki cuit de très fines tranches de bœuf dans un [[dashi]] qui frémit à peine, et les trempe dans un tare (sauce) à l'[[umeboshi]]. Le bouillon ne bout jamais : un bouillon trop chaud durcit la viande et apporte de l'amertume.
+
+## Technique
+La viande est cuite rosée en quelques secondes, tranche par tranche, puis trempée dans le tare. Le tare repose sur des prunes salées cuites longuement dans du saké, puis mêlées de soja et de dashi pour une sauce acide, fruitée et douce.
+
+## Recette simple
+### Ingrédients
+- 300 g de bœuf très tendre en tranches de 1 à 2 mm, des légumes de saison, du tofu
+- 1 litre de [[dashi]]
+- Pour le tare : 10 [[umeboshi]], 1,8 litre de [[sake]] (1 sho), du [[shoyu]], du dashi
+
+### Étapes
+1. Faites cuire les umeboshi dans le saké à feu très doux jusqu'à réduire aux 7/10 du volume (environ 1,26 litre), puis laissez reposer un jour et une nuit.
+2. Mélangez 2 volumes de ce liquide avec 1 volume de shoyu et 1 volume de dashi pour préparer le tare.
+3. Portez le dashi à frémissement dans une marmite posée sur la table, sans le laisser bouillir.
+4. Passez les tranches de bœuf 3 à 5 secondes dans le bouillon, jusqu'à ce qu'elles changent de couleur, et trempez-les dans le tare.
+5. Ajoutez ensuite les légumes et le tofu, à cuire à la fin.
+
+## Recette détaillée
+Les proportions du mélange final (tare, soja, dashi) ne sont pas lues sur la planche : à ajuster au goût. Remplacez la moitié du saké par de l'eau pour un tare moins alcoolisé.
+
+## Repères
+Le plat, attribué au potier-gastronome Kitaōji Rosanjin, est présenté comme une version raffinée du sukiyaki et du shabu-shabu.
+
+## Lexique
+- 梅干し (うめぼし) prune salée
+- 割下 (わりした) sauce de base

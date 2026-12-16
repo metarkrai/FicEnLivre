@@ -1,0 +1,53 @@
+nom: Soupe simple de fèves
+japonais: 空豆のシンプルスープ
+litteral: 
+romaji: sora-mame no shinpuru sūpu
+anglais: 
+francais: 
+en_clair: purée de fèves passée au tamis, allongée de lait
+autres_noms: 
+theme: 
+liens: 
+pays: France
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, soupe
+tome: 73
+chapitre: 
+episode: 
+image: ds-084-sq.jpg
+planches: ds-084-large.jpg |; ds-etape-0195.jpg | Cuire les fèves, Cuire encore les fèves; ds-etape-0196.jpg | Passer les fèves au tamis; ds-etape-0197.jpg | ; ds-etape-0198.jpg | Ajouter le lait pour faire la soupe; ds-etape-0199.jpg | ; ds-etape-0194.jpg | 
+statut: à vérifier
+resume: Fèves cuites à l'eau salée, pelées, passées au tamis encore chaudes, allongées de lait.
+note_interne: Fiche tirée du jeu DS (recette n°84) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°84
+verification: 
+
+## L'essentiel
+Les fèves cuites dans l'eau salée se pèlent, mijotent écumées, puis se passent chaudes ; la purée revient dans le liquide, allongée de lait peu à peu.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- fèves : 20 pièce(s)
+- lait : 70 ml
+- sel : un peu
+- poivre : un peu
+- ciboulette : selon le goût
+
+### Étapes
+1. Cuisez les fèves dans l'eau salée, retirez la peau.
+2. Remettez-les dans l'eau bouillante, mijotez en écumant.
+3. Passez au tamis encore chaudes, gardez le liquide.
+4. Mêlez purée et liquide, ajoutez le lait peu à peu, sel, poivre, ciboulette.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 73, histoire n°1 du tome, « 東西新聞の危機 » (épisode 3 de la série). Un magnat des médias vexé par un maki au wasabi s'allie à un ennemi du journal.
+
+## Conseil
+Utiliser aussi le jus de cuisson des fèves. Cuire les fèves pelées juste couvertes d'eau pour ne pas diluer leur goût. Passer au [[tamis|tamis]] fin donne un velouté ; le faire tant que les fèves sont chaudes, sinon c'est collant.
+
+## Lexique
+- 空豆 (そらまめ) fève
+- スープ soupe
+- 牛乳 (ぎゅうにゅう) lait

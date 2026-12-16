@@ -1,0 +1,56 @@
+nom: Riz au poulet
+japonais: 鶏めし
+litteral: 
+romaji: tori-meshi
+anglais: 
+francais: 
+en_clair: riz garni de poulet et de bardane sautés, mêlé au bol
+autres_noms: 
+theme: 
+liens: riz, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, riz
+tome: 45
+chapitre: 
+episode: 
+image: ds-035-sq.jpg
+planches: ds-035-large.jpg |; ds-etape-0552.jpg | Préparer les ingrédients, Sauter les ingrédients; ds-etape-0553.jpg | ; ds-etape-0554.jpg | ; ds-etape-0555.jpg | Mêler les ingrédients au riz
+statut: à vérifier
+resume: Garniture de peau et chair de cuisse sautées au wok avec la bardane, posée sur le riz et mêlée.
+note_interne: Fiche tirée du jeu DS (recette n°35) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°35
+verification: 
+
+## L'essentiel
+Peau et chair sont séparées : la peau rend sa graisse, la chair blanchit avec une pincée d'ail, puis la bardane (râpée en copeaux, trempée) est assaisonnée de saké, sucre, shoyu jusqu'à ce que le jus presque disparaisse.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- cuisse de poulet : 1 tranche(s)
+- bardane : 1 pièce(s)
+- ail : 1 gousse(s)
+- shoyu : 2 c. à soupe
+- sucre : 1 c. à soupe
+- saké : 2 c. à soupe
+- riz cru : 2 gō (180 ml de riz)
+
+### Étapes
+1. Séparez peau et chair, hachez grossièrement.
+2. Gratter la bardane, la râper en copeaux, la tremper dans l'eau.
+3. Au wok chaud, faites croustiller la peau, ajoutez ail et chair jusqu'à blanchissement, puis la bardane.
+4. Saké, sucre, puis shoyu jusqu'à ce que le jus ait presque disparu.
+5. Étalez sur le riz chaud, couvrez 1 min 30, laissez 15 min, mêlez.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 45, histoire n°4 du tome, « 日本全県味巡り大分編 » (épisode 3 de la série). Au cours d'une enquête dans le Ōita, Yamaoka découvre le riz au poulet de Yoshino, composé de poulet et de bardane seulement.
+
+## Conseil
+Bien faire fondre la graisse de la peau de poulet : elle enrobe chaque grain, qui devient moelleux et distinct. Assaisonner fermement pour tenir tête à la bardane.
+
+## Lexique
+- 鶏 (とり) poulet
+- 牛蒡 (ごぼう) bardane
+- 炊き込み (たきこみ) riz cuit avec garniture

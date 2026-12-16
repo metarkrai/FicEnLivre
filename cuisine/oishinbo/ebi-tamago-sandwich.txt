@@ -1,0 +1,59 @@
+nom: Sandwich crevettes et œuf
+japonais: エビ・タマゴサンドイッチ
+litteral: 
+romaji: ebi tamago sandoitchi
+anglais: 
+francais: 
+en_clair: omelette ronde aux crevettes et shiitake entre deux tranches de pain
+autres_noms: 
+theme: 
+liens: omelette-nature
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, sandwich
+tome: 62
+chapitre: 
+episode: 
+image: ds-078-sq.jpg
+planches: ds-078-large.jpg |; ds-etape-0159.jpg | Couper et hacher les crevettes; ds-etape-0160.jpg | Mêler les crevettes aux ingrédients; ds-etape-0161.jpg | Cuire en omelette; ds-etape-0162.jpg | ; ds-etape-0158.jpg | Garnir le pain d'omelette
+statut: à vérifier
+resume: Omelette aux crevettes, shiitake et ciboule, refroidie et glissée entre deux tranches de pain.
+note_interne: Fiche tirée du jeu DS (recette n°78) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°78
+verification: 
+
+## L'essentiel
+Les crevettes salées, lavées et tapotées au couteau sont mêlées à l'œuf, au shiitake et à la ciboule en biais ; l'omelette cuit ronde dans une poêle à l'huile de sésame.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- crevettes : 8 poisson(s)
+- shiitake : 1 pièce(s)
+- ciboule (négi) : 3 cm
+- œufs : 2 pièce(s)
+- sel : un peu
+- sel : 1 c. à soupe
+- poivre : un peu
+- huile de sésame : 1 c. à soupe
+- persil : un peu
+- pain de mie : 4 tranche(s)
+
+### Étapes
+1. Salez les crevettes, lavez, tapotez au couteau.
+2. Mêlez à l'œuf, shiitake, ciboule ; salez, poivrez.
+3. Cuisez en omelette ronde à l'huile de sésame.
+4. Refroidissez, ajoutez le persil, glissez entre deux tranches de pain.
+
+## Repères
+Selon le jeu DS, la recette vient du tome 62, histoire n°2 du tome, « 父のサンドイッチ ». Une mère veut ouvrir un commerce de sandwichs ; chacun propose sa version.
+Selon le jeu DS, la recette vient du tome 62, histoire n°2 du tome, « 父のサンドイッチ ». Une mère veut ouvrir un commerce de sandwichs ; chacun propose sa version.
+
+## Conseil
+Omelette aux crevettes : moelleux de l'œuf et fermeté des crevettes. Ne pas hacher jusqu'à ce que ça devienne collant, pour garder le croquant.
+
+## Lexique
+- 海老 (えび) crevette
+- 卵 œuf
+- サンドイッチ sandwich

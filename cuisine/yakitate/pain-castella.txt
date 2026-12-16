@@ -1,0 +1,70 @@
+nom: Castella Ja-pan (Ja-pan 21)
+japonais: カステラ
+litteral: 
+romaji: kasutera
+anglais: castella
+francais: castella
+en_clair: génoise japonaise dense et humide, montée aux œufs
+autres_noms: kasutera, castella Ja-pan
+theme: pates-patisserie
+liens: ble-germe, farines
+pays: Japon
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: castella, œufs, blé germé, sans sucre, Monaco
+tome: 8
+chapitre: 61-63
+pages: 28-85, 191
+episode: 
+image: y08-castella-bloc.jpg
+planches: y08-castella-blocs.jpg | Les deux castellas cuits en blocs : p.50; y08-ble-germe-farine.jpg | La farine de blé germé non moulue : p.78; y08-castella-info.jpg | Illustration de la page d'information : p.191
+statut: à vérifier
+resume: Génoise japonaise aux œufs et à la farine, sans sucre ni sel dans le manga : la douceur vient de la farine de blé germé.
+note_interne: Tome 8 lu page par page (p.0-192). La première épreuve de la Monaco Cup est une roulette d'ingrédients (p.21-39) : l'équipe du Japon n'obtient ni sucre ni sel et ne peut utiliser que des œufs et de la farine (farines libres, p.29). Azuma fait le Ja-pan 21 : un castella (p.59-60), jugé 5 points sur 5 par le Pierrot (p.62, 76). La clé est révélée p.78-84 : de la farine de blé germé non moulue remplace le sucre, car le blé qui germe produit beaucoup de sucre (explication p.78, déduction p.84, apprise d'un ami dont la famille cultive du blé). La page d'information p.191 compare castella et pain façon castella : la pâte levée à la levure donne une mie plus légère, le castella classique est plus humide. Le manga ne donne aucune quantité. La recette ci-dessous est un castella classique ; la variante sans sucre est une adaptation non testée.
+sources: justonecookbook.com/castella (3 œufs, 100 g de sucre, 100 g de farine de force, miel, eau ; four 180 °C, 165 °C en chaleur tournante ; repos une nuit) ; Hitachi, recette de castella au four (faire reposer enveloppé une demi-journée ou plus) ; IRCA Oromalt (farine de blé malté diastasique, 0,5 à 1,5 % de la farine en boulangerie)
+verification: 13/12/2026, quantités du castella classique recoupées sur deux sources ; variante sans sucre non vérifiée
+
+## L'essentiel
+Le castella (kasutera) est un gâteau japonais venu des Portugais au XVIe siècle : œufs, sucre, miel et farine, sans beurre ni levure. Il est cuit doucement, brun dessus et dessous, jaune et très moelleux à l'intérieur, et il est meilleur après une nuit de repos. Dans le manga, l'épreuve interdit le sucre et le sel : Azuma garde les œufs et la farine et fait la douceur avec du blé germé.
+
+## Technique
+- Les œufs tempérés se battent longtemps avec le sucre, jusqu'à ce que la masse triple ou quadruple et retombe en ruban : c'est elle qui fait lever le gâteau.
+- La farine est incorporée en trois fois, sans trop travailler la pâte.
+- Pendant le début de la cuisson, on remue la pâte à la spatule pour casser les grosses bulles et obtenir une mie fine.
+- Une fois cuit, le castella est enveloppé dans du film pendant au moins une demi-journée : la vapeur humidifie la mie.
+- Blé germé : en germant, le grain transforme son amidon en sucres. Une farine de blé malté sert en boulangerie à 0,5 à 1,5 % de la farine ; elle n'apporte pas à elle seule la douceur d'un vrai sucre. Voir [[ble-germe]].
+
+## À savoir
+- Contient œufs et gluten.
+- Version pain (page d'information, p.191) : ajouter de la levure à la pâte donne un castella façon pain, plus léger ; le castella classique reste plus humide.
+- Le sucre se remplace mal : une version « sans sucre » à la farine de blé germé seule sera peu sucrée. Pour s'en approcher, utilisez du sirop de malt à la place d'une partie du sucre (adaptation, non testée).
+
+## Recette simple
+Pour un moule à cake clair de 22 × 11 × 7 cm (8 tranches environ).
+
+### Ingrédients
+- 3 œufs moyens à température ambiante (environ 150 g sans coquille)
+- 100 g de sucre
+- 3 c. à soupe de miel et 30 ml d'eau
+- 100 g de farine de force, tamisée
+- 1 c. à soupe de sirop de malt ou de glucose (facultatif)
+- ½ c. à soupe de sucre cristal pour le fond du moule
+
+### Étapes
+1. Chemisez le moule de papier cuisson, saupoudrez le fond de sucre cristal et préchauffez le four à 180 °C en chaleur statique (160 °C en chaleur tournante).
+2. Battez les œufs et le sucre 3 à 5 minutes au batteur, jusqu'à ce que la masse ait nettement gonflé et retombe en ruban.
+3. Dissolvez le miel dans l'eau (et le sirop), versez-les en filet sur basse vitesse, puis ajoutez la farine en trois fois sans trop mélanger.
+4. Versez la pâte dans le moule, tapez le moule sur le plan de travail pour chasser les bulles.
+5. Enfournez 2 minutes, puis sortez le moule et remuez la pâte à la spatule en traçant 15 allers-retours dans chaque sens ; remettez au four. Recommencez 4 fois en tout.
+6. Laissez cuire encore 30 à 40 minutes (25 à 35 minutes en chaleur tournante) jusqu'à ce que le dessus rebondisse sous le doigt.
+7. Tapez le moule deux fois sur le plan de travail pour libérer la vapeur, démoulez, laissez refroidir 45 minutes, puis enveloppez de film et laissez reposer une nuit au réfrigérateur.
+8. Retirez les croûtes si vous le souhaitez et coupez en tranches de 2 cm.
+
+## Recette détaillée
+Variante inspirée du manga, non testée : remplacez 50 g de sucre par 2 c. à soupe de sirop de malt et ajoutez 10 g de farine de blé malté à la farine. La douceur sera plus discrète que dans la recette classique.
+
+## Lexique
+- カステラ (kasutera) : castella
+- ざらめ (zarame) : gros sucre cristal, posé au fond du moule
+- 水飴 (mizuame) : sirop d'amidon, rend la mie plus moelleuse
