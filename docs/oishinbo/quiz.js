@@ -1,5 +1,10 @@
 const $=id=>document.getElementById(id),el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 $('theme').onclick=()=>{const r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=s?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
+$('bmenu').onclick=()=>document.body.classList.toggle('menu');
+// mêmes boutons et même menu que sur le dictionnaire
+for(const m of MANGAS){const a=el('a',m.titre,'btn');a.href='./?manga='+m.cle;$('mangas').append(a);
+ const n=el('a',m.titre);n.href=a.href;n.append(el('em',String(m.recettes.length)));$('nav').append(n)}
+{const q=el('a','Quiz de cuisine','on');q.href='quiz.html';$('nav').append(q)}
 const mel=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const CATS=['Tout',...new Set(QUIZ.map(q=>q.c))];let cat='Tout';
 CATS.forEach(c=>{const b=el('button',c,'btn'+(c===cat?' on':''));b.type='button';b.onclick=()=>{cat=c;[...$('onglets').children].forEach(x=>x.classList.toggle('on',x.textContent===c));depart()};$('onglets').append(b)});
