@@ -14,14 +14,14 @@
    ]
   },
   {
-   "n": 15,
+   "n": 14,
    "debut": "Jour 2 – Mardi",
    "niveaux": [
     "Jour 2 – Mardi"
    ]
   },
   {
-   "n": 31,
+   "n": 30,
    "debut": "Jour 3 – Mercredi",
    "niveaux": [
     "Jour 3 – Mercredi"
@@ -33,14 +33,14 @@
   "3": "Chapitre 1 : L’ouverture 🌅",
   "4": "Chapitre 2 : Émeraude. 💚",
   "5": "Chapitre 3 : Diffusion 💭",
-  "7": "Chapitre 4 : Collaboration 🤝",
-  "8": "Chapitre 5 : Noir ⚫️",
-  "9": "Chapitre 6 : Dehors 🚪",
-  "10": "Chapitre 7 : Fourmi 🐜",
-  "11": "Chapitre 8 : Nelson 🧩",
-  "12": "Chapitre 9 : Forme 🪞",
-  "13": "Chapitre 10 : Poker 🃏",
-  "16": "Chapitre 11 : Terrasse 🍹"
+  "6": "Chapitre 4 : Collaboration 🤝",
+  "7": "Chapitre 5 : Noir ⚫️",
+  "8": "Chapitre 6 : Dehors 🚪",
+  "9": "Chapitre 7 : Fourmi 🐜",
+  "10": "Chapitre 8 : Nelson 🧩",
+  "11": "Chapitre 9 : Forme 🪞",
+  "12": "Chapitre 10 : Poker 🃏",
+  "15": "Chapitre 11 : Terrasse 🍹"
  },
  "titres": [
   "avantpropos",
@@ -48,7 +48,6 @@
   "chapitre1louverture",
   "chapitre2emeraude",
   "chapitre3diffusion",
-  "glose",
   "chapitre4collaboration",
   "chapitre5noir",
   "chapitre6dehors",

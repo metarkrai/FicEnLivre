@@ -14,81 +14,76 @@
    ]
   },
   {
-   "n": 35,
+   "n": 24,
    "debut": "Spin-off Les aventures de Lévypar AkiMinoriko",
    "niveaux": [
     "Spin-off Les aventures de Lévy par AkiMinoriko"
    ]
   },
   {
-   "n": 36,
+   "n": 25,
    "debut": "Épisode 1",
    "niveaux": [
     "Spin-off Point de vue : ??? par AkiMinoriko"
    ]
   },
   {
-   "n": 40,
+   "n": 29,
    "debut": "Spin-off (dramatisé ?) du jour où Willy faillit mourirpar PubliusOvidius",
    "niveaux": [
     "Spin-off (dramatisé ?) du jour où Willy faillit mourir par PubliusOvidius"
    ]
   },
   {
-   "n": 47,
+   "n": 36,
    "debut": "Spin-off Rémi Chelin’s Bizarre Adventurespar Rémi Chelin",
    "niveaux": [
     "Spin-off Rémi Chelin’s Bizarre Adventures par Rémi Chelin"
    ]
   },
   {
-   "n": 50,
+   "n": 39,
    "debut": "Introduction",
    "niveaux": [
     "Legends : Pokémon à l'âge de pierre par Scogolined"
    ]
   },
   {
-   "n": 53,
+   "n": 42,
+   "debut": "Spin-off Quelque part à Céladopolepar ArakiFukubei",
+   "niveaux": [
+    "Spin-off Quelque part à Céladopole par ArakiFukubei"
+   ]
+  },
+  {
+   "n": 52,
    "debut": "Spin-off Et si..par xXD4rkMarlouXx",
    "niveaux": [
     "Spin-off Et si.. par xXD4rkMarlouXx"
    ]
   }
  ],
- "masquer": [
-  7,
-  13,
-  15,
-  17,
-  19,
-  21,
-  23,
-  27,
-  29,
-  31,
-  34
- ],
+ "masquer": [],
  "renommer": {
   "2": "Legends : Pokémon à l'âge de pierre par Scogolined",
-  "35": "Spin-off Les aventures de Lévy par AkiMinoriko",
-  "37": "Spin-off Point de vue : ??? par AkiMinoriko",
-  "40": "Spin-off (dramatisé ?) du jour où Willy faillit mourir par PubliusOvidius",
-  "47": "Spin-off Rémi Chelin’s Bizarre Adventures par Rémi Chelin",
-  "49": "Le trio kalosien par AiméeDeSaint",
-  "53": "Spin-off Et si.. par xXD4rkMarlouXx"
+  "24": "Spin-off Les aventures de Lévy par AkiMinoriko",
+  "26": "Spin-off Point de vue : ??? par AkiMinoriko",
+  "29": "Spin-off (dramatisé ?) du jour où Willy faillit mourir par PubliusOvidius",
+  "36": "Spin-off Rémi Chelin’s Bizarre Adventures par Rémi Chelin",
+  "38": "Le trio kalosien par AiméeDeSaint",
+  "52": "Spin-off Et si.. par xXD4rkMarlouXx",
+  "42": "Spin-off Quelque part à Céladopole par ArakiFukubei"
  },
  "court": {
   "2": "Introduction",
-  "35": "Introduction",
-  "37": "Introduction",
-  "40": "Introduction",
-  "47": "Introduction",
-  "53": "Introduction"
+  "24": "Introduction",
+  "26": "Introduction",
+  "29": "Introduction",
+  "36": "Introduction",
+  "52": "Introduction",
+  "42": "Introduction"
  },
- "sans_titre": [
-  23
- ],
+ "sans_titre": [],
  "titres": [
   "avantpropos",
   "legendspokemonalagedepierreparscogolined",
@@ -96,34 +91,23 @@
   "episode1",
   "episode2",
   "episode3",
-  "inventaire",
   "episode4",
   "episode5",
   "episode6",
   "episode7",
   "episode8",
-  "inventaire",
   "episode9",
-  "inventaire",
   "episode10",
-  "inventaire",
   "episode11",
-  "inventaire",
   "episode12",
-  "inventaire",
   "episode13",
-  "choixbinaire",
   "episode14",
   "episode15",
   "episode15levrai",
-  "inventaire",
   "episode16",
-  "inventaire",
   "episode17",
-  "inventaire",
   "episodehorsseriemineralogie",
   "episode18",
-  "inventaire",
   "spinofflesaventuresdelevyparakiminoriko",
   "episode1",
   "spinoffpointdevueparakiminoriko",
@@ -142,6 +126,16 @@
   "introduction",
   "episode1",
   "epilogue",
+  "spinoffquelquepartaceladopolepararakifukubei",
+  "episode1",
+  "episode2",
+  "episode3",
+  "episode4",
+  "episode5",
+  "episode6",
+  "episode7",
+  "episode8",
+  "episode9jesuisunporygoneveillealaveritesurcemondejerepondsavosquestions",
   "spinoffetsiparxxd4rkmarlouxx",
   "capturedelegendaires",
   "witchermon"

@@ -8,63 +8,63 @@
   },
   {
    "n": 2,
-   "debut": "Spin-off Mordudor's Adventurespar 1_2Bluetech",
+   "debut": "Spin-off Mordudor's Adventures par 1_2Bluetech",
    "niveaux": [
     "Spin-off Mordudor's Adventures par 1_2Bluetech"
    ]
   },
   {
    "n": 38,
-   "debut": "Spin-off Point de vue : Tristan Darcenne/Darkpar Dark-63",
+   "debut": "Spin-off Point de vue : Tristan Darcenne/Dark par Dark-63",
    "niveaux": [
     "Spin-off Point de vue : Tristan Darcenne/Dark par Dark-63"
    ]
   },
   {
-   "n": 46,
-   "debut": "Spin-off Marloumonpar Jules_Cigogne",
+   "n": 47,
+   "debut": "Spin-off Marloumon par Jules_Cigogne",
    "niveaux": [
     "Spin-off Marloumon par Jules_Cigogne"
    ]
   },
   {
-   "n": 51,
-   "debut": "Spin-off Marlonepar xXd4rkMarlouXx",
+   "n": 52,
+   "debut": "Spin-off Marlone par xXd4rkMarlouXx",
    "niveaux": [
     "Spin-off Marlone par xXd4rkMarlouXx"
    ]
   },
   {
-   "n": 55,
-   "debut": "Spin-off Phaoncepar frodonsakouil",
+   "n": 57,
+   "debut": "Spin-off Phaonce par frodonsakouil",
    "niveaux": [
     "Spin-off Phaonce par frodonsakouil"
    ]
   },
   {
-   "n": 61,
-   "debut": "Spin-off Les aventures de Biochaospar Cadozo",
+   "n": 64,
+   "debut": "Spin-off Les aventures de Biochaos par Cadozo",
    "niveaux": [
     "Spin-off Les aventures de Biochaos par Cadozo"
    ]
   },
   {
-   "n": 64,
-   "debut": "Spin-off Les aventures de Jacquespar PifouLeChien",
+   "n": 67,
+   "debut": "Spin-off Les aventures de Jacques par PifouLeChien",
    "niveaux": [
     "Spin-off Les aventures de Jacques par PifouLeChien"
    ]
   },
   {
-   "n": 70,
-   "debut": "Spin-off La jeunesse de Bourgerpar Hambourger",
+   "n": 72,
+   "debut": "Spin-off La jeunesse de Bourger par Hambourger",
    "niveaux": [
     "Spin-off La jeunesse de Bourger par Hambourger"
    ]
   },
   {
-   "n": 73,
-   "debut": "Spin-off Expédition au FLPpar Jules_Cigogne",
+   "n": 75,
+   "debut": "Spin-off Expédition au FLP par Jules_Cigogne",
    "niveaux": [
     "Spin-off Expédition au FLP par Jules_Cigogne"
    ]
@@ -74,25 +74,25 @@
  "renommer": {
   "2": "Spin-off Mordudor's Adventures par 1_2Bluetech",
   "38": "Spin-off Point de vue : Tristan Darcenne/Dark par Dark-63",
-  "46": "Spin-off Marloumon par Jules_Cigogne",
-  "51": "Spin-off Marlone par xXd4rkMarlouXx",
-  "55": "Spin-off Phaonce par frodonsakouil",
-  "61": "Spin-off Les aventures de Biochaos par Cadozo",
-  "64": "Spin-off Les aventures de Jacques par PifouLeChien",
-  "70": "Spin-off La jeunesse de Bourger par Hambourger",
-  "73": "Spin-off Expédition au FLP par Jules_Cigogne",
+  "47": "Spin-off Marloumon par Jules_Cigogne",
+  "52": "Spin-off Marlone par xXd4rkMarlouXx",
+  "57": "Spin-off Phaonce par frodonsakouil",
+  "64": "Spin-off Les aventures de Biochaos par Cadozo",
+  "67": "Spin-off Les aventures de Jacques par PifouLeChien",
+  "72": "Spin-off La jeunesse de Bourger par Hambourger",
+  "75": "Spin-off Expédition au FLP par Jules_Cigogne",
   "32": "Épisode 29 : à lire conjointement avec l’épisode 324 de la fiction"
  },
  "court": {
   "2": "Introduction",
   "38": "Introduction",
-  "46": "Introduction",
-  "51": "Introduction",
-  "55": "Introduction",
-  "61": "Introduction",
+  "47": "Introduction",
+  "52": "Introduction",
+  "57": "Introduction",
   "64": "Introduction",
-  "70": "Introduction",
-  "73": "Introduction"
+  "67": "Introduction",
+  "72": "Introduction",
+  "75": "Introduction"
  },
  "titres": [
   "avantpropos",
@@ -140,6 +140,7 @@
   "episode5",
   "episode6",
   "episode7",
+  "episode8",
   "spinoffmarloumonparjulescigogne",
   "episode1",
   "episode2",
@@ -149,11 +150,13 @@
   "episode1",
   "episode2",
   "episode3",
+  "episode4unestatistiqueinattendue",
   "spinoffphaonceparfrodonsakouil",
   "episode1",
   "episode2",
   "episode3",
   "episode4",
+  "episode5",
   "episode6",
   "spinofflesaventuresdebiochaosparcadozo",
   "episode1",
@@ -163,7 +166,6 @@
   "episode2",
   "episode3",
   "episode4",
-  "avortement",
   "spinofflajeunessedebourgerparhambourger",
   "episode1",
   "episode2",
