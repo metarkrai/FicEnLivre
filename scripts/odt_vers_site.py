@@ -1566,6 +1566,40 @@ def liens_chapitres(metas):
         if nb: ajouter(b, nb, a, na, nom(a, na))
     return res
 
+def dedoublonner():
+    """Images identiques à l'octet sous des noms différents : les chapitres pointent vers un seul fichier."""
+    ref = re.compile(r"(?<=img/)[0-9a-f]{2}/[0-9a-f]{16}(?:-r)?(?:-sf)?\.webp")
+    chapitres = [p for p in SITE.glob("fictions/*/*.html") if p.name != "index.html"]
+    # une image citée ailleurs (couverture, avatar, page de texte) garde toujours son fichier
+    autres = [p for d in (SITE, FICHES) for p in d.rglob("*") if p.suffix in (".html", ".js", ".json", ".css") and p not in set(chapitres)]
+    gardees = {n for p in autres for n in ref.findall(p.read_text(encoding="utf-8", errors="ignore"))}
+    memes = collections.defaultdict(list)
+    for f in SITE.glob("img/??/*.webp"):
+        memes[hashlib.sha1(f.read_bytes()).digest()].append(f.parent.name + "/" + f.name)
+    vers = {}
+    for noms in memes.values():
+        noms.sort(key=lambda n: (n not in gardees, n))
+        vers.update((n, noms[0]) for n in noms[1:] if n not in gardees)
+    for p in chapitres:
+        texte = p.read_bytes().decode("utf-8")
+        neuf = ref.sub(lambda m: vers.get(m[0], m[0]), texte)
+        if neuf != texte:
+            p.write_bytes(neuf.encode("utf-8"))
+    for n in vers:
+        (SITE / "img" / n).unlink()
+    print(f"Images en double : {len(vers)} remplacées par un seul exemplaire")
+
+def introuvable():
+    """docs/404.html : affichée par GitHub Pages pour une adresse inconnue (chemins complets obligatoires)."""
+    base = "/FicEnLivre/"
+    (SITE / "404.html").write_text(
+        '<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+        '<meta name="robots" content="noindex"><script>try{var t=localStorage.getItem(\'theme\');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>'
+        f'<title>Page introuvable</title><link rel="stylesheet" href="{base}assets/style.css"></head><body>'
+        f'<main style="max-width:32rem;margin:0 auto;padding:40px 20px;text-align:center"><img src="{base}assets/logo.webp" alt="FicEnLivre" style="width:180px;max-width:60%">'
+        '<h1>Page introuvable</h1><p>Cette page n\'existe pas ou a changé d\'adresse.</p>'
+        f'<p style="margin-top:20px"><a class="btn" href="{base}index.html">Retour aux fictions</a></p></main></body></html>', encoding="utf-8")
+
 def nettoyer_images():
     """Supprime les images qui ne sont plus utilisées par aucun chapitre."""
     utilisees = set()
@@ -1716,6 +1750,8 @@ def main():
     if fichiers and not erreurs:
         nettoyer_images()
     refaire_fiches(catalogue)
+    if not erreurs:
+        dedoublonner()
     metas = [json.loads(m.read_text(encoding="utf-8")) for m in sorted(SITE.glob("fictions/*/meta.json"))]
     metas = [m for m in metas if "sommaire" in m.get("fiche", {})]
     titres = {m["slug"]: [[e["n"], e["titre"], [g[0] for g in e["g"]]] for e in m["fiche"]["sommaire"] if not e.get("cache")] for m in metas}
@@ -1739,6 +1775,7 @@ def main():
     ecrire_listes()
     videos(forcer)
     logo()
+    introuvable()
     versionner()
     poids = sum(f.stat().st_size for f in SITE.rglob("*") if f.is_file())
     print(f"Poids du site : {poids/1048576:.1f} Mo (limite GitHub Pages : 1 Go)")

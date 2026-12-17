@@ -36,7 +36,7 @@ const PR=PRETS[M.cle]||PRETS[Object.keys(PRETS)[0]],pret={};
  s.value=PR.flatMap(g=>g[2]===null?[]:g[1]).some(x=>x[0]===P.get('p'))?P.get('p'):'';s.onchange=()=>{liste();const u=new URL(location);s.value?u.searchParams.set('p',s.value):u.searchParams.delete('p');history.replaceState('','',u)}}
 const ouvrirF=o=>{$('filtres').hidden=!o;$('plusf').textContent=o?'−':'+';$('plusf').setAttribute('aria-expanded',o)};
 $('plusf').onclick=()=>ouvrirF($('filtres').hidden);
-const lettre=r=>net(r.nom)[0].toUpperCase();
+const lettre=r=>net(r.nom).replace(/œ/g,'oe')[0].toUpperCase();
 function techniques(l){const gs={};l.forEach(r=>(gs[r.theme||'']=gs[r.theme||'']||[]).push(r));
  const ks=Object.keys(gs).sort((a,b)=>a===''?-1:b===''?1:nomDe(a).localeCompare(nomDe(b),'fr'));$('liste').append(el('p','Techniques regroupées par thème : ouvrez une section, puis une technique.','surnom'));
  for(const k of ks){const g=k===''?el('div'):el('details','','groupe');if(k){g.open=ks.length===1||!!$('q').value.trim();g.append(el('summary',nomDe(k)+' ('+gs[k].length+')'))}
