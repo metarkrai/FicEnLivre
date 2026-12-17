@@ -209,7 +209,7 @@ def bandes_noires(im):
         z, apres_z = bande(parts[::-1])
         if a + z > long_ * .85:
             continue
-        paire = min(a, z) >= 3 and abs(a - z) <= max(2, long_ * .02) and apres_a <= .5 and apres_z <= .5
+        paire = min(a, z) >= 3 and abs(a - z) <= max(2, long_ * .02) and apres_a <= (1 if abs(l * 3 - h * 4) <= 4 else .97) and apres_z <= (1 if abs(l * 3 - h * 4) <= 4 else .97)     # bandes symétriques : même devant un fond sombre (image au format 4/3 du forum)
         coupe_a = a + 1 if a >= 2 and (paire or apres_a <= .1) else 0
         coupe_z = z + 1 if z >= 2 and (paire or apres_z <= .1) else 0
         if not paire:     # d'un seul côté : l'image doit être claire juste après, sinon c'est une scène sombre
