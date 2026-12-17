@@ -736,6 +736,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;text-wrap:b
 #nav a span{flex:0 0 20px;text-align:center;color:var(--muted)}#nav a em{margin-left:auto;font-style:normal;font-weight:400;color:var(--muted)}
 #nav a:hover{background:var(--surface2)}#nav a.on{background:var(--sea-soft);color:var(--sea)}
 #nav b{font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:var(--muted);padding:12px 10px 3px}
+#nav .bloc{display:flex;flex-wrap:wrap;gap:2px}#nav .bloc a{flex:1 1 auto}#nav .bloc+.bloc{border-top:1px dashed var(--line);margin-top:6px;padding-top:6px}
+#nav .duo a{gap:6px;padding:8px 6px;font-size:14px}
 .pied-rail{margin-top:auto}.pied-rail button{width:100%}#rail #bmenu{display:none}
 #droite{margin-left:248px}
 #top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:14px;min-height:60px;padding:8px clamp(14px,3vw,40px);background:var(--bg);border-bottom:1px solid var(--line)}
@@ -1009,17 +1011,22 @@ document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('men
 const voile=document.createElement('div');voile.id='voile';document.body.append(voile);
 const ferme=()=>document.body.classList.remove('menu');voile.onclick=ferme;addEventListener('keydown',e=>{if(e.key==='Escape')ferme()});
 document.getElementById('bmenu').onclick=()=>{nav.style.top=Math.max(8,64-scrollY)+'px';document.body.classList.toggle('menu')};
-function lien(ico,texte,url,actif){const a=document.createElement('a'),i=document.createElement('span');a.href=R+url;if(ico[0]==='<')i.innerHTML=ico;else i.textContent=ico;a.append(i,texte);if(actif)a.className='on';nav.append(a)}
+function lien(ico,texte,url,actif){const a=document.createElement('a'),i=document.createElement('span');a.href=R+url;if(ico[0]==='<')i.innerHTML=ico;else i.textContent=ico;a.append(i,texte);if(actif)a.className='on';ou.append(a)}
+let ou=nav;function bloc(c){ou=document.createElement('div');ou.className='bloc'+(c?' '+c:'');nav.append(ou)}
 function titre(t){const b=document.createElement('b');b.textContent=t;nav.append(b)}
 const page=document.body.dataset.page||(moi?'':(P.get('auteur')||P.get('genre')||P.get('univers')?'':'fictions'));
 const f=CATALOGUE.find(x=>x.slug===moi);
 if(f){titre('Cette fiction');lien('☰','Sommaire','fictions/'+moi+'/index.html',!document.body.dataset.chap);
  try{const d=JSON.parse(localStorage.getItem('fic:'+moi)).dernier;if(d)lien('▶','Reprendre','fictions/'+moi+'/'+d+'.html#reprise')}catch(x){}titre('Site')}
+bloc('duo');
 lien('ⓘ','Introduction','introduction.html',page==='introduction');
 lien('⌂','Fictions','index.html',page==='fictions');
+bloc();
 lien('✎','Auteurs','auteurs.html',page==='auteurs');
+bloc('duo');
 lien('◎','Univers','univers.html',page==='univers');
 lien('✦','Genres','genres.html',page==='genres');
+bloc();
 lien('⎙','PDF imprimables','pdf.html',page==='pdf');
 lien('<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v6a2 2 0 0 0 4 0V3M8 11v10M17 21V3c-2.5 1-4 4-4 8 0 2 1 3 4 3"/></svg>','Extra : lectures culinaires','oishinbo/index.html');
 const tb=document.querySelector('.pied-rail button');if(tb){const c=tb.cloneNode(true);c.className='tbtn';nav.append(c)}
