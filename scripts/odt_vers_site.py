@@ -1015,8 +1015,8 @@ const page=document.body.dataset.page||(moi?'':(P.get('auteur')||P.get('genre')|
 const f=CATALOGUE.find(x=>x.slug===moi);
 if(f){titre('Cette fiction');lien('☰','Sommaire','fictions/'+moi+'/index.html',!document.body.dataset.chap);
  try{const d=JSON.parse(localStorage.getItem('fic:'+moi)).dernier;if(d)lien('▶','Reprendre','fictions/'+moi+'/'+d+'.html#reprise')}catch(x){}titre('Site')}
-lien('⌂','Fictions','index.html',page==='fictions');
 lien('ⓘ','Introduction','introduction.html',page==='introduction');
+lien('⌂','Fictions','index.html',page==='fictions');
 lien('✎','Auteurs','auteurs.html',page==='auteurs');
 lien('◎','Univers','univers.html',page==='univers');
 lien('✦','Genres','genres.html',page==='genres');
