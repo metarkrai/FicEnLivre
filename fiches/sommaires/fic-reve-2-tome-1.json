@@ -17,5 +17,38 @@
  "masquer": [
   25,
   31
+ ],
+ "titres": [
+  "avantpropos",
+  "introduction",
+  "chapitre1",
+  "chapitre2",
+  "chapitre3",
+  "chapitre4",
+  "chapitre5",
+  "chapitre6",
+  "chapitre7",
+  "chapitre8",
+  "chapitre9",
+  "chapitre10",
+  "chapitre11",
+  "chapitre11",
+  "chapitre12",
+  "chapitre13",
+  "chapitre14",
+  "chapitre15",
+  "chapitre16",
+  "chapitre17",
+  "chapitre18",
+  "chapitre19",
+  "chapitre20",
+  "chapitre21",
+  "retoursurlacreationdarme",
+  "chapitre22",
+  "chapitre23",
+  "chapitre24",
+  "chapitre25",
+  "chapitre26",
+  "retourssurlapremieresaison"
  ]
 }

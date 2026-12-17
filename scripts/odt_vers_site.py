@@ -1227,6 +1227,46 @@ def ligne_arc(g, prec_g, titre):
         etiquettes.append(html.escape(t) + (" " + im if im and nouveau else ""))
     return f'<p class="arc">{" › ".join(etiquettes)}</p>' if etiquettes else ""
 
+def recaler(meta, cfg, chemin):
+    """Les retouches visent des numéros de page. "titres" garde les titres de ces pages : si la fiction a été mise à
+    jour (chapitres ajoutés, retirés ou déplacés), les numéros sont recalés sur les nouveaux et le fichier réécrit."""
+    es = meta["fiche"]["sommaire"]
+    cle = lambda t: slug(t).replace("-", "")      # insensible aux retouches d'espaces des titres renommés
+    avant, apres = cfg.get("titres"), [cle(e["titre"]) for e in es]
+    if avant == apres:
+        return
+    if avant:
+        num, neufs = {}, []
+        for op, a, b, c, d in difflib.SequenceMatcher(None, avant, apres, autojunk=False).get_opcodes():
+            for k in range(min(b - a, d - c)):
+                num[a + k + 1] = c + k + 1
+            neufs += range(c + max(b - a, 0), d)
+        perdus = []
+        def nouveau(n):
+            if int(n) not in num:
+                perdus.append(int(n))
+            return num.get(int(n))
+        marques = []
+        for m in cfg.get("groupes", []):
+            n = nouveau(m["n"])
+            if n:
+                marques.append({**m, "n": n, **({"debut": es[n - 1]["titre"]} if m.get("debut") else {})})
+        if "groupes" in cfg:
+            cfg["groupes"] = marques
+        for k in ("masquer", "sans_titre"):
+            if k in cfg:
+                cfg[k] = [x for x in map(nouveau, cfg[k]) if x]
+        for k in ("renommer", "court", "image_debut"):
+            if k in cfg:
+                cfg[k] = {str(nouveau(n)): v for n, v in cfg[k].items() if int(n) in num}
+        print(f"  ! {meta['slug']} : fiction mise à jour ({len(avant)} -> {len(apres)} pages), sommaire recalé ; à relire :")
+        for i in neufs:
+            print(f"      nouvelle page {i + 1} : {es[i]['titre']}")
+        if perdus:
+            print("      retouches perdues (page disparue), anciens numéros :", sorted(set(perdus)))
+    cfg["titres"] = apres
+    chemin.write_text(json.dumps(cfg, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
 def appliquer_structure(meta):
     """Retouches du sommaire lues dans fiches/sommaires/<slug>.json, SÉPARÉES du texte de la fiction.
     Clés : "groupes" (partie/arc/segment : pile complète à partir de la page n), "masquer" (pages lisibles mais
@@ -1237,6 +1277,7 @@ def appliquer_structure(meta):
     if not p.exists():
         return False
     cfg = json.loads(p.read_text(encoding="utf-8"))
+    recaler(meta, cfg, p)
     es = meta["fiche"]["sommaire"]
     d = SITE / "fictions" / meta["slug"]
     if cfg.get("groupes"):
@@ -1246,7 +1287,7 @@ def appliquer_structure(meta):
         for e in es:
             m = marques.get(e["n"])
             if m:
-                if m.get("debut") and m["debut"] != e["titre"]:
+                if m.get("debut") and slug(m["debut"]).replace("-", "") != slug(e["titre"]).replace("-", ""):
                     print(f"  ! {meta['slug']} : l'entrée {e['n']} s'appelle « {e['titre']} » (structure : « {m['debut']} »)")
                 pile = [[t, images.get(t, "")] for t in m["niveaux"]]
             e["g"] = [list(x) for x in pile]
