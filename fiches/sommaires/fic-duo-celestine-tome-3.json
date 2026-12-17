@@ -1,0 +1,88 @@
+{
+ "source": "tome 3 : les chapitres du début appartiennent à l'arc 4 du tome 2 (indiqué par l'utilisateur, 17 déc. 2026)",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Chapitre 16 : If It Means A Lot To You",
+   "niveaux": [
+    "Arc 4 : Correspondants présents et explosions futures"
+   ]
+  },
+  {
+   "n": 11,
+   "debut": "Chapitre 1 : L’éléphant dans la cabine",
+   "niveaux": [
+    "Chapitres bonus"
+   ]
+  },
+  {
+   "n": 17,
+   "debut": "Chapitre 1 : L’amour fou.",
+   "niveaux": [
+    "Arc final : Who do you trust ?",
+    "Partie 1 : Des élections tendues"
+   ]
+  },
+  {
+   "n": 34,
+   "debut": "Chapitre 18 : Sous sol, cimetière, caméras et pétition",
+   "niveaux": [
+    "Partie 2 : Cold World"
+   ]
+  }
+ ],
+ "titres": [
+  "avantpropos",
+  "chapitre16ifitmeansalottoyou",
+  "chapitre17alcoolpolyamouretfusilapompe",
+  "chapitre18evileyes",
+  "chapitre19hooked",
+  "chapitre20musicsoundsbetterwithyou",
+  "chapitre21killniko",
+  "chapitre22partnersintime",
+  "chapitre23nottheonlyone",
+  "chapitre24restoringforce",
+  "chapitre1lelephantdanslacabine",
+  "chapitre2parlezmoiunpeudevous",
+  "chapitre3lemysteredelabuoucommentschtroumpferunschtroumpf",
+  "chapitre4pillowtalk",
+  "chapitre5alarecherchedumediatorperdu",
+  "chapitre6livraisonspeciale",
+  "chapitre1lamourfou",
+  "chapitre2surleschapeauxderoux",
+  "chapitre3percerlevoile",
+  "chapitre4lamortoutchitchi",
+  "chapitre5completecollapse",
+  "chapitre6chaostheory",
+  "chapitre7eneauxtroubles",
+  "chapitre8nottheactualevents",
+  "chapitre9axellekapranos",
+  "chapitre10axellechamberlain",
+  "chapitre11lamitiefrancoarmenienne",
+  "chapitre12revelation",
+  "chapitre13inmotion",
+  "chapitre14undergroundbig",
+  "chapitre15beveryafraid",
+  "chapitre16alphagames",
+  "chapitre17gameofwar",
+  "chapitre18soussolcimetierecamerasetpetition",
+  "chapitre19likeaghost",
+  "chapitre20inwaves",
+  "chapitre21impasse",
+  "chapitre22cachauffe",
+  "chapitre23journalduneamieprodigieuse",
+  "chapitre24littlewonder",
+  "chapitre25jefaislarouejefaislarouejefaislaroue",
+  "chapitre26celestinetcelestinecontretoutchacal",
+  "chapitre27vaesoli",
+  "chapitre28normandiecityparade",
+  "chapitre29rightthoughtsrightwordsrightactions",
+  "chapitrefinaldemainnousappartient",
+  "lemotdelafin"
+ ]
+}
