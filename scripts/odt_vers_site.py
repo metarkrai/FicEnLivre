@@ -1455,6 +1455,8 @@ def refaire_fiches(catalogue):
             migrer(meta)
             appliquer_structure(meta)
             meta.pop("v", None)
+            if catalogue[meta["fichier"]]["couverture"]:      # couverture indiquée dans le catalogue : reprise sans reconvertir l'ODT
+                meta["couverture"] = couverture(catalogue[meta["fichier"]], meta["slug"]) or meta["couverture"]
             ecrire_fiche(meta, catalogue[meta["fichier"]])
             m.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
 
