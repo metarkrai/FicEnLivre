@@ -1,11 +1,15 @@
 {
- "source": "pas de segments : les annexes (XXII, 90...) sont de simples chapitres",
+ "source": "pas de segments : les annexes (XXII, 90...) sont de simples chapitres ; erratum et remerciements masqués du sommaire",
  "groupes": [
   {
    "n": 1,
    "debut": "Chapitre 56 : Tu",
    "niveaux": []
   }
+ ],
+ "masquer": [
+  39,
+  43
  ],
  "titres": [
   "chapitre56tu",

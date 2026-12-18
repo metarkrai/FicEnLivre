@@ -143,8 +143,16 @@ def main():
         lignes = [r for r in wb[feuille].iter_rows(values_only=True) if r and r[0]]
         meta, _ = charger(extra)
         es = meta["fiche"]["sommaire"]
+        fa = S.FICHES / "paves" / "ajouts" / (meta["slug"] + ".csv")
+        n_excel = len(lignes)
+        if fa.exists():        # pages déplacées d'un tome vers le tome extra (deplacer_vers_extras.py)
+            ajouts = list(csv.DictReader(open(fa, encoding="utf-8-sig", newline=""), delimiter=";"))
+            deja = {norme(l["titre"]) for l in ajouts}       # la ligne du classeur est remplacée par la page déplacée
+            lignes = [r for r in lignes if norme(r[0]) not in deja]
+            n_excel = len(lignes)
+            lignes += [(l["titre"], None, None, l["chapitre"]) for l in csv.DictReader(open(fa, encoding="utf-8-sig", newline=""), delimiter=";")]
         if len(es) != len(lignes) + 1:
-            print(f"! {extra} : {len(es)} pages pour {len(lignes)} lignes de la feuille")
+            print(f"! {extra} : {len(es)} pages pour {len(lignes)} lignes (feuille + ajouts)")
         rc = Chapitres(receveurs)
         cibles = []
         for ligne in lignes:
@@ -154,15 +162,24 @@ def main():
                 r = rc.precedent(r[0], r[1])                     # elles vont au chapitre précédent
                 ref = rc.etiquette_chapitre(r[0], r[1])
             cibles.append((r, ref))
-        # ordre des pages du tome extra : par chapitre, les citations (postées avant le chapitre suivant) à la fin du groupe
-        ordre = sorted(range(len(lignes)), key=lambda i: (rc.rang(cibles[i][0][0], cibles[i][0][1]) if cibles[i][0] else 10 ** 6,
-                                                          bool(CITATION.match(str(lignes[i][0]).strip())), i))
+        # ordre des pages du tome extra : par chapitre ; au début du groupe les pages déplacées d'un tome (ajouts), à la fin les citations
+        est_citation = lambda i: bool(CITATION.match(str(lignes[i][0]).strip()))
+        def cle(i):
+            return (rc.rang(cibles[i][0][0], cibles[i][0][1]) if cibles[i][0] else 10 ** 6, est_citation(i), i < n_excel, i)
+        ordre = sorted(range(len(lignes)), key=cle)
+        # état actuel des pages : ordre du classeur, ordre final, ou ordre final du classeur seul + ajouts à la suite
+        intermediaire = sorted(range(n_excel), key=cle) + list(range(n_excel, len(lignes)))
         titres_pages = [norme(e["titre"]) for e in es[1:]]
-        titres_ordre = [norme(lignes[i][0]) for i in ordre]
-        titres_feuille = [norme(l[0]) for l in lignes]
-        proche = lambda a, b: sum(difflib.SequenceMatcher(None, x, y).ratio() > .6 for x, y in zip(a, b))
-        if ordre != list(range(len(lignes))) and proche(titres_pages, titres_feuille) >= proche(titres_pages, titres_ordre):
-            reordonner(extra, meta, ordre)          # les pages sont dans l'ordre du classeur : on les range
+        proche = lambda c: sum(difflib.SequenceMatcher(None, norme(lignes[i][0]), x).ratio() > .6 for i, x in zip(c, titres_pages))
+        actuel = max((ordre, intermediaire, list(range(len(lignes)))), key=proche)
+        if proche(actuel) < .9 * len(lignes):
+            actuel = None
+        if actuel is None:
+            print(f"! {extra} : l'ordre des pages ne correspond ni au classeur ni à l'ordre final : rien n'est changé, vérifier à la main")
+            continue
+        if actuel != ordre:
+            pos = {i: k for k, i in enumerate(actuel)}
+            reordonner(extra, meta, [pos[i] for i in ordre])
             meta, _ = charger(extra)
             es = meta["fiche"]["sommaire"]
         lignes = [lignes[i] for i in ordre]

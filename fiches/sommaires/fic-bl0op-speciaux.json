@@ -616,6 +616,13 @@
    ]
   },
   {
+   "n": 145,
+   "debut": "Un monde sans donut (Arawn)",
+   "niveaux": [
+    "Bonus XXV"
+   ]
+  },
+  {
    "n": 148,
    "debut": "Citation",
    "niveaux": [
@@ -624,7 +631,7 @@
   },
   {
    "n": 149,
-   "debut": "Retour de la Reine des revues",
+   "debut": "Le Narrateur vous explique l'hypocrisie de l'auteur",
    "niveaux": [
     "Chapitre 97"
    ]
@@ -666,13 +673,20 @@
   },
   {
    "n": 160,
-   "debut": "Retour sur le combat contre Rose Dassonville et Brunehilde (SPOIL des chapitres 100, 101 et 102) par ???",
+   "debut": "SPOIL : Retour détaillé sur le combat contre Dassonville",
    "niveaux": [
     "Chapitre 103"
    ]
   },
   {
    "n": 165,
+   "debut": "Pavé Opimissime du Maître des Métamorphoses",
+   "niveaux": [
+    "Bonus XXVI"
+   ]
+  },
+  {
+   "n": 166,
    "debut": "De toute façon tout le monde sait que... (L3MMI)",
    "niveaux": [
     "Bonus XXVI"
@@ -842,10 +856,10 @@
   "mercibaledroch",
   "redpillduzprinsali",
   "citation",
-  "retourdelareinedesrevues",
   "lenarrateurvousexpliquelhypocrisiedelauteur",
-  "piluleindigo",
   "droitdereponsedunarrateur",
+  "retourdelareinedesrevues",
+  "piluleindigo",
   "citation",
   "citation",
   "resultatdutirageausort",
@@ -853,13 +867,13 @@
   "spoilmarloulesniperdenigme",
   "restaurationdesmusiquesdambianceduchap101",
   "citationchronophage",
-  "retoursurlecombatcontrerosedassonvilleetbrunehildespoildeschapitres100101et102par",
-  "siongagneparprinsali",
+  "spoilretourdetaillesurlecombatcontredassonville",
   "recapdesrunesetdiacritiquesparelvalentinois",
+  "siongagneparprinsali",
   "questionpourunleonidel3mmi",
   "potentieldenfoiraxforrestblues",
-  "detoutefacontoutlemondesaitquel3mmi",
   "paveopimissimedumaitredesmetamorphoses",
+  "detoutefacontoutlemondesaitquel3mmi",
   "citation",
   "openingdutome1parlupinleroi"
  ]
