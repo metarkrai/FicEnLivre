@@ -707,7 +707,7 @@ main p.inter{margin-top:1.6em}
 .auteur-carte .gauche{flex:0 0 116px;display:flex;flex-direction:column;align-items:center;gap:8px}.auteur-carte .gauche .av{flex:0 0 72px;width:72px}
 .minis{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}.minis img{width:34px;height:51px;object-fit:cover;border-radius:3px;display:block}
 .auteur-carte li{margin-bottom:5px}.auteur-carte li a.t{display:inline-block;padding:1px 9px;margin:2px 4px 2px 0;border:1px solid var(--line);border-radius:6px;background:var(--surface2)}
-.auteur-carte li b{display:block}.repli.ferme{max-height:250px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}.auteur-carte .plus-auteur{margin-top:6px;padding:3px 12px;font-size:13px}.auteur-carte details.spins{margin-top:10px;border-top:1px dashed var(--line);padding-top:6px}.auteur-carte .spins summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--muted)}.auteur-carte .spins li{font-style:italic;margin-bottom:6px}.auteur-carte .spins small{display:block;color:var(--muted)}.tag-spin{display:inline-block;font-style:normal;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--sea);background:var(--sea-soft);border-radius:5px;padding:1px 6px;margin-right:6px}.auteur-carte li a.seul{display:inline;padding:0}
+.auteur-carte li b{display:block}.repli.ferme{max-height:210px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}.auteur-carte .plus-auteur{margin-top:6px;padding:3px 12px;font-size:13px}.auteur-carte details.spins{margin-top:10px;border-top:1px dashed var(--line);padding-top:6px}.auteur-carte .spins summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--muted)}.auteur-carte .spins li{font-style:italic;margin-bottom:6px}.auteur-carte .spins small{display:block;color:var(--muted)}.tag-spin{display:inline-block;font-style:normal;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--sea);background:var(--sea-soft);border-radius:5px;padding:1px 6px;margin-right:6px}.auteur-carte li a.seul{display:inline;padding:0}
 .liens-ch{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 14px;font-size:14px}.liens-ch b{color:var(--muted)}
 .liens-ch a{padding:3px 11px;border:1px solid var(--sea);border-radius:999px;text-decoration:none;color:var(--sea);background:var(--sea-soft)}
 @media(min-width:1380px){.liens-ch{position:absolute;left:calc(100% + 18px);top:0;width:190px;flex-direction:column;align-items:flex-start}.lecture{position:relative}}
@@ -1007,12 +1007,13 @@ function carteAuteur(n,fs,R){const A=typeof AUTEURS==='undefined'?{}:AUTEURS;
  {const b=el('button','Tout voir','btn plus-auteur');b.type='button';b.hidden=true;let vu=false,o=false;
   const mm=[...mi.children],maj=()=>{w.classList.toggle('ferme',!o);mm.forEach((x,i)=>x.hidden=!o&&i>=6);b.textContent=o?'− Replier':'+ Tout voir';b.setAttribute('aria-expanded',o)};
   b.onclick=()=>{o=!o;maj()};c.append(b);
-  new ResizeObserver(()=>{if(vu||!w.clientHeight)return;vu=true;if(w.scrollHeight>270){b.hidden=false;maj()}}).observe(w)}
+  new ResizeObserver(()=>{if(vu||!w.clientHeight)return;vu=true;if(w.scrollHeight>230){b.hidden=false;maj()}}).observe(w)}
  const sp=(typeof SPINOFFS==='undefined'?[]:SPINOFFS).filter(x=>x.a===n),C=typeof CATALOGUE==='undefined'?[]:CATALOGUE;
  if(sp.length){const dt=el('details','','spins'),sm=el('summary','Spin-offs ('+sp.length+')'),u2=el('ul');
   sp.forEach(x=>{const f=C.find(y=>y.slug===x.s),li=el('li'),t=lien(chez('fictions/'+x.s+'/'+x.n+'.html'),x.t);li.append(el('span','spin-off','tag-spin'),t);if(f)li.append(el('small',' dans '+f.titre));u2.append(li)});
   dt.append(sm,u2);c.append(dt)}
  if(a.lien){const p=el('p'),x=lien(a.lien,'Page JVFlux');x.target='_blank';x.rel='noopener';p.append(x);c.append(p)}
+ (a.liens||[]).forEach(([t,u])=>{const p=el('p'),x=lien(u,t);x.target='_blank';x.rel='noopener';p.append(x);c.append(p)});
  gc.append(av,mi);d.append(gc,c);return d}
 """ + """(()=>{const R=document.body.dataset.racine,nav=document.getElementById('nav'),P=new URLSearchParams(location.search),moi=document.body.dataset.fic;
 document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('menu');

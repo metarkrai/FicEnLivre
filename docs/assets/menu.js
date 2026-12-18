@@ -17,12 +17,13 @@ function carteAuteur(n,fs,R){const A=typeof AUTEURS==='undefined'?{}:AUTEURS;
  {const b=el('button','Tout voir','btn plus-auteur');b.type='button';b.hidden=true;let vu=false,o=false;
   const mm=[...mi.children],maj=()=>{w.classList.toggle('ferme',!o);mm.forEach((x,i)=>x.hidden=!o&&i>=6);b.textContent=o?'− Replier':'+ Tout voir';b.setAttribute('aria-expanded',o)};
   b.onclick=()=>{o=!o;maj()};c.append(b);
-  new ResizeObserver(()=>{if(vu||!w.clientHeight)return;vu=true;if(w.scrollHeight>270){b.hidden=false;maj()}}).observe(w)}
+  new ResizeObserver(()=>{if(vu||!w.clientHeight)return;vu=true;if(w.scrollHeight>230){b.hidden=false;maj()}}).observe(w)}
  const sp=(typeof SPINOFFS==='undefined'?[]:SPINOFFS).filter(x=>x.a===n),C=typeof CATALOGUE==='undefined'?[]:CATALOGUE;
  if(sp.length){const dt=el('details','','spins'),sm=el('summary','Spin-offs ('+sp.length+')'),u2=el('ul');
   sp.forEach(x=>{const f=C.find(y=>y.slug===x.s),li=el('li'),t=lien(chez('fictions/'+x.s+'/'+x.n+'.html'),x.t);li.append(el('span','spin-off','tag-spin'),t);if(f)li.append(el('small',' dans '+f.titre));u2.append(li)});
   dt.append(sm,u2);c.append(dt)}
  if(a.lien){const p=el('p'),x=lien(a.lien,'Page JVFlux');x.target='_blank';x.rel='noopener';p.append(x);c.append(p)}
+ (a.liens||[]).forEach(([t,u])=>{const p=el('p'),x=lien(u,t);x.target='_blank';x.rel='noopener';p.append(x);c.append(p)});
  gc.append(av,mi);d.append(gc,c);return d}
 (()=>{const R=document.body.dataset.racine,nav=document.getElementById('nav'),P=new URLSearchParams(location.search),moi=document.body.dataset.fic;
 document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('menu');
