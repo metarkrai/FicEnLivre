@@ -121,10 +121,10 @@ def couverture_simple(titre, auteur, genres, avatar=None, bandeau=None, ligne1=N
 
 
 AUTRES = [
-    ("fic-pension-almaroy", "Vous êtes déjà venu à la pension Almaroy ?", "PubliusOvidius", "Fiction à choix · Humour", "docs/img/av/PubliusOvidius.webp", {}),
-    ("crim-2", "Quelqu’un sait où est passée la brigade de Célestin Chancla ?", "PubliusOvidius", "Fiction à choix · Policier · Enquête", "docs/img/av/PubliusOvidius.webp", {}),
-    ("fic-entretien-d-embauche", "Bonjour madame, je viens pour un entretien d'embauche", "Brad_Delsonne", "Fiction à choix · Humour", "docs/img/av/Brad_Delsonne.webp", {}),
-    ("crim-2-speciaux", "Quelqu’un sait où est passée la brigade de Célestin Chancla ?", "PubliusOvidius", "Fiction à choix · Policier · Enquête", "docs/img/av/PubliusOvidius.webp",
+    ("fic-pension-almaroy", "Vous êtes déjà venu à la pension Almaroy ?", "PubliusOvidius", "Fiction à choix · Humour", "fiches/avatars/PubliusOvidius.webp", {}),
+    ("crim-2-brigade", "Quelqu’un sait où est passée la brigade de Célestin Chancla ?", "PubliusOvidius", "Fiction à choix · Policier · Enquête", "fiches/avatars/PubliusOvidius.webp", {}),
+    ("fic-entretien-d-embauche", "Bonjour madame, je viens pour un entretien d'embauche", "Brad_Delsonne", "Fiction à choix · Humour", "fiches/avatars/Brad_Delsonne.webp", {}),
+    ("crim-2-brigade-extra", "Quelqu’un sait où est passée la brigade de Célestin Chancla ?", "PubliusOvidius", "Fiction à choix · Policier · Enquête", "fiches/avatars/PubliusOvidius.webp",
      {"ligne1": "CRIM 2", "ligne2": "LA BRIGADE", "bandeau": "TOME EXTRA"}),
     ("fic-bl0op-speciaux", "Célestin à la Soul Society", "Bl0op", "Fiction à choix · Fantastique · Action", "docs/img/av/Bl0op.webp",
      {"ligne1": "CÉLESTIN À LA", "ligne2": "SOUL SOCIETY", "bandeau": "TOME EXTRA"}),
