@@ -1718,6 +1718,8 @@ def nettoyer_images():
     for p in SITE.glob("fictions/*/*.html"):
         utilisees.update(re.findall(r'(?:src|data-sf)="../../img/(../[0-9a-f]+(?:-r)?(?:-sf)?\.webp)"', p.read_text(encoding="utf-8")))
     for f in SITE.glob("img/*/*.webp"):
+        if not re.fullmatch(r"[0-9a-f]{2}", f.parent.name):      # img/cv (grandes couvertures), img/av (avatars d'auteurs) : gardés
+            continue
         if f.parent.name + "/" + f.name not in utilisees:
             f.unlink()
 
