@@ -18,7 +18,7 @@ const tomeDe=s=>{const f=CATALOGUE.find(y=>y.slug===s);return f&&f.titre.include
 function paves(a){const n=+a.dataset.n,h=a.querySelector('header');if(!h||a.dataset.paves)return;a.dataset.paves=1;
  const L=(PV.chap[d.fic]||{})[n],X=PV.extras[d.fic],q=X&&X.p[n];
  if(L){const b=el('button','＋'+L.length+(L.length>1?' extras':' extra'),'plus-paves'),z=el('aside','','paves');
-  b.type='button';b.title='Messages des lecteurs à lire avec ce chapitre';b.setAttribute('aria-expanded','false');z.hidden=true;
+  b.type='button';b.title='Extras à lire avec ce chapitre';b.setAttribute('aria-expanded','false');z.hidden=true;
   z.append(el('b','À lire avec ce chapitre :'));
   L.forEach(x=>{const l=el('a',x[2]);l.href='../'+x[0]+'/'+x[1]+'.html';z.append(l)});
   b.onclick=()=>{z.hidden=!z.hidden;b.setAttribute('aria-expanded',!z.hidden)};h.append(b);h.after(z)}
@@ -155,7 +155,8 @@ if(d.chap){
 // tomes extras : bouton vers le tome extra et pastilles « ＋N » dans le sommaire ; dans un tome extra, d'où il vient
  {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-fic'),mettre=z=>l?t.insertBefore(z,l):t.append(z),
   E=Object.entries(PV.extras).filter(([s,x])=>x.de.includes(d.fic)),Y=PV.extras[d.fic];
-  if(t&&E.length){const z=el('div','','autres');z.append(el('b','Tome extra :'));E.forEach(([s])=>{const a=el('a','💬 Messages des lecteurs','btn');a.href='../'+s+'/index.html';z.append(a)});mettre(z)}
+  if(t&&E.length){let z=t.querySelector('.autres');const neuf=!z;if(neuf){z=el('div','','autres');z.append(el('b','Autres tomes :'))}
+   E.forEach(([s])=>{const a=el('a','Tome extra','btn');a.href='../'+s+'/index.html';z.append(a)});if(neuf)mettre(z)}
   if(t&&Y){const z=el('div','','autres');z.append(el('b','À lire en parallèle de :'));Y.de.forEach(s=>{const f=CATALOGUE.find(y=>y.slug===s);if(!f)return;const a=el('a',f.titre,'btn');a.href='../'+s+'/index.html';z.append(a)});mettre(z)}
   const C=PV.chap[d.fic]||{};
   for(const n in C){const li=document.getElementById('c'+n);if(!li)continue;const a=el('a','＋'+C[n].length,'plus-li');a.href='../'+C[n][0][0]+'/'+C[n][0][1]+'.html';
