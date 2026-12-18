@@ -1040,8 +1040,8 @@ function lus(f){try{return JSON.parse(localStorage.getItem('fic:'+f.slug)).lus.f
 const auts=f=>f.auteurs||[f.auteur];options($('auteur'),CATALOGUE.flatMap(f=>auts(f).filter(a=>a!=='XXX')));options($('genre'),CATALOGUE.flatMap(f=>f.genres));options($('univers'),CATALOGUE.flatMap(f=>f.univers||[]));
 const P=new URLSearchParams(location.search);for(const k of ['q','auteur','genre','univers'])if(P.get(k))$(k).value=P.get(k);
 const plat=t=>t.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/’/g,"'");
-function filtrees(){const t=plat($('q').value),a=$('auteur').value,g=$('genre').value,u=$('univers').value,tri=$('tri').value;
- return CATALOGUE.filter(f=>(!a||auts(f).includes(a))&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(t))
+function filtrees(mot=true){const t=plat($('q').value),m=mot?plat($('mot').value.trim()):'',a=$('auteur').value,g=$('genre').value,u=$('univers').value,tri=$('tri').value;
+ return CATALOGUE.filter(f=>(!a||auts(f).includes(a))&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(t)&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(m))
  .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))}
 function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url;return a}
 const serie=f=>f.titre.split(' – ')[0],ouvertes=new Set();
@@ -1062,12 +1062,12 @@ function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie
    b.type='button';b.onclick=()=>{ouvertes.has(nom)?ouvertes.delete(nom):ouvertes.add(nom);maj()};maj();z.append(b,suite)}
   return z}));
  // entrées hors fictions (fiches/extras.json), toujours en dernier
- const X=(typeof EXTRAS==='undefined'?[]:EXTRAS).filter(x=>!$('auteur').value&&!$('genre').value&&!$('univers').value&&plat(x.titre+' '+x.texte).includes(plat($('q').value)));
+ const X=(typeof EXTRAS==='undefined'?[]:EXTRAS).filter(x=>!$('auteur').value&&!$('genre').value&&!$('univers').value&&plat(x.titre+' '+x.texte).includes(plat($('q').value))&&plat(x.titre+' '+x.texte).includes(plat($('mot').value.trim())));
  X.forEach(x=>{const d=el('div','','carte extra'),duo=el('div','','extra-duo'),c=el('div','','infos'),h=el('h3',x.titre),r=el('div','','row');
   (x.liens||[{nom:'Ouvrir',url:x.url,couverture:x.couverture}]).forEach(l=>{const cv=el('a','','cv'),i=el('img');cv.href=l.url;cv.title=l.nom;i.src=l.couverture;i.alt=l.nom;i.loading='lazy';cv.append(i);duo.append(cv);r.append(bouton(l.nom,l.url,'plein'))});
   c.append(h,el('small',x.texte),r);d.append(duo,c);$('liste').append(d)});
  if(!l.length&&!X.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
-['q','auteur','genre','univers','tri'].forEach(i=>$(i).addEventListener('input',afficher));
+['q','mot','auteur','genre','univers','tri'].forEach(i=>$(i).addEventListener('input',afficher));
 const ouvrirF=o=>{$('filtres').hidden=!o;$('plusf').textContent=o?'−':'+';$('plusf').setAttribute('aria-expanded',o)};
 $('plusf').onclick=()=>ouvrirF($('filtres').hidden);ouvrirF(['auteur','genre','univers'].some(k=>$(k).value));
 $('q').form.onsubmit=e=>e.preventDefault();afficher();
@@ -1076,11 +1076,11 @@ function chargerTitres(){return titres||(titres=new Promise((ok,non)=>{const x=d
 // recherche sur les titres seulement : fictions, arcs, parties, chapitres (pas dans le texte)
 function chercherTitres(){const m=plat($('mot').value.trim()),z=$('trouves');if(m.length<2){z.replaceChildren();return}
  chargerTitres().then(()=>{const r=[];let total=0;
-  for(const f of filtrees())for(const [n,titre,gs] of TITRES[f.slug]||[]){
+  for(const f of filtrees(false))for(const [n,titre,gs] of TITRES[f.slug]||[]){
    const g=gs.find(x=>plat(x).includes(m)),t=plat(titre).includes(m);if(!t&&!g)continue;
    if(!t&&r.some(y=>y.f===f&&y.g===g))continue;
    total++;if(r.length<80)r.push({f,n,g,lib:t?titre:g,ctx:t?gs.join(' › '):gs.slice(0,gs.indexOf(g)).join(' › ')})}
-  z.replaceChildren(el('p',total?total+' résultat(s)'+(total>80?', 80 affichés':''):'Aucun résultat.'),...r.map(y=>{const a=el('a'),p=el('span',(y.ctx?y.ctx+' › ':'')+y.lib);a.href='fictions/'+y.f.slug+'/'+y.n+'.html';a.append(el('b',y.f.surnom||y.f.titre),p);return a}))
+  z.replaceChildren(el('h2',total?'Dans les sommaires : '+total+' résultat(s)'+(total>80?', 80 affichés':''):'Dans les sommaires : aucun résultat','sec'),...r.map(y=>{const a=el('a'),p=el('span',(y.ctx?y.ctx+' › ':'')+y.lib);a.href='fictions/'+y.f.slug+'/'+y.n+'.html';a.append(el('b',y.f.surnom||y.f.titre),p);return a}))
  }).catch(()=>z.replaceChildren(el('p','Recherche indisponible.')))}
 $('recherche').onsubmit=e=>{e.preventDefault();chercherTitres()};$('mot').addEventListener('input',chercherTitres);
 if(location.hash==='#recherche')$('mot').focus();
@@ -1805,13 +1805,13 @@ def main():
     corps = ('<img class="accueil-logo" src="assets/logo.webp" alt="FicEnLivre"><div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
              'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
              '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Titre de fiction, arc, partie ou chapitre">'
-             '<button class="btn">Rechercher</button><button type="button" class="btn" id="plusf" aria-expanded="false" aria-controls="filtres" title="Filtres">+</button></form><div id="trouves"></div></section>'
+             '<button class="btn">Rechercher</button><button type="button" class="btn" id="plusf" aria-expanded="false" aria-controls="filtres" title="Filtres">+</button></form></section>'
              '<h2 class="sec">Fictions</h2><div class="filtres" id="filtres" hidden>'
              '<select id="auteur"><option value="">Tous les auteurs</option></select>'
              '<select id="univers"><option value="">Tous les univers</option></select>'
              '<select id="genre"><option value="">Tous les genres</option></select>'
              '<select id="tri"><option value="titre">Tri par titre</option><option value="auteur">Tri par auteur</option></select></div>'
-             '<div id="liste"></div>')
+             '<div id="liste"></div><div id="trouves"></div>')
     (SITE / "index.html").write_text(page("Bibliothèque", corps, "", 'data-page="fictions"', scripts=["accueil.js"]), encoding="utf-8")
     ecrire_listes()
     videos(forcer)
