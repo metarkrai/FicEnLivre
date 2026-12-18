@@ -685,7 +685,7 @@ CSS_PLUS = """
 #voile{display:none}#recherche input{flex:1 1 7rem;min-width:0}#plusf{flex:0 0 auto;min-width:44px;justify-content:center;font-size:20px;line-height:1}
 @media(max-width:820px){#nav{position:fixed;left:8px;right:8px;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);z-index:60}
 body.menu #nav{display:flex}.pied-rail{display:none!important}.tbtn{display:flex;justify-content:center}body.menu #voile{display:block;position:fixed;inset:0;background:#0006;z-index:55}}
-.liste-cartes{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.liste-cartes{display:grid;align-items:start;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 .auteur-carte{display:flex;gap:12px;align-items:flex-start}.auteur-carte .av{flex:0 0 72px;height:72px;border-radius:10px;background:var(--sea-soft);display:grid;place-items:center;overflow:hidden;font:700 28px var(--display);color:var(--sea)}.auteur-carte .av img{width:100%;height:100%;object-fit:contain}
 .auteur-carte h3{font-size:19px}.auteur-carte ul,.groupe ul{list-style:none;margin-top:6px;display:flex;flex-direction:column;gap:3px}.auteur-carte p{color:var(--muted);font-size:14px;margin-top:4px}
 .groupe{margin-bottom:22px}.groupe h2{font-size:22px;margin-bottom:6px}.groupe h2 small{font:400 14px var(--body);color:var(--muted)}
@@ -707,7 +707,7 @@ main p.inter{margin-top:1.6em}
 .auteur-carte .gauche{flex:0 0 116px;display:flex;flex-direction:column;align-items:center;gap:8px}.auteur-carte .gauche .av{flex:0 0 72px;width:72px}
 .minis{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}.minis img{width:34px;height:51px;object-fit:cover;border-radius:3px;display:block}
 .auteur-carte li{margin-bottom:5px}.auteur-carte li a.t{display:inline-block;padding:1px 9px;margin:2px 4px 2px 0;border:1px solid var(--line);border-radius:6px;background:var(--surface2)}
-.auteur-carte li b{display:block}.auteur-carte li a.seul{display:inline;padding:0}
+.auteur-carte li b{display:block}.repli.ferme{max-height:250px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}.auteur-carte .plus-auteur{margin-top:6px;padding:3px 12px;font-size:13px}.auteur-carte details.spins{margin-top:10px;border-top:1px dashed var(--line);padding-top:6px}.auteur-carte .spins summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--muted)}.auteur-carte .spins li{font-style:italic;margin-bottom:6px}.auteur-carte .spins small{display:block;color:var(--muted)}.tag-spin{display:inline-block;font-style:normal;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--sea);background:var(--sea-soft);border-radius:5px;padding:1px 6px;margin-right:6px}.auteur-carte li a.seul{display:inline;padding:0}
 .liens-ch{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 14px;font-size:14px}.liens-ch b{color:var(--muted)}
 .liens-ch a{padding:3px 11px;border:1px solid var(--sea);border-radius:999px;text-decoration:none;color:var(--sea);background:var(--sea-soft)}
 @media(min-width:1380px){.liens-ch{position:absolute;left:calc(100% + 18px);top:0;width:190px;flex-direction:column;align-items:flex-start}.lecture{position:relative}}
@@ -1003,7 +1003,15 @@ function carteAuteur(n,fs,R){const A=typeof AUTEURS==='undefined'?{}:AUTEURS;
   else{li.append(el('b',k));v.forEach(f=>{const x=lien(fiche(f),f.titre.split(' – ')[1]||f.titre);x.className='t';li.append(x)})}
   ul.append(li)});
  fs.forEach(f=>{if(f.couverture){const x=lien(fiche(f)),i=el('img');i.src=chez(f.mini||f.couverture);i.alt=f.titre;i.title=f.titre;i.loading='lazy';x.append(i);mi.append(x)}});
- c.append(ul);
+ const w=el('div','','repli');w.append(ul);c.append(w);
+ {const b=el('button','Tout voir','btn plus-auteur');b.type='button';b.hidden=true;let vu=false,o=false;
+  const mm=[...mi.children],maj=()=>{w.classList.toggle('ferme',!o);mm.forEach((x,i)=>x.hidden=!o&&i>=6);b.textContent=o?'− Replier':'+ Tout voir';b.setAttribute('aria-expanded',o)};
+  b.onclick=()=>{o=!o;maj()};c.append(b);
+  new ResizeObserver(()=>{if(vu||!w.clientHeight)return;vu=true;if(w.scrollHeight>270){b.hidden=false;maj()}}).observe(w)}
+ const sp=(typeof SPINOFFS==='undefined'?[]:SPINOFFS).filter(x=>x.a===n),C=typeof CATALOGUE==='undefined'?[]:CATALOGUE;
+ if(sp.length){const dt=el('details','','spins'),sm=el('summary','Spin-offs ('+sp.length+')'),u2=el('ul');
+  sp.forEach(x=>{const f=C.find(y=>y.slug===x.s),li=el('li'),t=lien(chez('fictions/'+x.s+'/'+x.n+'.html'),x.t);li.append(el('span','spin-off','tag-spin'),t);if(f)li.append(el('small',' dans '+f.titre));u2.append(li)});
+  dt.append(sm,u2);c.append(dt)}
  if(a.lien){const p=el('p'),x=lien(a.lien,'Page JVFlux');x.target='_blank';x.rel='noopener';p.append(x);c.append(p)}
  gc.append(av,mi);d.append(gc,c);return d}
 """ + """(()=>{const R=document.body.dataset.racine,nav=document.getElementById('nav'),P=new URLSearchParams(location.search),moi=document.body.dataset.fic;
@@ -1094,7 +1102,7 @@ const tri=l=>[...l].sort((a,b)=>a.localeCompare(b,'fr'));
 const ligne=f=>{const li=el('li'),a=lien('fictions/'+f.slug+'/index.html'),sp=el('span');if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';a.append(i)}
  sp.append(f.titre);if(type!=='auteurs'){sp.append(el('br'),el('small','par '+f.auteur))}a.append(sp);li.append(a);return li};
 if(type==='auteurs'){const g=new Map();CATALOGUE.forEach(f=>(f.auteurs||[f.auteur]).filter(a=>a!=='XXX').forEach(a=>{if(!g.has(a))g.set(a,[]);g.get(a).push(f)}));
- const l=el('div','','liste-cartes');tri(g.keys()).forEach(n=>l.append(carteAuteur(n,g.get(n),'')));z.append(l)}
+ (typeof SPINOFFS==='undefined'?[]:SPINOFFS).forEach(x=>{if(!g.has(x.a))g.set(x.a,[])});const l=el('div','','liste-cartes');tri(g.keys()).forEach(n=>l.append(carteAuteur(n,g.get(n),'')));z.append(l)}
 else if(type==='univers'||type==='genres'){const cle=type==='univers'?'univers':'genre',val=f=>type==='univers'?(f.univers||[]):f.genres,g=new Map();
  CATALOGUE.forEach(f=>val(f).forEach(v=>{if(!g.has(v))g.set(v,[]);g.get(v).push(f)}));
  if(!g.size)z.append(el('p','Aucun pour le moment.','attente'));
@@ -1563,6 +1571,66 @@ def attribuer_auteurs(livres):
         else:
             l["auteurs"] = [l["auteur"]]
 
+def spinoffs(livres, avatars):
+    """Spin-offs repérés dans les sommaires (arc ou partie dont le titre commence par « Spin-off ») : l'auteur est lu
+    dans le titre (« … par X » ou « … (X) »), son image au tout début de la première page du spin-off.
+    Complète avatars (auteur -> {"avatar"}) pour les auteurs sans image ; renvoie la liste pour la page Auteurs.
+    fiches/spinoffs-auteurs.json (optionnel) : {"noms": {"Variante": "Nom"}, "avatars": {"Nom": "img/.."}, "auteurs": {"Titre du spin-off": "Nom"}}"""
+    f = FICHES / "spinoffs-auteurs.json"
+    reglages = json.loads(f.read_text(encoding="utf-8-sig")) if f.exists() else {}
+    cle = lambda a: slug(a).replace("-", "")
+    connus = {cle(a): a for a in avatars}
+    for l in livres:
+        for a in l.get("auteurs", []):
+            connus.setdefault(cle(a), a)
+    for v, a in reglages.get("noms", {}).items():
+        connus[cle(v)] = a
+    trouves, sans_auteur, images = [], [], {}
+    for l in livres:
+        d = SITE / "fictions" / l["slug"]
+        vus = set()
+        for e in l["fiche"]["sommaire"]:
+            for g, _ in e["g"]:
+                if g in vus or not re.match(r"spin-?offs?\b", g, re.I):
+                    continue
+                vus.add(g)
+                a = reglages.get("auteurs", {}).get(g)
+                if not a:
+                    m = re.search(r"\bpar\s+(.+?)\s*$", g) or re.search(r"\(([^()]+)\)\s*$", g) or re.match(r"spin-?off de ([^\s:]+)\s*:", g, re.I)
+                    a = m[1].strip() if m else None
+                if not a:
+                    sans_auteur.append((l["titre"], e["n"], g))
+                    continue
+                a = connus.setdefault(cle(a), a)
+                page_ = d / f"{e['n']}.html"
+                im = None
+                if page_.exists():
+                    main = page_.read_text(encoding="utf-8").split("<main>", 1)[-1]
+                    m = re.search(r'<img[^>]*src="\.\./\.\./(img/[^"]+)"', main)
+                    if m and m.start() < 60:
+                        im = m[1]
+                label = re.sub(r"\s+(par\s+.+|\([^()]+\))\s*$", "", g)
+                label = re.sub(r"^(spin-?offs?) de " + re.escape(a) + r"\s*:\s*", r"\1 ", label, flags=re.I)
+                label = re.sub(r"^spin-?offs?\s*[:\-–]?\s*", "", label, flags=re.I).strip() or g
+                trouves.append({"a": a, "s": l["slug"], "n": e["n"], "t": label})
+                if im:
+                    images.setdefault(a, im)
+    for a, im in {**images, **reglages.get("avatars", {})}.items():
+        if not avatars.get(a, {}).get("avatar"):
+            avatars.setdefault(a, {})["avatar"] = im
+    sans_image = sorted({x["a"] for x in trouves if not avatars.get(x["a"], {}).get("avatar")})
+    partage = collections.defaultdict(set)
+    for a, im in images.items():
+        partage[im].add(a)
+    if sans_image:
+        print("  ! auteurs de spin-offs sans image :", ", ".join(sans_image))
+    for im, aa in partage.items():
+        if len(aa) > 1:
+            print("  ! même image pour plusieurs auteurs de spin-offs :", ", ".join(sorted(aa)), "(" + im + ")")
+    for t, n, g in sans_auteur:
+        print(f"  ! spin-off sans auteur indiqué : {t}, page {n} : {g}")
+    return trouves
+
 def liens_chapitres(metas):
     """fiches/liens-chapitres.csv (;) : fiction ; chapitre ; vers_fiction ; vers_chapitre ; libelle
     Relie un chapitre à un spin-off, un pavé... (le lien inverse est créé tout seul).
@@ -1801,7 +1869,9 @@ def main():
     livres = [{k: v for k, v in m.items() if k != "fiche"} for m in metas]       # la fiche sert à refaire la page, inutile à l'accueil
     miniatures(livres)
     attribuer_auteurs(livres)
-    (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";\nconst EXTRAS=" + json.dumps(extras(), ensure_ascii=False) + ";\nconst AUTEURS=" + json.dumps(auteurs(), ensure_ascii=False) + ";\nconst LIENSCH=" + json.dumps(liens_ch, ensure_ascii=False) + ";", encoding="utf-8")
+    aut = auteurs()
+    spins = spinoffs(metas, aut)
+    (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";\nconst EXTRAS=" + json.dumps(extras(), ensure_ascii=False) + ";\nconst AUTEURS=" + json.dumps(aut, ensure_ascii=False) + ";\nconst SPINOFFS=" + json.dumps(spins, ensure_ascii=False) + ";\nconst LIENSCH=" + json.dumps(liens_ch, ensure_ascii=False) + ";", encoding="utf-8")
     corps = ('<img class="accueil-logo" src="assets/logo.webp" alt="FicEnLivre"><div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
              'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
              '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Titre de fiction, arc, partie ou chapitre">'
