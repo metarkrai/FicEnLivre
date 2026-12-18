@@ -64,11 +64,28 @@ def titre_en_tete(main):
     return None, main
 
 
+def lignes_sommaire(blocs):
+    """{numéro : titre} d'après le sommaire écrit à la main dans le livre (« 23 – Einmal ist keinmal 323 », « I – Titre 96 »)."""
+    res = {}
+    for bloc in blocs:
+        if "SOMMAIRE" not in texte(bloc)[:20].upper():
+            continue
+        for x in re.findall(r"<p[^>]*>(.*?)</p>", bloc, re.S):
+            m = re.match(r"^(\d+|[IVXLC]+)\s+[–-]\s+(.*?)\s+\d+$", texte(x))
+            if m:
+                res[m[1].upper()] = m[2]
+    return res
+
+
 def decouper_page_unique(main):
     """Tomes 1 et 2 : sauts de page -> chapitres. Les blocs sans numéro (garde) sont ignorés ; le dictionnaire,
-    les références et les explications de votes finales gardent leur titre."""
+    les références et les explications de votes finales gardent leur titre. Le titre est celui du sommaire du livre ;
+    si le texte en porte un plus long, cette ligne reste en tête du chapitre."""
+    blocs = main.split(SEP)
+    som = lignes_sommaire(blocs)
+    cle = lambda s: re.sub(r"\W+", "", s.lower())
     res = []
-    for bloc in main.split(SEP):
+    for bloc in blocs:
         bloc = VIDES.sub("", bloc.strip())
         l1, reste = titre_en_tete(bloc)
         if l1 is None:
@@ -76,8 +93,12 @@ def decouper_page_unique(main):
         t1 = texte(l1)
         if ROMAIN.match(t1) or t1.isdigit():
             l2, reste2 = titre_en_tete(reste)
-            titre = etiquette(t1, texte(l2) if l2 else "")
+            titre_texte = texte(l2) if l2 else ""
+            titre_som = som.get(re.sub(r"^BONUS\s+", "", t1, flags=re.I).upper(), titre_texte)
             corps = reste2 if l2 else reste
+            if l2 and cle(titre_som) != cle(titre_texte):      # titre du texte plus long que celui du sommaire
+                corps = '<p class="centre g">%s</p>\n' % l2 + corps
+            titre = etiquette(t1, titre_som)
         elif t1.lower().startswith(("dictionnaire", "références", "explications")):
             titre, corps = t1, reste
         else:
