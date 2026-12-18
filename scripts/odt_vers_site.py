@@ -1313,7 +1313,7 @@ def recaler(meta, cfg, chemin):
         for k in ("masquer", "sans_titre"):
             if k in cfg:
                 cfg[k] = [x for x in map(nouveau, cfg[k]) if x]
-        for k in ("renommer", "court", "image_debut"):
+        for k in ("renommer", "court", "image_debut", "images_grandes"):
             if k in cfg:
                 cfg[k] = {str(nouveau(n)): v for n, v in cfg[k].items() if int(n) in num}
         print(f"  ! {meta['slug']} : fiction mise à jour ({len(avant)} -> {len(apres)} pages), sommaire recalé ; à relire :")
@@ -1384,10 +1384,35 @@ def appliquer_structure(meta):
                 img, _, larg = img.partition("@")       # "img/..@9.292" : largeur en em (40 par défaut)
                 if img not in h2:
                     h2 = h2.replace("<main>", f'<main><p class="centre g s image-debut"><img src="../../{img}" loading="lazy" alt="" style="width:{larg or 40}em;max-width:100%"></p>\n', 1)
+            for g in cfg.get("images_grandes", {}).get(str(e["n"]), []):
+                h2 = remplacer_par_grande(h2, g["ancienne"], g["fichier"])
             if h2 != h:
                 page_.write_text(h2, encoding="utf-8")
         prec = e["g"]
     return True
+
+GRANDE_PX = 1000    # largeur des images affichées pleine largeur (images_grandes)
+
+def remplacer_par_grande(h, ancienne, fichier):
+    """Remplace, dans une page, le sticker `ancienne` (empreinte) par une grande image pleine largeur.
+    Le fichier source est dans fiches/ (hors ODT) ; le sticker reste ailleurs dans le livre."""
+    motif = re.compile(r'<img src="\.\./\.\./img/[0-9a-f]{2}/%s(?:-r)?(?:-sf)?\.webp"[^>]*>' % re.escape(ancienne))
+    if not motif.search(h):
+        return h
+    data = (RACINE / fichier).read_bytes()
+    cle = hashlib.sha1(data).hexdigest()[:16]
+    nom = cle[:2] + "/" + cle + "-g.webp"
+    dest = SITE / "img" / nom
+    with Image.open(io.BytesIO(data)) as im:
+        im = im.convert("RGB")
+        if im.width > GRANDE_PX:
+            im = im.resize((GRANDE_PX, round(im.height * GRANDE_PX / im.width)), Image.LANCZOS)
+        if not (dest.exists() and intacte(dest)):
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            im.save(dest, "WEBP", quality=78, method=6)
+        dim = ' width="%d" height="%d"' % im.size
+    balise = '<img src="../../img/%s" loading="lazy" alt=""%s style="width:100%%;display:block;margin:0 auto">' % (nom, dim)
+    return motif.sub(lambda _: balise, h, count=1)
 
 STATUTS = {"terminee": "Terminée", "en-cours": "En cours", "hiatus": "Hiatus", "arretee": "Arrêtée"}
 
