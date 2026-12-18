@@ -20,9 +20,8 @@ FOND, ENCRE, CREME, ROSE, MER = (238, 243, 238), (22, 40, 43), (242, 230, 196), 
 SERIES = [
     {"ligne1": "CÉLESTIN À LA", "ligne2": "SOUL SOCIETY", "auteur": "Bl0op", "avatar": "docs/img/av/Bl0op.webp",
      "genres": "Fiction à choix · Fantastique · Action",
-     # tomes 1 à 3 : vraies couvertures (page 1 des PDF de l'auteur), ne pas régénérer
-     "tomes": [("fic-bl0op-tome-4", 4, "Les Voies du Narrateur sont impénétrables"),
-               ("fic-bl0op-tome-5", 5, "")]},
+     # tomes 1 à 4 : vraies couvertures (PDF de l'auteur), ne pas régénérer
+     "tomes": [("fic-bl0op-tome-5", 5, "")]},
 ]
 
 
