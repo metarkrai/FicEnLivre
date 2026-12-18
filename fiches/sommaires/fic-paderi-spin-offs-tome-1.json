@@ -8,16 +8,16 @@
   },
   {
    "n": 2,
-   "debut": "Spin-off de Qualitaient - Que ferait Jésus sans Célestin ?par Yumegoat",
+   "debut": "Spin-off - Que ferait Jésus sans Célestin ? par Yumegoat",
    "niveaux": [
-    "Spin-off de Qualitaient - Que ferait Jésus sans Célestin ? par Yumegoat"
+    "Spin-off - Que ferait Jésus sans Célestin ? par Yumegoat"
    ]
   },
   {
    "n": 4,
    "debut": "Chapitre 1: Une journée normale dans une université normale",
    "niveaux": [
-    "Spin-off de Qualitaient - Que ferait Jésus sans Célestin ? par Yumegoat",
+    "Spin-off - Que ferait Jésus sans Célestin ? par Yumegoat",
     "Arc 1 - Une université pas Banale"
    ]
   },
@@ -25,7 +25,7 @@
    "n": 25,
    "debut": "Chapitre 21: Un nouveau jour",
    "niveaux": [
-    "Spin-off de Qualitaient - Que ferait Jésus sans Célestin ? par Yumegoat",
+    "Spin-off - Que ferait Jésus sans Célestin ? par Yumegoat",
     "Mini-Arc 2 - Une nouvelle journée"
    ]
   },
@@ -33,7 +33,7 @@
    "n": 26,
    "debut": "Chapitre 22: Arrivée au Casino",
    "niveaux": [
-    "Spin-off de Qualitaient - Que ferait Jésus sans Célestin ? par Yumegoat",
+    "Spin-off - Que ferait Jésus sans Célestin ? par Yumegoat",
     "Arc 3 - Le Casino Royal"
    ]
   },
@@ -60,16 +60,16 @@
   },
   {
    "n": 36,
-   "debut": "Spin-off de Qualitaient -Le Paderia Multiversepar Jules_Cigogne",
+   "debut": "Spin-off - Le Paderia Multiverse par Jules_Cigogne",
    "niveaux": [
-    "Spin-off de Qualitaient -Le Paderia Multiverse par Jules_Cigogne"
+    "Spin-off - Le Paderia Multiverse par Jules_Cigogne"
    ]
   },
   {
    "n": 37,
    "debut": "Épisode 1",
    "niveaux": [
-    "Spin-off de Qualitaient -Le Paderia Multiverse par Jules_Cigogne",
+    "Spin-off - Le Paderia Multiverse par Jules_Cigogne",
     "Arc Massko"
    ]
   },
@@ -77,7 +77,7 @@
    "n": 40,
    "debut": "Épisode 4",
    "niveaux": [
-    "Spin-off de Qualitaient -Le Paderia Multiverse par Jules_Cigogne",
+    "Spin-off - Le Paderia Multiverse par Jules_Cigogne",
     "Arc Sauvetage de Célestin"
    ]
   },
@@ -85,7 +85,7 @@
    "n": 44,
    "debut": "Épisode 8",
    "niveaux": [
-    "Spin-off de Qualitaient -Le Paderia Multiverse par Jules_Cigogne",
+    "Spin-off - Le Paderia Multiverse par Jules_Cigogne",
     "Arc de la fine équipe du 11"
    ]
   },
@@ -93,7 +93,7 @@
    "n": 50,
    "debut": "Bonus",
    "niveaux": [
-    "Spin-off de Qualitaient -Le Paderia Multiverse par Jules_Cigogne"
+    "Spin-off - Le Paderia Multiverse par Jules_Cigogne"
    ]
   },
   {
@@ -119,17 +119,17 @@
   },
   {
    "n": 63,
-   "debut": "Spin-off de Qualitaient – Les chroniques de Nicolaspar Fifrelin9000",
+   "debut": "Spin-off - Les chroniques de Nicolas par Fifrelin9000",
    "niveaux": [
-    "Spin-off de Qualitaient – Les chroniques de Nicolas par Fifrelin9000"
+    "Spin-off - Les chroniques de Nicolas par Fifrelin9000"
    ]
   }
  ],
  "masquer": [],
  "renommer": {
-  "2": "Spin-off de Qualitaient - Que ferait Jésus sans Célestin ? par Yumegoat",
-  "36": "Spin-off de Qualitaient -Le Paderia Multiverse par Jules_Cigogne",
-  "63": "Spin-off de Qualitaient – Les chroniques de Nicolas par Fifrelin9000"
+  "2": "Spin-off - Que ferait Jésus sans Célestin ? par Yumegoat",
+  "36": "Spin-off - Le Paderia Multiverse par Jules_Cigogne",
+  "63": "Spin-off - Les chroniques de Nicolas par Fifrelin9000"
  },
  "court": {
   "2": "Spin-off",
@@ -144,7 +144,7 @@
  },
  "titres": [
   "avantpropos",
-  "spinoffdequalitaientqueferaitjesussanscelestinparyumegoat",
+  "spinoffqueferaitjesussanscelestinparyumegoat",
   "chapitre0ledeuildejesus",
   "chapitre1unejourneenormaledansuneuniversitenormale",
   "chapitre2debutdelenquete",
@@ -178,7 +178,7 @@
   "spinoffavecnicolasapreslatempeteparfifrelin9000",
   "spinoffavecfrodonacecombat7dukemihalyniketaskingoftheheavensparabdulmanaple2nd",
   "spinoffavecfrodonlenaindeferparabdulmanaple2nd",
-  "spinoffdequalitaientlepaderiamultiverseparjulescigogne",
+  "spinofflepaderiamultiverseparjulescigogne",
   "episode1",
   "episode2",
   "episode3",
@@ -205,7 +205,7 @@
   "episode4",
   "episode5",
   "spinofffuturdecelestinavecauroriaparboulgour40",
-  "spinoffdequalitaientleschroniquesdenicolasparfifrelin9000",
+  "spinoffleschroniquesdenicolasparfifrelin9000",
   "episode1",
   "episode2",
   "episode3",

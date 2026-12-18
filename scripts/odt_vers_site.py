@@ -1329,6 +1329,8 @@ def appliquer_structure(meta):
             h2 = re.sub(r'<header>(?:<p class="arc">.*?</p>)?<h2>.*?</h2></header>',
                         lambda _: "<header>" + ligne_arc(e["g"], prec, e["titre"]) + titre_h + "</header>", h, count=1, flags=re.S)
             h2 = re.sub(r"<title>.*?</title>", lambda _: "<title>" + html.escape(e["titre"]) + "</title>", h2, count=1, flags=re.S) if "renommer" in cfg and str(e["n"]) in cfg["renommer"] else h2
+            if "renommer" in cfg and str(e["n"]) in cfg["renommer"]:
+                h2 = re.sub(r'(<header id="top"><b>).*?(</b>)', lambda m: m[1] + html.escape(e["titre"]) + m[2], h2, count=1, flags=re.S)
             img = cfg.get("image_debut", {}).get(str(e["n"]))
             if img and img not in h2:
                 h2 = h2.replace("<main>", f'<main><p class="centre g s image-debut"><img src="../../{img}" loading="lazy" alt="" style="width:40em;max-width:100%"></p>\n', 1)

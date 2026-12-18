@@ -8,9 +8,9 @@
   },
   {
    "n": 2,
-   "debut": "Spin-off de Qualitaient – Les chroniques de Nicolaspar Fifrelin9000",
+   "debut": "Spin-off - Les chroniques de Nicolas par Fifrelin9000",
    "niveaux": [
-    "Spin-off de Qualitaient – Les chroniques de Nicolas par Fifrelin9000"
+    "Spin-off - Les chroniques de Nicolas par Fifrelin9000"
    ]
   },
   {
@@ -29,7 +29,7 @@
   },
   {
    "n": 13,
-   "debut": "Spin-off - Aucun respect pour Jeanne (gros trauma)par Kiyopon",
+   "debut": "Spin-off - Aucun respect pour Jeanne (gros trauma) par Kiyopon",
    "niveaux": [
     "Spin-off - Aucun respect pour Jeanne (gros trauma) par Kiyopon"
    ]
@@ -43,14 +43,14 @@
   },
   {
    "n": 15,
-   "debut": "Spin-off Lucy de Qualitaient par Kiyopon",
+   "debut": "Spin-off Lucy par Kiyopon",
    "niveaux": [
-    "Spin-off Lucy de Qualitaient par Kiyopon"
+    "Spin-off Lucy par Kiyopon"
    ]
   },
   {
    "n": 16,
-   "debut": "Spin-off – Massko à Fódlanpar WiiBOOMBan",
+   "debut": "Spin-off – Massko à Fódlan par WiiBOOMBan",
    "niveaux": [
     "Spin-off – Massko à Fódlan par WiiBOOMBan"
    ]
@@ -64,14 +64,14 @@
   },
   {
    "n": 21,
-   "debut": "Spin-off de Qualitaient -Les chroniques de Jésuspar Instatchoin",
+   "debut": "Spin-off - Les chroniques de Jésus par Instatchoin",
    "niveaux": [
-    "Spin-off de Qualitaient -Les chroniques de Jésus par Instatchoin"
+    "Spin-off - Les chroniques de Jésus par Instatchoin"
    ]
   },
   {
    "n": 27,
-   "debut": "Spin-off - Et si MainDiluc était le protagoniste de la fic…par MainDiluc",
+   "debut": "Spin-off - Et si MainDiluc était le protagoniste de la fic… par MainDiluc",
    "niveaux": [
     "Spin-off - Et si MainDiluc était le protagoniste de la fic… par MainDiluc"
    ]
@@ -86,10 +86,11 @@
  ],
  "masquer": [],
  "renommer": {
-  "2": "Spin-off de Qualitaient – Les chroniques de Nicolas par Fifrelin9000",
+  "2": "Spin-off - Les chroniques de Nicolas par Fifrelin9000",
   "13": "Spin-off - Aucun respect pour Jeanne (gros trauma) par Kiyopon",
+  "15": "Spin-off Lucy par Kiyopon",
   "16": "Spin-off – Massko à Fódlan par WiiBOOMBan",
-  "21": "Spin-off de Qualitaient -Les chroniques de Jésus par Instatchoin",
+  "21": "Spin-off - Les chroniques de Jésus par Instatchoin",
   "27": "Spin-off - Et si MainDiluc était le protagoniste de la fic… par MainDiluc"
  },
  "court": {
@@ -107,7 +108,7 @@
  },
  "titres": [
   "avantpropos",
-  "spinoffdequalitaientleschroniquesdenicolasparfifrelin9000",
+  "spinoffleschroniquesdenicolasparfifrelin9000",
   "episode15",
   "episode16",
   "episode17",
@@ -120,13 +121,13 @@
   "spinoffmasskodeterengagedark63danssastickeriamasskodeter",
   "spinoffaucunrespectpourjeannegrostraumaparkiyopon",
   "spinofflesoriginesdemirodiusparwarkor18",
-  "spinofflucydequalitaientparkiyopon",
+  "spinofflucyparkiyopon",
   "spinoffmasskoafodlanparwiiboomban",
   "spinofflesbienentreauroriaetlucyparmaindiluc",
   "episode1",
   "episode2",
   "episode3",
-  "spinoffdequalitaientleschroniquesdejesusparinstatchoin",
+  "spinoffleschroniquesdejesusparinstatchoin",
   "episode1",
   "episode2",
   "episode3",
