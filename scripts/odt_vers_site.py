@@ -1834,6 +1834,31 @@ def polices():
             css += "@font-face{font-family:'%s';src:url('polices/%s')}\n" % (re.sub(r"[^\w -]", "", f.stem), dest)
     return css
 
+def agrandir_pokemons():
+    """Stickers de Pokémon (liste fiches/pokemons-stickers.txt) des fictions de l'univers Pokémon : affichage agrandi de 40 %,
+    seulement s'ils sont à la taille de base (ceux déjà agrandis à la main ne bougent pas). Les images ne sont pas modifiées."""
+    f = FICHES / "pokemons-stickers.txt"
+    if not f.exists():
+        return
+    liste = {l.strip() for l in f.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")}
+    balise = re.compile(r'<img src="(\.\./\.\./img/[0-9a-f]{2}/([0-9a-f]{16})(?:-r)?(?:-sf)?\.webp)"([^>]*?) width="(\d+)" height="(\d+)"([^>]*?) style="width:([0-9.]+)em"')
+    def agrandir(m):
+        em, larg = float(m[7]), int(m[4])
+        if m[2] not in liste or not 0.032 <= em / larg < 0.0425 or "data-pk" in m[3] + m[6]:
+            return m[0]
+        return f'<img src="{m[1]}"{m[3]} width="{m[4]}" height="{m[5]}"{m[6]} data-pk="1" style="width:{em * 1.4:.3f}em"'
+    n = 0
+    for meta in SITE.glob("fictions/*/meta.json"):
+        if "Pokémon" not in json.loads(meta.read_text(encoding="utf-8")).get("univers", []):
+            continue
+        for p in meta.parent.glob("*.html"):
+            texte = p.read_bytes().decode("utf-8")
+            neuf = balise.sub(agrandir, texte)
+            if neuf != texte:
+                n += len(re.findall("data-pk", neuf)) - len(re.findall("data-pk", texte))
+                p.write_bytes(neuf.encode("utf-8"))
+    print(f"Stickers de Pokémon agrandis de 40 % : {n} nouveau(x)")
+
 def main():
     for d in (SITE / "assets", SITE / "img", SITE / "couvertures", SITE / "fictions", FICHES / "polices", ODT):
         d.mkdir(parents=True, exist_ok=True)
@@ -1860,6 +1885,7 @@ def main():
         nettoyer_images()
     refaire_fiches(catalogue)
     if not erreurs:
+        agrandir_pokemons()
         dedoublonner()
     metas = [json.loads(m.read_text(encoding="utf-8")) for m in sorted(SITE.glob("fictions/*/meta.json"))]
     metas = [m for m in metas if "sommaire" in m.get("fiche", {})]
