@@ -10,7 +10,7 @@ Ce que fait le script, tome par tome (les tomes ont une mise en page à la main 
   - tomes 1 et 2 : découpe la page unique en chapitres (chaque chapitre commence par un saut de page, puis le numéro
     et le titre en lignes centrées) ;
   - tomes 3 à 5 : le numéro (et le titre quand il est dans le texte) est regroupé en « Chapitre N : Titre » ou
-    « Bonus XVIII : Titre » ; les lignes de titre déjà reprises en tête de page sont retirées du texte ;
+    « XVIII : Titre » (bonus) ; les lignes de titre déjà reprises en tête de page sont retirées du texte ;
   - recrée les pages, la fiche et meta.json avec odt_vers_site.ecrire_pages (même gabarit que le reste du site).
 Le texte des chapitres n'est pas modifié. Relancer sans danger : un tome déjà retouché est laissé tel quel.
 """
@@ -52,7 +52,7 @@ def etiquette(num, titre):
     if n.isdigit():
         pre = "Chapitre " + n
     else:
-        pre = "Bonus " + ROMAIN.match(n).group(1).upper()
+        pre = ROMAIN.match(n).group(1).upper()      # « Bonus » n'est pas répété dans le titre (trop long dans le sommaire)
     return pre + (" : " + titre if titre else "")
 
 
@@ -149,6 +149,20 @@ def fusionner(chs):
     return neufs
 
 
+def retirer_bonus(slug):
+    """Tomes déjà retouchés : « Bonus XVIII : Titre » devient « XVIII : Titre » (titres, groupes, sommaire)."""
+    meta, chs = lire(slug)
+    if not any(re.match(r"^Bonus [IVXLC]+ :", c["titre"]) for c in chs):
+        return False
+    neuf = lambda s: re.sub(r"^Bonus (?=[IVXLC]+ :)", "", s)
+    for c in chs:
+        c["titre"] = neuf(c["titre"])
+        c["groupes"] = [[neuf(g[0]), g[1]] for g in c["groupes"]]
+    S.ecrire_pages(slug, meta["fichier"], meta["titre"], meta["couverture"], chs, meta["fiche"]["avatar"],
+                   meta["fiche"]["police"], S.lire_catalogue()[meta["fichier"]])
+    return True
+
+
 def main():
     catalogue = S.lire_catalogue()
     for slug in TOMES:
@@ -158,7 +172,7 @@ def main():
             continue
         meta, chs = lire(slug)
         if chs and chs[0]["titre"] != "Avant-propos" and not any(c["titre"].upper() == "SOMMAIRE" for c in chs):
-            print(slug, ": déjà retouché")
+            print(slug, ": déjà retouché" + (" ; « Bonus » retiré des titres" if retirer_bonus(slug) else ""))
             continue
         if len(chs) == 1:
             chs = decouper_page_unique(chs[0]["html"][0])

@@ -79,7 +79,7 @@ class Chapitres:
         if m:
             cle = "bonus" + romain(int(m[1])).lower()
             for nom, e in self.entrees:
-                if re.match(r"^bonus\s+" + romain(int(m[1])) + r"\b", e["titre"], re.I):
+                if re.match(r"^(?:bonus\s+)?" + romain(int(m[1])) + r"\s*:", e["titre"], re.I):
                     return nom, e["n"], e["titre"]
             return None
         m = re.match(r"^chapitre\s+(\d+)(?:\.\d+)?$", ref, re.I)
