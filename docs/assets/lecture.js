@@ -136,7 +136,7 @@ if(d.chap){
  {const f0=CATALOGUE.find(x=>x.slug===d.fic),S=f0&&f0.titre.split(' – ')[0],fr=f0?CATALOGUE.filter(x=>x.slug!==d.fic&&x.titre.split(' – ')[0]===S):[],
   rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
   if(fr.length){const z=el('div','','autres');z.append(el('b','Autres tomes :'));fr.sort((a,b)=>rg(a)-rg(b)).forEach(f=>{const a=el('a',f.titre.split(' – ')[1]||f.titre,'btn');a.href='../'+f.slug+'/index.html';z.append(a)});
-   document.querySelector('.fiche .texte')?.append(z)}}
+   {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-fic');if(t)l?t.insertBefore(z,l):t.append(z)}}}
 const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
  e.lus.forEach(n=>document.getElementById('c'+n)?.classList.add('lu'));
  if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false;document.getElementById('debut').classList.remove('plein')}
