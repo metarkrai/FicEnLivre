@@ -94,7 +94,8 @@ class Chapitres:
         if not ref:
             return None
         if "fin du livre" in ref.lower():
-            nom, e = self.entrees[-1]
+            # les annexes de fin de tome (dictionnaire, références poétiques, grimoire) ne comptent pas comme fin du livre
+            nom, e = next((x for x in reversed(self.entrees) if x[1]["titre"] not in ("Dictionnaire", "Références poétiques", "Grimoire")), self.entrees[-1])
             return nom, e["n"], "fin du livre"
         m = re.match(r"^chapitre\s+bonus\s*(?:#|n°|n)?\s*(\d+)$", ref, re.I)
         if m:
@@ -170,8 +171,21 @@ def main():
         # état actuel des pages : ordre du classeur, ordre final, ou ordre final du classeur seul + ajouts à la suite
         intermediaire = sorted(range(n_excel), key=cle) + list(range(n_excel, len(lignes)))
         titres_pages = [norme(e["titre"]) for e in es[1:]]
-        proche = lambda c: sum(difflib.SequenceMatcher(None, norme(lignes[i][0]), x).ratio() > .6 for i, x in zip(c, titres_pages))
-        actuel = max((ordre, intermediaire, list(range(len(lignes)))), key=proche)
+        rapport = lambda c: [difflib.SequenceMatcher(None, norme(lignes[i][0]), x).ratio() for i, x in zip(c, titres_pages)]
+        proche = lambda c: sum(r > .6 for r in rapport(c))
+        # on départage les ordres par la ressemblance exacte des titres (les derniers ajouts changent peu de choses)
+        # ordre actuel lu directement sur les titres : chaque page prend la ligne qui lui ressemble le plus (sans doublon)
+        paires = sorted(((difflib.SequenceMatcher(None, norme(lignes[i][0]), x).ratio(), k, i)
+                         for k, x in enumerate(titres_pages) for i in range(len(lignes))), reverse=True)
+        pris_i, pris_k, lu = set(), set(), {}
+        for r, k, i in paires:
+            if r > .6 and i not in pris_i and k not in pris_k:
+                lu[k] = i
+                pris_i.add(i)
+                pris_k.add(k)
+        lu_ordre = [lu[k] for k in range(len(titres_pages))] if len(lu) == len(titres_pages) == len(lignes) else None
+        candidats = [c for c in (ordre, intermediaire, list(range(len(lignes))), lu_ordre) if c]
+        actuel = max(candidats, key=lambda c: (proche(c), sum(rapport(c))))
         if proche(actuel) < .9 * len(lignes):
             actuel = None
         if actuel is None:

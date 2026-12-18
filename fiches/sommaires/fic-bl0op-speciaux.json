@@ -15,7 +15,7 @@
   },
   {
    "n": 3,
-   "debut": "Inventaire des personnages (chapitre 20)",
+   "debut": "Inventaire des personnages (Chapitre 33 - Bonus 11)",
    "niveaux": [
     "Chapitre 21"
    ]
@@ -36,7 +36,7 @@
   },
   {
    "n": 6,
-   "debut": "Inventaire des personnages (Chapitre 22 - Bonus 7)",
+   "debut": "Inventaire des personnages (Chapitre 45 - Bonus 15)",
    "niveaux": [
     "Chapitre 23"
    ]
@@ -141,7 +141,7 @@
   },
   {
    "n": 42,
-   "debut": "Inventaire des personnages (Chapitre 33 - Bonus 11)",
+   "debut": "Inventaire des personnages (Chapitre 22 - Bonus 7)",
    "niveaux": [
     "Chapitre 34"
    ]
@@ -498,7 +498,7 @@
   },
   {
    "n": 113,
-   "debut": "Inventaire des personnages (Chapitre 82 - Bonus 21)",
+   "debut": "Inventaire des personnages (chapitre 20)",
    "niveaux": [
     "Chapitre 83"
    ]
@@ -701,6 +701,13 @@
   },
   {
    "n": 168,
+   "debut": "Dictionnaire",
+   "niveaux": [
+    "Chapitre 104"
+   ]
+  },
+  {
+   "n": 170,
    "debut": "OPENING du tome 1 par Lupin-le ROI",
    "niveaux": [
     "Fin du livre"
@@ -710,10 +717,10 @@
  "titres": [
   "avantpropos",
   "compassionetcosentiment",
-  "inventairedespersonnageschapitre20",
+  "inventairedespersonnageschapitre33bonus11",
   "numerologie",
   "yadescombosmeilleursquedautres",
-  "inventairedespersonnageschapitre22bonus7",
+  "inventairedespersonnageschapitre45bonus15",
   "brisure",
   "pourlkk",
   "bienspasser",
@@ -725,7 +732,7 @@
   "citation",
   "citation",
   "maitressepardonnezmoi",
-  "inventairedespersonnageschapitre27bonus9",
+  "inventairedespersonnageschapitre82bonus21",
   "quelquesreflexionssurlapossibilitedunretouraparis",
   "generalisteouspecialiste",
   "citation",
@@ -749,7 +756,7 @@
   "florilegedostcombat",
   "spinoffvunewhatifbagarre",
   "citation",
-  "inventairedespersonnageschapitre33bonus11",
+  "inventairedespersonnageschapitre22bonus7",
   "inventairedespersonnagessuite",
   "precisionssurlessorts",
   "citation",
@@ -772,7 +779,7 @@
   "vousneserezplusjamaisseul",
   "citation",
   "lanieresetsensdutoucher",
-  "inventairedespersonnageschapitre45bonus15",
+  "inventairedespersonnageschapitre27bonus9",
   "citation",
   "retoursurlevoteprecedent",
   "citation",
@@ -820,7 +827,7 @@
   "citation",
   "citation",
   "citation",
-  "inventairedespersonnageschapitre82bonus21",
+  "inventairedespersonnageschapitre20",
   "inventairedespersonnagesuite",
   "leretourdubro",
   "citationsmisogynes",
@@ -875,6 +882,8 @@
   "paveopimissimedumaitredesmetamorphoses",
   "detoutefacontoutlemondesaitquel3mmi",
   "citation",
+  "dictionnaire",
+  "referencespoetiques",
   "openingdutome1parlupinleroi"
  ]
 }
