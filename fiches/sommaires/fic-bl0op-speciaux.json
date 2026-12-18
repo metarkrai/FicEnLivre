@@ -63,7 +63,7 @@
    ]
   },
   {
-   "n": 13,
+   "n": 14,
    "debut": "BingOpale",
    "niveaux": [
     "Bonus IX"
@@ -73,18 +73,25 @@
    "n": 15,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 27"
+    "Chapitre 26"
    ]
   },
   {
    "n": 16,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 27"
+   ]
+  },
+  {
+   "n": 17,
    "debut": "Maîtresse, pardonnez-moi...",
    "niveaux": [
     "Chapitre 28"
    ]
   },
   {
-   "n": 21,
+   "n": 22,
    "debut": "Un problème avec les zanpakuto... ?",
    "niveaux": [
     "Bonus X"
@@ -98,17 +105,10 @@
    ]
   },
   {
-   "n": 26,
+   "n": 27,
    "debut": "Responsabilité de l'auteur",
    "niveaux": [
     "Chapitre 30"
-   ]
-  },
-  {
-   "n": 30,
-   "debut": "Citation",
-   "niveaux": [
-    "Chapitre 31"
    ]
   },
   {
@@ -120,20 +120,27 @@
   },
   {
    "n": 35,
+   "debut": "Citation",
+   "niveaux": [
+    "Bonus XI"
+   ]
+  },
+  {
+   "n": 36,
    "debut": "Théories sur la licorne",
    "niveaux": [
     "Chapitre 32"
    ]
   },
   {
-   "n": 38,
+   "n": 39,
    "debut": "Florilège d'OST (combat)",
    "niveaux": [
     "Chapitre 33"
    ]
   },
   {
-   "n": 41,
+   "n": 42,
    "debut": "Inventaire des personnages (Chapitre 33 - Bonus 11)",
    "niveaux": [
     "Chapitre 34"
@@ -150,14 +157,14 @@
    "n": 45,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 35"
+    "Bonus XII"
    ]
   },
   {
    "n": 46,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 36"
+    "Chapitre 35"
    ]
   },
   {
@@ -168,7 +175,7 @@
    ]
   },
   {
-   "n": 48,
+   "n": 49,
    "debut": "La révolte et ses conséquences",
    "niveaux": [
     "Bonus XIII"
@@ -182,56 +189,56 @@
    ]
   },
   {
-   "n": 51,
+   "n": 52,
    "debut": "Citation",
    "niveaux": [
     "Chapitre 39"
    ]
   },
   {
-   "n": 52,
+   "n": 53,
    "debut": "Inventaire",
    "niveaux": [
     "Chapitre 40"
    ]
   },
   {
-   "n": 55,
+   "n": 56,
    "debut": "Citation",
    "niveaux": [
-    "Bonus XIV"
+    "Chapitre 41"
    ]
   },
   {
-   "n": 56,
+   "n": 57,
    "debut": "SPOIL : explication des choix du combat",
    "niveaux": [
     "Chapitre 42"
    ]
   },
   {
-   "n": 58,
+   "n": 59,
    "debut": "Citation",
    "niveaux": [
     "Chapitre 43"
    ]
   },
   {
-   "n": 59,
+   "n": 60,
    "debut": "SPOIL : explication des choix du combat",
    "niveaux": [
     "Chapitre 44"
    ]
   },
   {
-   "n": 61,
+   "n": 62,
    "debut": "Vous ne serez plus jamais seul...",
    "niveaux": [
     "Chapitre 45"
    ]
   },
   {
-   "n": 63,
+   "n": 64,
    "debut": "Lanières et sens du toucher",
    "niveaux": [
     "Bonus XV"
@@ -239,6 +246,13 @@
   },
   {
    "n": 66,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 47"
+   ]
+  },
+  {
+   "n": 67,
    "debut": "Retour sur le vote précédent",
    "niveaux": [
     "Chapitre 48"
@@ -248,46 +262,53 @@
    "n": 68,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 50"
+    "Chapitre 49"
    ]
   },
   {
    "n": 69,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 51"
+    "Chapitre 50"
    ]
   },
   {
    "n": 70,
    "debut": "Citation",
    "niveaux": [
-    "Bonus XVII"
+    "Chapitre 51"
    ]
   },
   {
    "n": 71,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 52"
+   ]
+  },
+  {
+   "n": 72,
    "debut": "Petite prophétie sur la fic...",
    "niveaux": [
     "Chapitre 53"
    ]
   },
   {
-   "n": 73,
+   "n": 74,
    "debut": "Citation",
    "niveaux": [
     "Chapitre 54"
    ]
   },
   {
-   "n": 74,
+   "n": 75,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 55"
+    "Chapitre 57"
    ]
   },
   {
-   "n": 75,
+   "n": 76,
    "debut": "L'Éthique de Spinoza par le Pr. Arawn",
    "niveaux": [
     "Chapitre 58"
@@ -297,14 +318,14 @@
    "n": 78,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 60"
+    "Chapitre 59"
    ]
   },
   {
    "n": 79,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 61"
+    "Chapitre 60"
    ]
   },
   {
@@ -315,49 +336,49 @@
    ]
   },
   {
-   "n": 81,
+   "n": 82,
    "debut": "Citation",
    "niveaux": [
     "Chapitre 63"
    ]
   },
   {
-   "n": 82,
+   "n": 83,
    "debut": "Citation",
    "niveaux": [
     "Chapitre 64"
    ]
   },
   {
-   "n": 83,
+   "n": 84,
    "debut": "Citation",
    "niveaux": [
     "Chapitre 65"
    ]
   },
   {
-   "n": 84,
+   "n": 85,
    "debut": "GRIMOIRE",
    "niveaux": [
     "Chapitre 66"
    ]
   },
   {
-   "n": 86,
+   "n": 87,
    "debut": "Pilule rose",
    "niveaux": [
     "Chapitre 67"
    ]
   },
   {
-   "n": 90,
+   "n": 91,
    "debut": "Citation",
    "niveaux": [
     "Chapitre 68"
    ]
   },
   {
-   "n": 91,
+   "n": 92,
    "debut": "Ah, merde",
    "niveaux": [
     "Chapitre 69"
@@ -374,11 +395,18 @@
    "n": 94,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 70"
+    "Bonus XIX"
    ]
   },
   {
    "n": 95,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 70"
+   ]
+  },
+  {
+   "n": 96,
    "debut": "Précisions sur le vote",
    "niveaux": [
     "Chapitre 71"
@@ -388,18 +416,25 @@
    "n": 97,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 73"
+    "Bonus XX"
    ]
   },
   {
    "n": 98,
+   "debut": "Citation eco+",
+   "niveaux": [
+    "Chapitre 73"
+   ]
+  },
+  {
+   "n": 99,
    "debut": "Pokedex",
    "niveaux": [
     "Chapitre 74"
    ]
   },
   {
-   "n": 100,
+   "n": 101,
    "debut": "DIVULGÂCHAGE : retour sur le vote précédent",
    "niveaux": [
     "Chapitre 75"
@@ -416,21 +451,21 @@
    "n": 103,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 76"
+    "Bonus XXI"
    ]
   },
   {
    "n": 104,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 77"
+    "Chapitre 76"
    ]
   },
   {
    "n": 105,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 78"
+    "Chapitre 77"
    ]
   },
   {
@@ -441,73 +476,66 @@
    ]
   },
   {
-   "n": 107,
+   "n": 108,
    "debut": "SPOILER : WHAT-IF VOTE PRÉCÉDENT",
    "niveaux": [
     "Chapitre 80"
    ]
   },
   {
-   "n": 110,
+   "n": 111,
    "debut": "Citation",
    "niveaux": [
     "Chapitre 81"
    ]
   },
   {
-   "n": 111,
+   "n": 112,
    "debut": "Citation",
    "niveaux": [
     "Chapitre 82"
    ]
   },
   {
-   "n": 112,
+   "n": 113,
    "debut": "Inventaire des personnages (Chapitre 82 - Bonus 21)",
    "niveaux": [
     "Chapitre 83"
    ]
   },
   {
-   "n": 116,
+   "n": 117,
    "debut": "De l'Agrume...",
    "niveaux": [
     "Chapitre 84"
    ]
   },
   {
-   "n": 119,
+   "n": 120,
    "debut": "Citation",
    "niveaux": [
     "Chapitre 85"
    ]
   },
   {
-   "n": 120,
+   "n": 121,
    "debut": "Dommage (ÉgalitéED)",
    "niveaux": [
     "Chapitre 86"
    ]
   },
   {
-   "n": 124,
+   "n": 125,
    "debut": "Érato, c'est quoi ?",
    "niveaux": [
     "Chapitre 87"
    ]
   },
   {
-   "n": 126,
+   "n": 127,
    "debut": "Merci prinsali",
    "niveaux": [
     "Chapitre 88"
-   ]
-  },
-  {
-   "n": 128,
-   "debut": "Citation",
-   "niveaux": [
-    "Bonus XXII"
    ]
   },
   {
@@ -519,6 +547,13 @@
   },
   {
    "n": 130,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 89"
+   ]
+  },
+  {
+   "n": 131,
    "debut": "Pavé Narration et Histoire d'avav",
    "niveaux": [
     "Chapitre 90"
@@ -535,35 +570,35 @@
    "n": 135,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 91"
+    "Bonus XXIV"
    ]
   },
   {
    "n": 136,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 92"
+    "Chapitre 91"
    ]
   },
   {
    "n": 137,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 92"
+   ]
+  },
+  {
+   "n": 138,
    "debut": "SPOIL : Comme un Prinsali",
    "niveaux": [
     "Chapitre 93"
    ]
   },
   {
-   "n": 139,
-   "debut": "Citation",
-   "niveaux": [
-    "Chapitre 94"
-   ]
-  },
-  {
    "n": 140,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 95"
+    "Chapitre 94"
    ]
   },
   {
@@ -582,27 +617,34 @@
   },
   {
    "n": 148,
+   "debut": "Citation",
+   "niveaux": [
+    "Bonus XXV"
+   ]
+  },
+  {
+   "n": 149,
    "debut": "Retour de la Reine des revues",
    "niveaux": [
     "Chapitre 97"
    ]
   },
   {
-   "n": 153,
-   "debut": "Citation",
+   "n": 154,
+   "debut": "Citation... ?",
    "niveaux": [
     "Chapitre 98"
    ]
   },
   {
-   "n": 154,
+   "n": 155,
    "debut": "Résultat du tirage au sort",
    "niveaux": [
     "Chapitre 99"
    ]
   },
   {
-   "n": 156,
+   "n": 157,
    "debut": "SPOIL : Marlou le sniper d'énigme",
    "niveaux": [
     "Chapitre 100"
@@ -617,6 +659,13 @@
   },
   {
    "n": 159,
+   "debut": "Citation chronophage",
+   "niveaux": [
+    "Chapitre 102"
+   ]
+  },
+  {
+   "n": 160,
    "debut": "Retour sur le combat contre Rose Dassonville et Brunehilde (SPOIL des chapitres 100, 101 et 102) par ???",
    "niveaux": [
     "Chapitre 103"
@@ -633,7 +682,7 @@
    "n": 167,
    "debut": "Citation",
    "niveaux": [
-    "Chapitre 104"
+    "Bonus XXVII"
    ]
   },
   {
@@ -657,48 +706,49 @@
   "migraine",
   "statistiquesauchapitre24",
   "narratologie",
+  "citation",
   "bingopale",
   "citation",
   "citation",
   "maitressepardonnezmoi",
   "inventairedespersonnageschapitre27bonus9",
-  "citation",
   "quelquesreflexionssurlapossibilitedunretouraparis",
   "generalisteouspecialiste",
+  "citation",
   "unproblemeavecleszanpakuto",
   "markmywords",
-  "citation",
   "spinoffdeneufsanglantwhatiffernlieden",
   "spinoffneufsanglant2",
+  "citation",
   "responsabilitedelauteur",
   "leplannapasfonctionne",
-  "citation",
   "spinoffneufsanglant3",
   "citation",
   "jenesuisplusproamanda",
   "spinofffraudonniardalasoulsocietychapitre1",
   "remerciementspage201",
   "jegaussecertes",
+  "citation",
   "theoriessurlalicorne",
-  "citation",
   "spinoffneufsanglant4fin",
-  "florilegedostcombat",
   "citation",
+  "florilegedostcombat",
   "spinoffvunewhatifbagarre",
+  "citation",
   "inventairedespersonnageschapitre33bonus11",
   "inventairedespersonnagessuite",
-  "citation",
   "precisionssurlessorts",
   "citation",
   "citation",
   "explicationdelenigmespoil",
-  "larevolteetsesconsequences",
   "citation",
+  "larevolteetsesconsequences",
   "lecycledesreincarnations",
   "citation",
-  "inventaire",
   "citation",
+  "inventaire",
   "theoriessurlesrunes",
+  "citation",
   "citation",
   "spoilexplicationdeschoixducombat",
   "citation",
@@ -723,8 +773,8 @@
   "leslimitesdudeterminismeparpantomimes",
   "citation",
   "citation",
-  "citation",
   "chroniquesmilanaisesparlemaitreovide",
+  "citation",
   "citation",
   "citation",
   "citation",
@@ -732,25 +782,25 @@
   "citation",
   "pilulerose",
   "couverturedesaintvalentinparhapimeal",
-  "citation",
   "tictac",
   "citation",
-  "ahmerde",
   "citation",
+  "ahmerde",
   "classementdes2a",
+  "citation",
   "citation",
   "precisionssurlevote",
   "citation",
-  "citation",
-  "pokedex",
   "citationeco",
-  "divulgachageretoursurlevoteprecedent",
+  "pokedex",
   "citation",
+  "divulgachageretoursurlevoteprecedent",
   "precisionsurlevoteencours",
   "citation",
   "citation",
   "citation",
   "recappartiel4lameset4familles",
+  "citation",
   "spoilerwhatifvoteprecedent",
   "tuesbriselenarrateur",
   "citation",
@@ -759,30 +809,29 @@
   "inventairedespersonnageschapitre82bonus21",
   "inventairedespersonnagesuite",
   "leretourdubro",
-  "citation",
+  "citationsmisogynes",
   "delagrume",
   "spoilvelleitesdemeutre",
-  "citationsmisogynes",
+  "citation",
   "citation",
   "dommageegaliteed",
-  "citation",
   "danslatetedelopparboulgour40",
   "lasuiteparboulgour40",
+  "citation",
   "eratocestquoi",
   "citation",
   "merciprinsali",
   "citation",
-  "citation",
   "erratum",
+  "citation",
   "pavenarrationethistoiredavav",
   "secondpave",
-  "citation",
   "spoilresultatsdutirageausort",
   "brefsremerciementspage500",
   "citation",
   "citation",
-  "spoilcommeunprinsali",
   "citation",
+  "spoilcommeunprinsali",
   "citation",
   "citation",
   "jeveuxmesdonuts",
@@ -792,6 +841,7 @@
   "unmondesansdonutarawn",
   "mercibaledroch",
   "redpillduzprinsali",
+  "citation",
   "retourdelareinedesrevues",
   "lenarrateurvousexpliquelhypocrisiedelauteur",
   "piluleindigo",
@@ -801,13 +851,12 @@
   "resultatdutirageausort",
   "citation",
   "spoilmarloulesniperdenigme",
-  "citation",
   "restaurationdesmusiquesdambianceduchap101",
+  "citationchronophage",
   "retoursurlecombatcontrerosedassonvilleetbrunehildespoildeschapitres100101et102par",
   "siongagneparprinsali",
   "recapdesrunesetdiacritiquesparelvalentinois",
   "questionpourunleonidel3mmi",
-  "citationchronophage",
   "potentieldenfoiraxforrestblues",
   "detoutefacontoutlemondesaitquel3mmi",
   "paveopimissimedumaitredesmetamorphoses",

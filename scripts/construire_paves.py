@@ -18,6 +18,8 @@ Résultat : fiches/paves/<slug du tome extra>.csv  (séparateur ;)
 et fiches/sommaires/<slug>.json (groupes) pour que le sommaire du tome extra soit rangé par chapitre.
 Un tome extra qui a un fichier fiches/paves/<slug>.csv n'est pas affiché sur l'accueil, ni dans les listes
 (auteurs, univers, genres, PDF) : on y accède depuis la fiche et depuis les chapitres de la fiction.
+Les messages intitulés « Citation… » étaient postés avant le message de leur chapitre : ils sont rattachés au chapitre
+précédent, et les pages du tome extra sont rangées dans cet ordre (réécrites une seule fois ; relancer sans danger).
 Les cas non résolus sont listés à la fin et laissés vides dans le fichier (à compléter à la main).
 """
 import csv, difflib, json, re, sys
@@ -32,6 +34,7 @@ FICTIONS = {
     "Soul Society - spéciaux": ("Fic Bl0op - spéciaux", [f"Fic Bl0op - Tome {i}" for i in range(1, 6)]),
     "Crim 2 - spéciaux": ("Crim 2 - spéciaux", ["Crim 2"]),
 }
+CITATION = re.compile(r"^citations?\b", re.I)
 ROMAINS = [(10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]
 
 
@@ -66,6 +69,24 @@ class Chapitres:
             for e in meta["fiche"]["sommaire"]:
                 self.entrees.append((nom, e))
                 self.textes[(nom, e["n"])] = pages[e["n"]]
+
+    def est_chapitre(self, e):
+        return e["num"].isdigit() or bool(re.match(r"^[IVXLC]+\s*:", e["titre"]))
+
+    def precedent(self, fic, n):
+        """Le chapitre (numéroté ou bonus) qui précède la page n de la fiction, dans l'ordre de lecture ; (fic, n, libellé)."""
+        i = next(k for k, (nom, e) in enumerate(self.entrees) if nom == fic and e["n"] == n)
+        for nom, e in reversed(self.entrees[:i]):
+            if self.est_chapitre(e):
+                return nom, e["n"], e["titre"]
+        return fic, n, self.entrees[i][1]["titre"]
+
+    def rang(self, fic, n):
+        return next(k for k, (nom, e) in enumerate(self.entrees) if nom == fic and e["n"] == n)
+
+    def etiquette_chapitre(self, fic, n):
+        e = next(e for nom, e in self.entrees if nom == fic and e["n"] == n)
+        return "Chapitre " + e["num"] if e["num"].isdigit() else "Bonus " + e["titre"].split(":")[0].strip()
 
     def trouver(self, ref):
         """(fiction, n, libellé) ou None."""
@@ -125,15 +146,35 @@ def main():
         if len(es) != len(lignes) + 1:
             print(f"! {extra} : {len(es)} pages pour {len(lignes)} lignes de la feuille")
         rc = Chapitres(receveurs)
+        cibles = []
+        for ligne in lignes:
+            r = rc.trouver(ligne[3] if len(ligne) > 3 else "")
+            ref = str(ligne[3] or "")
+            if r and CITATION.match(str(ligne[0]).strip()):      # les citations étaient postées AVANT le message du chapitre :
+                r = rc.precedent(r[0], r[1])                     # elles vont au chapitre précédent
+                ref = rc.etiquette_chapitre(r[0], r[1])
+            cibles.append((r, ref))
+        # ordre des pages du tome extra : par chapitre, les citations (postées avant le chapitre suivant) à la fin du groupe
+        ordre = sorted(range(len(lignes)), key=lambda i: (rc.rang(cibles[i][0][0], cibles[i][0][1]) if cibles[i][0] else 10 ** 6,
+                                                          bool(CITATION.match(str(lignes[i][0]).strip())), i))
+        titres_pages = [norme(e["titre"]) for e in es[1:]]
+        titres_ordre = [norme(lignes[i][0]) for i in ordre]
+        titres_feuille = [norme(l[0]) for l in lignes]
+        proche = lambda a, b: sum(difflib.SequenceMatcher(None, x, y).ratio() > .6 for x, y in zip(a, b))
+        if ordre != list(range(len(lignes))) and proche(titres_pages, titres_feuille) >= proche(titres_pages, titres_ordre):
+            reordonner(extra, meta, ordre)          # les pages sont dans l'ordre du classeur : on les range
+            meta, _ = charger(extra)
+            es = meta["fiche"]["sommaire"]
+        lignes = [lignes[i] for i in ordre]
+        cibles = [cibles[i] for i in ordre]
         sortie, inconnus, ecarts = [], [], []
-        for ligne, e in zip(lignes, es[1:]):
+        for (ligne, e), (r, ref) in zip(zip(lignes, es[1:]), cibles):
             if difflib.SequenceMatcher(None, norme(ligne[0]), norme(e["titre"])).ratio() < 0.6:
                 ecarts.append((e["n"], e["titre"], ligne[0]))
-            r = rc.trouver(ligne[3] if len(ligne) > 3 else "")
             if not r:
                 inconnus.append((e["n"], e["titre"], ligne[3]))
             fic, n, lib = r or ("", "", "")
-            sortie.append((e["n"], fic, n, e["titre"], lib, str(ligne[3] or "")))
+            sortie.append((e["n"], fic, n, e["titre"], lib, ref))
         f = S.FICHES / "paves" / (meta["slug"] + ".csv")
         with open(f, "w", encoding="utf-8-sig", newline="") as fh:
             w = csv.writer(fh, delimiter=";")
@@ -148,6 +189,15 @@ def main():
         for s in approx:
             print("  approximatif : page %s « %s » -> %s p.%s : %s" % (s[0], s[3], s[1], s[2], s[4]))
         groupes(meta, sortie, rc)
+
+
+def reordonner(extra, meta, ordre):
+    """Réécrit les pages du tome extra dans le nouvel ordre (page 1 = avant-propos reste en tête)."""
+    import retoucher_bl0op as R
+    meta, chs = R.lire(meta["slug"])
+    chs = [chs[0]] + [chs[1 + i] for i in ordre]
+    S.ecrire_pages(meta["slug"], meta["fichier"], meta["titre"], meta["couverture"], chs, meta["fiche"]["avatar"],
+                   meta["fiche"]["police"], S.lire_catalogue()[meta["fichier"]])
 
 
 def etiquette(ref):
