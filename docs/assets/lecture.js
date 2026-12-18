@@ -127,7 +127,9 @@ if(d.chap){
   fiche.href='index.html';t.append(el('b','Sommaire'),fiche,bouton('✕ Fermer',fermer,'btn'));
   const s=document.importNode(doc.querySelector('.ltoc'),true);s.querySelector('h2')?.remove();
   const lus=etat().lus;s.querySelectorAll('li').forEach(li=>{const n=+li.id.slice(1);li.removeAttribute('id');if(lus.includes(n))li.classList.add('lu');
-   if(n===courant)li.classList.add('ici');li.querySelector('a').onclick=v=>{v.preventDefault();ouvrir(n)}});
+   if(n===courant)li.classList.add('ici');li.querySelector('a').onclick=v=>{v.preventDefault();ouvrir(n)};
+   const L=(PV.chap[d.fic]||{})[n];if(L){const a=el('a','＋'+L.length,'plus-li');a.href='../'+L[0][0]+'/'+L[0][1]+'.html';
+    a.title=L.length+(L.length>1?' extras':' extra')+' avec ce chapitre : '+L[0][2];li.classList.add('avec-extras');li.append(a)}});
   listeMarques(m,q=>ouvrir(q.c,q));f.append(t,m,...s.childNodes);masque.append(f);masque.onclick=v=>{if(v.target===masque)fermer()};
   document.body.append(masque);document.body.classList.add('bloque');f.querySelector('.ici')?.scrollIntoView({block:'center'})}
  addEventListener('keydown',v=>{if(v.key==='Escape')fermer()});
@@ -159,8 +161,12 @@ if(d.chap){
    E.forEach(([s])=>{const a=el('a','Tome extra','btn');a.href='../'+s+'/index.html';z.append(a)});if(neuf)mettre(z)}
   if(t&&Y){const z=el('div','','autres');z.append(el('b','À lire en parallèle de :'));Y.de.forEach(s=>{const f=CATALOGUE.find(y=>y.slug===s);if(!f)return;const a=el('a',f.titre,'btn');a.href='../'+s+'/index.html';z.append(a)});mettre(z)}
   const C=PV.chap[d.fic]||{};
-  for(const n in C){const li=document.getElementById('c'+n);if(!li)continue;const a=el('a','＋'+C[n].length,'plus-li');a.href='../'+C[n][0][0]+'/'+C[n][0][1]+'.html';
-   a.title=C[n].length+(C[n].length>1?' extras':' extra')+' avec ce chapitre';li.append(' ',a)}
+  document.addEventListener('click',e=>{if(!e.target.closest('.avec-extras'))document.querySelectorAll('.paves-pop').forEach(x=>x.hidden=true)});
+  for(const n in C){const li=document.getElementById('c'+n);if(!li)continue;const b=el('button','＋'+C[n].length,'plus-li'),p=el('div','','paves-pop');b.type='button';
+   b.title=C[n].length+(C[n].length>1?' extras':' extra')+' avec ce chapitre';b.setAttribute('aria-expanded','false');p.hidden=true;
+   C[n].forEach(x=>{const a=el('a',x[2]);a.href='../'+x[0]+'/'+x[1]+'.html';p.append(a)});
+   b.onclick=e=>{e.preventDefault();const o=p.hidden;document.querySelectorAll('.paves-pop').forEach(y=>y.hidden=true);p.hidden=!o;b.setAttribute('aria-expanded',String(o))};
+   li.classList.add('avec-extras');li.append(b,p)}
   if(Y)document.querySelectorAll('.ltoc h3,.ltoc h4').forEach(h=>{let u=h.nextElementSibling;while(u&&u.tagName!=='UL')u=u.nextElementSibling;const li=u&&u.querySelector('li'),q=li&&Y.p[+li.id.slice(1)];
    if(q){const a=el('a','↩ chapitre','vers-chap');a.href='../'+q[0]+'/'+q[1]+'.html';h.append(' ',a)}})}
 const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;

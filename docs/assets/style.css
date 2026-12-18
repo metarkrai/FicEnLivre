@@ -146,6 +146,12 @@ main p.inter{margin-top:1.6em}
 .paves{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0 0 16px;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--sea);border-radius:8px;background:var(--surface2);font-size:15px}.paves[hidden]{display:none}.paves b{color:var(--muted)}
 .retour-chap{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:0 0 14px;padding:8px 12px;border:1px solid var(--sea);border-radius:8px;background:var(--sea-soft);font-size:15px}.retour-chap.bas{margin:18px 0 0}
 .retour-chap a{font-weight:700;text-decoration:none;color:var(--sea)}.retour-chap span{color:var(--muted)}.retour-chap .suiv{margin-left:auto}
+.ltoc li.avec-extras{display:flex;position:relative}.ltoc li.avec-extras>a:first-child{border-radius:6px 0 0 6px}
+.ltoc li.avec-extras .plus-li{white-space:nowrap;flex:none;margin:0 0 0 -1px;padding:0 9px;display:flex;align-items:center;border:1px solid var(--sea);border-radius:0 6px 6px 0;font:700 12px var(--body);color:var(--sea);background:var(--sea-soft);cursor:pointer}
+.ltoc li.avec-extras .plus-li:hover,.ltoc li.avec-extras .plus-li[aria-expanded=true]{background:var(--sea);color:var(--surface)}
+.ltoc .paves-pop{position:absolute;left:0;top:100%;z-index:20;margin-top:4px;min-width:240px;max-width:min(380px,86vw);background:var(--surface);border:1px solid var(--sea);border-radius:8px;padding:6px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.ltoc .paves-pop[hidden]{display:none}
+.ltoc .paves-pop a{display:block;border:0;background:none;border-radius:6px;padding:6px 9px;font-size:13px;line-height:1.3;color:var(--ink);text-decoration:none}.ltoc .paves-pop a:hover{background:var(--sea-soft);color:var(--sea)}
 .plus-li,.vers-chap{margin-left:6px;padding:1px 8px;border:1px solid var(--sea);border-radius:999px;font-size:12px;text-decoration:none;color:var(--sea);background:var(--sea-soft)}
 .vers-chap{font-weight:400}
 .retour{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:45;display:flex;gap:8px;align-items:center;padding:6px 8px 6px 14px;background:var(--surface);border:1px solid var(--sea);border-radius:999px;box-shadow:var(--shadow)}

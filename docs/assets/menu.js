@@ -35,7 +35,7 @@ let ou=nav;function bloc(c){ou=document.createElement('div');ou.className='bloc'
 function titre(t){const b=document.createElement('b');b.textContent=t;nav.append(b)}
 const page=document.body.dataset.page||(moi?'':(P.get('auteur')||P.get('genre')||P.get('univers')?'':'fictions'));
 const f=CATALOGUE.find(x=>x.slug===moi);
-if(f){titre('Cette fiction');lien('☰','Sommaire','fictions/'+moi+'/index.html',!document.body.dataset.chap);
+if(f){titre('Cette fiction');lien('☰',document.body.dataset.chap?'Retour au sommaire':'Sommaire','fictions/'+moi+'/index.html',!document.body.dataset.chap);
  try{const d=JSON.parse(localStorage.getItem('fic:'+moi)).dernier;if(d)lien('▶','Reprendre','fictions/'+moi+'/'+d+'.html#reprise')}catch(x){}titre('Site')}
 bloc('duo');
 lien('ⓘ','Introduction','introduction.html',page==='introduction');
