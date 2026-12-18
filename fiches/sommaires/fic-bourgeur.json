@@ -109,5 +109,8 @@
   "bonchoixbolossekun",
   "bonretablissementbolossekun",
   "bonneenquetebolossekun"
- ]
+ ],
+ "image_debut": {
+  "49": "img/av/histoiredrban.webp@9.292"
+ }
 }

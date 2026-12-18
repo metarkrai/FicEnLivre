@@ -24,18 +24,23 @@
   ]
  },
  "VLT": {
-  "avatar": "img/av/vlt.webp"
+  "avatar": "img/av/vlt.webp",
+  "fiche": true
  },
  "HistoireDrBan": {
   "avatar": "img/av/histoiredrban.webp"
  },
  "Avaltout_Shiny": {
-  "avatar": "img/av/avaltout-shiny.webp"
+  "avatar": "img/av/avaltout-shiny.webp",
+  "fiche": true
  },
  "LekeyKonteur": {
-  "avatar": "img/av/lekeykonteur.webp"
+  "avatar": "img/av/lekeykonteur.webp",
+  "infos": "Aussi connu sous le pseudo Dealer2Sweet.",
+  "fiche": true
  },
  "LePatriarche": {
-  "avatar": "img/av/lepatriarche.webp"
+  "avatar": "img/av/lepatriarche.webp",
+  "fiche": true
  }
 }

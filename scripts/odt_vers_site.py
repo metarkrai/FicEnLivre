@@ -1171,6 +1171,10 @@ def liens_series():
     f = FICHES / "liens-series.json"
     return json.loads(f.read_text(encoding="utf-8-sig")) if f.exists() else {}
 
+def lire_auteurs():
+    f = FICHES / "auteurs.json"
+    return json.loads(f.read_text(encoding="utf-8-sig")) if f.exists() else {}
+
 def auteurs():
     """Avatar (repris des fictions) et infos des auteurs ; fiches/auteurs.json complète ou remplace :
     {"Pseudo": {"avatar": "img/..", "infos": "texte", "lien": "https://..."}}"""
@@ -1332,8 +1336,10 @@ def appliquer_structure(meta):
             if "renommer" in cfg and str(e["n"]) in cfg["renommer"]:
                 h2 = re.sub(r'(<header id="top"><b>).*?(</b>)', lambda m: m[1] + html.escape(e["titre"]) + m[2], h2, count=1, flags=re.S)
             img = cfg.get("image_debut", {}).get(str(e["n"]))
-            if img and img not in h2:
-                h2 = h2.replace("<main>", f'<main><p class="centre g s image-debut"><img src="../../{img}" loading="lazy" alt="" style="width:40em;max-width:100%"></p>\n', 1)
+            if img:
+                img, _, larg = img.partition("@")       # "img/..@9.292" : largeur en em (40 par défaut)
+                if img not in h2:
+                    h2 = h2.replace("<main>", f'<main><p class="centre g s image-debut"><img src="../../{img}" loading="lazy" alt="" style="width:{larg or 40}em;max-width:100%"></p>\n', 1)
             if h2 != h:
                 page_.write_text(h2, encoding="utf-8")
         prec = e["g"]
@@ -1408,6 +1414,10 @@ def ecrire_fiche(meta, ligne):
     pdf = f'<a class="btn" href="{html.escape(lien_pdf)}">Télécharger le PDF</a>' if lien_pdf else ""
     surnom = f'<p class="surnom"><i>{html.escape(ligne["surnom"])}</i></p>' if ligne["surnom"] else ""
     style_police = "<style>main,.avatar{font-family:'%s',Arial,Helvetica,sans-serif}</style>" % f["police"]
+    if not f["avatar"]:     # auteur dont fiches/auteurs.json demande l'image sur la fiche ("fiche": true)
+        a = lire_auteurs().get(ligne["auteur"], {})
+        if a.get("fiche") and a.get("avatar"):
+            f = {**f, "avatar": '<img src="../../%s" loading="lazy" alt="" width="140" height="140" style="width:9.292em">' % a["avatar"]}
     corps = (style_police + f'<section class="panel fiche">{img}<div class="texte"><h1>{html.escape(titre)}</h1>{surnom}'
              f'<p class="auteur">par {html.escape(ligne["auteur"])}</p><div>{tags}</div>{synopsis}<div class="auteur-liens"><p class="avatar">{f["avatar"]}</p>{liens}</div>'
              f'<progress max="{meta["n"]}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
