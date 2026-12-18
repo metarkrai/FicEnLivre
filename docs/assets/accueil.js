@@ -2,11 +2,11 @@ const $=i=>document.getElementById(i);
 function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
 function options(s,v){[...new Set(v)].sort((a,b)=>a.localeCompare(b,'fr')).forEach(x=>s.add(new Option(x,x)))}
 function lus(f){try{return JSON.parse(localStorage.getItem('fic:'+f.slug)).lus.filter(n=>n<=f.n).length}catch(x){return 0}}
-const auts=f=>f.auteurs||[f.auteur];options($('auteur'),CATALOGUE.flatMap(f=>auts(f).filter(a=>a!=='XXX')));options($('genre'),CATALOGUE.flatMap(f=>f.genres));options($('univers'),CATALOGUE.flatMap(f=>f.univers||[]));
+const auts=f=>f.auteurs||[f.auteur];options($('auteur'),VISIBLES.flatMap(f=>auts(f).filter(a=>a!=='XXX')));options($('genre'),VISIBLES.flatMap(f=>f.genres));options($('univers'),VISIBLES.flatMap(f=>f.univers||[]));
 const P=new URLSearchParams(location.search);for(const k of ['q','auteur','genre','univers'])if(P.get(k))$(k).value=P.get(k);
 const plat=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/’/g,"'");
 function filtrees(mot=true){const t=plat($('q').value),m=mot?plat($('mot').value.trim()):'',a=$('auteur').value,g=$('genre').value,u=$('univers').value,tri=$('tri').value;
- return CATALOGUE.filter(f=>(!a||auts(f).includes(a))&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(t)&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(m))
+ return VISIBLES.filter(f=>(!a||auts(f).includes(a))&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(t)&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(m))
  .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))}
 function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url;return a}
 const serie=f=>f.titre.split(' – ')[0],ouvertes=new Set();

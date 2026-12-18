@@ -711,6 +711,12 @@ main p.inter{margin-top:1.6em}
 .liens-ch{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 14px;font-size:14px}.liens-ch b{color:var(--muted)}
 .liens-ch a{padding:3px 11px;border:1px solid var(--sea);border-radius:999px;text-decoration:none;color:var(--sea);background:var(--sea-soft)}
 @media(min-width:1380px){.liens-ch{position:absolute;left:calc(100% + 18px);top:0;width:190px;flex-direction:column;align-items:flex-start}.lecture{position:relative}}
+.plus-paves{float:right;margin:2px 0 0 12px;padding:3px 12px;border:1px solid var(--sea);border-radius:999px;background:var(--sea-soft);color:var(--sea);font-weight:700;font-size:14px;cursor:pointer}
+.paves{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:0 0 16px;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--sea);border-radius:8px;background:var(--surface2);font-size:15px}.paves[hidden]{display:none}.paves b{color:var(--muted)}
+.retour-chap{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:0 0 14px;padding:8px 12px;border:1px solid var(--sea);border-radius:8px;background:var(--sea-soft);font-size:15px}.retour-chap.bas{margin:18px 0 0}
+.retour-chap a{font-weight:700;text-decoration:none;color:var(--sea)}.retour-chap span{color:var(--muted)}.retour-chap .suiv{margin-left:auto}
+.plus-li,.vers-chap{margin-left:6px;padding:1px 8px;border:1px solid var(--sea);border-radius:999px;font-size:12px;text-decoration:none;color:var(--sea);background:var(--sea-soft)}
+.vers-chap{font-weight:400}
 .retour{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:45;display:flex;gap:8px;align-items:center;padding:6px 8px 6px 14px;background:var(--surface);border:1px solid var(--sea);border-radius:999px;box-shadow:var(--shadow)}
 .retour a{font-weight:700;text-decoration:none}.retour button{border:0;background:none;font-size:16px}
 .carte.extra{grid-column:1/-1}.extra-duo{display:flex;gap:10px}.extra-duo .cv{flex:0 0 92px}
@@ -848,6 +854,21 @@ function liensCh(a){const L=(typeof LIENSCH==='undefined'?{}:LIENSCH)[d.fic],l=L
  l.forEach(x=>{if(!CATALOGUE.find(y=>y.slug===x.s))return;const b=el('a',x.t);b.href='../'+x.s+'/'+(x.n?x.n+'.html':'index.html');
   b.onclick=()=>{try{sessionStorage.setItem('retour',JSON.stringify({s:d.fic,n:+a.dataset.n,t:((f0.titre||'').split(' – ')[1]||f0.titre||'')+' · '+nom}))}catch(e){}};z.append(b)});
  if(z.childElementCount>1)a.querySelector('header').after(z)}
+// tomes extras (fiches/paves/<tome extra>.csv) : « ＋N extras » au titre du chapitre ; dans un extra, retour au chapitre
+const PV=typeof PAVES==='undefined'?{extras:{},chap:{}}:PAVES;
+const tomeDe=s=>{const f=CATALOGUE.find(y=>y.slug===s);return f&&f.titre.includes(' – ')?f.titre.split(' – ')[1]:''};
+function paves(a){const n=+a.dataset.n,h=a.querySelector('header');if(!h||a.dataset.paves)return;a.dataset.paves=1;
+ const L=(PV.chap[d.fic]||{})[n],X=PV.extras[d.fic],q=X&&X.p[n];
+ if(L){const b=el('button','＋'+L.length+(L.length>1?' extras':' extra'),'plus-paves'),z=el('aside','','paves');
+  b.type='button';b.title='Messages des lecteurs à lire avec ce chapitre';b.setAttribute('aria-expanded','false');z.hidden=true;
+  z.append(el('b','À lire avec ce chapitre :'));
+  L.forEach(x=>{const l=el('a',x[2]);l.href='../'+x[0]+'/'+x[1]+'.html';z.append(l)});
+  b.onclick=()=>{z.hidden=!z.hidden;b.setAttribute('aria-expanded',!z.hidden)};h.append(b);h.after(z)}
+ if(q){const f=tomeDe(q[0]),nom=q[2]+(f&&X.de.length>1?' ('+f+')':''),mm=(PV.chap[q[0]]||{})[q[1]]||[],i=mm.findIndex(x=>x[0]===d.fic&&x[1]===n),
+  haut=el('div','','retour-chap'),bas=el('div','','retour-chap bas'),r=()=>{const l=el('a','← Retour au '+nom.charAt(0).toLowerCase()+nom.slice(1));l.href='../'+q[0]+'/'+q[1]+'.html#reprise';return l};
+  haut.append(r());if(mm.length>1)haut.append(el('span',(i+1)+' / '+mm.length+' pour ce chapitre'));
+  bas.append(r());if(i>=0&&i<mm.length-1){const s=el('a','Extra suivant de ce chapitre : '+mm[i+1][2]+' →','suiv');s.href=mm[i+1][1]+'.html';bas.append(s)}
+  h.after(haut);a.append(bas)}}
 function bouton(t,f,c){const b=el('button',t,c);b.type='button';b.onclick=()=>f(b);return b}
 let taille=lire('taille',100),sansFond=lire('sansfond',false);
 function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
@@ -901,7 +922,7 @@ document.addEventListener('click',v=>{const b=v.target.closest('.musique button'
 if(d.chap){
  const total=(CATALOGUE.find(f=>f.slug===d.fic)||{}).n||+d.chap,page=document.getElementById('page'),pied=page.querySelector('nav.pied');
  const flux=el('div'),haut=el('div','','haut'),bas=el('div','','bas'),premier=page.querySelector('article.lecture');
- premier.dataset.n=d.chap;premier.before(haut,flux,bas);flux.append(premier);stickers(premier);liensCh(premier);
+ premier.dataset.n=d.chap;premier.before(haut,flux,bas);flux.append(premier);stickers(premier);liensCh(premier);paves(premier);
  let courant=+d.chap,occupe=false,continu=true,pret=false,minuteur;
  const barre=el('div','','outils'),ou=el('span','','ou'),jauge=el('div','','jauge'),trait=el('i');jauge.append(trait);
  const art=n=>flux.querySelector('article[data-n="'+n+'"]');
@@ -920,7 +941,7 @@ if(d.chap){
   ou.textContent=nom;document.title=nom;trait.style.width=100*(n-1+f)/total+'%'}
  async function chercher(n){const r=await fetch(n+'.html');if(!r.ok)throw new Error(r.status);
   const doc=new DOMParser().parseFromString(await r.text(),'text/html'),a=document.importNode(doc.querySelector('article.lecture'),true);
-  a.dataset.n=n;stickers(a);liensCh(a);return a}
+  a.dataset.n=n;stickers(a);liensCh(a);paves(a);return a}
  function bords(){const a=+flux.firstElementChild.dataset.n,b=+flux.lastElementChild.dataset.n;
   haut.replaceChildren();if(continu&&a>1)haut.append(bouton('↑ Chapitre précédent',avant,'btn'));
   if(!continu)return;pied.hidden=true;bas.replaceChildren();
@@ -969,10 +990,20 @@ if(d.chap){
  addEventListener('scroll',()=>{if(!pret)return;suivre();remplir();clearTimeout(minuteur);minuteur=setTimeout(garder,250)},{passive:true});
  addEventListener('pagehide',()=>{if(pret)garder()});
 }else{regler(0);stickers(document);
- {const f0=CATALOGUE.find(x=>x.slug===d.fic),S=f0&&f0.titre.split(' – ')[0],fr=f0?CATALOGUE.filter(x=>x.slug!==d.fic&&x.titre.split(' – ')[0]===S):[],
+ {const f0=CATALOGUE.find(x=>x.slug===d.fic),S=f0&&f0.titre.split(' – ')[0],fr=f0?CATALOGUE.filter(x=>!x.cache&&x.slug!==d.fic&&x.titre.split(' – ')[0]===S):[],
   rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
   if(fr.length){const z=el('div','','autres');z.append(el('b','Autres tomes :'));fr.sort((a,b)=>rg(a)-rg(b)).forEach(f=>{const a=el('a',f.titre.split(' – ')[1]||f.titre,'btn');a.href='../'+f.slug+'/index.html';z.append(a)});
    {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-fic');if(t)l?t.insertBefore(z,l):t.append(z)}}}
+// tomes extras : bouton vers le tome extra et pastilles « ＋N » dans le sommaire ; dans un tome extra, d'où il vient
+ {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-fic'),mettre=z=>l?t.insertBefore(z,l):t.append(z),
+  E=Object.entries(PV.extras).filter(([s,x])=>x.de.includes(d.fic)),Y=PV.extras[d.fic];
+  if(t&&E.length){const z=el('div','','autres');z.append(el('b','Tome extra :'));E.forEach(([s])=>{const a=el('a','💬 Messages des lecteurs','btn');a.href='../'+s+'/index.html';z.append(a)});mettre(z)}
+  if(t&&Y){const z=el('div','','autres');z.append(el('b','À lire en parallèle de :'));Y.de.forEach(s=>{const f=CATALOGUE.find(y=>y.slug===s);if(!f)return;const a=el('a',f.titre,'btn');a.href='../'+s+'/index.html';z.append(a)});mettre(z)}
+  const C=PV.chap[d.fic]||{};
+  for(const n in C){const li=document.getElementById('c'+n);if(!li)continue;const a=el('a','＋'+C[n].length,'plus-li');a.href='../'+C[n][0][0]+'/'+C[n][0][1]+'.html';
+   a.title=C[n].length+(C[n].length>1?' extras':' extra')+' avec ce chapitre';li.append(' ',a)}
+  if(Y)document.querySelectorAll('.ltoc h3,.ltoc h4').forEach(h=>{let u=h.nextElementSibling;while(u&&u.tagName!=='UL')u=u.nextElementSibling;const li=u&&u.querySelector('li'),q=li&&Y.p[+li.id.slice(1)];
+   if(q){const a=el('a','↩ chapitre','vers-chap');a.href='../'+q[0]+'/'+q[1]+'.html';h.append(' ',a)}})}
 const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
  e.lus.forEach(n=>document.getElementById('c'+n)?.classList.add('lu'));
  if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false;document.getElementById('debut').classList.remove('plein')}
@@ -981,7 +1012,7 @@ const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b
   let masque;const fermer=()=>{if(masque){masque.remove();masque=null;document.body.classList.remove('bloque')}};
   const ouvrir=n=>{fermer();masque=el('div','','masque');const f=el('div','','tiroir'),t=el('div','','entete');
    t.append(el('b','Auteur'),bouton('✕ Fermer',fermer,'btn'));
-   f.append(t,carteAuteur(n,CATALOGUE.filter(x=>(x.auteurs||[x.auteur]).includes(n)),'../../'));
+   f.append(t,carteAuteur(n,VISIBLES.filter(x=>(x.auteurs||[x.auteur]).includes(n)),'../../'));
    masque.append(f);masque.onclick=v=>{if(v.target===masque)fermer()};document.body.append(masque);document.body.classList.add('bloque')};
   if(p&&noms.length){p.textContent='par ';noms.forEach((n,i)=>{if(i)p.append(i===noms.length-1?' et ':', ');p.append(bouton(n,()=>ouvrir(n),'nom-auteur'))})}
   addEventListener('keydown',v=>{if(v.key==='Escape')fermer()})}
@@ -1046,11 +1077,11 @@ ACCUEIL = """const $=i=>document.getElementById(i);
 function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
 function options(s,v){[...new Set(v)].sort((a,b)=>a.localeCompare(b,'fr')).forEach(x=>s.add(new Option(x,x)))}
 function lus(f){try{return JSON.parse(localStorage.getItem('fic:'+f.slug)).lus.filter(n=>n<=f.n).length}catch(x){return 0}}
-const auts=f=>f.auteurs||[f.auteur];options($('auteur'),CATALOGUE.flatMap(f=>auts(f).filter(a=>a!=='XXX')));options($('genre'),CATALOGUE.flatMap(f=>f.genres));options($('univers'),CATALOGUE.flatMap(f=>f.univers||[]));
+const auts=f=>f.auteurs||[f.auteur];options($('auteur'),VISIBLES.flatMap(f=>auts(f).filter(a=>a!=='XXX')));options($('genre'),VISIBLES.flatMap(f=>f.genres));options($('univers'),VISIBLES.flatMap(f=>f.univers||[]));
 const P=new URLSearchParams(location.search);for(const k of ['q','auteur','genre','univers'])if(P.get(k))$(k).value=P.get(k);
 const plat=t=>t.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/’/g,"'");
 function filtrees(mot=true){const t=plat($('q').value),m=mot?plat($('mot').value.trim()):'',a=$('auteur').value,g=$('genre').value,u=$('univers').value,tri=$('tri').value;
- return CATALOGUE.filter(f=>(!a||auts(f).includes(a))&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(t)&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(m))
+ return VISIBLES.filter(f=>(!a||auts(f).includes(a))&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(t)&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(m))
  .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))}
 function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url;return a}
 const serie=f=>f.titre.split(' – ')[0],ouvertes=new Set();
@@ -1102,15 +1133,15 @@ function lien(x,t){const a=el('a',t);a.href=x;return a}
 const tri=l=>[...l].sort((a,b)=>a.localeCompare(b,'fr'));
 const ligne=f=>{const li=el('li'),a=lien('fictions/'+f.slug+'/index.html'),sp=el('span');if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';a.append(i)}
  sp.append(f.titre);if(type!=='auteurs'){sp.append(el('br'),el('small','par '+f.auteur))}a.append(sp);li.append(a);return li};
-if(type==='auteurs'){const g=new Map();CATALOGUE.forEach(f=>(f.auteurs||[f.auteur]).filter(a=>a!=='XXX').forEach(a=>{if(!g.has(a))g.set(a,[]);g.get(a).push(f)}));
+if(type==='auteurs'){const g=new Map();VISIBLES.forEach(f=>(f.auteurs||[f.auteur]).filter(a=>a!=='XXX').forEach(a=>{if(!g.has(a))g.set(a,[]);g.get(a).push(f)}));
  (typeof SPINOFFS==='undefined'?[]:SPINOFFS).forEach(x=>{if(!g.has(x.a))g.set(x.a,[])});const l=el('div','','liste-cartes');tri(g.keys()).forEach(n=>l.append(carteAuteur(n,g.get(n),'')));z.append(l)}
 else if(type==='univers'||type==='genres'){const cle=type==='univers'?'univers':'genre',val=f=>type==='univers'?(f.univers||[]):f.genres,g=new Map();
- CATALOGUE.forEach(f=>val(f).forEach(v=>{if(!g.has(v))g.set(v,[]);g.get(v).push(f)}));
+ VISIBLES.forEach(f=>val(f).forEach(v=>{if(!g.has(v))g.set(v,[]);g.get(v).push(f)}));
  if(!g.size)z.append(el('p','Aucun pour le moment.','attente'));
  tri(g.keys()).forEach(n=>{const d=el('section','','groupe panel'),h=el('h2',n+' '),ul=el('ul'),fs=g.get(n);h.append(el('small','('+fs.length+')'));
   fs.sort((x,y)=>x.titre.localeCompare(y.titre,'fr')).forEach(f=>ul.append(ligne(f)));
   const p=el('p'),x=lien('index.html?'+cle+'='+encodeURIComponent(n),'Voir dans la bibliothèque');p.append(x);d.append(h,ul,p);z.append(d)})}
-else if(type==='pdf'){const l=CATALOGUE.filter(f=>f.pdf);
+else if(type==='pdf'){const l=VISIBLES.filter(f=>f.pdf);
  if(l.length){const d=el('section','','groupe panel'),ul=el('ul');d.append(el('h2','PDF disponibles'));l.forEach(f=>{const li=el('li'),a=lien(f.pdf,f.titre+' (PDF)');li.append(a);ul.append(li)});d.append(ul);z.append(d)}}
 })();
 """
@@ -1690,6 +1721,48 @@ def liens_chapitres(metas):
         if nb: ajouter(b, nb, a, na, nom(a, na))
     return res
 
+def paves(metas):
+    """fiches/paves/<slug du tome extra>.csv (; pave ; fiction ; chapitre ; titre ...), fait par construire_paves.py.
+    Un « tome extra » (pavés, oracles, théories des lecteurs) est lu en parallèle de la fiction : il n'est pas listé
+    sur l'accueil, et chaque chapitre de la fiction annonce « ＋N extras » ; chaque extra propose le retour au chapitre.
+    pave = numéro de page dans le tome extra ; fiction = nom de fichier du catalogue ; chapitre = numéro de page.
+    Renvoie {"extras": {slug du tome extra: {"de": [fictions], "p": {page: [fiction, page du chapitre, libellé]}}},
+             "chap": {fiction: {page du chapitre: [[tome extra, page, titre], ...]}}}"""
+    res = {"extras": {}, "chap": {}}
+    dossier = FICHES / "paves"
+    if not dossier.exists():
+        return res
+    par = {m["slug"]: m for m in metas}
+    par_nom = {m["fichier"].lower(): m for m in metas}
+    for f in sorted(dossier.glob("*.csv")):
+        extra = par.get(f.stem)
+        if not extra:
+            print("  paves : tome extra introuvable :", f.name)
+            continue
+        brut = f.read_bytes()
+        try: texte = brut.decode("utf-8-sig")
+        except UnicodeDecodeError: texte = brut.decode("cp1252")
+        sep = max(";,\t", key=texte.split("\n")[0].count)
+        titres = {e["n"]: e["titre"] for e in extra["fiche"]["sommaire"]}
+        p, de = {}, []
+        for l in csv.DictReader(io.StringIO(texte, newline=""), delimiter=sep):
+            fic = par_nom.get((l.get("fiction") or "").strip().lower()) or par.get(slug(l.get("fiction") or ""))
+            pave, chap = (l.get("pave") or "").strip(), (l.get("chapitre") or "").strip()
+            if not fic or not pave.isdigit() or not chap.isdigit() or int(pave) not in titres:
+                print("  paves : ligne ignorée (%s) :" % f.name, dict(l))
+                continue
+            e = next((e for e in fic["fiche"]["sommaire"] if e["n"] == int(chap)), None)
+            if not e:
+                print("  paves : chapitre introuvable (%s) :" % f.name, dict(l))
+                continue
+            lib = ("Chapitre " + e["court"]) if e["num"] else e["court"]
+            p[pave] = [fic["slug"], int(chap), lib]
+            res["chap"].setdefault(fic["slug"], {}).setdefault(chap, []).append([extra["slug"], int(pave), titres[int(pave)]])
+            if fic["slug"] not in de:
+                de.append(fic["slug"])
+        res["extras"][extra["slug"]] = {"de": de, "p": p}
+    return res
+
 def dedoublonner():
     """Images identiques à l'octet sous des noms différents : les chapitres pointent vers un seul fichier."""
     ref = re.compile(r"(?<=img/)[0-9a-f]{2}/[0-9a-f]{16}(?:-r)?(?:-sf)?\.webp")
@@ -1906,15 +1979,16 @@ def main():
         dedoublonner()
     metas = [json.loads(m.read_text(encoding="utf-8")) for m in sorted(SITE.glob("fictions/*/meta.json"))]
     metas = [m for m in metas if "sommaire" in m.get("fiche", {})]
-    titres = {m["slug"]: [[e["n"], e["titre"], [g[0] for g in e["g"]]] for e in m["fiche"]["sommaire"] if not e.get("cache")] for m in metas}
+    pav = paves(metas)
+    titres = {m["slug"]: [[e["n"], e["titre"], [g[0] for g in e["g"]]] for e in m["fiche"]["sommaire"] if not e.get("cache")] for m in metas if m["slug"] not in pav["extras"]}
     (SITE / "assets/titres.js").write_text("const TITRES=" + json.dumps(titres, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
     liens_ch = liens_chapitres(metas)
-    livres = [{k: v for k, v in m.items() if k != "fiche"} for m in metas]       # la fiche sert à refaire la page, inutile à l'accueil
+    livres = [{**{k: v for k, v in m.items() if k != "fiche"}, **({"cache": True} if m["slug"] in pav["extras"] else {})} for m in metas]       # la fiche sert à refaire la page, inutile à l'accueil ; "cache" = tome extra, hors des listes
     miniatures(livres)
     attribuer_auteurs(livres)
     aut = auteurs()
     spins = spinoffs(metas, aut)
-    (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";\nconst EXTRAS=" + json.dumps(extras(), ensure_ascii=False) + ";\nconst AUTEURS=" + json.dumps(aut, ensure_ascii=False) + ";\nconst SPINOFFS=" + json.dumps(spins, ensure_ascii=False) + ";\nconst LIENSCH=" + json.dumps(liens_ch, ensure_ascii=False) + ";", encoding="utf-8")
+    (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";\nconst EXTRAS=" + json.dumps(extras(), ensure_ascii=False) + ";\nconst AUTEURS=" + json.dumps(aut, ensure_ascii=False) + ";\nconst SPINOFFS=" + json.dumps(spins, ensure_ascii=False) + ";\nconst LIENSCH=" + json.dumps(liens_ch, ensure_ascii=False) + ";\nconst PAVES=" + json.dumps(pav, ensure_ascii=False, separators=(",", ":")) + ";\nconst VISIBLES=CATALOGUE.filter(f=>!f.cache);", encoding="utf-8")
     corps = ('<img class="accueil-logo" src="assets/logo.webp" alt="FicEnLivre"><div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
              'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
              '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Titre de fiction, arc, partie ou chapitre">'

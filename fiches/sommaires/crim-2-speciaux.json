@@ -1,0 +1,117 @@
+{
+ "source": "classeur de correspondance (construire_paves.py)",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Vous avez choisi de ne rien faire (Panto)",
+   "niveaux": [
+    "Chapitre 5.1"
+   ]
+  },
+  {
+   "n": 4,
+   "debut": "Monsieur Vladimirador...",
+   "niveaux": [
+    "Chapitre 6.1"
+   ]
+  },
+  {
+   "n": 5,
+   "debut": "Claire, dans tes yeux j’entrevois la mer...",
+   "niveaux": [
+    "Chapitre 12.1"
+   ]
+  },
+  {
+   "n": 6,
+   "debut": "Oracle Jadesque (Dark)",
+   "niveaux": [
+    "Chapitre 15.1"
+   ]
+  },
+  {
+   "n": 10,
+   "debut": "Les questions Unoesque à poser à Sophie",
+   "niveaux": [
+    "Chapitre 16.1"
+   ]
+  },
+  {
+   "n": 11,
+   "debut": "Le Roi des poils de cheval",
+   "niveaux": [
+    "Chapitre 18.1"
+   ]
+  },
+  {
+   "n": 12,
+   "debut": "Poto que pasa à la cabeza ?",
+   "niveaux": [
+    "Chapitre 20"
+   ]
+  },
+  {
+   "n": 13,
+   "debut": "2 sur 3...",
+   "niveaux": [
+    "Chapitre 24.1"
+   ]
+  },
+  {
+   "n": 14,
+   "debut": "Sophie par Sophus",
+   "niveaux": [
+    "Chapitre 25.1"
+   ]
+  },
+  {
+   "n": 16,
+   "debut": "Oracles sur la petite fille",
+   "niveaux": [
+    "Chapitre 27.1"
+   ]
+  },
+  {
+   "n": 17,
+   "debut": "Spin-off Nina et le pyjama Stitch (Neuf_Sanglant)",
+   "niveaux": [
+    "La Recette de la Carbonara"
+   ]
+  },
+  {
+   "n": 20,
+   "debut": "Les conseils de Dark pour une bonne Carbonara",
+   "niveaux": [
+    "Chapitre 31"
+   ]
+  }
+ ],
+ "titres": [
+  "avantpropos",
+  "vousavezchoisidenerienfairepanto",
+  "lupinestconvaincul",
+  "monsieurvladimirador",
+  "clairedanstesyeuxjentrevoislamer",
+  "oraclejadesquedark",
+  "pardonmaitressesophie",
+  "etilyenaeuunoupsocties",
+  "lesquestionsaposercashasophie",
+  "lesquestionsunoesqueaposerasophie",
+  "leroidespoilsdecheval",
+  "potoquepasaalacabeza",
+  "2sur3",
+  "sophieparsophus",
+  "3sur3",
+  "oraclessurlapetitefille",
+  "spinoffninaetlepyjamastitchneufsanglant",
+  "larry",
+  "120chapitresetilsignorentencorelabricotpill",
+  "lesconseilsdedarkpourunebonnecarbonara",
+  "spoilevident"
+ ]
+}
