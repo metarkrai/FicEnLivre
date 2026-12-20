@@ -1464,22 +1464,39 @@ def lire_infos():
                 bloc["statut"] = slug(val)
             else:
                 print("  statut inconnu, ignoré :", val)
-        elif cle in ("topic", "sommaire") and re.search(r"https?://\S+", val):
+        elif cle in ("topic", "sommaire", "pdf") and re.search(r"https?://\S+", val):
             m = re.search(r"https?://\S+", val)
             bloc.setdefault(cle, []).append((val[:m.start()].strip(" =:-"), m[0]))
         else:
             print("  ligne non comprise, ignorée :", l)
     return res
 
-def bouton_liens(liens, seul, plusieurs):
-    """Un lien : un bouton ; plusieurs : un menu déroulant."""
+def bouton_liens(liens, seul, plusieurs, gdocs=False):
+    """Un lien : un bouton ; plusieurs : un menu déroulant. gdocs : « (gdocs) » après les liens Google Docs/Sheets."""
     a = lambda u, t, c: f'<a class="{c}" href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(t)}</a>'
+    marque = lambda u: " (gdocs)" if gdocs and "docs.google.com" in u else ""
     if not liens:
         return ""
     if len(liens) == 1:
-        return a(liens[0][1], seul, "btn")
-    l = "".join(a(u, nom or f"Lien {n}", "choix") for n, (nom, u) in enumerate(liens, 1))
+        return a(liens[0][1], seul + marque(liens[0][1]), "btn")
+    l = "".join(a(u, (nom or f"Lien {n}") + marque(u), "choix") for n, (nom, u) in enumerate(liens, 1))
     return f'<details class="menu-liens"><summary class="btn">{plusieurs} ▾</summary><div>{l}</div></details>'
+
+def boutons_pdf(liens):
+    """Autres PDF (faits par d'autres personnes) : lignes « PDF : Édition Pichon | Tome 3 = lien » de infos-fictions.txt.
+    Texte avant « | » = édition ; un seul lien pour une édition : bouton « Autre PDF (édition) » ; plusieurs : menu."""
+    groupes = {}
+    for nom, u in liens or []:
+        ed, _, sous = (x.strip() for x in nom.partition("|"))
+        groupes.setdefault(ed, []).append((sous, u))
+    res = ""
+    for ed, l in groupes.items():
+        suite = f" ({ed})" if ed else ""
+        if len(l) == 1:
+            res += bouton_liens([("", l[0][1])], "Autre PDF" + suite, "")
+        else:
+            res += bouton_liens([(n or f"PDF {i}", u) for i, (n, u) in enumerate(l, 1)], "", "Autres PDF" + suite)
+    return res
 
 def ecrire_fiche(meta, ligne):
     """Page de présentation d'une fiction, d'après sa ligne du catalogue ; complète meta."""
@@ -1493,7 +1510,8 @@ def ecrire_fiche(meta, ligne):
     infos = {**toutes.get(cle_infos(serie_de(titre), ligne["auteur"]), {}), **toutes.get(cle_infos(titre, ligne["auteur"]), {})}
     statut = infos.get("statut")
     liens = (bouton_liens(infos.get("topic"), "Topic original", "Consulter les topics")
-             + bouton_liens(infos.get("sommaire"), "Sommaire original", "Consulter les sommaires"))
+             + bouton_liens(infos.get("sommaire"), "Sommaire original", "Consulter les sommaires", gdocs=True)
+             + boutons_pdf(infos.get("pdf")))
     tags = f'<span class="tag statut {statut}">{STATUTS[statut]}</span>' if statut else ""
     tags += "".join(f'<span class="tag univers">Univers : {html.escape(u)}</span>' for u in univers)
     tags += "".join(f'<span class="tag">{html.escape(g)}</span>' for g in genres)

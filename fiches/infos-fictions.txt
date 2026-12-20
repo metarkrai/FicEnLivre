@@ -1,5 +1,7 @@
 ﻿# Infos par fiction : statut, topic original, sommaire.
 # Statut : Terminée, En cours, Hiatus ou Arrêtée. Laisser vide = rien d'affiché.
+# PDF : autres PDF faits par d'autres personnes : « PDF : Édition Pichon | Tome 3 = lien » (texte avant « | » = édition ; plusieurs
+#   liens d'une même édition = menu). Sans « | », le texte est l'édition.
 # Topic / Sommaire : coller l'adresse après les « : ». Pour plusieurs liens, répéter la ligne
 # avec un nom devant l'adresse, par exemple :  Topic : Run 2 = https://...
 #   -> un seul lien donne un bouton, plusieurs donnent un menu « Consulter les topics ».
@@ -17,6 +19,7 @@ Sommaire : https://www.jeuxvideo.com/forums/message/1277793767
 Statut : Terminée
 Topic : https://www.jeuxvideo.com/forums/42-51-75061977-1-0-1-0-fic-bienvenue-dans-la-police-criminelle-monsieur-celestin-chancla.htm
 Sommaire : https://www.jeuxvideo.com/forums/message/1290482041
+PDF : Édition Pichon = https://drive.google.com/file/d/1WaeLqTnRDzo3W30u4mZW1H29FcyuD8e8/view
 
 [Bizarre ce colis y a pas de nom dessus | PatateChaude]
 # 3 volumes
@@ -51,6 +54,7 @@ Sommaire : Run 8 = https://jvarchive.com/forums/message/1250531832
 Statut : Terminée
 Topic : https://www.jeuxvideo.com/forums/42-51-63118799-1-0-1-0-risitas-celestin-dans-le-monde-des-pokemon.htm
 Sommaire : https://www.jeuxvideo.com/forums/message/1295568287
+PDF : Édition Avav = https://drive.google.com/drive/folders/1OqoQB5eoFMpPEdEK0aqFSzfeK98vghpq
 
 [Célestin passe la seconde là | Trollge]
 Statut : Arrêtée
@@ -72,6 +76,7 @@ Sommaire : https://www.jeuxvideo.com/forums/message/1206303415
 Statut : Terminée
 Topic : https://www.jeuxvideo.com/forums/42-51-70923334-1-0-1-0-celestin-membre-de-la-team-rocket.htm
 Sommaire : https://www.jeuxvideo.com/forums/42-51-70923334-447-0-1-0-celestin-membre-de-la-team-rocket.htm
+PDF : Édition Avav = https://drive.google.com/drive/folders/1l6l73wqSGM85FzZzWXDS5X79vkaJi0eJ
 
 [Célestin, mon chéri, il y a une lettre de la part d’un certain Poudlard pour toi | Arseneur]
 # 2 volumes
@@ -79,6 +84,8 @@ Statut : Hiatus
 Topic : Topic 1 = https://www.jeuxvideo.com/forums/42-51-72948356-1-0-1-0-celestin-mon-cheri-il-y-a-une-lettre-de-la-part-d-un-certain-poudlard-pour-toi.htm
 Topic : Topic 2 = https://www.jeuxvideo.com/forums/42-51-76664099-1-0-1-0-celestin-mon-cheri-il-y-a-une-lettre-de-la-part-d-un-certain-poudlard-pour-toi.htm
 Sommaire : 
+PDF : Édition Pichon | 1re année = https://drive.google.com/file/d/1NOfSPTnR4_i85SY38brbrcQrNSGIGMrN/view
+PDF : Édition Pichon | 2e année = https://drive.google.com/file/d/11kzBEVto8kBZkD5K20IY3j2VT3ysOVrn/view
 
 [Célestin, tu veux voir le nouvel anime qui vient de sortir ? | Juralion]
 # 2 volumes
@@ -102,6 +109,12 @@ Sommaire : Les deux fics = https://www.jeuxvideo.com/forums/message/1287632875
 Statut : Terminée
 Topic : https://www.jeuxvideo.com/forums/42-51-74521366-1-0-1-0-euh-mec-attends-il-est-a-toi-ce-cahier.htm
 Sommaire : https://docs.google.com/spreadsheets/d/1TlW7IfM8utDUQ-TvgCMwdC8RINEfwWDBvOSy_w3wtJo/edit?gid=924132996#gid=924132996
+PDF : Édition Pichon | Tomes 1 et 2 = https://drive.google.com/file/d/1Kvn4YRyeX0g3pyEYn4lub5UUpqIfiYm4/view
+PDF : Édition Pichon | Tome 3 = https://drive.google.com/file/d/1Cddg6S9PxLPWBZ1JVUIq0PY2cPZf_rSn/view
+PDF : Édition Pichon | Tome 4 = https://drive.google.com/file/d/1dWJ0fKR-NCFxhlPsHkCXGfM-6U7Od0v0/view
+PDF : Édition Pichon | Tome 5 = https://drive.google.com/file/d/1IW0YZY03EeIoxGSIisFDW_z-GZGJOg_N/view
+PDF : Édition Pichon | Tome 6 = https://drive.google.com/file/d/1tCrzvddHAflhxefY-ErLx-tDE2xj968B/view
+PDF : Édition Pichon | Tome 7 = https://drive.google.com/file/d/1tAEpsIKhbDTBKQ7jo3lbWnep0V0vEdqu/view
 
 [L’héritage des Chen | LaPetanque]
 # 3 volumes
@@ -126,6 +139,7 @@ Statut : Terminée
 Topic : Topic 1 = https://www.jeuxvideo.com/forums/42-51-72844654-1-0-1-0-madame-c-est-vrai-que-si-quelqu-un-meurt-on-a-tous-notre-diplome.htm
 Topic : Topic 2 = https://www.jeuxvideo.com/forums/42-51-73707292-1-0-1-0-madame-c-est-vrai-que-si-quelqu-un-meurt-on-a-tous-notre-diplome.htm
 Sommaire : https://www.jeuxvideo.com/forums/42-51-73707292-1492-0-1-0-madame-c-est-vrai-que-si-quelqu-un-meurt-on-a-tous-notre-diplome.htm
+PDF : Édition Avav = https://drive.google.com/drive/folders/1ZOlSHgUg9MiEoUpnjM7I7_JonD82ppyP
 
 [Nouvelles littéraires | PubliusOvidius et autres auteurs]
 Statut : En cours
@@ -169,11 +183,15 @@ Sommaire : Partie 3 = https://www.jeuxvideo.com/forums/message/1316043648
 Sommaire : Partie 4 = https://www.jeuxvideo.com/forums/message/1316043656
 Sommaire : Partie 5 = https://www.jeuxvideo.com/forums/message/1316043664
 Sommaire : Spin-offs = https://www.jeuxvideo.com/forums/message/1316043688
+PDF : | Partie 1 = https://drive.google.com/file/d/1StIi4PcZYeHwZPXFH5V7wfKRUEkxSzff/view
+PDF : | Partie 2 = https://drive.google.com/file/d/1vRC9T76jlw6UKYqNvjssjONDK1CeVtVY/view
+PDF : Édition Avav = https://drive.google.com/drive/folders/1oDOSqgPYZqRHqoKwD5yOiZVC3EIDCpTj
 
 [Quand vous êtes un Pokémon LÉGENDAIRE | MasskoDeter]
 Statut : Terminée
 Topic : https://www.jeuxvideo.com/forums/42-50-47777262-1-0-1-0-fic-quand-vous-etes-un-pokemon-legendaire.htm
 Sommaire : https://www.jeuxvideo.com/forums/42-50-47777262-63-0-1-0-fic-quand-vous-etes-un-pokemon-legendaire.htm
+PDF : Édition Avav = https://drive.google.com/file/d/1NZ6ip6kOdxX6o_iyGomKaaeAUblKr9-0/view
 
 [Si tu manges 3 HAMBOURGERS, tu vas MOURIR ! | Hambourger]
 Statut : Hiatus
@@ -202,6 +220,7 @@ Statut : Terminée
 
 [Célestin à la Soul Society | Bl0op]
 Statut : En cours
+PDF : Édition PubliusOvidius = https://drive.google.com/drive/folders/17QW5mKZMH7JsGsYgcti2Wf6un8RvB7Nu
 
 [On va au parc Spirou les enfants | PatateChaude]
 Statut : Arrêtée
@@ -211,3 +230,4 @@ Statut : En cours
 
 [Vous êtes déjà venu à la pension Almaroy ? | PubliusOvidius]
 Statut : Terminée
+PDF : Édition Pichon = https://drive.google.com/file/d/1AVddoOlhFDleJlWOrUTf2LPpoHN3qHtc/view
