@@ -45,13 +45,16 @@ function techniques(l){const gs={};l.forEach(r=>(gs[r.theme||'']=gs[r.theme||'']
    for(const n of ["L'essentiel",'Technique','À savoir']){if(r.sections[n]){d.append(el('h3',n));texte(d,r.sections[n])}}
    const a=lien(r.id,'Fiche complète');a.className='btn';d.append(a);g.append(d)}
   $('liste').append(g)}}
+const proches=new Set();
+const obs=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?proches.add(e.target):proches.delete(e.target);charger()},{rootMargin:'900px 0px'});
+function charger(){if(fond)return;for(const im of proches){if(im.dataset.src){im.src=im.dataset.src;delete im.dataset.src}obs.unobserve(im);proches.delete(im)}}
 function liste(){const q=net($('q').value.trim()),pf=pret[$('rapide').value],l=R.filter(r=>(!pf||pf(r))&&(pf||q||r.type!=='technique')&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
  $('compte').textContent=l.length+' fiche'+(l.length>1?'s':'');$('liste').replaceChildren();$('lettres').replaceChildren();let c,g;
  if($('rapide').value==='tech'){techniques(l);return}
  const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!pf&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois');th.forEach(r=>d.append(lien(r.id,r.nom)));$('liste').append(el('h2','Grands thèmes'),d)}
  for(const r of l){if(lettre(r)!==c){c=lettre(r);const h=el('h2',c);h.id='l-'+c;g=el('div','','grille');$('liste').append(h,g);const b=el('button',c);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}
   const b=el('button','','carte'),v=el('div',r.image?'':(r.japonais||r.nom).slice(0,2),'cv'),i=el('div','','infos'),t=el('div');
-  if(r.image){const im=el('img');im.src=r.image;im.alt='';v.append(im)}
+  if(r.image){const im=el('img');im.dataset.src=r.image;im.alt='';im.decoding='async';v.append(im);obs.observe(im)}
   [...r.saveur,...r.familles].forEach(x=>t.append(el('span',x,'tag')));const ec=utile(r.nom,r.en_clair||r.resume);i.append(el('h3',r.nom),...(ec?[el('p',ec,'enclair')]:[]),t);b.append(v,i);b.onclick=()=>location.hash=r.id;g.append(b)}}
 const nomDe=id=>(R.find(r=>r.id===id)||{}).nom||id;
 const lien=(id,t)=>{const a=el('a',t||nomDe(id));a.href='#'+id;return a};
@@ -63,7 +66,7 @@ function texte(dest,s){let l;for(const x of (s||'').split('\n')){let m;if(m=x.ma
 const mots=s=>net(s||'').split(/[^a-z0-9]+/).filter(m=>m.length>3).map(m=>m.replace(/[sx]$/,''));
 const utile=(nom,t)=>{const n=new Set(mots(nom));return mots(t).some(m=>!n.has(m))?t:''};
 let fond;
-function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque');const r=R.find(r=>r.id===decodeURIComponent(location.hash.slice(1)));if(!r)return;
+function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque');charger();const r=R.find(r=>r.id===decodeURIComponent(location.hash.slice(1)));if(!r)return;
  fond=el('div','','masque');const t=el('div','','tiroir'),h=el('div','','entete'),x=el('button','✕ Fermer','btn');t.setAttribute('role','dialog');
  const fermer=()=>{history.pushState('',document.title,location.pathname+location.search);fiche()};x.onclick=fermer;fond.onclick=e=>{if(e.target===fond)fermer()};
  h.append(el('b',r.nom),x);t.append(h);
@@ -71,7 +74,7 @@ function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque
  if(r.theme){const f=el('p','Thème : ','surnom');f.append(lien(r.theme));t.append(f)}
  const tags=el('div');[...r.pays,...r.saveur,...r.familles,...(r.saison||[]),...(r.conservation||[]),...r.etiquettes].forEach(v=>tags.append(el('span',v,'tag')));t.append(tags);
  const ou=[r.tome.length&&'Tome '+r.tome.join(', '),r.chapitre&&'chapitre '+r.chapitre,r.episode.length&&'Épisode '+r.episode.join(', ')+' de l’anime'].filter(Boolean).join(', ');
- if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.src=r.image;im.alt=r.nom;t.append(im)}
+ if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.fetchPriority='high';im.src=r.image;im.alt=r.nom;t.append(im)}
  if(r.resume&&mots(r.resume).some(m=>!mots(r.nom+' '+r.en_clair).includes(m)))t.append(el('p',r.resume));
  for(const [nom,s] of Object.entries(r.sections)){if(nom==='Lexique')continue;if(nom==='Recette détaillée'){const d=el('details');d.append(el('summary','Pour aller plus loin'));texte(d,s);t.append(d)}
   else{const d=el('section','',nom==='Recette simple'?'simple':'');d.append(el('h3',nom==='Recette simple'?'La recette':nom));texte(d,s);t.append(d)}}
