@@ -23,3 +23,6 @@ Tome de récit : fin de la première phase du tournoi rookie de Pantasia (Kanmur
 
 ## Vérification en ligne (07/12/2026)
 Gluten : Grand Québec, Consoglobe, Saveur, Greenweez (15 %). Pierre et sel : coda.io, Croq-Kilos, dubocalalassiette.
+
+## Relecture page par page (20/12/2026)
+Tome relu en entier (p.0-183) : 7 vignettes ajoutées (pâte collante p.86, lavage de la pâte p.105/111, pain rustique p.123/125, moulin et blé Soisson p.132, pain aux fissures p.160). Fiches existantes cohérentes avec le manga (lavage du gluten, double gluten, pain rustique, coups de lame). Non retenus : le paradis et le cabaret (p.5-30), l'église, la plaque de « pétalite » (p.29, p.54 : objet fantaisiste), le bonus de coupes à baguettes plantées (p.176, gag), les combats de l'afro, le paon et le kusaya (p.134, poisson séché sans lien avec le pain).
