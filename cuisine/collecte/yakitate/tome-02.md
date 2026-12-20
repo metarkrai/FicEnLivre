@@ -20,3 +20,6 @@ Chapitres 7 à 15. Les affirmations du manga restent ici et ne passent pas dans 
 
 ## Vérification en ligne (06/12/2026)
 Cuiseur à riz : Toshiba et All About Japan. Levure de raisins : Cookpad, drivemehungry.com, cuisinedaubery.com. Kouign-amann : Morbihan Tourisme, croq-kilos.com, demotivateur.fr. Pain frit : préfecture de Shiga, Delish Kitchen. Allergie : INRAE, sante.fr.
+
+## Relecture page par page (20/12/2026)
+Tome relu en entier (p.0-191) pour récupérer des vignettes : 5 ajoutées (baguette p.27, avoine p.33, pain de cuiseur à riz p.138, étapes en photos p.190, photo p.191). La recette du Ja-pan 2 (p.140 et 190) était déjà dans la fiche pain-autocuiseur. Rien d'autre de cuisinable : l'intrigue Pantasia contre St. Pierre, les cases de natation (p.160-183) et les extras sont écartés.

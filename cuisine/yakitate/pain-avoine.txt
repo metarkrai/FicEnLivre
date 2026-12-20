@@ -16,6 +16,7 @@ tome:
 chapitre: 
 episode: 5
 image: 
+planches: y02-avoine-epi.jpg | Des épis d'avoine, riches en nutriments : p.33
 statut: à vérifier
 resume: Pain rustique aux flocons d'avoine.
 
