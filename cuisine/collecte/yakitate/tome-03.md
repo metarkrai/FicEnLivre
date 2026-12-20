@@ -19,3 +19,6 @@ Chapitres 16 à 25. Peu de technique réelle dans ce tome. Les affirmations du m
 
 ## Vérification en ligne (07/12/2026)
 Melon pan : Toshiba (Ishigama Dome), Hitachi, macaro-ni. Pain de mie carré et anglais : macaro-ni, Delish Kitchen, tsuji.ac.jp. Petits pains au lait ou au beurre : ales.fr, consoglobe.com, Le Cordon Bleu. Beurre : teneurs en matière grasse de la filière laitière.
+
+## Relecture page par page (20/12/2026)
+Tome relu en entier (p.0-191) : 12 vignettes ajoutées (pain Ja-pan 32 coupé p.18, pain à l'alcool p.39, moule à couvercle p.90, plateau de cantine p.102, les beurres p.104/111/112, petits pains sur plaque p.122, cuisson flash p.132, melon pan p.170/177/178). Les fiches (wasabi, pain sans moisissure, petit pain au beurre, melon pan) sont cohérentes avec le manga. Écartés : intrigue du concours, entraînement de natation et de musculation, sushis (p.6-7, p.180-183), extra.
