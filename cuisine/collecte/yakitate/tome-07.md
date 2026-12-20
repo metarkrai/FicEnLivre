@@ -19,3 +19,6 @@ y07-baguettes-vapeur-four (p.10), y07-croissant-beurre-margarine (p.133), y07-pa
 
 ## Vérification en ligne (08/12/2026)
 Soaker : chainbaker.com, thefreshloaf.com. Pain de campagne : dubocalalassiette.fr, cuisinedaubery.com, cookidoo. Croissant : thetakeout.com, Britannica, connexionfrance.com, cooksinfo.com. Vapeur : cuisinedaubery.com, youschool.fr.
+
+## Relecture page par page (20/12/2026)
+Tome relu en entier (p.0-186) : 8 vignettes ajoutées (baguette longue p.22, baguette sur grille p.33, pâte percée de baguettes en bois p.38, cuisson sur seau de vapeur p.38, schéma de la croûte interne p.39, pain géant léger p.40, pains frits kabuki-age p.72, croissants droits/courbes p.132). Fiches existantes cohérentes avec le manga (vapeur du four, trempage des grains, croissant beurre/margarine, pain de campagne). Non retenus : le pain « qui chante » et le serpent de pâte (p.8-15, gag), le plan Pierrot / casino de Monaco, les burgers et le sandwich d'avion (p.113-118 : pas de fiche, simple astuce du ratio 4:6 pour couper un pain), la brioche de Kayser (p.154-158, gags), le Penseur de Rodin en biscuit (p.172-175), les bonus finaux.
