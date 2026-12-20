@@ -22,3 +22,6 @@ Chapitres 33 à 41 et épisode bonus. Tome presque entièrement fait de récit :
 
 ## Vérification en ligne (07/12/2026)
 Pain au matcha : Allabout, Panasonic, Delish Kitchen, Mamapan, Cookidoo. Enzymes et gluten : PubMed (actinidine), Vidal (papaïne).
+
+## Relecture page par page (20/12/2026)
+Tome relu en entier (p.0-183) : 9 vignettes ajoutées (pain tortue p.6/7/9/10, pains crabe et cochon p.49/50, croissant lune p.143, croissants au four p.164/165). Fiches existantes cohérentes avec le manga. Non retenus : le bonus « Takitate Go-han » (onigiris au miso de crabe, de homard, cuiseur à riz, p.171-183 : peu réalisable à la maison), le dragon en pain, le combat de levure de riz germé (bocaux trop peu lisibles), les scènes du cimetière et de la cascade.
