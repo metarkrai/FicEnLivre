@@ -803,7 +803,7 @@ img.stk{width:68px;vertical-align:middle;border-radius:4px}img.smiley{vertical-a
 .site-carte h3{margin:0}.site-carte p{margin:4px 0 0}.site-carte .par{color:var(--muted)}
 .site-icone{flex:none;position:relative;display:flex;align-items:center;justify-content:center;width:56px;height:56px;overflow:hidden;border-radius:12px;background:var(--surface2);font:700 22px var(--display)}
 .site-icone img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
-.auteur-liens{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.liens-fic{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px}
+.ligne-auteur{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.auteur-liens{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.liens-fic{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px}
 .menu-liens>summary{list-style:none;cursor:pointer}.menu-liens>summary::-webkit-details-marker{display:none}
 .menu-liens>div{display:flex;flex-direction:column;margin-top:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);overflow:hidden}
 .menu-liens .choix{padding:8px 14px;text-decoration:none;font-weight:700}.menu-liens .choix+.choix{border-top:1px solid var(--line)}.menu-liens .choix:hover{background:var(--sea-soft)}
@@ -1499,7 +1499,7 @@ def ecrire_fiche(meta, ligne):
         if a.get("fiche") and a.get("avatar"):
             f = {**f, "avatar": '<img src="../../%s" loading="lazy" alt="" width="140" height="140" style="width:9.292em">' % a["avatar"]}
     corps = (style_police + f'<section class="panel fiche">{img}<div class="texte"><h1>{html.escape(titre)}</h1>{surnom}'
-             f'<p class="auteur">par {html.escape(ligne["auteur"])}</p><div>{tags}</div>{synopsis}<div class="auteur-liens"><p class="avatar">{f["avatar"]}</p></div>'
+             f'<div class="ligne-auteur"><p class="auteur">par {html.escape(ligne["auteur"])}</p><div class="auteur-liens"><p class="avatar">{f["avatar"]}</p></div></div><div>{tags}</div>{synopsis}'
              f'<progress max="{meta["n"]}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
              f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div>{f'<div class="liens-fic">{liens}</div>' if liens else ""}</div></section>'
              f'{lien_serie(titre)}<div id="marques"></div><section class="panel ltoc{" petit" if f.get("segments_petits") else ""}"><h2 class="sec">Sommaire</h2>{sommaire_html(f["sommaire"])}</section>')
