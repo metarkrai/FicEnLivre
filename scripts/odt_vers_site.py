@@ -1710,6 +1710,8 @@ def spinoffs(livres, avatars):
                 label = re.sub(r"^(spin-?offs?) de " + re.escape(a) + r"\s*:\s*", r"\1 ", label, flags=re.I)
                 label = re.sub(r"^spin-?offs?\s*[:\-–]?\s*", "", label, flags=re.I).strip() or g
                 label = re.sub(r"^avec\s+[^-–]+?\s+[-–]\s+(?=\S)", "", label)   # « Spin-off avec Frodon - Titre » : la fiche d'auteur ne garde que « Titre »
+                if label.startswith("("):    # « Spin-off (dramatisé ?) du jour où… » : « Spin-off » fait partie du nom
+                    label = "Spin-off " + label
                 trouves.append({"a": a, "s": l["slug"], "n": e["n"], "t": label})
                 if im:
                     images.setdefault(a, im)
