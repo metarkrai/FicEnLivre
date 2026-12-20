@@ -28,3 +28,6 @@ Collecte des éléments de recette. Les affirmations du manga restent ici et ne 
 
 ## Vérification en ligne (06/12/2026)
 Quantités et temps des recettes recoupés avec plusieurs recettes françaises (mercotte.fr, hachette.fr, boulanger.com, patissland.fr, iletaitungateau.com, cuisinedaubery.com) et, pour le hua juan, redhousespice.com et aheadofthyme.com. Les recettes restent à tester.
+
+## Relecture page par page (20/12/2026)
+Tome relu en entier (p.0-191) pour récupérer des vignettes : 16 images ajoutées (pétrissage p.17 et p.63, petit-déjeuner p.25, pains de l'examen p.71 et p.80-82, croissants brûlés p.127-128, croissant en lune p.136, baguettes p.156, 164, 175, 184, 191). Rien de nouveau côté recettes ; gags écartés (Mont Fuji p.77-94, cheval p.170-185, « mains du soleil »).

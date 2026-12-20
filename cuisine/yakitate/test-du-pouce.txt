@@ -17,7 +17,7 @@ chapitre: 3
 pages: 82-85
 episode: 
 image: y01-test-du-pouce.jpg
-planches: y01-test-du-pouce-g1.jpg | Appuyer du doigt sur la pâte
+planches: y01-test-du-pouce-g1.jpg | Appuyer du doigt sur la pâte; y01-pains-examen-1.jpg | Les pains de l'examen, présentés sur un étal : p.80; y01-pains-examen-2.jpg | Petits pains ronds et pains à tête de l'examen : p.81; y01-petits-pains-beurre.jpg | Deux petits pains au beurre jugés à l'examen : p.82
 statut: à vérifier
 resume: Enfoncer un doigt dans la pâte : la vitesse à laquelle le creux se referme dit si elle est prête à cuire.
 note_interne: Dans le tome 1, l'examinateur juge un petit pain sans le goûter en appuyant du pouce (p.82-83), puis la miche d'un concurrent d'un coup de poing (p.84-85). Il relie une odeur de levure forte à une fermentation insuffisante : affirmation du manga non vérifiée, non reprise dans le texte. Le test du doigt dans le manga s'applique à du pain cuit ; en boulangerie il se fait surtout sur la pâte avant cuisson.
