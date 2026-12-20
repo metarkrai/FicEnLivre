@@ -45,16 +45,17 @@ function techniques(l){const gs={};l.forEach(r=>(gs[r.theme||'']=gs[r.theme||'']
    for(const n of ["L'essentiel",'Technique','À savoir']){if(r.sections[n]){d.append(el('h3',n));texte(d,r.sections[n])}}
    const a=lien(r.id,'Fiche complète');a.className='btn';d.append(a);g.append(d)}
   $('liste').append(g)}}
-const proches=new Set();
-const obs=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?proches.add(e.target):proches.delete(e.target);charger()},{rootMargin:'900px 0px'});
-function charger(){if(fond)return;for(const im of proches){if(im.dataset.src){im.src=im.dataset.src;delete im.dataset.src}obs.unobserve(im);proches.delete(im)}}
-function liste(){const q=net($('q').value.trim()),pf=pret[$('rapide').value],l=R.filter(r=>(!pf||pf(r))&&(pf||q||r.type!=='technique')&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
+let tous=[];const proches=new Set(),AVANCE=12;/* vignettes préchargées après (et avant) celles visibles : même nombre quelle que soit la taille d'écran */
+const obs=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?proches.add(e.target):proches.delete(e.target);charger()},{rootMargin:'100px 0px'});
+function charger(){if(fond||!proches.size)return;let a=1e9,b=-1;tous.forEach((im,n)=>{if(proches.has(im)){a=Math.min(a,n);b=Math.max(b,n)}});
+ for(let n=Math.max(0,a-AVANCE);n<=Math.min(tous.length-1,b+AVANCE);n++){const im=tous[n];if(im.dataset.src){im.src=im.dataset.src;delete im.dataset.src}}}
+function liste(){obs.disconnect();tous=[];proches.clear();const q=net($('q').value.trim()),pf=pret[$('rapide').value],l=R.filter(r=>(!pf||pf(r))&&(pf||q||r.type!=='technique')&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
  $('compte').textContent=l.length+' fiche'+(l.length>1?'s':'');$('liste').replaceChildren();$('lettres').replaceChildren();let c,g;
  if($('rapide').value==='tech'){techniques(l);return}
  const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!pf&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois');th.forEach(r=>d.append(lien(r.id,r.nom)));$('liste').append(el('h2','Grands thèmes'),d)}
  for(const r of l){if(lettre(r)!==c){c=lettre(r);const h=el('h2',c);h.id='l-'+c;g=el('div','','grille');$('liste').append(h,g);const b=el('button',c);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}
   const b=el('button','','carte'),v=el('div',r.image?'':(r.japonais||r.nom).slice(0,2),'cv'),i=el('div','','infos'),t=el('div');
-  if(r.image){const im=el('img');im.dataset.src=r.image;im.alt='';im.decoding='async';v.append(im);obs.observe(im)}
+  if(r.image){const im=el('img');im.dataset.src=r.image;im.alt='';im.decoding='async';v.append(im);tous.push(im);obs.observe(im)}
   [...r.saveur,...r.familles].forEach(x=>t.append(el('span',x,'tag')));const ec=utile(r.nom,r.en_clair||r.resume);i.append(el('h3',r.nom),...(ec?[el('p',ec,'enclair')]:[]),t);b.append(v,i);b.onclick=()=>location.hash=r.id;g.append(b)}}
 const nomDe=id=>(R.find(r=>r.id===id)||{}).nom||id;
 const lien=(id,t)=>{const a=el('a',t||nomDe(id));a.href='#'+id;return a};
