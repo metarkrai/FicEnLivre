@@ -1604,6 +1604,7 @@ def ecrire_pages(s, nom, titre, couv, chs, avatar, police_css, fiche):
         prec_g = g
         corps = (style_police + f'<article class="lecture"><header>{sur}<h2>{html.escape(c["titre"])}{images_titre(c)}</h2></header><main>'
                  + "\n".join(c["html"]) + "</main></article>" + nav)
+        corps = re.sub(r"(?<=\w)\u200d(?=\w)", "", corps)  # caractères invisibles (ZWJ) restés dans certains ODT
         (d / f"{n}.html").write_text(page(c["titre"], corps, "../../", f'data-fic="{s}" data-chap="{n}"', ["videos.js", "lecture.js"]), encoding="utf-8")
         es.append(entree(n, c["titre"], g, "".join(c.get("images", []))))
     # tout ce qu'il faut pour refaire la fiche sans l'ODT, quand le catalogue change
