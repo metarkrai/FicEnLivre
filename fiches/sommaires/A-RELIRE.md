@@ -1429,21 +1429,21 @@ Entrées non numérotées :
 ## Célestin c'est de la sueur ou... – Tome 3 (94 pages) — `fic-trollge-seduction-tome-3`
 
 - p.1–1 : **(hors groupe)** — Avant-propos → Avant-propos
-- p.2–7 : **Run 12 : Neige et chocolat chaud (run 2) › Essai 1 - SHIFT 1** — 1 → 5
-- p.8–12 : **Run 12 : Neige et chocolat chaud (run 2) › Essai 2 - SHIFT 1** — 1 → 5
-- p.13–15 : **Run 12 : Neige et chocolat chaud (run 2) › REPOS 1** — 6 → 8
-- p.16–20 : **Run 12 : Neige et chocolat chaud (run 2) › SHIFT 2** — 9 → 13
-- p.21–28 : **Run 12 : Neige et chocolat chaud (run 2) › REPOS 2** — 14 → 21
-- p.29–33 : **Run 13 : Douleur en service continu › Première journée** — 1 → 5
-- p.34–41 : **Run 13 : Douleur en service continu › Deuxième journée** — 6 → 13
-- p.42–46 : **Run 13 : Douleur en service continu › Troisième journée** — 14 → 18
-- p.47–50 : **Run 13 : Douleur en service continu › Troisième nuit** — 19 → 22
-- p.51–56 : **Run 13 : Douleur en service continu › Quatrième journée** — 23 → 28
-- p.57–63 : **Run 13 : Douleur en service continu › La pure soirée, première partie (21h00 – 00h00)** — 29 → 35
-- p.64–71 : **Run 13 : Douleur en service continu › La pure soirée, deuxième partie (1h00-3h30)** — 36 → 43
-- p.72–78 : **Run 13 : Douleur en service continu › La pure soirée, troisième et dernière partie (3h30-5h00)** — 44 → 50
-- p.79–90 : **Run 13 : Douleur en service continu › Endgame** — 51 → 62
-- p.91–94 : **Run 13 : Douleur en service continu › Epilogue** — Fin choisie → Questions-réponses avec les lecteurs
+- p.2–7 : **Run 12 : Douleur en service continu › Essai 1 - SHIFT 1** — 1 → 5
+- p.8–12 : **Run 12 : Douleur en service continu › Essai 2 - SHIFT 1** — 1 → 5
+- p.13–15 : **Run 12 : Douleur en service continu › REPOS 1** — 6 → 8
+- p.16–20 : **Run 12 : Douleur en service continu › SHIFT 2** — 9 → 13
+- p.21–28 : **Run 12 : Douleur en service continu › REPOS 2** — 14 → 21
+- p.29–33 : **Run 13 : Célestin sifflote la VOISINE de pallier › Première journée** — 1 → 5
+- p.34–41 : **Run 13 : Célestin sifflote la VOISINE de pallier › Deuxième journée** — 6 → 13
+- p.42–46 : **Run 13 : Célestin sifflote la VOISINE de pallier › Troisième journée** — 14 → 18
+- p.47–50 : **Run 13 : Célestin sifflote la VOISINE de pallier › Troisième nuit** — 19 → 22
+- p.51–56 : **Run 13 : Célestin sifflote la VOISINE de pallier › Quatrième journée** — 23 → 28
+- p.57–63 : **Run 13 : Célestin sifflote la VOISINE de pallier › La pure soirée, première partie (21h00 – 00h00)** — 29 → 35
+- p.64–71 : **Run 13 : Célestin sifflote la VOISINE de pallier › La pure soirée, deuxième partie (1h00-3h30)** — 36 → 43
+- p.72–78 : **Run 13 : Célestin sifflote la VOISINE de pallier › La pure soirée, troisième et dernière partie (3h30-5h00)** — 44 → 50
+- p.79–90 : **Run 13 : Célestin sifflote la VOISINE de pallier › Endgame** — 51 → 62
+- p.91–94 : **Run 13 : Célestin sifflote la VOISINE de pallier › Epilogue** — Fin choisie → Questions-réponses avec les lecteurs
 
 Entrées non numérotées :
   - p.1 : Avant-propos
