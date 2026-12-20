@@ -803,7 +803,7 @@ img.stk{width:68px;vertical-align:middle;border-radius:4px}img.smiley{vertical-a
 .site-carte h3{margin:0}.site-carte p{margin:4px 0 0}.site-carte .par{color:var(--muted)}
 .site-icone{flex:none;position:relative;display:flex;align-items:center;justify-content:center;width:56px;height:56px;overflow:hidden;border-radius:12px;background:var(--surface2);font:700 22px var(--display)}
 .site-icone img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
-.ligne-auteur{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.auteur-liens{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.liens-fic{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px}
+.ligne-auteur{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.auteur-liens{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.liens-fic{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px}.liens-impr{display:flex;flex-direction:column;gap:10px;margin-top:10px}.liens-impr>div{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px}
 .menu-liens>summary{list-style:none;cursor:pointer}.menu-liens>summary::-webkit-details-marker{display:none}
 .menu-liens>div{display:flex;flex-direction:column;margin-top:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);overflow:hidden}
 .menu-liens .choix{padding:8px 14px;text-decoration:none;font-weight:700}.menu-liens .choix+.choix{border-top:1px solid var(--line)}.menu-liens .choix:hover{background:var(--sea-soft)}
@@ -1012,9 +1012,9 @@ if(d.chap){
  {const f0=CATALOGUE.find(x=>x.slug===d.fic),S=f0&&f0.titre.split(' – ')[0],fr=f0?CATALOGUE.filter(x=>!x.cache&&x.slug!==d.fic&&x.titre.split(' – ')[0]===S):[],
   rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
   if(fr.length){const z=el('div','','autres');z.append(el('b','Autres tomes :'));fr.sort((a,b)=>rg(a)-rg(b)).forEach(f=>{const a=el('a',f.titre.split(' – ')[1]||f.titre,'btn');a.href='../'+f.slug+'/index.html';z.append(a)});
-   {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-fic');if(t)l?t.insertBefore(z,l):t.append(z)}}}
+   {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-impr,.liens-fic');if(t)l?t.insertBefore(z,l):t.append(z)}}}
 // tomes extras : bouton vers le tome extra et pastilles « ＋N » dans le sommaire ; dans un tome extra, d'où il vient
- {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-fic'),mettre=z=>l?t.insertBefore(z,l):t.append(z),
+ {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-impr,.liens-fic'),mettre=z=>l?t.insertBefore(z,l):t.append(z),
   E=Object.entries(PV.extras).filter(([s,x])=>x.de.includes(d.fic)),Y=PV.extras[d.fic];
   if(t&&E.length){let z=t.querySelector('.autres');const neuf=!z;if(neuf){z=el('div','','autres');z.append(el('b','Autres tomes :'))}
    E.forEach(([s])=>{const a=el('a','Tome extra','btn');a.href='../'+s+'/index.html';z.append(a)});if(neuf)mettre(z)}
@@ -1498,6 +1498,26 @@ def boutons_pdf(liens):
             res += bouton_liens([(n or f"PDF {i}", u) for i, (n, u) in enumerate(l, 1)], "", "Autres PDF" + suite)
     return res
 
+def lire_impression():
+    """fiches/liens-impression.csv (;) : fichier ; a5 ; couverture_totale ; couverture_1 ; couverture_4 ; tranche (liens Drive)."""
+    f = FICHES / "liens-impression.csv"
+    if not f.exists():
+        return {}
+    texte = f.read_bytes().decode("utf-8-sig")
+    return {l["fichier"]: {k: (v or "").strip() for k, v in l.items()}
+            for l in csv.DictReader(io.StringIO(texte, newline=""), delimiter=";") if l.get("fichier")}
+
+def liens_impression(fichier):
+    """Ligne 1 : « PDF imprimable (A5) » et « Couverture totale » ; ligne 2 : menu « Couverture ▾ » (1ère, 4e, tranche)."""
+    r = lire_impression().get(fichier)
+    if not r:
+        return ""
+    a = lambda u, t, c="btn": f'<a class="{c}" href="{html.escape(u)}" target="_blank" rel="noopener">{html.escape(t)}</a>'
+    l1 = (a(r["a5"], "PDF imprimable (A5)") if r.get("a5") else "") + (a(r["couverture_totale"], "Couverture totale") if r.get("couverture_totale") else "")
+    choix = "".join(a(r[k], t, "choix") for k, t in (("couverture_1", "Couverture (1ère)"), ("couverture_4", "Couverture (4e)"), ("tranche", "Couverture (Tranche)")) if r.get(k))
+    l2 = f'<details class="menu-liens"><summary class="btn">Couverture ▾</summary><div>{choix}</div></details>' if choix else ""
+    return '<div class="liens-impr">' + (f"<div>{l1}</div>" if l1 else "") + (f"<div>{l2}</div>" if l2 else "") + "</div>" if (l1 or l2) else ""
+
 def ecrire_fiche(meta, ligne):
     """Page de présentation d'une fiction, d'après sa ligne du catalogue ; complète meta."""
     s, couv, f = meta["slug"], meta["couverture"], meta["fiche"]
@@ -1526,7 +1546,7 @@ def ecrire_fiche(meta, ligne):
     corps = (style_police + f'<section class="panel fiche">{img}<div class="texte"><h1>{html.escape(titre)}</h1>{surnom}'
              f'<div class="ligne-auteur"><p class="auteur">par {html.escape(ligne["auteur"])}</p><div class="auteur-liens"><p class="avatar">{f["avatar"]}</p></div></div><div>{tags}</div>{synopsis}'
              f'<progress max="{meta["n"]}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
-             f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div>{f'<div class="liens-fic">{liens}</div>' if liens else ""}</div></section>'
+             f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div>{liens_impression(meta["fichier"])}{f'<div class="liens-fic">{liens}</div>' if liens else ""}</div></section>'
              f'{lien_serie(titre)}<div id="marques"></div><section class="panel ltoc{" petit" if f.get("segments_petits") else ""}"><h2 class="sec">Sommaire</h2>{sommaire_html(f["sommaire"])}</section>')
     d = SITE / "fictions" / s
     (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["videos.js", "lecture.js"]), encoding="utf-8")
