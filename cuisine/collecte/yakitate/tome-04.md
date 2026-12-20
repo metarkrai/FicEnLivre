@@ -19,3 +19,6 @@ Chapitres 26 à 32. Tome presque entièrement fait de récit : concours, combats
 
 ## Vérification en ligne (07/12/2026)
 Melon pan : macaro-ni.jp (190 °C, 12 min), Toshiba et Hitachi (150 °C). Yakisoba pan : Sudachi Recipes, Delish Kitchen, Cookpad. Conversion statique / tournante : Bosch, Electroguide, Selectra, 24matins.fr, dubocalalassiette.fr, Boulanger.
+
+## Relecture page par page (20/12/2026)
+Tome relu en entier (p.0-191) : 13 vignettes ajoutées (baguettes p.13/15/26, melon pan p.49/57/58/61/63, yakisoba pan p.105/106/112/134/137). Les fiches existantes restent cohérentes avec le manga. Non retenus : l'histoire de jeunesse de Matsushiro (p.4-28), le bonus « Takitate Go-han » (bouillie de riz complet au lait, p.30-39, sans fiche), le pain animal et le dragon en pain tressé (p.169-190, trop fantaisistes), les combats d'arts martiaux.
