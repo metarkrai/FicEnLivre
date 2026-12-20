@@ -671,7 +671,7 @@ def ecrire_listes():
         f = FICHES / nom
         return f.read_text(encoding="utf-8-sig") if f.exists() else '<p class="attente">Explications à venir.</p>'
     pages = (("introduction", "Introduction", "", "introduction.html"),
-             ("auteurs", "Auteurs", "Les auteurs des fictions et leurs œuvres.", ""),
+             ("auteurs", "Auteurs", "Tous les auteurs de fictions ou de spin-offs présents dans le projet FicEnLivre.", ""),
              ("univers", "Univers", "Les univers dont les fictions sont tirées.", ""),
              ("genres", "Genres", "Les fictions classées par genre.", ""),
              ("pdf", "PDF imprimables", "", "pdf-imprimables.html"))
@@ -696,7 +696,7 @@ CSS_PLUS = """
 #voile{display:none}#recherche input{flex:1 1 7rem;min-width:0}#plusf{flex:0 0 auto;min-width:44px;justify-content:center;font-size:20px;line-height:1}
 @media(max-width:820px){#nav{position:fixed;left:8px;right:8px;top:64px;max-height:calc(100vh - 80px);overflow:auto;padding:10px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);z-index:60}
 body.menu #nav{display:flex}.pied-rail{display:none!important}.tbtn{display:flex;justify-content:center}body.menu #voile{display:block;position:fixed;inset:0;background:#0006;z-index:55}}
-.liste-cartes{display:grid;align-items:start;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.liste-cartes{display:grid;align-items:start;gap:12px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}.filtres-auteurs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.liste-cartes>[hidden]{display:none}
 .auteur-carte{display:flex;gap:12px;align-items:flex-start}.auteur-carte .av{flex:0 0 72px;height:72px;border-radius:10px;background:var(--sea-soft);display:grid;place-items:center;overflow:hidden;font:700 28px var(--display);color:var(--sea)}.auteur-carte .av img{width:100%;height:100%;object-fit:contain}
 .auteur-carte h3{font-size:19px}.auteur-carte ul,.groupe ul{list-style:none;margin-top:6px;display:flex;flex-direction:column;gap:3px}.auteur-carte p{color:var(--muted);font-size:14px;margin-top:4px}
 .groupe{margin-bottom:22px}.groupe h2{font-size:22px;margin-bottom:6px}.groupe h2 small{font:400 14px var(--body);color:var(--muted)}
@@ -1157,8 +1157,15 @@ function lien(x,t){const a=el('a',t);a.href=x;return a}
 const tri=l=>[...l].sort((a,b)=>a.localeCompare(b,'fr'));
 const ligne=f=>{const li=el('li'),a=lien('fictions/'+f.slug+'/index.html'),sp=el('span');if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';a.append(i)}
  sp.append(f.titre);if(type!=='auteurs'){sp.append(el('br'),el('small','par '+f.auteur))}a.append(sp);li.append(a);return li};
-if(type==='auteurs'){const g=new Map();VISIBLES.forEach(f=>(f.auteurs||[f.auteur]).filter(a=>a!=='XXX').forEach(a=>{if(!g.has(a))g.set(a,[]);g.get(a).push(f)}));
- (typeof SPINOFFS==='undefined'?[]:SPINOFFS).forEach(x=>{if(!g.has(x.a))g.set(x.a,[])});const l=el('div','','liste-cartes');tri(g.keys()).forEach(n=>l.append(carteAuteur(n,g.get(n),'')));z.append(l)}
+if(type==='auteurs'){const g=new Map(),SP=typeof SPINOFFS==='undefined'?[]:SPINOFFS;VISIBLES.forEach(f=>(f.auteurs||[f.auteur]).filter(a=>a!=='XXX').forEach(a=>{if(!g.has(a))g.set(a,[]);g.get(a).push(f)}));
+ SP.forEach(x=>{if(!g.has(x.a))g.set(x.a,[])});
+ const sp=new Set(SP.map(x=>x.a)),noms=tri(g.keys()),cartes=new Map(),l=el('div','','liste-cartes'),barre=el('div','','filtres-auteurs'),E={f:true,s:true},
+  vide=el('p','Aucun filtre actif : activez « Fictions » ou « Spin-offs » pour voir des auteurs.','attente');
+ noms.forEach(n=>{const c=carteAuteur(n,g.get(n),'');cartes.set(n,c);l.append(c)});
+ const maj=()=>{let k=0;noms.forEach(n=>{const v=(E.f&&g.get(n).length>0)||(E.s&&sp.has(n));cartes.get(n).hidden=!v;if(v)k++});vide.hidden=k>0};
+ [['f','Fictions',noms.filter(n=>g.get(n).length>0).length],['s','Spin-offs',noms.filter(n=>sp.has(n)).length]].forEach(([k,t,c])=>{const b=el('button',t+' ('+c+')','btn plein');b.type='button';b.setAttribute('aria-pressed','true');
+  b.onclick=()=>{E[k]=!E[k];b.classList.toggle('plein',E[k]);b.setAttribute('aria-pressed',E[k]);maj()};barre.append(b)});
+ z.append(barre,vide,l);maj()}
 else if(type==='univers'||type==='genres'){const cle=type==='univers'?'univers':'genre',val=f=>type==='univers'?(f.univers||[]):f.genres,g=new Map();
  VISIBLES.forEach(f=>val(f).forEach(v=>{if(!g.has(v))g.set(v,[]);g.get(v).push(f)}));
  if(!g.size)z.append(el('p','Aucun pour le moment.','attente'));
