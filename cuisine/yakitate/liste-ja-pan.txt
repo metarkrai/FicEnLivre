@@ -7,7 +7,7 @@ francais: liste des Ja-pan
 en_clair: tous les pains numérotés d'Azuma et les pains des matchs
 autres_noms: 
 theme: 
-liens: pain-d-epices-kai, pain-lait-de-soja, pain-autocuiseur, pain-micro-ondes, pain-vert-matcha, taiyaki, ja-pan-10, choco-cornet, pain-castella, pain-kamaboko, pain-beurre-chevre, pain-wasabi, croissant-324, ja-pan-44, ja-pan-51, anpan, kabukiage-pain, melon-pan-japan-58, sando-okonomiyaki, panini-yakisoba, pain-double-gluten, pain-a-la-creme, pain-oursin, pain-poireau, pain-sasa, tarte-biwa, pain-miso, pain-takoyaki
+liens: soda-bread-irlandais, pain-d-epices-kai, pain-lait-de-soja, pain-autocuiseur, pain-micro-ondes, pain-vert-matcha, taiyaki, ja-pan-10, choco-cornet, pain-castella, pain-kamaboko, pain-beurre-chevre, pain-wasabi, croissant-324, ja-pan-44, ja-pan-51, anpan, kabukiage-pain, melon-pan-japan-58, sando-okonomiyaki, panini-yakisoba, pain-double-gluten, pain-a-la-creme, pain-oursin, pain-poireau, pain-sasa, tarte-biwa, pain-miso, pain-takoyaki
 pays: Japon
 saveur: 
 familles: pain
@@ -30,9 +30,9 @@ Les Ja-pan sont les pains « japonais » inventés par Azuma, numérotés. Les �
 Les Ja-pan numérotés, dans l'ordre :
 - 1 : pain de mie au lait de soja ※ — [[pain-lait-de-soja]] (tome 1)
 - 2 : pain cuit dans un cuiseur à riz — [[pain-autocuiseur]] (tome 2)
-- 3 : pain au micro-ondes, au sésame — [[pain-micro-ondes]] (à voir)
+- 3 : pain au micro-ondes, au sésame — [[pain-micro-ondes]] (tome 9)
 - 8 : pain tortue vert (épinard, matcha, armoise), glacé au sirop d'amidon ※ — [[pain-vert-matcha]] (tome 5)
-- 9 : taiyaki en pain — [[taiyaki]] (à voir)
+- 9 : taiyaki en pain — [[taiyaki]] (tome 9)
 - 10 : pain diététique aux grains durs trempés — [[ja-pan-10]] (tome 7)
 - 12 : choco-cornet à la pâte chaude ※ — [[choco-cornet]] (à voir)
 - 15 : pain au millet autodigéré (non détaillé)

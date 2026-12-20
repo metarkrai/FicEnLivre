@@ -200,3 +200,9 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - pain-castella : quantités du castella classique recoupées sur deux sources ; variante sans sucre (blé germé, sirop de malt) non testée.
 - pain-d-epices-kai : base tirée de recettes courantes ; ajouts de fruits et de noix de mon adaptation.
 - Numéro de Ja-pan : le castella est le n°21 ; le pain d'épices de Suwabara est un « Lu-Pan 3 » (pas un Ja-pan).
+
+## Tome 9 (20/12/2026)
+- pain-micro-ondes : quantités du manga en unités américaines, converties en grammes ici (farine environ 95 g, lait 75 ml, beurre 7 g, sel 1,5 g, sucre 8 g, levure 3 g) ; l'explication de l'amylase (p.72) est celle du manga, non recoupée.
+- taiyaki : pâte et temps de cuisson vérifiés sur un site de cuisine japonais ; la version du Ja-pan 9 (pâte de patate douce au sucre de coco) est reconstituée, le manga ne donne aucune quantité.
+- soda-bread-irlandais : recette classique vérifiée ; variante à la levure du manga (p.34) sans quantité, 3 g de levure et 1 h de pousse reconstitués.
+- Soda bread : chapitre exact de la page 34 à confirmer.

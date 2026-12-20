@@ -6,9 +6,9 @@ Les numéros ont été cherchés dans le texte (OCR) des tomes 1 à 7 (édition 
 |---|---|---|---|---|
 | 1 | pain de mie au lait de soja | t1 | pain-lait-de-soja | y01 |
 | 2 | pain au cuiseur à riz | t2, chap. 13 (p.103 et suiv.) | pain-autocuiseur | y02 |
-| 3 | pain au micro-ondes | pas dans t1-7 | pain-micro-ondes | à venir |
+| 3 | pain au micro-ondes, sésame noir | t9 p.37-47, 65-72, 191 | pain-micro-ondes | y09-ja-pan-3-fini |
 | 8 | tortue verte (matcha) | t5 p.5-27 (annoncé t4 p.176) | pain-vert-matcha, pains-animaux | y05-pain-tortue |
-| 9 | taiyaki | pas dans t1-7 | taiyaki | à venir |
+| 9 | taiyaki, pâte de tubercule et sève de palmier | t9 p.161-166 | taiyaki | y09-taiyaki-feuille |
 | 10 | pain aux grains durs trempés | t7 p.79-81 | ja-pan-10, trempage-grains | y07-ja-pan-10 |
 | 12 | chocolat cornet (pâte chaude, yudane) | pas dans t1-7 | choco-cornet | à venir |
 | 15 | pain au millet (cité t7 p.86) | pas dans t1-7 | aucune | à venir |

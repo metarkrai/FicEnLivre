@@ -1,0 +1,62 @@
+nom: Soda bread irlandais
+japonais: アイリッシュ・ソーダブレッド
+litteral: pain au bicarbonate (soda)
+romaji: airisshu sōda bureddo
+anglais: Irish soda bread
+francais: pain irlandais au bicarbonate
+en_clair: pain rond sans levure de boulanger, qui lève avec du bicarbonate et du lait fermenté
+autres_noms: pain au soda, pain de soude
+theme: fermentation
+liens: levure, farines, pain-micro-ondes
+pays: Irlande
+saveur: lait fermenté, légèrement acidulé
+familles: pain
+type: plat
+etiquettes: sans levure, bicarbonate, babeurre, pain rapide
+tome: 9
+chapitre: 
+pages: 34
+episode: 
+image: y09-soda-bread.jpg
+planches: y09-soda-bread.jpg | Le soda bread irlandais levé à la levure de l'équipe de France : p.34
+statut: à vérifier
+resume: Pain irlandais rapide, levé au bicarbonate et au babeurre. Dans le manga, l'équipe de France en présente une version enrichie par une vraie fermentation à la levure.
+note_interne: Tome 9 p.34 : l'équipe de France passe la première manche (deuxième à passer) avec un « soda bread irlandais ». Le manga dit qu'on l'enrichit en ajoutant de la levure et en le laissant fermenter, alors qu'un soda bread utilise normalement seulement du bicarbonate. Aucune quantité n'est donnée dans le manga ; la recette ci-dessous est la recette classique, la variante à la levure est reconstituée.
+sources: cookidoo.international / cookidoo.com.au (soda bread irlandais : 250 g de farine de blé, 250 g de farine complète, 1,5 c. à café de sel, 1,5 c. à café de bicarbonate, 450 g de babeurre) ; aufilduthym.fr (soda bread, pain sans levure qui tire son nom du bicarbonate de soude, enfourné à 200 °C pendant 45 à 55 minutes) ; deliciousmagazine.co.uk (450 ml de babeurre pour un mélange farine blanche et complète, bicarbonate et sel) ; ateliersetsaveurs.com (laisser la pâte 10 à 12 minutes dehors avant d'enfourner, pour que la levure chimique agisse)
+verification: 20/12/2026, recette classique vérifiée ; variante du manga reconstituée
+
+## L'essentiel
+Le soda bread est un pain rond irlandais qui n'utilise pas de levure de boulanger : le bicarbonate de soude réagit avec l'acidité du babeurre et fait gonfler la pâte au four. On le mélange en quelques minutes, sans pétrir ni attendre. Dans le manga, l'équipe de France présente une version où la pâte est aussi fermentée à la levure.
+
+## Technique
+La levée vient d'une réaction chimique : le bicarbonate, au contact d'un liquide acide (babeurre, lait ribot ou lait fermenté), dégage du gaz carbonique. La réaction commence dès le mélange, donc on enfourne vite. Mélangez à la main sans pétrir, sinon le pain devient dur.
+
+## À savoir
+- Pas de babeurre ? Utilisez du lait ribot ou du lait fermenté, ou du lait mélangé à un peu de jus de citron.
+- La pâte est collante : farinez-la et les mains, sans la travailler.
+- Entaillez le dessus en croix avant d'enfourner : la chaleur pénètre au centre.
+- Variante du manga (reconstituée) : ajoutez 3 g de levure sèche et laissez la pâte lever une heure avant de cuire ; le goût devient plus riche et plus fermenté, la mie plus aérée.
+
+## Recette simple
+### Ingrédients (1 pain de 16 parts)
+- 250 g de farine de blé et un peu pour fariner
+- 250 g de farine de blé complète
+- 1 ½ c. à café de sel
+- 1 ½ c. à café de bicarbonate de soude
+- 450 g de babeurre ou de lait ribot
+
+### Étapes
+1. Mélangez les farines, le sel et le bicarbonate dans un saladier.
+2. Creusez un puits, versez le babeurre, mélangez d'un geste vif jusqu'à obtenir une pâte souple, légèrement collante.
+3. Formez une boule sur un plan fariné, posez-la sur une plaque, entaillez le dessus en croix.
+4. Laissez reposer 10 minutes pendant que le four chauffe.
+5. Cuisez 45 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante, 40 minutes environ). Le pain est cuit quand le dessous sonne creux.
+
+## Repères
+- Cuisson : 200 °C statique, 45 à 55 minutes pour un pain de 500 g.
+- Mélange à faire au dernier moment, sans pétrir.
+
+## Lexique
+- 重曹 (じゅうそう) bicarbonate de soude
+- バターミルク babeurre
+- 発酵 (はっこう) fermentation

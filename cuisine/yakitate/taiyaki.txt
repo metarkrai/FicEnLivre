@@ -1,24 +1,73 @@
-nom: Taiyaki
+nom: Taiyaki, gaufre en forme de daurade (Ja-pan 9)
 japonais: たい焼き
 litteral: daurade grillée
 romaji: taiyaki
-anglais: 
-francais: 
-en_clair: gaufre en forme de daurade
-autres_noms: 
+anglais: taiyaki, fish-shaped cake
+francais: taiyaki
+en_clair: gaufre moelleuse en forme de poisson, fourrée de pâte de haricot rouge
+autres_noms: ジャパン9号
 theme: cuisson
-liens: 
+liens: pate-sucree, cuisson, pain-micro-ondes
 pays: Japon
-saveur: 
-familles: pain
+saveur: sucré, haricot rouge
+familles: pâtisserie
 type: plat
-etiquettes: 
-tome: 
-chapitre: 
+etiquettes: gaufre, moule, pâte de haricot rouge, patate douce, sucre de palme
+tome: 9
+chapitre: 76-77
+pages: 161-166, 178-179
 episode: 38
-image: 
+image: y09-taiyaki-feuille.jpg
+planches: y09-taiyaki-feuille.jpg | Le taiyaki du Ja-pan 9 servi sur une feuille : p.161; y09-taiyaki-main.jpg | Le taiyaki tenu à la main : p.163
 statut: à vérifier
-resume: Gaufre en forme de daurade.
+resume: Gâteau en forme de daurade cuit dans un moule, fourré de pâte sucrée. Dans le manga, le Ja-pan 9 en est une version faite sur une île déserte avec une pâte de tubercule et de sève de palmier.
+note_interne: Tome 9 p.161-166 : sur l'île déserte, Azuma fait un taiyaki dont la pâte sucrée vient de la sève d'un palmier et de pommes de terre sauvages (le tubercule trouvé p.149-151 a un goût proche de la patate douce) ; Pierrot constate que la pâte n'arrive pas jusqu'à la queue (p.164-166). Il est nommé Ja-pan 9 p.162. Le gag du masseur Kidd et du « Thai-shiki » (p.176-179) n'est pas repris. La pâte de tubercule et le sucre de coco sont une version de cuisine à la maison reconstituée : le manga ne donne ni quantités ni cuisson.
+sources: delishkitchen.tv, « Taiyaki maison » (8 pièces : 160 g de farine faible, 1 œuf, 2 c. à soupe de sucre, 100 ml de lait, 50 ml d'eau, 1 c. à café de bicarbonate, 1 c. à café de levure chimique, 240 g de pâte de haricot ; 4 minutes de chaque côté à feu doux) ; macaro-ni.jp (huiler très légèrement le moule, remplir, garnir et couvrir de pâte, 1 min 30 à 2 min par face) ; cookpad.com, pâte de patate douce (350 g de patate douce, 100 g de sucre, sel) ; delishkitchen.tv, article « パームシュガーとは？ココナッツシュガーとの違いも解説 » : le sucre de coco est fait à partir du nectar des fleurs du cocotier, il a un goût de caramel et s'utilise comme du sucre blanc
+verification: 20/12/2026, recette de taiyaki vérifiée sur site ; variante du manga reconstituée
 
 ## L'essentiel
-Pâte à gaufre cuite dans un moule, garnie de pâte de haricot ou de crème.
+Le taiyaki est un gâteau japonais en forme de daurade, cuit dans un moule en fonte à deux coques. La pâte ressemble à une pâte à pancakes ; elle est fourrée de pâte de haricot rouge (anko), de crème pâtissière ou de patate douce. Dans le manga, Azuma en fait un Ja-pan 9 sur une île déserte, avec de la sève de palmier et un tubercule sauvage.
+
+## Technique
+La pâte est un mélange de farine faible, d'œuf, de sucre, de lait et d'un peu de levure chimique et de bicarbonate. Elle repose au froid environ 30 minutes, puis on la verse dans un moule chaud légèrement huilé : on remplit les coques à 60 %, on pose la garniture, on recouvre de pâte, on ferme et on cuit à feu doux en retournant le moule.
+
+## À savoir
+- La garniture doit aller jusqu'à la queue : c'est la critique de Pierrot dans le manga, car la pâte ne s'y rendait pas. Mettez un peu de garniture dans la queue avant de recouvrir.
+- Le moule se chauffe à vide à feu doux puis se retire du feu pour verser la pâte ; sinon la pâte brunit avant d'être cuite.
+- Pas de moule en forme de poisson ? On peut cuire la même pâte en petites galettes rondes (imagawayaki) dans un moule à tartelette ou une poêle.
+
+## Recette simple
+### Ingrédients (8 pièces)
+- 160 g de farine faible (farine à gâteau)
+- 1 œuf
+- 2 c. à soupe de sucre
+- 100 ml de lait, 50 ml d'eau
+- 1 c. à café de bicarbonate, 1 c. à café de levure chimique
+- 240 g de pâte de haricot rouge en grains
+
+### Étapes
+1. Tamisez la farine avec le bicarbonate et la levure chimique.
+2. Battez l'œuf avec le sucre, ajoutez le lait et l'eau.
+3. Incorporez les poudres en deux fois, mélangez sans grumeaux, couvrez et gardez 30 minutes au réfrigérateur.
+4. Chauffez le moule à feu doux, retirez du feu, huilez très légèrement, versez la pâte aux trois cinquièmes de chaque coque.
+5. Posez 30 g de garniture (un huitième) sur la pâte, recouvrez de pâte, fermez le moule.
+6. Remettez à feu doux : 4 minutes de chaque côté, en ouvrant de temps en temps pour surveiller la couleur.
+
+## Recette détaillée
+### La version du Ja-pan 9, à la maison
+Remplacez la pâte de haricot par une pâte de patate douce au sucre de coco, ce qui ressemble au tubercule sucré et à la sève de palmier du manga :
+1. Épluchez 350 g de patate douce, coupez en rondelles, faites cuire à l'eau bouillante jusqu'à ce qu'un couteau entre sans résistance (environ 15 minutes).
+2. Égouttez, écrasez à la fourchette en chauffant, ajoutez 100 g de sucre de coco et une pincée de sel.
+3. Remettez sur feu doux et remuez jusqu'à obtenir une pâte épaisse qui se tient. Laissez refroidir avant de fourrer le moule.
+Pour une pâte plus lisse, passez la patate douce au tamis pendant qu'elle est encore chaude.
+
+## Repères
+- Cuisson : 4 minutes par face, feu doux.
+- Pâte : 160 g de farine pour 8 pièces, repos 30 minutes.
+- Garniture : 30 g par pièce.
+
+## Lexique
+- 鯛 (たい) daurade
+- 餡 (あん) pâte de haricot rouge sucrée
+- 薄力粉 (はくりきこ) farine faible
+- ヤシの樹液 (ヤシのじゅえき) sève de palmier

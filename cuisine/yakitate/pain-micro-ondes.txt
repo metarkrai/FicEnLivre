@@ -1,44 +1,71 @@
-nom: Levée au micro-ondes
-japonais: 
-romaji: 
-anglais: 
-francais: 
-en_clair: accélérer la pousse avec le micro-ondes
-autres_noms: 
+nom: Ja-pan 3, pain au micro-ondes et au sésame noir
+japonais: 電子レンジパン
+litteral: « pain du four à micro-ondes »
+romaji: denshi renji pan
+anglais: microwave bread
+francais: pain au micro-ondes
+en_clair: petit pain rond fait en 40 minutes avec un micro-ondes, sans pétrissage, parsemé de sésame noir
+autres_noms: Ja-pan n° 3, ジャパン3号
 theme: fermentation
-liens: 
+liens: fermentation, levure, gluten, cuisson
 pays: Japon
-saveur: 
+saveur: sésame, lait
 familles: pain
-type: technique
-etiquettes: 
-tome: 
-chapitre: 
+type: plat
+etiquettes: micro-ondes, sans pétrissage, express, sésame noir, petit pain
+tome: 9
+chapitre: 72
+pages: 37-47, 65-72, 191
 episode: 
-image: 
+image: y09-ja-pan-3-fini.jpg
+planches: y09-ja-pan-3-fini.jpg | Le petit pain fini : p.67; y09-pate-sans-petrissage.jpg | La pâte non pétrie, ramassée en boule : p.66; y09-pause-micro-ondes.jpg | Première levée : 30 secondes à faible puissance : p.66; y09-ja-pan-3-sesame.jpg | Le dessus parsemé de sésame noir : p.39; y09-ja-pan-3-brioche.jpg | Le pain sort chaud : p.38; y09-pain-micro-ondes-photo.jpg | Pain au micro-ondes en corbeille, page d'information du tome : p.191
 statut: à vérifier
-resume: Accélérer la pousse avec le micro-ondes.
-sources: japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 3, quantités reprises et traduites ; pepperbento.wordpress.com (« Yakitate!! Japan, Microwave Sesame Seed Bread Recipe », 01/08/2013, mêmes quantités testées)
-verification: 08/12/2026, quantités du site de fans
+resume: Petit pain rond au sésame noir, levé et cuit avec un micro-ondes en 40 minutes environ, sans pétrissage. La recette complète est donnée dans le manga.
+note_interne: Tome 9 p.65-67 : recette d'Azuma, tirée du livre de Sachiko Murakami « Homemade Microwave Bread in 40 Minutes » (Bookman-sha), cité p.65 et p.191. Quantités du manga (unités américaines) : 1/2 tasse de farine forte, 2 1/2 onces de lait, 1/2 c. à soupe de beurre non salé, 1/4 c. à café de sel, 2 c. à café de sucre, levure sèche un peu moins de 1 c. à café, sésame noir à volonté, farine forte pour le plan de travail, plus 4 1/2 c. à soupe de farine ajoutées au deuxième temps. Conversion en grammes faite ici ; la farine du manga (environ 95 g) rejoint les 100 g du site de fans. Explication p.72 : sans pétrissage, l'amylase peut transformer l'amidon en sucres sans que le réseau de gluten manque d'eau. Le gag du chat dans le micro-ondes (p.48-60) et les scènes de la manche sont écartés.
+sources: Manga tome 9 p.65-67 et p.191 (recette d'Azuma, d'après Sachiko Murakami, Bookman-sha) ; japan.nusutto.jp, « 焼きたて!!ジャぱんレシピ » (auteur 風は風に, CC BY-NC 4.0), page du Ja-pan 3 ; pepperbento.wordpress.com (« Yakitate!! Japan, Microwave Sesame Seed Bread Recipe », 01/08/2013, mêmes quantités testées) ; kadenfan.hitachi.co.jp (recette de petits pains au sésame noir de la marque Hitachi : beurre fondu environ 30 secondes à 500 W, pâte mêlée de graines de sésame noir)
+verification: 20/12/2026, quantités du manga relues et converties
 
 ## L'essentiel
-De très courtes impulsions à faible puissance tiédissent la pâte, entrecoupées de repos.
+Le Ja-pan 3 est un petit pain rond au sésame noir, fait entièrement avec un micro-ondes : la pâte lève par courtes impulsions à faible puissance, puis cuit quelques minutes au four. L'ensemble prend une quarantaine de minutes. Dans le manga, Azuma l'invente pour la première manche de la Monaco Cup, une épreuve de vitesse.
+
+## Technique
+Le micro-ondes sert à tiédir la pâte, pas à la cuire. À 150-200 W pendant 30 secondes, la pâte reste autour de la température idéale de la levure (voir [[levure]]) et lève plus vite qu'à l'air libre. Le lait chauffé ne doit pas dépasser 40 °C, sinon la levure ne travaille pas.
+
+Azuma ne pétrit pas : la pâte, ramassée en boule, doit rester « non pétrie ». Il explique que sans pétrissage, la farine garde assez d'eau pour que l'amylase, enzyme de la farine, transforme l'amidon en sucres que la levure mange. La levée est donc rapide, mais la mie reste moins élastique qu'un pain pétri (voir [[gluten]] et [[fermentation]]).
 
 ## À savoir
-Trop de chaleur tue la [[levure]].
+- Le micro-ondes doit avoir une puissance réglable (faible, environ 150-200 W). À pleine puissance, la pâte chauffe trop et durcit.
+- Couvrez la pâte de papier cuisson pour qu'elle ne sèche pas pendant la chauffe.
+- Le manga termine la cuisson au four traditionnel : 200 °C (392 °F) pendant environ 10 minutes.
+- La page d'information p.191 précise que le micro-ondes permet de faire toutes sortes de pains, du pain melon au pain au curry, avec la même méthode de pâte.
 
 ## Recette simple
 ### Ingrédients (4 petits pains)
-- 100 g de farine à pain
-- 75 g de lait et 8 g de beurre
-- 9 g de sucre, 1 g de sel et 4 g de levure sèche
-- un peu de sésame noir pour le dessus
+- 100 g de farine à pain (60 g au début, le reste ensuite) et un peu de farine pour le plan de travail
+- 75 g de lait entier et 7 g de beurre doux ou demi-sel (1/2 c. à soupe)
+- 8 g de sucre (2 c. à café), 1,5 g de sel (1/4 c. à café)
+- 3 g de levure sèche de boulanger (un peu moins de 1 c. à café)
+- sésame noir pour le dessus
 
 ### Étapes
-1. Chauffez le lait et le beurre 30 secondes au micro-ondes à 600 W, ajoutez le sel, le sucre et 35 g de farine, puis la levure et le reste de la farine. Pétrissez jusqu'à une pâte lisse.
-2. Mettez la pâte dans un récipient adapté et passez-la 30 secondes au micro-ondes à faible puissance (170 W). Surélevez le récipient avec des baguettes ou une grille.
-3. Divisez en 4 boules, couvrez d'un linge humide essoré et laissez reposer 10 minutes.
-4. Dégazez, reformez les boules, posez-les sur du papier cuisson et passez-les 30 secondes à 170 W, puis laissez-les 10 minutes à l'air jusqu'à ce qu'elles aient gonflé d'une fois et demie.
-5. Brumisez d'eau, parsemez de sésame et cuisez 10 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante, 8 à 9 minutes). Couvrez de papier aluminium si le dessus dore trop vite.
+1. Dans un bol allant au micro-ondes, chauffez le lait et le beurre 30 secondes à 600 W ; le lait doit rester en dessous de 40 °C (laissez-le refroidir sinon).
+2. Fouettez, ajoutez le sel, le sucre, la levure et 35 g de farine, mélangez.
+3. Ajoutez le reste de la farine (environ 65 g) et mélangez juste assez pour obtenir une boule. Ne pétrissez pas.
+4. Couvrez de papier cuisson et passez 30 secondes au micro-ondes à faible puissance (150-200 W) : c'est la première pousse.
+5. Posez la pâte sur un plan fariné, divisez en 4. Dégazez du doigt, roulez en boules.
+6. Couvrez de papier cuisson et d'un linge humide, passez 30 secondes à faible puissance, puis laissez reposer 10 minutes à température ambiante.
+7. Humidifiez le dessus, parsemez de sésame noir. Cuisez 10 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante, 8 à 9 minutes). Si le dessus dore trop vite, couvrez de papier aluminium.
 
-Une blogueuse (pepperbento, 2013) a testé la recette avec les mêmes quantités, mais à 200 W au lieu de 170 W pour les passages au micro-ondes, sans pétrir, avec papier sulfurisé et linge humide pendant les repos. Elle précise qu'il faut un micro-ondes à puissance réglable. Elle a utilisé des graines de sésame blanc.
+## Recette détaillée
+Le site de fans qui reprend la recette donne les mêmes quantités et un passage au micro-ondes à 170 W. Une blogueuse (pepperbento, 2013) l'a testée à 200 W, sans pétrir, avec du papier sulfurisé et un linge humide pendant les repos ; elle précise qu'il faut un micro-ondes à puissance réglable et a employé du sésame blanc. La même méthode fonctionne avec d'autres garnitures : fromage, herbes, graines de pavot.
+
+## Repères
+- Total : environ 40 minutes, dont 30 secondes de chauffe pour le lait, 2 × 30 secondes de pousse et 10 minutes de repos.
+- Température de cuisson : 200 °C statique (180 °C tournante).
+- Une pâte non pétrie est collante : farinez le plan et les mains plutôt que d'ajouter de la farine dans la pâte.
+
+## Lexique
+- 電子レンジ (でんしレンジ) four à micro-ondes
+- 強力粉 (きょうりきこ) farine forte, farine à pain
+- 黒ごま (くろごま) sésame noir
+- こねない pas de pétrissage
