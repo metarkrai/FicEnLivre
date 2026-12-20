@@ -803,7 +803,7 @@ img.stk{width:68px;vertical-align:middle;border-radius:4px}img.smiley{vertical-a
 .site-carte h3{margin:0}.site-carte p{margin:4px 0 0}.site-carte .par{color:var(--muted)}
 .site-icone{flex:none;position:relative;display:flex;align-items:center;justify-content:center;width:56px;height:56px;overflow:hidden;border-radius:12px;background:var(--surface2);font:700 22px var(--display)}
 .site-icone img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
-.ligne-auteur{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.auteur-liens{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.liens-fic{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px}.liens-impr{display:flex;flex-direction:column;gap:10px;margin-top:10px}.liens-impr>div{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px}
+.ligne-auteur{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.auteur-liens{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.liens-fic{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px}#bienvenue{position:fixed;inset:0;z-index:1000;background:#16282b99;display:flex;align-items:center;justify-content:center;padding:16px}.bv-boite{background:var(--surface);color:var(--ink);border-radius:14px;box-shadow:var(--shadow);max-width:560px;max-height:90vh;overflow:auto;padding:22px 24px}.bv-boite h2{font-family:var(--display);margin:0 0 12px;color:var(--sea)}.bv-boite p{margin:0 0 12px;line-height:1.5}.bv-ok{margin-top:6px}.liens-impr{display:flex;flex-direction:column;gap:10px;margin-top:10px}.liens-impr>div{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px}
 .menu-liens>summary{list-style:none;cursor:pointer}.menu-liens>summary::-webkit-details-marker{display:none}
 .menu-liens>div{display:flex;flex-direction:column;margin-top:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);overflow:hidden}
 .menu-liens .choix{padding:8px 14px;text-decoration:none;font-weight:700}.menu-liens .choix+.choix{border-top:1px solid var(--line)}.menu-liens .choix:hover{background:var(--sea-soft)}
@@ -1070,6 +1070,18 @@ function carteAuteur(n,fs,R){const A=typeof AUTEURS==='undefined'?{}:AUTEURS;
  if(a.lien){const p=el('p'),x=lien(a.lien,'Page JVFlux');x.target='_blank';x.rel='noopener';p.append(x);c.append(p)}
  (a.liens||[]).forEach(([t,u])=>{const p=el('p'),x=lien(u,t);x.target='_blank';x.rel='noopener';p.append(x);c.append(p)});
  gc.append(av,mi);d.append(gc,c);return d}
+
+// message d'accueil : une seule fois par navigateur
+(function(){try{if(localStorage.getItem('accueil-vu'))return}catch(e){}
+const f=document.createElement('div');f.id='bienvenue';f.setAttribute('role','dialog');f.setAttribute('aria-modal','true');
+f.innerHTML='<div class="bv-boite"><h2>Bienvenue sur le github du projet FicEnLivre !</h2>'
++'<p><b>Nouveauté de cette page :</b> toutes les fictions sont maintenant lisibles directement depuis votre navigateur ! Dans leur version remise en forme, avec sommaire, 0 stickers morts, musiques d’ambiance intégrées, couvertures, et tout le toutim qui fait plaisir quand on profite d’un contenu écrit de qualité.</p>'
++'<p>Vous trouverez à votre gauche dans le menu différentes sections sur le projet, l’impression de pdf en livre, la liste d’auteurs, ainsi qu’un extra de ma part sur mes deux mangas de cuisine favoris (Yakitate ! Japan ! et Oishinbo).</p>'
++'<p>Je vous souhaite une bonne lecture.</p><button type="button" class="btn bv-ok">C’est parti !</button></div>';
+function fermer(){try{localStorage.setItem('accueil-vu','1')}catch(e){}f.remove()}
+f.addEventListener('click',e=>{if(e.target===f||e.target.classList.contains('bv-ok'))fermer()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&f.isConnected)fermer()});
+document.body.appendChild(f);f.querySelector('.bv-ok').focus()})();
 """ + """(()=>{const R=document.body.dataset.racine,nav=document.getElementById('nav'),P=new URLSearchParams(location.search),moi=document.body.dataset.fic;
 document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('menu');
 const voile=document.createElement('div');voile.id='voile';document.body.append(voile);

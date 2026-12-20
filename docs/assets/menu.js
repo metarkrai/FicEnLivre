@@ -25,6 +25,18 @@ function carteAuteur(n,fs,R){const A=typeof AUTEURS==='undefined'?{}:AUTEURS;
  if(a.lien){const p=el('p'),x=lien(a.lien,'Page JVFlux');x.target='_blank';x.rel='noopener';p.append(x);c.append(p)}
  (a.liens||[]).forEach(([t,u])=>{const p=el('p'),x=lien(u,t);x.target='_blank';x.rel='noopener';p.append(x);c.append(p)});
  gc.append(av,mi);d.append(gc,c);return d}
+
+// message d'accueil : une seule fois par navigateur
+(function(){try{if(localStorage.getItem('accueil-vu'))return}catch(e){}
+const f=document.createElement('div');f.id='bienvenue';f.setAttribute('role','dialog');f.setAttribute('aria-modal','true');
+f.innerHTML='<div class="bv-boite"><h2>Bienvenue sur le github du projet FicEnLivre !</h2>'
++'<p><b>Nouveauté de cette page :</b> toutes les fictions sont maintenant lisibles directement depuis votre navigateur ! Dans leur version remise en forme, avec sommaire, 0 stickers morts, musiques d’ambiance intégrées, couvertures, et tout le toutim qui fait plaisir quand on profite d’un contenu écrit de qualité.</p>'
++'<p>Vous trouverez à votre gauche dans le menu différentes sections sur le projet, l’impression de pdf en livre, la liste d’auteurs, ainsi qu’un extra de ma part sur mes deux mangas de cuisine favoris (Yakitate ! Japan ! et Oishinbo).</p>'
++'<p>Je vous souhaite une bonne lecture.</p><button type="button" class="btn bv-ok">C’est parti !</button></div>';
+function fermer(){try{localStorage.setItem('accueil-vu','1')}catch(e){}f.remove()}
+f.addEventListener('click',e=>{if(e.target===f||e.target.classList.contains('bv-ok'))fermer()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&f.isConnected)fermer()});
+document.body.appendChild(f);f.querySelector('.bv-ok').focus()})();
 (()=>{const R=document.body.dataset.racine,nav=document.getElementById('nav'),P=new URLSearchParams(location.search),moi=document.body.dataset.fic;
 document.getElementById('bmenu').onclick=()=>document.body.classList.toggle('menu');
 const voile=document.createElement('div');voile.id='voile';document.body.append(voile);
