@@ -36,6 +36,17 @@ HREF = "{http://www.w3.org/1999/xlink}href"
 SAUT = '<div class="saut"></div>'
 SEP = re.compile(r"^\s*={5,}\s*$")
 
+# Lignes de séparation (-----, =====, _____, ~~~~~) : au-delà de ce nombre de caractères elles passent à la ligne sur téléphone
+TRAIT_MAX = {"-": 40, "=": 20, "_": 24, "~": 16}
+TRAIT = re.compile(r"([-=_~])\1{%d,}" % 15)
+
+def raccourcir_traits(html_):
+    """Raccourcit les longues lignes de -, =, _, ~ (hors balises) au maximum de TRAIT_MAX."""
+    def court(m):
+        c = m.group(1)
+        return c * TRAIT_MAX[c] if len(m.group(0)) > TRAIT_MAX[c] else m.group(0)
+    return "".join(x if x.startswith("<") else TRAIT.sub(court, x) for x in re.split(r"(<[^>]*>)", html_))
+
 def slug(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-") or "fiction"
@@ -1605,6 +1616,7 @@ def ecrire_pages(s, nom, titre, couv, chs, avatar, police_css, fiche):
         corps = (style_police + f'<article class="lecture"><header>{sur}<h2>{html.escape(c["titre"])}{images_titre(c)}</h2></header><main>'
                  + "\n".join(c["html"]) + "</main></article>" + nav)
         corps = re.sub(r"(?<=\w)\u200d(?=\w)", "", corps)  # caractères invisibles (ZWJ) restés dans certains ODT
+        corps = raccourcir_traits(corps)
         (d / f"{n}.html").write_text(page(c["titre"], corps, "../../", f'data-fic="{s}" data-chap="{n}"', ["videos.js", "lecture.js"]), encoding="utf-8")
         es.append(entree(n, c["titre"], g, "".join(c.get("images", []))))
     # tout ce qu'il faut pour refaire la fiche sans l'ODT, quand le catalogue change
