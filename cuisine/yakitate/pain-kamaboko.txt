@@ -1,27 +1,61 @@
-nom: Pain au kamaboko
-japonais: かまぼこ
-litteral: le mot kamaboko évoquerait un épi de massette (origine discutée)
-romaji: kamaboko
-anglais: 
-francais: 
-en_clair: pâte de poisson dans la pâte à pain
-autres_noms: 
+nom: Pain au kamaboko (Ja-pan n° 22)
+japonais: かまぼこパン
+litteral: « pain au kamaboko » (pâte de poisson cuite à la vapeur)
+romaji: kamaboko pan
+anglais: kamaboko bread, fish paste Ja-pan
+francais: pain à la pâte de poisson (surimi)
+en_clair: pâte à pain pétrie avec de la chair de poisson hachée et rincée, additionnée de petits dés de kamaboko
+autres_noms: Ja-pan n° 22, pain à la pâte de poisson
 theme: farines
-liens: 
+liens: ja-pan-10, taiyaki, pain-oursin
 pays: Japon
-saveur: 
+saveur: poisson, salé, umami
 familles: pain
 type: plat
-etiquettes: 
-tome: 
-chapitre: 
+etiquettes: poisson, kamaboko, surimi, Ja-pan, Monaco Cup, grotte
+tome: 10
+chapitre: 82-83
+pages: 64-100
 episode: 
-image: 
+image: y10-kamaboko-recette.jpg
+planches: y10-kamaboko-recette.jpg | Recette illustrée en 5 étapes : hacher, rincer (mizusarashi), mouler un kamaboko, pétrir, cuire : p.100; y10-kamaboko-requin.jpg | Le vrai kamaboko est fait de requin ou de poisson volant, hachés en pâte : p.77; y10-kamaboko-tete.jpg | On coupe la tête et on retire les viscères amers : p.79; y10-kamaboko-peche.jpg | Pêche facile des petits poissons de la grotte : p.67; y10-kamaboko-moitie.jpg | La moitié de la chair hachée est mélangée à la pâte : p.82; y10-kamaboko-petrissage.jpg | Azuma incorpore le poisson à la pâte : p.86
 statut: à vérifier
-resume: Pâte de poisson dans la pâte à pain.
+resume: Coincés dans une grotte au Mexique avec seulement de petits poissons d'eau douce insipides, les Japonais inventent le Ja-pan n° 22 : la chair du poisson est hachée, rincée, puis moitié pétrie dans la pâte, moitié façonnée en kamaboko coupé en dés et ajouté lui aussi.
+note_interne: Tome 10 (VIZ), histoires 81-83. Pêche des poissons aveugles de la grotte p.64-69 (chair sèche, goût d'eau douce peu agréable p.69) ; Ja-pan 22 annoncé p.73-77 ; viscères retirés p.79 ; pétrissage p.82-87 ; recette illustrée p.100. Quantités absentes du manga : celles de la recette simple sont reconstituées (pâte de base d'un pain au lait de Cookpad, poisson et sel estimés) et à tester. Non repris : gags de Pierrot et code « mama doko » (p.89-95), parachute, pyramide, histoire bonus fantastique « Lord of the Biwa » (p.143-183).
+sources: Manga tome 10 p.64-100 ; Cookpad, pâte à pain de base (recette 423764 : 300 g de farine, 30 g de beurre, 30 g de sucre, 4,5 g de sel, 6 g de levure, 1 œuf + lait pour 210 ml au total) ; Cookpad, « 手作りかまぼこ » (recette 4884780 : kamaboko cuit à la vapeur 20 min à feu doux à moyen, refroidi dans l'eau glacée ; un seul poisson blanc donne un goût fade)
+verification: 21/12/2026, étapes du manga relues ; quantités du poisson reconstituées, à tester
 
 ## L'essentiel
-Le kamaboko, pâte de poisson cuite, est incorporé à la pâte et apporte sel et umami.
+Le Ja-pan n° 22 est le « pain à la pâte de poisson ». Au Mexique, les candidats de la Monaco Cup n'ont que de petits poissons de grotte, au goût d'eau douce et à la chair sèche. Azuma explique que le vrai kamaboko lui-même est fait de poissons peu savoureux, comme le requin ou le poisson volant, hachés en pâte : on peut donc transformer un mauvais poisson en bon aliment. Le poisson est haché, rincé, puis utilisé de deux façons : moitié assaisonnée et pétrie dans la pâte, moitié cuite en kamaboko, coupée en petits dés et ajoutée à la pâte. Le goût final est comparé à celui d'un pain au fromage en dés.
+
+## Technique
+Le rinçage à l'eau, appelé « mizusarashi » dans le manga, enlève du poisson haché les composants en excès : sang, graisse et matières solubles qui donnent l'odeur. On agite la chair dans l'eau deux ou trois fois et on égoutte très bien (une chair mal égouttée détrempe la pâte). C'est la technique classique du surimi, qui rend la chair blanche, neutre et liante. Le manga insiste aussi sur l'ordre des gestes : tête coupée, viscères amers retirés, puis hachage. Le kamaboko préformé sert de « morceaux » dans la mie, tandis que la chair assaisonnée parfume toute la pâte.
 
 ## À savoir
-Se garde au froid.
+- Le manga prévoit un assaisonnement un peu « plus lourd » côté pâte (consigne de p.82) : le sel de la chair doit se voir à la dégustation, p.84 la pâte est jugée un peu trop salé quand on ajoute trop de sel.
+- Le fait que la chair de poisson soit rincée est l'élément central : sans mizusarashi, la pâte garde une odeur de poisson d'eau douce.
+- Le manga ne donne aucune quantité ni aucune durée de cuisson. Cuisson « à la vapeur ou au four » indiquée p.100.
+- Le vrai kamaboko se fait avec plusieurs sortes de poisson blanc : un seul poisson donne un goût plus fade (Cookpad).
+
+## Recette simple
+### Ingrédients (pour 8 petits pains) — quantités reconstituées
+- Pâte : 300 g de farine de blé T55 ou de gruau, 30 g de sucre, 4,5 g de sel (1 cuillère à café rase), 6 g de levure sèche, 30 g de beurre mou, 1 œuf, environ 140 ml de lait
+- Poisson : 200 g de filet de poisson blanc cru (cabillaud, colin ou lieu), sans arêtes
+- Pour le kamaboko : 1 cuillère à café de fécule, 1 pincée de sel, 1 cuillère à café de sucre
+
+### Étapes
+1. Hacher finement le poisson au couteau ou au mixeur jusqu'à obtenir une chair lisse (retirer peau et arêtes avant).
+2. Rincer la chair dans un bol d'eau froide en remuant, égoutter ; répéter 2 ou 3 fois puis presser fermement dans un torchon pour bien égoutter.
+3. Partager la chair en deux. Mélanger une moitié avec la fécule, la pincée de sel et le sucre, la façonner en petit pavé, l'envelopper dans du film et cuire à la vapeur 20 minutes à feu doux à moyen ; refroidir dans l'eau glacée, essuyer et couper en dés de 5 mm.
+4. Pétrir la pâte (farine, sucre, sel, levure, œuf et lait, puis le beurre) 10 minutes. Ajouter l'autre moitié de chair, légèrement salée, et pétrir encore 3 minutes.
+5. Incorporer les dés de kamaboko, laisser pousser 1 heure à 28 °C jusqu'à doubler.
+6. Dégazer, diviser en 8, bouler, laisser reposer 15 minutes, façonner, laisser lever 30 à 40 minutes.
+7. Cuire au four préchauffé à 190 °C, chaleur statique (tournante : 170 °C), 14 à 16 minutes (12 à 13 minutes en tournante), ou à la vapeur 12 minutes pour une version moelleuse.
+
+## Recette détaillée
+Voir la recette simple : le manga (p.100) ne donne que les cinq étapes (hacher, mizusarashi, kamaboko avec la moitié de la chair, assaisonnement et pétrissage de l'autre moitié, dés de kamaboko pétris, fermentation et cuisson), sans quantités.
+
+## Lexique
+- **kamaboko** (蒲鉾) : pâte de poisson (surimi) moulée sur une planchette et cuite à la vapeur.
+- **mizusarashi** (水さらし) : rinçage à l'eau d'un aliment pour retirer l'excès de composants.
+- **surimi** : chair de poisson hachée et lavée, base du kamaboko.

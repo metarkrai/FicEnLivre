@@ -1,0 +1,55 @@
+nom: Go-han n° 1, bouillie de riz complet au lait
+japonais: 玄米ミルク粥
+litteral: « bouillie de riz complet au lait »
+romaji: genmai miruku gayu
+anglais: brown rice milk porridge
+francais: bouillie de riz complet au lait
+en_clair: riz complet d'abord grillé à la poêle, puis mijoté dans du lait et de l'eau avec sel, poivre et ail ; un porridge salé
+autres_noms: Go-han n° 1, ごはん1号
+theme: cuisson
+liens: cuisson, farine-de-riz
+pays: Japon
+saveur: lait, ail, salé
+familles: riz, laitage
+type: plat
+etiquettes: riz complet, bonus, bouillie, petit-déjeuner, lait
+tome: 4
+chapitre: 
+pages: 30-39
+episode: 
+image: y04-gohan-bol.jpg
+planches: y04-gohan-poele.jpg | Étape 1 : le riz complet revenu à la poêle, rapidement pour qu'il ne brûle pas : p.35; y04-gohan-lait-eau.jpg | Étape 2 : ajouter lait, eau, sel, poivre et ail, puis faire bouillir : p.35; y04-gohan-bol.jpg | Le go-han n° 1 : bouillie de riz complet au lait, servie dans une assiette creuse : p.36; y04-gohan-riz-poele.jpg | Le riz complet comme des céréales du petit-déjeuner : p.34
+statut: à vérifier
+resume: Bonus de 12 pages du tome 4 (« Takitate! Go-han ») : le riz complet est poêlé, puis cuit dans du lait et de l'eau assaisonnés de sel, poivre et ail, pour devenir une bouillie que mange un fermier américain qui refuse le riz.
+note_interne: Tome 4 p.30-39, bonus dessiné par « Dave Hashiguchi » (personnage de l'auteur dans le manga). Le manga ne donne aucune quantité : seules les étapes (poêler le riz complet vite, bouillir, ajouter lait + eau + sel + poivre + ail) sont lues p.35. Les quantités de la recette simple sont reconstituées (rapport riz:liquide 1:5 tiré de la bouillie de riz complet de Delish Kitchen, durée 60 min) et marquées à vérifier. Le gag du récit (le père refuse puis goûte p.36-37 et finit le bol) n'est pas culinaire et n'est pas repris.
+sources: Manga tome 4 p.30-39 (bonus Go-han) ; Delish Kitchen, « 鍋で作る玄米粥 » (riz complet 2/3 go pour 500 ml d'eau, trempage 2 h minimum, 60 min à feu très doux)
+verification: 21/12/2026, étapes du manga relues ; quantités reconstituées, à tester
+
+## L'essentiel
+Le « Go-han n° 1 » est un porridge de riz complet. Dans le bonus du tome 4, une jeune Japonaise tenant une boutique de riz aux États-Unis le prépare pour un fermier californien de blé qui ne veut pas goûter du riz. Elle fait d'abord revenir le riz complet à la poêle, puis le fait bouillir avec du lait et de l'eau, et assaisonne de sel, poivre et ail. Le résultat ressemble à un gruau de céréales du petit-déjeuner, que le fermier avale jusqu'au dernier grain. L'idée du bonus : le riz (« gohan ») peut se manger autrement qu'en boule ou en bol de riz blanc.
+
+## Technique
+Le riz complet garde son son et son germe : il est plus dur et plus long à cuire que le riz blanc. Le faire revenir à sec à la poêle, ce que montre le manga, le parfume (arôme de grillé) et fait éclater un peu les grains, mais il faut le remuer sans cesse pour qu'il ne brûle pas. Ensuite, la cuisson lente dans un liquide à part égale de lait et d'eau le rend crémeux. Le lait seul brûlerait au fond de la casserole : l'eau le stabilise.
+
+## À savoir
+- Le manga ne dit pas de tremper le riz ; les recettes japonaises de bouillie de riz complet recommandent au moins 2 heures de trempage, ce qui raccourcit la cuisson.
+- Rapport courant pour une bouillie de riz complet : 1 volume de riz pour 5 volumes de liquide, environ 1 heure à feu très doux, en raclant le fond de temps en temps.
+- C'est un plat salé (sel, poivre, ail), pas un riz au lait sucré.
+- Le texte de la page 36 le présente comme un « céréale japonaise » à manger comme un porridge.
+
+## Recette simple
+### Ingrédients (2 personnes) — quantités reconstituées
+- 100 g de riz complet (rond de préférence)
+- 250 ml d'eau et 250 ml de lait entier
+- 1 pincée de sel, poivre moulu
+- 1 petite gousse d'ail pressée ou finement hachée
+
+### Étapes
+1. Rincer le riz et le tremper 2 heures dans de l'eau froide si possible ; l'égoutter.
+2. Le faire revenir dans une poêle ou une casserole sans matière grasse, à feu moyen, 3 à 5 minutes en remuant, jusqu'à ce qu'il sente le grillé sans brunir.
+3. Ajouter l'eau, le lait, le sel, le poivre et l'ail, porter à frémissement.
+4. Couvrir et laisser mijoter à feu très doux 45 à 60 minutes (30 à 40 minutes si le riz a trempé), en remuant de temps en temps pour que le fond n'accroche pas. Ajouter un peu d'eau chaude si la bouillie épaissit trop.
+5. Rectifier l'assaisonnement et servir chaud dans une assiette creuse.
+
+## Recette détaillée
+Voir la recette simple : le manga ne donne que les étapes générales (riz poêlé, bouillir, lait + eau, sel-poivre-ail) et aucune quantité ni durée.
