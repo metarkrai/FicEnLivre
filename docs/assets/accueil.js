@@ -10,7 +10,7 @@ function filtrees(mot=true){const t=plat($('q').value),m=mot?plat($('mot').value
  .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))}
 function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url;return a}
 const serie=f=>f.titre.split(' – ')[0],ouvertes=new Set();
-const rang=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+const rang=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (/extra/i.test(s)?3000:s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
 function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie(f)))G.set(serie(f),[]);G.get(serie(f)).push(f)});
  const carte=f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
   cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';cv.append(i)}h.append(n);

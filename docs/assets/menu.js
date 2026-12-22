@@ -2,7 +2,7 @@
 function carteAuteur(n,fs,R){const A=typeof AUTEURS==='undefined'?{}:AUTEURS;
  const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e},lien=(x,t)=>{const a=el('a',t);a.href=x;return a},
   chez=x=>/^(https?:|data:)/.test(x)?x:R+x,fiche=f=>chez('fictions/'+f.slug+'/index.html'),
-  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (/extra/i.test(s)?3000:s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
  const d=el('div','','panel auteur-carte'),gc=el('div','','gauche'),av=el('div','','av'),mi=el('div','','minis'),a=A[n]||{},c=el('div'),ul=el('ul');
  if(a.avatar){const i=el('img');i.src=chez(a.avatar);i.alt='';i.loading='lazy';av.append(i)}else av.textContent=n.replace(/[^\p{L}\p{N}]/gu,'')[0]||'?';
  c.append(el('h3',n));if(a.infos)c.append(el('p',a.infos));

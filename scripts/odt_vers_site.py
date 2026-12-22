@@ -1012,7 +1012,7 @@ if(d.chap){
  addEventListener('pagehide',()=>{if(pret)garder()});
 }else{regler(0);stickers(document);
  {const f0=CATALOGUE.find(x=>x.slug===d.fic),S=f0&&f0.titre.split(' – ')[0],fr=f0?CATALOGUE.filter(x=>!x.cache&&x.slug!==d.fic&&x.titre.split(' – ')[0]===S):[],
-  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (/extra/i.test(s)?3000:s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
   if(fr.length){const z=el('div','','autres');z.append(el('b','Autres tomes :'));fr.sort((a,b)=>rg(a)-rg(b)).forEach(f=>{const a=el('a',f.titre.split(' – ')[1]||f.titre,'btn');a.href='../'+f.slug+'/index.html';z.append(a)});
    {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-impr,.liens-fic');if(t)l?t.insertBefore(z,l):t.append(z)}}}
 // tomes extras : bouton vers le tome extra et pastilles « ＋N » dans le sommaire ; dans un tome extra, d'où il vient
@@ -1049,7 +1049,7 @@ MENU = r"""// fiche d'un auteur : page « Auteurs » et fenêtre ouverte depuis 
 function carteAuteur(n,fs,R){const A=typeof AUTEURS==='undefined'?{}:AUTEURS;
  const el=(t,x,c)=>{const e=document.createElement(t);if(x)e.textContent=x;if(c)e.className=c;return e},lien=(x,t)=>{const a=el('a',t);a.href=x;return a},
   chez=x=>/^(https?:|data:)/.test(x)?x:R+x,fiche=f=>chez('fictions/'+f.slug+'/index.html'),
-  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (/extra/i.test(s)?3000:s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
  const d=el('div','','panel auteur-carte'),gc=el('div','','gauche'),av=el('div','','av'),mi=el('div','','minis'),a=A[n]||{},c=el('div'),ul=el('ul');
  if(a.avatar){const i=el('img');i.src=chez(a.avatar);i.alt='';i.loading='lazy';av.append(i)}else av.textContent=n.replace(/[^\p{L}\p{N}]/gu,'')[0]||'?';
  c.append(el('h3',n));if(a.infos)c.append(el('p',a.infos));
@@ -1123,7 +1123,7 @@ function filtrees(mot=true){const t=plat($('q').value),m=mot?plat($('mot').value
  .sort((x,y)=>x[tri].localeCompare(y[tri],'fr')||x.titre.localeCompare(y.titre,'fr'))}
 function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url;return a}
 const serie=f=>f.titre.split(' – ')[0],ouvertes=new Set();
-const rang=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\\d+/)||[0])[0];return (s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+const rang=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\\d+/)||[0])[0];return (/extra/i.test(s)?3000:s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
 function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie(f)))G.set(serie(f),[]);G.get(serie(f)).push(f)});
  const carte=f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
   cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';cv.append(i)}h.append(n);
@@ -1731,7 +1731,7 @@ def spinoffs(livres, avatars):
     """Spin-offs repérés dans les sommaires (arc ou partie dont le titre commence par « Spin-off ») : l'auteur est lu
     dans le titre (« … par X » ou « … (X) »), son image au tout début de la première page du spin-off.
     Complète avatars (auteur -> {"avatar"}) pour les auteurs sans image ; renvoie la liste pour la page Auteurs.
-    fiches/spinoffs-auteurs.json (optionnel) : {"noms": {"Variante": "Nom"}, "avatars": {"Nom": "img/.."}, "auteurs": {"Titre du spin-off": "Nom"}}"""
+    fiches/spinoffs-auteurs.json (optionnel) : {"noms": {"Variante": "Nom"}, "avatars": {"Nom": "img/.."}, "auteurs": {"Titre du spin-off": "Nom"}, "ajouts": [{"a": "Nom", "s": "slug", "page": "titre de la page", "t": "libellé"}]}"""
     f = FICHES / "spinoffs-auteurs.json"
     reglages = json.loads(f.read_text(encoding="utf-8-sig")) if f.exists() else {}
     cle = lambda a: slug(a).replace("-", "")
@@ -1774,6 +1774,12 @@ def spinoffs(livres, avatars):
                 trouves.append({"a": a, "s": l["slug"], "n": e["n"], "t": label})
                 if im:
                     images.setdefault(a, im)
+    for x in reglages.get("ajouts", []):      # spin-offs déclarés à la main (titre de page), sans groupe « Spin-off » au sommaire
+        n = next((e["n"] for l in livres if l["slug"] == x["s"] for e in l["fiche"]["sommaire"] if e["titre"] == x["page"]), None)
+        if n:
+            trouves.append({"a": x["a"], "s": x["s"], "n": n, "t": x["t"]})
+        else:
+            print("  ! spin-off ajouté introuvable :", x["s"], x["page"])
     for a, im in {**images, **reglages.get("avatars", {})}.items():
         if not avatars.get(a, {}).get("avatar"):
             avatars.setdefault(a, {})["avatar"] = im

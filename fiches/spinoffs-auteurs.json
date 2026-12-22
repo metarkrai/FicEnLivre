@@ -1,4 +1,10 @@
 {
+ "ajouts": [
+  {"a": "Bl0op", "s": "fic-nouvelles-litteraires", "page": "Incipit", "t": "Si par une nuit d’hiver un voyageur"},
+  {"a": "Bl0op", "s": "fic-nouvelles-litteraires", "page": "La Modification, Michel Butor(Bl0op)", "t": "La Modification, Michel Butor"},
+  {"a": "VLT", "s": "fic-nouvelles-litteraires", "page": "Le lombric, Roubeaud (VLT)", "t": "Le lombric, Roubeaud"},
+  {"a": "frodonsakouil", "s": "fic-nouvelles-litteraires", "page": "Le Manchi, Leconte de Lisle(frodonsakouil)", "t": "Le Manchi, Leconte de Lisle"}
+ ],
  "noms": {"ArakiFukubei": "Avaltout_Shiny"},
  "avatars": {"Jules_Cigogne": "img/av/Jules_Cigogne.webp"}
 }
