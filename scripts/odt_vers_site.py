@@ -522,7 +522,7 @@ def apparier(ps, toc):
             pris.add(a + k)
     return res, [o for k, (_, _, o) in enumerate(toc) if k not in pris]
 
-NUM = re.compile(r"^(?:chapitre|[ée]pisode)\s+(\d+|[IVXLC]+)\s*(?::\s*(.*))?$", re.I)
+NUM = re.compile(r"^(?:chapitre|[ée]pisode)\s+(\d+|[IVXLC]+)\s*(?:(?::|[–—-](?=\s*partie\b))\s*(.*))?$", re.I)
 
 def court(titre):
     """(libellé du sommaire, numéro) : "Chapitre 38" -> "38" ; les autres titres restent entiers."""
