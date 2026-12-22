@@ -770,15 +770,15 @@ def ecrire_etat(r):
     corps = ('<div class="tete"><h1>État du projet</h1><p>Le bilan de la bibliothèque, recalculé à chaque mise à jour du site.</p></div>'
         + bloc("Les auteurs", tuile(n(r["auteurs"]), "auteurs au total"), tuile(n(r["auteurs_fics"]), "auteurs de fictions"),
                tuile(n(r["auteurs_spins"]), "auteurs de spin-offs", f'{r["auteurs_fics"] + r["auteurs_spins"] - r["auteurs"]} ont écrit les deux'))
-        + bloc("La bibliothèque", tuile(n(r["fictions"]), "fictions"), tuile(n(r["tomes"]), "tomes", "annexes incluses"),
-               tuile(n(r["chapitres"]), "chapitres", "fictions et spin-offs"), tuile(n(r["mots"]), "mots"), pages)
+        + bloc("La bibliothèque", tuile(n(r["fictions"]), "fictions"), tuile(n(r["tomes"]), "tomes", "Tomes annexes inclus"),
+               tuile(n(r["chapitres"]), "chapitres", "Hors annexes"), tuile(n(r["mots"]), "mots"), pages)
         + f'<div class="hp"><b>≈ {fois} fois la saga Harry Potter</b><span>en nombre de mots (saga en français : environ 1,2 million, estimation)… '
           f'et sans compter les {n(r["images"])} images !</span></div>'
         + bloc("Les images", tuile(n(r["images"]), "images affichées"), tuile(n(r["distinctes"]), "images différentes"),
-               tuile(n(r["grandes"]), "grandes images", "presque toute la largeur ; une mosaïque compte pour une"))
-        + bloc("Les PDF", tuile(n(r["pdf"]), "PDF listés"), tuile(n(r["a5"]), "PDF imprimables A5"), tuile(n(r["pdf_autres"]), "autres éditions", "liens de PDF faits par d’autres"))
+               tuile(n(r["grandes"]), "grandes images"))
+        + bloc("Les PDF", tuile(n(r["pdf"]), "PDF listés"), tuile(n(r["a5"]), "PDF imprimables A5"), tuile(n(r["pdf_autres"]), "autres éditions", "PDF issus d’autres maisons d’éditions"))
         + bloc("Les couvertures", tuile(n(r["couvertures"]), "1res de couverture", f'+ {r["attente"]} provisoires'),
-               tuile(n(r["totales"]), "couvertures totales"), tuile(n(r["quatriemes"]), "4es de couverture"), tuile(n(r["tranches"]), "tranches")))
+               tuile(n(r["totales"]), "couvertures totales"), tuile(n(r["quatriemes"]), "4èmes de couverture"), tuile(n(r["tranches"]), "tranches")))
     (SITE / "etat.html").write_text(page("État du projet", corps, "", 'data-page="etat"'), encoding="utf-8")
 
 def versionner():
