@@ -1,5 +1,6 @@
 # Carnet des boucles et des Annie — source de la page docs/carnet/reveille-toi.html
 # « [12] texte » : affiché à partir du chapitre 12.  « [12>25] texte » : affiché au 12, marqué « fait » au 25.
+# « [7-14] texte » : affiché du chapitre 7 au 14 (remplacé ensuite).
 # « = » rubrique, « == » entrée ; « * » introduit un libellé. Après modification : python3 scripts/odt_vers_site.py
 @titre Réveille-toi : le carnet des boucles
 @fictions fic-reveille-toi-tome-1 fic-reveille-toi-tome-2 fic-reveille-toi-speciaux
@@ -130,6 +131,9 @@
 [25] 7
 [41] 10
 [54] 302
+* Vu par Léon
+[15-35] Boucleuse comme vous, elle vous a donné quelques explications avant de vous faire comprendre qu'elle voulait que chacun vive sa vie. Vous a tué une fois.
+[36] Boucleuse comme vous. Votre relation est un mélange de bons moments et de drames. Elle vous a donné quelques explications et tuyaux sur la boucle. Sait où trouver la Malibu de vos rêves. Vous a tué deux fois.
 * Personnalité
 [13] Hostile, mais aide Léon de temps à autre.
 [29] Valeur de la vie néant.
@@ -158,6 +162,9 @@
 == Bobo
 * Journées
 [1] 0
+* Vu par Léon
+[7-14] Cliente que vous jugez "bobo", a qui vous trouvez un charme qui ne vous laisse pas insensible.
+[15] Cliente que vous jugez "bobo", a qui vous trouvez un charme qui ne vous laisse pas insensible. La première Annie que vous ayez connue.
 * Traits
 [1] Photographe, cliente de Léon.
 * Vie en dehors de la boucle
@@ -176,6 +183,11 @@
 * Journées
 [5] 1
 [49] 300
+* Vu par Léon
+[7-14] La version d'Annie Sandberg de votre boucle. Gentille et gentille, vous a beaucoup aidé pour votre première boucle.
+[15-35] Gentille et gentille, vous a beaucoup aidé pour votre première boucle.
+[36-58] Gentille et gentille, vous a beaucoup aidé pour votre première boucle en infiltrant le Grand Hall.
+[59] Gentille et gentille, vous a beaucoup aidé pour votre première boucle en infiltrant le Grand Hall avant de se révéler un appui important pour que vous retrouviez l'envie de sortir de la boucle la seconde fois que vous l'avez vue.
 * Personnalité
 [5] Gentille, naïve, aventurière en herbe.
 * Traits
@@ -199,6 +211,15 @@
 == Ter
 * Journées
 [8] 2
+* Vu par Léon
+[15-14] La communication fut courte et difficile.
+[15-24] Cynique et grincheuse, elle vous a pourtant suivi dans votre journée chaos jusqu'à chez Dimitri, puis est partie avec votre femme comme vous les aviez délaissées.
+[25-24] La communication fut courte et difficile.
+[25-35] Cynique et grincheuse, elle vous a pourtant suivi dans votre journée chaos jusqu'à chez Dimitri, puis est partie avec votre femme comme vous les aviez délaissées.
+[36-35] La communication fut courte et difficile.
+[36-58] Cynique et grincheuse, elle vous a pourtant suivi dans votre journée chaos jusqu'à chez Dimitri, puis est partie avec votre femme comme vous les aviez délaissées.
+[59-58] La communication fut courte et difficile.
+[59] Cynique et grincheuse, elle vous a pourtant suivi dans votre journée chaos jusqu'à chez Dimitri, puis est partie avec votre femme comme vous les aviez délaissées.
 * Personnalité
 [8] Grincheuse.
 * Traits
@@ -241,6 +262,10 @@
 == Sexies
 * Journées
 [21] 6
+* Vu par Léon
+[25-35] Vous l'avez aperçue au bar mexicain mais n'avez pas essayé de la rencontrer, occupé à d'autres rencontres.
+[36-58] Vous l'avez aperçue au bar mexicain. Elle semblait vouloir attirer votre attention mais vous n'avez pas essayé de la rencontrer, occupé à d'autres rencontres.
+[59] Vous l'avez aperçue au bar mexicain. Elle semblait vouloir attirer votre attention mais vous n'avez pas essayé de la rencontrer, occupé à d'autres rencontres. Sujet d'un bonus très intéressant...
 * Personnalité
 [21] Provocatrice.
 * Traits
@@ -261,6 +286,8 @@
 == Septies
 * Journées
 [32] 8
+* Vu par Léon
+[36] Et ces yeux… des puits faits d’un million de larmes qui n’avaient jamais séché. Annie triste que Patrick s'est proposé de ramener chez elle.
 * Personnalité
 [32] Renfermée, triste.
 * Traits
@@ -276,6 +303,9 @@
 == Octies
 * Journées
 [35] 9
+* Vu par Léon
+[36-58] Junkie que vous avez trouvée en pleine crise de manque à son appartement. Vous l'emmenez voir son dealer.
+[59] Junkie que vous avez trouvée en pleine crise de manque à son appartement. Un lien unique s'est créé au fil de la journée entre vos deux âmes perdues.
 * Personnalité
 [35] Joviale, espiègle (dans ses bons moments), sensible.
 * Traits
@@ -302,6 +332,8 @@
 == Nonies
 * Journées
 [61] 400
+* Vu par Léon
+[63] Participante au meeting de Vito. Ne s'est pas très bien entendue avec Sylvia.
 * Personnalité
 [61] Grincheuse, n'apprécie pas Sylvia.
 * Traits
@@ -318,6 +350,8 @@
 == Decies
 * Journées
 [63] 500
+* Vu par Léon
+[63] Jeune femme très impliquée dans sa paroisse chrétienne qui s'est inquiétée pour vous.
 * Personnalité
 [63] Douce, croyante.
 * Vie en dehors de la boucle
@@ -329,21 +363,98 @@
 
 = Les personnages
 
-== Sylvia O'Connors
+== Marco « Marc » Quintero
+* Connu de Léon
+[7-14] Votre grand frère. Éternel enthousiaste mais pas vraiment l'être le plus réfléchi du monde. Vous êtes proches tous les deux.
+[15-24] Votre grand frère. Éternel enthousiaste mais pas vraiment l'être le plus réfléchi du monde. Vous êtes proches tous les deux. Très désireux de se rendre ce soir à un concert dans un bar mexicain.
+[25-35] Votre grand frère. Éternel enthousiaste mais pas vraiment l'être le plus réfléchi du monde. Vous êtes proches tous les deux.
+[36] Votre grand frère. Éternel enthousiaste mais pas vraiment l'être le plus réfléchi du monde. Vous êtes proches tous les deux. Vous avez passé une soirée ensemble au Veinte, un bar mexicain.
+
+== Dimitri
+* Connu de Léon
+[7-14] Votre voisin. Timide et réservé, vous toquez tous les matins à sa porte. Il serait en couple avec une poupée selon des rumeurs auxquelles vous ne portez aucun crédit.
+[15-24] Votre voisin. Timide et réservé, vous toquez tous les matins à sa porte. Il serait en couple avec une poupée selon des rumeurs auxquelles vous ne portiez aucun crédit jusqu'à entrer chez lui...
+[25-35] Votre voisin. Timide et réservé, vous toquez tous les matins à sa porte. Il serait en couple avec une poupée selon des rumeurs auxquelles vous ne portiez aucun crédit.
+[36-58] Votre voisin. Timide et réservé, vous toquez tous les matins à sa porte. Il serait en couple avec une poupée selon des rumeurs auxquelles vous ne portiez aucun crédit. A bricolé un boîtier radio pour suivre les échanges de la police lié à un logiciel cartographiant les déplacements de leurs voitures et possède une tenue de policier.
+[59] Votre voisin et frère d'Antoine. Timide et réservé, vous toquez tous les matins à sa porte. Il serait en couple avec une poupée selon des rumeurs auxquelles vous ne portiez aucun crédit. A bricolé un boîtier radio pour suivre les échanges de la police lié à un logiciel cartographiant les déplacements de leurs voitures et possède une tenue de policier.
+
+== Isabella Neves
+* Connu de Léon
+[7] La gardienne de votre bâtiment. Travailleuse consciencieuse, femme adorable qui vous prépare votre petit déjeuner devant sa loge chaque matin.
+
+== Patrick Hermann
+* Connu de Léon
+[7-35] Mari de votre sœur. Arrogant et orgueilleux, votre frère et vous ne l'avez jamais vraiment apprécié.
+[36-58] Mari de votre sœur. Arrogant et orgueilleux, votre frère et vous ne l'avez jamais vraiment apprécié. S'est proposé dans une boucle de ramener Annie "septies" chez elle.
+[59] Mari de votre sœur. Arrogant et orgueilleux, votre frère et vous ne l'avez jamais vraiment apprécié. S'est proposé dans une boucle de ramener Annie "septies" chez elle. S'est révélé être un meurtrier en série. Vous l'avez brûlé vif mais aussi requis son aide pour torturer Boulier.
+
+== Elisabeth Brinois
+* Connu de Léon
+[7] Votre proprio adorée.
+
+== Michel Vito
+* Connu de Léon
+[7-35] Candidat à la mairie. Une explosion a lieu à la fin de son meeting.
+[36] Candidat à la mairie. Une explosion a lieu à la fin de son meeting au Grand Hall.
+
+== Basile Marchais
+* Connu de Léon
+[7-35] Ami qui vous a proposé de l'accompagner au meeting de Vito.
+[36-58] Ami qui vous a proposé de l'accompagner au meeting de Vito. Vous ne l'avez pas revu depuis la première boucle.
+[59] Ami qui vous a proposé de l'accompagner au meeting de Vito. A un coup de cœur pour Michelle.
+
+== L'hôtesse au comportement étrange
+* Connu de Léon
+[7-13] Hôtesse d'accueil du meeting. A eu un comportement étrange avec vous juste avant l'explosion.
+
+== Sylvia
+* Connu de Léon
+[15-35] Hôtesse d'accueil du meeting. Boucleuse, elle vous aurait transmis sa boucle selon Annie.
+[36-58] Hôtesse d'accueil du meeting. Boucleuse, elle vous aurait transmis sa boucle selon Annie. Vous n'avez pas essayé de la revoir depuis ce jour.
+[59] Hôtesse d'accueil du meeting. Boucleuse, elle vous aurait transmis sa boucle selon Annie. Toujours selon Annie, la Sylvia Boucleuse serait tombée amoureuse de Léon, ce qui aurait participé à lui rendre insupportable la boucle. Attirée par la photographie.
 * Journée de boucle
-[5] Arrive au grand hall à 18 h, meurt dans l'explosion.
+[14] Arrive au grand hall à 18 h, meurt dans l'explosion.
 * Enquête
 [58] Aurait voulu pratiquer le piano et la photographie.
 
-== Victor Boulier
-* Journée de boucle
-[30] Promène son chien la journée dans le quartier résidentiel.
-[45] Va à la Perle Noire le soir en compagnie de Mia.
-* Enquête
-[53] Impliqué dans le groupe terroriste à l'origine de la bombe.
-[55] Semble savoir pour les boucleurs.
+== L'hôtesse un brin rude
+* Connu de Léon
+[7-35] Hôtesse d'accueil du meeting. Un brin rude dans ses manières.
+
+== Michelle
+* Connu de Léon
+[36] Hôtesse d'accueil du meeting. Un brin rude dans ses manières. Voisine de Céline Tomei.
+
+== La promeneuse au chat
+* Connu de Léon
+[7-24] Se promène avec son chat dans un parc.
+
+== Ariane, du parc
+* Connu de Léon
+[25-35] Se promène avec son chat dans un parc.
+[36-58] Se promène avec son chat dans un parc les midis. Vous avez fait une séance photo avec elle et son chat. Vous ne savez rien de plus d'elle.
+[59] Se promène avec son chat dans un parc les midis. Vous avez fait une séance photo avec elle et son chat. Vous ne savez pas grand chose d'elle. Passe sa soirée au bal de Jazz avec Sixtine sur un bateau amarré aux quais.
+
+== Mowgli
+* Connu de Léon
+[25] Chat d'Ariane.
+
+== Céline Tomei
+* Connu de Léon
+[7-35] Femme mature peut-être passionnée de photographie, certainement du propriétaire de son magasin pour photographes.
+[36-58] Femme mature peut-être passionnée de photographie, certainement du propriétaire de son magasin pour photographes. Vous avez eu une aventure avec elle dans votre dernière boucle.
+[59] Femme mature peut-être passionnée de photographie, certainement du propriétaire de son magasin pour photographes. Votre plan cul durant votre "retraite raffinée"
+
+== Ariane Bourgeois
+* Connu de Léon
+[7-35] Petite amie du meilleur ami de votre frère, David Tellier.
+[36] Petite amie du meilleur ami de votre frère, David Tellier. Cherche à vous faire rencontrer Lucille pour mettre fin à votre célibat. Amie avec Marion.
 
 == Jonathan Simon
+* Connu de Léon
+[7-35] Homme un peu rude, quelques photos étranges, mais vous avez vu pire.
+[36-58] Homme un peu rude, quelques photos étranges, mais vous avez vu pire. Passe à votre magasin dans la matinée et au Veinte le soir.
+[59] Homme un peu rude, quelques photos étranges, mais vous avez vu pire. Passe à votre magasin dans la matinée et au Veinte le soir. S'est révélé impliqué dans la fabrication de la bombe posée au Grand Hall par le groupe mené par Boulier.
 * Journée de boucle
 [3] Passe au magasin de Léon le matin.
 [36] Va au Veinte le soir.
@@ -351,13 +462,91 @@
 * Enquête
 [54] Impliqué dans le groupe terroriste à l'origine de la bombe.
 
-== Mia Biondetta
+== Claire
+* Connu de Léon
+[15-35] Policière dont vous ne savez pas grand chose, pas même son département d'activité. Tante de Timothé.
+[36-58] Policière dont vous ne savez pas grand chose, mis à part qu'elle fut dans les stup' et aujourd'hui à la Crim'. Tante de Timothé qu'elle trouve un peu "con-con". Vous avez eu un grave accident de voiture avec elle en poursuivant les braqueurs de banque.
+[59] Policière dont vous ne savez pas grand chose, mis à part qu'elle fut dans les stup' et est aujourd'hui Lieutenant à la Crim'. Tante de Timothé qu'elle trouve un peu "con-con". Vous avez eu un grave accident de voiture avec elle en poursuivant les braqueurs de banque. Vous semble compétente et redoutablement efficace. La première à avoir retrouvé votre trace à Duvernier et vous. Estimée par les clients du bar de Manou.
+
+== Timothé
+* Connu de Léon
+[15-35] Neveu de Claire. Vous l'avez rencontré à l'arrêt de bus près de chez Annie.
+[36-58] Neveu de Claire. Un brin mythomane, vous l'avez rencontré à l'arrêt de bus près de chez Annie. Il passe la soirée au Veinte avec ses potes.
+[59] Neveu de Claire. Un brin mythomane et joueur d'échec confirmé, vous l'avez rencontré à l'arrêt de bus près de chez Annie. Il passe la soirée au Veinte avec ses potes.
+
+== Marion Alvaro
+* Connu de Léon
+[15-35] A accepté de vous épouser dans une boucle où vous l'avez rencontrée.
+[36-58] A accepté de vous épouser dans une boucle où vous l'avez rencontrée. Passe ses midis à la terrasse en face de votre magasin. Bonne vivante, elle est amie avec une bonne partie du casting et même Annie "prime". Cette dernière l'a abattue sous vos yeux pour vous forcer à ne plus craindre la mort.
+[59] A accepté de vous épouser dans une boucle où vous l'avez rencontrée. Passe ses midis à la terrasse en face de votre magasin puis sa soirée au Veinte. Bonne vivante, elle est amie avec une bonne partie du casting et même Annie "prime". Cette dernière l'a abattue sous vos yeux pour vous forcer à ne plus craindre la mort.
+
+== Antoine Duvernier
+* Connu de Léon
+[15-35] Ex-flic reconverti en détective privé. Frère de Dimitri.
+[36-58] Ex-flic reconverti en détective privé. Frère de Dimitri. Vous vous êtes fait arrêter ensemble pour avoir piqué une voiture de police.
+[59] Ex-flic reconverti en détective privé. Frère de Dimitri. Vous vous êtes fait arrêter ensemble pour avoir piqué une voiture de police. Vous a aidé à votre initiative à révéler le groupuscule de Boulier.
+
+== Lucille Martin
+* Connu de Léon
+[25-35] Amie d'Ariane qu'elle veut vous présenter. Vu au bar.
+[36] Amie d'Ariane qu'elle veut vous présenter. Vue au bar.
+
+== David Tellier
+* Connu de Léon
+[25] Meilleur ami de votre frère et petit ami d'Ariane. Vu au bar.
+
+== Norma
+* Connu de Léon
+[25] Chanteuse mexicaine en concert au bar mexicain.
+
+== Louise
+* Connu de Léon
+[25-35] Rencontrée dans les toilettes du bar mexicain, guidé par elle, vous avez passé une excellente soirée jusqu'à ses draps.
+[36-58] Rencontrée dans les toilettes du bar mexicain, guidé par elle, vous avez passé une excellente soirée jusqu'à ses draps. Annie l'a invitée le lendemain à vous rejoindre avec Marion à une soirée underground mais vous avez préféré ne pas vraiment faire de nouveau connaissance.
+[59] Rencontrée dans les toilettes du bar mexicain, guidé par elle, vous avez passé une excellente soirée jusqu'à ses draps. Annie l'a invitée deux fois à vous rejoindre avec Marion à une soirée underground mais vous avez préféré ne pas vraiment faire de nouveau connaissance à chaque fois.
+
+== Victor Boulier
+* Connu de Léon
+[36-58] Comment oublier son nom, il n'a cessé de vous le répéter. Croisé une première fois dans le quartier résidentiel du nord de la ville, puis aperçu à la soirée underground où vous a emmené Annie.
+[59] Comment oublier son nom, il n'a cessé de vous le répéter. Croisé une première fois dans le quartier résidentiel du nord de la ville, puis aperçu à la soirée underground où vous a emmené Annie. S'est révélé à la tête du groupe responsable de l'explosion au Grand Hall. Veut "détruire la Gravité".
+* Journée de boucle
+[30] Promène son chien la journée dans le quartier résidentiel.
+[45] Va à la Perle Noire le soir en compagnie de Mia.
+* Enquête
+[53] Impliqué dans le groupe terroriste à l'origine de la bombe.
+[55] Semble savoir pour les boucleurs.
+
+== L'inconnu au grand manteau noir
+* Connu de Léon
+[36] Inconnu au grand manteau noir venu un matin à votre réveil. Vous a donné quelques explications sur votre situation, sur ce qu'on attendait de vous. Vous a aussi dit que vous le reverriez un jour.
+
+== Les deux policiers
+* Connu de Léon
+[36] Ils vous ont arrêtés deux fois. Vous leur avez piqué leur voiture deux fois. 2 partout.
+
+== Mia
+* Connu de Léon
+[59] Amie de Boulier et membre de son groupe. S'est montrée plutôt gentille avec vous.
 * Journée de boucle
 [45] Va à la Perle Noire le soir.
 * Enquête
 [45] Connaît Victor et Jonathan.
 
-== Toto, voisin d'Annie
+== Sixtine Simon
+* Connu de Léon
+[59] Fille de Jonathan et amie de l'Ariane du Parc. Passe sa soirée avec elle sur le bateau.
+
+== Ferrague
+* Connu de Léon
+[59] Leader imposant des dealers de la maison obscure qui sert à dépanner Annie en cas de crise. Effrayé par l'ombre dans vos yeux.
+
+== Juan « Jean » Quintero
+* Connu de Léon
+[59] Père de Léon et Marc. Se trouve à l'hôpital. Gravement malade, mourra dans quelques jours.
+
+== Toto
+* Connu de Léon
+[59] Enfant espiègle fan de cinéma qu'Annie Prime emmenait souvent au cinéma avant la boucle. Il vit non loin de chez Annie.
 * Journée de boucle
 [56] Donne à Sexies ses lettres ; veut aller voir un film avec Prime le lendemain.
 * Enquête

@@ -1553,8 +1553,9 @@ def lire_carnets():
                 c["parties"].append([l[2:], []])
             elif l.startswith("* "):
                 libelle = l[2:]
-            elif m := re.match(r"\[(\d+)(?:>(\d+))?\]\s*(.+)", l):
-                entree_[1].append([int(m[1]), int(m[2] or 0), libelle, m[3]])
+            elif m := re.match(r"\[(\d+)(?:([>-])(\d+))?\]\s*(.+)", l):
+                fin = int(m[3] or 0)
+                entree_[1].append([int(m[1]), fin if m[2] == ">" else 0, libelle, m[4], fin if m[2] == "-" else 0])
             else:
                 print("  carnet :", f.name, "ligne ignorée :", l)
         res[f.stem[len("carnet-"):]] = c
@@ -1605,7 +1606,7 @@ for(const n of nums)s.add(new Option('Chapitre '+n+' · '+C.chapitres[n],n));
 function afficher(){
  const v=s.value?+s.value:lu;livre.textContent='';plan.textContent='';
  C.parties.forEach(([partie,entrees],i)=>{let bloc=null;
-  for(const[titre,faits]of entrees){const vus=faits.filter(f=>f[0]<=v);if(!vus.length)continue;
+  for(const[titre,faits]of entrees){const vus=faits.filter(f=>f[0]<=v&&!(f[4]&&f[4]<v));if(!vus.length)continue;
    if(!bloc){bloc=document.createElement('section');const h=el('h2',partie);h.id='p'+i;bloc.append(h);livre.append(bloc);const a=el('a',partie);a.href='#p'+i;plan.append(a)}
    bloc.append(el('h3',titre));let lib=null;
    for(const[,fin,l,texte]of vus){if(l!==lib){lib=l;if(l)bloc.append(el('h4',l))}bloc.append(el('p',texte,fin&&fin<=v?'fait':''))}}});
