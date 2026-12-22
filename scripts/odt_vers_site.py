@@ -1532,6 +1532,89 @@ def liens_impression(fichier):
     l2 = f'<details class="menu-liens"><summary class="btn">Couverture ▾</summary><div>{choix}</div></details>' if choix else ""
     return '<div class="liens-impr">' + (f"<div>{l1}</div>" if l1 else "") + (f"<div>{l2}</div>" if l2 else "") + "</div>" if (l1 or l2) else ""
 
+def lire_carnets():
+    """fiches/carnet-<nom>.txt : carnet évolutif d'une série, chaque information rattachée à son chapitre."""
+    res = {}
+    for f in sorted(FICHES.glob("carnet-*.txt")):
+        c = {"titre": f.stem, "fictions": [], "parties": []}
+        entree_, libelle = None, ""
+        for ligne in f.read_text(encoding="utf-8-sig").splitlines():
+            l = ligne.strip()
+            if not l or l.startswith("#"):
+                continue
+            if l.startswith("@titre "):
+                c["titre"] = l[7:].strip()
+            elif l.startswith("@fictions "):
+                c["fictions"] = l[10:].split()
+            elif l.startswith("== "):
+                entree_, libelle = [l[3:], []], ""
+                c["parties"][-1][1].append(entree_)
+            elif l.startswith("= "):
+                c["parties"].append([l[2:], []])
+            elif l.startswith("* "):
+                libelle = l[2:]
+            elif m := re.match(r"\[(\d+)(?:>(\d+))?\]\s*(.+)", l):
+                entree_[1].append([int(m[1]), int(m[2] or 0), libelle, m[3]])
+            else:
+                print("  carnet :", f.name, "ligne ignorée :", l)
+        res[f.stem[len("carnet-"):]] = c
+    return res
+
+def lien_carnet(slug):
+    return "".join(f'<p class="lien-serie"><a class="btn" href="../../carnet/{n}.html">📓 {html.escape(c["titre"])}</a></p>'
+                   for n, c in lire_carnets().items() if slug in c["fictions"])
+
+def ecrire_carnets(metas):
+    """Une page par carnet : n'affiche que ce que le lecteur a atteint, sauf s'il choisit un autre chapitre."""
+    for nom, c in lire_carnets().items():
+        chapitres, pages = {}, {}
+        for m in metas:
+            if m["slug"] not in c["fictions"]:
+                continue
+            for e in m["fiche"]["sommaire"]:
+                if e.get("num", "").isdigit():
+                    n = int(e["num"])
+                    pages.setdefault(m["slug"], {})[e["n"]] = n
+                    chapitres.setdefault(n, re.sub(r"\s*\([^)]*partie\)", "", e["court"].split("·", 1)[-1].strip(), flags=re.I))
+        donnees = json.dumps({"parties": c["parties"], "chapitres": chapitres, "pages": pages}, ensure_ascii=False).replace("</", "<\\/")
+        retour = "".join(f'<a href="../fictions/{m["slug"]}/index.html">{html.escape(m["titre"])}</a>' for x in c["fictions"] for m in metas if m["slug"] == x)
+        corps = (f'<style>{CSS_CARNET}</style><article class="carnet"><header><p class="orn">❦</p><h1>{html.escape(c["titre"])}</h1>'
+                 '<p class="sous">Ce que Léon sait, au fil des chapitres</p><label>Version affichée<select id="version"></select></label>'
+                 '<p id="etat"></p></header><nav id="plan"></nav><div id="livre"><noscript>Cette page a besoin de JavaScript.</noscript></div>'
+                 f'<footer>{retour}</footer></article><script>const C={donnees};\n{JS_CARNET}</script>')
+        (SITE / "carnet").mkdir(exist_ok=True)
+        (SITE / "carnet" / f"{nom}.html").write_text(page(c["titre"], corps, "../"), encoding="utf-8")
+
+CSS_CARNET = """.carnet{max-width:40rem;margin:0 auto;padding:28px clamp(18px,6vw,52px) 40px;background:var(--surface);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+.carnet header,.carnet h2,.carnet h3{text-align:center}.carnet h1{font:700 1.7rem/1.25 Georgia,serif;margin:4px 0}.carnet .orn{color:var(--sea);font-size:1.4rem;margin:0}
+.carnet .sous,.carnet #etat{font-style:italic;color:var(--muted);margin:4px 0}.carnet label{display:block;margin-top:16px;font-size:.9rem}
+.carnet select{display:block;width:100%;margin-top:4px;padding:8px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px}
+.carnet #plan{margin:24px 0;border-block:1px solid var(--line);padding:10px 0;text-align:center}.carnet #plan:empty{display:none}.carnet #plan a{display:inline-block;margin:2px 10px;color:var(--sea);text-decoration:none}
+.carnet h2{font:400 1.35rem Georgia,serif;font-variant:small-caps;letter-spacing:.06em;margin:48px 0 6px}.carnet h2::after{content:"⁂";display:block;color:var(--sea);font-size:1rem}
+.carnet h3{font:700 1.08rem Georgia,serif;margin:32px 0 8px}.carnet h4{font:italic 400 1rem Georgia,serif;color:var(--sea);margin:14px 0 2px}
+.carnet section p{margin:0;text-indent:1.4em;hyphens:auto}.carnet h4+p{text-indent:0}.carnet .fait{color:var(--muted)}.carnet .fait::after{content:" ✓";color:var(--sea)}
+.carnet footer{display:flex;flex-direction:column;gap:6px;margin-top:48px;text-align:center}.carnet footer a{color:var(--sea)}"""
+
+JS_CARNET = r"""(function(){
+const nums=Object.keys(C.chapitres).map(Number).sort((a,b)=>a-b),s=document.getElementById('version'),livre=document.getElementById('livre'),plan=document.getElementById('plan'),etat=document.getElementById('etat');
+let lu=0;
+for(const[f,p]of Object.entries(C.pages)){try{for(const n of JSON.parse(localStorage.getItem('fic:'+f)).lus||[])lu=Math.max(lu,p[n]||0)}catch(e){}}
+const el=(t,texte,cl)=>{const x=document.createElement(t);x.textContent=texte;if(cl)x.className=cl;return x};
+s.add(new Option(lu?'Selon ma lecture (chapitre '+lu+')':'Selon ma lecture (rien de lu)',''));
+for(const n of nums)s.add(new Option('Chapitre '+n+' · '+C.chapitres[n],n));
+function afficher(){
+ const v=s.value?+s.value:lu;livre.textContent='';plan.textContent='';
+ C.parties.forEach(([partie,entrees],i)=>{let bloc=null;
+  for(const[titre,faits]of entrees){const vus=faits.filter(f=>f[0]<=v);if(!vus.length)continue;
+   if(!bloc){bloc=document.createElement('section');const h=el('h2',partie);h.id='p'+i;bloc.append(h);livre.append(bloc);const a=el('a',partie);a.href='#p'+i;plan.append(a)}
+   bloc.append(el('h3',titre));let lib=null;
+   for(const[,fin,l,texte]of vus){if(l!==lib){lib=l;if(l)bloc.append(el('h4',l))}bloc.append(el('p',texte,fin&&fin<=v?'fait':''))}}});
+ etat.textContent=!v?'Rien à dévoiler pour le moment : avancez dans la lecture, ou choisissez un chapitre.':v>lu?'⚠ Cette version va plus loin que votre lecture.':'';
+ if(v&&!livre.firstChild)etat.textContent='Rien à noter à ce stade.';
+}
+s.onchange=afficher;addEventListener('pageshow',afficher);afficher();
+})();"""
+
 def ecrire_fiche(meta, ligne):
     """Page de présentation d'une fiction, d'après sa ligne du catalogue ; complète meta."""
     s, couv, f = meta["slug"], meta["couverture"], meta["fiche"]
@@ -1561,7 +1644,7 @@ def ecrire_fiche(meta, ligne):
              f'<div class="ligne-auteur"><p class="auteur">par {html.escape(ligne["auteur"])}</p><div class="auteur-liens"><p class="avatar">{f["avatar"]}</p></div></div><div>{tags}</div>{synopsis}'
              f'<progress max="{meta["n"]}" value="0"></progress><div class="row"><a class="btn plein" id="reprendre" hidden>Reprendre la lecture</a>'
              f'<a class="btn plein" id="debut" href="1.html">Commencer</a>{pdf}</div>{liens_impression(meta["fichier"])}{f'<div class="liens-fic">{liens}</div>' if liens else ""}</div></section>'
-             f'{lien_serie(titre)}<div id="marques"></div><section class="panel ltoc{" petit" if f.get("segments_petits") else ""}"><h2 class="sec">Sommaire</h2>{sommaire_html(f["sommaire"])}</section>')
+             f'{lien_serie(titre)}{lien_carnet(s)}<div id="marques"></div><section class="panel ltoc{" petit" if f.get("segments_petits") else ""}"><h2 class="sec">Sommaire</h2>{sommaire_html(f["sommaire"])}</section>')
     d = SITE / "fictions" / s
     (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["videos.js", "lecture.js"]), encoding="utf-8")
     meta.update(titre=titre, statut=statut or "", statut_nom=STATUTS.get(statut, ""), surnom=ligne["surnom"], auteur=ligne["auteur"], univers=univers, genres=genres, pdf=lien_pdf)
@@ -2120,6 +2203,7 @@ def main():
              '<div id="liste"></div><div id="trouves"></div>')
     (SITE / "index.html").write_text(page("Bibliothèque", corps, "", 'data-page="fictions"', scripts=["accueil.js"]), encoding="utf-8")
     ecrire_listes()
+    ecrire_carnets(metas)
     videos(forcer)
     logo()
     introuvable()

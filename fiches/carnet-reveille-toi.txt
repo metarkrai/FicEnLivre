@@ -1,0 +1,539 @@
+# Carnet des boucles et des Annie — source de la page docs/carnet/reveille-toi.html
+# « [12] texte » : affiché à partir du chapitre 12.  « [12>25] texte » : affiché au 12, marqué « fait » au 25.
+# « = » rubrique, « == » entrée ; « * » introduit un libellé. Après modification : python3 scripts/odt_vers_site.py
+@titre Réveille-toi : le carnet des boucles
+@fictions fic-reveille-toi-tome-1 fic-reveille-toi-tome-2 fic-reveille-toi-speciaux
+
+= La boucle
+
+== La boucle
+* Objectif
+[4] Comprendre ce qu'est exactement la boucle et son origine.
+* Ce qu'on sait
+[18] « Une ligne du temps arrêtée » qui se défait puis se tresse à nouveau, jusqu'à ce que le temps reprenne son cours.
+[18] « Un tourbillon qui se cherche un nouveau sens ».
+[18] Certains humains sont coincés dedans à leur mort, pour une certaine durée.
+* À faire
+[14] Étudier les changements survenus depuis le tout début de la boucle : altérations rencontrées deux fois, l'explosion a-t-elle toujours lieu, autres variables ?
+
+== Sortir de la boucle
+* Objectif
+[4] Trouver comment sortir de la boucle.
+* Ce qu'on sait
+[14] Sylvia nous a transmis sa boucle.
+[18] La boucle prendra fin un jour.
+[18] Nous avons sans doute un objectif à atteindre.
+* À faire
+[18] Continuer d'enquêter pour découvrir notre objectif.
+[13] Trouver un flingue.
+[25] Trouver une voiture.
+[31] Trouver de l'argent.
+
+== L'explosion du grand hall
+* Objectif
+[4] Trouver la bombe et l'empêcher d'exploser.
+* Ce qu'on sait
+[3] L'explosion a lieu au grand hall, le soir.
+[38>57] Impossible de prévenir la police ou d'évacuer le public.
+[55] La bombe est cachée en salle C134 (salle du chef lumière, en travaux).
+[59] La vraie salle a été déplacée plus haut.
+* À faire
+[5>61] Finir d'explorer le grand hall et trouver la bombe.
+[49] Observer le bâtiment depuis le bateau.
+[53] Essayer d'annuler le meeting (empêcher Vito ou le public d'entrer…).
+[53] Se faire passer pour un photographe de l'événement.
+
+== Annie
+* Objectif
+[14] Comprendre son lien avec la boucle.
+* Ce qu'on sait
+[14] Elle boucle depuis très longtemps.
+[61] Elle est morte d'une overdose.
+* À faire
+[46] Est-ce qu'elle nous cache encore des informations sur les altérations, que Sylvia lui aurait transmises ?
+
+== Sylvia
+* Objectif
+[14] Comprendre son lien avec la boucle.
+* Ce qu'on sait
+[18] Morte dans l'explosion.
+[46] Elle a trouvé un moyen de transmettre la boucle.
+[46] Elle est devenue boucleuse en même temps qu'Annie.
+[59] Selon Annie, elle est tombée amoureuse de Léon.
+* À faire
+[14>46] Comprendre pourquoi elle nous a transmis la boucle.
+[20] Trouver pourquoi elle est devenue boucleuse, et ce qu'elle a découvert pendant sa boucle.
+
+== Les altérations
+* Objectif
+[14] A-t-on un objectif à accomplir avec elles ?
+* Ce qu'on sait
+[14] Des sortes de reflets des boucleurs, qui prennent leur place dans les autres lignes temporelles.
+[25] La version Prime et les altérations peuvent être croisées plusieurs fois.
+* À faire
+[14] Découvrir le lien exact entre altérations et boucleur.
+[36] Trouver et enquêter sur toutes les altérations d'Annie, connaître leur vie, gagner leur confiance.
+[43] Demander à Annie si elle a croisé deux fois une même altération de Léon.
+
+== L'étranger
+* Objectif
+[18] Découvrir qui il est et son rôle.
+* Ce qu'on sait
+[18] Un être surnaturel (la Mort ?).
+[18] Il apparaît à chaque boucleur au début de sa boucle.
+[18] On le reverra un jour.
+* À faire
+[34] Prier pour son retour ?
+
+== Victor Boulier
+* Objectif
+[54] Empêcher son organisation d'agir ?
+* Ce qu'on sait
+[53] Impliqué dans le groupe terroriste à l'origine de l'explosion du grand hall.
+* À faire
+[53] Le suivre sur une journée, comprendre ses motivations.
+
+== La dernière journée de boucle
+* Objectif
+[41] Faire une dernière journée « parfaite » avant la fin de la boucle, si c'est nécessaire.
+* À faire
+[41] Empêcher l'explosion.
+[61] Sauver Annie de son overdose.
+[41] Aller voir papa.
+[41] Empêcher Marc de se mettre dans la merde en allant voir Patrick.
+[54] Obtenir des preuves contre Victor (et Jonathan ?) pour les empêcher de recommencer.
+[43] Préparer un appel à la police contre Patrick.
+
+= Les à-côtés
+
+== Les « activités » de Patrick
+* Objectif
+[43] L'en empêcher ?
+* Ce qu'on sait
+[43] Il se rend à midi dans un certain quartier où, vraisemblablement, il découpe des cadavres.
+* À faire
+[43] Prévenir la police ?
+
+== Le bruit dans l'arrière-boutique
+* Objectif
+[27] Découvrir ce que c'est, et si c'est lié à la boucle.
+* Ce qu'on sait
+[27] Entendu peu avant midi à la journée 7, en présence d'Annie Prime.
+* À faire
+[33] Retourner enquêter, voir s'il y a un lien avec les photos de l'appareil qui ne restent pas.
+
+= Les Annie
+
+== Prime
+* Journées
+[13] 4
+[25] 7
+[41] 10
+[54] 302
+* Personnalité
+[13] Hostile, mais aide Léon de temps à autre.
+[29] Valeur de la vie néant.
+* Traits
+[13] Sait où trouver une arme.
+[25] Sait où trouver une voiture (la Malibu).
+[31] Sait où trouver de l'argent (le braquage).
+[30] Connaît presque tout le monde, mais pas Boulier.
+[59] Une ombre dans ses yeux.
+* Vie en dehors de la boucle
+[29] Fait des soirées avec Marion.
+[36] Drogue et besoin de médicaments.
+* Sa journée
+[14] Vit sa vie.
+[28] Crise de manque ?
+[43] Récupère quelque chose au palais des glaces.
+* Traits communs entre altérations
+[27] A priori, toutes les altérations ont le même sac en cuir marron que Prime, mais elle refuse de nous laisser l'examiner.
+* Lien avec Léon
+[14] Ambigu ; l'a conseillé sur la boucle.
+[27] Lui a « acheté » un appareil photo.
+[46] Lui dit de lâcher prise.
+* Lien avec la boucle
+[13] Boucleuse.
+
+== Bobo
+* Journées
+[1] 0
+* Traits
+[1] Photographe, cliente de Léon.
+* Vie en dehors de la boucle
+[1] Fréquente le magasin de photographie de Léon.
+* Sa journée
+[1] Passe au magasin de Léon le matin.
+* Liens avec Prime
+[14] A connu Sylvia ?
+[9] S'intéresse à la photographie.
+* Lien avec Léon
+[1] Une connaissance ; Léon veut l'inviter à boire un verre.
+* Lien avec la boucle
+[14] L'altération de la dernière boucle de Sylvia.
+
+== Bis
+* Journées
+[5] 1
+[49] 300
+* Personnalité
+[5] Gentille, naïve, aventurière en herbe.
+* Traits
+[5] Cinéphile, regarde Desperate Housewives.
+[6] Aime manger asiatique.
+[5] Voiture : une Twingo magenta.
+[49] Connaît Marion Alvaro.
+* Vie en dehors de la boucle
+[49] Une vie visiblement morne ; son copain la trompe ; des soirées avec Marion.
+* Sa journée
+[10] Jour de repos : regarde Desperate Housewives seule chez elle toute la journée.
+* Liens avec Prime
+[49] Connaît Marion (soirées communes).
+[49] Mêmes couleurs de vêtements (bal sur l'eau).
+* Lien avec Léon
+[5] Amical ; boucle 1, exploration du grand hall.
+[49] Boucle 300, soirée bal sur l'eau.
+* Lien avec la boucle
+[5] Croit d'emblée Léon pour la boucle.
+
+== Ter
+* Journées
+[8] 2
+* Personnalité
+[8] Grincheuse.
+* Traits
+[8] Fumeuse.
+[8] Voiture : une Laguna.
+* Sa journée
+[8] Se rend au travail le matin.
+* Liens avec Prime
+[13] Fumeuse ; même personnalité ?
+* Lien avec Léon
+[8] Hostile.
+
+== Quater
+* Journées
+[10] 3
+* Personnalité
+[10] Fort tempérament, mais conciliante.
+* Traits
+[10] Vendeuse de vêtements.
+[10] Regarde Desperate Housewives.
+[12] Trouve la photographie ennuyante.
+[12] Hétérochromie.
+* Vie en dehors de la boucle
+[10] Travaille à son magasin.
+* Sa journée
+[10] Travaille le matin ; regarde Desperate Housewives l'après-midi chez elle.
+* Lien avec Léon
+[11] Amical ; a assisté à son mariage avec Marion.
+* Lien avec la boucle
+[11] Sceptique, mais finit par croire Léon pour la boucle.
+
+== Quinquies ?
+* Journées
+[15] 5
+* Traits
+[15] « Pas blonde ».
+* Sa journée
+[15] Personne au domicile d'Annie le matin.
+
+== Sexies
+* Journées
+[21] 6
+* Personnalité
+[21] Provocatrice.
+* Traits
+[38] Différente des autres : « elle sait ce qu'elle est ».
+[52] Possède un pistolet chez elle.
+* Sa journée
+[52] Reçoit des lettres, s'habille chez elle puis se rend au bar El Veinte le soir.
+* Liens avec Prime
+[56] « Amie » avec Toto ?
+* Lien avec Léon
+[21] Connaît Léon.
+[36] Semble avoir un rôle à jouer avec lui.
+[59] Remarque l'ombre dans ses yeux.
+* Lien avec la boucle
+[38] Semble consciente de la boucle.
+[38] Semble posséder les souvenirs des altérations précédentes.
+
+== Septies
+* Journées
+[32] 8
+* Personnalité
+[32] Renfermée, triste.
+* Traits
+[32] Connaît Céline Tomei.
+[48] Son numéro de téléphone n'est pas attribué.
+* Vie en dehors de la boucle
+[32] Sans doute pas très joyeuse.
+* Sa journée
+[32] Passe près du magasin de Léon vers 11 h.
+* Lien avec Léon
+[33] Se fait emmener par Patrick et sans doute tuer (probablement à cause de l'interaction avec Léon et Céline).
+
+== Octies
+* Journées
+[35] 9
+* Personnalité
+[35] Joviale, espiègle (dans ses bons moments), sensible.
+* Traits
+[35] Junkie.
+[36] Pas cinéphile.
+[36] Adore les œufs de caille.
+[37] S'intéresse aux fleurs et à la photo.
+[36] Tatouages.
+* Vie en dehors de la boucle
+[35] Junkie ; dette auprès de Ferrague.
+* Sa journée
+[35] Crise de manque chez elle.
+[39] Se promène le soir et passe devant le fleuriste près du grand hall.
+* Liens avec Prime
+[35] Drogue et crise de manque ?
+[36] Adore les œufs de caille.
+[39] S'intéresse à la photographie, aime les fleurs.
+* Lien avec Léon
+[36] Léon paie une partie de sa dette, puis ils passent la soirée et couchent ensemble.
+[40] Il est profondément attaché à elle.
+* Lien avec la boucle
+[35] Pas mise au courant.
+
+== Nonies
+* Journées
+[61] 400
+* Personnalité
+[61] Grincheuse, n'apprécie pas Sylvia.
+* Traits
+[61] Va voter pour Vito, n'aime pas les junkies.
+[61] Même voiture que Bis ; n'a pas cette « légèreté intérieure ».
+* Sa journée
+[61] Présente le soir au grand hall.
+* Liens avec Prime
+[61] Personnalité proche.
+* Lien avec Léon
+[61] Sauvée de l'explosion par Léon.
+[61] Lui a suggéré de s'infiltrer au grand hall en écoutant une musique à la radio.
+
+== Decies
+* Journées
+[63] 500
+* Personnalité
+[63] Douce, croyante.
+* Vie en dehors de la boucle
+[63] Aide à la cathédrale.
+* Sa journée
+[63] Se rend à la cathédrale.
+* Lien avec Léon
+[63] L'a emmené à l'église, où il a croisé Boulier.
+
+= Les personnages
+
+== Sylvia O'Connors
+* Journée de boucle
+[5] Arrive au grand hall à 18 h, meurt dans l'explosion.
+* Enquête
+[58] Aurait voulu pratiquer le piano et la photographie.
+
+== Victor Boulier
+* Journée de boucle
+[30] Promène son chien la journée dans le quartier résidentiel.
+[45] Va à la Perle Noire le soir en compagnie de Mia.
+* Enquête
+[53] Impliqué dans le groupe terroriste à l'origine de la bombe.
+[55] Semble savoir pour les boucleurs.
+
+== Jonathan Simon
+* Journée de boucle
+[3] Passe au magasin de Léon le matin.
+[36] Va au Veinte le soir.
+[45] Retrouve Mia l'après-midi.
+* Enquête
+[54] Impliqué dans le groupe terroriste à l'origine de la bombe.
+
+== Mia Biondetta
+* Journée de boucle
+[45] Va à la Perle Noire le soir.
+* Enquête
+[45] Connaît Victor et Jonathan.
+
+== Toto, voisin d'Annie
+* Journée de boucle
+[56] Donne à Sexies ses lettres ; veut aller voir un film avec Prime le lendemain.
+* Enquête
+[56] Mordu de cinéma.
+
+= Les journées de boucle
+
+== La date
+[5] Coincé un 6 octobre…
+
+== Journée 0 · Bobo · ligne 1
+* Faits notables
+[3] Mort dans l'explosion du grand hall.
+[14] Sylvia transmet la boucle à Léon.
+* Objectif de la boucle ?
+[14] Transition Sylvia → Léon ; nous mettre au courant de l'existence des altérations.
+
+== Journée 1 · Bis · ligne 2
+* Faits notables
+[5] Exploration du grand hall avec Bis.
+* Objectif de la boucle ?
+[14] Nous lancer sur la piste pour sortir de la boucle et enquêter sur l'explosion.
+* Traits de Léon
+[7] Stress 0,5/3.
+
+== Journée 2 · Ter · ligne 3
+* Faits notables
+[9] Réflexions sur la boucle et le sac d'Annie.
+* Objectif de la boucle ?
+[14] Apprendre à ne pas s'en remettre à l'excès à Annie.
+
+== Journée 3 · Quater · ligne 4
+* Faits notables
+[11] Mariage avec Marion.
+* Objectif de la boucle ?
+[14] Apprendre à survivre dans la boucle, à la faire nôtre.
+* Traits de Léon
+[11] Stress 1/3, goût pour le chaos moyen, stress 0,5/3.
+
+== Journée 4 · Prime · ligne 0
+* Faits notables
+[13] Première rencontre avec Prime ; tué par Prime à 11 h 39.
+* Objectif de la boucle ?
+[14] Rencontrer la boucleuse originelle ; fin de la phase d'apprentissage, apprendre à mourir.
+
+== Journée 5 · personne · ligne ?
+* Faits notables
+[17] Mort à la suite de l'accident de voiture avec Claire.
+* Traits de Léon
+[17] Stress 1/3, esthète morbide léger.
+
+== Journée 6 · Sexies · ligne 6
+* Faits notables
+[18] Rencontre avec l'étranger.
+[21] Vu Sexies.
+[24] Toilettes, soirée avec Louise.
+* Objectif de la boucle ?
+[24] Nous apprendre une vérité nouvelle sur la boucle, accomplir quelque chose de particulier avec Sexies ?
+* Traits de Léon
+[24] Hétéro curieux avancé, consommateur de drogues faible.
+
+== Journée 7 · Prime · ligne 0
+* Faits notables
+[28] Crise de manque de Prime.
+[29] Première rencontre avec Boulier.
+[31] Tué par Prime, avec Marion.
+* Objectif de la boucle ?
+[31] Nous faire rencontrer Boulier ?
+* Autres
+[27] Obtention du numéro d'Annie.
+* Traits de Léon
+[31] Stress 1/3, valeur de la vie forte, stress 1,25/3.
+
+== Journée 8 · Septies · ligne 7
+* Faits notables
+[33] Abandonne Septies à Patrick ; sexe avec Tomei.
+[34] Arrestation avec Duvernier.
+* Objectif de la boucle ?
+[34] Remonter l'empathie de Léon.
+* Traits de Léon
+[33] Empathie néant, esthète morbide moyen.
+
+== Journée 9 · Octies · ligne 8
+* Faits notables
+[35] Journée avec Octies.
+[38] Discussion avec Sylvia le soir.
+[39] Soirée avec Octies.
+* Objectif de la boucle ?
+[40] Comprendre le problème d'addiction de Prime qui ronge sa journée.
+* Traits de Léon
+[39] Stress 1,75/3, stress 2/3.
+[40] Stress 1/3, profondément attaché à Octies, empathie faible, sociabilité bonne.
+
+== Journée 10 · Prime · ligne 0
+* Faits notables
+[41] Visite au père à l'hôpital.
+[43] Le feu à la porte ; le choix de la valeur de la vie.
+[45] Soirée à la Perle Noire avec Prime et Boulier.
+[46] L'histoire de Sylvia.
+[46] Le choix du reset.
+* Autres
+[43] Antagonisme entre goût pour le chaos et valeur de la vie ; Remous de la rivière (Annie voit le père de Léon).
+* Traits de Léon
+[41] Goût pour le chaos avancé.
+[43] Perte du trait goût pour le chaos, valeur de la vie excellente, stress 2,5/3.
+[46] Stress 3/3, honnêteté envers Prime bonne, consommateur de drogues bon.
+
+== Reset
+* Traits de Léon
+[47] Stress ramené à 0,5/3, valeur de la vie avancée, désintérêt pour les autres moyen, sociabilité faible, perte d'esthète morbide (le reste est inchangé).
+
+== Journée 300 · Bis · ligne 2
+* Faits notables
+[49] Soirée bal sur l'eau avec Bis et Marion.
+* Objectif de la boucle ?
+[51] Retrouver l'envie de sortir de la boucle.
+* Traits de Léon
+[50] Stress 1,25/3, stress 1,5/3.
+[51] Perte du trait désintérêt aux autres, empathie moyenne, sociabilité moyenne.
+
+== Journée 301 · aucune Annie contactée
+* Faits notables
+[52] Enquête sur la bombe avec Duvernier.
+* Autres
+[52] Remous de la rivière (Sexies).
+* Traits de Léon
+[52] Stress 1,75/3.
+
+== Journée 302 · Prime · ligne 0
+* Faits notables
+[55] Torture de Boulier avec Patrick.
+[56] Sauvetage par Prime.
+* Traits de Léon
+[55] Stress 2,75/3.
+[56] Stress 2,5/3.
+
+== Journée 303 · aucune Annie contactée
+* Faits notables
+[58] Cours de photo avec Sylvia.
+[59] Enquête avec elle sur la bombe au grand hall ; choppé par les vigiles.
+* Autres
+[58] Vote caché trouvé (cours de photo à Sylvia).
+* Traits de Léon
+[59] Stress 2,25/3, stress 1,75/3.
+
+== Journée 304 · aucune Annie contactée
+* Faits notables
+[60] Répétition à l'identique de la journée précédente ; vote Gravité.
+* Autres
+[60] Vote Gravité proposé par Sexies pour atteindre la bombe.
+[60] Remous de la rivière (Duvernier et Chancla ; « Bleu »).
+
+== Entre les journées 304 et 400
+* Faits notables
+[60] Léon fait sa Sylvia, puis finit par trouver la bonne solution pour atteindre la bombe.
+* Traits de Léon
+[60] Amoureux de Sylvia.
+
+== Journée 400 · Nonies · ligne 9
+* Faits notables
+[61] Trouvé la bombe avec Sylvia, sauvé Nonies, ramené Sylvia et Nonies au magasin.
+[62] Tirage photo avec Sylvia (« Nonnettes »).
+[63] Léon apprend comment désamorcer la bombe.
+* Objectif de la boucle ?
+[61] Donner l'idée de s'introduire au grand hall et de désamorcer la bombe en suivant une musique à la radio.
+* Autres
+[62] Remous de la rivière (Octies).
+* Traits de Léon
+[62] Stress 1/3, intelligence bonne, empathie bonne.
+
+== Journée 500 · Decies · ligne 10
+* Faits notables
+[63] Décision de désamorcer la bombe le lendemain : croise Decies, va à la cathédrale, croise Boulier.
+* Traits de Léon
+[63] Stress 1/3, intelligence bonne, empathie bonne.
+
+== Journée 501
+* Faits notables
+[65] Désamorce la bombe : fin de la fic.
