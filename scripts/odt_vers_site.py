@@ -772,7 +772,7 @@ def ecrire_etat(r):
                tuile(n(r["auteurs_spins"]), "auteurs de spin-offs", f'dont {r["auteurs_fics"] + r["auteurs_spins"] - r["auteurs"]} ont écrit fictions et spin-offs'))
         + bloc("La bibliothèque", tuile(n(r["fictions"]), "fictions"), tuile(n(r["tomes"]), "tomes", "Tomes annexes inclus"),
                tuile(n(r["chapitres"]), "chapitres", "Hors annexes"), tuile(n(r["mots"]), "mots"), pages)
-        + f'<div class="hp"><b>≈ {fois} fois la saga Harry Potter</b><span>en nombre de mots (saga en français : environ 1,2 million, estimation)… '
+        + f'<div class="hp"><b>≈ {fois} fois la saga Harry Potter</b><span>En nombre de mots (la saga en français fait environ 1,2 million de mots)… '
           f'et sans compter les {n(r["images"])} images !</span></div>'
         + bloc("Les images", tuile(n(r["images"]), "images affichées"), tuile(n(r["distinctes"]), "images différentes"),
                tuile(n(r["grandes"]), "grandes images"))
