@@ -1864,6 +1864,11 @@ def spinoffs(livres, avatars):
         n = next((e["n"] for l in livres if l["slug"] == x["s"] for e in l["fiche"]["sommaire"] if e["titre"] == x["page"]), None)
         if n:
             trouves.append({"a": x["a"], "s": x["s"], "n": n, "t": x["t"]})
+            page_ = SITE / "fictions" / x["s"] / f"{n}.html"      # image de l'auteur au tout début du spin-off
+            if page_.exists():
+                m = re.search(r'<img[^>]*src="\.\./\.\./(img/[^"]+)"', page_.read_text(encoding="utf-8").split("<main>", 1)[-1])
+                if m and m.start() < 60:
+                    images.setdefault(x["a"], m[1])
         else:
             print("  ! spin-off ajouté introuvable :", x["s"], x["page"])
     for a, im in {**images, **reglages.get("avatars", {})}.items():
