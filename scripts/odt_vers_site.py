@@ -769,7 +769,7 @@ def ecrire_etat(r):
     fois = f'{r["mots"] / MOTS_HP:.1f}'.replace(".", ",")
     corps = ('<div class="tete"><h1>État du projet</h1><p>Le bilan de la bibliothèque, recalculé à chaque mise à jour du site.</p></div>'
         + bloc("Les auteurs", tuile(n(r["auteurs"]), "auteurs au total"), tuile(n(r["auteurs_fics"]), "auteurs de fictions"),
-               tuile(n(r["auteurs_spins"]), "auteurs de spin-offs", f'{r["auteurs_fics"] + r["auteurs_spins"] - r["auteurs"]} ont écrit les deux'))
+               tuile(n(r["auteurs_spins"]), "auteurs de spin-offs", f'dont {r["auteurs_fics"] + r["auteurs_spins"] - r["auteurs"]} ont écrit fictions et spin-offs'))
         + bloc("La bibliothèque", tuile(n(r["fictions"]), "fictions"), tuile(n(r["tomes"]), "tomes", "Tomes annexes inclus"),
                tuile(n(r["chapitres"]), "chapitres", "Hors annexes"), tuile(n(r["mots"]), "mots"), pages)
         + f'<div class="hp"><b>≈ {fois} fois la saga Harry Potter</b><span>en nombre de mots (saga en français : environ 1,2 million, estimation)… '
