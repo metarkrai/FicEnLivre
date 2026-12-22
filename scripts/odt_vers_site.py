@@ -1841,6 +1841,8 @@ def spinoffs(livres, avatars):
                 if not a:
                     sans_auteur.append((l["titre"], e["n"], g))
                     continue
+                if a.lower() == "divers auteurs":      # recueil de plusieurs mains : pas de fiche d'auteur
+                    continue
                 a = connus.setdefault(cle(a), a)
                 page_ = d / f"{e['n']}.html"
                 im = None

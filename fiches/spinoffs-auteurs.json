@@ -3,7 +3,16 @@
   {"a": "Bl0op", "s": "fic-nouvelles-litteraires", "page": "Incipit", "t": "Si par une nuit d’hiver un voyageur"},
   {"a": "Bl0op", "s": "fic-nouvelles-litteraires", "page": "La Modification, Michel Butor(Bl0op)", "t": "La Modification, Michel Butor"},
   {"a": "VLT", "s": "fic-nouvelles-litteraires", "page": "Le lombric, Roubeaud (VLT)", "t": "Le lombric, Roubeaud"},
-  {"a": "frodonsakouil", "s": "fic-nouvelles-litteraires", "page": "Le Manchi, Leconte de Lisle(frodonsakouil)", "t": "Le Manchi, Leconte de Lisle"}
+  {"a": "frodonsakouil", "s": "fic-nouvelles-litteraires", "page": "Le Manchi, Leconte de Lisle(frodonsakouil)", "t": "Le Manchi, Leconte de Lisle"},
+  {"a": "LibelluleCoeur", "s": "cahier-spin-offs-tome-1", "page": "Spin-off le plus malin par LibelluleCoeur", "t": "Le plus malin"},
+  {"a": "HistoireDrBan", "s": "cahier-spin-offs-tome-1", "page": "histoiredeban's bizarre adventure par histoiredrban", "t": "histoiredeban's bizarre adventure"},
+  {"a": "LibelluleCoeur", "s": "cahier-spin-offs-tome-1", "page": "Spin-off avec Élise en MC par LibelluleCoeur", "t": "Élise en MC"},
+  {"a": "Sachaduponts", "s": "cahier-spin-offs-tome-1", "page": "Élise's mérited mésaventures par Sachaduponts", "t": "Élise's mérited mésaventures"},
+  {"a": "Jules_Cigogne", "s": "cahier-spin-offs-tome-1", "page": "Khey-Lanta par Jules_Cigogne", "t": "Khey-Lanta"},
+  {"a": "Jules_Cigogne", "s": "cahier-spin-offs-tome-1", "page": "HDB et Dark dans le bar par Jules_Cigogne", "t": "HDB et Dark dans le bar"},
+  {"a": "captain_cid31", "s": "cahier-spin-offs-tome-1", "page": "Le mot d'HDB & Dark par captain_cid31", "t": "Le mot d’HDB & Dark"},
+  {"a": "360matt", "s": "cahier-spin-offs-tome-1", "page": "???? par 360matt", "t": "????"},
+  {"a": "Dark-63", "s": "cahier-spin-offs-tome-2", "page": "MasskoProd par Dark63", "t": "MasskoProd"}
  ],
  "noms": {"ArakiFukubei": "Avaltout_Shiny"},
  "avatars": {"Jules_Cigogne": "img/av/Jules_Cigogne.webp"}
