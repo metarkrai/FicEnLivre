@@ -68,7 +68,7 @@ def dessiner(titre, auteur, genres, avatar, palette, tome=None):
         haut += taille + 10
     if tome:
         d.line((120, 246, 380, 246), fill=accent, width=2)
-        C.centre(d, 252, "TOME %s" % tome, C.police(50, 800), creme)
+        C.centre(d, 252, "TOME %s" % tome.upper(), C.police(50, 800), creme)
     else:
         d.line((190, 300, 310, 300), fill=accent, width=2)
     cx, cy = 145, 345
@@ -105,9 +105,9 @@ def main():
     sortie = RACINE / "fiches" / "couvertures-attente"
     sortie.mkdir(exist_ok=True)
     for l in lignes:
-        if not l["couverture"].startswith("couvertures-attente/"):
+        if not (l["couverture"] or "").startswith("couvertures-attente/"):
             continue
-        m = re.match(r"^(.*?)\s*[–-]\s*Tome\s+(\d+)\s*$", l["titre"])
+        m = re.match(r"^(.*?)\s*[–-]\s*Tome\s+(\d+|extra)\s*$", l["titre"])
         titre, tome = (m[1], m[2]) if m else (l["titre"], None)
         serie = (l["auteur"], titre if tome else l["fichier"])
         if serie not in palette_de:

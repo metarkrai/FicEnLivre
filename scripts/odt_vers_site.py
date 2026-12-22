@@ -415,7 +415,9 @@ def texte_brut(e):
     """Texte d'un paragraphe, sans les notes de bas de page ni les commentaires."""
     t = e.text or ""
     for f in e:
-        if f.tag not in (q("text", "note"), q("office", "annotation"), q("svg", "title"), q("svg", "desc")):
+        if f.tag == q("text", "line-break"):
+            t += " "       # retour à la ligne dans un titre : "Titre / par Auteur" ne doit pas se coller
+        elif f.tag not in (q("text", "note"), q("office", "annotation"), q("svg", "title"), q("svg", "desc")):
             t += texte_brut(f)
         t += f.tail or ""
     return t
