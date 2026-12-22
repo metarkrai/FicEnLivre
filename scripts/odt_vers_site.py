@@ -749,7 +749,7 @@ def statistiques(metas, livres, spins, catalogue):
     visibles = [l for l in livres if not l.get("cache")]
     auteurs_f = {a for l in visibles for a in l.get("auteurs", [l["auteur"]]) if a != "XXX" and a.strip().lower() not in COLLECTIFS}
     auteurs_s = {x["a"] for x in spins if x["a"].strip().lower() not in COLLECTIFS}
-    r.update(auteurs=len(auteurs_f | auteurs_s), auteurs_spins=len(auteurs_s),
+    r.update(auteurs=len(auteurs_f | auteurs_s), auteurs_fics=len(auteurs_f), auteurs_spins=len(auteurs_s),
              fictions=len({serie_de(l["titre"]) for l in visibles}), tomes=len(livres))
     imp, noms = lire_impression(), {l["fichier"] for l in livres}
     lignes = [v for k, v in imp.items() if k in noms]
@@ -768,7 +768,8 @@ def ecrire_etat(r):
     pages = tuile(n(r["pages"]), "pages", f'sur {r["tomes_pages"]} tomes mesurés sur {r["tomes"]}' if r["tomes_pages"] < r["tomes"] else "des ODT") if r["pages"] else ""
     fois = f'{r["mots"] / MOTS_HP:.1f}'.replace(".", ",")
     corps = ('<div class="tete"><h1>État du projet</h1><p>Le bilan de la bibliothèque, recalculé à chaque mise à jour du site.</p></div>'
-        + bloc("Les auteurs", tuile(n(r["auteurs"]), "auteurs"), tuile(n(r["auteurs_spins"]), "auteurs de spin-offs"))
+        + bloc("Les auteurs", tuile(n(r["auteurs"]), "auteurs au total"), tuile(n(r["auteurs_fics"]), "auteurs de fictions"),
+               tuile(n(r["auteurs_spins"]), "auteurs de spin-offs", f'{r["auteurs_fics"] + r["auteurs_spins"] - r["auteurs"]} ont écrit les deux'))
         + bloc("La bibliothèque", tuile(n(r["fictions"]), "fictions"), tuile(n(r["tomes"]), "tomes", "annexes incluses"),
                tuile(n(r["chapitres"]), "chapitres", "fictions et spin-offs"), tuile(n(r["mots"]), "mots"), pages)
         + f'<div class="hp"><b>≈ {fois} fois la saga Harry Potter</b><span>en nombre de mots (saga en français : environ 1,2 million, estimation)… '
