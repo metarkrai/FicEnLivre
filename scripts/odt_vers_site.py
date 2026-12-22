@@ -683,6 +683,103 @@ def ecrire_listes():
         corps += '<div id="contenu"></div>'
         (SITE / f"{cle}.html").write_text(page(titre, corps, "", f'data-page="{cle}"', ["listes.js"]), encoding="utf-8")
 
+def pages_odt(chemin):
+    """Nombre de pages noté par LibreOffice dans l'ODT (meta.xml), ou 0."""
+    try:
+        with zipfile.ZipFile(chemin) as z:
+            m = re.search(rb'meta:page-count="(\d+)"', z.read("meta.xml"))
+        return int(m[1]) if m else 0
+    except (OSError, KeyError, zipfile.BadZipFile):
+        return 0
+
+MOTS_HP = 1_200_000     # saga Harry Potter en français : estimation (1 084 170 mots en anglais, + environ 10 %)
+GRANDE_EM = 28          # image (ou rangée de mosaïque) qui prend presque toute la largeur du texte
+
+def compter_images(main):
+    """(images affichées, grandes images ; une mosaïque entière compte pour une)."""
+    em = lambda t: float((re.search(r"width:([\d.]+)em", t) or [0, 0])[1])
+    total, grandes, en_mosaique = 0, 0, False
+    for p in re.findall(r"<p\b[^>]*>(.*?)</p>", main, re.S):
+        texte = re.sub(r"<[^>]+>", "", p).strip()
+        for ligne in re.split(r"<br\s*/?>", p):
+            imgs = re.findall(r"<img\b[^>]*>", ligne)
+            if not imgs and not re.sub(r"<[^>]+>", "", ligne).strip():
+                continue
+            seule = not re.sub(r"<[^>]+>", "", ligne).strip()
+            if seule and len(imgs) > 1 and all(em(i) for i in imgs) and GRANDE_EM <= sum(map(em, imgs)) <= 46:
+                grandes += not en_mosaique
+                en_mosaique = True
+                continue
+            en_mosaique = False
+            grandes += sum(em(i) >= GRANDE_EM or "width:100%" in i for i in imgs)
+        if texte:
+            en_mosaique = False
+    total = len(re.findall(r"<img\b", main))
+    return total, grandes
+
+def statistiques(metas, livres, spins, catalogue):
+    r = dict.fromkeys(("chapitres", "mots", "images", "grandes", "pages", "tomes_pages"), 0)
+    distinctes = set()
+    f = FICHES / "pages.csv"       # fait par scripts/compter_pages.py
+    pages = {}
+    if f.exists():
+        pages = {l["fichier"]: int(l["pages"]) for l in csv.DictReader(io.StringIO(f.read_text(encoding="utf-8-sig")), delimiter=";")}
+    for m in metas:
+        d, som = SITE / "fictions" / m["slug"], m["fiche"]["sommaire"]
+        if not re.search(r"paves|speciaux", m["slug"]):
+            num = sum(1 for e in som if e.get("num"))
+            r["chapitres"] += num if num >= 5 else sum(1 for e in som if not re.match(r"avant-propos|annexe|remerciements|sommaire", e["titre"], re.I))
+        n = m.get("pages") or pages.get(m["fichier"], 0)
+        r["pages"] += n
+        r["tomes_pages"] += bool(n)
+        for e in som:
+            p = d / f"{e['n']}.html"
+            if not p.exists():
+                continue
+            h = p.read_text(encoding="utf-8")
+            art = h[h.find("<article"):h.rfind("</article>")]
+            main = art[art.find("<main>") + 6:art.rfind("</main>")]
+            texte = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"</?(?:b|i|em|strong|span|a|u|s|sup|sub)\b[^>]*>", "", main)))
+            r["mots"] += len(re.findall(r"\w+(?:['’\-]\w+)*", texte))
+            t, gr = compter_images(main)
+            r["images"] += t
+            r["grandes"] += gr
+            distinctes.update(re.findall(r'<img\b[^>]*?\ssrc="\.\./\.\./(img/[^"]+)"', art))
+    r["distinctes"] = len(distinctes)
+    visibles = [l for l in livres if not l.get("cache")]
+    auteurs_f = {a for l in visibles for a in l.get("auteurs", [l["auteur"]]) if a != "XXX" and a.strip().lower() not in COLLECTIFS}
+    auteurs_s = {x["a"] for x in spins if x["a"].strip().lower() not in COLLECTIFS}
+    r.update(auteurs=len(auteurs_f | auteurs_s), auteurs_spins=len(auteurs_s),
+             fictions=len({serie_de(l["titre"]) for l in visibles}), tomes=len(livres))
+    imp, noms = lire_impression(), {l["fichier"] for l in livres}
+    lignes = [v for k, v in imp.items() if k in noms]
+    r.update(pdf=sum(bool(l.get("pdf")) for l in livres), a5=sum(bool(v.get("a5")) for v in lignes),
+             pdf_autres=len({u for b in lire_infos().values() for _, u in b.get("pdf", [])}))
+    attente = sum("attente" in (catalogue.get(l["fichier"], {}).get("couverture") or "") for l in livres)
+    r.update(attente=attente, couvertures=sum(bool(l.get("couverture")) for l in livres) - attente,
+             totales=sum(bool(v.get("couverture_totale")) for v in lignes),
+             quatriemes=sum(bool(v.get("couverture_4")) for v in lignes), tranches=sum(bool(v.get("tranche")) for v in lignes))
+    return r
+
+def ecrire_etat(r):
+    n = lambda x: f"{x:,}".replace(",", "\u202f")
+    tuile = lambda v, t, note="": f'<div class="tuile"><b>{v}</b><span>{t}</span>' + (f"<small>{note}</small>" if note else "") + "</div>"
+    bloc = lambda titre, *t: f'<h2 class="sec">{titre}</h2><div class="tuiles">{"".join(t)}</div>'
+    pages = tuile(n(r["pages"]), "pages", f'sur {r["tomes_pages"]} tomes mesurés sur {r["tomes"]}' if r["tomes_pages"] < r["tomes"] else "des ODT") if r["pages"] else ""
+    fois = f'{r["mots"] / MOTS_HP:.1f}'.replace(".", ",")
+    corps = ('<div class="tete"><h1>État du projet</h1><p>Le bilan de la bibliothèque, recalculé à chaque mise à jour du site.</p></div>'
+        + bloc("Les auteurs", tuile(n(r["auteurs"]), "auteurs"), tuile(n(r["auteurs_spins"]), "auteurs de spin-offs"))
+        + bloc("La bibliothèque", tuile(n(r["fictions"]), "fictions"), tuile(n(r["tomes"]), "tomes", "annexes incluses"),
+               tuile(n(r["chapitres"]), "chapitres", "fictions et spin-offs"), tuile(n(r["mots"]), "mots"), pages)
+        + f'<div class="hp"><b>≈ {fois} fois la saga Harry Potter</b><span>en nombre de mots (saga en français : environ 1,2 million, estimation)… '
+          f'et sans compter les {n(r["images"])} images !</span></div>'
+        + bloc("Les images", tuile(n(r["images"]), "images affichées"), tuile(n(r["distinctes"]), "images différentes"),
+               tuile(n(r["grandes"]), "grandes images", "presque toute la largeur ; une mosaïque compte pour une"))
+        + bloc("Les PDF", tuile(n(r["pdf"]), "PDF listés"), tuile(n(r["a5"]), "PDF imprimables A5"), tuile(n(r["pdf_autres"]), "autres éditions", "liens de PDF faits par d’autres"))
+        + bloc("Les couvertures", tuile(n(r["couvertures"]), "1res de couverture", f'+ {r["attente"]} provisoires'),
+               tuile(n(r["totales"]), "couvertures totales"), tuile(n(r["quatriemes"]), "4es de couverture"), tuile(n(r["tranches"]), "tranches")))
+    (SITE / "etat.html").write_text(page("État du projet", corps, "", 'data-page="etat"'), encoding="utf-8")
+
 def versionner():
     """Ajoute ?v=empreinte aux fichiers d'assets : le navigateur recharge ceux qui changent."""
     v = {f.name: hashlib.sha1(f.read_bytes()).hexdigest()[:8] for f in (SITE / "assets").glob("*") if f.is_file()}
@@ -740,6 +837,12 @@ main p.inter{margin-top:1.6em}
 .retour a{font-weight:700;text-decoration:none}.retour button{border:0;background:none;font-size:16px}
 .carte.extra{grid-column:1/-1}.extra-duo{display:flex;gap:10px}.extra-duo .cv{flex:0 0 92px}
 #nav a span svg{display:block;margin:auto}
+@media(min-width:821px){#nav .bloc.etat a{flex-basis:100%}}
+#compte{font-weight:400;color:var(--muted)}
+.tuiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin:0 0 22px}
+.tuile{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;padding:14px 8px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--sea);border-radius:10px;box-shadow:var(--shadow)}
+.tuile b{font:700 26px/1.2 var(--display);color:var(--sea);font-variant-numeric:tabular-nums}.tuile span{font-weight:700}.tuile small{color:var(--muted);font-size:13px;line-height:1.3}
+.hp{margin:0 0 22px;padding:16px;text-align:center;background:var(--sand);border-radius:10px;color:#16282b}.hp b{display:block;font:700 22px var(--display);margin-bottom:4px}
 #resultats-titres a{display:block;padding:8px 12px;margin-top:6px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);text-decoration:none;color:var(--ink)}
 #resultats-titres a b{display:block;font-size:14px;color:var(--sea)}#resultats-titres>p{margin-top:8px;color:var(--muted)}
 """
@@ -1099,8 +1202,9 @@ if(f){titre('Cette fiction');lien('☰',document.body.dataset.chap?'Retour au so
 bloc('duo');
 lien('ⓘ','Introduction','introduction.html',page==='introduction');
 lien('⌂','Fictions','index.html',page==='fictions');
-bloc();
+bloc('duo etat');
 lien('✎','Auteurs','auteurs.html',page==='auteurs');
+lien('▤','État du projet','etat.html',page==='etat');
 bloc('duo');
 lien('◎','Univers','univers.html',page==='univers');
 lien('✦','Genres','genres.html',page==='genres');
@@ -1125,6 +1229,7 @@ function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url
 const serie=f=>f.titre.split(' – ')[0],ouvertes=new Set();
 const rang=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\\d+/)||[0])[0];return (/extra/i.test(s)?3000:s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
 function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie(f)))G.set(serie(f),[]);G.get(serie(f)).push(f)});
+ $('compte').textContent='('+G.size+')';
  const carte=f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
   cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';cv.append(i)}h.append(n);
   c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur+(auts(f).length>1||auts(f)[0]!==f.auteur?' ('+auts(f).join(', ')+')':'')),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
@@ -1736,6 +1841,11 @@ def convertir(odt, catalogue):
     police_css = re.sub(r"[^\w -]", "", re.split(r"[;,]", police)[0]).strip()
     print("  police :", police_css)
     ecrire_pages(s, nom, titre, couv, chs, extra["avatar"], police_css, fiche)
+    n, m = pages_odt(odt), SITE / "fictions" / s / "meta.json"
+    if n and m.exists():
+        d = json.loads(m.read_text(encoding="utf-8"))
+        d["pages"] = n
+        m.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
 
 def images_titre(c):
     i = "".join(c.get("images", []))
@@ -2203,7 +2313,7 @@ def main():
              'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
              '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Titre de fiction, arc, partie ou chapitre">'
              '<button class="btn">Rechercher</button><button type="button" class="btn" id="plusf" aria-expanded="false" aria-controls="filtres" title="Filtres">+</button></form></section>'
-             '<h2 class="sec">Fictions</h2><div class="filtres" id="filtres" hidden>'
+             '<h2 class="sec">Fictions <span id="compte"></span></h2><div class="filtres" id="filtres" hidden>'
              '<select id="auteur"><option value="">Tous les auteurs</option></select>'
              '<select id="univers"><option value="">Tous les univers</option></select>'
              '<select id="genre"><option value="">Tous les genres</option></select>'
@@ -2211,6 +2321,7 @@ def main():
              '<div id="liste"></div><div id="trouves"></div>')
     (SITE / "index.html").write_text(page("Bibliothèque", corps, "", 'data-page="fictions"', scripts=["accueil.js"]), encoding="utf-8")
     ecrire_listes()
+    ecrire_etat(statistiques(metas, livres, spins, lire_catalogue()))
     ecrire_carnets(metas)
     videos(forcer)
     logo()
