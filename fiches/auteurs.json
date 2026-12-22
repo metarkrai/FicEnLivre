@@ -28,7 +28,12 @@
   "fiche": true
  },
  "HistoireDrBan": {
-  "avatar": "img/av/histoiredrban.webp"
+  "avatar": "img/av/histoiredrban.webp",
+  "fiche": true
+ },
+ "Trollge": {
+  "avatar": "img/76/76af5a880c6193f8.webp",
+  "fiche": true
  },
  "Avaltout_Shiny": {
   "avatar": "img/av/avaltout-shiny.webp",
