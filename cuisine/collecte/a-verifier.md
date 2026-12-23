@@ -212,3 +212,7 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - kurozu : le manga dit riz blanchi ; des producteurs emploient aussi du riz peu poli ou complet.
 - okoze : source faible sur les épines venimeuses (un seul site de pêche).
 - Numéros de chapitre 112-121 déduits.
+
+## Tome 14
+- Recettes reconstruites non testées, surtout shijimi-okowa, tai-kama-shioyaki, yanagawa-nabe (autre poisson), sen-niang-lingyu (truite).
+- tarte-pommes-kogyoku : durée de cuisson estimée.

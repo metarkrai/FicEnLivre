@@ -1,0 +1,43 @@
+nom: Dojō (loche d’étang)
+japonais: 泥鰌・どじょう
+litteral: 
+romaji: dojō
+anglais: pond loach
+francais: loche d’étang
+en_clair: petit poisson allongé des rizières, grillé ou mijoté
+autres_noms: 
+theme: 
+liens: yanagawa-nabe
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: rizière
+tome: 14
+chapitre: 124
+pages: 
+episode: 
+image: t14-dojo-riziere.jpg
+planches: t14-dojo-riziere.jpg | La loche d'étang dans la rizière : p.60; t14-dojo-plateau.jpg | Les loches, tête ôtée et ouvertes : p.61; t14-dojo-shioyaki.jpg | Loches grillées au sel : p.61; t14-dojo-nabe-loches.jpg | La marmite de loches (dojō nabe) : p.62; t14-dojo-poisson.jpg | La loche : p.63
+statut: à vérifier
+resume: La loche des rizières japonaises, autrefois partout, raréfiée par les pesticides.
+note_interne: 
+sources: pref.aichi.jp/eiseiken/5f/gnathostomiasis.html ; city.sendai.jp (gakkouchuu) ; aumo.jp/articles/26182
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La dojō est un petit poisson allongé à barbillons qui vivait dans toutes les rizières. Le manga lui reconnaît un goût un peu terreux, qui demande un bon partenaire : la bardane du [[yanagawa-nabe]].
+
+## Technique
+- **Grillée au sel** : tête ôtée, poisson ouvert, grillé jusqu'à être croustillant.
+- **Dojō nabe** (ou *dozeu*, à Tōkyō) : les loches entières mijotent en marmite plate avec beaucoup de poireau japonais.
+
+## À savoir
+**Jamais crue** : la dojō peut porter un parasite (le gnathostome). Elle se mange cuite à cœur. Il n'est pas courant d'en trouver en France : aucune recette n'est donnée ici.
+
+## Repères
+Le plat est une spécialité populaire d'Edo (l'ancienne Tōkyō).
+
+## Lexique
+- 泥鰌 (どじょう) loche
+- どぜう鍋 (どぜうなべ) marmite de loches, ancienne graphie

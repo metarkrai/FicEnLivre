@@ -1,0 +1,52 @@
+nom: Bouillon clair à l’arête de daurade grillée
+japonais: 鯛の中骨の吸い物
+litteral: 
+romaji: tai no nakabone no suimono
+anglais: sea bream bone clear soup
+francais: 
+en_clair: arête centrale raclée, grillée et arrosée de dashi à peine salé
+autres_noms: 
+theme: dashi
+liens: suimono,dashi,tai-kama-shioyaki
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: bouillon, arêtes
+tome: 14
+chapitre: 130
+pages: 
+episode: 
+image: t14-nakabone-bol.jpg
+planches: t14-nakabone-bol.jpg | Les arêtes grillées dans le bol : p.170; t14-nakabone-arete.jpg | L'arête centrale, chair grattée : p.170
+statut: à vérifier
+resume: Une arête débarrassée de sa chair, grillée pour le parfum, puis mouillée de dashi.
+note_interne: 
+sources: mod.go.jp/msdf/kanmeshi/menu/jp/034 (arête ébouillantée puis grillée) ; delishkitchen.tv/recipes/189940589020578848 (proportions)
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+L'arête centrale de la daurade, raclée à fond, est grillée puis posée dans le bol ; on verse le dashi dessus. Le sel reste à la limite du perceptible : on goûte ce qui sort de la moelle.
+
+## Recette simple
+### Ingrédients
+- 1 arête centrale de daurade (reste d’un poisson levé en filets)
+- 500 ml d’eau
+- 1 morceau de kombu de 10 cm (algue séchée)
+- 1 cuillère à soupe de saké
+- une demi-cuillère à café de sel
+- un zeste de yuzu ou de citron
+
+### Étapes
+1. Coupez l’arête en tronçons, plongez-les quelques secondes dans l’eau bouillante puis dans l’eau froide.
+2. Ôtez sous l’eau tout le sang et les restes de chair.
+3. Grillez les tronçons jusqu’à ce qu’ils embaument et dorent légèrement.
+4. Chauffez l’eau avec le kombu et retirez-le juste avant l’ébullition.
+5. Ajoutez les arêtes et le saké, frémissez 5 minutes en écumant, puis salez très peu.
+6. Posez un tronçon dans chaque bol, filtrez le bouillon dessus et ajoutez le zeste.
+
+Voir aussi [[suimono]] et [[dashi]].
+
+## Lexique
+- 中骨 (なかぼね) arête centrale
+- 吸い物 (すいもの) soupe claire

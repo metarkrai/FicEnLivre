@@ -13,11 +13,11 @@ saveur:
 familles: fruit
 type: ingrédient
 etiquettes: jeu DS, dictionnaire des ingrédients, fruit
-tome: 
+tome: 14
 chapitre: 
 episode: 
-image: 
-planches: 
+image: t14-sudachi.jpg
+planches: t14-sudachi.jpg | Une caisse de sudachi : p.128; t14-citrons-importes.jpg | Des citrons importés : p.164; t14-oranges-importees.jpg | Des oranges traitées après récolte : p.164; t14-citron-presse.jpg | Presser un citron : p.163
 statut: à vérifier
 resume: Kabosu, sudachi, yuzu, citron, poire, pomme, châtaigne, noix, myrtille, pruneau, jujube, banane.
 note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
@@ -63,6 +63,9 @@ Fruit séché ; pâtisserie ; en Chine l'un des cinq fruits de base, avec pêche
 
 ### Banane
 Fraîche ou à cuire. La petite banane « singe » (« señorita »), d'Asie du Sud-Est, mesure environ 8 cm, avec une peau fine ; chair tendre et douce, bonne en dessert.
+
+## Agrumes traités après récolte (tome 14)
+Pour voyager sans moisir, les agrumes importés reçoivent souvent un fongicide sur la peau (imazalil, thiabendazole, etc.). Le récit, des années 1980, s'en alarme pour les citrons importés au Japon et mis en tranche dans le thé. Aujourd'hui ces produits sont autorisés dans des limites réglementées, et les traitements après récolte doivent être signalés (étiquette du colis ou du filet en Europe). Pour un zeste ou une rondelle dans la tasse, prenez des fruits non traités ou bio ; sinon brossez-les sous l'eau tiède.
 
 ## Lexique
 - 柚子 (ゆず) yuzu

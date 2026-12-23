@@ -1,0 +1,51 @@
+nom: Riz gluant aux shijimi (okowa)
+japonais: しじみおこわ
+litteral: 
+romaji: shijimi okowa
+anglais: shijimi glutinous rice
+francais: 
+en_clair: riz gluant cuit à la vapeur sous des coquillages décortiqués
+autres_noms: 
+theme: riz
+liens: shijimi-sumashijiru,dashi
+pays: Japon
+saveur: salé
+familles: riz, coquillage
+type: plat
+etiquettes: vapeur
+tome: 14
+chapitre: 131
+pages: 
+episode: 
+image: t14-shijimi-okowa.jpg
+planches: t14-shijimi-okowa.jpg | Le riz gluant aux shijimi, vapeur : p.205; t14-shijimi-okowa-bouchee.jpg | Une bouchée de riz aux shijimi : p.206
+statut: à vérifier
+resume: Du riz gluant couvert de shijimi, arrosé de saké, de soja et de dashi, cuit à la vapeur.
+note_interne: Proportions et durées reconstruites, à tester.
+sources: cookpad.com/jp/recipes/17525803 (saké, coquillage)
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le riz gluant est recouvert de la chair des [[shijimi-sumashijiru|shijimi]], aspergé de saké, de sauce soja et de dashi, puis cuit à la vapeur dans un panier de bois. Quelques jeunes feuilles de sansho (poivrier japonais) finissent le plat.
+
+## Recette simple
+### Ingrédients
+- 300 g de riz gluant (mochigome)
+- 400 g de shijimi ou de petites palourdes, dégorgés
+- 100 ml de saké
+- 1 cuillère à soupe et demie de sauce soja
+- 100 ml de dashi
+- quelques feuilles de sansho (à défaut, du gingembre râpé)
+
+### Étapes
+1. Lavez le riz et faites-le tremper au moins 1 heure, puis égouttez-le.
+2. Ouvrez les coquillages à couvert avec le saké, décortiquez-les et gardez le jus filtré.
+3. Mélangez le jus, le dashi et la sauce soja.
+4. Étalez le riz sur un linge dans un panier vapeur et cuisez 20 minutes.
+5. Aspergez avec la moitié du liquide, mélangez, disposez la chair des coquillages dessus.
+6. Arrosez du reste, cuisez encore 15 à 20 minutes, jusqu’à ce que le riz soit translucide.
+7. Parsemez de sansho et servez.
+
+## Lexique
+- おこわ riz gluant à la vapeur
+- 糯米 (もちごめ) riz gluant

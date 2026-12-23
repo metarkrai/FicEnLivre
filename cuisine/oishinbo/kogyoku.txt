@@ -7,17 +7,17 @@ francais:
 en_clair: Vieille variété acide qui devient exquise cuite.
 autres_noms: 
 theme: 
-liens: prune-jam, ringo-toast
+liens: prune-jam, ringo-toast, tarte-pommes-kogyoku, apple-tea
 pays: Japon
 saveur: 
 familles: fruit
 type: ingrédient
 etiquettes: jeu DS, fruit
-tome: 
+tome: 14
 chapitre: 
 episode: 
-image: 
-planches: 
+image: t14-pommes-kogyoku.jpg
+planches: t14-pommes-kogyoku.jpg | La grosse pomme sucrée et la petite kōgyoku : p.104; t14-pommier.jpg | Les pommes sur l'arbre : p.105
 statut: à vérifier
 resume: Vieille variété acide qui devient exquise cuite.
 note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
@@ -27,6 +27,9 @@ saison: automne
 
 ## L'essentiel
 Très acide, peu faite pour être croquée, mais cuite elle gagne un parfum vif, et avec du sucre l'acidité et la douceur s'équilibrent. Pour compotes et confitures ; elle garde sa force à la cuisson.
+
+## Face aux pommes douces (tome 14)
+Les variétés modernes sont sélectionnées pour le sucre ; cuites, elles perdent parfum et relief. La kōgyoku, elle, reste vive et gagne en parfum.
 
 ## Lexique
 - 紅玉 (こうぎょく) pomme Jonathan

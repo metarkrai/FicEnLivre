@@ -1,0 +1,55 @@
+nom: Tarte aux pommes kōgyoku
+japonais: 紅玉のアップルパイ
+litteral: 
+romaji: kōgyoku no appuru pai
+anglais: apple pie
+francais: tourte aux pommes
+en_clair: tourte aux pommes acidulées, parfumées à la cuisson
+autres_noms: 
+theme: 
+liens: kogyoku,apple-tea
+pays: Occident
+saveur: sucré
+familles: dessert
+type: plat
+etiquettes: pomme, four
+tome: 14
+chapitre: 126
+pages: 
+episode: 
+image: t14-couverture-tarte-the.jpg
+planches: t14-couverture-tarte-the.jpg | Tarte aux pommes kōgyoku et thé aux pommes : couverture; t14-tarte-entiere.jpg | La tarte aux pommes entière : p.87; t14-tarte-part.jpg | Une part de tarte aux pommes : p.91; t14-tarte-mere.jpg | La part servie avec le thé : p.100; t14-tarte-pommes-lamelles.jpg | La tarte aux lamelles de pomme : p.105; t14-tarte-four.jpg | La tarte à la sortie du four : p.105
+statut: à vérifier
+resume: La tarte d’une mère : des pommes acides qui gardent leur goût à la cuisson.
+note_interne: Durée de cuisson estimée, à vérifier au premier essai.
+sources: macaro-ni.jp/50027 (garniture : kōgyoku, sucre, beurre, citron) ; delishkitchen.tv/recipes/182964493070894161 (200 °C)
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le secret est la variété : la [[kogyoku]], petite pomme rouge très acide. Les grosses pommes douces donnent une tarte fade qu'il faut rattraper avec citron et arômes. Avec la kōgyoku, le sucre suffit. Les peaux servent au [[apple-tea|thé aux pommes]].
+
+## Technique
+La pomme doit rester acide et parfumée : on la cuit avec sa juste part de sucre, sans chercher à masquer.
+
+## Recette simple
+### Ingrédients
+- 800 g de pommes acidulées (kōgyoku ; en France reine des reinettes ou belle de Boskoop), soit environ 5
+- 80 g de sucre
+- 40 g de beurre
+- 1 cuillère à soupe de jus de citron
+- 1 pincée de cannelle (facultatif)
+- 2 pâtes feuilletées
+- 1 jaune d’œuf
+
+### Étapes
+1. Pelez les pommes en gardant les peaux pour le thé, puis coupez-les en quartiers et en morceaux.
+2. Faites fondre le beurre, ajoutez les pommes, le sucre et le citron, et cuisez à feu doux environ 15 minutes.
+3. Ajoutez la cannelle et laissez refroidir complètement la garniture.
+4. Foncez un moule de 20 cm avec une pâte et garnissez de pommes.
+5. Couvrez avec la seconde pâte, soudez les bords, percez un trou et dorez au jaune d’œuf.
+6. Cuisez à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 35 à 40 minutes, jusqu’à ce que la pâte soit bien dorée.
+7. Attendez une vingtaine de minutes avant de découper.
+
+## Lexique
+- 紅玉 (こうぎょく) pomme kōgyoku (Jonathan)
+- アップルパイ tarte aux pommes

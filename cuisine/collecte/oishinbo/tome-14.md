@@ -1,24 +1,15 @@
 # Oishinbo, tome 14
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-14/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page en japonais (213 images, chapitres 122 à 131), le 23/12/2026. Remplace les anciennes notes tirées d'un résumé web.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 北海の幸|Kombu de Rishiri, dashi ; hōjicha ; hygiène de cuisine |
-| ビールと枝豆|Service de la bière ; edamame, variété noire |
-| ぼけとつっこみ|Yanagawa-nabe (loche et bardane liées à l'œuf) |
-| 骨のない魚|Poisson cantonais farci sans arêtes (煎醸鯪魚) |
-| 母なるりんご|Tarte et thé à la pomme |
-| ポテトボンボン|Pommes soufflées ; chips |
-| 秋刀魚の味|Sanma (balaou) : qualité, surgelé, port de Chōshi |
-| レモンと健康|Citron et inquiétude sanitaire |
-| 椀方試験（前後）|Soupe claire et riz aux shijimi ; couleur et goût selon fond vaseux ou sableux |
+## Fiches créées (14)
+uni, kuro-edamame, biere-service, dojo, yanagawa-nabe, sen-niang-lingyu, tarte-pommes-kogyoku, pommes-soufflees, sanma-shioyaki, hirame-engawa-saikyo, tai-kama-shioyaki, tai-nakabone-suimono, shijimi-sumashijiru, shijimi-okowa.
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- Kombu de Rishiri : donne un bouillon clair, prisé à Kyōto.
-- Citron : l'inquiétude porte sans doute sur des traitements après récolte (hypothèse).
+## Fiches complétées
+kombu, katsuobushi, hojicha, suimono, zhima-qiu, apple-tea (rattaché au tome 14, et non 82), kogyoku, fruits-agrumes.
 
-## Notes internes
-- Citron « cancérigène » : ne rien publier sans source officielle.
+## Vignettes
+95 (t14-*).
+
+## Non retenu
+Pilote de F1, duo comique, intrigues de bureau, réfugiés (contexte), joggeurs, gags ; séchage trop salé des kamasu ; alarme « cancérigène » sur les agrumes (remplacée par l'information réglementaire) ; poème de Satō Haruo (non reproduit).

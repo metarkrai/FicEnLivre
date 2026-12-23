@@ -7,17 +7,17 @@ francais: boules de sésame
 en_clair: boule de pâte de riz glutineux couverte de sésame blanc, farcie de pâte de sésame noir ou de haricots rouges, frite
 autres_noms: ごま団子, 煎堆 (jiān duī)
 theme: chine
-liens: yum-cha, anko, chine
+liens: yum-cha, anko, chine, pommes-soufflees
 pays: Chine
 saveur: sucré
 familles: dessert
 type: plat
 etiquettes: sésame, riz glutineux, friture, dessert, dim sum
-tome: 8
+tome: 8, 14
 chapitre: 63
 episode: 56
 image: t08-yum-zhima.jpg
-planches: t08-yum-zhima.jpg | Boules de sésame en assiette ; t08-yum-shiso.jpg | Gâteau de riz glutineux enrobé de shiso ; t08-yum-nian.jpg | Farce du gâteau coupé en deux
+planches: t08-yum-zhima.jpg | Boules de sésame en assiette ; t08-yum-shiso.jpg | Gâteau de riz glutineux enrobé de shiso ; t08-yum-nian.jpg | Farce du gâteau coupé en deux; t14-zhima-plat.jpg | Les boules de sésame dorées : p.118; t14-zhima-creux.jpg | L'intérieur creux de la boule : p.118
 statut: à vérifier
 resume: Sésame blanc à l'extérieur, pâte de sésame noir à l'intérieur : la boule gonfle à la friture et se mange brûlante.
 note_interne: Température d'huile et dosages : recettes japonaises de ごま団子, la farce de sésame noir est la version décrite dans le chapitre.
@@ -45,6 +45,9 @@ La boule est faite de pâte de riz glutineux (shiratamako) mêlée de sucre et d
 3. Passez les boules sous l'eau, puis roulez-les dans le sésame jusqu'à ce qu'elles en soient recouvertes.
 4. Chauffez l'huile à 150 °C, plongez les boules et faites-les rouler pendant 5 à 6 minutes, jusqu'à ce qu'elles flottent et soient dorées.
 5. Égouttez et servez aussitôt, car elles ramollissent en refroidissant.
+
+## La boule creuse (tome 14)
+Au sortir de l'huile la boule est toute gonflée : entre la farce et la croûte reste un vide, et l'air chaud s'échappe sous la dent.
 
 ## Lexique
 - 芝麻 (ゴマ) sésame

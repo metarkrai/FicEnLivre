@@ -1,0 +1,59 @@
+nom: Yanagawa-nabe
+japonais: 柳川鍋
+litteral: 
+romaji: yanagawa nabe
+anglais: 
+francais: 
+en_clair: loches ouvertes et bardane mijotées en sauce sucrée-salée, liées à l’œuf
+autres_noms: 
+theme: 
+liens: dojo,dashi
+pays: Japon
+saveur: salé
+familles: poisson, œuf
+type: plat
+etiquettes: mijoté, Edo
+tome: 14
+chapitre: 124
+pages: 
+episode: 
+image: t14-yanagawa-marmite.jpg
+planches: t14-yanagawa-marmite.jpg | Les loches ouvertes en étoile dans la marmite : p.62; t14-yanagawa-servir.jpg | La marmite servie à table : p.63; t14-yanagawa-gobo-loche.jpg | La bardane en copeaux : p.63; t14-gobo.jpg | La racine de bardane (gobō) : p.64; t14-yanagawa-bol.jpg | Le yanagawa dans son plat : p.64
+statut: à vérifier
+resume: Loche et bardane se mettent mutuellement en valeur, le tout lié à l’œuf.
+note_interne: Recette adaptée avec un autre poisson : non testée.
+sources: aumo.jp/articles/26182 (composition) ; delishkitchen.tv/recipes/234022845443736696
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Des loches ouvertes, posées en étoile sur des copeaux de bardane, mijotent dans un bouillon sucré-salé puis sont liées à l'œuf. Seule, la [[dojo|loche]] comme la bardane restent un peu rustiques ; ensemble, elles se complètent : le manga en fait l'image d'un duo de comiques.
+
+## Technique
+La bardane (*gobō*, longue racine brune au goût d'artichaut) est taillée en copeaux comme on taille un crayon, puis trempée dans l'eau.
+
+## Recette simple
+### Ingrédients
+- 150 g d’anguille grillée, ou de filets de sardine (en remplacement des loches)
+- 80 g de bardane (gobō, en épicerie asiatique ; à défaut des salsifis)
+- 100 ml de dashi (bouillon japonais)
+- 2 cuillères à soupe de saké
+- 1 cuillère à soupe de mirin (vin de riz doux)
+- 1 cuillère à soupe de sauce soja
+- 1 cuillère à café de sucre
+- 3 œufs
+- quelques brins de ciboule et une pincée de sansho (poivre japonais)
+
+### Étapes
+1. Grattez la bardane, taillez-la en fins copeaux et trempez-la 5 minutes dans l’eau.
+2. Versez le dashi, le saké, le mirin, la sauce soja et le sucre dans une petite poêle.
+3. Ajoutez la bardane égouttée et laissez mijoter environ 5 minutes, jusqu’à ce qu’elle s’attendrisse.
+4. Disposez le poisson en étoile sur la bardane et couvrez 2 à 3 minutes ; les filets crus doivent être cuits à cœur.
+5. Versez les œufs légèrement battus en filet, couvrez et cuisez 1 minute à feu doux.
+6. Parsemez de ciboule et de sansho, puis servez dans la poêle.
+
+## Repères
+Plat né à Edo ; le nom viendrait de la maison qui l'aurait créé, mais plusieurs explications circulent.
+
+## Lexique
+- 牛蒡 (ごぼう) bardane
+- 卵とじ (たまごとじ) liaison à l'œuf

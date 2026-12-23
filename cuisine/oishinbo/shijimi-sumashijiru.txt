@@ -1,0 +1,55 @@
+nom: Soupe claire aux shijimi
+japonais: しじみのすまし汁
+litteral: 
+romaji: shijimi no sumashi-jiru
+anglais: shijimi clear soup
+francais: 
+en_clair: petites palourdes d’eau saumâtre dans un bouillon limpide salé
+autres_noms: 
+theme: dashi
+liens: shijimi-misoshiru,shijimi-okowa,suimono
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: shijimi, Shimane
+tome: 14
+chapitre: 131
+pages: 
+episode: 
+image: t14-shijimi-bol.jpg
+planches: t14-shijimi-passoire.jpg | Les shijimi dans la passoire : p.176; t14-shijimi-bol.jpg | Le bouillon clair aux shijimi : p.176; t14-shijimi-tamis.jpg | Trier les coquillages : p.178; t14-tsukiji-etal.jpg | L'étal de shijimi à Tsukiji : p.178; t14-shinji-barque.jpg | La pêche sur le lac Shinji : p.196; t14-shijimi-drague.jpg | Le râteau-panier à coquillages : p.196; t14-shijimi-tas.jpg | La récolte d'un seul coup de râteau : p.197; t14-shijimi-ocre.jpg | Des shijimi à coquille claire : p.198; t14-shijimi-vase.jpg | Sur fond de vase, coquille noire : p.199; t14-shijimi-sable.jpg | Sur fond de sable, coquille claire : p.199; t14-shinji-carte.jpg | La carte : lac Shinji et lac Nakaumi : p.201; t14-shinji-poissons.jpg | Bar et anguille du lac Shinji : p.203
+statut: à vérifier
+resume: Sans miso pour les masquer, les coquillages doivent venir d’un fond sableux.
+note_interne: Chapitre 10e histoire.
+sources: pref.shimane.lg.jp (199303-34.pdf, dégorgeage à 10 ‰) ; macaro-ni.jp/48887 ; hro.or.jp (ima892.pdf) ; env.go.jp/content/900494122.pdf (abandon du dessalement en 2002)
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La soupe claire ne pardonne rien. Au lac Shinji (Matsue, préfecture de Shimane), la même espèce, le *yamato-shijimi*, donne des coquilles noires sur fond de vase et des coquilles claires sur fond de sable. Les noires sentent la vase dans une soupe claire, les claires restent nettes. D'après le manga, Tōkyō préfère les noires, très bien en [[shijimi-misoshiru|soupe de miso]], et le Kansai les claires.
+
+## Technique
+Faire dégorger dans une eau **salée à 1 %** : une étude de la préfecture de Shimane montre qu'ils y gardent bien plus de saveur que dans l'eau du robinet.
+
+## Recette simple
+### Ingrédients
+- 300 g de shijimi (à défaut des coques ou de petites palourdes)
+- 600 ml d’eau
+- 1 cuillère à soupe de saké
+- une demi-cuillère à café de sel, à ajuster
+- un peu de ciboule
+
+### Étapes
+1. Couvrez les coquillages d’eau salée à 10 g par litre, à l’ombre, pendant 3 à 5 heures (au réfrigérateur s’il fait chaud).
+2. Frottez-les les uns contre les autres sous l’eau et jetez ceux qui sont cassés ou restent ouverts.
+3. Mettez-les dans l’eau froide avec le saké et chauffez à feu moyen.
+4. Écumez, et dès que les coquilles s’ouvrent, baissez le feu sans laisser bouillir fort.
+5. Goûtez, salez très peu et servez aussitôt avec la ciboule ; jetez les coquilles restées fermées.
+
+## Recette détaillée
+Les pêcheurs de Shinji draguent le fond au râteau-panier depuis une barque. Le récit (années 1980) alerte sur le projet de transformer le lac en eau douce, qui aurait empêché les shijimi de se reproduire ; le projet a été abandonné en 2002.
+
+## Lexique
+- 蜆 (しじみ) shijimi (corbicule)
+- 澄まし汁 (すましじる) soupe claire
+- 汽水湖 (きすいこ) lac d'eau saumâtre

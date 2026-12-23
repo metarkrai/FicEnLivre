@@ -1,0 +1,56 @@
+nom: Sanma shioyaki (balaou grillé au sel)
+japonais: 秋刀魚の塩焼き
+litteral: 
+romaji: sanma no shioyaki
+anglais: salt-grilled Pacific saury
+francais: 
+en_clair: poisson bleu d’automne grillé entier au sel, avec un agrume vert
+autres_noms: サンマ
+theme: 
+liens: fruits-agrumes,cuissons-et-feu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: grillade, automne
+tome: 14
+chapitre: 128
+pages: 
+episode: 
+image: t14-sanma-grille-frais.jpg
+planches: t14-sanma-poisson.jpg | Le balaou du Pacifique (sanma) : p.127; t14-sanma-gril.jpg | Le sanma sur la grille : p.130; t14-sanma-assiette.jpg | Grillé, servi avec un demi-agrume : p.134; t14-sanma-arete-abime.jpg | Poisson congelé : les entrailles effondrées : p.134; t14-choshi-port.jpg | Le port de pêche de Chōshi : p.136; t14-sanma-caisses.jpg | Les caisses de sanma au débarquement : p.137; t14-sanma-frais.jpg | Des sanma frais, non congelés : p.140; t14-sanma-braise.jpg | Grillé dehors sur un brasero : p.141; t14-sanma-grille-frais.jpg | La peau cloquée d'un sanma frais : p.142; t14-sanma-entrailles.jpg | Frais : les entrailles gardent leur forme : p.142; t14-sanma-gras.jpg | La chair blanche et grasse : p.143
+statut: à vérifier
+resume: Le poisson de l’automne : frais, gras, entrailles comprises, avec du sudachi.
+note_interne: 
+sources: macaro-ni.jp/90708 (sel 1 %) ; toshiba-lifestyle.com/jp/microwaves/recipes/detail/908 (durées au gril)
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le sanma (balaou du Pacifique), long et argenté, est grillé entier et arrosé d'un agrume vert, le [[fruits-agrumes|sudachi]]. Sa chair amère près du ventre fait partie du plaisir.
+
+## À savoir
+Le manga oppose un poisson **congelé** en mer (entrailles effondrées, chair brunâtre et sèche) à un poisson pêché près du port et jamais congelé (graisse épaisse sous la peau, chair très blanche). Il accuse aussi la surpêche, qui fait prendre des poissons trop jeunes et maigres. Les entrailles ne se mangent que sur un poisson très frais et **cuit à cœur**.
+
+## Recette simple
+### Ingrédients
+- 2 sanma entiers (à défaut, petits maquereaux ou grosses sardines)
+- du sel : environ 1 % du poids des poissons, soit 3 g pour deux
+- 1 sudachi ou 1 citron vert
+- 10 cm de radis daikon (long radis blanc)
+- sauce soja
+
+### Étapes
+1. Rincez les poissons, raclez les écailles et épongez-les soigneusement.
+2. Salez les deux faces et laissez reposer une vingtaine de minutes.
+3. Épongez l’humidité sortie et entaillez la peau, sans atteindre les entrailles.
+4. Préchauffez fortement le gril et huilez la grille.
+5. Grillez 7 à 9 minutes, retournez avec soin et cuisez encore 5 à 7 minutes, jusqu’à ce que la chair soit opaque au centre.
+6. Servez avec le daikon râpé, un filet de soja et le demi-agrume à presser.
+
+## Repères
+Le récit cite le poème de Satō Haruo sur le goût du sanma et l'histoire comique de rakugo « Le sanma de Meguro » : un seigneur, qui a goûté ce poisson grillé chez des paysans, ne le retrouve pas quand ses gens le dégraissent par précaution, et croit que Meguro, loin de la mer, produit les meilleurs. Le port de Chōshi (Chiba) est un grand lieu de débarque.
+
+## Lexique
+- 秋刀魚 (さんま) « poisson-sabre d'automne »
+- 塩焼き (しおやき) grillade au sel
+- はらわた entrailles

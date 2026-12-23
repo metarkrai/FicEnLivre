@@ -7,17 +7,17 @@ francais:
 en_clair: peaux de pomme rouge infusées dans l'eau, rose pâle, avec le thé
 autres_noms: 
 theme: the
-liens: the-noir
+liens: the-noir, kogyoku, tarte-pommes-kogyoku
 pays: Occident
 saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, thé
-tome: 82
+tome: 14
 chapitre: 
 episode: 
 image: ds-103-sq.jpg
-planches: ds-103-large.jpg |; ds-etape-0360.jpg | Infuser les peaux de pomme Kōgyoku; ds-etape-0361.jpg | Préparer le thé noir; ds-etape-0358.jpg | 
+planches: ds-103-large.jpg |; ds-etape-0360.jpg | Infuser les peaux de pomme Kōgyoku; ds-etape-0361.jpg | Préparer le thé noir; ds-etape-0358.jpg |; t14-the-pommes-tasse.jpg | La tasse de thé aux pommes : p.91; t14-the-pommes-clair.jpg | Le thé aux pommes, clair et parfumé : p.101; t14-the-pommes-peaux.jpg | Les peaux de kōgyoku infusent dans l'eau : p.106
 statut: à vérifier
 resume: Eau parfumée aux peaux de pomme rouge, versée sur du thé.
 note_interne: Fiche tirée du jeu DS (recette n°103) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
@@ -37,10 +37,13 @@ On chauffe l'eau avec les peaux jusqu'au rose pâle avant de la verser sur la th
 2. Mettez le thé dans la théière, versez l'eau.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 82, histoire n°5 du tome, « 母なるりんご ». Un homme blessé par un abandon maternel peine à se marier ; un plat est la clé.
+Selon le jeu DS, la recette vient du tome 14, histoire n°5 du tome, « 母なるりんご ». Un homme blessé par un abandon maternel peine à se marier ; un plat est la clé.
 
 ## Conseil
 Les fruits japonais actuels sont conçus pour être sucrés, au détriment du parfum et de l'acidité d'origine. La pomme Kōgyoku, elle, gagne en parfum à la cuisson. Un thé de pomme infusé avec l'eau de cuisson de ses peaux est une tasse riche et parfumée.
+
+## L'eau des peaux (tome 14)
+Des peaux de [[kogyoku]] sont mises à bouillir dans l'eau, et c'est avec cette eau qu'on prépare le thé noir : un parfum frais de fruit, sans arôme ajouté. Le thé accompagne la [[tarte-pommes-kogyoku|tarte]].
 
 ## Lexique
 - 林檎 pomme

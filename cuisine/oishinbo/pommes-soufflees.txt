@@ -1,0 +1,57 @@
+nom: Pommes soufflées
+japonais: ポテトボンボン
+litteral: 
+romaji: poteto bonbon
+anglais: souffléed potatoes
+francais: pommes soufflées
+en_clair: rondelles de pomme de terre frites deux fois, qui gonflent en ballon
+autres_noms: 
+theme: 
+liens: zhima-qiu
+pays: France
+saveur: salé
+familles: légume
+type: plat
+etiquettes: friture, pomme de terre
+tome: 14
+chapitre: 127
+pages: 
+episode: 
+image: t14-pdt-gonflent.jpg
+planches: t14-chips-stand.jpg | Le stand de chips : p.112; t14-chips-bol.jpg | Un bol de chips : p.116; t14-frites-rondelles.jpg | Les rondelles frites une première fois : p.121; t14-pdt-couper.jpg | Couper les pommes de terre en rondelles : p.120; t14-pdt-second-bain.jpg | Second bain : on replonge les rondelles froides : p.122; t14-pdt-gonflent.jpg | Elles gonflent comme des ballons : p.122; t14-pdt-ballons.jpg | Les pommes soufflées dans le bac : p.124
+statut: à vérifier
+resume: Des frites invendues et refroidies, replongées dans l’huile, gonflent comme des balles.
+note_interne: Anecdote du train : légende.
+sources: cordonbleu.edu/news/technique-pommes-soufflees/fr ; icmpg.hub.inrae.fr (compte rendu pommes soufflées) ; assiettesgourmandes.fr ; en.wikipedia.org/wiki/Pommes_soufflées
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Des rondelles de 3 à 4 mm sont frites une première fois sans colorer, refroidies, puis plongées dans une huile bien plus chaude : l'eau enfermée devient vapeur et les fait gonfler. Creuses et croustillantes, elles sont baptisées « *potato bonbon* » sur un stand de fête étudiante. La même surprise creuse se retrouve dans les [[zhima-qiu|boules de sésame]].
+
+## Technique
+Épaisseur parfaitement régulière, tranches bien sèches, deux bains. Toutes ne gonflent pas : la réussite dépend aussi de la pomme de terre.
+
+## À savoir
+Deux casseroles d'huile chaude : ne les remplissez qu'au tiers, ayez un couvercle à portée et **ne jetez jamais d'eau** sur l'huile.
+
+## Recette simple
+### Ingrédients
+- 4 grosses pommes de terre à frites (bintje ou agria)
+- de l’huile de friture pour deux casseroles, remplies au tiers seulement
+- sel fin
+
+### Étapes
+1. Pelez les pommes de terre et taillez des ovales réguliers, sans les laver après la découpe.
+2. Tranchez à la mandoline en rondelles de 3 à 4 mm, avec le protège-doigts.
+3. Épongez les rondelles une à une entre deux torchons.
+4. Premier bain à 130-140 °C : plongez-en peu à la fois et remuez 5 à 6 minutes, jusqu’à ce qu’elles cloquent sans dorer.
+5. Égouttez et laissez refroidir sur du papier absorbant.
+6. Second bain à 180 °C : plongez-les par petites quantités en les arrosant, elles gonflent en quelques secondes.
+7. Dorez 1 à 3 minutes, égouttez, salez et servez aussitôt.
+
+## Repères
+Une légende situe leur découverte en 1837, quand un cuisinier dut replonger des frites refroidies en attendant un train en retard.
+
+## Lexique
+- ポテトボンボン « bonbon de pomme de terre », nom du stand
+- pomme soufflée : ポム・スフレ

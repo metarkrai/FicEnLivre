@@ -1,0 +1,53 @@
+nom: Kuro-edamame de Tanba (soja noir jeune)
+japonais: 黒枝豆
+litteral: 
+romaji: kuro edamame
+anglais: black soybean edamame
+francais: 
+en_clair: gousses de soja noir cueillies avant maturité, cuites à l’eau salée
+autres_noms: 
+theme: 
+liens: biere-service,kuromame
+pays: Japon
+saveur: salé
+familles: légumineuses
+type: ingrédient
+etiquettes: Tanba, saison
+tome: 14
+chapitre: 123
+pages: 
+episode: 
+image: t14-edamame-gousses.jpg
+planches: t14-edamame-panier.jpg | Des edamame dans un panier : p.27; t14-edamame-panier-2.jpg | Un panier d'edamame frais cuits : p.46; t14-edamame-marmite.jpg | Cuire les edamame à la sortie du champ : p.41; t14-edamame-champ.jpg | Le champ de soja noir de Tanba : p.41; t14-edamame-noir.jpg | Le grain noir de l'edamame de Tanba : p.38; t14-edamame-bol.jpg | Un plat d'edamame et de la bière : p.42; t14-edamame-gousses.jpg | Des grains brun-noir, et non gâtés : p.42
+statut: à vérifier
+resume: Les edamame de soja noir de Tanba, grosses graines brunes qui ne sont pas gâtées.
+note_interne: 
+sources: maff.go.jp/kinki (syoukai-7.pdf, cuisson à la ferme) ; delishkitchen.tv/recipes/370689018637059218 ; macaro-ni.jp/62565
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Ce sont les fèves de soja noir de Tanba (préfecture de Hyōgo) cueillies encore tendres. La graine, brunâtre, paraît abîmée à qui ne connaît que les edamame verts : elle est au contraire sucrée et riche. Saison très courte, en octobre.
+
+## Technique
+Cuire le plus vite possible après la cueillette, gousses entières.
+
+## Recette simple
+### Ingrédients
+- 300 g d’edamame frais en gousses (soja récolté jeune)
+- 30 à 40 g de gros sel pour 1 litre d’eau
+- 1 litre d’eau (soit une eau à 3 ou 4 % de sel)
+
+### Étapes
+1. Lavez les gousses puis frottez-les avec la moitié du sel pour ôter le duvet.
+2. Laissez reposer une dizaine de minutes pendant que l’eau chauffe.
+3. Portez à ébullition l’eau avec le reste du sel, sans rincer les gousses.
+4. Plongez les gousses et cuisez 5 à 8 minutes, en goûtant une graine vers la fin.
+5. Égouttez sans rincer à l’eau et laissez tiédir en éventant.
+6. Servez dans un panier ; on presse la gousse entre les dents sans la manger.
+
+## Recette détaillée
+Les récoltes tardives, aux gousses noircies, sont plus fermes et demandent plus longtemps (jusqu'à 15 à 20 minutes selon une source). Hors saison ou hors du Japon, des edamame verts surgelés font l'affaire. Voir aussi la [[biere-service|bière]].
+
+## Lexique
+- 枝豆 (えだまめ) « haricot sur branche »
+- 丹波 (たんば) région de Tanba

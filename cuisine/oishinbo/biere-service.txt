@@ -1,0 +1,54 @@
+nom: Servir la bière : la mousse
+japonais: ビールの注ぎ方
+litteral: 
+romaji: bīru no tsugikata
+anglais: pouring beer
+francais: 
+en_clair: verser en plusieurs fois pour une mousse fine qui protège la bière
+autres_noms: 
+theme: alcools
+liens: kuro-edamame
+pays: Japon
+saveur: amer
+familles: boisson
+type: technique
+etiquettes: boisson
+tome: 14
+chapitre: 123
+pages: 
+episode: 
+image: t14-biere-chopes.jpg
+planches: t14-biere-chopes.jpg | Quatre chopes avec leur col de mousse : p.30; t14-biere-mousse.jpg | La mousse vue de près : p.32; t14-biere-verre.jpg | Une mousse fine couvre la bière : p.45
+statut: à vérifier
+resume: La même bière change de goût selon la façon de la verser : tout est dans la mousse.
+note_interne: 
+sources: macaro-ni.jp/56569 ; lifehacker.jp/article/121006ebisu-bunka-sai03 ; dime.jp/genre/1002024 (ratio 7:3)
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Une mousse fine et serrée couvre la bière, retient le parfum et le gaz, et reste en place jusqu'à la dernière gorgée. Une mousse à grosses bulles s'effondre vite.
+
+## Technique
+On laisse d'abord un peu de gaz s'échapper en faisant mousser, puis on reconstruit une mousse fine en versant doucement. Elle indique aussi une bière ni trop froide ni trop tiède.
+
+## À savoir
+Verre parfaitement propre, sans trace de gras, sinon la mousse tombe. L'alcool est à consommer avec modération.
+
+## Recette simple
+### Ingrédients
+- 33 cl de bière blonde (type pils) fraîche, autour de 6 à 8 °C
+- un grand verre très propre, rincé et non essuyé au torchon gras
+
+### Étapes
+1. Posez le verre droit et versez d’assez haut jusqu’à le remplir de mousse.
+2. Attendez que la mousse redescende à environ la moitié du verre.
+3. Versez une deuxième fois, doucement, le long du bord, jusqu’à ce que la mousse dépasse un peu.
+4. Patientez de nouveau une à deux minutes que les grosses bulles disparaissent.
+5. Glissez un dernier filet sous la mousse pour la soulever, avec environ 7 parts de bière pour 3 de mousse.
+
+## Repères
+C'est le « sando-tsugi », service en trois fois, présenté au Japon comme venu d'Allemagne et de Tchéquie. En accompagnement : [[kuro-edamame]].
+
+## Lexique
+- 泡 (あわ) mousse, bulles
+- 三度注ぎ (さんどつぎ) service en trois fois

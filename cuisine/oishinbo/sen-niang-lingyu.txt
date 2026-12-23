@@ -1,0 +1,66 @@
+nom: Poisson farci sans arêtes (cantonais)
+japonais: 煎釀鯪魚
+litteral: 
+romaji: jin yeung leng yu (chinjō ryōgyo)
+anglais: pan-fried stuffed dace
+francais: 
+en_clair: peau de poisson remplie de sa chair hachée, puis poêlée
+autres_noms: 家郷煎釀鯪魚
+theme: chine
+liens: chine
+pays: Chine
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: farce, Shunde
+tome: 14
+chapitre: 125
+pages: 
+episode: 
+image: t14-linyu-entier.jpg
+planches: t14-linyu-entier.jpg | Le poisson farci servi entier sur les herbes : p.84; t14-linyu-ouvrir.jpg | On entame la peau croustillante : p.84; t14-linyu-tranche.jpg | La tranche : que de la farce : p.85
+statut: à vérifier
+resume: Le « poisson sans arêtes » de Shunde : la peau est regarnie de la chair hachée.
+note_interne: Truite en remplacement : adaptation non testée.
+sources: today.line.me/hk/v2/article/l2vX0Nv (recette du centre de sécurité alimentaire de Hong Kong) ; zh.wikipedia.org (煎釀鯪魚)
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+On sort toute la chair et les arêtes d'un poisson sans abîmer la peau, on hache la chair avec des aromates, on la remet dans la peau et on poêle. Le poisson semble entier, mais se tranche comme une terrine. Le nom se lit : « *lingyu* farci et poêlé » (le *lingyu* est une carpe d'eau douce pleine d'arêtes).
+
+## Technique
+La chair hachée et salée est travaillée dans un seul sens jusqu'à devenir collante. Le manga signale qu'il faut la chair de quatre poissons pour bien remplir une seule peau.
+
+## Recette simple
+### Ingrédients
+- 1 poisson d’environ 500 g (truite, à la place du lingyu), plus 200 g de filets sans arêtes du même poisson
+- 4 châtaignes d’eau (en boîte)
+- 4 champignons shiitake séchés, trempés
+- 2 cuillères à soupe de crevettes séchées, trempées
+- une demi-saucisse chinoise (lap cheong), cuite à la vapeur
+- un petit morceau d’écorce de mandarine séchée (facultatif)
+- 2 ciboules
+- demi-cuillère à café de sel, demi de sucre, poivre, huile de sésame
+- 2 cuillères à café de fécule et 2 d’eau, plus un peu de fécule pour la peau
+- huile pour la poêle
+
+### Étapes
+1. Videz le poisson et décollez la peau de la chair avec une petite cuillère, en gardant la tête et la queue attachées.
+2. Ôtez l’arête aux ciseaux, raclez la chair et vérifiez qu’aucune arête ne reste.
+3. Hachez finement toute la chair au couteau avec le sel.
+4. Ajoutez sucre, poivre, fécule, eau et huile de sésame, puis remuez dans un seul sens jusqu’à ce que la pâte colle.
+5. Incorporez les champignons, crevettes, saucisse, châtaignes d’eau, écorce et ciboules, taillés tout petits.
+6. Poudrez de fécule l’intérieur de la peau, remplissez-la et redonnez sa forme au poisson.
+7. Poêlez à feu moyen-doux, à couvert, en retournant avec soin, jusqu’à ce que le centre soit bien cuit et les deux faces dorées.
+8. Laissez tiédir un peu et tranchez.
+
+## Recette détaillée
+Le poissonnier peut préparer la peau : c'est l'étape la plus délicate. Les tranches se repoêlent. Variante : napper d'une sauce aux haricots noirs salés et à l'ail.
+
+## Repères
+Plat célèbre de Shunde, dans le Guangdong, exemple d'une cuisine qui tire le meilleur d'un poisson ordinaire.
+
+## Lexique
+- 煎 (jin) poêler
+- 釀 (yeung) farcir
+- 鯪魚 (leng yu) carpe de vase

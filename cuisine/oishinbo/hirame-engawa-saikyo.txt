@@ -1,0 +1,54 @@
+nom: Engawa de turbot au miso blanc (saikyō-zuke)
+japonais: ヒラメの縁側の西京漬け
+litteral: 
+romaji: hirame no engawa no saikyō-zuke
+anglais: saikyo-miso flounder fin
+francais: 
+en_clair: muscle gras des nageoires d’un poisson plat, mariné au miso blanc doux puis grillé
+autres_noms: 
+theme: 
+liens: tai-kama-shioyaki
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: marinade, miso
+tome: 14
+chapitre: 130
+pages: 
+episode: 
+image: t14-engawa-saikyo.jpg
+planches: t14-engawa-saikyo.jpg | Engawa de turbot mariné au miso blanc : p.168
+statut: à vérifier
+resume: La bordure grasse et ferme du poisson plat, marinée au miso blanc de Kyōto.
+note_interne: Chapitre : 9e histoire du tome.
+sources: delishkitchen.tv/recipes/486374853809538177 (proportions) ; hugkum.sho.jp/605858
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+L'*engawa* (« véranda ») est la fine bande de muscle qui longe les nageoires des poissons plats : grasse et ferme. Elle est marinée dans le miso blanc doux puis grillée doucement.
+
+## Technique
+Le saikyō-miso, sucré et peu salé, brûle vite : on l'essuie avant de cuire à feu doux.
+
+## Recette simple
+### Ingrédients
+- 200 g d’engawa de flétan ou de turbot (à défaut des morceaux de cabillaud)
+- une pincée de sel
+- 150 g de miso blanc doux (saikyō miso)
+- 1 cuillère à soupe de saké, 1 de mirin (vin de riz doux), 1 de sucre
+
+### Étapes
+1. Salez légèrement le poisson, attendez 10 minutes et épongez-le.
+2. Mélangez le miso, le saké, le mirin et le sucre.
+3. Enrobez le poisson (une gaze interposée évite de salir la chair) et couvrez.
+4. Laissez une nuit au réfrigérateur.
+5. Essuyez soigneusement toute la marinade sans rincer.
+6. Grillez à feu doux quelques minutes par face, jusqu’à ce que la chair soit cuite à cœur et ambrée.
+
+## Repères
+Dans le récit, ce mets est servi juste avant un autre plat grillé et gras : faute de composition du repas.
+
+## Lexique
+- 縁側 (えんがわ) « véranda », muscle des nageoires
+- 西京漬け (さいきょうづけ) marinade au miso de Kyōto

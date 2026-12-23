@@ -1,0 +1,60 @@
+nom: Uni (oursin)
+japonais: ウニ・雲丹
+litteral: 
+romaji: uni
+anglais: sea urchin roe
+francais: oursin
+en_clair: langues d’oursin, mangées crues sur du riz
+autres_noms: 
+theme: 
+liens: kombu
+pays: Japon
+saveur: salé
+familles: fruits de mer
+type: ingrédient
+etiquettes: Hokkaidō, cru
+tome: 14
+chapitre: 122
+pages: 
+episode: 
+image: t14-uni-donburi.jpg
+planches: t14-uni-boite.jpg | Des oursins de Rishiri : p.14; t14-uni-langue.jpg | Une langue d'oursin aux baguettes : p.14; t14-uni-port.jpg | Le port et les barques des pêcheurs d'oursins : p.16; t14-uni-seau.jpg | Les oursins au seau : p.17; t14-uni-ouvert.jpg | Plusieurs langues dans une seule coquille : p.17; t14-uni-anatomie.jpg | Le tube digestif au milieu de la coquille : p.18; t14-uni-intestin.jpg | Ouvrir le tube digestif : p.18; t14-uni-sur-kombu.jpg | Un oursin posé sur son kombu : p.21; t14-uni-donburi.jpg | Un bol de riz aux oursins (unidon) : p.25
+statut: à vérifier
+resume: Les « langues » orangées de l’oursin ; ceux de Rishiri se nourrissent de kombu.
+note_interne: 
+sources: pref.ibaraki.jp/nourinsuisan/suishi/kanri/recipe/uni/documents/uni1.pdf (ouverture) ; delishkitchen.tv/recipes/366615090222334216 (100 g d’uni pour 200 g de riz) ; pref.hokkaido.lg.jp/sr/gid/fis084.html (alimentation en algues)
+verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+On mange les cinq glandes reproductrices de l'oursin, appelées « langues » ou corail. À Rishiri, île au nord de Hokkaidō, des familles entières ouvrent les oursins au retour des barques.
+
+## Technique
+La bouche est **sous** l'oursin. On découpe autour avec des ciseaux, on retire l'appareil dentaire, on rince à l'eau salée, puis on enlève le tube digestif sans abîmer les langues.
+
+## À savoir
+- Mâles et femelles se mangent : le manga explique que l'orangé correspond aux ovaires et le blanchâtre aux testicules.
+- L'oursin broute les algues, surtout le [[kombu]] : un trou rond au milieu d'une feuille est souvent son ouvrage.
+- Il se mange très frais. Les personnes fragiles évitent les produits de la mer crus.
+
+## Recette simple
+### Ingrédients
+- 2 bols de riz japonais chaud (riz rond, un peu collant)
+- 80 à 100 g de langues d’oursin fraîches par personne (ou 8 à 10 oursins entiers pour les deux)
+- une feuille d’algue nori en fines lanières
+- un peu de wasabi (raifort japonais) et de sauce soja
+
+### Étapes
+1. Posez chaque oursin bouche vers le haut, dans un torchon épais pour protéger la main.
+2. Découpez un large cercle autour de la bouche avec des ciseaux solides.
+3. Videz le liquide, retirez délicatement le tube digestif noirâtre avec une petite cuillère.
+4. Détachez les cinq langues orangées et rincez-les très brièvement à l’eau salée.
+5. Répartissez le riz dans deux bols, parsemez de nori et posez les langues dessus.
+6. Servez aussitôt avec un peu de wasabi et quelques gouttes de sauce soja.
+
+## Recette détaillée
+Des langues vendues en barquette évitent l'ouverture. Certaines maisons assaisonnent le riz au vinaigre, comme pour les sushis.
+
+## Lexique
+- 雲丹 (うに) oursin préparé
+- 海胆 (うに) oursin vivant
+- ウニ丼 (うにどん) bol de riz à l'oursin
