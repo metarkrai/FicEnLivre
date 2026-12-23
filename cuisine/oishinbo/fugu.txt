@@ -7,19 +7,19 @@ francais: poisson-globe
 en_clair: poisson toxique réservé aux préparateurs qualifiés
 autres_noms: 
 theme: poisson-cru
-liens: shirako-tara, grenouille-karaage
+liens: shirako-tara, grenouille-karaage, chou-coeur-tomate
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
-tome: 15, 37, 62
+tome: 15, 16, 37, 62
 chapitre: 
 episode: 
 image: t15-fugu-karaage-plat.jpg
 statut: à vérifier
 sources: 
-planches: t15-fugu-karaage-plat.jpg | Morceaux de fugu frits : p.157; t15-fugu-tete.jpg | Tête de fugu fendue : p.158; t15-fugu-os.jpg | Ce qu’il reste : les os : p.159
+planches: t15-fugu-karaage-plat.jpg | Morceaux de fugu frits : p.157; t15-fugu-tete.jpg | Tête de fugu fendue : p.158; t15-fugu-os.jpg | Ce qu’il reste : les os : p.159; t16-chou-farci.jpg | Chou farci sur sa sauce : p.133; t16-chou-farci-coupe.jpg | La laitance à l’intérieur : p.133
 resume: Poisson toxique réservé aux préparateurs qualifiés.
 
 ## L'essentiel
@@ -30,3 +30,6 @@ Poison mortel sans antidote dans certains organes. Ne jamais préparer soi-même
 
 ## Tête de fugu frite (tome 15)
 Fendue puis coupée en quartiers, la tête du fugu tigre est frite : chair ferme et parfumée collée aux os. **Le fugu ne se prépare jamais à la maison** : son poison résiste à la cuisson, et sa découpe est réservée à des personnes habilitées. Sa vente est interdite dans l'Union européenne. Aucune recette n'est donnée.
+
+## Laitance de fugu en feuille de chou (tome 16)
+Un des camps enveloppe de la laitance de fugu dans une feuille de chou, la cuit à la vapeur et la sert sur un bouillon lié au kuzu. **Aucune recette** : le fugu est interdit à la préparation domestique. Le plat est jugé trop savant : la laitance efface le chou.

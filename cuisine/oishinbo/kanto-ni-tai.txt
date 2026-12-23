@@ -7,17 +7,17 @@ francais:
 en_clair: oden de boulettes de daurade, daikon, poulpe, chikuwa et tofu grillé
 autres_noms: 
 theme: 
-liens: tai-sauvage-elevage, oden, dashi, tako
+liens: tai-sauvage-elevage, oden, dashi, tako, tai-qingzheng, suribachi
 pays: Japon
 saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, oden, daurade
-tome: 35
+tome: 16, 35
 chapitre: 
 episode: 
 image: ds-089-sq.jpg
-planches: ds-089-large.jpg |; ds-etape-0229.jpg | Hacher et broyer la daurade; ds-etape-0230.jpg | Assaisonner et préparer la farce; ds-etape-0231.jpg | ; ds-etape-0232.jpg | Frire la farce; ds-etape-0233.jpg | Ajuster le dashi, Réduire les ingrédients; ds-etape-0228.jpg | 
+planches: ds-089-large.jpg |; ds-etape-0229.jpg | Hacher et broyer la daurade; ds-etape-0230.jpg | Assaisonner et préparer la farce; ds-etape-0231.jpg | ; ds-etape-0232.jpg | Frire la farce; ds-etape-0233.jpg | Ajuster le dashi, Réduire les ingrédients; ds-etape-0228.jpg |; t16-daurade-filet.jpg | Lever les filets : p.86; t16-daurade-hacher.jpg | Hacher la chair au couteau : p.87; t16-daurade-suribachi.jpg | Broyer au suribachi : p.87; t16-daurade-friture.jpg | Frire les boulettes : p.87; t16-oden-donabe.jpg | Les boulettes dans la marmite : p.88
 statut: à vérifier
 resume: Boulettes de daurade frites mijotées longuement dans un dashi clair avec daikon, poulpe et chikuwa.
 note_interne: Fiche tirée du jeu DS (recette n°89) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
@@ -58,6 +58,9 @@ Selon le jeu DS, la recette vient du tome 35, histoire n°5 du tome, « 鯛勝�
 
 ## Conseil
 La chair ferme de la daurade met longtemps à se broyer. La hacher d'abord au couteau, puis la broyer au [[suribachi|suribachi]] jusqu'à ce qu'elle devienne collante : plus on prend de temps, plus la texture est agréable.
+
+## Au tome 16
+Le plat du duel de la daurade : filets levés, hachés au couteau puis broyés au suribachi avec sel, jus de gingembre, œuf et ciboule, façonnés en boules, frits, puis glissés dans la marmite avec le poulpe. La leçon : un plat se juge au plaisir de l'invité.
 
 ## Lexique
 - 関東煮 (かんとうに) oden

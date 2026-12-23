@@ -1,0 +1,58 @@
+nom: Navet mariné au raisin sauvage et noix
+japonais: かぶの山ぶどう漬け
+litteral: 
+romaji: kabu no yamabudō zuke
+anglais: turnip pickled in wild grape juice
+francais: 
+en_clair: tranches de navet marinées dans du jus de raisin, crème de noix
+autres_noms: 
+theme: 
+liens: tsukemono,kogomi-kurumi
+pays: Japon
+saveur: sucré-salé
+familles: légume, fruit à coque
+type: plat
+etiquettes: navet, marinade, noix
+tome: 16
+chapitre: 146, 147, 148
+pages: 
+episode: 
+image: t16-kabu-yamabudo.jpg
+planches: t16-kabu-yamabudo.jpg | Navet au jus de raisin sauvage et noix : p.178; t16-kabu-yamabudo-cuillere.jpg | La pâte de noix posée dessus : p.180; t16-yamabudo-grappes.jpg | Raisins sauvages : p.119; t16-yamabudo-bouteilles.jpg | Bouteilles de jus : p.118; t16-yamabudo-verres.jpg | Verres de jus : p.170
+statut: à vérifier
+resume: Le navet frotté au sel puis baigné de jus de vigne sauvage, devenu rouge pourpre, avec une pâte de noix.
+note_interne: Substitution et quantités inventées, non testées.
+sources: manga (geste) ; aucune recette publiée consultée
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le plat qui renverse le duel : navet légèrement salé, mariné dans du jus de yamabudō (vigne sauvage du Japon) d'Iwate, tranché fin et surmonté de noix sauvages broyées. Trois douceurs : navet, raisin, noix.
+
+## Technique
+Le sel fait sortir l'eau, le jus acide prend sa place et colore la chair.
+
+## À savoir
+Le jus de yamabudō pur est très acide et difficile à trouver : un pur jus de raisin noir avec un filet de vinaigre le remplace.
+
+## Recette simple
+### Ingrédients
+- 2 navets
+- 1/2 cuillère à café de sel
+- 200 ml de jus de raisin noir 100 %
+- 1 cuillère à soupe de vinaigre de riz
+- 40 g de cerneaux de noix
+- 1 à 2 cuillères à soupe d’eau
+
+### Étapes
+1. Pelez les navets, frottez-les de sel et laissez-les 30 minutes au frais.
+2. Essuyez-les et plongez-les dans le jus vinaigré.
+3. Couvrez et laissez au réfrigérateur une nuit, en retournant une fois.
+4. Broyez les noix au mortier avec un peu d’eau jusqu’à obtenir une crème.
+5. Tranchez finement le navet et posez la crème de noix dessus. Consommez dans la journée.
+
+## Repères
+Le yamabudō est la vigne de montagne japonaise ; les noix du tome sont des onigurumi, à coque très dure.
+
+## Lexique
+- 山葡萄 (やまぶどう) vigne sauvage
+- 鬼胡桃 (おにぐるみ) noix japonaise

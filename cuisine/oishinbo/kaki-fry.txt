@@ -1,0 +1,58 @@
+nom: Kakifry (huîtres panées frites)
+japonais: カキフライ
+litteral: 
+romaji: kaki furai
+anglais: fried breaded oysters
+francais: huîtres panées frites
+en_clair: huîtres panées à la chapelure japonaise et frites
+autres_noms: 
+theme: 
+liens: kaki-cru,crustaces-coquillages
+pays: Japon
+saveur: salé
+familles: coquillage, friture
+type: plat
+etiquettes: huître, yōshoku
+tome: 16
+chapitre: 143
+pages: 
+episode: 
+image: t16-kakifry-assiette.jpg
+planches: t16-kakifry-titre.jpg | Une huître frite : p.49; t16-kakifry-assiette.jpg | Assiette d’huîtres frites : p.68; t16-kakifry-tartare.jpg | La sauce tartare : p.68; t16-kakifry-coupe.jpg | L’intérieur juteux : p.68
+statut: à vérifier
+resume: Croûte craquante, huître juteuse : le plat fétiche d’un petit restaurant de cuisine occidentale à la japonaise.
+note_interne: Temps de friture indicatif, non testé ; la température à cœur prime.
+sources: https://www.fukushihoken.metro.tokyo.jp/shokuhin/noro/files/NVmanual-f4_r05.pdf
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le patron d'un yōshokuya (restaurant de plats occidentaux adaptés au Japon) doute face à un grand chef français. Son kakifry prouve que ce plat de quartier, bien frit, vaut la haute cuisine. Servi avec chou émincé, citron, sauce worcestershire épaisse ou tartare.
+
+## Technique
+Juste cuit : assez pour être sûr, pas au point de rétrécir l'huître. Séchez bien les huîtres avant de paner pour que la croûte tienne.
+
+## À savoir
+Les coquillages bivalves peuvent porter le norovirus : le cœur doit atteindre 85 à 90 °C pendant au moins 90 secondes (consigne japonaise). Les petites huîtres cuisent plus sûrement. Lavez mains et ustensiles après le cru.
+
+## Recette simple
+### Ingrédients
+- 16 huîtres décoquillées
+- farine, 1 œuf, chapelure panko (chapelure japonaise en gros flocons)
+- huile de friture
+- citron, chou blanc émincé
+- sauce tartare ou sauce tonkatsu (sauce brune épaisse aux fruits et légumes)
+
+### Étapes
+1. Rincez les huîtres à l’eau salée, égouttez et séchez-les dans du papier.
+2. Passez chacune dans la farine, l’œuf battu puis le panko en pressant.
+3. Laissez la panure se poser 10 minutes au froid.
+4. Faites frire à 170 °C, par petites quantités, environ 3 minutes, en retournant.
+5. Vérifiez au thermomètre que le cœur est très chaud (85 à 90 °C maintenus 90 secondes).
+6. Égouttez sur grille et servez aussitôt.
+
+## Recette détaillée
+Deux huîtres serrées dans la même panure donnent une bouchée plus moelleuse mais plus longue à cuire : contrôlez la température.
+
+## Lexique
+- 洋食 (ようしょく) cuisine à l'occidentale
+- 牡蠣 (かき) huître

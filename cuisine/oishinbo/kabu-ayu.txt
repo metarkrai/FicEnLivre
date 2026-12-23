@@ -1,0 +1,53 @@
+nom: Navet au bouillon d’ayu grillé et séché
+japonais: かぶの鮎出汁煮
+litteral: 
+romaji: kabu no ayu dashi ni
+anglais: 
+francais: 
+en_clair: navet entier mijoté dans un dashi d’ayu séché
+autres_noms: 
+theme: dashi
+liens: dashi,kabu-mushi
+pays: Japon
+saveur: salé
+familles: légume, poisson
+type: plat
+etiquettes: navet, bouillon
+tome: 16
+chapitre: 146, 147, 148
+pages: 
+episode: 
+image: t16-kabu-ayu-plat.jpg
+planches: t16-kabu-bol.jpg | Le bol couvert : p.152; t16-kabu-ayu-plat.jpg | Navet au bouillon d’ayu : p.153; t16-kabu-ayu-poisson.jpg | L’ayu grillé et séché : p.153
+statut: à vérifier
+resume: Rien que le navet et un bouillon d’ayu (petit poisson de rivière) grillé puis séché.
+note_interne: Quantités reconstruites, non testées.
+sources: manga ; aucune recette publiée consultée
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+L'autre camp mise sur la simplicité : un navet cuit dans un dashi tiré d'ayu grillés puis séchés (yakiboshi), délicat et parfumé.
+
+## Technique
+Un bouillon de poisson doux et net souligne le navet sans l'écraser.
+
+## À savoir
+Le yakiboshi d'ayu est rare et cher. Un petit poisson grillé et séché japonais (niboshi ou ago, poisson volant) s'en approche.
+
+## Recette simple
+### Ingrédients
+- 4 petits navets
+- 1 litre d’eau
+- 20 g de yakiboshi d’ayu ou d’ago (poisson volant grillé séché)
+- 1 cuillère à café de sel, 1 de sauce soja claire
+
+### Étapes
+1. Faites tremper le poisson séché dans l’eau une nuit au réfrigérateur.
+2. Chauffez doucement, retirez avant la forte ébullition et filtrez.
+3. Pelez les navets en gardant un court bout de tige.
+4. Faites-les frémir couverts dans le bouillon environ 25 minutes.
+5. Assaisonnez, laissez reposer quelques minutes et servez en bol à couvercle.
+
+## Lexique
+- 焼き干し (やきぼし) poisson grillé puis séché
+- 鮎 (あゆ) ayu

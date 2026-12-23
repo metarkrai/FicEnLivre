@@ -1,0 +1,35 @@
+nom: Shiokara de bonite vieilli
+japonais: 鰹の塩辛
+litteral: 
+romaji: katsuo no shiokara
+anglais: salted fermented bonito
+francais: 
+en_clair: entrailles et chair de bonite salées et fermentées
+autres_noms: 
+theme: 
+liens: ika-kimo-shiokara,meshi-no-tomo
+pays: Japon
+saveur: salé
+familles: poisson, fermentation
+type: ingrédient
+etiquettes: fermentation, riz
+tome: 16
+chapitre: 149
+pages: 
+episode: 
+image: t16-katsuo-shiokara.jpg
+planches: t16-katsuo-shiokara.jpg | Shiokara de bonite vieilli : p.199
+statut: à vérifier
+resume: Condiment de l’ouest d’Izu, très salé et puissant, présenté après quinze ans de garde.
+note_interne: Garde de 15 ans non vérifiée.
+sources: manga
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Un invité sort son trésor : un shiokara de bonite acheté quinze ans plus tôt à Matsuzaki (ouest d'Izu), devenu rond. Une pointe suffit sur le riz.
+
+## À savoir
+**Pas de recette** : fermenter des entrailles de poisson à la maison expose aux parasites, aux bactéries et à l'histamine. Achetez-le à un fabricant, respectez sa date ; la garde de 15 ans racontée ici n'est pas un conseil.
+
+## Lexique
+- 塩辛 (しおから) salaison fermentée

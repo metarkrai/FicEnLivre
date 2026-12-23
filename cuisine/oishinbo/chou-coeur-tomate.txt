@@ -1,0 +1,51 @@
+nom: Trognon de chou cru, sauce tomate fraîche
+japonais: キャベツの芯のトマトソース
+litteral: 
+romaji: kyabetsu no shin no tomato sōsu
+anglais: raw cabbage core with tomato sauce
+francais: 
+en_clair: bâtonnets de trognon de chou et coulis de tomate crue
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: sucré-salé
+familles: légume
+type: plat
+etiquettes: chou, anti-gaspi
+tome: 16
+chapitre: 146, 147, 148
+pages: 
+episode: 
+image: t16-chou-eventail.jpg
+planches: t16-chou-champ.jpg | Champ de choux : p.124; t16-chou-coupe.jpg | Chou coupé, au trognon sucré : p.128; t16-chou-eventail.jpg | Trognon en bâtonnets sous la sauce tomate : p.135
+statut: à vérifier
+resume: La partie qu’on jette, sucrée et croquante, servie en éventail avec une tomate mûre passée au tamis.
+note_interne: Non testé.
+sources: manga (aucune recette publiée trouvée)
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le vainqueur du duel du chou : de très bons choux cultivés sans pesticides, dont le cœur est aussi sucré qu'un fruit. On le sert cru, en fins bâtonnets, avec de la tomate mûre crue tamisée.
+
+## Technique
+Ne rien masquer : la coupe régulière et la sauce sans cuisson suffisent.
+
+## À savoir
+Ce plat ne vaut que par la qualité des légumes. Lavez-les bien.
+
+## Recette simple
+### Ingrédients
+- les trognons de 2 choux pointus ou nouveaux
+- 2 tomates très mûres
+- une pincée de sel
+
+### Étapes
+1. Retirez la base dure et fibreuse de chaque trognon, puis pelez-le.
+2. Taillez-le en bâtonnets fins et réguliers et disposez-les en éventail.
+3. Passez les tomates à travers un tamis pour ôter peaux et pépins.
+4. Salez à peine et servez la sauce à part, très fraîche.
+
+## Lexique
+- 芯 (しん) cœur, trognon
+- 裏ごし (うらごし) passage au tamis

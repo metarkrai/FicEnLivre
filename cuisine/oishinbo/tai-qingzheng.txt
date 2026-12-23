@@ -1,0 +1,58 @@
+nom: Daurade entière vapeur à la cantonaise
+japonais: 鯛の清蒸
+litteral: 
+romaji: tai no chinchon
+anglais: Cantonese steamed sea bream
+francais: daurade vapeur à la cantonaise
+en_clair: poisson vapeur au gingembre, arrosé d’huile brûlante
+autres_noms: 
+theme: chine
+liens: kanto-ni-tai,tai-sauvage-elevage
+pays: Chine
+saveur: salé
+familles: poisson, vapeur
+type: plat
+etiquettes: daurade, cuisine chinoise
+tome: 16
+chapitre: 144
+pages: 
+episode: 
+image: t16-daurade-vapeur.jpg
+planches: t16-daurade.jpg | La daurade entière : p.79; t16-daurade-vapeur.jpg | Daurade vapeur à la cantonaise : p.85; t16-daurade-huile.jpg | La garniture après l’huile chaude : p.85
+statut: à vérifier
+resume: La daurade cuite entière à la vapeur, puis saisie en surface par de l’huile d’arachide très chaude.
+note_interne: Durée de vapeur indicative, non testée.
+sources: https://ricardocuisine.com/en/recipes/9673-cantonese-style-steamed-whole-fish-zheng-yu ; https://cuisinedepascal.com/en/recettes/poisson-vapeur-a-la-cantonaise
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Premier plat du duel de la daurade : un poisson entier, gingembre en aiguilles, long poireau japonais, coriandre, sauce soja et saké. Après la vapeur, un filet d'huile d'arachide chaude libère les parfums.
+
+## Technique
+Cuisson vive et courte : la chair doit juste se détacher de l'arête. L'huile chaude « réveille » gingembre et ciboule.
+
+## À savoir
+Poisson très frais, vidé et écaillé ; cuit à cœur. Attention aux projections quand l'huile touche les herbes.
+
+## Recette simple
+### Ingrédients
+- 1 daurade entière vidée d’environ 600 g
+- 30 g de gingembre en fins bâtonnets
+- 1 poireau fin ou 4 cébettes en filaments
+- quelques brins de coriandre
+- 2 cuillères à soupe de sauce soja, 1 de saké
+- 3 cuillères à soupe d’huile d’arachide
+
+### Étapes
+1. Incisez la peau deux fois de chaque côté et posez la daurade sur un plat creux avec la moitié du gingembre.
+2. Faites cuire à la vapeur vive, couvert, environ 12 à 15 minutes selon l’épaisseur.
+3. Vérifiez que la chair est opaque jusqu’à l’arête, puis jetez le jus trouble.
+4. Couvrez du reste de gingembre, de la ciboule et de la coriandre, versez soja et saké.
+5. Chauffez l’huile jusqu’à ce qu’elle fume légèrement et versez-la sur les herbes.
+
+## Repères
+清蒸 (qīng zhēng) désigne en chinois la vapeur « claire », typique de Canton.
+
+## Lexique
+- 清蒸 (チンジョン) vapeur à la cantonaise
+- 花生油 (ホアションヨウ) huile d'arachide

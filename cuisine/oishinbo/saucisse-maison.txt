@@ -1,0 +1,59 @@
+nom: Saucisses maison sans additifs
+japonais: 手作りソーセージ
+litteral: 
+romaji: tezukuri sōsēji
+anglais: homemade sausage
+francais: saucisses maison
+en_clair: porc haché, sel et aromates, embossé, fumé puis poché
+autres_noms: 
+theme: 
+liens: porc-morceaux,biere-pur-malt
+pays: Allemagne, Japon
+saveur: salé
+familles: porc, charcuterie
+type: plat
+etiquettes: saucisse, fumage
+tome: 16
+chapitre: 141, 142
+pages: 
+episode: 
+image: t16-saucisses-plat.jpg
+planches: t16-saucisse-polonaise.jpg | Saucisse polonaise, purée et chou au vinaigre : couverture; t16-saucisses-biere.jpg | Saucisses grillées et chope : couverture; t16-saucisse-fourchette.jpg | La saucisse brûlante qui éclate sous la dent : p.13; t16-saucisses-plat.jpg | Plat de saucisses à la brasserie : p.14; t16-porc-noir.jpg | Carcasses de porc noir : p.41; t16-saucisse-viande.jpg | La viande à hacher : p.42; t16-saucisse-sel.jpg | Le sel pesé sur la viande : p.42; t16-saucisse-hachoir.jpg | Passage au hachoir : p.42; t16-saucisse-aromates.jpg | Oignon, ail et assaisonnements : p.42; t16-saucisse-poussoir.jpg | Remplissage du boyau au poussoir : p.43; t16-saucisse-chapelet.jpg | Les saucisses façonnées : p.43; t16-saucisse-fumoir.jpg | Mise au fumoir : p.43; t16-saucisse-pochage.jpg | Pochage avant dégustation : p.43; t16-saucisse-balance.jpg | Peser le sel pour ajuster : p.44; t16-saucisse-finale.jpg | Les saucisses terminées : p.45; t16-saucisse-fumage.jpg | Fumage traditionnel au bois : p.29; t16-saucisse-etiquette.jpg | Saucisses du commerce et leur liste d’ingrédients : p.26
+statut: à vérifier
+resume: Des saucisses qui tiennent sans liant ni colorant : du bon porc et du sel, longuement malaxés.
+note_interne: Le récit avance que le nitrite est cancérigène et que les polyphosphates privent l’organisme de calcium : affirmations non reprises comme faits. Sel 1,8-2 % (le tome retient 2 %). Recette non testée.
+sources: https://dubocalalassiette.fr/blog/fabriquer-des-saucisses-de-porc/ ; https://dubocalalassiette.fr/blog/saucisse-fraiche-cuisson/ ; https://www.anses.fr/fr/content/la-trichinellose
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Un couple qui fête ses 50 ans de mariage ne retrouve plus le goût des saucisses d'autrefois. La réponse du tome : du porc de qualité, du sel, des aromates, et un vrai fumage au bois, sans liant ni fixateur de couleur.
+
+## Technique
+Le sel dissout une partie des protéines de la viande : en malaxant longtemps la chair salée, elle devient collante et se lie toute seule. Le tome teste 4 % de sel (beaucoup trop salé) puis retient environ 2 %.
+
+## À savoir
+La liste d'ingrédients des saucisses du commerce peut comporter liants (polyphosphates), fixateur de couleur (nitrite), conservateurs, amidon et exhausteurs : le récit les critique vivement. Sans fixateur, la saucisse cuite est grise et non rose, ce qui est normal. Porc : cuisson à cœur à 71 °C. Ne fumez pas à froid à la maison : la saucisse fraîche n'est pas un produit sec.
+
+## Recette simple
+### Ingrédients
+- 1 kg de porc, maigre et gras mêlés (épaule et gorge, à demander au boucher)
+- 18 à 20 g de sel fin
+- 2 g de poivre
+- 1 petit oignon et 1 gousse d’ail
+- boyaux de porc dessalés (chez le boucher)
+
+### Étapes
+1. Coupez la viande bien froide en cubes et passez-la au hachoir avec une grille moyenne.
+2. Ajoutez le sel, le poivre, l’oignon et l’ail hachés très fin.
+3. Malaxez plusieurs minutes, jusqu’à ce que la chair colle aux mains et se tienne.
+4. Remplissez les boyaux au poussoir sans trop serrer, puis tournez pour former des portions.
+5. Laissez reposer au réfrigérateur une nuit, couvert.
+6. Pochez dans une eau frémissante (vers 75 à 80 °C) jusqu’à 71 °C à cœur, à vérifier au thermomètre, puis dorez à la poêle.
+
+## Recette détaillée
+Le chef du récit fume les chapelets avec des copeaux de cerisier avant de les pocher ; le récit cite aussi le noyer d'Amérique (hickory). Sans fumoir, sautez cette étape. Vérifiez l'assaisonnement en cuisant une petite galette de farce avant d'embosser. Consommez dans les 48 heures ou congelez.
+
+## Lexique
+- 腸詰め (ちょうづめ) saucisse, littéralement « intestin farci »
+- 燻製 (くんせい) fumage
+- つなぎ liant

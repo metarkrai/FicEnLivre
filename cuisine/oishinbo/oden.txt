@@ -7,18 +7,19 @@ francais:
 en_clair: pot-au-feu japonais au dashi léger
 autres_noms: 
 theme: dashi
-liens: daikon-frais
+liens: daikon-frais, kanto-ni-tai, kujira
 pays: Japon
 saveur: salé
 familles: soupe
 type: plat
 etiquettes: 
-tome: 32, 79
+tome: 16, 32, 79
 chapitre: 
 episode: 
-image: 
+image: t16-oden-bac.jpg
 statut: à vérifier
 sources: 
+planches: t16-oden-bac.jpg | Bac à oden : p.71; t16-oden-poulpe.jpg | Brochettes de poulpe : p.74
 resume: Pot-au-feu japonais au dashi léger.
 
 ## L'essentiel
@@ -26,3 +27,6 @@ Daikon, œuf, konnyaku, tofu frit, pâtes de poisson mijotent doucement.
 
 ## Technique
 Précuire le daikon ; ne jamais faire bouillir fort.
+
+## Kantō-ni et saezuri (tome 16)
+Dans la région d'Osaka, l'oden s'appelle souvent kantō-ni (« mijoté du Kantō ») ; le récit rapporte aussi une hypothèse, non établie, d'une origine cantonaise du mot. On y trouvait le saezuri, la langue de baleine (voir [[kujira]]).

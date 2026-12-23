@@ -1,0 +1,55 @@
+nom: Navet entier farci aux champignons
+japonais: かぶの詰め物
+litteral: 
+romaji: kabu no tsumemono
+anglais: mushroom-stuffed turnip
+francais: navet farci
+en_clair: navet évidé, farci de champignons au beurre, cuit dans un bouillon de veau
+autres_noms: 
+theme: 
+liens: fond-de-veau,champignons,kabu-mushi
+pays: France
+saveur: salé
+familles: légume, champignon
+type: plat
+etiquettes: navet, champignon
+tome: 16
+chapitre: 146, 147, 148
+pages: 
+episode: 
+image: t16-kabu-farci.jpg
+planches: t16-kabu-farci.jpg | Navet farci entier : p.143; t16-kabu-coupe.jpg | Le navet ouvert sur sa farce : p.144; t16-kabu-bouillon.jpg | Bouillon de veau et champignons : p.145; t16-kabu-crus.jpg | Navets avec leurs fanes : p.146
+statut: à vérifier
+resume: Le navet présenté entier, farci d’une pâte de champignons de Paris et mijoté dans un bouillon clair de veau et de bœuf.
+note_interne: Quantités et durée reconstruites, non testées.
+sources: manga ; aucune recette publiée consultée
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La « Carte Ultime » évide le navet, le remplit de champignons broyés travaillés au beurre et à la crème, puis le cuit dans un bouillon clair d'os de veau et de bœuf maigre.
+
+## Technique
+Bouillon léger, proche d'un premier dashi, pour ne pas couvrir le navet. Les champignons noircissent à la cuisson : un peu de citron limite ce défaut.
+
+## À savoir
+Cet apprêt à la française est salué mais le navet seul, dans un bouillon clair ou une soupe au miso, reste très bon.
+
+## Recette simple
+### Ingrédients
+- 4 navets ronds moyens
+- 250 g de champignons de Paris
+- 20 g de beurre
+- 3 cuillères à soupe de crème
+- 800 ml de fond de veau clair ou de bouillon de bœuf
+- sel, poivre
+
+### Étapes
+1. Pelez les navets, coupez un chapeau et creusez-les en laissant des parois épaisses.
+2. Hachez finement les champignons et faites-les fondre au beurre jusqu’à évaporation de leur eau.
+3. Liez avec la crème, salez, poivrez et remplissez les navets.
+4. Posez-les debout dans une casserole étroite avec le bouillon à mi-hauteur.
+5. Couvrez et laissez frémir environ 30 minutes, jusqu’à ce qu’une lame entre sans résistance.
+
+## Lexique
+- 蕪 (かぶ) navet japonais
+- フォンドヴォー fond de veau

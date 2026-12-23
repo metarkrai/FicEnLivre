@@ -1,0 +1,47 @@
+nom: Ume okaka : prune salée et bonite
+japonais: 梅オカカ
+litteral: 
+romaji: ume okaka
+anglais: 
+francais: prune salée à la bonite
+en_clair: umeboshi haché avec des copeaux de bonite
+autres_noms: 
+theme: 
+liens: umeboshi,katsuobushi,meshi-no-tomo
+pays: Japon
+saveur: salé
+familles: condiment
+type: plat
+etiquettes: riz, umeboshi
+tome: 16
+chapitre: 149
+pages: 
+episode: 
+image: t16-ume-okaka.jpg
+planches: t16-ume-okaka.jpg | Prune hachée à la bonite, avec nori : p.200
+statut: à vérifier
+resume: Une cuillerée acide et fumée posée sur le riz, roulée dans une feuille de nori.
+note_interne: Quantités reconstruites, non testées.
+sources: https://delishkitchen.tv/recipes/140537681208672755
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Des prunes salées maison, hachées et pétries avec du katsuobushi. On en met sur le riz et on roule dans du nori grillé ; certains émiettent le nori dedans.
+
+## Recette simple
+### Ingrédients
+- 4 umeboshi
+- 5 g de katsuobushi (bonite en copeaux)
+- 1 cuillère à café de mirin, facultatif
+- riz chaud et feuilles de nori
+
+### Étapes
+1. Dénoyautez les prunes et hachez la chair au couteau jusqu’à former une pâte.
+2. Ajoutez la bonite et le mirin, puis mélangez.
+3. Posez un peu de pâte sur le riz et roulez dans le nori.
+
+## Recette détaillée
+Gardez au réfrigérateur dans un bocal propre et consommez vite.
+
+## Lexique
+- おかか copeaux de bonite

@@ -1,0 +1,40 @@
+nom: Le riz qui se fend : humidité et polissage
+japonais: 生きている米
+litteral: le riz qui vit
+romaji: ikite iru kome
+anglais: 
+francais: 
+en_clair: pourquoi un riz trop sec donne un bol pâteux
+autres_noms: 
+theme: riz
+liens: riz,riz-nature
+pays: Japon
+saveur: salé
+familles: céréale
+type: technique
+etiquettes: riz, conservation
+tome: 16
+chapitre: 145
+pages: 
+episode: 
+image: t16-riz-trois-bols.jpg
+planches: t16-riz-polisseuse.jpg | Polisseuse à riz domestique : p.99; t16-riz-pateux.jpg | Riz devenu pâteux : p.106; t16-riz-schema.jpg | Par où l’eau entre dans le grain : p.111; t16-riz-fendu.jpg | Grains fendus au trempage : p.111; t16-riz-trois-bols.jpg | Cuisson selon l’humidité du grain : p.112; t16-riz-polissage.jpg | Riz complet, demi-poli et blanc : p.113; t16-riz-bien-cuit.jpg | Riz aux grains distincts : p.115
+statut: à vérifier
+resume: Un grain trop sec ou trop poli se fend au trempage et cuit en bouillie : le riz se garde comme un produit frais.
+note_interne: Chapitre 145 déduit.
+sources: https://www.maff.go.jp/j/syouan/keikaku/soukatu/okome_summary/02/charact_eristic_03.html
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Un riz poli à la maison donne soudain un bol pâteux. Cause : resté longtemps dans son sac près d'une source de chaleur, il avait séché. Au trempage, il a absorbé l'eau trop vite et s'est fissuré.
+
+## Technique
+La couche d'aleurone (糊粉層), épaisse sur le riz complet, mince sur le riz blanc, freine l'entrée de l'eau. Après lavage, égouttez dans une passoire et regardez : beaucoup de grains fendus annoncent un riz pâteux.
+
+## À savoir
+Le tome vise environ 15 % d'eau dans le grain (13,5 % acceptable, 11,3 % mauvais) ; le ministère japonais de l'agriculture recommande lui aussi de sécher le riz à 14,5 à 15 %. Gardez-le fermé, au frais, loin du chauffage, et achetez de petites quantités.
+
+## Lexique
+- 胴割れ (どうわれ) grain fendu
+- 精米 (せいまい) polissage du riz
+- 玄米 (げんまい) riz complet

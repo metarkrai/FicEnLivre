@@ -1,0 +1,40 @@
+nom: Les « amis du riz » (accompagnements)
+japonais: 飯の友
+litteral: 
+romaji: meshi no tomo
+anglais: 
+francais: 
+en_clair: les petites choses salées qui accompagnent un bol de riz
+autres_noms: 
+theme: riz
+liens: riz-nature,umeboshi,tsukemono,negi-miso,ume-okaka,katsuo-shiokara
+pays: Japon
+saveur: salé
+familles: céréale, condiment
+type: thème
+etiquettes: riz, bentō
+tome: 16
+chapitre: 149
+pages: 
+episode: 
+image: t16-riz-bol.jpg
+planches: t16-riz-bol.jpg | Le bol de riz et son accompagnement : p.185; t16-dokaben.jpg | Grande boîte à déjeuner en alumite : p.193; t16-riz-nouveau.jpg | Riz tout juste cuit : p.199
+statut: à vérifier
+resume: Sardines séchées, pickles, algues, prune salée : la liste des compagnons d’un bol de riz blanc.
+note_interne: 
+sources: manga
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le dernier récit fait défiler les accompagnements : mezashi (petites sardines séchées), vieux concombre en saumure, furikake, gingembre au vinaigre de prune, shiokara, miso de Kinzan, tsukudani (mijoté sucré-salé), prune salée, saumon salé, radis râpé.
+
+## Technique
+Peu de quantité, beaucoup de goût : le riz frais fait le reste.
+
+## À savoir
+Le dōkaben est une grande boîte à déjeuner en aluminium tassée de riz, avec prune salée et saumon. Ces condiments sont très salés.
+
+## Lexique
+- 弁当 (べんとう) repas en boîte
+- ふりかけ condiment à saupoudrer
+- 佃煮 (つくだに) mijoté salé conservé

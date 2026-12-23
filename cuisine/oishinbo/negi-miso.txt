@@ -1,0 +1,47 @@
+nom: Negi miso : miso à la ciboule
+japonais: ネギ味噌
+litteral: 
+romaji: negi miso
+anglais: scallion miso
+francais: 
+en_clair: miso mêlé de long poireau haché et de bonite
+autres_noms: 
+theme: 
+liens: miso,fabrication-miso,meshi-no-tomo
+pays: Japon
+saveur: salé
+familles: condiment, fermentation
+type: plat
+etiquettes: miso, riz
+tome: 16
+chapitre: 149
+pages: 
+episode: 
+image: t16-negi-miso.jpg
+planches: t16-negi-miso.jpg | Miso à la ciboule : p.201; t16-negi-miso-riz.jpg | La bouchée de riz au negi-miso : p.201
+statut: à vérifier
+resume: Trois ingrédients pétris à cru : un miso de trois ans, beaucoup de ciboule et de bonite.
+note_interne: Proportions reconstruites, non testées.
+sources: https://cookpad.com/recipe/717845 ; https://delishkitchen.tv/recipes/186865255584891985
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+L'arme secrète du héros : un miso de trois ans au soja sans pesticides, du long poireau japonais (negi) haché très fin et une montagne de katsuobushi. Meilleur après un jour de repos.
+
+## Recette simple
+### Ingrédients
+- 100 g de miso brun
+- 1 poireau japonais ou 6 cébettes
+- 10 g de katsuobushi
+
+### Étapes
+1. Hachez la ciboule le plus finement possible et séchez-la.
+2. Mêlez-la au miso avec les copeaux de bonite.
+3. Couvrez et laissez au réfrigérateur jusqu’au lendemain.
+4. Servez par petites touches sur le riz chaud.
+
+## Recette détaillée
+La ciboule crue rend de l'eau : faites de petites quantités, gardez au froid et finissez en quelques jours. Variante courante : revenir le tout à la poêle avec un peu de sucre.
+
+## Lexique
+- 長葱 (ながねぎ) long poireau japonais

@@ -1,0 +1,52 @@
+nom: Flan de navet à la vapeur, sauce au kuzu
+japonais: かぶら蒸し
+litteral: 
+romaji: kabura mushi
+anglais: steamed grated turnip
+francais: 
+en_clair: navet râpé lié, cuit à la vapeur, nappé d’une sauce au bouillon
+autres_noms: 
+theme: dashi
+liens: hon-kuzu,dashi
+pays: Japon
+saveur: salé
+familles: légume, vapeur
+type: plat
+etiquettes: navet, hiver
+tome: 16
+chapitre: 146, 147, 148
+pages: 
+episode: 
+image: t16-kabu-mushi-bol.jpg
+planches: t16-kabu-mushi-bol.jpg | Flan de navet : p.165; t16-kabu-mushi-sauce.jpg | La sauce liée au kuzu : p.165; t16-kabu-entier.jpg | Le navet japonais : p.164
+statut: à vérifier
+resume: Navet râpé raffermi à la vapeur et nappé d’un dashi épaissi : doux et chaud, un classique d’hiver.
+note_interne: Version à la farine de riz = manga ; blanc d’œuf = recettes publiées. Non testé.
+sources: https://www.maff.go.jp/j/seisan/ryutu/engei/IYFV2021/IYFV2021_menu/2_128.html ; https://www.mitsubishielectric.co.jp/club-me/knowledge/washoku03/13kabu/recipes03.html
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Dans le tome, le navet râpé est lié à la farine de riz, pris à la vapeur puis couvert d'un bouillon de bonite et kombu épaissi au kuzu. Jugement : très fin, mais on perd la forme et le croquant du navet.
+
+## Technique
+Égouttez la pulpe sans la presser à sec. La version la plus répandue lie avec un blanc d'œuf monté, pour une texture légère.
+
+## Recette simple
+### Ingrédients
+- 400 g de navets
+- 1 cuillère à soupe de farine de riz
+- 1 blanc d’œuf (facultatif)
+- 300 ml de dashi
+- 1 cuillère à café de sauce soja claire, sel
+- 2 cuillères à café de fécule ou de kuzu (amidon japonais) délayés dans de l’eau
+
+### Étapes
+1. Râpez les navets et laissez-les égoutter 3 minutes dans une passoire.
+2. Mélangez avec la farine de riz, une pincée de sel et, si vous voulez, le blanc monté.
+3. Répartissez dans 4 ramequins et faites cuire à la vapeur 15 minutes.
+4. Chauffez le dashi avec soja et sel, puis épaississez avec l’amidon.
+5. Nappez et servez avec un peu de wasabi ou de zeste de yuzu.
+
+## Lexique
+- 蒸し (むし) vapeur
+- 葛 (くず) kuzu, amidon de racine

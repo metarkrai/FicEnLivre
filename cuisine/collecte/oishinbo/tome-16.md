@@ -1,20 +1,18 @@
-# Oishinbo, tome 16
+# Oishinbo, tome 16 (五十年目の味覚)
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-16/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page en japonais (fichiers 1-211 ; page imprimée = fichier − 3), le 23/12/2026. Chapitres 141-149 (numéros déduits).
 
-## Récits
-| titre | éléments |
-|---|---|
-| 五十年目の味覚（前後）|Bière et saucisses à l'ancienne, porc de qualité, additifs |
-| 洋食屋の苦悩|Huîtres frites ou crues ; haute cuisine et cuisine populaire |
-| 鯛勝負!!|Daurade entière vapeur à la cantonaise ; boulettes de surimi de daurade pour oden |
-| 生きている米|Riz trop collant : polissage, riz d'Iwate |
-| 対決!!野菜編（前中後）|Chou farci à la laitance ; trognon de chou sauce tomate ; navet farci aux champignons ; navet mijoté au bouillon d'ayu grillé ; navet à la vigne sauvage et noix japonaises |
-| 飯の友|Accompagnements du riz : œuf cru, nattō ; riz californien et ouverture des importations |
+## Fiches créées
+saucisse-maison, biere-pur-malt, kaki-fry, tai-qingzheng, riz-humidite, chou-coeur-tomate, kabu-champignons, kabu-ayu, kabu-mushi, kabu-yamabudo, kogomi-kurumi, meshi-no-tomo, katsuo-shiokara (sans recette), ume-okaka, negi-miso.
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- Riz fraîchement poli : il se conserve mieux entier ; le polissage et le lavage changent la texture.
+## Fiches complétées
+kanto-ni-tai, oden, kaki-cru, fugu.
 
-## Notes internes
-- Œuf cru : dépend des normes de production ; prudence en France.
+## Non retenu
+- Intrigue : rivalité des journaux, querelle père-fils, demande en mariage au bureau, rencontre de la belle-mère, messagerie informatique.
+- Importation du riz, traitements après récolte : débat politique.
+- Laitance de fugu dans le chou : signalée dans la fiche fugu, sans recette.
+- Affirmations sur les additifs (nitrite, polyphosphates) : non reprises comme faits.
+- Récit de guerre et paroles de chanson.
+
+Ce fichier remplace un résumé tiré du web (ancienne version dans l'historique Git).

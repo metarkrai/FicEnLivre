@@ -7,17 +7,17 @@ francais: huître crue
 en_clair: huître mangée vivante, juste ouverte
 autres_noms: 
 theme: poisson-cru
-liens: poisson-decoupe, poisson-cru
+liens: poisson-decoupe, poisson-cru, kaki-fry, sake
 pays: Japon
 saveur: salé
 familles: coquillage
 type: plat
 etiquettes: huître, fraîcheur, citron
-tome: 5
+tome: 5, 16
 chapitre: 44
 episode: 18
 image: t05-kaki-nama-g1.jpg
-planches: t05-kaki-nama-g1.jpg | Huîtres crues et citron
+planches: t05-kaki-nama-g1.jpg | Huîtres crues et citron; t16-huitres-plateau.jpg | Huîtres crues sur leur coquille : p.59; t16-sake-verre-huitre.jpg | Le saké versé dans un verre à vin : p.59; t16-huitre-main.jpg | L’huître à la main : p.62; t16-chablis.jpg | La bouteille de chablis : p.62; t16-sake-bouteille.jpg | Saké yamahai junmai ginjō non pasteurisé : p.66
 statut: à vérifier
 resume: Huître ouverte au dernier moment, fraîcheur décisive : parfum de mer, sans odeur de poisson.
 note_interne: 
@@ -55,6 +55,9 @@ Le manga raconte que Yamaoka fait livrer les huîtres de Shima en moto, de la p�
 
 ## Précisions du jeu DS
 Proverbe : les mois où il y a un R, de septembre à avril. Le jeu précise que le meilleur moment est le printemps : à la fin de l'été, l'huître pond et est maigre ; elle reprend de la chair ensuite, et à la fonte des neiges, le plancton abonde.
+
+## Saké ou vin blanc (tome 16)
+Sur des huîtres crues, le récit préfère un saké très pur (ici un junmai ginjō yamahai non pasteurisé) à un grand chablis, accusé de faire ressortir l'odeur de mer ; même idée pour le caviar, les œufs de poisson et le sashimi. C'est un avis de gastronome : goûtez. Les femmes enceintes, les personnes âgées ou immunodéprimées évitent les coquillages crus.
 
 ## Lexique
 - 牡蠣 (かき) huître

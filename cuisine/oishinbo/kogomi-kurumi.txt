@@ -1,0 +1,53 @@
+nom: Kogomi à la noix (crosses de fougère)
+japonais: こごみのくるみ和え
+litteral: 
+romaji: kogomi no kurumi-ae
+anglais: ostrich fern with walnut dressing
+francais: 
+en_clair: jeunes crosses de fougère assaisonnées d’une crème de noix
+autres_noms: 
+theme: 
+liens: kabu-yamabudo,suribachi
+pays: Japon
+saveur: salé
+familles: légume, fruit à coque
+type: plat
+etiquettes: sansai, noix
+tome: 16
+chapitre: 146, 147, 148
+pages: 
+episode: 
+image: t16-kogomi-plat.jpg
+planches: t16-kogomi-pousses.jpg | Crosses de fougère kogomi : p.174; t16-kogomi-plat.jpg | Kogomi à la noix : p.174; t16-plats-iwate.jpg | Plats de montagne d’Iwate : p.173; t16-onigurumi.jpg | Noix sauvages japonaises : p.175; t16-onigurumi-casser.jpg | Casser la coque très dure : p.175; t16-onigurumi-coupe.jpg | L’intérieur bien plein : p.175
+statut: à vérifier
+resume: Plat de montagne d’Iwate : des crosses de fougère liées à de la noix broyée.
+note_interne: Assaisonnement reconstruit, non testé.
+sources: https://delishkitchen.tv/recipes/507508579004056705 ; https://hugkum.sho.jp/465842
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Au printemps, les crosses de kogomi (fougère allemande) sont cueillies et salées pour l'année, puis dessalées et mêlées à des noix japonaises broyées au mortier. Là-bas, « goût de noix » veut dire « délicieux ».
+
+## Technique
+Le kogomi a peu d'amertume : un bref blanchiment suffit. La noix broyée devient une crème qui enrobe.
+
+## À savoir
+Ne cueillez pas une fougère au hasard : d'autres espèces sont toxiques. Faute de kogomi acheté chez un vendeur sûr, prenez des haricots verts ou des pointes d'asperges.
+
+## Recette simple
+### Ingrédients
+- 200 g de kogomi (ou de haricots verts)
+- 40 g de noix
+- 1 cuillère à soupe de sauce soja
+- 1 cuillère à café de sucre
+- 1 à 2 cuillères à soupe de dashi ou d’eau
+
+### Étapes
+1. Lavez les crosses en ôtant les débris et coupez le bout bruni.
+2. Plongez-les 2 minutes dans l’eau bouillante salée, puis refroidissez et séchez.
+3. Broyez les noix au mortier jusqu’à obtenir une pâte.
+4. Ajoutez soja, sucre et dashi, puis mêlez les crosses.
+
+## Lexique
+- こごみ crosse de fougère (Matteuccia)
+- 和え (あえ) mélange assaisonné

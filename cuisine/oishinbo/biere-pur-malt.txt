@@ -1,0 +1,39 @@
+nom: Bière pur malt
+japonais: 麦芽100%ビール
+litteral: 
+romaji: bakuga hyaku pāsento bīru
+anglais: 
+francais: 
+en_clair: bière faite seulement de malt, de houblon, d’eau et de levure
+autres_noms: 
+theme: alcools
+liens: biere-service,saucisse-maison
+pays: Japon, Allemagne
+saveur: amer
+familles: boisson
+type: ingrédient
+etiquettes: bière, alcool
+tome: 16
+chapitre: 141, 142
+pages: 
+episode: 
+image: t16-biere-etiquette.jpg
+planches: t16-saucisses-verre.jpg | Saucisses et bière : p.25; t16-biere-etiquette.jpg | L’étiquette indique riz et amidon de maïs : p.33
+statut: à vérifier
+resume: La bière des saucisses d’autrefois : sans riz, maïs ni amidon, plus ronde et plus parfumée.
+note_interne: 
+sources: manga (étiquettes)
+verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Dans le tome, les bières japonaises courantes ajoutent au malt du riz, du maïs ou de l'amidon, ce qui les rend plus légères. Une bière « tout malt », à l'allemande, a davantage de corps.
+
+## Technique
+Lisez l'étiquette : « 100 % malt » (麦芽100%) ou une liste limitée à malt, houblon, eau et levure.
+
+## À savoir
+« Tout malt » est un repère de style, pas une garantie de goût. L'alcool est à consommer avec modération.
+
+## Lexique
+- 麦芽 (ばくが) malt
+- ホップ houblon

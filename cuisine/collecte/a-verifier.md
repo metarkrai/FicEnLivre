@@ -224,3 +224,10 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - ishiyaki-imo : vertus (vitamine C, fibres) reprises du récit.
 - Noms de soja et de miso des p.52-57 mal lisibles.
 - Chapitres 132-140 déduits.
+
+## Tome 16 (23/12/2026)
+- kanto-ni-tai : la fiche issue du jeu DS dit « tome 35 » ; le récit 鯛勝負 est dans le tome 16 japonais lu. Mention « 35 » laissée, à trancher.
+- Recettes reconstituées, non testées : toutes les nouvelles fiches à recette.
+- kabu-yamabudo : jus de raisin vinaigré en remplacement du yamabudō (invention).
+- riz-humidite : taux d'humidité tirés du récit ; seul 14,5-15 % est recoupé (ministère japonais).
+- saucisse-maison : 1,8-2 % de sel, 71 °C à cœur ; fumage non détaillé volontairement.
