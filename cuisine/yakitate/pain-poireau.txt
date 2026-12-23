@@ -1,27 +1,65 @@
 nom: Pain au poireau courbé d’Ōmagari
-japonais: 
-romaji: 
-anglais: 
+japonais: 曲がりねぎ
+litteral: 
+romaji: magari-negi
+anglais: curved scallion bread
 francais: 
-en_clair: pain au long oignon vert d’Akita
-autres_noms: 
+en_clair: pain au long oignon vert d’Akita, pétri cru dans la pâte
+autres_noms: Oma-gyro Lu-pan, pain tordu au poireau, double fendu
 theme: cuisson
-liens: baguettes
+liens: faconnage-tordu-fendu, baguettes, gluten
 pays: Japon
-saveur: 
+saveur: salé
 familles: pain
 type: plat
-etiquettes: 
-tome: 16
-chapitre: 
+etiquettes: poireau, oignon vert, jaune d’œuf, Akita
+tome: 16, 17
+chapitre: 144-147
+pages: tome 16 p.180-182 ; tome 17 p.28-81
 episode: 
-image: y16-negi-repiquage.jpg
-planches: y16-negi-repiquage.jpg | Arraché, couché puis repiqué, il pousse courbé : p.180; y16-negi-courbe.jpg | Le poireau courbé de Yokosawa : p.182
+image: y17-omagyro.jpg
+planches: y16-negi-repiquage.jpg | Arraché, couché puis repiqué, il pousse courbé : p.180; y16-negi-courbe.jpg | Le poireau courbé de Yokosawa : p.182; y17-negi-pate.jpg | Poireau entier posé sur la pâte : p.30; y17-negi-cru.jpg | Le poireau courbé se croque cru : p.32; y17-negi-petrissage.jpg | Pétrir sans écraser le poireau : p.34; y17-negi-souple.jpg | Il plie sans casser : p.35; y17-jaunes.jpg | Des œufs de poule Hinai-jidori, d’Akita : p.36; y17-blanchir.jpg | Les jaunes blanchis au fouet : p.61; y17-omagyro.jpg | Le pain tordu de Suwabara : p.71; y17-double-fendu-cuit.jpg | Le pain plié deux fois d’Azuma : p.80
 statut: à vérifier
-resume: Pain au long oignon vert d’Akita.
+resume: Deux équipes pétrissent le poireau cru avec des jaunes d’œuf fouettés, puis misent tout sur le façonnage.
+note_interne: Quantités absentes du manga : recette familiale reconstituée à partir d’un pain à l’oignon vert (macaroni), non testée. Le manga dit « scallion » : long oignon vert japonais, entre poireau fin et grosse ciboule.
+sources: manga tomes 16 et 17 ; https://macaro-ni.jp/84699
+verification: 2026-12-23, proportions comparées à une recette publiée ; non testée
 
 ## L'essentiel
-Le magari-negi pousse couché puis se courbe ; il est doux et tendre. Il est blanchi avant d'être associé au pain.
+Le magari-negi est un long oignon vert d’Akita, doux, tendre et courbé. Dans le match d’Ōmagari (tome 17), Suwabara et Azuma le pétrissent cru dans la pâte, avec des jaunes d’œuf fouettés, puis se départagent sur le façonnage.
+
+## Technique
+- **Cru plutôt que cuit** : d’ordinaire les tronçons sont trempés, puis bouillis ou frits avant d’être ajoutés. Cuits, ils deviennent plus sucrés, mais perdent une partie de leur goût dans l’eau ou la poêle et ramollissent.
+- **Le problème** : à force de pétrir, on écrase le poireau cru. Si l’on pétrit trop doucement, le réseau de la pâte se relâche et le pain ne lève pas (« unmixing » dans la traduction).
+- **La parade** : des jaunes d’œuf fouettés avec du sucre (blanchis) apportent de la légèreté à la mie.
+- **Façonnage** : pain tordu pour Suwabara, pâton plié deux fois pour Azuma, voir [[faconnage-tordu-fendu]].
+
+## À savoir
+Le manga choisit les jaunes de la poule Hinai-jidori, une race réputée d’Akita. Des œufs frais ordinaires conviennent. Le poireau courbé peut être remplacé par de gros oignons verts ou par le vert tendre d’un jeune poireau.
+
+## Recette simple
+### Ingrédients
+- 200 g de farine de blé forte (T65 ou « à pain »)
+- 1 jaune d’œuf (environ 18 g)
+- 10 g de sucre
+- 4 g de sel
+- 3 g de levure sèche instantanée
+- 110 ml d’eau tiède
+- 15 g de beurre mou
+- 60 g d’oignon vert cru, coupé en petites rondelles et bien essuyé
+
+### Étapes
+1. Fouetter le jaune d’œuf avec le sucre jusqu’à ce que le mélange pâlisse.
+2. Ajouter la farine, la levure, l’eau et le sel, puis pétrir jusqu’à obtenir une pâte souple.
+3. Incorporer le beurre et pétrir encore jusqu’à ce que la pâte soit lisse.
+4. Étaler la pâte, répartir l’oignon vert, puis replier plusieurs fois sans l’écraser.
+5. Laisser pousser à couvert jusqu’à ce que la pâte ait doublé, environ 45 minutes.
+6. Diviser en deux, laisser reposer 15 minutes, puis façonner en tordant ou en pliant.
+7. Laisser pousser encore 30 minutes sur la plaque.
+8. Cuire à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 18 minutes.
 
 ## Repères
 La variété courbée de Yokosawa, à Ōmagari, est d’abord plantée droite, puis arrachée et repiquée en biais : elle se redresse vers la lumière et prend sa courbe. Le manga la décrit comme très tendre et d’odeur délicate.
+
+## Lexique
+- 曲がりねぎ (magari-negi) oignon vert courbé

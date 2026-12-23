@@ -1,0 +1,58 @@
+nom: Petits pains à la poêle (sans four)
+japonais: フライパンパン
+litteral: 
+romaji: furaipan pan
+anglais: frying pan bread
+francais: 
+en_clair: six petits pains levés et cuits dans une poêle couverte
+autres_noms: 
+theme: 
+liens: pousse-au-froid, fermentation, levure
+pays: Japon
+saveur: sucré-salé
+familles: pain
+type: plat
+etiquettes: sans four, poêle, débutant
+tome: 17
+chapitre: 
+pages: 142-143
+episode: 
+image: y17-poele-ranger.jpg
+planches: y17-poele-melange.jpg | Mélanger : p.142; y17-poele-petrissage.jpg | Pétrir : p.142; y17-poele-pousse.jpg | Première pousse, avant et après : p.142; y17-poele-degazage.jpg | Dégazer doucement : p.143; y17-poele-diviser.jpg | Diviser en six : p.143; y17-poele-bouler.jpg | Façonner des boules : p.143; y17-poele-ranger.jpg | Ranger dans la poêle en laissant de la place : p.143; y17-poele-couvrir.jpg | Deuxième pousse sous le couvercle : p.143; y17-poele-retourner.jpg | Retourner et finir la cuisson : p.143
+statut: à vérifier
+resume: La recette en photos donnée en bonus du tome 17 : tout se fait dans une poêle, de la pousse à la cuisson.
+note_interne: Recette réelle en bonus. Les tasses de la traduction sont converties ; « beurre 1/4 C » est manifestement une erreur, remplacé par 12 g d’après une recette Hitachi aux mêmes proportions. L’avertissement du manga sur le sucre qui tuerait la levure est limité au sel.
+sources: manga tome 17 p.142-143 ; https://kadenfan.hitachi.co.jp/range/recipe/mro-f6c/s/A059.html ; https://macaro-ni.jp/126455
+verification: 2026-12-23, quantités recoupées avec deux recettes publiées ; non testée
+
+## L'essentiel
+Des petits pains sans four : la pâte pousse dans la poêle couverte, puis cuit à feu doux et se retourne. Le tome 17 en donne la recette en photos.
+
+## Technique
+La poêle sert d’étuve et de four. Un couvercle transparent permet de suivre la pousse sans le soulever. Le feu doit rester très doux, sinon le dessous brûle avant que le cœur soit cuit.
+
+## À savoir
+Éviter de verser le sel directement sur la levure sèche. Une poêle antiadhésive d’environ 24 cm convient ; du papier cuisson évite que les pains collent.
+
+## Recette simple
+### Ingrédients
+- 150 g de farine de blé forte
+- 9 g de sucre (1 cuillère à soupe)
+- 2 g de levure sèche instantanée (une demi-cuillère à café)
+- 3 g de sel (une demi-cuillère à café)
+- 95 ml d’eau tiède
+- 12 g de beurre doux, et un peu pour enduire la pâte
+
+### Étapes
+1. Mélanger la farine, le sucre et la levure, puis ajouter le sel et l’eau.
+2. Quand la pâte se forme, incorporer le beurre et pétrir sur le plan de travail.
+3. Enduire la boule d’un peu de beurre, l’enfermer dans un sac et laisser doubler environ 40 minutes.
+4. Dégazer en tapotant doucement, sans écraser la pâte.
+5. Couper en six parts égales et les bouler avec la surface bien lisse.
+6. Poser les boules dans la poêle en les espaçant, couvrir et laisser doubler environ 30 minutes.
+7. Sans ouvrir, cuire à feu très doux pendant 15 à 20 minutes.
+8. Retourner les pains et cuire encore 5 à 7 minutes, jusqu’à une couleur blond doré.
+
+## Lexique
+- フライパン (furaipan) poêle
+- パン (pan) pain

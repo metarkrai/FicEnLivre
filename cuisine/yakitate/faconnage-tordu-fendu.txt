@@ -1,0 +1,41 @@
+nom: Façonnage tordu et fendu (pour faire gonfler au four)
+japonais: 
+litteral: 
+romaji: 
+anglais: twisted and split loaves
+francais: pain tordu, pain fendu
+en_clair: deux façonnages qui créent des plis favorables au gonflement
+autres_noms: tourner, fondue (mauvaise transcription de « fendu »), double fendu
+theme: cuisson
+liens: pain-poireau, coups-de-lame, baguettes, gluten
+pays: France
+saveur: 
+familles: pain
+type: technique
+etiquettes: façonnage, coup de four, pain fendu, pain tordu
+tome: 17
+chapitre: 146-147
+pages: 56-81
+episode: 
+image: y17-fendu-pains.jpg
+planches: y17-tordu-geste.jpg | Tordre le pâton : p.58; y17-tordu-pate.jpg | Pâton tordu, toujours dans le même sens : p.59; y17-tordu-cuit.jpg | Les plis collés gonflent au four : p.60; y17-fendu-geste.jpg | Rabattre la pâte : p.65; y17-fendu-pains.jpg | Pains pliés avant cuisson : p.66; y17-fendu-schema.jpg | Schéma : pli simple puis pli double : p.80
+statut: à vérifier
+resume: Tordre ou plier le pâton crée des zones collées qui cuisent moins vite et continuent de gonfler.
+note_interne: La traduction anglaise écrit « tourner » et « fondue » : il s’agit vraisemblablement du pain tordu et du pain fendu français. L’origine « cuisinier de cour » donnée par le manga (p.61) n’est pas vérifiée et n’est pas reprise.
+sources: manga tome 17 ; https://dubocalalassiette.fr/blog/comment-faconner-du-pain/ ; https://www.metiers-alimentation.ac-versailles.fr/IMG/pdf/les_pains_regionaux.pdf
+verification: 2026-12-23, façonnage du pain fendu recoupé ; gestes non testés
+
+## L'essentiel
+Le « coup de four » est le gonflement rapide du pain dans les premières minutes de cuisson. Le manga montre deux façonnages censés le renforcer : tordre le pâton, ou le plier sur lui-même.
+
+## Technique
+- **Pain tordu** : allonger le pâton et le torsader toujours dans le même sens. Les parties qui se touchent chauffent moins vite que la surface et continuent de lever.
+- **Limite** : trop serrer la torsade chasse le gaz, et le pain devient compact.
+- **Pain fendu** : sur un pâton allongé et fariné, enfoncer au milieu un rouleau fin en faisant un petit va-et-vient, puis rapprocher les deux moitiés.
+- **Double pli** : Azuma replie une seconde fois le pâton déjà fendu, pour doubler les zones en contact.
+
+## À savoir
+Le gain annoncé par le manga (deux fois plus de gonflement avec deux plis) est une idée de l’histoire, pas une mesure. Un pâton très plié cuit plus lentement au cœur : vérifier la cuisson.
+
+## Lexique
+- クープ (kūpu) coup de lame

@@ -251,3 +251,8 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - pain-haniwa : version au gaufrier, non testée ; nom japonais du sel « Mancho salt » non retrouvé.
 - udon-foule : quantités recoupées, non testées.
 - pain-poireau : « blanchi avant d’être associé au pain » (texte antérieur) non vu dans le tome 16.
+
+## Yakitate tome 17 (23/12/2026)
+- Recettes non testées : pain au poireau (quantités reconstituées), petits pains à la poêle (tasses converties, beurre corrigé à 12 g), confiture de rhubarbe.
+- « tourner » / « fondue » de la traduction compris comme pain tordu / pain fendu : à confirmer sur le texte japonais.
+- Sécurité des feuilles de rhubarbe : source non officielle, à remplacer par une source officielle.

@@ -1,0 +1,51 @@
+nom: Rhubarbe (et sa confiture)
+japonais: 大黄
+litteral: 
+romaji: daiō
+anglais: rhubarb
+francais: rhubarbe
+en_clair: plante dont on cuisine les longues queues acidulées
+autres_noms: 
+theme: 
+liens: confiture-pain
+pays: autres
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: confiture, rhubarbe, acide
+tome: 17
+chapitre: 151-152
+pages: 150-152, 170-173, 191
+episode: 
+image: y17-petioles.jpg
+planches: y17-plante.jpg | Les pétioles de rhubarbe : p.150; y17-petioles.jpg | C’est le pétiole qui se mange : p.191; y17-eplucher.jpg | Ôter les fils avec un couteau : p.171; y17-cuisson.jpg | Rhubarbe coupée, bouillie avec du sucre : p.152
+statut: à vérifier
+resume: À Shinanomachi, les deux camps choisissent la rhubarbe pour leur confiture.
+note_interne: Le manga nomme la rhubarbe 大黄 (daiō), nom surtout médicinal au Japon ; le mot courant pour la rhubarbe potagère est ルバーブ.
+sources: manga tome 17 ; https://valenceromansagglo.fr/app/uploads/2024/11/Confiture-Rhubarbe.pdf ; https://www.consoglobe.com/que-faire-avec-feuilles-de-rhubarbe-astuces-cg
+verification: 2026-12-23, proportions recoupées avec une fiche publiée ; non testée
+
+## L'essentiel
+On mange le pétiole (la « queue ») de la rhubarbe, à la fois acide et agréable avec du sucre. Au tome 17, c’est le produit choisi pour le match de confitures de Shinanomachi.
+
+## Technique
+Couper les extrémités, ôter les gros fils au couteau, puis tailler en tronçons. Avec du sucre, la rhubarbe rend beaucoup de jus et se défait vite à la cuisson.
+
+## À savoir
+Les feuilles sont toxiques (très riches en acide oxalique) : ne jamais les manger, même cuites. Les pétioles en contiennent aussi, en moindre quantité : les personnes sujettes aux calculs rénaux doivent les limiter.
+
+## Recette simple
+### Ingrédients
+- 1 kg de pétioles de rhubarbe
+- 800 g de sucre
+- 1 citron
+
+### Étapes
+1. Laver les pétioles, retirer les parties dures et les couper en petits tronçons.
+2. Mélanger avec le sucre et le jus du citron, puis laisser macérer 20 minutes.
+3. Cuire à la casserole environ 30 minutes en remuant, jusqu’à ce que la confiture nappe la cuillère.
+4. Verser bouillant dans des pots propres et ébouillantés, puis fermer aussitôt.
+
+## Lexique
+- 大黄 (daiō) rhubarbe
+- ジャム (jamu) confiture
