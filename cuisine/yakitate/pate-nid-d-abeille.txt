@@ -7,7 +7,7 @@ francais: pâte brisée alvéolée par ajout de pâte à choux
 en_clair: pâte à la fois croustillante comme une brisée et moelleuse comme un chou, dont la mie présente des alvéoles
 autres_noms: tarte au thon grillé de Tsubozuka
 theme: pates-patisserie
-liens: pate-a-choux, pate-sablee, pain-oursin, liste-ja-pan
+liens: toro-tendons, pate-a-choux, pate-sablee, pain-oursin, liste-ja-pan
 pays: France
 saveur: salé
 familles: tarte, pâtisserie
@@ -18,7 +18,7 @@ chapitre: 129, 132
 pages: 90-93, 132, 149-158, 176-179
 episode: 
 image: y15-nid-d-abeille.jpg
-planches: y15-deux-pates.jpg | Une pâte dense comme une pâte brisée : p.132; y15-tarte-thon-poeles.jpg | Lanières de thon gras saisies sur la tarte : p.150; y15-tarte-etapes.jpg | Fond cuit d'abord, thon posé, retour au four très chaud : p.150; y15-choux-dans-pate.jpg | Ajouter de la pâte à choux dans la pâte brisée : p.157; y15-nid-d-abeille-schema.jpg | Croustillant de la pâte et moelleux du chou : p.158
+planches: y15-deux-pates.jpg | Une pâte dense comme une pâte brisée : p.132; y15-tarte-thon-poeles.jpg | Lanières de thon gras saisies sur la tarte : p.150; y15-tarte-etapes.jpg | Fond cuit d'abord, thon posé, retour au four très chaud : p.150; y15-choux-dans-pate.jpg | Ajouter de la pâte à choux dans la pâte brisée : p.157; y15-nid-d-abeille-schema.jpg | Croustillant de la pâte et moelleux du chou : p.158; y15-tarte-garnir.jpg | Verser la garniture sur le fond : p.147; y15-tarte-rosace.jpg | Les tranches disposées en rosace : p.147
 statut: à vérifier
 resume: Idée du manga : mélanger de la pâte à choux à une pâte dense pour obtenir des alvéoles ; le thon gras est posé dessus et saisi.
 note_interne: Lu page par page (tome 15). Adversaire d'Azuma au match d'Ōma : la tarte « super seared tuna tart » (p.150-158). Le manga ne donne aucune quantité ni technique de mélange ; les proportions ci-dessous sont à tester. Le thon toro cru doit être de qualité sushi. Les gags (cheveux de Kuroyanagi, etc.) sont écartés.
@@ -32,7 +32,7 @@ Dans le tome 15 (p.132, 154-158), la pâte de la tarte de Tsubozuka est une pât
 - Pâte de base cuite d'abord (p.150), puis sortie du four.
 - Des lanières de thon gras (toro) sont posées dessus, collées par de l'avocat écrasé (p.150, 178).
 - La tarte repart dans un four très chaud pour saisir le dessus : la graisse du toro sort et donne un goût plus profond que le toro cru.
-- Au sushi, Tsubozuka coupe le thon dans le sens des tendons pour que ceux-ci n'apparaissent pas (p.90-93).
+- Au sushi, Tsubozuka coupe le thon dans le sens des tendons pour que ceux-ci n'apparaissent pas (p.90-93, voir [[toro-tendons]]).
 
 ## À savoir
 - Thon cru : qualité sushi, tenu au froid.

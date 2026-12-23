@@ -1,0 +1,40 @@
+nom: Toro et tendons : couper le thon gras pour le sushi
+japonais: 筋抜き
+romaji: sujinuki
+anglais: removing tuna sinew
+francais: 
+en_clair: trois façons de traiter les tendons du ventre de thon
+autres_noms: suji nuki, toro sushi
+theme: 
+liens: pate-nid-d-abeille
+pays: Japon
+saveur: iodé
+familles: poisson
+type: technique
+etiquettes: découpe, thon, sushi
+tome: 15
+chapitre: 
+pages: 90-93
+episode: 
+image: y15-toro-le-long.jpg
+planches: y15-toro-decoupe.jpg | La coupe habituelle, contre les tendons : p.90; y15-toro-le-long.jpg | Coupé le long des tendons, la tranche n’en contient pas : p.91; y15-toro-tendon-dessus.jpg | Sushi avec le tendon posé sur le dessus : p.91; y15-toro-tendon-battu.jpg | Le tendon battu pour le rendre facile à mâcher : p.92
+statut: à vérifier
+resume: Selon le sens de la coupe, le tendon du thon gras reste dans la tranche, en sort, ou devient une garniture.
+note_interne: Terme « suji nuki » donné par le manga (p.90). La règle de congélation vient de l’Anses, pas du manga.
+sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf?download=1
+verification: 2026-12-23, consigne de congélation relue sur la fiche Anses ; gestes de découpe non testés
+
+## L'essentiel
+Le toro, ventre gras du thon, est traversé de fines membranes dures. Le manga montre trois manières de les traiter.
+
+## Technique
+- **Coupe habituelle** : en travers des tendons ; chaque tranche en porte des stries.
+- **Retrait (suji nuki)** : la lame suit le tendon et le sépare ; la tranche obtenue fond en bouche.
+- **Tendon en garniture** : le tendon retiré, très parfumé, est battu au couteau pour s’attendrir puis posé sur le riz.
+
+## À savoir
+Pour manger du poisson cru chez soi, l’Anses conseille de le congeler 7 jours dans un congélateur domestique avant de le consommer. Certaines personnes (femmes enceintes, jeunes enfants, personnes fragiles) doivent éviter le poisson cru.
+
+## Lexique
+- 筋抜き (すじぬき) sujinuki : retirer les tendons
+- トロ toro : partie grasse du thon

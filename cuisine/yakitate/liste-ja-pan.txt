@@ -7,7 +7,7 @@ francais: liste des Ja-pan
 en_clair: tous les pains numérotés d'Azuma et les pains des matchs
 autres_noms: 
 theme: 
-liens: soda-bread-irlandais, pain-d-epices-kai, pain-lait-de-soja, pain-autocuiseur, pain-micro-ondes, pain-vert-matcha, taiyaki, ja-pan-10, choco-cornet, pain-castella, pain-kamaboko, pain-beurre-chevre, pain-wasabi, croissant-324, ja-pan-44, ja-pan-51, anpan, kabukiage-pain, melon-pan-japan-58, sando-okonomiyaki, panini-yakisoba, pain-double-gluten, pain-a-la-creme, pain-oursin, pain-poireau, pain-sasa, tarte-biwa, pain-miso, pain-takoyaki, graine-de-chanvre, donut-chanvre, bagel-go-gel, pain-liberation, pain-alexandrie, pain-haniwa, curry-pan-mangue, udon-foule
+liens: soda-bread-irlandais, pain-d-epices-kai, pain-lait-de-soja, pain-autocuiseur, pain-micro-ondes, pain-vert-matcha, taiyaki, ja-pan-10, choco-cornet, pain-castella, pain-kamaboko, pain-beurre-chevre, pain-wasabi, croissant-324, ja-pan-44, ja-pan-51, anpan, kabukiage-pain, melon-pan-japan-58, sando-okonomiyaki, panini-yakisoba, pain-double-gluten, pain-a-la-creme, pain-oursin, pain-poireau, pain-sasa, tarte-biwa, pain-miso, pain-takoyaki, graine-de-chanvre, donut-chanvre, bagel-go-gel, pain-liberation, pain-alexandrie, pain-haniwa, curry-pan-mangue, udon-foule, toro-tendons
 pays: Japon
 saveur: 
 familles: pain
