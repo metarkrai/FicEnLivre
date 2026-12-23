@@ -7,26 +7,29 @@ francais: graine de chanvre, chènevis
 en_clair: petite graine au goût de noisette, présente dans le mélange d'épices shichimi ; base annoncée du Ja-pan 61
 autres_noms: chènevis, Ja-pan 61, hemp Ja-pan, shichimi tōgarashi
 theme: farines
-liens: liste-ja-pan
+liens: liste-ja-pan, donut-chanvre
 pays: Japon
 saveur: épicé
 familles: graine
 type: ingrédient
 etiquettes: chanvre, shichimi, épices, Ja-pan
-tome: 13
+tome: 13, 14
 chapitre: 113-114
-pages: 176-182
+pages: t.13 176-182 ; t.14 52-53, 94-96, 104-105
 episode: 
 image: y13-chanvre-shichimi.jpg
-planches: y13-chanvre-graines.jpg | Graines de chanvre : p.179; y13-chanvre-shichimi.jpg | Le shichimi, mélange d'épices qui en contient : p.179
+planches: y13-chanvre-graines.jpg | Graines de chanvre : p.179; y13-chanvre-shichimi.jpg | Le shichimi, mélange d'épices qui en contient : p.179; y14-chanvre-lait.jpg | Le lait de chanvre versé dans la pâte : p.52; y14-chanvre-presse.jpg | La presse à huile : chanvre et sésame : p.95; y14-chanvre-kinako-graines.jpg | La poudre grillée vient du chanvre, pas du soja : p.105
 statut: à vérifier
 resume: Azuma annonce le Ja-pan 61 au chanvre ; le manga explique que la graine est un aliment courant au Japon, notamment dans le shichimi.
-note_interne: Le pain lui-même n'est pas préparé dans le tome 13 (suite au tome 14). Non repris : vertus du récit (acides aminés, protéines d'une journée), graines crues décortiquées, ferme de chanvre du palais. Réglementation : graines et huile autorisées dans l'UE, teneur en THC limitée à 3 mg/kg pour les graines (règlement UE 2023/915). Recettes non testées.
+note_interne: Le pain lui-même est préparé au tome 14 (fiche donut-chanvre). Non repris : vertus du récit (acides aminés, protéines d'une journée), graines crues décortiquées, ferme de chanvre du palais. Réglementation : graines et huile autorisées dans l'UE, teneur en THC limitée à 3 mg/kg pour les graines (règlement UE 2023/915). Recettes non testées.
 sources: Manga t.13 p.176-182 ; bepal.net 286160 (proportions du shichimi) ; allabout.co.jp 492892 (composition) ; maff.go.jp kyo_sitimi ; agriculture.gouv.fr/node/110883 ; health.belgium.be FAQ cannabis (3 mg/kg)
 verification: 23/12/2026
 
 ## L'essentiel
 La graine de chanvre se mange depuis très longtemps au Japon. Croquante, au goût de noisette, elle fait partie des ingrédients classiques du shichimi tōgarashi, le mélange « sept saveurs » à base de piment qu'on saupoudre sur les nouilles et les brochettes (p.178-179).
+
+## Technique
+Le tome 14 en tire trois produits : un lait (graines mixées à l'eau puis filtrées, p.52-53), une huile (graines pressées, p.95) et une poudre grillée préparée comme le kinako, qui est d'ordinaire fait de soja (p.104-105). Voir [[donut-chanvre]].
 
 ## À savoir
 - Acheter uniquement des graines vendues pour l'alimentation : en Europe, leur teneur en THC (la substance psychotrope du cannabis) est limitée par la loi.
@@ -50,7 +53,7 @@ La graine de chanvre se mange depuis très longtemps au Japon. Croquante, au go�
 4. Conservez en bocal fermé, à l'abri de la lumière, et utilisez en quelques semaines.
 
 ## Recette détaillée
-Pain aux graines de chanvre, adaptation non testée (le pain du manga n'est pas détaillé dans ce tome) : pétrissez 250 g de farine de force, 165 ml d'eau, 5 g de sel, 4 g de levure sèche et 25 g de graines de chanvre décortiquées. Laissez pousser 1 heure, façonnez, laissez pousser 40 minutes, puis cuisez 25 minutes à 210 °C en chaleur statique (190 °C en chaleur tournante).
+Pain aux graines de chanvre, adaptation non testée : pétrissez 250 g de farine de force, 165 ml d'eau, 5 g de sel, 4 g de levure sèche et 25 g de graines de chanvre décortiquées. Laissez pousser 1 heure, façonnez, laissez pousser 40 minutes, puis cuisez 25 minutes à 210 °C en chaleur statique (190 °C en chaleur tournante).
 
 ## Lexique
 - 麻の実 (あさのみ) : graine de chanvre

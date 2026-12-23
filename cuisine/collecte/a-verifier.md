@@ -241,3 +241,7 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 ## Yakitate tome 13 (23/12/2026)
 - Aucune recette testée. Quantités reconstituées : pain-liberation (surtout la chemise au saindoux), pain-alexandrie, riz-anciens, pain aux graines de chanvre.
 - « Méthode égyptienne » de cuisson sur bâton (p.60) : non vérifiée, non reprise.
+
+## Yakitate tome 14 (23/12/2026)
+- Recettes non testées : donut cuit-frit-recuit, bagel au riz (hydratation avec riz cuit à ajuster).
+- Sucre « nabefuchi » non confirmé.

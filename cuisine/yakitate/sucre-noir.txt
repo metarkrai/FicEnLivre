@@ -1,0 +1,50 @@
+nom: Sucre noir japonais (kokutō)
+japonais: 黒糖
+litteral: « sucre noir »
+romaji: kokutō
+anglais: black sugar
+francais: sucre complet de canne
+en_clair: jus de canne simplement cuit et réduit, vendu en blocs ou en poudre, au goût de caramel
+autres_noms: kurozatō, sucre noir d'Okinawa, sucre brun, nabefuchi, nabekaki
+theme: 
+liens: donut-chanvre
+pays: Japon
+saveur: sucré
+familles: sucre
+type: ingrédient
+etiquettes: canne à sucre, Okinawa, Amami, sirop, kuromitsu
+tome: 14
+chapitre: 121
+pages: 159-161
+episode: 
+image: y14-sucre-blocs.jpg
+planches: y14-sucre-cuisson.jpg | La cuisson du jus de canne : p.159; y14-sucre-poudre.jpg | Le sucre noir en poudre : p.159; y14-sucre-blocs.jpg | Le sucre noir en blocs : p.159
+statut: à vérifier
+resume: Le sucre du glaçage d'Azuma, un sucre noir rare recueilli sur la marmite.
+note_interne: Le « nabefuchi » du manga (couche raclée après une vingtaine de cuites) n'est pas confirmé sous cette forme ; à Amami, « nabekaki » désigne le sucre gratté sur la machine à brasser (alic.go.jp). Non repris comme fait.
+sources: Manga t.14 p.159-161 ; maff.go.jp fiche kokutou ; alic.go.jp joho07_000359 ; justonecookbook.com kuromitsu ; cookpad 17548643 (100 g pour 100 ml)
+verification: 23/12/2026
+
+## L'essentiel
+Le kokutō est du jus de canne cuit jusqu'à épaississement puis pris en masse, sans séparer la mélasse. Il est plus parfumé que le sucre blanc, avec un goût de caramel et de réglisse. Les îles d'Okinawa et d'Amami en sont les grandes productrices.
+
+## À savoir
+- Le sucre complet de canne (rapadura, muscovado) le remplace assez bien.
+- Le manga décrit un sucre rare, raclé sur la marmite après de nombreuses cuites (p.159).
+
+## Recette simple
+### Ingrédients (sirop kuromitsu)
+- 100 g de sucre noir
+- 100 ml d'eau
+
+### Étapes
+1. Cassez les blocs en petits morceaux et mettez-les dans une casserole avec l'eau.
+2. Portez à petite ébullition en remuant jusqu'à dissolution, puis écumez.
+3. Laissez réduire 10 minutes à feu doux, jusqu'à ce que le sirop nappe la cuillère.
+4. Laissez refroidir et conservez au réfrigérateur 1 semaine.
+
+## Recette détaillée
+Le sirop épaissit beaucoup en refroidissant : arrêtez la cuisson tant qu'il est encore fluide. Il accompagne les mochi, la glace ou le yaourt.
+
+## Lexique
+- 黒蜜 (くろみつ) : sirop de sucre noir

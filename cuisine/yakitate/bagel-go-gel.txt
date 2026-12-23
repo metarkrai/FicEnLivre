@@ -1,0 +1,70 @@
+nom: Bagel frit au riz gluant (« Go-gel »)
+japonais: ごはんベーグル
+litteral: « bagel au riz cuit » (description ; le manga lu en anglais dit « Go-pan bagel » ou « Go-gel »)
+romaji: gohan bēguru
+anglais: rice bagel, Go-gel
+francais: bagel au riz
+en_clair: bagel dont la pâte reçoit du riz gluant cuit et de la boisson au riz, poché dans du thé noir puis frit
+autres_noms: Go-gel, Go-pan bagel, bagel
+theme: cuisson
+liens: donut-chanvre, riz-anciens, pain-liberation, go-han-riz-complet-au-lait
+pays: Japon
+saveur: salé
+familles: pain, riz
+type: plat
+etiquettes: bagel, riz gluant, mochi, thé noir, pochage, friture, finale
+tome: 14
+chapitre: 117-119
+pages: 47-87
+episode: 
+image: y14-bagel-egouttage.jpg
+planches: y14-bagel-hydratation.jpg | La farine et l'eau : une pâte à bagel est ferme : p.51; y14-bagel-rice-dream.jpg | La boisson au riz à la place de l'eau : p.59; y14-bagel-the-recolte.jpg | La première récolte du thé : p.68; y14-bagel-pochage.jpg | Le pochage dans le thé noir : p.67; y14-bagel-friture.jpg | Le bagel plongé dans l'huile : p.71; y14-bagel-egouttage.jpg | Le bagel frit sur sa grille : p.72; y14-bagel-riz-gluant.jpg | Le riz gluant cuit, pétri dans la pâte : p.86; y14-bagel-mie.jpg | La mie, moelleuse sous la croûte : p.85
+statut: à vérifier
+resume: Le pain de Shadow en finale : riz gluant rare de Sakata, boisson au riz, pochage dans un thé de première récolte et friture à la place du four.
+note_interne: Le manga appelle le riz « meduru » : c'est le Sakata Mezuru (酒田女鶴), riz gluant relancé à Sakata (district d'Ennōji) vers 1990. Thé « anglais » de première récolte (p.68) : la « first flush » désigne surtout des thés de Darjeeling ; non repris comme thé anglais. Origine du bagel en Israël (p.58) fausse (communautés juives d'Europe de l'Est) : non reprise. Quantités reconstituées, non testées.
+sources: Manga t.14 p.47-87 ; bagels : demotivateur.fr 2498 (500 g de farine, 300 g d'eau, pochage 1 à 2 minutes par face) ; meilleurduchef.com pain-bagels (pochage frémissant) ; fir.co.jp 200610 p.28-31 (Sakata Mezuru)
+verification: 23/12/2026 ; recette non testée
+
+## L'essentiel
+Un bagel est un pain en anneau, poché dans l'eau avant cuisson, d'où sa mie serrée et élastique. Shadow y ajoute du riz gluant cuit, remplace l'eau de la pâte par de la boisson au riz et celle du pochage par du thé, puis frit le tout (p.51-72).
+
+## Technique
+### Une pâte ferme
+La pâte à bagel contient peu d'eau, environ 55 à 60 % du poids de la farine, contre près de 70 % pour un petit pain au beurre. Elle est dure à pétrir (p.51).
+
+### Le pochage au thé
+Plongé dans un thé noir frémissant, l'anneau prend son parfum et sa couleur (p.66-68).
+
+### Frire au lieu de cuire
+Avec du riz gluant, une cuisson au four durcit vite la croûte. La friture cuit en quelques minutes et garde le moelleux (p.71-73, 86).
+
+## À savoir
+- Sécher soigneusement les bagels pochés avant de les frire : l'eau fait gicler l'huile.
+- Le riz gluant (mochigome) se trouve en épicerie asiatique. Le riz rare du manga, le Sakata Mezuru de la préfecture de Yamagata, se vend peu.
+
+## Recette simple
+### Ingrédients (6 bagels), quantités reconstituées
+- 300 g de farine de force
+- 80 g de riz gluant cuit, encore tiède
+- 130 ml de boisson au riz
+- 6 g de sel, 10 g de sucre et 4 g de levure sèche de boulanger
+- 1,5 l de thé noir fort et 1 cuillerée à soupe de miel, pour le pochage
+- Huile neutre pour la friture
+
+### Étapes
+1. Pétrissez 10 minutes farine, boisson au riz, levure, sucre et sel en une pâte ferme.
+2. Incorporez le riz tiède en pétrissant encore 5 minutes, puis laissez reposer 40 minutes.
+3. Partagez en six, roulez en boudins et soudez chaque anneau, puis laissez pousser 30 minutes.
+4. Pochez 30 secondes à 1 minute par face dans le thé frémissant sucré au miel.
+5. Égouttez et séchez bien sur un torchon.
+6. Faites frire à 170 °C environ 2 minutes par face, puis égouttez sur une grille.
+
+## Recette détaillée
+Au four, pour un bagel classique : après pochage, cuisez 20 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante). Mangez le jour même, le riz durcit en refroidissant.
+
+## Repères
+- Le bagel vient des communautés juives d'Europe de l'Est et s'est fait connaître à New York.
+
+## Lexique
+- もち米 (もちごめ) : riz gluant
+- 紅茶 (こうちゃ) : thé noir

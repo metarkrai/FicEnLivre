@@ -1,0 +1,67 @@
+nom: Donut au chanvre (Ja-pan 61)
+japonais: 麻の実ドーナツ
+litteral: « donut au fruit du chanvre » (description ; le manga lu en anglais dit « Hemp Ja-pan »)
+romaji: asa no mi dōnatsu
+anglais: hemp bread donut
+francais: beignet au levain de boulanger, au chanvre
+en_clair: beignet en pâte à pain, au lait de chanvre, cuit au four, frit puis repassé au four avec un glaçage au sucre noir
+autres_noms: Hemp Ja-pan, Ja-pan 61, pain au chanvre
+theme: fermentation
+liens: graine-de-chanvre, sucre-noir, bagel-go-gel, liste-ja-pan
+pays: Japon
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: donut, beignet, chanvre, friture, caramel, Ja-pan, finale
+tome: 14
+chapitre: 118-121
+pages: 52-53, 89-111, 154-161
+episode: 
+image: y14-chanvre-donut.jpg
+planches: y14-chanvre-donut.jpg | Le donut au chanvre terminé : p.111; y14-chanvre-lait.jpg | Le lait de chanvre versé dans la pâte : p.52; y14-chanvre-presse.jpg | La presse à huile : chanvre et sésame : p.95; y14-chanvre-friture.jpg | La friture du donut déjà cuit : p.94; y14-chanvre-dore.jpg | Le donut doré, égoutté sur grille : p.98; y14-chanvre-huile.jpg | Cuit avant d'être frit, il absorbe moins d'huile : p.103; y14-chanvre-kinako-graines.jpg | La poudre grillée vient du chanvre, pas du soja : p.105; y14-chanvre-kinako.jpg | Le saupoudrage avant le dernier passage au four : p.104; y14-chanvre-glace.jpg | Le glaçage caramélisé : p.154
+statut: à vérifier
+resume: Le Ja-pan 61 d'Azuma, qui gagne la finale : un donut levé, cuit, frit, recuit, au chanvre sous toutes ses formes et au sucre noir.
+note_interne: Le manga dit que l'huile de chanvre est « très saine » et donne un point de brûlure d'environ 160 °C (p.96) : la friture à l'huile de chanvre n'est pas reprise. Suite cuisson-friture-cuisson non testée, adaptation maison.
+sources: Manga t.14 p.52-53, 89-111, 158-161 ; donuts à la levure : demotivateur.fr (250 g de farine, 30 g de sucre, 125 ml de lait, 1 oeuf, 25 g de beurre, friture 170 °C) ; qooq.com 141788 ; lait de chanvre : cookidoo r714803 (130 g de graines pour 680 g d'eau)
+verification: 23/12/2026, tome lu p.0-192 ; recette non testée
+
+## L'essentiel
+Un donut de boulanger (à la levure, pas à la levure chimique), où le chanvre est partout : en lait dans la pâte, en huile pour la friture, en poudre grillée sur le dessus. Azuma prépare lui-même chaque ingrédient.
+
+## Technique
+### Le lait de chanvre à la place de l'eau
+Les graines mixées avec de l'eau puis filtrées donnent un lait au goût de noisette (p.52-53).
+
+### Cuire, frire, recuire
+Frit après une première cuisson, le donut absorbe moins d'huile et reste croustillant (p.102-103). Saupoudré de poudre de chanvre grillé et de sucre, il repasse au four : le sucre fond et caramélise (p.104-107).
+
+## À savoir
+- Donut de pâte à pain et donut « gâteau » diffèrent : le second lève à la levure chimique (p.92).
+- L'huile de chanvre chauffe mal : on frit dans une huile neutre et on garde le chanvre pour la pâte et le dessus.
+- Graines alimentaires uniquement, voir [[graine-de-chanvre]].
+
+## Recette simple
+### Ingrédients (8 donuts)
+- 250 g de farine de blé
+- 125 ml de lait de chanvre (60 g de graines de chanvre décortiquées mixées avec 300 ml d'eau puis filtrées ; il en restera)
+- 1 oeuf, 30 g de sucre et 4 g de sel
+- 5 g de levure sèche de boulanger
+- 25 g de beurre mou
+- Huile neutre pour la friture
+- 30 g de graines de chanvre décortiquées et 40 g de sucre noir en poudre (kokutō), pour le dessus
+
+### Étapes
+1. Pétrissez 10 minutes la farine, le lait de chanvre tiède, l'oeuf, le sucre, la levure et le sel, puis ajoutez le beurre.
+2. Laissez pousser 1 heure, abaissez à 1,5 cm et découpez des anneaux, puis laissez pousser 30 minutes.
+3. Cuisez 8 minutes à 180 °C en chaleur statique (160 °C en chaleur tournante), sans laisser colorer, et laissez refroidir.
+4. Faites frire dans l'huile à 170 °C environ 1 minute par face, puis égouttez sur une grille.
+5. Grillez les graines de chanvre à sec, broyez-les et mélangez-les au sucre noir.
+6. Humectez le dessus, saupoudrez et passez sous le gril du four 2 minutes, en surveillant de près.
+
+## Recette détaillée
+Pour une version plus simple, sautez la première cuisson et faites frire la pâte levée 2 minutes par face : le donut sera plus gras mais très bon. Ne remplissez la casserole d'huile qu'au tiers et ne la quittez pas.
+
+## Lexique
+- 麻の実 (あさのみ) : graine de chanvre
+- きな粉 (きなこ) : poudre de soja grillé ; ici, faite avec du chanvre
+- 黒糖 (こくとう) : sucre noir

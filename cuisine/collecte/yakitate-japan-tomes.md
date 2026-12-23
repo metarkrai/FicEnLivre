@@ -28,7 +28,7 @@ Les numéros ont été cherchés dans le texte (OCR) des tomes 1 à 7 (édition 
 | 58 | melon pan façon sushi | t3-4 | melon-pan-japan-58 | y04 |
 | 59 | sandwich okonomiyaki / panini yakisoba | t4 p.141-148 | sando-okonomiyaki, panini-yakisoba | y04-sando-okonomiyaki, y04-panini |
 | 60 | pain collant (gluten lavé) | t6 p.81-86 | pain-double-gluten, lavage-gluten | y06-lavage-gluten |
-| 61 | pain au chanvre | annoncé t13 p.176-182 (préparé au t14) | graine-de-chanvre | y13-chanvre-shichimi |
+| 61 | donut au chanvre | t14 p.89-111 | donut-chanvre | y14-chanvre-donut |
 
 ## Remarques
 - Anpan (54-55 d'après le wiki) : le tome 1 ne montre qu'une galette brune à grains (n° 55, p.5-6) ; le lien avec l'anpan reste à vérifier, la fiche anpan n'a donc pas d'image.
