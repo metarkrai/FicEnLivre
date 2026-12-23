@@ -7,17 +7,17 @@ francais: ormeau à la façon d’Edo
 en_clair: ormeau mijoté doucement, servi froid
 autres_noms: 
 theme: 
-liens: tokobushi
+liens: tokobushi, awabi
 pays: Japon
 saveur: salé
 familles: coquillage
 type: plat
 etiquettes: 
-tome: 2
+tome: 2, 13
 chapitre: 13
 episode: 
 image: t02-awabi-mushi-1.jpg
-planches: t02-awabi-mushi-1.jpg | Ormeau tranché, servi froid
+planches: t02-awabi-mushi-1.jpg | Ormeau tranché, servi froid; t13-awabi-nigiri.jpg | Nigiri d'ormeau vapeur : p.183
 statut: à vérifier
 sources: 
 resume: Ormeau mijoté doucement, servi froid.
@@ -41,6 +41,9 @@ Cuire juste couvert d'eau, à feu doux, puis laisser refroidir avant de trancher
 3. Rangez-les dans une casserole, couvrez à peine d'eau et de saké, puis posez un couvercle.
 4. Cuisez très doucement, sans gros bouillons, jusqu'à ce qu'une pique traverse la chair sans résistance.
 5. Laissez refroidir dans leur jus, rangez au réfrigérateur, puis taillez en tranches épaisses juste avant de servir.
+
+## En sushi (tome 13)
+Taillé plus épais que l'ormeau cru, l'ormeau vapeur se pose sur le riz : moelleux et fondant au lieu de croquant. Voir [[awabi]].
 
 ## Lexique
 - 鮑 (あわび) ormeau

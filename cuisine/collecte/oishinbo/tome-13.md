@@ -1,20 +1,21 @@
-# Oishinbo, tome 13
+# Oishinbo tome 13 : petites infos
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-13/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page (217 fichiers) sur l'exemplaire japonais le 23 décembre 2026. Page imprimée = fichier − 3. Reformulations personnelles. Texte : Tetsu Kariya. Dessin : Akira Hanasaki. © Shōgakukan.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 激闘鯨合戦（1-5）|Queue et intestins de baleine en sashimi ; débat sur la chasse ; fanons dans le bunraku |
-| 料理と絵心|Okoze (rascasse venimeuse japonaise) : peau frite, chair en sashimi ; juger l'ingrédient |
-| 柔らかい酢|Saba-zushi ; intoxication au maquereau |
-| 涼風そうめん|Sōmen, plat d'été |
-| あわび尽し|Menu tout ormeau |
-| にんにくパワー|Ail et fatigue, restaurant de yakiniku |
+Chapitres 112 à 121 (numéros déduits de la fin du tome 12).
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- Saba cru ou mariné : le vinaigre ne détruit pas les anisakis.
+1. Bataille de la baleine (ch. 112-116) : sashimi de queue, peau rincée, intestin, saikyo-zuke, tartare, kakiage, fanons du bunraku → [[kujira]] (sans recette, commerce interdit dans l'UE).
+2. La cuisine et le sens de la peinture (ch. 117) : okoze (peau frite, fines tranches) → [[okoze]] ; ayu sauvage et d'élevage → [[ayu]] ; bar ikejime ou non → [[poisson-decoupe]].
+3. Un vinaigre doux (ch. 118) : hamo → [[hamo-kuzutataki]] ; saba-zushi → [[sabazushi]], [[saba]] ; vinaigre noir de Kagoshima → [[kurozu]].
+4. Sōmen (ch. 119) : étirage, maturation, fil noué avant cuisson, sauce à la prune → [[somen]].
+5. Tout l'ormeau (ch. 120) : mizugai, nigai, vapeur, tempura, séché braisé, steak → [[awabi]], [[awabi-mizugai]], [[awabi-steak]], [[awabi-mushi]], [[hoshi-awabi]].
+6. La force de l'ail (ch. 121) : vapeur, miso, papillote, soupe → [[ail]], [[soupe-ail]].
 
-## Notes internes
-- Okoze lu « sébaste ». Chiffres et état de la population de baleines : ne pas reprendre sans source. Ail : effet sur la fatigue à vérifier.
+## Non retenu
+- Intrigue, débats sur la chasse et chiffres de population des baleines.
+- Vinaigre présenté comme protection contre les parasites (faux).
+- Effets prêtés à l'ail (germanium, fatigue, performances sportives).
+- Peinture et portraits (récit 2), hors les poissons.
+
+## Note
+Les notes précédentes de ce fichier venaient d'un résumé web ; elles sont remplacées par cette lecture.

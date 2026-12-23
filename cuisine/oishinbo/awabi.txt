@@ -1,0 +1,62 @@
+nom: Ormeau (awabi) : cinq façons de le cuisiner
+japonais: 鮑
+litteral: 
+romaji: awabi
+anglais: 
+francais: ormeau
+en_clair: coquillage à chair ferme : cru, mijoté au soja, vapeur, frit, séché ou en steak
+autres_noms: 
+theme: 
+liens: awabi-mizugai, awabi-mushi, awabi-steak, hoshi-awabi, tokobushi, tempura, yamanashi
+pays: Japon
+saveur: salé
+familles: coquillage
+type: ingrédient
+etiquettes: ormeau, yamanashi
+tome: 13
+chapitre: 120
+pages: 173-192
+episode: 
+image: t13-awabi-entier.jpg
+planches: t13-awabi-entier.jpg | Ormeaux dans leur coquille : p.173; t13-awabi-nigai.jpg | Nigai de Yamanashi tranché : p.182; t13-awabi-tempura.jpg | Tempura d'ormeau : p.184
+statut: à vérifier
+resume: Du cru croquant au séché braisé, chaque cuisson change complètement la texture et le goût de l’ormeau.
+note_interne: Chapitre あわび尽し. Le nigai maison n'est pas la conserve du commerce : durée courte indiquée. Quantités reconstituées.
+sources: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/awabino_nigai.html ; https://delishkitchen.tv/recipes/437656979087819169
+verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+L'ormeau est un coquillage à une seule coquille. Cru, il croque ; à la vapeur, il devient moelleux ; frit, il garde son parfum marin ; séché, il prend une saveur profonde ; en steak, il étonne.
+
+## Technique
+- Cru en eau salée glacée : [[awabi-mizugai]].
+- Vapeur, puis en sushi : [[awabi-mushi]].
+- Séché puis braisé à la chinoise : [[hoshi-awabi]].
+- Poêlé entier : [[awabi-steak]].
+- Nigai (煮貝), spécialité de Yamanashi : mijoté au soja, né comme conserve dans une province sans mer.
+- Tempura : des morceaux sous une pâte légère, saisis vite.
+
+## À savoir
+Frottez la chair au gros sel avec une brosse, retirez la bouche dure. La pêche est réglementée en France (tailles, saisons) : achetez de l'élevage ou de la pêche autorisée. Le foie se mange bien cuit.
+
+## Recette simple
+### Ingrédients
+- 4 petits ormeaux nettoyés (nigai)
+- 100 ml de sauce de soja
+- 100 ml de saké
+- 50 ml de mirin (vin de riz doux)
+- 200 ml d'eau
+
+### Étapes
+1. Portez à frémissement le soja, le saké, le mirin et l'eau dans une petite casserole.
+2. Ajoutez les ormeaux, couvrez d'un papier cuisson posé à même le liquide et cuisez à tout petit feu 20 minutes.
+3. Laissez refroidir rapidement dans le jus, puis placez au réfrigérateur pour une nuit.
+4. Tranchez finement en biais et servez froid ; mangez dans les 2 jours.
+
+## Recette détaillée
+Version tempura : mêlez à peine 60 g de farine, 100 ml d'eau glacée et un jaune d'œuf, enrobez des cubes d'ormeau bien essuyés et faites frire à 175 °C pendant 1 minute.
+
+## Lexique
+- 鮑 (あわび) ormeau
+- 煮貝 (にがい) ormeau mijoté au soja
+- 天ぷら (てんぷら) tempura

@@ -1,0 +1,57 @@
+nom: Ail (ninniku) : le cuire pour ménager l’estomac
+japonais: にんにく
+litteral: 
+romaji: ninniku
+anglais: 
+francais: ail
+en_clair: l’ail cru râpé est agressif ; cuit, il devient doux et fondant
+autres_noms: 
+theme: 
+liens: soupe-ail, miso
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: ail, santé, vapeur
+tome: 13
+chapitre: 121
+pages: 193-212
+episode: 
+image: t13-ail-vapeur-miso.jpg
+planches: t13-ail-rape.jpg | Ail et râpe : p.201; t13-ail-tete.jpg | La tête entière : p.204; t13-ail-eplucher.jpg | Détacher les gousses : p.204; t13-ail-vapeur-miso.jpg | Ail vapeur et ail au miso : p.206; t13-ail-papillote.jpg | Ail en papillote au four : p.206; t13-ail-gousse-cuite.jpg | Gousse cuite et fondante : p.207
+statut: à vérifier
+resume: Vapeur, sauté au miso, en papillote au four : trois façons de manger beaucoup d’ail sans brûlure ni odeur forte.
+note_interne: Chapitre にんにくパワー. Les affirmations sur le germanium, la vitamine B1 et la reprise de forme ne sont pas reprises. Durées et températures reconstituées.
+sources: https://www.protegez-vous.ca/sante-et-alimentation/repertoire-des-produits-de-sante-naturels/ail ; https://www.compagnie-des-sens.fr/ail-dangers/
+verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La gousse entière sent peu. Coupée ou râpée, une enzyme (l'alliinase) transforme une molécule en **allicine**, à l'odeur puissante et irritante. La chaleur détruit l'enzyme : l'ail cuit entier reste doux.
+
+## Technique
+- À la vapeur : gousses fondantes et sucrées.
+- Sauté à l'huile puis assaisonné au miso : avec le riz.
+- En papillote d'aluminium au four doux.
+- En bouillon : [[soupe-ail]].
+
+## À savoir
+L'ail cru en grande quantité, surtout l'estomac vide, peut provoquer brûlures, douleurs et diarrhée. Ce n'est pas un remède contre la fatigue à doses massives.
+
+## Recette simple
+### Ingrédients
+- 4 têtes d'ail
+- 1 cuillère à soupe d'huile
+- 1 cuillère à soupe de miso (pâte de soja fermenté)
+- 1 cuillère à café de mirin (vin de riz doux)
+
+### Étapes
+1. Épluchez les gousses de 2 têtes et faites-les cuire à la vapeur 15 minutes, jusqu'à ce qu'elles s'écrasent facilement.
+2. Faites revenir d'autres gousses à feu doux dans l'huile 8 minutes, puis enrobez-les de miso et de mirin.
+3. Enveloppez une tête entière dans l'aluminium et enfournez à 160 °C en chaleur statique (140 °C en chaleur tournante) pendant 45 minutes.
+
+## Recette détaillée
+La papillote s'écrase sur du pain grillé avec une pincée de sel. L'ail cuit se garde 2 jours au réfrigérateur ; ne conservez pas d'ail dans l'huile à température ambiante (risque de botulisme).
+
+## Lexique
+- にんにく ail
+- 蒸し焼き (むしやき) cuisson à l'étouffée

@@ -1,0 +1,57 @@
+nom: Mizugai (ormeau cru en eau glacée)
+japonais: 水貝
+litteral: 
+romaji: mizugai
+anglais: 
+francais: 
+en_clair: dés d’ormeau cru servis dans une eau salée et glacée
+autres_noms: 
+theme: 
+liens: awabi, awabi-mushi
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: ormeau, cru, été
+tome: 13
+chapitre: 120
+pages: 179-180
+episode: 
+image: t13-awabi-mizugai.jpg
+planches: t13-awabi-mizugai.jpg | Mizugai, cubes dans l'eau glacée : p.179; t13-awabi-mizugai-cube.jpg | Un cube d'ormeau cru : p.180; t13-awabi-vivant.jpg | Ormeau vivant : p.181
+statut: à vérifier
+resume: L’ormeau cru coupé en gros cubes, rafraîchi dans une eau salée aux glaçons : un plat d’été tout en croquant.
+note_interne: Concentration de l'eau salée (3 %) reconstituée.
+sources: https://macaro-ni.jp/50702
+verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Plat d'été : des cubes d'ormeau très frais flottent dans une eau salée glacée, avec quelques légumes. On les trempe dans une sauce au soja ou au vinaigre.
+
+## Technique
+Le frottage au gros sel nettoie et raffermit la chair ; les gros dés gardent le croquant.
+
+## À savoir
+Ormeau **vivant** et d'origine sûre uniquement, mangé aussitôt. Personnes fragiles et femmes enceintes : éviter les coquillages crus.
+
+## Recette simple
+### Ingrédients
+- 2 ormeaux vivants
+- 2 cuillères à soupe de gros sel pour le frottage
+- 500 ml d'eau très froide avec 15 g de sel
+- Des glaçons
+- 1 petit concombre
+- Sauce de soja et wasabi
+
+### Étapes
+1. Saupoudrez la chair de gros sel et brossez jusqu'à ce que la couche sombre et visqueuse parte.
+2. Rincez, décoquillez avec une grosse cuillère, ôtez les viscères et la bouche dure.
+3. Coupez la chair en cubes d'environ 1,5 centimètre.
+4. Versez l'eau salée et les glaçons dans un bol, ajoutez l'ormeau et le concombre coupé.
+5. Servez immédiatement avec la sauce de soja et le wasabi.
+
+## Recette détaillée
+Gardez les viscères pour une sauce seulement après les avoir bien cuits, par exemple 3 minutes au saké à couvert.
+
+## Lexique
+- 水貝 (みずがい) ormeau cru à l'eau

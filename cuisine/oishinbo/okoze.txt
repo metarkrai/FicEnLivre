@@ -1,0 +1,61 @@
+nom: Okoze (rascasse venimeuse) : peau frite et fines tranches
+japonais: 虎魚
+litteral: 
+romaji: okoze
+anglais: 
+francais: 
+en_clair: poisson de roche très laid et délicieux : peau en friture, chair en tranches très fines
+autres_noms: 
+theme: poisson-cru
+liens: nuoc-mam, fugu, anisakis, poisson-decoupe
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: friture, sashimi
+tome: 13
+chapitre: 117
+pages: 105-117
+episode: 
+image: t13-okoze-usuzukuri.jpg
+planches: t13-okoze-vivant.jpg | L'okoze vivant : p.110; t13-okoze-peau.jpg | Retirer la peau : p.110; t13-okoze-filet.jpg | Lever le filet : p.110; t13-okoze-friture.jpg | Frire la peau : p.110; t13-okoze-peau-frite.jpg | Peau frite et sa sauce : p.111; t13-okoze-usuzukuri.jpg | Chair en tranches fines : p.111
+statut: à vérifier
+resume: La peau est ôtée et frite à part, pour son moelleux gélatineux ; la chair est servie en tranches fines avec une sauce ponzu.
+note_interne: Chapitre 料理と絵ごころ. Proportions de la sauce et températures reconstituées, non testées.
+sources: https://tsurihack.com/2003 ; https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
+verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+L'okoze est un poisson de fond au physique grotesque et à la chair raffinée. Plutôt que de le frire entier, le cuisinier du manga sépare la peau et la chair : la première est frite, la seconde taillée fine.
+
+## Technique
+- La peau est retirée d'un bloc, lavée et séchée, puis frite : croustillante dehors, élastique dedans.
+- La chair ferme se coupe en usuzukuri (tranches presque transparentes), comme le [[fugu]].
+- Accords : une sauce au [[nuoc-mam]] pour la peau frite ; momiji-oroshi (daikon râpé au piment) et ponzu (soja et agrume) pour la chair.
+
+## À savoir
+**Les épines sont venimeuses**, même sur le poisson mort : faites préparer le poisson par le poissonnier. En France, la rascasse se traite de la même façon. Pour la consommer crue, congelez d'abord les filets 7 jours à la maison (voir [[anisakis]]).
+
+## Recette simple
+### Ingrédients
+- 1 rascasse de 600 à 800 g, épines ôtées et peau levée par le poissonnier
+- 3 cuillères à soupe de fécule
+- Huile de friture
+- 2 cuillères à soupe de nuoc-mam, 2 d'eau, 1 de jus de citron et 1 cuillère à café de sucre
+- Sauce ponzu et daikon râpé avec un peu de piment pour la chair
+
+### Étapes
+1. Lavez la peau, épongez-la parfaitement et coupez-la en bouchées de 3 centimètres.
+2. Enrobez-la de fécule et secouez bien pour ne garder qu'un voile.
+3. Faites frire à 170 °C environ 3 minutes, à couvert partiel car la peau éclate.
+4. Mélangez le nuoc-mam, l'eau, le citron et le sucre, et servez la peau bien chaude avec cette sauce.
+5. Taillez les filets (décongelés au froid) en tranches très fines, couteau presque à plat, et disposez-les en rosace.
+6. Servez la chair avec le daikon pimenté et la sauce ponzu.
+
+## Recette détaillée
+La tête et les arêtes donnent un excellent bouillon : blanchissez-les, puis faites frémir 20 minutes avec une feuille de kombu.
+
+## Lexique
+- 虎魚 (おこぜ) okoze
+- 唐揚げ (からあげ) friture à la fécule
+- 薄造り (うすづくり) sashimi très fin

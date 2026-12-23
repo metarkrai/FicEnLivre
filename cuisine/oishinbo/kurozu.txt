@@ -1,0 +1,57 @@
+nom: Kurozu (vinaigre noir de riz)
+japonais: 黒酢
+litteral: 
+romaji: kurozu
+anglais: 
+francais: vinaigre noir
+en_clair: vinaigre de riz ambré, fermenté dehors dans des jarres à Kagoshima
+autres_noms: 
+theme: su
+liens: su, koji
+pays: Japon
+saveur: acide
+familles: fermentation
+type: fabrication
+etiquettes: fermentation, kagoshima
+tome: 13
+chapitre: 118
+pages: 142-148
+episode: 
+image: t13-kurozu-jarres.jpg
+planches: t13-kurozu-jarres.jpg | Champ de jarres : p.143; t13-kurozu-koji-riz.jpg | Ensemencer le riz de kōji : p.144; t13-kurozu-koji-salle.jpg | Remuer le kōji en chambre chaude : p.144; t13-kurozu-mise-en-jarre.jpg | Verser le kōji dans la jarre : p.145; t13-kurozu-furikoji.jpg | Voile de kōji à la surface : p.145; t13-kurozu-remuer.jpg | Remuer la jarre : p.146; t13-kurozu-louche.jpg | Le vinaigre à la louche : p.147
+statut: à vérifier
+resume: Riz cuit à la vapeur, kōji et eau dans des jarres posées en plein air : un an plus tard, un vinaigre doux et profond.
+note_interne: Le manga précise que le riz est blanchi (crainte des résidus dans le son) ; les producteurs actuels utilisent aussi du riz peu poli ou complet.
+sources: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/tubozukurikurozu.html ; https://www.muji.com/jp/ja/store/articles/shokoku/14621
+verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Vinaigre de riz produit à Fukuyama, dans la préfecture de Kagoshima. Des milliers de jarres en terre restent dehors toute l'année ; le climat doux suffit à conduire la fermentation. Il est rond, peu piquant, et fonce en vieillissant.
+
+## Technique
+- On ensemence du riz cuit à la vapeur avec le [[koji]] (moisissure de fermentation), développé jusqu'à devenir bien jaune.
+- On met dans la jarre le kōji, le riz vapeur et l'eau.
+- On saupoudre à la surface un voile de kōji sec (furikōji) : ce couvercle vivant protège des microbes indésirables.
+- On surveille et on remue ; une jarre qui tourne mal est repérée par une pierre posée sur le couvercle.
+- Fermentation et maturation durent au moins un an dans la méthode traditionnelle.
+
+## À savoir
+La fabrication maison n'est pas conseillée (contaminations). Pour cuisiner, remplacez-le par un vinaigre de riz brun, ou à défaut un vinaigre de riz avec une pointe de balsamique clair.
+
+## Recette simple
+### Ingrédients
+- 1 cuillère à soupe de kurozu
+- 5 cuillères à soupe d'eau fraîche
+- 1 cuillère à café de miel, facultatif
+
+### Étapes
+1. Versez le vinaigre noir dans un verre, ajoutez le miel et mélangez jusqu'à dissolution.
+2. Complétez avec l'eau fraîche et des glaçons, puis buvez au cours d'un repas.
+
+## Recette détaillée
+En sauce pour des raviolis : 1 part de kurozu pour 1 part de sauce de soja et un peu de gingembre en fils.
+
+## Lexique
+- 黒酢 (くろず) vinaigre noir
+- 壺 (つぼ) jarre
+- 振り麹 (ふりこうじ) kōji saupoudré en surface

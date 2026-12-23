@@ -7,17 +7,17 @@ francais: ormeau séché
 en_clair: ormeau séché au soleil puis réhydraté, bien plus parfumé que frais
 autres_noms: 干鮑, 乾鮑, 明鮑
 theme: 
-liens: kanbutsu, awabi-mushi, tokobushi, poisson-decoupe
+liens: kanbutsu, awabi-mushi, tokobushi, poisson-decoupe, awabi
 pays: Japon
 saveur: salé, umami
 familles: coquillage
 type: ingrédient
 etiquettes: ormeau, séché, goto, nagasaki, chine, réhydratation
-tome: 10
+tome: 10, 13
 chapitre: 90
 episode: 
 image: t10-awabi-sec-plat.jpg
-planches: t10-awabi-sec-plat.jpg | Ormeaux séchés ; t10-awabi-namako-secs.jpg | Ormeaux et concombres de mer séchés ; t10-awabi-kimo.jpg | Foie d'ormeau
+planches: t10-awabi-sec-plat.jpg | Ormeaux séchés ; t10-awabi-namako-secs.jpg | Ormeaux et concombres de mer séchés ; t10-awabi-kimo.jpg | Foie d'ormeau; t13-awabi-seche-braise.jpg | Ormeaux séchés braisés : p.185; t13-awabi-seche-tranche.jpg | Tranche d'ormeau séché braisé : p.186
 statut: à vérifier
 resume: Séché puis longuement réhydraté, l'ormeau libère un parfum et une profondeur qu'il n'a pas frais, et se mange en soupe, en riz ou braisé.
 note_interne: Le chapitre cite les îles Gotō de Nagasaki comme zone de production d'ormeau séché pour la Chine. La chair fraîche est simplement croquante ; le séchage et la cuisson libèrent une saveur plus complexe.
@@ -35,6 +35,9 @@ L'ormeau séché (hoshi-awabi) est un produit chinois et japonais de luxe : ouve
 
 ## Repères
 Les mêmes séchés (ormeaux, concombres de mer) se font aussi en Chine ; voir [[kanbutsu]].
+
+## Braisé à la chinoise (tome 13)
+Réhydraté puis mijoté longuement, servi entier sur un lit de légumes en filaments : le goût est bien plus concentré que celui de l'ormeau frais.
 
 ## Lexique
 - 干し鮑 (ほしあわび) ormeau séché

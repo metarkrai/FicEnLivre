@@ -1,0 +1,65 @@
+nom: Saba-zushi (sushi pressé au maquereau)
+japonais: 鯖寿司
+litteral: 
+romaji: saba-zushi
+anglais: 
+francais: 
+en_clair: rouleau de riz vinaigré surmonté de maquereau mariné, emballé dans le kombu
+autres_noms: 
+theme: riz
+liens: saba, su, anisakis, nigirizushi
+pays: Japon
+saveur: salé
+familles: poisson, riz
+type: plat
+etiquettes: kyoto, mariné
+tome: 13
+chapitre: 118
+pages: 127-152
+episode: 
+image: t13-sabazushi-rouleau.jpg
+planches: t13-sabazushi-rouleau.jpg | Rouleau enveloppé de kombu : p.134; t13-sabazushi-tranche.jpg | Une tranche : p.134; t13-sabazushi-marinade.jpg | Filets dans le plat, vinaigre noir : p.149; t13-sabazushi-vinaigre.jpg | Verser le vinaigre sur les filets : p.149; t13-sabazushi-fini.jpg | Le saba-zushi terminé : p.152
+statut: à vérifier
+resume: La spécialité de Kyōto : maquereau salé puis vinaigré, posé sur du riz à sushi et enveloppé d’une feuille d’algue kombu.
+note_interne: Chapitre 柔らかい酢. Le manga attribue l'intoxication à un vinaigre de synthèse qui pénètre mal : faux, le vinaigre, même pur, ne tue pas l'anisakis ; corrigé sans l'afficher.
+sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf ; https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/anisakis.html ; https://cookpad.com/jp/recipes/19080106
+verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Un long pain de riz vinaigré coiffé d'un filet de maquereau, roulé dans une feuille de kombu (algue) et tranché au moment de servir. C'est un plat de fête à Kyōto, notamment en été.
+
+## Technique
+Dans le manga, les filets sont salés 3 à 4 heures, rincés au vinaigre puis laissés 30 à 40 minutes dans un bon [[su|vinaigre de riz]]. Le vinaigre raffermit et parfume, le sel tire l'eau.
+
+## À savoir
+**Le vinaigre et le sel ne tuent pas l'[[anisakis]]**, ver parasite fréquent du maquereau, même avec un excellent vinaigre. Avant toute préparation crue ou marinée, congelez les filets 7 jours dans un congélateur ménager (conseil de l'Anses). Le maquereau s'abîme aussi très vite : achetez-le ultra-frais et gardez-le au froid. Femmes enceintes, jeunes enfants et personnes fragiles : s'abstenir.
+
+## Recette simple
+### Ingrédients
+- 2 filets de maquereau très frais, avec la peau (environ 300 g), préalablement congelés 7 jours
+- Du gros sel, assez pour couvrir les filets (environ 40 g)
+- 200 ml de vinaigre de riz pour rincer et mariner
+- 300 g de riz rond japonais cru
+- 50 ml de vinaigre de riz, 25 g de sucre et 7 g de sel pour assaisonner le riz
+- 1 grande feuille de kombu attendrie au vinaigre, ou du kombu blanc (shiraita kombu)
+
+### Étapes
+1. Décongelez les filets au réfrigérateur, couvrez-les de sel des deux côtés et laissez au froid 3 heures.
+2. Rincez le sel avec un peu de vinaigre, essuyez, puis faites mariner les filets 40 minutes au réfrigérateur.
+3. Retirez les arêtes à la pince et la fine pellicule de peau en tirant depuis le côté de la tête.
+4. Cuisez le riz, arrosez-le du mélange vinaigre, sucre et sel, mélangez en coupant et laissez tiédir.
+5. Sur un film, posez le maquereau peau en dessous, ajoutez le riz en boudin, puis serrez fortement.
+6. Entourez de kombu et d'un film, pressez une heure au frais, puis tranchez avec une lame mouillée.
+
+## Recette détaillée
+Égalisez l'épaisseur du filet en prélevant la partie la plus charnue pour combler les creux. Ôtez le kombu avant de manger s'il est dur. À consommer dans la journée.
+
+## Repères
+Deux maquereaux se vendent au Japon : le ma-saba, meilleur en automne, et le goma-saba, tacheté, qui prend le relais en été.
+
+## Lexique
+- 鯖 (さば) maquereau
+- 寿司 (すし) sushi
+- 真鯖 (まさば) maquereau commun
+- ごま鯖 maquereau tacheté
+- 昆布 (こんぶ) algue kombu

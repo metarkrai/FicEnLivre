@@ -206,3 +206,9 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - taiyaki : pâte et temps de cuisson vérifiés sur un site de cuisine japonais ; la version du Ja-pan 9 (pâte de patate douce au sucre de coco) est reconstituée, le manga ne donne aucune quantité.
 - soda-bread-irlandais : recette classique vérifiée ; variante à la levure du manga (p.34) sans quantité, 3 g de levure et 1 h de pousse reconstitués.
 - Soda bread : chapitre exact de la page 34 à confirmer.
+
+## Tome 13 (23/12/2026)
+- Recettes du tome : quantités, durées et températures reconstituées, aucune testée (sabazushi, hamo, okoze, somen, awabi, awabi-mizugai, awabi-steak, ail, kurozu en boisson).
+- kurozu : le manga dit riz blanchi ; des producteurs emploient aussi du riz peu poli ou complet.
+- okoze : source faible sur les épines venimeuses (un seul site de pêche).
+- Numéros de chapitre 112-121 déduits.

@@ -1,0 +1,67 @@
+nom: Sōmen (nouilles fines) et sauce à la prune salée
+japonais: 素麺
+litteral: 
+romaji: sōmen
+anglais: 
+francais: 
+en_clair: nouilles de blé très fines, étirées à la main, servies glacées
+autres_noms: 
+theme: nouilles
+liens: umeboshi, dashi, tai-somen, riz-et-nouilles
+pays: Japon
+saveur: salé
+familles: nouilles
+type: plat
+etiquettes: été, nara, maturation
+tome: 13
+chapitre: 119
+pages: 153-172
+episode: 
+image: t13-somen-service.jpg
+planches: t13-somen-petrir.jpg | La pâte enroulée dans la cuve : p.165; t13-somen-rouleaux.jpg | Étirage aux rouleaux : p.165; t13-somen-etirage.jpg | Étirage entre deux bâtons : p.165; t13-somen-sechage.jpg | Séchage au soleil : p.166; t13-somen-caisses.jpg | Maturation en caisses : p.166; t13-somen-nouer.jpg | Nouer un bout de la botte : p.169; t13-somen-cuisson.jpg | Cuisson à grande eau : p.169; t13-somen-rincer.jpg | Rincer en tenant le nœud : p.169; t13-somen-couper.jpg | Couper sous le nœud : p.169; t13-somen-nids.jpg | Petits nids d'une bouchée : p.169; t13-somen-umeboshi.jpg | Prune tamisée délayée au dashi : p.170; t13-somen-service.jpg | Trempage dans la sauce : p.170
+statut: à vérifier
+resume: Les sōmen de Miwa, étirés à la main, mûris en caisse, noués avant cuisson et trempés dans un bouillon à la prune salée.
+note_interne: Chapitre 涼風そうめん. Proportions de la sauce reconstituées. Le manga décrit un cœur creux comme le macaroni : non repris, non vérifié.
+sources: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/miwa_soumen.html ; https://macaro-ni.jp/55225 ; https://delishkitchen.tv/recipes/252389963746772190
+verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Nouilles de blé filiformes, mangées froides en été. Les meilleures sont **étirées à la main** (tenobe) l'hiver, comme celles de Miwa, près de Nara.
+
+## Technique
+- La pâte est pétrie, roulée en corde, étirée en plusieurs fois avec un peu d'huile, puis tendue entre deux bâtons et séchée au soleil, les fils séparés par de longues baguettes.
+- Les bottes mûrissent en caisses : après une saison des pluies (yaku), la texture gagne en fermeté. Les lots de deux ou trois ans sont les plus prisés.
+- Astuce de cuisson : **nouer un bout de chaque botte avec un fil de coton**. Les nouilles restent parallèles, se coupent au ras du nœud et se prennent sans emmêlement.
+
+## À savoir
+Une nouille étirée à la main est lisse, brillante, de couleur crème. Rincez-la vigoureusement : on enlève ainsi l'amidon, le sel et l'huile de surface.
+
+## Recette simple
+### Ingrédients
+- 200 g de sōmen (4 bottes) pour 2 personnes
+- Du fil de cuisine en coton
+- 2 prunes salées (umeboshi)
+- 300 ml de dashi
+- 1 cuillère à soupe de sauce de soja et 1 de mirin (vin de riz doux)
+- Feuilles de shiso ou ciboule, facultatif
+
+### Étapes
+1. Portez dashi, soja et mirin à frémissement 1 minute, puis refroidissez complètement au réfrigérateur.
+2. Dénoyautez les prunes, passez la chair au tamis et délayez-la dans le bouillon froid.
+3. Nouez chaque botte à une extrémité avec le fil, en serrant sans casser les nouilles.
+4. Plongez dans 2 litres d'eau bouillante et cuisez 1 à 2 minutes, selon le paquet.
+5. Rincez sous l'eau froide en tenant le côté noué, puis égouttez sans tordre.
+6. Coupez sous le nœud, formez de petits nids d'une bouchée et posez-les sur de l'eau glacée.
+7. Trempez chaque nid dans la sauce à la prune au moment de manger.
+
+## Recette détaillée
+La sauce se prépare la veille. La prune salée et le froid réveillent l'appétit les jours de chaleur ; elle est déjà salée, goûtez avant d'ajouter du soja.
+
+## Repères
+Miwa, dans la préfecture de Nara, passe pour le berceau du sōmen. Hyōgo et l'île de Shōdoshima en sont d'autres grands centres.
+
+## Lexique
+- 素麺 (そうめん) nouilles fines
+- 手延べ (てのべ) étiré à la main
+- 厄 (やく) maturation de l'été
+- つけ汁 sauce pour tremper

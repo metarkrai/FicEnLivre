@@ -1,0 +1,56 @@
+nom: Steak d’ormeau
+japonais: アワビのステーキ
+litteral: 
+romaji: awabi no sutēki
+anglais: 
+francais: steak d’ormeau
+en_clair: ormeau entier quadrillé et poêlé au beurre
+autres_noms: 
+theme: 
+liens: awabi
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: ormeau, poêlé
+tome: 13
+chapitre: 120
+pages: 187-189
+episode: 
+image: t13-awabi-steak-plat.jpg
+planches: t13-awabi-steak-plat.jpg | Le steak d'ormeau : p.188; t13-awabi-steak-coupe.jpg | La coupe à table : p.189
+statut: à vérifier
+resume: Un ormeau entier, incisé en croisillons et poêlé au beurre, dans le style d’un chef français au bord de la mer.
+note_interne: Temps de cuisson reconstitués, à tester.
+sources: https://delishkitchen.tv/curations/6203 ; https://figaronautisme.meteoconsult.fr/actus-nautisme-lifestyle/2025-10-24/82212-les-ormeaux-le-luxe-discret-de-la-cote-a-la-poele-ou-en-carpaccio
+verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+L'ormeau entier est incisé en quadrillage puis saisi comme une pièce de viande. La surface dore, l'intérieur reste juteux et tendre.
+
+## Technique
+Les croisillons empêchent la chair de se rétracter et font pénétrer la chaleur. Attendrir en tapant doucement avant cuisson aide aussi.
+
+## À savoir
+Une surcuisson vive durcit : saisir vite, puis finir à feu très doux à couvert si l'ormeau est épais.
+
+## Recette simple
+### Ingrédients
+- 2 ormeaux d'environ 150 g avec la coquille
+- 20 g de beurre
+- 1 cuillère à soupe d'huile
+- 2 cuillères à soupe de vin blanc
+- Citron, sel et poivre
+
+### Étapes
+1. Brossez les ormeaux au gros sel, décoquillez-les, retirez viscères et bouche, puis essuyez-les.
+2. Tapez-les légèrement au rouleau à travers un linge et incisez une face en croisillons de 3 millimètres.
+3. Saisissez dans l'huile chaude, face incisée en premier, 1 minute de chaque côté.
+4. Ajoutez le beurre et le vin, couvrez et laissez à feu très doux 3 minutes.
+5. Salez, poivrez, arrosez du jus et de citron, puis tranchez à table.
+
+## Recette détaillée
+Le foie, haché et bien cuit dans le beurre restant, puis monté avec un trait de citron, donne une sauce.
+
+## Lexique
+- ステーキ (sutēki) steak
