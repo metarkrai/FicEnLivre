@@ -17,7 +17,7 @@ tome: 6
 chapitre: 
 episode: 24
 image: y06-pain-rustique-four.jpg
-planches: y06-rustique-four.jpg | Les pains rustiques au four : p.121; y06-rustique-mie.jpg | Un pain rustique doré : p.124; y06-farine-secrete.jpg | Une farine moulue en meule : p.133; y06-pain-rustique-pierre.jpg | Le pain rustique de Kanmuri, comme une pierre : p.123 : p.123; y06-rustique-mains.jpg | Un pain rustique tenu à deux mains avant de le goûter : p.125 : p.125; y06-moulin-soisson.jpg | Le moulin à vent et le blé Soisson : p.132 : p.132
+planches: y06-rustique-four.jpg | Les pains rustiques au four : p.121; y06-rustique-mie.jpg | Un pain rustique doré : p.124; y06-farine-secrete.jpg | Une farine moulue en meule : p.133; y06-pain-rustique-pierre.jpg | Le pain rustique de Kanmuri, comme une pierre : p.123; y06-rustique-mains.jpg | Un pain rustique tenu à deux mains avant de le goûter : p.125; y06-moulin-soisson.jpg | Le moulin à vent et le blé Soisson : p.132
 statut: à vérifier
 resume: Pain peu façonné à mie ouverte.
 note_interne: Tome 6 p.121-133 : pain très hydraté, à la mie collante comme un gâteau de riz ; blé de Soissons (variété française) moulu en moulin. Levure marine « RAS » du manga : non reproductible, non retenue. Le gluten ajouté vient d'une première pâte lavée (voir lavage-gluten).

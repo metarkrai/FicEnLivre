@@ -20,7 +20,7 @@ note_interne: Tome 4 (p.41-62) : Azuma cuit la pâte à biscuit et la pâte à p
 sources: Hitachi et Toshiba (proportions de pâte à biscuit et de pain) ; voir la fiche melon-pan
 verification: 07/12/2026, reconstitué
 image: y04-melon-pan-g1.jpg
-planches: y04-melon-mixeur.jpg | Le melon passé au mixeur : p.50; y04-melon-pate-fouet.jpg | Mélanger la pâte et le jus de melon : p.53; y04-melon-trois-pates.jpg | Les éléments du melon pan : pâte à pain, crème et pâte à biscuit : p.57 : p.57; y04-melon-coupe-creme.jpg | Melon pan coupé : une crème couleur melon entre les deux pâtes : p.58 : p.58; y04-melon-parfait.jpg | Le melon pan « parfait » : p.61 : p.61; y04-melon-jus-double.jpg | Melon pan au double de jus de melon : p.63 : p.63; y04-melon-entier.jpg | Un melon entier, avant le mixeur : p.49 : p.49
+planches: y04-melon-mixeur.jpg | Le melon passé au mixeur : p.50; y04-melon-pate-fouet.jpg | Mélanger la pâte et le jus de melon : p.53; y04-melon-trois-pates.jpg | Les éléments du melon pan : pâte à pain, crème et pâte à biscuit : p.57; y04-melon-coupe-creme.jpg | Melon pan coupé : une crème couleur melon entre les deux pâtes : p.58; y04-melon-parfait.jpg | Le melon pan « parfait » : p.61; y04-melon-jus-double.jpg | Melon pan au double de jus de melon : p.63; y04-melon-entier.jpg | Un melon entier, avant le mixeur : p.49
 statut: à vérifier
 resume: Pain brioché et croûte biscuitée cuits à part puis assemblés avec une pâte de melon.
 
