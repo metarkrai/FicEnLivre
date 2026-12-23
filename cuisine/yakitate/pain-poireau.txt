@@ -12,12 +12,16 @@ saveur:
 familles: pain
 type: plat
 etiquettes: 
-tome: 
+tome: 16
 chapitre: 
 episode: 
-image: 
+image: y16-negi-repiquage.jpg
+planches: y16-negi-repiquage.jpg | Arraché, couché puis repiqué, il pousse courbé : p.180; y16-negi-courbe.jpg | Le poireau courbé de Yokosawa : p.182
 statut: à vérifier
 resume: Pain au long oignon vert d’Akita.
 
 ## L'essentiel
 Le magari-negi pousse couché puis se courbe ; il est doux et tendre. Il est blanchi avant d'être associé au pain.
+
+## Repères
+La variété courbée de Yokosawa, à Ōmagari, est d’abord plantée droite, puis arrachée et repiquée en biais : elle se redresse vers la lumière et prend sa courbe. Le manga la décrit comme très tendre et d’odeur délicate.

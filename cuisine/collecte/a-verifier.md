@@ -245,3 +245,9 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 ## Yakitate tome 14 (23/12/2026)
 - Recettes non testées : donut cuit-frit-recuit, bagel au riz (hydratation avec riz cuit à ajuster).
 - Sucre « nabefuchi » non confirmé.
+
+## Yakitate, tome 16
+- curry-pan-mangue : garniture à la viande hachée adaptée (le manga utilise une demi-glace) ; non testé.
+- pain-haniwa : version au gaufrier, non testée ; nom japonais du sel « Mancho salt » non retrouvé.
+- udon-foule : quantités recoupées, non testées.
+- pain-poireau : « blanchi avant d’être associé au pain » (texte antérieur) non vu dans le tome 16.

@@ -7,7 +7,7 @@ francais: liste des Ja-pan
 en_clair: tous les pains numérotés d'Azuma et les pains des matchs
 autres_noms: 
 theme: 
-liens: soda-bread-irlandais, pain-d-epices-kai, pain-lait-de-soja, pain-autocuiseur, pain-micro-ondes, pain-vert-matcha, taiyaki, ja-pan-10, choco-cornet, pain-castella, pain-kamaboko, pain-beurre-chevre, pain-wasabi, croissant-324, ja-pan-44, ja-pan-51, anpan, kabukiage-pain, melon-pan-japan-58, sando-okonomiyaki, panini-yakisoba, pain-double-gluten, pain-a-la-creme, pain-oursin, pain-poireau, pain-sasa, tarte-biwa, pain-miso, pain-takoyaki, graine-de-chanvre, donut-chanvre, bagel-go-gel, pain-liberation, pain-alexandrie
+liens: soda-bread-irlandais, pain-d-epices-kai, pain-lait-de-soja, pain-autocuiseur, pain-micro-ondes, pain-vert-matcha, taiyaki, ja-pan-10, choco-cornet, pain-castella, pain-kamaboko, pain-beurre-chevre, pain-wasabi, croissant-324, ja-pan-44, ja-pan-51, anpan, kabukiage-pain, melon-pan-japan-58, sando-okonomiyaki, panini-yakisoba, pain-double-gluten, pain-a-la-creme, pain-oursin, pain-poireau, pain-sasa, tarte-biwa, pain-miso, pain-takoyaki, graine-de-chanvre, donut-chanvre, bagel-go-gel, pain-liberation, pain-alexandrie, pain-haniwa, curry-pan-mangue, udon-foule
 pays: Japon
 saveur: 
 familles: pain
@@ -62,7 +62,8 @@ Troisième match (tome 14) : bagel frit au riz gluant de Shadow — [[bagel-go-g
 
 Pains des matchs « Yakitate!! 25 » (un par région) :
 - Ōma : pain à l'oursin façon chawanmushi (tome 15, p.116-188) — [[pain-oursin]] ; face à lui, la tarte au thon saisi de Tsubozuka — [[pate-nid-d-abeille]]
-- Saito : pain haniwa à la mangue, au sel de mer et à la gaufre (sans fiche)
+- Saito : pain haniwa à la mangue et à la fleur de sel (tome 16) — [[pain-haniwa]] ; face à lui, le pain au curry et à la mangue de CMAP — [[curry-pan-mangue]]
+- Hors concours (tome 16) : udon de Kanmuri avec la farine du grand-père — [[udon-foule]]
 - Ōmagari : pain tordu au poireau, blanc de poireau et double fondue — [[pain-poireau]]
 - Uppurui (Shimane) : pain au nori, perdu par Azuma — [[nori-cola]], [[rouleau-printemps-nori]] (tome 18)
 - Gero : pain aux feuilles de bambou nain, trois fois — [[pain-sasa]]

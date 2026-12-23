@@ -7,17 +7,18 @@ francais: gluten
 en_clair: réseau élastique de la pâte de blé
 autres_noms: 
 theme: farines
-liens: farines, fermentation, levure, pain-de-mie, pate-tres-hydratee, ameliorants-pain, test-du-pouce, lavage-gluten
+liens: farines, fermentation, levure, pain-de-mie, pate-tres-hydratee, ameliorants-pain, test-du-pouce, lavage-gluten, pain-haniwa
 pays: Japon
 saveur: 
 familles: pain
 type: notion
 etiquettes: pétrissage, élasticité, protéines
-tome: 1, 6
+tome: 1, 6, 16
 chapitre: 1
 pages: 17-18, 116-118, 145
 episode: 
 image: y01-fontaine-farine.jpg
+planches: y16-jus-pate.jpg | Du jus de fruit cru versé dans la pâte : p.80; y16-pate-coulante.jpg | La pâte dont le gluten est détruit : p.126
 statut: à vérifier
 resume: Réseau élastique formé par les protéines du blé quand on pétrit la pâte avec de l'eau.
 note_interne: Tome 6 : lavage de la pâte pour garder le gluten (p.116-118, vrai procédé) et gluten vital ajouté aux céréales autres que le blé (p.145). Les effets de croustillance sur la croûte et le « gluten vital » de Harvard sont des affirmations du manga, non retenues. Le tome 1 montre la formation du gluten au pétrissage à la main, en cinq minutes environ (p.17-18).
@@ -29,6 +30,9 @@ Quand on mélange de la farine de blé et de l'eau, deux protéines s'unissent e
 
 ## Technique
 Un pétrissage à la main prend environ dix à quinze minutes. Une pâte très hydratée forme son gluten par plis plutôt que par pétrissage (voir [[pate-tres-hydratee]]). Le test du doigt montre si le réseau est assez élastique (voir [[test-du-pouce]]).
+
+### Fruits crus et pâte à pain
+Le jus cru de figue, de poire, de kiwi ou de papaye contient des enzymes qui découpent le gluten : la pâte s’effondre et ne se pétrit plus. Si l’on veut ce fruit dans un pain, on cuit d’abord le jus. Dans le tome 16, Azuma s’en sert au contraire exprès pour obtenir une pâte coulante ([[pain-haniwa]]).
 
 ## À savoir
 On peut isoler le gluten en lavant une pâte sous l'eau : l'amidon part, il reste une boule élastique (voir [[lavage-gluten]]). Le gluten de blé vendu en poudre (gluten vital) sert à renforcer les pâtes faites de farines pauvres en gluten, comme l'avoine ou le seigle ; un repère du commerce est de remplacer environ 15 % de la farine par du gluten de blé.

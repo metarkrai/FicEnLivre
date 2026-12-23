@@ -1,0 +1,55 @@
+nom: Udon maison foulés aux pieds, en marmite
+japonais: 手打ちうどん
+romaji: teuchi udon
+anglais: handmade udon hot pot
+francais: 
+en_clair: grosses nouilles de blé servies bouillantes
+autres_noms: nabeyaki udon, hot-pot udon
+theme: pates-patisserie
+liens: farines, gluten
+pays: Japon
+saveur: salé
+familles: pâtes
+type: plat
+etiquettes: 
+tome: 16
+chapitre: 
+pages: 144-154
+episode: 
+image: y16-udon-marmite.jpg
+planches: y16-udon-marmite.jpg | Udon servis bouillants en marmite : p.152; y16-udon-fouler.jpg | Fouler la pâte aux pieds pour la raffermir : p.153; y16-farine-udon.jpg | La farine du grand-père : p.146
+statut: à vérifier
+resume: Avec la farine du grand-père d’Azuma, inadaptée au pain, Kanmuri fait des udon bien fermes.
+note_interne: Le manga ne donne ni quantités ni bouillon.
+sources: https://delishkitchen.tv/recipes/229622419990512095 ; https://www.nisshin.com/entertainment/school/channel/pdf/recipe_03.pdf ; https://www.oisix.com/g6/feature/image/pc_200402_katei_de_kateika_contents_recipe_print_01.pdf
+verification: 2026-12-23, proportions, foulage, repos et cuisson recoupés ; non testé
+
+## L'essentiel
+Les udon demandent une farine de force moyenne (chūrikiko), pas la farine riche en protéines du pain. On foule la pâte dans un sac, aux pieds, pour la raffermir, puis on sert les nouilles bouillantes dans leur marmite.
+
+## À savoir
+La farine à udon forme moins de gluten que la farine à pain : ne pas les confondre. En France, une farine T55 ordinaire ou un mélange moitié farine à gâteau, moitié farine de force dépanne.
+
+## Recette simple
+### Ingrédients
+- 300 g de farine de force moyenne (chūrikiko, ou T55)
+- 140 ml d’eau et 15 g de sel
+- Fécule pour le plan de travail
+- Bouillon : 100 ml de sauce mentsuyu concentrée 3 fois (base toute prête soja et dashi) et 500 ml d’eau
+
+### Étapes
+1. Dissoudre le sel dans l’eau, puis la verser peu à peu sur la farine jusqu’à obtenir des grumeaux humides.
+2. Rassembler la pâte, la glisser dans un sac solide et la fouler avec les talons.
+3. Replier la pâte et la fouler de nouveau, plusieurs fois de suite.
+4. Laisser reposer à température ambiante 1 heure en été, 2 heures en hiver.
+5. Étaler à 3 mm, fariner, replier et couper en lanières de 5 mm.
+6. Cuire 10 à 15 minutes dans beaucoup d’eau bouillante, rincer sous l’eau froide et égoutter.
+7. Réchauffer quelques minutes dans le bouillon, en marmite individuelle, et servir aussitôt.
+
+## Recette détaillée
+- Goûter une nouille pendant la cuisson : la durée dépend de l’épaisseur.
+- Œuf, ciboule ou champignons complètent la marmite ; ce sont des ajouts hors manga.
+
+## Lexique
+- 中力粉 (ちゅうりきこ) chūrikiko : farine de force moyenne
+- 鍋焼きうどん nabeyaki udon : udon cuits et servis dans une petite marmite

@@ -1,0 +1,59 @@
+nom: Pain haniwa à la mangue et à la fleur de sel
+japonais: 
+romaji: 
+anglais: haniwa bread
+francais: 
+en_clair: pâte levée très coulante, cuite en moule autour de mangue congelée
+autres_noms: haniwa ja-pan
+theme: cuisson
+liens: gluten, curry-pan-mangue
+pays: Japon
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: fermentation
+tome: 16
+chapitre: 
+pages: 52-65, 103-140
+episode: 
+image: y16-pain-haniwa.jpg
+planches: y16-pain-haniwa.jpg | Le pain cuit en forme de haniwa : p.106; y16-pate-jus-cru.jpg | La pâte devenue coulante avec le jus de fruit cru : p.80; y16-mangue-gel.jpg | La mangue avant et après congélation : p.55; y16-surgelation.jpg | Congeler vite pour moins abîmer le fruit : p.55; y16-mangue-jus.jpg | Le jus qui s'échappe à la décongélation : p.123; y16-gaufre-essai.jpg | Premier essai en gaufre : p.57; y16-gaufre-fuite.jpg | Le défaut de la gaufre : la mangue gicle : p.60; y16-moule-terre.jpg | Le moule en terre cuite : p.104; y16-entailles.jpg | Les entailles faites à la sortie du four : p.105; y16-entailles-schema.jpg | Les entailles laissent une place à la mangue : p.139; y16-croquer.jpg | Comment croquer sans tout faire gicler : p.140
+statut: à vérifier
+resume: Le pain d’Azuma pour la ville de Saito : entre gaufre et beignet, autour d’un morceau de mangue salé.
+note_interne: Sans numéro de Ja-pan. Les statuettes haniwa et le moule de poterie sont propres au manga : la recette maison passe par le gaufrier, adaptation non testée. La pâte aux jus de fruits crus n’est pas reprise (aucune quantité). Le manga nomme le sel local « Mancho salt » : nom japonais non vérifié.
+sources: https://www.americastestkitchen.com/recipes/1408-yeasted-waffles ; https://www.tasteofhome.com/recipes/overnight-yeast-waffles/print/
+verification: 2026-12-23, pâte à gaufres levée reprise d’America’s Test Kitchen ; version à la mangue non testée
+
+## L'essentiel
+Azuma cuit une pâte presque liquide dans un moule en forme de haniwa, les statuettes funéraires en terre cuite de l’ancien Japon. Au centre, de la mangue mûre congelée et un peu de fleur de sel. Le résultat annoncé est moelleux comme une crêpe épaisse et croustillant comme un beignet japonais.
+
+## Technique
+### Une pâte coulante exprès
+Le jus de fruits crus détruit le gluten (voir [[gluten]]) : la pâte devient fluide comme une pâte à tempura, et la levure continue de la faire lever.
+
+### La mangue congelée
+Une congélation lente déchire les cellules du fruit, qui rend alors beaucoup de jus en dégelant. Plus elle est rapide, moins il y a de dégâts : poser les morceaux à plat sur une plaque en métal. Le gros grain de la fleur de sel absorbe une partie du jus sans trop saler, et fait ressortir le sucre.
+
+## Recette simple
+Version au gaufrier, plus facile que le moule de poterie.
+
+### Ingrédients
+- 280 g de farine T55, 1 cuillère à soupe de sucre, 1 cuillère à café de sel
+- 1,5 cuillère à café de levure de boulanger sèche instantanée
+- 400 ml de lait entier tiède, 110 g de beurre fondu, 2 œufs
+- 200 g de mangue mûre en petits dés, congelés à plat, et quelques pincées de fleur de sel
+
+### Étapes
+1. Mélanger la farine, le sucre, le sel et la levure dans un grand saladier.
+2. Ajouter peu à peu le lait et le beurre tièdes en fouettant, puis les œufs.
+3. Couvrir et laisser au réfrigérateur pendant une nuit (12 à 24 heures).
+4. Huiler le gaufrier chaud, verser la pâte et parsemer de mangue encore congelée salée d’une pincée de fleur de sel.
+5. Refermer et cuire jusqu’à une croûte bien dorée et croustillante.
+
+## Recette détaillée
+- La mangue part encore congelée, juste avant que la croûte se forme.
+- Premier essai en gaufre fine dans le manga : le jus fuit et le fruit gicle à la première bouchée. Des petits dés limitent le problème.
+- Forme haniwa : les entailles des yeux et de la bouche laissent à la mangue une place où sortir quand on croque.
+
+## Lexique
+- 埴輪 (はにわ) haniwa : figurine de terre cuite posée autour des tombes anciennes

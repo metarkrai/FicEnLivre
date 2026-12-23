@@ -1,0 +1,57 @@
+nom: Pain au curry et à la mangue, pané aux cornflakes
+japonais: カレーパン
+romaji: karē-pan
+anglais: mango curry bread
+francais: 
+en_clair: petit pain farci d’un curry épais, pané puis frit
+autres_noms: pain au curry, curry bread, curry pan
+theme: cuisson
+liens: pain-haniwa
+pays: Japon
+saveur: salé
+familles: pain
+type: plat
+etiquettes: 
+tome: 16
+chapitre: 
+pages: 46-95
+episode: 
+image: y16-curry-pan.jpg
+planches: y16-curry-pan.jpg | Pain au curry frit, terminé : p.95; y16-curry-detrempe.jpg | Un curry trop liquide détrempe la pâte : p.73; y16-curry-reduction.jpg | La sauce demi-glace réduite pour perdre son eau : p.73; y16-curry-remuer.jpg | Remuer la sauce épaisse sans la laisser attacher : p.75; y16-mangues.jpg | Mangues mûres de Miyazaki : p.35; y16-cornflakes.jpg | Pétales de maïs à la place de la chapelure : p.90; y16-cornflakes-maison.jpg | Cornflakes maison : bouillir, mixer, étaler, cuire, émietter : p.92; y16-curry-friture.jpg | La friture : p.94; y16-curry-degustation.jpg | Dégustation : p.95
+statut: à vérifier
+resume: Un pain frit farci d’un curry à la mangue très réduit, enrobé de pétales de maïs au lieu de chapelure.
+note_interne: Recette de l’équipe adverse (CMAP), sans numéro de Ja-pan. Le manga part d’une sauce demi-glace au fond de bœuf de Miyazaki ; la recette ci-dessous la remplace par un curry sec à la viande hachée. Cornflakes maison : schéma p.92 seulement, sans quantités, non repris en recette.
+sources: https://delishkitchen.tv/recipes/201950526009508198 ; https://delishkitchen.tv/recipes/308539248313631161
+verification: 2026-12-23, pâte, pousses et friture reprises de la recette Delish Kitchen ; garniture et cornflakes adaptés, non testé
+
+## L'essentiel
+Le karē-pan est un classique des boulangeries japonaises : une pâte à pain refermée sur du curry, panée et frite. Ici la garniture reçoit des dés de mangue mûre et la chapelure est remplacée par des cornflakes écrasés.
+
+## Technique
+### Un curry presque sec
+Le curry servi avec du riz contient beaucoup trop d’eau : enfermé dans la pâte, il la détrempe et elle cuit mal. On le réduit longuement en remuant sans cesse pour qu’il n’attache pas. Les pains bon marché ajoutent plutôt de la chapelure pour boire le liquide.
+
+### La panure aux cornflakes
+Selon le manga, les pétales de maïs boivent moins d’huile à la friture que la chapelure japonaise (panko) et reprennent moins l’humidité ensuite : la croûte reste craquante.
+
+## Recette simple
+### Ingrédients
+- Pâte : 200 g de farine de force (type 45 de gruau ou T65), 1 cuillère à café de levure de boulanger sèche, 1 cuillère à soupe de sucre, 1/2 cuillère à café de sel
+- 30 g d’œuf battu, 100 ml d’eau tiède, 20 g de beurre doux mou
+- Garniture : 200 g de bœuf haché, 1 oignon, 1 cuillère à soupe de curry en poudre, 1/2 cuillère à café de sel, 1 cuillère à soupe de concentré de tomate, 100 g de mangue en petits dés
+- Panure et friture : 1 œuf battu, 60 g de cornflakes nature écrasés, huile neutre
+
+### Étapes
+1. Faire revenir l’oignon haché et la viande, ajouter le curry, le sel et la tomate, puis cuire jusqu’à ce qu’il ne reste plus de jus.
+2. Ajouter la mangue hors du feu, partager en 8 tas et laisser refroidir complètement au réfrigérateur.
+3. Pétrir la farine, la levure, le sucre, le sel, l’œuf et l’eau pendant 10 à 15 minutes, puis incorporer le beurre.
+4. Laisser lever dans un endroit tiède (environ 40 °C) pendant 35 à 40 minutes.
+5. Dégazer, diviser en 8 boules et les laisser reposer 10 minutes sous un linge humide.
+6. Étaler chaque boule en disque de 12 cm, garnir une moitié, replier et souder soigneusement les bords.
+7. Passer dans l’œuf battu puis dans les cornflakes, et laisser gonfler de nouveau pendant 30 minutes environ.
+8. Frire à 170 °C pendant 3 à 4 minutes par face, jusqu’à une belle couleur dorée.
+
+## Recette détaillée
+- Aucune trace de garniture sur les bords, sinon la soudure s’ouvre dans l’huile.
+- Congeler brièvement les tas de garniture facilite le façonnage.
+- Cornflakes maison, d’après le schéma du manga : maïs bouilli puis mixé avec un peu de lait (et de sucre), étalé très fin, cuit à la poêle ou au four, puis émietté. Les quantités et les durées ne sont pas données.
