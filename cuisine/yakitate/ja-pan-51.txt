@@ -1,23 +1,67 @@
-nom: Ja-pan n° 51 « Kai »
-japonais: 
-romaji: 
-anglais: 
-francais: 
-en_clair: pain de sportif
-autres_noms: 
+nom: Ja-pan n° 51 « Kai » (pain noir à l'anguille, aux haricots noirs et au nori)
+japonais: ジャパン51号改
+litteral: « Ja-pan n° 51, version améliorée » (kai, 改, marque une version corrigée ; jeu de mots avec le prénom de Suwabara)
+romaji: Japan gojūichi-gō kai
+anglais: Ja-pan 51 Kai, sports bread with eel, black soybeans and nori
+francais: pain de sportif noir à l'anguille
+en_clair: pain en anneau noir, pâte aux haricots noirs et à l'anguille, roulé dans du nori ; pensé pour les pilotes de F1
+autres_noms: Ja-pan n° 51 amélioré, pain de sportif
 theme: farines
-liens: 
+liens: pain-lait-de-soja, nori-cola, rouleau-printemps-nori, pain-myrtille-yaourt
 pays: Japon
-saveur: 
+saveur: salé, anguille, nori
 familles: pain
 type: plat
-etiquettes: 
-tome: 12
-chapitre: 
+etiquettes: Ja-pan, Monaco Cup, demi-finale, sportif, anguille, haricots noirs, nori, pain noir
+tome: 11
+chapitre: 91-94
+pages: 152-180
 episode: 
-image: 
+image: y11-kai-anneau.jpg
+planches: y11-kai-anneau.jpg | Le Ja-pan 51 Kai : un pain noir en anneau : p.157; y11-kuromame.jpg | Les haricots noirs entiers de la pâte : p.180; y11-nori-paquets.jpg | Le nori, roulé autour du pain : p.158; y11-nori-croustillant.jpg | Le nori perd son croquant si le pain attend : p.159
 statut: à vérifier
-resume: Pain de sportif.
+resume: Version améliorée du pain de sportif d'Azuma pour la demi-finale de la Monaco Cup : pâte noire aux haricots noirs, morceaux d'anguille façon hitsumabushi, nori roulé autour, et de la poudre de soie dans le pain.
+note_interne: Le Ja-pan 51 d'origine (tome 12 dans la liste précédente, évoqué dès le tome 11 p.8 et p.62-66) est un pain à l'ail fait pour la sœur d'Azuma, sprinteuse, avec de la poudre de soie vue à la télévision (p.180). Le « Kai » est l'amélioration conseillée par Suwabara (p.152-153, jeu de mots sur son prénom) : l'ail est remplacé par l'anguille, les haricots noirs et le nori, pour la vue et l'endurance des pilotes de F1. Détails lus : anneau noir façon anguille ou pneu (p.155-157), nori roulé et à manger tout de suite car il perd son croquant (p.159), haricots noirs riches en anthocyanes, morceaux d'anguille saupoudrés comme dans un hitsumabushi (p.169-173), poudre de soie (sasamayu, cocons du ver à soie, p.171-173) non retenue dans la recette : produit introuvable et sans équivalent sûr. Gags non repris : perruque de nori de Pierrot (p.162-166), bonus de fin de tome. Les quantités ne sont pas dans le manga : reconstituées d'après une pâte à pain aux haricots noirs et le mode de réchauffage d'un kabayaki du commerce, à tester.
+sources: Manga tome 11 p.152-180 ; Delish Kitchen, « 黒豆塩パン » (200 g de farine forte, 2 c. à café de sucre, ½ c. à café de sel, 3 g de levure, 80 ml de lait, 60 ml d'eau, 15 g de beurre, 120 g de haricots noirs cuits, pour 6 pains) ; Delish Kitchen, « うなぎ丼 » et « ひつまぶし » (kabayaki du commerce réchauffé avec du saké, coupé en lanières)
+verification: 23/12/2026, scènes relues dans le tome 11 ; recette reconstituée, à tester
 
 ## L'essentiel
-Ingrédients pour l'endurance et la vue : anguille, nori, haricots noirs, poudre de soie.
+Après le Ja-pan 51 d'origine, un pain à l'ail pour sportifs, Azuma construit avec Suwabara une version « Kai » pour la demi-finale de la Monaco Cup, face à l'équipe française de Kayser. La pâte est noire, car elle est pétrie avec des haricots noirs (kuromame), riches en pigments utiles à la vue. Des morceaux d'anguille y sont semés comme dans un hitsumabushi, et le tout est façonné en anneau puis roulé dans du nori. La poudre de soie, dont raffolent les sportifs japonais, complète la liste dans le manga.
+
+## Technique
+Le nori n'a qu'un défaut : il devient mou et caoutchouteux s'il reste en contact avec une pâte humide. Le manga insiste donc pour rouler le pain juste avant de le servir et le manger tout de suite. Les haricots noirs cuits donnent à la fois la couleur grise-noire et une saveur sucrée à la mie ; bien les égoutter avant de les pétrir, sinon la pâte devient collante. L'anguille d'un kabayaki du commerce est déjà cuite : on la réchauffe, on la découpe en petits morceaux et on l'incorpore à la fin, sans la cuire à nouveau longtemps.
+
+## À savoir
+- La poudre de soie (sasamayu, cocons de ver à soie broyés) n'est pas vendue comme ingrédient de boulangerie en France : la recette s'en passe.
+- L'anguille grillée sucrée-salée (kabayaki) se trouve surgelée ou sous vide dans les épiceries japonaises.
+- Les haricots noirs japonais (kuromame) peuvent être remplacés par du soja noir en conserve, plus ferme et moins sucré.
+
+## Recette simple
+### Ingrédients (pour 6 pains) — quantités reconstituées
+- 200 g de farine de blé T65 ou de force
+- 1 c. à café de sucre, ½ c. à café de sel, 3 g de levure sèche instantanée
+- 80 ml de lait tiède et 60 ml d'eau tiède
+- 15 g de beurre mou
+- 120 g de haricots noirs cuits sucrés (kuromame), bien égouttés
+- 100 g d'anguille grillée sauce kabayaki (1 demi-filet environ), réchauffée avec 1 cuillère à soupe de saké
+- 3 feuilles de nori
+
+### Étapes
+1. Mélanger la farine, le sucre, le sel et la levure, puis ajouter le lait et l'eau tièdes et pétrir quelques minutes jusqu'à une pâte homogène.
+2. Incorporer le beurre et pétrir 10 à 15 minutes jusqu'à ce que la pâte soit lisse et élastique.
+3. Ajouter les haricots noirs égouttés et la moitié de l'anguille coupée en petits dés, pétrir juste assez pour les répartir, puis laisser lever 1 heure à 28 °C jusqu'à doubler de volume.
+4. Dégazer, diviser en 6 pâtons, rouler chacun en boudin de 25 cm et souder les extrémités pour former un anneau, déposer sur une plaque et laisser lever 30 à 40 minutes.
+5. Enfourner à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 15 minutes (12 à 13 minutes en tournante), puis laisser tiédir sur une grille.
+6. Disposer le reste d'anguille sur chaque anneau, rouler une bande de nori autour de chaque pain juste avant de servir et le manger aussitôt.
+
+## Recette détaillée
+Le manga ne donne pas de quantités : cette recette est une reconstitution à tester. Pour un pain noir plus marqué, on peut remplacer 10 g de farine par 10 g de poudre de nori ou de sésame noir moulu, mais ce n'est pas dans le manga.
+
+## Repères
+Le « Kai » (改) est la marque d'une version améliorée, et sert aussi de clin d'œil au prénom de Suwabara. Le hitsumabushi est le plat d'anguille grillée sur du riz, servi en trois temps, spécialité de Nagoya.
+
+## Lexique
+- 黒豆 (くろまめ) haricot noir (soja noir)
+- 鰻 (うなぎ) anguille
+- 海苔 (のり) algue nori
+- 絹 (きぬ) soie

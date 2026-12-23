@@ -1,0 +1,59 @@
+nom: Pain bleu aux myrtilles et au yaourt (« Blue Lagoon » de Kayser)
+japonais: ブルーベリーとヨーグルトのパン
+litteral: « pain à la myrtille et au yaourt »
+romaji: burūberī to yōguruto no pan
+anglais: blueberry and yogurt bread
+francais: pain aux myrtilles et au yaourt
+en_clair: pain violet-bleu, la pâte étant pétrie avec une sauce de myrtilles mixées au yaourt
+autres_noms: Blue Lagoon, pain bleu de Kayser
+theme: farines
+liens: ja-pan-51, pain-castella
+pays: France
+saveur: sucré, acidulé, myrtille
+familles: pain
+type: plat
+etiquettes: myrtilles, yaourt, pain coloré, anthocyanes, Monaco Cup
+tome: 11
+chapitre: 90-92
+pages: 111-120
+episode: 
+image: y11-pain-bleu.jpg
+planches: y11-myrtille-sauce.jpg | Myrtilles et yaourt mixés en sauce, pétris dans la pâte : p.115; y11-pain-bleu.jpg | Le pain bleu de Kayser : p.120
+statut: à vérifier
+resume: Le pain de la demi-finale de Gran Kayser : une pâte colorée par une sauce de myrtilles mixées avec du yaourt, riche en anthocyanes pour les yeux des pilotes de F1.
+note_interne: Tome 11 p.111-120 et p.143-145. La sauce myrtille-yaourt est la seule partie reproductible à la maison. Non retenus : poudre de perle chinoise (zhen zhu mo) de Kayser, extrait d'hortensia « amacha » ajouté sur la croûte (p.143-145 et page d'information p.198, version non toxique de l'hortensia). Le manga explique que la couleur bleue vient surtout de l'extrait d'hortensia et non des myrtilles seules, qui donnent plutôt un violet clair avec du yaourt (p.144) : cette fiche décrit donc un pain mauve et non un bleu éclatant. Quantités reconstituées, à tester.
+sources: Manga tome 11 p.111-120, 143-145, 198 ; recette de pain au yaourt en machine, Paperblog (yaourt, œuf, farine, levure) ; Delish Kitchen, « 黒豆塩パン » pour la méthode de pétrissage et de façonnage de petits pains
+verification: 23/12/2026, scènes relues ; quantités reconstituées, à tester
+
+## L'essentiel
+Le pain de Gran Kayser dans la demi-finale est un amas de petits pains colorés. Il y mélange une sauce faite de myrtilles mixées avec du yaourt, pétrie dans la pâte : les myrtilles apportent les anthocyanes (bons pour la vue) et le yaourt de la douceur et des protéines. Le manga précise toutefois que seul l'extrait d'hortensia donne le vrai bleu : à la maison, on obtient un pain violet pâle à mauve.
+
+## Technique
+Les pigments de myrtille virent selon l'acidité : le yaourt, acide, les rend plus clairs et plus rosés, et la cuisson les ternit. Pour garder de la couleur, mixer les myrtilles finement avec le yaourt, ne pas surcuire, et cuire à four moyen. Le liquide de la sauce remplace une partie de l'eau ou du lait : en tenir compte pour ne pas détremper la pâte.
+
+## À savoir
+- Dans le manga, la poudre de perle et l'extrait d'hortensia ne sont pas des ingrédients courants et ne sont pas repris ici.
+- Des myrtilles surgelées donnent plus de jus que des fraîches ; les décongeler et égoutter légèrement.
+
+## Recette simple
+### Ingrédients (pour 8 petits pains) — quantités reconstituées
+- 300 g de farine de blé T55 ou de force
+- 100 g de myrtilles fraîches ou surgelées décongelées
+- 100 g de yaourt nature
+- 40 g de sucre, 5 g de sel (1 c. à café), 6 g de levure sèche
+- 1 œuf, 30 g de beurre mou
+- 40 à 60 ml de lait tiède, selon l'humidité de la pâte
+
+### Étapes
+1. Mixer les myrtilles avec le yaourt et le sucre jusqu'à obtenir une sauce lisse et uniforme.
+2. Mélanger la farine, le sel et la levure, ajouter la sauce, l'œuf et le lait tiède, puis pétrir 10 minutes jusqu'à une pâte souple qui se détache du bol.
+3. Incorporer le beurre et pétrir 5 minutes de plus, puis laisser lever 1 heure à 28 °C jusqu'à ce que la pâte double.
+4. Dégazer, diviser en 8 pâtons, les bouler, les laisser reposer 15 minutes puis les façonner en boules et les poser sur la plaque, serrées en grappe, et laisser lever 30 à 40 minutes.
+5. Cuire à 190 °C en chaleur statique (170 °C en chaleur tournante) pendant 15 à 18 minutes (12 à 15 minutes en tournante) jusqu'à légère coloration.
+
+## Recette détaillée
+Le manga ne donne que le principe (myrtilles mixées avec du yaourt, pétries dans la pâte). Pour un pain bien coloré, ne pas dépasser 150 g de purée de myrtilles et de yaourt au total pour 300 g de farine : au-delà, la pâte est difficile à pétrir.
+
+## Lexique
+- ブルーベリー : myrtille (en fait bleuet d'Amérique)
+- アントシアニン : anthocyane, pigment violet des myrtilles
