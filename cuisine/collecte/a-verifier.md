@@ -263,3 +263,11 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 
 ## Yakitate tome 22 (23/12/2026)
 - Recettes non testées : pain-takoyaki (le gonflement et la tenue du dôme ne sont pas garantis), feuilletage-inverse, tarte-biwa, tarte-tatin.
+
+## Tome 18 (23/12/2026)
+- Aucune recette testée ; quantités reconstruites (yukke, tartare, carpaccio, oyakodon, maki, confiture de fraises, marmelade).
+- biere-dry : contenu du manga (1988-89), non vérifié sur le web.
+- steak-tartare : origine du nom donnée par le manga, non vérifiée.
+- tekka-don-zuke : le tome dit quelques minutes de marinade, la version DS 2 à 3 heures (les deux gardées).
+- hosomaki, tekka-don-zuke : congélation du thon (Anses) à confirmer selon l'approvisionnement.
+- gori, gori-shiromiso-wan : pas de recette.

@@ -1,0 +1,58 @@
+nom: Steak tartare
+japonais: タルタルステーキ
+litteral: 
+romaji: tarutaru suteeki
+anglais: 
+francais: 
+en_clair: viande crue hachée au couteau, avec ses condiments
+autres_noms: 
+theme: 
+liens: carpaccio-boeuf, yukke, basashi
+pays: France
+saveur: salé
+familles: viande
+type: plat
+etiquettes: cru, bœuf, cheval
+tome: 18
+chapitre: 生肉勝負!!
+pages: 
+episode: 
+image: t18-tartare-assiette.jpg
+planches: t18-tartare-assiette.jpg | Le tartare et ses garnitures : p.43; t18-tartare-condiments.jpg | Huile d’olive, câpres et condiments : p.44; t18-tartare-seigle.jpg | Pain de seigle : p.43; t18-tartare-tartine.jpg | Sur une tranche de seigle : p.45
+statut: à vérifier
+resume: Viande maigre crue hachée au couteau, câpres, cornichons, oignon, servie avec du pain de seigle.
+note_interne: origine du nom : version du manga, non vérifiée ; recette non testée
+sources: https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs ; https://www.anses.fr/fr/content/que-sont-ehec-et-comment-se-premunir ; https://www.ge.ch/document/41888/telecharger ; https://www.demotivateur.fr/food/recette-tartare-boeuf-conseils-raffine-cuisiner-chef-6494 ; https://www.anses.fr/fr/article/trichinellose-maladie-transmissible-viande-insuffisamment-cuite
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Une viande maigre, hachée au couteau puis battue avec le dos de la lame. Dans le tome, elle est de cheval (la cuisse) ; le bœuf convient aussi.
+
+## Technique
+On retire tout le gras. Autour de la viande : oignon, câpres, cornichons et persil hachés, huile d’olive, sel, poivre et moutarde. On mange le tout sur du pain de seigle grillé.
+
+## À savoir
+La viande de bœuf crue peut porter des bactéries E. coli dangereuses. Elle est déconseillée aux jeunes enfants (surtout avant 5 ans), aux femmes enceintes, aux personnes âgées ou immunodéprimées. Pour elles, faites cuire la viande hachée à 70 °C à cœur.
+
+La viande de cheval crue peut transmettre un parasite (la trichine).
+
+## Recette simple
+### Ingrédients
+- 300 g de rumsteck très frais (2 personnes)
+- 1 c. à soupe d’oignon haché
+- 1 c. à soupe de câpres hachées
+- 3 cornichons
+- 1 c. à soupe de persil haché
+- 1 c. à soupe d’huile d’olive
+- 1 c. à café de moutarde
+- 4 tranches de pain de seigle
+- Sel, poivre
+
+### Étapes
+1. Hachez la viande au couteau le jour même, sur une planche propre.
+2. Hachez finement l’oignon, les câpres, les cornichons et le persil.
+3. Assaisonnez la viande avec l’huile, la moutarde, le sel et le poivre.
+4. Servez aussitôt avec les condiments et le pain de seigle grillé.
+
+## Repères
+Le manga rattache le nom aux cavaliers d’Asie centrale appelés Tatars.

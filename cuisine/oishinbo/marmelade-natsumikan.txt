@@ -1,0 +1,47 @@
+nom: Marmelade de natsumikan
+japonais: 夏みかんのマーマレード
+litteral: 
+romaji: natsumikan no maamareedo
+anglais: 
+francais: 
+en_clair: marmelade d’agrume japonais amer
+autres_noms: 
+theme: 
+liens: confiture-fraise-entiere
+pays: Japon
+saveur: sucré
+familles: fruit
+type: plat
+etiquettes: confiture, conservation, fruit
+tome: 18
+chapitre: 猫とマーマレード
+pages: 
+episode: 
+image: t18-agrumes-coupe.jpg
+planches: t18-agrumes-coupe.jpg | Couper les agrumes : p.80; t18-marmelade-cracker.jpg | Marmelade sur un biscuit : p.80; t18-natsumikan.jpg | Le natsumikan : p.86; t18-natsumikan-zeste.jpg | Émincer l’écorce épaisse : p.86; t18-marmelade-toast.jpg | La marmelade sur une tartine : p.88
+statut: à vérifier
+resume: Marmelade au natsumikan, un agrume à écorce épaisse, très acide.
+note_interne: le manga (1988) cite des traitements des agrumes importés : non repris faute de source actuelle ; recette non testée
+sources: https://www.pref.kyoto.jp/tango/no-tango-nokai/documents/13.pdf
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le natsumikan est un agrume japonais à grosse écorce, avec une peau blanche épaisse et tendre. Sa marmelade est plus pâle que celle d’orange, avec un parfum plus doux et une amertume fraîche.
+
+## Technique
+On émince finement toute l’écorce, peau blanche comprise, puis on la rince en plusieurs eaux pour adoucir l’amertume.
+
+## À savoir
+Comme on mange l’écorce, choisissez des fruits non traités. En France, des oranges amères ou des pomelos peuvent remplacer le natsumikan (le goût change).
+
+## Recette simple
+### Ingrédients
+- 2 natsumikan non traités (ou 2 gros agrumes amers)
+- 400 g de sucre
+
+### Étapes
+1. Lavez les fruits, retirez l’écorce et émincez-la très finement avec sa partie blanche.
+2. Frottez les lanières dans l’eau et changez l’eau 5 à 6 fois.
+3. Retirez les membranes et les pépins, puis mêlez la chair aux écorces pendant 1 heure.
+4. Faites cuire à feu doux jusqu’à ce que l’écorce soit tendre.
+5. Ajoutez le sucre et poursuivez la cuisson jusqu’à la consistance voulue, puis gardez au frais.

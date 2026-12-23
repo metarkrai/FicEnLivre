@@ -12,11 +12,11 @@ saveur: salé
 familles: poisson, légume
 type: plat
 etiquettes: friture, crevette
-tome: 1, 8
+tome: 1, 8, 18
 chapitre: 6
 episode: 2
 image: t01-tempura.jpg
-planches: t01-tempura-g1.jpg | Le plan de travail avant friture ; t01-tempura-g2.jpg | Se rincer les mains ; t01-tempura-g3.jpg | Casser l’œuf dans le bol ; t01-tempura-g4.jpg | Battre la pâte, brièvement ; t01-tempura-g5.jpg | La friture dans la bassine de fonte ; t08-tempura-assiette.jpg | Plateau de tempura et bol de riz
+planches: t01-tempura-g1.jpg | Le plan de travail avant friture ; t01-tempura-g2.jpg | Se rincer les mains ; t01-tempura-g3.jpg | Casser l’œuf dans le bol ; t01-tempura-g4.jpg | Battre la pâte, brièvement ; t01-tempura-g5.jpg | La friture dans la bassine de fonte ; t08-tempura-assiette.jpg | Plateau de tempura et bol de riz; t18-tempura-friture.jpg | La friture : p.103; t18-tempura-grille.jpg | Les crevettes égouttées : p.103; t18-tendon-sauce.jpg | Verser la sauce sur le tendon : p.104; t18-tendon-bol.jpg | Le tendon à l’ouverture : p.105
 statut: à vérifier
 resume: Poissons, crustacés et légumes frits dans une pâte très légère.
 conservation: à consommer tout de suite
@@ -47,6 +47,11 @@ Le froid de la pâte et le peu de mélange limitent le gluten. Le crépitement c
 ## À savoir (tome 8)
 - Un tempura de poisson de rivière se fait avec une huile de sésame blanc pressée, légère (voir [[ayu-tempura]]).
 - Au tome 8, un jeune maître de tempura voit sa clientèle baisser : son tempura est un peu moins croquant et plus gras en bouche que celui de son père ; la pâte plus légère, une friture plus hardie et un bon [[nukazuke]] pour rafraîchir le palais l'aident à retrouver ses clients. Un bol de riz garni de kakiage (beignet de légumes) peut conclure le repas.
+
+## Tendon : la tempura en bol
+Le tome 18 décrit un tendon à la mode de l’Est du Japon : friture à l’huile de sésame, pâte un peu plus épaisse, sauce sucrée-salée plus foncée que celle de la tempura, et couvercle posé un instant pour l’étuver.
+
+Sauce rapide pour 2 bols : 2 c. à soupe de mentsuyu concentré 2 fois, 1 c. à soupe de sauce soja, 1 c. à soupe de mirin, ½ c. à soupe de sucre, 3 c. à soupe d’eau, à chauffer doucement (non testée).
 
 ## Lexique
 - 油 (あぶら) huile

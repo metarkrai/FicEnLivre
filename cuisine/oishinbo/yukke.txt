@@ -1,0 +1,58 @@
+nom: Yukke (tartare de bœuf à la coréenne)
+japonais: ユッケ
+litteral: 
+romaji: yukke
+anglais: 
+francais: 
+en_clair: bœuf cru haché, assaisonné au sésame
+autres_noms: 
+theme: 
+liens: steak-tartare, carpaccio-boeuf, basashi, boeuf-choix
+pays: Corée
+saveur: salé
+familles: viande
+type: plat
+etiquettes: cru, bœuf
+tome: 18
+chapitre: 生肉勝負!!
+pages: 
+episode: 
+image: t18-yukke-plat.jpg
+planches: t18-yukke-plat.jpg | Yukke, feuilles et jaune d’œuf : p.39; t18-yukke-sauternes.jpg | Un vin liquoreux dans la sauce : p.40; t18-yukke-gochujang.jpg | Le gochujang mûri : p.40; t18-sesame-presse.jpg | La presse à huile de sésame : p.40; t18-yukke-poire.jpg | Poire en julienne et jaune d’œuf : p.41; t18-yukke-feuille.jpg | Envelopper dans une feuille : p.41
+statut: à vérifier
+resume: Bœuf maigre cru, sauce soja, sésame et piment, jaune d’œuf et poire.
+note_interne: quantités reconstruites ; recette non testée
+sources: https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs ; https://www.anses.fr/fr/content/que-sont-ehec-et-comment-se-premunir ; https://www.ge.ch/document/41888/telecharger ; https://www.maangchi.com/recipe/yukhoe ; https://honestcooking.com/yukhoe-sesame-soy-and-chili-beef-tartare ; https://www.pref.mie.lg.jp/SHOKUSEI/HP/70500044699.htm
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Du bœuf maigre, débarrassé de tout nerf et de tout gras, haché fin et assaisonné. On le mélange à table avec un jaune d’œuf et de la poire en julienne, puis on l’enveloppe dans une feuille de laitue.
+
+## Technique
+Le personnage choisit du maigre parce que le gras de bœuf ne fond pas en bouche à froid. Sa sauce : sauce soja, huile de sésame, saké, ail et pâte de piment (gochujang), sans sucre.
+
+## À savoir
+La viande de bœuf crue peut porter des bactéries E. coli dangereuses. Elle est déconseillée aux jeunes enfants (surtout avant 5 ans), aux femmes enceintes, aux personnes âgées ou immunodéprimées. Pour elles, faites cuire la viande hachée à 70 °C à cœur.
+
+Au Japon, le bœuf vendu pour être mangé cru doit suivre des règles de préparation réservées aux professionnels.
+
+## Recette simple
+### Ingrédients
+- 200 g de rumsteck très frais (morceau maigre)
+- 1 c. à soupe de sauce soja
+- 1 c. à soupe d’huile de sésame grillé
+- 1 c. à café de gochujang (pâte de piment coréenne fermentée)
+- 1 petite gousse d’ail
+- ½ poire nashi (poire japonaise croquante, ou poire ferme)
+- 1 jaune d’œuf très frais
+- Quelques feuilles de laitue
+
+### Étapes
+1. Placez la viande 30 minutes au congélateur pour la couper plus facilement.
+2. Retirez tout le gras et les nerfs, puis hachez la viande finement au couteau.
+3. Mélangez la sauce soja, l’huile de sésame, le gochujang et l’ail écrasé.
+4. Assaisonnez la viande avec la sauce juste avant de servir.
+5. Posez la poire en julienne et le jaune d’œuf, puis mélangez à table.
+
+## Repères
+Le manga sert avec ce plat un vin blanc liquoreux (Sauternes), un sésame torréfié légèrement puis pressé, et un gochujang mûri trois ans.

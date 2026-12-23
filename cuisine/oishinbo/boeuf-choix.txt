@@ -7,17 +7,17 @@ francais: choisir le bœuf
 en_clair: âge, sexe, élevage et maturation qui font le goût de la viande
 autres_noms: 
 theme: 
-liens: cuissons-et-feu, kochi, matsusaka, umami, kurobuta, steak-charbon-maturation, hamburger, boeuf-nicoise-foie-gras
+liens: cuissons-et-feu, kochi, matsusaka, umami, kurobuta, steak-charbon-maturation, hamburger, boeuf-nicoise-foie-gras, yukke
 pays: Japon
 saveur: 
 familles: viande
 type: notion
 etiquettes: bœuf, maturation, élevage, génisse
-tome: 6, 9
+tome: 6, 9, 18
 chapitre: 51
 episode: 49
-image: 
-planches: 
+image: t18-boeuf-persille.jpg
+planches: t18-boeuf-persille.jpg | Bœuf très persillé en sashimi : p.8; t18-boeuf-persille-gras.jpg | Le réseau de gras du persillé : p.17; t18-gras-thon.jpg | Le gras du thon fond dans la bouche : p.18; t18-gras-boeuf.jpg | Le gras du bœuf fond plus haut : p.18; t18-boeuf-decoupe.jpg | Les morceaux du bœuf : p.39
 statut: à vérifier
 resume: Une génisse qui n'a pas vêlé, élevée au moins trois ans, abattue puis maturée dix à quinze jours : tel est le bœuf que le manga juge bon.
 note_interne: Âge d'abattage (36 mois), femelle jamais vêlée, mâle castré moins bon, aliment maison préféré à l'aliment composé : propos du chapitre, non recoupés. Durée de maturation : le manga dit 10 jours à 2 semaines, les sources officielles donnent 5 à 10 jours en usage courant (Ehime) ou 10 à 15 jours sous vide à 2 °C (Toyama).
@@ -48,6 +48,9 @@ Le bon bœuf du chapitre est une femelle qui n'a jamais vêlé, élevée au moin
 
 ## Repères
 Le bœuf de Miyazaki et le bœuf rouge de Tosa ([[kochi]]) sont les deux bœufs cités dans le chapitre, dans les camps d'entraînement de baseball.
+
+## Persillé ou maigre pour le cru ?
+Le tome 18 déconseille le bœuf très persillé en sashimi : son gras ne fond qu’à chaud et paraît cireux à froid, contrairement à celui du thon. Il réserve le persillé au steak ou au sukiyaki, et prend pour le cru des morceaux maigres de la cuisse.
 
 ## Lexique
 - 牛肉 (ぎゅうにく) bœuf

@@ -1,0 +1,50 @@
+nom: Futomaki (gros rouleau de sushi)
+japonais: 太巻き
+litteral: 
+romaji: futo-maki
+anglais: 
+francais: 
+en_clair: gros rouleau à plusieurs garnitures
+autres_noms: 
+theme: riz
+liens: hosomaki
+pays: Japon
+saveur: salé
+familles: riz, algue, œuf
+type: plat
+etiquettes: sushi
+tome: 18
+chapitre: のり巻き合戦
+pages: 
+episode: 
+image: t18-futomaki-natte.jpg
+planches: t18-futomaki-natte.jpg | Garnir le gros rouleau : p.130; t18-futomaki-tranches.jpg | Tranches de futomaki : p.130
+statut: à vérifier
+resume: Gros maki garni d’omelette, de shiitake, de mitsuba et de flocons de dorade.
+note_interne: recette non testée
+sources: https://macaro-ni.jp/58389?page=7 ; https://delishkitchen.tv/recipes/187157699455091744
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Une feuille entière de nori et plusieurs garnitures, pour un rouleau épais qui montre ses couleurs à la coupe.
+
+## Détail
+La version du tome : des flocons sucrés de dorade faits maison (denbu), une omelette épaisse à la crevette, des shiitake mijotés sucré-salé et du mitsuba blanchi.
+
+## Recette simple
+### Ingrédients
+- 1 feuille de nori par rouleau
+- Environ 250 g de riz à sushi vinaigré
+- 1 petite omelette en bâtonnets
+- 2 shiitake mijotés (champignons japonais)
+- Quelques tiges de mitsuba blanchies
+- 2 c. à soupe de denbu (flocons de poisson blanc sucrés)
+
+### Étapes
+1. Posez le nori sur la natte et étalez le riz en gardant une bande libre au fond.
+2. Rangez les garnitures sur toute la largeur, près du bord du bas.
+3. Roulez en une fois en retenant les garnitures avec les doigts.
+4. Laissez reposer 5 minutes, puis coupez avec un couteau mouillé.
+
+## Recette détaillée
+Denbu maison : pochez 200 g de filet de poisson blanc, retirez peau et arêtes, émiettez-le, essorez, puis desséchez à feu doux avec 1 cuillère à soupe de sucre et une pincée de sel.

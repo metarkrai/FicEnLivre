@@ -1,0 +1,35 @@
+nom: Soupe de gori au miso blanc
+japonais: 鮴の白味噌仕立て
+litteral: 
+romaji: gori no shiromiso-jitate
+anglais: 
+francais: 
+en_clair: soupe de petit poisson au miso blanc doux
+autres_noms: 
+theme: soupe-miso
+liens: gori
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: soupe, Kanazawa
+tome: 18
+chapitre: 不器量な魚
+pages: 
+episode: 
+image: t18-gori-wan.jpg
+planches: t18-gori-wan.jpg | La soupe au miso blanc : p.153; t18-gori-chair.jpg | Le poisson dans le bol : p.153; t18-gori-gobo.jpg | Gori et bardane dans le bol : p.156
+statut: à vérifier
+resume: Gori et bardane dans un bouillon au seul miso blanc.
+note_interne: pas de quantités : aucune recette fiable trouvée
+sources: https://www4.city.kanazawa.lg.jp/material/files/group/33/7goriryouri.pdf
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Une soupe de Kanazawa : le poisson entier, un peu de bardane (gobō, longue racine) et du miso blanc doux.
+
+## Technique
+Pas de dashi : le goût vient du poisson et du miso. Un peu de saké et de sauce soja atténue l’odeur de vase, on écume, et la bardane taillée fin apporte son parfum. Poisson et bardane sont posés dans le bol avant de verser le bouillon.
+
+## À savoir
+Le gori est très difficile à trouver hors du Japon.

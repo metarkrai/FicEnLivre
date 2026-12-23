@@ -1,0 +1,42 @@
+nom: Gori (petit poisson de rivière de Kanazawa)
+japonais: 鮴
+litteral: 
+romaji: gori
+anglais: 
+francais: 
+en_clair: chabot de rivière, spécialité de Kanazawa
+autres_noms: 
+theme: 
+liens: gori-shiromiso-wan
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: poisson de rivière, Kanazawa
+tome: 18
+chapitre: 不器量な魚
+pages: 
+episode: 
+image: t18-gori.jpg
+planches: t18-gori.jpg | Le gori, petit poisson de rivière : p.137; t18-gori-kanroni.jpg | Gori confit (kanroni) : p.142; t18-gori-sashimi.jpg | Gori en fines tranches : p.152; t18-gori-kotsuzake.jpg | Saké chaud aux gori grillés : p.152; t18-gori-sake.jpg | Verser le saké chaud : p.152
+statut: à vérifier
+resume: Petit poisson à grosse tête, apprécié à Kanazawa pour sa saveur fine.
+note_interne: pas de recette : poisson introuvable en France
+sources: https://www4.city.kanazawa.lg.jp/material/files/group/33/7goriryouri.pdf ; https://www.pref.nara.jp/secure/81718/wadai1139.pdf
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+À Kanazawa, on appelle gori un petit chabot d’eau douce (kajika), brun, à grosse tête. Peu beau, il a une chair fine. Il est devenu rare.
+
+## Détail
+Dans le tome : confit sucré-salé (kanroni), soupe au miso blanc, saké chaud versé sur des gori grillés (kotsu-zake) et fines tranches crues. La ville de Kanazawa cite aussi la friture.
+
+## À savoir
+Ne mangez pas cru un poisson de rivière pêché ou acheté par vous-même : il peut porter des parasites.
+
+## Repères
+L’écrivain Murō Saisei, né à Kanazawa, aimait ce poisson.
+
+## Lexique
+- 甘露煮 (かんろに) confit sucré-salé
+- 骨酒 (こつざけ) saké parfumé au poisson grillé

@@ -1,23 +1,24 @@
-# Oishinbo, tome 18
+# Oishinbo, tome 18 (生肉勝負!!)
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-18/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page sur l'exemplaire japonais (229 images), le 23/12/2026. Cette note remplace les anciennes notes tirées d'un résumé web. Chapitres ≈ 159-168 (déduit). Folio = numéro d'image - 3.
 
-## Récits
-| titre | éléments |
+## Récits et éléments retenus
+| récit | éléments |
 |---|---|
-| 生肉勝負!!（前後）|Yukke de bœuf akaushi de Tosa ; carpaccio ; tartare de cheval ; pâte de cheval sur pain de seigle ; basashi |
-| 続・生肉勝負|Foie de bœuf cru ; élevage |
-| 猫とマーマレード|Marmelade maison : sécurité selon la préparation |
-| 丼の小宇宙|Unadon, tendon, oyakodon, tekkadon ; le bol couvert « japonise » tout |
-| のり巻き合戦|Norimaki |
-| 不器量な魚|Gori (petit poisson de rivière), cuisine de Kanazawa |
-| ドライビールの秘密（前後）|Bière « dry » : malt, levures, acides aminés ; juger avec son propre palais |
-| 焙じ茶の心|Hōjicha, torréfacteur ; l'influence de la personne qui infuse |
+| 生肉勝負（前後） | persillé ou maigre, yukke, carpaccio, tartare, basashi |
+| 続・生肉勝負 | reba-sashi (interdit aujourd'hui), élevage |
+| 猫とマーマレード | marmelade de natsumikan, fraises entières |
+| 丼の小宇宙 | unadon/unajū, tendon, oyakodon, tekkadon mariné, bol à l'œuf au plat |
+| のり巻き合戦 | hosomaki et garnitures, futomaki |
+| 不器量な魚 | gori, soupe de gori au miso blanc |
+| ドライビールの秘密（前後） | bière « dry », fabrication |
+| 焙じ茶の心 | hōjicha torréfié à la main |
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- Hōjicha : thé vert torréfié, pauvre en amertume.
-- Marmelade et chat : le danger évoqué peut venir des traitements des écorces ou de moisissures (hypothèse).
+## Fiches créées (12)
+yukke, carpaccio-boeuf, steak-tartare, basashi, marmelade-natsumikan, confiture-fraise-entiere, oyakodon, hosomaki, futomaki, gori, gori-shiromiso-wan, biere-dry
 
-## Notes internes
-- SÉCURITÉ : foie de bœuf cru interdit à la vente pour être mangé cru au Japon depuis 2012 (mémoire, à sourcer) ; yukke strictement encadré. Ne pas publier de recette de foie cru. Cheval cru : règles à vérifier.
+## Fiches complétées (7)
+boeuf-choix, foie-de-boeuf-cru, medamayaki-don, tekka-don-zuke, tempura, unagi-kabayaki, hojicha
+
+## Non retenu
+Intrigues (propriétaire de chevaux, querelles de famille, démission), chats et puces, pâté de foie (cité sans recette), confiture d'ume et yaourt maison (cités sans recette), viscères de calmar (mention), traitements chimiques des agrumes importés (affirmation de 1988 non sourcée), poème sur le gori.

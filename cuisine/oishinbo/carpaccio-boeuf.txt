@@ -1,0 +1,50 @@
+nom: Carpaccio de bœuf
+japonais: カルパッチョ
+litteral: 
+romaji: karupaccho
+anglais: 
+francais: 
+en_clair: très fines tranches de bœuf cru
+autres_noms: 
+theme: 
+liens: steak-tartare, yukke, boeuf-choix
+pays: Italie
+saveur: salé
+familles: viande
+type: plat
+etiquettes: cru, bœuf
+tome: 18
+chapitre: 生肉勝負!!
+pages: 
+episode: 
+image: t18-carpaccio-assiette.jpg
+planches: t18-carpaccio-assiette.jpg | Carpaccio en fines tranches : p.42; t18-carpaccio-nappage.jpg | Napper la viande : p.42; t18-carpaccio-sauces.jpg | Les deux sauces : p.42
+statut: à vérifier
+resume: Bœuf cru en tranches fines sur une assiette frottée d’ail, avec câpres et sauce.
+note_interne: quantités reconstruites ; recette non testée
+sources: https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs ; https://www.anses.fr/fr/content/que-sont-ehec-et-comment-se-premunir ; https://www.ge.ch/document/41888/telecharger ; https://www.demotivateur.fr/food/recette/carpaccio-de-boeuf-34
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Des tranches de filet fines comme du papier, sur une assiette froide, avec des câpres et une sauce.
+
+## Technique
+L’assiette est frottée avec une gousse d’ail coupée, puis bien refroidie. Deux sauces sont proposées : une mayonnaise détendue au vin blanc et au vinaigre, ou de l’huile d’olive vierge, avec du parmesan râpé pour une version plus italienne.
+
+## À savoir
+La viande de bœuf crue peut porter des bactéries E. coli dangereuses. Elle est déconseillée aux jeunes enfants (surtout avant 5 ans), aux femmes enceintes, aux personnes âgées ou immunodéprimées. Pour elles, faites cuire la viande hachée à 70 °C à cœur.
+
+## Recette simple
+### Ingrédients
+- 200 g de filet de bœuf très frais
+- 1 gousse d’ail
+- 1 c. à soupe de câpres
+- 3 c. à soupe d’huile d’olive vierge
+- 30 g de parmesan
+- Sel, poivre
+
+### Étapes
+1. Raffermissez la viande 30 minutes au congélateur.
+2. Frottez chaque assiette avec la gousse d’ail coupée en deux, puis mettez-la au frais.
+3. Tranchez la viande le plus finement possible et étalez-la sans chevaucher.
+4. Ajoutez les câpres, l’huile, le parmesan, le sel et le poivre au dernier moment.

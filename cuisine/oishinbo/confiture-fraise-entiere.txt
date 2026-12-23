@@ -1,0 +1,48 @@
+nom: Confiture de fraises entières
+japonais: いちごジャム
+litteral: 
+romaji: ichigo jamu
+anglais: 
+francais: 
+en_clair: confiture peu réduite, fraises intactes
+autres_noms: 
+theme: 
+liens: marmelade-natsumikan
+pays: Japon
+saveur: sucré
+familles: fruit
+type: plat
+etiquettes: confiture, fruit
+tome: 18
+chapitre: 猫とマーマレード
+pages: 
+episode: 
+image: t18-confitures-bocaux.jpg
+planches: t18-confitures-bocaux.jpg | Des confitures maison : p.79; t18-fraises.jpg | Petites fraises acides : p.87; t18-fraise-bocal.jpg | La fraise entière dans son jus : p.89; t18-fraises-marmite.jpg | Cuire sans trop réduire : p.90; t18-fraise-yaourt.jpg | Sur du yaourt : p.90
+statut: à vérifier
+resume: De petites fraises acides, cuites peu, entières dans un sirop rouge.
+note_interne: durée de cuisson reconstruite ; non testée
+sources: https://www.slate.fr/story/215898/cuisine-recette-meilleure-facon-faire-confiture-fraises ; https://dubocalalassiette.fr/blog/confiture-de-fraises-de-christine-ferber/
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Des fraises petites et très acides, cuites sans trop réduire : elles restent entières dans un jus couleur rubis. Le manga la sert sur du yaourt.
+
+## Technique
+La macération dans le sucre fait sortir le jus et raccourcit la cuisson. Une cuisson courte garde le parfum, mais la confiture reste coulante.
+
+## À savoir
+Peu cuite, elle se garde moins longtemps : mettez-la au réfrigérateur et consommez-la vite.
+
+## Recette simple
+### Ingrédients
+- 1 kg de petites fraises
+- 600 g de sucre
+- 1 citron (jus)
+
+### Étapes
+1. Lavez les fraises rapidement, équeutez-les et laissez-les entières.
+2. Mélangez-les au sucre et au jus de citron, puis laissez macérer une nuit au frais.
+3. Portez à ébullition, puis écumez et remuez délicatement.
+4. Cuisez à frémissement 20 minutes environ, sans chercher à épaissir beaucoup.
+5. Versez dans des bocaux propres et conservez au réfrigérateur.

@@ -1,0 +1,54 @@
+nom: Oyakodon (bol de riz au poulet et à l’œuf)
+japonais: 親子丼
+litteral: 
+romaji: oyako-don
+anglais: 
+francais: 
+en_clair: poulet et œuf sur du riz
+autres_noms: 
+theme: riz
+liens: oyakonabe, tempura, unagi-kabayaki, tekka-don-zuke, medamayaki-don
+pays: Japon
+saveur: salé
+familles: volaille, œuf, riz
+type: plat
+etiquettes: donburi
+tome: 18
+chapitre: 丼の小宇宙
+pages: 
+episode: 
+image: t18-oyako-poulet.jpg
+planches: t18-oyako-poulet.jpg | Le poulet mijote : p.106; t18-oyako-oeuf.jpg | Verser l’œuf battu : p.107; t18-oyako-bol.jpg | Oyakodon au mitsuba : p.107
+statut: à vérifier
+resume: Poulet mijoté au saké, mirin et soja, lié d’œuf, sur du riz.
+note_interne: recette non testée
+sources: https://delishkitchen.tv/recipes/197320405118092320 ; https://www.mhlw.go.jp/content/000991923.pdf
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Oyako veut dire « parent et enfant » : le poulet et l’œuf. Le poulet mijote dans un liquide sucré-salé, on verse l’œuf battu, puis on fait glisser le tout sur le riz.
+
+## Technique
+Ne pas trop cuire le poulet, et surveiller l’œuf. Couvrir le bol le cuit un peu plus : ôtez vite le couvercle si vous l’aimez baveux. Le mitsuba (herbe japonaise proche du persil et du céleri) donne le parfum.
+
+## À savoir
+Cuisez le poulet à cœur (75 °C pendant 1 minute). Pour les personnes fragiles, cuisez aussi l’œuf jusqu’à ce qu’il soit ferme.
+
+## Recette simple
+### Ingrédients
+- 200 g de cuisse de poulet désossée
+- 3 œufs
+- ½ oignon (ou un peu de poireau)
+- 120 ml de dashi (bouillon japonais)
+- 2 c. à soupe de sauce soja
+- 1 c. à soupe de mirin (vin de riz sucré)
+- 1 c. à soupe de saké
+- 2 bols de riz chaud
+- Mitsuba ou persil
+
+### Étapes
+1. Coupez le poulet en bouchées et l’oignon en fines lamelles.
+2. Portez le dashi, la sauce soja, le mirin et le saké à frémissement.
+3. Ajoutez l’oignon et le poulet, puis cuisez jusqu’à ce que la chair soit cuite à cœur.
+4. Versez l’œuf à peine battu en deux fois et couvrez un court instant.
+5. Faites glisser sur le riz chaud et parsemez de mitsuba.

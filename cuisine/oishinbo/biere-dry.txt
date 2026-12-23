@@ -1,0 +1,40 @@
+nom: Bière « dry »
+japonais: ドライビール
+litteral: 
+romaji: dorai biiru
+anglais: 
+francais: 
+en_clair: bière blonde japonaise très sèche
+autres_noms: 
+theme: alcools
+liens: biere-pur-malt, biere-service
+pays: Japon
+saveur: amer
+familles: 
+type: ingrédient
+etiquettes: bière, alcool
+tome: 18
+chapitre: ドライビールの秘密
+pages: 
+episode: 
+image: t18-biere-houblon.jpg
+planches: t18-biere-houblon.jpg | Bière, orge et houblon : p.181; t18-biere-verre.jpg | Un verre bien mousseux : p.174; t18-biere-grains.jpg | Le grain et le raisin : p.175; t18-biere-levure.jpg | La levure : p.186; t18-malt-germe.jpg | L’orge qui germe : p.193; t18-malt-mash.jpg | La cuve de brassage : p.193; t18-biere-etapes.jpg | Les étapes du brassage : p.193
+statut: à vérifier
+resume: Bière blonde poussée en fermentation, sèche et légère en goût.
+note_interne: contenu repris du manga (1988-89), non vérifié sur le web
+sources: 
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Une bière « dry » (karakuchi, « sèche ») garde peu de sucres après fermentation. Le personnage la trouve piquante mais mince, avec peu de saveur de grain.
+
+## Technique
+Fabrication de base : l’orge germe (malt), le malt concassé est mélangé à l’eau chaude (la maische), le moût est filtré puis bouilli avec le houblon, enfin la levure fermente et la bière mûrit. Selon le tome, les « dry » emploient une levure qui consomme davantage les sucres, et souvent du riz, du maïs ou de l’amidon en plus du malt.
+
+## À savoir
+Pour comparer, goûtez à l’aveugle une « dry » et une bière pur malt. Vérifiez aussi la date sur la bouteille : une vieille bière perd son goût. L’alcool est à consommer avec modération.
+
+## Lexique
+- 辛口 (からくち) sec
+- 麦芽 (ばくが) malt
+- 酵母 (こうぼ) levure

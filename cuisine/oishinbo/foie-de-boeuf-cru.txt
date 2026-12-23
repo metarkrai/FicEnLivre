@@ -15,8 +15,9 @@ etiquettes: interdit aujourd'hui, abats, tradition
 tome: 18
 chapitre: 
 episode: 
-image: 
+image: t18-reba-plat.jpg
 statut: 
+planches: t18-reba-plat.jpg | Le reba-sashi d’autrefois : p.67
 resume: Interdit aujourd'hui. Foie de bœuf mangé cru, à la façon d'un sashimi.
 conservation: à consommer tout de suite
 

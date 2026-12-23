@@ -1,0 +1,52 @@
+nom: Maki : les petits rouleaux de sushi
+japonais: 細巻き
+litteral: 
+romaji: hoso-maki
+anglais: 
+francais: 
+en_clair: rouleau fin de riz vinaigré dans une feuille de nori
+autres_noms: 
+theme: riz
+liens: futomaki, wasabi
+pays: Japon
+saveur: salé
+familles: riz, algue
+type: plat
+etiquettes: sushi
+tome: 18
+chapitre: のり巻き合戦
+pages: 
+episode: 
+image: t18-maki-plateau.jpg
+planches: t18-maki-plateau.jpg | Un plateau de maki : p.115; t18-maki-rouler.jpg | Rouler avec la natte : p.127; t18-maki-tekka.jpg | Maki au thon coupés : p.128; t18-temaki.jpg | Le temaki, roulé à la main : p.128; t18-maki-kanpyo.jpg | Kanpyō-maki : p.131; t18-maki-anakyu.jpg | Anguille de mer et concombre : p.132; t18-maki-ume.jpg | Prune salée et sésame : p.132; t18-maki-takuan.jpg | Au radis mariné takuan : p.133; t18-maki-wasabi.jpg | Au wasabi seul : p.134
+statut: à vérifier
+resume: Riz vinaigré et une garniture simple, roulés serré dans le nori.
+note_interne: recette non testée
+sources: https://macaro-ni.jp/84104 ; https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Une demi-feuille de nori (algue séchée), du riz vinaigré et une garniture, roulés avec une petite natte de bambou puis coupés en tronçons.
+
+## Technique
+Le riz ne doit être ni trop dur ni trop mou. La natte sert à serrer régulièrement. Le temaki (cornet roulé à la main) est critiqué dans le tome : le nori se coupe mal en bouche.
+
+## Détail
+Garnitures du tome : thon (tekka-maki), courge séchée confite (kanpyō), anguille de mer et concombre (anakyū), bord de coquillage (akagai) et concombre, prune salée tamisée avec sésame grillé, radis mariné takuan, ou wasabi seul avec un très bon nori.
+
+## Recette simple
+### Ingrédients
+- 2 feuilles de nori coupées en deux (4 rouleaux)
+- 300 g de riz à sushi cuit et vinaigré
+- 100 g de thon très frais en bâtonnets (ou concombre)
+- Wasabi
+- Sauce soja
+
+### Étapes
+1. Posez une demi-feuille de nori sur la natte, côté rugueux vers le haut.
+2. Étalez le riz en couche mince en laissant une bande libre au bord du fond.
+3. Déposez un trait de wasabi et la garniture au milieu.
+4. Roulez en serrant avec la natte, puis coupez chaque rouleau en six avec un couteau mouillé.
+
+## À savoir
+Pour du thon cru : congelez-le 7 jours à -20 °C ; il est à limiter pendant la grossesse et chez les jeunes enfants (mercure).

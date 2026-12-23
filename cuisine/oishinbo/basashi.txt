@@ -1,0 +1,36 @@
+nom: Basashi (sashimi de cheval)
+japonais: 馬刺し
+litteral: 
+romaji: basashi
+anglais: 
+francais: 
+en_clair: viande de cheval crue en tranches
+autres_noms: 
+theme: 
+liens: steak-tartare, yukke
+pays: Japon
+saveur: salé
+familles: viande
+type: ingrédient
+etiquettes: cru, cheval
+tome: 18
+chapitre: 生肉勝負!!
+pages: 
+episode: 
+image: t18-basashi-plat.jpg
+planches: t18-basashi-plat.jpg | Basashi en tranches : p.45
+statut: à vérifier
+resume: Tranches de cheval cru, plus maigres que le bœuf.
+note_interne: pas de recette
+sources: https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs ; https://www.anses.fr/fr/content/que-sont-ehec-et-comment-se-premunir ; https://www.ge.ch/document/41888/telecharger ; https://www.anses.fr/fr/article/trichinellose-maladie-transmissible-viande-insuffisamment-cuite
+verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le basashi est de la viande de cheval servie en tranches, comme un sashimi. Le personnage choisit un jeune cheval, dont la viande est plus maigre que le bœuf.
+
+## À savoir
+La viande de cheval crue ou peu cuite peut transmettre la trichine, un parasite. Elle est à éviter pendant la grossesse. N’achetez qu’une viande contrôlée, prévue pour être mangée crue : la congélation à la maison n’est pas une garantie.
+
+## Lexique
+- 馬 (うま, ば) cheval
+- 刺し (さし) tranches crues

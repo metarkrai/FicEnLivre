@@ -13,11 +13,11 @@ saveur: salé
 familles: poisson
 type: plat
 etiquettes: 
-tome: 3
+tome: 3, 18
 chapitre: 18
 episode: 
 image: t03-unagi-kabayaki-7.jpg
-planches: t03-unagi-kabayaki-1.jpg | Ouvrir l’anguille ; t03-unagi-kabayaki-2.jpg | Filets parés ; t03-unagi-kabayaki-3.jpg | Sur braises, en brochettes ; t03-unagi-kabayaki-4.jpg | Passage à la vapeur ; t03-unagi-kabayaki-5.jpg | Tremper dans la sauce ; t03-unagi-kabayaki-6.jpg | Dernier gril, bien laqué ; t03-unagi-kabayaki-7.jpg | En bol, au sortir du gril
+planches: t03-unagi-kabayaki-1.jpg | Ouvrir l’anguille ; t03-unagi-kabayaki-2.jpg | Filets parés ; t03-unagi-kabayaki-3.jpg | Sur braises, en brochettes ; t03-unagi-kabayaki-4.jpg | Passage à la vapeur ; t03-unagi-kabayaki-5.jpg | Tremper dans la sauce ; t03-unagi-kabayaki-6.jpg | Dernier gril, bien laqué ; t03-unagi-kabayaki-7.jpg | En bol, au sortir du gril; t18-unadon-bol.jpg | L’anguille sur le riz : p.96; t18-unaju-boites.jpg | La version en boîte, unajū : p.99; t18-donburi-bol.jpg | Le bol à couvercle : p.99
 statut: à vérifier
 sources: https://www.city.machida.tokyo.jp/iryo/hokenjo/syokuhin/oshirase/tabemonomimiyori01.files/mimiyori56.pdf
 resume: 
@@ -43,6 +43,11 @@ L'anguille d'Europe est une espèce en danger critique : n'en achetez que d'orig
 3. Passez les morceaux à la vapeur pour attendrir la chair et faire fondre une partie de la graisse.
 4. Trempez-les dans la sauce, remettez-les sur la braise, puis recommencez deux ou trois fois jusqu’au laquage.
 5. Vérifiez que la chair est cuite à cœur, puis posez-la aussitôt sur un bol de riz brûlant et couvrez.
+
+## Unadon ou unajū ?
+Dans le bol (unadon), le riz épais reste brûlant et garde l’anguille chaude. La boîte (unajū) est plus élégante mais refroidit plus vite, selon le personnage du tome 18.
+
+Avec une anguille déjà cuite : réchauffez-la à la poêle avec 1 c. à soupe de saké, couvercle posé, puis servez sur le riz avec la sauce et du poivre sanshō (non testé).
 
 ## Lexique
 - 鰻 (うなぎ) anguille

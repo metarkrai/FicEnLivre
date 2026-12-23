@@ -7,7 +7,7 @@ francais:
 en_clair: œuf au plat coulant sur du riz
 autres_noms: 
 theme: riz
-liens: 
+liens: oyakodon
 pays: Japon
 saveur: salé
 familles: 
@@ -17,7 +17,7 @@ tome: 18
 chapitre: 
 episode: 
 image: ds-018-sq.jpg
-planches: ds-018-large.jpg |; ds-etape-0508.jpg | Faire l'œuf au plat; ds-etape-0509.jpg | Servir dans le bol
+planches: ds-018-large.jpg |; ds-etape-0508.jpg | Faire l'œuf au plat; ds-etape-0509.jpg | Servir dans le bol; t18-medama-poele.jpg | L’œuf à feu doux : p.117; t18-medama-bol.jpg | L’œuf posé sur le riz : p.117; t18-medama-jaune.jpg | Crever le jaune : p.118; t18-medama-shoyu.jpg | Un filet de sauce soja : p.118
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Œuf au plat coulant sur du riz.
@@ -37,3 +37,5 @@ Le jeu cuit l'œuf à feu doux jusqu'à ce que le blanc soit blanc et le jaune p
 ## Conseil
 Écraser le jaune avec la [[shoyu|sauce soja]] en mangeant : l'umami envahit la bouche. Le secret est un jaune qui coule.
 
+## La version du tome 18
+Bol réchauffé à l’eau chaude, riz frais, œuf au plat à feu doux (blanc pris, jaune mollet), sauce soja sur le blanc. On crève le jaune et on l’étale : ni viande ni ciboule à ajouter. Pour les personnes fragiles, cuisez le jaune à cœur.
