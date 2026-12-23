@@ -1,0 +1,53 @@
+nom: Foie gras vapeur en feuille de chou
+japonais: フォワグラのキャベツ包み
+litteral: 
+romaji: foagura no kyabetsu-zutsumi
+anglais: foie gras steamed in cabbage
+francais: foie gras en chou
+en_clair: foie gras frais enveloppé de chou et cuit à la vapeur
+autres_noms: 
+theme: 
+liens: foie-gras
+pays: France
+saveur: salé
+familles: abats
+type: plat
+etiquettes: vapeur
+tome: 15
+chapitre: 133
+pages: 
+episode: 
+image: t15-foie-chou.jpg
+planches: t15-foie-chou.jpg | Foie gras enveloppé d’une feuille de chou : p.81; t15-foie-chou-coupe.jpg | Coupé : trop cuit, le foie est sec : p.83
+statut: à vérifier
+resume: Trop cuit, le foie gras en chou devient sec : tout se joue à la seconde près au centre.
+note_interne: Durée pour escalopes reconstruite, à tester.
+sources: darty.com (foie gras vapeur, lobe de 400 g, 15 minutes)
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Du foie gras cru est enveloppé dans une feuille de chou puis cuit à la vapeur. Le plat du récit est raté : le chou, trop blanchi, a perdu son croquant et son goût ; la vapeur, trop longue, a desséché le foie.
+
+## Technique
+Blanchir le chou très brièvement, car il recuira. Arrêter la vapeur quand le cœur du foie est tout juste tiède à chaud.
+
+## À savoir
+Un foie gras peu cuit se mange aussitôt ; les personnes fragiles l'évitent.
+
+## Recette simple
+### Ingrédients
+- 4 escalopes épaisses de foie gras de canard cru, d’environ 60 g
+- 4 belles feuilles de chou vert frisé
+- fleur de sel et poivre
+
+### Étapes
+1. Blanchissez les feuilles 1 minute à l’eau salée, puis refroidissez-les dans l’eau glacée.
+2. Épongez-les et retirez la grosse côte.
+3. Salez et poivrez le foie bien froid.
+4. Enveloppez chaque escalope dans une feuille en un paquet serré.
+5. Cuisez à la vapeur 6 à 8 minutes selon l’épaisseur.
+6. Ouvrez un paquet pour vérifier que le centre est chaud et encore rosé, puis servez.
+
+## Lexique
+- フォワグラ foie gras
+- キャベツ chou

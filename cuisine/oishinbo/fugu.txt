@@ -7,18 +7,19 @@ francais: poisson-globe
 en_clair: poisson toxique réservé aux préparateurs qualifiés
 autres_noms: 
 theme: poisson-cru
-liens: shirako-tara
+liens: shirako-tara, grenouille-karaage
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
-tome: 37, 62
+tome: 15, 37, 62
 chapitre: 
 episode: 
-image: 
+image: t15-fugu-karaage-plat.jpg
 statut: à vérifier
 sources: 
+planches: t15-fugu-karaage-plat.jpg | Morceaux de fugu frits : p.157; t15-fugu-tete.jpg | Tête de fugu fendue : p.158; t15-fugu-os.jpg | Ce qu’il reste : les os : p.159
 resume: Poisson toxique réservé aux préparateurs qualifiés.
 
 ## L'essentiel
@@ -26,3 +27,6 @@ Chair très ferme et délicate, en tranches translucides, en marmite ou frite.
 
 ## À savoir
 Poison mortel sans antidote dans certains organes. Ne jamais préparer soi-même.
+
+## Tête de fugu frite (tome 15)
+Fendue puis coupée en quartiers, la tête du fugu tigre est frite : chair ferme et parfumée collée aux os. **Le fugu ne se prépare jamais à la maison** : son poison résiste à la cuisson, et sa découpe est réservée à des personnes habilitées. Sa vente est interdite dans l'Union européenne. Aucune recette n'est donnée.

@@ -1,0 +1,55 @@
+nom: Homard : fraîcheur, sashimi et sauté au gingembre
+japonais: ロブスター
+litteral: 
+romaji: robusutā
+anglais: lobster
+francais: homard
+en_clair: crustacé dont l’odeur trahit la fraîcheur ; la tête et les pattes se sautent
+autres_noms: 
+theme: 
+liens: kurumaebi-shioyaki,ise-ebi-truffe
+pays: Japon
+saveur: salé
+familles: crustacés
+type: ingrédient
+etiquettes: fraîcheur, wok
+tome: 15
+chapitre: 137
+pages: 
+episode: 
+image: t15-homard-sashimi.jpg
+planches: t15-homard-bouilli.jpg | Homard servi à San Francisco : p.171; t15-homard-sashimi.jpg | Homard australien en sashimi : p.178; t15-homard-saute.jpg | Têtes et pattes sautées au gingembre : p.182
+statut: à vérifier
+resume: Une odeur forte signale un crustacé qui n’est plus frais ; frais, il ne sent presque rien.
+note_interne: 
+sources: thewoksoflife.com/ginger-scallion-lobster-cantonese ; scmp.com (lobster with ginger and spring onion)
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+L'odeur « de crustacé » que certains détestent vient surtout de la décomposition, qui commence vite après la mort. Dans le récit, une enfant dégoûtée par un homard douteux se réconcilie avec un homard parfaitement frais : la queue en sashimi (sauce soja et wasabi), puis la tête et les pattes sautées à la chinoise avec ciboule et gingembre.
+
+## À savoir
+Acheter vivant ou surgelé. Le sashimi demande une fraîcheur absolue et ne convient pas aux personnes fragiles : aucune recette crue n'est donnée.
+
+## Recette simple
+### Ingrédients
+- 1 homard vivant d’environ 600 g
+- 30 g de gingembre en lamelles
+- 4 ciboules en tronçons
+- 2 cuillères à soupe de vin de riz chinois
+- 1 cuillère à soupe de sauce soja
+- 100 ml de bouillon
+- 1 cuillère à café de fécule délayée
+- huile
+
+### Étapes
+1. Placez le homard 20 minutes au congélateur pour l’engourdir, puis fendez-le d’un coup net en commençant par la tête.
+2. Retirez les branchies, la poche de la tête et le boyau, puis tronçonnez.
+3. Saisissez les morceaux à l’huile très chaude jusqu’à ce que la carapace rougisse.
+4. Ajoutez gingembre et ciboule, puis le vin, le soja et le bouillon.
+5. Couvrez et mijotez 3 à 5 minutes, jusqu’à ce que la chair soit opaque.
+6. Liez avec la fécule et servez.
+
+## Lexique
+- 生臭い (なまぐさい) qui sent le poisson cru
+- 伊勢海老 (いせえび) langouste japonaise

@@ -216,3 +216,11 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 ## Tome 14
 - Recettes reconstruites non testées, surtout shijimi-okowa, tai-kama-shioyaki, yanagawa-nabe (autre poisson), sen-niang-lingyu (truite).
 - tarte-pommes-kogyoku : durée de cuisson estimée.
+
+## Tome 15 (23/12/2026)
+- Recettes reconstruites, aucune testée : oeuf-truffe, jaune-oeuf-miso, foie-gras-chou, travers-porc, ishiyaki-imo, grenouille-karaage, homard, nikogori, cuisine-des-restes.
+- foie-gras-chou : temps de vapeur pour escalopes estimé (la source donne un lobe entier).
+- himono-hone : geste du manga seulement, source externe indirecte.
+- ishiyaki-imo : vertus (vitamine C, fibres) reprises du récit.
+- Noms de soja et de miso des p.52-57 mal lisibles.
+- Chapitres 132-140 déduits.

@@ -1,0 +1,59 @@
+nom: Fukagawa-nabe (marmite de palourdes au miso)
+japonais: 深川鍋
+litteral: 
+romaji: Fukagawa nabe
+anglais: Fukagawa clam hot pot
+francais: 
+en_clair: palourdes décortiquées et poireaux dans un bouillon au miso
+autres_noms: 
+theme: 
+liens: shijimi-misoshiru,miso
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: Tōkyō, marmite
+tome: 15
+chapitre: 135
+pages: 
+episode: 
+image: t15-fukagawa-marmite.jpg
+planches: t15-fukagawa-marmite.jpg | La marmite de Fukagawa : p.136; t15-fukagawa-asari.jpg | Chair de palourdes décortiquées : p.136; t15-fukagawa-negi.jpg | Poireaux japonais : p.136; t15-fukagawa-kombu.jpg | Kombu et miso : p.136
+statut: à vérifier
+resume: Le plat populaire du quartier de Fukagawa à Tōkyō : palourdes, miso, beaucoup de poireau, versé sur le riz.
+note_interne: 
+sources: alic.go.jp/koho/kikaku03_000194.html ; delishkitchen.tv/recipes/175121550482080849
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Dans une marmite en terre, on prépare un bouillon de kombu, on délaie le miso, on ajoute la chair des palourdes puis, à mi-cuisson, quantité de poireau japonais en fines tranches. On finit sur un bol de riz, sans façons.
+
+## Technique
+Les palourdes cuisent très peu, sinon elles durcissent.
+
+## Recette simple
+### Ingrédients
+- 1 kg de palourdes en coquille, ou 200 g de chair
+- 600 ml d’eau
+- 10 cm de kombu (algue séchée)
+- 3 à 4 cuillères à soupe de miso
+- 3 cuillères à soupe de saké
+- 3 poireaux fins
+- riz chaud
+
+### Étapes
+1. Faites dégorger les coquillages dans de l’eau salée, puis rincez-les.
+2. Ouvrez-les à couvert avec le saké, décortiquez-les et filtrez le jus.
+3. Infusez le kombu dans l’eau, retirez-le avant l’ébullition.
+4. Ajoutez le jus filtré et délayez le miso en goûtant.
+5. Mettez la chair des palourdes et portez à frémissement.
+6. Ajoutez les poireaux émincés en biais, cuisez 1 à 2 minutes.
+7. Versez sur le riz et servez.
+
+## Repères
+Plat des gens du bas quartier, bon marché et nourrissant, près de la mer autrefois riche en coquillages.
+
+## Lexique
+- 深川 (ふかがわ) quartier de Tōkyō
+- むき身 (むきみ) chair décortiquée
+- 土鍋 (どなべ) marmite en terre

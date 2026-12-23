@@ -1,0 +1,61 @@
+nom: Œuf à la truffe (coque et sauce)
+japonais: 卵のトリュフソース
+litteral: sauce à la truffe pour œuf
+romaji: tamago no toryufu sōsu
+anglais: truffled soft-boiled egg
+francais: œuf coque à la truffe
+en_clair: œuf à peine pris, garni d’une sauce à la truffe noire
+autres_noms: 
+theme: 
+liens: jaune-oeuf-miso,oeuf-frais
+pays: France
+saveur: salé
+familles: œuf
+type: plat
+etiquettes: truffe, entrée
+tome: 15
+chapitre: 132
+pages: 
+episode: 
+image: t15-oeuf-coque.jpg
+planches: t15-oeuf-truffe-photo.jpg | L’œuf et la cuillerée de truffe : couverture; t15-truffes.jpg | Truffes fraîches dans leur boîte : p.32; t15-oeuf-coque.jpg | Œuf à peine pris, sommet découpé : p.35; t15-oeuf-sauce-bol.jpg | La sauce noire à part : p.35; t15-oeuf-sauce-cuillere.jpg | Une cuillerée de sauce à la truffe : p.36; t15-oeuf-degustation.jpg | Verser la sauce dans la coquille : p.37; t15-oeuf-terrine.jpg | Version revue : service en petit pot couvert : p.64; t15-oeuf-pot-sauce.jpg | Seule la sauce se voit : p.64; t15-oeuf-jaune-cuillere.jpg | Le jaune caché sous la sauce : p.65; t15-oeuf-pot-dessus.jpg | Le pot vu de dessus : p.67
+statut: à vérifier
+resume: L’entrée d’œuf de la « Carte Ultime » : d’abord un œuf coque à la truffe, puis le seul jaune tiédi sous la sauce.
+note_interne: Sauce adaptée : quantités réduites, non testée.
+sources: lalibre.be (œufs à la coque Faugeron à la purée de truffe, 06/12/2001) ; anses.fr (salmonellose)
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le duel d'ouverture porte sur une entrée à l'œuf. Première version : un œuf à peine cuit, ouvert en haut, dans lequel on verse par petites cuillerées une sauce noire : truffe fraîche passée au tamis, fond de veau et un peu de crème. Version revue : seul le jaune, tiédi sans prendre, au fond d'un petit pot, caché sous la sauce.
+
+## Technique
+La chaleur modérée fait ressortir le parfum du jaune. Le blanc, jugé gênant, dilue le goût et la texture.
+
+## À savoir
+Le jaune reste cru au cœur : œufs extra-frais, service immédiat ; les personnes âgées, enceintes, immunodéprimées et les jeunes enfants s'abstiennent.
+
+## Recette simple
+### Ingrédients
+- 4 œufs extra-frais
+- 20 à 30 g de truffe noire fraîche (à défaut, truffe en conserve avec son jus)
+- 100 ml de fond de veau corsé
+- 2 cuillères à soupe de crème liquide
+- une noisette de beurre, sel et poivre
+
+### Étapes
+1. Râpez la truffe très finement, ou hachez-la puis passez-la au tamis.
+2. Faites réduire le fond de veau de moitié à feu moyen.
+3. Ajoutez la truffe et la crème, chauffez doucement sans bouillir, puis montez avec le beurre.
+4. Plongez les œufs sortis du réfrigérateur dans l’eau bouillante pendant 3 minutes.
+5. Découpez le sommet de chaque coquille et posez l’œuf dans un coquetier.
+6. Versez un peu de sauce dans l’œuf et mangez sans mélanger tout à fait.
+
+## Recette détaillée
+Version au jaune seul : séparez le jaune, posez-le dans un petit pot chaud (bain-marie tiède), nappez de sauce, couvrez et servez.
+
+## Repères
+Le récit dit s'inspirer d'un plat du restaurant parisien Faugeron, célèbre pour ses œufs coque à la purée de truffe.
+
+## Lexique
+- 半熟卵 (はんじゅくたまご) œuf mollet
+- トリュフ truffe

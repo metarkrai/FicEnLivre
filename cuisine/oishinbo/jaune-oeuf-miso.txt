@@ -1,0 +1,59 @@
+nom: Jaune d’œuf mariné au miso
+japonais: 卵の黄身の味噌漬け
+litteral: 
+romaji: kimi no misozuke
+anglais: miso-cured egg yolk
+francais: 
+en_clair: jaunes crus enfouis dans le miso, raffermis en quelques jours
+autres_noms: 
+theme: 
+liens: oeuf-truffe,miso
+pays: Japon
+saveur: salé
+familles: œuf
+type: plat
+etiquettes: marinade, miso, cru
+tome: 15
+chapitre: 132
+pages: 
+episode: 
+image: t15-misozuke-assiette.jpg
+planches: t15-misozuke-assiette.jpg | Jaunes marinés au miso dans leur assiette : p.41; t15-misozuke-etape-1.jpg | Gaze posée sur une couche de miso : p.42; t15-misozuke-etape-2.jpg | Creux dans la gaze, un jaune dans chacun : p.42; t15-misozuke-etape-3.jpg | Seconde gaze puis miso par-dessus : p.42; t15-misozuke-etape-4.jpg | Prêt le troisième jour : p.42; t15-misozuke-baguettes.jpg | Jaune raffermi, translucide : p.46; t15-misozuke-jaunes.jpg | Trois jaunes ambrés : p.50; t15-miso-fut.jpg | Miso rouge en fût : p.52; t15-soja-rouge.jpg | Soja destiné au miso rouge : p.52; t15-soja-blanc.jpg | Soja destiné au miso blanc : p.53; t15-soja-champ.jpg | Pieds de soja : p.53
+statut: à vérifier
+resume: Le jaune cru posé entre deux gazes dans du miso devient ambré, ferme et fondant.
+note_interne: 
+sources: macaro-ni.jp/101520 (2 à 4 jours) ; cookpad.com/recipe/3150048 (gaze et creux) ; anses.fr (salmonellose)
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+L'entrée de la « Carte Suprême » : des jaunes déposés dans des creux au-dessus d'une couche de miso, couverts d'une gaze puis d'une seconde couche. Prêts le troisième jour. Le plat est banal au Japon ; le récit attribue sa réussite aux produits.
+
+## Technique
+Un miso trop doux ou trop astringent ne convient pas : le récit mélange un miso rouge de deux ans, net, et un miso blanc pour une douceur à peine perceptible, tous deux de soja cultivé sans pesticides.
+
+## À savoir
+L'œuf n'est pas cuit : la salaison ne garantit rien contre les salmonelles. Œufs extra-frais, réfrigérateur, et personnes fragiles s'abstiennent.
+
+## Recette simple
+### Ingrédients
+- 4 jaunes d’œufs extra-frais
+- 150 g de miso rouge (pâte de soja fermentée)
+- 150 g de miso blanc doux
+- 2 cuillères à soupe de mirin (vin de riz doux), chauffé pour ôter l’alcool
+- deux morceaux de gaze propre
+
+### Étapes
+1. Mélangez les deux misos avec le mirin refroidi.
+2. Étalez la moitié du mélange dans une petite boîte et couvrez d’une gaze.
+3. Creusez quatre creux avec le dos d’une cuillère, à travers la gaze.
+4. Déposez un jaune dans chaque creux, sans le percer.
+5. Couvrez de la seconde gaze puis du reste de miso, très doucement.
+6. Fermez et laissez au réfrigérateur 2 à 3 jours.
+7. Soulevez les gazes et servez avec du riz ou en amuse-bouche.
+
+## Recette détaillée
+Le miso utilisé sert encore une fois pour d'autres jaunes, puis en soupe cuite.
+
+## Lexique
+- 黄身 (きみ) jaune d'œuf
+- 味噌漬け (みそづけ) marinade au miso

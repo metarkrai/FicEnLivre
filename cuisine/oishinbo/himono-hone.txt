@@ -1,0 +1,49 @@
+nom: Arête de chinchard grillée et son bouillon
+japonais: アジの中骨
+litteral: 
+romaji: aji no nakabone
+anglais: horse mackerel bone broth
+francais: 
+en_clair: arête d’un poisson séché repassée sur la braise, puis mouillée d’eau chaude
+autres_noms: 
+theme: dashi
+liens: cuisine-des-restes,tai-nakabone-suimono
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+etiquettes: restes, arêtes
+tome: 15
+chapitre: 138
+pages: 
+episode: 
+image: t15-aji-arete-grill.jpg
+planches: t15-aji-aretes.jpg | Arêtes de chinchard séché : p.197; t15-aji-arete-membrane.jpg | La fine pellicule de chair sur l’arête : p.197; t15-aji-arete-grill.jpg | L’arête repassée sur la braise : p.197; t15-hone-yu.jpg | Eau chaude et soja sur l’arête grillée : p.198
+statut: à vérifier
+resume: Après le chinchard séché, l’arête se grille, se croque, ou fait une soupe.
+note_interne: Geste repris du récit, non testé.
+sources: manga (geste) ; aucune recette publiée trouvée
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Sous l'arête centrale d'un poisson séché reste une fine pellicule de chair, la partie exposée au soleil et la plus savoureuse. Le patron du journal la détache et la mange, puis regrille l'arête jusqu'à ce qu'elle craque ; dans un bol, avec de l'eau chaude et un trait de soja, elle donne une soupe claire.
+
+## À savoir
+Ne croquer que de petites arêtes devenues friables ; pas pour les jeunes enfants.
+
+## Recette simple
+### Ingrédients
+- l’arête centrale d’un ou deux petits poissons séchés déjà mangés
+- 150 ml d’eau bouillante par bol
+- quelques gouttes de sauce soja
+
+### Étapes
+1. Détachez avec les baguettes la pellicule de chair sous l’arête.
+2. Posez l’arête sur une grille à feu doux.
+3. Grillez en retournant jusqu’à ce qu’elle soit dorée et sèche.
+4. Mettez-la dans un bol et versez l’eau bouillante.
+5. Ajoutez un peu de soja, attendez 2 minutes et buvez.
+
+## Lexique
+- 鯵の開き (あじのひらき) chinchard ouvert et séché
+- 中骨 (なかぼね) arête centrale

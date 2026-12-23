@@ -1,0 +1,59 @@
+nom: Ishiyaki-imo (patate douce sur pierres chaudes)
+japonais: 石焼き芋
+litteral: 
+romaji: ishiyaki imo
+anglais: stone-roasted sweet potato
+francais: patate douce sur pierres
+en_clair: patate douce entière cuite lentement sur des cailloux brûlants
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: rue, hiver
+tome: 15
+chapitre: 134
+pages: 
+episode: 
+image: t15-ishiyaki-cassee.jpg
+planches: t15-patates-sac.jpg | Patates douces chaudes dans un sac : p.95; t15-ishiyaki-camions.jpg | Camionnettes de vendeurs : p.106; t15-ishiyaki-charrette.jpg | La charrette à patates : p.108; t15-ishiyaki-cassee.jpg | Chair dorée et fumante : p.109; t15-imo-kintoki.jpg | Variété Kintoki : p.109; t15-imo-kogen.jpg | Variété Kōgen 14 : p.109; t15-imo-norin.jpg | Variété Nōrin 1 : p.109; t15-ishiyaki-four.jpg | Le four à pierres : p.110; t15-ishiyaki-pierres.jpg | Patates sur les cailloux chauds : p.110; t15-ishiyaki-caisse.jpg | Cuisson lente et entière : p.111
+statut: à vérifier
+resume: La friandise d’hiver vendue dans la rue : une cuisson lente sur pierres qui sucre la chair.
+note_interne: Vertus : propos du récit.
+sources: macaro-ni.jp/91316 ; delishkitchen.tv/recipes/476508395495490689 ; allabout.co.jp/gm/gc/384938 (feu très doux)
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Les patates douces entières cuisent sur un lit de cailloux chauffés. La chaleur monte lentement : les enzymes ont le temps de changer l'amidon en sucre, et la peau grille. Au Japon, des vendeurs passent en charrette ou en camionnette en criant leur marchandise.
+
+## Technique
+Entière, avec la peau, à chaleur douce. Coupée et bouillie, elle perd une partie de sa vitamine C dans l'eau.
+
+## À savoir
+Variétés montrées : Kintoki (chair dorée et farineuse), Kōgen 14 (ronde, peu fibreuse), Nōrin 1 (celle des années de disette d'après-guerre). Elles apportent fibres et vitamine C. En France : patate douce à chair ferme, de 6 à 8 cm de diamètre.
+
+## Recette simple
+### Ingrédients
+- 3 patates douces moyennes, de même grosseur
+- des galets de cuisson propres et parfaitement secs, vendus pour cet usage
+- une cocotte en fonte épaisse
+
+### Étapes
+1. Couvrez le fond de la cocotte de papier aluminium puis d’une couche de galets.
+2. Lavez les patates sans les peler et posez-les sur les pierres.
+3. Couvrez et chauffez à feu très doux pendant 30 minutes.
+4. Retournez les patates, avec des gants car les pierres brûlent.
+5. Poursuivez 30 à 50 minutes, jusqu’à ce qu’une pique traverse sans résistance.
+6. Ouvrez en deux et mangez chaud.
+
+## Recette détaillée
+Ne prenez pas de galets ramassés en rivière : humides, ils peuvent éclater. Sans pierres : four à 160 °C (140 °C en chaleur tournante) pendant 90 minutes environ.
+
+## Repères
+Une partie des vendeurs venait du Tōhoku, travailler à la ville pendant l'hiver sans travaux des champs.
+
+## Lexique
+- 石焼き芋 (いしやきいも) patate cuite sur pierres
+- さつま芋 (さつまいも) patate douce

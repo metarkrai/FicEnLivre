@@ -1,0 +1,73 @@
+nom: La cuisine des restes (menu caché)
+japonais: 裏メニュー
+litteral: 
+romaji: ura menyū
+anglais: leftover home dishes
+francais: 
+en_clair: petits plats de récupération que chacun se fait chez soi
+autres_noms: 
+theme: 
+liens: maguro-shoga-ni,nikogori,himono-hone,dashigara-tsukudani,tonkatsu,saba
+pays: Japon
+saveur: salé
+familles: riz
+type: thème
+etiquettes: restes
+tome: 15
+chapitre: 138
+pages: 
+episode: 
+image: t15-yudofu-don-bol.jpg
+planches: t15-yudofu-reste.jpg | Un reste de tofu en marmite : p.195; t15-yudofu-don-bol.jpg | Tofu émietté sur le riz et bonite : p.195; t15-kama-riz.jpg | La marmite à riz en fonte : p.198; t15-okoge-onigiri.jpg | Boulettes de riz au fond grillé : p.199; t15-takuan-nimono.jpg | Bouts de radis mijotés dans un jus de poisson : p.199; t15-sukiyaki-marmite.jpg | La marmite de sukiyaki : p.201; t15-sukiyaki-gras.jpg | Le gras de bœuf imbibé de sauce : p.201; t15-oeuf-sauce-anglaise.jpg | Œuf battu et sauce par erreur : p.202; t15-oeuf-sauce-poele.jpg | Le mélange cuit à la poêle : p.202; t15-yaki-daifuku.jpg | Daifuku durci repassé au gril : p.203
+statut: à vérifier
+resume: Pour le banquet du Nouvel An, chacun apporte son plat de restes : souvent modeste, très bon.
+note_interne: Recette du riz au tofu reconstituée, non testée.
+sources: manga (idées) ; aucune quantité publiée recherchée
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le « menu caché » est fait de restes et de petites habitudes dont on a un peu honte. Plusieurs ont leur fiche : [[maguro-shoga-ni]], [[nikogori]], [[himono-hone]], [[dashigara-tsukudani]].
+
+## Technique
+### Riz au tofu de la veille
+Le tofu resté dans la marmite est émietté sur du riz avec un peu de son eau, couvert de bonite en copeaux puis réchauffé au micro-ondes sous film ; on arrose de soja.
+
+### Boulettes de riz grillé du fond
+Le riz doré au fond de la marmite (*okoge*) se façonne en onigiri, craquant et sucré.
+
+### Gras du sukiyaki
+Le morceau de gras qui a graissé le poêlon et absorbé la sauce se mange en fin de repas.
+
+### Tonkatsu trempé
+Le porc pané restant passe la nuit dans la sauce, au réfrigérateur, et se mange froid ([[tonkatsu]]).
+
+### Œuf battu à la sauce
+Un œuf au riz assaisonné par erreur de sauce anglaise japonaise, cuit à la poêle, devient une omelette à l'occidentale.
+
+### Prune du maquereau au miso
+La prune salée cuite avec le [[saba]] pour ôter l'odeur s'imprègne de son goût : c'est elle qu'on convoite.
+
+### Daifuku durci
+Refroidi et raffermi, le gâteau de riz fourré se regrille doucement et embaume.
+
+## À savoir
+Les restes se gardent au froid et se réchauffent bien à cœur.
+
+## Recette simple
+### Ingrédients
+- 1 bol de riz chaud
+- 100 g de tofu restant d’une marmite, avec 2 cuillères de son eau
+- 1 poignée de bonite en copeaux
+- 1 cuillère à café de sauce soja
+- ciboule
+
+### Étapes
+1. Posez le riz dans un bol allant au micro-ondes.
+2. Émiettez le tofu par-dessus et arrosez de son eau.
+3. Couvrez généreusement de bonite.
+4. Filmez sans serrer et chauffez 2 minutes, jusqu’à ce que le tout fume.
+5. Arrosez de soja, parsemez de ciboule et mélangez.
+
+## Lexique
+- 裏メニュー (うらメニュー) menu hors carte
+- お焦げ (おこげ) riz grillé du fond

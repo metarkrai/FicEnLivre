@@ -1,0 +1,51 @@
+nom: Tsukudani de kombu et bonite déjà infusés
+japonais: だしがらの佃煮
+litteral: 
+romaji: dashigara no tsukudani
+anglais: tsukudani from spent dashi
+francais: 
+en_clair: restes du bouillon mijotés au soja et au saké
+autres_noms: 
+theme: dashi
+liens: kombu,katsuobushi,cuisine-des-restes
+pays: Japon
+saveur: salé
+familles: algue
+type: plat
+etiquettes: restes, condiment
+tome: 15
+chapitre: 138
+pages: 
+episode: 
+image: t15-dashigara.jpg
+planches: t15-dashigara.jpg | Kombu et bonite mijotés une seconde fois : p.200; t15-dashigara-bouillon.jpg | Le premier bouillon : p.200
+statut: à vérifier
+resume: Le kombu et la bonite qui ont donné leur bouillon font un condiment pour le riz.
+note_interne: 
+sources: delishkitchen.tv/recipes/383867808443794476 ; macaro-ni.jp/48837
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+On recoupe le kombu et la bonite égouttés et on les mijote à sec dans saké et soja. Avec de très bons produits, le résultat reste fin.
+
+## Recette simple
+### Ingrédients
+- 50 g de kombu égoutté (algue ayant servi au bouillon)
+- 30 g de bonite en copeaux égouttée
+- 2 cuillères à soupe de saké
+- 1 de sauce soja
+- 1 de mirin (vin de riz doux)
+- 1 cuillère à café de sucre
+- 50 ml d’eau
+- graines de sésame
+
+### Étapes
+1. Coupez le kombu en petits carrés.
+2. Hachez grossièrement la bonite.
+3. Mettez tout dans une casserole avec les liquides et le sucre.
+4. Mijotez 10 à 15 minutes en remuant, jusqu’à ce qu’il n’y ait plus de jus.
+5. Ajoutez le sésame, refroidissez et gardez au froid quelques jours.
+
+## Lexique
+- 出汁がら (だしがら) restes du bouillon
+- 佃煮 (つくだに) mijoté salé de conservation

@@ -1,0 +1,54 @@
+nom: Cuisses de grenouille frites (karaage)
+japonais: 蛙のから揚げ
+litteral: 
+romaji: kaeru no karaage
+anglais: fried frog legs
+francais: cuisses de grenouille frites
+en_clair: cuisses farinées et frites
+autres_noms: 
+theme: 
+liens: fugu
+pays: Japon / Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: friture
+tome: 15
+chapitre: 136
+pages: 
+episode: 
+image: t15-grenouilles-plat.jpg
+planches: t15-grenouilles-plat.jpg | Plat de cuisses frites : p.150; t15-grenouille-cuisse.jpg | Une cuisse de grenouille-taureau : p.152; t15-grenouilles-especes.jpg | La denji, petite grenouille chinoise : p.153; t15-grenouille-marmite.jpg | Cuisses servies chaudes : p.153
+statut: à vérifier
+resume: La petite grenouille chinoise est jugée plus fine que la grosse grenouille-taureau.
+note_interne: 
+sources: qooq.com/printpdf/140701 (trempage au lait) ; app.ckbk.com (Grenouilles à la mode de Riom, friture à 175 °C)
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La friture met en valeur une chair blanche, délicate et plus ferme que le poulet. Le récit oppose la *denji* (« poulet des champs »), petite grenouille appréciée en Chine, à la grenouille-taureau d'Amérique, bien plus grosse et plus fade.
+
+## À savoir
+Choisir des cuisses d'élevage ou surgelées de provenance connue, et les cuire à cœur.
+
+## Recette simple
+### Ingrédients
+- 12 paires de cuisses de grenouille (surgelées, décongelées au réfrigérateur)
+- 200 ml de lait
+- 1 cuillère à soupe de sauce soja
+- 1 cuillère à soupe de saké
+- un peu de gingembre râpé
+- de la fécule de pomme de terre
+- huile de friture, sel, citron
+
+### Étapes
+1. Faites tremper les cuisses 30 minutes dans le lait au réfrigérateur, puis épongez-les.
+2. Marinez 15 minutes avec soja, saké et gingembre.
+3. Égouttez et roulez dans la fécule.
+4. Chauffez l’huile à 170-175 °C.
+5. Faites frire par petites quantités 3 à 4 minutes, jusqu’à ce que la chair soit opaque à l’os.
+6. Égouttez, salez et servez avec le citron.
+
+## Lexique
+- 田鶏 (でんち) « poulet des champs », grenouille
+- 食用蛙 (しょくようがえる) grenouille comestible

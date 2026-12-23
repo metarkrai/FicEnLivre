@@ -1,0 +1,56 @@
+nom: Taros et racine de lotus roulés au soja
+japonais: 里芋とレンコンの煮っころがし
+litteral: 
+romaji: satoimo to renkon no nikkorogashi
+anglais: glazed taro and lotus root
+francais: 
+en_clair: légumes-racines mijotés en sauce sucrée-salée qu’on fait rouler pour les glacer
+autres_noms: 
+theme: 
+liens: kinmedai-nitsuke,fukagawa-nabe
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: mijoté, cantine
+tome: 15
+chapitre: 135
+pages: 
+episode: 
+image: t15-nikkorogashi-bol.jpg
+planches: t15-nikkorogashi-bol.jpg | Taros et racine de lotus mijotés : p.120; t15-meshiya-comptoir.jpg | Plats du comptoir d’une petite cantine : p.119
+statut: à vérifier
+resume: Le plat de cantine sans apprêt : taros et lotus nappés d’un jus réduit.
+note_interne: 
+sources: delishkitchen.tv/recipes/198044984757191078 ; delishkitchen.tv/recipes/218634224901554459 (assaisonnement)
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Servi dans une petite cantine de quartier, c'est un mijoté familial : on secoue la casserole en fin de cuisson pour enrober les morceaux d'un jus brillant.
+
+## Technique
+Blanchir d'abord les taros pour retirer le mucilage, puis réduire à découvert.
+
+## Recette simple
+### Ingrédients
+- 300 g de taros (satoimo ; en épicerie asiatique, ou surgelés)
+- 150 g de racine de lotus (renkon, en boîte ou surgelée)
+- 100 ml d’eau
+- 2 cuillères à soupe de saké
+- 2 de mirin (vin de riz doux)
+- 1 cuillère à café de sucre
+- 1 cuillère à soupe et demie de sauce soja
+- un peu d’huile
+
+### Étapes
+1. Pelez les taros, coupez les gros en deux et blanchissez-les 5 minutes.
+2. Coupez le lotus en tranches épaisses et rincez-les.
+3. Faites revenir les deux légumes dans un peu d’huile.
+4. Ajoutez eau, saké, mirin et sucre, couvrez et mijotez 10 minutes à feu doux.
+5. Versez le soja et poursuivez 5 minutes.
+6. Découvrez et secouez la casserole jusqu’à ce que le jus nappe les morceaux.
+
+## Lexique
+- 里芋 (さといも) taro
+- 蓮根 (れんこん) racine de lotus
+- 煮っころがし mijoté « en roulant »

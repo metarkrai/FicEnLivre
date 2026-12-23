@@ -1,0 +1,50 @@
+nom: Crevettes kuruma grillées au sel
+japonais: 車海老の塩焼き
+litteral: 
+romaji: kurumaebi no shioyaki
+anglais: salt-grilled kuruma prawn
+francais: 
+en_clair: grosses crevettes entières salées et grillées
+autres_noms: 
+theme: 
+liens: homard
+pays: Japon
+saveur: salé
+familles: crustacés
+type: plat
+etiquettes: grillade
+tome: 15
+chapitre: 137
+pages: 
+episode: 
+image: t15-kurumaebi.jpg
+planches: t15-kurumaebi.jpg | Crevettes kuruma grillées au sel : p.168
+statut: à vérifier
+resume: Entières, piquées pour rester droites, à peine salées et grillées.
+note_interne: 
+sources: delishkitchen.tv/recipes/228446714938261981
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La crevette *kuruma* (impériale japonaise) grillée au sel est un plat de fête simple.
+
+## Technique
+Une brochette passée de la queue à la tête l'empêche de se recroqueviller.
+
+## Recette simple
+### Ingrédients
+- 8 grosses crevettes crues entières
+- du sel fin
+- un quartier de citron
+
+### Étapes
+1. Retirez le boyau noir avec un cure-dent glissé entre deux anneaux.
+2. Épongez et enfilez une pique le long du corps.
+3. Salez les deux faces.
+4. Chauffez une poêle ou un gril à feu moyen.
+5. Cuisez environ 2 minutes par face, jusqu’à ce que la chair soit opaque.
+6. Ôtez les piques et servez avec le citron.
+
+## Lexique
+- 車海老 (くるまえび) crevette kuruma
+- 塩焼き (しおやき) grillade au sel

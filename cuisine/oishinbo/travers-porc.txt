@@ -1,0 +1,55 @@
+nom: Travers de porc entiers au barbecue
+japonais: スペアリブ
+litteral: 
+romaji: supearibu
+anglais: spare ribs
+francais: travers de porc
+en_clair: carré de côtes de porc cuit d’une pièce, puis découpé
+autres_noms: 
+theme: 
+liens: porc-morceaux
+pays: États-Unis
+saveur: salé
+familles: viande
+type: plat
+etiquettes: barbecue
+tome: 15
+chapitre: 133
+pages: 
+episode: 
+image: t15-travers-plateau.jpg
+planches: t15-travers-couverture.jpg | Travers de porc entiers sur le gril : couverture; t15-travers-plateau.jpg | Un carré de côtes entier : p.90; t15-travers-barbecue.jpg | Le foyer en briques : p.91; t15-travers-decoupe.jpg | Découper entre les os : p.91
+statut: à vérifier
+resume: La pièce entière, côtes comprises, cuite doucement : la viande contre l’os est la meilleure.
+note_interne: 
+sources: weber.com/FR (travers de porc, cuisson indirecte) ; anses.fr (porc cuit à 70 °C)
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+On cuit le carré d'un seul tenant sur un foyer, puis on coupe entre les os. Au Japon, on connaît surtout les côtes déjà séparées ; la version entière vient des concours américains de travers.
+
+## Technique
+Cuisson indirecte et longue : les braises à côté, couvercle fermé. Ôter la membrane côté os pour que l'assaisonnement pénètre.
+
+## Recette simple
+### Ingrédients
+- 1,5 kg de travers de porc d’une seule pièce
+- 1 cuillère à soupe de gros sel
+- 3 cuillères à soupe de sauce soja
+- 2 cuillères à soupe de miel
+- 1 gousse d’ail et un morceau de gingembre râpés
+
+### Étapes
+1. Détachez la fine membrane côté os en la tirant avec un torchon.
+2. Mélangez soja, miel, ail et gingembre, salez la viande et enrobez-la.
+3. Laissez au réfrigérateur au moins 3 heures.
+4. Cuisez à 150 °C en chaleur statique (130 °C en chaleur tournante) pendant 2 heures et demie, côté os vers le bas, sous un papier cuisson.
+5. Découvrez, badigeonnez de la marinade préalablement bouillie et colorez 15 minutes à 200 °C.
+6. Vérifiez que la viande est cuite à cœur (au moins 70 °C) et découpez entre les os.
+
+## Recette détaillée
+Au barbecue : chaleur indirecte à 150-165 °C, environ 3 heures.
+
+## Lexique
+- スペアリブ travers de porc
+- 炉 (ろ) foyer

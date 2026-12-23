@@ -1,22 +1,15 @@
-# Oishinbo, tome 15
+# Oishinbo, tome 15 (ch. 132-140)
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-15/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page sur les scans japonais (211 pages) le 23/12/2026. Page imprimée = index du fichier − 3. Numéros de chapitre déduits de la suite du tome 14.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 究極VS至高（前中後）|Duel autour de l'œuf : œuf dur puis jaune seul à la sauce truffe ; jaune mariné au miso |
-| 家族の食卓|Travers de porc à l'américaine |
-| ふるさとの唄|Ishiyaki-imo (patate douce cuite sur pierres) ; dialectes et culture |
-| 下町の温もり|Fukagawa-nabe (palourdes et miso) |
-| 不思議なからあげ|Grenouille (田鶏) ; karaage de tora-fugu |
-| 大海老正月|Homard |
-| 究極の裏メニュー|Plats « inavouables » : tonkatsu ayant trempé la nuit dans la sauce ; gras de bœuf imbibé du reste de sukiyaki |
+## Fiches créées (16)
+oeuf-truffe, jaune-oeuf-miso, foie-gras-chou, travers-porc, ishiyaki-imo, satoimo-renkon-nikkorogashi, kinmedai-nitsuke, fukagawa-nabe, grenouille-karaage, kurumaebi-shioyaki, homard, maguro-shoga-ni, nikogori, himono-hone, dashigara-tsukudani, cuisine-des-restes.
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- Misozuke de jaune : le miso tire l'eau et donne une texture crémeuse puis ferme.
-- Ishiyaki-imo : la montée lente en température laisse l'amylase produire du sucre.
+## Fiches complétées (6)
+oeuf-frais, fugu, soba, saba, tonkatsu (+ liens sur foie-gras). 81 vignettes `t15-*`.
 
-## Notes internes
-- Conservation de jaunes crus et de restes : à sécuriser.
+## Non retenu
+Rivalité entre journaux et mise en scène du duel, histoires familiales, dialectes et chansons, chanteur, krach boursier, méfiance envers les étrangers, discours. Aucune recette de fugu (interdit à la maison).
+
+## Détails du récit laissés approximatifs
+- Noms des variétés de soja et marques de miso (p.52-57) : mal lisibles sur le scan, non repris.

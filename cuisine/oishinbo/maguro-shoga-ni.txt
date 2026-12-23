@@ -1,0 +1,52 @@
+nom: Thon rouge mijoté au gingembre
+japonais: まぐろの生姜煮
+litteral: 
+romaji: maguro no shōga-ni
+anglais: ginger-simmered tuna
+francais: 
+en_clair: reste de sashimi cuit dans soja, saké et gingembre
+autres_noms: 
+theme: 
+liens: cuisine-des-restes,honmaguro
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: restes
+tome: 15
+chapitre: 138
+pages: 
+episode: 
+image: t15-maguro-shoga.jpg
+planches: t15-maguro-shoga.jpg | Reste de thon mijoté au gingembre : p.188
+statut: à vérifier
+resume: Le reste de sashimi devient un accompagnement du riz.
+note_interne: 
+sources: delishkitchen.tv/recipes/156858144046186988 ; macaro-ni.jp/100349
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Un sashimi de thon maigre non fini se cuit aussitôt avec soja, saké et gingembre.
+
+## À savoir
+Cuisinez les restes sans attendre, gardés au froid.
+
+## Recette simple
+### Ingrédients
+- 200 g de thon maigre
+- 1 morceau de gingembre en filaments
+- 3 cuillères à soupe de saké
+- 2 de sauce soja
+- 1 de mirin (vin de riz doux)
+- 2 cuillères à café de sucre
+
+### Étapes
+1. Coupez le thon en cubes d’un centimètre.
+2. Portez à ébullition saké, soja, mirin, sucre et gingembre.
+3. Ajoutez le thon, couvrez et cuisez 5 minutes à feu doux.
+4. Découvrez et réduisez jusqu’à ce que les cubes brillent.
+5. Laissez tiédir avant de servir sur le riz.
+
+## Lexique
+- 鮪 (まぐろ) thon
+- 生姜煮 (しょうがに) mijoté au gingembre

@@ -1,0 +1,54 @@
+nom: Kinme mijoté au soja
+japonais: 金目鯛の煮付け
+litteral: 
+romaji: kinmedai no nitsuke
+anglais: simmered splendid alfonsino
+francais: 
+en_clair: poisson rouge gras poché dans un jus de saké, mirin et soja
+autres_noms: 
+theme: 
+liens: satoimo-renkon-nikkorogashi,kinmedai-nabe
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: mijoté
+tome: 15
+chapitre: 135
+pages: 
+episode: 
+image: t15-kinme-nitsuke-plat.jpg
+planches: t15-kinme-nitsuke-plat.jpg | Kinme mijoté, tête comprise : p.120
+statut: à vérifier
+resume: Un poisson gras, tête comprise, mijoté peu de temps dans un jus sucré-salé.
+note_interne: 
+sources: allabout.co.jp/gm/gc/186552
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le kinme (béryx, poisson rouge aux grands yeux) est bien gras : il se prête au mijotage court. Le patron de la cantine le sert simplement.
+
+## Technique
+Faire bouillir le jus avant d'y mettre le poisson, couvrir d'un disque de papier posé à même le liquide.
+
+## Recette simple
+### Ingrédients
+- 2 morceaux de béryx ou de dorade, peau incisée
+- 100 ml d’eau
+- 2 cuillères à soupe de saké
+- 2 de mirin (vin de riz doux)
+- 2 de sauce soja
+- 1 cuillère à soupe de miel ou de sucre
+- quelques lamelles de gingembre
+
+### Étapes
+1. Versez eau, saké, mirin, soja, miel et gingembre dans une petite poêle.
+2. Portez à pleine ébullition.
+3. Posez le poisson, peau vers le haut.
+4. Couvrez d’un papier cuisson au contact et d’un couvercle.
+5. Cuisez environ 10 minutes à feu moyen.
+6. Arrosez de jus et servez.
+
+## Lexique
+- 金目鯛 (きんめだい) béryx
+- 煮付け (につけ) poisson mijoté au soja

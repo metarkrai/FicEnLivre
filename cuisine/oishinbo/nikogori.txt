@@ -1,0 +1,49 @@
+nom: Nikogori (gelée de jus de poisson)
+japonais: 煮こごり
+litteral: 
+romaji: nikogori
+anglais: jellied fish broth
+francais: 
+en_clair: jus de poisson mijoté pris en gelée au froid
+autres_noms: 
+theme: 
+liens: cuisine-des-restes,kinmedai-nitsuke
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: restes, gelée
+tome: 15
+chapitre: 138
+pages: 
+episode: 
+image: t15-nikogori.jpg
+planches: t15-nikogori.jpg | Le jus de poisson pris en gelée : p.188
+statut: à vérifier
+resume: Le jus restant d’un poisson mijoté prend tout seul en gelée au réfrigérateur.
+note_interne: 
+sources: macaro-ni.jp/32985 ; delishkitchen.tv/articles/330
+verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La gélatine de la peau et des arêtes fait prendre le jus refroidi. On le pose sur du riz chaud, où il fond.
+
+## Technique
+Seuls les jus riches en gélatine prennent ; sinon, un peu de gélatine aide.
+
+## Recette simple
+### Ingrédients
+- 200 ml de jus de cuisson d’un poisson mijoté au soja
+- un peu de chair restante émiettée
+- 2 g de gélatine en feuille, seulement si le jus est fluide
+
+### Étapes
+1. Filtrez le jus chaud pour retirer les arêtes.
+2. Ajoutez la gélatine ramollie si nécessaire.
+3. Versez sur la chair émiettée dans un petit moule.
+4. Laissez refroidir puis placez au réfrigérateur 3 heures.
+5. Découpez en cubes et servez froid, à consommer vite.
+
+## Lexique
+- 煮こごり (にこごり) jus figé
+- 煮汁 (にじる) jus de cuisson

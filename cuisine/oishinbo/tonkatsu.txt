@@ -7,17 +7,17 @@ francais: côtelette de porc panée
 en_clair: côtelette de porc panée et frite
 autres_noms: とんかつ
 theme: 
-liens: kurobuta, katsudon, shoyu, mirin, saindoux-maison
+liens: kurobuta, katsudon, shoyu, mirin, saindoux-maison, cuisine-des-restes
 pays: Japon
 saveur: salé
 familles: viande
 type: plat
 etiquettes: friture, panure, porc
-tome: 4
+tome: 4, 15
 chapitre: 31
 episode: 20
 image: t04-tonkatsu-g1.jpg
-planches: t04-tonkatsu-g1.jpg | Couper la côte de porc ; t04-tonkatsu-g2.jpg | L'huile de sésame versée dans la poêle ; t04-tonkatsu-g3.jpg | La friture
+planches: t04-tonkatsu-g1.jpg | Couper la côte de porc ; t04-tonkatsu-g2.jpg | L'huile de sésame versée dans la poêle ; t04-tonkatsu-g3.jpg | La friture; t15-tonkatsu-sauce.jpg | Tonkatsu de la veille trempé dans la sauce : p.196
 statut: à vérifier
 resume: Côtelette de porc panée à la chapelure, frite et servie tranchée.
 note_interne: Le manga insiste sur une chapelure maison de pain et sur de la viande épaisse ; les mesures de panure lues sur la planche restent à revérifier.
@@ -47,6 +47,9 @@ Le porc vient de préférence d'une race à graisse fine, comme le [[kurobuta]] 
 3. Plongez-les dans l'œuf battu, puis dans la chapelure, en appuyant légèrement pour que la panure adhère bien.
 4. Faites frire à feu moyen dans l'huile chaude, 3 à 4 minutes par face, jusqu'à ce que la panure soit bien dorée et que les jus soient clairs.
 5. Égouttez sur une grille, laissez reposer 3 minutes, puis tranchez en bandes de 2 cm et servez avec le chou.
+
+## Le lendemain (tome 15)
+Les tranches restantes, laissées une nuit au réfrigérateur dans la sauce, se mangent froides.
 
 ## Lexique
 - 豚 (ぶた) porc
