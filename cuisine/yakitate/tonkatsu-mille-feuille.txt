@@ -1,0 +1,62 @@
+nom: Tonkatsu en mille-feuille et porc attendri à l’ananas
+japonais: ミルフィーユとんかつ
+litteral: 
+romaji: mirufīyu tonkatsu
+anglais: layered pork cutlet
+francais: 
+en_clair: côtelette panée faite de fines tranches de porc superposées
+autres_noms: poverty katsu, tonkatsu du pauvre, katsu aux tranches fines
+theme: cuisson
+liens: porc-agu, katsu-sando, kaisersemmel, cuisson
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: porc, friture, chapelure, ananas
+tome: 20
+chapitre: 174-176
+pages: 23-72
+episode: 
+image: y20-tranches-empilees.jpg
+planches: y20-friture-fine.jpg | La côtelette très fine dans l’huile : p.32; y20-coupe-fine.jpg | Une tranche de 5 mm sous beaucoup de chapelure : p.32; y20-tranches-empilees.jpg | Les tranches fines empilées : p.48; y20-porc-fines-tranches.jpg | Les fines tranches étalées : p.48; y20-ananas.jpg | L’ananas rapporté par Kawachi : p.51; y20-porc-ananas.jpg | Porc et jus d’ananas : p.52; y20-chapelure-fine.jpg | Chapelure très fine : panure tendre : p.61; y20-chapelure-grosse.jpg | Grosse chapelure : panure croquante : p.63; y20-poste-friture.jpg | Le poste de friture : huile et chapelure : p.66; y20-cotelette-sortie.jpg | La côtelette sortie de l’huile : p.73
+statut: à vérifier
+resume: Plusieurs tranches très fines empilées donnent une côtelette plus tendre et juteuse qu’une tranche épaisse.
+note_interne: Recette familiale reconstituée d’après deux recettes publiées, non testée. Le manga met du charbon de bambou dans l’huile et lui prête des vertus : non repris.
+sources: manga tome 20 ; https://delishkitchen.tv/recipes/196173522349851729 ; https://kadenfan.hitachi.co.jp/range/recipe/mro-nv2000/151.html ; https://delishkitchen.tv/recipes/239517282835891306 ; https://macaro-ni.jp/31077?page=3 ; https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/buta_nama_kinshi
+verification: 2026-12-23, comparée à des recettes publiées ; non testée
+
+## L'essentiel
+Enfant, Kawachi panait une seule tranche de porc de 5 mm sous une épaisse couche de chapelure. Son idée du tome 20 : empiler plusieurs tranches très fines. La côtelette reste tendre et juteuse.
+
+## Technique
+- **Les couches** : les interstices rendent la bouchée plus facile à couper qu’une tranche épaisse.
+- **La chapelure** : fine, elle donne une panure moelleuse ; grosse (type panko à gros flocons), une panure croquante.
+- **L’ananas** : le jus d’ananas **frais** contient une enzyme (broméline) qui attaque les protéines et attendrit la viande. L’ananas en boîte, chauffé, n’agit plus.
+
+## À savoir
+Cuisez le porc à cœur, sans rose au centre : au moins 75 °C pendant 1 minute (voir [[porc-agu]]). Avec l’ananas, gardez la viande au réfrigérateur et ne la laissez pas plus de 30 minutes, sinon sa texture devient pâteuse.
+
+## Recette simple
+### Ingrédients
+- 8 tranches fines de porc (échine ou longe), environ 240 g
+- 2 cuillères à soupe d’ananas frais finement haché (facultatif)
+- 2 pincées de sel et un peu de poivre
+- 30 g de farine
+- 1 œuf battu
+- 60 g de chapelure panko (chapelure japonaise en flocons, au rayon asiatique)
+- huile neutre, sur 3 cm de profondeur dans la casserole
+
+### Étapes
+1. Frottez les tranches avec l’ananas haché et laissez reposer 30 minutes au réfrigérateur, puis essuyez-les soigneusement.
+2. Superposez quatre tranches en les croisant pour obtenir une épaisseur régulière, et faites une deuxième pile.
+3. Salez, poivrez, puis passez chaque pile dans la farine, l’œuf et la chapelure en pressant bien les bords.
+4. Chauffez l’huile à 170 °C et plongez une côtelette à la fois pour ne pas la refroidir.
+5. Faites frire environ 3 minutes de chaque côté, jusqu’à ce que la panure soit bien dorée.
+6. Laissez égoutter 3 minutes, puis coupez au milieu et vérifiez qu’il ne reste aucune trace rosée.
+
+## Repères
+Le porc à l’ananas se retrouve dans le porc à l’aigre-douce chinois, cité par le manga.
+
+## Lexique
+- とんかつ côtelette de porc panée et frite
+- パン粉 (ぱんこ) chapelure de pain

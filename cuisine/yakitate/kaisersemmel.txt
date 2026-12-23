@@ -1,0 +1,59 @@
+nom: Kaisersemmel : le petit pain impérial au saindoux
+japonais: カイザーゼンメル
+litteral: « petit pain de l’empereur »
+romaji: kaizā zenmeru
+anglais: Kaiser roll
+francais: petit pain viennois « empereur »
+en_clair: petit pain rond à croûte craquante, marqué de cinq courbes
+autres_noms: Semmel, kaiser roll
+theme: cuisson
+liens: katsu-sando, porc-agu, vapeur-four, levure
+pays: Autriche
+saveur: neutre
+familles: pain
+type: fabrication
+etiquettes: pain, croûte, saindoux, chapelure
+tome: 20
+chapitre: 176-177
+pages: 73-87
+episode: 
+image: y20-kaiser-etoile.jpg
+planches: y20-kaiser-sando.jpg | Le sandwich de Katsuo dans une Kaisersemmel : p.74; y20-kaiser-four.jpg | Les petits pains marqués sur la plaque : p.73; y20-kaiser-etoile.jpg | Le dessus marqué de cinq courbes : p.75; y20-kaiser-couronne.jpg | Le motif comparé à la couronne du kaiser : p.76; y20-kaiser-saindoux.jpg | La pâte au saindoux d’agū : p.86; y20-kaiser-chapelure.jpg | Le meilleur des pains broyé en chapelure : p.87
+statut: à vérifier
+resume: Pain autrichien croustillant à motif d’étoile, pétri ici au saindoux puis aussi broyé en chapelure.
+note_interne: La version au saindoux est une adaptation du tome 20 : les recettes consultées utilisent beurre ou aucun gras. Non testée.
+sources: manga tome 20 ; https://backenmitchristina.at/rezepte/kaisersemmel/pdf ; https://tarasmulticulturaltable.com/wprm_print/kaisersemmel-kaiser-rolls ; https://www.bmluk.gv.at/themen/lebensmittel/trad-lebensmittel/getreide-pseudocerealien-huelsenfruechte-backerzeugnisse/kaisersemmel.html
+verification: 2026-12-23, proportions comparées à deux recettes ; version au saindoux non testée
+
+## L'essentiel
+La Kaisersemmel est le petit pain le plus courant d’Autriche : croûte croustillante, mie tendre et dessus marqué d’une étoile à cinq branches qui évoque une couronne. On la coupe souvent pour en faire un sandwich.
+
+## Technique
+- **Saindoux** : contenant moins d’eau que le beurre, il donne selon le manga un pain plus croquant.
+- **Le motif** : un emporte-pièce spécial (un coupe-pomme convient) pressé fermement dans la boule. Les courbes augmentent la surface de croûte.
+- **La vapeur** au début de la cuisson (voir [[vapeur-four]]) rend la croûte fine et craquante.
+- **Chapelure assortie** : les plus beaux petits pains, broyés, servent à paner la côtelette du même sandwich.
+
+## Recette simple
+### Ingrédients
+- 500 g de farine de blé T65
+- 290 g d’eau tiède
+- 10 g de sel
+- 10 g de malt à pain (ou 1 cuillère à café de miel)
+- 10 g de levure fraîche
+- 25 g de saindoux ramolli
+- un peu de farine de seigle pour marquer le motif
+
+### Étapes
+1. Mélangez l’eau, la farine, le sel, le malt et la levure, puis pétrissez 8 minutes en ajoutant le saindoux à mi-parcours.
+2. Couvrez la pâte et laissez-la reposer 20 minutes à température ambiante.
+3. Divisez en 12 pâtons d’environ 65 g, boulez-les et laissez-les reposer encore 20 minutes.
+4. Farinez l’emporte-pièce au seigle et pressez fortement sur chaque boule sans la traverser.
+5. Retournez les pâtons, motif en bas, et laissez lever 20 minutes, puis remettez-les à l’endroit sur la plaque.
+6. Vaporisez d’eau et cuisez avec de la buée pendant 18 à 20 minutes à 230 °C en chaleur statique (220 °C en chaleur tournante pendant 18 minutes).
+
+## Repères
+Le nom est lié à la cour des Habsbourg, mais son origine exacte reste incertaine. Le pain est attesté au XVIIIe siècle.
+
+## Lexique
+- Semmel petit pain de froment (Autriche, Bavière)

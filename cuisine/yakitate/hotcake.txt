@@ -1,0 +1,57 @@
+nom: Hotcake japonais et pancake
+japonais: ホットケーキ
+litteral: 
+romaji: hottokēki
+anglais: Japanese hotcake
+francais: pancake épais
+en_clair: pancake plus épais et plus sucré, à la japonaise
+autres_noms: pancake, パンケーキ
+theme: pates-patisserie
+liens: pancake-shiratamako, pancake-galette-feuilletee
+pays: Japon
+saveur: sucré
+familles: crêpe
+type: plat
+etiquettes: 
+tome: 20
+chapitre: 181-182
+pages: 163-190
+episode: 
+image: y20-hotcake.jpg
+planches: y20-hotcake.jpg | Le hotcake, épais : p.164; y20-pancake.jpg | Le pancake, plus fin : p.164; y20-pancake-sirop.jpg | Pancake au sirop et au beurre : p.173; y20-bibaces.jpg | Les bibaces d’Iyo : p.167; y20-miel-bibace.jpg | Le miel de bibace versé sur les pancakes : p.167; y20-mix-oeuf.jpg | Préparation du commerce, lait et œuf : p.176; y20-pancakes-poele.jpg | Des pancakes dorés, moelleux dedans : p.177; y20-trois-couches.jpg | L’idée de trois couches qui gardent l’humidité : p.184
+statut: à vérifier
+resume: Au Japon, le hotcake est le pancake épais et sucré ; frais il est moelleux, il se dégrade vite en attendant.
+note_interne: La date de 1923 donnée par le manga n’est pas vérifiée. Quantités reprises de recettes publiées, non testées. L’idée des trois couches est développée au tome 21.
+sources: manga tome 20 ; https://delishkitchen.tv/recipes/203550979956671520 ; https://delishkitchen.tv/recipes/291288312067391805 ; https://macaro-ni.jp/110425?page=2 ; https://www.anses.fr/fr/article/pas-de-miel-les-enfants-de-moins-dun-an
+verification: 2026-12-23, comparé à des recettes publiées ; non testé
+
+## L'essentiel
+Le manga distingue le **hotcake** japonais, épais et un peu sucré, du **pancake** plus fin. Tous deux sont bons chauds : mie légère à l’intérieur, surface dorée. C’est le thème du match d’Iyo, avec du miel de bibace (nèfle du Japon) à la place du sirop d’érable.
+
+## Technique
+- **Pourquoi ils ramollissent** : en refroidissant, l’humidité du centre migre vers la surface, et l’intérieur sèche.
+- **L’idée des trois couches** : une couche intermédiaire qui freine l’humidité garde le dehors sec et le dedans moelleux (voir [[pancake-galette-feuilletee]] et [[pancake-shiratamako]]).
+
+## À savoir
+**Pas de miel avant 1 an**, quelle que soit son origine, à cause du risque de botulisme infantile.
+
+## Recette simple
+### Ingrédients
+- 150 g de farine T45
+- 8 g de levure chimique
+- 30 g de sucre
+- 1 pincée de sel
+- 1 œuf
+- 130 g de lait
+- du miel ou du sirop d’érable et une noix de beurre pour servir
+
+### Étapes
+1. Mélangez la farine, la levure, le sucre et le sel dans un grand bol.
+2. Battez l’œuf avec le lait, versez sur les poudres et fouettez brièvement sans chercher à lisser parfaitement.
+3. Chauffez une poêle antiadhésive à feu doux, puis posez-la quelques secondes sur un torchon humide.
+4. Versez une petite louche de pâte d’un peu haut et cuisez 2 à 3 minutes, jusqu’à ce que des bulles percent le dessus.
+5. Retournez et cuisez encore 2 minutes sans écraser le pancake.
+6. Servez aussitôt avec le beurre et le miel.
+
+## Repères
+Les bibaces de Karakawa, à Iyo (préfecture d’Ehime), sont réputées. Le miel tiré de leurs fleurs est rare.

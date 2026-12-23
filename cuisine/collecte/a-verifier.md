@@ -256,3 +256,7 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - Recettes non testées : pain au poireau (quantités reconstituées), petits pains à la poêle (tasses converties, beurre corrigé à 12 g), confiture de rhubarbe.
 - « tourner » / « fondue » de la traduction compris comme pain tordu / pain fendu : à confirmer sur le texte japonais.
 - Sécurité des feuilles de rhubarbe : source non officielle, à remplacer par une source officielle.
+
+## Yakitate tome 20
+- Recettes non testées : tonkatsu-mille-feuille, katsu-sando, kaisersemmel (saindoux), methode-eponge, hotcake.
+- Friture à 170 °C, 3 minutes par face : vérifier la cuisson à cœur au premier essai.

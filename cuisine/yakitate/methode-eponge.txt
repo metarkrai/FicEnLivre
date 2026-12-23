@@ -1,0 +1,50 @@
+nom: Méthode éponge : la pâte fermentée en deux temps
+japonais: 中種法
+litteral: « méthode de la pâte intermédiaire »
+romaji: nakadane-hō
+anglais: sponge and dough method
+francais: méthode levain-levure
+en_clair: une partie de la farine fermente longtemps avant le pétrissage final
+autres_noms: sponge method, éponge, levain-levure
+theme: fermentation
+liens: pain-de-mie, vieille-pate, pousse-au-froid, katsu-sando, levure
+pays: Japon
+saveur: neutre
+familles: pain
+type: technique
+etiquettes: fermentation, pain de mie, moelleux
+tome: 20
+chapitre: 176
+pages: 66-70, 96
+episode: 
+image: y20-eponge-alveoles.jpg
+planches: y20-eponge-bol.jpg | Le bol filmé qui fermente longuement : p.67; y20-eponge-alveoles.jpg | La pâte devenue une éponge : p.68; y20-eponge-molle.jpg | Une pâte très molle : p.69
+statut: à vérifier
+resume: Farine, eau et levure fermentent d’abord seules, presque sans pétrissage, pour un pain très moelleux.
+note_interne: Proportion : le manga met 80 % de la farine dans l’éponge, au risque d’une pâte trop molle ; la recette ci-dessous reste à 70 % (usage courant, méthode d’essai canadienne). Quantités reconstituées, non testées.
+sources: manga tome 20 ; https://en.wikipedia.org/wiki/Sponge_and_dough ; https://www.canada.ca/en/grain-commission/services/science/methods/method-sponge-dough-bread-baking.html ; https://www.thefreshloaf.com/print/39700
+verification: 2026-12-23, principe et proportions vérifiés ; non testée
+
+## L'essentiel
+On mélange d’abord une grande partie de la farine avec de l’eau et de la levure, presque sans pétrir, et on laisse fermenter longtemps. La pâte devient alvéolée comme une éponge. On ajoute ensuite le reste des ingrédients et on pétrit.
+
+## Technique
+- **Pourquoi** : la fermentation avance seule, sans sel ni beurre pour la freiner ; la mie est plus souple et le pain sèche moins vite.
+- **Le risque** : plus l’éponge est grande, plus elle retient d’eau. À 80 % de la farine, comme dans le manga, la pâte peut devenir trop molle à façonner ; 60 à 70 % est plus sûr.
+- **Repos avant façonnage** : Azuma attend que la pâte « sèche » un peu après pétrissage (temps de pointage court, ou « floor time »).
+
+## Recette simple
+### Ingrédients
+- Éponge : 210 g de farine de blé T65, 135 g d’eau tiède, 2 g de levure sèche
+- Pâte finale : 90 g de farine, 60 g de lait, 20 g de sucre, 6 g de sel, 1 g de levure sèche, 25 g de beurre mou
+
+### Étapes
+1. Mélangez les ingrédients de l’éponge juste assez pour ne plus voir de farine sèche, puis couvrez le saladier.
+2. Laissez fermenter environ 3 heures vers 25 °C, jusqu’à ce que la masse soit triplée et pleine de bulles.
+3. Ajoutez l’éponge aux ingrédients de la pâte finale, sauf le beurre, et pétrissez 5 minutes.
+4. Incorporez le beurre et pétrissez encore 8 minutes, jusqu’à obtenir une pâte lisse et très souple.
+5. Laissez reposer 30 minutes, divisez en trois, façonnez et placez dans un moule à cake beurré.
+6. Laissez lever environ 1 heure, puis cuisez 30 à 35 minutes à 180 °C en chaleur statique (160 °C en chaleur tournante).
+
+## Lexique
+- 中種 (なかだね) pâte intermédiaire, l’« éponge »

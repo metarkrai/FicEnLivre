@@ -1,23 +1,37 @@
-nom: Porc agū
+nom: Porc agū : le porc noir d’Okinawa
 japonais: アグー
+litteral: 
 romaji: agū
-anglais: 
+anglais: Agu pork
 francais: 
-en_clair: アグー : porc local d’Okinawa
+en_clair: race de porc noir élevée à Okinawa
 autres_noms: 
 theme: 
-liens: 
+liens: tonkatsu-mille-feuille, katsu-sando, kaisersemmel
 pays: Japon
-saveur: 
-familles: pain
+saveur: salé
+familles: viande
 type: ingrédient
-etiquettes: 
+etiquettes: porc, Okinawa, saindoux
 tome: 20
 chapitre: 
+pages: 10, 31-36, 72-87
 episode: 
-image: 
+image: y20-agu-porc-noir.jpg
+planches: y20-agu-porc-noir.jpg | Le porc noir agū d’Okinawa : p.10; y20-agu-viande.jpg | Le porc agū et deux tranches de sa viande : p.87
 statut: à vérifier
-resume: アグー : porc local d’Okinawa.
+resume: Porc noir d’Okinawa à la viande tendre et au gras parfumé, qui se mange bien cuit.
+note_interne: Le manga fait manger un porc « sans germes » saignant : interdit au Japon depuis 2015 pour tout porc, non repris comme conseil. Le chiffre « quatre fois moins de cholestérol » (p.10) n’est pas vérifié, non repris.
+sources: https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/buta_nama_kinshi
+verification: 2026-12-23, cuisson du porc vérifiée sur une source officielle
 
 ## L'essentiel
-Race locale, gras fondant.
+L’agū est un porc noir d’Okinawa. Le manga vante sa viande tendre et son gras parfumé, assez bons pour être servis simplement, en côtelette panée.
+
+## À savoir
+**Le porc ne se mange jamais cru ni saignant**, quelle que soit sa race ou son élevage : virus de l’hépatite E, bactéries et parasites peuvent se trouver à l’intérieur de la viande. Les autorités japonaises demandent au moins 63 °C à cœur pendant 30 minutes, ou un traitement équivalent comme 75 °C pendant 1 minute. Le porc « sans germes » que les personnages cuisent saignant ne doit pas être imité.
+
+Hors du Japon, un bon porc fermier, de race noire ou à gras bien persillé, le remplace.
+
+## Technique
+Dans le manga, le saindoux d’agū est pétri dans la pâte d’une [[kaisersemmel]] pour une croûte plus croustillante.

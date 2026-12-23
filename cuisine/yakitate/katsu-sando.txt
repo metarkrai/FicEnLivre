@@ -1,0 +1,57 @@
+nom: Katsu sando : le sandwich à la côtelette panée
+japonais: カツサンド
+litteral: « sandwich (à la) côtelette »
+romaji: katsu sando
+anglais: pork cutlet sandwich
+francais: 
+en_clair: tonkatsu et chou émincé entre deux tranches de pain de mie
+autres_noms: katsu sandwich, poverty katsu sando
+theme: cuisson
+liens: tonkatsu-mille-feuille, pain-de-mie, methode-eponge, kaisersemmel, porc-agu
+pays: Japon
+saveur: salé
+familles: pain
+type: plat
+etiquettes: sandwich, porc, pain de mie, Okinawa
+tome: 20
+chapitre: 174-178
+pages: 23-131
+episode: 
+image: y20-sando-mou-dur.jpg
+planches: y20-sando-ou-manju.jpg | En sandwich plutôt qu’en brioche : le goût de la viande reste net : p.23; y20-sando-coupe.jpg | La coupe d’un sandwich à la côtelette panée : p.24; y20-sando-mou-dur.jpg | Les deux styles : moelleux et croustillant : p.55; y20-pains-dur-mou.jpg | Pain grillé ferme ou pain de mie tendre : p.63; y20-sando-moelleux.jpg | Des sandwichs moelleux à couches : p.65; y20-poverty-katsu-sando.jpg | Le sandwich de Kawachi, pain à la méthode éponge : p.96; y20-sando-restaurant.jpg | Le style à pain grillé des adresses chères : p.129; y20-sando-salade.jpg | De la salade à la place du chou, pour affiner un sandwich croustillant : p.131
+statut: à vérifier
+resume: Deux écoles : pain tendre et panure moelleuse, ou pain grillé et panure croquante.
+note_interne: Assemblage reconstitué d’après deux recettes publiées, non testé. Les préférences « 4 contre 1 » pour le moelleux et l’explication sur les mâchoires (p.130) ne sont pas vérifiées, non reprises.
+sources: manga tome 20 ; https://delishkitchen.tv/recipes/208168007841612134 ; https://delishkitchen.tv/recipes/182111501056737638
+verification: 2026-12-23, comparé à des recettes publiées ; non testé
+
+## L'essentiel
+Pour le match d’Higashi-son (Okinawa), les deux camps mettent leur côtelette de porc dans du pain. Le manga distingue deux styles : **tendre** (pain de mie et panure moelleuse) et **croustillant** (pain grillé ou ferme, panure croquante), réputé plus chic.
+
+## Technique
+- **En sandwich plutôt qu’en brioche à la vapeur** : mijoter le porc dans une farce masque le goût d’une très bonne viande.
+- **Accorder pain et panure** : moelleux avec moelleux, croquant avec croquant.
+- **L’épaisseur** : un sandwich croustillant trop haut est difficile à manger ; réduisez la garniture ou remplacez le chou par de la salade.
+- Kawachi choisit le moelleux, avec un pain fait à la [[methode-eponge]] ; son rival choisit la [[kaisersemmel]].
+
+## Recette simple
+### Ingrédients
+- 4 tranches de pain de mie épaisses (voir [[pain-de-mie]])
+- 2 côtelettes panées cuites à cœur (voir [[tonkatsu-mille-feuille]])
+- 100 g de chou blanc émincé très fin
+- 3 cuillères à soupe de sauce tonkatsu (sauce brune épaisse, aigre-douce ; à défaut ketchup et sauce Worcestershire à parts égales)
+- 20 g de beurre mou
+- 1 cuillère à café de moutarde
+
+### Étapes
+1. Beurrez une face de chaque tranche de pain, puis ajoutez un voile de moutarde.
+2. Nappez les deux faces des côtelettes encore chaudes avec la sauce, qui doit bien les imprégner.
+3. Posez la moitié du chou, une côtelette, puis refermez avec la seconde tranche et faites de même pour l’autre.
+4. Emballez chaque sandwich serré dans du film et laissez reposer 5 minutes pour que l’ensemble se tienne.
+5. Retirez les croûtes si vous le souhaitez et coupez en trois avec un couteau bien aiguisé.
+
+## Recette détaillée
+Pour le style croustillant, grillez le pain 4 à 5 minutes et servez aussitôt. Ne laissez pas le sandwich plus de 2 heures hors du réfrigérateur.
+
+## Lexique
+- サンド sandwich (abréviation de sandoitchi)
