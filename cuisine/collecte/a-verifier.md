@@ -237,3 +237,7 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - gyoza-vapeur-riz : texture translucide à essayer (les peaux cantonaises utilisent l'amidon de blé).
 - raie-beurre-noisette : le passage au four du manga n'est pas repris ; aiguillon de la raie pastenague non évoqué faute de source.
 - Numéros de chapitre (150-158) déduits de la suite du tome 16.
+
+## Yakitate tome 13 (23/12/2026)
+- Aucune recette testée. Quantités reconstituées : pain-liberation (surtout la chemise au saindoux), pain-alexandrie, riz-anciens, pain aux graines de chanvre.
+- « Méthode égyptienne » de cuisson sur bâton (p.60) : non vérifiée, non reprise.

@@ -1,0 +1,65 @@
+nom: Pain « Alexandrie » (pain sur bâton au miso)
+japonais: 味噌の棒焼きパン
+litteral: « pain au miso cuit sur bâton » (description ; le manga lu en anglais donne le nom « Alexandria »)
+romaji: miso no bōyaki pan
+anglais: Alexandria, stick bread with miso
+francais: pain au bâton
+en_clair: pâte enroulée autour d'un bambou, cuite sur des braises et enrobée de miso
+autres_noms: Alexandria, pain de Spencer, pain à la broche, pain sur bâton
+theme: cuisson
+liens: riz-anciens, pain-miso, pain-liberation, cuisson
+pays: Japon
+saveur: salé
+familles: pain
+type: plat
+etiquettes: braises, feu de bois, miso, binchotan, bambou, slow food, finale
+tome: 13
+chapitre: 107-108
+pages: 59-79
+episode: 
+image: y13-alexandrie-cuisson.jpg
+planches: y13-alexandrie-baton.jpg | La pâte enroulée autour d'un bambou : p.60; y13-alexandrie-geant.jpg | Le pain sur bâton, façon canon : p.59; y13-alexandrie-binchotan.jpg | Les braises de charbon binchōtan : p.62; y13-alexandrie-miso.jpg | La boîte de miso pour l'enrobage : p.62; y13-alexandrie-cuisson.jpg | La cuisson au-dessus des braises : p.69; y13-alexandrie-cuit.jpg | Le pain cuit, retiré du bâton : p.77; y13-alexandrie-tranches.jpg | Découpe en tronçons : p.78
+statut: à vérifier
+resume: Le pain de Spencer (Shachihoko) au deuxième match : une pâte enroulée sur un bambou, grillée sur du charbon binchōtan avec un miso de riz ancien.
+note_interne: Le manga présente la cuisson sur bâton comme la méthode traditionnelle égyptienne (p.60) : non vérifié, non repris comme fait. Pâte à fermentation courte (p.78). Miso de « riz ancien » (p.71-76) : introuvable comme tel, remplacé par un miso rouge. Aucune quantité dans le manga. Recette non testée.
+sources: Manga t.13 ; pain au bâton : nobilia (cuisson environ 15 minutes sur les braises), weber.com (400 g de farine, 300 ml de lait), lesscouts.be (bande de 1 doigt d'épaisseur, à 10 cm des braises) ; macaro-ni.jp 84699 (15 g de miso pour 200 g de farine)
+verification: 23/12/2026 ; recette non testée
+
+## L'essentiel
+Une bande de pâte enroulée en spirale sur un bâton et tournée au-dessus des braises : la croûte grille de tous les côtés, l'intérieur reste moelleux. Spencer l'enrobe de miso, qui caramélise au feu.
+
+## Technique
+La pâte, levée peu de temps, est enroulée serré autour d'un gros bambou (p.60). Le charbon binchōtan, un charbon blanc très dense, donne une chaleur forte, régulière et longue, avec peu de fumée (p.62, 69). Une fois cuit, le pain est retiré du bâton et coupé en tronçons (p.77-78).
+
+## À savoir
+- Le miso brûle vite : on le badigeonne seulement en fin de cuisson.
+- Prendre un bâton propre et écorcé de noisetier ou un bambou ; certains bois, comme le laurier-rose, sont toxiques.
+- Le trou laissé par le bâton peut être garni.
+
+## Recette simple
+### Ingrédients (4 pains), quantités reconstituées
+- 250 g de farine de blé
+- 140 ml d'eau tiède
+- 4 g de levure sèche de boulanger
+- 8 g de sucre et 3 g de sel
+- 15 g d'huile
+- 30 g de miso rouge (aka-miso, pâte de soja fermentée foncée et salée)
+- 15 g de miel et 1 cuillerée à soupe d'eau
+
+### Étapes
+1. Pétrissez farine, eau, levure, sucre, sel et huile 10 minutes, puis laissez pousser 40 minutes.
+2. Partagez en quatre et roulez chaque morceau en un long boudin de l'épaisseur d'un doigt.
+3. Enroulez en spirale sur le bout huilé d'un bâton, en pinçant les extrémités.
+4. Tournez 15 minutes environ à 10 cm au-dessus de braises sans flammes, jusqu'à ce que la croûte soit dorée et sonne creux.
+5. Délayez le miso avec le miel et l'eau, badigeonnez et repassez 1 minute au-dessus des braises.
+
+## Recette détaillée
+Au four : enroulez la pâte sur des tubes métalliques ou des rouleaux de papier d'aluminium huilés, cuisez environ 15 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante), badigeonnez de miso et remettez 2 minutes. Le temps varie avec l'épaisseur de la pâte.
+
+## Repères
+- Spencer, italien qui revendique ses racines de Nagoya, se réclame du « slow food », mouvement né à Bra, en Italie, pour défendre les produits et les savoir-faire traditionnels (p.60-63).
+
+## Lexique
+- 味噌 (みそ) : pâte de soja fermentée
+- 備長炭 (びんちょうたん) : charbon binchōtan
+- 竹 (たけ) : bambou

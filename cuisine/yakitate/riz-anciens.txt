@@ -1,0 +1,54 @@
+nom: Riz anciens (kodaimai, riz rouge)
+japonais: 古代米
+litteral: « riz de l'Antiquité »
+romaji: kodaimai
+anglais: ancient rice, red rice
+francais: riz rouge, riz noir
+en_clair: riz colorés qui ont gardé des traits du riz sauvage, comme le riz rouge (akamai) des fêtes japonaises
+autres_noms: akamai, riz rouge, riz noir (kuromai), riz vert (midorimai), miso de riz ancien
+theme: farines
+liens: pain-alexandrie, farine-de-riz
+pays: Japon
+saveur: 
+familles: riz
+type: ingrédient
+etiquettes: riz rouge, riz noir, céréale ancienne, miso
+tome: 13
+chapitre: 108
+pages: 71-76, 85
+episode: 
+image: y13-riz-ancien-miso.jpg
+planches: y13-riz-ancien-miso.jpg | Riz ancien sur pied et baquet de miso : p.72; y13-riz-ancien-baquets.jpg | Le miso en baquets de bois : p.71
+statut: à vérifier
+resume: Le secret du miso de Spencer : un riz ancien, peu cultivé parce qu'il rend deux fois moins que le riz actuel.
+note_interne: Le manga attribue à ce riz une valeur nutritive bien supérieure et une culture sans pesticides (p.74) : non repris. Rendement moitié moindre : d'après le manga (p.74). Le miso rouge courant (aka-miso) n'est pas fait de riz rouge. Recette non testée.
+sources: Manga t.13 p.71-76 ; macaro-ni.jp 127382 (1 cuillerée à soupe de céréales par gō de riz, eau en plus : 2 fois leur poids) ; my-best.com 1072 (riz rouge : tanins, grain plus sec) ; agriknowledge.affrc.go.jp 2030833989 (notion de riz ancien)
+verification: 23/12/2026
+
+## L'essentiel
+« Riz ancien » désigne au Japon des riz qui ont gardé des caractères du riz sauvage, souvent colorés. Le plus connu est le riz rouge, associé aux fêtes. Spencer en fait un miso rare pour son pain (p.72-74).
+
+## À savoir
+- Le riz rouge a un goût léger, une petite astringence due à ses tanins et un grain plus sec que le riz blanc.
+- On l'achète en sachet, seul ou mêlé à d'autres céréales.
+- Ne pas confondre avec le miso rouge ordinaire, qui doit sa couleur à une longue fermentation.
+
+## Recette simple
+### Ingrédients (riz rose au riz rouge, 4 personnes)
+- 300 g de riz japonais à grain rond
+- 2 cuillerées à soupe de riz rouge complet (environ 22 g)
+- L'eau habituelle du riz blanc, plus 45 ml pour le riz rouge
+- 1 pincée de sel
+
+### Étapes
+1. Lavez le riz blanc et rincez à part le riz rouge dans une passoire fine.
+2. Réunissez-les avec l'eau habituelle, les 45 ml en plus et le sel.
+3. Laissez tremper 1 heure, ou selon les indications du paquet.
+4. Cuisez comme le riz blanc, puis laissez reposer 10 minutes avant de mélanger.
+
+## Recette détaillée
+La proportion de riz rouge peut être doublée ou triplée en ajoutant à chaque fois le double de son poids en eau. Le riz complet rouge demande un trempage plus long que le riz blanc.
+
+## Lexique
+- 古代米 (こだいまい) : riz ancien
+- 赤米 (あかまい) : riz rouge

@@ -7,7 +7,7 @@ francais: liste des Ja-pan
 en_clair: tous les pains numérotés d'Azuma et les pains des matchs
 autres_noms: 
 theme: 
-liens: soda-bread-irlandais, pain-d-epices-kai, pain-lait-de-soja, pain-autocuiseur, pain-micro-ondes, pain-vert-matcha, taiyaki, ja-pan-10, choco-cornet, pain-castella, pain-kamaboko, pain-beurre-chevre, pain-wasabi, croissant-324, ja-pan-44, ja-pan-51, anpan, kabukiage-pain, melon-pan-japan-58, sando-okonomiyaki, panini-yakisoba, pain-double-gluten, pain-a-la-creme, pain-oursin, pain-poireau, pain-sasa, tarte-biwa, pain-miso, pain-takoyaki
+liens: soda-bread-irlandais, pain-d-epices-kai, pain-lait-de-soja, pain-autocuiseur, pain-micro-ondes, pain-vert-matcha, taiyaki, ja-pan-10, choco-cornet, pain-castella, pain-kamaboko, pain-beurre-chevre, pain-wasabi, croissant-324, ja-pan-44, ja-pan-51, anpan, kabukiage-pain, melon-pan-japan-58, sando-okonomiyaki, panini-yakisoba, pain-double-gluten, pain-a-la-creme, pain-oursin, pain-poireau, pain-sasa, tarte-biwa, pain-miso, pain-takoyaki, graine-de-chanvre, pain-liberation, pain-alexandrie
 pays: Japon
 saveur: 
 familles: pain
@@ -24,7 +24,7 @@ sources: Wikipédia japonais (焼きたて!!ジャぱん, section 登場パン) 
 verification: 08/12/2026
 
 ## L'essentiel
-Les Ja-pan sont les pains « japonais » inventés par Azuma, numérotés. Les ※ ont été vendus par la boulangerie industrielle Yamazaki. Les pains « gags » (naan en montagne, pain « détruit », pain au chanvre) ont une ligne ici mais pas de recette.
+Les Ja-pan sont les pains « japonais » inventés par Azuma, numérotés. Les ※ ont été vendus par la boulangerie industrielle Yamazaki. Les pains « gags » (naan en montagne, pain « détruit ») ont une ligne ici mais pas de recette.
 
 ## Technique
 Les Ja-pan numérotés, dans l'ordre :
@@ -53,9 +53,11 @@ Les Ja-pan numérotés, dans l'ordre :
 - 58 : pain melon façon sushi (pâte à biscuit à part) ; 58 « kai » : melon aux pépites de chocolat ou à la fraise ※ — [[melon-pan-japan-58]] (tomes 3-4)
 - 59 : sandwich okonomiyaki pressé sur plaque (idée du panini) — [[sando-okonomiyaki]], [[panini-yakisoba]] (tome 4)
 - 60 : pain mochi à double gluten (pâte lavée) — [[pain-double-gluten]] (tome 6)
-- 61 : pain au chanvre ※ (gag, sans fiche)
+- 61 : pain au chanvre ※ (annoncé au tome 13) — [[graine-de-chanvre]]
 
 ## À savoir
+Finale de la Monaco Cup, deuxième match (tome 13) : pain de mie au sarrasin de Tartarie de Kawachi, « Libération » — [[pain-liberation]] ; pain sur bâton au miso de Spencer, « Alexandrie » — [[pain-alexandrie]]
+
 Pains des matchs « Yakitate!! 25 » (un par région) :
 - Ōma : pain à l'oursin façon chawanmushi (tome 15, p.116-188) — [[pain-oursin]] ; face à lui, la tarte au thon saisi de Tsubozuka — [[pate-nid-d-abeille]]
 - Saito : pain haniwa à la mangue, au sel de mer et à la gaufre (sans fiche)

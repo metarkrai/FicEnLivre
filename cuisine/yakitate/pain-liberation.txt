@@ -1,0 +1,73 @@
+nom: Pain « Libération » (pain de mie au sarrasin de Tartarie)
+japonais: 韃靼そば食パン
+litteral: « pain à manger au sarrasin tartare » (description, le manga lu en anglais donne le nom « Liberation »)
+romaji: dattan soba shokupan
+anglais: Liberation, tartary buckwheat sandwich loaf
+francais: pain de mie au sarrasin de Tartarie
+en_clair: pain de mie du quotidien au sarrasin amer, pétri à l'eau de cuisson des nouilles et cuit dans un moule doublé de pâte feuilletée au saindoux
+autres_noms: Liberation, sarrasin de Tartarie, dattan soba, soba amer, soba-yu
+theme: farines
+liens: pain-de-mie, croissant-324, feuilletage, galette-sarrasin
+pays: Japon
+saveur: salé
+familles: pain
+type: plat
+etiquettes: pain de mie, sarrasin, soba, saindoux, moule, pain du quotidien, finale
+tome: 13
+chapitre: 105-107, 110
+pages: 21-55, 92, 112-119
+episode: 
+image: y13-liberation-demoulage.jpg
+planches: y13-liberation-demoulage.jpg | Le pain « Libération » sort du moule : p.92; y13-liberation-pain-quotidien.jpg | Le pain de tous les jours rêvé par le père de Kawachi : p.21; y13-liberation-croute.jpg | La croûte, goûtée en premier : p.31; y13-liberation-farines.jpg | Farines et sachets sur le plan de travail : p.43; y13-liberation-sarrasin-tartarie.jpg | Le sarrasin de Tartarie, cultivé par les Yi du sud-ouest de la Chine : p.35; y13-liberation-soba-yu.jpg | L'eau de cuisson des nouilles de sarrasin : p.55; y13-liberation-eau-mesuree.jpg | L'eau de sarrasin remplace l'eau de la pâte : p.112; y13-liberation-moule-v.jpg | Le moule très évasé, en forme de V : p.113; y13-liberation-moule-normal.jpg | Un moule ordinaire : à peine plus large en haut : p.114; y13-liberation-effondre.jpg | Trop évasé, le pain s'affaisse : p.115; y13-liberation-chemise.jpg | La pâte feuilletée en chemise soutient la mie : p.116; y13-liberation-porc-berkshire.jpg | Le porc Berkshire, pour le saindoux : p.119
+statut: à vérifier
+resume: Le pain de Kawachi au deuxième match de la finale (thème « pain de tous les jours ») : sarrasin de Tartarie, eau de cuisson du soba, moule très évasé et chemise de pâte au saindoux.
+note_interne: Trois idées du manga : eau de cuisson de soba tartare à la place de l'eau (p.44-55, 112-113), moule en V (3 cm d'écart au lieu de 0,5 cm, p.113-115), chemise de pâte à croissant au saindoux de porc Berkshire (p.116-119). Non repris : chiffres de cholestérol du manga (p.119), vertus santé, vitamine B1 et collagène du saindoux (faux pour une graisse pure), moule forgé à la main. Aucune quantité dans le manga ; reconstruites et non testées.
+sources: Manga t.13 ; recettes japonaises de pain de mie au sarrasin (recipe.rakuten.co.jp 1080039965 : 250 g de farine de force, 50 g de sarrasin, 180 g d'eau bouillante ; 1600042158 : 240 g et 30 g, 160 ml d'eau ; fiche Panasonic 18774-48) ; fiche pain-de-mie (cuisson)
+verification: 23/12/2026, tome lu p.0-200 ; recette non testée
+
+## L'essentiel
+Un pain de mie ordinaire, celui qu'on mange tous les jours, enrichi en sarrasin de Tartarie. Ce sarrasin, cultivé notamment par les Yi du sud-ouest de la Chine, est bien plus riche en rutine (un antioxydant) que le sarrasin courant, mais il est amer. Kawachi l'apprivoise en trois gestes.
+
+## Technique
+### L'eau de cuisson à la place de la farine
+Mêlée à la pâte, la farine de sarrasin donne un pain sec et amer. Kawachi remplace l'eau de la pâte par le soba-yu, l'eau dans laquelle ont cuit des nouilles de sarrasin de Tartarie : elle en garde le parfum et une partie des nutriments (p.55, 112).
+
+### Le moule en V
+Un moule à pain de mie est à peine plus large en haut qu'en bas (environ 0,5 cm). Plus les bords sont évasés, plus la pâte s'étale en montant et plus la mie est légère ; trop évasé, le pain s'affaisse. Kawachi va jusqu'à 3 cm (p.113-115).
+
+### La chemise feuilletée au saindoux
+Une fine pâte à croissant garnit le moule : ferme, elle retient la mie légère et l'empêche de retomber. Elle est faite au saindoux au lieu du beurre (p.116-119).
+
+## À savoir
+- Le sarrasin n'a pas de gluten : au-delà de 10 à 20 % de la farine, le pain lève mal.
+- Le sarrasin peut provoquer des allergies graves : prévenir les personnes à qui on sert ce pain.
+- Le saindoux contient moins de cholestérol que le beurre, mais reste une graisse animale.
+- Le sarrasin de Tartarie se trouve surtout en boutique spécialisée ; le sarrasin ordinaire le remplace, avec moins d'amertume.
+
+## Recette simple
+### Ingrédients (1 moule à cake de 25 cm), quantités reconstituées
+- 225 g de farine de force
+- 25 g de farine de sarrasin de Tartarie
+- 175 ml d'eau de cuisson de nouilles de sarrasin (soba), refroidie à tiède, à défaut de l'eau
+- 15 g de sucre et 5 g de sel
+- 4 g de levure sèche de boulanger
+- 20 g de saindoux, graisse de porc fondue vendue au rayon frais
+
+### Étapes
+1. Mélangez les farines, le sucre et la levure, puis ajoutez le sel à l'écart de la levure.
+2. Versez l'eau de cuisson tiède et pétrissez 10 minutes, puis incorporez le saindoux et pétrissez encore 5 minutes.
+3. Couvrez et laissez pousser 1 heure environ, jusqu'à ce que la pâte ait doublé.
+4. Dégazez, partagez en trois boules et rangez-les dans le moule graissé.
+5. Laissez pousser 45 minutes, jusqu'à 1 cm du bord du moule.
+6. Cuisez 35 minutes à 180 °C en chaleur statique (160 °C en chaleur tournante), démoulez et laissez refroidir sur une grille.
+
+## Recette détaillée
+Chemise feuilletée, adaptation non testée : pétrissez 200 g de farine, 120 ml d'eau froide, 4 g de sel et 3 g de levure sèche, et laissez 1 heure au froid. Enfermez 100 g de saindoux très froid dans la pâte, donnez trois tours simples avec 30 minutes au froid entre chaque (voir [[feuilletage]]). Le saindoux ramollit plus vite que le beurre : travaillez dans le froid. Abaissez à 3 mm, garnissez le moule, ajoutez la pâte à pain, laissez pousser puis cuisez 40 à 45 minutes. Un moule très évasé comme celui de Kawachi n'est pas nécessaire.
+
+## Repères
+- Le thème du match est le pain de tous les jours, à la maison. Kawachi reprend le rêve de son père, boulanger amateur, qui voulait créer le pain qui remplacerait tous les autres (p.21-23).
+
+## Lexique
+- 韃靼そば (だったんそば) : sarrasin de Tartarie
+- そば湯 (そばゆ) : eau de cuisson des nouilles de sarrasin
+- 食パン (しょくパン) : pain de mie
