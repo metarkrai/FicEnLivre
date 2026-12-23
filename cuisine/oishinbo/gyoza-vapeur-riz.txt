@@ -1,0 +1,47 @@
+nom: Gyōza vapeur à la farine de riz
+japonais: 米の粉の蒸し餃子
+litteral: 
+romaji: kome no ko no mushi-gyōza
+anglais: 
+francais: 
+en_clair: raviolis vapeur à peau translucide faite de farine de riz
+autres_noms: 
+theme: chine
+liens: gyoza
+pays: Chine, Japon
+saveur: salé
+familles: riz, crustacé
+type: plat
+etiquettes: 
+tome: 17
+chapitre: 150-152
+pages: 
+episode: 
+image: t17-gyoza-riz-paniers.jpg
+planches: t17-gyoza-riz-paniers.jpg | Paniers de gyōza translucides : p.62
+statut: à vérifier
+resume: Une peau de farine de riz, cuite à la vapeur, devient translucide et laisse voir la couleur de la farce.
+note_interne: Dosage adapté de recettes à la farine de riz brun (ministère japonais) et au tapioca ; non testé.
+sources: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe253.html ; https://hugkum.sho.jp/503629 ; https://macaro-ni.jp/41266
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+À travers la peau, on devine la farce : vert pour la ciboulette chinoise, rouge pour la crevette, blanc pour la pâte de poisson. La peau est souple et colle légèrement aux lèvres.
+
+## Recette simple
+### Ingrédients
+- 80 g de farine de riz fine
+- 20 g de fécule de tapioca ou de pomme de terre (elle donne élasticité et transparence)
+- 100 à 120 ml d’eau bouillante et 1 pincée de sel
+- 150 g de crevettes crues hachées (ou de porc haché)
+- 30 g de ciboulette chinoise, 1 cuillère à café de gingembre, 1 cuillère à café d’huile de sésame
+
+### Étapes
+1. Versez l’eau bouillante sur les poudres salées, mélangez à la spatule puis pétrissez dès que la température le permet.
+2. Gardez la pâte couverte, divisez-la en 12 à 16 boules et abaissez-les fines sur un plan fariné à la fécule.
+3. Mélangez la farce, déposez-en une petite cuillère au centre de chaque disque et plissez en fermant bien.
+4. Posez les raviolis espacés sur du papier cuisson dans un panier vapeur.
+5. Cuisez à pleine vapeur 8 à 10 minutes, jusqu’à ce que la farce soit cuite à cœur, et servez aussitôt.
+
+## À savoir
+La pâte de riz sèche et casse vite : travaillez par petites quantités. Dans les restaurants cantonais, la peau translucide est plutôt faite à l’amidon de blé (ukiko), pas au riz.

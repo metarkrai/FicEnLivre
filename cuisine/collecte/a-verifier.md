@@ -231,3 +231,9 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - kabu-yamabudo : jus de raisin vinaigré en remplacement du yamabudō (invention).
 - riz-humidite : taux d'humidité tirés du récit ; seul 14,5-15 % est recoupé (ministère japonais).
 - saucisse-maison : 1,8-2 % de sel, 71 °C à cœur ; fumage non détaillé volontairement.
+
+## Tome 17 (23/12/2026)
+- Aucune recette testée. Quantités reconstruites : nanbanzuke de requin (adapté d'une recette au saumon), requin à l'orange, riz aux tokobushi (assaisonnement d'un riz aux huîtres), gyōza vapeur à la farine de riz, gyōza au sucre noir, peau de daurade, brochettes de thon.
+- gyoza-vapeur-riz : texture translucide à essayer (les peaux cantonaises utilisent l'amidon de blé).
+- raie-beurre-noisette : le passage au four du manga n'est pas repris ; aiguillon de la raie pastenague non évoqué faute de source.
+- Numéros de chapitre (150-158) déduits de la suite du tome 16.

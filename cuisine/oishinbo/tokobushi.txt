@@ -7,22 +7,26 @@ francais:
 en_clair: petit coquillage cousin de l’ormeau, au saké
 autres_noms: 
 theme: 
-liens: 
+liens: tokobushi-gohan
 pays: Japon
 saveur: salé
 familles: coquillage
 type: plat
 etiquettes: 
-tome: 1
+tome: 1, 17
 chapitre: 4
 episode: 2
 image: t01-tokobushi.jpg
 statut: à vérifier
 sources: 
+planches: t17-tokobushi-panier.jpg | Tokobushi dans un panier : p.203
 resume: Petit coquillage cousin de l’ormeau, au saké.
 
 ## L'essentiel
 Petit coquillage proche de l'ormeau. La cuisson vapeur au saké lui donne une saveur profonde.
+
+## Au tome 17
+Mijoté au saké et à la sauce soja, décoquillé, sans son foie, il sert à parfumer le riz ([[tokobushi-gohan]]).
 
 ## Lexique
 - 常節 (とこぶし) petit ormeau

@@ -1,0 +1,40 @@
+nom: Gyōza sucrés au sucre noir
+japonais: 黒糖入り餃子
+litteral: 
+romaji: kokutō-iri gyōza
+anglais: 
+francais: 
+en_clair: raviolis de dessert fourrés de sucre de canne brun qui fond
+autres_noms: 
+theme: 
+liens: gyoza
+pays: Japon
+saveur: sucré
+familles: pâte
+type: dessert
+etiquettes: 
+tome: 17
+chapitre: 150-152
+pages: 
+episode: 
+image: t17-gyoza-kurozato.jpg
+planches: t17-gyoza-kurozato.jpg | Le sucre noir qui coule : p.66
+statut: à vérifier
+resume: Un morceau de sucre noir dans la peau fond à la cuisson : un dessert pour finir le repas de gyōza.
+note_interne: Quantités choisies par nous ; non testées.
+sources: 
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Dernier service du repas : la peau de blé renferme du kokutō, sucre de canne brun non raffiné au goût de réglisse et de caramel, qui devient sirop.
+
+## Recette simple
+### Ingrédients
+- 10 disques de pâte à gyōza
+- 50 g de sucre noir d’Okinawa (kokutō), ou à défaut du sucre muscovado
+
+### Étapes
+1. Concassez le sucre et déposez une petite cuillère au centre de chaque disque.
+2. Humectez le bord, repliez et pincez très fort pour ne laisser aucune ouverture.
+3. Pochez les raviolis 3 à 4 minutes dans l’eau frémissante, ou cuisez-les à la vapeur.
+4. Laissez tiédir quelques minutes avant de croquer, car le sirop est brûlant.

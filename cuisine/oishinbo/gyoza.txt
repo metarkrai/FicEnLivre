@@ -7,17 +7,17 @@ francais: raviolis grillés
 en_clair: raviolis d’origine chinoise
 autres_noms: 
 theme: chine
-liens: 
+liens: sui-gyoza, gyoza-vapeur-riz, gyoza-bouillon, gyoza-sucre-noir
 pays: Japon, Chine
 saveur: salé
 familles: viande
 type: plat
 etiquettes: 
-tome: 57
+tome: 17, 57
 chapitre: 
 episode: 
 image: ds-068-sq.jpg
-planches: ds-068-large.jpg |; ds-etape-0090.jpg | Trancher le chinchard; ds-etape-0091.jpg | ; ds-etape-0092.jpg | ; ds-etape-0087.jpg | Hacher le chinchard; ds-etape-0093.jpg | Envelopper dans la pâte de gyōza; ds-etape-0088.jpg | Frire les gyōza; ds-etape-0086.jpg | Tremper dans la sauce pour manger
+planches: ds-068-large.jpg |; ds-etape-0090.jpg | Trancher le chinchard; ds-etape-0091.jpg | ; ds-etape-0092.jpg | ; ds-etape-0087.jpg | Hacher le chinchard; ds-etape-0093.jpg | Envelopper dans la pâte de gyōza; ds-etape-0088.jpg | Frire les gyōza; ds-etape-0086.jpg | Tremper dans la sauce pour manger; t17-gyoza-assiette.jpg | Gyōza grillés : p.3; t17-gyoza-chaine.jpg | Gyōza d’une chaîne de restaurants : p.8; t17-gyoza-pate-farce.jpg | La peau et la farce : p.22; t17-gyoza-ingredients.jpg | Porc, chou chinois, ail et gingembre : p.23; t17-gyoza-coupe.jpg | L’intérieur d’un gyōza : p.25; t17-gyoza-variete.jpg | Des farces différentes : p.31; t17-gyoza-saumon.jpg | Farce au saumon : p.32; t17-gyoza-miso.jpg | Farce au miso rouge : p.33; t17-gyoza-ail.jpg | Farce à l’ail : p.34; t17-gyoza-poele.jpg | Gyōza à la poêle : p.61; t17-gyoza-vinaigre-noir.jpg | Avec du vinaigre noir sucré : p.58
 statut: à vérifier
 sources: 
 resume: Raviolis d’origine chinoise.
@@ -42,3 +42,16 @@ Deux idées du jeu : des gyoza de tofu chaud (farce de porc, chou blanchi press�
 ## Conseil
 Pour garder la texture d'un tataki, ne pas trop hacher le chinchard (aji) : hacher jusqu'à des morceaux d'environ 5 mm. Ce plat est très bon à demi-cru : prendre un poisson frais pour sashimi et frire d'un coup à feu vif.
 
+## Au tome 17 : le duel des gyōza
+Les gyōza japonais classiques sont grillés d’un côté à la poêle puis finis à la vapeur. La farce d’une petite chaîne est la plus simple : porc haché, chou chinois haché, ail et gingembre, dans une peau achetée. Un concurrent propose cent farces :
+- ciboulette chinoise (nira) ;
+- saumon cuit émietté, chou chinois, gingembre et ail ;
+- chāshū (porc rôti) haché, chou chinois et ail ;
+- germes de soja, chou et porc liés au miso rouge, beaucoup d’ail ;
+- ail haché seul.
+
+## Recette détaillée (tome 17) : gyōza grillés maison, environ 40 pièces
+**Peau** : 250 g de farine de force, 50 g de farine ordinaire, 6 g de sel, 150 g d’eau bouillante. Pétrir, filmer, laisser reposer 1 heure. Diviser en 40, abaisser en disques de 8 cm.
+**Farce** : 250 g de porc haché, 500 g de chou chinois haché, salé puis bien pressé, 50 g de ciboulette chinoise, 1 gousse d’ail, 3 g de gingembre, 1 cuillère à soupe de saké, 1 cuillère à café de sauce soja, 1 cuillère à soupe d’huile de sésame.
+Fermer les gyōza en plissant un bord. Les dorer à la poêle huilée 2 minutes, verser de l’eau jusqu’au tiers de leur hauteur, couvrir environ 6 minutes, puis découvrir pour faire recroustiller.
+La farce contient du porc : cuisez jusqu’à 71 °C au cœur.

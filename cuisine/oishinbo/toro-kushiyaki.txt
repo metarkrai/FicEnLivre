@@ -1,0 +1,45 @@
+nom: Brochettes de thon gras au sel
+japonais: 大トロの串焼き
+litteral: 
+romaji: ōtoro no kushiyaki
+anglais: 
+francais: 
+en_clair: cubes de ventre de thon saisis sur la braise, salés seulement
+autres_noms: 
+theme: 
+liens: honmaguro
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 17
+chapitre: 157
+pages: 
+episode: 
+image: t17-thon-entier.jpg
+planches: t17-thon-entier.jpg | Un thon rouge entier : p.172; t17-toro-cubes.jpg | Cubes de ventre gras : p.174; t17-toro-braise.jpg | Brochettes sur la braise : p.174
+statut: à vérifier
+resume: Du ventre de thon en cubes, saisi vivement : doré dehors, tiède et cru dedans.
+note_interne: Durée de saisie choisie par nous ; non testée.
+sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La partie la plus grasse du thon (ōtoro), qu’on sert d’ordinaire crue, est ici saisie au charbon avec du sel seul. La graisse fond à demi. La leçon du chapitre : un bon cuisinier ne jette pas le reste du poisson.
+
+## Recette simple
+### Ingrédients
+- 300 g de thon gras (ventre), très frais et préalablement congelé
+- fleur de sel
+- brochettes et une braise vive ou une poêle-gril
+
+### Étapes
+1. Sortez le poisson du congélateur la veille et laissez-le décongeler au réfrigérateur.
+2. Coupez-le en gros cubes réguliers et épongez-les.
+3. Enfilez trois cubes par brochette et salez au dernier moment.
+4. Saisissez chaque face environ 30 secondes sur une chaleur très forte et servez aussitôt.
+
+## À savoir
+- Poisson cru ou seulement saisi : congelez-le d’abord 7 jours à -20 °C (recommandation de l’Anses contre le parasite anisakis), ou cuisez-le à cœur à 60 °C au moins 1 minute. Femmes enceintes, jeunes enfants et personnes fragiles : pas de poisson cru.
+- Le thon est un grand prédateur : à limiter pendant la grossesse et avant 3 ans.

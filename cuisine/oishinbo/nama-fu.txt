@@ -1,0 +1,58 @@
+nom: Nama-fu : le gluten frais
+japonais: 生麩
+litteral: 
+romaji: nama-fu
+anglais: 
+francais: 
+en_clair: pâte moelleuse faite avec la seule protéine du blé
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: blé
+type: ingrédient
+etiquettes: insolite
+tome: 17
+chapitre: 156
+pages: 
+episode: 
+image: t17-gluten-farine.jpg
+planches: t17-gluten-farine.jpg | Farine de blé dans l’eau : p.152; t17-gluten-lavage.jpg | Laver la pâte sous l’eau : p.153; t17-gluten-boule.jpg | Le gluten qui reste : p.154; t17-fuki-namafu.jpg | Pétasite et nama-fu mijotés : p.149
+statut: à vérifier
+resume: On lave une pâte de farine sous l’eau : l’amidon s’en va, le gluten reste, et donne le nama-fu.
+note_interne: Recette publiée reprise, non testée.
+sources: https://delishkitchen.tv/recipes/408342579067748784
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Aliment de la cuisine des temples et de Kyōto, moelleux et très doux de goût. Dans le manga, ce gluten sert aussi de « chewing-gum » de fortune à un père pauvre après la guerre.
+
+## Technique
+Le pétrissage forme le réseau de gluten ; le lavage emporte l’amidon. On change l’eau dès qu’elle blanchit.
+
+## Recette simple
+### Ingrédients
+- 300 g de farine de force (riche en protéines)
+- 150 ml d’eau et 1/4 de cuillère à café de sel
+- 70 g de shiratamako (farine de riz gluant en granules)
+- 30 ml d’eau en plus
+
+### Étapes
+1. Mêlez l’eau salée à la farine, pétrissez environ 10 minutes puis laissez reposer 1 heure à couvert.
+2. Malaxez la boule dans une bassine d’eau, en renouvelant l’eau trouble, pendant 30 à 60 minutes.
+3. Pesez le gluten obtenu : il en faut environ 150 g.
+4. Mixez-le avec la farine de riz gluant et l’eau, couvrez d’un linge humide et laissez reposer 1 heure.
+5. Façonnez un pavé, puis cuisez-le environ 20 minutes à la vapeur sur du papier cuisson.
+6. Refroidissez dans l’eau, essuyez et coupez avec un couteau mouillé.
+
+## Recette détaillée
+**Avec du fuki** (pétasite, tige au goût amer et frais) : faire mijoter des tronçons de fuki préparés et des boules de nama-fu dans un dashi léger à la sauce soja claire. Les boules peuvent être décorées de fils de couleur, comme une balle temari.
+
+## À savoir
+Contient uniquement du blé et du riz : interdit en cas de maladie cœliaque. Se garde peu : à consommer vite.
+
+## Lexique
+- 生麩 (なまふ) gluten frais
+- グルテン gluten
+- 蕗 (ふき) pétasite du Japon

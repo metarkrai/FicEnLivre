@@ -1,0 +1,41 @@
+nom: Sushi de peau de daurade grillée
+japonais: 鯛の皮の寿司
+litteral: 
+romaji: tai no kawa no sushi
+anglais: 
+francais: 
+en_clair: peau de daurade croustillante sur du riz vinaigré
+autres_noms: 
+theme: riz
+liens: tai-chazuke
+pays: Japon
+saveur: salé
+familles: poisson, riz
+type: plat
+etiquettes: 
+tome: 17
+chapitre: 157
+pages: 
+episode: 
+image: t17-daurade-royale.jpg
+planches: t17-daurade-royale.jpg | Une grande daurade : p.176; t17-daurade-peau-gril.jpg | La peau sur le gril : p.176; t17-tai-kawa-sushi.jpg | Sushi de peau de daurade grillée : p.177
+statut: à vérifier
+resume: La peau et la graisse qui la double, grillées jusqu’à craquer, posées sur du riz à sushi.
+note_interne: Recette reconstruite d’après le manga ; non testée.
+sources: 
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La meilleure saveur de la daurade royale japonaise (madai) tient à la graisse sous la peau. Grillée, la peau devient craquante et odorante. La chair se cuisine autrement : rien ne se jette.
+
+## Recette simple
+### Ingrédients
+- La peau d’une daurade bien écaillée, avec un peu de sa graisse
+- 200 g de riz à sushi vinaigré (voir riz rond japonais assaisonné au vinaigre, sucre et sel)
+- sel
+
+### Étapes
+1. Vérifiez qu’il ne reste aucune écaille et coupez la peau en bandes.
+2. Salez et posez les bandes sur une grille au-dessus d’une chaleur douce, côté graisse puis côté peau.
+3. Grillez jusqu’à ce que la peau soit cuite, dorée et croustillante.
+4. Formez de petites boules de riz à la main et posez la peau dessus, à manger aussitôt.

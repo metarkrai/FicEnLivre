@@ -1,0 +1,49 @@
+nom: Gyōza pochés au bouillon caché
+japonais: スープ入り水餃子
+litteral: 
+romaji: sūpu-iri sui-gyōza
+anglais: 
+francais: 
+en_clair: raviolis pochés qui renferment du bouillon, comme les xiaolongbao
+autres_noms: 
+theme: chine
+liens: sui-gyoza, xiaolongbao
+pays: Japon, Chine
+saveur: salé
+familles: viande, pâte
+type: plat
+etiquettes: 
+tome: 17
+chapitre: 150-152
+pages: 
+episode: 
+image: t17-gyoza-bouillon-bol.jpg
+planches: t17-gyoza-bouillon-bol.jpg | Gyōza au bouillon : p.63; t17-gyoza-bouillon-cuillere.jpg | La bouchée à la cuillère : p.64
+statut: à vérifier
+resume: Une gelée de bouillon dans la farce fond à la cuisson et remplit le ravioli de soupe.
+note_interne: Proportions de gelée reprises de la fiche xiaolongbao ; non testées.
+sources: https://www.anses.fr/fr/content/la-trichinellose
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+On enferme avec la farce une gelée de bouillon. À la cuisson elle fond : en mordant, le jus gicle. Même principe que les [[xiaolongbao]].
+
+## Recette simple
+### Ingrédients
+- Pâte à [[sui-gyoza]] pour environ 30 pièces
+- 200 g de porc haché
+- 100 g de chou chinois haché et pressé, 30 g de ciboulette chinoise
+- 2 shiitake (champignons japonais parfumés) hachés et 1 cuillère à café de gingembre
+- 1 cuillère à café de hatchō miso (miso de soja pur, foncé et corsé), 1 cuillère à soupe de saké
+- 150 g de gelée : 150 ml de bouillon de volaille et 3 g de gélatine, pris au froid
+
+### Étapes
+1. Faites prendre la gelée au réfrigérateur pendant plusieurs heures puis hachez-la en très petits dés.
+2. Malaxez le porc avec le miso et le saké, puis ajoutez les légumes et les champignons.
+3. Incorporez la gelée au dernier moment et gardez la farce bien froide.
+4. Garnissez les disques et soudez très soigneusement pour que le bouillon ne s’échappe pas.
+5. Pochez à petits bouillons environ 7 minutes, jusqu’à 71 °C au cœur, et servez dans un bol avec un peu d’eau de cuisson.
+6. Mangez à la cuillère en faisant attention : le bouillon à l’intérieur est brûlant.
+
+## À savoir
+La farce contient du porc : cuisez jusqu’à 71 °C au cœur.

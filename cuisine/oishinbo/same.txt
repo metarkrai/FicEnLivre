@@ -1,0 +1,63 @@
+nom: Requin (wani) : la cuisine des montagnes de Hiroshima
+japonais: 鮫（わに料理）
+litteral: 
+romaji: same / wani ryōri
+anglais: 
+francais: 
+en_clair: le requin, poisson qui se garde longtemps et qu’on mange cru, frit ou en gelée
+autres_noms: 
+theme: 
+liens: nikogori, same-orange
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: insolite, conservation
+tome: 17
+chapitre: 153-155
+pages: 
+episode: 
+image: t17-requin-mer.jpg
+planches: t17-requin-mer.jpg | Requins au large : p.70; t17-requin-nikogori-plateau.jpg | Gelée de requin vendue au détail : p.86; t17-requin-nikogori.jpg | Parts de gelée de requin : p.87; t17-requin-etal.jpg | Requins débarqués : p.103; t17-requin-sashimi.jpg | Sashimi de requin : p.104; t17-requin-plats.jpg | Requin frit, mariné et blanchi : p.105; t17-requin-chazuke.jpg | Chazuke au requin : p.106
+statut: à vérifier
+resume: Dans les montagnes de Hiroshima, le requin, appelé « wani », était le poisson frais : il se gardait bien mieux que les autres.
+note_interne: Recette de nanbanzuke adaptée d’une recette au saumon ; non testée. Aucune recette maison de requin cru conservé.
+sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf ; https://delishkitchen.tv/recipes/135529115481538827 ; https://www.croq-kilos.com/actus/recette-de-saumonette-a-la-poele
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Dans la région de Chūgoku, « wani » (mot qui veut aussi dire crocodile) désigne le requin. Le requin accumule dans sa chair de l’urée qui se change en ammoniac : cela retardait la putréfaction, assez pour l’acheminer jusqu’aux villages de montagne et le manger cru. Cette même odeur le fait souvent bouder.
+
+## Technique
+- **Sashimi** : avec du gingembre et de la sauce soja.
+- **Yubiki** : passer les tranches très brièvement à l’eau bouillante pour enlever la texture collante.
+- **Nanbanzuke** : morceaux frits puis marinés au vinaigre.
+- **Friture** : panée, proche d’un fish and chips.
+- **Chazuke** : chair sur du riz, champignon kōtake salé haché, thé ou bouillon brûlant.
+- **Nikogori** : peau et chair mijotées à la sauce soja puis prises en gelée ([[nikogori]]).
+
+## Recette simple
+### Ingrédients
+- 500 g de saumonette (petit requin vendu pelé)
+- 3 cuillères à soupe de fécule, huile à frire
+- 150 ml d’eau, 100 ml de vinaigre de riz
+- 2 cuillères à soupe de sauce soja, 2 cuillères à soupe de mirin (saké doux de cuisine), 3 cuillères à soupe de sucre
+- 1/2 oignon, 1/2 carotte et un peu de piment
+
+### Étapes
+1. Coupez le poisson en bouchées, séchez-le bien et roulez-le dans la fécule.
+2. Portez l’eau, le vinaigre, la sauce soja, le mirin et le sucre à ébullition puis versez dans un plat.
+3. Ajoutez l’oignon et la carotte coupés en fines lanières et le piment.
+4. Faites frire les morceaux à 170 °C pendant environ 4 minutes, jusqu’à ce qu’ils soient cuits à cœur.
+5. Plongez-les chauds dans la marinade et laissez au réfrigérateur au moins 2 heures avant de servir.
+
+## À savoir
+- L’Anses déconseille le requin (saumonette comprise) aux femmes enceintes ou allaitantes et aux enfants de moins de 3 ans, à cause du mercure.
+- Une légère odeur est normale ; une forte odeur d’ammoniac signale un poisson qui n’est plus frais : ne le consommez pas.
+- Poisson cru ou seulement saisi : congelez-le d’abord 7 jours à -20 °C (recommandation de l’Anses contre le parasite anisakis), ou cuisez-le à cœur à 60 °C au moins 1 minute. Femmes enceintes, jeunes enfants et personnes fragiles : pas de poisson cru.
+
+## Lexique
+- 鮫 (さめ) requin
+- わに nom local du requin
+- 湯引き (ゆびき) blanchi éclair
+- 南蛮漬け (なんばんづけ) frit et mariné au vinaigre

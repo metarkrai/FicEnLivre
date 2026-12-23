@@ -7,18 +7,19 @@ francais: matsutake
 en_clair: champignon des pinèdes
 autres_noms: 
 theme: 
-liens: dashi
+liens: dashi, matsutake-gohan
 pays: Japon
 saveur: salé
 familles: champignon
 type: ingrédient
 etiquettes: 
-tome: 23, 105
+tome: 17, 23, 105
 chapitre: 
 episode: 
-image: 
+image: t17-matsutake-panier.jpg
 statut: à vérifier
 sources: 
+planches: t17-matsutake-panier.jpg | Matsutake en panier : p.182; t17-matsutake-grille.jpg | Matsutake grillés : p.188
 resume: Champignon des pinèdes.
 
 ## L'essentiel
@@ -26,3 +27,6 @@ Parfum très recherché. Vit avec le pin rouge, dans des forêts entretenues.
 
 ## Technique
 Essuyer sans laver ; en dobin-mushi ou grillé sur braise.
+
+## Au tome 17
+Frais cueilli, le matsutake a un parfum très fort. Il est grillé entier sur une grille au-dessus de la braise, ou cuit avec le riz ([[matsutake-gohan]]).

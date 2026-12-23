@@ -7,13 +7,13 @@ francais:
 en_clair: jus de poisson mijoté pris en gelée au froid
 autres_noms: 
 theme: 
-liens: cuisine-des-restes,kinmedai-nitsuke
+liens: cuisine-des-restes, kinmedai-nitsuke, same
 pays: Japon
 saveur: salé
 familles: poisson
 type: plat
 etiquettes: restes, gelée
-tome: 15
+tome: 15, 17
 chapitre: 138
 pages: 
 episode: 
@@ -43,6 +43,9 @@ Seuls les jus riches en gélatine prennent ; sinon, un peu de gélatine aide.
 3. Versez sur la chair émiettée dans un petit moule.
 4. Laissez refroidir puis placez au réfrigérateur 3 heures.
 5. Découpez en cubes et servez froid, à consommer vite.
+
+## Nikogori de requin (tome 17)
+La peau du requin est très riche en gélatine : chair et peau mijotées à la sauce soja prennent toutes seules au froid. C’était une gelée vendue dans les quartiers populaires de Tōkyō.
 
 ## Lexique
 - 煮こごり (にこごり) jus figé

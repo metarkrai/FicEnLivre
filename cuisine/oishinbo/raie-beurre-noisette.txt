@@ -1,0 +1,60 @@
+nom: Raie au beurre noisette
+japonais: エイの焦がしバターソース
+litteral: 
+romaji: ei no kogashi batā sōsu
+anglais: 
+francais: 
+en_clair: aile de raie croustillante, câpres, citron et beurre doré
+autres_noms: 
+theme: 
+liens: raie-tiede-xeres
+pays: France, Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 17
+chapitre: 153-155
+pages: 
+episode: 
+image: t17-raie-akaei.jpg
+planches: t17-raie-akaei.jpg | Raie pastenague rouge : p.130; t17-raie-peau.jpg | Retirer la peau noire : p.130; t17-raie-plat.jpg | Aile de raie au beurre noisette : p.129; t17-raie-ailette.jpg | Ailette de raie séchée puis grillée : p.124
+statut: à vérifier
+resume: La raie, bouillie puis dorée, nappée de beurre noisette, de câpres et de citron.
+note_interne: Le passage au four du manga n’est pas repris dans la recette simple. Aiguillon de la pastenague non mentionné, faute de source.
+sources: https://meilleurduchef.com/fr/recette/aile-raie-capres.html ; https://www.jardiner-malin.fr/recettes/raie-aux-capres-et-beurre-noisette.html ; https://dubocalalassiette.fr/blog/sauce-beurre-capre/ ; https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La partie fine de l’aile, au cartilage croquant, est la plus recherchée. Le Japon utilise aussi la raie pastenague (akaei) et vend des ailerons de raie séchés (eihire) à griller pour accompagner le saké.
+
+## Technique
+- Pocher, puis retirer la peau noire du dessus ; la peau blanche du dessous peut rester.
+- Sécher au four pour que la surface puisse croustiller.
+- Dorer dans peu de beurre, puis napper de beurre noisette très chaud.
+
+## Recette simple
+### Ingrédients
+- 2 ailes de raie pelées d’environ 200 g
+- 6 cl de vinaigre blanc, 1 feuille de laurier, gros sel
+- 60 g de beurre
+- 2 cuillères à soupe de câpres
+- 1/2 citron, persil
+
+### Étapes
+1. Mettez les ailes dans une grande casserole d’eau froide salée et vinaigrée avec le laurier.
+2. Portez au frémissement et pochez 8 à 10 minutes sans laisser bouillir.
+3. Égouttez, retirez la peau restante et épongez soigneusement.
+4. Dorez les ailes à la poêle avec un peu de beurre jusqu’à ce que la surface soit croustillante.
+5. Faites fondre le reste du beurre jusqu’à la couleur noisette, sans le noircir.
+6. Posez la raie sur les assiettes, ajoutez câpres, persil et citron, puis versez le beurre chaud.
+
+## À savoir
+- Achetez la raie pelée et très fraîche : une odeur d’ammoniac est mauvais signe.
+- L’Anses conseille aux femmes enceintes ou allaitantes et aux moins de 3 ans de limiter la raie (mercure).
+
+## Lexique
+- エイ raie
+- 赤エイ (あかえい) raie pastenague
+- 縁側 (えんがわ) bord de l’aile
+- エイヒレ aileron de raie séché

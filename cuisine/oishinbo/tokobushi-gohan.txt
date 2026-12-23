@@ -1,0 +1,47 @@
+nom: Riz aux petits ormeaux, le « matsutake de la mer »
+japonais: 海のマツタケご飯（とこぶしご飯）
+litteral: 
+romaji: umi no matsutake gohan
+anglais: 
+francais: 
+en_clair: riz cuit avec le jus et les tranches de tokobushi
+autres_noms: 
+theme: riz
+liens: tokobushi, matsutake-gohan
+pays: Japon
+saveur: salé
+familles: coquillage, riz
+type: plat
+etiquettes: 
+tome: 17
+chapitre: 158
+pages: 
+episode: 
+image: t17-tokobushi-gohan-bol.jpg
+planches: t17-tokobushi-gohan-bol.jpg | Riz aux tokobushi : p.199; t17-tokobushi-coquille.jpg | Le tokobushi vivant : p.200; t17-tokobushi-casserole.jpg | Cuisson au saké et à la sauce soja : p.200; t17-tokobushi-decoquiller.jpg | Retirer la coquille et le foie : p.200; t17-tokobushi-trancher.jpg | Trancher et cuire avec le riz : p.201
+statut: à vérifier
+resume: Des petits ormeaux mijotés puis tranchés parfument le riz : la texture rappelle le matsutake.
+note_interne: Assaisonnement repris d’un riz aux huîtres ; non testé.
+sources: https://yomuno.jp/posts/83587 ; https://www.anses.fr/fr/content/eviter-intoxications-alimentaires-norovirus
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le tokobushi, petit cousin de l’ormeau, est plus léger que lui. Le manga le dit meilleur au début de l’été sur la côte du Shōnan.
+
+## Recette simple
+### Ingrédients
+- 8 à 10 tokobushi vivants (à défaut, petits ormeaux d’élevage)
+- 10 cl de saké et 2 cuillères à soupe de sauce soja
+- 1 cuillère à soupe de mirin, au goût
+- 2 mesures de riz japonais (environ 300 g)
+
+### Étapes
+1. Brossez les coquillages sous l’eau froide.
+2. Faites-les mijoter brièvement, 5 à 8 minutes, avec le saké, la sauce soja et le mirin, à couvert.
+3. Sortez les corps des coquilles et retirez entièrement le foie (la poche sombre).
+4. Tranchez finement la chair et filtrez le jus.
+5. Cuisez le riz avec le jus complété d’eau jusqu’au niveau habituel et les tranches sur le dessus.
+6. Mélangez après 10 minutes de repos et servez le jour même.
+
+## À savoir
+Coquillages : provenance contrôlée obligatoire et cuisson à cœur.

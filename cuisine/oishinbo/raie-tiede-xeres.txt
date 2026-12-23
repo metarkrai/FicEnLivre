@@ -1,0 +1,43 @@
+nom: Raie tiède au vinaigre de Xérès
+japonais: エイの温製サラダ
+litteral: 
+romaji: ei no onsei sarada
+anglais: 
+francais: 
+en_clair: chair de raie effilochée, assaisonnée tiède
+autres_noms: 
+theme: 
+liens: raie-beurre-noisette
+pays: France, Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 17
+chapitre: 153-155
+pages: 
+episode: 
+image: t17-raie-gangiei.jpg
+planches: t17-raie-gangiei.jpg | La raie d’Hokkaidō : p.128; t17-raie-effilocher.jpg | Effilocher la chair : p.128; t17-raie-salade.jpg | Raie tiède en assiette : p.127
+statut: à vérifier
+resume: Raie pochée à l’eau vinaigrée, effilochée et mêlée à une sauce tiède au xérès et au beurre.
+note_interne: Quantités reconstruites ; non testées.
+sources: https://dubocalalassiette.fr/blog/sauce-beurre-capre/ ; https://meilleurduchef.com/fr/recette/aile-raie-capres.html
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+La chair de la raie se défait en longs filaments. Tiède, avec un vinaigre doux et du beurre fondu, elle devient une entrée délicate. Le chef du manga emploie un pocheteau d’Hokkaidō (gangiei).
+
+## Recette simple
+### Ingrédients
+- 2 ailes de raie pelées d’environ 200 g
+- 6 cl de vinaigre blanc et du gros sel
+- 2 cuillères à soupe de vinaigre de Xérès
+- 30 g de beurre fondu
+- sel, poivre, herbes fraîches
+
+### Étapes
+1. Pochez les ailes 10 minutes dans l’eau vinaigrée frémissante pour les cuire et atténuer leur odeur.
+2. Égouttez, puis détachez la chair du cartilage à la fourchette tant qu’elle est chaude.
+3. Mélangez le vinaigre de Xérès, le beurre fondu, le sel et le poivre dans un bol tiède.
+4. Enrobez la chair de cette sauce et servez immédiatement, avant que le beurre ne fige.

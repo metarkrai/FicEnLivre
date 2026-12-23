@@ -1,0 +1,44 @@
+nom: Riz aux matsutake
+japonais: 松茸ご飯
+litteral: 
+romaji: matsutake gohan
+anglais: 
+francais: 
+en_clair: riz cuit avec le champignon des pinèdes
+autres_noms: 
+theme: riz
+liens: matsutake, tokobushi-gohan
+pays: Japon
+saveur: salé
+familles: champignon, riz
+type: plat
+etiquettes: 
+tome: 17
+chapitre: 158
+pages: 
+episode: 
+image: t17-matsutake-gohan-bol.jpg
+planches: t17-matsutake-gohan-bol.jpg | Riz aux matsutake : p.189; t17-matsutake-bouchee.jpg | La bouchée : p.189
+statut: à vérifier
+resume: Le riz d’automne le plus prisé : le parfum du matsutake passe dans chaque grain.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/344018890008822024 ; https://macaro-ni.jp/80226
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Peu d’assaisonnement, pour laisser le parfum dominer.
+
+## Recette simple
+### Ingrédients
+- 2 mesures de riz japonais (environ 300 g), lavé et trempé
+- 2 matsutake, environ 80 g
+- 1 cuillère à soupe de saké
+- 1 cuillère à soupe de sauce soja claire (usukuchi, plus salée mais peu colorée)
+- 1/3 de cuillère à café de sel, eau ou dashi au kombu
+
+### Étapes
+1. Raclez le pied et essuyez les champignons avec un linge humide, sans les faire tremper.
+2. Déchirez-les à la main en lamelles, ce qui libère mieux le parfum.
+3. Mettez le riz et les assaisonnements dans la cuve, complétez en eau jusqu’au repère.
+4. Posez les champignons dessus sans mélanger et lancez la cuisson.
+5. Laissez reposer 10 minutes puis mélangez délicatement.

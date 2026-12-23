@@ -1,0 +1,47 @@
+nom: Petit requin sauté, sauce à l’orange
+japonais: 子鮫のソテー オレンジソース
+litteral: 
+romaji: kozame no sotē orenji sōsu
+anglais: 
+francais: 
+en_clair: filet de petit requin au beurre avec un jus d’orange
+autres_noms: 
+theme: 
+liens: same
+pays: Australie, Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 17
+chapitre: 153-155
+pages: 
+episode: 
+image: t17-requin-poele.jpg
+planches: t17-requin-poele.jpg | La chair saisie à la poêle : p.108; t17-requin-oranges.jpg | Oranges et liqueur : p.108; t17-requin-orange-plat.jpg | Requin sauté, sauce à l’orange : p.108
+statut: à vérifier
+resume: La version d’un cuisinier australien : filet sans peau saisi au beurre, parfumé à l’alcool et au jus d’orange.
+note_interne: Quantités et durées reconstruites ; non testées.
+sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
+verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le beurre et l’agrume couvrent l’odeur du requin et donnent un plat doux, qui surprend par son côté sucré.
+
+## Recette simple
+### Ingrédients
+- 500 g de saumonette, soit un petit requin sans peau
+- 30 g de beurre
+- 5 cl de vin blanc ou de liqueur d’orange
+- 2 oranges
+- sel, poivre, un peu de farine
+
+### Étapes
+1. Séchez le poisson, salez, poivrez et farinez-le légèrement.
+2. Faites-le dorer au beurre à feu moyen, environ 4 minutes de chaque côté.
+3. Ajoutez l’alcool et laissez-le réduire presque entièrement.
+4. Pressez les oranges dans la poêle et laissez la sauce épaissir en arrosant le poisson.
+5. Vérifiez que la chair est opaque et se détache du cartilage central avant de servir.
+
+## À savoir
+Requin : à éviter pendant la grossesse, l’allaitement et avant 3 ans (mercure).
