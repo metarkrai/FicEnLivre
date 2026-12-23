@@ -1,0 +1,63 @@
+nom: Pandoro en couronne de fruits (Lu-pan n° 1 « Pandoro-kai » de Suwabara)
+japonais: パンドーロ
+litteral: « pandoro » (du vénitien pan de oro, « pain d'or »)
+romaji: pandōro
+anglais: pandoro
+francais: pandoro
+en_clair: brioche italienne très riche en jaunes d'œufs, cuite dans un moule en étoile ; Suwabara la double d'une pâte à croissant et y incruste des fruits en « joyaux »
+autres_noms: Pandoro-kai, pane d'oro, Lu-pan n° 1
+theme: pates-patisserie
+liens: croissant-324, pain-castella
+pays: Italie
+saveur: sucré, beurré, fruité
+familles: pain
+type: plat
+etiquettes: pandoro, pâte à croissant, moule, fruits au miel, couronne, Monaco Cup, finale
+tome: 12
+chapitre: 99-101
+pages: 103-131
+episode: 
+image: y12-pandoro-couronne.jpg
+planches: y12-pandoro-couronne.jpg | La couronne de Suwabara, fruits incrustés dans la pâte : p.105; y12-pandoro-pane-doro.jpg | Le pandoro, « pain d'or » : p.106; y12-pandoro-deux-pates.jpg | Deux pâtes : pandoro pour la couronne et croissant pour le moule : p.106; y12-moule-croissant.jpg | Moule garni de pâte à croissant pour ne pas brunir la surface : p.107; y12-miel-fruits-colores.jpg | Fruits trempés dans des miels colorés : p.130; y12-fruits-pate-croissant.jpg | Fruits enfoncés dans la couche de croissant avant de verser la pâte : p.131
+statut: à vérifier
+resume: Le pain de Suwabara au premier match de la finale (thème « couture ») : un pandoro cuit dans un moule doublé de pâte à croissant, avec des fruits conservés dans des miels colorés pour qu'ils brillent comme des joyaux.
+note_interne: Tome 12 p.103-131 (chapitres 100-101). Le thème du match est « un pain à belle forme ». Ce qui est repris : le pandoro (recette réelle), le moule doublé de croissant (empêche la surface au contact du moule de brunir, p.107) et les fruits macérés dans du miel (coutume allemande des fruits secs au miel, p.130). Non retenus : la forge du moule à l'épée et la couronne, le chocolat « ombres » autour des fruits, le miel coloré par des teintures naturelles, les gags (Bando, boîte de Pandore). Le manga ne donne aucune quantité ; celles de la recette viennent d'une recette de pandoro classique, à tester.
+sources: Manga tome 12 p.103-131 ; recette de pandoro (450 g de farine, 170 g de beurre, 3 œufs et 1 jaune, 125 g de sucre, 18 g de levure, 60 ml de lait, 1 c. à café de sel, vanille), circulaire-en-ligne.ca et Paperblog ; Cookidoo, pandoro aux 6 jaunes (30 g de levure fraîche, 250 g de farine, 6 jaunes, 175 g de beurre) pour la richesse en jaunes
+verification: 23/12/2026, scènes relues ; quantités d'une recette classique de pandoro, à tester
+
+## L'essentiel
+Le pandoro est une brioche de Vérone en forme d'étoile, nature, très riche en œufs et en beurre : la pâte est jaune avant la cuisson et dorée après. Suwabara en fait la base d'une « couronne » : il cuit la pâte dans un moule doublé de pâte à croissant, après y avoir enfoncé des fruits (fraises, myrtilles) macérés dans du miel.
+
+## Technique
+Dans un moule, la pâte molle et riche brunit là où elle touche le métal. Pour garder une surface claire, Suwabara garnit le moule d'une couche de pâte à croissant et y presse les fruits avant de verser la pâte de pandoro (p.106-107, 131). Comme les deux pâtes sont très différentes, la couche de croissant se détache sans abîmer la forme. Les fruits macérés dans du miel prennent un aspect brillant : ils gardent leur couleur et luisent comme des bijoux.
+
+## À savoir
+- Le manga précise que le pandoro, né en Italie, contient encore plus de jaune d'œuf que le castella ou la brioche (p.106).
+- À la maison, un moule à pandoro n'est pas indispensable : un moule à kouglof ou à brioche convient.
+- Les miels colorés du manga ne sont pas reproduits ici.
+
+## Recette simple
+### Ingrédients (1 grand pandoro) — quantités d'une recette classique
+- 450 g de farine de force
+- 170 g de beurre mou
+- 125 g de sucre, 1 c. à café de sel
+- 3 œufs entiers et 1 jaune
+- 18 g de levure fraîche de boulanger
+- 60 ml de lait tiède et un peu plus si la pâte est trop ferme
+- 1 gousse de vanille
+- En option : une poignée de fraises et de myrtilles macérées 1 jour dans du miel liquide, égouttées
+
+### Étapes
+1. Délayer la levure dans le lait tiède, ajouter la farine, un œuf et le sucre, pétrir, puis incorporer petit à petit les autres œufs, le jaune, le sel et la vanille.
+2. Ajouter le beurre mou en morceaux et pétrir jusqu'à une pâte lisse et souple (la pâte reste collante).
+3. Beurrer le moule, y mettre la pâte (et, si on veut, les fruits égouttés pressés contre les parois), couvrir et laisser lever jusqu'à ce que la pâte atteigne le haut du moule.
+4. Cuire à 170 °C en chaleur statique (150 °C en chaleur tournante) pendant 35 à 40 minutes (28 à 32 minutes en tournante), avec un bol d'eau au fond du four, jusqu'à belle coloration dorée.
+5. Laisser refroidir avant de démouler et saupoudrer de sucre glace.
+
+## Recette détaillée
+Le manga ne donne que le principe : une pâte de pandoro dans un moule garni de pâte à croissant, avec des fruits macérés dans du miel. Les temps de cuisson sont à ajuster à la taille du moule et ne sont pas confirmés ; piquer le centre avec une lame, qui doit ressortir sèche.
+
+## Lexique
+- パンドーロ : pandoro
+- はちみつ漬け : fruits conservés dans le miel
+- 型 : moule

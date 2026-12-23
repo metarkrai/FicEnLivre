@@ -1,0 +1,63 @@
+nom: Pain de seigle à cinq couches de Monica
+japonais: 五層のライ麦パン
+litteral: « pain de seigle à cinq couches »
+romaji: gosō no raimugi pan
+anglais: five-layer rye bread
+francais: pain de seigle à cinq couches
+en_clair: gros pain rond fait de cinq pâtes empilées, de plus en plus riches en seigle de la croûte au cœur, collées par un glaçage au sucre
+autres_noms: pain à la rose de Monica, pain de seigle de maman
+theme: farines
+liens: pain-castella
+pays: Allemagne
+saveur: seigle, légèrement sucré
+familles: pain
+type: plat
+etiquettes: seigle, pain à couches, proportions, rapport 4:6, Monaco Cup, finale
+tome: 12
+chapitre: 99-102
+pages: 86-95, 148-153
+episode: 
+image: y12-seigle-rose.jpg
+planches: y12-seigle-cinq-pates.jpg | Cinq pâtes à teneurs en seigle différentes : p.88; y12-seigle-empilees.jpg | Cinq couches empilées avec un glaçage au sucre : p.148; y12-seigle-pourcentages.jpg | Pourcentage de seigle de chaque couche : p.151; y12-seigle-rose.jpg | Le pain rond à couches visibles, surmonté d'une rose de sucre : p.150
+statut: à vérifier
+resume: Le pain de Monica Adenauer au premier match de la finale : cinq pâtes à pourcentages de seigle différents (80, 20, 40, 60 et 90 %), empilées et collées au glaçage de sucre, pour un pain dont chaque bouchée change de goût.
+note_interne: Tome 12 p.86-95 et p.148-153. Monica reprend le pain de seigle que sa mère lui faisait dans son enfance : cinq goûts dans un seul pain pour qu'on ne s'en lasse pas. Les pourcentages de seigle par couche sont donnés p.151 (la couche externe, première, est à 80 %, la plus légère, la seconde, 20 %). Non retenus : la rose en bonbon fixée sur le pain avec du sirop d'amidon (sculpture de sucre non reproductible telle quelle), les gags. Quantités reconstituées à partir d'un pain de seigle classique (300 g de seigle et 200 g de blé), répartis en cinq couches : à tester.
+sources: Manga tome 12 p.86-95, 148-153 ; recette de pain de seigle maison (300 g de farine de seigle, 200 g de farine de blé T65, 350 ml d'eau, 7 g de levure sèche, 10 g de sel, four à 220 °C avec un récipient d'eau), document de recette en ligne ; Cookidoo, pain de seigle (300 g de seigle, 210 g de farine T55, 25 g de levure fraîche, 300 g d'eau)
+verification: 23/12/2026, scènes relues ; quantités reconstituées, à tester
+
+## L'essentiel
+Monica prépare cinq pâtes avec la même base de farine, mais des proportions différentes de seigle et de blé. Elle les empile comme un sandwich, en les collant avec un glaçage au sucre, et cuit le tout en un seul gros pain rond. Du dessus au dessous, les couches contiennent 80 %, 20 %, 40 %, 60 % puis 90 % de seigle (p.151). Le seigle, plus lourd en goût que le blé, est équilibré par les couches légères : chaque bouchée a un goût différent.
+
+## Technique
+La première couche, qui forme la croûte, est riche en seigle pour un goût marqué dès la première bouchée ; la deuxième, à 20 %, est légère. Le glaçage de sucre entre les couches les colle et retient la chaleur pendant la cuisson (p.150). Plus la pâte contient de seigle, plus elle est collante et dense : on la travaille à la cuillère ou aux mains mouillées.
+
+## À savoir
+- Monica explique que ce pain vient de sa mère, qui voulait la nourrir sans qu'elle se lasse du même pain tous les jours (p.154-155).
+- Le manga cite le seigle comme pain traditionnel allemand et rappelle que l'Allemagne est le premier pays d'origine des Américains (p.89).
+- La rose en bonbon du manga n'est pas reprise ici.
+
+## Recette simple
+### Ingrédients (1 pain rond de 5 couches) — quantités reconstituées
+Pour chaque couche (100 g de farine, 70 ml d'eau, 1,5 g de levure sèche, 2 g de sel) :
+- Couche 1 : 80 g de seigle et 20 g de blé
+- Couche 2 : 20 g de seigle et 80 g de blé
+- Couche 3 : 40 g de seigle et 60 g de blé
+- Couche 4 : 60 g de seigle et 40 g de blé
+- Couche 5 : 90 g de seigle et 10 g de blé
+Au total : 290 g de seigle, 210 g de blé T65, 350 ml d'eau, 7 g de levure sèche, 10 g de sel.
+- Pour coller : un sirop épais de 50 g de sucre et 25 ml d'eau chauffés jusqu'à dissolution, refroidis
+
+### Étapes
+1. Préparer les cinq pâtes séparément : mélanger farines, sel et levure, ajouter l'eau tiède et pétrir 5 minutes (les pâtes riches en seigle restent collantes). Couvrir.
+2. Laisser lever 1 heure à 28 °C jusqu'à ce que chaque pâte gonfle.
+3. Étaler chaque pâte en disque de même diamètre. Les empiler dans l'ordre du manga, en badigeonnant de sirop entre les couches.
+4. Poser le pain sur une plaque farinée et laisser lever 30 minutes.
+5. Cuire à 220 °C en chaleur statique (200 °C en chaleur tournante) pendant 35 à 40 minutes (28 à 32 minutes en tournante), avec un récipient d'eau dans le four pour la vapeur, jusqu'à une croûte brune.
+
+## Recette détaillée
+Le manga ne donne que les pourcentages de seigle et le principe de l'empilement. La durée de cuisson dépend de l'épaisseur du pain : un pain de 5 disques épais cuit plus longtemps qu'un pain classique. Le sirop de sucre est une solution maison ; le manga parle d'un « glaçage de sucre » entre les couches. À tester.
+
+## Lexique
+- ライ麦 : seigle
+- 五層 : cinq couches
+- 黄金比 : proportion d'or (ici 4:6)
