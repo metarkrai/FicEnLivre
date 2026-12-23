@@ -260,3 +260,6 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 ## Yakitate tome 20
 - Recettes non testées : tonkatsu-mille-feuille, katsu-sando, kaisersemmel (saindoux), methode-eponge, hotcake.
 - Friture à 170 °C, 3 minutes par face : vérifier la cuisson à cœur au premier essai.
+
+## Yakitate tome 22 (23/12/2026)
+- Recettes non testées : pain-takoyaki (le gonflement et la tenue du dôme ne sont pas garantis), feuilletage-inverse, tarte-biwa, tarte-tatin.

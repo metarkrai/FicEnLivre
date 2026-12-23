@@ -1,0 +1,51 @@
+nom: Tarte Tatin : la tarte aux pommes renversée
+japonais: タルトタタン
+litteral: 
+romaji: taruto tatan
+anglais: tarte Tatin
+francais: tarte Tatin
+en_clair: pommes caramélisées cuites sous la pâte, puis tarte retournée
+autres_noms: tarte renversée, reverse baking
+theme: pates-patisserie
+liens: pate-brisee, feuilletage-inverse, tarte-biwa
+pays: France
+saveur: sucré
+familles: fruit
+type: plat
+etiquettes: tarte, pomme, caramel
+tome: 22
+chapitre: 200
+pages: 135-143, 166-170
+episode: 
+image: y22-retournee.jpg
+planches: y22-hotel.jpg | L’hôtel des sœurs Tatin : p.137; y22-pommes-moule.jpg | Les pommes au sucre et au beurre dans le moule : p.137; y22-poser-pate.jpg | La pâte posée sur les pommes : p.138; y22-retournee.jpg | La tarte retournée, caramélisée : p.138; y22-couvercle-pate.jpg | La tarte couverte de pâte, avant cuisson : p.136; y22-au-four.jpg | La cuisson au four : p.140; y22-fruits-dessus.jpg | Les fruits sur le dessus après retournement : p.141
+statut: à vérifier
+resume: Les pommes cuisent au fond du moule dans le beurre et le sucre, la pâte par-dessus.
+note_interne: Origine légendaire : plusieurs récits. Dans le manga, la tarte « inversée » de Yukino est d’abord couverte de pâte puis retournée.
+sources: manga tome 22 ; https://meilleurduchef.com/fr/recette/tarte-tatin.html ; https://www.slate.fr/story/93575/vraie-recette-tarte-tatin
+verification: 2026-12-23, comparée à deux recettes publiées ; non testée
+
+## L'essentiel
+Spécialité de Lamotte-Beuvron, en Sologne, liée aux sœurs Stéphanie et Caroline Tatin qui y tenaient un hôtel à la fin du XIXe siècle.
+
+## Technique
+- **Cuisson à l’envers** : jus des pommes, beurre et sucre caramélisent au contact du moule.
+- **La pâte dessus** reste au sec et au chaud : elle croustille pendant que les fruits confisent dessous.
+
+## Recette simple
+### Ingrédients
+- 1,6 kg de pommes qui tiennent à la cuisson (reinettes, par exemple)
+- 120 g de sucre
+- 80 g de beurre
+- 1 pâte brisée (voir [[pate-brisee]]), environ 250 g
+
+### Étapes
+1. Pelez les pommes, coupez-les en quartiers et retirez le cœur.
+2. Dans un moule de 24 cm allant sur le feu, faites un caramel blond avec le sucre et le beurre.
+3. Serrez les pommes debout sur le caramel et cuisez à feu moyen 10 à 15 minutes.
+4. Couvrez avec la pâte, rentrez les bords dans le moule et percez une petite cheminée.
+5. Cuisez 30 minutes à 190 °C en chaleur statique (170 °C en chaleur tournante pendant 25 à 30 minutes).
+6. Attendez 10 minutes, puis retournez sur un plat à rebord en protégeant vos mains du caramel brûlant.
+
+## Repères
+La légende raconte une étourderie : les pommes enfournées sans pâte, ajoutée après coup par-dessus. Le récit varie selon les auteurs.

@@ -1,0 +1,51 @@
+nom: Feuilletage inversé : le beurre à l’extérieur
+japonais: 逆折り込み
+litteral: 
+romaji: gyaku orikomi
+anglais: inverse puff pastry
+francais: pâte feuilletée inversée
+en_clair: on enferme la pâte dans le beurre, et non l’inverse
+autres_noms: reverse fold, pliage inversé
+theme: feuilletage
+liens: feuilletage, pate-feuilletee-rapide, tarte-tatin, croissant-324, farine-tres-forte
+pays: France
+saveur: neutre
+familles: pâtisserie
+type: technique
+etiquettes: feuilletage, beurre, tourage, froid
+tome: 22
+chapitre: 195-200
+pages: 56, 73-75, 126-129
+episode: 
+image: y22-enveloppe.jpg
+planches: y22-beurre-pate.jpg | Le beurre travaillé avec la pâte : p.56; y22-enveloppe.jpg | La pâte enfermée dans le beurre : p.74; y22-fond-feuillete.jpg | La tarte au fond feuilleté : p.74; y22-mains-froides.jpg | Des mains froides pour ne pas fondre le beurre : p.75; y22-abaisse-fine.jpg | L’abaisse très fine : p.126; y22-eau-glacee.jpg | Un bol d’eau et de glaçons : p.128; y22-mains-glacons.jpg | Se rafraîchir les mains avant le tour : p.129
+statut: à vérifier
+resume: Le beurre mêlé à un peu de farine entoure la pâte : feuilletage plus croustillant et parfumé.
+note_interne: Le manga annonce des dizaines de milliers de couches : exagération non reprise. Quantités : moitié d’une recette de Christophe Felder, comparée à celle de Mercotte ; non testée.
+sources: manga tome 22 ; https://cuisinedaubery.com/recipe/pate-feuilletee-inversee ; https://www.mercotte.fr/wp-content/uploads/2009/01/la-pate-feuilletee-inversee.pdf
+verification: 2026-12-23, quantités et tours comparés à deux recettes publiées ; non testé
+
+## L'essentiel
+Dans le feuilletage ordinaire, la pâte (détrempe) enveloppe le beurre. Ici, c’est un « beurre manié » (beurre et farine) qui enveloppe la détrempe. La couche extérieure est donc grasse : la pâte dore bien, sent bon le beurre et reste croustillante.
+
+## Technique
+- **La difficulté** : le beurre touche les mains et le plan de travail. Il faut travailler au frais et vite.
+- **La farine dans le beurre** le rend moins collant et plus facile à étaler.
+- **Mains chaudes** : dans le manga, Azuma les trempe dans l’eau glacée avant de plier. Séchez-les bien ensuite, l’eau n’a rien à faire sur la pâte.
+- **Tours** : un tour double plie la pâte en quatre, un tour simple en trois.
+
+## Recette simple
+### Ingrédients
+- Beurre manié : 190 g de beurre froid et 75 g de farine T45
+- Détrempe : 175 g de farine T55, 55 g de beurre fondu refroidi, 75 g d’eau froide, 1 cuillère à café de vinaigre blanc, 9 g de sel fin
+
+### Étapes
+1. Mélangez le beurre et la farine, formez un rectangle entre deux feuilles et gardez-le 2 heures au réfrigérateur.
+2. Pétrissez brièvement la détrempe, aplatissez-la en carré et placez-la aussi au frais 2 heures.
+3. Étalez le beurre manié deux fois plus long que large, posez la détrempe sur une moitié et refermez.
+4. Après 30 minutes au froid, étalez en long et faites un tour double, puis laissez 2 heures au réfrigérateur.
+5. Refaites un tour double après avoir pivoté la pâte d’un quart de tour, puis laissez 2 heures au frais.
+6. Faites enfin un tour simple et attendez encore au moins 30 minutes avant d’abaisser et de cuire.
+
+## Lexique
+- 折り込み (おりこみ) tourage, pliage de la pâte et du beurre

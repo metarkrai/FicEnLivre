@@ -1,0 +1,37 @@
+nom: Biwa : la nèfle du Japon (bibace)
+japonais: 枇杷
+litteral: 
+romaji: biwa
+anglais: loquat
+francais: nèfle du Japon, bibace
+en_clair: fruit orange doux et juteux du début d’été
+autres_noms: loquat, néflier du Japon
+theme: 
+liens: tarte-biwa
+pays: Japon
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: fruit, Chiba, confiture
+tome: 22
+chapitre: 197-199
+pages: 67, 99-103, 191
+episode: 
+image: y22-gros-fruits.jpg
+planches: y22-arbre.jpg | Le néflier du Japon et ses fruits : p.191; y22-fruits.jpg | Les nèfles de l’étal : p.99; y22-gros-fruits.jpg | La variété Tanaka, grosse et en forme de cloche : p.101; y22-peler.jpg | Peler le fruit à la main : p.102; y22-soupeser.jpg | Choisir un fruit ferme et lourd : p.102
+statut: à vérifier
+resume: Fruit doux à la peau fine ; on mange la chair mûre, jamais les noyaux.
+note_interne: Les vertus médicinales de la note p.191 (foie, cancer, extraits de noyaux et de feuilles) sont fausses ou dangereuses : non reprises.
+sources: manga tome 22 ; https://www.pref.chiba.lg.jp/seisan/press/2025/documents/biwa-sankou.pdf ; https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/naturaltoxin/loquat_kernels.html ; https://www.kokusen.go.jp/news/data/n-20180614_2.html
+verification: 2026-12-23, toxicité vérifiée sur des sources officielles japonaises
+
+## L'essentiel
+La nèfle du Japon est un petit fruit orange, juteux, à gros noyaux. Celles du sud de la préfecture de Chiba (Bōshū biwa), grosses et belles, sont offertes à la famille impériale depuis 1909. Le tome 22 choisit la variété **Tanaka**, grande et en forme de cloche.
+
+## À savoir
+**Ne mangez ni les noyaux, ni les fruits verts, ni de préparations à base de noyaux ou de feuilles** : ils contiennent des composés qui libèrent du cyanure. La chair mûre se mange sans souci. Aucun de ces produits ne soigne le foie ni le cancer.
+
+Choisissez des fruits bien colorés et fermes. Ils se pèlent à la main, depuis l’extrémité opposée à la queue.
+
+## Lexique
+- 房州びわ (ぼうしゅうびわ) nèfles de Bōshū, le sud de Chiba

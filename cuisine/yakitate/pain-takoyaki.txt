@@ -1,32 +1,56 @@
-nom: Pain façon takoyaki
-japonais: 
-romaji: 
-anglais: 
+nom: Pain façon takoyaki : la pizza en boule
+japonais: たこ焼きジャぱん
+litteral: 
+romaji: takoyaki japan
+anglais: takoyaki pizza
 francais: 
-en_clair: boule à deux couches de pâte
-autres_noms: 
+en_clair: deux pâtes cuites l’une sur l’autre qui gonflent en dôme
+autres_noms: Ja-pan pizza, pizza bomba, calzone soufflé
 theme: cuisson
-liens: 
+liens: feuilletage-inverse, farine-tres-forte
 pays: Japon
-saveur: 
+saveur: salé
 familles: pain
 type: plat
-etiquettes: 
-tome: 21
-pages: 193-194
-chapitre: 
+etiquettes: pizza, pomme de terre, chips, pâte levée
+tome: 21, 22
+chapitre: 193-194
+pages: tome 21 : 193-194 ; tome 22 : 5-27, 44
 episode: 
-image: y21-pizza-takoyaki.jpg
-planches: 
+image: y22-boule-gonflee.jpg
+planches: y22-pizza-ronde.jpg | La pizza avant cuisson : p.5; y22-boule-gonflee.jpg | La boule gonflée à la sortie du four : p.8; y22-air-dilate.jpg | L’air entre les deux pâtes se dilate : p.9; y22-bomba-ou-takoyaki.jpg | Pizza bomba et version à deux pâtes : p.9; y22-pomme-de-terre-ecrasee.jpg | La pomme de terre écrasée dans la pâte du dessous : p.25; y22-petrir-patate.jpg | Écraser la pomme de terre à la main : p.44; y22-chips-dans-pate.jpg | Des chips pétries dans la pâte du dessus : p.26; y22-avec-sans-chips.jpg | Avec chips le dôme tient, sans chips il retombe : p.26; y22-boule-qui-tient.jpg | Le dôme reste gonflé : p.27
 statut: à vérifier
-resume: Boule à deux couches de pâte.
-sources: yakitate.fandom.com, page Ja-pan (liste des Ja-pan)
+resume: Deux disques de pâte garnis qui gonflent comme un ballon ; pomme de terre et chips aident à garder la forme.
+note_interne: Le « takoyaki » ne désigne ici que la forme : pas de poulpe. Variété « Inca no mezame » citée par la série. Recette reconstituée, non testée ; la tenue du dôme grâce aux chips n’est pas vérifiée.
+sources: manga tomes 21 et 22 ; yakitate.fandom.com, page Ja-pan ; https://www.zwilling.com/fr/magazine/recettes/recettes-appareils-de-cuisine/mixeur-plongeant/pizza-dough.html ; https://www.oetker.ch/ch-fr/recipe/recipe-pdf/oetker.ch/pain-de-pommes-de-terre-en-pot.pdf
+verification: 2026-12-23, proportions comparées à des recettes de pâte à pizza et de pain à la pomme de terre ; non testé
 
 ## L'essentiel
-Deux pâtes plates cuites ensemble ; défaut : la forme retombe.
+Deux pâtes plates, garnies au milieu et soudées au bord, gonflent au four comme une grosse boule. C’est une cousine de la pizza « bomba » et du calzone.
+
+## Technique
+- **L’air chaud** se dilate entre les deux pâtes et soulève celle du dessus. La bomba ordinaire n’a qu’un seul disque, dont le dessus se sépare du dessous : difficile alors d’y glisser une garniture.
+- **Le défaut** : en refroidissant, le dôme retombe et colle à la garniture.
+- **Pomme de terre dans le dessous** : écrasée et pétrie avec la farine, elle permet à la pâte de retenir plus d’eau et de rester moelleuse.
+- **Chips dans le dessus** : dans le manga, les morceaux durs soutiennent la pâte comme les cerceaux d’un jupon.
+- **Écraser à la main** plutôt qu’au mixeur : quelques morceaux restent, avec plus de goût.
 
 ## À savoir
-Au tome 21 (p.193-194), Azuma prépare deux pâtes séparées, l'une de bonne épaisseur et l'autre très fine. Il garnit la croûte du dessous, puis pose l'autre pâte dessus. La suite est au tome 22.
+La vapeur enfermée brûle : percez le dôme avec précaution, visage à distance.
 
-Selon le wiki des fans, la pizza takoyaki de Chitose a une base de pâte où l'on a mélangé de la pomme de terre pour absorber l'eau, et un « ballon » doublé de chips de pomme de terre posé sur la base, pour qu'il ne retombe pas quand l'air chaud refroidit (à confirmer au tome 22).
+## Recette simple
+### Ingrédients
+- Dessous : 150 g de farine T65, 75 g de pomme de terre cuite, 85 g d’eau, 2 g de levure sèche, 3 g de sel, 1 cuillère à café d’huile
+- Dessus : 150 g de farine T65, 95 g d’eau, 2 g de levure sèche, 3 g de sel, 1 cuillère à café d’huile, 20 g de chips en petits éclats
+- Garniture : 3 cuillères à soupe de sauce tomate épaisse et 60 g de mozzarella bien égouttée
 
+### Étapes
+1. Écrasez la pomme de terre froide à la main, puis pétrissez chaque pâte séparément pendant 8 minutes.
+2. Ajoutez les chips à la pâte du dessus à la fin, sans trop les broyer.
+3. Couvrez les deux pâtons et laissez-les lever 1 heure à température ambiante.
+4. Étalez le dessous en disque de 22 cm et le dessus un peu plus grand, sur 3 mm d’épaisseur.
+5. Déposez la garniture au centre en laissant 3 cm libres, mouillez le bord, posez le second disque et soudez sans laisser de trou.
+6. Cuisez sur une plaque déjà chaude 10 à 12 minutes à 250 °C en chaleur statique (230 °C en chaleur tournante pendant 9 à 11 minutes).
+
+## Lexique
+- たこ焼き boulettes de pâte au poulpe, ici imitées par la forme seulement

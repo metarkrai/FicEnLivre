@@ -1,0 +1,38 @@
+nom: Farine très riche en protéines (saikyōrikiko)
+japonais: 最強力粉
+litteral: « la farine de la plus grande force »
+romaji: saikyōrikiko
+anglais: high-gluten flour
+francais: farine très forte, farine de gruau ou Manitoba (proches)
+en_clair: farine de blé plus riche en protéines que la farine à pain
+autres_noms: super high protein flour
+theme: farines
+liens: farines, gluten, feuilletage-inverse, tarte-biwa
+pays: Japon
+saveur: neutre
+familles: pain
+type: ingrédient
+etiquettes: farine, protéines, gluten
+tome: 22
+chapitre: 198-199
+pages: 93-95, 118-122
+episode: 
+image: y22-sacs-proteines.jpg
+planches: y22-pate-trous.jpg | Une pâte levée trop étirée se troue : p.93; y22-pate-etiree.jpg | La pâte étirée en voile : p.118; y22-trois-farines.jpg | Farines rangées selon leurs protéines : p.121; y22-sacs-proteines.jpg | Farine forte et farine très forte : p.122; y22-pate-gomme.jpg | La pâte élastique qui ne se déchire pas : p.122
+statut: à vérifier
+resume: Plus il y a de protéines, plus le réseau de gluten est solide et la pâte élastique.
+note_interne: Le manga compare la pâte à une gomme à mâcher indéchirable : exagéré. Équivalents français approximatifs.
+sources: manga tome 22 ; https://www.maff.go.jp/j/syouan/keikaku/soukatu/attach/pdf/mugi_kanren-103.pdf ; https://macaro-ni.jp/35267
+verification: 2026-12-23, classement des farines par protéines vérifié
+
+## L'essentiel
+On classe les farines de blé selon leurs protéines : faible pour les gâteaux, moyenne pour les nouilles, forte pour le pain (environ 11,5 à 13 % au Japon). La farine « très forte » est au-dessus.
+
+## Technique
+Les protéines forment le [[gluten]] quand on pétrit avec de l’eau. Plus il y en a, plus la pâte s’étire finement sans se déchirer et plus elle est élastique sous la dent.
+
+## À savoir
+En France, cherchez sur le paquet le taux de protéines ; la farine de gruau ou de type Manitoba s’en rapproche. Une pâte trop élastique est difficile à étaler : laissez-la reposer au frais. Une pâte levée trop étirée finit par se trouer.
+
+## Lexique
+- 強力粉 (きょうりきこ) farine forte ; 薄力粉 (はくりきこ) farine faible

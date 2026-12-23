@@ -1,26 +1,52 @@
 nom: Tarte à la nèfle du Japon
-japonais: 
-romaji: 
-anglais: 
+japonais: びわのタルト
+litteral: 
+romaji: biwa no taruto
+anglais: loquat tart
 francais: 
-en_clair: tarte au biwa
+en_clair: fond feuilleté cuit seul, garni ensuite de confiture de nèfle avec morceaux
 autres_noms: 
-theme: farines
-liens: 
+theme: pates-patisserie
+liens: biwa, feuilletage-inverse, tarte-tatin, farine-tres-forte
 pays: Japon
-saveur: 
-familles: pain
+saveur: sucré
+familles: fruit
 type: plat
-etiquettes: 
-tome: 
-chapitre: 
+etiquettes: tarte, nèfle du Japon, confiture, Chiba
+tome: 22
+chapitre: 198-202
+pages: 82-182
 episode: 
-image: 
+image: y22-tarte-garnie.jpg
+planches: y22-tarte-garnie.jpg | La tarte garnie : p.156; y22-confiture-morceaux.jpg | La confiture avec des morceaux : p.157; y22-fruit-ecrase.jpg | Écraser le fruit en confiture : p.165; y22-casserole.jpg | Purée et morceaux cuits ensemble : p.171; y22-verser-confiture.jpg | La confiture versée sur le fond déjà cuit : p.176; y22-alveoles.jpg | Les petites alvéoles d’une pâte levée : p.178
 statut: à vérifier
-resume: Tarte au biwa.
+resume: Le fond est cuit seul, puis couvert d’une confiture de nèfles à gros morceaux : il reste croustillant.
+note_interne: Dans le manga le fond est une pâte à croissant très fine avec farine très forte ; version maison simplifiée avec de la pâte feuilletée. Non testée.
+sources: manga tome 22 ; https://delishkitchen.tv/recipes/454579608705041488 ; https://delishkitchen.tv/recipes/262109695659999717
+verification: 2026-12-23, confiture et cuisson à blanc comparées à des recettes publiées ; non testée
 
 ## L'essentiel
-Pâte levée et farine riche en protéines, garnie d'une pâte de nèfle du Japon, spécialité du sud de Chiba.
+La tarte d’Azuma au match de Tomiura remplace la crème par une confiture de nèfle : écrasée, avec de gros morceaux, à la manière d’une pâte de haricots rouges grossière.
+
+## Technique
+- **Même fruit dessus et dedans** : aucune crème trop sucrée ne couvre le goût.
+- **Cuire le fond seul** : une garniture cuite avec la pâte rend son eau et la ramollit ; ici on la verse après.
+- **Pâte levée** : ses petites alvéoles rendent le fond mince plus croustillant à croquer, selon le manga.
+
+## Recette simple
+### Ingrédients
+- 1 pâte feuilletée pur beurre (voir [[feuilletage-inverse]])
+- 12 nèfles du Japon mûres, environ 350 g de chair
+- 90 g de sucre
+- 1 cuillère à soupe de jus de citron
+
+### Étapes
+1. Pelez les fruits, retirez soigneusement noyaux et peaux intérieures, puis coupez la chair en morceaux.
+2. Mélangez avec le sucre et laissez rendre du jus pendant 30 minutes dans la casserole.
+3. Cuisez à feu moyen 15 à 20 minutes en écrasant une partie, puis ajoutez le citron et laissez refroidir.
+4. Foncez le moule, piquez la pâte, couvrez de papier et de billes de cuisson.
+5. Cuisez 20 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante), retirez les billes et dorez encore 5 à 8 minutes.
+6. Étalez la confiture sur le fond refroidi juste avant de servir.
 
 ## À savoir
-Les noyaux de nèfle du Japon ne se mangent pas.
+Peu sucrée, cette confiture se garde au réfrigérateur et se consomme rapidement.
