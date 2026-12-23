@@ -1,50 +1,73 @@
-nom: Kujira (viande de baleine)
+nom: Kujira (baleine) : les morceaux et leur cuisine
 japonais: 鯨
 litteral: 
 romaji: kujira
 anglais: 
 francais: viande de baleine
 en_clair: chair, peau et abats de baleine, ancienne cuisine japonaise
-autres_noms: 
+autres_noms: 고래고기 (gorae gogi, Corée), isana
 theme: 
 liens: 
-pays: Japon
+pays: Japon, Corée
 saveur: salé
 familles: viande
 type: ingrédient
 etiquettes: interdit aujourd’hui, insolite, histoire
 tome: 13
 chapitre: 112, 113, 114, 115, 116
-pages: 7-104
+pages: 3-106
 episode: 
 image: t13-kujira-sashimi.jpg
-planches: t13-kujira-sarashi.jpg | Peau et lard rincés (sarashi kujira) : p.10; t13-kujira-onomi.jpg | Tranche d'onomi trempée dans la sauce : p.10; t13-kujira-sashimi.jpg | Plat de sashimi en rosace : p.31; t13-kujira-asatsuki.jpg | Sashimi roulé autour de ciboulette : p.32; t13-kujira-intestin.jpg | Intestin et lard tranchés : p.34; t13-kujira-plats.jpg | Saikyo-zuke, tartare et kakiage : p.105; t13-kujira-fanon.jpg | Mécanisme en fanon d'une tête de bunraku : p.95
+planches: t13-kujira-depecage.jpg | Dépeçage sur la plage, autrefois : p.6; t13-kujira-navire-usine.jpg | Navire-usine remontant une prise : p.13; t13-kujira-sillons.jpg | Les sillons du ventre, qui donnent l'unesu : p.71; t13-kujira-baleine-franche.jpg | Baleine franche, aux longs fanons : p.97; t13-kujira-trois-plats.jpg | Queue en sashimi, intestin et peau rincée : p.9; t13-kujira-onomi.jpg | Tranche d'onomi trempée dans la sauce : p.10; t13-kujira-sashimi.jpg | Plat de sashimi en rosace : p.31; t13-kujira-asatsuki.jpg | Sashimi roulé autour de ciboulette : p.32; t13-kujira-saikyo.jpg | Queue marinée au miso blanc : p.105; t13-kujira-tartare.jpg | Tartare de chair rouge : p.105; t13-kujira-sarashi.jpg | Peau et lard rincés (sarashi kujira) : p.10; t13-kujira-kakiage.jpg | Kakiage de peau rincée et gingembre : p.105; t13-kujira-intestin.jpg | Intestin et lard tranchés : p.34; t13-kujira-fanon.jpg | Mécanisme en fanon d'une tête de bunraku : p.95
 statut: à vérifier
-resume: Toute une cuisine japonaise de la baleine, présentée pour mémoire : son commerce est interdit dans l’Union européenne.
-note_interne: Chapitres 激闘鯨合戦 1-5. Chiffres de population et arguments du débat non repris. Numéros de chapitre déduits (le tome 12 finit au ch. 111).
-sources: https://eur-lex.europa.eu/eli/reg/1981/348 ; https://environment.ec.europa.eu/topics/nature-and-biodiversity/wildlife-trade_en
-verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+resume: Quel morceau de la baleine se mangeait, et comment, au Japon et en Corée. Fiche culturelle, sans recette.
+note_interne: Fiche élargie à la demande (23/12/2026) : morceaux et préparations, Japon et Corée, sans recette. Langue, joue, nageoire caudale, reins et morceaux coréens ne sont pas dessinés dans le tome. Chapitres 激闘鯨合戦 1-5, numéros déduits. Chiffres de population non repris.
+sources: https://www.uoichi.co.jp/fish_zukan.html ; https://www.shimonoseki-kujira.jp/whale_parts.html ; http://www.94ra.com/kujira/ ; https://www.city.nagasaki.lg.jp/nagazine/nabussan/091201/index.html ; https://www.maff.go.jp/j/pr/aff/1607/spe1_03.html ; https://m.seoul.co.kr/news/2019/02/08/20190208035007 ; https://m.seoul.co.kr/news/2004/03/26/20040326065001 ; https://www.khan.co.kr/article/200302121537581 ; https://eur-lex.europa.eu/eli/reg/1981/348
+verification: tome 13 japonais lu page par page ; morceaux et préparations recoupés sur des sites japonais et coréens (23/12/2026)
 
 ## L'essentiel
-La baleine a longtemps été une viande courante au Japon, et certaines maisons en font une cuisine à part, qui emploie presque tout l'animal. **Le commerce des produits de baleine est interdit dans l'Union européenne** : aucune recette n'est donnée ici.
+Au Japon comme dans le sud-est de la Corée, on a longtemps mangé la baleine presque en entier : chair, peau, gras, langue, queue et entrailles, chaque morceau ayant son nom et sa préparation. **Le commerce de ces produits est interdit dans l'Union européenne** : cette fiche raconte, elle ne donne pas de recette.
 
 ## Technique
-- Onomi (尾の身) : le haut de la queue, chair rouge persillée, servie en sashimi ; c'est le morceau le plus recherché.
-- Sarashi kujira (さらし鯨) : peau et lard tranchés fin, ébouillantés puis rincés pour ôter l'excès de graisse et d'odeur.
-- Hyakuhiro (百ひろ) : l'intestin, cuit à la vapeur ou à l'eau puis tranché ; croquant et corsé.
-- Autres plats montrés : queue marinée au miso blanc (saikyo-zuke), tartare de chair rouge à la poêle, kakiage de peau blanchie et de gingembre.
-- Les tranches crues sont roulées autour de ciboulette et trempées dans une sauce de soja avec du momiji-oroshi (daikon râpé au piment) et du jus de kabosu.
+### Japon : la chair
+- **Akami** (赤身), chair rouge maigre du dos et du ventre, la plus abondante : en sashimi, en steak, en tatsuta-age (marinée puis frite à la fécule), ou en harihari-nabe, la marmite d'Ōsaka au mizuna (une salade japonaise).
+- **Onomi** (尾の身), haut de la queue, persillé de gras : le morceau le plus prisé, surtout cru.
+- **Kanoko** (鹿の子), autour de la mâchoire, chair mouchetée dans le gras, plus ferme : en tranches très fines, crue, en sukiyaki ou en marmite.
+- Dans le tome : sashimi roulé sur de la ciboulette et trempé dans la sauce de soja au daikon pimenté et au jus de kabosu (agrume), queue marinée au miso blanc (saikyō-zuke), tartare poêlé.
+
+### Japon : la peau, le gras, la langue et la queue
+- **Unesu** (畝須), la gorge et le ventre à sillons (gras blanc et viande rouge) : salé, bouilli et tranché fin, c'est le « bacon de baleine ».
+- **Honkawa** (本皮), la peau avec son gras : crue, en soupe, ou salée pour la conserve. Séchée après extraction de l'huile, elle devient le **koro**, mijoté dans l'oden (pot-au-feu japonais).
+- **Sarashi kujira** (さらし鯨) : peau et gras tranchés fin, ébouillantés et rincés. Le tome les montre aussi en kakiage (beignet) avec du gingembre.
+- **Saezuri** (さえずり), la langue, très grasse : en sashimi ou dans l'oden.
+- **Oba** ou obake (尾羽), la nageoire caudale, gélatineuse : salée, tranchée, ébouillantée, elle devient blanche et légère.
+
+### Japon : les abats et les cartilages
+- **Hyakuhiro** (百尋), l'intestin grêle : bouilli ou cuit à la vapeur, puis tranché en rondelles.
+- **Mamewata** (豆腸), les reins ; on mange aussi le cœur et l'estomac.
+- **Kaburabone** (蕪骨), cartilage du crâne, émincé et mariné dans la lie de saké : c'est le matsuura-zuke de Saga.
+
+### Corée : Ulsan et le port de Jangsaengpo
+On dit que la baleine y offre « douze saveurs », selon le morceau et la préparation.
+- **Suyuk** (수육) : morceaux bouillis puis tranchés, trempés dans du sel ou de la sauce d'anchois.
+- **Une** (우네) : la gorge et le ventre, servis crus et très appréciés.
+- **Obegi** (오베기) : queue et nageoires salées longtemps, ébouillantées puis émincées ; on les trempe volontiers dans le chojang (pâte de piment vinaigrée).
+- **Yukhoe** (육회) : chair crue en lanières assaisonnées, avec de la poire.
+- **Abats** (intestin, reins, poumons), à l'odeur forte, et **soupe** aux côtes.
 
 ## À savoir
-La décongélation compte beaucoup : un sashimi encore gelé ou mal décongelé est jugé immangeable. Les cétacés, prédateurs, peuvent concentrer le mercure.
+La décongélation compte beaucoup : un sashimi mal décongelé est jugé immangeable. Les cétacés peuvent concentrer le mercure.
 
 ## Repères
-- Les fanons, lames souples de la bouche des baleines, ont servi dans les mécanismes des têtes de marionnettes du bunraku, théâtre de poupées japonais.
-- La chasse à la baleine reste très débattue : moratoire commercial de la Commission baleinière internationale, que le Japon a quittée en 2019 avant de reprendre la chasse dans ses eaux.
+- Le Japon a connu la baleine à la cantine scolaire, frite (tatsuta-age) ou mijotée sucré-salé (yamato-ni).
+- Les goûts changent d'une région à l'autre : à Nagasaki, la « baleine salée » désigne le ventre ; à Kumamoto ou Kagoshima, la queue ; à Saga, la peau du dos.
+- À Ulsan, on en servait aux visiteurs lors des deuils. Depuis l'arrêt de la chasse commerciale en 1986, les restaurants coréens dépendent des baleines prises accidentellement dans les filets.
+- Le Japon a quitté la Commission baleinière internationale en 2019 et chasse de nouveau dans ses eaux ; le sujet reste très débattu.
+- Les fanons, lames souples de la bouche, ont servi à animer les têtes des marionnettes du bunraku.
 
 ## Lexique
-- 鯨 (くじら) baleine
-- 尾の身 (おのみ) chair du haut de la queue
-- さらし鯨 peau et lard ébouillantés et rincés
-- 百ひろ (ひゃくひろ) intestin de baleine
-- ひげ fanon
+- 鯨 (くじら) baleine ; 고래 (gorae) en coréen
+- 尾の身 (おのみ) haut de la queue
+- 畝須 (うねす) gorge et ventre à sillons
+- 尾羽 (おば) nageoire caudale
+- 百尋 (ひゃくひろ) intestin
