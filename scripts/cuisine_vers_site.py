@@ -91,11 +91,14 @@ def planches(r):
             liste.append({"src": src, "legende": legende})
     r["planches"] = liste
     if r.get("en"):     # légendes anglaises : « legendes: a | b | c », dans l'ordre des planches
-        leg = [x.strip() for x in r["en"].pop("legendes", "").split("|") if x.strip()]
+        brut = r["en"].pop("legendes", "")
+        # les légendes vides gardent leur place : « | b | » = 3 images
+        leg = [x.strip() for x in brut.split("|")] if brut else []
         if leg and len(leg) != len(liste):
             print(f"  légendes anglaises : {len(leg)} pour {len(liste)} images ({r['id']})")
         for p, l in zip(liste, leg):
-            p["en"] = l
+            if l:
+                p["en"] = l
 
 def empreinte(p):
     return hashlib.sha1(p.read_bytes()).hexdigest()[:8]
