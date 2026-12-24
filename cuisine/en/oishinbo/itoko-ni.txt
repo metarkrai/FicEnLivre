@@ -1,0 +1,32 @@
+nom: Itoko-ni
+en_clair: azuki, taro, daikon and burdock simmered with miso
+resume: A simmer of azuki beans and root vegetables, seasoned with sake and miso.
+legendes:  | Cooking the beans | Preparing the taro, Preparing the ingredients | Finishing by simmering | 
+## The essentials
+The azuki are blanched (water thrown away after 5 min) then cooked without bursting. The vegetables simmer under a drop lid in the dashi; sake and miso come only when the daikon is tender.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- azuki: 200 g
+- taro: 8
+- daikon: 8 cm
+- burdock: 1
+- bonito dashi: 800 ml
+- miso: 3 tablespoons
+- sake: 2 tablespoons
+- salt: to taste
+
+### Steps
+1. Bring the azuki to the boil, 5 min, throw away the water; cover with water and simmer gently until tender without letting them burst.
+2. Peel the taro, rub with salt to remove the sliminess, parboil.
+3. Cut daikon and burdock into pieces.
+4. Put vegetables and azuki in the pot, dashi to cover, drop lid, medium heat.
+5. When the daikon is tender, add sake and miso and simmer more.
+## Background
+According to the DS game, the recipe comes from volume 42, the 5th story of the volume, "日本全県味巡り富山編" (episode 6 of the series). Fifth stage of the tour of Japan: Toyama, where Kaibara highlights the meals of the Buddhist "o-kō" ceremony.
+A traditional dish, a simmer of root vegetables and red beans.
+## Tip
+The produce is available all year, but this harvest-season dish is best in autumn. Season with [[miso|miso]], rather lightly, to keep the taste of the produce.
+## Glossary
+- 小豆 (あずき) azuki
+- 里芋 (さといも) taro
+- 牛蒡 (ごぼう) burdock

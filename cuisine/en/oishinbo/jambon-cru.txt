@@ -1,0 +1,8 @@
+nom: Dry-cured ham
+en_clair: salted and dried ham
+resume: Salted and dried ham.
+legendes: The whole ham
+## The essentials
+Given at the end of the story by a French chef; its scent and taste bear no relation to ordinary ham.
+## Glossary
+- 生ハム (なまハム) dry-cured ham
