@@ -1,0 +1,48 @@
+nom: Noix d’agneau sautées, sauce moutarde
+japonais: 小羊のアイ・オブ・リブのソテー
+litteral: œil de carré d’agneau sauté
+romaji: kohitsuji no sotē
+anglais: sautéed lamb rib eye with mustard sauce
+francais: noisettes d’agneau sauce moutarde
+en_clair: tranches de filet d’agneau poêlées, sauce à la moutarde et asperges
+autres_noms: 
+theme: 
+liens: cuissons-et-feu
+pays: France
+saveur: salé
+familles: viande
+type: plat
+etiquettes: agneau, moutarde, asperge, France, menthe
+tome: 21
+chapitre: 195
+pages: p.169
+episode: 
+image: t21-agneau.jpg
+planches: t21-agneau.jpg | Noisettes d’agneau et asperges : p.169
+statut: à vérifier
+resume: Noisettes d’agneau sautées, sauce moutarde, asperges, et menthe ou coriandre à ajouter à sa guise.
+note_interne: Quantités reconstituées, à tester.
+sources: manga ; https://www.cordonbleu.edu/news/mothers-day-lamb-noisette-recipe/en ; https://www.spar.be/fr/print/pdf/node/1432
+verification: tome 21 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recette non testée
+
+## L'essentiel
+Le dernier plat du dîner français du manga : de fines tranches prises au cœur du carré d'agneau, sautées, avec une sauce moutarde et des asperges. On propose à côté des feuilles de menthe et de coriandre, qui changent le plat et rappellent la cuisine vietnamienne très présente à Paris.
+
+## Technique
+La viande saisie vivement puis reposée reste tendre et rosée. La sauce se monte dans la poêle avec les sucs.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 300 g de noix de carré d'agneau désossée
+- 8 asperges vertes
+- 20 g de beurre et 1 cuillère à soupe d'huile
+- 100 ml de fond de veau, 80 ml de crème
+- 1 cuillère à soupe de moutarde à l'ancienne
+- menthe et coriandre fraîches
+
+### Étapes
+1. Cuisez les asperges 5 minutes dans l'eau bouillante salée et égouttez-les.
+2. Salez la viande et saisissez-la dans le beurre et l'huile, 3 à 4 minutes de chaque côté.
+3. Laissez-la reposer 5 minutes sous une feuille, puis tranchez-la.
+4. Dans la poêle, versez le fond, réduisez de moitié, ajoutez la crème et la moutarde sans faire bouillir fort.
+5. Dressez la viande, les asperges et la sauce, avec les herbes à part.

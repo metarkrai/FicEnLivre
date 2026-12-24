@@ -7,14 +7,14 @@ francais: nouilles de sarrasin
 en_clair: nouilles de sarrasin, froides ou chaudes
 autres_noms: 
 theme: nouilles
-liens: mori-soba, soba-tsuyu
+liens: mori-soba, soba-tsuyu, sobagaki
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
 tome: 2, 15, 21, 23, 43
-chapitre: 12, 139
+chapitre: 12, 139, 197
 episode: 5
 image: t15-toshikoshi-boites.jpg
 statut: à vérifier
@@ -32,6 +32,8 @@ Sobagaki : farine travaillée à l'eau bouillante, sans découpe.
 
 ## À savoir
 Allergie au sarrasin parfois grave.
+
+Voir [[sobagaki]] pour la recette.
 
 ## Les soba de fin d'année (tome 15)
 Au dernier jour de travail, on partage des *toshikoshi soba*, des nouilles qui « passent l'année » : un porte-bonheur que l'on finit même un peu ramolli.

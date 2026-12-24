@@ -2,7 +2,7 @@ nom: Nukazuke
 en_clair: vegetables fermented in rice bran
 resume: Vegetables fermented in rice bran.
 litteral: pickled in bran
-legendes:  | Putting the daikon in the bran bed | Grating the daikon with the oni-oroshi | Making the dashi and soy sauce | Plating
+legendes:  | Putting the daikon in the bran bed | Grating the daikon with the oni-oroshi | Making the dashi and soy sauce | Plating | Cucumber pulled from the bran
 ## The essentials
 A living bed of salted rice bran in which cucumber, daikon or yam are buried.
 ## Technique
@@ -11,6 +11,9 @@ Turn very regularly to maintain the bed.
 Putrid smell or coloured mould: throw away.
 ## Background (volume 8)
 In the chapter, a tempura cook makes home nukazuke to refresh the palate between two fried pieces: his pickled aubergine has a hazelnut smell and a mild taste, because the bran comes from pesticide-free rice and a bed fermented for two weeks. See [[nukadoko|the bran bed]] for how to make it and [[tempura|tempura]] for the pairing.
+## The whole cucumber (volume 21)
+Pulled from the bran bed, rinsed and wiped, the cucumber is eaten whole, held in one hand, with an [[onigiri]] in the other.
+
 ## The DS game version (recipe no. 88)
 Rice with grated daikon and nukazuke (game): the daikon spends a night in the nukadoko, is rinsed of its bran and coarsely grated; a sauce of concentrated dashi and shoyu over the rice.
 

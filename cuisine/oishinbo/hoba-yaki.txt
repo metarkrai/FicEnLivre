@@ -7,17 +7,17 @@ francais: miso grillé sur feuille de magnolia
 en_clair: miso aromatisé grillé sur une grande feuille de magnolia posée sur un réchaud
 autres_noms: 朴葉味噌 (hōba-miso)
 theme: miso
-liens: miso, cuissons-et-feu, fukinoto, riz
+liens: miso, cuissons-et-feu, fukinoto, riz, hida-tsukemono
 pays: Japon
 saveur: salé
 familles: soja
 type: plat
 etiquettes: miso, feuille, grillade, Hida
-tome: 6
-chapitre: 47
+tome: 6, 21
+chapitre: 47, 192
 episode: 
 image: t06-hoba-yaki-g1.jpg
-planches: t06-hoba-yaki-g1.jpg | Miso et ginkgo sur la feuille au-dessus du réchaud ; t06-hoba-yaki-g0.jpg | Salle de l'auberge où l'on sert le hōba-yaki
+planches: t06-hoba-yaki-g1.jpg | Miso et ginkgo sur la feuille au-dessus du réchaud ; t06-hoba-yaki-g0.jpg | Salle de l'auberge où l'on sert le hōba-yaki; t21-hoba-gril.jpg | Le miso sur la feuille, au charbon : p.103; t21-hoba-feuilles.jpg | Feuilles de magnolia séchées : p.101; t21-hoba-riz.jpg | Le miso sur le riz : p.103
 statut: à vérifier
 resume: Miso et noix de ginkgo grillés sur une feuille de magnolia posée au-dessus d'un petit réchaud.
 note_interne: Le manga montre du miso de la maison et des ginnan ; la recette classique de Hida ajoute ciboule et shiitake, non montrés ici. Teneur en ginkgo : ne pas dépasser quelques noix.
@@ -46,6 +46,9 @@ Une feuille sèche, cassante, doit d'abord tremper dans l'eau ou l'eau salée pe
 
 ## Recette détaillée
 À défaut de réchaud, une poêle à feu moyen, avec la feuille posée dessus, donne un résultat proche ; un four à 200 °C pendant 5 à 6 minutes convient aussi. Les noix de ginkgo se consomment en petite quantité seulement.
+
+## Au marché de Takayama (tome 21)
+Le manga y pose la feuille sèche sur un petit brasero à charbon, fait griller le miso, puis le mélange avec du chou chinois salé haché avant de le manger sur le riz. Voir [[hida-tsukemono]].
 
 ## Repères
 Le hōba-miso vient du pays de Hida (Gifu), où le magnolia abonde. La feuille servait de plat aux forestiers, et on y réchauffait en hiver du miso et des pickles gelés.

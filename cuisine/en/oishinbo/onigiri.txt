@@ -2,7 +2,7 @@ nom: Onigiri
 en_clair: hand-shaped rice, plain or filled
 resume: Hand-shaped rice, plain or filled.
 litteral: pressed in the hand
-legendes:  | Shaping the onigiri and frying it | Pouring the dashi and serving
+legendes:  | Shaping the onigiri and frying it | Pouring the dashi and serving | Onigiri on a bamboo leaf
 ## The essentials
 With salt, umeboshi, grilled with shoyu or miso.
 
@@ -11,6 +11,9 @@ A badly made rice ball is judged as severely as a sushi: rice, salt and pressure
 Wet, salted hands, press lightly.
 ## Good to know
 Prepare cleanly (film or gloves) and do not leave long at room temperature.
+## Yuzan’s meal (volume 21)
+After a long French dinner, the dish that hits home is the simplest one: plain rice onigiri wrapped in a bamboo sheath, a cucumber pulled from the rice bran and eaten whole by hand, and spring water. Cold onigiri goes very well with [[nukazuke]].
+
 ## DS game versions
 The game offers among others: onigiri filled with kombu tsukudani and wrapped in tororo kombu just before eating; rice with chirimen-jako and sansho berries wrapped in salted takana; onigiri with umeboshi, fried (180 °C) and served in a light dashi; filling of ground black sesame, crushed walnuts and honey, dusted with kinako; onigiri with nori tsukudani or fried chicken (leg marinated 15 min in shoyu, garlic and ginger) sprinkled with yukari.
 ## The DS game version (recipe no. 44)

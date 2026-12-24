@@ -7,17 +7,17 @@ francais: œufs de poisson
 en_clair: les œufs de hareng, saumon, lieu et mulet vus dans un quiz de saison
 autres_noms: 数の子 (kazunoko, hareng) ; いくら (ikura, saumon) ; たらこ (tarako, lieu) ; このこ (konoko, concombre de mer)
 theme: karasumi
-liens: karasumi, kuchiko, ika-kimo-shiokara, zoni
+liens: karasumi, kuchiko, ika-kimo-shiokara, zoni, karashi-mentaiko
 pays: Japon
 saveur: salé
 familles: poisson
 type: notion
 etiquettes: œufs, hareng, saumon, lieu, mulet
-tome: 6
-chapitre: 48
+tome: 6, 21
+chapitre: 48, 196
 episode: 91
 image: t06-tarako-g1.jpg
-planches: t06-tarako-g1.jpg | Poisson et poche d'œufs
+planches: t06-tarako-g1.jpg | Poisson et poche d'œufs; t21-lieu-oeufs.jpg | Le lieu et ses œufs : p.193; t21-tarako-grille.jpg | Tarako grillés : p.192
 statut: à vérifier
 resume: Kazunoko (hareng), ikura (saumon), tarako (lieu) et karasumi (mulet) : ce qui les distingue et ce qui fait leur qualité.
 note_interne: Ikura du saumon pêché en mer plus fin que celui d'un saumon remonté en rivière : affirmation du manga, non recoupée. Mulet du karasumi pris en octobre-novembre à Nagasaki, novembre-décembre à Taïwan : à recouper.
@@ -33,6 +33,9 @@ verification: Non recoupé en ligne ; définitions courantes.
 
 ## Technique
 Le choix du produit prime sur la recette. Pour le karasumi, le manga fait varier la qualité avec la date de pêche : un mulet pris en octobre-novembre (Nagasaki) ou en novembre-décembre (Taïwan) donne des œufs fins ; pris après la mi-janvier, ses œufs trop gros ont un grain rugueux et perdent leur onctuosité. L'ikura d'un saumon pêché en mer, avant la remontée, est d'après le manga plus fin que celui d'un saumon qui a remonté la rivière, dont la peau des œufs est épaissie et le grain grossier. Pour le karasumi, voir aussi [[ika-kimo-shiokara]], substitut proposé dans le manga.
+
+## Le tarako grillé (tome 21)
+Pour griller, choisir de grosses poches bien mûres : les œufs, plus gros, restent agréables et friables sous la dent. Les petites poches, pas assez mûres, deviennent compactes, farineuses et pâteuses. Voir [[karashi-mentaiko]].
 
 ## Lexique
 - 数の子 (かずのこ) œufs de hareng

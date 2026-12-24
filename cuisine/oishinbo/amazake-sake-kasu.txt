@@ -1,0 +1,53 @@
+nom: Amazake de lie de saké
+japonais: 甘酒
+litteral: saké doux
+romaji: amazake
+anglais: sweet sake-lees drink
+francais: boisson douce à la lie de saké
+en_clair: lie de saké délayée dans l’eau chaude avec du sucre
+autres_noms: 
+theme: 
+liens: sake,sake-kasujiru
+pays: Japon
+saveur: sucré
+familles: céréale
+type: plat
+etiquettes: boisson, saké, lie de saké, hiver
+tome: 21
+chapitre: 194
+pages: p.146-148
+episode: 
+image: t21-amazake-tasse.jpg
+planches: t21-amazake-tasse.jpg | Une tasse d’amazake : p.148; t21-sake-kasu.jpg | La lie de saké : p.146; t21-amazake-louche.jpg | Servir à la louche : p.147
+statut: à vérifier
+resume: Lie de saké délayée dans l’eau, portée à ébullition, bien sucrée et relevée d’une pincée de sel.
+note_interne: Recette du manga complétée par les quantités de deux sites. À tester.
+sources: manga ; https://delishkitchen.tv/recipes/296769746446058554 ; https://allabout.co.jp/gm/gc/5418/
+verification: tome 21 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recette non testée
+
+## L'essentiel
+La lie de saké (sake-kasu) est la pâte blanche qui reste après le pressage du saké. Délayée dans l'eau chaude avec beaucoup de sucre et une pincée de sel, elle donne une boisson épaisse qui réchauffe. Dans le manga, on emploie la lie d'un grand saké (daiginjō), très parfumée.
+
+## Technique
+Le sel, à peine perceptible, fait ressortir le sucre. Il existe un autre amazake, fait de riz et de kōji (riz ensemencé d'un champignon de fermentation), sans alcool.
+
+## À savoir
+La lie garde de l'alcool (environ 8 %) : l'ébullition en retire une partie, pas tout. À éviter pour les enfants, les femmes enceintes et les conducteurs.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 100 g de lie de saké
+- 500 ml d'eau
+- 3 cuillères à soupe de sucre
+- 1 pincée de sel
+- gingembre râpé (facultatif)
+
+### Étapes
+1. Émiettez la lie dans une casserole avec un peu d'eau chaude et laissez-la ramollir 10 minutes.
+2. Écrasez-la au fouet jusqu'à obtenir une crème, puis versez le reste de l'eau.
+3. Portez doucement à ébullition en remuant pour que rien n'attache.
+4. Ajoutez le sucre et le sel, laissez frémir 3 minutes et servez chaud.
+
+## Lexique
+- 酒粕 (さけかす) lie de saké
+- 甘酒 (あまざけ) boisson douce

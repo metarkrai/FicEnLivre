@@ -6,17 +6,17 @@ francais: bouillie de riz
 en_clair: riz cuit dans beaucoup d’eau
 autres_noms: 
 theme: riz
-liens: riz-nature, chine
+liens: riz-nature, chine, asagayu-hyotei, kyudai-gayu
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
 tome: 12, 21, 63, 65
-chapitre: 102
+chapitre: 102, 188
 episode: 39
 image: t12-okayu-g1.jpg
-planches: t12-okayu-g1.jpg | Okayu en marmite de terre ; t12-okayu-g2.jpg | Moulin à eau pour polir le riz ; t12-okayu-g3.jpg | Riz stocké en chambre froide
+planches: t12-okayu-g1.jpg | Okayu en marmite de terre ; t12-okayu-g2.jpg | Moulin à eau pour polir le riz ; t12-okayu-g3.jpg | Riz stocké en chambre froide; t21-nanakusa.jpg | Bouillie aux sept herbes : p.16; t21-kayu-garnitures.jpg | Bouillie blanche et ses petits accompagnements : p.17; t21-soboro.jpg | Bœuf émietté au gingembre : p.18; t21-hamanatto.jpg | Hama-nattō : p.18; t21-kyarabuki.jpg | Kyarabuki et palourdes mijotés : p.19; t21-kombu-aiguilles.jpg | Kombu mijoté coupé en aiguilles : p.19
 statut: à vérifier
 sources: 
 resume: Riz cuit dans beaucoup d’eau.
@@ -29,6 +29,9 @@ Cuire à feu très doux sans trop remuer.
 
 ## À savoir
 En été, le riz stocké se dégrade vite et prend une odeur de vieux ; il est conservé au froid, ou on prend du riz de la dernière récolte. Un riz frais donne un okayu plus clair et plus parfumé. Un riz poli lentement, à la meule d'un moulin à eau, chauffe moins qu'un riz poli en machine rapide : l'amidon est mieux préservé. Quand l'estomac est fatigué, on mange chaud, mou et en petite quantité, pas de plats forts ni gras.
+
+## Les garnitures (tome 21)
+Contre l'estomac fatigué, le manga aligne de petits accompagnements très savoureux, à poser sur la bouillie : herbes du Nouvel An (nanakusa-gayu, bouillie aux sept herbes du 7 janvier) ; bœuf maigre mijoté au gingembre, saké et shoyu puis émietté (soboro) ; [[natto|nattō]] salé de Hamamatsu (hama-nattō, haricots noirs fermentés et secs) haché, avec une goutte de shoyu ; tiges de pétasite (kyarabuki) et palourdes mijotées au shoyu, hachées ensemble ; [[kombu]] mijoté coupé en aiguilles, qu'on enfouit dans la bouillie en couvrant 1 minute. Voir aussi [[asagayu-hyotei]] et [[kyudai-gayu]].
 
 ## Recette simple
 ### Ingrédients

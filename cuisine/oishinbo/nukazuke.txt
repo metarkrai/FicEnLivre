@@ -14,10 +14,10 @@ familles: légume
 type: fabrication
 etiquettes: 
 tome: 8, 21, 41, 69
-chapitre: 71
+chapitre: 71, 195
 episode: 105
 image: t08-nuka-tonneau.jpg
-planches: ds-088-large.jpg |; ds-etape-0225.jpg | Mettre le radis dans le lit de son; ds-etape-0226.jpg | Râper le radis à l'oni-oroshi; ds-etape-0227.jpg | Préparer la sauce de dashi et de sauce soja; ds-etape-0224.jpg | Dresser
+planches: ds-088-large.jpg |; ds-etape-0225.jpg | Mettre le radis dans le lit de son; ds-etape-0226.jpg | Râper le radis à l'oni-oroshi; ds-etape-0227.jpg | Préparer la sauce de dashi et de sauce soja; ds-etape-0224.jpg | Dresser; t21-nuka-concombre.jpg | Concombre sorti du son : p.171
 statut: à vérifier
 sources: 
 resume: Légumes fermentés dans le son de riz.
@@ -34,6 +34,9 @@ Odeur putride ou moisissures colorées : jeter.
 
 ## Repères (tome 8)
 Dans le chapitre, un cuisinier de tempura prépare un nukazuke maison pour rafraîchir le palais entre deux fritures : son aubergine marinée a une odeur de noisette et un goût doux, car le son vient d'un riz sans pesticide et d'un lit fermenté deux semaines. Voir [[nukadoko]] pour la fabrication du lit et [[tempura]] pour l'accompagnement.
+
+## Le concombre entier (tome 21)
+Sorti du lit de son, rincé et essuyé, le concombre se mange entier, à la main, avec un [[onigiri]] dans l'autre.
 
 ## Version du jeu DS (recette n°88)
 Riz au daikon râpé et nukazuke (jeu) : le daikon passe une nuit dans le nukadoko, est rincé de son son, râpé grossièrement ; sauce dashi concentré et shoyu sur le riz.

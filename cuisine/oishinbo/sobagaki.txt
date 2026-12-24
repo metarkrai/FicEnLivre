@@ -1,0 +1,51 @@
+nom: Sobagaki (pâte de sarrasin)
+japonais: そばがき
+litteral: sarrasin remué
+romaji: sobagaki
+anglais: buckwheat dumpling paste
+francais: pâte de sarrasin
+en_clair: farine de sarrasin travaillée à l’eau bouillante, mangée avec du shoyu
+autres_noms: 
+theme: nouilles
+liens: soba
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: sarrasin, simple, express
+tome: 21
+chapitre: 197
+pages: p.212-215
+episode: 
+image: t21-sobagaki-battre.jpg
+planches: t21-sobagaki-battre.jpg | Battre la farine et l’eau : p.212; t21-sobagaki-boulettes.jpg | Les sobagaki façonnés : p.212; t21-sobagaki-bol.jpg | Servis : p.215
+statut: à vérifier
+resume: La façon la plus simple de manger le sarrasin : farine et eau bouillante, battues dans un bol.
+note_interne: 
+sources: manga ; https://macaro-ni.jp/44781 ; https://delishkitchen.tv/recipes/299673846363980894 ; https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/058/417/sobagaki.pdf
+verification: tome 21 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recette non testée
+
+## L'essentiel
+On verse de l'eau bouillante sur de la farine de sarrasin, on bat vite et fort, et l'on obtient une pâte souple et parfumée, façonnée en petites boulettes allongées et mangée avec un peu de shoyu. Après un repas riche, sa simplicité plaît d'autant plus. Le manga la juge plus riche en protéines que les nouilles, dont une partie passe dans l'eau de cuisson.
+
+## Technique
+Deux méthodes : dans un bol (wan-gaki), avec de l'eau bouillante, comme dans le manga ; ou dans une casserole (nabe-gaki), en mêlant farine et eau puis en remuant sur le feu. La seconde cuit mieux la farine et convient aux débutants.
+
+## À savoir
+L'allergie au sarrasin peut être grave.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 100 g de farine de sarrasin pure
+- 200 ml d'eau
+- shoyu et wasabi
+
+### Étapes
+1. Délayez la farine dans l'eau froide dans une petite casserole, sans grumeaux.
+2. Chauffez à feu moyen en remuant sans arrêt avec une spatule.
+3. Quand la pâte épaissit, baissez le feu et travaillez-la 2 à 3 minutes, jusqu'à ce qu'elle soit lisse et brillante.
+4. Façonnez avec deux cuillères mouillées et servez aussitôt avec shoyu et wasabi.
+
+## Lexique
+- 蕎麦掻き (そばがき) sarrasin remué
+- そば粉 (そばこ) farine de sarrasin

@@ -1,0 +1,57 @@
+nom: Botan-nabe (marmite de sanglier au miso)
+japonais: 牡丹鍋
+litteral: marmite « pivoine »
+romaji: botan nabe
+anglais: wild boar hotpot
+francais: marmite de sanglier au miso
+en_clair: fines tranches de sanglier cuites à table dans un bouillon au miso
+autres_noms: 猪鍋 (shishi-nabe)
+theme: nabe
+liens: nabe,miso,dashi
+pays: Japon
+saveur: salé
+familles: viande, soja
+type: plat
+etiquettes: nabe, sanglier, gibier, miso, hiver
+tome: 21
+chapitre: 190
+pages: p.61-62
+episode: 
+image: t21-botan-plat.jpg
+planches: t21-botan-plat.jpg | Sanglier, légumes et marmite : p.62; t21-botan-tranche.jpg | Une tranche trempée dans le bouillon : p.62; t21-botan-marmite.jpg | La marmite suspendue : p.61
+statut: à vérifier
+resume: Tranches de sanglier disposées en fleur de pivoine et mijotées avec des légumes dans un mélange de trois misos.
+note_interne: Proportions de miso d’après la recette du ministère japonais de l’agriculture, adaptées aux trois misos du manga. À tester.
+sources: manga ; https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/1844/index.html (recette régionale) ; https://delishkitchen.tv/recipes/228643878347997661 ; https://www.mhlw.go.jp/stf/houdou_kouhou/kouhou_shuppan/magazine/202411_007.html (gibier cuit à cœur)
+verification: tome 21 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recette non testée
+
+## L'essentiel
+Le sanglier, tranché très fin, est rangé en rosace dans le plat comme les pétales d'une pivoine, d'où le nom. Il cuit à table avec des légumes dans un bouillon au [[miso]]. Le manga mêle du miso de Hatchō (soja seul, brun et corsé), du miso de Sendai (rouge) et un peu de miso blanc, pétris avec du saké puis détendus au dashi de kombu et bonite.
+
+## Technique
+La viande de sanglier durcit peu en mijotant et son gras reste agréable. Le miso fort couvre l'odeur de gibier.
+
+## À savoir
+Le sanglier sauvage peut transmettre l'hépatite E et des parasites : toujours le cuire à cœur (75 °C pendant 1 minute au moins, plus aucune partie rose), et ne jamais se servir des mêmes baguettes pour la viande crue et pour manger. La congélation seule ne suffit pas.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 400 g de sanglier en tranches très fines
+- 250 g de tofu grillé
+- 2 poireaux japonais (negi), 200 g de chou chinois, 100 g de légumes verts
+- 100 g de bardane ou de daikon, 2 pommes de terre ou ignames en rondelles
+- 500 ml de [[dashi]] de kombu et bonite
+- 100 ml de saké, 3 cuillères à soupe de mirin
+- 4 cuillères à soupe de miso brun ou rouge et 2 cuillères à soupe de miso blanc
+
+### Étapes
+1. Pétrissez les misos avec le saké et le mirin, puis délayez-les peu à peu dans le dashi.
+2. Disposez la viande en rosace sur un plat, les légumes et le tofu à côté.
+3. Portez le bouillon à frémissement dans une marmite en terre et ajoutez d'abord les légumes durs.
+4. Ajoutez la viande et le reste, puis laissez cuire jusqu'à ce que le sanglier soit entièrement cuit.
+5. Servez au fur et à mesure, avec du sansho moulu (poivre japonais) si vous en avez.
+
+## Lexique
+- 猪 (いのしし) sanglier
+- 牡丹 (ぼたん) pivoine
+- 割り下 (わりした) bouillon assaisonné pour marmite

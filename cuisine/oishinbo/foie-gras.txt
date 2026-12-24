@@ -13,11 +13,11 @@ saveur: salé
 familles: volaille
 type: ingrédient
 etiquettes: 
-tome: 1, 9, 15
-chapitre: 2, 74, 75, 135
+tome: 1, 9, 15, 21
+chapitre: 2, 74, 75, 135, 195
 episode: 1
 image: t01-foie-gras.jpg
-planches: t01-foie-gras-g1.jpg | La tranche et ses truffes
+planches: t01-foie-gras-g1.jpg | La tranche et ses truffes; t21-foie-oie.jpg | Tranches de foie gras : p.167
 statut: à vérifier
 sources: 
 resume: Foie gras d’oie ou de canard.
@@ -27,6 +27,9 @@ Foie engraissé par gavage (maïs cuit). Mis en balance avec le foie de lotte, [
 
 ## Technique
 Cru, en tranches de 1 cm bien froides, il se sale puis se saisit environ 1 minute par face dans une poêle très chaude sans matière grasse ; il fond vite. Il s'associe au filet de bœuf maigre et à la truffe (voir [[boeuf-nicoise-foie-gras]]).
+
+## Le foie gras d'oie sauvage (tome 21)
+Un dîner du manga sert un foie d'oie sauvage, non gavée, et le compare au foie gras courant : parfum plus net, goût profond mais fin de bouche légère. C'est une rareté, sans rapport avec le produit d'élevage.
 
 ## Lexique
 - 肝 (きも) foie

@@ -1,0 +1,56 @@
+nom: Kasu-jiru au saumon
+japonais: 鮭の粕汁
+litteral: soupe à la lie, au saumon
+romaji: sake no kasujiru
+anglais: salmon sake-lees soup
+francais: soupe de saumon à la lie de saké
+en_clair: soupe épaisse de saumon salé et de légumes, liée à la lie de saké
+autres_noms: 三平汁 (sanpei-jiru)
+theme: 
+liens: amazake-sake-kasu,kombu,dashi
+pays: Japon
+saveur: salé
+familles: poisson, légume
+type: plat
+etiquettes: soupe, saumon, lie de saké, hiver
+tome: 21
+chapitre: 194
+pages: p.145-149
+episode: 
+image: t21-kasujiru-marmite.jpg
+planches: t21-kasujiru-marmite.jpg | La marmite de saumon : p.149; t21-aramaki.jpg | Saumon salé entier : p.145
+statut: à vérifier
+resume: Saumon salé et légumes d’hiver cuits dans un bouillon de kombu, puis liés à la lie de saké.
+note_interne: Le manga l’appelle kasu-jiru puis sanpei-jiru (soupe de saumon salé de Hokkaidō). Quantités reconstituées, à tester.
+sources: manga ; https://delishkitchen.tv/recipes/145267760266478042 ; https://delishkitchen.tv/recipes/329362565282922798
+verification: tome 21 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recette non testée
+
+## L'essentiel
+Une soupe d'hiver nourrissante : gros morceaux de saumon salé entier (aramaki, saumon salé de fin d'année), tête comprise, pommes de terre, carotte, daikon et konjac déchiré à la main, le tout lié à la lie de saké. Dans le manga, elle réchauffe ceux qui viennent d'éteindre un incendie, après un verre d'[[amazake-sake-kasu|amazake]].
+
+## Technique
+Le [[kombu]] donne le fond. Le konjac déchiré avec les doigts prend mieux le goût qu'une tranche nette. La lie se délaie à part dans un peu de bouillon avant de rejoindre la marmite.
+
+## À savoir
+La lie garde de l'alcool. Le saumon salé sale déjà beaucoup : goûtez avant d'ajouter du miso.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 4 morceaux de saumon salé (environ 300 g)
+- 200 g de daikon, 1 carotte, 2 pommes de terre
+- 1/2 bloc de konjac
+- 1 litre d'eau et 1 morceau de kombu de 10 cm
+- 120 g de lie de saké
+- 2 cuillères à soupe de miso blanc
+- ciboule émincée
+
+### Étapes
+1. Laissez le kombu 30 minutes dans l'eau, puis retirez-le au premier frémissement.
+2. Ajoutez daikon, carotte, pommes de terre et konjac déchiré, et cuisez 10 minutes.
+3. Ajoutez le saumon, écumez et cuisez encore 8 à 10 minutes, jusqu'à ce qu'il soit cuit à cœur.
+4. Délayez la lie avec une louche de bouillon, versez-la dans la marmite avec le miso.
+5. Laissez frémir 5 minutes sans faire bouillir fort, puis servez avec la ciboule.
+
+## Lexique
+- 粕汁 (かすじる) soupe à la lie de saké
+- 新巻鮭 (あらまきざけ) saumon salé entier

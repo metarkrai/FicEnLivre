@@ -3,7 +3,7 @@ en_clair: flavoured miso grilled on a large magnolia leaf set on a small stove
 resume: Miso and ginkgo nuts grilled on a magnolia leaf set over a small stove.
 litteral: grilled on a magnolia leaf
 autres_noms: 朴葉味噌 (hōba-miso)
-legendes: Miso and ginkgo on the leaf over the stove | Room of the inn where hoba-yaki is served
+legendes: Miso and ginkgo on the leaf over the stove | Room of the inn where hoba-yaki is served | Miso on the leaf over charcoal | Dried magnolia leaves | The miso on rice
 ## The essentials
 Hoba-yaki is miso grilled on a large magnolia leaf (hōba) set over a small stove: the leaf serves as both griddle and plate, does not burn quickly, and leaves a scent of wood and forest. In the manga, ginkgo nuts (ginnan) and home-made miso cook on the leaf at a mountain inn; the Hida recipe adds spring onion and mushrooms.
 ## Technique
@@ -23,6 +23,9 @@ A dry, brittle leaf must first soak in water or salted water for about ten minut
 5. Serve on the leaf, with hot rice, taking the miso with chopsticks.
 ## Detailed recipe
 Without a stove, a pan over medium heat with the leaf in it gives a similar result; an oven at 200 °C for 5 to 6 minutes also works. Ginkgo nuts should only be eaten in small quantities.
+## At the Takayama market (volume 21)
+The manga sets the dry leaf on a small charcoal brazier, grills the miso, then mixes it with chopped salted Chinese cabbage before eating it on rice. See [[hida-tsukemono]].
+
 ## Background
 Hoba-miso comes from the Hida region (Gifu), where magnolia is plentiful. The leaf served as a plate for foresters, and in winter miso and frozen pickles were reheated on it.
 ## Glossary

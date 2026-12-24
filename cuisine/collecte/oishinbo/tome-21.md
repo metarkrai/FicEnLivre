@@ -1,21 +1,27 @@
 # Oishinbo, tome 21
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-21/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page sur le manga (225 images, page imprimée = image − 2). Édition de septembre 1989. Chapitres 188 à 197.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 穏やかな御馳走|Okayu (bouillie de riz) |
-| 及第ガユ|Congee « de la réussite » (及第粥), congee du matin |
-| 新しい企画|Cultures culinaires du monde |
-| 禁断の島|Brochettes de grive (tsugumi), oiseau interdit à la chasse [interdit aujourd'hui : à confirmer] |
-| 挑戦精神|Miso grillé sur feuille de magnolia (hōba miso), chou chinois, riz |
-| カジキの真価|Sashimi de marlin/espadon (kajiki), poisson mal jugé |
-| 二人の花嫁候補|Amazake, sanpei-jiru (soupe de poisson salé de Hokkaidō) : réchauffer |
-| 日本の根っこ|Menu de luxe (foie gras, tourte huîtres et Saint-Jacques, agneau) face à onigiri froid et concombre au nuka |
-| 辛し明太子|Mentaiko pimenté, tarako grillé ; polémique |
-| 命と器|Sobagaki : farine de sarrasin travaillée à l'eau bouillante |
+| Chapitre | Titre | Retenu |
+|---|---|---|
+| 188 | 穏やかな御馳走 | garnitures d’okayu, asa-gayu à la sauce liée (nouvelle) |
+| 189 | 及第ガユ | kyūdai-gayu (nouvelle) |
+| 190 | 新しい企画 | botan-nabe (nouvelle) |
+| 191 | 禁断の鳥 | rien (voir ci-dessous) |
+| 192 | 挑戦精神 | pickles de Hida (nouvelle), hōba-yaki complété |
+| 193 | カジキの真価 | marlin (nouvelle) |
+| 194 | 二人の花嫁候補 | amazake de lie de saké, kasu-jiru au saumon (nouvelles) |
+| 195 | 日本の根っこ | feuilleté huîtres et Saint-Jacques, agneau sauce moutarde (nouvelles) ; foie gras, onigiri, nukazuke complétés |
+| 196 | 辛し明太子 | karashi-mentaiko, œufs de poisson complétés |
+| 197 | 命と器 | sobagaki (nouvelle) |
 
-## Contexte ajouté (connaissances de Claude, à vérifier)
-- Nukazuke : légumes fermentés dans un lit de son de riz salé.
+## Non retenu
+- Grive (tsugumi) grillée et braconnage au filet : capture interdite, pas de recette.
+- Céramique, réparation du bol à la laque et à l’or, intrigue.
+
+## Adaptations pour la sécurité
+- Kyūdai-gayu : le manga sert le hirame cru sous la bouillie chaude ; la fiche le poche dans la marmite.
+- Sanglier et foie de porc : cuisson à cœur.
+
+## Recettes non testées
+Toutes les recettes des fiches nouvelles ont des quantités reconstituées à partir de sites (cités dans `sources:`), à tester.

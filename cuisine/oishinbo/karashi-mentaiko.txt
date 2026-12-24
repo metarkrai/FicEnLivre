@@ -13,11 +13,11 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, œufs de poisson
-tome: 92
-chapitre: 
+tome: 21, 92
+chapitre: 196
 episode: 
 image: ds-114-sq.jpg
-planches: ds-114-large.jpg |; ds-etape-0399.jpg | Arroser le kombu de saké; ds-etape-0400.jpg | Envelopper le tarako et laisser reposer; ds-etape-0401.jpg | ; ds-etape-0402.jpg | Finir en karashi-mentaiko; ds-etape-0398.jpg | 
+planches: ds-114-large.jpg |; ds-etape-0399.jpg | Arroser le kombu de saké; ds-etape-0400.jpg | Envelopper le tarako et laisser reposer; ds-etape-0401.jpg | ; ds-etape-0402.jpg | Finir en karashi-mentaiko; ds-etape-0398.jpg |; t21-mentaiko-kombu.jpg | Les œufs entre deux kombu : p.194; t21-mentaiko-piment.jpg | Rouler dans le piment : p.194; t21-piment-coreen.jpg | Piments de Corée : p.194; t21-mentaiko.jpg | Un mentaiko épais : p.190
 statut: à vérifier
 resume: Tarako entre deux kombu humectés de saké, 2-3 jours au frais, roulé dans le piment coréen.
 note_interne: Fiche tirée du jeu DS (recette n°114) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
@@ -41,6 +41,11 @@ Excès de piment secoué.
 
 ## Repères
 Selon le jeu DS, la recette vient du tome 92, histoire n°3 du tome, « 辛し明太子 ». Le mentaiko épicé déclenche une dispute entre deux amis.
+
+## Au tome 21
+Le manga détaille la méthode : mouiller de saké un bon kombu et en tapisser un plat, y ranger les œufs, recouvrir d'un second kombu, poser un couvercle léger et laisser 2 à 3 jours au réfrigérateur ; rouler ensuite dans du piment coréen et secouer l'excès. Le piment de Corée, à l'odeur douce, pique sans agresser. Les produits du commerce, trempés dans un assaisonnement, sont mous et humides ; le manga attribue la langue qui picote à un excès d'exhausteur de goût plutôt qu'au piment.
+
+Les œufs restent crus : n'employez que des œufs de lieu vendus prêts à consommer (déjà salés ou congelés), gardez tout au froid et consommez vite.
 
 ## Conseil
 Impératif : le piment en poudre coréen. Un mentaiko ainsi préparé a un parfum doux, un piquant modéré et un moelleux rond sans dénaturer le goût du [[tarako-paste-sandwich|tarako]].

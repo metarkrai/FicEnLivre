@@ -1,0 +1,53 @@
+nom: Asa-gayu à la sauce liée (façon Hyōtei)
+japonais: 朝がゆ
+litteral: bouillie du matin
+romaji: asagayu
+anglais: morning rice porridge with thick dashi sauce
+francais: bouillie de riz du matin à la sauce liée
+en_clair: bouillie de riz blanche nappée d’une sauce au dashi épaissie au kuzu
+autres_noms: 
+theme: riz
+liens: okayu,dashi,hon-kuzu
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: riz, petit-déjeuner, Kyoto, kuzu, bouillie
+tome: 21
+chapitre: 188
+pages: p.20-21
+episode: 
+image: t21-hyotei-an.jpg
+planches: t21-hyotei-an.jpg | Dashi à la bonite et liaison au kuzu : p.21; t21-hyotei-bol.jpg | La bouillie et sa jatte de sauce : p.20; t21-hyotei-verser.jpg | La sauce versée sur la bouillie : p.20
+statut: à vérifier
+resume: Bouillie de riz toute simple, sur laquelle on verse à table une sauce chaude au dashi, shoyu et kuzu.
+note_interne: Le manga cite le restaurant Hyōtei de Kyoto. Quantités reconstituées, à tester.
+sources: manga ; https://tsuji.ac.jp/column/files/media/shirogayu.pdf?id=114 (bouillie nappée d’une sauce au kuzu) ; https://www.mapple.net/original/256221/ (asa-gayu du restaurant Hyōtei)
+verification: tome 21 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recette non testée
+
+## L'essentiel
+Une bouillie de riz blanche et nature, servie avec une petite jatte de sauce chaude (« an ») : un très bon dashi de bonite, assaisonné au shoyu et épaissi au kuzu. Chacun verse la sauce sur son bol. Le manga la présente comme une spécialité du matin du restaurant Hyōtei, à Kyoto.
+
+## Technique
+La bouillie ne reçoit presque aucun assaisonnement : tout le goût vient de la sauce. Le [[hon-kuzu|kuzu]] donne une liaison claire et brillante, qui tient mieux la chaleur qu'un bouillon.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 1/2 tasse (90 ml) de riz rond
+- 600 ml d'eau
+- 300 ml de [[dashi]] bien corsé en bonite
+- 2 cuillères à café de shoyu clair (usukuchi, sauce soja plus pâle et plus salée)
+- 1 cuillère à café de mirin
+- 1 cuillère à soupe de kuzu (fécule de racine ; à défaut fécule de pomme de terre), délayée dans 2 cuillères à soupe d'eau
+
+### Étapes
+1. Lavez le riz, mettez-le dans une marmite avec l'eau et laissez-le tremper 30 minutes.
+2. Portez à ébullition, puis baissez à feu très doux et cuisez 40 minutes sans remuer, couvercle entrouvert.
+3. Faites frémir le dashi avec le shoyu et le mirin, puis versez le kuzu délayé en remuant.
+4. Laissez cuire 1 à 2 minutes, jusqu'à ce que la sauce devienne transparente et nappe la cuillère.
+5. Servez la bouillie très chaude et la sauce à part.
+
+## Lexique
+- 朝がゆ (あさがゆ) bouillie du matin
+- 葛 (くず) fécule de kuzu
+- 餡 (あん) sauce liée

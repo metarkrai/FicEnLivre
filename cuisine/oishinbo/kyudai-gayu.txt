@@ -1,0 +1,58 @@
+nom: Kyūdai-gayu (congee « de la réussite aux examens »)
+japonais: 及第粥
+litteral: bouillie de la réussite au concours
+romaji: kyūdai-gayu (chinois : jídìzhōu)
+anglais: jidi congee (scholar’s congee)
+francais: congee du lauréat
+en_clair: congee chinois au poulet, aux boulettes et au foie de porc, avec du poisson blanc
+autres_noms: 状元粥
+theme: riz
+liens: okayu,chine
+pays: Chine
+saveur: salé
+familles: céréale, viande, poisson
+type: plat
+etiquettes: riz, bouillie, Chine, porc, poulet
+tome: 21
+chapitre: 189
+pages: p.37-41
+episode: 
+image: t21-kyudai-bol.jpg
+planches: t21-kyudai-bol.jpg | Le congee servi : p.41; t21-kyudai-riz.jpg | Laver le riz : p.37; t21-kyudai-poulet.jpg | Le poulet entier sur le riz : p.39; t21-kyudai-boulettes.jpg | Former les boulettes : p.38; t21-kyudai-foie.jpg | Trancher le foie : p.38; t21-kyudai-pocher.jpg | Pocher les boulettes : p.40
+statut: à vérifier
+resume: Congee chinois cuit avec un poulet entier, garni de boulettes et de foie de porc, que les candidats aux concours mangeaient pour porter chance.
+note_interne: Le manga dépose le hirame cru au fond du bol et compte sur la chaleur de la bouillie : remplacé ici par un passage dans la marmite (cuisson à cœur). Quantités reconstituées, à tester.
+sources: manga ; https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/innsyokutenn.pdf (foie et viande de porc toujours cuits) ; https://www.city.hiroshima.lg.jp/living/eisei/1052189/1052194/1052201/1014295.html (parasite de la limande hirame)
+verification: tome 21 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recette non testée
+
+## L'essentiel
+Une bouillie de riz chinoise cuite longuement avec un poulet entier. On y poche des boulettes de porc puis du foie, et on sert avec du poisson blanc et de la ciboule. Son nom vient des concours impériaux de Chine : on en souhaitait la réussite à ceux qui les passaient.
+
+## Technique
+Le poulet est d'abord ébouillanté, puis posé sur le riz. La marmite bout ensuite longtemps sans couvercle, à feu soutenu mais surveillé : les grains éclatent et se fondent dans le bouillon. Le foie trempe dans l'eau avant d'être tranché fin, ce qui en retire le sang et l'odeur.
+
+## À savoir
+Le porc et son foie se cuisent toujours à cœur (75 °C pendant 1 minute au moins) : jamais rosés. Le poisson plat hirame cru peut porter un parasite ; la seule chaleur d'un bol ne suffit pas à le garantir, on le poche donc dans la marmite.
+
+## Recette simple
+### Ingrédients (pour 6 personnes)
+- 1 tasse (180 ml) de riz rond
+- 2 litres d'eau
+- 1 petit poulet vidé (environ 1 kg)
+- 200 g de porc haché, 1 cuillère à café de gingembre râpé, sel, poivre
+- 150 g de foie de porc
+- 200 g de filet de poisson blanc
+- 1 tige de ciboule ou de poireau japonais (negi)
+
+### Étapes
+1. Lavez le riz et égouttez-le dans une passoire. Ébouillantez le poulet 1 minute puis rincez-le.
+2. Mettez le riz et l'eau dans une grande marmite, posez le poulet dessus et portez à ébullition à feu vif.
+3. Baissez un peu et laissez bouillir sans couvercle environ 3 heures, en remuant le fond de temps en temps et en ajoutant de l'eau chaude au besoin. Retirez le poulet et ses os.
+4. Mélangez le porc haché avec le gingembre, le sel et le poivre, formez de petites boulettes et pochez-les 10 minutes dans la bouillie.
+5. Faites tremper le foie 30 minutes dans l'eau froide, tranchez-le finement et ajoutez-le, puis le poisson en lamelles : laissez bouillir jusqu'à ce que tout soit cuit à cœur.
+6. Servez avec la ciboule émincée.
+
+## Lexique
+- 及第 (きゅうだい) réussite à un examen
+- 粥 (かゆ) bouillie de riz
+- 科挙 (かきょ) concours impériaux chinois

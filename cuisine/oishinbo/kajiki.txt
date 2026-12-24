@@ -1,0 +1,51 @@
+nom: Kajiki : le marlin
+japonais: カジキ
+litteral: 
+romaji: kajiki
+anglais: marlin and swordfish (billfish)
+francais: marlin
+en_clair: grands poissons à long rostre, mangés crus ou en sushi quand ils sont bien choisis
+autres_noms: 真カジキ (makajiki, marlin rayé) ; メカジキ (mekajiki, espadon)
+theme: 
+liens: poisson-cru,anisakis
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: poisson, sashimi, sushi, saison, harpon
+tome: 21
+chapitre: 193
+pages: p.124-127
+episode: 
+image: t21-kajiki-especes.jpg
+planches: t21-kajiki-especes.jpg | Les marlins : p.124; t21-kajiki-port.jpg | Un marlin au port : p.124; t21-kajiki-sashimi.jpg | Sashimi de marlin rayé : p.127; t21-kajiki-sushi.jpg | Sushi de marlin : p.125
+statut: à vérifier
+resume: Le marlin rayé pêché au harpon en plein hiver donne un sashimi orangé, gras mais léger.
+note_interne: Saison, lieux et comparaison avec le thon : dires du manga. Les marlins peuvent porter des kudoas musculaires ; pas de source officielle propre au marlin retenue, seule la précaution anisakis est chiffrée.
+sources: manga ; https://www.mhlw.go.jp/stf/houdou_kouhou/kouhou_shuppan/magazine/202502_004.html (anisakis) ; https://www.city.sagamihara.kanagawa.jp/kosodate/kenko/1026628/shokuhin/1007386/1007396.html (congélation -20 °C, 24 heures)
+verification: tome 21 japonais lu page par page (24/12/2026)
+
+## L'essentiel
+Le marlin n'est pas un thon : les thons sont de la famille du maquereau, les « kajiki » appartiennent à la famille des marlins ou à celle de l'espadon. Le meilleur, selon le manga, est le marlin rayé (makajiki), l'un des plus petits. Sa chair est rose orangé, parfumée, fondante, sans odeur d'huile.
+
+## Technique
+La saison et la pêche comptent plus que tout : le manga met en avant le marlin de janvier et février pris au harpon (tsukinbō) au large des péninsules de Bōsō et de Miura, qu'il juge au niveau du thon rouge. Hors saison, ou en espèces moins fines, il est réputé médiocre.
+
+## À savoir
+Pour le manger cru, prenez un poisson vendu pour cet usage. Contre le ver anisakis, la congélation à -20 °C pendant au moins 24 heures est efficace ; le sel, le vinaigre et le wasabi ne le tuent pas. Les grands poissons prédateurs contiennent aussi plus de mercure : les femmes enceintes doivent suivre les conseils officiels.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 200 g de marlin de qualité sashimi, préalablement congelé
+- quelques feuilles de shiso
+- 1 cuillère à café de wasabi
+- 2 cuillères à soupe de shoyu
+
+### Étapes
+1. Faites décongeler le poisson lentement au réfrigérateur, puis épongez-le.
+2. Avec un couteau long et bien affûté, tranchez en travers des fibres des lamelles de 7 millimètres.
+3. Dressez sur les feuilles de shiso et servez aussitôt avec wasabi et shoyu.
+
+## Lexique
+- 旬 (しゅん) pleine saison
+- 突きん棒 (つきんぼう) pêche au harpon

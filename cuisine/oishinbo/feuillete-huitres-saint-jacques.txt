@@ -1,0 +1,51 @@
+nom: Feuilleté d’huîtres et de Saint-Jacques
+japonais: カキと帆立ての貝柱のパイ
+litteral: tourte d’huîtres et de noix de Saint-Jacques
+romaji: kaki to hotate no pai
+anglais: oyster and scallop puff pastry
+francais: feuilleté d’huîtres et de Saint-Jacques
+en_clair: coquillages pochés, sauce à la crème et au jaune d’œuf, dans une pâte feuilletée
+autres_noms: 
+theme: 
+liens: crustaces-coquillages
+pays: France
+saveur: salé
+familles: coquillage, pâte
+type: plat
+etiquettes: huîtres, Saint-Jacques, feuilleté, France, entrée
+tome: 21
+chapitre: 195
+pages: p.168
+episode: 
+image: t21-feuillete.jpg
+planches: t21-feuillete.jpg | Le feuilleté en coquille : p.168
+statut: à vérifier
+resume: Huîtres et noix de Saint-Jacques saisies dans un fumet, liées à la crème et au jaune, servies dans un feuilleté.
+note_interne: Quantités reconstituées, à tester.
+sources: manga ; https://www.jardiner-malin.fr/recettes/tourte-saint-jacques-poireaux.html ; https://www.cordonbleu.edu/news/advent-day-eighteen-bouchee-scallops/fr
+verification: tome 21 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recette non testée
+
+## L'essentiel
+Un classique de table française servi dans un dîner du manga : huîtres et noix de Saint-Jacques à peine cuites dans un fumet de poisson, sauce liée à la crème fraîche et au jaune d'œuf, le tout enfermé dans une pâte feuilletée façonnée en coquille et recuite brièvement.
+
+## Technique
+Les coquillages ne passent que quelques instants dans le fumet : ils finissent de cuire au four. Le jaune s'ajoute hors du feu pour ne pas cailler.
+
+## À savoir
+Les huîtres doivent être vivantes et fermées à l'achat. Pour un public fragile, cuisez-les à cœur.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 8 huîtres creuses
+- 8 noix de Saint-Jacques
+- 150 ml de fumet de poisson
+- 100 ml de crème fraîche épaisse
+- 1 jaune d'œuf
+- 4 croûtes de pâte feuilletée déjà cuites
+
+### Étapes
+1. Ouvrez les huîtres, détachez-les et gardez un peu de leur eau filtrée.
+2. Faites frémir le fumet et pochez-y les Saint-Jacques 1 minute, puis les huîtres 30 secondes.
+3. Retirez les coquillages, faites réduire le liquide de moitié et ajoutez la crème.
+4. Hors du feu, incorporez le jaune d'œuf, puis remettez les coquillages dans la sauce.
+5. Garnissez les croûtes et passez 5 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante), jusqu'à ce que le tout soit bien chaud.

@@ -1,0 +1,52 @@
+nom: Pickles de Hida (navet rouge et shina-zuke)
+japonais: 赤かぶ漬け
+litteral: navet rouge en saumure
+romaji: akakabu-zuke
+anglais: Hida pickled red turnip
+francais: pickles de navet rouge de Hida
+en_clair: navet rouge et légumes de montagne conservés dans le sel ou le vinaigre
+autres_noms: 品漬け (shina-zuke) ; 赤かぶの千枚漬け (senmai-zuke)
+theme: tsukemono
+liens: tsukemono,hoba-yaki
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: pickles, conservation, Hida, navet, marché
+tome: 21
+chapitre: 192
+pages: p.99-100
+episode: 
+image: t21-senmai-zuke.jpg
+planches: t21-senmai-zuke.jpg | Navet rouge en fines lamelles : p.99; t21-shina-zuke.jpg | Shina-zuke : p.99; t21-hakusai-zuke.jpg | Chou chinois salé au marché : p.100
+statut: à vérifier
+resume: Sur le marché du matin de Takayama : navet rouge en fines lamelles et mélange de légumes et champignons salés.
+note_interne: Le manga montre le marché ; la recette rapide vient d’un site de cuisine, à tester.
+sources: manga ; https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/akakabu_zuke.html ; https://delishkitchen.tv/recipes/343982898384209030
+verification: tome 21 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recette non testée
+
+## L'essentiel
+Au marché du matin de Hida-Takayama, on vend le navet rouge coupé en « mille feuilles » (senmai-zuke) et le shina-zuke : concombre, aubergine, myōga (bouton de gingembre japonais) et champignons de la région, salés à part puis repris avec le navet rouge qui les colore. On y trouve aussi du chou chinois salé, des miso et des produits séchés.
+
+## Technique
+Dans la région, les légumes sont salés au fil des récoltes, puis mis ensemble en fin d'automne. C'est une réserve pour l'hiver neigeux.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 navet rouge (environ 200 g ; à défaut un navet rond violet)
+- 2 cuillères à soupe de sucre
+- 1 cuillère à soupe de vinaigre de riz
+- 1/2 cuillère à café de sel
+- 1 petit morceau de kombu
+
+### Étapes
+1. Pelez le navet, coupez-le en deux puis en tranches très fines avec une mandoline.
+2. Coupez le kombu en fines lanières avec des ciseaux.
+3. Mettez tout dans un sachet propre avec le sucre, le vinaigre et le sel, et massez doucement.
+4. Chassez l'air, fermez et laissez une nuit au réfrigérateur.
+5. Égouttez avant de servir et mangez dans les 2 à 3 jours.
+
+## Lexique
+- 赤かぶ (あかかぶ) navet rouge
+- 品漬け (しなづけ) assortiment salé
+- 朝市 (あさいち) marché du matin
