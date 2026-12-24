@@ -1,0 +1,9 @@
+nom: Hagama flanged rice pot
+en_clair: Large flanged rice pot for the wood stove.
+resume: Large flanged rice pot for the wood stove.
+## The essentials
+For the game, the best rice is cooked on a wood stove (kamado) in a hagama, because the whole pot heats at once. At home, it recommends an induction cooker: it heats the whole inner pot, like the kamado, giving glossy, soft and sweeter rice than a cooker heated only from the bottom (the game's opinion).
+## Glossary
+- 羽釜 (はがま) flanged pot
+- かまど wood stove
+- IH炊飯器 induction rice cooker

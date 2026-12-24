@@ -1,0 +1,35 @@
+nom: Beef and tofu patty sandwich
+en_clair: oval patty of minced beef and tofu, ketchup-shoyu sauce
+resume: A fried patty of minced beef and crumbled tofu, coated with ketchup-shoyu sauce, on buttered bread.
+legendes:  | Making the topping and the sauce, Making the patty mix, Frying the patties, Filling the sandwich bread
+## The essentials
+The sautéed topping is set aside, the sauce made in the remaining fat (ketchup, shoyu, sake, reduced), then meat, drained tofu and egg are mixed and 1 cm patties fried.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- tofu: 1 block
+- minced beef: 250 g
+- onion: 1/4
+- eggs: 1
+- salt: a little
+- pepper: a little
+- wheat flour: to taste
+- ketchup: 3 tablespoons
+- shoyu: 1 teaspoon
+- sake: 2 teaspoons
+- oil: to taste
+- sandwich bread: 6 slices
+- butter: to taste
+
+### Steps
+1. Sauté beef and onion, remove the topping.
+2. In the fat, reduce ketchup, shoyu and sake into a sauce.
+3. Mix topping, crumbled tofu and egg; form 1 cm oval patties and flour lightly.
+4. Fry at 180 °C, slip between buttered bread and coat with sauce.
+## Background
+According to the DS game, the recipe comes from volume 47, the 1st story of the volume, "父のサンドイッチ". A mother and daughter prepare to open a sandwich shop.
+## Tip
+Adding [[tofu|tofu]] to a hamburger-style mix gives lightness in the mouth. Toasted bread heightens the flavour; untoasted, it shows off the texture of the patty.
+## Glossary
+- 挽き肉 (ひきにく) minced meat
+- 豆腐 tofu
+- サンドイッチ sandwich
