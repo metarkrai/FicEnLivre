@@ -1,0 +1,8 @@
+nom: Sencha
+en_clair: everyday Japanese green tea
+resume: Everyday Japanese green tea.
+litteral: infused tea
+## The essentials
+Leaves steamed then rolled and dried.
+## Technique
+Water not boiling (about 70 to 80 °C), short infusion.
