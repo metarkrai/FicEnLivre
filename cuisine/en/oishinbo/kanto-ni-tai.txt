@@ -1,0 +1,41 @@
+nom: Fried sea bream balls, Kanto-ni
+en_clair: oden of sea bream balls, daikon, octopus, chikuwa and grilled tofu
+resume: Fried sea bream balls simmered long in a clear dashi with daikon, octopus and chikuwa.
+legendes:  | Chopping and grinding the sea bream | Seasoning and making the filling |  | Frying the filling | Adjusting the dashi, Simmering the ingredients |  | Filleting: p.86 | Chopping the flesh with a knife: p.87 | Grinding in the suribachi: p.87 | Frying the balls: p.87 | The balls in the pot: p.88
+## The essentials
+The sea bream is chopped with a knife then ground in a suribachi to a sticky paste, with ginger juice, salt and chives. 4-5 cm balls, fried at 170 °C. Kombu and bonito dashi with light shoyu, mirin, sake and salt.
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+- sea bream: 600 g
+- chives (asatsuki): 1/2 bunch
+- ginger: 1 piece
+- salt: 2 teaspoons
+- oil: to taste
+- daikon: to taste
+- octopus: to taste
+- chikuwa: to taste
+- grilled tofu: to taste
+
+Dashi:
+- dried bonito (katsuobushi): 32 g
+- kombu: 1 sheet, 16 cm square
+- light shoyu: 2 tablespoons
+- mirin: 3 tablespoons
+- salt: 1 teaspoon
+- sake: 1 tablespoon
+
+### Steps
+1. Chop the flesh, grind in the suribachi, add ginger, salt and chives.
+2. Shape 4-5 cm balls and fry at 170 °C.
+3. Simmer daikon, octopus, chikuwa and grilled tofu in the seasoned dashi.
+4. Add the balls and simmer long.
+## Background
+According to the DS game, the recipe comes from volume 35, the 5th story of the volume, "鯛勝負！！". The friends meet Kaibara with an art historian at an oden shop.
+## Tip
+The firm flesh of sea bream takes a long time to grind. Chop it with a knife first, then grind in the [[suribachi|suribachi]] until sticky: the more time you take, the more pleasant the texture.
+## In volume 16
+The dish of the sea bream duel: fillets cut off, chopped with a knife then ground in a suribachi with salt, ginger juice, egg and spring onion, shaped into balls, fried, then slipped into the pot with the octopus. The lesson: a dish is judged by the guest's pleasure.
+## Glossary
+- 関東煮 (かんとうに) oden
+- 団子 ball, dumpling
+- 竹輪 (ちくわ) chikuwa

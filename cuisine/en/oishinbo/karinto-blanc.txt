@@ -1,0 +1,27 @@
+nom: White karinto
+en_clair: sticks of dough fried at 160 °C, rolled in sugar
+resume: Sticks of flour and malt syrup dough, fried at 160 °C then rolled in white sugar.
+legendes:  | Making the dough, Cutting the dough, Frying and coating with sugar
+## The essentials
+The dough (flour, baking powder, 100 ml water, malt syrup) is cut into 6 cm sticks and fried at 160 °C until puffed. While still hot, they are rolled in sugar.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- wheat flour: 2 cups of 200 ml
+- baking powder: 2 teaspoons
+- malt syrup: 1 tablespoon
+- white sugar: to taste
+- oil: to taste
+
+### Steps
+1. Sift flour and baking powder, add water and malt syrup: a dough.
+2. Shape 6 cm sticks.
+3. Fry at 160 °C until puffed.
+4. Drain and roll in sugar while still hot.
+## Background
+According to the DS game, the recipe comes from volume 58, the 1st story of the volume, "家庭のおやつ自慢大会". After a cake buffet makes a colleague ill, the department rediscovers home-made snacks.
+## Tip
+When kneading, do not work the dough like udon dough: keep it as soft as an earlobe for tender karinto.
+## Glossary
+- かりんとう karinto
+- 麦芽 (ばくが) malt
+- 砂糖 (さとう) sugar

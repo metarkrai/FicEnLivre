@@ -1,0 +1,7 @@
+nom: Kangaroo
+en_clair: very lean red meat
+resume: Very lean red meat.
+## The essentials
+A gamey flavour.
+## Technique
+Sear fast and let rest; overcooked, it toughens.
