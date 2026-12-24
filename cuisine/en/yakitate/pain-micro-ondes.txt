@@ -1,0 +1,44 @@
+nom: Ja-pan 3, microwave bread with black sesame
+en_clair: small round bun made in 40 minutes with a microwave, without kneading, sprinkled with black sesame
+resume: A small black sesame bun, proofed and baked with a microwave in about 40 minutes, without kneading. The manga gives the full recipe.
+litteral: "microwave oven bread"
+autres_noms: Ja-pan No. 3, ジャパン3号
+legendes: The finished bun: p.67 | The unkneaded dough gathered into a ball: p.66 | First rise: 30 seconds on low: p.66 | The top sprinkled with black sesame: p.39 | The bread comes out hot: p.38 | Microwave bread in a basket, the volume's information page: p.191
+## The essentials
+Ja-pan 3 is a small round black sesame bun made entirely with a microwave: the dough rises with short bursts on low power, then bakes a few minutes in the oven. It all takes about forty minutes. In the manga, Azuma invents it for the first round of the Monaco Cup, a speed test.
+## Technique
+The microwave is used to warm the dough, not cook it. At 150-200 W for 30 seconds, the dough stays around the ideal yeast temperature (see [[levure|yeast]]) and rises faster than at room temperature. The heated milk must not exceed 40 °C, or the yeast will not work.
+
+Azuma does not knead: the dough, gathered into a ball, must stay "unkneaded". He explains that without kneading, the flour keeps enough water for amylase, an enzyme in flour, to turn starch into sugars the yeast eats. The rise is therefore quick, but the crumb is less elastic than in kneaded bread (see [[gluten|gluten]] and [[fermentation|fermentation]]).
+## Good to know
+- The microwave needs adjustable power (low, about 150-200 W). On full power, the dough gets too hot and hardens.
+- Cover the dough with baking paper so it does not dry while heating.
+- The manga finishes in a conventional oven: 200 °C (392 °F) for about 10 minutes.
+- The information page p.191 says the microwave allows all sorts of breads, from melon bread to curry bread, with the same dough method.
+## Simple recipe
+### Ingredients (4 small buns)
+- 100 g bread flour (60 g at first, the rest later) and a little flour for the worktop
+- 75 g whole milk and 7 g unsalted or salted butter (1/2 tablespoon)
+- 8 g sugar (2 teaspoons), 1.5 g salt (1/4 teaspoon)
+- 3 g dried yeast (a little under 1 teaspoon)
+- black sesame for the top
+
+### Steps
+1. In a microwave-safe bowl, heat milk and butter 30 seconds at 600 W; the milk must stay below 40 °C (otherwise let it cool).
+2. Whisk, add salt, sugar, yeast and 35 g flour, and mix.
+3. Add the rest of the flour (about 65 g) and mix just enough to form a ball. Do not knead.
+4. Cover with baking paper and give 30 seconds in the microwave on low (150-200 W): this is the first rise.
+5. Put the dough on a floured surface and divide in 4. Press out gas with a finger and roll into balls.
+6. Cover with baking paper and a damp cloth, give 30 seconds on low, then rest 10 minutes at room temperature.
+7. Moisten the tops and sprinkle with black sesame. Bake 10 minutes at 200 °C conventional oven (180 °C fan, 8 to 9 minutes). If the top browns too fast, cover with foil.
+## Detailed recipe
+The fan site that reproduces the recipe gives the same quantities and microwaving at 170 W. A blogger (pepperbento, 2013) tested it at 200 W, without kneading, with baking paper and a damp cloth during rests; she notes that you need a microwave with adjustable power and used white sesame. The same method works with other toppings: cheese, herbs, poppy seeds.
+## Background
+- Total: about 40 minutes, including 30 seconds to heat the milk, 2 × 30 seconds of rising and 10 minutes of rest.
+- Baking temperature: 200 °C conventional (180 °C fan).
+- Unkneaded dough is sticky: flour the surface and your hands rather than adding flour to the dough.
+## Glossary
+- 電子レンジ (でんしレンジ) microwave oven
+- 強力粉 (きょうりきこ) strong flour, bread flour
+- 黒ごま (くろごま) black sesame
+- こねない no kneading

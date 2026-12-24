@@ -1,0 +1,32 @@
+nom: Baking powder steamed bread
+en_clair: soft bread-cake cooked in steam, raised with baking powder instead of yeast
+resume: Bread steamed in 10 to 15 minutes, raised with baking powder; the manga adds a trick with temperature zones.
+litteral: "steamed bread"
+autres_noms: mushi pan, steam bread
+legendes: Baking soda, tartaric acid, citric acid: p.46 | Steamed bread rises all at once, yeast bread slowly: p.60 | Three zones that rise one after another: p.124 | Cold zones rise later: p.126 | Chilled kuri kinton in the liquid batter: p.126
+## The essentials
+A steamed bread needs no long rise: baking powder releases its gas all at once in the heat of the steam and raises the batter in a few minutes. The manga explains (p.60) that this bread forms almost no gluten and expands in one go, whereas yeast bread swells slowly while building its gluten. Baking powder is a mix of baking soda, tartaric acid and citric acid, in proportions that vary by maker (p.46).
+## Technique
+Steam (100 °C) cooks less fiercely than an oven: the bread stays pale, with no crust. In the manga, a yeast-only dough keeps a yeasty smell when steamed (p.69), hence the use of baking powder, or a spell in the oven after steaming (see [[hua-juan-cuit|steamed hua juan]]). Like a balloon that bursts only once, the batter rises a single time; to stagger the rise, the manga proposes zones of different temperature in the batter: the cold parts swell later (p.124-126), giving a softer crumb. The manga's variation: [[pain-sasa|bamboo leaf bread]].
+## Good to know
+- Do not overwork the batter: mix just until even.
+- Baking powder opened long ago loses strength: test a spoonful in hot water, it should fizz.
+- Keep the steam strong throughout and do not open the lid before the end.
+## Simple recipe
+### Ingredients
+- 150 g flour (cake or plain, T45 or T55)
+- 1 level teaspoon baking powder (4 g)
+- 30 g sugar
+- 1 pinch of salt
+- 100 ml milk (or water)
+- 1 tablespoon neutral oil
+
+### Steps
+1. Whisk together flour, baking powder, sugar and salt.
+2. Add milk and oil and mix just until the batter is smooth.
+3. Pour into paper muffin cases, three quarters full.
+4. Put in a steamer basket over boiling water and cover (wrap the lid in a cloth to stop drips).
+5. Cook 10 minutes on a high heat without opening. Check with a skewer: it should come out dry.
+## Glossary
+- 蒸しパン (むしぱん) steamed bread
+- ベーキングパウダー baking powder
