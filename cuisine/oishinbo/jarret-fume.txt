@@ -1,0 +1,46 @@
+nom: Jarret de porc fumé au vin rouge
+japonais: 豚のすね肉の燻製の赤ワイン煮
+litteral: 
+romaji: buta no suneniku no kunsei no aka-wain ni
+anglais: 
+francais: 
+en_clair: jambonneau fumé mijoté au vin
+autres_noms: 
+theme: 
+liens: porc-morceaux, tonsoku
+pays: Occident
+saveur: salé
+familles: viande, légumes
+type: plat
+etiquettes: mijoté
+tome: 19
+chapitre: 176
+pages: 
+episode: 
+image: t19-jarret-marmite.jpg
+planches: t19-jarret-marmite.jpg | Jarret fumé mijoté avec ses légumes : p.177 : p.177
+statut: à vérifier
+resume: Le bas de la patte, fumé, puis mijoté dans beaucoup de vin rouge avec oignon, ail, pommes de terre et céleri.
+note_interne: durées reconstituées, non testées
+sources: https://dubocalalassiette.fr/blog/cuisson-jambonneau-fume/ ; https://aufilduthym.fr/pot-au-feu-jarret-porc/?print=pdf
+verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Dernier plat du repas : la partie située sous le genou du porc, fumée, puis mijotée avec du vin rouge et des légumes. Le fumé passe dans la sauce.
+
+## Recette simple
+### Ingrédients
+- 2 jambonneaux fumés (crus)
+- 75 cl de vin rouge
+- 2 oignons
+- 3 gousses d'ail
+- 4 pommes de terre
+- 2 branches de céleri
+- poivre (saler à la fin seulement)
+
+### Étapes
+1. Si les jambonneaux sont demi-sel, faites-les dessaler quelques heures dans l'eau froide.
+2. Mettez-les en cocotte avec le vin, les oignons, l'ail et de l'eau à hauteur.
+3. Couvrez et laissez mijoter environ 2 heures en retournant de temps en temps.
+4. Ajoutez le céleri et les pommes de terre et cuisez encore 30 minutes.
+5. Vérifiez que la chair se détache de l'os, goûtez et salez si besoin.

@@ -2,7 +2,7 @@
 const el=(t,txt,c)=>{const e=document.createElement(t);if(txt)e.textContent=txt;if(c)e.className=c;return e};
 const net=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const M=MANGAS.find(m=>m.cle===P.get('manga'))||MANGAS[0];
-const pa=r=>[...new Set((r.pays||[]).flatMap(p=>p.split('/').map(x=>x.trim())).filter(Boolean))];
+const pa=r=>[...new Set((r.pays||[]).flatMap(p=>p.split(/[\/,]/).map(x=>x.trim())).filter(x=>x&&x!=='Europe').map(x=>x==='autres'?'Autres':x))];
 const GENRES=[['plats','Plats',['plat']],['ingredients','Ingrédients',['ingrédient','qualité']],['techniques','Techniques',['technique','fabrication']],['ustensiles','Ustensiles',['ustensile']],['autres','Notions',null]];
 const genre=r=>(GENRES.find(g=>g[2]&&g[2].includes(r.type))||GENRES[4])[0];
 for(const m of MANGAS){const b=el('button',m.titre);b.setAttribute('aria-pressed',m===M);b.onclick=()=>{const u=new URL(location);u.searchParams.set('manga',m.cle);u.searchParams.delete('pays');location=u};$('mangas').append(b)}

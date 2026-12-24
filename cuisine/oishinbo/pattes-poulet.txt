@@ -1,0 +1,43 @@
+nom: Soupe de pattes de poulet au gingembre
+japonais: 鶏の足のスープ
+litteral: 
+romaji: tori no ashi no sūpu
+anglais: 
+francais: 
+en_clair: bouillon gélatineux aux pattes de poulet
+autres_noms: 
+theme: 
+liens: pattes-canard, tonsoku
+pays: Chine
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: bouillon, gélatine
+tome: 19
+chapitre: 176
+pages: 
+episode: 
+image: t19-poulet-pattes-soupe.jpg
+planches: t19-poulet-pattes-soupe.jpg | Pattes de poulet en soupe : p.176 : p.176
+statut: à vérifier
+resume: Les pattes donnent au bouillon son corps et un goût franc de volaille.
+note_interne: recette non testée
+sources: https://omnivorescookbook.com/braised-chicken-feet/ ; https://www.mhlw.go.jp/content/000991923.pdf
+verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Les pattes de poulet, faites surtout de peau et de tendons, donnent une soupe riche en gélatine, relevée de poireau et de gingembre.
+
+## Recette simple
+### Ingrédients
+- 500 g de pattes de poulet
+- 1,5 l d'eau
+- 1 blanc de poireau
+- 4 tranches de gingembre
+- sel
+
+### Étapes
+1. Coupez les griffes et frottez les pattes avec du sel, puis rincez-les.
+2. Blanchissez-les 5 minutes, jetez l'eau et rincez.
+3. Couvrez avec l'eau fraîche, ajoutez le poireau et le gingembre, puis écumez.
+4. Laissez mijoter à petit feu pendant 2 heures et salez à la fin.

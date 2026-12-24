@@ -2,7 +2,7 @@
 const el=(t,txt,c)=>{const e=document.createElement(t);if(txt)e.textContent=txt;if(c)e.className=c;return e};
 const net=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const M=MANGAS.find(m=>m.cle===P.get('manga'))||MANGAS[0],R=[...M.recettes].sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
-const CHAMPS=[['pays','Tous les pays'],['saveur','Sucré et salé'],['familles','Toutes les familles'],['episode','Tous les épisodes'],['type','Tous les types'],['etiquettes','Toutes les étiquettes'],['saison','Toutes les saisons'],['conservation','Conservation']];
+const CHAMPS=[['saveur','Sucré et salé'],['familles','Toutes les familles'],['episode','Tous les épisodes'],['type','Tous les types'],['etiquettes','Toutes les étiquettes'],['saison','Toutes les saisons'],['conservation','Conservation']];
 const val=(r,k)=>[].concat(r[k]||[]).filter(Boolean),sel={};
 $('titre').textContent=M.titre;$('bmenu').onclick=()=>document.body.classList.toggle('menu');
 $('theme').onclick=()=>{const r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=s?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
@@ -31,7 +31,8 @@ const tousTxt=r=>net([r.nom,r.en_clair,r.resume,r.japonais,r.romaji,...val(r,'et
 const etapes=r=>{const s=r.sections['Recette simple'];if(!s)return null;const e=(s.split('### Étapes')[1]||'');return e.split('\n').filter(x=>/^\d+\./.test(x)).length||null};
 const nbIngr=r=>{const s=r.sections['Recette simple'];if(!s)return 99;return (s.split('### Étapes')[0].match(/^- /gm)||[]).length};
 const minutes=r=>{const s=(r.sections['Recette simple']||'').split('### Étapes')[1];if(!s)return null;if(/(\d|une?|deux)\s*(heures?|h\b|jours?|nuits?|semaines?|mois)|toute la nuit|une nuit/i.test(s))return 999;let t=0;for(const m of s.matchAll(/(\d+)(?:\s*(?:à|-|ou)\s*(\d+))?\s*min/gi))t+=+(m[2]||m[1]);return t};
-const pa=r=>val(r,'pays').flatMap(p=>p.split('/').map(x=>x.trim()));
+/* un plat mixte (« France / Japon ») compte dans chacun de ses pays ; la fiche garde la mention d'origine */
+const pa=r=>[...new Set(val(r,'pays').flatMap(p=>p.split(/[\/,]/).map(x=>x.trim())).filter(x=>x&&x!=='Europe').map(x=>x==='autres'?'Autres':x))];
 const EUROPE=['France','Italie','Allemagne','Grèce','Écosse','Occident','Espagne'],ASIE=['Chine','Corée','Vietnam','Inde','Sri Lanka'];
 const estPlat=r=>r.type==='plat'||r.type==='fabrication';
 const eti=(r,...m)=>val(r,'etiquettes').some(x=>m.includes(x))||val(r,'familles').some(x=>m.includes(x));
@@ -59,14 +60,25 @@ function techniques(l){const gs={};l.forEach(r=>(gs[r.theme||'']=gs[r.theme||'']
    for(const n of ["L'essentiel",'Technique','À savoir']){if(r.sections[n]){d.append(el('h3',n));texte(d,r.sections[n])}}
    const a=lien(r.id,'Fiche complète');a.className='btn';d.append(a);g.append(d)}
   $('liste').append(g)}}
+/* pays : boutons à cocher ou décocher ; les quatre principaux visibles, les autres derrière « + » */
+const choisis=new Set();let plusPays=false;
+{const n={};R.forEach(r=>pa(r).forEach(p=>n[p]=(n[p]||0)+1));
+ const TETE=['Japon','Chine','Corée','France'].filter(p=>n[p]),reste=Object.keys(n).filter(p=>!TETE.includes(p)).sort((a,b)=>n[b]-n[a]||a.localeCompare(b,'fr'));
+ (P.get('pays')||'').split(',').forEach(p=>n[p]&&choisis.add(p));
+ const barre=()=>{const z=$('pays');z.replaceChildren();
+  for(const p of [...TETE,...reste.filter(p=>plusPays||choisis.has(p))]){const b=el('button',p);b.type='button';b.append(el('small',String(n[p])));b.setAttribute('aria-pressed',choisis.has(p));
+   b.onclick=()=>{choisis.has(p)?choisis.delete(p):choisis.add(p);barre();liste()};z.append(b)}
+  if(reste.length){const b=el('button',plusPays?'− pays':'+ pays');b.type='button';b.setAttribute('aria-expanded',plusPays);b.onclick=()=>{plusPays=!plusPays;barre()};z.append(b)}
+  if(choisis.size){const b=el('button','✕ tous les pays');b.type='button';b.onclick=()=>{choisis.clear();barre();liste()};z.append(b)}};
+ barre()}
 let tous=[];const proches=new Set(),AVANCE=12;/* vignettes préchargées après (et avant) celles visibles : même nombre quelle que soit la taille d'écran */
 const obs=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?proches.add(e.target):proches.delete(e.target);charger()},{rootMargin:'100px 0px'});
 function charger(){if(fond||!proches.size)return;let a=1e9,b=-1;tous.forEach((im,n)=>{if(proches.has(im)){a=Math.min(a,n);b=Math.max(b,n)}});
  for(let n=Math.max(0,a-AVANCE);n<=Math.min(tous.length-1,b+AVANCE);n++){const im=tous[n];if(im.dataset.src){im.src=im.dataset.src;delete im.dataset.src}}}
-function liste(){obs.disconnect();tous=[];proches.clear();const q=net($('q').value.trim()),pf=pret[$('rapide').value],ch=+$('chap').value,ordre=$('ordre').value==='manga',l=R.filter(r=>(!pf||pf(r))&&(pf||q||ch||tomes.size||ordre||r.type!=='technique')&&(!ch||r.chap.includes(ch))&&(!tomes.size||r.tome.some(t=>tomes.has(t)))&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
+function liste(){obs.disconnect();tous=[];proches.clear();const q=net($('q').value.trim()),pf=pret[$('rapide').value],ch=+$('chap').value,ordre=$('ordre').value==='manga',l=R.filter(r=>(!pf||pf(r))&&(pf||q||ch||tomes.size||ordre||r.type!=='technique')&&(!choisis.size||pa(r).some(p=>choisis.has(p)))&&(!ch||r.chap.includes(ch))&&(!tomes.size||r.tome.some(t=>tomes.has(t)))&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
  aide(ch);$('compte').textContent=l.length+' fiche'+(l.length>1?'s':'');$('liste').replaceChildren();$('lettres').replaceChildren();let c,g;
  if($('rapide').value==='tech'){techniques(l);return}
- const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!pf&&!ch&&!tomes.size&&!ordre&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois');th.forEach(r=>d.append(lien(r.id,r.nom)));$('liste').append(el('h2','Grands thèmes'),d)}
+ const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!pf&&!ch&&!tomes.size&&!ordre&&!choisis.size&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois'),g=el('details','','themes');th.forEach(r=>d.append(lien(r.id,r.nom)));g.append(el('summary','Grands thèmes culinaires ('+th.length+')'),d);$('liste').append(g)}
  let tm;for(const r of ordre?[...l].sort((a,b)=>rang(a)-rang(b)):l){const cle=ordre?titreGroupe(r):lettre(r);if(cle!==c){c=cle;const h=el('h2',c,ordre?'chrono':'');g=el('div','','grille');$('liste').append(h,g);
    /* raccourcis : lettres, ou numéros de tome dans l'ordre du manga */
    const court=ordre?(r.chap.length?c.match(/^Tome (\d+)/)[1]:'?'):c;if(court!==tm){tm=court;const b=el('button',court);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}}

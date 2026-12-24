@@ -3,7 +3,7 @@
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
 - Fiches à compléter pour au moins un tome : 179
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 127
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 126
 
 ## Tome 9 (1)
 
@@ -500,7 +500,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (127)
+## Sans tome (126)
 
 - Nori d'Asakusa (`asakusa-nori`)
 - Bac plat (`bac-inox`)
@@ -539,7 +539,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Bol creux (`hachi`)
 - Marmite à riz à rebord (`hagama`)
 - Maquereau de Hayama (`hayama-saba`)
-- Herbes et aromates frais (`herbes-aromates`)
 - Couteau de cuisine (`hocho`)
 - Vraie fécule de kudzu (`hon-kuzu`)
 - Thon rouge (hon-maguro) (`honmaguro`)

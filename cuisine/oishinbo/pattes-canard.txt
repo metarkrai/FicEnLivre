@@ -1,0 +1,48 @@
+nom: Pattes de canard au fenouil et vin de Shaoxing
+japonais: アヒルの水かき
+litteral: 
+romaji: ahiru no mizukaki
+anglais: 
+francais: 
+en_clair: palmes de canard désossées, servies froides
+autres_noms: 
+theme: 
+liens: pattes-poulet, tonsoku
+pays: Chine
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: insolite, gélatine
+tome: 19
+chapitre: 176
+pages: 
+episode: 
+image: t19-canard-pattes.jpg
+planches: t19-canard-pattes.jpg | Pattes de canard désossées, servies froides : p.175 : p.175; t19-canard-vapeur.jpg | Fenouil, soja et vin de Shaoxing, à la vapeur : p.175 : p.175
+statut: à vérifier
+resume: Les pattes palmées du canard, désossées, parfumées au fenouil, à la sauce soja et au vin de riz chinois, puis servies froides.
+note_interne: durées reconstituées, non testées
+sources: https://recipeland.com/recipe/v/duck-webs-in-oyster-sauce-37986 ; https://www.daydaycook.com/en/recipe/red-braised-duck-feet ; https://www.mhlw.go.jp/content/000991923.pdf
+verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Un repas entier autour du « pied » : on commence par des palmes de canard, croquantes et gélatineuses, très appréciées en Chine.
+
+## Technique
+Désossées, elles cuisent à la vapeur couverte avec sauce soja, vin de Shaoxing (vin de riz chinois) et fenouil, puis on les sert refroidies.
+
+## Recette simple
+### Ingrédients
+- 500 g de pattes de canard (épiceries asiatiques)
+- 3 c. à soupe de sauce soja
+- 4 c. à soupe de vin de Shaoxing
+- 1 c. à café de graines de fenouil (ou 1 étoile de badiane)
+- 3 tranches de gingembre
+- 1 c. à café de sucre
+
+### Étapes
+1. Coupez les griffes, puis blanchissez les pattes 5 minutes et rincez-les.
+2. Cuisez-les à petits frémissements environ 40 minutes, laissez tiédir et retirez les os avec la pointe d'un couteau.
+3. Mettez-les dans un plat avec la sauce soja, le vin, le fenouil, le gingembre et le sucre.
+4. Cuisez à la vapeur, à couvert, pendant 30 minutes.
+5. Laissez refroidir puis placez au réfrigérateur avant de servir.

@@ -13,11 +13,11 @@ saveur:
 familles: viande
 type: notion
 etiquettes: bœuf, maturation, élevage, génisse
-tome: 6, 9, 18
-chapitre: 51, 80, 159, 160
+tome: 6, 9, 18, 19
+chapitre: 51, 80, 159, 160, 174
 episode: 49
 image: t18-boeuf-persille.jpg
-planches: t18-boeuf-persille.jpg | Bœuf très persillé en sashimi : p.8; t18-boeuf-persille-gras.jpg | Le réseau de gras du persillé : p.17; t18-gras-thon.jpg | Le gras du thon fond dans la bouche : p.18; t18-gras-boeuf.jpg | Le gras du bœuf fond plus haut : p.18; t18-boeuf-decoupe.jpg | Les morceaux du bœuf : p.39
+planches: t18-boeuf-persille.jpg | Bœuf très persillé en sashimi : p.8; t18-boeuf-persille-gras.jpg | Le réseau de gras du persillé : p.17; t18-gras-thon.jpg | Le gras du thon fond dans la bouche : p.18; t18-gras-boeuf.jpg | Le gras du bœuf fond plus haut : p.18; t18-boeuf-decoupe.jpg | Les morceaux du bœuf : p.39; t19-cinq-viandes.jpg | Cinq viandes crues à reconnaître : p.134 : p.134
 statut: à vérifier
 resume: Une génisse qui n'a pas vêlé, élevée au moins trois ans, abattue puis maturée dix à quinze jours : tel est le bœuf que le manga juge bon.
 note_interne: Âge d'abattage (36 mois), femelle jamais vêlée, mâle castré moins bon, aliment maison préféré à l'aliment composé : propos du chapitre, non recoupés. Durée de maturation : le manga dit 10 jours à 2 semaines, les sources officielles donnent 5 à 10 jours en usage courant (Ehime) ou 10 à 15 jours sous vide à 2 °C (Toyama).
@@ -51,6 +51,9 @@ Le bœuf de Miyazaki et le bœuf rouge de Tosa ([[kochi]]) sont les deux bœufs 
 
 ## Persillé ou maigre pour le cru ?
 Le tome 18 déconseille le bœuf très persillé en sashimi : son gras ne fond qu’à chaud et paraît cireux à froid, contrairement à celui du thon. Il réserve le persillé au steak ou au sukiyaki, et prend pour le cru des morceaux maigres de la cuisse.
+
+## Reconnaître la viande crue (tome 19)
+Au cours d'une épreuve, les héros distinguent cerf (rouge sombre, grain fin), cheval, bœuf (à l'odeur), agneau et filet de canard à la couleur, à la texture et à l'odeur. Ce n'est pas une invitation à manger ces viandes crues.
 
 ## Lexique
 - 牛肉 (ぎゅうにく) bœuf

@@ -287,3 +287,8 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 ## Yakitate tome 26
 - pain-igname : quantités, répartition des deux pâtes et cuisson reconstituées, non testées.
 - pain-farine-eau : repos d’une semaine du manga non repris ; réchauffage vapeur non testé.
+
+## Oishinbo tome 19
+- Quantités reconstituées et non testées : miso-ramen, yakibuta, chijimi, mousse-st-jacques-asperges, pattes-canard, pattes-poulet, tonsoku, jarret-fume, cha-gio.
+- gyutan : le manga grille un seul côté ; la fiche conseille les deux.
+- age-tofu-don (jeu DS) porte « tome 19 » mais n'apparaît pas dans le manga lu : à confirmer.

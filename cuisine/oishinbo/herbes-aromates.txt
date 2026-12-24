@@ -13,11 +13,11 @@ saveur:
 familles: herbe
 type: ingrédient
 etiquettes: jeu DS, dictionnaire des ingrédients, herbe
-tome: 
-chapitre: 
+tome: 19
+chapitre: 177
 episode: 
-image: 
-planches: 
+image: t19-menthe-pot.jpg
+planches: t19-menthe-pot.jpg | Un pied de menthe poivrée : p.193 : p.193; t19-menthe-feuille.jpg | Froisser la feuille pour sentir : p.193 : p.193
 statut: à vérifier
 resume: Shiso, gingembre, coriandre, basilic, persil, thym, ciboulette, raifort, wasabi.
 note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
@@ -60,6 +60,9 @@ Plus gros, parfum doux ; cuit, il devient fondant et sucré : soupes, mijotés, 
 
 ### Câpres
 Boutons de fleur confits au sel d'un câprier méditerranéen.
+
+## La menthe au Vietnam (tome 19)
+La menthe (hakka en japonais) n'est pas qu'un parfum de chewing-gum : au Vietnam, elle accompagne les plats comme les [[cha-gio]]. Froissez une feuille pour sentir son parfum. Le tome montre aussi sauge, aneth, origan et thym.
 
 ## Lexique
 - 紫蘇 (しそ) shiso

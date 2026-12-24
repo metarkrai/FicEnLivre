@@ -13,12 +13,13 @@ saveur: salé
 familles: boisson
 type: fabrication
 etiquettes: 
-tome: 54
-chapitre: 
+tome: 19, 54
+chapitre: 171
 episode: 
-image: 
+image: t19-sake-eau-bols.jpg
 statut: à vérifier
 sources: 
+planches: t19-sake-eau-bols.jpg | Trois eaux à reconnaître pour un saké : p.65 : p.65
 resume: Boisson fermentée de riz.
 
 ## L'essentiel
@@ -33,3 +34,5 @@ Alcool : à consommer avec modération.
 ## Précisions du jeu DS
 Le junmai ne contient que riz, koji et eau. Parfum doux et frais, goût ferme mais pas lourd, s'accorde à de nombreux plats : il n'a pas ces sels organiques qui accentuent l'odeur de poisson, et ses sucres restants ajoutent du goût (avis du jeu).
 
+## L'eau et le maître brasseur (tome 19)
+Le tōji, maître brasseur, dirige tout : polissage, lavage du riz, koji, fermentation. Dans le récit, l'un d'eux refuse de travailler pour un patron qui boit sans broncher un thé infusé dans du plastique et une eau de réservoir à l'odeur de moisi : l'eau est la première matière du saké. Le patron fait ses preuves en reconnaissant, parmi trois bols, l'eau qui a servi à brasser.

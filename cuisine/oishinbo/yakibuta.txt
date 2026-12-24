@@ -1,0 +1,47 @@
+nom: Yakibuta : porc rôti pour le rāmen
+japonais: 焼き豚
+litteral: 
+romaji: yakibuta
+anglais: 
+francais: 
+en_clair: porc rôti (et non bouilli)
+autres_noms: 
+theme: 
+liens: miso-ramen, porc-morceaux
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: rôtissage
+tome: 19
+chapitre: 170
+pages: 
+episode: 
+image: t19-yakibuta.jpg
+planches: t19-yakibuta.jpg | Porc rôti suspendu, au lieu de bouilli : p.45 : p.45
+statut: à vérifier
+resume: La vraie tranche de porc du rāmen : rôtie, elle garde plus de goût que la viande pochée.
+note_interne: recette classique ajoutée, le manga ne donne pas de quantités ; non testée
+sources: https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs
+verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Beaucoup de restaurants de rāmen servent en guise de « chāshū » du porc simplement mijoté. Le héros préfère du porc réellement rôti, qui garde son jus et son goût.
+
+## À savoir
+Le porc se mange bien cuit : au moins 71 °C à cœur.
+
+## Recette simple
+### Ingrédients
+- 600 g d'échine de porc en un morceau
+- 3 c. à soupe de sauce soja
+- 2 c. à soupe de saké
+- 1 c. à soupe de miel
+- 1 gousse d'ail
+- 3 tranches de gingembre
+
+### Étapes
+1. Mélangez la sauce soja, le saké, le miel, l'ail écrasé et le gingembre.
+2. Laissez la viande dans ce mélange au réfrigérateur toute une nuit.
+3. Faites rôtir sur une grille à 180 °C en chaleur statique (160 °C en chaleur tournante) environ 60 minutes en arrosant.
+4. Vérifiez qu'il y a au moins 71 °C à cœur, puis laissez reposer 15 minutes avant de trancher.

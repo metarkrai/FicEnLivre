@@ -7,14 +7,14 @@ francais: sauce de poisson
 en_clair: sauce salée de petits poissons fermentés au sel, du Vietnam
 autres_noms: 
 theme: 
-liens: poisson-vapeur-cantonais, nasu-nuoc-mam, shoyu
+liens: poisson-vapeur-cantonais, nasu-nuoc-mam, shoyu, cha-gio
 pays: Vietnam
 saveur: salé
 familles: condiment
 type: ingrédient
 etiquettes: fermenté, poisson, condiment
-tome: 11
-chapitre: 96, 97
+tome: 11, 19
+chapitre: 96, 97, 177
 episode: 46
 image: t11-nuoc-mam-g1.jpg
 planches: t11-nuoc-mam-g1.jpg | La sauce de poisson, au creux d'une petite coupelle
@@ -29,6 +29,9 @@ Le nuoc-mam est fait de petits poissons salés puis fermentés longtemps ; on r�
 
 ## Technique
 Pour tremper un poisson cuit : le verser dans une coupelle avec coriandre fraîche et piment vert émincé. Il se marie bien avec le poisson parce qu'il en a lui-même le goût.
+
+## Sauce pour les nems (tome 19)
+Le cuisinier allonge le nuoc-mâm de citron vert, vinaigre, sucre, ail et piment pour les [[cha-gio]].
 
 ## Lexique
 - 魚醤 (ぎょしょう) sauce de poisson

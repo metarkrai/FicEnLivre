@@ -1,0 +1,47 @@
+nom: Tonsoku : pieds de porc, miso pimenté
+japonais: 豚足
+litteral: 
+romaji: tonsoku
+anglais: 
+francais: 
+en_clair: pieds de porc bouillis, émincés
+autres_noms: 
+theme: 
+liens: pattes-canard, jarret-fume, porc-morceaux
+pays: Japon / Corée
+saveur: salé
+familles: viande
+type: plat
+etiquettes: abats, gélatine
+tome: 19
+chapitre: 176
+pages: 
+episode: 
+image: t19-tonsoku-tranches.jpg
+planches: t19-tonsoku-tranches.jpg | Peau et chair émincées, miso au piment : p.176 : p.176
+statut: à vérifier
+resume: Pieds de porc longuement bouillis, chair et peau émincées, trempées dans un miso au piment.
+note_interne: sauce reconstituée, non testée
+sources: https://delishkitchen.tv/recipes/302672333724713253 ; https://macaro-ni.jp/47729
+verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le pied de porc bouilli devient moelleux et collant. Ici on ne sert que la peau et la chair, en fines lamelles, avec un miso délayé au saké et relevé de piment.
+
+## Recette simple
+### Ingrédients
+- 2 pieds de porc fendus
+- 1 vert de poireau
+- 4 tranches de gingembre
+- 100 ml de saké
+- 2 c. à soupe de miso
+- 1 c. à soupe de saké pour la sauce
+- 1 c. à café de piment coréen en poudre
+- 1 c. à café de sucre
+
+### Étapes
+1. Faites bouillir les pieds 10 minutes, puis lavez-les soigneusement.
+2. Remettez-les dans l'eau fraîche avec le poireau, le gingembre et le saké.
+3. Laissez mijoter environ 2 heures, jusqu'à ce que la peau cède sous la baguette.
+4. Une fois tièdes, retirez les os et émincez la peau et la chair.
+5. Mélangez le miso, le saké, le piment et le sucre (faites bouillir ce saké pour les enfants), et servez à part.

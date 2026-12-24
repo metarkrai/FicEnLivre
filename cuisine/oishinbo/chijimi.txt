@@ -1,0 +1,55 @@
+nom: Chijimi : galette coréenne à la ciboule chinoise
+japonais: チヂミ
+litteral: 
+romaji: chijimi
+anglais: 
+francais: 
+en_clair: galette fine à la poêle, ciboule et carotte
+autres_noms: buchujeon, ciboule pancake, okonomiyaki coréen
+theme: 
+liens: kimchi, pajeon-busan
+pays: Corée
+saveur: salé
+familles: légumes, farine
+type: plat
+etiquettes: poêle
+tome: 19
+chapitre: 173
+pages: 
+episode: 
+image: t19-nira-coupe.jpg
+planches: t19-nira-coupe.jpg | Couper la ciboule chinoise à 3 cm : p.109 : p.109; t19-carotte-julienne.jpg | Tailler la carotte à la même taille : p.109 : p.109; t19-chijimi-pate.jpg | Mêler à la farine délayée : p.110 : p.110; t19-chijimi-etaler.jpg | Étaler finement : p.110 : p.110; t19-chijimi-retourner.jpg | Retourner : p.110 : p.110; t19-chijimi-galette.jpg | La galette cuite : p.111 : p.111; t19-chijimi-kimchi.jpg | Kimchi haché sur la galette chaude : p.111 : p.111
+statut: à vérifier
+resume: Une galette très fine de ciboule chinoise et de carotte, servie avec du kimchi haché.
+note_interne: quantités d’après les recettes publiées, non testée
+sources: https://www.maangchi.com/recipe/buchujeon ; https://www.koreanbapsang.com/?p=4451 ; https://www.sbs.com.au/food/recipes/garlic-chive-and-spring-onion-chijimi
+verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Un garçon qui tient un stand d'okonomiyaki doit se démarquer : le héros lui apprend cette galette coréenne, qui ne demande que de la farine, de l'eau, de la nira (ciboule chinoise, à feuilles plates et goût d'ail) et de la carotte.
+
+## Technique
+Couper la nira en tronçons de 3 cm et la carotte à la même taille. Étaler la pâte très fine. Avant de retourner, verser un filet d'huile sur le dessus : la seconde face dore sans attacher. Couper en bouchées et poser du [[kimchi]] haché sur la galette chaude.
+
+## Recette simple
+### Ingrédients
+- 100 g de farine
+- 150 ml d'eau glacée
+- 1 pincée de sel
+- 1 botte de nira (environ 100 g), ou de la ciboulette et un peu de poireau
+- 1 petite carotte
+- huile
+- kimchi haché pour servir
+
+### Étapes
+1. Coupez la nira en tronçons de 3 cm et taillez la carotte en fins bâtonnets courts.
+2. Délayez la farine dans l'eau avec le sel, sans trop remuer, puis mélangez les légumes.
+3. Huilez bien la poêle chaude et étalez une couche fine de pâte.
+4. Quand le dessous est doré, versez un filet d'huile sur le dessus puis retournez.
+5. Dorez l'autre face, coupez en morceaux et servez avec le kimchi haché.
+
+## Recette détaillée
+Variante citée : ajoutez à la pâte un œuf et de l'encornet cru coupé (ika chijimi), et cuisez bien.
+
+## Lexique
+- 부추전 (buchujeon) nom coréen de la galette à la ciboule

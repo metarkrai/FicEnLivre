@@ -12,13 +12,17 @@ saveur:
 familles: boisson
 type: thème
 etiquettes: 
-tome: 29, 66
-chapitre: 
+tome: 19, 29, 66
+chapitre: 171
 episode: 
-image: 
+image: t19-dobin-the.jpg
 statut: à vérifier
 sources: 
+planches: t19-dobin-the.jpg | Le pot de terre cuite à thé des gares : p.61 : p.61
 resume: Du thé vert japonais au thé noir.
 
 ## L'essentiel
 Tous viennent du même théier ; la différence tient à l'oxydation. Voir [[sencha]], [[gyokuro]], [[matcha]], [[the-noir]].
+
+## Le thé des gares (tome 19)
+Le thé vendu avec les boîtes-repas de train l'était autrefois dans un petit pot de terre cuite. Le pot en plastique, rempli d'eau bouillante, peut donner une odeur désagréable : préférez la céramique, le verre ou l'inox.

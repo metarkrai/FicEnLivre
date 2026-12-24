@@ -1,0 +1,51 @@
+nom: Nems vietnamiens (chả giò)
+japonais: ベトナム風春巻き
+litteral: 
+romaji: Betonamu-fū harumaki
+anglais: 
+francais: 
+en_clair: rouleaux frits, mangés dans la salade avec de la menthe
+autres_noms: nem rán, pâté impérial
+theme: 
+liens: nuoc-mam, herbes-aromates
+pays: Vietnam
+saveur: salé
+familles: viande, poisson
+type: plat
+etiquettes: friture
+tome: 19
+chapitre: 177
+pages: 
+episode: 
+image: t19-nems-plat.jpg
+planches: t19-nems-plat.jpg | Nems, herbes et sauce : p.196 : p.196; t19-nems-friture.jpg | Crevette, porc et légumes, puis friture : p.197 : p.197; t19-nems-menthe.jpg | La menthe avant de rouler : p.198 : p.198; t19-nems-tremper.jpg | Tremper dans le nuoc-mâm : p.198 : p.198
+statut: à vérifier
+resume: Petits rouleaux de galette de riz frits, roulés dans la laitue avec coriandre et menthe, puis trempés.
+note_interne: proportions reconstituées, non testées
+sources: https://thewoksoflife.com/cha-gio-vietnamese-fried-spring-rolls/ ; https://www.sbs.com.au/food/recipe/vietnamese-fried-spring-rolls/jwizhop7h ; https://rasamalaysia.com/wprm_print/762124
+verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Pour se faire pardonner, un personnage offre un pied de menthe à un cuisinier vietnamien : sans menthe, dit celui-ci, ce n'est pas bon. Ses nems sont plus petits que les rouleaux de printemps chinois.
+
+## Technique
+La farce : crevettes fraîches et porc bien hachés, cacahuètes, pousses de soja, ciboule chinoise. On pose le nem chaud sur une feuille de laitue, on ajoute coriandre et menthe, on roule et on trempe dans la sauce : [[nuoc-mam]] allongé de citron vert, vinaigre, sucre, ail et piment.
+
+## Recette simple
+### Ingrédients
+- 150 g de porc haché
+- 150 g de crevettes crues décortiquées
+- 30 g de cacahuètes concassées
+- 50 g de pousses de soja
+- quelques brins de ciboule chinoise
+- 16 petites galettes de riz
+- huile de friture
+- laitue, coriandre, menthe
+- sauce : 2 c. à soupe de nuoc-mâm, 2 de jus de citron vert, 2 de sucre, 1 de vinaigre, 6 d'eau, ail et piment
+
+### Étapes
+1. Hachez les crevettes et mélangez-les avec le porc, les cacahuètes, le soja et la ciboule.
+2. Humidifiez brièvement une galette, posez un peu de farce, repliez les côtés et roulez serré.
+3. Séchez bien les rouleaux pour éviter les projections.
+4. Faites-les frire à 170 °C environ 8 minutes, jusqu'à ce que la farce soit cuite à cœur.
+5. Servez avec la laitue, les herbes et la sauce.

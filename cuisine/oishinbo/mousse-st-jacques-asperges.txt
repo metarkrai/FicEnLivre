@@ -1,0 +1,55 @@
+nom: Mousse de Saint-Jacques aux asperges, sauce au beurre
+japonais: アスパラガスと帆立貝のムース
+litteral: 
+romaji: asparagasu to hotate no mūsu
+anglais: 
+francais: 
+en_clair: flan léger de Saint-Jacques et pointes d’asperges
+autres_noms: 
+theme: 
+liens: fond-de-veau, herbes-aromates
+pays: France
+saveur: salé
+familles: poisson, légumes
+type: plat
+etiquettes: sauce, bain-marie
+tome: 19
+chapitre: 175
+pages: 
+episode: 
+image: t19-mousse-assiettes.jpg
+planches: t19-mousse-assiettes.jpg | Mousse couronnée d’asperges, deux sauces : p.143 : p.143; t19-sauce-beurre.jpg | Sauce au jaune d’œuf, citron et beurre : p.145 : p.145; t19-asperges-bas.jpg | Le bas des tiges, gardé pour la sauce : p.148 : p.148; t19-asperges-puree.jpg | Passer la purée dans la sauce : p.148 : p.148
+statut: à vérifier
+resume: Le truc d’un chef : ajouter à la sauce le bas des asperges, mixé et passé.
+note_interne: quantités et cuisson de la mousse reconstituées, non testées
+sources: https://gaultmillau.ch/fr/recettes/asperges-sauce-hollandaise-vinaigrette-604162 ; https://www.iterroir.fr/pdf/mousseline-d-asperges-vertes-a-la-pistache-i-terroir.pdf
+verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Deux assiettes identiques à l'œil : une mousse de Saint-Jacques, des pointes d'asperges vertes et une sauce au jaune d'œuf, citron et beurre. Il faut trouver la différence.
+
+## Technique
+Le bas des tiges, dur et un peu amer, ne va pas dans l'assiette. Le chef le mixe avec du fond (bouillon de cuisine), le passe et l'ajoute en petite quantité à la sauce : cette pointe d'amertume lui donne de la profondeur.
+
+## À savoir
+La sauce au jaune d'œuf peu cuit ne convient pas aux personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 250 g de noix de Saint-Jacques
+- 1 blanc d'œuf
+- 150 ml de crème liquide très froide
+- 500 g d'asperges vertes
+- 2 jaunes d'œufs
+- 120 g de beurre fondu
+- ½ citron
+- 3 c. à soupe de bouillon de volaille
+- sel, poivre
+
+### Étapes
+1. Mixez les Saint-Jacques bien froides avec le blanc d'œuf et le sel, puis ajoutez la crème sans trop mixer.
+2. Remplissez 4 ramequins beurrés et cuisez au bain-marie à 160 °C en chaleur statique (140 °C en chaleur tournante) environ 25 minutes.
+3. Cuisez les pointes d'asperges à part, puis le bas des tiges jusqu'à ce qu'il soit tendre.
+4. Mixez le bas des tiges avec le bouillon et passez au tamis.
+5. Fouettez les jaunes avec une cuillère d'eau sur un bain-marie, ajoutez le beurre peu à peu, puis le citron et la purée d'asperges.
+6. Démoulez la mousse, posez les pointes dessus et entourez de sauce.

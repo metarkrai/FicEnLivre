@@ -1,0 +1,46 @@
+nom: Yakiboshi : petits poissons grillés puis séchés
+japonais: 焼き干し
+litteral: 
+romaji: yakiboshi
+anglais: 
+francais: 
+en_clair: poisson grillé et séché, pour le bouillon
+autres_noms: 
+theme: dashi
+liens: niboshi, ago-dashi, miso-ramen, dashi
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: séchage
+tome: 19
+chapitre: 170
+pages: 
+episode: 
+image: t19-yakiboshi-claie.jpg
+planches: t19-yakiboshi-claie.jpg | Poissons grillés puis séchés : p.45 : p.45; t19-himemasu.jpg | Le himemasu, truite de lac : p.45 : p.45
+statut: à vérifier
+resume: Du poisson grillé puis séché, qui donne un bouillon plus rond que le poisson simplement bouilli et séché.
+note_interne: recette de bouillon non testée
+sources: https://serai.jp/?p=355436 ; https://www.pref.aomori.lg.jp:443/soshiki/kenmin/hi-renkei/files/2018-1211-1427.pdf
+verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Le niboshi, petit poisson séché ordinaire, est d'abord bouilli. Le yakiboshi, lui, est grillé avant de sécher. Dans ce tome, il est fait avec du himemasu, une petite truite de lac (saumon rouge resté en eau douce), et sert au bouillon d'un rāmen.
+
+## Technique
+On l'utilise comme le [[niboshi]] : trempage dans l'eau froide, puis chauffage doux et filtrage.
+
+## À savoir
+Au Japon, on en fait aussi avec des sardines (spécialité d'Aomori) ou du poisson volant ([[ago-dashi]]), très prisé dans le Kyūshū pour la soupe du Nouvel An. Le séchage à la maison demande des précautions : achetez-le tout prêt.
+
+## Recette simple
+### Ingrédients
+- 6 yakiboshi (environ 20 g)
+- 600 ml d'eau
+
+### Étapes
+1. Fendez les poissons en deux et retirez les entrailles noires, qui donnent de l'amertume.
+2. Laissez tremper dans l'eau au réfrigérateur pendant au moins 3 heures.
+3. Chauffez doucement, écumez et arrêtez au bout de 5 minutes de petits frémissements.
+4. Filtrez avant de vous servir du bouillon.

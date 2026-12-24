@@ -1,18 +1,18 @@
-# Oishinbo, tome 19
+# Oishinbo, tome 19 (ch. 169 à 177)
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-19/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page en japonais le 24/12/2026, 209 images (page imprimée = image − 3). Remplace l'ancienne note tirée d'un résumé web.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 対決！村おこし（前後）|Truites et ayu grillés entiers ; travers ; rāmen au bouillon de truite himemasu grillée séchée ; élevage et abattage à maturité |
-| 杜氏と水|Saké : maître brasseur et eau |
-| 舌禍事件！|Langue de bœuf |
-| 韓国風お好み焼き|Chijimi (galette coréenne) et okonomiyaki |
-| 食は三代？（前後）|Mousse d'asperge et Saint-Jacques, deux sauces en test ; le goût, talent ou héritage |
-| 仏の足|Pattes de canard et de poulet |
-| 大切なミント|Menthe et cuisine vietnamienne |
+## Récits et fiches
+1. 対決！村おこし (ch. 169-170) : [[ayu]], [[travers-porc]], [[miso-ramen]], [[yakiboshi]], [[yakibuta]]
+2. 杜氏と水 (ch. 171) : [[sake]], [[the]]
+3. 舌禍事件 (ch. 172) : [[gyutan]]
+4. 韓国風お好み焼き (ch. 173) : [[chijimi]]
+5. 食は三代？ (ch. 174-175) : [[boeuf-choix]], [[mousse-st-jacques-asperges]]
+6. 仏の足 (ch. 176) : [[pattes-canard]], [[pattes-poulet]], [[tonsoku]], [[jarret-fume]]
+7. 大切なミント (ch. 177) : [[cha-gio]], [[nuoc-mam]], [[herbes-aromates]]
 
-## Contexte ajouté (connaissances de Claude, à vérifier avant publication)
-- Yakiboshi : poisson grillé puis séché, donne un bouillon puissant (même idée au tome 100).
+## Non retenu
+Intrigues (village, golf, pickpocket, baseball, mariage, statue, télévision), viandes à manger crues, idée de soigner un organe en mangeant le même.
+
+## Images
+43 vignettes t19-*.
