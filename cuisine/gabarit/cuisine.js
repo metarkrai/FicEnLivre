@@ -13,7 +13,7 @@ const val=(r,k)=>[].concat(r[k]||[]).filter(Boolean),sel={};
 $('titre').textContent=M.titre;
 for(const m of MANGAS){const a=el('a',m.titre,'btn'+(m===M?' on':''));a.href='?manga='+m.cle;$('onglets').append(a);}
 const SAISONS=['printemps','été','automne','hiver','toute l\'année'];
-for(const [k,tous] of CHAMPS){const v=[...new Set(R.flatMap(r=>val(r,k)))].sort(k==='saison'?(a,b)=>SAISONS.indexOf(a)-SAISONS.indexOf(b):(a,b)=>a.localeCompare(b,'fr',{numeric:true}));if(!v.length)continue;
+for(const [k,tous] of CHAMPS){const v=[...new Set(R.flatMap(r=>val(r,k)))].sort(k==='saison'?(a,b)=>SAISONS.indexOf(a)-SAISONS.indexOf(b):(a,b)=>tr(a).localeCompare(tr(b),LANGUE,{numeric:true}));if(!v.length)continue;
  const s=el('select');s.setAttribute('aria-label',tr(tous));s.add(new Option(tr(tous),''));
  v.forEach(x=>s.add(new Option(k==='episode'?tr('Épisode ')+x+' (anime)':tr(x),x)));s.onchange=()=>{sel[k]=s.value;liste()};$('filtres').append(s)}
 /* tome (cases à cocher), chapitre (numéro) et ordre d'affichage */
@@ -31,7 +31,7 @@ const rang=r=>r.chap.length?r.chap[0]:r.tome.length?10000+ +r.tome[0]:20000;
 const titreGroupe=r=>{if(!r.chap.length)return r.tome.length?tr('Tome ')+r.tome[0]+(LANGUE==='en'?' · chapter not yet known':' · chapitre à préciser'):LANGUE==='en'?'No volume (DS game or unknown origin)':'Sans tome (jeu DS ou origine inconnue)';const c=CH.get(r.chap[0]);return c?tr('Tome ')+c.tome+' · ch. '+c.n+' · '+(LANGUE==='en'?c.en:c.fr||c.en):tr('Tome ')+(r.tome[0]||'?')+' · ch. '+r.chap[0]};
 function aide(ch){const c=ch&&CH.get(ch);let t='';if(c){t=LANGUE==='en'?'Ch. '+ch+': volume '+c.tome+', "'+c.en+'"':'Ch. '+ch+' : tome '+c.tome+(c.fr?', « '+c.fr+' »':', « '+c.en+' »');if(tomes.size&&!tomes.has(String(c.tome)))t+=LANGUE==='en'?' (this volume is not ticked)':' (ce tome n’est pas coché)'}$('aide-ch').textContent=t}
 const tousTxt=r=>net([r.nom,r.en_clair,r.resume,r.japonais,r.romaji,r.fr_texte,...val(r,'etiquettes'),...val(r,'familles')].join(' '));
-const recette=r=>r.sections['Recette simple']||r.sections['Simple recipe'];
+const recette=r=>(r.sections_fr||r.sections)['Recette simple'];
 const parties=s=>s.split(/### (?:Étapes|Steps)/);
 const etapes=r=>{const s=recette(r);if(!s)return null;const e=(parties(s)[1]||'');return e.split('\n').filter(x=>/^\d+\./.test(x)).length||null};
 const nbIngr=r=>{const s=recette(r);if(!s)return 99;return (parties(s)[0].match(/^- /gm)||[]).length};
@@ -76,20 +76,31 @@ const choisis=new Set();let plusPays=false;
   if(reste.length){const b=el('button',tr(plusPays?'− pays':'+ pays'));b.type='button';b.setAttribute('aria-expanded',plusPays);b.onclick=()=>{plusPays=!plusPays;barre()};z.append(b)}
   if(choisis.size){const b=el('button',tr('✕ tous les pays'));b.type='button';b.onclick=()=>{choisis.clear();barre();liste()};z.append(b)}};
  barre()}
+/* grands thèmes : bulles à cocher dans un menu déroulant. Une fiche en fait partie si elle est rangée sous le thème (directement ou non) ou liée à lui */
+const THEMES=R.filter(r=>r.type==='thème'),choisisT=new Set(),duTheme=new Map();
+{const par=new Map(R.map(r=>[r.id,r]));
+ for(const t of THEMES){const s=new Set([t.id,...t.liens]);for(const r of R){if(r.liens.includes(t.id))s.add(r.id);for(let p=r.theme,n=0;p&&n<5;p=par.get(p)?.theme,n++)if(p===t.id)s.add(r.id)}duTheme.set(t.id,[...s].filter(i=>par.has(i)))}
+ (P.get('theme')||'').split(',').forEach(i=>duTheme.has(i)&&choisisT.add(i))}
+const dansThemes=new Set();
+function barreThemes(){const z=$('themes-bulles');z.replaceChildren();dansThemes.clear();choisisT.forEach(i=>duTheme.get(i).forEach(x=>dansThemes.add(x)));
+ $('themes').hidden=!THEMES.length;$('themes').querySelector('summary').textContent=tr('Grands thèmes culinaires')+' ('+(choisisT.size?choisisT.size+'/':'')+THEMES.length+')';
+ for(const t of THEMES){const b=el('button',t.nom.split(/\s*:\s/)[0]);b.type='button';b.append(el('small',String(duTheme.get(t.id).length)));b.setAttribute('aria-pressed',choisisT.has(t.id));
+  b.onclick=()=>{choisisT.has(t.id)?choisisT.delete(t.id):choisisT.add(t.id);barreThemes();liste()};z.append(b)}
+ if(choisisT.size){const b=el('button',tr('✕ tous les thèmes'));b.type='button';b.onclick=()=>{choisisT.clear();barreThemes();liste()};z.append(b)}}
+barreThemes();if(choisisT.size)$('themes').open=true;
 let tous=[];const proches=new Set(),AVANCE=12;/* vignettes préchargées après (et avant) celles visibles : même nombre quelle que soit la taille d'écran */
 const obs=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?proches.add(e.target):proches.delete(e.target);charger()},{rootMargin:'100px 0px'});
 function charger(){if(fond||!proches.size)return;let a=1e9,b=-1;tous.forEach((im,n)=>{if(proches.has(im)){a=Math.min(a,n);b=Math.max(b,n)}});
  for(let n=Math.max(0,a-AVANCE);n<=Math.min(tous.length-1,b+AVANCE);n++){const im=tous[n];if(im.dataset.src){im.src=im.dataset.src;delete im.dataset.src}}}
-function liste(){obs.disconnect();tous=[];proches.clear();const q=net($('q').value.trim()),pf=pret[$('rapide').value],ch=+$('chap').value,ordre=$('ordre').value==='manga',l=R.filter(r=>(!pf||pf(r))&&(pf||q||ch||tomes.size||ordre||r.type!=='technique')&&(!choisis.size||pa(r).some(p=>choisis.has(p)))&&(!ch||r.chap.includes(ch))&&(!tomes.size||r.tome.some(t=>tomes.has(t)))&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
+function liste(){obs.disconnect();tous=[];proches.clear();const q=net($('q').value.trim()),pf=pret[$('rapide').value],ch=+$('chap').value,ordre=$('ordre').value==='manga',l=R.filter(r=>(!pf||pf(r))&&(pf||q||ch||tomes.size||ordre||choisisT.size||r.type!=='technique')&&(!choisisT.size||dansThemes.has(r.id))&&(!choisis.size||pa(r).some(p=>choisis.has(p)))&&(!ch||r.chap.includes(ch))&&(!tomes.size||r.tome.some(t=>tomes.has(t)))&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
 /* dossiers correspondant à la recherche, au tome ou au chapitre demandés */
  {const z=$('dossiers-lies');z.replaceChildren();const l2=M.cle==='oishinbo'&&(q||ch||tomes.size)?DOSSIERS.filter(d=>(!q||net(d.titre+' '+d.manga+' '+d.recul).includes(q))&&(!ch||d.ch.includes(ch))&&(!tomes.size||d.tomes.some(t=>tomes.has(String(t))))):[];
   if(l2.length){z.append(el('b',tr('Dossiers : ')));l2.forEach(d=>{const a=el('a',d.titre);a.href='dossiers.html#'+d.id;z.append(a)})}}
  aide(ch);$('compte').textContent=l.length+(LANGUE==='en'?(l.length>1?' entries':' entry'):' fiche'+(l.length>1?'s':''));$('liste').replaceChildren();$('lettres').replaceChildren();let c,g;
  if($('rapide').value==='tech'){techniques(l);return}
- const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!pf&&!ch&&!tomes.size&&!ordre&&!choisis.size&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois'),g=el('details','','themes');th.forEach(r=>d.append(lien(r.id,r.nom)));g.append(el('summary',tr('Grands thèmes culinaires')+' ('+th.length+')'),d);$('liste').append(g)}
  let tm;for(const r of ordre?[...l].sort((a,b)=>rang(a)-rang(b)):l){const cle=ordre?titreGroupe(r):lettre(r);if(cle!==c){c=cle;const h=el('h2',c,ordre?'chrono':'');g=el('div','','grille');$('liste').append(h,g);
    /* raccourcis : lettres, ou numéros de tome dans l'ordre du manga */
-   const court=ordre?(r.chap.length?c.match(/^Tome (\d+)/)[1]:'?'):c;if(court!==tm){tm=court;const b=el('button',court);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}}
+   const court=ordre?(r.chap.length?c.match(/\d+/)[0]:'?'):c;if(court!==tm){tm=court;const b=el('button',court);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}}
   const b=el('button','','carte'),v=el('div',r.image?'':(r.japonais||r.nom).slice(0,2),'cv'),i=el('div','','infos'),t=el('div');
   if(r.image){const im=el('img');im.dataset.src=r.image;im.alt='';im.decoding='async';v.append(im);tous.push(im);obs.observe(im)}
   [...r.saveur,...r.familles].forEach(x=>t.append(el('span',tr(x),'tag')));const ec=utile(r.nom,r.en_clair||r.resume);i.append(el('h3',r.nom),...(ec?[el('p',ec,'enclair')]:[]),t);b.append(v,i);b.onclick=()=>location.hash=r.id;g.append(b)}}

@@ -5,7 +5,7 @@ const periode=t=>{const a=t.map(x=>ANNEES[x]),mi=Math.min(...a),ma=Math.max(...a
 let cat='';const CATS=['Culture','Santé','Société','Environnement'];
 [...new Set(DOSSIERS.flatMap(d=>d.tomes))].sort((a,b)=>a-b).forEach(t=>$('dtome').add(new Option(tr('Tome ')+t+' ('+ANNEES[t]+')',t)));
 function barre(){$('dcat').replaceChildren();for(const c of CATS){const b=el('button',tr(c));b.type='button';b.setAttribute('aria-pressed',cat===c);b.onclick=()=>{cat=cat===c?'':c;barre();liste()};$('dcat').append(b)}}
-function liste(){const q=net($('dq').value.trim()),t=+$('dtome').value,l=DOSSIERS.filter(d=>(!cat||d.cat===cat)&&(!t||d.tomes.includes(t))&&(!q||net(d.titre+' '+d.manga+' '+d.recul+' '+d.cat).includes(q)));
+function liste(){const q=net($('dq').value.trim()),t=+$('dtome').value,l=DOSSIERS.filter(d=>(!cat||d.cat===cat)&&(!t||d.tomes.includes(t))&&(!q||net(d.titre+' '+d.manga+' '+d.recul+' '+d.cat+' '+tr(d.cat)).includes(q)));
  $('dcompte').textContent=l.length+(EN?(l.length>1?' files':' file'):' dossier'+(l.length>1?'s':''));$('dossiers').replaceChildren();
  for(const d of l){const s=el('details','','tome-f dossier'),h=el('summary');s.id=d.id;h.append(el('span',periode(d.tomes),'surnom'),el('br'),document.createTextNode(d.titre));s.append(h);
   const b=el('div','','recit');b.append(el('span',tr(d.cat),'tag'),el('p',(EN?'Volumes: ':'Tomes : ')+d.tomes.map(x=>x+' ('+ANNEES[x]+')').join(', '),'surnom'));

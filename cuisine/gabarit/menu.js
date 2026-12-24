@@ -1,5 +1,5 @@
 /* en anglais : la fiche traduite remplace la française ; le texte français reste trouvable par la recherche */
-if(typeof LANGUE!=='undefined'&&LANGUE==='en'&&typeof MANGAS!=='undefined')for(const m of MANGAS)for(const r of m.recettes){const e=r.en;r.fr_texte=[r.nom,r.en_clair].join(' ');if(!e)continue;Object.assign(r,{nom:e.nom||r.nom,en_clair:e.en_clair||'',resume:e.resume||'',litteral:e.litteral??'',autres_noms:e.autres_noms??'',sections:e.sections,traduite:true});(r.planches||[]).forEach(p=>{if(p.en)p.legende=p.en})}
+if(typeof LANGUE!=='undefined'&&LANGUE==='en'&&typeof MANGAS!=='undefined')for(const m of MANGAS)for(const r of m.recettes){const e=r.en;r.sections_fr=r.sections;r.fr_texte=[r.nom,r.en_clair].join(' ');r.en_tags=['pays','saveur','familles','saison','conservation','etiquettes'].flatMap(k=>[].concat(r[k]||[])).map(v=>tr(v)).join(' ');if(!e)continue;Object.assign(r,{nom:e.nom||r.nom,en_clair:e.en_clair||'',resume:e.resume||'',litteral:e.litteral??'',autres_noms:e.autres_noms??'',sections:e.sections,traduite:true});(r.planches||[]).forEach(p=>{if(p.en)p.legende=p.en})}
 /* menu commun à toutes les pages : une rubrique par manga */
 (()=>{const nav=document.getElementById('nav');if(!nav||typeof MANGAS==='undefined')return;
 const T=typeof tr==='function'?tr:s=>s;

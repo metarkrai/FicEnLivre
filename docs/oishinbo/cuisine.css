@@ -63,7 +63,7 @@ body.bloque #defil,body.bloque #haut,body.bloque #rail #bmenu{display:none!impor
 .gl .t{min-width:0;font-size:.88rem;line-height:1.35}.gl .t b{display:block;font-size:1rem;color:var(--sea)}.gl .t span{display:block}.gl .t .d{color:var(--muted)}
 
 /* pays à cocher et grands thèmes repliés */
-#pays{gap:6px;margin-top:8px;flex-wrap:wrap}#pays button{min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
+#pays,#themes-bulles{gap:6px;margin-top:8px;flex-wrap:wrap}#pays button,#themes-bulles button{min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
 #pays button[aria-pressed=true]{border-color:currentColor;font-weight:700;box-shadow:inset 0 0 0 1px currentColor}#pays small{margin-left:5px;color:var(--muted)}
 .choix#pays button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:var(--surface)}
 .themes{margin:0 0 12px}.themes summary{cursor:pointer;list-style:none;font-weight:700;padding:8px 0}.themes summary::-webkit-details-marker{display:none}
@@ -71,6 +71,7 @@ body.bloque #defil,body.bloque #haut,body.bloque #rail #bmenu{display:none!impor
 
 /* dossiers */
 #dcat{gap:6px;margin-top:8px;flex-wrap:wrap}#dcat button{min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
+#themes-bulles button[aria-pressed=true]{border-color:currentColor;font-weight:700;box-shadow:inset 0 0 0 1px currentColor}#themes-bulles small{margin-left:5px;color:var(--muted)}
 #dcat button[aria-pressed=true]{border-color:currentColor;font-weight:700;box-shadow:inset 0 0 0 1px currentColor}
 #dq{min-height:40px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
 #dossiers-lies:not(:empty){margin:8px 0}

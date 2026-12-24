@@ -19,7 +19,7 @@ const dansPays=r=>choixP==='tous'?true:choixP==='divers'?pa(r).some(p=>petits.in
 function maj(){const q=net($('q').value.trim()),base=TOUT.filter(r=>r.type!=='thème'&&dansPays(r));
  boutons($('pays'),[...pays.map(p=>[p,tr(p)+' ('+n[p]+')']),['divers',tr('Autres pays')],['tous',tr('Tous')]],choixP,k=>choixP=k);
  boutons($('genres'),GENRES.map(g=>[g[0],tr(g[1])+' ('+base.filter(r=>genre(r)===g[0]).length+')']),choixG,k=>choixG=k);
- const l=base.filter(r=>genre(r)===choixG&&(!q||net([r.nom,r.japonais,r.romaji,r.anglais,r.francais,r.autres_noms,r.en_clair,r.fr_texte].join(' ')).includes(q))).sort((a,b)=>a.nom.localeCompare(b.nom,LANGUE));
+ const l=base.filter(r=>genre(r)===choixG&&(!q||net([r.nom,r.japonais,r.romaji,r.anglais,r.francais,r.autres_noms,r.en_clair,r.fr_texte,r.en_tags].join(' ')).includes(q))).sort((a,b)=>a.nom.localeCompare(b.nom,LANGUE));
  $('compte').textContent=l.length+(EN?(l.length>1?' entries':' entry'):' entrée'+(l.length>1?'s':''));$('liste').replaceChildren();
  for(const r of l){const a=el('a'),v=el('div','','img'),t=el('div','','t');a.href='./?manga='+M.cle+'#'+r.id;
   if(r.image){const i=el('img');i.src=r.image;i.alt='';i.loading='lazy';v.append(i)}else v.textContent=(r.japonais||r.nom).slice(0,2);
