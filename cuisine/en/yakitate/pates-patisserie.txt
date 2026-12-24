@@ -1,0 +1,5 @@
+nom: Pastry doughs
+en_clair: the basic doughs for tarts, biscuits, choux and puff
+resume: The five basic doughs of home baking.
+## The essentials
+Five doughs cover most home desserts: [[pate-brisee|shortcrust]] (firm tart), [[pate-sablee|pâte sablée]] (crumbly and sweet), [[pate-sucree|pâte sucrée]] (creamed, sturdier), [[pate-feuilletee-rapide|rough puff]] (flaky) and [[pate-a-choux|choux]] (which puffs). The first three take 10 minutes plus a rest in the cold.

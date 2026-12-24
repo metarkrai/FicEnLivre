@@ -1,0 +1,19 @@
+nom: Yakisoba panini
+en_clair: pressed sandwich with fried noodles
+resume: Bread with fried noodles, flattened and grilled like okonomiyaki.
+litteral: fried noodles
+autres_noms: 焼きそばパン
+legendes: A bread pressed hot, like a panini: p.147 | Pressed and grilled panini: p.147
+## Simple recipe
+### Ingredients
+- 4 soft hot dog rolls
+- 300 g pre-cooked yakisoba noodles
+- Cabbage, 150 g thinly sliced pork and yakisoba sauce (brown, sweet and salty)
+
+### Steps
+1. Fry the pork in a hot pan until cooked through, then add the shredded cabbage.
+2. Add the noodles and sauce and fry until almost dry.
+3. Open the rolls, fill generously with noodles, packing them a little with a spoon.
+4. Press each roll hard in the pan and brown both sides before serving.
+## Detailed recipe
+Let the sauce reduce so the bread does not go soggy. Finish with aonori and pickled ginger.
