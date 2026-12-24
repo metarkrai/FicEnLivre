@@ -1,0 +1,9 @@
+nom: German-style mushroom soup
+en_clair: with button mushrooms
+resume: Button mushroom soup, a dish of memories.
+legendes: The soup served
+## The essentials
+Paired with [[kartoffelpuffer|Kartoffelpuffer]] in a German cuisine more delicate than one thinks.
+## Glossary
+- 料理 (りょうり) cooking, dish
+- 思い出 (おもいで) memory

@@ -1,0 +1,8 @@
+nom: Fermented soybeans
+en_clair: shoyu, miso, natto and their cousins
+resume: Shoyu, miso, natto and their cousins.
+litteral: fermented big-bean foods
+## The essentials
+Fermented soybeans give the great Japanese seasonings. [[koji|Koji]] starts most fermentations; [[natto|natto]] uses a bacterium.
+## Technique
+See [[shoyu|soy sauce]], [[miso|miso]], [[natto|natto]], [[tofuyo|tofuyo]].

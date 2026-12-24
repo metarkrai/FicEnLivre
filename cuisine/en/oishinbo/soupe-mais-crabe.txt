@@ -1,0 +1,28 @@
+nom: Corn and crab soup
+en_clair: corn velouté topped with shredded crab
+resume: Corn velouté blended in chicken stock, served with crab meat.
+legendes:  | If making the chicken bone stock |  | Cooking the corn | Sieving, then cooking again | Finishing
+## The essentials
+A stock of blanched carcasses is the base: skimmed and simmered 1 h. The corn is cooked barely covered with stock then blended cold; the crab, cooked separately, tops the bowl.
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+- corn: 2 cobs
+- hanasaki crab: 2 legs
+- chicken carcass stock: 400 ml
+- salt: 1/2 teaspoon
+- pepper: a little
+
+### Steps
+1. Blanch the carcasses, wash them, put back with water, onion, carrot, celery; skim and simmer 1 h.
+2. Cut the corn kernels off with a knife.
+3. Pour in just enough stock to cover the corn; cook until tender, salt lightly.
+4. After cooling, blend with the liquid, sieve, return to the pan adding stock according to the consistency.
+5. Season and serve with the shredded crab.
+## Background
+According to the DS game, the recipe comes from volume 62, the 3rd story of the volume, "文豪のお好み". A grumpy writer criticises a restaurateur every day; Yamaoka cooks crab and corn for him.
+## Tip
+Choosing a very sweet corn (sweet corn type) deepens the sweetness. Aim for a lightly thickened soup.
+## Glossary
+- トウモロコシ corn
+- 蟹 (かに) crab
+- 鶏がら (とりがら) chicken carcass

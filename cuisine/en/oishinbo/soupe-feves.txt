@@ -1,0 +1,27 @@
+nom: Simple broad bean soup
+en_clair: sieved broad bean purée thinned with milk
+resume: Broad beans boiled in salted water, skinned, sieved while hot, thinned with milk.
+legendes:  | Cooking the beans, Cooking the beans further | Sieving the beans |  | Adding the milk to make the soup |  | 
+## The essentials
+The beans cooked in salted water are skinned, simmered and skimmed, then sieved hot; the purée goes back into the liquid, thinned with milk little by little.
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+- broad beans: 20
+- milk: 70 ml
+- salt: a little
+- pepper: a little
+- chives: to taste
+
+### Steps
+1. Cook the beans in salted water, remove the skins.
+2. Put them back in boiling water, simmer and skim.
+3. Sieve while still hot, keep the liquid.
+4. Mix purée and liquid, add the milk little by little, salt, pepper, chives.
+## Background
+According to the DS game, the recipe comes from volume 73, the 1st story of the volume, "東西新聞の危機" (episode 3 of the series). A media magnate vexed by a wasabi maki allies with an enemy of the paper.
+## Tip
+Also use the beans' cooking liquid. Cook the skinned beans barely covered with water so as not to dilute their taste. Passing through a fine [[tamis|sieve]] gives a velvety texture; do it while the beans are hot, or it is sticky.
+## Glossary
+- 空豆 (そらまめ) broad bean
+- スープ soup
+- 牛乳 (ぎゅうにゅう) milk

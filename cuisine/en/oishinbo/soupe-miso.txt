@@ -1,0 +1,23 @@
+nom: Miso soup
+en_clair: broth with fermented soybean paste
+resume: Dashi broth bound with miso.
+autres_noms: お味噌汁
+legendes: The bowl of tofu soup
+## The essentials
+The stock is a [[dashi|dashi]]; the commonest garnish is [[tofu|tofu]].
+
+Reference version: Japanese soybean miso and natural salt, dashi from the heart of male [[katsuobushi|katsuobushi]] (Makurazaki), [[tofu|tofu]] with real nigari.
+## Simple recipe
+### Ingredients
+- 800 ml dashi
+- 50 to 60 g miso, a fermented, salted soybean paste
+- 150 g tofu, a pinch of dried wakame and a little spring onion
+
+### Steps
+1. Heat the dashi with the wakame and the tofu in small dice, to a simmer.
+2. Lower the heat, put the miso in a ladle and thin it little by little with some stock.
+3. Add the spring onion and serve at once in bowls, without letting the soup boil again.
+## Detailed recipe
+Never boil after adding the miso, which loses its fragrance. Mixing two misos gives more depth.
+## Glossary
+- 味噌汁 (みそしる) miso soup
