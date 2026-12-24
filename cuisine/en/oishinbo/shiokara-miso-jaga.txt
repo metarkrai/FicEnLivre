@@ -1,0 +1,23 @@
+nom: Squid shiokara with miso on potatoes
+en_clair: squid shiokara simmered with miso on potatoes
+resume: Shiokara barely simmered with sake and miso, spooned over potato slices.
+legendes:  | Cooking and cutting the potatoes, Making the miso simmer |  | Plating
+## The essentials
+Half-raw squid, a marked smell.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- potatoes: 4
+- miso: 1/2 tablespoon
+- sake: 1/2 tablespoon
+- squid shiokara: 150 g
+
+### Steps
+1. Simmer shiokara, sake and miso on low heat.
+2. Spoon over the potatoes.
+## Background
+According to the DS game, the recipe comes from volume 23, the 4th story of the volume, "おイモな同級生". A conductor and an enka star, former classmates, are linked by a plagiarism affair.
+## Tip
+Simmer the [[ika-kimo-shiokara|shiokara]] with [[miso|miso]], stirring gently, to a creamy consistency. Squid is better half raw.
+## Glossary
+- 塩辛 (しおから) salted preserve
+- じゃが芋 potato

@@ -1,0 +1,12 @@
+nom: Shima-aji
+en_clair: a jack highly prized as sashimi
+resume: A jack highly prized as sashimi.
+litteral: "striped horse mackerel"
+legendes: Shima-aji in a tank | On ice
+## The essentials
+A fish of the jack family, renowned as sashimi (Oshima island is mentioned).
+## Good to know
+Raw or ice-seared fish: risk of [[anisakis|anisakis]]. Ice, vinegar and salt do not kill it.
+## Glossary
+- 縞 (しま) stripe
+- 鯵 (あじ) horse mackerel

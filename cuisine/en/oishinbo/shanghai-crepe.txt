@@ -1,0 +1,36 @@
+nom: Shanghai crêpe
+en_clair: egg crêpe filled with beef soboro and spring onion, rolled
+resume: Savoury crêpe with spread egg, filled with crumbled simmered beef and spring onion.
+legendes:  | Making the beef soboro, Making the crêpe batter, Cooking the batter |  | Filling and rolling the crêpe
+## The essentials
+The minced beef simmers with ginger, sake, shoyu and sugar until the liquid has gone (soboro). The batter rests 1 h; an egg is broken and spread on the setting crêpe, then filled and rolled.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- minced beef: 100 g
+- eggs: 2
+- Japanese leek (negi): 1
+- ginger: 1 piece
+- shoyu: 1 tablespoon
+- sugar: 1.5 tablespoons
+- sake: 1/2 tablespoon
+- sesame oil: 2 teaspoons
+
+Crêpe batter:
+- wheat flour: 100 g
+- eggs: 1
+- milk: 200 ml
+- salt: a little
+
+### Steps
+1. Simmer the beef with ginger, sake, shoyu and sugar until the liquid has gone.
+2. Mix flour, beaten egg, milk, salt; rest 1 h.
+3. In a pan oiled with sesame, pour the batter; when it sets, break an egg and spread it with a knife.
+4. Fill with soboro and spring onion, roll from one edge.
+## Background
+According to the DS game, the recipe comes from volume 85, the 1st story of the volume, "山岡の新人教育！？". A blasé young employee is moved by nothing; Yamaoka looks for a new stimulus.
+## Tip
+Layer the egg on the batter for a soft crêpe. When the egg is nearly set, add the soboro and roll quickly. The crunchy bite of the leek comes through.
+## Glossary
+- クレープ crêpe
+- そぼろ soboro
+- 上海 (シャンハイ) Shanghai
