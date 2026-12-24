@@ -1,0 +1,11 @@
+nom: Sea bream with its skin (tomokawa-ae)
+en_clair: sea bream dressed with its own skin
+resume: Sea bream dressed with its own skin.
+litteral: "sea bream mixed with its own skin"
+## The essentials
+A traditional restaurant starter, with a bracken salad (warabi ohitashi).
+## Technique
+Sea bream is lean and less tasty just after spawning, from April.
+## Glossary
+- 鯛 (たい) sea bream
+- 皮 (かわ) skin
