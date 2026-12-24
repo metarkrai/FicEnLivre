@@ -1,0 +1,6 @@
+nom: Koji
+en_clair: rice, barley or soybeans seeded with a mould
+resume: Rice, barley or soybeans seeded with a mould.
+litteral: grain mould
+## The essentials
+The mould Aspergillus oryzae turns starch and proteins into sugars and amino acids. The base of miso, shoyu, sake and rice vinegar.

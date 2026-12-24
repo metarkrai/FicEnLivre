@@ -1,0 +1,10 @@
+nom: Konnyaku
+en_clair: firm jelly made from the konjac tuber
+resume: Firm jelly made from the konjac tuber.
+litteral: konjac
+## The essentials
+Almost no calories, springy texture. As sashimi, simmered, in oden.
+## Technique
+Blanch to remove the smell.
+## Good to know
+Risk of choking with jellies and large pieces.

@@ -1,0 +1,34 @@
+nom: Toast with kombu tsukudani or grilled nori
+en_clair: buttered bread under simmered kombu, or under shoyu nori
+resume: Two toasts: simmered strips of kombu, or a sheet of grilled nori brushed with shoyu.
+legendes:  | Marinating the kombu | Making the kombu tsukudani |  | Putting the tsukudani on the bread | Making the grilled nori toast
+## The essentials
+The kombu, soaked 10 min, cooks with shoyu and sake on high heat until the liquid has gone. Variant: grilled nori touched with shoyu and laid at once on the buttered bread.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+
+Kombu tsukudani toast:
+- kombu strips: 20 g
+- shoyu: 1 tablespoon
+- sake: 2/3 tablespoon
+- butter: to taste
+- sandwich bread: to taste
+
+Grilled nori toast:
+- nori: 1 sheet
+- shoyu: 1/2 teaspoon
+- butter: to taste
+- sandwich bread: to taste
+
+### Steps
+1. Cook the kombu with shoyu and sake on high heat, stirring, until the liquid has gone.
+2. Lay it on buttered toast.
+3. Variant: brush one side of the nori with shoyu and lay it on the bread at once.
+## Background
+According to the DS game, the recipe comes from volume 18, the 4th story of the volume, "和洋中混淆料理自慢大会". A couple back from Europe, homesick for Japanese cuisine, talk about miso and baguette.
+## Tip
+[[kombu|Kombu]] tsukudani goes on bread that soaks up easily: cook it until no liquid is left.
+## Glossary
+- 昆布 kombu
+- 佃煮 tsukudani
+- トースト toast
