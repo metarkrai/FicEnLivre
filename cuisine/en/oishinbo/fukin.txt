@@ -1,0 +1,7 @@
+nom: Kitchen cloth
+en_clair: Cloth: drying dishes, wrapping tofu, lining the steamer.
+resume: Cloth: drying dishes, wrapping tofu, lining the steamer.
+## The essentials
+Originally for drying dishes; also used to line the steamer under glutinous rice, or to wrap tofu to drain it.
+## Glossary
+- 布巾 (ふきん) cloth

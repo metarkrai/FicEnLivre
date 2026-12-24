@@ -1,0 +1,23 @@
+nom: Fukucha
+en_clair: auspicious tea: roasted black bean and kombu knot
+resume: New Year tea: dry-roasted black bean and a kombu knot in the cup.
+legendes:  | Dry-roasting the black beans, toasting the kombu | Making the fukucha | 
+## The essentials
+Black beans dry-roasted until the skin cracks; 2 cm kombu tied in a knot; hot water poured into the teapot.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- black beans: 50 g
+- kombu: 4 squares of 2 cm
+
+### Steps
+1. Dry-roast the beans until the skin cracks.
+2. Toast the kombu.
+3. Pour hot water over the tea, one bean and one kombu knot per cup.
+## Background
+According to the DS game, the recipe comes from volume 14, the 5th story of the volume, "究極の披露宴" (part one). The duel takes place during a wedding; the groom's master is opposed to banquets.
+## Tip
+Toasting the [[kombu|kombu]] over the flame removes the excess taste of the sea. Adding roasted black beans strengthens aroma and taste: fukucha becomes a real drink and not just a good luck charm.
+## Glossary
+- 福茶 (ふくちゃ) happiness tea
+- 黒豆 (くろまめ) black bean
+- 昆布 kombu

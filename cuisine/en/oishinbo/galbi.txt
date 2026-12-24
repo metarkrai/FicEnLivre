@@ -1,0 +1,8 @@
+nom: Galbi
+en_clair: marinated, grilled beef ribs
+resume: Marinated, grilled beef ribs.
+litteral: ribs
+## The essentials
+Marinade of soy, sugar, garlic, sesame, often pear.
+## Technique
+Cut thin or score so the marinade soaks in.
