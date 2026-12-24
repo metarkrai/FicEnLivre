@@ -1,0 +1,5 @@
+nom: 60-minute bread
+en_clair: quick yeast bread
+resume: Quick yeast bread.
+## The essentials
+Lukewarm dough, more yeast, small pieces.

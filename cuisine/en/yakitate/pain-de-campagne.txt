@@ -1,0 +1,30 @@
+nom: Country bread
+en_clair: large loaf with a thick crust and dense crumb, often with wholemeal or rye
+resume: Rustic loaf of T80 flour and a little rye, thick crust, dense crumb that keeps several days.
+litteral: "country bread"
+autres_noms: miche, round loaf
+legendes: Tasting a country loaf: p.133
+## The essentials
+French pain de campagne is a large round or oval loaf with a thick, dark crust and a dense, slightly tangy crumb. The flour is a light wholemeal (T80), often with 10% rye or wholemeal (T150). It keeps several days.
+## Technique
+The dough is a little firmer and the proof longer than for a baguette. Sourdough gives acidity and keeping quality; with yeast you get a quicker version. The loaf is scored a few times and baked with steam (see [[vapeur-four|oven steam]] and [[coups-de-lame|scoring]]).
+## Good to know
+Country bread is cut thick and suits open sandwiches and soups. It stales more slowly than a baguette. Wholemeal flour absorbs more water: add some if needed.
+## Simple recipe
+### Ingredients (1 loaf of about 800 g)
+- 400 g T80 flour and 50 g rye flour
+- 300 g lukewarm water
+- 9 g fine salt
+- 5 g dried yeast (or 15 g fresh)
+- a little flour for dusting
+
+### Steps
+1. Mix flours, yeast and water, rest 20 minutes, add the salt, then knead 10 minutes.
+2. Proof 1 h 30 to 2 h at room temperature, until doubled.
+3. Knock back, shape a tight ball and set it, seam up, in a floured basket.
+4. Proof 1 hour, turn out onto a tray and score a crosshatch.
+5. Preheat to 230 °C conventional (210 °C fan) with an empty tray at the bottom. Pour a glass of water into it when loading.
+6. Bake 40 to 45 minutes conventional (35 to 40 minutes fan) to a dark crust; the loaf sounds hollow when tapped underneath. Cool on a rack.
+## Glossary
+- パン・ド・カンパーニュ country bread
+- ライ麦 (らいむぎ) rye

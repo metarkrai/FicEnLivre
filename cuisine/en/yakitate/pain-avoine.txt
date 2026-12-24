@@ -1,0 +1,18 @@
+nom: Oat bread
+en_clair: rustic bread with oat flakes
+resume: Rustic bread with oat flakes.
+legendes: Ears of oats, rich in nutrients: p.33
+## Simple recipe
+### Ingredients
+- 400 g T65 flour and 100 g oat flakes
+- 350 ml water
+- 10 g salt, 15 g honey and 5 g dried yeast
+
+### Steps
+1. Pour some of the water, very hot, over the oats and let them swell 30 minutes.
+2. Add the flour, the rest of the water, honey, salt and yeast, then knead.
+3. Proof once, shape the loaf, then proof again under a cloth.
+4. Bake 35 minutes at 220 °C conventional oven (200 °C fan), until the base sounds hollow when tapped.
+## Detailed recipe
+For a taller crumb with flakes, add a tablespoon of powdered wheat gluten (see [[gluten|gluten]]).
+Toasting the flakes before soaking strengthens the nutty flavour.

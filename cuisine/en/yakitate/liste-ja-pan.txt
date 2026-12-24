@@ -1,0 +1,56 @@
+nom: List of all the Ja-pan
+en_clair: all of Azuma's numbered breads and the match breads
+resume: Reference list of all the numbered Ja-pan (1 to 61) and the match breads, including those too fanciful to have a real recipe.
+## The essentials
+Ja-pan are the "Japanese" breads invented by Azuma, numbered. Those marked ※ were sold by the industrial bakery Yamazaki. "Gag" breads (mountain-shaped naan, "destroyed" bread) have a line here but no recipe.
+## Technique
+The numbered Ja-pan, in order:
+- 1: soy milk sandwich loaf ※ — [[pain-lait-de-soja|soy milk bread]] (volume 1)
+- 2: bread baked in a rice cooker — [[pain-autocuiseur|rice cooker bread]] (volume 2)
+- 3: sesame microwave bread — [[pain-micro-ondes|microwave bread]] (volume 9)
+- 8: green turtle bread (spinach, matcha, mugwort), glazed with starch syrup ※ — [[pain-vert-matcha|green matcha bread]] (volume 5)
+- 9: taiyaki made of bread — [[taiyaki|taiyaki]] (volume 9)
+- 10: diet bread with soaked hard grains — [[ja-pan-10|Ja-pan 10]] (volume 7)
+- 12: scalded-dough chocolate cornet ※ — [[choco-cornet|chocolate cornet]] (to be checked)
+- 15: self-digested millet bread (no details)
+- 16: unfermented bread, naan shaped like Mount Fuji (gag, no entry) (volume 1)
+- 17: margarine roll
+- 21: sprouted wheat flour castella, with no sugar or salt — [[pain-castella|castella bread]] (volume 8)
+- Lu-Pan 3 (Suwabara, Monaco Cup): gingerbread with 34 ingredients — [[pain-d-epices-kai|Kai gingerbread]] (volume 8)
+- 22: kamaboko bread — [[pain-kamaboko|kamaboko bread]] (volume 10)
+- 24 / 24 "Kai": goat butter baguette with no cow's milk — [[pain-beurre-chevre|goat butter bread]] (volume 2)
+- 28: scalded-dough cream bread — [[pain-a-la-creme|cream bread]] (to be checked)
+- 32: wasabi sandwich loaf against mould — [[pain-wasabi|wasabi bread]] (volume 3)
+- 43: 324-layer croissant ※ — [[croissant-324|croissant]] (volume 1)
+- 44: the "strongest of all" bread, baked on petalite — [[ja-pan-44|Ja-pan 44]] (volumes 5-6)
+- 51: garlic bread with silk powder — [[ja-pan-51|Ja-pan 51]] (mentioned in volume 11); 51 "Kai": black bread with eel, black beans and nori — [[ja-pan-51|Ja-pan 51]] (volume 11 p.152-180); Kayser's blue bread — [[pain-myrtille-yaourt|blueberry yoghurt bread]] (volume 11)
+- 54: anpan; 55: scalded-dough anpan with grandmother's anko — [[anpan|anpan]] (volume 1)
+- 56: rice bran croissant (anime only); 56 "Kai": bamboo charcoal croissant ※ (anime only)
+- 57: "kabukiage" bread, made from unsold hard bread, fried — [[kabukiage-pain|fried stale bread]] (volume 2)
+- 58: sushi-style melon pan (biscuit dough apart); 58 "Kai": chocolate chip or strawberry melon pan ※ — [[melon-pan-japan-58|melon pan sushi]] (volumes 3-4)
+- 59: okonomiyaki sandwich pressed on a griddle (the panini idea) — [[sando-okonomiyaki|okonomiyaki sandwich]], [[panini-yakisoba|yakisoba panini]] (volume 4)
+- 60: double-gluten mochi bread (washed dough) — [[pain-double-gluten|double gluten bread]] (volume 6)
+- 61: hemp doughnut, Monaco Cup final (volume 14) — [[donut-chanvre|hemp doughnut]]
+## Good to know
+Monaco Cup final, second match (volume 13): Kawachi's Tartary buckwheat sandwich loaf, "Liberation" — [[pain-liberation|Liberation bread]]; Spencer's miso bread on a stick, "Alexandria" — [[pain-alexandrie|Alexandria bread]]
+
+Third match (volume 14): Shadow's fried sticky rice bagel — [[bagel-go-gel|Go-gel bagel]]; Azuma wins with his Ja-pan 61
+
+Breads of the "Yakitate!! 25" matches (one per region):
+- Ōma: chawanmushi-style sea urchin bread (volume 15, p.116-188) — [[pain-oursin|sea urchin bread]]; against it, Tsubozuka's seared tuna tart — [[pate-nid-d-abeille|honeycomb dough]]
+- Saito: mango and fleur de sel haniwa bread (volume 16) — [[pain-haniwa|haniwa bread]]; against it, CMAP's mango curry bread — [[curry-pan-mangue|mango curry bread]]
+- Outside the contest (volume 16): Kanmuri's udon with grandfather's flour — [[udon-foule|trodden udon]]
+- Ōmagari: twisted leek bread, white of leek and double fondue — [[pain-poireau|leek bread]] (volumes 16-17), against Suwabara's twisted bread; shapings: [[faconnage-tordu-fendu|twisted and split shaping]]
+- Shinanomachi: jam match (volumes 17-18) — [[confiture-pain|jams for bread]], [[rhubarbe|rhubarb]]
+- Uppurui (Shimane): nori bread, lost by Azuma — [[nori-cola|nori cola]], [[rouleau-printemps-nori|nori spring roll]] (volume 18)
+- Gero: dwarf bamboo leaf bread, three times — [[pain-sasa|bamboo leaf bread]]
+- Higashi-son (Okinawa): cutlet sandwich, Kawachi against Katsuo — [[katsu-sando|katsu sando]], [[kaisersemmel|Kaisersemmel]] (volume 20)
+- Iyo: loquat honey cake (original version) — [[pancake-shiratamako|shiratamako pancake]] (volume 21)
+- Chitose: takoyaki bread — [[pain-takoyaki|takoyaki bread]] (volumes 21 and 22)
+- Tomiura: loquat tart — [[tarte-biwa|loquat tart]] (volume 22)
+- Nōu: miso bread — [[pain-miso|miso bread]]
+- Tsukuba (volume 23): Azuma's koppe pan (volumes 23-24) — [[koppe-pan|koppe pan]], [[farine-ebouillantee|scalded flour]]; against it, Meister's [[pastis-landais|pastis landais]]-style French toast
+- Egyptian Ja-pan, to convince the great-uncle (volume 25) — [[pain-egypte|Egyptian bread]]
+- The final "true Ja-pan": square yam and sesame spiral bread (volumes 25-26) — [[pain-igname|yam bread]]
+- After the final, against global warming: small flour and water bread matured in the cold (volume 26) — [[pain-farine-eau|flour and water bread]]
+The breads of volume 21 (snake pizza, pancakes, galettes) carry no Ja-pan number in the manga as read.

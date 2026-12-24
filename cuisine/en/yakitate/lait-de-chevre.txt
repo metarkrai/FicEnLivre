@@ -1,0 +1,15 @@
+nom: Goat's milk
+en_clair: goat's milk replacing cow's milk in bread dough
+resume: Goat's milk can replace cow's milk in bread dough, but it is not safe for people allergic to cow's milk.
+litteral: "goat's milk"
+legendes: Fat globules in goat's milk are smaller: p.44 | Milking a goat: p.41
+## The essentials
+In bread dough, goat's milk replaces cow's milk in equal quantity. The dough stays soft and the bread takes on a slight tang.
+## Technique
+Warm it only slightly, to about 30 °C like cow's milk, so as not to strain the yeast. Goat butter can be bought ready-made and goes in at the end of kneading (see [[pain-beurre-chevre|goat butter bread]]).
+## Good to know
+Goat's milk is not an alternative for cow's milk allergy: its proteins are very similar, and 90 to 95% of people allergic to cow's milk also react to goat's milk. Lactose intolerance is a different problem from allergy. For an allergic person, make the bread without dairy, with water and oil, after medical advice.
+## Glossary
+- 山羊 (やぎ) goat
+- ミルク milk
+- バター butter

@@ -1,0 +1,26 @@
+nom: Sponge method: two-stage fermentation
+en_clair: part of the flour ferments for a long time before the final kneading
+resume: Flour, water and yeast first ferment alone, barely kneaded, for a very soft bread.
+litteral: "intermediate dough method"
+autres_noms: sponge method, sponge and dough
+legendes: The covered bowl fermenting at length: p.67 | The dough turned into a sponge: p.68 | A very slack dough: p.69
+## The essentials
+Most of the flour is first mixed with water and yeast, barely kneading, and left to ferment a long time. The dough becomes full of holes like a sponge. The other ingredients are then added and it is kneaded.
+## Technique
+- **Why**: fermentation proceeds alone, with no salt or butter to slow it; the crumb is softer and the bread stales more slowly.
+- **The risk**: the bigger the sponge, the more water it holds. At 80% of the flour, as in the manga, the dough may become too soft to shape; 60 to 70% is safer.
+- **Rest before shaping**: Azuma waits for the dough to "dry" a little after kneading (a short floor time).
+## Simple recipe
+### Ingredients
+- Sponge: 210 g T65 flour, 135 g lukewarm water, 2 g dried yeast
+- Final dough: 90 g flour, 60 g milk, 20 g sugar, 6 g salt, 1 g dried yeast, 25 g soft butter
+
+### Steps
+1. Mix the sponge ingredients just until no dry flour remains, then cover the bowl.
+2. Ferment about 3 hours at around 25 °C, until tripled and full of bubbles.
+3. Add the sponge to the final dough ingredients, except the butter, and knead 5 minutes.
+4. Work in the butter and knead 8 more minutes, until smooth and very supple.
+5. Rest 30 minutes, divide in three, shape and place in a buttered loaf tin.
+6. Proof about 1 hour, then bake 30 to 35 minutes at 180 °C conventional oven (160 °C fan).
+## Glossary
+- 中種 (なかだね) intermediate dough, the "sponge"

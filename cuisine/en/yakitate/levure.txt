@@ -1,0 +1,8 @@
+nom: Baker's yeast
+en_clair: fungus that raises the dough
+resume: A microscopic fungus that produces gas in the dough and raises it.
+autres_noms: dried yeast, fresh yeast
+## The essentials
+Saccharomyces cerevisiae. Fresh, active dried or instant.
+## Technique
+Water that is too hot kills it: it dies around 50 °C and is happiest around 27 to 28 °C. Salt slows it, so do not put it in direct contact with the yeast in the bowl. Dried yeast weighs about a third as much as fresh: 4 g dried replaces 10 to 12 g fresh.
