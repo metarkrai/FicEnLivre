@@ -1,0 +1,31 @@
+nom: Scallop rice
+en_clair: rice cooked in dashi with scallops grilled at the end
+resume: Rice steamed with a light shoyu dashi, crowned with sake-shoyu glazed scallops.
+legendes:  | Making and straining the dashi |  |  | Steaming the rice, Mixing rice and scallops | Grilling the scallops
+## The essentials
+Rice drained for an hour cooks in a steamer container with kombu and bonito dashi. The scallops, brushed with sake-shoyu and grilled, are laid on 5 min before the end.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- scallops: 2
+- kombu: 10 cm
+- dried bonito (katsuobushi): 20 g
+- shoyu: 10 ml
+- raw rice: 2 gō (1 gō = 180 ml of rice)
+
+Sauce:
+- shoyu: 1/2 tablespoon
+- sake: 1/2 tablespoon
+
+### Steps
+1. Make the dashi: kombu removed before boiling, bonito added off the heat, strained.
+2. Steam the rice with the seasoned dashi.
+3. Brush the scallops with sake-shoyu and grill.
+4. Lay them on the cooked rice and finish with 5 min of steam.
+## Background
+According to the DS game, the recipe comes from volume 86, the 4th story of the volume, "究極の結婚衣裳". A wedding dress designer worries about his son's future path, and Yamaoka takes the boy to Okaboshi's.
+## Tip
+The key is cooking the scallops: just set the surface. Lay them on the rice just before the end of steaming and give a last burst of steam, by instinct.
+## Glossary
+- 帆立飯 (ほたてめし) scallop rice
+- 蒸す (むす) to steam
+- 出汁 (だし) dashi
