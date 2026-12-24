@@ -1,0 +1,40 @@
+nom: Pork sautéed with whisky
+en_clair: pork sautéed with soy sauce and whisky, with onion, tomato and mushrooms
+resume: Pork sautéed with soy sauce and whisky, with onion, tomato and shiitake.
+litteral: whisky sautéed pork
+legendes:  | Pork sautéed in two pans | Preparing the meat, Cutting the ingredients | Making the sautéed pork | Making the topping | Plating
+## The essentials
+Thinly sliced pork sautéed briskly with onion, tomato and shiitake, seasoned with soy sauce and [[whisky|whisky]]: the alcohol flavours the meat and binds the sauce. The dish gives off a strong smell of onion and tomato, which explains why the pan used must never serve for eggs (see [[oeuf-frais|fresh egg]]).
+## Simple recipe
+### Ingredients
+- 250 g thinly sliced pork (shoulder or loin)
+- 1 sliced onion, 1 tomato in wedges and 4 sliced fresh shiitake
+- 1 tablespoon [[shoyu|shoyu]] and 2 tablespoons [[whisky|whisky]]
+- 1 tablespoon neutral oil
+
+### Steps
+1. Heat the oil on high heat in a large pan and sear the pork 2 minutes, separating it with chopsticks.
+2. Add onion and shiitake and sauté another 2 minutes, until the onion turns translucent.
+3. Pour in the whisky, let it evaporate while scraping the bottom, then add the soy sauce.
+4. Add the tomato last, stir 1 minute only so it stays in pieces, and serve at once.
+## The DS game version
+The game scores the white fat of the pork so the meat does not shrink, salts and peppers, sears it to 80 %, then turns and flambés it with a little whisky. The garnish is cooked separately: onion, shiitake and peeled tomato in 2 cm dice, flambéed with a dash of whisky, seasoned with a little shoyu and served over the pork.
+
+### DS game quantities (recipe no. 67, serves 2)
+- pork loin: 2 slices
+- onion: 1/4
+- tomato: 1
+- shiitake: 2
+- whisky: 1/2 tablespoon
+- whisky: 1 tablespoon
+- shoyu: 2/3 tablespoon
+- salt: a little
+- pepper: a little
+- oil: 1/2 tablespoon
+- oil: 1 tablespoon
+## Tip
+Pouring in alcohol and letting the flame into the pan to drive off the alcohol: that is [[cuissons-et-feu|flambéing]], which gives taste and fragrance. One turn of the bottle is enough. Watch out for the flames.
+## Glossary
+- 豚肉 (ぶたにく) pork
+- 炒める (いためる) to sauté
+- 玉ねぎ (たまねぎ) onion

@@ -1,0 +1,8 @@
+nom: Potato masher
+en_clair: Press for potatoes.
+resume: Press for potatoes.
+## The essentials
+The potato comes out through the little holes when pressed; try several pressures to find your preferred texture.
+## Glossary
+- マッシャー masher
+- マッシュポテト mashed potato
