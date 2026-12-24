@@ -13,15 +13,15 @@ saveur: salé
 familles: volaille
 type: plat
 etiquettes: poulet, lotus, argile, four, insolite
-tome: 5
-chapitre: 40
+tome: 5, 20
+chapitre: 40, 181
 episode: 
 image: t05-kojiki-dori-g1.jpg
-planches: t05-kojiki-dori-g1.jpg | Casser la croûte au marteau ; t05-kojiki-dori-g2.jpg | Le poulet dans les feuilles de lotus
+planches: t05-kojiki-dori-g1.jpg | Casser la croûte au marteau ; t05-kojiki-dori-g2.jpg | Le poulet dans les feuilles de lotus; t20-kojiki-croute.jpg | La boule d'argile cuite : p.79; t20-kojiki-marteau.jpg | Ouvrir au maillet : p.80; t20-kojiki-ouvert.jpg | Le poulet dans ses feuilles : p.80; t20-kojiki-marinade.jpg | La marinade : p.82; t20-kojiki-farce.jpg | La farce sautée : p.82; t20-kojiki-farcir.jpg | Farcir le poulet : p.82; t20-kojiki-lotus.jpg | Envelopper de lotus : p.82
 statut: à vérifier
 resume: Poulet farci, enveloppé de feuilles de lotus et de glaise, cuit longuement puis cassé au marteau.
 note_interne: 
-sources: 
+sources: https://www.maff.go.jp/j/pr/annual/pdf/toriryouri.pdf
 verification: 
 
 ## L'essentiel
@@ -46,6 +46,9 @@ La croûte doit être parfaitement étanche, sans fissure, sinon le jus s'échap
 
 ## Recette détaillée
 Les durées viennent d'une recette de four domestique : à la braise, il faut compter plus de temps et de patience. La croûte de pâte n'est pas à manger (trop salée) : c'est un moule de cuisson.
+
+## La version du tome 20
+Le poulet entier marine dans un mélange de sauce hoisin (haisen), de soja chinois foncé, d'huile d'huître et de vin de Shaoxing. La farce, hachée très fin puis sautée, réunit poireau, poivron vert, daitōsai (légume saumuré proche du zāsai), gras de porc, shiitake séché et gingembre. Emballé dans des feuilles de lotus puis dans une épaisse couche de glaise, il cuit au four 1 heure à feu vif puis 5 heures à feu doux, et s'ouvre au maillet. Ces durées sont celles d'un four de restaurant : à la maison, vérifiez que le cœur atteint 75 °C pendant 1 minute au moins.
 
 ## Repères
 Plat d'origine chinoise (région de Hangzhou), dont la légende dit qu'un mendiant, ayant volé une poule, l'aurait cuite enrobée de boue et de feuilles de lotus.

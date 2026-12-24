@@ -13,8 +13,8 @@ saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: insolite
-tome: 6, 35, 98
-chapitre: 48
+tome: 6, 35, 98, 20
+chapitre: 48, 186
 episode: 
 image: 
 statut: à vérifier
@@ -30,3 +30,6 @@ Tranches fines, avec daikon.
 
 ## À savoir
 La qualité dépend de la date de pêche du mulet : les œufs des mulets pris en octobre-novembre (Nagasaki) ou novembre-décembre (Taïwan) sont fins, ceux d'un mulet trop mûr, plus gros et plus grossiers. Un substitut peu coûteux : [[ika-kimo-shiokara]], le foie de calmar salé. Voir aussi [[oeufs-de-poisson]].
+
+## Au tome 20
+Grillée légèrement puis pilée au mortier, la poutargue sert de chapelure salée autour d'une huître nappée d'une sauce au sanshō ([[kaki-grilles]]).

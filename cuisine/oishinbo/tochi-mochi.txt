@@ -1,0 +1,54 @@
+nom: Tochi-mochi (mochi au marron du Japon)
+japonais: 栃餅
+litteral: gâteau de riz au marron du Japon
+romaji: tochi-mochi
+anglais: horse chestnut mochi
+francais: 
+en_clair: riz gluant pilé avec des marrons du Japon longuement débarrassés de leur amertume
+autres_noms: トチ餅
+theme: wagashi
+liens: mochi,wagashi
+pays: Japon
+saveur: sucré
+familles: confiserie,riz
+type: plat
+etiquettes: mochi,cendre,tradition,montagne
+tome: 20
+chapitre: 187
+pages: 214-219
+episode: 
+image: t20-tochimochi-assiette.jpg
+planches: t20-tochimochi-assiette.jpg | Tochi-mochi : p.214; t20-tochi-fruits.jpg | Marrons du Japon sur la branche : p.217; t20-tochi-rincer.jpg | Peler et rincer : p.217; t20-tochi-cendre.jpg | Tremper avec la cendre : p.218; t20-tochi-piler.jpg | Cuire puis piler : p.218
+statut: à vérifier
+resume: Une douceur de montagne qui demande plus d'une semaine pour ôter l'amertume des marrons.
+note_interne: Recette maison à partir de tochi déjà désamérisés : la préparation complète n'est pas reprise en recette. Méthode apprise à Miyama-sō (Kyoto) selon le manga.
+sources: https://www.pref.saitama.lg.jp/documents/4521/602357.pdf ; https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/tochi_mochi_tottori.html ; https://www.bepal.net/archives/749192 ; https://www.sante.fr/marrons-et-chataignes-ne-pas-les-confondre-pour-eviter-les-intoxications
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: hiver
+conservation: les marrons se gardent séchés
+
+## L'essentiel
+Le marron du Japon (tochi) est très amer tel quel. On le transforme pourtant en un mochi brun au goût profond, ici offert en fin de repas comme le symbole d'une cuisine patiente.
+
+## Technique
+Dans le manga : marrons séchés trempés 2 à 3 jours, pelés dans de l'eau à 60 °C, rincés environ 5 jours à l'eau courante, réchauffés plusieurs fois dans de l'eau à 80 °C sans jamais bouillir, puis mêlés à une bouillie de cendre de chêne et gardés au chaud un jour et une nuit. La cendre lavée, on les mêle à environ deux fois leur poids de riz gluant, on cuit à la vapeur et on pile.
+
+## À savoir
+N'essayez jamais avec le marron d'Inde de nos parcs : c'est une autre espèce, toxique. Achetez des tochi déjà préparés (あく抜き済み, épiceries japonaises ou en ligne).
+
+## Recette simple
+### Ingrédients
+- 300 g de riz gluant (mochigome)
+- 100 g de marrons tochi déjà désamérisés
+- fécule pour façonner, pâte de haricots rouges ou soja grillé en poudre (kinako) avec du sucre
+
+### Étapes
+1. Faites tremper le riz une nuit, puis égouttez-le.
+2. Cuisez-le à la vapeur avec les marrons environ 40 minutes, jusqu'à ce que le grain s'écrase entre les doigts.
+3. Pilez (ou pétrissez au robot à crochet) jusqu'à obtenir une pâte lisse.
+4. Façonnez avec les mains farinées de fécule et enrobez de haricots rouges ou de kinako.
+
+## Lexique
+- 栃の実 (とちのみ) marron du Japon
+- 灰 (はい) cendre
+- あく amertume à éliminer

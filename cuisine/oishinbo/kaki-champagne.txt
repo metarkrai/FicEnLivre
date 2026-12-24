@@ -1,0 +1,53 @@
+nom: Huîtres au champagne
+japonais: 牡蠣のシャンパン蒸し
+litteral: huîtres à la vapeur de champagne
+romaji: kaki no shanpan-mushi
+anglais: champagne oysters
+francais: huîtres chaudes au champagne
+en_clair: huîtres pochées doucement au champagne, sauce au beurre et passage sous le gril
+autres_noms: 
+theme: 
+liens: kaki-grilles,kaki-cru
+pays: France
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: huître,champagne,beurre,gril,fête
+tome: 20
+chapitre: 185,186
+pages: 168-169, 191
+episode: 
+image: t20-champagne-verser.jpg
+planches: t20-champagne-verser.jpg | Le champagne sur les huîtres : p.168; t20-champagne-echalote.jpg | L'échalote dans la sauce : p.168; t20-champagne-jus.jpg | Ajouter le jus des huîtres : p.169; t20-champagne-four.jpg | Passer sous le gril : p.169; t20-champagne-plat.jpg | Les huîtres au champagne : p.169; t20-huitre-caviar.jpg | Crème à l'orange et caviar : p.191
+statut: à vérifier
+resume: Huîtres à peine chauffées au champagne, sauce montée au beurre, gril bref.
+note_interne: Le manga utilise des huîtres plates belons. La version à l'orange et au caviar vient du chapitre 186.
+sources: https://www.spar.be/fr/print/pdf/node/3023 ; https://www.elle.be/fr/?p=303733 ; https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/norovirus.html
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: hiver
+conservation: 
+
+## L'essentiel
+On arrose les huîtres de champagne, on les tiédit à feu doux, puis leur jus rejoint une sauce à l'échalote montée au beurre. Elles retournent dans leur coquille et passent un instant sous le gril. Une variante remplace la sauce par une crème à l'orange surmontée de caviar.
+
+## Technique
+Ne pas faire bouillir les huîtres : elles durcissent. Le gril ne sert qu'à colorer le dessus.
+
+## À savoir
+Une huître à peine tiédie reste crue pour les microbes : servez ce plat ainsi seulement avec des huîtres vendues pour être mangées crues, et pas aux personnes fragiles. Sinon, cuisez-les à 85-90 °C à cœur pendant 90 secondes au moins.
+
+## Recette simple
+### Ingrédients (12 huîtres)
+- 12 huîtres plates ou creuses
+- 100 ml de champagne
+- 1 échalote hachée très finement
+- 50 ml de crème liquide, 30 g de beurre, quelques gouttes de citron
+
+### Étapes
+1. Ouvrez les huîtres, réservez la chair et les coquilles creuses, filtrez leur jus.
+2. Faites chauffer doucement la chair dans le champagne, puis retirez-la.
+3. Ajoutez l'échalote et le jus filtré, faites réduire, puis incorporez la crème, le beurre et le citron.
+4. Replacez les huîtres dans les coquilles, nappez, puis passez 2 à 3 minutes sous le gril chaud.
+
+## Recette détaillée
+Variante : chauffez brièvement l'huître dans vin blanc et fumet de poisson, réduisez, ajoutez crème et jus d'orange, posez un peu de caviar et une pluche de cerfeuil.

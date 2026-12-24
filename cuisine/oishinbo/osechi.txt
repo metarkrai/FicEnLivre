@@ -13,11 +13,11 @@ saveur: sucré, salé
 familles: cuisine
 type: thème
 etiquettes: nouvel an, jūbako, conservation, fête
-tome: 10
-chapitre: 86
+tome: 10, 20
+chapitre: 86, 187
 episode: 88
-image: 
-planches: 
+image: t20-osechi-luxe.jpg
+planches: t20-osechi-luxe.jpg | Une boîte de luxe : p.203; t20-osechi-jubako.jpg | Les boîtes empilées : p.205
 statut: à vérifier
 resume: Plats préparés à l'avance, mijotés ou marinés, rangés dans des boîtes laquées : chacun porte un souhait pour l'année.
 note_interne: Le chapitre parle surtout du kuromame ; une scène montre un osechi « de daimyō d'Edo » fait de cuisse de grue et de tortue, évoqué à titre d'anecdote (viande de grue interdite aujourd'hui, d'après le personnage).
@@ -32,6 +32,9 @@ Les osechi sont les plats préparés avant le Nouvel An, entassés dans des boî
 - Conservation : sucre, sel, vinaigre et cuisson longue remplacent le froid ; on laisse refroidir complètement avant de fermer la boîte.
 - Rangement : les plats sont séparés par des feuilles de bambou ou des feuilles décoratives pour que les saveurs ne se mêlent pas.
 - Plat phare : le [[kuromame]], dont le procédé en cinq jours occupe le chapitre.
+
+## Au tome 20
+Deux visions s'opposent : des boîtes de luxe (gratin de langouste, canard laqué, ormeau, foie gras, truffe, caviar, poutargue, jambon cru) et l'osechi traditionnel. La question posée : aligner des produits chers suffit-il si le sens de la fête se perd ?
 
 ## Repères
 Les osechi portent des souhaits (santé, abondance, longévité) selon les plats. On les accompagne généralement d'une soupe de [[zoni]] et de [[mochi]] le matin du Nouvel An.

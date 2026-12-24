@@ -1,0 +1,49 @@
+nom: Ochazuke au zāsai
+japonais: ザーサイのお茶漬け
+litteral: riz au thé au zāsai
+romaji: zāsai no ochazuke
+anglais: zha cai tea rice
+francais: 
+en_clair: riz arrosé de thé chaud, garni de fines tranches de légume saumuré chinois
+autres_noms: zha cai, ザーサイ, 榨菜
+theme: 
+liens: kojiki-dori
+pays: Japon
+saveur: salé
+familles: riz,condiment
+type: plat
+etiquettes: riz,thé,pickles,fin de repas
+tome: 20
+chapitre: 178
+pages: 22-25
+episode: 
+image: t20-zasai-bol.jpg
+planches: t20-zasai-bol.jpg | Riz et tranches de zāsai : p.23; t20-zasai-manger.jpg | Le bol arrosé de thé : p.25
+statut: à vérifier
+resume: Après un banquet, un bol de riz, quelques tranches de zāsai et du thé brûlant du Yunnan.
+note_interne: Le manga présente le zāsai comme un ingrédient de cuisine en Chine plutôt que comme un pickle mangé tel quel : non vérifié, non repris comme fait.
+sources: https://delishkitchen.tv/curations/7101
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: 
+conservation: 
+
+## L'essentiel
+Un bol de riz chaud, quelques tranches fines de zāsai (tige renflée d'une moutarde chinoise, salée et épicée), et du thé versé par-dessus. C'est le plat qui l'emporte à la fin d'un banquet : après des mets très riches, le croquant, le piquant du légume et le parfum du thé reposent le palais.
+
+## Technique
+Le zāsai se coupe très fin et se rince brièvement s'il est trop salé. Le thé doit être brûlant : il réchauffe le riz et libère le parfum des épices du légume. Dans le manga, c'est un thé du Yunnan, au parfum marqué.
+
+## Recette simple
+### Ingrédients
+- 1 bol de [[riz]] japonais cuit (environ 150 g)
+- 20 g de zāsai en bocal ou en sachet (épiceries asiatiques), émincé très finement
+- 200 ml de thé chaud du Yunnan (un thé noir ou pu-erh), infusé léger
+
+### Étapes
+1. Rincez rapidement le zāsai s'il est très salé, pressez-le puis coupez-le en tranches aussi fines que possible.
+2. Remplissez un bol de riz chaud et disposez les tranches de légume sur le dessus.
+3. Versez le thé brûlant autour du riz et mangez aussitôt, avant que les grains ne gonflent.
+
+## Lexique
+- 榨菜 (ザーサイ) zha cai, moutarde à tige saumurée
+- お茶漬け (おちゃづけ) riz au thé

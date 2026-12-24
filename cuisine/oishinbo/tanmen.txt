@@ -1,0 +1,48 @@
+nom: Tanmen (ramen aux légumes sautés)
+japonais: タンメン
+litteral: nouilles en soupe
+romaji: tanmen
+anglais: tanmen
+francais: 
+en_clair: bol de nouilles en bouillon clair salé, couvert de légumes sautés au wok
+autres_noms: 
+theme: nouilles
+liens: nouilles,cuissons-et-feu
+pays: Japon
+saveur: salé
+familles: nouilles,légume
+type: plat
+etiquettes: nouilles,wok,légumes
+tome: 20
+chapitre: 186
+pages: 183-186
+episode: 
+image: t20-tanmen-bol.jpg
+planches: t20-tanmen-bol.jpg | Le bol de tanmen : p.186; t20-tanmen-garnir.jpg | Verser les légumes : p.186
+statut: à vérifier
+resume: Les nouilles cuisent à part ; les légumes sautés à feu très vif reçoivent le bouillon dans le wok.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/266013555533283666 ; https://macaro-ni.jp/50278
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: 
+conservation: 
+
+## L'essentiel
+Le tanmen est un bol de nouilles en bouillon clair au sel, sous une montagne de légumes. Les nouilles cuisent à part ; les légumes sont saisis dans un wok très chaud, puis le bouillon est versé directement dedans avant de rejoindre le bol.
+
+## Technique
+Verser le bouillon dans le wok brûlant le fait jaillir en vapeur et mêle au liquide le goût grillé du sauté. Les légumes restent croquants.
+
+## Recette simple
+### Ingrédients (2 personnes)
+- 2 portions de nouilles chinoises fraîches
+- 60 g de porc émincé, 100 g de chou, 1/4 d'oignon, 1/3 de carotte, 3 g de champignons noirs secs
+- 600 ml d'eau, 1 cuillère à soupe de saké, 1/2 cuillère à café de sel, 2 de bouillon de volaille en poudre
+- huile de sésame, poivre
+
+### Étapes
+1. Réhydratez les champignons noirs et coupez tous les légumes à la même épaisseur.
+2. Saisissez le porc dans le wok très chaud, puis les légumes, brièvement.
+3. Versez l'eau et les assaisonnements sur le sauté, portez à ébullition et écumez 2 minutes.
+4. Pendant ce temps, cuisez les nouilles à part, égouttez-les dans les bols.
+5. Versez bouillon et légumes dessus, poivrez.

@@ -1,0 +1,44 @@
+nom: Les crabes du Japon et d’Asie
+japonais: 蟹
+litteral: crabe
+romaji: kani
+anglais: crabs
+francais: crabes
+en_clair: matsuba, watarigani, crabe poilu de Shanghai, crabe de palétuvier
+autres_noms: 
+theme: 
+liens: crabe-saute-douchi
+pays: Japon
+saveur: salé
+familles: coquillage
+type: thème
+etiquettes: crabe,saison,hiver
+tome: 20
+chapitre: 183
+pages: 122-133
+episode: 
+image: t20-crabe-matsuba.jpg
+planches: t20-crabe-matsuba.jpg | Matsuba-gani : p.123; t20-crabe-watari.jpg | Watarigani : p.124; t20-crabe-pince.jpg | La pince du mud crab : p.132; t20-crabes-cuits.jpg | Trois crabes cuits : p.131; t20-crabe-shanghai.jpg | Le crabe de Shanghai : p.132
+statut: à vérifier
+resume: Quatre crabes comparés : chacun a ses partisans.
+note_interne: Le crabe ivre (酔蟹, crabe cru mariné à l'alcool) est montré : aucune recette, risque parasitaire (douve pulmonaire).
+sources: https://www.fsc.go.jp/sonota/hazard/H22_29.pdf ; https://www.hokeniryo.metro.tokyo.lg.jp/documents/d/hokeniryo/2025-04-21-102629-509
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: automne,hiver
+conservation: 
+
+## L'essentiel
+- **Matsuba-gani** : crabe des neiges de la côte de Hokuriku, pêché l'hiver ; chair fine et lisse.
+- **Watarigani** : crabe bleu nageur, commun au Japon ; beaucoup de chair au goût franc.
+- **Crabe de Shanghai** (crabe à mitaines) : petit, célèbre à l'automne pour son corail très riche.
+- **Crabe de palétuvier** (mud crab) : très grosses pinces, chair dense au goût de châtaigne.
+
+## Technique
+Un crabe s'abîme vite après sa mort : on l'achète vivant. Le matsuba se fait bouillir, les crabes de Shanghai et de palétuvier cuisent à la vapeur.
+
+## À savoir
+Les crabes d'eau douce (dont celui de Shanghai) peuvent porter des parasites : ne les mangez jamais crus ni marinés à l'alcool (« crabe ivre »), mais toujours cuits à cœur. Le crabe à mitaines est une espèce envahissante en Europe, sa vente y est encadrée.
+
+## Lexique
+- 渡り蟹 (わたりがに) crabe nageur
+- 上海蟹 (シャンハイがに) crabe de Shanghai

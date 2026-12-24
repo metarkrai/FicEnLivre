@@ -1,0 +1,51 @@
+nom: Crabe sauté au douchi
+japonais: 渡り蟹の豆豉炒め
+litteral: crabe nageur sauté aux haricots noirs fermentés
+romaji: watarigani no tōchi-itame
+anglais: stir-fried crab with fermented black beans
+francais: 
+en_clair: morceaux de crabe frits puis sautés au wok avec haricots noirs fermentés et piment
+autres_noms: 
+theme: chine
+liens: crabes,chine
+pays: Chine
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: crabe,wok,douchi,piment
+tome: 20
+chapitre: 183
+pages: 133
+episode: 
+image: t20-crabe-saute.jpg
+planches: t20-crabe-saute.jpg | Mud crab et watarigani sautés : p.133
+statut: à vérifier
+resume: Crabe coupé, saisi à l'huile puis sauté au douchi et au piment, fini au vinaigre.
+note_interne: Quantités reconstituées.
+sources: https://delishkitchen.tv/recipes/180048457036202388 ; https://delishkitchen.tv/recipes/216620947203949727
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: 
+conservation: 
+
+## L'essentiel
+Le crabe, coupé avec sa carapace, est d'abord saisi à l'huile puis sauté avec du douchi (haricots de soja noirs salés et fermentés) et du piment. Le manga le finit avec du vinaigre, de la graisse de poulet et de l'huile de sésame. L'autre version présentée associe le crabe de palétuvier à une sauce au soja et aux fèves de soja vertes (edamame).
+
+## Technique
+La première friture saisit la chair et fixe le parfum de la carapace ; le sauté doit rester court.
+
+## Recette simple
+### Ingrédients
+- 2 crabes nageurs vivants (ou surgelés), nettoyés et coupés en quatre
+- 1 cuillère à soupe de douchi rincé et haché (épiceries asiatiques)
+- 1 piment, 1 morceau de gingembre, 1/2 poireau
+- 2 cuillères à soupe de saké ou de vin de riz chinois
+- 1 cuillère à café de vinaigre de riz, 1 filet d'huile de sésame, huile neutre, fécule
+
+### Étapes
+1. Farinez légèrement de fécule les coupes et saisissez les morceaux dans un bon fond d'huile chaude jusqu'à ce qu'ils rougissent.
+2. Retirez-les, puis faites revenir gingembre, poireau, piment et douchi.
+3. Remettez le crabe, arrosez de saké, couvrez 5 minutes jusqu'à cuisson complète.
+4. Finissez avec le vinaigre et l'huile de sésame, hors du feu.
+
+## Lexique
+- 豆豉 (トウチ) haricots noirs fermentés

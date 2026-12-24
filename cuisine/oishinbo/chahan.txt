@@ -13,11 +13,11 @@ saveur: salé
 familles: céréale
 type: plat
 etiquettes: wok, feu vif, riz de la veille
-tome: 4
-chapitre: 27
+tome: 4, 20
+chapitre: 27, 185
 episode: 16
 image: t04-chahan-g1.jpg
-planches: ds-061-large.jpg |; t04-chahan-g1.jpg | Le riz lancé en l'air dans le wok; t04-chahan-g2.jpg | Le riz traverse la flamme; ds-etape-0045.jpg | Faire revenir la shiokara de bonite; ds-etape-0046.jpg | Sauter avec le riz; ds-etape-0047.jpg | ; ds-etape-0049.jpg | 
+planches: ds-061-large.jpg |; t04-chahan-g1.jpg | Le riz lancé en l'air dans le wok; t04-chahan-g2.jpg | Le riz traverse la flamme; ds-etape-0045.jpg | Faire revenir la shiokara de bonite; ds-etape-0046.jpg | Sauter avec le riz; ds-etape-0047.jpg | ; ds-etape-0049.jpg |; t20-chahan-wok.jpg | Sauter au wok : p.172; t20-chahan-shiokara.jpg | Riz sauté au shiokara de bonite : p.172
 statut: à vérifier
 resume: Riz sauté où chaque grain reste séparé, légèrement doré et enrobé d'huile.
 note_interne: Le geste de lancer le riz dans la flamme est spectaculaire en cuisine pro mais dangereux à la maison : on ne le reprend pas dans la recette.
@@ -62,6 +62,9 @@ Selon le jeu DS, la recette vient du tome 61, histoire n°5 du tome, « 料理�
 
 ## Conseil
 Ajouter de la saumure de bonite ([[ika-kimo-shiokara|shiokara]]) au riz sauté élargit l'umami. Astuce : la cuire jusqu'à ce qu'elle dégage un parfum grillé pour ôter l'odeur de poisson, puis ajouter le riz. Attention à la quantité pour ne pas trop saler.
+
+## Au tome 20
+Un riz sauté sans autre garniture que de la shiokara de bonite (entrailles salées et fermentées) et du poireau bruni, au saindoux. La shiokara bien mûre est d'abord saisie dans l'huile très chaude pour perdre son odeur forte.
 
 ## Lexique
 - 炒 (いた) sauter à feu vif

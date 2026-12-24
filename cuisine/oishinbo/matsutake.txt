@@ -13,13 +13,13 @@ saveur: salé
 familles: champignon
 type: ingrédient
 etiquettes: 
-tome: 17, 23, 105
-chapitre: 158
+tome: 17, 23, 105, 20
+chapitre: 158, 180
 episode: 
 image: t17-matsutake-panier.jpg
 statut: à vérifier
 sources: 
-planches: t17-matsutake-panier.jpg | Matsutake en panier : p.182; t17-matsutake-grille.jpg | Matsutake grillés : p.188
+planches: t17-matsutake-panier.jpg | Matsutake en panier : p.182; t17-matsutake-grille.jpg | Matsutake grillés : p.188; t20-matsutake-cagette.jpg | Matsutake sur fougères : p.56; t20-matsutake-gril.jpg | Grillés sur la braise : p.67; t20-matsutake-dobin.jpg | Dobin-mushi : p.68; t20-matsutake-wan.jpg | Matsutake enveloppé d'amadai, en bouillon : p.68
 resume: Champignon des pinèdes.
 
 ## L'essentiel
@@ -30,3 +30,6 @@ Essuyer sans laver ; en dobin-mushi ou grillé sur braise.
 
 ## Au tome 17
 Frais cueilli, le matsutake a un parfum très fort. Il est grillé entier sur une grille au-dessus de la braise, ou cuit avec le riz ([[matsutake-gohan]]).
+
+## Au tome 20
+Le parfum des matsutake bon marché viendrait souvent d'un arôme ajouté et de l'importation. Une station forestière de Hiroshima tente de le faire pousser : le champignon vit en association avec les racines du pin rouge et forme dans le sol un anneau blanc de mycélium (shiro). La forêt doit être entretenue, sans litière épaisse. Au restaurant, il est grillé sur une grille, puis servi en dobin-mushi (bouillon en petite théière) et enveloppé d'amadai (tilapie de mer japonaise, « tilefish ») dans un bol de bouillon.

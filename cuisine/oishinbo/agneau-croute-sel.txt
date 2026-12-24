@@ -1,0 +1,49 @@
+nom: Côtes d’agneau en croûte de sel
+japonais: 仔羊の塩釜焼き
+litteral: agneau cuit en four de sel
+romaji: kohitsuji no shiogama-yaki
+anglais: salt-crusted lamb ribs
+francais: carré d'agneau en croûte de sel
+en_clair: carré d'agneau parfumé, enfermé dans une coque de sel et cuit au four
+autres_noms: 
+theme: 
+liens: awabi-shiogama
+pays: France
+saveur: salé
+familles: viande
+type: plat
+etiquettes: agneau,sel,four,croûte
+tome: 20
+chapitre: 182
+pages: 107-109
+episode: 
+image: t20-agneau-croute.jpg
+planches: t20-agneau-croute.jpg | La croûte de sel cassée : p.108; t20-agneau-cotes.jpg | Les côtes servies : p.108; t20-croute-sel-entiere.jpg | La coque de sel sortie du four : p.110
+statut: à vérifier
+resume: Un carré d'agneau assaisonné, scellé dans le sel puis rôti.
+note_interne: Proportions de croûte et temps reconstitués, à tester ; le manga utilise du sel gemme.
+sources: https://www.doitinparis.com/fr/recette-agneau-croute-de-sel-24255 ; https://www.leguerandais.fr/en/our-recipes/salt-crusted-leg-lamb ; https://www.weber.com/FR/fr/recettes/agneau/collier-dagneau-en-croute-de-sel-%C3%A0-lail-tahini-poivron-salsa-verde-et-dukkah/weber-2515844.html
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: 
+conservation: 
+
+## L'essentiel
+Le carré d'agneau, déjà assaisonné, est enfermé dans une épaisse coque de sel durcie au four. La viande cuit dans son jus et reste très parfumée. Parmi les viandes essayées, c'est l'agneau qui réussit le mieux dans le manga.
+
+## Technique
+La coque doit être sans fissure. Un thermomètre piqué à travers la croûte évite de deviner la cuisson.
+
+## Recette simple
+### Ingrédients (pour 4)
+- 1 carré d'agneau de 8 côtes
+- thym, romarin, poivre
+- 1 kg de gros sel, 300 g de farine, 2 blancs d'œufs, environ 100 ml d'eau
+
+### Étapes
+1. Saisissez le carré 1 minute par face, frottez-le d'herbes et de poivre, sans ajouter de sel, puis laissez tiédir.
+2. Mélangez sel, farine, blancs et eau en une pâte ferme et enveloppez la viande sans laisser de trou.
+3. Enfournez à 220 °C en chaleur statique (200 °C en chaleur tournante) pendant 20 à 25 minutes (à tester).
+4. Sortez à environ 55 °C à cœur pour une viande rosée, laissez reposer 10 minutes, puis cassez la croûte, qui ne se mange pas.
+
+## Lexique
+- 塩釜 (しおがま) croûte de sel

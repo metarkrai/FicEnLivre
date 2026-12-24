@@ -292,3 +292,10 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - Quantités reconstituées et non testées : miso-ramen, yakibuta, chijimi, mousse-st-jacques-asperges, pattes-canard, pattes-poulet, tonsoku, jarret-fume, cha-gio.
 - gyutan : le manga grille un seul côté ; la fiche conseille les deux.
 - age-tofu-don (jeu DS) porte « tome 19 » mais n'apparaît pas dans le manga lu : à confirmer.
+
+## Oishinbo, tome 20
+- Recettes reconstituées, à tester : marmite de poulet au maitake, poulet en hōraku (durée et température), carré d'agneau en croûte de sel, crabe sauté au douchi.
+- Huîtres : le manga les apprécie mi-crues ; les fiches imposent la cuisson à cœur, sauf huîtres vendues pour le cru.
+- Crabe ivre : montré, sans recette (parasites).
+- Tochi-mochi : recette à partir de marrons déjà désamérisés seulement.
+- Zāsai : « surtout un ingrédient de cuisine en Chine » (dit par le manga) non vérifié.

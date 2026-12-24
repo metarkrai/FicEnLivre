@@ -1,0 +1,50 @@
+nom: Poulet tandoori
+japonais: タンドーリ・チキン
+litteral: poulet du tandoor
+romaji: tandōri chikin
+anglais: tandoori chicken
+francais: poulet tandoori
+en_clair: poulet mariné au yaourt et aux épices, rôti très chaud
+autres_noms: 
+theme: 
+liens: poulet-horaku,kojiki-dori
+pays: Inde
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: four,épices,yaourt,marinade
+tome: 20
+chapitre: 182
+pages: 90-97
+episode: 
+image: t20-tandoor-four.jpg
+planches: t20-tandoor-four.jpg | Le four tandoor : p.90; t20-tandoor-broches.jpg | Le poulet à la broche dans le four : p.90; t20-tandoori-plat.jpg | Poulet tandoori servi : p.97
+statut: à vérifier
+resume: Le poulet mariné au yaourt, saisi dans le four en terre d'Inde du Nord.
+note_interne: 
+sources: https://www.doitinparis.com/fr/recette-poulet-tandoori-25136 ; https://www.demotivateur.fr/food/recette/poulet-tandoori-1467 ; https://www.maff.go.jp/j/pr/annual/pdf/toriryouri.pdf
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: 
+conservation: 
+
+## L'essentiel
+Le tandoor est un grand four de terre en forme de jarre, utilisé surtout en Inde du Nord : on colle les pains naan sur sa paroi et on y suspend le poulet. La chaleur rayonne de toutes parts : peau saisie et grillée, chair tendre.
+
+## Technique
+Le yaourt attendrit la chair et fait adhérer les épices. À la maison, un four très chaud avec la viande posée sur une grille remplace le tandoor, sans l'égaler.
+
+## Recette simple
+### Ingrédients
+- 4 cuisses de poulet, peau retirée, entaillées
+- 250 g de yaourt nature
+- 4 cuillères à soupe d'épices tandoori (mélange tout prêt)
+- 2 gousses d'ail râpées, sel
+
+### Étapes
+1. Mélangez le yaourt, les épices, l'ail et le sel, puis enrobez le poulet en faisant pénétrer dans les entailles.
+2. Laissez mariner 2 à 4 heures au réfrigérateur, jamais à température ambiante.
+3. Posez les cuisses sur une grille et cuisez 30 minutes à 220 °C en chaleur statique (200 °C en chaleur tournante).
+4. Vérifiez la cuisson à cœur (75 °C pendant 1 minute au moins) et servez avec du citron.
+
+## Lexique
+- タンドール (tandoor) four en terre

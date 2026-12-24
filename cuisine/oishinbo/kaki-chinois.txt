@@ -1,0 +1,52 @@
+nom: Huîtres à la chinoise : sautées ou à la vapeur
+japonais: 中華風の牡蠣料理
+litteral: huîtres en cuisine chinoise
+romaji: chūka-fū no kaki ryōri
+anglais: Chinese-style oysters
+francais: 
+en_clair: sautées au gingembre et douchi, ou vapeur puis huile bouillante
+autres_noms: 
+theme: chine
+liens: kaki-grilles,chine
+pays: Chine
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: huître,wok,vapeur,huile chaude,gingembre
+tome: 20
+chapitre: 185,186
+pages: 164, 194-195
+episode: 
+image: t20-huitre-saute.jpg
+planches: t20-huitre-saute.jpg | Sautées au gingembre et poireau : p.164; t20-huitre-vapeur.jpg | Vapeur, poireau et coriandre : p.194; t20-huitre-huile.jpg | Verser l'huile bouillante : p.194
+statut: à vérifier
+resume: Deux gestes chinois : le sauté aux poireaux et douchi, la vapeur arrosée d'huile fumante.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/163828265562145260 ; https://president.jp/articles/-/19421 ; https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/norovirus.html
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: automne,hiver
+conservation: 
+
+## L'essentiel
+Sautées : huîtres, poireau et gingembre au wok, assaisonnées de douchi (haricots noirs fermentés). À la vapeur : huîtres dans leur coquille mouillées de soja et de vin de Shaoxing, couvertes de poireau en fils et de coriandre, puis arrosées d'huile d'arachide bouillante. Cette seconde version gagne le duel du tome.
+
+## Technique
+Ne pas trop cuire à la vapeur, sinon la chair rétrécit. L'huile très chaude saisit les herbes et libère leur parfum ; le jus de la coquille se boit.
+
+## À savoir
+L'huile bouillante éclabousse : versez à la louche, bras tendu, plat stable. Cuisez les huîtres à 85-90 °C à cœur pendant 90 secondes au moins.
+
+## Recette simple
+### Ingrédients (sauté, 2 personnes)
+- 100 g de chair d'huîtres
+- 2 poireaux fins, 1 morceau de gingembre
+- 2 cuillères à soupe d'huile
+- 1 cuillère à soupe de douchi rincé, 1 de saké
+
+### Étapes
+1. Essuyez bien les huîtres et roulez-les légèrement dans la fécule.
+2. Faites parfumer l'huile avec le gingembre, puis saisissez le poireau.
+3. Ajoutez les huîtres, le douchi et le saké, et sautez jusqu'à ce qu'elles soient fermes à cœur.
+
+## Recette détaillée
+Vapeur : pour 6 huîtres, 1 cuillère à soupe de soja et 1 de vin de Shaoxing. Cuisez à la vapeur vive 5 minutes environ, ajoutez poireau et coriandre, puis 3 cuillères à soupe d'huile d'arachide fumante.

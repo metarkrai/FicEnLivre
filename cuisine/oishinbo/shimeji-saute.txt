@@ -1,0 +1,53 @@
+nom: Shimeji sautés au beurre
+japonais: ホンシメジのソテー
+litteral: shimeji véritable sauté
+romaji: hon-shimeji no sotē
+anglais: sautéed shimeji mushrooms
+francais: 
+en_clair: champignons sautés au beurre, sel, poivre et citron
+autres_noms: hon-shimeji, buna-shimeji
+theme: 
+liens: champignons,maitake-nabe,matsutake
+pays: Japon
+saveur: salé
+familles: champignon
+type: plat
+etiquettes: champignon,forêt,beurre,citron
+tome: 20
+chapitre: 179
+pages: 40-44
+episode: 
+image: t20-shimeji-foret.jpg
+planches: t20-shimeji-foret.jpg | Hon-shimeji en forêt : p.40; t20-shimeji-bouquet.jpg | Deux formes de champignons : p.40; t20-shimeji-saute-plat.jpg | Hon-shimeji sautés au beurre : p.44
+statut: à vérifier
+resume: Le vrai shimeji de forêt, sauté très vite et relevé de quelques gouttes de citron.
+note_interne: Le manga dit que le hon-shimeji ne se cultive pas : dépassé, une culture commerciale existe depuis ; non repris. Les champignons vendus sous le nom de shimeji sont d'autres espèces.
+sources: https://delishkitchen.tv/recipes/155739798785491436
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: automne
+conservation: 
+
+## L'essentiel
+Le hon-shimeji (« shimeji véritable ») est un champignon de forêt, trapu et parfumé, qui pousse dans les pinèdes mêlées de feuillus, comme le [[matsutake]]. Les « shimeji » en barquette du commerce sont d'autres espèces cultivées. Un beurre chaud, du sel, du poivre et quelques gouttes de citron suffisent.
+
+## Technique
+Feu vif et cuisson courte : le champignon reste ferme et ne rend pas son eau. Le citron arrive à la toute fin, hors du feu, pour alléger le beurre.
+
+## À savoir
+Ne ramassez jamais de champignons sans les faire identifier par un pharmacien ou une société mycologique.
+
+## Recette simple
+### Ingrédients
+- 200 g de shimeji de culture (rayon frais ou épiceries asiatiques), séparés en petits bouquets
+- 15 g de beurre
+- sel et poivre
+- quelques gouttes de jus de citron
+
+### Étapes
+1. Coupez la base des champignons et séparez-les à la main en petits bouquets, sans les laver à grande eau.
+2. Faites mousser le beurre dans une poêle très chaude et jetez-y les champignons en une seule couche.
+3. Sautez 3 à 4 minutes, jusqu'à coloration, puis salez et poivrez.
+4. Hors du feu, ajoutez quelques gouttes de citron et servez aussitôt.
+
+## Lexique
+- 本占地 (ほんしめじ) shimeji véritable

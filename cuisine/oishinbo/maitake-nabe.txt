@@ -1,0 +1,51 @@
+nom: Marmite de poulet au maitake
+japonais: 舞茸の鶏鍋
+litteral: marmite de poulet au champignon qui danse
+romaji: maitake no tori-nabe
+anglais: maitake chicken hotpot
+francais: 
+en_clair: poulet et maitake mijotés dans un bouillon, servis à table
+autres_noms: maïtake, grifola en touffes, poule des bois
+theme: 
+liens: champignons,shimeji-saute,dashi
+pays: Japon
+saveur: salé
+familles: champignon,volaille
+type: plat
+etiquettes: champignon,marmite,hiver
+tome: 20
+chapitre: 179
+pages: 42-46
+episode: 
+image: t20-maitake-foret.jpg
+planches: t20-maitake-foret.jpg | Un maitake au pied d'un arbre : p.42; t20-maitake-nabe.jpg | Maitake dans la marmite de poulet : p.46; t20-maitake-bouchee.jpg | La bouchée trempée : p.46
+statut: à vérifier
+resume: Le maitake, « champignon qui danse », dans une marmite de poulet.
+note_interne: Quantités reconstituées (le manga n'en donne pas).
+sources: https://delishkitchen.tv/recipes/321673989539758521 ; https://yomuno.jp/posts/144009 ; https://www.maff.go.jp/j/pr/annual/pdf/toriryouri.pdf
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: automne,hiver
+conservation: 
+
+## L'essentiel
+Le maitake (poule des bois) pousse en grosses touffes au pied des chênes et des hêtres. Son nom, « champignon qui danse », viendrait selon le manga de la joie de celui qui le trouve. Il parfume fortement le bouillon d'une marmite de poulet.
+
+## Technique
+On l'effeuille à la main en gros morceaux et on le met quand le poulet est presque cuit : il garde sa mâche et donne son parfum au bouillon.
+
+## Recette simple
+### Ingrédients
+- 300 g de cuisse de poulet désossée, en bouchées
+- 200 g de maitake (épiceries asiatiques ou champignonnières)
+- 1 poireau en tronçons et quelques feuilles de chou chinois
+- 800 ml de [[dashi]] (bouillon de base japonais)
+- 3 cuillères à soupe de sauce soja, 2 de saké, 2 de mirin (vin de riz doux)
+
+### Étapes
+1. Portez à frémissement le bouillon avec le soja, le saké et le mirin dans une cocotte.
+2. Ajoutez le poulet et laissez frémir environ 10 minutes en écumant.
+3. Ajoutez le poireau, le chou puis le maitake effeuillé et prolongez 5 minutes.
+4. Vérifiez que le poulet est cuit à cœur (75 °C pendant 1 minute au moins) et servez à table.
+
+## Lexique
+- 舞茸 (まいたけ) champignon qui danse

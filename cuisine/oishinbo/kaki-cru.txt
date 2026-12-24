@@ -13,11 +13,11 @@ saveur: salé
 familles: coquillage
 type: plat
 etiquettes: huître, fraîcheur, citron
-tome: 5, 16
-chapitre: 44, 143
+tome: 5, 16, 20
+chapitre: 44, 143, 184,186
 episode: 18
 image: t05-kaki-nama-g1.jpg
-planches: t05-kaki-nama-g1.jpg | Huîtres crues et citron; t16-huitres-plateau.jpg | Huîtres crues sur leur coquille : p.59; t16-sake-verre-huitre.jpg | Le saké versé dans un verre à vin : p.59; t16-huitre-main.jpg | L’huître à la main : p.62; t16-chablis.jpg | La bouteille de chablis : p.62; t16-sake-bouteille.jpg | Saké yamahai junmai ginjō non pasteurisé : p.66
+planches: t05-kaki-nama-g1.jpg | Huîtres crues et citron; t16-huitres-plateau.jpg | Huîtres crues sur leur coquille : p.59; t16-sake-verre-huitre.jpg | Le saké versé dans un verre à vin : p.59; t16-huitre-main.jpg | L’huître à la main : p.62; t16-chablis.jpg | La bouteille de chablis : p.62; t16-sake-bouteille.jpg | Saké yamahai junmai ginjō non pasteurisé : p.66; t20-huitre-crue-citron.jpg | Huîtres crues au citron : p.147; t20-huitre-coupe-tomate.jpg | Huître crue, sauce tomate à l'estragon : p.190
 statut: à vérifier
 resume: Huître ouverte au dernier moment, fraîcheur décisive : parfum de mer, sans odeur de poisson.
 note_interne: 
@@ -49,6 +49,9 @@ Seules les huîtres vendues avec l'étiquette « 生食用 » (pour consommation
 
 ## Recette détaillée
 Pour comparer la fraîcheur, goûtez deux huîtres de lots différents : celle qui sent la mer et non le poisson est la plus fraîche. Une huître qui reste ouverte ou dont la chair est sèche est à jeter.
+
+## Au tome 20
+Pour qui trouve l'huître crue trop iodée, une sauce la rafraîchit : tomate crue écrasée et passée, un peu d'oignon haché, vin blanc, jus de citron vert, une pincée de piment et estragon ciselé. L'huître est servie en coupe.
 
 ## Repères
 Le manga raconte que Yamaoka fait livrer les huîtres de Shima en moto, de la péninsule à Tokyo, en un temps record, pour que l'invité de la fête de départ goûte une vraie huître fraîche.

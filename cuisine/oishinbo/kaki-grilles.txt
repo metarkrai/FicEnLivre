@@ -1,0 +1,53 @@
+nom: Huîtres grillées et leurs sauces
+japonais: 焼き牡蠣
+litteral: huîtres grillées
+romaji: yaki-gaki
+anglais: grilled oysters
+francais: huîtres grillées
+en_clair: huîtres cuites sur la grille ou au four, avec soja-sudachi, miso ou sanshō
+autres_noms: 
+theme: 
+liens: kaki-cru,kaki-champagne,kaki-chinois,karasumi
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: huître,grill,barbecue,miso,hiver
+tome: 20
+chapitre: 184,185,186
+pages: 156-163, 192
+episode: 
+image: t20-huitre-grille-pose.jpg
+planches: t20-huitre-grille-pose.jpg | Huîtres prêtes à griller : p.155; t20-huitre-grille.jpg | Les huîtres sur la grille : p.156; t20-huitre-miso.jpg | Grillées, sauce au miso : p.163; t20-huitre-sansho.jpg | Au sanshō et à la karasumi : p.192
+statut: à vérifier
+resume: Trois sauces pour l'huître grillée : soja et agrume, miso, feuilles de sanshō et poutargue.
+note_interne: Le manga apprécie des huîtres mi-crues : la recette impose une cuisson à cœur.
+sources: https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/norovirus.html ; https://getfish.com.au/ja/blogs/recipes/miso-glazed-baked-oysters-recipe
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: automne,hiver
+conservation: 
+
+## L'essentiel
+L'huître grillée s'arrose de son propre jus. Le manga propose trois accompagnements : une sauce soja, saké, jus de sudachi (petit agrume vert), sésame et ciboule ; un miso rouge de Sendai détendu au mirin et au sudachi ; une réduction du jus avec des feuilles de sanshō râpées, sous de la poutargue en poudre.
+
+## À savoir
+Pour écarter le norovirus, chauffez à 85-90 °C à cœur pendant 90 secondes au moins. Des huîtres « à cuire » ne se mangent jamais crues.
+
+## Recette simple
+### Ingrédients (12 huîtres)
+- 12 huîtres creuses
+- **Sauce agrume** : 1 cuillère à soupe de soja, 1 de saké, 1 de jus de sudachi ou de citron vert, quelques gouttes d'huile de sésame, ciboule hachée
+- **Sauce miso** : 2 cuillères à soupe de miso, 1 de mirin, 1 cuillère à café de jus de citron vert
+
+### Étapes
+1. Ouvrez les huîtres ou posez-les fermées sur la grille, partie creuse en bas.
+2. Cuisez à feu vif jusqu'à ce que le jus bouillonne et que la chair soit ferme et opaque.
+3. Ajoutez la sauce choisie et laissez-la chauffer un instant dans la coquille.
+4. Servez aussitôt, avec la pince : les coquilles brûlent.
+
+## Recette détaillée
+Version au sanshō : badigeonnez de saké et de soja, passez au four, retirez la chair, réduisez le jus avec des feuilles de sanshō râpées, roulez l'huître dans de la [[karasumi]] grillée et pilée, puis nappez.
+
+## Lexique
+- 酢橘 (すだち) sudachi
+- 山椒 (さんしょう) poivre japonais

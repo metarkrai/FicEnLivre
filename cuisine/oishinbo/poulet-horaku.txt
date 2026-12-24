@@ -1,0 +1,51 @@
+nom: Poulet à l’étouffée en hōraku
+japonais: 鶏の炮烙蒸し
+litteral: poulet étouffé dans un plat de terre non émaillé
+romaji: tori no hōraku-mushi
+anglais: chicken roasted in an earthenware pan
+francais: 
+en_clair: poulet aux épices cuit dans un plat de terre fermé hermétiquement, sur un lit de poireaux
+autres_noms: hōroku, 焙烙
+theme: 
+liens: tandoori-chicken,kojiki-dori,cuissons-et-feu
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: four,terre cuite,épices,poireau,étouffée
+tome: 20
+chapitre: 182
+pages: 91-97
+episode: 
+image: t20-horaku-pot.jpg
+planches: t20-horaku-pot.jpg | La marmite hōraku : p.94; t20-horaku-poireaux.jpg | Un lit de poireaux : p.95; t20-horaku-poulet.jpg | Le poulet posé dessus : p.95; t20-horaku-sceller.jpg | Sceller le couvercle au papier : p.95; t20-horaku-ouvert.jpg | À l'ouverture : p.96
+statut: à vérifier
+resume: Un poulet frotté d'épices, sur des poireaux, dans un plat de terre scellé au papier.
+note_interne: Quantités reconstituées ; le hōraku est remplaçable par une cocotte en terre. Température et durée de four non données par le manga.
+sources: https://www.maff.go.jp/j/pr/annual/pdf/toriryouri.pdf
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: 
+conservation: 
+
+## L'essentiel
+Le hōraku est un plat de terre cuite non émaillé, muni d'un couvercle. Le poulet y cuit enfermé : il garde son parfum, la peau devient fondante et les poireaux placés dessous boivent la graisse, ce qui en fait la meilleure garniture.
+
+## Technique
+La fente entre plat et couvercle est fermée avec des bandes de papier japonais collées à la colle d'amidon. Sans ce joint, la vapeur et le parfum s'échappent. Une cocotte lutée d'un cordon de pâte farine-eau fait le même travail.
+
+## Recette simple
+### Ingrédients
+- 1 poulet de 1,2 kg
+- 4 à 5 poireaux fins
+- sel, poivre du Sichuan (sanshō), graines de fenouil, clou de girofle, cannelle, un peu d'ail en poudre
+- 100 g de farine et 60 ml d'eau (pour le joint)
+
+### Étapes
+1. Frottez le poulet de sel et d'épices, dedans comme dehors.
+2. Tapissez une cocotte de tronçons de poireaux et posez le poulet dessus.
+3. Couvrez et fermez la jointure avec un cordon de pâte.
+4. Enfournez à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant environ 1 heure 30 (à tester).
+5. Cassez le joint et vérifiez que la cuisse est cuite à cœur (75 °C pendant 1 minute au moins) avant de servir.
+
+## Lexique
+- 炮烙 (ほうろく) plat de terre non émaillé

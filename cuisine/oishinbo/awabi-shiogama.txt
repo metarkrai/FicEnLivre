@@ -13,11 +13,11 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, ormeau, croûte de sel
-tome: 41
-chapitre: 
+tome: 41, 20
+chapitre: 182
 episode: 
 image: ds-097-sq.jpg
-planches: ds-097-large.jpg |; ds-etape-0315.jpg | Préparer la pâte pour la croûte de sel; ds-etape-0316.jpg | Préparer la croûte de sel; ds-etape-0317.jpg | ; ds-etape-0318.jpg | Retirer le foie de l'ormeau; ds-etape-0319.jpg | ; ds-etape-0321.jpg | Laver l'ormeau au sel; ds-etape-0320.jpg | ; ds-etape-0327.jpg | Envelopper l'ormeau dans du wakamé; ds-etape-0328.jpg | Appliquer la pâte; ds-etape-0322.jpg | ; ds-etape-0323.jpg | ; ds-etape-0324.jpg | Cuire la croûte au four; ds-etape-0325.jpg | ; ds-etape-0326.jpg | Retirer la croûte et le wakamé; ds-etape-0329.jpg | ; ds-etape-0330.jpg | ; ds-etape-0331.jpg | Préparer la sauce riche au foie; ds-etape-0332.jpg | ; ds-etape-0333.jpg | ; ds-etape-0334.jpg | 
+planches: ds-097-large.jpg |; ds-etape-0315.jpg | Préparer la pâte pour la croûte de sel; ds-etape-0316.jpg | Préparer la croûte de sel; ds-etape-0317.jpg | ; ds-etape-0318.jpg | Retirer le foie de l'ormeau; ds-etape-0319.jpg | ; ds-etape-0321.jpg | Laver l'ormeau au sel; ds-etape-0320.jpg | ; ds-etape-0327.jpg | Envelopper l'ormeau dans du wakamé; ds-etape-0328.jpg | Appliquer la pâte; ds-etape-0322.jpg | ; ds-etape-0323.jpg | ; ds-etape-0324.jpg | Cuire la croûte au four; ds-etape-0325.jpg | ; ds-etape-0326.jpg | Retirer la croûte et le wakamé; ds-etape-0329.jpg | ; ds-etape-0330.jpg | ; ds-etape-0331.jpg | Préparer la sauce riche au foie; ds-etape-0332.jpg | ; ds-etape-0333.jpg | ; ds-etape-0334.jpg |; t20-awabi-sel-ouvert.jpg | Ormeau sous le wakame : p.111; t20-awabi-sel-sauce.jpg | Tranches et sauce au foie : p.111
 statut: à vérifier
 resume: Ormeau frotté au sel, enveloppé de wakame, cuit 3 h dans une croûte de sel dans un four à 100-110 °C.
 note_interne: Fiche tirée du jeu DS (recette n°97) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 4 pers.) ; les étapes sont reformulées. 
@@ -50,6 +50,9 @@ Croûte de sel :
 2. Enveloppez de wakame, posez sur une plaque avec 2 cm de croûte, couvrez sans fissure.
 3. Four à 100-110 °C environ 3 h ; ouvrez la croûte.
 4. Foie : saké à feu vif, couvert 3 min jusqu'au vert vif, tamis ; jus de kabosu et shoyu à la bonite.
+
+## Au tome 20
+L'ormeau, foie retiré, est emballé dans du wakame frais, couvert de sel et cuit au four. La sauce : le foie cuit à la vapeur de saké, passé au tamis, avec du jus de kabosu (agrume vert) et du soja à la bonite.
 
 ## Repères
 Selon le jeu DS, la recette vient du tome 41, histoire n°1 du tome, « 蒸し焼き勝負 » (seconde partie). Un poulet cuit à l'étouffée lors d'un anniversaire inspire un duel sur la cuisson à l'étuvée.
