@@ -1,0 +1,5 @@
+nom: Australian cuisine
+en_clair: Australian and Aboriginal produce
+resume: Australian and Aboriginal produce.
+## The essentials
+See [[barramundi|barramundi]], [[marron|marron]], [[witchetty|witchetty grub]], [[kangourou|kangaroo]].

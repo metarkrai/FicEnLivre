@@ -1,0 +1,34 @@
+nom: Fried tofu donburi
+en_clair: pressed, fried tofu simmered in a don sauce with egg, on rice
+resume: Tofu pressed for 2 hours, fried hot, simmered in a sweet-salty dashi with egg and mitsuba.
+legendes:  | Draining the tofu | Frying the tofu | Making the donburi broth |  | Finishing | 
+## The essentials
+Tofu pressed under a weight is halved through its thickness and fried in peanut oil until it floats and turns golden. The don sauce is dashi, shoyu, mirin and sake; beaten egg is added.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- silken tofu (kinugoshi): 1 block
+- eggs: 4
+- mitsuba: to taste
+- peanut oil: as needed
+- nori: to taste
+- cooked rice: 500 g
+
+Don sauce:
+- kombu and bonito dashi: 160 ml
+- shoyu: 2 tablespoons
+- mirin: 8 tablespoons
+- sake: 4 tablespoons
+
+### Steps
+1. Halve the tofu through its thickness and fry it hot until it floats and turns golden.
+2. Bring the don sauce to a simmer and put the tofu in over medium-high heat.
+3. Pour in the beaten egg, and add the mitsuba halfway through.
+4. Serve on the rice with shredded nori.
+## Background
+According to the DS game, the recipe comes from volume 19, the first story of the volume, "豆腐勝負！！" (part one). Tofu duel: Yamaoka and his friends try to push the taste of tofu to the extreme.
+## Tip
+[[tofu|Tofu]] is full of water: drain it well so the oil does not spit and the texture stays soft. Do not over-simmer the browned tofu. At the boil, pour the egg in a circle and leave it half set.
+## Glossary
+- 揚げ豆腐 (あげどうふ) fried tofu
+- 三つ葉 (みつば) mitsuba
+- 丼 donburi

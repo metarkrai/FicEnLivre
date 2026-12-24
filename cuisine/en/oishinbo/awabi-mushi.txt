@@ -1,0 +1,25 @@
+nom: Edo-style steamed abalone
+en_clair: gently simmered abalone, served cold
+resume: Gently simmered abalone, served cold.
+legendes: Sliced abalone, served cold | Steamed abalone nigiri: p.183
+## The essentials
+A technique of Tokyo sushi houses: tender and delicate, with no white wine or smoking.
+## Technique
+Cook barely covered with water, over low heat, then let cool before slicing.
+## Simple recipe
+### Ingredients
+- 2 to 4 live, firm abalones, from permitted fishing or farming
+- Coarse salt to brush them
+- Water and sake in equal parts, enough to barely cover
+
+### Steps
+1. Brush the flesh with coarse salt under cold water to remove the dark, slimy deposit.
+2. Shell each abalone with a large spoon, then remove the innards and the small hard mouth.
+3. Arrange them in a pan, barely cover with water and sake, then put a lid on.
+4. Cook very gently, without boiling hard, until a skewer goes through the flesh without resistance.
+5. Let cool in their juices, keep in the fridge, then cut into thick slices just before serving.
+## As sushi (volume 13)
+Cut thicker than raw abalone, steamed abalone is set on rice: soft and melting instead of crunchy. See [[awabi|abalone]].
+## Glossary
+- 鮑 (あわび) abalone
+- 冷製 (れいせい) served cold

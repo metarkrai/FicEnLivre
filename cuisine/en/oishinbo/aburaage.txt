@@ -1,0 +1,17 @@
+nom: Aburaage
+en_clair: thin slice of fried tofu
+resume: Thin slice of fried tofu.
+litteral: fried in oil
+legendes:  | Preparing tofu for aburaage, preparing tofu for nama-age | Frying the tofu | Frying the tofu a second time, frying the tofu | 
+## The essentials
+Thin tofu fried twice, which opens into a pouch.
+## Technique
+Pour boiling water over it to remove excess oil, then simmer. Used for inari sushi.
+## The DS game version
+To make its aburaage and nama-age (thick fried tofu), the game slices the tofu through its thickness and presses it to half its height, ideally the day before. First fry at 100-110 °C: the tofu is taken out as soon as it floats, the surface firmed but still cream-coloured; second fry at 180 °C: it puffs and browns.
+
+### DS game quantities (recipe no. 14, serves 2)
+- firm tofu (momen): 3 blocks
+- oil: to taste
+## Tip
+Drain the [[tofu|tofu]] for more than half a day, down to half its thickness. For the double fry, do not miss the right moment to take it out of the first oil.

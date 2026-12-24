@@ -1,0 +1,21 @@
+nom: Fresh tomato Bloody Mary
+en_clair: freshly blended tomato juice, vodka
+resume: Tomatoes scalded 10 seconds, peeled, seeded, blended; vodka poured, topped with the juice.
+legendes:  | Heating and peeling the tomatoes | Reducing the tomatoes to juice | Pouring into the glass
+## The essentials
+Ten seconds hot then cold to peel.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- tomato: 1
+- vodka: as you like
+
+### Steps
+1. Plunge the tomatoes 10 seconds into boiling water, then iced water, peel, seed and blend.
+2. Pour the vodka into a glass and top up with the juice.
+## Background
+According to the DS game, the recipe comes from volume 69, the 2nd story of the volume, "太陽の味". A colleague ruined by a loan to a friend is comforted by Yamaoka.
+## Tip
+The secret: fresh juice from very ripe tomatoes. The ordinary Bloody Mary uses shop juice; with ripe tomatoes the taste is clean and lively.
+## Glossary
+- トマト tomato
+- ウォッカ vodka

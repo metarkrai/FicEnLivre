@@ -1,0 +1,28 @@
+nom: Bacon hot pot
+en_clair: quick stew of bacon, potatoes and Chinese cabbage
+resume: Beef broth with potatoes, bacon and Chinese cabbage, black pepper at the table.
+legendes:  | Cooking the potatoes in the soup | Adding the ingredients and simmering
+## The essentials
+Thinly sliced bacon added late: when its fat turns translucent, the cabbage goes in. Freshly ground black pepper at the table.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- bacon: 400 g
+- potatoes: 4
+- Chinese cabbage: 1/4 head
+- onions: 2
+- chicken carcass or lean beef stock: 1.5 l
+- salt: to taste
+- black sesame: to taste
+
+### Steps
+1. Simmer onion and potatoes in the salted stock.
+2. Add the bacon; when the fat turns translucent, add the cabbage leaves.
+3. Serve with black pepper.
+## Background
+According to the DS game, the recipe comes from volume 57, the 6th story of the volume, "残されたベーコン" (part two). Two elderly friends disappear; the food left in the kitchen leads to them.
+## Tip
+Cut the bacon a little thick: a source of umami and bite. Cut the potatoes and onions large too for a generous stew.
+## Glossary
+- ベーコン bacon
+- 白菜 Chinese cabbage
+- じゃが芋 potato

@@ -1,0 +1,37 @@
+nom: Italian cheese fritters
+en_clair: small fried dough turnovers filled with mozzarella and parmesan
+resume: Discs of baking powder dough, stuck in pairs around a cheese filling, fried at 170 °C.
+legendes:  | Making the filling | Making the dough |  | Wrapping the filling and frying | 
+## The essentials
+A dough with baking powder, rolled to 3 mm and cut into 5-6 cm discs. The filling (diced mozzarella, parmesan, parsley, egg) is sealed between two discs moistened with egg.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- mozzarella: 160 g
+- grated parmesan: 80 g
+- parsley: 1 tablespoon
+- eggs: 2
+- salt: 1/2 teaspoon
+- pepper: a little
+- oil: as needed
+
+Dough:
+- wheat flour: 200 g
+- baking powder: 1 teaspoon
+- eggs: 1
+- milk: 40 ml
+- butter: 20 g
+
+### Steps
+1. Mix the filling ingredients.
+2. Mix flour, baking powder, melted butter and egg, add the milk and knead.
+3. Roll to 3 mm and cut 5-6 cm discs.
+4. Brush the edge with beaten egg, add filling, cover with another disc and seal well.
+5. Fry at 170 °C until golden.
+## Background
+According to the DS game, the recipe comes from volume 66, the 3rd story of the volume, "黒いマスコミ王" (episode 5 of the series). To fight a hostile takeover, the team draws on a dish served at Okaboshi.
+## Tip
+Two cheeses: parmesan gives the taste, so buy it in a block and grate it yourself. Enclose the cheese well in the dough and fry until soft and golden.
+## Glossary
+- チーズ cheese
+- ドーナツ fritter, doughnut
+- 揚げる (あげる) to deep-fry
