@@ -1,0 +1,23 @@
+nom: Finger poke test
+en_clair: pressing a finger into the dough to judge whether it has risen enough
+resume: Press a finger into the dough: how fast the dent springs back tells whether it is ready to bake.
+autres_noms: fingerprint test
+legendes: Pressing the dough with a finger | The exam breads, laid out on a stall: p.80 | Round rolls and head-shaped breads from the exam: p.81 | Two butter rolls judged at the exam: p.82
+## The essentials
+You judge that a dough has risen enough by gently pressing a floured finger into it. When it is ready, the dent fills back slowly and only partly.
+## Technique
+Before baking, press a floured finger one centimetre into the dough. If the dent fills back slowly and partly, the proof is just right; if it springs back at once, the dough needs longer; if it stays sunk or the dough collapses, it is over-proofed.
+## Good to know
+An under-proofed dough gives a heavy, dense bread; an over-proofed one spreads flat in the oven. In that case, bake without waiting to save what can be saved.
+## Simple recipe
+### Ingredients
+- 1 piece of sandwich loaf dough in its second rise (see [[pain-de-mie|Japanese sandwich loaf]])
+- a little flour for the finger
+
+### Steps
+1. Lightly flour your index finger so it does not stick to the dough.
+2. Press it about one centimetre into the dough, where it is thickest.
+3. Watch the dent for a few seconds to know whether the dough has risen enough, then bake or wait another ten minutes.
+## Glossary
+- 発酵 (はっこう) fermentation
+- 生地 (きじ) dough

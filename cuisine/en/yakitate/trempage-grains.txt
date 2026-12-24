@@ -1,0 +1,18 @@
+nom: Soaking grains (soaker)
+en_clair: letting grains, bran or seeds swell in water before adding them to the dough
+resume: Hard grains and fibres soaked in water, from a few hours to overnight, before going into the dough.
+litteral: "soaking"
+autres_noms: soaker, pre-soak
+legendes: Grains release their enzymes in cold water: p.80 | Soaking hard fibres to soften them: p.81
+## The essentials
+A soaker is a mix of grains, bran or seeds and water, left to swell before going into the dough. The grains turn tender, stop stealing water from the dough, and the bread stays soft longer.
+## Technique
+- Cold soaker: flakes and tender seeds, cold water, 30 minutes to several hours.
+- Hot soaker: harder grains, boiling water poured over, covered.
+- Quantity: about 100 g water for 100 g grains, up to 125 g for an overnight soak.
+- Overnight in the fridge: add a pinch of salt so the mix does not ferment.
+- Count the soaker water in the total hydration of the dough.
+## Good to know
+Harder grains (whole rye, cracked wheat) need longer than bran or flakes. A soaker that is too thick mixes in badly: drain it, or add water and count it. See [[ja-pan-10|Ja-pan 10]] for a recipe.
+## Glossary
+- 浸水 (しんすい) soaking in water

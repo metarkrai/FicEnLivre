@@ -1,0 +1,18 @@
+nom: Oven steam
+en_clair: steam in the oven during the first minutes, for a thin, crackling crust
+resume: A little water poured into the hot oven as the bread goes in keeps the crust supple while the loaf swells, then makes it thin and crisp.
+litteral: "steam"
+autres_noms: mist
+legendes: Fine drops of water on the dough: p.10 | Water poured into a container to make steam: p.9 | A big bucket of water to control the steam: p.10
+## The essentials
+At the start of baking, steam lays a fine film of water on the dough. The surface stays supple for a few minutes: the bread can swell and open along the slashes, then the water evaporates and the crust hardens, thin and shiny. A baker's oven has a steam inlet; at home you make it yourself.
+## Technique
+Put an empty metal dish (or a deep tray) at the bottom of the oven and preheat it with the oven. When the bread goes in, pour a glass of water (about 200 ml) into the very hot dish and close the door quickly. Other ways: a few ice cubes thrown on the hot dish, a closed casserole that keeps its own steam, or a spray bottle to wet the dough before baking. Remove the dish or open the door for a few seconds two thirds of the way through to let the moisture out and dry the crust.
+## Good to know
+- Too much steam, or steam kept to the end, gives a thick, rubbery crust.
+- Beware of burns: steam rushes out when the door opens, do not lean in; do not aim water at the glass, it can shatter.
+- Steam is mainly for crusty breads: baguette, round loaf, country bread. Milk breads and brioches do without.
+- For oven settings (conventional, fan), see [[cuisson|oven baking]].
+## Glossary
+- スチーム steam
+- クープ slashes (scoring cuts)
