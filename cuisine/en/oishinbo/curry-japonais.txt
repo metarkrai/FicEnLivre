@@ -2,7 +2,7 @@ nom: Japanese curry
 en_clair: thick flour-bound curry served on sticky short-grain rice
 resume: A thick curry bound with a well-browned flour roux and curry powder, served on sticky short-grain rice; its thick sauce sets it apart from the curries of India or Java.
 litteral: curry rice
-legendes: Japanese curry: rice and thick sauce | The thick sauce holds on the ladle | A ladle of curry on the rice | A piece of wheat gluten in the curry
+legendes: Japanese curry: rice and thick sauce | The thick sauce holds on the ladle | A ladle of curry on the rice | A piece of wheat gluten in the curry | Curry roux in blocks, powder and granules | Thick sauce over rice | Home-made roux: flour dropping into the pan | Old-style hotel curry in a sauce boat | Kansai-style curry rice with raw egg
 ## The essentials
 Japanese curry is known by its thick, smooth sauce, bound with a toasted flour roux, which coats each grain of a sticky short-grain rice. The curries of India, Java or Thailand are runny: their sauce soaks the rice, hence the use of a dry, non-sticky long-grain rice.
 ## Technique
@@ -28,6 +28,9 @@ Japanese curry is known by its thick, smooth sauce, bound with a toasted flour r
 6. Simmer another ten to fifteen minutes, stirring, until the sauce thickens and coats the ladle, then serve on hot rice.
 ## Background
 The chapter tells of the quest for a true counter curry in Ginza; the toasted flour roux is presented there as what makes the difference from Asian curries.
+## Volume 24: ready-made roux, hotel curry, Kansai curry
+A department store shelf shows curry’s place in Japan: instant roux in blocks, granules or powder, a local invention that makes success certain. Without it, you make a roux with flour or long-fried onion. The manga also compares an old-style hotel curry (roasted powder, good stock, sauce served in a sauce boat) with a Kansai curry where rice already coated in sauce carries a raw egg to mix at the table. For the latter use a very fresh egg, or cook it for pregnant women, young children and fragile people.
+
 ## Glossary
 - カレー curry
 - 小麦粉 (こむぎこ) wheat flour

@@ -7,22 +7,22 @@ francais: poudre de curry maison
 en_clair: mélange d'épices moulu soi-même, base d'un curry
 autres_noms: 
 theme: 
-liens: su, katsuobushi
+liens: su, katsuobushi, garam-masala, curry-histoire
 pays: Japon
 saveur: épicé
 familles: épice
 type: plat
 etiquettes: curry, épices, mortier, ghee
-tome: 5, 12
-chapitre: 39, 108, 109
+tome: 5, 12, 24
+chapitre: 39, 108, 109, 219
 episode: 41
 image: t05-curry-g1.jpg
-planches: t05-curry-g1.jpg | Les épices du mélange ; t05-curry-g2.jpg | Les épices du mélange, plan large ; t05-curry-g3.jpg | Oignons hachés très fin ; t05-curry-g4.jpg | Oignons dans la casserole ; t05-curry-g5.jpg | Le roux remué à la spatule
+planches: t05-curry-g1.jpg | Les épices du mélange ; t05-curry-g2.jpg | Les épices du mélange, plan large ; t05-curry-g3.jpg | Oignons hachés très fin ; t05-curry-g4.jpg | Oignons dans la casserole ; t05-curry-g5.jpg | Le roux remué à la spatule; t24-jap-poudre.jpg | Des boîtes de poudre de curry japonaise : p.35
 statut: à vérifier
 resume: Mélange de curcuma, cardamome, poivre, cannelle et autres épices, moulu au mortier.
 note_interne: 
 sources: 
-verification: 
+verification:
 
 ## L'essentiel
 Le curry du restaurant du tome 5 repose sur une poudre mélangée à la main : le curcuma en fait la base et la couleur, des épices douces (cardamome, cannelle, muscade) arrondissent, un peu de piment et de poivre donnent la force. Les oignons revenus au ghee forment le fond du plat.
@@ -46,6 +46,9 @@ Le manga ne lit pas toute la liste : la feuille montre seulement les initiales (
 
 ## Repères
 Le ghee est le beurre clarifié utilisé dans la cuisine indienne ; le curry japonais est lui-même issu de la cuisine britannique du XIXe siècle.
+
+## Tome 24 : poudre de curry et garam masala
+Une cuisinière indienne soutient qu'il n'existe pas de poudre de curry en Inde : chaque plat a son dosage, et le [[garam-masala]] n'est qu'un mélange de finition. Voir [[curry-histoire]].
 
 ## Lexique
 - カレー粉 (カレーこ) poudre de curry

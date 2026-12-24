@@ -1,0 +1,54 @@
+nom: Pommes de terre au yaourt
+japonais: アル・キ・ラッセ・キ・サブジ
+litteral: légume de pommes de terre en sauce
+romaji: aru ki rasse ki sabuji
+anglais: aloo rassa sabzi
+francais: curry de pommes de terre au yaourt
+en_clair: pommes de terre bouillies dans une sauce légère au yaourt et aux épices
+autres_noms: 
+theme: 
+liens: thali-rajasthan, feuilles-de-curry
+pays: autres
+saveur: épicé
+familles: légume
+type: plat
+etiquettes: curry, végétarien, yaourt
+tome: 24
+chapitre: 222
+pages: p.105, 107
+episode: 
+image: t24-aloo-marmite.jpg
+planches: t24-aloo-ghee.jpg | Le ghee chauffe dans la marmite : p.105; t24-aloo-pdt.jpg | Les dés de pommes de terre entrent dans la marmite : p.107; t24-aloo-yaourt.jpg | On fouette le yaourt pour le détendre : p.107; t24-aloo-marmite.jpg | La sauce au yaourt bout : p.107
+statut: à vérifier
+resume: Un curry végétarien rapide : pommes de terre cuites dans une sauce claire au yaourt, relevée d'asafoetida et de feuilles de curry.
+note_interne: 
+sources: https://www.blendwithspices.com/aloo-ka-rassawala-shaak-recipe/ ; https://securite-alimentaire.public.lu/dam-assets/fr/publications/conseils/f-234-glycoalcaloides.pdf
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le chef fait fondre du ghee, y met cumin, asafoetida (hing), piment vert et feuilles de curry, puis les pommes de terre en dés, les épices en poudre et le yaourt détendu.
+
+## Technique
+Le yaourt est fouetté avec un peu d'eau avant d'être versé, puis on porte à ébullition jusqu'à ce que la sauce épaississe un peu. L'asafoetida, à l'odeur forte, s'emploie par pincées.
+
+## À savoir
+Une cuillère de farine de pois chiche mêlée au yaourt l'empêche de trancher. Jetez les parties vertes ou germées des pommes de terre.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 600 g de pommes de terre
+- 200 g de yaourt nature, 300 ml d'eau
+- 1 cuillère à soupe de farine de pois chiche
+- 2 cuillères à soupe de ghee
+- 1 cuillère à café de cumin, 1 pincée d'asafoetida, 1 piment vert, 8 feuilles de curry
+- 1 cuillère à café de coriandre, 1/2 de curcuma, 1/2 de piment, sel
+
+### Étapes
+1. Faites bouillir les pommes de terre avec leur peau, pelez-les et coupez-les en dés.
+2. Chauffez le ghee, faites crépiter le cumin, ajoutez asafoetida, piment vert et feuilles.
+3. Mettez les pommes de terre et les épices en poudre et remuez 1 minute.
+4. Versez le yaourt fouetté avec l'eau et la farine, remuez jusqu'à ébullition et laissez 5 minutes.
+
+## Lexique
+- ヒン hing, asafoetida
+- ギー ghee

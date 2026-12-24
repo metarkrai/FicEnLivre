@@ -1,0 +1,53 @@
+nom: Thali végétarien du Rajasthan
+japonais: ターリー
+litteral: plateau
+romaji: tārī
+anglais: Rajasthani thali
+francais: thali
+en_clair: un plateau de petits bols végétariens : dal, kadhi, légumes, galettes, riz et douceur
+autres_noms: 
+theme: 
+liens: aloo-sabzi, gatte-sabzi, suraj-rota, feuilles-de-curry
+pays: autres
+saveur: salé
+familles: légume
+type: plat
+etiquettes: curry, végétarien, yaourt
+tome: 24
+chapitre: 222
+pages: p.103-104, 111-113
+episode: 
+image: t24-raj-thali.jpg
+planches: t24-raj-cuisine.jpg | La cuisine au sol, sur de petits réchauds : p.105; t24-raj-thalis.jpg | Les plateaux servis à chacun : p.112; t24-raj-thali.jpg | Le plateau complet : petits bols et galettes : p.111; t24-raj-dal.jpg | Le dal, soupe de lentilles : p.112; t24-raj-kadhi.jpg | Le kadhi, soupe chaude au yaourt : p.112; t24-raj-dudhi.jpg | Curry de courge cireuse : p.112; t24-raj-karela.jpg | Curry de margose : p.112
+statut: à vérifier
+resume: Un repas végétarien servi sur un plateau rond : soupe de lentilles, soupe au yaourt, curries de légumes, galettes et riz.
+note_interne: 
+sources: https://www.vegrecipesofindia.com/?p=29833 ; https://en.wikipedia.org/wiki/Kadhi
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Dans un restaurant sur un toit de Bombay, un chef du désert du Rajasthan cuisine au sol sur de petits réchauds. Le plateau réunit le dal (soupe de lentilles), le kadhi (soupe chaude au yaourt), des sabzi de margose et de courge cireuse, une douceur à la mangue et des galettes.
+
+## Technique
+Le yaourt et les épices entières tiennent lieu de bouillon ; aucun mélange tout prêt. Les légumineuses et la farine de pois chiche apportent les protéines.
+
+## À savoir
+La margose très amère se sale avant cuisson. Voir [[aloo-sabzi]], [[gatte-sabzi]] et [[suraj-rota]].
+
+## Recette simple
+### Ingrédients (pour 4 personnes, kadhi)
+- 250 g de yaourt nature un peu acide
+- 3 cuillères à soupe de farine de pois chiche
+- 500 ml d'eau, 1/2 cuillère à café de curcuma, sel
+- 1 cuillère à soupe de ghee, 1 cuillère à café de cumin, 8 feuilles de curry, 1 piment
+
+### Étapes
+1. Fouettez yaourt, farine, curcuma et eau jusqu'à disparition des grumeaux.
+2. Portez à frémissement en remuant sans arrêt pour que le mélange ne tranche pas.
+3. Laissez cuire doucement environ 10 minutes et salez.
+4. Faites crépiter cumin, feuilles et piment dans le ghee et versez sur la soupe.
+
+## Lexique
+- ダール dal
+- カリ kadhi, soupe au yaourt
+- サブジ sabzi, plat de légumes

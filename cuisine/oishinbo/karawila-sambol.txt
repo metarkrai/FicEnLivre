@@ -1,0 +1,54 @@
+nom: Sambol de margose
+japonais: カラヴィラ・サンボール
+litteral: sambol de margose
+romaji: karawira sanbōru
+anglais: bitter gourd sambol
+francais: sambol de margose
+en_clair: margose frite mêlée d'oignon, de piment vert, de citron vert et de poisson séché
+autres_noms: 
+theme: 
+liens: poisson-des-maldives, assiette-sri-lankaise
+pays: autres
+saveur: amer
+familles: légume
+type: plat
+etiquettes: curry, amer, friture
+tome: 24
+chapitre: 221
+pages: p.78-79
+episode: 
+image: t24-samb-plat.jpg
+planches: t24-samb-margose.jpg | La margose, ou concombre amer : p.78; t24-samb-frit.jpg | Les rondelles de margose frites : p.78; t24-samb-ajout.jpg | Oignon, piment vert et poisson ajoutés : p.78; t24-samb-plat.jpg | Le sambol de margose prêt : p.78
+statut: à vérifier
+resume: Un condiment sri-lankais : rondelles de margose frites, relevées d'oignon, de piment, de citron vert et de poisson des Maldives.
+note_interne: 
+sources: https://ediblesouthflorida.ediblecommunities.com/recipes/bitter-gourd-sambol
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La karawila est la margose (concombre amer, gōya au Japon). Frite puis mélangée à des crudités relevées, elle devient un sambol : un petit condiment servi avec le riz.
+
+## Technique
+On émince finement, on frit jusqu'à belle couleur, puis on mélange avec l'oignon, le piment vert, le sel, le citron vert et la poudre de [[poisson-des-maldives]]. L'acidité du citron s'accorde avec l'amertume.
+
+## À savoir
+Dégorger les rondelles au sel 10 minutes atténue l'amertume. Une margose très mûre, jaune-orangé, est à écarter.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 margose
+- 1 petit oignon rouge
+- 1 piment vert
+- 1 cuillère à soupe de poisson des Maldives ou de katsuobushi émietté
+- 1 demi-citron vert, sel
+- Huile de friture
+
+### Étapes
+1. Coupez la margose en deux, retirez les graines et la moelle, puis émincez très finement.
+2. Salez, attendez 10 minutes et séchez soigneusement dans un linge.
+3. Faites frire par petites poignées à 170 °C jusqu'à ce que les tranches soient dorées, puis égouttez.
+4. Mélangez avec l'oignon, le piment, le poisson, le citron et servez aussitôt.
+
+## Lexique
+- ニガウリ (nigauri) margose
+- サンボール sambol

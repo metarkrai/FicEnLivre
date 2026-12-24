@@ -1,0 +1,53 @@
+nom: Garam masala
+japonais: ガラム・マサラ
+litteral: mélange piquant
+romaji: garamu masara
+anglais: garam masala
+francais: garam masala
+en_clair: mélange d'épices entières grillées à sec puis pilées, ajouté surtout en fin de cuisson
+autres_noms: 
+theme: 
+liens: epices-indiennes, chaat-masala, curry-maison, murgh-curry
+pays: autres
+saveur: épicé
+familles: épice
+type: fabrication
+etiquettes: curry, épices, mortier
+tome: 24
+chapitre: 223
+pages: p.119-121
+episode: 
+image: t24-gm-plat.jpg
+planches: t24-gm-plat.jpg | Les épices entières réunies sur un plat : p.119; t24-gm-entieres1.jpg | Girofle, cardamomes, poivre, cumin : p.120; t24-gm-entieres2.jpg | Macis, laurier, cannelle, coriandre, piment : p.120; t24-gm-grille.jpg | Les épices grillées à sec dans la poêle : p.120; t24-gm-pile.jpg | On pile les épices grillées : p.121; t24-gm-poudre.jpg | Le garam masala terminé : p.121
+statut: à vérifier
+resume: Des épices entières grillées à feu doux puis pilées : le chef de Delhi s'en sert pour régler le parfum, pas pour remplacer les autres épices.
+note_interne: 
+sources: https://www.vegrecipesofindia.com/garam-masala-recipe/ ; https://indianhealthyrecipes.com/homemade-garam-masala-powder/
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le chef d'un grand hôtel de Delhi prépare son garam masala devant les héros. Il ne s'agit pas d'une poudre de curry : le plat a déjà ses épices, le mélange vient à la fin pour ajuster.
+
+## Technique
+Les épices les plus dures grillent d'abord à feu doux (coriandre, cumin, grosse cardamome, fenouil), puis viennent cannelle, muscade, laurier, cardamome et girofle, enfin macis, poivre, piment et cumin noir. Une dizaine de minutes en tout, puis on pile.
+
+## À savoir
+Le feu doux évite l'amertume. Moulez peu à la fois. Comparer avec [[curry-maison]] et [[chaat-masala]].
+
+## Recette simple
+### Ingrédients (pour environ 50 g)
+- 2 cuillères à soupe de coriandre en graines
+- 1 cuillère à soupe de cumin
+- 1 cuillère à soupe de cardamome verte et 3 grosses cardamomes
+- 1 cuillère à café de clous de girofle et 1 de poivre
+- 1 bâton de cannelle, 2 feuilles de laurier, un quart de noix de muscade
+
+### Étapes
+1. Grillez à sec dans une poêle, à feu doux, la coriandre, le cumin, les grosses cardamomes pendant 3 minutes.
+2. Ajoutez le reste et remuez encore quelques minutes, jusqu'à ce que le parfum monte.
+3. Laissez refroidir complètement sur une assiette.
+4. Réduisez en poudre au moulin ou au mortier et gardez en bocal fermé quelques mois au plus.
+
+## Lexique
+- ガラム (garam) chaud, fort
+- マサラ (masala) mélange d'épices

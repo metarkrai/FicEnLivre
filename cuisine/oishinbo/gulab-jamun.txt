@@ -1,0 +1,55 @@
+nom: Gulab jamun
+japonais: ジャムナグル
+litteral: boules à la rose
+romaji: jamunaguru
+anglais: gulab jamun
+francais: gulab jamun
+en_clair: boulettes de lait réduit et de paneer, frites puis trempées dans un sirop
+autres_noms: 
+theme: 
+liens: murgh-curry
+pays: autres
+saveur: sucré
+familles: lait
+type: plat
+etiquettes: dessert, friture, lait
+tome: 24
+chapitre: 223
+pages: p.126
+episode: 
+image: t24-gulab-bol.jpg
+planches: t24-gulab-bol.jpg | Les gulab jamun dans leur sirop : p.126; t24-gulab-payas.jpg | L'entremets de riz au paneer : p.126
+statut: à vérifier
+resume: Le dessert du banquet : des boules de lait réduit et de fromage frais, frites puis gorgées de sirop, avec un entremets de riz au lait.
+note_interne: 
+sources: https://www.vegrecipesofindia.com/gulab-jamun-recipe-with-khoya/ ; https://indianhealthyrecipes.com/khoya-gulab-jamun-recipe/
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le chef réunit du khoya (lait bouilli jusqu'à devenir solide) et du paneer (fromage frais obtenu en faisant cailler le lait), lie avec de la farine, frit, puis nappe de sirop. À côté, un entremets blanc de riz et de paneer au lait.
+
+## Technique
+La pâte doit être lisse et manipulée avec douceur ; on frit à petit feu pour cuire jusqu'au centre sans brûler.
+
+## À savoir
+Des craquelures viennent d'une pâte trop sèche : ajoutez quelques gouttes de lait. Le khoya se trouve en épicerie indienne.
+
+## Recette simple
+### Ingrédients (pour environ 20 boules)
+- 200 g de khoya, 100 g de paneer
+- 3 cuillères à soupe de farine, 1 pincée de levure chimique
+- 2 à 3 cuillères à soupe de lait
+- Sirop : 300 g de sucre, 300 ml d'eau, 4 cardamomes, un trait d'eau de rose
+- Huile de friture
+
+### Étapes
+1. Faites bouillir sucre, eau et cardamome 5 minutes, ajoutez l'eau de rose et gardez tiède.
+2. Écrasez khoya et paneer sans grumeaux, ajoutez farine, levure et lait pour une pâte souple.
+3. Roulez des boules lisses de la taille d'une noix.
+4. Frites à feu doux (environ 150 °C) en les tournant jusqu'à brun foncé.
+5. Plongez dans le sirop tiède et laissez au moins 1 heure.
+
+## Lexique
+- コヤ khoya
+- パニール paneer
+- 蜜 (みつ) sirop

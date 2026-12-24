@@ -1,0 +1,55 @@
+nom: Curry de poulet à la façon de Delhi
+japonais: ムルグ・ハンディ・ラズィーズ
+litteral: poulet en marmite, délicieux
+romaji: murugu handi razīzu
+anglais: murgh handi lazeez
+francais: curry de poulet de Delhi
+en_clair: cuisses de poulet au yaourt et à l'oignon doré, finies à couvert scellé
+autres_noms: 
+theme: 
+liens: garam-masala, curry-porc-chaat
+pays: autres
+saveur: épicé
+familles: viande
+type: plat
+etiquettes: curry, poulet, yaourt, dum
+tome: 24
+chapitre: 223
+pages: p.119-125
+episode: 
+image: t24-murgh-plat.jpg
+planches: t24-murgh-yaourt.jpg | Le yaourt versé sur la viande : p.122; t24-murgh-scelle.jpg | La marmite scellée avec de la pâte : p.122; t24-murgh-cuisses.jpg | Les cuisses de poulet : p.122; t24-murgh-degraisse.jpg | On retire le gras du bouillon : p.123; t24-murgh-garam.jpg | Le garam masala ajouté à la fin : p.123; t24-murgh-braise.jpg | Braises dessous et dessus : p.124; t24-murgh-plat.jpg | Le curry de poulet servi : p.125; t24-murgh-gigot.jpg | Le gigot d'agneau farci, cuit en croûte : p.125
+statut: à vérifier
+resume: Un grand chef de Delhi prépare un bouillon de cous de poulet, puis y mijote des cuisses au yaourt, sous un couvercle scellé à la pâte.
+note_interne: Nom du plat tel qu'écrit en alphabet latin dans le manga (MOUGH-HANDI LAZEEZ). Gigot farci en croûte montré à la suite, sans recette reprise.
+sources: https://diasporaco.com/blogs/recipes/dilliwala-korma-chicken ; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le goût se construit en deux temps : un bouillon de cous avec oignon doré, pâte de gingembre et ail et épices entières, puis des cuisses désossées cuites au yaourt et arrosées de ce bouillon.
+
+## Technique
+La marmite est fermée avec un cordon de pâte et posée sur la braise, des charbons sur le couvercle : la vapeur ne s'échappe pas (cuisson dum). On retire la graisse qui remonte, on parfume de cardamome, macis et safran, et le [[garam-masala]] vient en dernier.
+
+## À savoir
+Frire puis mixer l'ail et le gingembre évite, selon le manga, l'odeur âcre de l'ail cru. Poulet et porc se mangent cuits à cœur (au moins 75 °C pendant 1 minute au centre).
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 8 hauts de cuisse désossés
+- 3 oignons émincés, 6 gousses d'ail, 30 g de gingembre
+- 250 g de yaourt nature
+- 4 cardamomes, 3 clous de girofle, 1 bâton de cannelle, 1 pincée de macis et de safran
+- 1 cuillère à café de piment, 1 de garam masala, sel, ghee ou huile
+- 300 ml de bouillon de poulet
+
+### Étapes
+1. Faites dorer lentement les oignons dans le ghee, puis mixez-les ; mixez à part l'ail et le gingembre revenus.
+2. Saisissez le poulet, ajoutez les épices entières, les deux pâtes, le piment et le sel.
+3. Incorporez le yaourt cuillère par cuillère, puis le bouillon.
+4. Couvrez hermétiquement et laissez 30 minutes à feu très doux, en vérifiant la cuisson du poulet.
+5. Dégraissez, ajoutez safran et garam masala et laissez reposer 5 minutes.
+
+## Lexique
+- ムルグ murgh, poulet
+- ストック bouillon

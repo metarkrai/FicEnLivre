@@ -1,0 +1,53 @@
+nom: Piments indiens
+japonais: 唐辛子
+litteral: piment de Chine (terme japonais)
+romaji: tōgarashi
+anglais: Indian chillies
+francais: piments indiens
+en_clair: les piments séchés d'Inde, classés par force, et les tas de piments de Colombo
+autres_noms: 
+theme: 
+liens: epices-indiennes, assiette-sri-lankaise
+pays: autres
+saveur: piquant
+familles: épice
+type: ingrédient
+etiquettes: curry, épices, piment
+tome: 24
+chapitre: 220, 222
+pages: p.66, 101-102
+episode: 
+image: t24-pim-marche.jpg
+planches: t24-pim-gandhu.jpg | Le piment « gandu », cité en tête pour la force : p.101; t24-pim-resham.jpg | Un piment rond et fripé : p.101; t24-pim-madras.jpg | Le piment de Madras : p.101; t24-pim-byadgi.jpg | Le piment byadgi, très fripé : p.101; t24-pim-kashmiri.jpg | Le piment du Cachemire : p.102; t24-pim-boule.jpg | Le petit piment rond, réservé aux bouillons : p.102; t24-pim-marche.jpg | Sacs de piments au marché de Colombo : p.66
+statut: à vérifier
+resume: L'Inde distingue de nombreux piments séchés, choisis chacun pour sa force, sa couleur ou son parfum.
+note_interne: Noms des variétés transcrits du japonais ; « gandu » et « reshampatti » incertains. Huile aromatisée : ajout hors manga, à garder au froid.
+sources: 
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Au marché de Colombo, les piments s'empilent par sacs entiers ; à Bombay, le marchand les range du plus fort au plus doux. Frais ou secs, rouges ou verts, ils ne sont pas interchangeables.
+
+## Technique
+- Le manga nomme plusieurs variétés de Bombay, dont le piment de Madras, le byadgi très fripé et le piment du Cachemire, surtout apprécié pour sa couleur.
+- Un petit piment rond, très fort, est réservé aux bouillons.
+- Pour doser : commencer avec peu, goûter, compléter.
+
+## À savoir
+Portez des gants ou lavez-vous bien les mains après les avoir coupés ; ne touchez pas vos yeux. Retirer graines et cloisons adoucit le plat. Voir [[epices-indiennes]].
+
+## Recette simple
+### Ingrédients (pour un petit bocal d'huile pimentée)
+- 4 piments séchés doux
+- 10 cl d'huile neutre
+- 1 pincée de sel
+
+### Étapes
+1. Essuyez les piments, retirez la queue et une partie des graines, puis coupez-les en morceaux.
+2. Chauffez doucement l'huile et plongez-y les piments 1 minute, sans les noircir.
+3. Retirez du feu, salez et laissez tiédir avant de filtrer.
+4. Conservez au réfrigérateur et consommez dans la semaine.
+
+## Lexique
+- 唐辛子 (とうがらし) piment
+- ミチ (michi) de mirchi, « piment » en hindi

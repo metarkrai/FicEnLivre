@@ -2,7 +2,7 @@ nom: Homemade curry powder
 en_clair: a spice blend ground at home, the base of a curry
 resume: A blend of turmeric, cardamom, pepper, cinnamon and other spices, ground in a mortar.
 litteral: homemade curry powder
-legendes: The spices of the blend | The spices of the blend, wide view | Very finely chopped onions | Onions in the pan | The roux stirred with a spatula
+legendes: The spices of the blend | The spices of the blend, wide view | Very finely chopped onions | Onions in the pan | The roux stirred with a spatula | Tins of Japanese curry powder
 ## The essentials
 The curry of the restaurant in volume 5 rests on a hand-mixed powder: turmeric gives the base and colour, mild spices (cardamom, cinnamon, nutmeg) round it off, a little chilli and pepper give strength. Onions fried in ghee form the foundation of the dish.
 ## Technique
@@ -21,6 +21,9 @@ The spices are weighed separately, dry-toasted a few moments to wake their aroma
 The manga does not read out the whole list: the sheet shows only the initials (turmeric, chilli, pepper, cinnamon, then cardamom, thyme, nutmeg, and other unread initials in between), and the text skips several spices. Complete with coriander and cumin, the base of many curries; the others are to be found in later volumes, where curry comes back at length. For a milder curry, reduce the chilli; more fat (ghee) makes the sauce rounder.
 ## Background
 Ghee is the clarified butter used in Indian cooking; Japanese curry itself comes from nineteenth-century British cooking.
+## Volume 24: curry powder and garam masala
+An Indian cook maintains that there is no curry powder in India: each dish has its own measures, and [[garam-masala]] is only a finishing blend. See [[curry-histoire]].
+
 ## Glossary
 - カレー粉 (カレーこ) curry powder
 - ギー (ギー) ghee, clarified butter

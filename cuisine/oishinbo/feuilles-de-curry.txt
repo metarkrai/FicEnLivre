@@ -1,0 +1,54 @@
+nom: Feuilles de curry, citronnelle et rampe
+japonais: カルピンチャ
+litteral: nom cinghalais de la feuille de curry
+romaji: karupincha
+anglais: curry leaves, lemongrass, pandan
+francais: feuilles de curry
+en_clair: les trois herbes du curry sri-lankais : feuille de curry, citronnelle (sera) et pandan (rampe)
+autres_noms: 
+theme: 
+liens: herbes-aromates, assiette-sri-lankaise, curry-crabe
+pays: autres
+saveur: parfumé
+familles: herbes
+type: ingrédient
+etiquettes: curry, herbes
+tome: 24
+chapitre: 221, 222, 225
+pages: p.73, 106-109, 177
+episode: 
+image: t24-herb-marche.jpg
+planches: t24-herb-marche.jpg | Les herbes aromatiques sur un étal : p.73; t24-herb-kari.jpg | La feuille de curry (karapincha) : p.73; t24-herb-sera.jpg | La citronnelle (sera) : p.73; t24-herb-rampe.jpg | La feuille de rampe (pandan) : p.73
+statut: à vérifier
+resume: Trois herbes donnent au curry sri-lankais sa fraîcheur : la feuille de curry, la citronnelle et le pandan.
+note_interne: 
+sources: 
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Au marché, le guide montre les herbes qui comptent autant que les épices : la karapincha (feuille de curry, qui ressemble à une feuille de sansho), la sera (citronnelle) et la rampe (longue feuille large de pandan). Le chef du Rajasthan emploie la même feuille de curry, sous le nom de kari patta.
+
+## Technique
+La feuille de curry infuse dans la matière grasse chaude ou mijote dans la sauce ; la citronnelle se fait revenir avec les aromates ; le pandan se noue ou se coupe en tronçons et se retire avant de servir.
+
+## À savoir
+La feuille de curry n'a rien à voir avec la poudre de curry. On la trouve fraîche ou surgelée dans les épiceries indiennes ; séchée, elle parfume peu. Voir aussi [[herbes-aromates]].
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 2 cuillères à soupe d'huile
+- 10 feuilles de curry
+- 1 tige de citronnelle
+- 1 morceau de feuille de pandan de 10 cm
+
+### Étapes
+1. Écrasez le bas de la tige de citronnelle et coupez-la en grands tronçons.
+2. Chauffez l'huile et jetez-y les feuilles de curry, qui doivent crépiter quelques secondes.
+3. Ajoutez citronnelle et pandan, puis les oignons de votre curry.
+4. Retirez citronnelle et pandan avant de servir.
+
+## Lexique
+- カルピンチャ karapincha, feuille de curry
+- カリパタ kari patta
+- セーラ sera, citronnelle
+- ランパ rampe, pandan

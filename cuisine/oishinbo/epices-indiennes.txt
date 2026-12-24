@@ -1,0 +1,59 @@
+nom: Épices indiennes entières
+japonais: 香辛料
+litteral: matières parfumées
+romaji: kōshinryō
+anglais: Indian whole spices
+francais: épices indiennes
+en_clair: les épices d'un grossiste de Bombay : cardamomes, fenugrec, moutarde, girofle et les autres
+autres_noms: 
+theme: 
+liens: garam-masala, chaat-masala, piments-indiens, curry-histoire
+pays: autres
+saveur: épicé
+familles: épice
+type: ingrédient
+etiquettes: curry, épices, mortier
+tome: 24
+chapitre: 219, 220, 222
+pages: p.37, 59-62, 96-101
+episode: 
+image: t24-epi-marchand.jpg
+planches: t24-epi-huit.jpg | Les épices de base du mélange : p.37; t24-epi-huit2.jpg | Poivre, cumin, cardamome et curcuma : p.37; t24-epi-cardamome.jpg | La cardamome verte : p.97; t24-epi-blanche.jpg | La cardamome blanche : p.97; t24-epi-fenugrec.jpg | Les graines de fenugrec : p.97; t24-epi-cumin.jpg | Les graines de cumin : p.97; t24-epi-moutarde.jpg | Les graines de moutarde : p.99; t24-epi-girofle.jpg | Le clou de girofle d'Inde : p.99; t24-epi-coriandre.jpg | La coriandre en graines : p.99; t24-epi-grosse.jpg | La grosse cardamome : p.100; t24-epi-curcuma.jpg | Curcuma, fenouil et poivre blanc : p.100; t24-epi-badiane.jpg | La badiane, ou anis étoilé : p.100; t24-epi-muscade.jpg | La noix de muscade : p.101; t24-epi-marchand.jpg | Les bocaux d'un grossiste en épices de Bombay : p.96; t24-epi-pierre.jpg | La pierre à moudre les épices : p.59
+statut: à vérifier
+resume: Chez un grossiste de Bombay, les héros découvrent les épices entières qui servent, plat par plat, à la cuisine indienne.
+note_interne: 
+sources: https://www.vegrecipesofindia.com/garam-masala-recipe/
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+L'Inde garde ses épices entières et les moud au dernier moment : d'après le manga, une poudre perd son parfum en deux mois environ. Chaque cuisinier dose à sa façon, sans mélange imposé.
+
+## Technique
+- **Cardamome** : la verte et la blanche, petites ; la grosse cardamome brune est une autre plante, au parfum fumé.
+- **Graines** : cumin et fenugrec partent souvent les premiers dans la matière grasse chaude ; coriandre, moutarde et fenouil viennent avec.
+- **Shahi jeera** : cumin noir, plus fin et bien plus cher que le cumin.
+- **Aussi** : girofle, muscade, badiane (anis étoilé), poivre noir et blanc, curcuma.
+- **Moudre** : à la pierre plate ou au mortier, en petite quantité.
+
+## À savoir
+La [[chaat-masala|poudre d'amchur]] (mangue verte séchée) apporte l'acidité. Les noms japonais anciens de ces épices sont ceux de la pharmacie sino-japonaise. Voir [[garam-masala]] et [[piments-indiens]].
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 2 cuillères à soupe de ghee (beurre clarifié) ou d'huile
+- 1 cuillère à café de graines de cumin
+- 1/2 cuillère à café de graines de moutarde
+- 4 capsules de cardamome verte et 3 clous de girofle
+- 1 oignon émincé
+
+### Étapes
+1. Chauffez la matière grasse à feu moyen, sans la laisser fumer.
+2. Jetez le cumin et la moutarde et attendez qu'ils crépitent quelques secondes.
+3. Ajoutez la cardamome et le girofle, puis aussitôt l'oignon pour éviter que les graines ne brûlent.
+4. Faites dorer l'oignon et poursuivez avec la préparation choisie.
+
+## Lexique
+- クミン・シード cumin en graines
+- フェヌグリク fenugrec
+- カルダモン cardamome
+- アムチュール amchur

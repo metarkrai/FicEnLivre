@@ -1,0 +1,52 @@
+nom: Curry de poisson séché
+japonais: 干し魚のカレー
+litteral: curry de poisson séché
+romaji: hoshizakana no karē
+anglais: dried fish curry
+francais: curry de poisson séché
+en_clair: poisson séché sauté avec oignon et citronnelle, lié au lait de coco
+autres_noms: 
+theme: 
+liens: feuilles-de-curry, assiette-sri-lankaise
+pays: autres
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: curry, poisson séché, lait de coco
+tome: 24
+chapitre: 221
+pages: p.81-82
+episode: 
+image: t24-sec-plat.jpg
+planches: t24-sec-poissons.jpg | Les poissons séchés : p.81; t24-sec-huile.jpg | L'huile d'arachide dans le wok : p.81; t24-sec-wok.jpg | Poisson, oignon, piment et citronnelle sautés : p.81; t24-sec-plat.jpg | Le curry de poisson séché : p.81
+statut: à vérifier
+resume: Du poisson séché sauté avec oignon, piment et citronnelle, puis adouci au lait de coco ; la citronnelle couvre son odeur forte.
+note_interne: 
+sources: https://www.hungrylankan.com/recipes/sri-lankan-dry-fish-curry/
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La maîtresse de maison chauffe de l'huile d'arachide, y fait revenir le poisson séché en morceaux avec les aromates, puis verse le lait de coco. Les invités notent que la citronnelle fait oublier l'odeur du poisson.
+
+## Technique
+La citronnelle parfume sans apporter l'acidité sucrée du citron vert ; les [[feuilles-de-curry]] donnent le corps.
+
+## À savoir
+Le poisson séché est très salé : le faire tremper puis goûter avant de saler. Choisir un produit d'un commerçant fiable, gardé au sec.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 200 g de poisson séché
+- 1 oignon, 2 piments rouges
+- 1 tige de citronnelle, 8 feuilles de curry, 1 petit bâton de cannelle
+- 2 cuillères à café de curry en poudre
+- 3 cuillères à soupe d'huile d'arachide, 400 ml de lait de coco
+
+### Étapes
+1. Faites tremper le poisson 30 minutes au réfrigérateur, puis rincez, séchez et coupez-le en petits morceaux.
+2. Faites-le revenir dans l'huile jusqu'à coloration, puis retirez-le.
+3. Faites sauter oignon, piments, citronnelle, cannelle, feuilles et curry dans la même huile.
+4. Remettez le poisson, versez le lait de coco et laissez frémir 15 minutes.
+
+## Lexique
+- 干し魚 (ほしざかな) poisson séché

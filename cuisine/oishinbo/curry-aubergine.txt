@@ -1,0 +1,53 @@
+nom: Curry d'aubergine au yaourt
+japonais: ナスのカレー
+litteral: curry d'aubergine
+romaji: nasu no karē
+anglais: eggplant curry
+francais: curry d'aubergine
+en_clair: curry végétarien à l'aubergine, au yaourt et au ghee, sans poudre de curry
+autres_noms: 
+theme: 
+liens: epices-indiennes, curry-histoire, kare-pan
+pays: autres
+saveur: épicé
+familles: légume
+type: plat
+etiquettes: curry, végétarien, yaourt
+tome: 24
+chapitre: 219
+pages: p.43-45
+episode: 
+image: t24-aub-plat.jpg
+planches: t24-aub-plat.jpg | Curry d'aubergine et riz : p.44; t24-aub-louche.jpg | L'aubergine dans sa sauce : p.44
+statut: à vérifier
+resume: Le curry végétarien d'une cuisinière indienne : aubergine, yaourt, ghee et épices dosées une à une, dont chaque parfum se distingue.
+note_interne: 
+sources: https://manjulaskitchen.com/dahi-baingan-sauteed-eggplant-yogurt/
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Après les curries japonais à la poudre, celui-ci surprend : sauce légère, parfums vifs et séparés, aucune poudre toute prête.
+
+## Technique
+Les épices entières chauffent dans le ghee avant l'oignon ; l'aubergine, déjà dorée, mijote brièvement ; le yaourt est ajouté fouetté et à feu doux.
+
+## À savoir
+Dorer l'aubergine à part l'empêche de boire toute la matière grasse. Voir [[epices-indiennes]] et [[curry-histoire]].
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 2 aubergines
+- 1 oignon, 2 gousses d'ail, 15 g de gingembre
+- 200 g de yaourt nature, 200 ml d'eau
+- 3 cuillères à soupe de ghee, 1 cuillère à café de cumin
+- 1 de coriandre, 1/2 de curcuma, 1/2 de piment, 1/2 de garam masala, sel
+
+### Étapes
+1. Coupez les aubergines en gros morceaux et faites-les dorer dans une partie du ghee.
+2. Dans la casserole, faites crépiter le cumin, puis fondre oignon, ail et gingembre.
+3. Ajoutez les épices en poudre, puis l'eau et les aubergines, et laissez mijoter 10 minutes.
+4. Incorporez le yaourt fouetté à feu doux, salez et parsemez de garam masala.
+
+## Lexique
+- ナス (nasu) aubergine
+- ヨーグルト yaourt

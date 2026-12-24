@@ -7,17 +7,17 @@ francais: curry japonais
 en_clair: curry épais lié à la farine, servi sur du riz rond collant
 autres_noms: 
 theme: 
-liens: curry-maison, curry-os-a-moelle, riz, farines-et-feculents
+liens: curry-maison, curry-os-a-moelle, riz, farines-et-feculents, curry-histoire, kare-pan
 pays: Japon
 saveur: salé
 familles: viande
 type: plat
 etiquettes: curry, roux, riz, oignon, pomme de terre
-tome: 12
-chapitre: 108, 109
+tome: 12, 24
+chapitre: 108, 109, 218, 219
 episode: 15
 image: t12-curry-japonais-g2.jpg
-planches: t12-curry-japonais-g1.jpg | Le curry japonais : riz et sauce épaisse ; t12-curry-japonais-g2.jpg | La sauce, épaisse, tient à la louche ; t12-curry-japonais-g3.jpg | Une louche de curry sur le riz ; t12-curry-japonais-g4.jpg | Un morceau de gluten de blé dans le curry
+planches: t12-curry-japonais-g1.jpg | Le curry japonais : riz et sauce épaisse ; t12-curry-japonais-g2.jpg | La sauce, épaisse, tient à la louche ; t12-curry-japonais-g3.jpg | Une louche de curry sur le riz ; t12-curry-japonais-g4.jpg | Un morceau de gluten de blé dans le curry; t24-jap-boites.jpg | Les roux de curry en tablettes, poudre et granulés : p.33; t24-jap-nappe.jpg | La sauce épaisse sur le riz : p.34; t24-jap-roux.jpg | Un roux maison : la farine tombe dans la casserole : p.34; t24-jap-hotel.jpg | Le curry d'hôtel à l'ancienne, en saucière : p.39; t24-jap-oeuf.jpg | Le riz au curry à l'œuf cru, façon du Kansai : p.40
 statut: à vérifier
 resume: Curry épais lié à un roux de farine bien grillé, avec de la poudre de curry, servi sur du riz rond collant ; c'est la sauce, épaisse, qui l'oppose aux currys d'Inde ou de Java.
 note_interne: Chapitres 108-109 : un vieux maître de judo veut ouvrir un stand de curry à Ginza. Le manga définit le curry japonais par son roux, fait de farine bien grillée, qui lie une sauce épaisse sur un riz rond collant ; en Asie du Sud-Est, le curry est fluide et le riz long, sec, cuit en deux eaux. Essais de curry sans viande : morue (en dehors de saison, sans graisse, trop de goût de poisson), atsuage (bon corps mais déjà vu), nama-fu (gluten de blé cru, vu dans la cuisine végétarienne des temples) revenu à l'huile. Baleine et sanglier cités comme trop chers ou difficiles à trouver. Aucune dose lue ; la recette est celle d'un curry maison courant.
@@ -53,6 +53,9 @@ Le curry japonais se reconnaît à sa sauce épaisse, onctueuse, liée par un ro
 
 ## Repères
 Le chapitre raconte la quête d'un vrai curry de comptoir à Ginza ; le roux de farine grillée y est présenté comme ce qui fait la différence avec les currys d'Asie.
+
+## Tome 24 : roux tout prêt, curry d'hôtel, curry du Kansai
+Le rayon d'un grand magasin montre la place du curry au Japon : roux instantané en tablettes, granulés ou poudre, une invention locale qui permet de réussir à coup sûr. Sans lui, on fait un roux avec farine ou oignon longuement revenus. Le manga compare aussi un curry d'hôtel à l'ancienne, poudre torréfiée, bon bouillon et sauce servie en saucière, et un curry du Kansai où le riz, déjà enrobé de sauce, porte un œuf cru qu'on mélange à table. Pour ce dernier, prenez un œuf très frais, ou cuisez-le pour les femmes enceintes, les jeunes enfants et les personnes fragiles.
 
 ## Lexique
 - カレー curry

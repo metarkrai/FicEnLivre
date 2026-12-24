@@ -1,0 +1,54 @@
+nom: Curry de crabe au lait de coco
+japonais: 蟹のカレー
+litteral: curry de crabe
+romaji: kani no karē
+anglais: crab curry
+francais: curry de crabe
+en_clair: crabe grillé sur le riz, nappé d'un curry fait avec d'autres crabes, au lait de coco
+autres_noms: 
+theme: 
+liens: crabes, katsuobushi, feuilles-de-curry, poisson-des-maldives, curry-porc-chaat
+pays: Japon
+saveur: salé
+familles: crustacé
+type: plat
+etiquettes: curry, crabe, lait de coco
+tome: 24
+chapitre: 225
+pages: p.170-178
+episode: 
+image: t24-crabe-riz.jpg
+planches: t24-crabe-mud.jpg | Le crabe de vase (mud crab), pinces liées : p.170; t24-crabe-braise.jpg | Le réchaud à charbon : p.170; t24-crabe-gril.jpg | Les morceaux grillés sur la braise : p.171; t24-crabe-pince.jpg | On brise la pince : p.171; t24-crabe-bisque.jpg | Les crabes écrasés pour le bouillon : p.177; t24-crabe-epices.jpg | Les épices de la sauce : p.177; t24-crabe-katsuo.jpg | Le katsuobushi remplace le poisson des Maldives : p.178; t24-crabe-coco.jpg | Le lait de coco en dernier : p.178; t24-crabe-riz.jpg | La chair de crabe sur le riz : p.172; t24-crabe-sauce.jpg | La saucière de curry : p.172
+statut: à vérifier
+resume: Le « curry ultime » du héros : la chair de crabe grillée posée sur le riz, et à part une sauce tirée de crabes écrasés.
+note_interne: 
+sources: https://dpi.nsw.gov.au/animals-and-livestock/animal-welfare/animal-care-and-welfare/other/companion-animal-files/humane-harvesting-of-fish-and-crustaceans ; https://www.sbs.com.au/food/recipe/sri-lankan-curry-of-crab/zd3uq8fwo
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le crabe de mangrove a un goût assez puissant pour tenir face aux épices. Il est traité deux fois : grillé pour la chair, concassé pour la sauce.
+
+## Technique
+Les crabes écrasés cuisent avec ail, oignon et tomate, puis curcuma, cumin, coriandre, cardamome, macis, poivre, cannelle, piment, [[feuilles-de-curry]] et citronnelle. Le katsuobushi remplace le [[poisson-des-maldives]] ; garam masala et lait de coco viennent à la fin. La sauce est servie en saucière.
+
+## À savoir
+Le manga pose les crabes vivants sur la braise : **ne le faites pas**. Plongez d'abord le crabe au moins 20 minutes dans de l'eau salée et glacée pour l'endormir, puis tuez-le avant de le cuire, ou achetez-le déjà préparé. La chair doit être cuite à cœur.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 kg de crabes préparés par le poissonnier, en morceaux
+- 1 oignon, 3 gousses d'ail, 2 tomates
+- 1 cuillère à soupe de curry, 1/2 de curcuma, 1 de cumin
+- 1 tige de citronnelle, 8 feuilles de curry
+- 1 poignée de katsuobushi, 400 ml d'eau, 200 ml de lait de coco, huile, sel
+
+### Étapes
+1. Faites revenir oignon, ail et aromates, puis les tomates et les épices.
+2. Ajoutez les pattes et les petits morceaux concassés, l'eau et le katsuobushi, et laissez frémir 30 minutes.
+3. Filtrez en pressant, ajoutez le lait de coco et assaisonnez.
+4. Grillez les gros morceaux jusqu'à cuisson complète, décortiquez et posez sur le riz chaud.
+5. Versez la sauce à table.
+
+## Lexique
+- 蟹 (かに) crabe
+- マッド・クラブ crabe de mangrove

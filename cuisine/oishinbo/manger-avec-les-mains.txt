@@ -1,0 +1,52 @@
+nom: Manger avec les mains
+japonais: 手で食べる
+litteral: manger à la main
+romaji: te de taberu
+anglais: eating with your hands
+francais: manger avec les doigts
+en_clair: le geste sri-lankais et indien pour mélanger et porter à la bouche
+autres_noms: 
+theme: 
+liens: assiette-sri-lankaise
+pays: autres
+saveur: 
+familles: 
+type: technique
+etiquettes: curry, table
+tome: 24
+chapitre: 221
+pages: p.85-88
+episode: 
+image: t24-main-pouce.jpg
+planches: t24-main-melange.jpg | On mélange du bout des doigts : p.86; t24-main-pouce.jpg | La bouchée poussée avec le pouce : p.86; t24-main-assiette.jpg | Riz et sauce pétris dans l'assiette : p.87
+statut: à vérifier
+resume: On mélange le riz et la sauce du bout des doigts, puis le pouce pousse la bouchée dans la bouche.
+note_interne: Usage de la main droite : coutume générale ajoutée, non lue explicitement dans le manga.
+sources: 
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les héros hésitent, puis essaient : toucher la nourriture renseigne sur sa texture avant même la première bouchée, et le plat leur semble meilleur ainsi.
+
+## Technique
+- On se sert de la **main droite**.
+- Les doigts écrasent et mélangent un peu de riz avec la sauce.
+- Index, majeur et annulaire, joints et recourbés, portent la bouchée ; l'ongle du pouce la pousse dans la bouche.
+- Les gens soigneux ne salissent pas au-delà de la deuxième articulation.
+
+## À savoir
+Lavez-vous soigneusement les mains à l'eau et au savon avant et après. Ongles courts.
+
+## Recette simple
+### Ingrédients (pour s'exercer)
+- 1 bol de riz tiède
+- Un peu de curry peu brûlant
+
+### Étapes
+1. Lavez et séchez vos mains.
+2. Prenez sur le bord de l'assiette une petite quantité de riz et de sauce.
+3. Pétrissez légèrement pour former une bouchée qui se tient.
+4. Portez-la à la bouche avec trois doigts et poussez avec le pouce.
+
+## Lexique
+- 手づかみ (てづかみ) saisir à la main

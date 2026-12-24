@@ -1,0 +1,50 @@
+nom: Poisson des Maldives
+japonais: モルジブ・フィッシュ
+litteral: poisson des Maldives
+romaji: morujibu fisshu
+anglais: Maldive fish
+francais: poisson des Maldives
+en_clair: thon bouilli et séché, dur comme du bois, pilé pour donner le fond de goût au Sri Lanka
+autres_noms: 
+theme: 
+liens: katsuobushi, karawila-sambol, curry-crabe
+pays: autres
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: curry, poisson séché, mortier
+tome: 24
+chapitre: 220, 221, 225
+pages: p.68-72, 77, 178
+episode: 
+image: t24-mald-coupe.jpg
+planches: t24-mald-main.jpg | Le poisson des Maldives, dur et sombre : p.69; t24-mald-marteau.jpg | On le casse au maillet : p.70; t24-mald-coupe.jpg | À l'intérieur, la chair brille comme un katsuobushi : p.70; t24-mald-mortier.jpg | Les morceaux posés dans le mortier : p.77; t24-mald-pile.jpg | On le pile en poudre : p.77
+statut: à vérifier
+resume: Un poisson bouilli et séché très dur, cousin du katsuobushi, qui donne aux curries sri-lankais leur profondeur.
+note_interne: 
+sources: https://www.lakpura.com/pages/maldive-fish-sambol ; https://asiasociety.org/node/2330
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les héros cherchent le secret du goût sri-lankais et tombent sur un bloc sombre chez le marchand de produits secs. Cassé, il montre une chair brillante : c'est une bonite séchée, sans le fumage élaboré du [[katsuobushi]] japonais.
+
+## Technique
+On le casse au maillet, puis on le pile en poudre ou en éclats, ajoutés aux sambols et aux currys. Contrairement à un bouillon, on le mange avec la sauce.
+
+## À savoir
+On le trouve en paillettes dans les épiceries sri-lankaises ; il est fumé ou non selon les fabricants. Le manga rapporte une théorie qui en fait l'ancêtre du katsuobushi, sans preuve. Au duel, le héros le remplace par du katsuobushi.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 3 cuillères à soupe de poisson des Maldives en paillettes (ou de katsuobushi émietté)
+- 2 échalotes, 1 piment vert
+- Le jus d'un demi-citron vert, du sel
+
+### Étapes
+1. Pilez le poisson au mortier jusqu'à obtenir une poudre grossière.
+2. Ajoutez les échalotes et le piment hachés fin et écrasez légèrement.
+3. Assaisonnez de citron vert et de sel juste avant de servir avec du riz.
+
+## Lexique
+- モルジブ Maldives
+- 鰹節 (かつおぶし) bonite séchée

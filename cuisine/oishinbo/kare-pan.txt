@@ -1,0 +1,53 @@
+nom: Karē-pan, pain au curry
+japonais: カレーパン
+litteral: pain au curry
+romaji: karē pan
+anglais: curry bread
+francais: pain au curry
+en_clair: beignet de pâte à pain fourré de curry épais et pané
+autres_noms: 
+theme: 
+liens: curry-japonais, curry-aubergine
+pays: Japon
+saveur: salé
+familles: céréales
+type: plat
+etiquettes: curry, pain, friture
+tome: 24
+chapitre: 219
+pages: p.42
+episode: 
+image: t24-pan-grille.jpg
+planches: t24-pan-grille.jpg | Les pains au curry sortant de la friture : p.42; t24-pan-boulangerie.jpg | À la boulangerie : p.42
+statut: à vérifier
+resume: Une pâte à pain fourrée de curry, roulée dans la chapelure et frite : une invention japonaise que les héros revendiquent avec fierté.
+note_interne: 
+sources: https://allabout.co.jp/gm/gc/427812/ ; https://delishkitchen.tv/recipes/153662831084962291
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Acheté chaud à la boulangerie, ce pain frit montre à quel point le curry japonais est devenu un plat populaire et à part : l'Inde n'en a pas.
+
+## Technique
+La garniture doit être épaisse, presque solide, sinon elle coule. La soudure se pince fermement ; la friture fait dorer la chapelure.
+
+## À savoir
+La garniture est brûlante à cœur : attendre quelques minutes. Voir [[curry-japonais]].
+
+## Recette simple
+### Ingrédients (pour 6 pains)
+- 200 g de farine de force, 50 g de farine ordinaire
+- 4 g de levure sèche, 20 g de sucre, 4 g de sel
+- 150 ml d'eau tiède, 20 g de beurre
+- 300 g de curry très épais, refroidi
+- 1 œuf, chapelure japonaise (panko), huile de friture
+
+### Étapes
+1. Pétrissez farines, levure, sucre, sel et eau, incorporez le beurre, puis laissez doubler environ 1 heure.
+2. Divisez en 6, laissez détendre 10 minutes et étalez en ovales.
+3. Déposez le curry au centre, repliez et soudez très soigneusement.
+4. Trempez dans l'œuf puis la chapelure et laissez lever 20 minutes.
+5. Faites frire à 170 °C, soudure vers le bas d'abord, environ 3 minutes en retournant.
+
+## Lexique
+- カレーパン (karē pan) pain au curry

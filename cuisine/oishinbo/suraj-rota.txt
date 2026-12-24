@@ -1,0 +1,52 @@
+nom: Chapati et galette suraj rota
+japonais: チャパティ
+litteral: galette plate
+romaji: chapati
+anglais: chapati and suraj roti
+francais: chapati
+en_clair: galettes de blé sans levain : le chapati, fini sur la braise, et la galette « soleil » en anneaux
+autres_noms: 
+theme: 
+liens: thali-rajasthan
+pays: autres
+saveur: neutre
+familles: céréales
+type: plat
+etiquettes: pain, sans levain
+tome: 24
+chapitre: 222
+pages: p.109-111
+episode: 
+image: t24-rota-soleil.jpg
+planches: t24-rota-poele.jpg | La galette cuit au ghee dans la poêle : p.109; t24-rota-braise.jpg | Elle finit posée sur la braise : p.109; t24-rota-gonfle.jpg | La galette gonflée : p.110; t24-rota-pliee.jpg | La galette pliée en triangle : p.110; t24-rota-trous.jpg | Des trous percés avant la cuisson : p.110; t24-rota-anneaux.jpg | La surface pincée en trois anneaux : p.111; t24-rota-soleil.jpg | La suraj rota, galette « soleil » : p.111
+statut: à vérifier
+resume: Le chapati cuit à la poêle puis gonfle sur la braise ; la suraj rota, plus épaisse, est pincée en anneaux pour les grandes occasions.
+note_interne: 
+sources: https://www.indianhealthyrecipes.com/chapati/ ; https://www.vegrecipesofindia.com/roti/
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le pain quotidien est une pâte de farine et d'eau, étalée fin. Au Rajasthan, une version de fête, épaisse et pincée en trois anneaux, porte le nom du soleil (suraj).
+
+## Technique
+Pour le chapati : un premier passage à la poêle graissée de ghee, puis directement sur la braise, où il gonfle. On le tapote et on l'arrose de ghee. Pour la suraj rota : environ 1 cm d'épaisseur, des trous pour que la chaleur entre, des plis en anneaux, puis ghee à profusion.
+
+## À savoir
+La farine complète fine (atta) donne la pâte la plus souple. Un repos de 30 minutes facilite l'étalage. Voir [[thali-rajasthan]].
+
+## Recette simple
+### Ingrédients (pour 8 chapatis)
+- 300 g de farine complète fine (atta)
+- Environ 180 ml d'eau tiède
+- 1/2 cuillère à café de sel, ghee
+
+### Étapes
+1. Mélangez farine et sel, ajoutez l'eau peu à peu et pétrissez 8 minutes.
+2. Couvrez et laissez reposer 30 minutes.
+3. Divisez en 8 et étalez en disques fins de 18 cm.
+4. Cuisez 30 secondes par face dans une poêle très chaude, puis encore jusqu'à ce que des taches brunes apparaissent et que la galette gonfle.
+5. Badigeonnez de ghee et couvrez d'un linge.
+
+## Lexique
+- ロタ rota, roti : galette
+- スラジュ suraj, soleil

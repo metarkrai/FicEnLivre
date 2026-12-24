@@ -1,0 +1,51 @@
+nom: Boulettes de pois chiche en sauce (gatte)
+japonais: ガッテ・キ・サブジ
+litteral: plat de gatte
+romaji: gatte ki sabuji
+anglais: gatte ki sabzi
+francais: gatte en sauce
+en_clair: boudins de farine de pois chiche pochés, coupés, frits puis mijotés
+autres_noms: 
+theme: 
+liens: thali-rajasthan, aloo-sabzi
+pays: autres
+saveur: épicé
+familles: légumineuse
+type: plat
+etiquettes: curry, végétarien, friture
+tome: 24
+chapitre: 222
+pages: p.108-109
+episode: 
+image: t24-gatte-plat.jpg
+planches: t24-gatte-chana.jpg | Les pois chiches (chana) : p.108; t24-gatte-pate.jpg | La farine pétrie avec les épices et l'huile : p.108; t24-gatte-rouler.jpg | On roule la pâte en boudins : p.108; t24-gatte-pocher.jpg | Les boudins pochés à l'eau : p.108; t24-gatte-couper.jpg | On les coupe en tronçons : p.108; t24-gatte-frire.jpg | Puis on les frit : p.108; t24-gatte-plat.jpg | Les gatte dans leur sauce : p.109
+statut: à vérifier
+resume: De la pâte de farine de pois chiche roulée en boudins, pochée, coupée, frite puis mijotée dans une sauce épicée.
+note_interne: 
+sources: https://www.cookwithmanali.com/gatte-ki-sabzi/ ; https://www.vegrecipesofindia.com/gatte-ki-sabji-recipe/
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Faute de viande, la cuisine du désert fait des morceaux consistants avec la farine de chana (pois chiche). Les héros trouvent la texture ferme et nourrissante.
+
+## Technique
+Farine, curcuma, piment, cumin, sel et huile d'arachide sont pétris avec de l'eau. Les boudins cuisent à l'eau avant d'être coupés et frits, puis terminés dans une sauce au cumin, à l'asafoetida et aux feuilles de curry.
+
+## À savoir
+Une pâte trop sèche donne des gatte durs ; un peu de yaourt les attendrit. La farine de pois chiche crue a un goût âpre : elle doit être bien cuite.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 200 g de farine de pois chiche
+- 2 cuillères à soupe d'huile, environ 80 ml d'eau
+- 1/2 cuillère à café de curcuma, 1 de piment, 1 de cumin, sel
+- Pour la sauce : 200 g de yaourt, 400 ml d'eau, 1 cuillère à soupe de ghee, cumin, asafoetida, feuilles de curry
+
+### Étapes
+1. Pétrissez la farine avec épices, huile et eau jusqu'à une pâte ferme et souple.
+2. Roulez en boudins de 2 cm et pochez-les 12 minutes dans l'eau frémissante.
+3. Égouttez, coupez en tronçons et faites-les dorer à la poêle ou en friture.
+4. Faites la sauce comme un kadhi en gardant un peu d'eau de pochage, puis laissez mijoter les gatte 10 minutes.
+
+## Lexique
+- チャナ chana, pois chiche

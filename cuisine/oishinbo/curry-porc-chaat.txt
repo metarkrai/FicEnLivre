@@ -1,0 +1,53 @@
+nom: Curry de porc en trois couches d'arômes
+japonais: 豚バラ肉のカレー
+litteral: curry de poitrine de porc
+romaji: buta barani no karē
+anglais: pork belly curry
+francais: curry de porc
+en_clair: poitrine marinée, frottée de chaat masala, cuite à la vapeur puis finie dans un bouillon de poulet épicé
+autres_noms: 
+theme: 
+liens: chaat-masala, garam-masala, murgh-curry, porc-morceaux, curry-crabe
+pays: Japon
+saveur: épicé
+familles: viande
+type: plat
+etiquettes: curry, porc, vapeur
+tome: 24
+chapitre: 226
+pages: p.184-200
+episode: 
+image: t24-porc-plat.jpg
+planches: t24-porc-plat.jpg | Curry de porc, riz et chapati : p.184; t24-porc-bouillon.jpg | Les morceaux de porc dans la sauce : p.187; t24-porc-oignon.jpg | La sauce : oignon bruni et épices entières : p.192; t24-porc-poitrine.jpg | La poitrine frottée de sel, piment et pâte d'ail : p.193; t24-porc-herbes.jpg | Menthe, oignon et fromage pétris : p.193; t24-porc-roulee.jpg | La poitrine pliée et ficelée : p.193; t24-porc-frottee.jpg | On la frotte de chaat masala : p.196; t24-porc-vapeur.jpg | Elle cuit à la vapeur : p.196; t24-porc-coupe.jpg | Coupée en bouchées, puis mijotée : p.196; t24-porc-cuillere.jpg | Un morceau de porc dans la cuillère : p.188
+statut: à vérifier
+resume: Le « curry suprême » : un simple porc, mais parfumé par trois couches successives d'épices.
+note_interne: 
+sources: https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Rien de rare dans la viande. L'adversaire du héros superpose les arômes : une sauce de base aux cous de poulet, le [[garam-masala]] qui l'équilibre, et le [[chaat-masala]] qui pénètre la viande.
+
+## Technique
+La poitrine est frottée de sel, piment, gingembre et ail, garnie de menthe, d'oignon et de fromage frais, pliée et ficelée. Enduite de chaat masala et arrosée de citron vert, elle cuit à la vapeur. Coupée en bouchées, elle finit doucement dans la sauce filtrée, à base de cous, d'oignon doré, d'épices et de yaourt, comme le [[murgh-curry]].
+
+## À savoir
+Poulet et porc se mangent cuits à cœur (au moins 75 °C pendant 1 minute au centre). Un roulé épais demande une longue cuisson à la vapeur : vérifiez le centre avec un thermomètre.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 800 g de poitrine de porc désossée
+- Sel, piment, pâte de gingembre et ail
+- 1 oignon émincé, quelques feuilles de menthe, 50 g de paneer
+- 2 cuillères à soupe de chaat masala, 1 citron vert
+- 500 ml de bouillon de poulet, 2 oignons dorés, 150 g de yaourt, épices entières, garam masala
+
+### Étapes
+1. Frottez la viande de sel, piment, gingembre et ail et laissez 30 minutes au réfrigérateur.
+2. Étalez menthe, oignon et paneer, pliez et ficelez.
+3. Frottez de chaat masala, arrosez de citron et cuisez à la vapeur environ 60 minutes, jusqu'à cuisson à cœur.
+4. Préparez la sauce avec oignons, épices, yaourt et bouillon, puis filtrez-la.
+5. Coupez le roulé en morceaux et laissez mijoter 15 minutes dans la sauce avec le garam masala.
+
+## Lexique
+- 豚バラ (ぶたバラ) poitrine de porc

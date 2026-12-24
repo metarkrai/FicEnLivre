@@ -1,0 +1,58 @@
+nom: Curry : le mot et l'histoire
+japonais: カレー
+litteral: curry
+romaji: karē
+anglais: curry
+francais: curry
+en_clair: ce que « curry » veut dire, et comment la poudre est passée d'Inde au Japon par l'Angleterre
+autres_noms: 
+theme: 
+liens: curry-maison, curry-japonais, garam-masala, epices-indiennes
+pays: autres
+saveur: épicé
+familles: épice
+type: thème
+etiquettes: curry, épices, histoire
+tome: 24
+chapitre: 218, 220, 224
+pages: p.41-58, 144-149
+episode: 
+image: t24-hist-cb.jpg
+planches: t24-hist-plats.jpg | Currys d'Inde du Sud, riz sur une feuille de bananier : p.56; t24-hist-portugais.jpg | Un navigateur portugais : l'origine du mot curry : p.56; t24-hist-boite.jpg | Une boîte de poudre de curry Crosse & Blackwell : p.57; t24-hist-saucier.jpg | Le curry à l'anglaise, riz et saucière : p.57; t24-hist-livres.jpg | Les premiers livres japonais de cuisine occidentale, 1872 : p.58; t24-hist-ration.jpg | La gamelle militaire au curry : p.58; t24-hist-cb.jpg | Une boîte de Crosse & Blackwell Currie Powder : p.148; t24-hist-bateau.jpg | Les navires de la Compagnie anglaise des Indes : p.144
+statut: à vérifier
+resume: Le curry n'est pas un plat unique : le mot vient d'Inde du Sud, la poudre toute prête d'Angleterre, et le Japon l'a reçue par ce détour.
+note_interne: Étymologie et dates données par le manga (entretiens avec un historien et un photojournaliste), non recoupées une à une : présentées comme récit.
+sources: https://www.vegrecipesofindia.com/garam-masala-recipe/ ; récit du tome 24
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Pour son duel, le journaliste cherche ce qu'est vraiment un curry. Réponse : en Inde, on ne cuisine pas « un curry » avec « de la poudre de curry ». Chaque plat reçoit son propre assortiment d'épices. La poudre vendue en boîte est une invention anglaise, et c'est par l'Angleterre que le Japon a découvert ce plat.
+
+## Technique
+- **Le mot** : on le rattache au tamoul kari (sauce) ou à une forme kannada voisine, repris par les Portugais. Un historien interrogé dans le manga propose une autre lecture : kari désignait la garniture d'un bouillon, et les Européens ont pris ce mot pour le nom de la cuisine entière. L'origine reste discutée.
+- **La poudre** : les Britanniques, peu habitués à doser les épices, ont adopté un mélange tout prêt. La maison Crosse & Blackwell l'a commercialisé.
+- **Au Japon** : les premières recettes imprimées datent de 1872. Les restaurants à l'occidentale, puis les rations de l'armée, ont diffusé le curry ; après guerre, le fondateur de la marque S&B a produit une poudre japonaise.
+
+## À savoir
+En Inde, le mélange de base s'appelle masala ; le [[garam-masala]] sert surtout à ajuster le parfum. La morale du manga : une poudre unique donne le même goût à tous les plats. Voir aussi [[curry-maison]] et [[curry-japonais]].
+
+## Recette simple
+### Ingrédients (pour 30 g de mélange doux)
+- 3 cuillères à café de coriandre moulue
+- 2 cuillères à café de cumin moulu
+- 2 cuillères à café de curcuma
+- 1 cuillère à café de gingembre en poudre et autant de poivre
+- 1/2 cuillère à café de cardamome, de cannelle et de piment
+
+### Étapes
+1. Mélangez toutes les poudres dans un bol jusqu'à obtenir une couleur uniforme.
+2. Versez dans un petit bocal bien fermé, à l'abri de la lumière.
+3. Utilisez-le dans le mois : une poudre perd vite son parfum une fois moulue.
+
+## Repères
+La recette anglaise la plus ancienne citée dans le manga, un curry de poulet imprimé au XVIIIe siècle, n'employait que curcuma, gingembre et poivre.
+
+## Lexique
+- カレー (karē) curry
+- カレー粉 (karē-ko) poudre de curry
+- 明治五年 (Meiji gonen) 1872, cinquième année de l'ère Meiji

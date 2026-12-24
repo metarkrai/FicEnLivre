@@ -1,0 +1,53 @@
+nom: Chaat masala et amchur
+japonais: チャット・マサラ
+litteral: mélange à grignoter
+romaji: chatto masara
+anglais: chaat masala
+francais: chaat masala
+en_clair: mélange acidulé à la poudre de mangue verte séchée (amchur)
+autres_noms: 
+theme: 
+liens: garam-masala, epices-indiennes, umeboshi, curry-porc-chaat
+pays: autres
+saveur: acide
+familles: épice
+type: fabrication
+etiquettes: curry, épices
+tome: 24
+chapitre: 222, 226
+pages: p.98, 194-195
+episode: 
+image: t24-chat-amchur.jpg
+planches: t24-chat-mortier.jpg | La poudre pilée dans le mortier : p.194; t24-chat-piment.jpg | Piment jaune, cumin et amchur : p.195; t24-chat-amchur.jpg | L'amchur : mangue verte séchée : p.98; t24-chat-mangues.jpg | Les mangues sur l'arbre : p.98
+statut: à vérifier
+resume: Un mélange acidulé grâce à la mangue verte séchée ; au duel final, il sert à parfumer le porc avant cuisson.
+note_interne: 
+sources: https://www.food.com/amp/recipe/chaat-masala-47560 ; https://www.tarladalal.com/chaat-masala--chaat-2788r
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+L'amchur est de la mangue verte séchée et réduite en poudre ; le manga la compare à la prune salée japonaise pour son acidité. Le chaat masala l'associe au cumin, au piment et aux épices du garam masala.
+
+## Technique
+Dans le manga, on ajoute au [[garam-masala]] du cumin, un piment jaune doux et de l'amchur, puis on frotte ce mélange sur la viande avant de la cuire.
+
+## À savoir
+Les versions courantes contiennent aussi du sel noir (kala namak), à l'odeur soufrée. Sans amchur, un filet de citron vert au dernier moment apporte l'acidité. Voir [[umeboshi]].
+
+## Recette simple
+### Ingrédients (pour environ 40 g)
+- 2 cuillères à soupe de cumin en graines
+- 1 cuillère à soupe d'amchur
+- 2 cuillères à café de sel noir
+- 1 cuillère à café de garam masala
+- 1/2 cuillère à café de piment
+
+### Étapes
+1. Grillez le cumin à sec 1 minute à feu moyen, jusqu'à ce qu'il embaume.
+2. Laissez-le refroidir puis réduisez-le en poudre.
+3. Mélangez avec le reste et goûtez : le mélange doit être à la fois salé et acide.
+4. Gardez en bocal fermé.
+
+## Lexique
+- アムチュール amchur
+- 梅干し (うめぼし) prune salée

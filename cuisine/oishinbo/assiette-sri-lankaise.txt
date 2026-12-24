@@ -1,0 +1,51 @@
+nom: Riz et curries à la sri-lankaise
+japonais: スリランカ・カレー
+litteral: curry du Sri Lanka
+romaji: suriranka karē
+anglais: Sri Lankan rice and curry
+francais: riz et curry sri-lankais
+en_clair: un riz au centre, entouré de plusieurs petits curries, sambols et pickles
+autres_noms: 
+theme: 
+liens: karawila-sambol, curry-fruit-a-pain, curry-poisson-seche, manger-avec-les-mains, riz
+pays: autres
+saveur: épicé
+familles: riz
+type: plat
+etiquettes: curry, riz, lait de coco
+tome: 24
+chapitre: 221
+pages: p.71, 83-84
+episode: 
+image: t24-ass-assiette.jpg
+planches: t24-ass-safran.jpg | Riz long au safran : p.83; t24-ass-rouge.jpg | Riz rouge au lait de coco : p.83; t24-ass-assiette.jpg | Riz au centre, currys autour : p.84; t24-ass-manioc.jpg | Manioc bouilli : p.84; t24-ass-feuilles.jpg | Feuilles de manioc pilées et sautées : p.84; t24-ass-murunga.jpg | Curry de gousses de moringa (murunga) : p.84; t24-ass-achar.jpg | Les pickles achcharu : p.84; t24-ass-servie.jpg | Une assiette sri-lankaise servie : p.71
+statut: à vérifier
+resume: Au Sri Lanka, le repas est un riz entouré de plusieurs curries et condiments, que chacun mélange dans son assiette.
+note_interne: 
+sources: https://www.fao.org/4/t0207f/t0207f0c.htm ; https://inspection.canada.ca/fr/salubrite-alimentaire-consommateurs/fiches-renseignements/produits-risques/fruits-legumes/toxines-naturelles ; https://www.anses.fr/fr/content/en-cuisine-le-meilleur-ingredient-c-est-l-hygiene
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On sert d'abord le riz, puis on dispose autour des préparations différentes : curries, [[karawila-sambol|sambol]], manioc bouilli, pickles (achcharu) et curry de gousses de moringa (murunga).
+
+## Technique
+Deux riz sont montrés : un petit riz long coloré au safran et un riz rouge auquel on ajoute du lait de coco quand l'eau est presque absorbée. Certains voient dans ce dernier un ancêtre du riz rouge de fête japonais.
+
+## À savoir
+Le manioc se mange **toujours cuit** : il contient des composés qui libèrent du cyanure. Pelez-le largement, faites-le bouillir jusqu'à ce qu'il soit tout à fait tendre et jetez l'eau. Ne mangez jamais le manioc amer mal préparé. Le manga sert aussi ses feuilles pilées et sautées ; cette préparation n'est pas reprise ici. Le riz cuit ne doit pas rester plus de 2 heures à température ambiante.
+
+## Recette simple
+### Ingrédients (pour 4 personnes, riz au lait de coco)
+- 300 g de riz rouge
+- 600 ml d'eau
+- 150 ml de lait de coco, sel
+
+### Étapes
+1. Rincez le riz puis faites-le cuire à couvert dans l'eau salée à feu doux.
+2. Quand l'eau est presque absorbée, au bout d'environ 30 minutes, versez le lait de coco.
+3. Couvrez et laissez finir la cuisson 10 minutes, puis égrenez.
+4. Servez avec deux ou trois curries et un condiment frais.
+
+## Lexique
+- 赤米 (あかまい) riz rouge
+- アッチャール achcharu, pickles

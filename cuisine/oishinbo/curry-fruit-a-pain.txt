@@ -1,0 +1,53 @@
+nom: Curry de fruit à pain
+japonais: デル・カレー
+litteral: curry de del (fruit à pain)
+romaji: deru karē
+anglais: breadfruit curry
+francais: curry de fruit à pain
+en_clair: dés de fruit à pain mijotés au lait de coco, fenugrec, safran et cannelle
+autres_noms: 
+theme: 
+liens: feuilles-de-curry, poisson-des-maldives, assiette-sri-lankaise
+pays: autres
+saveur: épicé
+familles: fruit
+type: plat
+etiquettes: curry, lait de coco
+tome: 24
+chapitre: 221
+pages: p.79-80
+episode: 
+image: t24-pain-plat.jpg
+planches: t24-pain-fruit.jpg | Le fruit à pain : p.79; t24-pain-marmite.jpg | Il mijote avec les épices et le lait de coco : p.79; t24-pain-plat.jpg | Le curry de fruit à pain : p.80
+statut: à vérifier
+resume: Au Sri Lanka, le fruit de l'arbre à pain, cuit en dés au lait de coco, donne un curry doux qui rappelle la pomme de terre.
+note_interne: 
+sources: https://foodcnr.com/wprm_print/9735 ; https://www.islandsmile.org/?p=12386
+verification: 2026-12-24, tome 24 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Del désigne le fruit à pain, gros fruit à chair amidonnée. Cuit, il se rapproche davantage d'un tubercule que d'un pain.
+
+## Technique
+Il mijote dans du lait de coco avec fenugrec, safran, cannelle, piment vert, oignon, tomate, un mélange d'épices maison, du [[poisson-des-maldives]] et des feuilles de curry ([[feuilles-de-curry]]).
+
+## À savoir
+Le prendre mûr mais encore ferme ; éplucher avec un couteau huilé car la sève colle. On le trouve surgelé ou en conserve dans les épiceries antillaises et asiatiques. À défaut, des pommes de terre.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 600 g de fruit à pain pelé
+- 400 ml de lait de coco et 200 ml d'eau
+- 1 oignon, 1 tomate, 2 piments verts
+- 1 cuillère à café de fenugrec, 1 de curry, 1/2 de curcuma
+- 1 petit bâton de cannelle, 8 feuilles de curry, sel
+
+### Étapes
+1. Coupez le fruit à pain en dés de 3 cm en retirant le cœur fibreux.
+2. Mettez tous les ingrédients sauf la moitié du lait de coco dans une casserole.
+3. Laissez frémir à couvert environ 20 minutes, jusqu'à ce que les dés soient tendres.
+4. Ajoutez le reste du lait de coco, salez et laissez épaissir 5 minutes.
+
+## Lexique
+- パンの実 (ぱんのみ) fruit à pain
+- ココナッツミルク lait de coco
