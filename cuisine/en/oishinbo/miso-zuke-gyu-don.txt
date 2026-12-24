@@ -1,0 +1,29 @@
+nom: Miso-marinated beef donburi
+en_clair: beef marinated overnight in miso, seared pink on rice with nori
+resume: Thin slices of beef marinated in miso, mirin and sake, seared, served on nori rice with wasabi.
+legendes:  | Marinating the beef in the sauce, Grilling and cutting the beef, Plating
+## The essentials
+The miso thinned with mirin and sake soaks into the beef overnight. In the pan, the meat stays pink; cut into strips, it is laid in rays on rice covered with crumbled nori.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- beef: 100 g
+- miso: 1.5 tablespoons
+- mirin: 1 tablespoon
+- sake: 1 tablespoon
+- oil: 2 teaspoons
+- nori: to taste
+- wasabi: to taste
+- cooked rice: 250 g
+
+### Steps
+1. Loosen the miso with mirin and sake, marinate the meat in it overnight in the cold.
+2. Sear in an oiled pan keeping the centre pink, cut into 1 cm strips.
+3. Top the rice with crumbled nori, lay the beef in rays, wasabi on the side.
+## Background
+According to the DS game, the recipe comes from volume 75, the 4th story of the volume, "父と子" (part one). Yamaoka fears reproducing the relationship with his father; a kitchen assistant reminds him how Kaibara adapted dishes to his tastes as a child.
+## Tip
+Beef goes with [[miso|miso]], [[asakusa-nori|nori]] seaweed and [[wasabi|wasabi]]. Sear it quickly: fragrant outside, pink inside.
+## Glossary
+- 味噌漬け (みそづけ) miso marinated
+- 牛肉 (ぎゅうにく) beef
+- 海苔 (のり) nori

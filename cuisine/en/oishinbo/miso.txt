@@ -1,0 +1,10 @@
+nom: Miso
+en_clair: fermented, salted soybean paste
+resume: Fermented, salted soybean paste.
+litteral: (proper word, original meaning uncertain)
+## The essentials
+Cooked soybeans, salt and rice, barley or soybean [[koji|koji]].
+## Technique
+White: short, mild. Red: long, full-bodied. Add at the end of cooking, off the boil, to keep the aroma.
+## Details from the DS game
+The game's opinion: pesticide-free Japanese soybeans, soaked, boiled or steamed, cooled, mixed with koji and salt, put into a vat with a weight, then left more than a year. A quick-matured miso from poor soybeans spoils fast, despite its preserving role, and preservatives and seasonings are added to it.

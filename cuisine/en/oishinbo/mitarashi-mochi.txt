@@ -1,0 +1,26 @@
+nom: Mitarashi mochi
+en_clair: charcoal-grilled rice flour mochi with a thick shoyu and sugar sauce
+resume: Steamed rice flour dough, pounded, grilled over charcoal, coated with a sweet-salty sauce.
+legendes:  | Making the dough |  | Pulling off the dough and steaming | Pounding the dough and cooling it, Gathering the dough and grilling | Making the sauce and coating
+## The essentials
+Sauce: 1 part shoyu, 2 of sugar, 2 of mirin according to a Japanese source; the game uses water, shoyu, sugar and starch slurry. Joshinko rice flour kneaded with 70 °C water until as soft as an earlobe, steamed 20 min, pounded, 2 min in iced water.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- rice flour (joshinko): 150 g
+- shoyu: 2 tablespoons
+- sugar: 4 tablespoons
+- starch slurry: 2/3 tablespoon
+
+### Steps
+1. Knead the flour with water at 70 °C until as soft as an earlobe.
+2. Steam 20 min, pound in the suribachi, cool 2 min in iced water, knead.
+3. Form balls and grill over charcoal.
+4. Sauce: heat water, shoyu and sugar; thicken with the starch slurry.
+## Background
+According to the DS game, the recipe comes from volume 42, the 3rd story of the volume, "家庭のおやつ自慢大会". After a cake buffet, Yuko makes a kuzuyu and the department moves on to home-made snacks.
+## Tip
+If the dough is shaped into an oval cake rather than skewered, the taste changes. For a good bite, knead until as soft as an earlobe.
+## Glossary
+- みたらし団子 mitarashi dumplings
+- 上新粉 (じょうしんこ) rice flour
+- 餅 mochi
