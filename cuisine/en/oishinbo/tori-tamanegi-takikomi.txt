@@ -1,0 +1,31 @@
+nom: Rice cooked with chicken and onion
+en_clair: rice cooked in an earthenware pot with chicken thighs and onion wedges
+resume: Rice, shoyu and sake in an earthenware pot; onions and thighs on top; chicken shredded and coated in sauce.
+legendes:  | Cutting the ingredients | Arranging in the pot and heating |  | Cutting the steamed chicken |  | Preparing the sauce and coating the meat |  | Plating
+## The essentials
+High heat until steam, then low 15 min, 15 min rest. The chicken is taken out, boned, shredded, coated with boiled sake and shoyu (alcohol-free sauce).
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+- uncooked rice: 2 gō (180 ml measures of rice)
+- chicken thigh: 2
+- onion: 2
+- shoyu: 1.5 tablespoons
+- sake: 1 tablespoon
+
+Sauce:
+- shoyu: 2 tablespoons
+- sake: 3 tablespoons
+
+### Steps
+1. Put rice, water, shoyu, sake in the earthenware pot, onions spaced out, thighs on top.
+2. High heat; as soon as steam comes out, low heat 15 min, then rest 15 min.
+3. Take out the chicken, bone it, shred it.
+4. Boil sake and shoyu, coat the chicken, mix the rice with the onion.
+## Background
+According to the DS game, the recipe comes from volume 41, the 3rd story of the volume, "凶器なお野菜". A child throws chopped onions in Yamaoka's face; a detective traces his origin.
+## Tip
+Cooked rice in which the sweetness of the onion and of the rice add up. Onion holds a lot of water: adjust the cooking water accordingly.
+## Glossary
+- 炊き込みご飯 (たきこみごはん) rice cooked with ingredients
+- 玉葱 onion
+- 土鍋 (どなべ) earthenware pot

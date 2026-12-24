@@ -1,0 +1,29 @@
+nom: Chicken offal hotpot
+en_clair: chicken offal seared in skin fat, simmered with sake and shoyu
+resume: Offal seared in chicken skin fat, simmered with sake, finished with shoyu.
+legendes:  | Preparing the offal | Sautéing the ingredients | Finishing by simmering
+## The essentials
+If the smell bothers you, soak the offal 30 min in milk. The crisped skin renders its fat in the scorching cast iron, which sears the offal.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- chicken skin: 150 g
+- chicken livers: 200 g
+- chicken hearts: 200 g
+- chicken gizzards: 200 g
+- Japanese leek (negi): 2
+- shoyu: 1 tablespoon
+- sake: 150 ml
+
+### Steps
+1. Soak the offal 30 min in milk if needed, rinse.
+2. Very hot cast iron pot: crisp the skin over high heat.
+3. When the fat comes out, sear the offal, add the leek.
+4. Pour over the sake, simmer, finish with shoyu.
+## Background
+According to the DS game, the recipe comes from the story "夏バテに喝！！" (volume not stated). A colleague is shaken by the idea of a friend going to volunteer in Cambodia; Yamaoka helps him prepare a dish useful over there.
+## Tip
+The chicken skin fat is essential: render it at length before adding the offal. With just [[sake|sake]] and [[shoyu|soy sauce]] it is almost a pan-fry; season it on the strong side.
+## Glossary
+- もつ offal
+- 鶏皮 (とりかわ) chicken skin
+- 鉄鍋 (てつなべ) cast iron pot

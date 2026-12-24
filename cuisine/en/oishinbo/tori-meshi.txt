@@ -1,0 +1,30 @@
+nom: Chicken rice
+en_clair: rice topped with sautéed chicken and burdock, mixed in the bowl
+resume: Topping of thigh skin and meat stir-fried in the wok with burdock, set on the rice and mixed.
+legendes:  | Preparing the ingredients, Stir-frying the ingredients |  |  | Mixing the ingredients into the rice
+## The essentials
+Skin and meat are separated: the skin renders its fat, the meat turns white with a touch of garlic, then the burdock (shaved into slivers, soaked) is seasoned with sake, sugar, shoyu until the juices almost vanish.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- chicken thigh: 1 piece
+- burdock: 1
+- garlic: 1 clove
+- shoyu: 2 tablespoons
+- sugar: 1 tablespoon
+- sake: 2 tablespoons
+- uncooked rice: 2 gō (180 ml measures of rice)
+
+### Steps
+1. Separate skin and meat, chop coarsely.
+2. Scrape the burdock, shave it into slivers, soak in water.
+3. In a hot wok, crisp the skin, add garlic and meat until it turns white, then the burdock.
+4. Sake, sugar, then shoyu until the juices have almost gone.
+5. Spread over the hot rice, cover 1 min 30, leave 15 min, mix.
+## Background
+According to the DS game, the recipe comes from volume 45, the 4th story of the volume, "日本全県味巡り大分編" (episode 3 of the series). During an investigation in Ōita, Yamaoka discovers Yoshino chicken rice, made with chicken and burdock only.
+## Tip
+Render the chicken skin fat well: it coats each grain, which becomes soft and separate. Season firmly to stand up to the burdock.
+## Glossary
+- 鶏 (とり) chicken
+- 牛蒡 (ごぼう) burdock
+- 炊き込み (たきこみ) rice cooked with ingredients
