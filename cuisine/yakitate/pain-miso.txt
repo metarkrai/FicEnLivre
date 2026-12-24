@@ -12,12 +12,16 @@ saveur:
 familles: pain
 type: plat
 etiquettes: 
-tome: 
+tome: 23
 chapitre: 
 episode: 
-image: 
+image: y23-miso-bol.jpg
+planches: y23-miso-bol.jpg | une portion de miso : p.190
 statut: à vérifier
 resume: Miso, farine de riz et armoise.
 
 ## L'essentiel
 Miso de Nō (Niigata), farine de riz et jeunes feuilles d'armoise.
+
+## Repères
+Autrefois, les familles japonaises préparaient souvent leur miso elles-mêmes et en étaient fières. L’expression « temae miso », mot à mot « mon propre miso », désigne le fait de vanter son travail.

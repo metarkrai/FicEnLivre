@@ -1,0 +1,54 @@
+nom: Koppe pan : le petit pain de cantine
+japonais: コッペパン
+litteral: 
+romaji: koppe pan
+anglais: koppe pan
+francais: 
+en_clair: petit pain ovale, moelleux et très simple
+autres_noms: coupé pan, kopepan
+theme: cuisson
+liens: degazage, pain-perdu
+pays: Japon
+saveur: salé
+familles: pain
+type: plat
+etiquettes: cantine, petit pain, pâte levée
+tome: 23
+chapitre: 209-210
+pages: 125-134, 183
+episode: 
+image: y23-plateau-cantine.jpg
+planches: y23-plateau-cantine.jpg | le koppe pan du repas à la cantine : p.127; y23-koppe-main.jpg | la mie vue en bout de pain : p.129; y23-koppe-entier.jpg | la forme ovale du koppe pan : p.183; y23-farine.jpg | la farine, ingrédient principal : p.133
+statut: à vérifier
+resume: Le petit pain ovale des cantines japonaises, qu’on mange nature ou fendu et garni.
+note_interne: Azuma en fait son prochain Ja-pan ; la version du match n’est pas terminée dans ce tome. Recette générale, non tirée du manga.
+sources: manga tome 23 ; https://delishkitchen.tv/recipes/263430432463258846 ; https://macaro-ni.jp/108032
+verification: 2026-12-24, quantités comparées à des recettes publiées ; non testé
+
+## L'essentiel
+Un petit pain allongé à mie tendre, connu au Japon comme le pain des repas à la cantine. Sa recette a peu d’ingrédients : la farine y compte donc beaucoup.
+
+## Technique
+- **Façonnage** : on étale le pâton en ovale, puis on le replie et on soude le bord pour obtenir un boudin régulier.
+- **Dorure** : un peu de lait donne une croûte mate et douce, l’œuf battu la fait briller.
+
+## À savoir
+Nature, il paraît fade. Fendu sur le dessus, il se garnit de nouilles sautées, de saucisse ou de confiture. Voir [[degazage]].
+
+## Recette simple
+### Ingrédients
+- 200 g de farine de force (type T45 ou gruau)
+- 2 cuillères à café de sucre
+- 2 cuillères à café de levure sèche
+- ½ cuillère à café de sel
+- 30 ml de lait et 110 ml d’eau tiède
+- 15 g de beurre doux
+- Un peu de lait pour dorer
+
+### Étapes
+1. Mélangez tous les ingrédients sauf le beurre, puis pétrissez la pâte pendant 10 minutes.
+2. Ajoutez le beurre en petits morceaux et pétrissez jusqu’à ce que la pâte redevienne lisse.
+3. Couvrez et laissez lever environ 1 heure, jusqu’à ce que le volume ait doublé.
+4. Dégazez, divisez en 4 boules et laissez-les reposer 10 minutes sous un linge.
+5. Façonnez 4 boudins, posez-les sur la plaque et laissez-les lever 40 minutes.
+6. Dorez au lait et cuisez à 180 °C en chaleur statique (160 °C en chaleur tournante) pendant 15 minutes.

@@ -271,3 +271,7 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - tekka-don-zuke : le tome dit quelques minutes de marinade, la version DS 2 à 3 heures (les deux gardées).
 - hosomaki, tekka-don-zuke : congélation du thon (Anses) à confirmer selon l'approvisionnement.
 - gori, gori-shiromiso-wan : pas de recette.
+
+## Yakitate tome 23 (24/12/2026)
+- test-cinq-saveurs : concentrations tirées du manga, non confirmées ; dilutions maison non testées.
+- koppe-pan, pain-perdu, pastis-landais : recettes reconstituées, non testées.

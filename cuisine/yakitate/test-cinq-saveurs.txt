@@ -1,0 +1,52 @@
+nom: Le test des cinq saveurs
+japonais: 五味識別テスト
+litteral: 
+romaji: gomi shikibetsu tesuto
+anglais: five-taste identification test
+francais: test des cinq saveurs
+en_clair: reconnaître sucré, salé, acide, amer et umami dans de l’eau
+autres_noms: Five Flavors Distinction Exam
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: 
+type: technique
+etiquettes: goût, dégustation, jeu
+tome: 23
+chapitre: 203
+pages: 13-19, 25-26
+episode: 
+image: y23-huit-gobelets.jpg
+planches: y23-huit-gobelets.jpg | huit gobelets numérotés pour le test : p.13; y23-tableau-concentrations.jpg | les concentrations données par la série : p.14; y23-assaisonnements-maison.jpg | les ingrédients du test à la maison : p.15; y23-deux-gobelets.jpg | comparer deux gobelets de force voisine : p.17
+statut: à vérifier
+resume: Huit gobelets : cinq d’eau à peine parfumée et trois d’eau pure, à reconnaître en goûtant.
+note_interne: Concentrations du manga (g/dl) : saccharose 0,4 ; sel 0,13 ; acide tartrique 0,005 ; sulfate de quinine 0,0004 ; glutamate 0,05. Pas confirmées par une source externe. Le manga propose la caféine à la maison : remplacée volontairement par du café froid dilué (caféine pure dangereuse à doser).
+sources: manga tome 23
+verification: 2026-12-24, concentrations non vérifiées ailleurs ; dilutions non testées
+
+## L'essentiel
+Un exercice de dégustateur, facile à refaire en famille. Trois gobelets ne contiennent que de l’eau : il faut aussi savoir dire « rien ».
+
+## Technique
+- Rincez-vous la bouche à l’eau claire entre deux gobelets.
+- Deuxième épreuve : deux gobelets de la même saveur, avec 10 % d’écart, à classer du plus fort au plus faible.
+- Si c’est trop facile, diluez davantage.
+
+## À savoir
+L’amer est la saveur la plus difficile à repérer à faible dose. Le goût s’affine en mangeant varié, y compris des aliments qu’on aime moins.
+
+## Recette simple
+### Ingrédients
+- Sucré : 4 g de sucre dans 1 litre d’eau
+- Salé : 1,3 g de sel dans 1 litre d’eau
+- Umami : 0,5 g de glutamate (exhausteur vendu en poudre) dans 1 litre d’eau
+- Acide : 1 cuillère à café de jus de citron dans 1 litre d’eau
+- Amer : 1 cuillère à soupe de café noir froid dans 1 litre d’eau
+- Trois gobelets d’eau pure
+
+### Étapes
+1. Préparez les cinq mélanges avec la même eau et laissez-les à température ambiante.
+2. Numérotez huit gobelets et notez en secret le contenu de chacun.
+3. Faites goûter un gobelet après l’autre, avec un rinçage à chaque fois.
+4. Comparez les réponses, puis refaites l’essai un autre jour.

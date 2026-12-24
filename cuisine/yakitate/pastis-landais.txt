@@ -1,0 +1,55 @@
+nom: Pastis landais : la brioche des Landes
+japonais: 
+litteral: 
+romaji: 
+anglais: pastis landais
+francais: pastis landais
+en_clair: gâteau levé des Landes, aux œufs et au rhum (pas la boisson)
+autres_noms: pastis, pastis bourrit
+theme: pates-patisserie
+liens: pain-perdu
+pays: Europe/France
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: brioche, levure, fête
+tome: 23
+chapitre: 210-212
+pages: 142, 161-168
+episode: 
+image: y23-pastis-grille.jpg
+planches: y23-pastis-grille.jpg | le pastis coupé sur sa grille : p.162; y23-oeufs-eau.jpg | beaucoup d’œufs et de liquide : p.161; y23-pate-gonflee.jpg | la pâte levée en grosse boule : p.166
+statut: à vérifier
+resume: Une brioche landaise parfumée, riche en œufs, cuite doucement.
+note_interne: Le manga le dit moelleux comme une guimauve, fait avec trois fois plus d’œufs et d’eau, et « le pain le plus difficile du monde » : exagération de la série, non reprise. La version « pain perdu pastis » du match n’a pas de recette réelle. Recette générale.
+sources: manga tome 23 ; https://www.tourismelandes.com/?p=234689 ; https://cookidoo.international/recipes/recipe/en/r137776 ; https://www.qooq.com/printpdf/140912
+verification: 2026-12-24, quantités comparées à des recettes publiées ; non testé
+
+## L'essentiel
+En Gascogne, « pastis » veut dire gâteau. Celui des Landes ressemble à une brioche serrée et fondante, parfumée au rhum, à la vanille ou à la fleur d’oranger.
+
+## Technique
+- **Pâte lente** : très chargée en œufs, sucre et beurre, elle lève doucement et demande plusieurs heures.
+- **Cuisson douce** : à feu modéré, le cœur cuit sans que la croûte brunisse trop.
+
+## À savoir
+La mie, humide et lourde, retombe si la pâte n’a pas assez levé.
+
+## Recette simple
+### Ingrédients
+- 300 g de farine
+- 4 œufs
+- 100 g de sucre
+- 10 cl de lait tiède
+- 15 g de levure de boulanger fraîche
+- 80 g de beurre mou
+- 1 cuillère à soupe de rhum et 2 cuillères à soupe d’eau de fleur d’oranger
+- 1 pincée de sel
+
+### Étapes
+1. Délayez la levure dans le lait avec 50 g de farine et laissez mousser 30 minutes.
+2. Ajoutez le reste de la farine, le sucre, le sel, les œufs un à un et les parfums.
+3. Pétrissez 10 minutes, ajoutez le beurre et pétrissez encore jusqu’à ce que la pâte soit lisse.
+4. Couvrez et laissez lever 2 heures à température ambiante.
+5. Versez dans un moule haut beurré et laissez lever encore 2 heures.
+6. Cuisez à 160 °C en chaleur statique (140 °C en chaleur tournante) pendant 45 minutes.

@@ -1,0 +1,50 @@
+nom: Pain perdu
+japonais: 
+litteral: 
+romaji: 
+anglais: French toast
+francais: pain perdu
+en_clair: pain rassis trempé dans des œufs et du lait, puis doré
+autres_noms: French toast, pain doré
+theme: cuisson
+liens: koppe-pan, pastis-landais
+pays: Europe/France
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: anti-gaspillage, poêle
+tome: 23
+chapitre: 211
+pages: 158-160, 164
+episode: 
+image: y23-pain-perdu-toast.jpg
+planches: y23-pain-perdu-schema.jpg | du pain rassis au pain perdu : p.158; y23-pain-perdu-toast.jpg | pain perdu et toast à la française : p.160
+statut: à vérifier
+resume: Des tranches de pain rassis, réhydratées à l’œuf et au lait puis poêlées au beurre.
+note_interne: Le manga affirme que le pain rassis gagne en goût parce que les acides aminés de la farine se décomposent : non retenu, aucune base vérifiée.
+sources: manga tome 23 ; https://www.demotivateur.fr/food/recette/pain-perdu-traditionnel-1696 ; https://www.lalibre.be/lifestyle/food/trois-recettes-gourmandes-pour-preparer-le-pain-perdu-5638d4683570ca6ff8a1e622
+verification: 2026-12-24, quantités comparées à des recettes publiées ; non testé
+
+## L'essentiel
+Une façon de sauver un pain devenu dur : on lui rend de l’humidité, puis on le dore. Le point faible est une mie qui peut devenir molle si elle boit trop.
+
+## Technique
+- **Pain rassis** : il absorbe le liquide sans se défaire aussi vite qu’un pain frais.
+- **Trempage** : court pour une tranche fine, plus long pour une tranche épaisse et très sèche.
+
+## À savoir
+Dans la série, le pain perdu sert de base à une pâte nouvelle, à la manière d’un [[pastis-landais]].
+
+## Recette simple
+### Ingrédients
+- 6 tranches de pain rassis
+- 2 œufs
+- 25 cl de lait
+- 30 g de sucre
+- 30 g de beurre
+
+### Étapes
+1. Battez les œufs avec le sucre dans une assiette creuse, puis ajoutez le lait.
+2. Trempez chaque tranche des deux côtés, sans la laisser se défaire.
+3. Faites mousser le beurre dans une poêle à feu moyen.
+4. Dorez les tranches environ 3 minutes par face et servez tout de suite.

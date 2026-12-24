@@ -1,0 +1,37 @@
+nom: Dégazer la pâte
+japonais: ガス抜き
+litteral: 
+romaji: gasu nuki
+anglais: punching down, degassing
+francais: dégazage, rabat
+en_clair: chasser une partie du gaz après la première levée
+autres_noms: punch, rompre la pâte
+theme: fermentation
+liens: koppe-pan, pastis-landais
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: alvéoles, pétrissage, pousse
+tome: 23
+chapitre: 212
+pages: 169-171
+episode: 
+image: y23-schema-bulles.jpg
+planches: y23-degazer-mains.jpg | appuyer doucement avec les mains : p.169; y23-schema-bulles.jpg | les grosses bulles deviennent plusieurs petites : p.169; y23-petrissage.jpg | pétrir pour des alvéoles régulières : p.170
+statut: à vérifier
+resume: Appuyer sur la pâte levée pour casser les grosses bulles et obtenir une mie régulière.
+note_interne: Le manga ajoute qu’un boulanger de génie s’en passe grâce à son pétrissage : fiction, non retenue. Il affirme aussi que plus on casse de bulles, plus le pain lève : formulation trop forte, non reprise.
+sources: manga tome 23 ; https://dubocalalassiette.fr/blog/comment-degazer-une-pate/
+verification: 2026-12-24, principe comparé à un site de cuisine
+
+## L'essentiel
+Après la première levée, les bulles sont de tailles très différentes. Le dégazage les répartit ; elles regonflent ensuite pendant la seconde levée.
+
+## Technique
+- Renversez la pâte sur le plan de travail et appuyez **doucement** avec les paumes.
+- Repliez les bords vers le centre, puis formez une boule.
+- Ne cherchez pas à vider tout le gaz : un pétrissage brutal déchire la pâte.
+
+## À savoir
+Sans dégazage, la mie mêle souvent de gros trous et des zones denses. Certains pains à grosses alvéoles se manipulent au contraire le moins possible.
