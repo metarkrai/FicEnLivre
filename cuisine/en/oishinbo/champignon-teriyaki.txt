@@ -1,0 +1,26 @@
+nom: Teriyaki mushrooms
+en_clair: button mushrooms glazed with shoyu, mirin and sake over embers, yuzu zest
+resume: Mushrooms on skewers, glazed several times and charcoal-grilled, finished with yuzu zest.
+legendes:  | Skewering the mushrooms | Making the sauce | Grilling the mushrooms |  | Finishing
+## The essentials
+Sauce: shoyu, mirin, sake. The surface wrinkles slightly; a grating of yuzu zest lifts it all.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- button mushrooms: 8
+- shoyu: 1 tablespoon
+- mirin: 1 tablespoon
+- sake: 1/2 tablespoon
+- yuzu: to taste
+
+### Steps
+1. Mix shoyu, mirin and sake.
+2. Grill the skewers over charcoal, brushing several times.
+3. When the surface wrinkles slightly, grate yuzu zest over.
+## Background
+According to the DS game, the recipe comes from volume 22, the 2nd story of the volume, "和解の料理" (part one). As the wedding nears, Yamaoka suggests living apart half the week; a mushroom recipe is served at Okaboshi.
+## Tip
+Mushrooms with soy-mirin sauce go well with [[sake|sake]] and rice. Brush the sauce on several times: it soaks in and gives a fine sheen.
+## Glossary
+- 照り焼き (てりやき) glazed grilling
+- 柚子 yuzu
+- 串 (くし) skewer

@@ -1,0 +1,20 @@
+nom: Broths and stocks: dashi, chicken, veal
+en_clair: Japanese dashi, chicken broth, veal stock
+resume: The basic broths: dashi, chicken carcass, veal stock.
+## The essentials
+This entry gathers the basic broths: Japanese dashi (short), chicken carcass broth and brown veal stock (long).
+## Technique
+### Dashi (kombu and bonito)
+For 1 litre of water: 10 g kombu and 20 g katsuobushi. Soak the kombu 30 minutes in cold water, heat gently and remove it before the boil. Bring to a simmer, add the bonito flakes, turn off the heat and wait 2 minutes, then strain without pressing. Dashi takes a few minutes: kombu and bonito are already dried. Variations: [[niboshi|niboshi]] (small dried fish), [[ago-dashi|ago dashi]] (flying fish), dried shiitake. Full entry: [[dashi|dashi]].
+
+### Brown veal stock
+Raw bones have had no transformation: they are roasted alone before adding water, with vegetables in large pieces turned so as not to burn, then covered with water, skimmed often and left to simmer for hours (over ten in the manga). Strain without pressing. Veal stock is the most neutral of stocks and mainly brings gelatine. Full entry: [[fond-de-veau|veal stock]]. See also [[consomme|consommé]] and [[glutamate-ajoute|added glutamate]].
+
+### Chicken carcass broth
+Cover the carcasses with water, bring to the boil and throw away this first water (yudekobosu), wash the carcasses, put them back in the pan with water, onion, carrot and celery. Skim and cook about 1 hour, then strain. For a large quantity, cook longer.
+## Glossary
+- 出汁 (だし) broth
+- 骨 (ほね) bone
+- 鶏ガラ (とりがら) chicken carcass
+- スープ broth
+- 茹でこぼす boil and discard the water

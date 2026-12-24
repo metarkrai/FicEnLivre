@@ -1,0 +1,55 @@
+nom: Seasonal calendar
+en_clair: Produce at its best in each season, according to the DS game.
+resume: Which produce to eat in which season, according to the DS game.
+## The essentials
+Each month the DS game recommends a few products at their best, with the reason. Grouped by season below; a product appears in several seasons when the game advises it at several times. The entries also have a "season" filter (spring, summer, autumn, winter).
+## Winter (December to February)
+- Daikon (white radish): tender and sweet in this season; [[daikon-frais|fresh daikon]].
+- Chinese cabbage: the cold slows its growth and sugars build up.
+- Japanese leek (naga-negi): sweeter, more fragrant.
+- Spinach: more concentrated, sweeter taste; [[epinard-japonais|Japanese spinach]].
+- Tofu: the season's new soybeans give much smoother tofu; [[tofu|tofu]].
+- Nori: tender and very fragrant; [[asakusa-nori|Asakusa nori]].
+- Azuki beans: cook evenly and keep their taste.
+- Kinmedai (alfonsino): its fat is at its peak; [[kinmedai-nabe|kinmedai hot pot]].
+- Spiny lobster (ise-ebi): firm flesh; [[ise-ebi-truffe|ise-ebi with truffle]].
+- Alaska pollock roe (tarako): spawning season, so fresh; [[tarako-paste-sandwich|tarako sandwich]].
+- Hen's eggs: available all year, but more plentiful and better from February to April.
+- Mozzarella: the milk is better in winter; [[fromages|cheeses]].
+## Spring (March to May)
+- Natto: soybeans that have wintered are firmer, hence better natto; [[natto|natto]].
+- Potato: harvested in autumn, it sweetens in storage; [[jagaimo-butter-ni|butter-simmered potatoes]].
+- Sea bream (sakura-dai): tender, soft flesh; [[tai-chazuke|sea bream chazuke]].
+- Chinese chives (nira): thick, tender leaves.
+- Spring shirasu: more watery, firm texture; [[shirasu-aburaage-don|shirasu donburi]].
+- New burdock: more tender and fragrant than in winter.
+- New onion: not very sharp, full of water.
+- Horse mackerel: before spawning, fatty; [[seki-aji|Seki aji]].
+- Oyster: spring is the best time, when snowmelt feeds the plankton; [[kaki-cru|raw oysters]].
+## Summer (June to August)
+- Broad beans: at their best about two months after the cherry blossoms.
+- Sweetcorn: much sweeter; [[mais-doux|sweetcorn]].
+- Tomato: acidity and sweetness just right; [[tomate-mure|ripe tomato]].
+- Summer octopus (natsu-dako): tender; [[tako|octopus]].
+- Garlic: freshly harvested, juicy.
+- Kombu: best at harvest time; [[kombu|kombu]].
+- Abalone: it stores reserves before spawning, so it is big; [[awabi-mushi|steamed abalone]].
+- Mackerel: fattest in August; [[saba|mackerel]].
+- Autumn aubergine (aki-nasu): firm flesh, tender skin from August; [[nasu-nuoc-mam|aubergine with nuoc mam]].
+## Autumn (September to November)
+- Peanuts: freshly harvested, more fragrant; [[cacahuetes-beurre|butter peanuts]].
+- Returning bonito (modori-gatsuo): very fatty; [[katsuo-tataki|bonito tataki]].
+- Shiitake: fleshy, rich in taste and aroma.
+- Autumn salmon (aki-sake): the fattest; [[sakeji|sakeji salmon]].
+- Mizuna: tender and good.
+- Tuna: very fatty; [[honmaguro|bluefin tuna]].
+- Scallop (hotate): thick flesh and rich taste; [[hotate-meshi|scallop rice]].
+- Sweet potato: very sweet at harvest.
+- Carrot: sweeter; [[carotte-bio|organic carrot]].
+- Yam: stickier and sweeter when harvested late; [[tororo-jiru|tororo soup]].
+- Burdock: deeper flavour.
+## Glossary
+- 旬 (しゅん) peak season
+- 戻り鰹 (もどりがつお) returning bonito
+- 秋鮭 (あきざけ) autumn salmon
+- 桜鯛 (さくらだい) spring sea bream

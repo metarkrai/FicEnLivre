@@ -1,0 +1,8 @@
+nom: Organic carrot
+en_clair: An organic carrot is sweet and fragrant, according to the game.
+resume: An organic carrot is sweet and fragrant, according to the game.
+## The essentials
+Without pesticides, it is sweet, fragrant, juicy, close to a fruit. An ordinary carrot would taste green, harsh and bitter, which would explain why children reject it. The game holds that too many pesticides already spoil the taste, before any question of safety.
+## Glossary
+- 有機栽培 (ゆうきさいばい) organic farming
+- 人参 (にんじん) carrot

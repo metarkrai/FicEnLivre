@@ -1,0 +1,34 @@
+nom: Pork meatball hot pot
+en_clair: hot pot of fried pork and shiitake balls, simmered with cabbage and aburaage
+resume: Pork balls fried then simmered in dashi with cabbage, shiitake and aburaage.
+legendes:  | Making the meatballs | Cutting the ingredients, cooking in the dashi pot
+## The essentials
+The balls (minced pork, dried shiitake, spring onion, ginger juice, egg) are fried at 170 °C before going into the kombu and bonito dashi flavoured with sake and shoyu.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- minced pork: 400 g
+- Chinese cabbage: 1/4 head
+- Japanese leek (negi): 1
+- fresh shiitake: 8
+- dried shiitake: 2
+- aburaage: 2 sheets
+- ginger: 2 pieces
+- eggs: 2
+- kombu and bonito dashi: 2 l
+- shoyu: 100–120 ml
+- sake: 80 ml
+- salt: 1 teaspoon
+
+### Steps
+1. Knead the pork with shiitake, leek, ginger, salt and sake, then bind with egg.
+2. Shape balls and fry at 170 °C.
+3. Season the dashi with sake and shoyu, simmer the cabbage, shiitake and aburaage.
+4. Add the balls and simmer gently.
+## Background
+According to the DS game, the recipe comes from volume 50, the first story of the volume, "待望の赤ちゃん！！". Chiyo helps a martial arts master whose after-training meal does not please the children.
+## Tip
+Season only with [[shoyu|soy sauce]] and [[sake|sake]]. Everything depends on the [[dashi|dashi]]: make it carefully with [[kombu|kombu]] and [[katsuobushi|katsuobushi]]. The [[aburaage|aburaage]], soaked in dashi, is surprisingly good.
+## Glossary
+- 団子 (だんご) ball
+- 鍋 (なべ) pot
+- 椎茸 (しいたけ) shiitake

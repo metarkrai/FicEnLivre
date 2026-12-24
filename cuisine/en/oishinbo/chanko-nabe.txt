@@ -1,0 +1,32 @@
+nom: Chanko-nabe (sumo wrestlers' hot pot)
+en_clair: large simmered pot of meat or fish, tofu and vegetables, shared by sumo wrestlers
+resume: The stew of sumo stables: a rich poultry broth, chicken balls and lots of vegetables, seasoned with salt, shoyu or miso.
+litteral: chanko pot
+autres_noms: ソップ炊き (soppu-daki, chicken broth), 塩ちゃんこ, 味噌ちゃんこ
+legendes: The chanko pot served
+## The essentials
+Chanko-nabe is the shared meal of sumo stables, cooked in a large pot with plenty of meat or fish, tofu, mushrooms and vegetables. Its most classic base is a long-simmered chicken carcass broth called "soppu", to which salt, shoyu or miso is added depending on the stable. In the chapter, the pot holds chicken balls, vegetables and tofu, served in a large cast iron pot in the middle of the table.
+## Technique
+- Broth: chicken carcasses simmered gently with vegetable trimmings until the bones fall apart, then strained.
+- Balls: minced chicken kneaded with ginger, spring onion, a little miso or salt and starch, then dropped by the spoon into the simmering broth.
+- Order of cooking: balls and hard vegetables first, tofu and leafy vegetables after, so nothing falls apart.
+- End of the meal: noodles or rice are cooked in the enriched broth (see [[chanko-udon|chanko udon]]).
+## Simple recipe
+### Ingredients
+- 1 litre chicken broth (carcasses cooked 1 h 30), 1 tablespoon salt, 2 tablespoons [[sake|sake]]
+- 300 g minced chicken, 1 cm grated ginger, 1 chopped spring onion, 1 tablespoon starch, 1 teaspoon [[miso|miso]]
+- 1/4 Chinese cabbage, 1 block of [[tofu|tofu]], 100 g shimeji mushrooms, 1/2 sliced carrot
+
+### Steps
+1. Knead the chicken with ginger, spring onion, starch and miso into a sticky, even paste.
+2. Bring the broth to a simmer with the sake and salt, then drop in balls with two spoons.
+3. Add the carrot and cabbage, then simmer 8 minutes.
+4. Add the tofu and mushrooms, cook another 5 minutes, taste and adjust the salt.
+5. Serve straight from the pot and keep the broth for noodles or rice.
+## Background
+The three basic flavours are shoyu (called soppu, often slightly sweet), salt (clearer, with pepper and sesame oil) and miso (often with pork).
+## Glossary
+- ちゃんこ (ちゃんこ) wrestlers' meal
+- 鶏団子 (とりだんご) chicken balls
+- 土俵 (どひょう) sumo ring
+- ソップ (ソップ) chicken carcass broth

@@ -1,0 +1,22 @@
+nom: Mushrooms: shiitake, truffle, button mushroom
+en_clair: Shiitake, truffle, button mushroom and its giant version.
+resume: Shiitake, truffle, button mushroom and its giant version.
+## The essentials
+The game's notes on mushrooms.
+## Details
+### Shiitake
+One of the best mushrooms. Fresh, simply charcoal-grilled, it is excellent; dried, it is firm, stronger in taste and aroma. Its guanylate, combined with bonito or kombu, multiplies umami tenfold or more. It also gives a dashi. Once a chance harvest, today cultivated all year.
+
+### Truffle
+A very fragrant fungus growing at the foot of trees; harvested in limited areas such as Périgord, hard to cultivate: one of the three rarest delicacies. It is grated raw, inserted into foie gras, stuffed, or added to a sandwich or unsalted soft butter.
+
+### Button mushroom
+In English "mushroom" means all mushrooms; in Japan it is the tsukuritake. In French: champignon. It is at its best with oil or milk and heat: smooth texture, rising aroma.
+
+### Giant button mushroom
+The common mushroom is a "young one": left in place, the cap opens and taste and aroma intensify. Fleshy and tender, very pleasant to chew, fine-grained.
+## Glossary
+- 椎茸 (しいたけ) shiitake
+- トリュフ truffle
+- マッシュルーム button mushroom
+- グアニル酸 guanylate

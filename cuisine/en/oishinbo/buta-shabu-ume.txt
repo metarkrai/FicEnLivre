@@ -1,0 +1,36 @@
+nom: Pork shabu-shabu with ume sauce
+en_clair: pork and spinach dipped in dashi, sauce of sake reduced with umeboshi and sesame
+resume: Pork and spinach in kombu dashi, with an ume sauce made the day before.
+legendes:  | Making the nikiri | Making the sauce | Making the dashi | How to eat shabu-shabu | The pleasure after the shabu-shabu
+## The essentials
+Sake and umeboshi simmered and reduced to 7/10, left overnight, strained, mixed with shoyu and lots of ground sesame. To end the meal: tofu, and rice moistened with sauce in the dashi.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- pork loin: 300 g
+- spinach: 1 bunch
+- ginger: 1 piece
+- kombu: 20 g
+
+Sauce:
+- umeboshi: 6
+- sake: 6 gō (180 ml rice measure)
+- ground sesame: 1 cup of 200 ml
+- shoyu: 5 tablespoons
+
+To finish:
+- tofu: 1/2 block
+- cooked rice: 300 g
+
+### Steps
+1. The day before: simmer sake and umeboshi, reduce to 7/10, leave overnight.
+2. Strain, mix with shoyu and sesame.
+3. Kombu and ginger dashi in the pot, dip the pork and spinach.
+4. Finish with the tofu and rice in the dashi.
+## Background
+According to the DS game, the recipe comes from volume 82, the 6th story of the volume, "最高の豚肉" (part one). An ailing old painter asks for a last meal of pork; Yamaoka cooks true Tanegashima black pork.
+## Tip
+The "nikiri" of [[sake|sake]] and [[umeboshi|umeboshi]] is used to lift the pork shabu-shabu. Letting it rest a day with the umeboshi heightens its fresh sourness.
+## Glossary
+- しゃぶしゃぶ shabu-shabu
+- 梅干し umeboshi
+- 出汁 dashi

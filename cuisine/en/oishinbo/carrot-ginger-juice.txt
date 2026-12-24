@@ -1,0 +1,22 @@
+nom: Carrot, ginger and honey juice
+en_clair: fresh juice pressed in a sieve, honey
+resume: Grated carrot and ginger, pressed through paper in a sieve, honey.
+legendes:  | Grating the ingredients | Pressing the juice | Finishing the juice
+## The essentials
+Drink it fresh.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- carrot: 1
+- ginger: 1 piece
+- honey: 1/2 tablespoon
+
+### Steps
+1. Press the carrot and ginger through a paper in a sieve.
+2. Mix in the honey and drink cold.
+## Background
+According to the DS game, the recipe comes from volume 27, the 2nd story of the volume, "ショウガの効きめ". A colleague with a cold is cured by a ginger drink; his boss thinks it superstition.
+## Tip
+[[decoupes-et-outils|Ginger]] grated upright keeps its fibres; laid flat, the fibres are cut finer. You get more of its active compounds, and with no annoying fibres it suits juices.
+## Glossary
+- 人参 (にんじん) carrot
+- 蜂蜜 (はちみつ) honey

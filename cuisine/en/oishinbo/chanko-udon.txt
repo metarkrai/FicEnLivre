@@ -1,0 +1,24 @@
+nom: Chanko udon
+en_clair: udon cooked in the broth of a sumo hot pot
+resume: Udon dropped into the chanko-nabe broth at the end of the wrestlers' meal.
+litteral: chanko udon
+## The essentials
+Chanko-nabe is the sumo wrestlers' great stew: meat, fish, tofu and vegetables simmered in a broth. To end the meal, udon are cooked in this broth enriched with all the juices: that is chanko udon.
+## Technique
+The udon, preferably fresh, go into the boiling broth, are taken out as soon as tender and served in the same broth; you can break an egg into it or add spring onion. The firm bite of the noodle lets it stand several minutes of cooking in the pot.
+## Simple recipe
+### Ingredients
+- 1 litre broth left from a chicken and vegetable stew
+- 400 g fresh [[udon|udon]]
+- 2 eggs, chopped spring onion, a dash of soy sauce
+
+### Steps
+1. Bring the broth to the boil and check its seasoning.
+2. Add the udon and cook 3 to 4 minutes without stirring much.
+3. Break the eggs into the broth, cover 1 minute then turn off the heat.
+4. Serve in large bowls with the spring onion.
+## Background
+See also [[chanko-nabe|chanko-nabe]], the basic chanko pot.
+## Glossary
+- 相撲 (すもう) sumo
+- 鍋 (なべ) pot
