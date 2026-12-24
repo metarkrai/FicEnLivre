@@ -1,0 +1,7 @@
+nom: Toaster
+en_clair: An appliance for toasting bread.
+resume: An appliance for toasting bread.
+## The essentials
+From the two-slot model to the toaster oven for gratins and large chickens.
+## Glossary
+- トースター toaster

@@ -1,0 +1,38 @@
+nom: Fried beef skewers three ways
+en_clair: sticks of beef fillet as tempura, breaded or karaage
+resume: 2 cm sticks of beef fillet, fried three ways: tempura, breaded, karaage.
+legendes:  | Making the sauce | Cutting and marinating the meat | Skewering the meat in an S | Frying the beef as tempura |  | Frying the breaded beef | Frying the beef as karaage
+## The essentials
+Sauce: shoyu, mustard, ginger juice. Tempura: a barely mixed batter of iced water, egg and flour, cottonseed oil. Breaded: light flour, egg, breadcrumbs. Karaage: starch.
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+- beef fillet: 400 g
+- shoyu: 2 teaspoons
+- ginger juice: 1 teaspoon
+- Japanese mustard paste: 1/2 teaspoon
+- cottonseed oil: to taste
+
+Tempura batter:
+- wheat flour: 1 cup of 200 ml
+- eggs: 1
+
+Breading:
+- wheat flour: to taste
+- breadcrumbs: to taste
+- eggs: to taste
+
+Karaage coating:
+- starch: to taste
+
+### Steps
+1. Marinate the beef, skewer it.
+2. Fry as tempura, breaded or karaage.
+3. Serve with the sauce.
+## Background
+According to the DS game, the recipe comes from volume 92, the 4th story of the volume, "牛肉の未来" (part two). Yamaoka explains the mad cow crisis to high school cooks.
+## Tip
+The charm of this dish is tasting beef in three coatings: breaded, [[tempura|tempura]], karaage. Fry in the order tempura → breaded → karaage, so as not to spoil the oil.
+## Glossary
+- 串揚げ (くしあげ) fried skewer
+- 天ぷら tempura
+- 唐揚げ karaage
