@@ -14,7 +14,7 @@ familles: légume
 type: plat
 etiquettes: rue, hiver
 tome: 15
-chapitre: 134
+chapitre: 134, 136
 pages: 
 episode: 
 image: t15-ishiyaki-cassee.jpg

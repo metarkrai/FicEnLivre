@@ -14,7 +14,7 @@ familles:
 type: ingrédient
 etiquettes: bière, alcool
 tome: 18
-chapitre: ドライビールの秘密
+chapitre: 166, 167
 pages: 
 episode: 
 image: t18-biere-houblon.jpg

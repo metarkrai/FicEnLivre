@@ -14,7 +14,7 @@ familles:
 type: plat
 etiquettes: jeu DS, oden, daurade
 tome: 16, 35
-chapitre: 
+chapitre: 144
 episode: 
 image: ds-089-sq.jpg
 planches: ds-089-large.jpg |; ds-etape-0229.jpg | Hacher et broyer la daurade; ds-etape-0230.jpg | Assaisonner et préparer la farce; ds-etape-0231.jpg | ; ds-etape-0232.jpg | Frire la farce; ds-etape-0233.jpg | Ajuster le dashi, Réduire les ingrédients; ds-etape-0228.jpg |; t16-daurade-filet.jpg | Lever les filets : p.86; t16-daurade-hacher.jpg | Hacher la chair au couteau : p.87; t16-daurade-suribachi.jpg | Broyer au suribachi : p.87; t16-daurade-friture.jpg | Frire les boulettes : p.87; t16-oden-donabe.jpg | Les boulettes dans la marmite : p.88

@@ -14,7 +14,7 @@ familles: œuf
 type: plat
 etiquettes: marinade, miso, cru
 tome: 15
-chapitre: 132
+chapitre: 132, 133, 134
 pages: 
 episode: 
 image: t15-misozuke-assiette.jpg

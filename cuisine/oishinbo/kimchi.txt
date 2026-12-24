@@ -13,7 +13,7 @@ saveur: salé
 familles: légume
 type: fabrication
 etiquettes: 
-tome: 50, 10
+tome: 10, 50
 chapitre: 84
 episode: 60
 image: t10-kimchi-bacs.jpg

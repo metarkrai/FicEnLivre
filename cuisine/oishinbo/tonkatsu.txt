@@ -13,8 +13,8 @@ saveur: salé
 familles: viande
 type: plat
 etiquettes: friture, panure, porc
-tome: 4, 15
-chapitre: 31
+tome: 4, 11, 15
+chapitre: 31, 99, 140
 episode: 20
 image: t04-tonkatsu-g1.jpg
 planches: t04-tonkatsu-g1.jpg | Couper la côte de porc ; t04-tonkatsu-g2.jpg | L'huile de sésame versée dans la poêle ; t04-tonkatsu-g3.jpg | La friture; t15-tonkatsu-sauce.jpg | Tonkatsu de la veille trempé dans la sauce : p.196

@@ -14,7 +14,7 @@ familles: riz, algue
 type: plat
 etiquettes: sushi
 tome: 18
-chapitre: のり巻き合戦
+chapitre: 164
 pages: 
 episode: 
 image: t18-maki-plateau.jpg

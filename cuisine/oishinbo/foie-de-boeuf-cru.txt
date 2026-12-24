@@ -13,7 +13,7 @@ familles: viande
 type: histoire
 etiquettes: interdit aujourd'hui, abats, tradition
 tome: 18
-chapitre: 
+chapitre: 161
 episode: 
 image: t18-reba-plat.jpg
 statut: 

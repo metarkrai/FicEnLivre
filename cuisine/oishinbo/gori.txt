@@ -14,7 +14,7 @@ familles: poisson
 type: ingrédient
 etiquettes: poisson de rivière, Kanazawa
 tome: 18
-chapitre: 不器量な魚
+chapitre: 165
 pages: 
 episode: 
 image: t18-gori.jpg

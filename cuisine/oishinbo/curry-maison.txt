@@ -13,8 +13,8 @@ saveur: épicé
 familles: épice
 type: plat
 etiquettes: curry, épices, mortier, ghee
-tome: 5
-chapitre: 39
+tome: 5, 12
+chapitre: 39, 108, 109
 episode: 41
 image: t05-curry-g1.jpg
 planches: t05-curry-g1.jpg | Les épices du mélange ; t05-curry-g2.jpg | Les épices du mélange, plan large ; t05-curry-g3.jpg | Oignons hachés très fin ; t05-curry-g4.jpg | Oignons dans la casserole ; t05-curry-g5.jpg | Le roux remué à la spatule

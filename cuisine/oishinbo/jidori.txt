@@ -14,7 +14,7 @@ familles: volaille
 type: ingrédient
 etiquettes: 
 tome: 1, 10
-chapitre: 9
+chapitre: 9, 91
 episode: 25
 image: t01-jidori.jpg
 planches: t01-jidori-g1.jpg | Poule élevée au sol ; t01-jidori-g2.jpg | Elle cherche sa nourriture ; t01-jidori-g3.jpg | Découpe de la volaille ; t10-ferme-poules.jpg | Poules sous contrat ; t10-ferme-nids.jpg | Nids de ponte ; t10-ferme-coquilles.jpg | Coquilles broyées pour le calcium

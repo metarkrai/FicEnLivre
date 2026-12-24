@@ -47,3 +47,11 @@ Toujours donner la chaleur statique d'abord, puis la chaleur tournante entre par
 
 ## Grandes fiches de techniques (08/12/2026)
 Les petites fiches techniques d'Oishinbo ont été regroupées en cinq grandes fiches (`type: technique`), une section `###` par ancienne fiche : `poisson-decoupe`, `cuissons-et-feu`, `decoupes-et-outils`, `riz-pates-desserts`, `bouillons-et-fonds`. Les anciens identifiants sont redirigés dans les liens `[[id|nom]]`. Les techniques n'apparaissent plus dans la liste générale mais dans la recherche « Techniques » (menus déroulants). Pour une nouvelle technique, ajouter une section à l'une de ces fiches plutôt que créer une fiche. Pas encore de fiche sur la découpe de la viande : à créer en section de `decoupes-et-outils` ou en nouvelle grande fiche quand le sujet apparaîtra.
+
+## Tome et chapitre (règle)
+
+Chaque fiche indique **tome et chapitre**. `chapitre:` contient des numéros de chapitre de la série (tome 1 = 1 à 9, tome 19 = 169 à 177), séparés par des virgules ; plusieurs tomes et chapitres possibles. Jamais de titre japonais à cet endroit.
+
+- `chapitres/oishinbo.tsv` : tous les chapitres (tome, numéro, japonais, anglais, français, page, récit, thèmes). À compléter à chaque tome lu : la frise et la recherche viennent de là.
+- `python3 scripts/cuisine_chapitres.py --ecrire` : rattache les fiches et met à jour `chapitres/fiches-sans-chapitre.md`.
+- `en/<manga>/<id>.txt` : traduction anglaise facultative d'une fiche (mêmes blocs : nom, en_clair, resume, puis sections). Le bouton de langue apparaît quand le fichier existe.

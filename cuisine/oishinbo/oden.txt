@@ -14,7 +14,7 @@ familles: soupe
 type: plat
 etiquettes: 
 tome: 16, 32, 79
-chapitre: 
+chapitre: 144
 episode: 
 image: t16-oden-bac.jpg
 statut: à vérifier

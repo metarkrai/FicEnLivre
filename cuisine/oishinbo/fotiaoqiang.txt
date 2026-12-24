@@ -13,8 +13,8 @@ saveur: salé
 familles: soupe
 type: plat
 etiquettes: soupe, produits séchés, vin de Shaoxing, jarre, ormeau, insolite
-tome: 9
-chapitre: 75
+tome: 9, 11
+chapitre: 75, 95, 96, 97
 episode: 26
 image: t09-fotiao-g1.jpg
 planches: t09-fotiao-g1.jpg | La jarre scellée ; t09-fotiao-g2.jpg | Bouillon ambré à la cuillère ; t09-fotiao-g3.jpg | Ormeau, pétoncle séché, shiitake, concombre de mer ; t09-fotiao-g4.jpg | Poulet à os noirs ; t11-fotiao-g1.jpg | Couvercle ôté, la soupe à Hong Kong

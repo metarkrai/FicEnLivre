@@ -14,7 +14,7 @@ familles: bouillon
 type: plat
 etiquettes: 
 tome: 2, 9
-chapitre: 13
+chapitre: 13, 79
 episode: 
 image: t02-suppon-1.jpg
 planches: t02-suppon-1.jpg | La tortue en marmite ; t09-suppon-g1.jpg | Trois bols de bouillon clair marqués pour une dégustation à l'aveugle

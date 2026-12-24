@@ -12,8 +12,8 @@ saveur: salé
 familles: 
 type: région
 etiquettes: 
-tome: 80, 10
-chapitre: 
+tome: 10, 80
+chapitre: 83
 episode: 
 image: 
 statut: à vérifier

@@ -14,7 +14,7 @@ familles: coquillage
 type: plat
 etiquettes: shijimi, Shimane
 tome: 14
-chapitre: 131
+chapitre: 130, 131
 pages: 
 episode: 
 image: t14-shijimi-bol.jpg

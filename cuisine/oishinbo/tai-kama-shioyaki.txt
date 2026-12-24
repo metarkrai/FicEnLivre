@@ -14,7 +14,7 @@ familles: poisson
 type: plat
 etiquettes: daurade, vapeur, grillade
 tome: 14
-chapitre: 130
+chapitre: 124, 130
 pages: 
 episode: 
 image: t14-tai-kama.jpg

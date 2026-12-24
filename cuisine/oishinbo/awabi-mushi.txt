@@ -14,7 +14,7 @@ familles: coquillage
 type: plat
 etiquettes: 
 tome: 2, 13
-chapitre: 13
+chapitre: 13, 120
 episode: 
 image: t02-awabi-mushi-1.jpg
 planches: t02-awabi-mushi-1.jpg | Ormeau tranché, servi froid; t13-awabi-nigiri.jpg | Nigiri d'ormeau vapeur : p.183

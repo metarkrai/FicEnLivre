@@ -14,7 +14,7 @@ familles: poisson
 type: plat
 etiquettes: restes, gelée
 tome: 15, 17
-chapitre: 138
+chapitre: 138, 140, 153, 154, 155
 pages: 
 episode: 
 image: t15-nikogori.jpg

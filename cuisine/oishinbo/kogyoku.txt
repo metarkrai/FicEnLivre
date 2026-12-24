@@ -14,7 +14,7 @@ familles: fruit
 type: ingrédient
 etiquettes: jeu DS, fruit
 tome: 14
-chapitre: 
+chapitre: 126
 episode: 
 image: t14-pommes-kogyoku.jpg
 planches: t14-pommes-kogyoku.jpg | La grosse pomme sucrée et la petite kōgyoku : p.104; t14-pommier.jpg | Les pommes sur l'arbre : p.105

@@ -14,7 +14,7 @@ familles: poisson
 type: ingrédient
 etiquettes: 
 tome: 1, 6, 14
-chapitre: 7, 50
+chapitre: 7, 50, 122
 episode: 12
 image: t01-katsuobushi.jpg
 planches: t01-katsuobushi-g1.jpg | Le rabot : vérifier la lame ; t01-katsuobushi-g2.jpg | Régler la lame à petits coups ; t01-katsuobushi-g3.jpg | Racler le bloc avec un éclat de verre ; t01-katsuobushi-g4.jpg | Raboter la bonite ; t06-katsuobushi-g1.jpg | Poissons alignés pour être levés en filets ; t06-katsuobushi-g2.jpg | Filet de bonite sur la planche ; t06-katsuobushi-g3.jpg | Fumage : filets sur claies, 8 à 15 jours ; t06-katsuobushi-g4.jpg | Sortir les claies du fumoir ; t06-katsuobushi-g5.jpg | Arabushi séché au soleil ; t06-katsuobushi-g6.jpg | Parer la chair autour de l'arabushi ; t06-katsuobushi-g7.jpg | Claies de filets sous moisissure ; t06-katsuobushi-g8.jpg | Coupe d'un filet de bonite; t14-katsuobushi-raboter.jpg | Raboter le katsuobushi : p.7; t14-katsuobushi-lame.jpg | La lame du rabot : p.7

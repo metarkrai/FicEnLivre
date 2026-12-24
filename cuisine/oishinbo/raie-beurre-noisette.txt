@@ -14,7 +14,7 @@ familles: poisson
 type: plat
 etiquettes: 
 tome: 17
-chapitre: 153-155
+chapitre: 153, 154, 155
 pages: 
 episode: 
 image: t17-raie-akaei.jpg

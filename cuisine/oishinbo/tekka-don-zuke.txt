@@ -14,7 +14,7 @@ familles:
 type: plat
 etiquettes: jeu DS, donburi, poisson cru
 tome: 18, 45
-chapitre: 
+chapitre: 163
 episode: 
 image: ds-065-sq.jpg
 planches: ds-065-large.jpg |; ds-etape-0070.jpg | Trancher le thon; ds-etape-0071.jpg | Mariner le thon; ds-etape-0072.jpg | ; ds-etape-0073.jpg | Dresser; ds-etape-0074.jpg | ; ds-etape-0069.jpg |; t18-tekka-tranches.jpg | Les tranches de thon : p.109; t18-tekka-marinade.jpg | Tremper dans la sauce soja : p.110; t18-tekka-bol.jpg | Le bol à deux étages : p.110

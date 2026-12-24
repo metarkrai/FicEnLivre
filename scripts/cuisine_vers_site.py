@@ -22,6 +22,43 @@ def lire(p):
     r["sections"] = {b.split("\n", 1)[0].strip(): b.partition("\n")[2].strip() for b in blocs}
     r["sections"].pop("Dans le manga", None)
     r["id"] = p.stem
+    r["tome"] = [str(n) for n in nombres(",".join(r["tome"]))]
+    r["chap"] = nombres(r.get("chapitre", "")) if re.match(r"\s*\d", r.get("chapitre", "")) else []
+    en = anglais(p.parent.name, p.stem)
+    if en:
+        r["en"] = en
+    return r
+
+def nombres(texte):
+    """« 1, 3-5 » → [1, 3, 4, 5]"""
+    n = set()
+    for a, b in re.findall(r"(\d+)(?:\s*[-–]\s*(\d+))?", texte):
+        n |= set(range(int(a), int(b or a) + 1))
+    return sorted(n)
+
+def table_chapitres(cle):
+    """cuisine/chapitres/<manga>.tsv : une ligne par chapitre."""
+    p = FICHES / "chapitres" / f"{cle}.tsv"
+    if not p.is_file():
+        return []
+    tete, *lignes = p.read_text(encoding="utf-8").rstrip("\n").split("\n")
+    champs = ("tome", "n", "ja", "en", "fr", "page", "arc", "themes", "episode")
+    res = []
+    for l in lignes:
+        r = dict(zip(champs, l.split("\t")))
+        r["tome"], r["n"] = int(r["tome"]), int(r["n"])
+        r.pop("page"), r.pop("episode")
+        res.append(r)
+    return res
+
+def anglais(cle, ident):
+    """Traduction facultative : cuisine/en/<manga>/<id>.txt (nom, en_clair, resume, puis sections)."""
+    p = FICHES / "en" / cle / f"{ident}.txt"
+    if not p.is_file():
+        return None
+    tete, *blocs = re.split(r"^## +", p.read_text(encoding="utf-8-sig"), flags=re.M)
+    r = {k.strip(): v.strip() for k, v in (l.split(":", 1) for l in tete.splitlines() if ":" in l)}
+    r["sections"] = {b.split("\n", 1)[0].strip(): b.partition("\n")[2].strip() for b in blocs}
     return r
 
 def vignette(nom):
@@ -76,15 +113,17 @@ def main():
             for x in [x for x in r["liens"] if x not in ids]:
                 print(f"  lien inconnu dans {r['id']} : {x}")
             r["liens"] = [x for x in r["liens"] if x in ids and x != r["id"]]
-        donnees.append({"cle": cle, "titre": titre, "recettes": fiches})
+        donnees.append({"cle": cle, "titre": titre, "recettes": fiches, "chapitres": table_chapitres(cle)})
         print(f"{titre} : {len(fiches)} fiches")
     (SITE / "donnees.js").write_text("const MANGAS=" + json.dumps(donnees, ensure_ascii=False) + ";\n", encoding="utf-8")
-    for n in ("cuisine.css", "cuisine.js", "quiz.js", "quiz-donnees.js", "quiz.html"):
+    for n in ("cuisine.css", "cuisine.js", "frise.js", "glossaire.js", "quiz.js", "quiz-donnees.js", "quiz.html"):
         shutil.copy(FICHES / "gabarit" / n, SITE / n)
-    page = (FICHES / "gabarit" / "index.html").read_text(encoding="utf-8")
-    for n in ("../assets/style.css", "cuisine.css", "donnees.js", "cuisine.js"):
-        page = page.replace(f'"{n}"', f'"{n}?v={empreinte(SITE / n)}"')
-    (SITE / "index.html").write_text(page, encoding="utf-8")
+    for nom_page in ("index.html", "frise.html", "glossaire.html"):
+        page = (FICHES / "gabarit" / nom_page).read_text(encoding="utf-8")
+        for n in ("../assets/style.css", "cuisine.css", "donnees.js", "cuisine.js", "frise.js", "glossaire.js"):
+            if f'"{n}"' in page:
+                page = page.replace(f'"{n}"', f'"{n}?v={empreinte(SITE / n)}"')
+        (SITE / nom_page).write_text(page, encoding="utf-8")
 
 if __name__ == "__main__":
     main()

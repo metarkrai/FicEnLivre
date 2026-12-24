@@ -37,3 +37,26 @@ details{border:1px solid var(--line);border-radius:10px;padding:10px 14px}summar
 #pouce::after{content:'⇅'}
 #haut{display:none;position:fixed;bottom:14px;right:44px;z-index:41;min-height:48px;padding:8px 18px;border-radius:24px;border:1px solid var(--sea);background:var(--surface);color:var(--sea);font:700 16px var(--body,inherit);box-shadow:var(--shadow);align-items:center;justify-content:center}
 body.bloque #defil,body.bloque #haut,body.bloque #rail #bmenu{display:none!important}
+
+/* tomes, chapitre, ordre */
+.mangatri{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;margin-top:10px}
+.mangatri>*{min-height:40px}.mangatri input[type=number]{width:5.5rem;min-height:40px;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.mangatri select{min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--surface);padding:4px 8px}
+#tomes{padding:7px 14px;background:var(--surface);position:relative}
+.liste-tomes{position:absolute;left:0;top:calc(100% + 4px);z-index:50;width:min(300px,80vw);max-height:50vh;overflow-y:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px;box-shadow:var(--shadow)}
+#cases{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:8px}#cases label{display:flex;gap:6px;align-items:center;min-height:36px}
+#liste h2.chrono{font-size:18px}
+.titres-ch{list-style:none;margin:0 0 8px!important;font-size:.9rem;color:var(--muted)}
+/* frise */
+.tome-f{margin:0 0 12px}.tome-f>summary{font-size:1.15rem}
+.recit{position:relative;border-left:3px solid var(--sea);margin-left:6px;padding:2px 0 18px 16px}
+.recit::before{content:'';position:absolute;left:-9px;top:8px;width:15px;height:15px;border-radius:50%;background:var(--surface);border:3px solid var(--sea)}
+.recit h3{font-size:1.05rem}.recit ol{list-style:none;margin:6px 0;font-size:.92rem}.recit li{margin-bottom:4px}.recit li b{margin-right:6px}.recit .en{color:var(--muted)}
+.recit .images{display:flex;gap:8px;margin:6px 0}.recit .images img{width:120px;height:90px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+/* glossaire */
+.choix{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.choix button{min-height:40px;padding:4px 14px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
+.choix button[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:var(--surface)}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 18px}
+.gl a{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.gl .img{flex:0 0 56px;height:56px;border-radius:8px;background:var(--surface2);overflow:hidden;display:grid;place-items:center;font-size:13px}.gl .img img{width:100%;height:100%;object-fit:cover}
+.gl .t{min-width:0;font-size:.88rem;line-height:1.35}.gl .t b{display:block;font-size:1rem;color:var(--sea)}.gl .t span{display:block}.gl .t .d{color:var(--muted)}

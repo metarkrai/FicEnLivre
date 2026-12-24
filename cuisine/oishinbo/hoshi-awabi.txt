@@ -14,7 +14,7 @@ familles: coquillage
 type: ingrédient
 etiquettes: ormeau, séché, goto, nagasaki, chine, réhydratation
 tome: 10, 13
-chapitre: 90
+chapitre: 90, 120
 episode: 
 image: t10-awabi-sec-plat.jpg
 planches: t10-awabi-sec-plat.jpg | Ormeaux séchés ; t10-awabi-namako-secs.jpg | Ormeaux et concombres de mer séchés ; t10-awabi-kimo.jpg | Foie d'ormeau; t13-awabi-seche-braise.jpg | Ormeaux séchés braisés : p.185; t13-awabi-seche-tranche.jpg | Tranche d'ormeau séché braisé : p.186

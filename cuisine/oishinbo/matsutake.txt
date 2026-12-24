@@ -14,7 +14,7 @@ familles: champignon
 type: ingrédient
 etiquettes: 
 tome: 17, 23, 105
-chapitre: 
+chapitre: 158
 episode: 
 image: t17-matsutake-panier.jpg
 statut: à vérifier

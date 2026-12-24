@@ -14,7 +14,7 @@ familles: abats
 type: plat
 etiquettes: vapeur
 tome: 15
-chapitre: 133
+chapitre: 133, 135
 pages: 
 episode: 
 image: t15-foie-chou.jpg

@@ -14,7 +14,7 @@ familles: poisson
 type: ingrédient
 etiquettes: 
 tome: 2, 13, 15
-chapitre: 16
+chapitre: 16, 118, 140
 episode: 6
 image: t02-saba-1.jpg
 planches: t02-saba-1.jpg | Le maquereau pris ; t02-saba-2.jpg | Chez le sushiya ; t02-saba-3.jpg | En sashimi; t15-saba-ume-bol.jpg | Les prunes salées du maquereau au miso : p.202; t15-saba-ume.jpg | Umeboshi gorgée du goût du maquereau : p.203

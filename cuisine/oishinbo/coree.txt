@@ -12,8 +12,8 @@ saveur: salé
 familles: cuisine
 type: thème
 etiquettes: 
-tome: 22, 50, 10
-chapitre: 
+tome: 10, 22, 50
+chapitre: 84
 episode: 
 image: 
 statut: à vérifier

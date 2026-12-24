@@ -14,7 +14,7 @@ familles: œuf
 type: notion
 etiquettes: œuf, fraîcheur, poêle, chalaze
 tome: 6, 15
-chapitre: 46
+chapitre: 46, 134
 episode: 68
 image: t06-oeuf-frais-g1.jpg
 planches: t06-oeuf-frais-g1.jpg | Deux œufs, coquille rugueuse ou lisse ; t06-oeuf-frais-g2.jpg | Œuf frais cassé sur une assiette ; t06-oeuf-frais-g3.jpg | Œuf ancien, blanc étalé ; t06-poele-oeuf-g1.jpg | Essuyer la poêle à œufs au chiffon; t15-poules-cage.jpg | Élevage en cages : p.54; t15-coq.jpg | Poule de race élevée dehors : p.54; t15-poulailler.jpg | Poules au poulailler : p.56; t15-premier-oeuf.jpg | Un premier œuf : p.55

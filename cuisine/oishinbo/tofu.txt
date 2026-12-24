@@ -12,8 +12,8 @@ saveur: salé
 familles: soja
 type: thème
 etiquettes: tofu, eau, dégustation
-tome: 1
-chapitre: 1
+tome: 1, 7
+chapitre: 1, 57
 episode: 1
 image: t01-tofu.jpg
 statut: à vérifier

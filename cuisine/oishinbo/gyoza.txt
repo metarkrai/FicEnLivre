@@ -14,7 +14,7 @@ familles: viande
 type: plat
 etiquettes: 
 tome: 17, 57
-chapitre: 
+chapitre: 150, 151, 152
 episode: 
 image: ds-068-sq.jpg
 planches: ds-068-large.jpg |; ds-etape-0090.jpg | Trancher le chinchard; ds-etape-0091.jpg | ; ds-etape-0092.jpg | ; ds-etape-0087.jpg | Hacher le chinchard; ds-etape-0093.jpg | Envelopper dans la pâte de gyōza; ds-etape-0088.jpg | Frire les gyōza; ds-etape-0086.jpg | Tremper dans la sauce pour manger; t17-gyoza-assiette.jpg | Gyōza grillés : p.3; t17-gyoza-chaine.jpg | Gyōza d’une chaîne de restaurants : p.8; t17-gyoza-pate-farce.jpg | La peau et la farce : p.22; t17-gyoza-ingredients.jpg | Porc, chou chinois, ail et gingembre : p.23; t17-gyoza-coupe.jpg | L’intérieur d’un gyōza : p.25; t17-gyoza-variete.jpg | Des farces différentes : p.31; t17-gyoza-saumon.jpg | Farce au saumon : p.32; t17-gyoza-miso.jpg | Farce au miso rouge : p.33; t17-gyoza-ail.jpg | Farce à l’ail : p.34; t17-gyoza-poele.jpg | Gyōza à la poêle : p.61; t17-gyoza-vinaigre-noir.jpg | Avec du vinaigre noir sucré : p.58

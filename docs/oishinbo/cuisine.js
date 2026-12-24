@@ -2,17 +2,31 @@
 const el=(t,txt,c)=>{const e=document.createElement(t);if(txt)e.textContent=txt;if(c)e.className=c;return e};
 const net=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const M=MANGAS.find(m=>m.cle===P.get('manga'))||MANGAS[0],R=[...M.recettes].sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
-const CHAMPS=[['pays','Tous les pays'],['saveur','Sucré et salé'],['familles','Toutes les familles'],['tome','Tous les tomes'],['episode','Tous les épisodes'],['type','Tous les types'],['etiquettes','Toutes les étiquettes'],['saison','Toutes les saisons'],['conservation','Conservation']];
+const CHAMPS=[['pays','Tous les pays'],['saveur','Sucré et salé'],['familles','Toutes les familles'],['episode','Tous les épisodes'],['type','Tous les types'],['etiquettes','Toutes les étiquettes'],['saison','Toutes les saisons'],['conservation','Conservation']];
 const val=(r,k)=>[].concat(r[k]||[]).filter(Boolean),sel={};
 $('titre').textContent=M.titre;$('bmenu').onclick=()=>document.body.classList.toggle('menu');
 $('theme').onclick=()=>{const r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=s?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
 for(const m of MANGAS){const a=el('a',m.titre,'btn'+(m===M?' on':''));a.href='?manga='+m.cle;$('onglets').append(a);
  const n=el('a',m.titre,m===M?'on':'');n.href=a.href;n.append(el('em',String(m.recettes.length)));$('nav').append(n)}
-{const q=el('a','Quiz de cuisine');q.href='quiz.html';$('nav').append(q)}
+for(const [t,h] of [...(M.chapitres.length?[['Frise du manga','frise.html']]:[]),['Glossaire par pays','glossaire.html?manga='+M.cle],['Quiz de cuisine','quiz.html']]){const q=el('a',t);q.href=h;$('nav').append(q)}
 const SAISONS=['printemps','été','automne','hiver','toute l\'année'];
 for(const [k,tous] of CHAMPS){const v=[...new Set(R.flatMap(r=>val(r,k)))].sort(k==='saison'?(a,b)=>SAISONS.indexOf(a)-SAISONS.indexOf(b):(a,b)=>a.localeCompare(b,'fr',{numeric:true}));if(!v.length)continue;
  const s=el('select');s.setAttribute('aria-label',tous);s.add(new Option(tous,''));
- v.forEach(x=>s.add(new Option(k==='tome'?'Tome '+x:k==='episode'?'Épisode '+x+' (anime)':x,x)));s.onchange=()=>{sel[k]=s.value;liste()};$('filtres').append(s)}
+ v.forEach(x=>s.add(new Option(k==='episode'?'Épisode '+x+' (anime)':x,x)));s.onchange=()=>{sel[k]=s.value;liste()};$('filtres').append(s)}
+/* tome (cases à cocher), chapitre (numéro) et ordre d'affichage */
+const CH=new Map(M.chapitres.map(c=>[c.n,c])),tomes=new Set();
+const cases=[...new Set([...R.flatMap(r=>r.tome),...M.chapitres.map(c=>String(c.tome))])].sort((a,b)=>a-b);
+for(const t of cases){const l=el('label'),c=el('input');c.type='checkbox';c.value=t;c.onchange=()=>{c.checked?tomes.add(t):tomes.delete(t);resume();liste()};l.append(c,' '+t);$('cases').append(l)}
+function resume(){const v=[...tomes].sort((a,b)=>a-b);$('tomes-titre').textContent=v.length?'Tome '+v.join(', '):'Tous les tomes'}
+$('vider').onclick=()=>{tomes.clear();$('cases').querySelectorAll('input').forEach(c=>c.checked=false);resume();liste()};
+addEventListener('click',e=>{if(!$('tomes').contains(e.target))$('tomes').open=false});
+{const q=+P.get('tome'),c=+P.get('ch');if(q)for(const i of $('cases').querySelectorAll('input'))if(+i.value===q){i.checked=true;tomes.add(i.value)}if(c)$('chap').value=c;resume()}
+$('chap').oninput=()=>liste();$('ordre').value=P.get('ordre')==='manga'?'manga':'az';
+$('ordre').onchange=()=>{liste();const u=new URL(location);$('ordre').value==='manga'?u.searchParams.set('ordre','manga'):u.searchParams.delete('ordre');history.replaceState('','',u)};
+/* premier chapitre connu ; sinon à la fin (chapitre à préciser, puis fiches sans tome) */
+const rang=r=>r.chap.length?r.chap[0]:r.tome.length?10000+ +r.tome[0]:20000;
+const titreGroupe=r=>{if(!r.chap.length)return r.tome.length?'Tome '+r.tome[0]+' · chapitre à préciser':'Sans tome (jeu DS ou origine inconnue)';const c=CH.get(r.chap[0]);return c?'Tome '+c.tome+' · ch. '+c.n+' · '+(c.fr||c.en):'Tome '+(r.tome[0]||'?')+' · ch. '+r.chap[0]};
+function aide(ch){const c=ch&&CH.get(ch);let t='';if(c){t='Ch. '+ch+' : tome '+c.tome+(c.fr?', « '+c.fr+' »':', « '+c.en+' »');if(tomes.size&&!tomes.has(String(c.tome)))t+=' (ce tome n’est pas coché)'}$('aide-ch').textContent=t}
 const tousTxt=r=>net([r.nom,r.en_clair,r.resume,r.japonais,r.romaji,...val(r,'etiquettes'),...val(r,'familles')].join(' '));
 const etapes=r=>{const s=r.sections['Recette simple'];if(!s)return null;const e=(s.split('### Étapes')[1]||'');return e.split('\n').filter(x=>/^\d+\./.test(x)).length||null};
 const nbIngr=r=>{const s=r.sections['Recette simple'];if(!s)return 99;return (s.split('### Étapes')[0].match(/^- /gm)||[]).length};
@@ -49,11 +63,13 @@ let tous=[];const proches=new Set(),AVANCE=12;/* vignettes préchargées après 
 const obs=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?proches.add(e.target):proches.delete(e.target);charger()},{rootMargin:'100px 0px'});
 function charger(){if(fond||!proches.size)return;let a=1e9,b=-1;tous.forEach((im,n)=>{if(proches.has(im)){a=Math.min(a,n);b=Math.max(b,n)}});
  for(let n=Math.max(0,a-AVANCE);n<=Math.min(tous.length-1,b+AVANCE);n++){const im=tous[n];if(im.dataset.src){im.src=im.dataset.src;delete im.dataset.src}}}
-function liste(){obs.disconnect();tous=[];proches.clear();const q=net($('q').value.trim()),pf=pret[$('rapide').value],l=R.filter(r=>(!pf||pf(r))&&(pf||q||r.type!=='technique')&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
- $('compte').textContent=l.length+' fiche'+(l.length>1?'s':'');$('liste').replaceChildren();$('lettres').replaceChildren();let c,g;
+function liste(){obs.disconnect();tous=[];proches.clear();const q=net($('q').value.trim()),pf=pret[$('rapide').value],ch=+$('chap').value,ordre=$('ordre').value==='manga',l=R.filter(r=>(!pf||pf(r))&&(pf||q||ch||tomes.size||ordre||r.type!=='technique')&&(!ch||r.chap.includes(ch))&&(!tomes.size||r.tome.some(t=>tomes.has(t)))&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
+ aide(ch);$('compte').textContent=l.length+' fiche'+(l.length>1?'s':'');$('liste').replaceChildren();$('lettres').replaceChildren();let c,g;
  if($('rapide').value==='tech'){techniques(l);return}
- const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!pf&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois');th.forEach(r=>d.append(lien(r.id,r.nom)));$('liste').append(el('h2','Grands thèmes'),d)}
- for(const r of l){if(lettre(r)!==c){c=lettre(r);const h=el('h2',c);h.id='l-'+c;g=el('div','','grille');$('liste').append(h,g);const b=el('button',c);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}
+ const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!pf&&!ch&&!tomes.size&&!ordre&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois');th.forEach(r=>d.append(lien(r.id,r.nom)));$('liste').append(el('h2','Grands thèmes'),d)}
+ let tm;for(const r of ordre?[...l].sort((a,b)=>rang(a)-rang(b)):l){const cle=ordre?titreGroupe(r):lettre(r);if(cle!==c){c=cle;const h=el('h2',c,ordre?'chrono':'');g=el('div','','grille');$('liste').append(h,g);
+   /* raccourcis : lettres, ou numéros de tome dans l'ordre du manga */
+   const court=ordre?(r.chap.length?c.match(/^Tome (\d+)/)[1]:'?'):c;if(court!==tm){tm=court;const b=el('button',court);b.onclick=()=>h.scrollIntoView();$('lettres').append(b)}}
   const b=el('button','','carte'),v=el('div',r.image?'':(r.japonais||r.nom).slice(0,2),'cv'),i=el('div','','infos'),t=el('div');
   if(r.image){const im=el('img');im.dataset.src=r.image;im.alt='';im.decoding='async';v.append(im);tous.push(im);obs.observe(im)}
   [...r.saveur,...r.familles].forEach(x=>t.append(el('span',x,'tag')));const ec=utile(r.nom,r.en_clair||r.resume);i.append(el('h3',r.nom),...(ec?[el('p',ec,'enclair')]:[]),t);b.append(v,i);b.onclick=()=>location.hash=r.id;g.append(b)}}
@@ -67,18 +83,22 @@ function texte(dest,s){let l;for(const x of (s||'').split('\n')){let m;if(m=x.ma
 const mots=s=>net(s||'').split(/[^a-z0-9]+/).filter(m=>m.length>3).map(m=>m.replace(/[sx]$/,''));
 const utile=(nom,t)=>{const n=new Set(mots(nom));return mots(t).some(m=>!n.has(m))?t:''};
 let fond;
-function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque');charger();const r=R.find(r=>r.id===decodeURIComponent(location.hash.slice(1)));if(!r)return;
+let langue='fr';try{langue=localStorage.getItem('langue')||'fr'}catch(e){}
+function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque');charger();const fr=R.find(r=>r.id===decodeURIComponent(location.hash.slice(1)));if(!fr)return;
+ const en=langue==='en'&&fr.en,r=en?{...fr,nom:en.nom||fr.nom,en_clair:en.en_clair||'',resume:en.resume||'',sections:en.sections}:fr;
  fond=el('div','','masque');const t=el('div','','tiroir'),h=el('div','','entete'),x=el('button','✕ Fermer','btn');t.setAttribute('role','dialog');
  const fermer=()=>{history.pushState('',document.title,location.pathname+location.search);fiche()};x.onclick=fermer;fond.onclick=e=>{if(e.target===fond)fermer()};
  h.append(el('b',r.nom),x);t.append(h);
+ if(fr.en){const b=el('button',en?'Lire en français':'Read in English','btn');b.onclick=()=>{langue=en?'fr':'en';try{localStorage.setItem('langue',langue)}catch(e){}fiche()};t.append(b)}
  const ec=utile(r.nom,r.en_clair);if(ec)t.append(el('p',ec,'enclair'));
  if(r.theme){const f=el('p','Thème : ','surnom');f.append(lien(r.theme));t.append(f)}
  const tags=el('div');[...r.pays,...r.saveur,...r.familles,...(r.saison||[]),...(r.conservation||[]),...r.etiquettes].forEach(v=>tags.append(el('span',v,'tag')));t.append(tags);
  const ou=[r.tome.length&&'Tome '+r.tome.join(', '),r.chapitre&&'chapitre '+r.chapitre,r.episode.length&&'Épisode '+r.episode.join(', ')+' de l’anime'].filter(Boolean).join(', ');
- if(ou)t.append(el('p',ou,'surnom'));if(r.image){const im=el('img','','photo');im.fetchPriority='high';im.src=r.image;im.alt=r.nom;t.append(im)}
+ if(ou)t.append(el('p',ou,'surnom'));
+ const titres=r.chap.map(n=>CH.get(n)).filter(c=>c&&c.ja);if(titres.length){const u=el('ul','','titres-ch');for(const c of titres){const li=el('li'),a=el('a','ch. '+c.n);a.href='frise.html#ch'+c.n;li.append(a,' '+c.ja+' · '+(en?c.en:c.fr));u.append(li)}t.append(u)}if(r.image){const im=el('img','','photo');im.fetchPriority='high';im.src=r.image;im.alt=r.nom;t.append(im)}
  if(r.resume&&mots(r.resume).some(m=>!mots(r.nom+' '+r.en_clair).includes(m)))t.append(el('p',r.resume));
  for(const [nom,s] of Object.entries(r.sections)){if(nom==='Lexique')continue;if(nom==='Recette détaillée'){const d=el('details');d.append(el('summary','Pour aller plus loin'));texte(d,s);t.append(d)}
-  else{const d=el('section','',nom==='Recette simple'?'simple':'');d.append(el('h3',nom==='Recette simple'?'La recette':nom));texte(d,s);t.append(d)}}
+  else{const d=el('section','',nom==='Recette simple'?'simple':'');d.append(el('h3',nom==='Recette simple'?'La recette':nom));if(nom==='Simple recipe')d.className='simple';texte(d,s);t.append(d)}}
  if((r.planches||[]).length){const d=el('section','','planches');d.append(el('h3','En images'));r.planches.forEach((p,n)=>{const f=el('figure'),im=el('img');im.src=p.src;im.alt=p.legende;im.loading='lazy';f.append(im);if(p.legende)f.append(el('figcaption',(n+1)+'. '+p.legende));d.append(f)});t.append(d)}
  renvois(t,'Dans ce thème',R.filter(x=>x.theme===r.id).map(x=>x.id));
  renvois(t,'Voir aussi',r.liens.filter(i=>i!==r.theme&&!R.some(x=>x.id===i&&x.theme===r.id)));renvois(t,'Fiches qui en parlent',R.filter(x=>x.liens.includes(r.id)&&!r.liens.includes(x.id)&&x.theme!==r.id&&x.id!==r.theme).map(x=>x.id));

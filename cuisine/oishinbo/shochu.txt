@@ -13,8 +13,8 @@ saveur:
 familles: boisson
 type: fabrication
 etiquettes: 
-tome: 95, 10
-chapitre: 
+tome: 10, 95
+chapitre: 85
 episode: 
 image: 
 statut: à vérifier

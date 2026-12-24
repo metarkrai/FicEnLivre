@@ -14,7 +14,7 @@ familles: pâte
 type: dessert
 etiquettes: 
 tome: 17
-chapitre: 150-152
+chapitre: 150, 151, 152
 pages: 
 episode: 
 image: t17-gyoza-kurozato.jpg

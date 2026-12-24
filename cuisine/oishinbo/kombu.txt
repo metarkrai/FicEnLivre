@@ -13,7 +13,7 @@ familles: algue
 type: ingrédient
 etiquettes: 
 tome: 1, 6, 14
-chapitre: 7, 50
+chapitre: 7, 50, 122
 episode: 12
 image: t01-kombu.jpg
 planches: t01-kombu-g1.jpg | Rincer le kombu sous un filet d’eau ; t01-kombu-g2.jpg | Plonger le kombu dans l’eau chaude ; t01-kombu-g3.jpg | Le faire passer dans l’eau ; t01-kombu-g4.jpg | Le retirer aussitôt ; t06-kombu-g1.jpg | Bateaux de récolte du kombu ; t06-kombu-g2.jpg | Arracher les racines avec une longue perche ; t06-kombu-g3.jpg | Kombu étalé en rangs sur la plage de galets ; t06-kombu-g4.jpg | Kombu vieilli, plié en plaques; t14-kombu-bottes.jpg | Des bottes de kombu à ranger : p.6; t14-kombu-trou.jpg | Un kombu percé d'un trou rond : p.12; t14-kombu-trou-main.jpg | Le trou rond fait par un oursin : p.20; t14-kombu-sechage.jpg | Le kombu de Rishiri sèche au sol : p.19

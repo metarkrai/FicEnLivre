@@ -14,7 +14,7 @@ familles: fruit
 type: ingrédient
 etiquettes: jeu DS, dictionnaire des ingrédients, fruit
 tome: 14
-chapitre: 
+chapitre: 128, 129
 episode: 
 image: t14-sudachi.jpg
 planches: t14-sudachi.jpg | Une caisse de sudachi : p.128; t14-citrons-importes.jpg | Des citrons importés : p.164; t14-oranges-importees.jpg | Des oranges traitées après récolte : p.164; t14-citron-presse.jpg | Presser un citron : p.163

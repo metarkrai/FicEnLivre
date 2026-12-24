@@ -14,7 +14,7 @@ familles: légume
 type: plat
 etiquettes: légumes, sans huile, menu, cuisine française, régime
 tome: 7
-chapitre: 60-61
+chapitre: 60, 61
 episode: 67
 image: t07-legumes-g9.jpg
 planches: t07-legumes-g9.jpg | Endives à la sauce d'herbes ; t07-legumes-g1.jpg | Tomates à la provençale ; t07-legumes-g2.jpg | Courgettes grillées à l'estragon ; t07-legumes-g3.jpg | Julienne de céleri au vinaigre ; t07-legumes-g4.jpg | Carotte et luzerne au citron vert ; t07-legumes-g5.jpg | Pois gourmands, sauce de poivron rouge ; t07-legumes-g6.jpg | Daikon au consommé ; t07-legumes-g7.jpg | Kaiware et tomate fraîche ; t07-legumes-g8.jpg | Tartare de bœuf maigre sans huile

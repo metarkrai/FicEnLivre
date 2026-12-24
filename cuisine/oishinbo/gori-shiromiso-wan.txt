@@ -14,7 +14,7 @@ familles: poisson
 type: plat
 etiquettes: soupe, Kanazawa
 tome: 18
-chapitre: 不器量な魚
+chapitre: 165
 pages: 
 episode: 
 image: t18-gori-wan.jpg

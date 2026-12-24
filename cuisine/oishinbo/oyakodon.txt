@@ -14,7 +14,7 @@ familles: volaille, œuf, riz
 type: plat
 etiquettes: donburi
 tome: 18
-chapitre: 丼の小宇宙
+chapitre: 163
 pages: 
 episode: 
 image: t18-oyako-poulet.jpg

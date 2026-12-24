@@ -14,7 +14,7 @@ familles: poisson
 type: plat
 etiquettes: bouillon clair, dashi, fu, kombu
 tome: 6, 14
-chapitre: 50
+chapitre: 50, 130
 episode: 
 image: t06-suimono-g1.jpg
 planches: t06-suimono-g1.jpg | Suimono aux boules de fu dans un bol laqué ; t06-suimono-g2.jpg | Verser le bouillon dans les bols; t14-wanmono-trois.jpg | Trois bols : hamo, daurade, crevette : p.172

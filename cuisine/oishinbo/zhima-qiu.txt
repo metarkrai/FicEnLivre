@@ -14,7 +14,7 @@ familles: dessert
 type: plat
 etiquettes: sésame, riz glutineux, friture, dessert, dim sum
 tome: 8, 14
-chapitre: 63
+chapitre: 63, 127
 episode: 56
 image: t08-yum-zhima.jpg
 planches: t08-yum-zhima.jpg | Boules de sésame en assiette ; t08-yum-shiso.jpg | Gâteau de riz glutineux enrobé de shiso ; t08-yum-nian.jpg | Farce du gâteau coupé en deux; t14-zhima-plat.jpg | Les boules de sésame dorées : p.118; t14-zhima-creux.jpg | L'intérieur creux de la boule : p.118

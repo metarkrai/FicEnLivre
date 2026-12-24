@@ -14,7 +14,7 @@ familles: fruit
 type: plat
 etiquettes: confiture, fruit
 tome: 18
-chapitre: 猫とマーマレード
+chapitre: 162
 pages: 
 episode: 
 image: t18-confitures-bocaux.jpg

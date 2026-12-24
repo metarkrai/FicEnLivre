@@ -14,7 +14,7 @@ familles: viande
 type: plat
 etiquettes: barbecue
 tome: 15
-chapitre: 133
+chapitre: 133, 135
 pages: 
 episode: 
 image: t15-travers-plateau.jpg

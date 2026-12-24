@@ -14,7 +14,7 @@ familles: viande
 type: notion
 etiquettes: bœuf, maturation, élevage, génisse
 tome: 6, 9, 18
-chapitre: 51
+chapitre: 51, 80, 159, 160
 episode: 49
 image: t18-boeuf-persille.jpg
 planches: t18-boeuf-persille.jpg | Bœuf très persillé en sashimi : p.8; t18-boeuf-persille-gras.jpg | Le réseau de gras du persillé : p.17; t18-gras-thon.jpg | Le gras du thon fond dans la bouche : p.18; t18-gras-boeuf.jpg | Le gras du bœuf fond plus haut : p.18; t18-boeuf-decoupe.jpg | Les morceaux du bœuf : p.39

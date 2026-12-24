@@ -14,7 +14,7 @@ familles: viande
 type: plat
 etiquettes: cru, bœuf
 tome: 18
-chapitre: 生肉勝負!!
+chapitre: 160
 pages: 
 episode: 
 image: t18-yukke-plat.jpg

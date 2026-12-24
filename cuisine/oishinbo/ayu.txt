@@ -14,7 +14,7 @@ familles: poisson
 type: ingrédient
 etiquettes: 
 tome: 1, 8, 13
-chapitre: 4
+chapitre: 4, 67, 117
 episode: 2
 image: t01-ayu.jpg
 planches: t13-ayu-comparaison.jpg | Ayu sur le panier : p.122

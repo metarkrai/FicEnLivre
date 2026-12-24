@@ -14,7 +14,7 @@ familles: poisson
 type: plat
 etiquettes: 
 tome: 3, 18
-chapitre: 18
+chapitre: 18, 163
 episode: 
 image: t03-unagi-kabayaki-7.jpg
 planches: t03-unagi-kabayaki-1.jpg | Ouvrir l’anguille ; t03-unagi-kabayaki-2.jpg | Filets parés ; t03-unagi-kabayaki-3.jpg | Sur braises, en brochettes ; t03-unagi-kabayaki-4.jpg | Passage à la vapeur ; t03-unagi-kabayaki-5.jpg | Tremper dans la sauce ; t03-unagi-kabayaki-6.jpg | Dernier gril, bien laqué ; t03-unagi-kabayaki-7.jpg | En bol, au sortir du gril; t18-unadon-bol.jpg | L’anguille sur le riz : p.96; t18-unaju-boites.jpg | La version en boîte, unajū : p.99; t18-donburi-bol.jpg | Le bol à couvercle : p.99

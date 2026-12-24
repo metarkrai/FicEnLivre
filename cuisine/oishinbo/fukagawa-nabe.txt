@@ -14,7 +14,7 @@ familles: coquillage
 type: plat
 etiquettes: Tōkyō, marmite
 tome: 15
-chapitre: 135
+chapitre: 135, 137
 pages: 
 episode: 
 image: t15-fukagawa-marmite.jpg

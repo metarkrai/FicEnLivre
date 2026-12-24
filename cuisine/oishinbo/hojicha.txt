@@ -14,7 +14,7 @@ familles:
 type: plat
 etiquettes: jeu DS, thé
 tome: 14, 18, 85
-chapitre: 
+chapitre: 122, 168
 episode: 
 image: ds-106-sq.jpg
 planches: ds-106-large.jpg |; ds-etape-0368.jpg | Chauffer le bancha dans du papier hōsho; ds-etape-0369.jpg | ; ds-etape-0365.jpg | Mettre dans la théière et verser; t14-hojicha-tasse.jpg | Le hōjicha torréfié juste avant de servir : p.8; t18-hojicha-poelon.jpg | Le torréfacteur à thé : p.203; t18-hojicha-feuilles.jpg | Les feuilles torréfiées : p.205; t18-hojicha-hibachi.jpg | Torréfier sur la braise : p.210; t18-hojicha-papier.jpg | Le papier au-dessus de la braise : p.221; t18-hojicha-theiere.jpg | Verser dans la théière : p.221; t18-hojicha-tasse.jpg | Servir aussitôt : p.221; t18-hojicha-service.jpg | Des tasses fumantes : p.213; t18-bancha.jpg | Le bancha avant torréfaction : p.220

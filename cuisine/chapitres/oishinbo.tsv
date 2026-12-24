@@ -1,0 +1,335 @@
+tome	chapitre	japonais	anglais	français	page	arc	themes	episode
+1	1	豆腐と水	Tofu and Water	Le tofu et l'eau		L'eau et le tofu	tofu, eau	1
+1	2	味で勝負!!	A Battle of Flavors!!	Le duel des saveurs		Le duel des saveurs	foie de lotte, foie gras	1
+1	3	寿司の心	The Heart for Sushi	L'esprit du sushi		L'esprit du sushi	sushi, riz	9
+1	4	平凡の非凡	The Exceptional in The Unexceptional	L'extraordinaire dans l'ordinaire		L'extraordinaire dans l'ordinaire	riz, miso, dashi	2
+1	5	料理人のプライド	The Pride of a Chef	L'orgueil du cuisinier		L'orgueil du cuisinier	bœuf, beurre	
+1	6	油の音	The Sound of Oil	Le son de l'huile		Le son de l'huile	tempura	2
+1	7	ダシの秘密	The Secret to Dashi	Le secret du dashi		Le secret du dashi	dashi, katsuobushi	12
+1	8	野菜の鮮度	The Freshness of Vegetables	La fraîcheur des légumes		La fraîcheur des légumes	légumes, daikon	3
+1	9	舌の記憶	The Taste in Her Memories	La mémoire du palais		La mémoire du palais	poulet	25
+2	10	手間の価値	The Value of Patience	Le prix de la patience		Le prix de la patience	porc Dongpo, produits séchés	13
+2	11	活きた魚	A Fish That's Alive	Le poisson vivant		Le poisson vivant	poisson	4
+2	12	そばツユの深味	The Depth of Soba Tsuyu	La profondeur de la sauce à soba		La sauce à soba	soba	5
+2	13	日本の素材	The Ingredients of Japan	Les produits du Japon		Les produits japonais	cuisine française	
+2	14	包丁の基本	The Fundamentals of Knifework	Les bases du couteau		Les bases du couteau	découpe	21
+2	15	思い出のメニュー	The Memories in The Menu	Le menu des souvenirs		Les plats du souvenir	cuisine allemande	107
+2	16	幻の魚	The Fish of Legend	Le poisson introuvable		Le poisson introuvable	maquereau, sashimi	6
+2	17	中華そばの命	Life with Chuka Soba	L'âme des nouilles chinoises		L'âme des nouilles chinoises	nouilles	24
+3	18	炭火の魔力	The Magic of Charcoal	La magie du charbon de bois		La magie du charbon	anguille	7
+3	19	和菓子の創意	The Originality in Wagashi	L'invention en pâtisserie japonaise		La pâtisserie japonaise	wagashi	
+3	20	土鍋の力	The Power of Claypots	La force du pot de terre		Le pot de terre	fugu, tortue, pot de terre	11
+3	21	料理のルール	The Rules of Cuisine	Les règles de la cuisine		Les règles de la cuisine	canard, kaiseki	10
+3	22	醤油の神秘	The Miracle of Soy Sauce	Le mystère de la sauce soja		La sauce soja	sauce soja	55
+3	23	接待の妙	The Subtleties of Public Relations	L'art de recevoir		L'art de recevoir	réception, saké	8
+3	24	美声の源	The Source of Her Singing Voice	La source d'une belle voix		La source d'une belle voix	cuisine grecque	
+3	25	肉の旨味	The Succulence of Beef	Le goût de la viande		Le goût de la viande	viande, maturation	
+3	26	昼メシの効果	The Consequence of Having Lunch	L'effet du déjeuner		L'effet du déjeuner	boîtes-repas régionales	
+4	27	直火の威力	The Power of Direct Flame	La force de la flamme		La flamme directe	riz sauté, wok	16
+4	28	女の華	The Elegance in Women	La fleur féminine		La fleur féminine	wasabi, sushi	44
+4	29	旅先の知恵	The Ingenuity for Travel	La sagesse du voyage		La sagesse du voyage	marmite de pêcheur, bambou	29
+4	30	酒の効用	The Qualities of Liquors	Les vertus de l'alcool		L'effet de l'alcool	vin, saké	
+4	31	食卓の広がり	The Breadth of The Dining Table	L'élargissement de la table		La table élargie	tonkatsu	20
+4	32	うどんの腰	The Firmness of Udon	La fermeté des udon		La fermeté des udon	udon	30
+4	33	板前の条件	The Qualifications of a Chef	Les conditions d'un cuisinier		Les conditions d'un cuisinier	sashimi, tabac	22
+4	34	茶の味わい	The Taste of Tea	La saveur du thé		Le goût du thé	thé	
+4	35	縁日の賑わい	The Bustle of a Festival	L'animation de la fête		L'animation de la fête	takoyaki	
+5	36	味噌の仕込み	The Production of Miso	La mise en cuve du miso		La fabrication du miso	miso	
+5	37	青竹の香り	The Fragrance of Bamboo	Le parfum du bambou vert		Le bambou vert	cuisson au bambou	43
+5	38	技巧の極致	The Pinnacle of Craftsmanship	Le sommet de la technique		Le sommet de la technique	daurade, kaiseki	41
+5	39	スパイスの秘密	The Secret in The Spices	Le secret des épices		Le secret des épices	curry	115
+5	40	臭さの魅力	The Appeal of Stink	Le charme de l'odeur		Le charme des odeurs fortes	fermentation, fromage	76
+5	41	牛なべ	The Taste of Beef Hotpot	La marmite de bœuf		La marmite de bœuf	bœuf	23
+5	42	サラダと美容	Salads and Beauty	Salade et beauté		Salade et beauté	légumes	64
+5	43	もてなしの心	A Heart for Thoughtfulness	Le cœur de l'accueil		Le sens de l'accueil	riz, soupe miso	17
+5	44	鮮度とスピード	Freshness and Speed	Fraîcheur et vitesse		Fraîcheur et vitesse	huîtres	18
+6	45	江戸ッ子雑煮	The Zoni of Tokyoites	Le zōni des gens d'Edo		Le zōni	zōni, kamaboko	54
+6	46	卵とフライパン	Eggs and Frying Pans	Les œufs et la poêle		Les œufs et la poêle	œuf, omelette	68
+6	47	春のいぶき	The Coming of a New Spring	Le souffle du printemps		Le souffle du printemps	légumes de printemps	
+6	48	真冬の珍味	The Delicacies of Midwinter	Les mets rares du plein hiver		Les mets rares d'hiver	œufs de poisson, calmar	91
+6	49	辛味の調和	To Season with Sharpness	L'harmonie du piquant		L'accord du piquant	wasabi	
+6	50	日本のコンソメ	The Consommé of Japan	Le consommé du Japon		Le consommé du Japon	dashi, suimono	
+6	51	牛肉の力	The Power of Beef	La force du bœuf		La force du bœuf	bœuf	49
+6	52	究極の作法	The Ultimate Etiquette	Les manières ultimes		L'art des baguettes	baguettes, savoir-vivre	50
+7	53	大地の赤	A Red from The Earth	Le rouge de la terre		Le rouge de la terre	tomate	62
+7	54	氷菓と恋	Ice Cream and Love	La glace et l'amour		Glace et amour	glace	19
+7	55	茶人といちご	The Tea Master and His Strawberries	Le maître de thé et les fraises		Le maître de thé et les fraises	fraises, thé	
+7	56	手先の美	The Finesse in Fingers	La beauté du geste		La finesse du geste	sushi	51
+7	57	大豆とにがり	Soybeans and Nigari	Le soja et le nigari		Soja et nigari	tofu	42
+7	58	天然の魚	A Fish from The Wild	Le poisson sauvage		Le poisson sauvage	daurade	
+7	59	黄身と白身	Egg Yolks and Egg Whites	Le jaune et le blanc		Jaune et blanc	œuf	47
+7	60	ボクサーの苦しみ（前編）	The Plight of The Boxer (Part 1)	La peine du boxeur (1)		La peine du boxeur	légumes	67
+7	61	ボクサーの苦しみ（後編）	The Plight of The Boxer (Part 2)	La peine du boxeur (2)		La peine du boxeur	légumes	67
+8	62	飲茶（前編）	Yum Cha (Part 1)	Yum cha (1)		Yum cha	dim sum, thé	56
+8	63	飲茶（後編）	Yum Cha (Part 2)	Yum cha (2)		Yum cha	dim sum, thé	56
+8	64	SALT PEANUTS（前編）	Salt Peanuts (Part 1)	Salt Peanuts (1)		Salt Peanuts	cacahuètes	
+8	65	SALT PEANUTS（後編）	Salt Peanuts (Part 2)	Salt Peanuts (2)		Salt Peanuts	cacahuètes	
+8	66	愛の納豆	The Natto of Love	Le nattō de l'amour		Le nattō	nattō	63
+8	67	鮎のふるさと	The Sweetfish from Home	La patrie de l'ayu		L'ayu du pays	ayu, tempura	31
+8	68	スープと麺（前編）	Broth and Noodles (Part 1)	Bouillon et nouilles (1)		Bouillon et nouilles	nouilles froides chinoises	36
+8	69	スープと麺（中編）	Broth and Noodles (Part 2)	Bouillon et nouilles (2)		Bouillon et nouilles	nouilles froides chinoises	36
+8	70	スープと麺（後編）	Broth and Noodles (Part 3)	Bouillon et nouilles (3)		Bouillon et nouilles	nouilles froides chinoises	36
+8	71	二代目の腕	The Skills of The Heir	Le talent de la deuxième génération		Le talent de l'héritier	tempura, nukazuke	105
+9	72	ハンバーガーの要素（前編）	The Essentials of Hamburgers (Part 1)	Ce qui fait un hamburger (1)		Le hamburger	hamburger, pain	32
+9	73	ハンバーガーの要素（後編）	The Essentials of Hamburgers (Part 2)	Ce qui fait un hamburger (2)		Le hamburger	hamburger, pain	32
+9	74	食べない理由（前編）	His Reason for Not Eating (Part 1)	La raison de son jeûne (1)		La raison de ne pas manger	bœuf, soupe de luxe chinoise	26
+9	75	食べない理由（後編）	His Reason for Not Eating (Part 2)	La raison de son jeûne (2)		La raison de ne pas manger	bœuf, soupe de luxe chinoise	26
+9	76	再会の丼	The Ricebowl of Reunion	Le bol des retrouvailles		Le bol des retrouvailles	tendon de bœuf	69
+9	77	黒い刺身	A Black Sashimi	Le sashimi noir		Le sashimi noir	kawahagi	74
+9	78	5年目のパスタ	His Pasta After	Les pâtes de la cinquième année		Les pâtes de la cinquième année	macaroni	106
+9	79	日米味合戦	The Japan-America Palate Showdown	Le duel des palais Japon-Amérique		Le duel Japon-Amérique	glutamate	
+9	80	最高の肉	Beef of The Highest Quality	La meilleure viande		La meilleure viande	steak	
+9	81	新妻の手料理	The Homecooking of The Newlywed	La cuisine de la jeune mariée		La cuisine des jeunes mariés	cuisine familiale	33
+10	82	横綱の好物	The Yokozuna's Request	Le plat préféré du yokozuna		Le plat du yokozuna	sumō, marmite de poisson	14
+10	83	ペンションの名物	The Specialty of The Resort House	La spécialité de la pension		La spécialité de la pension	hōtō, udon	77
+10	84	キムチの精神	The Spirit of Kimchi	L'esprit du kimchi		L'esprit du kimchi	kimchi, Corée	60
+10	85	古酒	Kusu	Kūsu, le vieil alcool		Le vieil awamori	alcool d'Okinawa	104
+10	86	おせちと花嫁	The New Year's Meal and The New Bride	L'osechi et la mariée		Osechi et jeune mariée	plats du Nouvel An	88
+10	87	根気と山芋	Resolve and Mountain Yams	Persévérance et igname de montagne		Persévérance et igname	igname sauvage	80
+10	88	牛乳ぎらい	A Distaste for Milk	Le dégoût du lait		Le dégoût du lait	lait	
+10	89	潮風の贈り物	A Blessing from The Sea Breeze	Le cadeau de la brise marine		Le cadeau de la brise marine	algue habanori	81
+10	90	乾物の滋味	The Modesty of Dried Foods	La saveur des produits séchés		La saveur des produits séchés	ormeau séché	
+10	91	フライドチキン	Fried Chicken	Le poulet frit		Le poulet frit	poulet	
+11	92	真夏の氷	Ice in Midsummer	De la glace en plein été		La glace en plein été	glace, eau, whisky	40
+11	93	魚の醍醐味（前編）	The Decadence in Fish (Part 1)	Le délice du poisson (1)		Le délice du poisson	laitance	52
+11	94	魚の醍醐味（後編）	The Decadence in Fish (Part 2)	Le délice du poisson (2)		Le délice du poisson	laitance	52
+11	95	香港味勝負（前編）	The Hong Kong Cooking Showdown (Part 1)	Le duel culinaire de Hong Kong (1)		Le duel de Hong Kong	cuisine chinoise	45
+11	96	香港味勝負（中編）	The Hong Kong Cooking Showdown (Part 2)	Le duel culinaire de Hong Kong (2)		Le duel de Hong Kong	cuisine chinoise	45
+11	97	香港味勝負（後編）	The Hong Kong Cooking Showdown (Part 3)	Le duel culinaire de Hong Kong (3)		Le duel de Hong Kong	cuisine chinoise	46
+11	98	お菓子と夢	Desserts and a Dream	Gâteaux et rêve		Gâteaux et rêve	pâtisserie, additifs	53
+11	99	トンカツ慕情	A Longing for Tonkatsu	La nostalgie du tonkatsu		La nostalgie du tonkatsu	tonkatsu	35
+11	100	フォン・ド・ヴォー（前編）	Fond de Veau (Part 1)	Le fond de veau (1)		Le fond de veau	fond de veau	57
+11	101	フォン・ド・ヴォー（後編）	Fond de Veau (Part 2)	Le fond de veau (2)		Le fond de veau	fond de veau	57
+12	102	暑中の味	The Taste of Summer Heat	Le goût des grandes chaleurs		La chaleur de l'été	bouillie de riz	39
+12	103	老舗の身上	To Expand on Tradition	Le bien d'une vieille maison		La fortune d'une vieille maison	senbei	
+12	104	黄金の意味	The Point of Gold	Le sens de l'or		Le sens de l'or	or, caviar	
+12	105	玄米VS白米（前編）	Brown Rice VS White Rice (Part 1)	Riz complet contre riz blanc (1)		Riz complet contre riz blanc	riz	70
+12	106	玄米VS白米（後編）	Brown Rice VS White Rice (Part 2)	Riz complet contre riz blanc (2)		Riz complet contre riz blanc	riz	70
+12	107	豆腐の花	The Flower of Tofu	La fleur du tofu		La fleur du tofu	yuba, soja	73
+12	108	日本風カレー（前編）	Japanese Curry (Part 1)	Le curry à la japonaise (1)		Le curry à la japonaise	curry	15
+12	109	日本風カレー（後編）	Japanese Curry (Part 2)	Le curry à la japonaise (2)		Le curry à la japonaise	curry	15
+12	110	熱烈小籠包	Piping Hot Xiao Long Bao	Passion xiaolongbao		Les xiaolongbao	raviolis chinois	
+12	111	非常食	Emergency Food	La nourriture d'urgence		La nourriture d'urgence	galette chinoise	61
+13	112	激闘鯨合戦（1）	The War for Whaling (Part 1)	La bataille de la baleine (1)	3	La bataille de la baleine	baleine	27
+13	113	激闘鯨合戦（2）	The War for Whaling (Part 2)	La bataille de la baleine (2)	27	La bataille de la baleine	baleine	27
+13	114	激闘鯨合戦（3）	The War for Whaling (Part 3)	La bataille de la baleine (3)	49	La bataille de la baleine	baleine	28
+13	115	激闘鯨合戦（4）	The War for Whaling (Part 4)	La bataille de la baleine (4)	71	La bataille de la baleine	baleine	28
+13	116	激闘鯨合戦（5）	The War for Whaling (Part 5)	La bataille de la baleine (5)	89	La bataille de la baleine	baleine	28
+13	117	料理と絵ごころ	Cooking and Painting	La cuisine et l'œil du peintre	107	Cuisine et peinture	poisson, ayu	112
+13	118	柔らかい酢	A Gentle Vinegar	Un vinaigre doux	127	Un vinaigre doux	vinaigre, poisson hamo	111
+13	119	涼風そうめん	Refreshing Somen	Sōmen, brise fraîche	153	Les sōmen	sōmen	114
+13	120	あわび尽くし	An Abalone Extravaganza	Tout l'ormeau	173	L'ormeau sous toutes ses formes	ormeau	34
+13	121	にんにくパワー	Garlic Power	La force de l'ail	193	La force de l'ail	ail	37
+14	122	北海の幸	The Treasure of The North Seas	Les trésors des mers du Nord	3	Les trésors de la mer du Nord	oursin	75
+14	123	ビールと枝豆	Beer and Edamame	Bière et edamame	27	Bière et edamame	bière, soja vert	38
+14	124	ぼけとつっこみ	The Fool and The Straight Man	Le niais et le faire-valoir	47	Le duo comique	loche	65
+14	125	骨のない魚	A Boneless Fish	Le poisson sans arêtes	67	Le poisson sans arêtes	cuisine chinoise	71
+14	126	母なるりんご	A Mother's Apples	La pomme, comme une mère	87	La pomme maternelle	pomme	48
+14	127	ポテトボンボン	Potato Pop Puffs	Les pommes de terre soufflées	107	Les pommes soufflées	pomme de terre	
+14	128	秋刀魚の味	The Taste of Saury	Le goût du sanma	127	Le balaou d'automne	balaou	
+14	129	レモンと健康	Lemons and Health	Citron et santé	147	Citron et santé	agrumes	51
+14	130	椀方試験（前編）	The Test to Be Bowlchef (Part 1)	L'examen du maître des bouillons (1)	167	L'examen du chef des bouillons	soupes claires	66
+14	131	椀方試験（後編）	The Test to Be Bowlchef (Part 2)	L'examen du maître des bouillons (2)	189	L'examen du chef des bouillons	soupes claires	66
+15	132	究極VS至高（前編）	The Ultimate VS The Supreme (Part 1)	Ultime contre Suprême (1)	3	Ultime contre Suprême	œuf, porc, légumes	78
+15	133	究極VS至高（中編）	The Ultimate VS The Supreme (Part 2)	Ultime contre Suprême (2)	27	Ultime contre Suprême	œuf, porc, légumes	78
+15	134	究極VS至高（後編）	The Ultimate VS The Supreme (Part 3)	Ultime contre Suprême (3)	49	Ultime contre Suprême	œuf, porc, légumes	79
+15	135	家族の食卓	A Family's Dinner Table	La table familiale	71	La table familiale	repas de famille	86
+15	136	ふるさとの唄	The Song of His Hometown	La chanson du pays natal	95	La chanson du pays natal	cuisine régionale	58
+15	137	下町の温もり	The Warmth of The Backstreets	La chaleur de la ville basse	117	La chaleur des quartiers populaires	cuisine de quartier	85
+15	138	不思議なからあげ	A Peculiar Karaage	Une étrange friture	139	L'étrange friture	karaage	87
+15	139	大海老正月	A New Year with Lobster	Un Nouvel An au homard	161	Un Nouvel An au homard	homard	
+15	140	究極の裏メニュー	The Ultimate Hidden Menu	Le menu ultime caché	183	Le menu caché	cuisine des restes	
+16	141	五十年目の味覚（前編）	His Palate After Fifty Years (Part 1)	Le palais retrouvé après cinquante ans (1)	3	Le palais après cinquante ans	saucisse, bière	
+16	142	五十年目の味覚（後編）	His Palate After Fifty Years (Part 2)	Le palais retrouvé après cinquante ans (2)	25	Le palais après cinquante ans	saucisse, bière	
+16	143	洋食屋の苦悩	The Worries of a Western Food Chef	Les tourments d'un restaurateur	49	Les soucis d'un restaurant à l'occidentale	huîtres frites	92
+16	144	鯛勝負!!	The Seabream Showdown!!	Le duel de la daurade	71	Le duel de la daurade	daurade	
+16	145	生きている米	Rice Full of Vigor	Le riz vivant	95	Le riz vivant	riz	82
+16	146	対決!!野菜編（前編）	Face Off!! With Vegetables (Part 1)	Duel : les légumes (1)	117	Le duel des légumes	chou, navet	82
+16	147	対決!!野菜編（中編）	Face Off!! With Vegetables (Part 2)	Duel : les légumes (2)	140	Le duel des légumes	chou, navet	83
+16	148	対決!!野菜編（後編）	Face Off!! With Vegetables (Part 3)	Duel : les légumes (3)	163	Le duel des légumes	chou, navet	83
+16	149	飯の友	Rice Buddies	Les compagnons du riz	185	Les compagnons du riz	accompagnements du riz	59
+17	150	餃子の春（前編）	Springtime for Gyoza (Part 1)	Le printemps des gyōza (1)	3	Le printemps des gyōza	gyōza	89
+17	151	餃子の春（中編）	Springtime for Gyoza (Part 2)	Le printemps des gyōza (2)	25	Le printemps des gyōza	gyōza	89
+17	152	餃子の春（後編）	Springtime for Gyoza (Part 3)	Le printemps des gyōza (3)	47	Le printemps des gyōza	gyōza	90
+17	153	エイと鮫（前編）	Rays and Sharks (Part 1)	La raie et le requin (1)	69	La raie et le requin	raie, requin	93
+17	154	エイと鮫（中編）	Rays and Sharks (Part 2)	La raie et le requin (2)	91	La raie et le requin	raie, requin	93
+17	155	エイと鮫（後編）	Rays and Sharks (Part 3)	La raie et le requin (3)	113	La raie et le requin	raie, requin	94
+17	156	代用ガム	A Substitute for Gum	Un chewing-gum de fortune	137	Le chewing-gum de remplacement	gluten	72
+17	157	贅沢な献立	A Decadent Meal	Un menu somptueux	159	Un menu somptueux	thon, daurade	100
+17	158	海のマツタケご飯	Matsutake of The Sea	Le riz aux « matsutake de la mer »	182	Le riz aux matsutake de la mer	champignon, coquillage	108
+18	159	生肉勝負（前編）	The Raw Meat Showdown (Part 1)	Le duel de la viande crue (1)	3	Le duel de la viande crue	viande crue	
+18	160	生肉勝負（後編）	The Raw Meat Showdown (Part 2)	Le duel de la viande crue (2)	25	Le duel de la viande crue	viande crue	
+18	161	続・生肉勝負	Follow-Up: The Raw Meat Showdown	Le duel de la viande crue, suite	49	Le duel de la viande crue	viande crue	
+18	162	猫とマーマレード	Cats and Marmalade	Chats et marmelade	71	Chats et marmelade	confitures	
+18	163	丼の小宇宙	A Tiny Universe in The Ricebowl	Le petit univers du donburi	93	Les bols de riz	donburi	102
+18	164	のり巻き合戦	The Norimaki Battle	La bataille des maki	115	La bataille des maki	sushi roulés	102
+18	165	不器量な魚	An Ugly Fish	Un poisson disgracieux	137	Un poisson disgracieux	gori	84
+18	166	ドライビールの秘密（前編）	The Secret of Dry Beer (Part 1)	Le secret de la bière dry (1)	159	La bière dry	bière	
+18	167	ドライビールの秘密（後編）	The Secret of Dry Beer (Part 2)	Le secret de la bière dry (2)	181	La bière dry	bière	
+18	168	焙じ茶の心	The Heart for Roasted Tea	L'esprit du hōjicha	203	Le thé hōjicha	thé	113
+19	169	対決!村おこし（前編）	Face Off! Revitalizing the Village (Part 1)	Duel : faire revivre le village (1)	3	Le duel pour revitaliser le village	truite, rāmen	
+19	170	対決!村おこし（後編）	Face Off! Revitalizing the Village (Part 2)	Duel : faire revivre le village (2)	25	Le duel pour revitaliser le village	truite, rāmen	
+19	171	杜氏と水	The Brewmaster and Water	Le maître brasseur et l'eau	49	Le maître brasseur et l'eau	saké, eau	110
+19	172	舌禍事件!	A Slip of The Tongue!	L'affaire de la langue	71	L'affaire de la langue	langue de bœuf	
+19	173	韓国風お好み焼き	Korean Okonomiyaki	L'okonomiyaki à la coréenne	93	L'okonomiyaki coréen	galettes coréennes	
+19	174	食は三代?（前編）	To Know Gourmet Takes 3 Lifetimes? (Part 1)	Le goût, une affaire de trois générations ? (1)	115	Le goût s'hérite-t-il ?	mousse, sauces	98
+19	175	食は三代?（後編）	To Know Gourmet Takes 3 Lifetimes? (Part 2)	Le goût, une affaire de trois générations ? (2)	137	Le goût s'hérite-t-il ?	mousse, sauces	98
+19	176	仏の足	The Buddha's Foot	Le pied du Bouddha	159	Le pied du Bouddha	pattes de volaille	
+19	177	大切なミント	The Importance of Mint	La précieuse menthe	181	La menthe	menthe, Vietnam	
+20	178		The Mysterious Plate					
+20	179		The Treasure in The Mountains					
+20	180		The Matsutake Dream					
+20	181		The Covered Baking Showdown (Part 1)					
+20	182		The Covered Baking Showdown (Part 2)					
+20	183		The Crabtastic Free-for-All					
+20	184		How to Cook Oysters (Part 1)					
+20	185		How to Cook Oysters (Part 2)					
+20	186		How to Cook Oysters (Part 3)					
+20	187		A Heartfelt New Year					
+21	188		A Delicate Feast					
+21	189		Scholar's Kayu					95
+21	190		A Brand New Project					116
+21	191		The Forbidden Bird					117
+21	192		Rising to The Challenge					118
+21	193		The True Value of Marlin					128
+21	194		The Two Bridal Candidates					127
+21	195		Roots in Japan					119
+21	196		Spicy Mentaiko					122
+21	197		Life and Pottery					121
+22	198		The Oddity in The Food Composition Tables					
+22	199		The Tofu Showdown!! (Part 1)					
+22	200		The Tofu Showdown!! (Part 2)					
+22	201		The Tofu Showdown!! (Part 3)					
+22	202		The Korean Cuisine Battle! (Part 1)					
+22	203		The Korean Cuisine Battle! (Part 2)					
+22	204		The Korean Cuisine Battle! (Part 3)					
+22	205		The Korean Cuisine Battle! (Part 4)					
+22	206		Finding Fortune in New Potatoes					
+22	207		Kanten and Love					
+23	208		Jumbo Chawanmushi					120
+23	209		Sweet and Spicy					
+23	210		Umeboshi in The Rain					109
+23	211		Bonito Tataki					
+23	212		Meat for Power					
+23	213		The Old Lady's Gamble					97
+23	214		Soba in Midsummer					
+23	215		The Two Superstars					
+23	216		The Bean Sprout Boy					101
+23	217		The Art of Tasting Whitefish					
+24	218		The Curry Showdown (Part 1)					
+24	219		The Curry Showdown (Part 2)					
+24	220		The Curry Showdown (Part 3)					
+24	221		The Curry Showdown (Part 4)					
+24	222		The Curry Showdown (Part 5)					
+24	223		The Curry Showdown (Part 6)					
+24	224		The Curry Showdown (Part 7)					
+24	225		The Curry Showdown (Part 8)					
+24	226		The Curry Showdown (Part 9)					
+25	227		Face Off!! With Spaghetti (Part 1)					123
+25	228		Face Off!! With Spaghetti (Part 2)					123
+25	229		Face Off!! With Spaghetti (Part 3)					123
+25	230		A Fondness for The Fresh					
+25	231		The Suiton Affair (Part 1)					
+25	232		The Suiton Affair (Part 2)					
+25	233		The Artist and Amberjack					
+25	234		The Spirit of Sardines					130
+25	235		Year-End Udon					125
+26	236		The Seabream in Seabream					126
+26	237		A Sickness Worth Celebrating					
+26	238		The Meaning of Gourmet					103
+26	239		The Ultimate VS The Supreme: The Confectionery Showdown!! (Part 1)					131
+26	240		The Ultimate VS The Supreme: The Confectionery Showdown!! (Part 2)					131
+26	241		The Taste of Edo					96
+26	242		Wrapping Up The World					
+26	243		The Crab and The Monkey					133
+26	244		Right-Eye and Left-Eye					134
+27	245		A Genuine Feast					
+27	246		The Ultimate Wedding Ceremony (Part 1)					135
+27	247		The Ultimate Wedding Ceremony (Part 2)					135
+27	248		The Ultimate Wedding Ceremony (Part 3)					136
+27	249		The Father's Korokke					99
+27	250		The Flathead Editor					
+27	251		The Yokozuna of Pizza					129
+27	252		An Accommodating Taste					
+27	253		The Technique in Japanese Cuisine					
+28	254		The Bacon Left Behind (Part 1)					
+28	255		The Bacon Left Behind (Part 2)					
+28	256		The Food for Longevity Showdown!! (Part 1)					SP1
+28	257		The Food for Longevity Showdown!! (Part 2)					SP1
+28	258		The Food for Longevity Showdown!! (Part 3)					SP1
+28	259		The Food for Longevity Showdown!! (Part 4)					SP1
+28	260		The Food for Longevity Showdown!! (Part 5)					SP1
+28	261		The Food for Longevity Showdown!! (Part 6)					SP1
+28	262		The Food for Longevity Showdown!! (Part 7)					SP1
+29	263		French Cuisine and Ramen-Rice					
+29	264		A Blessing from The Sun					132
+29	265		The East-West Udon Clash					
+29	266		A Delicious Password					
+29	267		Parent and Child					
+29	268		A Hot Cup of Tea					
+29	269		The Ultimate's Weakness (Part 1)					
+29	270		The Ultimate's Weakness (Part 2)					
+29	271		The Ultimate's Weakness (Part 3)					
+30	272		The Pride of a Glutton					
+30	273		A Self-Made Man (Part 1)					
+30	274		A Self-Made Man (Part 2)					
+30	275		The Taste of Wilderness					
+30	276		Ikameshi					
+30	277		The Salmon Showdown!! (Part 1)					
+30	278		The Salmon Showdown!! (Part 2)					
+30	279		The Salmon Showdown!! (Part 3)					
+30	280		Shameful Foods					124
+31	281		The Capable Sea Pineapple					
+31	282		Good Eggplant, Bad Eggplant					
+31	283		The Grandfather's Mochi					
+31	284		Death Awareness Cuisine					
+31	285		The Ultimate VS The Supreme: The Hotpot Showdown!! (Part 1)					
+31	286		The Ultimate VS The Supreme: The Hotpot Showdown!! (Part 2)					
+31	287		The Ultimate VS The Supreme: The Hotpot Showdown!! (Part 3)					
+31	288		The Ultimate VS The Supreme: The Hotpot Showdown!! (Part 4)					
+31	289		The Ultimate VS The Supreme: The Hotpot Showdown!! (Part 5)					
+32	290		A Secret for The Hospital Visit					
+32	291		The Spirit of Utensils					
+32	292		A Matter of Preference					
+32	293		The Search for Condiments (Part 1)					
+32	294		The Search for Condiments (Part 2)					
+32	295		The Vegetables of Now and Then					
+32	296		Revisited: The Tofu Showdown (Part 1)					
+32	297		Revisited: The Tofu Showdown (Part 2)					
+32	298		Revisited: The Tofu Showdown (Part 3)					
+33	299		The Breath of Spring					
+33	300		Seasoning with Salt (Part 1)					
+33	301		Seasoning with Salt (Part 2)					
+33	302		The Captivating Continent (Part 1)					
+33	303		The Captivating Continent (Part 2)					
+33	304		The Captivating Continent (Part 3)					
+33	305		A Home Without Knives					
+33	306		A Flavor to Impress (Part 1)					
+33	307		A Flavor to Impress (Part 2)					
+34	308		Fuel for The Body					
+34	309		The Point of The Ultimate					
+34	310		Her Brother's Corn					
+34	311		Freedom of Spirit					
+34	312		The Ultimate VS The Supreme: The Salad Showdown (Part 1)					
+34	313		The Ultimate VS The Supreme: The Salad Showdown (Part 2)					
+34	314		The Ultimate VS The Supreme: The Salad Showdown (Part 3)					
+34	315		The Ultimate VS The Supreme: The Salad Showdown (Part 4)					
+34	316		The Ultimate VS The Supreme: The Salad Showdown (Part 5)					
+35	317		The Dangers of Low Salt!?					
+35	318		A Land Rich with Bounty (Part 1)					
+35	319		A Land Rich with Bounty (Part 2)					
+35	320		A Land Rich with Bounty (Part 3)					
+35	321		The Chestnut Affair					
+35	322		An Inspiring Dish					
+35	323		The Sidedish Showdown (Part 1)					SP2
+35	324		The Sidedish Showdown (Part 2)					SP2
+35	325		The Sidedish Showdown (Part 3)					SP2
+36	326		The Truth About Mushrooms					
+36	327		A Fate Bound by Yubeshi					
+36	328		The Magical Tweezers					
+36	329		Year's End Duck Nanban					
+36	330		The Japan-America Rice War (Part 1)					SP2
+36	331		The Japan-America Rice War (Part 2)					SP2
+36	332		The Japan-America Rice War (Part 3)					SP2
+36	333		The Japan-America Rice War (Part 4)					SP2
+36	334		The Japan-America Rice War (Part 5)					SP2

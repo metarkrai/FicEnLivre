@@ -14,7 +14,7 @@ familles:
 type: plat
 etiquettes: jeu DS, thé
 tome: 14
-chapitre: 
+chapitre: 126
 episode: 
 image: ds-103-sq.jpg
 planches: ds-103-large.jpg |; ds-etape-0360.jpg | Infuser les peaux de pomme Kōgyoku; ds-etape-0361.jpg | Préparer le thé noir; ds-etape-0358.jpg |; t14-the-pommes-tasse.jpg | La tasse de thé aux pommes : p.91; t14-the-pommes-clair.jpg | Le thé aux pommes, clair et parfumé : p.101; t14-the-pommes-peaux.jpg | Les peaux de kōgyoku infusent dans l'eau : p.106
