@@ -46,7 +46,7 @@ body.bloque #defil,body.bloque #haut,body.bloque #rail #bmenu{display:none!impor
 .liste-tomes{position:absolute;left:0;top:calc(100% + 4px);z-index:50;width:min(300px,80vw);max-height:50vh;overflow-y:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px;box-shadow:var(--shadow)}
 #cases{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:8px}#cases label{display:flex;gap:6px;align-items:center;min-height:36px}
 #liste h2.chrono{font-size:18px}
-.titres-ch{list-style:none;margin:0 0 8px!important;font-size:.9rem;color:var(--muted)}
+.ligne-ch{margin:0 0 4px!important}
 /* frise */
 .tome-f{margin:0 0 12px}.tome-f>summary{font-size:1.15rem}
 .recit{position:relative;border-left:3px solid var(--sea);margin-left:6px;padding:2px 0 18px 16px}

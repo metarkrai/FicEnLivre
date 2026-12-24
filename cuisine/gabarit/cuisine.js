@@ -4,11 +4,8 @@ const net=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const M=MANGAS.find(m=>m.cle===P.get('manga'))||MANGAS[0],R=[...M.recettes].sort((a,b)=>a.nom.localeCompare(b.nom,'fr'));
 const CHAMPS=[['saveur','Sucré et salé'],['familles','Toutes les familles'],['episode','Tous les épisodes'],['type','Tous les types'],['etiquettes','Toutes les étiquettes'],['saison','Toutes les saisons'],['conservation','Conservation']];
 const val=(r,k)=>[].concat(r[k]||[]).filter(Boolean),sel={};
-$('titre').textContent=M.titre;$('bmenu').onclick=()=>document.body.classList.toggle('menu');
-$('theme').onclick=()=>{const r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=s?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
-for(const m of MANGAS){const a=el('a',m.titre,'btn'+(m===M?' on':''));a.href='?manga='+m.cle;$('onglets').append(a);
- const n=el('a',m.titre,m===M?'on':'');n.href=a.href;n.append(el('em',String(m.recettes.length)));$('nav').append(n)}
-for(const [t,h] of [...(M.chapitres.length?[['Frise du manga','frise.html'],['Les dossiers','dossiers.html']]:[]),['Glossaire par pays','glossaire.html?manga='+M.cle],['Quiz de cuisine','quiz.html']]){const q=el('a',t);q.href=h;$('nav').append(q)}
+$('titre').textContent=M.titre;
+for(const m of MANGAS){const a=el('a',m.titre,'btn'+(m===M?' on':''));a.href='?manga='+m.cle;$('onglets').append(a);}
 const SAISONS=['printemps','été','automne','hiver','toute l\'année'];
 for(const [k,tous] of CHAMPS){const v=[...new Set(R.flatMap(r=>val(r,k)))].sort(k==='saison'?(a,b)=>SAISONS.indexOf(a)-SAISONS.indexOf(b):(a,b)=>a.localeCompare(b,'fr',{numeric:true}));if(!v.length)continue;
  const s=el('select');s.setAttribute('aria-label',tous);s.add(new Option(tous,''));
@@ -108,9 +105,15 @@ function fiche(){fond?.remove();fond=null;document.body.classList.remove('bloque
  const ec=utile(r.nom,r.en_clair);if(ec)t.append(el('p',ec,'enclair'));
  if(r.theme){const f=el('p','Thème : ','surnom');f.append(lien(r.theme));t.append(f)}
  const tags=el('div');[...r.pays,...r.saveur,...r.familles,...(r.saison||[]),...(r.conservation||[]),...r.etiquettes].forEach(v=>tags.append(el('span',v,'tag')));t.append(tags);
- const ou=[r.tome.length&&'Tome '+r.tome.join(', '),r.chapitre&&'chapitre '+r.chapitre,r.episode.length&&'Épisode '+r.episode.join(', ')+' de l’anime'].filter(Boolean).join(', ');
- if(ou)t.append(el('p',ou,'surnom'));
- const titres=r.chap.map(n=>CH.get(n)).filter(c=>c&&c.ja);if(titres.length){const u=el('ul','','titres-ch');for(const c of titres){const li=el('li'),a=el('a','ch. '+c.n);a.href='frise.html#ch'+c.n;li.append(a,' '+c.ja+' · '+(en?c.en:c.fr));u.append(li)}t.append(u)}if(r.image){const im=el('img','','photo');im.fetchPriority='high';im.src=r.image;im.alt=r.nom;t.append(im)}
+ /* une ligne par chapitre : tome, lien vers la frise, titre */
+ const ep=r.episode.length?'Épisode '+r.episode.join(', ')+' de l’anime':'';
+ if(CH.size){const lignes=[],vus=new Set();
+  for(const n of r.chap){const c=CH.get(n),p=el('p','','surnom ligne-ch');if(!c){p.append('ch. '+n);lignes.push(p);continue}
+   vus.add(String(c.tome));const a=el('a','ch. '+n);a.href='frise.html#ch'+n;p.append('Tome '+c.tome+' · ',a);const titre=[c.ja,en?c.en:c.fr||c.en].filter(Boolean).join(' · ');if(titre)p.append(' · '+titre);lignes.push(p)}
+  const reste=r.tome.filter(x=>!vus.has(String(x)));if(reste.length)lignes.push(el('p','Tome '+reste.join(', '),'surnom ligne-ch'));
+  if(ep)lignes.push(el('p',ep,'surnom ligne-ch'));t.append(...lignes)}
+ else{const ou=[r.tome.length&&'Tome '+r.tome.join(', '),r.chapitre&&'chapitre '+r.chapitre,ep].filter(Boolean).join(', ');if(ou)t.append(el('p',ou,'surnom'))}
+ if(r.image){const im=el('img','','photo');im.fetchPriority='high';im.src=r.image;im.alt=r.nom;t.append(im)}
  if(r.resume&&mots(r.resume).some(m=>!mots(r.nom+' '+r.en_clair).includes(m)))t.append(el('p',r.resume));
  for(const [nom,s] of Object.entries(r.sections)){if(nom==='Lexique')continue;if(nom==='Recette détaillée'){const d=el('details');d.append(el('summary','Pour aller plus loin'));texte(d,s);t.append(d)}
   else{const d=el('section','',nom==='Recette simple'?'simple':'');d.append(el('h3',nom==='Recette simple'?'La recette':nom));if(nom==='Simple recipe')d.className='simple';texte(d,s);t.append(d)}}
