@@ -1,0 +1,19 @@
+nom: Fish roe
+en_clair: herring, salmon, pollock and mullet roe seen in a seasonal quiz
+resume: Kazunoko (herring), ikura (salmon), tarako (pollock) and karasumi (mullet): what sets them apart and what makes their quality.
+litteral: fish eggs
+autres_noms: 数の子 (kazunoko, herring) ; いくら (ikura, salmon) ; たらこ (tarako, pollock) ; このこ (konoko, sea cucumber)
+legendes: Fish and roe sac
+## The essentials
+- Kazunoko (数の子): herring roe, sold salted.
+- Ikura (いくら): salmon roe, large, translucent and orange.
+- Tarako (たらこ): roe of Alaska pollock (suketodara), smaller than that of true cod (madara).
+- Konoko (このこ): sea cucumber ovaries (see [[kuchiko|kuchiko]]).
+- [[karasumi|karasumi]]: salted, dried mullet roe, close to bottarga.
+## Technique
+The choice of product matters more than the recipe. For karasumi, the manga varies quality with the date of the catch: a mullet caught in October-November (Nagasaki) or November-December (Taiwan) gives fine eggs; caught after mid-January, its over-large eggs have a rough grain and lose their smoothness. Ikura from a salmon caught at sea, before its run upriver, is according to the manga finer than that of a salmon that has gone up the river, whose egg skins are thickened and grain coarse. For karasumi, see also [[ika-kimo-shiokara|squid liver shiokara]], a substitute offered in the manga.
+## Glossary
+- 数の子 (かずのこ) herring roe
+- いくら (いくら) salmon roe
+- たらこ (たらこ) pollock roe
+- 海そうめん (うみそうめん) strings of sea hare eggs

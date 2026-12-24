@@ -1,0 +1,7 @@
+nom: Noodles
+en_clair: soba, udon, ramen
+resume: Soba, udon, ramen.
+## The essentials
+Three great families: [[soba]] (buckwheat), [[udon]] (wheat, thick), [[ramen]] (wheat and [[kansui]]).
+## Technique
+Boil in plenty of water, rinse cold depending on the dish to firm up.

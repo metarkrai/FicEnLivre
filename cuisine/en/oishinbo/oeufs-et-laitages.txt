@@ -1,0 +1,35 @@
+nom: Eggs, milk, cream, butter, cheeses
+en_clair: Fresh egg, milk, cream, butter, cheeses (camembert, mozzarella, parmesan).
+resume: Fresh egg, milk, cream, butter, cheeses (camembert, mozzarella, parmesan).
+## The essentials
+The game's notes on eggs and dairy products.
+## Details
+### Egg
+Always fresh. A fresh egg has a rough shell and stays domed when broken; a white that spreads is old, because the chalazae have weakened and no longer hold the yolk. See the entry on the fresh egg.
+
+### Milk
+Rich in calcium, protein and fats. Milk pasteurised at low temperature, with nothing added, is the best according to the game; choose the packaging with care too.
+
+### Fresh cream (nama-kurimu)
+Strictly, the separated fat of milk; otherwise the label says "dairy-based food". In practice, imitations (with additives) are all called "cream".
+
+### Butter
+The kneaded fat of milk, indispensable to French cooking along with cream. Salted or unsalted; cultured butter also exists in Europe.
+
+### Cheeses
+Two categories: natural (real cheese) and processed (a heated blend of natural cheeses), see the entry on cheeses.
+
+### Grated cheese
+Not every powdered cheese is parmesan, even if it bears the name: check. See the entry on parmesan.
+
+### Camembert
+A cow's milk cheese with a bloomy rind, from the village of Camembert (north-western France); its making is tightly regulated: heating temperature, number of ladlings…
+
+### Mozzarella
+From Campania, near Naples; originally buffalo milk (today also cow's milk). Mild, with little smell; it is the pizza cheese.
+## Glossary
+- 卵 (たまご) egg
+- 牛乳 (ぎゅうにゅう) milk
+- バター butter
+- 生クリーム cream
+- チーズ cheese

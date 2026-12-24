@@ -1,0 +1,11 @@
+nom: Oden
+en_clair: Japanese hotpot in light dashi
+resume: Japanese hotpot in light dashi.
+litteral: shortened form of "dengaku", a skewered dish
+legendes: Oden tray: p.71 | Octopus skewers: p.74
+## The essentials
+Daikon, egg, konnyaku, fried tofu and fish cakes simmer gently.
+## Technique
+Pre-cook the daikon; never boil hard.
+## Kanto-ni and saezuri (volume 16)
+In the Osaka region, oden is often called kanto-ni ("Kanto stew"); the story also reports an unestablished hypothesis of a Cantonese origin of the word. Saezuri, whale tongue, used to be found in it (see [[kujira|whale]]).

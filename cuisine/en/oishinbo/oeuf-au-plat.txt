@@ -1,0 +1,31 @@
+nom: Fried egg
+en_clair: egg cooked in a pan, on one side (sunny-side up) or both (turnover)
+resume: Egg cooked on one side or two; in the chapter, a covered version steams the top without flipping.
+litteral: fried eye
+autres_noms: サニーサイドアップ (sunny-side up) ; ターンオーバー (turn over) ; 蒸し焼き目玉
+legendes: Fried eggs seen from above | Butter, cracked egg, lid | Very low heat: the top whitens under the lid
+## The essentials
+A fried egg is cooked on one side (the yolk stays visible, a "rising sun") or on both (turnover): in Japan one side dominates, with two eggs in the West. Turnover lets the yolk be cooked as you like, from runny to hard, but it is difficult: the yolk bursts when flipped. The chapter offers a third way, steaming under a lid: cover at once, lower the heat, and the top whitens without the egg being turned.
+## Technique
+- A well-seasoned pan (oiled and heated before use) stops the egg sticking, which matters most for flipping.
+- Butter in the hot pan, egg broken on it just as the butter finishes melting, then lid at once and very low heat.
+- When cooking both sides, cook the first less than the second, so the yolk keeps its shape.
+- A very fresh egg (see [[oeuf-frais|fresh egg]]) keeps a thick white that does not spread in the pan.
+## Simple recipe
+### Ingredients
+- 2 very fresh eggs, first broken into a cup
+- 10 g unsalted butter and 1 pinch salt
+- A lid that closes the pan well (20 cm)
+
+### Steps
+1. Melt the butter on medium heat in the pan, without letting it brown.
+2. Slide the eggs from the cup, then cover at once and turn the heat to minimum.
+3. Cook 2 minutes 30 to 3 minutes, until the white is set and the yolk is veiled in white but still soft.
+4. Salt as it leaves the pan and serve at once, alone or on [[riz|rice]] or a slice of toast.
+## Detailed recipe
+For a turned egg: cook first on medium heat about 1 minute, slide a wide spatula under the egg supporting the yolk, flip and cook another 20 seconds for a runny yolk, 1 minute for a hard one. A quicker version adds a tablespoon of water before covering, for steaming. Unlike the [[omelette-nature|plain omelette]], the yolk stays whole and does not mix with the white.
+## Glossary
+- 目玉焼き (めだまやき) fried egg
+- 蒸し焼き (むしやき) steamed in the pan
+- 黄身 (きみ) yolk
+- 白身 (しろみ) white

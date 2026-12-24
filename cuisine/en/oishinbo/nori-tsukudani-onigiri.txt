@@ -1,0 +1,40 @@
+nom: Onigiri with nori tsukudani and fried chicken
+en_clair: two onigiri fillings: simmered nori, or marinated fried chicken with yukari
+resume: Onigiri with simmered nori (tsukudani) or with karaage chicken, sprinkled with yukari.
+legendes:  | Making the nori tsukudani | Shaping the onigiri | Seasoning the chicken | Frying the chicken and shaping | 
+## The essentials
+Torn nori simmered with shoyu and sake until the liquid has evaporated. The chicken (leg in bite-sized pieces) marinates 15 min in shoyu, garlic and ginger before frying.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+
+Onigiri with nori tsukudani:
+- nori: 4 sheets
+- nori: 1/2 sheet
+- shoyu: 2 tablespoons
+- sake: 2 tablespoons
+- salt: to taste
+- cooked rice: 200 g
+
+Fried chicken onigiri:
+- chicken leg: 200 g
+- yukari: to taste
+- oil: to taste
+- cooked rice: 200 g
+
+Marinade:
+- shoyu: 2 teaspoons
+- grated garlic: 1/2 teaspoon
+- grated ginger: 1/2 teaspoon
+
+### Steps
+1. Tsukudani: simmer nori, shoyu and sake, stirring, until the liquid has evaporated.
+2. Marinate the chicken 15 min, pat dry, fry at high temperature.
+3. Salt the rice with your hands, fill, wrap in grilled nori; chicken version: sprinkle with yukari.
+## Background
+According to the DS game, the recipe comes from volume 91, the 3rd story of the volume, "おむすび対決" (part two). Onigiri duel (continued): Kaibara presents past, present and future; Yamaoka proposes a cuisine rooted in local produce.
+## Tip
+Fragrance makes the [[asakusa-nori|nori]] tsukudani: use quality nori and do not over-season. It burns easily: do not leave the pan. Plain karaage chicken gives its umami but spatters: dry it well before frying.
+## Glossary
+- おむすび omusubi
+- 紫蘇 (しそ) shiso
+- ゆかり yukari
