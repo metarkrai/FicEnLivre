@@ -1,0 +1,16 @@
+nom: Crackling-crust baguette
+en_clair: open-crumb baguette whose crust crackles as it cools
+resume: The thin crust of a baguette cracks as it cools, thanks to the steam during baking.
+litteral: "baguette"
+autres_noms: the singing bread
+legendes: Long baguettes at the court of Louis XIV: p.23 | Baguette length set under Napoleon: p.23 | A scored round loaf, checked at the exam: p.71 | A German rye bread baked in a tin: p.71 | The baguette served at lunch (Eiko's first French bread): p.13 | A hard baguette bitten into: p.15 | The baguette hidden under a jacket: p.26 | A very long baguette brandished at Versailles: p.22 | A baguette fresh from the oven on a rack: p.33 | Wooden chopsticks stuck in the dough to make chimneys: p.38 | The baguette baked over a steaming bucket of water: p.38 | Diagram: steam moves through the crumb and a crust forms inside: p.39 | A giant, very light loaf held at arm's length: p.40 | The proportions of Matsushiro's baguette: p.52
+## The essentials
+A good baguette has a thin golden crust and an open crumb. Out of the oven, the crust cools faster than the crumb and cracks with a light crackle: this is called "singing".
+## Technique
+The thin crust comes from baking in a very hot oven with steam (see [[vapeur-four|oven steam]]). For the recipe, see [[baguette-parisienne|Parisian baguette]].
+## Good to know
+Stand baguettes upright or on a rack, never in a closed bag: steam would soften the crust. Eat them the same day.
+## Repères
+In volume 15 (p.52), master Matsushiro gives the proportions of a baguette made that day: 851.5 g French flour, 638 g water, 252.4 g sprouted brown rice starter, 21.1 g salt and 5.2 g malt. Relative to flour, that is about 75% water, 30% starter, 2.5% salt and 0.6% malt. The baking given is 4 minutes 45 seconds at 300 °C then 25 minutes 20 seconds at 250 °C, with figures adjusted to the day's weather. These values come from the manga and have not been tested.
+## Glossary
+- バゲット baguette

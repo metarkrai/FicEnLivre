@@ -1,3 +1,4 @@
+#bascule-langue{margin-left:auto;min-height:36px}#top{display:flex;align-items:center;gap:10px}
 .marque b{display:block!important;text-align:center}
 #onglets{margin-bottom:16px}#onglets .btn.on{background:var(--sea);border-color:var(--sea);color:var(--surface)}
 #compte{color:var(--muted);margin-bottom:8px}#lettres{gap:4px;margin-bottom:8px}#lettres button{min-width:36px;min-height:36px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}

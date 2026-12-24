@@ -1,0 +1,20 @@
+nom: Baking bread in the oven
+en_clair: oven, steam, stone; conventional and fan settings
+resume: Conventional or fan: the conversion rule (about 20 °C less, a little less time) and which mode to choose.
+autres_noms: conventional heat, fan-assisted, true fan (convection)
+## The essentials
+An oven usually has two main modes. In conventional heat, two elements, top and bottom, warm the air without moving it. With a fan, a ventilator at the back circulates the hot air: baking is more even and the oven heats faster. A "true fan" oven has a circular element around the fan, so the air is already hot when blown. A fan-assisted setting keeps the two elements and adds the fan, giving gentler baking.
+## Technique
+Conversion rule: to adapt a conventional recipe to fan, take off about 20 °C (200 °C conventional, 180 °C fan). Some makers take off only 10 °C, others up to 40 °C; follow your oven's manual. Allow a slightly shorter time with fan, about 10 to 25% less. The other way round, in conventional heat, allow 5 to 10 minutes more. One maker's example: small brioche rolls bake at 180 to 200 °C conventional and 150 to 170 °C fan.
+
+The entries here give the conventional setting first, then fan in brackets. True fan is set like fan.
+## Good to know
+- Fan suits a golden, crisp crust or several trays at once; turn the tray halfway for even colour.
+- Conventional heat gives a softer crust: better for brioches, milk rolls and sandwich loaves.
+- Fan dries food faster: check the colour a few minutes before the end.
+- Preheat the oven empty: with a fan it takes about half as long. Each time the door opens, it loses 20 to 30 °C.
+- Steam delays the crust and helps the bread expand. See [[petalite|petalite]] and [[taiyaki]].
+## Glossary
+- オーブン oven
+- 予熱 (よねつ) preheating
+- 焼き色 (やきいろ) browning

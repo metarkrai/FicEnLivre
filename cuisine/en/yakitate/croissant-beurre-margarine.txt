@@ -1,0 +1,17 @@
+nom: Butter or ordinary croissant
+en_clair: a butter croissant uses pure butter, an ordinary one contains margarine
+resume: In French bakeries, a straight croissant is usually all butter, a curved one margarine.
+litteral: "butter croissant"
+autres_noms: plain croissant
+legendes: A shaped croissant ready for the oven: p.122 | A baked croissant presented at the exam: p.126 | Croissants baking: p.164 | A shiny golden croissant: p.166 | Margarine croissant (curved) and butter croissant (straight): p.133 | Cutting the bread to compare it: p.133 | The croissants in the very hot oven: p.164 | Croissants out of the oven on the tray: p.165 | Straight (butter) and curved (margarine) croissants: p.132
+## The essentials
+A French bakery often offers two croissants. The butter croissant is made with pure butter; the "ordinary" one contains margarine or other fats. The shape helps tell them apart: straight for butter, curved for ordinary. It is a custom, not a rule.
+## Technique
+The fat is the laminating fat, the butter locked in the yeast dough and folded in (see [[croissant-324|croissant]] and [[feuilletage|lamination]]). Butter gives a richer flavour and melts in the mouth; margarine is cheaper and easier to work, as it stays pliable over a wider range of temperatures.
+## Good to know
+- "Ordinary" does not mean less fat: only the kind of fat changes.
+- The name "butter croissant" implies butter. Ask if in doubt.
+- For homemade croissants, choose laminating butter or dry butter, which is firmer and laminates better.
+## Glossary
+- バター butter
+- マーガリン margarine

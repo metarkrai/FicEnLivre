@@ -1,0 +1,19 @@
+nom: Anpan
+en_clair: sweet bun filled with red bean paste
+resume: A small bun filled with red bean paste.
+litteral: bean paste bread
+## The essentials
+A sweet, soft bun filled with anko (sweet red bean paste), the great classic of Japanese bakeries.
+## Simple recipe
+### Ingredients (9 buns)
+- Scalded dough (yudane): 60 g bread flour, 90 g plain flour, 150 g boiling water
+- Dough: 150 g bread flour, 6 g dried yeast, 30 g sugar, 6 g salt, 10 g milk powder, 50 g egg, 25 g water, 30 g butter, one egg for glazing
+- Chunky red bean paste (tsubuan): 300 g azuki beans, 200 g sugar, 2 g salt
+
+### Steps
+1. The day before, mix the two flours and the boiling water into a lump, seal it and keep it in the fridge for at least 8 hours.
+2. Make the dough as for the [[choco-cornet|chocolate cornet]], then leave it 8 to 24 hours in the fridge inside two sealed bags.
+3. Cook the azuki with the sugar and salt into a thick paste, then let it cool.
+4. Knock back, divide into 9 balls, rest 20 minutes, then flatten each one, fill it with bean paste and close it.
+5. Proof 55 minutes at 38 °C and glaze with egg.
+6. Bake 10 to 12 minutes at 200 °C conventional oven (180 °C fan, 9 to 10 minutes).
