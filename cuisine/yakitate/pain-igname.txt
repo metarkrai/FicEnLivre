@@ -7,40 +7,54 @@ francais: pain à l’igname
 en_clair: pain dont la pâte contient de l’igname râpée, pour une mie très moelleuse
 autres_noms: 
 theme: fermentation
-liens: tororo, pain-de-mie, gluten, liste-ja-pan
+liens: tororo, pain-de-mie, pain-de-mie-carre, gluten, pain-farine-eau, liste-ja-pan
 pays: Japon
 saveur: 
 familles: pain
 type: plat
-etiquettes: igname, moelleux, croustillant
-tome: 25
-chapitre: 228-229
-pages: 99-131
+etiquettes: igname, moelleux, croustillant, sésame, spirale
+tome: 25, 26
+chapitre: 228-229, 233-235, 237
+pages: 99-131 (tome 25) ; 25-53, 98-101 (tome 26)
 episode: 
-image: y25-petrissage-final.jpg
-planches: y25-tubercules.jpg | les ingrédients essayés : p.109; y25-petrissage-pate.jpg | le façonnage en équipe : p.119; y25-formes.jpg | les formes essayées : p.120; y25-petrissage-final.jpg | le pétrissage de la pâte à l’igname : p.131
+image: y26-tranche-drapeau.jpg
+planches: y25-tubercules.jpg | les ingrédients essayés : p.109; y25-petrissage-pate.jpg | le façonnage en équipe : p.119; y25-formes.jpg | les formes essayées : p.120; y25-petrissage-final.jpg | le pétrissage de la pâte à l’igname : p.131; y26-rape.jpg | l’igname râpée : p.25; y26-tororo-pate.jpg | la tororo mêlée à la farine : p.27; y26-etale.jpg | la pâte étalée au rouleau : p.32; y26-sesame.jpg | le sésame moulu parsemé sur la pâte : p.36; y26-roule.jpg | la pâte roulée comme un tapis : p.38; y26-boudin.jpg | le rouleau enveloppé d’une seconde pâte : p.48; y26-moule.jpg | le rouleau mis dans un moule carré : p.48; y26-schema.jpg | le schéma du montage : p.53; y26-coupe.jpg | le pain tranché à la sortie du moule : p.52; y26-tranche-drapeau.jpg | la tranche qui dessine le drapeau japonais : p.53; y26-pain-spirale.jpg | le pain entier et sa spirale : p.99; y26-grille.jpg | les tranches au grille-pain : p.101
 statut: à vérifier
-resume: Le « vrai Ja-pan » en chantier : plus moelleux qu’un pain de mie, aussi croustillant qu’une baguette une fois réchauffé.
-note_interne: La forme finale n’est pas révélée dans le tome 25 : à compléter avec le tome 26. Proportions reconstituées à partir d’un pain de mie courant, une partie de l’eau remplacée par de l’igname.
-sources: manga tome 25 ; https://panasonic.jp/p-db/contents/manualdl/1428433099088.pdf ; https://kadenfan.hitachi.co.jp/range/recipe/mro-nbk5000/B001.html
+resume: Le Ja-pan final : pain carré à l’igname, roulé en spirale au sésame, moelleux au sortir du four et croustillant une fois grillé.
+note_interne: Forme finale lue dans le tome 26. Le manga n’ajoute ni huile ni beurre (le beurre de la version précédente de la fiche a été retiré). Ses affirmations santé sur l’igname ne sont pas reprises. Aucune quantité dans le manga : proportions reconstituées, non testées. La répartition de la pâte (deux tiers, un tiers) et la cuisson sont des choix de reconstitution.
+sources: manga tomes 25 et 26 ; https://panasonic.jp/p-db/contents/manualdl/1428433099088.pdf ; https://kadenfan.hitachi.co.jp/range/recipe/mro-nbk5000/B001.html ; https://delishkitchen.tv/articles/1377 ; https://www.meilleurduchef.com (moule à couvercle)
 verification: 2026-12-24, reconstitué à partir des sources citées ; non testé
 
 ## L'essentiel
-Azuma veut un pain plus tendre que le pain de mie et plus croustillant que la baguette quand on le repasse au four. Il essaie pomme de terre, taro, igname, fibres de soja et tofu lyophilisé : l'igname donne la mie la plus moelleuse, sans garder son odeur.
+Azuma veut un pain plus tendre que le pain de mie et plus croustillant que la baguette quand on le repasse au four. Sa réponse : de l'igname râpée dans la pâte, un montage en spirale saupoudré de sésame moulu, puis une cuisson en moule carré fermé. La tranche dessine un rond au milieu d'un carré, comme le drapeau du Japon.
 
 ## Technique
-La forme compte autant que les ingrédients : un pain de mie devient croustillant parce qu'on le tranche fin avant de le griller. L'équipe essaie bâtons, carrés, formes pliées et torsadées.
+La pâte est étalée au rouleau, parsemée de sésame moulu, puis roulée comme un tapis. Ce rouleau est enveloppé d'une seconde pâte, qui contient en plus du blanc d'œuf battu et gonfle davantage : elle protège l'humidité du cœur. Le tout cuit dans un moule carré à couvercle.
+
+Tel quel, le pain reste moelleux. Tranché puis grillé, il devient croustillant : selon le manga, les interstices de la spirale et l'huile du sésame laissent la chaleur pénétrer et chassent l'eau.
+
+## À savoir
+Aucune huile ni beurre ici : le moelleux vient de l'igname, à râper en tororo ([[tororo]]). Portez des gants, car elle peut irriter la peau. Sur le moule fermé, voir [[pain-de-mie-carre]].
 
 ## Recette simple
 ### Ingrédients
-- 250 g de farine de force
-- 80 g d'igname de Chine (nagaimo) pelée et râpée
-- 120 à 130 ml d'eau
-- 15 g de sucre, 5 g de sel, 3 g de levure sèche, 10 g de beurre
+- 300 g de farine de force (farine riche en gluten)
+- 90 g d'igname de Chine (nagaimo) pelée et râpée
+- 130 à 140 ml d'eau
+- 18 g de sucre, 6 g de sel et 4 g de levure sèche
+- 1 blanc d'œuf (environ 30 g) pour la pâte extérieure
+- 20 g de sésame grillé puis moulu
+- un moule à pain de mie carré d'environ 12 cm de côté et 20 cm de long, avec couvercle, et un peu de matière grasse pour le moule
 
 ### Étapes
-1. Râpez l'igname avec des gants, car sa sève peut irriter la peau.
-2. Mélangez-la à la farine, au sucre, au sel, à la levure et à 120 ml d'eau, puis ajoutez le reste si la pâte est ferme.
-3. Pétrissez 10 minutes, incorporez le beurre et pétrissez encore 5 minutes.
-4. Laissez doubler de volume, dégazez, façonnez des bâtons plats et laissez lever 40 minutes.
-5. Cuisez à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 18 à 22 minutes.
+1. Mélangez la farine, l'igname râpée, le sucre, le sel, la levure et 130 ml d'eau, puis pétrissez environ 12 minutes.
+2. Laissez doubler de volume, puis mettez de côté un tiers de la pâte pour l'enveloppe extérieure.
+3. Étalez les deux tiers restants en un rectangle mince, parsemez de sésame moulu et roulez bien serré.
+4. Fouettez le blanc d'œuf en mousse et incorporez-le au tiers réservé, en ajoutant un peu de farine si la pâte colle trop.
+5. Étalez cette seconde pâte et enveloppez-en le rouleau, puis placez le tout dans le moule graissé.
+6. Laissez lever jusqu'à un centimètre du bord, puis posez le couvercle sur le moule.
+7. Cuisez à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 30 à 35 minutes, puis démoulez aussitôt.
+8. Une fois froid, tranchez et mangez tel quel, ou faites griller les tranches au grille-pain.
+
+## Repères
+Avant d'arriver à cette forme, l'équipe a essayé la pomme de terre, le taro, les fibres de soja et le tofu lyophilisé, puis des bâtons, des carrés et des pâtes torsadées (tome 25).

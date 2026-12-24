@@ -283,3 +283,7 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 ## Yakitate tome 25 (24/12/2026)
 - pain-egypte et pain-igname : recettes reconstituées, non testées.
 - fukinoto : conseils de sécurité à relire.
+
+## Yakitate tome 26
+- pain-igname : quantités, répartition des deux pâtes et cuisson reconstituées, non testées.
+- pain-farine-eau : repos d’une semaine du manga non repris ; réchauffage vapeur non testé.

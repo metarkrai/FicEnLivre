@@ -1,0 +1,51 @@
+nom: Pain de farine et d’eau, mûri au froid
+japonais: 熟成
+litteral: maturation
+romaji: jukusei
+anglais: 
+francais: pâte mûrie au froid
+en_clair: pain sans levure ni sel dont la pâte très hydratée repose longtemps au froid
+autres_noms: 
+theme: fermentation
+liens: pain-igname, vieille-pate, fermentation
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: maturation, froid, anti-gaspillage, vapeur, pain rassis
+tome: 26
+chapitre: 241, dernière histoire
+pages: 162-163, 188-193
+episode: 
+image: y26-koppe-nature.jpg
+planches: y26-plateau.jpg | les petits pains réchauffés à la vapeur : p.162; y26-koppe-nature.jpg | un pain nature en forme de koppe : p.163; y26-eau-farine.jpg | beaucoup d’eau versée sur la farine : p.190; y26-froid.jpg | la pâte qui mûrit au froid : p.190
+statut: à vérifier
+resume: Le dernier pain d’Azuma : farine et eau seulement, mûries au froid, et un pain de la veille ravivé à la vapeur.
+note_interne: Le manga fait mûrir la pâte environ une semaine au réfrigérateur : durée non reprise dans la recette, faute de source officielle sur la conservation d’une pâte crue. Ses affirmations (ne rassit presque pas, citation d’un Meilleur Ouvrier de France fictif, effet sur le climat) ne sont pas présentées comme des faits. La recette porte sur le geste faisable : raviver un pain à la vapeur.
+sources: manga tome 26 ; https://www.croq-kilos.com/actus/comment-ramollir-du-pain-dur ; https://dubocalalassiette.fr/blog/comment-ramollir-une-brioche/ ; https://tokubai.co.jp/news/articles/2247
+verification: 2026-12-24, recoupé ; non testé
+
+## L'essentiel
+Pour son dernier pain, Azuma n'utilise que de la farine et de l'eau, sans levure ni sel, pour faire goûter la farine elle-même. Il a la forme d'un petit pain allongé (koppe). Fait la veille, il est réchauffé à la vapeur le jour même.
+
+## Technique
+La pâte reçoit beaucoup plus d'eau que d'ordinaire et repose au réfrigérateur, environ une semaine dans le manga. Sans levure de boulanger, ce n'est pas la levée qui compte mais la maturation : la farine absorbe l'eau et le goût se développe. Le manga rapproche la méthode de la vieille pâte ([[vieille-pate]]).
+
+## À savoir
+L'idée de départ est de jeter moins : un pain qui se réchauffe bien le lendemain reste mangeable. Attendez-vous à un pain dense, très différent d'un pain levé. Ne reproduisez pas la semaine de repos à la maison : une pâte crue gardée si longtemps peut s'abîmer.
+
+## Recette simple
+### Ingrédients
+- des petits pains ou des tranches de pain de la veille
+- de l'eau pour la casserole
+- un panier vapeur ou le haut d'un couscoussier
+
+### Étapes
+1. Portez un fond d'eau à frémissement dans la casserole, sans qu'elle touche le panier.
+2. Posez le pain dans le panier en une seule couche, puis couvrez.
+3. Laissez chauffer 3 à 5 minutes, davantage pour un gros morceau très sec.
+4. Mangez aussitôt, car le pain durcit de nouveau en refroidissant.
+
+## Lexique
+- 熟成 (じゅくせい) maturation
+- コッペパン petit pain allongé
