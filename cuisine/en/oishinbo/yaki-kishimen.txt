@@ -1,0 +1,27 @@
+nom: Stir-fried kishimen
+en_clair: flat noodles stir-fried in peanut oil, garlic-ginger-shoyu sauce
+resume: Kishimen cooked, rinsed by rubbing, stir-fried on high heat in peanut oil with a shoyu-garlic-ginger sauce.
+legendes:  | Preparing the sauce | Cooking the kishimen |  | Stir-frying the kishimen |  | 
+## The essentials
+Rinsing by rubbing under running water removes the stickiness. The sauce is poured down the side of the wok to caramelise; the noodles are sometimes left to catch so they brown.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- kishimen: 200 g
+- garlic: 1 clove
+- ginger: 1 piece
+- shoyu: 2 tablespoons
+- peanut oil: 2 tablespoons
+
+### Steps
+1. Cook the kishimen, rinse by rubbing, drain well.
+2. Stir-fry on high heat in the peanut oil.
+3. Pour the sauce down the side, mix quickly.
+4. Let them catch now and then to brown.
+## Background
+According to the DS game, the recipe comes from volume 65, the 2nd story of the volume, "感動の多い料理店" (part two). A young entrepreneur says he has lost his sensitivity; Yamaoka tries to give it back to him.
+## Tip
+How to cook the noodles is a matter of taste, but searing them until small dark brown spots appear is good too. Pause now and listen to the noodles crackle.
+## Glossary
+- 焼き (やき) grilled, stir-fried
+- きしめん kishimen
+- 生姜 (しょうが) ginger

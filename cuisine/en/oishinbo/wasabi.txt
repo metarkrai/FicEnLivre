@@ -1,0 +1,31 @@
+nom: Wasabi
+en_clair: very pungent green rhizome, freshly grated for sashimi and sushi
+resume: Rhizome grown in clear water, grated very fine at the last minute; its pungency evaporates fast, especially in soy sauce.
+litteral: mountain mallow
+autres_noms: 本わさび (hon-wasabi) ; 沢わさび ; 水わさび
+legendes: Wasabi fields on stone terraces | Wasabi plant and its leaves | Pulling up wasabi in the water | Clear water over a bed of fine gravel | Grating wasabi on a toothed grater | Whole wasabi with leaves and roots | A slice set on the wasabi, dipped fish side down | What to avoid: stirring wasabi into the soy sauce
+## The essentials
+Wasabi (Eutrema japonicum) is a plant of mountain streams whose green rhizome is grated. The pungency does not exist in the whole root: it forms when the cells are crushed in contact with air, hence the very fine grater, used at the last moment. It is volatile: once dissolved in soy sauce, it loses its fragrance, so it is placed on the fish, without mixing it into the [[shoyu|shoyu]]. Not to be confused with horseradish (seiyō-wasabi), another plant of the cabbage family.
+## Cultivation
+River wasabi (sawa-wasabi, mizu-wasabi) grows in clear, cool water, between 10 and 15 °C, flowing continuously over a bed of gravel and sand, with no mud: the water does not cloud when you put your hand in. In Izu, the terraces are built of stones (tatami-ishi): that gives the manga's images of stone staircases. Harvesting is done by hand, pulling the whole plant, root included, out of the water.
+## Simple recipe
+### Ingredients
+- 1 fresh wasabi rhizome, about 10 cm
+- 1 very fine grater (sharkskin or ceramic), see [[decoupes-et-outils|sharkskin grater]]
+- Fresh raw fish, sliced (see [[poisson-decoupe|sashimi]])
+
+### Steps
+1. Rinse the rhizome under cold water and cut off the top of the stalks, keeping the rhizome intact.
+2. Peel only the base, just enough to have a clean surface.
+3. Hold the rhizome almost upright against the grater and trace small slow, even circles for 1 to 2 minutes.
+4. Gather the paste into a small mound with a knife and use it within minutes.
+5. Put a pinch of wasabi on the slice of fish, dip the slice in soy sauce on the fish side, then eat: you first taste the sweetness of the fish, then the heat rises to the nose.
+## Detailed recipe
+Grated wasabi loses its fragrance in a few minutes: grate a little at a time, and wrap the rhizome in a damp cloth in the fridge between uses. A finer, creamier paste (sharkskin or ceramic) is hotter and more fragrant than a coarse purée: fineness crushes more cells. For a piece of [[nigirizushi|nigirizushi]], a small amount is enough.
+## Background
+Terraced cultivation in Izu took shape towards the end of the 19th century, and Shizuoka river wasabi is listed by the FAO as a world agricultural heritage system.
+## Glossary
+- 山葵 (わさび) wasabi
+- 辛味 (からみ) pungency
+- 鮫皮 (さめがわ) sharkskin
+- 刺身 (さしみ) sliced raw fish
