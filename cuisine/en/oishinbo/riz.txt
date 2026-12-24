@@ -1,0 +1,7 @@
+nom: Rice
+en_clair: the central grain of the Japanese table
+resume: The central grain of the Japanese table.
+## The essentials
+Japanese short-grain sticky rice. Cooked plain ([[riz-nature|plain white rice]]), as porridge ([[okayu|okayu]]), pounded ([[mochi|mochi]]) or fermented ([[sake|sake]], [[su|vinegar]]).
+## Technique
+Rinse, soak, cook covered, let steam. Thai long-grain rice is cooked differently: in plenty of water, drained then steamed.

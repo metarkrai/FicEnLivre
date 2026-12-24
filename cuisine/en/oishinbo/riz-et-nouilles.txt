@@ -1,0 +1,49 @@
+nom: Rice, noodles, breads and pasta
+en_clair: Rice, glutinous rice, mochi, udon, kishimen, spaghetti, Chinese noodles, hiyamugi, gyoza wrappers, breads.
+resume: Rice, glutinous rice, mochi, udon, kishimen, spaghetti, Chinese noodles, hiyamugi, gyoza wrappers, breads.
+## The essentials
+The game's notes on staple starches.
+## Details
+### Rice
+Japanese rice is almost entirely short grain: rich in amylopectin, hence sticky. Ideally cooked in a hagama pot on a wood stove; at home, the induction cooker comes close (the game's opinion). For cooking, see the entry on washing rice.
+
+### Glutinous rice (mochi-gome)
+Opaque, milky white, very rich in amylopectin: it sticks strongly when steamed. For mochi, okowa (cooked glutinous rice), or ground into shiratamako and domyoji-ko.
+
+### Mochi
+Mochi pounded by hand in a mortar is smooth and elastic; the shop kind, made from mediocre rice and extruded, has neither the taste nor the texture.
+
+### Udon
+An old Japanese noodle, made from flour with sticky starch: starch, with water and heat, forms a dough that gives softness. In Kanto, a dark, strong broth; in Kansai, a light one.
+
+### Kishimen
+The flat noodle of Nagoya, thinner than udon: cooks very fast, take care.
+
+### Spaghetti
+Made from durum wheat semolina, very rich in gluten: ordinary flour would not give that firm, springy texture.
+
+### Chinese noodles
+Thinner than udon and firm: strong flour. Many contain kansui; the game advises choosing noodles without it (see the kansui entry).
+
+### Hiyamugi
+A wheat noodle like udon and somen; eaten cold, dipped in tsuyu. Comes from "kirimugi" (cut noodles) served cold.
+
+### Gyoza wrapper
+Flour, water, salt, rested. For Cantonese prawn dumplings, a translucent dough based on starch. It is not a mere wrapping: the skin makes half the taste; ideally make it yourself.
+
+### Sandwich bread and baguette
+Bread arrived at the end of the shogunate via France, then England in the Meiji era (hence shokupan). The baguette ("stick") has only flour, salt, yeast and water, with a crunchy crust.
+
+### Hot cake
+Flour, baking powder, egg, sugar, milk; cooked thick and soft, butter and syrup. The word is Japanese: "pancake" elsewhere.
+
+### Breadcrumbs (panko)
+Coarse crumbs drink a little oil and crisp; with fine ones, the oil drains better. Blitzing fresh bread gives home-made fresh crumbs.
+## Glossary
+- 米 (こめ) rice
+- 餅 (もち) mochi
+- うどん udon
+- きしめん kishimen
+- 冷や麦 (ひやむぎ) hiyamugi
+- 餃子の皮 (ぎょうざのかわ) gyoza wrapper
+- パン粉 (パンこ) breadcrumbs

@@ -1,0 +1,23 @@
+nom: Apple toast
+en_clair: apple slices sautéed with sugar on buttered toast
+resume: Apple slices 5 to 7 mm thick, sautéed with sugar on medium heat without overcooking, on toast.
+legendes:  | Cutting the apple, Cooking the apple |  | Arranging the apples on the bread
+## The essentials
+They must keep their shape: a short cooking.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- apple: 1
+- sugar: 50 g
+- butter: to taste
+- sandwich bread: 2 slices
+
+### Steps
+1. Sauté the apples with the sugar on medium heat without overcooking.
+2. Arrange on the buttered toast.
+## Background
+According to the DS game, the recipe comes from volume 89, the 3rd story of the volume, "こだわり夜食自慢大会！". Yamaoka meets a party man at the supermarket; they swap late-night suppers.
+## Tip
+When cooking the apple, do not overdo it: it collapses and loses half its taste. More sugar and plenty of butter give body.
+## Glossary
+- 林檎 (りんご) apple
+- トースト toast

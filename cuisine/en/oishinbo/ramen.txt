@@ -1,0 +1,33 @@
+nom: Ramen
+en_clair: noodles in broth, of Chinese origin
+resume: Noodles in broth, of Chinese origin.
+litteral: pulled noodles (from Chinese lamian)
+legendes:  | Making the meat miso |  |  | Making the soup |  | Plating
+## The essentials
+Four elements: broth, base seasoning, noodles, toppings.
+
+The noodle and its cooking count as much as the broth.
+## Technique
+The chew (koshi) comes from the flour, the water and the [[kansui|kansui]].
+## Good to know (volume 8)
+The chapter "Soup and noodles" judges street ramen on their noodles alone: a broth loaded with oil, spices and condiments stops one tasting the wheat. To judge a noodle, eat it with a simple katsuobushi broth. The cold version is described in [[hiyashi-chuka|hiyashi chuka]], with bamboo noodles ([[zhusheng-mian|zhusheng mian]]).
+## The DS game version (recipe no. 69)
+Oishinbo-style miso ramen (game): niku-miso (garlic in sesame oil, onion, pork, shiitake, Chinese chives, Hatcho miso thinned with sake), plenty of bonito dashi, noodles in a hot bowl.
+
+### DS game quantities (recipe no. 69, serves 2)
+- Chinese noodles: 2
+- minced pork: 200 g
+- onion: 40 g
+- shiitake: 2
+- Chinese chives: 6
+- garlic: 2 cloves
+- Japanese leek (negi): 1/2
+- Hatcho miso: 2 tablespoons
+- sake: 1.5 tablespoons
+- sesame oil: 2 tablespoons
+- dried bonito (katsuobushi): 20 g
+- light shoyu: 3 tablespoons
+
+According to the DS game, the recipe comes from volume 75, the 4th story of the volume, "対決！村おこし" (part two). A duel to revive a village: Yamaoka proposes rearing poultry, pigs and cattle safely; Kaibara thinks of reconciling two villages.
+## Tip
+For stir-frying, prepare everything before starting. The ingredients give off water: cook on high heat to evaporate it and get a concentrated [[miso|miso]] mince. This ramen rests on the meat miso: give it a well-marked taste.

@@ -1,0 +1,5 @@
+nom: Regional cuisines of Japan
+en_clair: tour of Japan by prefecture
+resume: Tour of Japan by prefecture.
+## The essentials
+See [[oita|Oita]], [[miyagi|Miyagi]], [[osaka|Osaka]], [[yamanashi|Yamanashi]], [[toyama|Toyama]], [[kochi|Kochi]], [[nagasaki|Nagasaki]], [[aomori|Aomori]], [[wakayama|Wakayama]], [[shimane|Shimane]], [[fukushima|Fukushima]].
