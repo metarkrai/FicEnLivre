@@ -1,0 +1,8 @@
+nom: Samgyetang
+en_clair: stuffed young chicken, simmered
+resume: Stuffed young chicken, simmered.
+litteral: ginseng chicken soup
+## The essentials
+Whole chicken stuffed with glutinous rice, ginseng, jujubes, garlic.
+## Technique
+Simmer a long time; salt at the table.

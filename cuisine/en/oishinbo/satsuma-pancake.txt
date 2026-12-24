@@ -1,0 +1,25 @@
+nom: Sweet potato pancake
+en_clair: batter with sweet potato grated in its skin, in butter, kuromitsu
+resume: Sweet potato grated with its skin, mixed with milk, cooked in butter, drizzled with black sugar syrup.
+legendes:  | Making the sweet potato and milk batter |  | Cooking in the pan | 
+## The essentials
+Shake the pan on medium-low heat; turn when the edges brown.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- sweet potato: 300 g
+- milk: 2–3 tablespoons
+- butter: 30 g
+- kuromitsu (black sugar syrup): to taste
+
+### Steps
+1. Mix grated sweet potato and milk.
+2. Butter on medium-low heat, pour in the batter, shake.
+3. Turn when the edges brown, serve with kuromitsu.
+## Background
+According to the DS game, the recipe comes from volume 78, the 6th story of the volume, "サツマイモキネマ". An actress is photographed eating a roast sweet potato.
+## Tip
+Sweet potato skin contains calcium and vitamins: grate it with the skin. Better for nutrition and for colour.
+## Glossary
+- 薩摩芋 (さつまいも) sweet potato
+- 黒蜜 (くろみつ) black sugar syrup
+- パンケーキ pancake

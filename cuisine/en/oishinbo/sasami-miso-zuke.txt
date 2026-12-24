@@ -1,0 +1,25 @@
+nom: Miso-marinated chicken fillets
+en_clair: sasami grilled then marinated overnight in red miso and myoga
+resume: Grilled chicken fillets, marinated overnight in red miso thinned with sake, with myoga.
+legendes:  | Searing the chicken breast, Marinating the chicken breast
+## The essentials
+The fillets are grilled until the heat gets through, then plunged into red miso thinned with sake, with myoga. Served in thin slivers the next day.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- chicken tenderloins (sasami): 3
+- myoga: 3
+- red miso: 50 g
+- sake: 1 tablespoon
+
+### Steps
+1. Grill the fillets until the heat goes through them.
+2. Thin the miso with the sake; steep fillets and myoga in it overnight in the cold.
+3. Slice thinly to serve.
+## Background
+According to the DS game, the recipe comes from volume 87, the 3rd story of the volume, "情熱の試験". An innkeeper is looking for a chef; a young cook asks him to cook chicken, and Yamaoka suggests the tenderloin.
+## Tip
+Chicken breast seared over a flame has its skin tighten: so it is usually scalded. Marinated in [[miso|miso]], it stays moist on the grill and takes up flavour.
+## Glossary
+- ササミ chicken tenderloin
+- 茗荷 (みょうが) myoga
+- 赤味噌 (あかみそ) red miso

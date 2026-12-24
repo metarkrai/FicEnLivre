@@ -1,0 +1,6 @@
+nom: Sauce rice
+en_clair: hot rice sprinkled with Japanese Worcestershire sauce
+resume: Hot rice sprinkled with Japanese Worcestershire sauce.
+litteral: rice with sauce
+## The essentials
+A bowl of hot rice and a dash of sauce: a makeshift meal.

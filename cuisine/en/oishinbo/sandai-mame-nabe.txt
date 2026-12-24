@@ -1,0 +1,34 @@
+nom: Three-soy hotpot
+en_clair: hotpot of soy milk, tofu and yuba
+resume: A mild hotpot of soy milk and kombu dashi, with tofu, yuba and vegetables.
+legendes:  | Heating the dashi and soy milk | Cutting and cooking the ingredients | Serving in the bowl, How to eat
+## The essentials
+Soy appears in three states: milk, tofu and yuba (soy milk skin). Milk and dashi in equal parts are heated without boiling; the yuba goes in when it simmers. A sauce of shoyu, sake, mirin and dashi.
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+- tofu: 1 block
+- yuba: 200 g
+- soy milk: 800 ml
+- shiitake: 4
+- carrot: 4 slices
+- ginkgo nuts: 8
+- kombu dashi: 800 ml
+- ginger: 1 piece
+- nori: to taste
+- shoyu: 2 tablespoons
+- mirin: 1 tablespoon
+- sake: 1 tablespoon
+
+### Steps
+1. Heat soy milk and dashi in equal parts without boiling.
+2. Add shiitake, ginkgo, tofu, carrot.
+3. When it simmers, add the yuba, keep a gentle heat.
+4. Serve with ginger in threads, nori and the sauce.
+## Background
+According to the DS game, the recipe comes from volume 68, the 3rd story of the volume, "日本全県味巡り宮城編" (episode 1 of the series). Second leg of the tour of Japan (Miyagi), while Yuko is about to give birth.
+## Tip
+Do not boil the [[dashi|dashi]], just heat it gently to keep the aroma. The quality of [[tofu|tofu]], [[yuba|yuba]] and soy milk is tasted directly: choose good ones.
+## Glossary
+- 豆乳 (とうにゅう) soy milk
+- 湯葉 (ゆば) yuba
+- 銀杏 (ぎんなん) ginkgo nut
