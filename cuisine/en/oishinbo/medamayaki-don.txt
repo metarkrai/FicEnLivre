@@ -1,0 +1,19 @@
+nom: Fried egg rice bowl
+en_clair: runny fried egg on rice
+resume: Runny fried egg on rice.
+litteral: bowl with fried "eyeball" egg
+legendes:  | Frying the egg | Serving in the bowl | The egg on low heat: p.117 | The egg laid on the rice: p.117 | Breaking the yolk: p.118 | A dash of soy sauce: p.118
+## The essentials
+Warmed bowl, just-cooked rice, fried egg with a soft yolk, shoyu; break the yolk and mix.
+## The DS game version
+The game cooks the egg on low heat until the white is white and the yolk nearly raw; the rice is served just cooked in a bowl warmed with hot water, with a dash of shoyu, and the yolk is broken while eating.
+
+### DS game quantities (recipe no. 18, serves 1)
+- eggs: 1
+- shoyu: 1 teaspoon
+- oil: 2/3 teaspoon
+- cooked rice: 200 g
+## Tip
+Crush the yolk with [[shoyu|soy sauce]] while eating: umami fills the mouth. The secret is a runny yolk.
+## The volume 18 version
+Bowl warmed with hot water, fresh rice, egg fried on low heat (white set, soft yolk), soy sauce on the white. Break the yolk and spread it: no meat or spring onion to add. For vulnerable people, cook the yolk through.

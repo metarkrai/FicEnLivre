@@ -1,0 +1,24 @@
+nom: Matcha cocktail
+en_clair: gin with matcha and honey, sparkling water, lemon
+resume: Matcha dissolved in gin, honey, sieved, ice, sparkling water, a slice of lemon.
+legendes:  | Adding gin and honey to the matcha | Straining and pouring into the glass
+## The essentials
+Sieving keeps the drink clear.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- matcha: 2–3 teaspoons
+- honey: 1 tablespoon
+- lemon: 1 slice
+- gin: 30–50 ml
+- sparkling water: 150 ml
+
+### Steps
+1. Dissolve the matcha in the gin, add the honey, sieve.
+2. Pour over ice, top up with sparkling water, add a slice of lemon.
+## Background
+According to the DS game, the recipe comes from volume 18, the 8th story of the volume, "浮気計画！？" (part one). Yamaoka, deprived of his favourite dishes by Yuko's pregnancy, shares his marital worries.
+## Tip
+A cocktail whose clean [[matcha|matcha]] flavour and fresh aftertaste refresh the throat. Use an organic Japanese lemon.
+## Glossary
+- 抹茶 matcha
+- ジン gin
