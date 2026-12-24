@@ -1,0 +1,10 @@
+nom: Suppon consommé
+en_clair: clear, rich broth of freshwater turtle
+resume: Clear, rich broth of freshwater turtle.
+legendes: The turtle in a pot | Three bowls of clear broth marked for a blind tasting
+## The essentials
+Farmed soft-shelled turtle gives a broth at once rich and elegant, held to be a rare delicacy. Not to be confused with the sea turtle, which is protected.
+## Good to know
+Clear suppon broth serves as a base for blind tasting: a different dose of glutamate powder is added to three identical bowls, and they are compared (see [[glutamate-ajoute|added glutamate]]).
+## Glossary
+- 亀 (かめ) turtle
