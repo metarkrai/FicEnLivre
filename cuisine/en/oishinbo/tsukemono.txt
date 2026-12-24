@@ -1,0 +1,6 @@
+nom: Tsukemono
+en_clair: salted, fermented or pickled vegetables
+resume: Salted, fermented or pickled vegetables.
+litteral: pickled thing
+## The essentials
+They go with rice. Main methods: salt, rice bran ([[nukazuke|nukazuke]]), salted plum ([[umeboshi|umeboshi]]), smoking ([[iburigakko|iburigakko]]).

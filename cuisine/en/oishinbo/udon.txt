@@ -1,0 +1,28 @@
+nom: Udon
+en_clair: thick, springy wheat noodles
+resume: Thick wheat noodles whose quality is measured by the koshi, their springy firmness.
+legendes: Wrestlers kneading udon dough | Udon served in a tub
+## The essentials
+Udon is a thick noodle of wheat flour, water and salt. Its quality lies in the koshi: a firm, springy bite, neither hard nor soft, with a smooth, almost translucent surface that slides down the throat. To get it, the dough is kneaded at length, rested and cut evenly.
+## Technique
+Koshi comes from gluten, a network formed by two wheat proteins, gliadin and glutenin, which hydrate and organise under kneading. Salt tightens this network: in practice, a little salt is dissolved in the kneading water (about 46 to 48 % of the flour weight in water, salted to about 10 %), with less salt and a shorter rest in winter, because the dough hardens less quickly in the cold. The dough is trodden with the feet ([[riz-pates-desserts|foot kneading]]), rested about two hours, rolled out, folded and cut with a knife into even strips. The broth is dark with koikuchi soy sauce in the East, light with usukuchi in the West.
+## Good to know
+The former sumo wrestlers of the manga make it into [[chanko-udon|chanko udon]]. The broth is made with [[dashi|dashi]] and [[shoyu|shoyu]]; udon is eaten hot in soup or cold, dipped in a broth.
+## Simple recipe
+### Ingredients
+- 300 g soft wheat flour, 140 ml water and 15 g salt
+- for the broth: 600 ml [[dashi|dashi]], 2 tablespoons [[shoyu|shoyu]], 1 tablespoon mirin
+- chopped spring onion to garnish
+
+### Steps
+1. Make the dough following the [[riz-pates-desserts|foot kneading]] fiche: kneading, 2-hour rest, rolling to 4 mm.
+2. Cut the noodles into 5 mm wide strips and flour them so they do not stick.
+3. Bring a large pan of water to the boil and drop in the noodles for 10 to 12 minutes, stirring at first.
+4. Rinse them in cold water, rubbing gently to remove the starch, then drain.
+5. Heat the broth with the soy sauce and mirin, pour it over the noodles reheated in a ladle of hot water and top with spring onion.
+## Lesson from chapter 83
+A dough that is too hard lacks water: the bite becomes excessive, lumpy, difficult. A slightly moister dough, like the grandmother's, gives a gentle resistance: a small difference in water changes the taste greatly. See [[houtou|houtou]] for wide simmered noodles.
+## Glossary
+- 腰 (こし) springy firmness of noodles
+- 饂飩 (うどん) udon
+- 足踏み (あしぶみ) foot kneading

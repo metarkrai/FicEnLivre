@@ -1,0 +1,8 @@
+nom: Umami
+en_clair: the savoury taste, alongside sweet, salty, sour, bitter
+resume: The savoury taste, alongside sweet, salty, sour, bitter.
+litteral: delicious taste
+## The essentials
+Carried by glutamate ([[kombu|kombu]]), inosinate ([[katsuobushi|katsuobushi]], meats) and guanylate (dried shiitake).
+## Technique
+Combining glutamate and inosinate markedly strengthens the taste: the principle of mixed dashi. Identified by Kikunae Ikeda in 1908.
