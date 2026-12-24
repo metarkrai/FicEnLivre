@@ -1,0 +1,46 @@
+nom: Ja-pan à l’igname : moelleux, puis croustillant
+japonais: 
+litteral: 
+romaji: nagaimo pan
+anglais: 
+francais: pain à l’igname
+en_clair: pain dont la pâte contient de l’igname râpée, pour une mie très moelleuse
+autres_noms: 
+theme: fermentation
+liens: tororo, pain-de-mie, gluten, liste-ja-pan
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: igname, moelleux, croustillant
+tome: 25
+chapitre: 228-229
+pages: 99-131
+episode: 
+image: y25-petrissage-final.jpg
+planches: y25-tubercules.jpg | les ingrédients essayés : p.109; y25-petrissage-pate.jpg | le façonnage en équipe : p.119; y25-formes.jpg | les formes essayées : p.120; y25-petrissage-final.jpg | le pétrissage de la pâte à l’igname : p.131
+statut: à vérifier
+resume: Le « vrai Ja-pan » en chantier : plus moelleux qu’un pain de mie, aussi croustillant qu’une baguette une fois réchauffé.
+note_interne: La forme finale n’est pas révélée dans le tome 25 : à compléter avec le tome 26. Proportions reconstituées à partir d’un pain de mie courant, une partie de l’eau remplacée par de l’igname.
+sources: manga tome 25 ; https://panasonic.jp/p-db/contents/manualdl/1428433099088.pdf ; https://kadenfan.hitachi.co.jp/range/recipe/mro-nbk5000/B001.html
+verification: 2026-12-24, reconstitué à partir des sources citées ; non testé
+
+## L'essentiel
+Azuma veut un pain plus tendre que le pain de mie et plus croustillant que la baguette quand on le repasse au four. Il essaie pomme de terre, taro, igname, fibres de soja et tofu lyophilisé : l'igname donne la mie la plus moelleuse, sans garder son odeur.
+
+## Technique
+La forme compte autant que les ingrédients : un pain de mie devient croustillant parce qu'on le tranche fin avant de le griller. L'équipe essaie bâtons, carrés, formes pliées et torsadées.
+
+## Recette simple
+### Ingrédients
+- 250 g de farine de force
+- 80 g d'igname de Chine (nagaimo) pelée et râpée
+- 120 à 130 ml d'eau
+- 15 g de sucre, 5 g de sel, 3 g de levure sèche, 10 g de beurre
+
+### Étapes
+1. Râpez l'igname avec des gants, car sa sève peut irriter la peau.
+2. Mélangez-la à la farine, au sucre, au sel, à la levure et à 120 ml d'eau, puis ajoutez le reste si la pâte est ferme.
+3. Pétrissez 10 minutes, incorporez le beurre et pétrissez encore 5 minutes.
+4. Laissez doubler de volume, dégazez, façonnez des bâtons plats et laissez lever 40 minutes.
+5. Cuisez à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 18 à 22 minutes.

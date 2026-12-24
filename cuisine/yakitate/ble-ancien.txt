@@ -18,7 +18,7 @@ episode:
 image: y24-champ-ble.jpg
 statut: à vérifier
 resume: Variétés d’avant la sélection moderne.
-planches: y24-ble-local.jpg | la farine de blé locale de Tsukuba : p.29; y24-grain-ble.jpg | le germe est retiré à la mouture : p.32; y24-champ-ble.jpg | un champ de blé : p.83; y24-farine-ancienne.jpg | la farine du blé ancien : p.110; y24-epis-anciens.jpg | les épis du blé ancien : p.110
+planches: y24-ble-local.jpg | la farine de blé locale de Tsukuba : p.29; y24-grain-ble.jpg | le germe est retiré à la mouture : p.32; y24-champ-ble.jpg | un champ de blé : p.83; y24-farine-ancienne.jpg | la farine du blé ancien : p.110; y24-epis-anciens.jpg | les épis du blé ancien : p.110; y25-farine-dharma.jpg | la farine de blé Dharma : p.60
 sources: manga tome 24 ; https://www.naro.go.jp/topimg/norinten.pdf
 note_interne: Tome 24 : « Dharma » présenté comme croisement japonais et australien, et traitements chimiques du blé importé : non vérifiés, non repris. La série fait goûter la farine crue : ne pas le faire.
 verification: 2026-12-24
@@ -34,3 +34,5 @@ Azuma cherche un blé ancien cultivé en sol japonais. Son grand-oncle cultive u
 
 ## Repères
 Le blé japonais Norin 10, créé en 1935, doit sa petite taille à de vieux blés du pays. Il a servi à sélectionner la plupart des blés modernes.
+
+Au tome 25, Azuma obtient enfin cette farine, dont il loue la couleur, la texture et le parfum.

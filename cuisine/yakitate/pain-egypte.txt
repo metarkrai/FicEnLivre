@@ -1,0 +1,49 @@
+nom: Ja-pan d’Égypte : la levée sans levure de boulanger
+japonais: エジプトジャぱん
+litteral: 
+romaji: ejiputo japan
+anglais: 
+francais: pain levé au saké trouble
+en_clair: pain levé avec les levures du saké non filtré et les bactéries du son de riz
+autres_noms: 
+theme: fermentation
+liens: levain, levure, levure-naturelle, fermentation
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: levain, saké, fermentation
+tome: 25
+chapitre: 223-225
+pages: 20-49
+episode: 
+image: y25-egypte-pain.jpg
+planches: y25-sake-nigori.jpg | le saké trouble : p.30; y25-cuisson-pot.jpg | la cuisson en pot couvert sur le feu : p.31; y25-pain-antique.jpg | les premiers pains : p.33; y25-egypte-pain.jpg | le Ja-pan d’Égypte : p.36; y25-nukadoko.jpg | le baquet de son de riz fermenté : p.47; y25-bocaux-levain.jpg | les pots d’essais de levain : p.48
+statut: à vérifier
+resume: Sans levure de boulanger : la pâte lève plusieurs jours grâce au saké trouble et au lit de son fermenté.
+note_interne: La série cite le saké trouble Tsuki no Katsura (Masuda Tokubee, Fushimi) et une bactérie du nukadoko (Lactobacillus plantarum). Ne pas prélever de nukadoko pour une pâte à la maison sans maîtrise : non proposé dans la recette. Réactions des dégustateurs : fiction.
+sources: manga tome 25 ; https://allabout.co.jp/gm/gc/74464/ ; https://allabout.co.jp/gm/gc/74448/
+verification: 2026-12-24, reconstitué à partir des sources citées ; non testé
+
+## L'essentiel
+Azuma revient aux débuts du pain : une pâte de farine et d'eau qui lève toute seule. Il n'ajoute pas de levure de boulanger, mais un saké trouble non filtré et le « nukamiso », le lit de son de riz fermenté des pickles. La pâte demande plusieurs jours.
+
+## À savoir
+Le saké trouble non pasteurisé contient encore des levures vivantes. Elles dégagent moins de gaz que la levure de boulanger, d'où la longue attente. À la maison, la lie de saké (sakekasu) permet de démarrer un levain voisin ([[levain]]).
+
+## Recette simple
+### Ingrédients (levain à la lie de saké, puis un pain)
+- 30 g de lie de saké (sakekasu, en épicerie japonaise)
+- 30 g de farine de blé
+- 60 ml d'eau
+- 300 g de farine de force, 180 ml d'eau, 6 g de sel
+
+### Étapes
+1. Délayez la lie dans l'eau, ajoutez les 30 g de farine et mélangez dans un bocal propre.
+2. Couvrez sans serrer et laissez à température douce 4 à 5 jours, en remuant chaque jour, jusqu'à ce que le mélange mousse ; jetez tout en cas de moisissure.
+3. Pétrissez le levain avec la farine de force, l'eau et le sel.
+4. Laissez lever une nuit à température ambiante, puis façonnez une galette ronde.
+5. Après une seconde levée, cuisez à 220 °C en chaleur statique (200 °C en chaleur tournante) pendant 25 à 30 minutes.
+
+## Repères
+La série rappelle que les premiers pains levés seraient nés par hasard, il y a environ 6 000 ans, d'une pâte oubliée. Voir aussi [[pain-alexandrie]].

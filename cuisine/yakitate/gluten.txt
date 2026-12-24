@@ -13,17 +13,17 @@ saveur:
 familles: pain
 type: notion
 etiquettes: pétrissage, élasticité, protéines
-tome: 1, 6, 16
+tome: 1, 6, 16, 25
 chapitre: 1
 pages: 17-18, 116-118, 145
 episode: 
 image: y01-fontaine-farine.jpg
-planches: y16-jus-pate.jpg | Du jus de fruit cru versé dans la pâte : p.80; y16-pate-coulante.jpg | La pâte dont le gluten est détruit : p.126
+planches: y16-jus-pate.jpg | Du jus de fruit cru versé dans la pâte : p.80; y16-pate-coulante.jpg | La pâte dont le gluten est détruit : p.126; y25-pain-charpente.jpg | le gluten comme charpente du pain : p.9
 statut: à vérifier
 resume: Réseau élastique formé par les protéines du blé quand on pétrit la pâte avec de l'eau.
-note_interne: Tome 6 : lavage de la pâte pour garder le gluten (p.116-118, vrai procédé) et gluten vital ajouté aux céréales autres que le blé (p.145). Les effets de croustillance sur la croûte et le « gluten vital » de Harvard sont des affirmations du manga, non retenues. Le tome 1 montre la formation du gluten au pétrissage à la main, en cinq minutes environ (p.17-18).
-sources: manga tomes 1 et 6 (édition VIZ) ; Greenweez (gluten de blé : remplacer 15 % de la farine) ; Consoglobe et Grand Québec (extraction du gluten) ; PubMed (actinidine du kiwi, hydrolyse des protéines du gluten en digestion simulée) ; Vidal (papaïne, comme la bromélaïne, digère les protéines)
-verification: 07/12/2026
+note_interne: Tome 6 : lavage de la pâte pour garder le gluten (p.116-118, vrai procédé) et gluten vital ajouté aux céréales autres que le blé (p.145). Les effets de croustillance sur la croûte et le « gluten vital » de Harvard sont des affirmations du manga, non retenues. Le tome 1 montre la formation du gluten au pétrissage à la main, en cinq minutes environ (p.17-18). Tome 25 : « la levure ne compte que pour 7 % de la levée » : affirmation non reprise.
+sources: manga tomes 1 et 6 (édition VIZ) ; Greenweez (gluten de blé : remplacer 15 % de la farine) ; Consoglobe et Grand Québec (extraction du gluten) ; PubMed (actinidine du kiwi, hydrolyse des protéines du gluten en digestion simulée) ; Vidal (papaïne, comme la bromélaïne, digère les protéines) ; manga tome 25
+verification: 2026-12-24
 
 ## L'essentiel
 Quand on mélange de la farine de blé et de l'eau, deux protéines s'unissent en un réseau élastique, le gluten. Il retient le gaz produit par la levure, ce qui fait gonfler la pâte. Plus la pâte est pétrie, plus le réseau est solide.
@@ -38,3 +38,6 @@ Le jus cru de figue, de poire, de kiwi ou de papaye contient des enzymes qui dé
 On peut isoler le gluten en lavant une pâte sous l'eau : l'amidon part, il reste une boule élastique (voir [[lavage-gluten]]). Le gluten de blé vendu en poudre (gluten vital) sert à renforcer les pâtes faites de farines pauvres en gluten, comme l'avoine ou le seigle ; un repère du commerce est de remplacer environ 15 % de la farine par du gluten de blé.
 Le gluten est exclu en cas de maladie cœliaque. Les farines de force en contiennent plus que les farines à gâteaux.
 Certaines enzymes végétales, comme la papaïne de la papaye ou la bromélaïne de l'ananas, digèrent les protéines ; l'actinidine du kiwi hydrolyse aussi les protéines du gluten en laboratoire. Ce sont des essais de digestion simulée : cela ne rend pas un pain sans danger pour une personne cœliaque.
+
+## La charpente (tome 25)
+Une image parle : le gluten est la charpente d'une maison, le gaz de la levure est l'air qu'elle enferme. Un bon pétrissage construit une charpente solide.

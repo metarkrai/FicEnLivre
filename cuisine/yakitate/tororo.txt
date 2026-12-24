@@ -1,0 +1,50 @@
+nom: Tororo : igname râpée
+japonais: とろろ
+litteral: 
+romaji: tororo
+anglais: grated yam
+francais: igname râpée
+en_clair: purée crue, gluante et mousseuse d’igname, mangée assaisonnée
+autres_noms: 
+theme: 
+liens: pain-igname
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: igname, cru, gluant
+tome: 25
+chapitre: 229
+pages: 117-128, 191
+episode: 
+image: y25-tororo-bol.jpg
+planches: y25-ignames.jpg | les ignames : p.117; y25-ignames-photo.jpg | igname de Chine et igname du Japon : p.191; y25-tororo-bol.jpg | un bol de tororo : p.122; y25-tororo-shoyu.jpg | un filet de sauce soja : p.127
+statut: à vérifier
+resume: Igname crue râpée, relevée de sauce soja et de bouillon, à verser sur le riz.
+note_interne: Kawachi changé en tororo : gag non repris.
+sources: manga tome 25 ; https://delishkitchen.tv/recipes/366612092385494079 ; https://macaro-ni.jp/44441
+verification: 2026-12-24, reconstitué à partir des sources citées ; non testé
+
+## L'essentiel
+L'igname du Japon et l'igname de Chine (nagaimo) se mangent crues une fois râpées : elles donnent une crème blanche, filante et douce. Dans le tome 25, l'équipe la mange avec un filet de sauce soja.
+
+## À savoir
+La sève contient des cristaux qui piquent la peau : portez des gants ou trempez l'igname pelée dix minutes dans de l'eau vinaigrée. L'igname de Chine est plus aqueuse, celle du Japon plus collante. Incorporée à des œufs, la tororo donne des omelettes très tendres.
+
+## Recette simple
+### Ingrédients (2 personnes)
+- 200 g d'igname de Chine
+- 1 œuf très frais (facultatif)
+- 50 ml de bouillon dashi
+- 1/2 cuillerée à soupe de sauce soja
+- Riz chaud et algue nori
+
+### Étapes
+1. Pelez l'igname en gardant un bout avec la peau pour la tenir.
+2. Râpez-la finement ou écrasez-la au mortier.
+3. Ajoutez l'œuf, puis le dashi et la sauce soja, et fouettez.
+4. Versez sur le riz chaud et parsemez de nori.
+
+## Lexique
+- 長芋 (ながいも) : igname de Chine
+- 自然薯 (じねんじょ) : igname sauvage du Japon

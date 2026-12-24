@@ -1,0 +1,44 @@
+nom: Fukinotō : boutons de pétasite du Japon
+japonais: ふきのとう
+litteral: 
+romaji: fukinoto
+anglais: butterbur buds
+francais: boutons de pétasite
+en_clair: jeunes boutons à fleurs du fuki, amers, cueillis à la fin de l’hiver
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: amer
+familles: légume
+type: ingrédient
+etiquettes: plante sauvage, amertume, printemps, sécurité
+tome: 25
+chapitre: histoire bonus
+pages: 178-188
+episode: 
+image: y25-fukinoto.jpg
+planches: y25-fukinoto.jpg | les boutons de fuki : p.178; y25-pain-fukinoto.jpg | le petit pain au bouillon de fukinotō : p.184
+statut: à vérifier
+resume: Plante de printemps amère, à toujours blanchir et tremper avant de la cuisiner.
+note_interne: Le pain au bouillon de fukinotō et ses effets viennent de l’histoire bonus (fiction) : pas de recette de pain.
+sources: manga tome 25 ; https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/naturaltoxin/pyrrorizidine_alkaloids_QA.html ; https://macaro-ni.jp/11603
+verification: 2026-12-24, reconstitué à partir des sources citées ; non testé
+
+## L'essentiel
+Les fukinotō pointent au Japon à la fin de l'hiver. Leur amertume parfumée se goûte en beignets ou pilée avec du miso. Dans l'histoire bonus du tome 25, un garçon en met le bouillon dans un petit pain.
+
+## À savoir
+Ils contiennent naturellement des alcaloïdes (pyrrolizidiniques) toxiques pour le foie. Le ministère japonais de l'Agriculture recommande de les blanchir et de les tremper à l'eau pour en retirer une partie ; n'en consommez qu'occasionnellement et ne gardez pas l'eau de cuisson. Ne cueillez que si vous savez les identifier.
+
+## Recette simple
+### Ingrédients
+- 8 boutons de fukinotō
+- 1 litre d'eau et 2 cuillerées à café de sel
+- 2 cuillerées à soupe de miso, 1 de sucre, 1 de mirin
+
+### Étapes
+1. Retirez la base brune et les feuilles abîmées, puis lavez les boutons.
+2. Blanchissez-les 3 minutes à l'eau salée bouillante et jetez cette eau.
+3. Laissez-les tremper au moins 1 heure dans de l'eau froide renouvelée.
+4. Essorez, hachez et faites revenir dans un peu d'huile avec le miso, le sucre et le mirin.

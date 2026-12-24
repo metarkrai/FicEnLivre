@@ -7,23 +7,23 @@ francais: pain de mie
 en_clair: pain moelleux à mie serrée, cuit dans un moule rectangulaire
 autres_noms: pain de mie pétri à la main
 theme: fermentation
-liens: pain-lait-de-soja, gluten, fermentation, levure, farines, test-du-pouce
+liens: pain-lait-de-soja, gluten, fermentation, levure, farines, test-du-pouce, pain-igname
 pays: Japon
 saveur: doux
 familles: pain
 type: plat
 etiquettes: pain de mie, pétrissage, moule, deux pousses
-tome: 1
+tome: 1, 25
 chapitre: 1
 pages: 17-18, 33-34
 episode: 1
 image: y01-pain-de-mie.jpg
-planches: y01-pain-de-mie-g1.jpg | Les ingrédients sur le plan de travail; y01-pain-de-mie-g2.jpg | Pétrir à la main, pâte encore collante; y01-pain-de-mie-g3.jpg | La pâte rassemblée en boule; y01-pain-de-mie-g4.jpg | Diviser la pâte en quatre pâtons égaux; y01-petrissage-main.jpg | Pétrir à la main : former une boule de pâte : p.17; y01-petit-dejeuner-pain.jpg | Un petit-déjeuner à l'occidentale : pain de mie grillé, café et salade : p.25; y01-petrissage-examen.jpg | Pétrir sur le plan de travail, à pleines mains : p.63
+planches: y01-pain-de-mie-g1.jpg | Les ingrédients sur le plan de travail; y01-pain-de-mie-g2.jpg | Pétrir à la main, pâte encore collante; y01-pain-de-mie-g3.jpg | La pâte rassemblée en boule; y01-pain-de-mie-g4.jpg | Diviser la pâte en quatre pâtons égaux; y01-petrissage-main.jpg | Pétrir à la main : former une boule de pâte : p.17; y01-petit-dejeuner-pain.jpg | Un petit-déjeuner à l'occidentale : pain de mie grillé, café et salade : p.25; y01-petrissage-examen.jpg | Pétrir sur le plan de travail, à pleines mains : p.63; y25-baguette-mie.jpg | baguette et pain de mie : p.97; y25-mie-tranches.jpg | deux tranches de pain de mie : p.98; y25-grille-pain.jpg | le pain de mie au grille-pain : p.98; y25-sandwichs.jpg | les sandwichs : p.99
 statut: à vérifier
 resume: Pain de mie pétri à la main : farine, sucre, sel, beurre, levure et lait, deux pousses, quatre pâtons dans le moule.
 note_interne: Chiffres lus dans le tome 1 : pétrissage de 12 à 15 minutes, gluten formé en 5 minutes environ (p.17) ; pâte divisée en quatre pièces égales, deux fermentations, four à 425 °F soit environ 220 °C pendant environ 45 minutes (p.33). Aucune quantité d'ingrédient n'est donnée : la recette ci-dessous est reconstituée et non testée. Atelier réglé vers 86 °F soit 30 °C (p.40).
-sources: mercotte.fr (400 g de farine T55, 270 g de liquide, 6 g de sel, 20 g de sucre, 40 g de beurre) ; meilleurduchef.com (moule à couvercle, 220 puis 180 °C, 45 min) ; patissland.fr (sel écarté de la levure) ; manga tome 1 (édition VIZ 2006) ; hydratation du pain de mie 58 à 65 % (miniwebtool, calculateur d'hydratation) ; température de pâte 23 à 25 °C en fin de pétrissage (nomadeducation.fr, CAP boulanger)
-verification: 06/12/2026, reconstitué
+sources: mercotte.fr (400 g de farine T55, 270 g de liquide, 6 g de sel, 20 g de sucre, 40 g de beurre) ; meilleurduchef.com (moule à couvercle, 220 puis 180 °C, 45 min) ; patissland.fr (sel écarté de la levure) ; manga tome 1 (édition VIZ 2006) ; hydratation du pain de mie 58 à 65 % (miniwebtool, calculateur d'hydratation) ; température de pâte 23 à 25 °C en fin de pétrissage (nomadeducation.fr, CAP boulanger) ; manga tome 25
+verification: 2026-12-24
 
 ## L'essentiel
 Un pain de mie réussi tient à trois temps : un pétrissage assez long pour former le gluten, une première pousse jusqu'au doublement de la pâte, puis une seconde pousse dans le moule. La pâte est coupée en quatre pâtons égaux posés côte à côte, ce qui donne une mie régulière et douce.
@@ -54,6 +54,9 @@ Une pâte à pain de mie contient peu d'eau (environ 58 à 65 % du poids de fari
 
 ## Recette détaillée
 Un moule de boulanger muni d'un couvercle donne la mie la plus serrée, celle du pain de mie industriel ; il cuit environ 45 minutes, d'abord vers 220 °C puis à 180 °C. Un moule à cake ouvert dore plus vite : surveillez la couleur et couvrez le dessus d'une feuille d'aluminium s'il brunit trop. Pour vérifier la seconde pousse, enfoncez un doigt fariné dans la pâte : si le creux se remplit lentement, c'est le bon moment (voir [[test-du-pouce]]). Le même pain peut se faire avec du lait de soja (voir [[pain-lait-de-soja]]).
+
+## Pain de mie et baguette (tome 25)
+Pour Azuma, le pain de mie s'est répandu plus que la baguette parce qu'il laisse le choix : moelleux tel quel, ou croustillant une fois grillé, et il se garde mieux. La tendreté dépend surtout de l'eau de la pâte ; le croustillant, de la minceur des tranches.
 
 ## Lexique
 - 食パン (しょくパン) pain de mie, littéralement « pain à manger »

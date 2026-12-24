@@ -279,3 +279,7 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 ## Yakitate tome 24 (24/12/2026)
 - farine-ebouillantee : recette reconstituée, non testée.
 - ble-ancien : la variété « Dharma » du manga n'est pas identifiée avec certitude.
+
+## Yakitate tome 25 (24/12/2026)
+- pain-egypte et pain-igname : recettes reconstituées, non testées.
+- fukinoto : conseils de sécurité à relire.
