@@ -1,0 +1,8 @@
+nom: Spouted teapot
+en_clair: Spouted vessel for tea or milk.
+resume: Spouted vessel for tea or milk.
+## The essentials
+For a black tea teapot, size is what matters: the leaves must be able to rise and fall in the water. A rounded shape helps.
+## Glossary
+- ポット pot
+- 紅茶 (こうちゃ) black tea

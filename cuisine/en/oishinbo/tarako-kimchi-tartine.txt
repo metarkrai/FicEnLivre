@@ -1,0 +1,25 @@
+nom: Tarako and kimchi open sandwich
+en_clair: buttered bread spread with tarako and chopped kimchi
+resume: Kimchi squeezed and chopped, mixed with skinless tarako, spread on buttered bread or baguette.
+legendes:  | Mixing the kimchi and tarako, Spreading the bread
+## The essentials
+The kimchi is squeezed to make it less watery. The tarako, skinned, is mixed with the kimchi: salt, chilli and fermentation, in five minutes.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- tarako: 1 pair
+- kimchi: 1 tablespoon
+- baguette: 1/2
+- butter: to taste
+
+### Steps
+1. Squeeze and chop the kimchi.
+2. Mix it with the skinned tarako.
+3. Spread on the bread.
+## Background
+According to the DS game, the recipe comes from volume 43, the 6th story of the volume, "サンドイッチ作戦". To win the approval of the professor uncle, Yamaoka brings him sandwiches while he writes.
+## Tip
+[[tarako-paste-sandwich|Tarako]] goes well with [[kimchi|kimchi]] and bread. Try various breads (sandwich loaf, baguette…) depending on the character you want.
+## Glossary
+- たらこ cod roe
+- キムチ kimchi
+- オープンサンド open sandwich

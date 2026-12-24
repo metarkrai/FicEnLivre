@@ -1,0 +1,7 @@
+nom: Black tea
+en_clair: fully oxidised leaves
+resume: Fully oxidised leaves.
+## The essentials
+Darjeeling: fragrant, light. Ceylon (Sri Lanka): brisk, deeply coloured.
+## Technique
+Boiling water, preheated teapot, steeping time according to leaf size.
