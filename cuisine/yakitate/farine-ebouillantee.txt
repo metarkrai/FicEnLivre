@@ -1,0 +1,49 @@
+nom: Yudane : la farine ébouillantée
+japonais: 湯種
+litteral: « levain d’eau chaude »
+romaji: yudane
+anglais: scalded flour dough, tangzhong
+francais: farine ébouillantée
+en_clair: une partie de la farine mélangée à de l’eau bouillante avant de faire le pain
+autres_noms: yukone, pâte ébouillantée
+theme: farines
+liens: koppe-pan
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: moelleux, pain de mie, farine
+tome: 24
+chapitre: 214
+pages: 29-34
+episode: 
+image: y24-trois-farines.jpg
+planches: y24-trois-farines.jpg | farine grillée, fumée et ébouillantée : p.34
+statut: à vérifier
+resume: Ébouillanter un peu de farine pour obtenir un pain plus moelleux et légèrement sucré.
+note_interne: Le manga parle seulement d’une portion plongée dans l’eau chaude. Le tangzhong chinois, cuit à la casserole, est une méthode voisine. Recette non testée.
+sources: manga tome 24 ; https://delishkitchen.tv/recipes/231674399789416745 ; https://cookpad.com/jp/recipes/17547263
+verification: 2026-12-24, proportions reprises de recettes publiées ; non testé
+
+## L'essentiel
+L'eau bouillante gélifie l'amidon d'une petite part de la farine, qui retient alors davantage d'eau. La mie devient plus moelleuse, élastique et un peu sucrée.
+
+## Technique
+- Versez l'eau **bouillante** d'un coup et mélangez vite pour éviter les grumeaux.
+- Couvrez au contact et gardez au réfrigérateur une nuit avant de l'ajouter à la pâte.
+
+## À savoir
+La pâte finale colle plus qu'une pâte ordinaire. Dans la série, Azuma traite séparément plusieurs parts de farine : grillée, fumée, ébouillantée et trempée dans de l'huile d'arachide.
+
+## Recette simple
+### Ingrédients
+- 50 g de farine de force
+- 40 ml d'eau bouillante
+- Pour la pâte : 250 g de farine de force, environ 150 ml d'eau tiède, 20 g de sucre, 5 g de sel, 5 g de levure sèche, 30 g de beurre
+
+### Étapes
+1. La veille, versez l'eau bouillante sur les 50 g de farine et mélangez jusqu'à obtenir une boule.
+2. Emballez la boule et laissez-la une nuit au réfrigérateur.
+3. Le lendemain, pétrissez-la avec les ingrédients de la pâte, beurre ajouté à la fin.
+4. Faites lever, dégazez, façonnez et laissez lever une seconde fois.
+5. Cuisez en moule à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 20 à 25 minutes.

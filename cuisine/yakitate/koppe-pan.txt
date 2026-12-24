@@ -7,23 +7,23 @@ francais:
 en_clair: petit pain ovale, moelleux et très simple
 autres_noms: coupé pan, kopepan
 theme: cuisson
-liens: degazage, pain-perdu
+liens: degazage, pain-perdu, farine-ebouillantee
 pays: Japon
 saveur: salé
 familles: pain
 type: plat
 etiquettes: cantine, petit pain, pâte levée
-tome: 23
+tome: 23, 24
 chapitre: 209-210
 pages: 125-134, 183
 episode: 
 image: y23-plateau-cantine.jpg
-planches: y23-plateau-cantine.jpg | le koppe pan du repas à la cantine : p.127; y23-koppe-main.jpg | la mie vue en bout de pain : p.129; y23-koppe-entier.jpg | la forme ovale du koppe pan : p.183; y23-farine.jpg | la farine, ingrédient principal : p.133
+planches: y23-plateau-cantine.jpg | le koppe pan du repas à la cantine : p.127; y23-koppe-main.jpg | la mie vue en bout de pain : p.129; y23-koppe-entier.jpg | la forme ovale du koppe pan : p.183; y23-farine.jpg | la farine, ingrédient principal : p.133; y24-mie-brillante.jpg | la mie brillante du koppe pan d’Azuma : p.26; y24-koppe-coupe.jpg | le koppe pan du match : p.23
 statut: à vérifier
 resume: Le petit pain ovale des cantines japonaises, qu’on mange nature ou fendu et garni.
-note_interne: Azuma en fait son prochain Ja-pan ; la version du match n’est pas terminée dans ce tome. Recette générale, non tirée du manga.
+note_interne: Azuma en fait son prochain Ja-pan ; la version du match n’est pas terminée dans ce tome. Recette générale, non tirée du manga. Tome 24 : la version du match gagne (brillance « fleur de platine », fiction).
 sources: manga tome 23 ; https://delishkitchen.tv/recipes/263430432463258846 ; https://macaro-ni.jp/108032
-verification: 2026-12-24, quantités comparées à des recettes publiées ; non testé
+verification: 2026-12-24
 
 ## L'essentiel
 Un petit pain allongé à mie tendre, connu au Japon comme le pain des repas à la cantine. Sa recette a peu d’ingrédients : la farine y compte donc beaucoup.
@@ -52,3 +52,6 @@ Nature, il paraît fade. Fendu sur le dessus, il se garnit de nouilles sautées,
 4. Dégazez, divisez en 4 boules et laissez-les reposer 10 minutes sous un linge.
 5. Façonnez 4 boudins, posez-les sur la plaque et laissez-les lever 40 minutes.
 6. Dorez au lait et cuisez à 180 °C en chaleur statique (160 °C en chaleur tournante) pendant 15 minutes.
+
+## La version du match
+Au tome 24, Azuma ne change que la farine : un blé de Tsukuba, dont il grille une part, en fume une autre, en ébouillante une troisième ([[farine-ebouillantee]]) et trempe la dernière dans de l'huile d'arachide locale. Aucune proportion n'est donnée.

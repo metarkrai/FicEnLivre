@@ -275,3 +275,7 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 ## Yakitate tome 23 (24/12/2026)
 - test-cinq-saveurs : concentrations tirées du manga, non confirmées ; dilutions maison non testées.
 - koppe-pan, pain-perdu, pastis-landais : recettes reconstituées, non testées.
+
+## Yakitate tome 24 (24/12/2026)
+- farine-ebouillantee : recette reconstituée, non testée.
+- ble-ancien : la variété « Dharma » du manga n'est pas identifiée avec certitude.

@@ -13,17 +13,17 @@ saveur:
 familles: riz
 type: ingrédient
 etiquettes: riz rouge, riz noir, céréale ancienne, miso
-tome: 13
+tome: 13, 24
 chapitre: 108
 pages: 71-76, 85
 episode: 
 image: y13-riz-ancien-miso.jpg
-planches: y13-riz-ancien-miso.jpg | Riz ancien sur pied et baquet de miso : p.72; y13-riz-ancien-baquets.jpg | Le miso en baquets de bois : p.71
+planches: y13-riz-ancien-miso.jpg | Riz ancien sur pied et baquet de miso : p.72; y13-riz-ancien-baquets.jpg | Le miso en baquets de bois : p.71; y24-riziere.jpg | le riz shinriki en rizière : p.72; y24-epis-riz.jpg | les épis de riz ancien : p.73
 statut: à vérifier
 resume: Le secret du miso de Spencer : un riz ancien, peu cultivé parce qu'il rend deux fois moins que le riz actuel.
-note_interne: Le manga attribue à ce riz une valeur nutritive bien supérieure et une culture sans pesticides (p.74) : non repris. Rendement moitié moindre : d'après le manga (p.74). Le miso rouge courant (aka-miso) n'est pas fait de riz rouge. Recette non testée.
-sources: Manga t.13 p.71-76 ; macaro-ni.jp 127382 (1 cuillerée à soupe de céréales par gō de riz, eau en plus : 2 fois leur poids) ; my-best.com 1072 (riz rouge : tanins, grain plus sec) ; agriknowledge.affrc.go.jp 2030833989 (notion de riz ancien)
-verification: 23/12/2026
+note_interne: Le manga attribue à ce riz une valeur nutritive bien supérieure et une culture sans pesticides (p.74) : non repris. Rendement moitié moindre : d'après le manga (p.74). Le miso rouge courant (aka-miso) n'est pas fait de riz rouge. Recette non testée. Tome 24 : la série dit le shinriki presque disparu et fragile : non repris.
+sources: Manga t.13 p.71-76 ; macaro-ni.jp 127382 (1 cuillerée à soupe de céréales par gō de riz, eau en plus : 2 fois leur poids) ; my-best.com 1072 (riz rouge : tanins, grain plus sec) ; agriknowledge.affrc.go.jp 2030833989 (notion de riz ancien) ; manga tome 24 ; https://www.pref.hiroshima.lg.jp/soshiki_file/kouhou/oldsrv/1219389138451/files/1904.pdf
+verification: 2026-12-24
 
 ## L'essentiel
 « Riz ancien » désigne au Japon des riz qui ont gardé des caractères du riz sauvage, souvent colorés. Le plus connu est le riz rouge, associé aux fêtes. Spencer en fait un miso rare pour son pain (p.72-74).
@@ -52,3 +52,6 @@ La proportion de riz rouge peut être doublée ou triplée en ajoutant à chaque
 ## Lexique
 - 古代米 (こだいまい) : riz ancien
 - 赤米 (あかまい) : riz rouge
+
+## Le riz shinriki
+Le shinriki (神力, « force divine ») est un riz japonais ancien, très cultivé à l'époque Meiji et encore employé pour le saké. Dans la série, il sert à un pain au riz (tome 24, p.72-73), sans recette.
