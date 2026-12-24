@@ -2,13 +2,22 @@ nom: Bonito tataki
 en_clair: bonito seared on the surface, raw in the centre
 resume: Bonito seared on the surface, raw in the centre.
 litteral: "pounded" bonito
-legendes:  | Searing the bonito over flame, Salting by sprinkling, Plating
+legendes:  | Searing the bonito over flame, Salting by sprinkling, Plating | Pole fishing in Tosa Bay | The bonito on the line | Bonito at the auction | Fillets seared skin side | Cutting into sticks | Sticks on ice | Dip of shoyu, sake and umeboshi | Condiments to choose | The usual tataki
 ## The essentials
 A Kōchi speciality.
 ## Technique
 Sear over a lively flame (straw), cool, slice thick; salt or ponzu, garlic, spring onion.
 ## Good to know
 Surface searing does not destroy [[anisakis|anisakis]] in the centre.
+## The volume 23 method
+- Use pole-caught bonito: net-caught flesh goes soft.
+- Sear the skin side, a few millimetres deep.
+- Cut slices of 7 to 8 mm, then sticks of 1 cm, and chill on ice.
+- Dip: raw shoyu and sake heated with an umeboshi (the alcohol evaporates).
+- Condiments to choose: grated ginger, myoga, spring onion, green shiso, garlic slivers, sudachi (small citrus).
+
+The hero criticises the usual version, doused in vinegar and soy and left to marinate, which softens the flesh. To avoid a taste of blood, he says, the best way is to bleed each fish as soon as it is caught.
+
 ## The DS game version
 The game proposes a "salt" version: a bonito fillet pierced with skewers and seared on high heat on the surface, sliced thick while still hot, salted, then patted by hand to drive in the salt, and coated with squeezed ginger juice. Another game recipe brushes the fillet with shoyu 10 min before slicing it at 3 mm (carpaccio).
 

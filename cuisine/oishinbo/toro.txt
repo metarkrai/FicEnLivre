@@ -1,0 +1,39 @@
+nom: Toro : ventre gras du thon
+japonais: トロ
+litteral: de torori, fondant
+romaji: toro
+anglais: fatty tuna belly
+francais: ventre de thon gras
+en_clair: partie grasse du thon, fondante, appréciée même des débutants
+autres_noms: 
+theme: 
+liens: poisson-blanc, honmaguro, toro-kushiyaki
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 23
+chapitre: 217
+pages: p.208-210
+episode: 
+image: t23-toro-nigiri.jpg
+planches: t23-toro-nigiri.jpg | Nigiri de thon gras : p.208; t23-toro-bloc.jpg | Le bloc de ventre gras : p.210
+statut: à vérifier
+resume: La partie grasse du ventre du thon, au goût riche et immédiat.
+note_interne: 
+sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Toro désigne le ventre du thon : ōtoro pour la zone la plus grasse, chūtoro pour la moyenne. Le manga l'oppose au poisson blanc : sa richesse se perçoit tout de suite, même par un enfant.
+
+## Technique
+En sushi ou en sashimi, en tranches coupées contre les fibres.
+
+## À savoir
+Pour le manger cru, achetez un poisson vendu pour cet usage. Le thon, grand prédateur, accumule du mercure : l'Anses recommande aux femmes enceintes ou allaitantes et aux enfants de moins de 3 ans de le limiter. Elle déconseille aussi le poisson cru pendant la grossesse et aux jeunes enfants.
+
+## Lexique
+- 大トロ (おおとろ) ventre très gras
+- 中トロ (ちゅうとろ) ventre moyennement gras

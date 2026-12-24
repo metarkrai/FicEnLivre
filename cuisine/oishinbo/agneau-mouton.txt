@@ -1,0 +1,39 @@
+nom: Agneau et mouton
+japonais: ラム・マトン
+litteral: lamb et mutton (mots anglais)
+romaji: ramu, maton
+anglais: lamb and mutton
+francais: agneau et mouton
+en_clair: ce qui distingue l'agneau du mouton et d'où vient l'odeur forte
+autres_noms: 
+theme: 
+liens: jingisukan, agneau-croute-sel, agneau-sauce-moutarde
+pays: Japon
+saveur: salé
+familles: viande
+type: ingrédient
+etiquettes: 
+tome: 23
+chapitre: 212
+pages: p.108-110
+episode: 
+image: t23-agneau-cotes.jpg
+planches: t23-agneau-cotes.jpg | Côtes d'agneau rosées : p.108; t23-agneau-moutons.jpg | Mouton et agneau : p.109; t23-agneau-carre.jpg | Carré et sa graisse : p.109; t23-agneau-chilled.jpg | Viande réfrigérée, jamais congelée : p.110
+statut: à vérifier
+resume: L'agneau a une viande douce ; l'odeur forte du mouton vient surtout de sa graisse.
+note_interne: 
+sources: 
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le manga place la limite vers 1 an, à l'arrivée des dents définitives : avant, c'est l'agneau (ramu), après, le mouton (maton). En vieillissant, la graisse prend une odeur marquée. La mauvaise réputation de la viande au Japon viendrait de l'époque où l'on élevait les moutons pour la laine et où l'on mangeait des bêtes âgées, mal conservées.
+
+## Technique
+Parez le gras pour adoucir le goût. Les côtelettes se saisissent vivement et restent rosées à cœur si la pièce est entière.
+
+## À savoir
+La viande réfrigérée (chilled), gardée autour de 1 à 2 °C sans être congelée, conserve mieux sa texture. La viande hachée ou attendrie doit être cuite à cœur.
+
+## Lexique
+- ラム agneau
+- マトン mouton

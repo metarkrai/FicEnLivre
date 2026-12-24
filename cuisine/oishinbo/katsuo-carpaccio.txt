@@ -13,11 +13,11 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, poisson cru
-tome: 73
-chapitre: 
+tome: 73, 23
+chapitre: 211
 episode: 
 image: ds-117-sq.jpg
-planches: ds-117-large.jpg |; ds-etape-0413.jpg | Assaisonner et trancher la bonite; ds-etape-0414.jpg | ; ds-etape-0415.jpg | Broyer les ingrédients; ds-etape-0416.jpg | Préparer la vinaigrette, Préparer la sauce et napper
+planches: ds-117-large.jpg |; ds-etape-0413.jpg | Assaisonner et trancher la bonite; ds-etape-0414.jpg | ; ds-etape-0415.jpg | Broyer les ingrédients; ds-etape-0416.jpg | Préparer la vinaigrette, Préparer la sauce et napper; t23-katsuo-badigeon.jpg | On badigeonne de shōyu : p.86; t23-katsuo-pate.jpg | La pâte au mortier : p.86; t23-katsuo-rosace.jpg | Tranches fines en rosace : p.85
 statut: à vérifier
 resume: Pavé de bonite mariné 10 min au shoyu, en tranches de 3 mm, pesto de shiso, câpres et basilic.
 note_interne: Fiche tirée du jeu DS (recette n°117) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
@@ -52,6 +52,9 @@ Vinaigrette française :
 
 ## Repères
 Selon le jeu DS, la recette vient du tome 73, histoire n°1 du tome, « カツオのたたき ». Au Kōchi, Yamaoka et Kaibara se retrouvent dans un restaurant ; Kaibara invite au duel sur la bonite.
+
+## La version du père (tome 23)
+Le pavé de bonite est badigeonné de shōyu, reposé un moment au froid, puis tranché très fin et disposé en rosace. Une pâte d'ail, câpres, shiso, basilic et thym, pilée à l'avance au mortier, est détendue avec une vinaigrette juste avant de napper. Le manga distingue la jeune bonite, maigre, de celle d'automne, plus grasse.
 
 ## Conseil
 Même une bonite sans gras (type hatsugatsuo) prend la richesse d'une bonite d'automne avec une sauce grasse. Ne pas mélanger la vinaigrette à l'avance : l'assaisonner juste avant de servir, une fois la bonite prête.

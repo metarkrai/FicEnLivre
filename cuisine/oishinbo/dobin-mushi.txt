@@ -1,0 +1,52 @@
+nom: Dobin-mushi : bouillon en théière
+japonais: 土瓶蒸し
+litteral: cuit à la vapeur dans une théière
+romaji: dobin mushi
+anglais: teapot-steamed broth
+francais: bouillon en théière
+en_clair: bouillon clair au matsutake et au poisson, servi dans une petite théière
+autres_noms: 
+theme: 
+liens: matsutake, hamo-kuzutataki, dashi
+pays: Japon
+saveur: salé
+familles: champignon, poisson, soupe
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 215
+pages: p.172-174
+episode: 
+image: t23-dobin-theiere.jpg
+planches: t23-dobin-theiere.jpg | La théière et le sudachi : p.172; t23-dobin-verse.jpg | On verse le bouillon : p.172; t23-dobin-interieur.jpg | Hamo et champignon dans la théière : p.174; t23-dobin-vedettes.jpg | Le hamo et le matsutake : p.174
+statut: à vérifier
+resume: Un bouillon clair d'automne au matsutake et au hamo, servi dans une petite théière avec un sudachi.
+note_interne: 
+sources: https://allabout.co.jp/gm/gc/465995/ ; https://intojapanwaraku.com/rock/gourmet-rock/1370/
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On verse d'abord le bouillon dans une petite coupe pour le boire, en le parfumant d'un trait de sudachi, puis on mange les morceaux. Le couvercle retient le parfum jusqu'à la table.
+
+## Technique
+Peu d'ingrédients et un bouillon assaisonné légèrement, pour que le champignon et le poisson s'entendent.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 1 matsutake moyen (à défaut, des champignons parfumés)
+- 100 g de hamo incisé ou de poisson blanc ferme
+- 400 ml de dashi
+- 1 cuillère à café de sauce de soja claire, 1 pincée de sel
+- 1 sudachi ou 1/2 citron vert, quelques brins de mitsuba
+
+### Étapes
+1. Essuyez le champignon avec un linge humide et coupez-le en lamelles.
+2. Coupez le poisson en petits morceaux, salez-le 10 minutes puis ébouillantez-le rapidement et égouttez.
+3. Chauffez le dashi avec le sel et la sauce de soja.
+4. Répartissez poisson et champignon dans deux petites théières ou bols à couvercle, puis versez le bouillon.
+5. Couvrez et cuisez à la vapeur 10 minutes, jusqu'à ce que le poisson soit cuit à cœur.
+6. Ajoutez le mitsuba et servez avec l'agrume.
+
+## Lexique
+- 土瓶 (どびん) théière en terre
+- 蒸し (むし) vapeur

@@ -7,17 +7,17 @@ francais: bonite mi-cuite
 en_clair: bonite saisie en surface, crue au cœur
 autres_noms: 
 theme: poisson-cru
-liens: 
+liens: umeboshi, sawachi-ryori, katsuo-carpaccio, anisakis
 pays: Japon
 saveur: salé
 familles: poisson
 type: plat
 etiquettes: 
 tome: 23
-chapitre: 
+chapitre: 211
 episode: 
 image: ds-023-sq.jpg
-planches: ds-023-large.jpg |; ds-etape-0516.jpg | Saisir la bonite à la flamme, Saler en saupoudrant, Dresser
+planches: ds-023-large.jpg |; ds-etape-0516.jpg | Saisir la bonite à la flamme, Saler en saupoudrant, Dresser; t23-katsuo-bateau.jpg | Pêche à la canne en baie de Tosa : p.70; t23-katsuo-prise.jpg | La bonite ferrée : p.70; t23-katsuo-marche.jpg | Bonites à la criée : p.78; t23-katsuo-grillee.jpg | Filets grillés côté peau : p.82; t23-katsuo-coupe.jpg | Coupe en bâtonnets : p.82; t23-katsuo-glace.jpg | Bâtonnets sur glace : p.82; t23-katsuo-sauce.jpg | Trempette shōyu, saké et umeboshi : p.83; t23-katsuo-yakumi.jpg | Les condiments au choix : p.83; t23-katsuo-courant.jpg | Le tataki courant : p.83
 statut: à vérifier
 sources: 
 resume: Bonite saisie en surface, crue au cœur.
@@ -32,6 +32,15 @@ Saisir à flamme vive (paille), refroidir, trancher épais ; sel ou ponzu, ail, 
 
 ## À savoir
 La saisie de surface ne détruit pas l'[[anisakis]] à cœur.
+
+## La méthode du tome 23
+- Bonite prise à la canne : celle du filet a la chair qui se ramollit.
+- Saisir côté peau, sur une profondeur de quelques millimètres.
+- Couper des tranches de 7 à 8 mm, puis des bâtonnets de 1 cm, et refroidir sur glace.
+- Trempette : shōyu cru et saké chauffé avec une umeboshi (l'alcool s'évapore).
+- Condiments au choix : gingembre râpé, myoga, ciboule, shiso vert, ail en lamelles, sudachi (petit agrume).
+
+Le héros critique la version courante, arrosée de vinaigre et de soja puis laissée mariner, qui ramollit la chair. Selon lui, le meilleur moyen d'éviter le goût de sang est de saigner chaque poisson dès la prise.
 
 ## Version du jeu DS
 Le jeu propose une version « au sel » : pavé de bonite piqué de brochettes et saisi à feu vif en surface, tranché épais encore chaud, salé, puis frappé à la main pour faire entrer le sel, nappé de jus de gingembre pressé. Une autre recette du jeu badigeonne le pavé de shoyu 10 min avant de le trancher à 3 mm (carpaccio).

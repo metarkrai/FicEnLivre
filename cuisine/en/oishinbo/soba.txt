@@ -2,7 +2,7 @@ nom: Soba
 en_clair: buckwheat noodles, cold or hot
 resume: Buckwheat noodles, cold or hot.
 litteral: buckwheat
-legendes: Year-end soba delivered in boxes: p.162
+legendes: Year-end soba delivered in boxes: p.162 | Buckwheat seeds | Zaru soba | Buckwheat in flower | New soba, greenish | Sack of Tasmanian buckwheat | Boiling in a big pot
 ## The essentials
 Often mixed with wheat as a binder. Recently harvested and milled buckwheat is the most fragrant.
 
@@ -15,3 +15,6 @@ See [[sobagaki]] for the recipe.
 
 ## Year-end soba (volume 15)
 On the last working day, *toshikoshi soba* are shared, noodles that "cross the year": a lucky charm that is finished even a little soft.
+
+## Soba in midsummer (volume 23)
+Buckwheat is harvested in autumn: the most fragrant is new soba (shin-soba), with a greenish tint. By summer the flour is a year old; a saying has it that not even a dog wants summer soba. The manga’s answer: grow it in the southern hemisphere, in Tasmania (about 40° south), where the seasons are reversed. The climate there is cool, with morning dew and a wide gap between day and night. The noodles are boiled in plenty of water and served cold on a tray (zaru soba).

@@ -1,0 +1,52 @@
+nom: Chou entier farci
+japonais: ロール・キャベツ
+litteral: chou roulé (de l'anglais roll cabbage)
+romaji: rōru kyabetsu
+anglais: stuffed whole cabbage
+francais: chou farci
+en_clair: chou entier farci feuille par feuille et mijoté au bouillon
+autres_noms: 
+theme: 
+liens: chawanmushi
+pays: Japon
+saveur: salé
+familles: légume, viande
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 208
+pages: p.20-21
+episode: 
+image: t23-chou-geant.jpg
+planches: t23-chou-rouleaux.jpg | Choux farcis ordinaires : p.17; t23-chou-geant.jpg | Le chou farci géant : p.20; t23-chou-couches.jpg | Les couches à la coupe : p.20; t23-chou-table.jpg | Sur la table avec le chawanmushi : p.21
+statut: à vérifier
+resume: Un chou pommé farci de viande entre ses feuilles, ficelé puis mijoté longtemps dans un bouillon.
+note_interne: 
+sources: https://delishkitchen.tv/curations/12066 ; https://www.ajinomoto.co.jp/event/otodemirurecipe/recipe/37 ; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les rouleaux de chou (roll kyabetsu) sont un plat familial très répandu au Japon. Le manga en fait une version spectaculaire : un seul chou, reconstitué avec la farce glissée entre les feuilles, qu'on coupe en parts comme un gâteau.
+
+## Technique
+Gardez les grandes feuilles extérieures, retirez le cœur (il servira à la farce ou à un autre plat), tartinez la farce feuille par feuille en reformant le chou, puis ficelez. Il mijote à couvert dans une marmite à peine plus grande que lui.
+
+## Recette simple
+### Ingrédients (pour 4 à 6 personnes)
+- 1 chou vert d'environ 1,2 kg
+- 500 g de porc et bœuf hachés
+- 1 oignon
+- 1 œuf, 40 g de chapelure, 4 cuillères à soupe de lait
+- 1 cuillère à café de sel, du poivre, de la noix de muscade
+- 1 litre de bouillon de volaille et 1 feuille de laurier
+
+### Étapes
+1. Retirez le trognon, plongez le chou dans une grande casserole d'eau bouillante et détachez les feuilles à mesure qu'elles s'assouplissent.
+2. Faites revenir l'oignon haché, laissez-le refroidir, puis pétrissez-le avec la viande, l'œuf, la chapelure trempée dans le lait et les assaisonnements.
+3. Sur un torchon propre, posez les plus grandes feuilles, puis reformez le chou en étalant une fine couche de farce entre chaque feuille.
+4. Ficelez solidement le chou et posez-le dans une marmite ajustée.
+5. Versez le bouillon avec le laurier, couvrez et laissez mijoter 90 minutes à petit feu, jusqu'à ce que la farce du centre soit cuite (au moins 75 °C à cœur pendant 1 minute).
+6. Retirez la ficelle et coupez en quartiers, arrosés de bouillon.
+
+## À savoir
+La durée de cuisson de 90 minutes est une estimation pour cette taille : vérifiez le centre avec un thermomètre.

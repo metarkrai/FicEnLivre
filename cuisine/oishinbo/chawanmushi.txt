@@ -1,0 +1,54 @@
+nom: Chawanmushi
+japonais: 茶碗蒸し
+litteral: cuit à la vapeur dans un bol
+romaji: chawan mushi
+anglais: savory egg custard
+francais: flan salé japonais
+en_clair: flan salé aux œufs et au dashi, cuit à la vapeur
+autres_noms: 
+theme: 
+liens: dashi, chou-farci-geant
+pays: Japon
+saveur: salé
+familles: œuf
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 208
+pages: p.17-21
+episode: 
+image: t23-chawan-geant.jpg
+planches: t23-chawan-tasse.jpg | Chawanmushi en tasse : p.17; t23-chawan-geant.jpg | Chawanmushi géant en marmite : p.19; t23-chawan-couvercle.jpg | On soulève le couvercle : p.19
+statut: à vérifier
+resume: Un flan salé très tendre, fait d'œuf et de bouillon, cuit à la vapeur avec ses garnitures.
+note_interne: 
+sources: https://www.maff.go.jp/j/yusyutu_kokusai/kokuchi/middle_east/japan-cuisine/ja/japan/19/index.html ; https://macaro-ni.jp/41221
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des œufs battus avec beaucoup de dashi (bouillon japonais de bonite et d'algue), filtrés puis versés sur quelques garnitures et cuits doucement à la vapeur. On le mange à la cuillère. Dans le manga, c'est un des deux plats préférés d'une jeune femme ; il revient en version géante, cuit dans une grande marmite.
+
+## Technique
+Le rapport courant est d'environ 3 volumes de bouillon pour 1 volume d'œuf. On mélange sans faire mousser, on filtre, et on cuit à petit feu : une vapeur trop forte creuse des trous dans le flan.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 1 œuf
+- 150 ml de dashi refroidi
+- 1 cuillère à café de sauce de soja claire (usukuchi)
+- 1/2 cuillère à café de mirin (vin de riz sucré)
+- 60 g de blanc ou de cuisse de poulet, en petits dés
+- 4 crevettes décortiquées et 1 champignon shiitake
+- quelques feuilles de mitsuba (herbe japonaise) ou de persil plat
+
+### Étapes
+1. Coupez le shiitake en lamelles, puis assaisonnez le poulet et les crevettes avec quelques gouttes de sauce de soja.
+2. Battez l'œuf sans le faire mousser, ajoutez le dashi, la sauce de soja et le mirin, puis passez le mélange dans une passoire fine.
+3. Répartissez les garnitures dans deux tasses, versez l'appareil et couvrez chaque tasse d'une feuille d'aluminium.
+4. Posez les tasses dans une poêle tapissée de papier absorbant, versez de l'eau jusqu'au tiers de leur hauteur et couvrez.
+5. Chauffez à feu moyen, baissez avant que l'eau ne bouille fort et comptez environ 13 minutes, jusqu'à ce que le poulet soit cuit à cœur.
+6. Ajoutez les feuilles vertes et servez chaud.
+
+## Lexique
+- 茶碗 (ちゃわん) bol à thé
+- 蒸し (むし) cuisson à la vapeur

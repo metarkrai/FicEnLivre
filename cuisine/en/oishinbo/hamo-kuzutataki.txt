@@ -1,7 +1,7 @@
 nom: Kuzu-coated hamo in broth
 en_clair: long Japanese fish, scored, dusted with kuzu starch and poached: the flesh opens like a flower
 resume: Summer in Kyoto: hamo, the long fish with a thousand small bones, finely scored then poached, in broth or with a salted plum purée.
-legendes: Flowering hamo and plum sauce: p.130 | Kuzu-dusted hamo in broth: p.130
+legendes: Flowering hamo and plum sauce: p.130 | Kuzu-dusted hamo in broth: p.130 | Flowering hamo and umeboshi sauce
 ## The essentials
 Hamo (pike conger) is an eel-shaped fish with long teeth, an emblem of summer in Kyoto. Its flesh is riddled with small bones. Scalded after scoring, it opens like a peony (botan-hamo).
 ## Technique
@@ -27,6 +27,9 @@ Hamo is rare in France. Conger does not really replace it; the recipe works with
 5. Put a piece in each bowl, pour the broth down the side, add the zest and the plum purée.
 ## Detailed recipe
 For the cold version, dip the poached pieces in iced water a few seconds, drain, and serve with the plum purée loosened with a little dashi.
+## In volume 23
+Akashi hamo is served as a “peony” (botan-hamo), refreshing in warm weather, with a salted plum sauce. It also goes into [[dobin-mushi]] with matsutake.
+
 ## Glossary
 - 鱧 (はも) hamo
 - 骨切り (ほねきり) cutting the bones

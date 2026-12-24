@@ -1,7 +1,7 @@
 nom: Bonito carpaccio
 en_clair: 3 mm slices of bonito with shiso pesto and vinaigrette
 resume: Bonito fillet marinated 10 min in shoyu, in 3 mm slices, shiso pesto, capers and basil.
-legendes:  | Seasoning and slicing the bonito |  | Grinding the ingredients | Making the vinaigrette, Making the sauce and coating
+legendes:  | Seasoning and slicing the bonito |  | Grinding the ingredients | Making the vinaigrette, Making the sauce and coating | Brushing with shoyu | The paste in the mortar | Thin slices in a rosette
 ## The essentials
 Suribachi pesto: green shiso, capers, basil, thyme, garlic.
 ## Simple recipe
@@ -26,6 +26,9 @@ French vinaigrette:
 3. Pound the pesto in the suribachi, coat with vinaigrette and pesto.
 ## Background
 According to the DS game, the recipe comes from volume 73, the 1st story of the volume, "カツオのたたき". In Kōchi, Yamaoka and Kaibara meet in a restaurant; Kaibara proposes a bonito duel.
+## The father’s version (volume 23)
+The bonito block is brushed with shoyu, rested in the cold, then sliced very thin and laid in a rosette. A paste of garlic, capers, shiso, basil and thyme, pounded ahead in a mortar, is loosened with vinaigrette just before dressing. The manga distinguishes the lean young bonito from the fattier autumn one.
+
 ## Tip
 Even a lean bonito (hatsugatsuo type) takes on the richness of an autumn bonito with a fatty sauce. Do not mix the vinaigrette in advance: season just before serving, once the bonito is ready.
 ## Glossary

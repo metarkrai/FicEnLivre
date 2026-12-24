@@ -1,8 +1,16 @@
 nom: Freshly caught squid
 en_clair: A very fresh squid is firm, clean, with no smell.
 resume: A very fresh squid is firm, clean, with no smell.
+legendes: The boat with its lamps | The line of squid jigs | Night fishing by lamplight | Alive, the squid is translucent | Removing the skin
+
 ## The essentials
 Just caught: no smell, a firm, smooth texture that does not stick to the tongue. A fresh squid has almost no strong taste. The best way according to the manga: plunge it, as soon as it is caught, into a barrel of shoyu aboard the boat (oki-zuke).
+## Night fishing (volume 23)
+The boats light up the sea with rows of lamps and let down long lines fitted with jigs (lures ringed with hooks), without bait. Alive, the squid is almost transparent; after death it turns opaque and takes on colour, a good sign of freshness.
+
+## Good to know
+Raw, even very fresh, squid can carry [[anisakis]]: freeze it first to −20 °C at the core for at least 24 hours.
+
 ## Glossary
 - イカ squid
 - 沖漬け (おきづけ) marinated at sea

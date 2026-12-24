@@ -1,0 +1,39 @@
+nom: Calmar mi-séché
+japonais: イカの生干し
+litteral: calmar séché à cru, à moitié
+romaji: ika no namaboshi
+anglais: half-dried squid
+francais: calmar mi-séché
+en_clair: calmar ouvert et brièvement séché, à griller
+autres_noms: ichiya-boshi
+theme: 
+liens: ika-frais
+pays: Japon
+saveur: salé
+familles: mollusque, céphalopode
+type: ingrédient
+etiquettes: 
+tome: 23
+chapitre: 213
+pages: p.114-121
+episode: 
+image: t23-ika-namaboshi.jpg
+planches: t23-ika-namaboshi.jpg | Calmar mi-séché : p.114; t23-ika-marchande.jpg | La marchande et sa caisse : p.114; t23-ika-claies.jpg | Séchage sur claies : p.121
+statut: à vérifier
+resume: Un calmar ouvert et séché peu de temps : plus moelleux que le calmar sec, à griller avant de manger.
+note_interne: 
+sources: 
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Entre le calmar frais et le calmar sec (surume), le namaboshi garde de l'humidité : après cuisson il est tendre et élastique, avec un goût concentré. Le manga présente celui de Hakodate, vendu par une marchande ambulante.
+
+## Technique
+On le passe sur le gril des deux côtés jusqu'à ce qu'il soit cuit à cœur, sans le dessécher, puis on le déchire en lanières. Du sel suffit ; mayonnaise et piment sont fréquents.
+
+## À savoir
+Ce produit n'est pas sec : il se garde au froid et se mange bien cuit. Le séchage maison n'est pas décrit ici, faute de durées sûres.
+
+## Lexique
+- 生干し (なまぼし) mi-séché
+- するめ calmar séché

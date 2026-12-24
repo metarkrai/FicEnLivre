@@ -1,0 +1,49 @@
+nom: Calmar mariné au shōyu (oki-zuke)
+japonais: イカの沖漬け
+litteral: calmar mariné au large
+romaji: ika no okizuke
+anglais: soy-marinated whole squid
+francais: calmar mariné au soja
+en_clair: calmar entier mariné dans la sauce de soja, mangé avec ses entrailles sur du riz
+autres_noms: 
+theme: 
+liens: anisakis, ika-frais, ika-kimo-shiokara
+pays: Japon
+saveur: salé
+familles: mollusque, céphalopode
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 213
+pages: p.130-132
+episode: 
+image: t23-ika-don.jpg
+planches: t23-ika-tonneau.jpg | Le calmar plongé dans le shōyu : p.130; t23-ika-boite.jpg | Deux jours plus tard : p.131; t23-ika-don.jpg | Sur du riz chaud : p.131; t23-ika-marine.jpg | Calmar mariné entier : p.132
+statut: à vérifier
+resume: Au large, les pêcheurs plongent le calmar vivant dans le shōyu ; à la maison, on part d'un calmar congelé.
+note_interne: 
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf ; https://delishkitchen.tv/recipes/359246564889199033
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Sur le bateau, le calmar tout juste pêché est jeté vivant dans un baquet de sauce de soja : il l'absorbe jusque dans ses entrailles. Deux jours plus tard, le manga le sert tranché sur du riz chaud.
+
+## À savoir
+Un calmar mariné n'est pas débarrassé de l'[[anisakis]] : ni le shōyu ni le sel ne le tuent. Le ver passe aussi des entrailles à la chair. Il faut congeler à −20 °C à cœur pendant au moins 24 heures avant de consommer cru. Les entrailles crues sont la partie la plus exposée : à la maison, mieux vaut les retirer.
+
+## Recette simple
+### Ingrédients (pour 3 personnes)
+- 200 g de calmar de qualité sashimi, nettoyé et préalablement congelé
+- 1 cuillère à soupe de saké
+- 2 cuillères à soupe de mirin
+- 1 cuillère à soupe de sauce de soja
+
+### Étapes
+1. Chauffez le saké et le mirin pour évaporer l'alcool, ajoutez la sauce de soja et laissez refroidir complètement.
+2. Décongelez le calmar au réfrigérateur et coupez-le en lanières.
+3. Mélangez-le à la marinade, couvrez et laissez une demi-journée au réfrigérateur.
+4. Servez sur du riz chaud et consommez le jour même.
+
+## Lexique
+- 沖 (おき) le large
+- 漬け (づけ) marinade

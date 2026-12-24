@@ -2,11 +2,16 @@ nom: Umeboshi
 en_clair: salted and dried Japanese plum
 resume: Salted and dried Japanese plum.
 litteral: dried ume plum
+legendes: Home jar and shop tubs | Two umeboshi to compare | Salted ume in the jar
+
 ## The essentials
 Fruit of the ume (close to the apricot), salted, sometimes coloured with shiso, sun-dried.
 ## Technique
 On rice, in onigiri, in ochazuke.
 ## Good to know
 Low-salt versions go mouldy more easily: keep them cold.
+## Home-made plum and shop plum (volume 23)
+The manga contrasts two products. The traditional plum holds only ume and salt: the juice (ume-su) comes out by itself, red shiso leaves give the colour, then the fruit is sun-dried at the height of summer (doyo-boshi). Many shop products are in fact pickled in a vinegary seasoning, with colourings and flavour enhancers. On the label, a short list (ume, salt, shiso) marks the traditional one.
+
 ## Details from the DS game
 Traditionally, more than 20 % of the plums' weight in salt: the flesh reaches 20 to 25 % salt, very salty. Low-salt versions have become common. Eaten in moderation, the old-time salt content is not a problem (the game's opinion).

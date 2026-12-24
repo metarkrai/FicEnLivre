@@ -1,0 +1,38 @@
+nom: Prik kee noo : petit piment thaïlandais
+japonais: プリック・キー・ヌー
+litteral: piment « crotte de souris »
+romaji: purikku kī nū
+anglais: bird's eye chili
+francais: piment oiseau
+en_clair: petit piment thaïlandais très fort
+autres_noms: 
+theme: 
+liens: jambon-chinois-miel, piment-coreen
+pays: Thaïlande
+saveur: piquant
+familles: légume, épice
+type: ingrédient
+etiquettes: 
+tome: 23
+chapitre: 209
+pages: p.42-45
+episode: 
+image: t23-prik-plat.jpg
+planches: t23-prik-plat.jpg | Les piments à croquer : p.43
+statut: à vérifier
+resume: Un piment thaïlandais minuscule et très fort, que le manga marie au jambon au miel.
+note_interne: 
+sources: 
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+En thaï, phrik khi nu : le nom compare la forme du fruit à des crottes de souris. Il est petit, mais beaucoup plus fort que les gros piments. Dans le manga, il apporte au jambon au miel une troisième sensation après le sel et le sucre : la brûlure passe, et on a envie d'en reprendre.
+
+## Technique
+On le croque entier avec la bouchée, ou on l'émince très fin. Les graines et les nervures blanches concentrent le piquant : retirez-les pour l'adoucir.
+
+## À savoir
+Manipulez-le avec des gants ou lavez-vous bien les mains ensuite, et ne touchez pas vos yeux.
+
+## Lexique
+- プリック piment (du thaï phrik)

@@ -7,18 +7,18 @@ francais:
 en_clair: poisson long japonais incisé, poudré de fécule de kuzu et poché : la chair s’ouvre en fleur
 autres_noms: 
 theme: poisson-cru
-liens: umeboshi, dashi, hon-kuzu, poisson-decoupe
+liens: umeboshi, dashi, hon-kuzu, poisson-decoupe, dobin-mushi, matsutake
 pays: Japon
 saveur: salé
 familles: poisson
 type: plat
 etiquettes: kyoto, été
-tome: 13
-chapitre: 118
+tome: 13, 23
+chapitre: 118, 215
 pages: 130-131
 episode: 
 image: t13-hamo-bol.jpg
-planches: t13-hamo-botan.jpg | Hamo en fleur et sauce à la prune : p.130; t13-hamo-bol.jpg | Hamo poudré de kuzu en bouillon : p.130
+planches: t13-hamo-botan.jpg | Hamo en fleur et sauce à la prune : p.130; t13-hamo-bol.jpg | Hamo poudré de kuzu en bouillon : p.130; t23-hamo-botan.jpg | Botan-hamo et sauce à l'umeboshi : p.171
 statut: à vérifier
 resume: L’été à Kyōto : le hamo, poisson long aux mille petites arêtes, finement incisé puis poché, en bouillon ou avec une purée de prune salée.
 note_interne: Fiche courte dans le manga (ouverture du chapitre du saba-zushi). « Morey » : le hamo est un murénésocidé ; aucun nom français usuel.
@@ -54,6 +54,9 @@ Le hamo est rare en France. Le congre ne le remplace pas vraiment ; la recette f
 
 ## Recette détaillée
 Pour la version froide, plongez les morceaux pochés dans l'eau glacée quelques secondes, égouttez, et servez avec la purée de prune détendue d'un peu de dashi.
+
+## Au tome 23
+Le hamo d'Akashi est servi en « pivoine » (botan-hamo), rafraîchissant par temps chaud, avec une sauce à la prune salée. Il entre aussi dans le [[dobin-mushi]] avec le matsutake.
 
 ## Lexique
 - 鱧 (はも) hamo

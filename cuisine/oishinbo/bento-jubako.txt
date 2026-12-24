@@ -1,0 +1,39 @@
+nom: Bentō de fête en boîtes à étages
+japonais: 重箱弁当
+litteral: boîtes empilées
+romaji: jūbako bentō
+anglais: tiered-box lunch
+francais: pique-nique en boîtes laquées
+en_clair: repas de pique-nique réparti dans des boîtes empilables, pour la fête sportive de l'école
+autres_noms: 
+theme: 
+liens: onigiri, futomaki
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 216
+pages: p.184-185
+episode: 
+image: t23-bento-jubako.jpg
+planches: t23-bento-paniers.jpg | Makizushi et onigiri : p.184; t23-bento-jubako.jpg | Les boîtes à étages : p.184
+statut: à vérifier
+resume: Le jour de la fête sportive de l'école, la famille déballe des boîtes empilées pleines de sushi et d'onigiri.
+note_interne: 
+sources: 
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Au Japon, la fête sportive de l'école (undōkai) se termine par un grand pique-nique en famille. Le manga montre des boîtes à étages (jūbako) et des paniers : sushi roulés, inari (poches de tofu frit garnies de riz), onigiri et garnitures variées.
+
+## Technique
+On range serré, une famille d'aliments par étage, avec des feuilles pour séparer. Les plats sont bien refroidis avant de fermer la boîte.
+
+## À savoir
+Par temps chaud, gardez la boîte au frais et mangez sans tarder.
+
+## Lexique
+- 重箱 (じゅうばこ) boîtes à étages
+- 弁当 (べんとう) repas à emporter

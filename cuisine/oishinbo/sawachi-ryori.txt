@@ -1,0 +1,39 @@
+nom: Sawachi ryōri : le grand plat de Tosa
+japonais: 皿鉢料理
+litteral: cuisine du grand plat
+romaji: sawachi ryōri
+anglais: Tosa sawachi banquet
+francais: grand plat de banquet
+en_clair: grand plat garni de nombreux mets, à partager lors des fêtes à Kōchi
+autres_noms: 
+theme: 
+liens: katsuo-tataki
+pays: Japon
+saveur: salé
+familles: poisson, fête
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 211
+pages: p.72
+episode: 
+image: t23-sawachi-plat.jpg
+planches: t23-sawachi-plat.jpg | Le grand plat de Tosa : p.72; t23-sawachi-table.jpg | Autour du grand plat : p.72
+statut: à vérifier
+resume: À Kōchi, les fêtes se font autour d'un immense plat garni de poissons, de crustacés et de bouchées.
+note_interne: 
+sources: 
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Dans l'ancienne province de Tosa (département de Kōchi), on reçoit avec un très grand plat de porcelaine au centre de la table : daurade entière, langoustes, sashimi, bonite saisie ([[katsuo-tataki]]), sushi et douceurs. Chacun se sert.
+
+## Technique
+La composition se construit autour d'une pièce centrale, avec des feuillages pour donner du volume. Sans grand plat japonais, un plateau de service convient.
+
+## À savoir
+Les produits crus restent au froid jusqu'au moment de servir et ne doivent pas rester longtemps sur la table.
+
+## Lexique
+- 皿鉢 (さわち) grand plat
+- 土佐 (とさ) ancien nom de Kōchi

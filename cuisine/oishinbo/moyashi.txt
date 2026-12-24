@@ -1,0 +1,51 @@
+nom: Moyashi : germes de haricot
+japonais: もやし
+litteral: de moeru, germer
+romaji: moyashi
+anglais: bean sprouts
+francais: germes de haricot (dits « germes de soja »)
+en_clair: jeunes pousses blanches de haricot, bon marché et croquantes
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume, légumineuse
+type: ingrédient
+etiquettes: 
+tome: 23
+chapitre: 216
+pages: p.179-198
+episode: 
+image: t23-moyashi-panier.jpg
+planches: t23-moyashi-germes.jpg | Les germes : p.179; t23-moyashi-panier.jpg | Équeuter un à un : p.179; t23-moyashi-soupe.jpg | Germes sautés et bouillon : p.195; t23-moyashi-verser.jpg | Les germes rejoignent la soupe : p.196; t23-moyashi-oeuf.jpg | Germes et omelette en lanières : p.197; t23-moyashi-pousse.jpg | Le haricot qui germe : p.197; t23-moyashi-equeuter.jpg | Ôter la tête et la racine : p.198
+statut: à vérifier
+resume: Des germes croquants qu'on équeute à la main puis qu'on saute très vite à feu vif.
+note_interne: 
+sources: https://www.maff.go.jp/hokkaido/anzen/kanri/seisananzen/attach/pdf/yasaieiseikanri-10.pdf ; https://tokubai.co.jp/news/articles/5506
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Dans le manga, un garçon moqué parce qu'il est maigre comme un germe découvre que ce légume peu considéré peut être excellent : retirez la tête et la racine filiforme, et tout change en bouche.
+
+## Technique
+Ôtez les deux extrémités à la main, rincez, égouttez bien, puis sautez à feu très vif le moins longtemps possible. Les germes restent croquants et ne rendent pas d'eau.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 250 g de germes de haricot mungo
+- 2 œufs
+- 1 cuillère à soupe d'huile
+- du sel et du poivre
+
+### Étapes
+1. Équeutez les germes un à un, rincez-les et séchez-les soigneusement.
+2. Faites une omelette très fine avec les œufs, bien cuite, puis coupez-la en lanières.
+3. Chauffez fortement une poêle avec l'huile, jetez-y les germes et remuez sans arrêt pendant 1 à 2 minutes, jusqu'à ce qu'ils soient chauds à cœur.
+4. Salez, poivrez, mêlez les lanières d'omelette et servez aussitôt.
+
+## Recette détaillée
+Le manga les ajoute aussi, sautés à part, dans un bouillon servi brûlant juste au moment de manger.
+
+## À savoir
+Les germes sont fragiles et peuvent porter des bactéries : gardez-les au froid, utilisez-les vite et mangez-les cuits.

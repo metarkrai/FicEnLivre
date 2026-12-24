@@ -14,12 +14,12 @@ familles: céréale
 type: plat
 etiquettes: 
 tome: 2, 15, 21, 23, 43
-chapitre: 12, 139, 197
+chapitre: 12, 139, 197, 214
 episode: 5
 image: t15-toshikoshi-boites.jpg
 statut: à vérifier
 sources: 
-planches: t15-toshikoshi-boites.jpg | Soba de fin d’année livrés en boîtes : p.162
+planches: t15-toshikoshi-boites.jpg | Soba de fin d’année livrés en boîtes : p.162; t23-soba-graines.jpg | Grains de sarrasin : p.135; t23-soba-seiro.jpg | Zaru soba : p.142; t23-soba-champ.jpg | Sarrasin en fleur : p.145; t23-soba-nouveau.jpg | Le soba nouveau, verdâtre : p.150; t23-soba-sac.jpg | Sac de sarrasin de Tasmanie : p.154; t23-soba-cuisson.jpg | Cuisson en grande marmite : p.155
 resume: Nouilles de sarrasin, froides ou chaudes.
 
 ## L'essentiel
@@ -37,3 +37,6 @@ Voir [[sobagaki]] pour la recette.
 
 ## Les soba de fin d'année (tome 15)
 Au dernier jour de travail, on partage des *toshikoshi soba*, des nouilles qui « passent l'année » : un porte-bonheur que l'on finit même un peu ramolli.
+
+## Le soba en plein été (tome 23)
+Le sarrasin se récolte à l'automne : le plus parfumé est le soba nouveau (shin-soba), d'une teinte verdâtre. En été, la farine a un an ; un dicton dit que même un chien ne veut pas du soba d'été. La solution du manga : cultiver dans l'hémisphère Sud, en Tasmanie (vers 40° de latitude sud), où les saisons sont inversées. Le climat y est frais, avec de la rosée le matin et un grand écart entre jour et nuit. Les nouilles sont cuites à grande eau et servies froides sur un panier (zaru soba).

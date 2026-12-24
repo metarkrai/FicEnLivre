@@ -1,0 +1,45 @@
+nom: Jambon de dinde et framboise : le salé-sucré
+japonais: 七面鳥のハム サンド
+litteral: sandwich de jambon de dinde
+romaji: shichimenchō no hamu sando
+anglais: turkey ham and raspberry jam sandwich
+francais: sandwich dinde et framboise
+en_clair: jambon de dinde relevé de confiture de framboise, comme les viandes aux fruits
+autres_noms: 
+theme: 
+liens: jambon-chinois-miel
+pays: Occident
+saveur: salé, sucré
+familles: volaille, fruit
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 209
+pages: p.36-37
+episode: 
+image: t23-dinde-sandwich.jpg
+planches: t23-dinde-sandwich.jpg | Sandwich jambon de dinde et framboise : p.36; t23-volaille-fruits.jpg | Volaille rôtie aux fruits cuits : p.37; t23-canard-orange.jpg | Canard sauce à l'orange : p.37
+statut: à vérifier
+resume: Un sandwich au jambon de dinde et à la confiture de framboise, et d'autres viandes servies avec des fruits.
+note_interne: 
+sources: 
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+L'héroïne est d'abord surprise : du jambon salé avec de la confiture ? Le manga rappelle que l'accord est courant en Europe et en Amérique : cailles ou pigeons rôtis avec des fruits cuits au sucre, canard à la sauce à l'orange.
+
+## Technique
+La confiture s'emploie en couche fine, comme un condiment. Une confiture peu sucrée et acidulée (framboise, airelle) fonctionne mieux qu'une gelée très douce.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 petits pains ronds
+- 120 g de jambon de dinde en tranches fines
+- 2 cuillères à soupe de confiture de framboise
+- quelques feuilles de salade
+- un peu de beurre
+
+### Étapes
+1. Coupez les pains en deux, faites-les légèrement griller et beurrez-les.
+2. Posez la salade, puis le jambon plié en plusieurs épaisseurs.
+3. Étalez la confiture sur le jambon, refermez et servez aussitôt.

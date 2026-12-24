@@ -1,0 +1,46 @@
+nom: Ika sōmen : calmar en filaments
+japonais: イカそうめん
+litteral: calmar en « vermicelles »
+romaji: ika sōmen
+anglais: squid noodles (sashimi)
+francais: sashimi de calmar en filaments
+en_clair: calmar cru coupé très fin comme des nouilles, avec gingembre et sauce
+autres_noms: 
+theme: 
+liens: anisakis, ika-frais, ika-okizuke
+pays: Japon
+saveur: salé
+familles: mollusque, céphalopode
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 213
+pages: p.129
+episode: 
+image: t23-ika-somen-bol.jpg
+planches: t23-ika-somen-coupe.jpg | Découpe en filaments : p.129; t23-ika-somen-bol.jpg | Le bol d'ika sōmen : p.129; t23-ika-somen-sauce.jpg | La sauce et le gingembre : p.129
+statut: à vérifier
+resume: Du calmar très frais taillé en longs filaments, servi avec gingembre râpé et sauce.
+note_interne: 
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Spécialité de Hakodate : le corps du calmar est découpé en lanières aussi fines que des nouilles sōmen. On verse la sauce et on aspire comme des nouilles.
+
+## Technique
+Ouvrez le corps, ôtez la peau, puis taillez dans la longueur des bandes très fines avec un couteau bien aiguisé.
+
+## À savoir
+Le calmar peut héberger l'[[anisakis]], un ver parasite. Découper finement ne suffit pas à l'écarter : congelez à −20 °C à cœur pendant au moins 24 heures avant de le manger cru, et retirez tout ver visible.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 1 corps de calmar de qualité sashimi, nettoyé et préalablement congelé
+- 1 morceau de gingembre
+- 3 cuillères à soupe de dashi et 1 de sauce de soja
+
+### Étapes
+1. Décongelez le calmar au réfrigérateur, puis retirez la peau et épongez-le.
+2. Coupez-le en lanières très fines dans le sens de la longueur et dressez-les en bol.
+3. Mélangez le dashi et la sauce de soja, ajoutez le gingembre râpé et versez au moment de manger.

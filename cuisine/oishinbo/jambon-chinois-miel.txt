@@ -1,0 +1,46 @@
+nom: Jambon chinois au miel
+japonais: 中国ハムの蜂蜜蒸し
+litteral: jambon chinois cuit à la vapeur au miel
+romaji: chūgoku hamu no hachimitsu-mushi
+anglais: honey-steamed Chinese ham
+francais: jambon au miel à la chinoise
+en_clair: tranches de jambon sec cuites à la vapeur avec du sucre et du miel
+autres_noms: 蜜汁火腿 (mizhi huotui)
+theme: 
+liens: jambon-cru, miel, prik-kee-noo
+pays: Chine
+saveur: salé, sucré
+familles: viande
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 209
+pages: p.41-45
+episode: 
+image: t23-jambon-plat.jpg
+planches: t23-jambon-plat.jpg | Le plat de jambon au miel : p.41; t23-jambon-bouchee.jpg | Jambon et piment en une bouchée : p.45
+statut: à vérifier
+resume: Un classique chinois : des tranches de jambon sec très salé, attendries à la vapeur avec du miel.
+note_interne: 
+sources: https://7zi.com/china/cuisine/zhejiang-honey-glazed-cured-ham.html ; https://www1.openrice.com/en/recipe/honey-glazed-chinese-ham/237
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le jambon sec chinois (Jinhua ou Yunnan) est très salé et parfumé. Cuit à la vapeur en tranches fines avec du miel ou du sucre candi, il devient fondant et l'accord du salé et du sucré surprend agréablement. Le manga y ajoute un troisième goût, le piquant ([[prik-kee-noo]]).
+
+## Technique
+Un premier trempage retire une partie du sel. La vapeur cuit sans dessécher ; le jus sucré obtenu sert de sauce.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 250 g de jambon sec en tranches épaisses (jambon chinois, à défaut jambon de pays)
+- 2 cuillères à soupe de miel
+- 20 g de sucre candi (ou de sucre)
+- 2 cuillères à soupe de vin de Shaoxing (vin de riz chinois)
+
+### Étapes
+1. Faites tremper les tranches dans de l'eau au réfrigérateur pendant 2 heures, puis épongez-les.
+2. Rangez-les en les faisant se chevaucher dans un plat creux supportant la vapeur.
+3. Parsemez de sucre concassé, versez le vin et couvrez le plat.
+4. Cuisez à la vapeur pendant 30 minutes, jusqu'à ce que les tranches soient tendres.
+5. Nappez de miel et servez avec de petits pains à la vapeur ou du pain de mie.

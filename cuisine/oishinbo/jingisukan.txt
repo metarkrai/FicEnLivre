@@ -1,0 +1,48 @@
+nom: Jingisukan : agneau grillé sur plaque bombée
+japonais: ジンギスカン鍋
+litteral: marmite « Gengis Khan »
+romaji: jingisukan nabe
+anglais: Genghis Khan lamb barbecue
+francais: barbecue d'agneau à la japonaise
+en_clair: agneau et légumes grillés à table sur un gril bombé, spécialité de Hokkaidō
+autres_noms: 
+theme: 
+liens: agneau-mouton
+pays: Japon
+saveur: salé
+familles: viande, légume
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 212
+pages: p.106-107
+episode: 
+image: t23-jingisukan-gril.jpg
+planches: t23-jingisukan-gril.jpg | Le gril bombé : p.106; t23-jingisukan-table.jpg | Cuisson à table : p.107
+statut: à vérifier
+resume: De l'agneau et des légumes grillés à table sur une plaque en dôme : la spécialité de Hokkaidō.
+note_interne: 
+sources: https://macaro-ni.jp/76131 ; https://delishkitchen.tv/articles/2574
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La plaque de fonte bombée et rainurée laisse le jus de la viande couler vers les légumes posés sur le bord. On trempe dans une sauce à base de soja, ou on fait mariner la viande avant, selon les régions.
+
+## Technique
+La viande sur le dôme, les légumes tout autour. On cuit par petites quantités, sans retourner sans cesse.
+
+## Recette simple
+### Ingrédients (pour 3 personnes)
+- 400 g d'agneau en tranches fines
+- 200 g de pousses de soja, 1/6 de chou, 1 oignon, 2 poivrons
+- 75 ml de sauce de soja, 50 ml de saké
+- 1/2 pomme et 1/2 oignon râpés
+- 1 gousse d'ail et un peu de gingembre râpés
+- 1 cuillère à soupe de miel, 1 de mirin, 1 de jus de citron
+
+### Étapes
+1. Portez le saké et le mirin à ébullition, puis mélangez avec tous les autres ingrédients de la sauce.
+2. Coupez les légumes en morceaux et lavez bien les pousses de soja.
+3. Huilez la plaque ou une poêle très chaude, posez la viande au centre et les légumes autour.
+4. Cuisez la viande et les légumes à point, avec des ustensiles différents pour le cru et le cuit.
+5. Trempez chaque bouchée dans la sauce servie à part.

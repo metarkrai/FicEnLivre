@@ -1,0 +1,39 @@
+nom: Poisson blanc (shiromi) : goûter les saveurs fines
+japonais: 白身魚
+litteral: poisson à chair blanche
+romaji: shiromizakana
+anglais: white fish
+francais: poisson blanc
+en_clair: daurade, turbot, bar : des saveurs discrètes qu'il faut apprendre à percevoir
+autres_noms: 
+theme: 
+liens: toro, anisakis, tako
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 23
+chapitre: 217
+pages: p.210-217
+episode: 
+image: t23-shiromi-trois.jpg
+planches: t23-shiromi-filet.jpg | Filet de poisson blanc : p.210; t23-shiromi-trois.jpg | Daurade, turbot et bar : p.214; t23-shiromi-usuzukuri.jpg | Tranches presque transparentes : p.215
+statut: à vérifier
+resume: Les poissons à chair blanche ont un goût discret, différent selon l'espèce et le morceau.
+note_interne: 
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le manga compare le gras évident du [[toro]] à la finesse de la daurade (tai), du turbot japonais (hirame) et du bar (suzuki). Chacun a son gras et son parfum, qu'on ne remarque pas en avalant vite.
+
+## Technique
+Mâchez lentement, puis expirez par le nez : le parfum remonte. Les chairs fermes se coupent en tranches presque transparentes (usuzukuri), qu'on trempe dans le ponzu (sauce soja aux agrumes).
+
+## À savoir
+Un poisson mangé cru doit être vendu pour cet usage ; les parasites, dont l'[[anisakis]], sont tués par la congélation à −20 °C à cœur pendant au moins 24 heures.
+
+## Lexique
+- 白身 (しろみ) chair blanche
+- 薄造り (うすづくり) sashimi très fin

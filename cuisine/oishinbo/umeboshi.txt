@@ -7,20 +7,22 @@ francais: prune salée
 en_clair: prune japonaise salée et séchée
 autres_noms: 
 theme: tsukemono
-liens: 
+liens: onigiri
 pays: Japon
 saveur: salé
 familles: fruit
 type: ingrédient
 etiquettes: 
 tome: 23, 35, 63
-chapitre: 
+chapitre: 210
 episode: 
-image: 
+image: t23-umeboshi-pots.jpg
 statut: à vérifier
 sources: 
 resume: Prune japonaise salée et séchée.
 conservation: se garde longtemps
+
+planches: t23-umeboshi-pots.jpg | Jarre maison et barquettes du commerce : p.63; t23-umeboshi-assiettes.jpg | Deux umeboshi à comparer : p.63; t23-umeboshi-jarre.jpg | Ume au sel dans la jarre : p.64
 
 ## L'essentiel
 Fruit de l'ume (proche de l'abricot), salé, parfois coloré au shiso, séché au soleil.
@@ -30,6 +32,9 @@ Sur le riz, en onigiri, en ochazuke.
 
 ## À savoir
 Les versions peu salées moisissent plus facilement : au froid.
+
+## La prune de maison et celle du commerce (tome 23)
+Le manga oppose deux produits. La prune traditionnelle ne contient que des ume et du sel : le jus (ume-su) sort tout seul, les feuilles de shiso rouge donnent la couleur, puis les fruits sèchent au soleil au plus chaud de l'été (doyō-boshi). Beaucoup de produits du commerce sont en réalité marinés dans un assaisonnement vinaigré, avec colorants et exhausteurs de goût. Sur l'étiquette, une liste courte (ume, sel, shiso) désigne le produit traditionnel.
 
 ## Précisions du jeu DS
 Traditionnellement, plus de 20 % du poids des prunes en sel : la chair atteint 20 à 25 % de sel, très salée. Les versions peu salées sont devenues courantes. Mangées avec modération, la teneur d'autrefois ne pose pas de problème (avis du jeu).
