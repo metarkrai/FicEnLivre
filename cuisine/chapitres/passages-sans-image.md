@@ -35,3 +35,6 @@ Passages où aucune vignette ne s’affiche. « ailleurs » : des fiches liées 
 ## Tome 18 (1988)
 
 - ch. 168 : Le thé hōjicha (焙じ茶の心) ; p. 203 ; ailleurs
+
+## Mise à jour du 24 décembre
+Vignettes ajoutées pour les ch. 129 (tome 14), 135 (tome 15) et 168 (tome 18), via `vignettes.tsv`. Restent les tomes 4, 7, 10, 11 et 12.

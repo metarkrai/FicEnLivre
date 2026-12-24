@@ -12,7 +12,7 @@ function liste(){const q=net($('dq').value.trim()),t=+$('dtome').value,l=DOSSIER
   b.append(el('h3','Dans le manga'),el('p',d.manga));
   if(d.tomes.some(x=>x>19))b.append(el('p','Au-delà du tome 19 : d’après des résumés et des sources en ligne, pages pas encore relues ici.','surnom'));
   if(d.recul)b.append(el('h3','Aujourd’hui'),el('p',d.recul));
-  const f=d.fiches.map(i=>R.get(i)).filter(Boolean),im=f.filter(r=>r.image).slice(0,3);
+  const f=d.fiches.map(i=>R.get(i)).filter(Boolean),im=[...VIGNETTES.filter(v=>v.dossier===d.id).map(v=>({id:v.fiche,image:v.src,nom:v.legende})),...f.filter(r=>r.image)].slice(0,4);
   if(im.length){const g=el('div','','images');for(const r of im){const a=el('a'),i=el('img');a.href='./#'+r.id;i.src=r.image;i.alt=r.nom;i.loading='lazy';a.append(i);g.append(a)}b.append(g)}
   if(f.length){const g=el('div','','renvois');f.forEach(r=>{const a=el('a',r.nom);a.href='./#'+r.id;g.append(a)});b.append(el('h3','Fiches liées'),g)}
   if(d.sources.length){const u=el('ul','','surnom');for(const [n,url] of d.sources){const li=el('li'),a=el('a',n);a.href=url;a.rel='noopener';a.target='_blank';li.append(a);u.append(li)}b.append(el('h3','Sources'),u)}

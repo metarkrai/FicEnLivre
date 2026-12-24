@@ -118,6 +118,18 @@ def main():
     (SITE / "donnees.js").write_text("const MANGAS=" + json.dumps(donnees, ensure_ascii=False) + ";\n", encoding="utf-8")
     for n in ("cuisine.css", "cuisine.js", "frise.js", "dossiers.js", "dossiers-donnees.js", "glossaire.js", "quiz.js", "quiz-donnees.js", "quiz.html"):
         shutil.copy(FICHES / "gabarit" / n, SITE / n)
+    # vignettes de passage (frise et dossiers) : cuisine/chapitres/vignettes.tsv
+    lignes = (FICHES / "chapitres" / "vignettes.tsv").read_text(encoding="utf-8").strip().split("\n")[1:]
+    vig = []
+    for ligne in lignes:
+        ch, fichier, fiche, legende, dossier = (ligne.split("\t") + [""])[:5]
+        src = vignette(fichier)
+        if src:
+            vig.append({"ch": int(ch), "src": src, "fiche": fiche, "legende": legende, "dossier": dossier})
+        else:
+            print("vignette absente :", fichier)
+    with (SITE / "dossiers-donnees.js").open("a", encoding="utf-8") as f:
+        f.write("const VIGNETTES=" + json.dumps(vig, ensure_ascii=False) + ";\n")
     for nom_page in ("index.html", "frise.html", "dossiers.html", "glossaire.html"):
         page = (FICHES / "gabarit" / nom_page).read_text(encoding="utf-8")
         for n in ("../assets/style.css", "cuisine.css", "donnees.js", "cuisine.js", "frise.js", "dossiers.js", "dossiers-donnees.js", "glossaire.js"):
