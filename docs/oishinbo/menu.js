@@ -1,5 +1,6 @@
 /* menu commun à toutes les pages : une rubrique par manga */
 (()=>{const nav=document.getElementById('nav');if(!nav||typeof MANGAS==='undefined')return;
+const T=typeof tr==='function'?tr:s=>s;
 const P=new URLSearchParams(location.search),page=location.pathname.split('/').pop().replace(/\.html$/,'')||'index';
 const actuel=['index','glossaire'].includes(page)?(MANGAS.find(m=>m.cle===P.get('manga'))||MANGAS[0]).cle:'oishinbo';
 nav.textContent='';
@@ -8,10 +9,10 @@ for(const m of MANGAS){const t=document.createElement('b');t.textContent=m.titre
  if(m.chapitres.length)l.push(['frise','Frise du manga','frise.html'],['dossiers','Les dossiers','dossiers.html']);
  l.push(['glossaire','Glossaire par pays','glossaire.html?manga='+m.cle]);
  if(m.cle==='oishinbo')l.push(['quiz','Quiz de cuisine','quiz.html']);
- for(const [cle,texte,href] of l){const a=document.createElement('a');a.textContent=texte;a.href=href;if(cle===page&&m.cle===actuel)a.className='on';
+ for(const [cle,texte,href] of l){const a=document.createElement('a');a.textContent=T(texte);a.href=href;if(cle===page&&m.cle===actuel)a.className='on';
   if(cle==='index'){const n=document.createElement('em');n.textContent=m.recettes.length;a.append(n)}
   a.addEventListener('click',()=>document.body.classList.remove('menu'));nav.append(a)}}
 const rail=document.getElementById('rail'),bm=document.getElementById('bmenu');if(bm)bm.onclick=()=>document.body.classList.toggle('menu');
-if(!document.getElementById('theme')){const d=document.createElement('div');d.className='pied-rail';const b=document.createElement('button');b.type='button';b.id='theme';b.textContent='◐ Thème clair / sombre';d.append(b);rail.append(d)}
+if(!document.getElementById('theme')){const d=document.createElement('div');d.className='pied-rail';const b=document.createElement('button');b.type='button';b.id='theme';b.textContent=T('◐ Thème clair / sombre');d.append(b);rail.append(d)}
 document.getElementById('theme').onclick=()=>{const r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=s?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
 })();

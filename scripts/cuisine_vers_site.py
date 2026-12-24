@@ -90,6 +90,12 @@ def planches(r):
         if src:
             liste.append({"src": src, "legende": legende})
     r["planches"] = liste
+    if r.get("en"):     # légendes anglaises : « legendes: a | b | c », dans l'ordre des planches
+        leg = [x.strip() for x in r["en"].pop("legendes", "").split("|") if x.strip()]
+        if leg and len(leg) != len(liste):
+            print(f"  légendes anglaises : {len(leg)} pour {len(liste)} images ({r['id']})")
+        for p, l in zip(liste, leg):
+            p["en"] = l
 
 def empreinte(p):
     return hashlib.sha1(p.read_bytes()).hexdigest()[:8]
@@ -116,7 +122,10 @@ def main():
         donnees.append({"cle": cle, "titre": titre, "recettes": fiches, "chapitres": table_chapitres(cle)})
         print(f"{titre} : {len(fiches)} fiches")
     (SITE / "donnees.js").write_text("const MANGAS=" + json.dumps(donnees, ensure_ascii=False) + ";\n", encoding="utf-8")
-    for n in ("menu.js", "cuisine.css", "cuisine.js", "frise.js", "dossiers.js", "dossiers-donnees.js", "glossaire.js", "quiz.js", "quiz-donnees.js"):
+    termes = FICHES / "en" / "termes.json"
+    with (SITE / "donnees.js").open("a", encoding="utf-8") as f:
+        f.write("const TERMES_EN=" + (termes.read_text(encoding="utf-8").strip() if termes.is_file() else "{}") + ";\n")
+    for n in ("langue.js", "menu.js", "cuisine.css", "cuisine.js", "frise.js", "dossiers.js", "dossiers-donnees.js", "glossaire.js", "quiz.js", "quiz-donnees.js"):
         shutil.copy(FICHES / "gabarit" / n, SITE / n)
     # vignettes de passage (frise et dossiers) : cuisine/chapitres/vignettes.tsv
     lignes = (FICHES / "chapitres" / "vignettes.tsv").read_text(encoding="utf-8").strip().split("\n")[1:]
@@ -132,7 +141,7 @@ def main():
         f.write("const VIGNETTES=" + json.dumps(vig, ensure_ascii=False) + ";\n")
     for nom_page in ("index.html", "frise.html", "dossiers.html", "glossaire.html", "quiz.html"):
         page = (FICHES / "gabarit" / nom_page).read_text(encoding="utf-8")
-        for n in ("../assets/style.css", "cuisine.css", "donnees.js", "menu.js", "cuisine.js", "frise.js", "dossiers.js", "dossiers-donnees.js", "glossaire.js"):
+        for n in ("../assets/style.css", "cuisine.css", "langue.js", "donnees.js", "menu.js", "cuisine.js", "frise.js", "dossiers.js", "dossiers-donnees.js", "glossaire.js"):
             if f'"{n}"' in page:
                 page = page.replace(f'"{n}"', f'"{n}?v={empreinte(SITE / n)}"')
         (SITE / nom_page).write_text(page, encoding="utf-8")
