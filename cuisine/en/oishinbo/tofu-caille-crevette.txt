@@ -1,0 +1,41 @@
+nom: Tofu stuffed with quail and prawns
+en_clair: small hollowed and filled tofu cubes, simmered in a clear dashi
+resume: Tofu bites filled with minced quail or with prawns and Daitokuji natto, simmered in dashi.
+legendes:  | Mincing the quail, Preparing the prawns | Simmering | Filling the tofu | Cooking the tofu | 
+## The essentials
+Two fillings: minced quail with grated daikon bound with kuzu, and chopped prawns with Daitokuji natto (fermented, salty). The tofu is hollowed, filled, then cooked at a simmer in dashi with light shoyu.
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+
+Quail filling:
+- silken tofu (kinugoshi): 1 block
+- quail meat: 20 g
+- daikon: 2 cm
+- red chilli (takanotsume): 1/2
+- kuzu starch: 1 tablespoon
+- bonito dashi: 2 cups of 200 ml
+- bonito dashi: 1/2 cup of 200 ml
+- light shoyu: 2.5 teaspoons
+
+Prawn filling:
+- silken tofu (kinugoshi): 1 block
+- shiba prawns: 20 g
+- Daitokuji natto: 1 teaspoon
+- mitsuba leaves (seri): a few
+- kuzu starch: 1 tablespoon
+- bonito dashi: 2 cups of 200 ml
+- bonito dashi: 1/2 cup of 200 ml
+
+### Steps
+1. Filling 1: simmer the quail and daikon just covered with dashi; when boiling add light shoyu and chilli, bind with kuzu.
+2. Filling 2: simmer prawns and natto in dashi, bind with kuzu.
+3. Hollow the centre of each tofu cube, fill with one of the two fillings, with a mitsuba leaf on the second.
+4. Simmer all the cubes gently in dashi with light shoyu.
+## Background
+According to the DS game, the recipe comes from volume 86, the 8th story of the volume, "新・豆腐勝負" (part one). Yamaoka announces he has perfected the ultimate tofu and presents it with dishes that make use of its softness and strength.
+## Tip
+The two [[tofu|tofu]] fillings are each bound with a light thickener. Finish by simply reheating the tofu in [[dashi|dashi]].
+## Glossary
+- 鶉 (うずら) quail
+- 葛 (くず) kuzu
+- 大徳寺納豆 (だいとくじなっとう) Daitokuji natto

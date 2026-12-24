@@ -1,0 +1,61 @@
+nom: Teas and alcoholic drinks
+en_clair: Black tea, powdered tea, bancha, matcha, pure rice sake, whisky, vodka, wines, calvados, sherry, gin, rum, soda.
+resume: Black tea, powdered tea, bancha, matcha, pure rice sake, whisky, vodka, wines, calvados, sherry, gin, rum, soda.
+## The essentials
+Notes from the game on drinks.
+## Details
+### Black tea
+Leaves picked, fermented and dried; Chinese tea reached Europe in the 17th century and became black tea in the English taste. The leaves darken by fermenting naturally; Japanese tea is heated to stop fermentation.
+
+### Konacha
+Green tea powder recovered at the end of tea processing. A very dark infusion but a clean, fresh taste; it is the "agari" of sushi bars: it refreshes the mouth and reduces fishy smell.
+
+### Bancha
+Not just a cheap tea: leaves harvested after summer, or set aside during sencha production. Originally the name of everyday tea; Kyō-bancha, Awa-bancha… depending on the region. It can be roasted in a dry pan.
+
+### Matcha
+Shaded leaves, steamed, not rolled, dried, stone-ground. The whole leaf is drunk: tannin, catechins. The best is bright green (the colour of a bush warbler).
+
+### Sake
+Two broad categories: pure rice (junmai) and with added alcohol. Pure rice sake is softer, more delicate. Ginjō and the like: highly polished rice. Junmai goes with many dishes.
+
+### Whisky
+Distilled from malt, from the Celtic word for "water of life"; Scotch is famous. Single malt (one malted barley), grain (maize, etc.), blend (mix).
+
+### Vodka
+Grain spirit from Eastern Europe, over 40°. Appeared in Russia around the 12th century; spread after the 1917 revolution when Russians exiled in Paris made it.
+
+### Red wine
+Grapes fermented with skins and pips; more tannin, so more astringent and dry; at about 18 °C.
+
+### White wine
+Pressed white grape juice alone; lighter; dry at about 10 °C, sweet at about 6 °C.
+
+### Calvados
+Cider brandy from Calvados (Normandy); aperitif, digestif, pastry. A protected designation like wine or cheese.
+
+### Sherry
+White wine from Andalusia around Jerez; only that from there bears the name. Sweet as a digestif, dry as an aperitif, chilled; also used in cooking.
+
+### Gin
+Said to be "invented by the Dutch, refined by the English, glorified by the Americans": colourless, clean, with juniper; originally a Dutch doctor's remedy.
+
+### Rum
+Fermented and distilled cane molasses, with caramel added; West Indies, widely consumed in Latin America; 40 to 50°. Used in pastry.
+
+### Hōbeop-ju (法酒)
+Korean glutinous rice liquor, with strict rules of making and tasting; taste close to sake.
+
+### Sparkling water
+Water with dissolved CO₂, artificial or natural (spring). Added to spirits, its bubbles refresh.
+
+### Salted ice
+Mixing ice and salt quickly lowers the temperature (freezing mixture). With calcium chloride, down to −55 °C; dry ice and ethanol, down to −72 °C (the game's figures).
+## Glossary
+- 紅茶 (こうちゃ) black tea
+- 粉茶 (こなちゃ) powdered tea
+- 番茶 (ばんちゃ) bancha
+- 抹茶 (まっちゃ) matcha
+- 純米酒 (じゅんまいしゅ) pure rice sake
+- ウイスキー whisky
+- ワイン wine
