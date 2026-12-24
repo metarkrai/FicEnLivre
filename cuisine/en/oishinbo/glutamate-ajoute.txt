@@ -1,0 +1,30 @@
+nom: Added glutamate in broth
+en_clair: glutamate powder that boosts the savoury taste of a broth
+resume: A clear broth with more or less added glutamate is tasted blind; a strong dose crushes the nuances.
+litteral: chemical seasoning
+autres_noms: うま味調味料, グルタミン酸ナトリウム, 味の素
+legendes: The three bowls marked イ, ロ and ハ | A bowl of clear broth close up
+## The essentials
+Monosodium glutamate is the powdered form of one of the umami tastes, also drawn from [[kombu|kombu]] seaweed and ripe vegetables. Inosinate comes from fish and meat: [[katsuobushi|katsuobushi]] holds a lot. A good [[dashi|dashi]] brings the two together. Added in too large a quantity to a clear broth, glutamate gives a full but flat taste that covers the other subtle flavours; added very little, it is barely noticed.
+## Technique
+Do the test at home, blind: prepare three bowls of the same clear broth ([[dashi|dashi]] or [[consomme|consommé]]), one with nothing, one with a barely perceptible pinch of powder, the third with a stronger dose. Mark the bowls underneath, taste each at the same temperature, with water in between, and note the order of preference before looking at the marks.
+## Simple recipe
+### Ingredients
+- 600 ml clear dashi, lukewarm
+- 1 pinch of glutamate powder
+- 3 identical bowls and something to mark them
+
+### Steps
+1. Divide the dashi equally among the three bowls.
+2. Add the pinch of powder to the second bowl and three pinches to the third, and mix well.
+3. Mark the bowls under the saucer, shuffle them and taste.
+4. Note the order of preference, then check the marks to see which you chose.
+## Detailed recipe
+The test is done with a clear broth, such as [[suppon|soft-shelled turtle]] broth or a consommé: with no fat or garnish, nothing hides the difference between bowls.
+## Background
+Glutamate was isolated from kombu in 1908 by the Japanese chemist Kikunae Ikeda, who named this taste umami.
+## Glossary
+- 化学調味料 (かがくちょうみりょう) chemical seasoning
+- 旨味 (うまみ) savoury taste
+- グルタミン酸 (グルタミンさん) glutamic acid
+- イノシン酸 (イノシンさん) inosinic acid
