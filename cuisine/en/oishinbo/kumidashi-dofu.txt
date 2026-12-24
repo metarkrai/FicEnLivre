@@ -1,0 +1,31 @@
+nom: Kumidashi-dofu: ladled tofu
+en_clair: warm tofu curds eaten in their whey
+resume: Fresh curds are ladled out before moulding and eaten warm with their sweet whey.
+litteral: “ladled-out” tofu
+autres_noms: oboro-dofu
+legendes: The curds in their whey | Ladling the curds | The whey, part of the flavour | Kumidashi on the left, pressed block on the right | Served in a lacquer bowl
+
+## The essentials
+Once [[nigari]] has curdled the soy milk, the flakes are ladled out before they are moulded and pressed. The whey around them is sweet and full of soybean aroma: a moulded tofu loses most of it.
+
+## Good to know
+Nigari does not hold on to all the flavour of the soybean: what stays in the liquid counts as much as the curd.
+
+## Simple recipe
+### Ingredients (serves 2)
+- 500 ml thick, plain soy milk without additives
+- liquid nigari, at the dose given by the maker (about 1% of the volume)
+- to serve: shoyu, bonito and kombu dashi, ponzu (soy and citrus) or sansho pepper miso
+
+### Steps
+1. Heat the soy milk to about 75 °C without boiling it.
+2. Off the heat, pour in the nigari and stir very gently 2 or 3 times.
+3. Cover and wait 10 minutes for the flakes to form.
+4. Ladle out the curds with a little whey and eat them warm with your chosen sauce.
+
+## Detailed recipe
+Making it from the dry bean is described in [[fabrication-tofu]]: stop before moulding. For a slightly firmer tofu without pressing, see [[zaru-dofu]].
+
+## Glossary
+- 汲み出す (くみだす) to ladle out
+- にがり nigari (coagulant from sea salt)

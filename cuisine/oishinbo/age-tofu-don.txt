@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, tofu
-tome: 19
-chapitre: 
+tome: 19, 22
+chapitre: 199
 episode: 
 image: ds-070-sq.jpg
-planches: ds-070-large.jpg |; ds-etape-0103.jpg | Égoutter le tofu; ds-etape-0104.jpg | Frire le tofu; ds-etape-0106.jpg | Préparer le bouillon du donburi; ds-etape-0107.jpg | ; ds-etape-0108.jpg | Finition; ds-etape-0102.jpg | 
+planches: ds-070-large.jpg |; ds-etape-0103.jpg | Égoutter le tofu; ds-etape-0104.jpg | Frire le tofu; ds-etape-0106.jpg | Préparer le bouillon du donburi; ds-etape-0107.jpg | ; ds-etape-0108.jpg | Finition; ds-etape-0102.jpg |; t22-don-presser.jpg | Presser le tofu sous un poids : p.42; t22-don-trancher.jpg | Trancher fin : p.42; t22-don-frire.jpg | Frire à l'huile d'arachide : p.42; t22-don-oeuf.jpg | Verser l'œuf battu sur le tofu au dashi : p.42; t22-don-bol.jpg | Le donburi couvert de nori : p.43
 statut: à vérifier
 resume: Tofu pressé 2 h, frit à haute température, mijoté dans un dashi sucré-salé avec œuf et mitsuba.
-note_interne: Fiche tirée du jeu DS (recette n°70) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+note_interne: Fiche tirée du jeu DS (recette n°70) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°70
 verification: 
 
@@ -47,6 +47,9 @@ Sauce don :
 2. Portez la sauce don à frémissement, mettez le tofu à feu moyen-fort.
 3. Versez l'œuf battu, à mi-cuisson le mitsuba.
 4. Servez sur le riz avec le nori ciselé.
+
+## La version du manga (tome 22)
+Le tofu est pressé sous un poids pour rester moelleux, coupé en tranches, frit à l'huile d'arachide, puis frémi dans le dashi ; on verse l'œuf battu et la mitsuba, on fait glisser sur le riz et on parsème de nori en fils. Le riz et l'œuf doivent être servis aussitôt ; pour les personnes fragiles, cuisez l'œuf entièrement.
 
 ## Repères
 Selon le jeu DS, la recette vient du tome 19, histoire n°1 du tome, « 豆腐勝負！！ » (première partie). Duel du tofu : Yamaoka et ses amis cherchent à pousser le goût du tofu à l'extrême.

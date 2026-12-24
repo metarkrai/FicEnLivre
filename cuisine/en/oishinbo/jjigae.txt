@@ -2,11 +2,14 @@ nom: Jjigae
 en_clair: spicy Korean hotpot
 resume: Spicy Korean hotpot.
 litteral: stew
-legendes:  | Cooking the white fish, Cutting the chilli and carrot | Turning the garlic into paste | Putting the radish and fish in the pot |  | Adding the ingredients and seasoning |  | Finishing | 
+legendes:  | Cooking the white fish, Cutting the chilli and carrot | Turning the garlic into paste | Putting the radish and fish in the pot |  | Adding the ingredients and seasoning |  | Finishing |  | Crushing garlic in a mortar | The white fish in chunks | Daikon first, in cold water | Dissolving gochujang through a sieve | The pot of fish and shellfish
 ## The essentials
 A base of soybean paste (doenjang) or chilli, or kimchi.
 ## Technique
 Served bubbling, with rice.
+## The manga’s version (volume 22)
+Jjigae is the Korean name for pot stews. The fish one is often made with Alaska pollock; the manga replaces it with another white fish (greenling). Garlic is crushed in a mortar. Daikon goes into cold water first; when it boils, the fish, then clams, mussels and oysters, red and green chillies, chilli powder and plenty of garlic. Gochujang is dissolved through a sieve and the pot covered. A character presents it as a morning-after dish; that is a custom, not a remedy. Fish and shellfish must be thoroughly cooked.
+
 ## The DS game version (recipe no. 82)
 The game's fish jjigae: white fish, daikon in 5 mm slices, clams, chillies, carrot, pounded garlic and chilli, gochujang; oysters next, shungiku last, off the heat.
 

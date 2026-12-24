@@ -1,7 +1,7 @@
 nom: Making tofu
 en_clair: from soybean to block
 resume: From soybean to block.
-legendes: Ground soybeans cooked with water | Antifoam, grinder and vat: to avoid | Straining the soy milk through a cloth | Pouring the nigari into the hot milk | Stirring with a stick in the vat | Pouring into the moulds | Pressing the curd | Cutting into blocks | Moulds pressed under a weight
+legendes: Ground soybeans cooked with water | Antifoam, grinder and vat: to avoid | Straining the soy milk through a cloth | Pouring the nigari into the hot milk | Stirring with a stick in the vat | Pouring into the moulds | Pressing the curd | Cutting into blocks | Moulds pressed under a weight | The soybean mash (go) | Pressing the go in a cloth | Pouring nigari into the soy milk | The curds separating | Pressing in the moulds | Unmoulding in water
 ## The essentials
 1. Soak the soybeans then grind them with water.
 2. Cook the slurry and strain: soy milk on one side, [[okara|okara]] on the other.
@@ -14,6 +14,9 @@ legendes: Ground soybeans cooked with water | Antifoam, grinder and vat: to avoi
 - Coagulation: the [[nigari|nigari]] (magnesium chloride) is poured into the hot milk while stirring gently with a stick; it sets fast, which calls for a well concentrated soy milk and skill, or the curd keeps holes.
 - Moulding and pressing: the curd is poured into cloth-lined moulds, covered, pressed under a weight until water stops running, then turned out in water and cut into blocks with a knife.
 - Tasting: still warm, without soy sauce or condiments, the tofu has a cream colour and a marked soy flavour.
+## The actions in pictures (volume 22)
+Soybeans ground with water form a mash (go); heated and then pressed in a cloth, it separates into [[okara]] and soy milk. [[nigari]] curdles the proteins; the curds are moulded, pressed and unmoulded in water. Before moulding they can be eaten as they are: [[kumidashi-dofu]].
+
 ## Technique
 The amount of [[nigari|nigari]] and the temperature set the firmness.
 ## Simple recipe

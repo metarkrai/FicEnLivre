@@ -1,0 +1,51 @@
+nom: Akogi dengaku et le livre aux cent tofus
+japonais: 阿漕田楽
+litteral: dengaku « avide »
+romaji: akogi dengaku
+anglais: akogi dengaku tofu skewers
+francais: 
+en_clair: tofu grillé, mijoté au soja, frit puis regrillé au miso
+autres_noms: Tōfu hyakuchin, 豆腐百珍
+theme: tofu
+liens: tofu, hanpen-dofu, miso
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: grillade
+tome: 22
+chapitre: 200
+pages: p.50-52
+episode: 
+image: t22-akogi-brochettes.jpg
+planches: t22-hyakuchin-livre.jpg | Le livre Tōfu hyakuchin (1782) : p.50; t22-hyakuchin-plats.jpg | Quelques plats de tofu anciens : p.50; t22-akogi-brochettes.jpg | Les brochettes au miso sur le gril : p.51
+statut: à vérifier
+resume: Une recette d'un livre de 1782 : le tofu passe par le gril, la casserole, la friture et de nouveau le gril.
+note_interne: Auteur donné par le manga : 醒狂道人何必醇 (Seikyō Dōjin Kahitsujun), Osaka, 1782. Dosage du miso reconstitué.
+sources: https://delishkitchen.tv/
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+Le Tōfu hyakuchin (« cent raretés de tofu »), publié à Osaka en 1782, et ses suites réunissent plus de 200 façons de cuisiner le tofu. Pour l'akogi dengaku, on grille brièvement le tofu, on le mijote dans la sauce soja jusqu'à réduction, on l'égoutte, on le frit à l'huile de sésame, puis on le nappe de miso et on le grille encore.
+
+## Technique
+Chaque passage ajoute une couche de goût : la grillade raffermit, le soja sale à cœur, l'huile de sésame parfume, le miso caramélise.
+
+## Recette simple
+### Ingrédients (pour 4 brochettes)
+- 300 g de tofu ferme
+- 3 cuillères à soupe de sauce soja
+- huile de sésame pour la friture légère
+- 2 cuillères à soupe de [[miso]], 1 cuillère à soupe de mirin (vin de riz doux), 1 cuillère à café de sucre
+- des piques en bambou
+
+### Étapes
+1. Pressez le tofu 30 minutes, puis coupez-le en 4 bâtonnets.
+2. Faites-les dorer légèrement sous le gril.
+3. Laissez-les quelques minutes dans la sauce soja qui réduit, en les retournant.
+4. Égouttez-les bien et faites-les frire dans un fond d'huile de sésame.
+5. Piquez-les, nappez-les du mélange miso, mirin et sucre, et repassez-les sous le gril 2 à 3 minutes.
+
+## Lexique
+- 田楽 (でんがく) brochette nappée de miso
+- 百珍 (ひゃくちん) cent raretés

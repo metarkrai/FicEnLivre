@@ -7,17 +7,17 @@ francais:
 en_clair: soja fermenté filant
 autres_noms: 
 theme: soja-fermente
-liens: natto-wara, riz-nature, paigu-douchi
+liens: natto-wara, riz-nature, paigu-douchi, oyako-dofu
 pays: Japon
 saveur: salé
 familles: soja
 type: ingrédient
 etiquettes: 
-tome: 8, 27, 48
-chapitre: 66
+tome: 8, 27, 48, 22
+chapitre: 66, 199
 episode: 63
 image: t08-natto-bols.jpg
-planches: ds-055-large.jpg |; ds-etape-0006.jpg | Mélanger le natto; ds-etape-0007.jpg | Mélanger encore le natto; ds-etape-0008.jpg | Verser le thé
+planches: ds-055-large.jpg |; ds-etape-0006.jpg | Mélanger le natto; ds-etape-0007.jpg | Mélanger encore le natto; ds-etape-0008.jpg | Verser le thé; t22-natto-fils.jpg | Les fils du nattō haché : p.35
 statut: à vérifier
 sources: chapitre 66 (tome 8) ; voir [[natto-wara]]
 resume: Soja fermenté filant.
@@ -35,6 +35,9 @@ Très riche en vitamine K : demander un avis médical sous anticoagulants.
 ## À savoir (tome 8)
 Le chapitre compare un natto de barquette en polystyrène et un natto de paille, dont l'odeur paraît plus légère ; le mode de fabrication est détaillé dans [[natto-wara]]. Pour atténuer l'odeur, le patron conseille de choisir un natto récent, de le battre longuement avec de la moutarde (karashi) et de la sauce soja. Il distingue deux familles : le natto filant du Kantō et le daitokuji natto, soja fermenté sec et salé qui ne file pas, proche du douchi chinois (voir [[paigu-douchi]]). Les explications sur l'ammoniac et la moutarde ne sont pas vérifiées (voir a-verifier).
 
+## Haché au couteau (tome 22)
+Le nattō est ici haché finement avant d'être mêlé à du tofu froid : voir [[oyako-dofu]].
+
 ## Version du jeu DS
 Le jeu bat le natto sans shoyu jusqu'à ce qu'il fasse des fils, puis ajoute un peu de shoyu quand il durcit et recommence : il devient lisse et ne file plus. On y ajoute moutarde et ciboule, puis on le pose sur du riz tiède et on verse un thé en poudre rincé (chazuke). Autre recette : natto haché très fin au couteau avec des dés de tofu et un peu de shoyu.
 
@@ -45,4 +48,3 @@ Le jeu bat le natto sans shoyu jusqu'à ce qu'il fasse des fils, puis ajoute un 
 - moutarde japonaise en pâte : selon le goût
 - thé en poudre : 1 c. à soupe
 - riz cuit : 100 g
-

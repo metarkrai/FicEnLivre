@@ -7,17 +7,17 @@ francais: ragoût coréen
 en_clair: marmite coréenne relevée
 autres_noms: 
 theme: coree
-liens: 
+liens: coree
 pays: Corée
 saveur: salé
 familles: soupe
 type: plat
 etiquettes: 
 tome: 22
-chapitre: 
+chapitre: 202
 episode: 
 image: ds-082-sq.jpg
-planches: ds-082-large.jpg |; ds-etape-1404.jpg | Cuire le poisson blanc, Couper le piment et la carotte; ds-etape-0177.jpg | Réduire l'ail en pâte; ds-etape-0178.jpg | Mettre le radis et le poisson dans la marmite; ds-etape-0179.jpg | ; ds-etape-0180.jpg | Ajouter les ingrédients et assaisonner; ds-etape-0181.jpg | ; ds-etape-0183.jpg | Finir; ds-etape-0184.jpg | 
+planches: ds-082-large.jpg |; ds-etape-1404.jpg | Cuire le poisson blanc, Couper le piment et la carotte; ds-etape-0177.jpg | Réduire l'ail en pâte; ds-etape-0178.jpg | Mettre le radis et le poisson dans la marmite; ds-etape-0179.jpg | ; ds-etape-0180.jpg | Ajouter les ingrédients et assaisonner; ds-etape-0181.jpg | ; ds-etape-0183.jpg | Finir; ds-etape-0184.jpg |; t22-ail-mortier.jpg | Écraser l'ail au mortier : p.103; t22-poisson-troncons.jpg | Le poisson blanc en tronçons : p.102; t22-daikon-dabord.jpg | Le daikon d'abord, dans l'eau froide : p.103; t22-gochujang-passoire.jpg | Délayer le gochujang à travers une passoire : p.104; t22-jjigae-marmite.jpg | La marmite de poisson et coquillages : p.104
 statut: à vérifier
 sources: 
 resume: Marmite coréenne relevée.
@@ -27,6 +27,9 @@ Base de pâte de soja (doenjang) ou de piment, ou kimchi.
 
 ## Technique
 Servi bouillonnant, avec du riz.
+
+## La version du manga (tome 22)
+Le jjigae est le nom coréen des ragoûts en marmite. Celui de poisson se fait souvent avec du colin d'Alaska ; le manga le remplace par un autre poisson blanc (ainame). L'ail est écrasé au mortier. On met d'abord le daikon dans l'eau froide ; à ébullition, le poisson, puis les palourdes, moules et huîtres, les piments rouges et verts, le piment en poudre et beaucoup d'ail. Le gochujang est délayé à travers une passoire et l'on couvre. Le personnage le présente comme un plat de lendemain de fête ; c'est une coutume, pas un remède. Poisson et coquillages doivent être bien cuits.
 
 ## Version du jeu DS (recette n°82)
 Chigae de poisson du jeu : poisson blanc, daikon en lamelles de 5 mm, palourdes, piments, carotte, ail et piment pilés, gochujang ; huîtres ensuite, shungiku en dernier feu éteint.
@@ -48,4 +51,3 @@ Selon le jeu DS, la recette vient du tome 63, histoire n°2 du tome, « 韓国�
 
 ## Conseil
 Tchigae de trois fruits de mer (poisson blanc, palourdes, huîtres) : bien cuire poisson et palourdes pour parfumer le bouillon, ajouter les huîtres à la fin pour garder leur goût. On peut finir avec des nouilles chinoises.
-

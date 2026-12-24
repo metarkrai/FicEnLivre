@@ -1,7 +1,12 @@
 nom: Korean cuisine
 en_clair: fermentation, chilli, grills, soups
 resume: Fermentation, chilli, grills, soups.
+legendes: Another jjim: with crab
+
 ## The essentials
 See [[kimchi|kimchi]], [[jjigae|jjigae]], [[samgyetang|samgyetang]], [[galbi|galbi]].
+## The main ways of cooking (volume 22)
+The manga distinguishes jjigae (pot stew, see [[jjigae]]), jjim (steaming or braising, like [[galbi-jjim-tako]], or the crab in the picture) and [[jeon]] (egg-coated, pan-fried pieces). Then come the sweets, [[yaksik]] and [[sujeonggwa]], and the vegetables: [[mul-kimchi]], [[geotjeori]].
+
 ## Background
 Chapter 84 gives shop kimchi, richer, for reference; see [[kimchi|kimchi]].

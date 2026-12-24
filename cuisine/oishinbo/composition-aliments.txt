@@ -1,0 +1,47 @@
+nom: Tables de composition des aliments
+japonais: 日本食品標準成分表
+litteral: table standard des composants des aliments japonais
+romaji: Nihon shokuhin hyōjun seibun-hyō
+anglais: Standard Tables of Food Composition in Japan
+francais: 
+en_clair: ce que disent les chiffres sur les légumes
+autres_noms: 
+theme: 
+liens: epinard-japonais
+pays: Japon
+saveur: 
+familles: légume
+type: notion
+etiquettes: 
+tome: 22
+chapitre: 198
+pages: p.19-21
+episode: 
+image: t22-epinards-crus.jpg
+planches: t22-epinards-crus.jpg | Deux bols d'épinards crus à comparer : p.17; t22-composition-titre.jpg | Les épinards au cœur de l'enquête : p.3
+statut: à vérifier
+resume: Le manga compare les valeurs des épinards et d'autres légumes entre les années 1950 et 1982.
+note_interne: Le manga attribue la baisse aux pesticides et herbicides : non établi. Les chiffres du manga n'ont pas été contrôlés sur les éditions d'origine.
+sources: https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu3/attach/1299208.htm; https://alic.go.jp/content/001237364.pdf
+verification: 2026-12-24, chiffres relevés dans le manga ; contexte vérifié en ligne
+
+## L'essentiel
+Au Japon, l'État publie des tables donnant la composition des aliments. Le manga y relève, pour 100 g d'épinards crus, une vitamine C passée de 150 mg (vers 1950) à 65 mg (1982), une vitamine A de 8000 à 1700 unités et un fer de 13 à 3,7 mg. Carotte, chou et potiron baissent aussi.
+
+## À savoir
+Le manga met la baisse sur le compte des pesticides et des désherbants. Cette cause n'est pas démontrée. Plusieurs choses ont changé entre les deux dates : les variétés cultivées (l'épinard occidental a remplacé en partie l'[[epinard-japonais|ancien épinard japonais]]), la saison de récolte, et les méthodes d'analyse. Les tables actuelles donnent même des valeurs différentes pour l'épinard d'été et celui d'hiver, plus riche en vitamine C.
+
+## Recette simple
+### Ingrédients
+- des épinards de saison (hiver), cueillis depuis peu
+
+### Étapes
+1. Choisissez des feuilles fermes, achetées le plus près possible de la récolte.
+2. Lavez-les soigneusement et préparez-les rapidement pour garder goût et vitamines.
+
+## Repères
+La comparaison sert au manga à opposer l'apparence des légumes japonais à leur goût.
+
+## Lexique
+- 食品 (しょくひん) aliment
+- 成分 (せいぶん) composant

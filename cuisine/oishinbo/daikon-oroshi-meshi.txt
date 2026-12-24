@@ -1,0 +1,48 @@
+nom: Riz au daikon râpé
+japonais: 大根おろし飯
+litteral: riz au radis blanc râpé
+romaji: daikon oroshi meshi
+anglais: grated daikon rice
+francais: 
+en_clair: radis blanc râpé sur du riz, jus bu à part
+autres_noms: 
+theme: 
+liens: daikon-frais, riz
+pays: Japon
+saveur: salé
+familles: légume, riz
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 201
+pages: p.80-81
+episode: 
+image: t22-daikon-riz.jpg
+planches: t22-daikon-raper.jpg | Râper le daikon : p.80; t22-daikon-boire.jpg | Le jus se boit directement : p.81; t22-daikon-bol-rape.jpg | Le daikon râpé égoutté, servi à part : p.81; t22-daikon-riz.jpg | Sur un bol de riz chaud : p.81; t22-daikon-shoyu.jpg | Un filet de sauce soja : p.81
+statut: à vérifier
+resume: Un bol de riz chaud avec du daikon râpé à peine égoutté et un filet de sauce soja.
+note_interne: 
+sources: https://delishkitchen.tv/
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+Le [[daikon-frais|daikon]] est râpé, laissé s'égoutter de lui-même sans le presser, puis posé sur du riz chaud avec un filet de sauce soja. Le jus se boit à part : trop mouillé, le riz perdrait la sensation des fibres râpées.
+
+## Technique
+Râper au dernier moment et laisser l'eau partir seule : les fibres gardent un peu de jus, qui sort en bouche.
+
+## Recette simple
+### Ingrédients (pour 1 personne)
+- 150 g de daikon frais
+- 1 bol de riz japonais chaud
+- 1 cuillère à café de sauce soja
+
+### Étapes
+1. Pelez le daikon et râpez-le juste avant le repas.
+2. Posez-le quelques instants dans une petite passoire au-dessus d'un bol.
+3. Déposez le daikon râpé sur le riz et versez un filet de sauce soja.
+4. Buvez le jus à part.
+
+## Lexique
+- 大根おろし (だいこんおろし) radis blanc râpé
+- 飯 (めし) riz cuit, repas

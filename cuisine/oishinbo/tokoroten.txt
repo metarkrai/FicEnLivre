@@ -1,0 +1,53 @@
+nom: Tokoroten : filaments de gelée d'algue
+japonais: ところてん
+litteral: tokoroten (étymologie incertaine)
+romaji: tokoroten
+anglais: tokoroten
+francais: 
+en_clair: gelée d'algue tengusa poussée en filaments
+autres_noms: 心太
+theme: wagashi
+liens: kanten, mitsumame
+pays: Japon
+saveur: salé
+familles: algue
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 207
+pages: p.212-220
+episode: 
+image: t22-tokoroten-mitsumame.jpg
+planches: t22-tokoroten-mitsumame.jpg | Tokoroten et mitsumame : p.218; t22-tengusa.jpg | L'algue tengusa : p.220; t22-tengusa-secher.jpg | Blanchie au soleil pendant des jours : p.220; t22-tokoroten-bouillir.jpg | Faire bouillir l'algue : p.220; t22-tokoroten-filtrer.jpg | Filtrer : p.220; t22-tokoroten-couler.jpg | Couler dans un moule et refroidir : p.220
+statut: à vérifier
+resume: De l'algue tengusa bouillie, filtrée, figée puis poussée en filaments frais.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/407345687697556662; https://macaro-ni.jp/110897
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+La tengusa, une algue rouge, est ramassée en plongée, puis arrosée et blanchie au soleil pendant des jours. On la fait bouillir, on filtre, on verse dans un moule : la gelée froide, poussée à travers une grille, donne le tokoroten. Fait directement avec l'algue, il sent bien plus la mer qu'avec du [[kanten]] sec.
+
+## Technique
+Un peu de vinaigre aide l'algue à libérer son gélifiant. Gardez un petit bouillon régulier.
+
+## Recette simple
+### Ingrédients (pour 4 à 5 personnes)
+- 25 g de tengusa séchée et blanchie
+- 1,5 litre d'eau
+- 1/2 cuillère à soupe de vinaigre
+- pour servir : sauce soja et vinaigre avec une pointe de moutarde, ou sirop de sucre noir
+
+### Étapes
+1. Frottez doucement l'algue dans l'eau, puis essorez-la.
+2. Portez-la à ébullition avec l'eau, ajoutez le vinaigre.
+3. Laissez mijoter environ 40 minutes, en surveillant le débordement.
+4. Filtrez à travers un linge et versez dans un moule.
+5. Laissez prendre, mettez au frais, puis coupez en fins bâtonnets ou poussez au presse-tokoroten.
+
+## Recette détaillée
+Gardé au réfrigérateur, dans de l'eau un peu vinaigrée renouvelée, il se conserve environ 5 jours.
+
+## Lexique
+- 天草 (てんぐさ) algue rouge gélifiante
+- 突く (つく) pousser

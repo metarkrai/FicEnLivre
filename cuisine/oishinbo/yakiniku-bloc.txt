@@ -1,0 +1,51 @@
+nom: Bœuf grillé en une pièce, façon tataki
+japonais: 日本式焼肉
+litteral: viande grillée à la japonaise
+romaji: Nihon-shiki yakiniku
+anglais: seared whole-beef yakiniku
+francais: 
+en_clair: une pièce entière de bœuf roulée sur la braise puis tranchée
+autres_noms: 
+theme: 
+liens: galbi, katsuo-tataki
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: grillade
+tome: 22
+chapitre: 205
+pages: p.170-176
+episode: 
+image: t22-bloc-tranches.jpg
+planches: t22-bloc-cru.jpg | La pièce de bœuf entière : p.171; t22-bloc-gril.jpg | Saisir d'abord les extrémités : p.171; t22-bloc-rouler.jpg | Rouler lentement sur toutes les faces : p.172; t22-bloc-tranches.jpg | Tranché : du brun au rosé : p.173
+statut: à vérifier
+resume: La réponse de Yamaoka au galbi : une pièce entière saisie lentement sur le charbon, tranchée, avec soja, gingembre et ail.
+note_interne: Le manga sert le centre rosé ; non conforme à la recommandation 75 °C / 1 min pour une cuisson à la maison.
+sources: https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-24, lu page par page ; sécurité vérifiée (MHLW) ; non testé
+
+## L'essentiel
+Pour répondre au galbi, Yamaoka grille sur le charbon une longue pièce de bœuf : d'abord les deux bouts, puis il la fait rouler lentement sur toutes ses faces. Tranchée, elle passe du brun au rosé ; on la mange avec de la sauce soja, du gingembre râpé et de fines lamelles d'ail. L'idée vient de la [[katsuo-tataki|bonite en tataki]].
+
+## Technique
+Rouler sans percer garde le jus. La pièce repose avant d'être tranchée.
+
+## À savoir
+Un centre rosé garde un risque d'intoxication. La recommandation japonaise est 75 °C à cœur pendant 1 minute ou l'équivalent : la viande n'est alors plus rosée. La version du manga ne convient pas aux personnes fragiles.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 600 g de bœuf en une pièce longue (filet ou rumsteck)
+- sauce soja, gingembre frais, 2 gousses d'ail
+
+### Étapes
+1. Sortez la viande et épongez-la.
+2. Saisissez d'abord les deux extrémités sur une grille bien chaude.
+3. Faites rouler la pièce lentement, à feu moyen, jusqu'à la cuisson voulue, en contrôlant avec une sonde.
+4. Laissez reposer 10 minutes, puis tranchez.
+5. Servez avec la sauce soja, le gingembre râpé et l'ail émincé.
+
+## Lexique
+- 焼肉 (やきにく) viande grillée
+- 炭火 (すみび) feu de charbon

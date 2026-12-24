@@ -1,0 +1,55 @@
+nom: Yaksik : riz gluant sucré aux fruits secs
+japonais: 薬食（ヤク・シク）
+litteral: nourriture-remède
+romaji: yaku shiku
+anglais: yaksik
+francais: 
+en_clair: gâteau de riz gluant aux châtaignes, jujubes et pignons
+autres_noms: 약식, yakbap
+theme: coree
+liens: coree, sujeonggwa
+pays: Corée
+saveur: sucré
+familles: riz, fruit à coque
+type: plat
+etiquettes: vapeur
+tome: 22
+chapitre: 203
+pages: p.125-126, 131, 137
+episode: 
+image: t22-yaksik-boite.jpg
+planches: t22-yaksik-ingredients.jpg | Riz gluant, sucre, fruits secs et pignons : p.125; t22-yaksik-tremper.jpg | Le riz trempé mis dans la jarre à vapeur : p.125; t22-yaksik-riz.jpg | Le riz cuit versé dans un grand bol : p.126; t22-yaksik-melanger.jpg | Ajouter les fruits et mélanger : p.126; t22-yaksik-sceller.jpg | Sceller la marmite avec de la pâte : p.126; t22-yaksik-boite.jpg | Le yaksik servi : p.131; t22-marche-fruits.jpg | Jujubes, pignons et fruits secs au marché : p.137
+statut: à vérifier
+resume: Du riz gluant cuit deux fois à la vapeur avec sucre, châtaignes, jujubes, raisins secs, pignons et huile de sésame.
+note_interne: Le manga n'emploie pas de sauce soja ; les recettes actuelles en ajoutent souvent. Sucre coréen non raffiné remplacé ici par du sucre brun.
+sources: https://www.maangchi.com/recipe/yaksik
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+Le nom signifie « nourriture-remède ». Du riz gluant est trempé 5 à 6 heures, cuit à la vapeur, mélangé avec du sucre non raffiné, des châtaignes, des jujubes, des raisins secs, des pignons et de l'huile de sésame, puis cuit une seconde fois. La douceur est modérée, le goût profond.
+
+## Technique
+On le cuit dans une jarre en terre percée (siru) posée sur une marmite d'eau (sot) ; le joint entre les deux est bouché avec une pâte de farine pour que toute la vapeur traverse le riz. Un cuit-vapeur tapissé d'un linge fait le même travail.
+
+## Recette simple
+### Ingrédients (pour 8 personnes)
+- 400 g de riz gluant (riz à mochi)
+- 14 jujubes séchés (dattes chinoises), 200 g de châtaignes cuites, 30 g de raisins secs
+- 2 cuillères à soupe de pignons
+- 60 g de sucre brun, 2 cuillères à soupe de miel
+- 1 cuillère à soupe d'huile de sésame grillé, 2 cuillères à soupe d'huile neutre
+- 2 cuillères à soupe de sauce soja (facultatif), 1/2 cuillère à café de cannelle
+
+### Étapes
+1. Rincez le riz et faites-le tremper 5 heures, puis égouttez-le.
+2. Cuisez-le à la vapeur dans un linge pendant 60 minutes, en le retournant aux deux tiers.
+3. Dénoyautez les jujubes et préparez les autres fruits.
+4. Mélangez le riz chaud avec le sucre, le miel, les huiles, l'assaisonnement et les fruits.
+5. Remettez à la vapeur 30 minutes, puis tassez dans un moule et découpez après refroidissement.
+
+## Recette détaillée
+Les parts emballées se congèlent ; réchauffez-les quelques instants avant de les servir.
+
+## Lexique
+- 薬食 (やくしょく) yaksik
+- なつめ jujube

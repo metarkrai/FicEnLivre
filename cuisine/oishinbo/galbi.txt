@@ -1,28 +1,59 @@
 nom: Galbi
-japonais: 갈비
+japonais: カルビ・クイ
 litteral: côtes
-romaji: galbi
-anglais: Korean short ribs
+romaji: karubi kui
+anglais: galbi (Korean grilled short ribs)
 francais: travers coréens
 en_clair: côtes de bœuf marinées et grillées
 autres_noms: 
 theme: coree
-liens: 
+liens: coree, yakiniku-bloc
 pays: Corée
 saveur: salé
 familles: viande
 type: plat
-etiquettes: 
+etiquettes: grillade
 tome: 22
-chapitre: 
+chapitre: 204, 205
 episode: 
-image: 
+image: t22-galbi-gril.jpg
+verification: 2026-12-24, lu page par page ; recette de base d'après koreanbapsang ; non testé
+planches: t22-boeuf-chambre.jpg | Les pièces en chambre froide : p.141; t22-galbi-marinade-bol.jpg | La marinade prête depuis la veille : p.154; t22-galbi-des.jpg | Les côtes préparées : p.160; t22-galbi-cotes.jpg | La viande autour des côtes : p.160; t22-galbi-os.jpg | Un morceau avec son os : p.161; t22-galbi-inciser.jpg | Couper le long de l'os : p.162; t22-galbi-ouvrir.jpg | Dérouler la viande : p.162; t22-galbi-ruban.jpg | La viande ouverte en une longue bande : p.162; t22-malt-riz.jpg | La farine de riz gluant dans l'eau de malt : p.163; t22-sirop-malt.jpg | Le sirop de malt : p.164; t22-meju.jpg | Boulettes de soja fermenté séché : p.164; t22-galbi-masser.jpg | Masser la viande dans la sauce : p.165; t22-galbi-gril.jpg | Sur la grille : p.166; t22-galbi-ciseaux.jpg | Couper aux ciseaux : p.167; t22-tsukedare.jpg | La sauce de table aux jus de fruits : p.167; t22-galbi-sanchu.jpg | Le paquet dans une feuille de sanchu : p.168
 statut: à vérifier
-sources: 
-resume: Côtes de bœuf marinées et grillées.
+sources: https://www.koreanbapsang.com/wprm_print/6646; https://www.mhlw.go.jp/content/000991923.pdf
+resume: Des côtes de bœuf ouvertes en bande, marinées dans une sauce douce, grillées et roulées dans une feuille.
 
 ## L'essentiel
 Marinade au soja, sucre, ail, sésame, souvent poire.
 
 ## Technique
 Découpe fine ou incisée pour que la marinade pénètre.
+
+## La version du manga (tome 22)
+Le galbi est la viande autour des côtes. Beaucoup de restaurants au Japon servent de la poitrine sans os ; le plat du manga garde l'os. On incise le long de l'os, puis on ouvre la viande en plusieurs fois pour obtenir une longue bande restée attachée à l'os. La viande choisie vient d'une bête rouge coréenne de 36 mois, maturée 2 semaines.
+
+Deux sauces :
+- la sauce à masser, sucrée avec un sirop de malt : de l'orge germée est pressée dans l'eau, on y ajoute de la farine de riz gluant, on garde tiède quelques heures puis on réduit ; viennent ensuite sauce soja, saké, poudre de pâte de soja fermentée, puis, à froid, poivre, ciboule, ail, sésame, jus de gingembre et huile de sésame ;
+- la sauce de table, légère : jus de pomme, de sudachi (agrume japonais) et de citron.
+
+La viande marine 1 journée (goût fondu) ou 15 minutes (goût de viande plus net). Grillée, elle se coupe aux ciseaux, puis s'enveloppe dans une feuille de laitue coréenne (sanchu) avec blanc de poireau émincé, ail, piment frais et gochujang. L'os se ronge à la main.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1,2 kg de côtes de bœuf coupées en travers (coupe « LA galbi »)
+- 1/2 poire asiatique ou 1 pomme, râpée ; 1/2 oignon râpé
+- 2 cuillères à soupe d'ail haché, 1 cuillère à café de gingembre
+- 120 ml de sauce soja, 120 ml d'eau
+- 3 cuillères à soupe de sucre, 2 cuillères à soupe de miel, 60 ml de mirin (vin de riz doux)
+- 2 cuillères à soupe d'huile de sésame grillé, 3 ciboules, du poivre
+- des feuilles de laitue, du gochujang (pâte de piment)
+
+### Étapes
+1. Rincez la viande pour ôter les éclats d'os et épongez-la.
+2. Mélangez tous les ingrédients de la marinade et massez-en la viande.
+3. Laissez au réfrigérateur 8 heures.
+4. Grillez à feu moyen-vif 2 à 3 minutes par face, jusqu'à ce que la viande soit cuite à cœur.
+5. Coupez aux ciseaux et servez dans les feuilles ; ne réutilisez pas la marinade crue à table.
+
+## À savoir
+La viande de bœuf se cuit à cœur (recommandation japonaise : 75 °C pendant 1 minute ou l'équivalent). Utilisez des pinces différentes pour la viande crue et la viande cuite.

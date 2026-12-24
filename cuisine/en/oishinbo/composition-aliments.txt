@@ -1,0 +1,27 @@
+nom: Food composition tables
+en_clair: what the figures say about vegetables
+resume: The manga compares the values for spinach and other vegetables between the 1950s and 1982.
+litteral: standard table of the components of Japanese foods
+autres_noms: 
+legendes: Two bowls of raw spinach to compare | Spinach at the heart of the investigation
+
+## The essentials
+Japan publishes official tables of food composition. Per 100 g of raw spinach, the manga finds vitamin C falling from 150 mg (around 1950) to 65 mg (1982), vitamin A from 8000 to 1700 units and iron from 13 to 3.7 mg. Carrots, cabbage and pumpkin drop too.
+
+## Good to know
+The manga blames pesticides and weedkillers. That cause has not been demonstrated. Several things changed between the two dates: the varieties grown (Western spinach partly replaced the [[epinard-japonais|old Japanese spinach]]), the harvest season and the methods of analysis. Current tables even give different values for summer and winter spinach, the latter richer in vitamin C.
+
+## Simple recipe
+### Ingredients
+- seasonal (winter) spinach, recently picked
+
+### Steps
+1. Choose firm leaves, bought as close to harvest as possible.
+2. Wash them carefully and prepare them quickly to keep flavour and vitamins.
+
+## Background
+The manga uses the comparison to set the looks of Japanese vegetables against their taste.
+
+## Glossary
+- 食品 (しょくひん) food
+- 成分 (せいぶん) component

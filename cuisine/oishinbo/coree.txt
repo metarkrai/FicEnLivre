@@ -6,22 +6,26 @@ francais:
 en_clair: fermentations, piment, grillades, soupes
 autres_noms: 
 theme: 
-liens: kimchi
+liens: kimchi, galbi, galbi-jjim-tako, jeon, yaksik, geotjeori, mul-kimchi, sujeonggwa, piment-coreen
 pays: Corée
 saveur: salé
 familles: cuisine
 type: thème
 etiquettes: 
 tome: 10, 22, 50
-chapitre: 84
+chapitre: 84, 202, 203
 episode: 
-image: 
+image: t22-jjim-crabe.jpg
+planches: t22-jjim-crabe.jpg | Autre chim : au crabe : p.130
 statut: à vérifier
 sources: 
 resume: Fermentations, piment, grillades, soupes.
 
 ## L'essentiel
 Voir [[kimchi]], [[jjigae]], [[samgyetang]], [[galbi]].
+
+## Les grandes manières de cuire (tome 22)
+Le manga distingue le jjigae (ragoût en marmite, voir [[jjigae]]), le jjim (cuisson à la vapeur ou à l'étuvée, comme le [[galbi-jjim-tako]], ou le crabe de l'image) et le [[jeon]] (pièces enrobées d'œuf, poêlées). Viennent ensuite les douceurs, [[yaksik]] et [[sujeonggwa]], et les légumes : [[mul-kimchi]], [[geotjeori]].
 
 ## Repères
 Le chapitre 84 donne le kimchi de boutique, plus riche, pour référence ; voir [[kimchi]].

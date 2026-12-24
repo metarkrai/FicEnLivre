@@ -1,0 +1,48 @@
+nom: Sujeonggwa : boisson au gingembre et à la cannelle
+japonais: スジョンカ
+litteral: fruits dans l'eau (coréen)
+romaji: sujonga
+anglais: cinnamon persimmon punch
+francais: 
+en_clair: infusion froide de gingembre et cannelle au kaki séché
+autres_noms: 수정과
+theme: coree
+liens: coree, yaksik
+pays: Corée
+saveur: sucré
+familles: boisson, fruit
+type: boisson
+etiquettes: 
+tome: 22
+chapitre: 203
+pages: p.132
+episode: 
+image: t22-sujeong-bol.jpg
+planches: t22-sujeong-bol.jpg | La boisson au kaki séché et pignons : p.132
+statut: à vérifier
+resume: Une boisson froide et douce de gingembre et de cannelle, avec un kaki séché, servie après le repas.
+note_interne: Quantités du manga : 1 L d'eau, 100 g de gingembre, 5 g de cannelle, sucre au goût.
+sources: https://mykoreankitchen.com/wprm_print/sujeonggwa-korean-cinnamon-punch
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+On fait cuire de fines tranches de gingembre et de la cannelle dans l'eau sucrée, on refroidit, puis on ajoute un kaki séché 1 heure avant de boire. Après un repas très épicé, sa douceur repose la bouche.
+
+## Recette simple
+### Ingrédients (pour 4 à 5 verres)
+- 1 litre d'eau
+- 100 g de gingembre frais (diminuez à 50 g pour une boisson moins piquante)
+- 5 g de bâton de cannelle
+- 80 g de sucre
+- 4 kakis séchés, des pignons
+
+### Étapes
+1. Pelez le gingembre et coupez-le en fines tranches.
+2. Faites-le frémir 40 minutes dans l'eau avec la cannelle.
+3. Filtrez, ajoutez le sucre et remuez jusqu'à dissolution.
+4. Refroidissez puis gardez au réfrigérateur.
+5. Ajoutez les kakis 1 heure avant de servir, parsemez de pignons.
+
+## Lexique
+- 水正果 (すいせいか) sujeonggwa
+- 干し柿 (ほしがき) kaki séché

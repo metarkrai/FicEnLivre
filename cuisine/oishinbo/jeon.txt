@@ -1,0 +1,49 @@
+nom: Jeon : bouchées coréennes à l'œuf
+japonais: ジョン
+litteral: frit à la poêle (coréen)
+romaji: jon
+anglais: jeon
+francais: 
+en_clair: poisson, viande ou légumes passés à l'œuf et dorés à la poêle
+autres_noms: 전, jon
+theme: coree
+liens: coree
+pays: Corée
+saveur: salé
+familles: poisson, légume
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 203
+pages: p.121, 131
+episode: 
+image: t22-jeon-plat.jpg
+planches: t22-jeon-poele.jpg | Dorer à la poêle après l'œuf : p.121; t22-jeon-plat.jpg | L'assortiment de jeon : p.131
+statut: à vérifier
+resume: Des tranches de poisson, de viande ou de légumes farinées, trempées dans l'œuf et dorées à la poêle.
+note_interne: 
+sources: https://kccuk.org.uk/en/programmes/korean-food/kcc-hansik-challenge/; https://www.foodnetwork.com/recipes/food-network-kitchen/saeng-sun-jeon-fish-jeon-11543377
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+Le jeon est l'une des grandes manières de cuisiner en Corée : du poisson, de la viande ou des légumes en petites pièces, enrobés d'œuf et cuits sur une plaque ou à la poêle. C'est un excellent accompagnement du riz.
+
+## Technique
+La farine fait tenir l'œuf. Un feu moyen dore l'enrobage sans le brûler pendant que l'intérieur cuit.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 300 g de filet de poisson blanc (cabillaud, lieu)
+- 1 courgette
+- 50 g de farine, 2 œufs
+- sel, poivre, huile
+
+### Étapes
+1. Coupez le poisson en petits morceaux plats et la courgette en rondelles d'un demi-centimètre.
+2. Salez et poivrez, puis épongez le surplus d'eau.
+3. Farinez chaque morceau, secouez, puis passez-le dans l'œuf battu.
+4. Dorez à feu moyen dans un peu d'huile, environ 3 minutes par face, jusqu'à cuisson complète du poisson.
+
+## Lexique
+- ジョン jeon (전)
+- 衣 (ころも) enrobage

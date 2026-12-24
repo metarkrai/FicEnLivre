@@ -1,0 +1,27 @@
+nom: Hanpen-dofu: steamed tofu and yam
+en_clair: firm steamed mousse of tofu and yam
+resume: Sieved tofu and grated yam, in equal amounts, then steamed.
+litteral: hanpen-style tofu
+autres_noms: 
+legendes: Hanpen-style tofu | Grated nagaimo and sieved tofu, then steamed
+
+## The essentials
+Hanpen is a light white fish paste. This version, from the book [[akogi-dengaku|Tofu hyakuchin]], imitates its softness without fish: drained, sieved [[tofu]] and grated nagaimo yam in about equal amounts, then steamed.
+
+## Simple recipe
+### Ingredients (serves 4)
+- 250 g firm tofu
+- 250 g nagaimo (Japanese yam, from Asian grocers)
+- 1 pinch of salt
+- shoyu and wasabi to serve
+
+### Steps
+1. Drain the tofu well under a weight, then push it through a sieve.
+2. Grate the peeled nagaimo (wear gloves, the sap can irritate the skin).
+3. Mix the two with the salt and pour into a small lined mould.
+4. Steam for about 15 minutes, until set.
+5. Let cool slightly, slice and serve with shoyu and wasabi.
+
+## Glossary
+- 長芋 (ながいも) Japanese yam
+- 蒸す (むす) to steam

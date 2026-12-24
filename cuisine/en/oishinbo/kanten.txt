@@ -1,8 +1,24 @@
 nom: Kanten (agar)
 en_clair: gelling agent from red seaweed
-resume: Gelling agent from red seaweed.
+resume: Seaweed jelly sold in sticks, and where it comes from: tengusa.
 litteral: cold sky
+legendes: The dried tengusa seaweed | The kanten stick
+
 ## The essentials
 A firm, clean jelly that holds at room temperature.
 ## Technique
 Must boil to dissolve. Tokoroten is its form in strands.
+
+## Where it comes from (volume 22)
+The kanten stick is made from boiled tengusa (red seaweed); the jelly is frozen then dried to drive out the water. It is convenient, but has lost some of its aroma: cooked directly, the seaweed gives a much clearer taste of the sea, see [[tokoroten]].
+
+## Simple recipe
+### Ingredients
+- 1 stick of kanten (about 8 g)
+- 500 to 600 ml water
+
+### Steps
+1. Rinse the stick and soak it in cold water until soft.
+2. Squeeze it and tear it into the pan with the water.
+3. Bring to the boil and stir until it can no longer be seen.
+4. Pour into a wetted mould and let set in the fridge.

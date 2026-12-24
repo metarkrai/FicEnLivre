@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, mijoté
-tome: 63
-chapitre: 
+tome: 63, 22
+chapitre: 203
 episode: 
 image: ds-086-sq.jpg
-planches: ds-086-large.jpg |; ds-etape-0208.jpg | Masser la poitrine de bœuf au beopju; ds-etape-0209.jpg | Laisser reposer la viande; ds-etape-0211.jpg | Couper le poulpe; ds-etape-0210.jpg | ; ds-etape-0213.jpg | Mijoter les ingrédients dans la marmite; ds-etape-0214.jpg | ; ds-etape-0215.jpg | ; ds-etape-0207.jpg | Finir avec ginkgo et châtaignes
+planches: ds-086-large.jpg |; ds-etape-0208.jpg | Masser la poitrine de bœuf au beopju; ds-etape-0209.jpg | Laisser reposer la viande; ds-etape-0211.jpg | Couper le poulpe; ds-etape-0210.jpg | ; ds-etape-0213.jpg | Mijoter les ingrédients dans la marmite; ds-etape-0214.jpg | ; ds-etape-0215.jpg | ; ds-etape-0207.jpg | Finir avec ginkgo et châtaignes; t22-galbijjim-plat.jpg | Les côtes et le poulpe mijotés : p.130; t22-galbijjim-couper.jpg | Couper la poitrine de bœuf : p.122; t22-galbijjim-alcool.jpg | Masser avec le beopju : p.122; t22-galbijjim-assaisonner.jpg | Ciboule, ail et sésame : p.123; t22-galbijjim-poulpe.jpg | Le poulpe : p.123; t22-galbijjim-tako-coupe.jpg | Le poulpe en tronçons : p.124; t22-galbijjim-ginkgo.jpg | Ginkgo et châtaignes pour finir : p.124
 statut: à vérifier
 resume: Bœuf mariné et poulpe mijotés à couvert dans la marmite ; le poulpe rend l'eau qui cuit la viande.
-note_interne: Fiche tirée du jeu DS (recette n°86) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+note_interne: Fiche tirée du jeu DS (recette n°86) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°86
 verification: 
 saison: été
@@ -55,6 +55,9 @@ Selon le jeu DS, la recette vient du tome 63, histoire n°4 du tome, « 韓国�
 
 ## Conseil
 Pour un [[tako|poulpe]] vivant très gluant, le couvrir de sel et frotter chaque tentacule à la main pour ôter la bave. Viser une cuisson à l'étuvée dans l'eau rendue par le poulpe. Une casserole mince risque de brûler : vérifier l'eau, baisser le feu ou en rajouter.
+
+## La version du manga (tome 22)
+Le secret de la famille : des tronçons de poulpe tapissent le fond de la marmite, la viande marinée est posée dessus, et l'eau rendue par le poulpe fait mijoter le tout. La viande est de la poitrine en tranches, massée avec du beopju (alcool de riz coréen proche du saké), puis soja et sucre, ciboule, ail, sésame, poivre et huile de sésame ; l'idéal est une nuit de repos. Le manga donne 1 heure à feu vif ; à la maison, gardez un feu doux après l'ébullition et surveillez le fond, en ajoutant un peu d'eau si besoin. Utilisez un poulpe préparé, pas vivant. On ajoute à la fin des noix de ginkgo grillées (quelques-unes seulement par personne, et peu pour les enfants) et des châtaignes.
 
 ## Lexique
 - 蛸 (たこ) poulpe

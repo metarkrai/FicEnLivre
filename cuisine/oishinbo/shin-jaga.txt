@@ -1,0 +1,48 @@
+nom: Pommes de terre nouvelles à l'eau salée
+japonais: 新ジャガ
+litteral: nouvelles patates
+romaji: shin jaga
+anglais: boiled new potatoes
+francais: 
+en_clair: petites pommes de terre tout juste arrachées, au sel
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: saison
+tome: 22
+chapitre: 206
+pages: p.191-198
+episode: 
+image: t22-shinjaga-titre.jpg
+planches: t22-shinjaga-titre.jpg | Les pommes de terre nouvelles : p.179; t22-shinjaga-plant.jpg | Au sortir de terre : p.194; t22-shinjaga-panier.jpg | Cuites à l'eau salée : p.195
+statut: à vérifier
+resume: Des pommes de terre nouvelles arrachées au champ, cuites à l'eau et mangées avec seulement du sel.
+note_interne: 
+sources: https://securite-alimentaire.public.lu/dam-assets/fr/publications/conseils/f-234-glycoalcaloides.pdf
+verification: 2026-12-24, lu page par page ; sécurité vérifiée en ligne ; non testé
+
+## L'essentiel
+Au champ, on arrache les pommes de terre, on les cuit aussitôt à l'eau salée et on les mange avec du sel, sans rien d'autre : la peau fine, la chair humide et le goût de terre suffisent. Cette fête simple vaut mieux, pour l'enfant du manga, qu'un banquet d'hôtel.
+
+## À savoir
+Les parties vertes, les germes et la peau abîmée contiennent des glycoalcaloïdes toxiques (solanine), que la cuisson ne détruit pas. N'utilisez pas de pommes de terre vertes ou germées, et jetez tout plat au goût amer. Ne mangez la peau que de tubercules frais et intacts.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 800 g de petites pommes de terre nouvelles
+- 1 litre et demi d'eau, 2 cuillères à café de sel
+- du sel fin pour servir
+
+### Étapes
+1. Brossez les pommes de terre sous l'eau sans les peler, écartez celles qui sont vertes ou abîmées.
+2. Couvrez-les d'eau froide salée et portez à ébullition.
+3. Laissez frémir 15 à 20 minutes, jusqu'à ce qu'un couteau entre sans résistance.
+4. Égouttez et servez chaud avec une pincée de sel.
+
+## Lexique
+- 新 (しん) nouveau
+- 塩ゆで (しおゆで) cuisson à l'eau salée

@@ -1,0 +1,46 @@
+nom: Mitsumame : cubes de gelée au sirop
+japonais: みつ豆
+litteral: haricots au sirop
+romaji: mitsumame
+anglais: mitsumame
+francais: 
+en_clair: dés de gelée d'algue au sirop de sucre noir
+autres_noms: mame-kan
+theme: wagashi
+liens: kanten, tokoroten, wagashi
+pays: Japon
+saveur: sucré
+familles: algue, dessert
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 207
+pages: p.212-220
+episode: 
+image: t22-mitsumame-bol.jpg
+planches: t22-mitsumame-bol.jpg | Dés de kanten au sirop noir : p.218
+statut: à vérifier
+resume: Des dés de kanten nappés de sirop de sucre noir, avec souvent des pois rouges salés.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/412453306644824392; https://delishkitchen.tv/articles/1291
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+Le mitsumame réunit des dés de [[kanten]], des pois rouges et un sirop, souvent avec des fruits. Dans le manga, les dés faits avec la tengusa elle-même sont servis au sirop de sucre noir : la force de l'algue tempère la rudesse du sucre.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 barre de kanten (environ 8 g) et 600 ml d'eau
+- 60 g de pois rouges secs (aka-endō), 1/4 de cuillère à café de sel
+- du kuromitsu (sirop de sucre noir)
+
+### Étapes
+1. Faites tremper les pois une nuit, puis cuisez-les jusqu'à ce qu'ils soient tendres et salez.
+2. Trempez la barre de kanten, essorez-la et déchirez-la dans l'eau.
+3. Portez à ébullition et remuez jusqu'à dissolution complète.
+4. Versez dans un plat mouillé, laissez prendre au frais et coupez en dés.
+5. Répartissez dés et pois dans des bols, arrosez de sirop.
+
+## Lexique
+- 蜜 (みつ) sirop
+- 黒蜜 (くろみつ) sirop de sucre noir

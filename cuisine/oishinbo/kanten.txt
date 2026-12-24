@@ -2,27 +2,43 @@ nom: Kanten (agar-agar)
 japonais: 寒天
 litteral: ciel froid
 romaji: kanten
-anglais: agar
+anglais: kanten (agar)
 francais: agar-agar
 en_clair: gélifiant tiré d’algues rouges
 autres_noms: 
 theme: wagashi
-liens: 
+liens: tokoroten, mitsumame
 pays: Japon
 saveur: 
 familles: algue
 type: ingrédient
 etiquettes: 
 tome: 22
-chapitre: 
+chapitre: 207
 episode: 
-image: 
+image: t22-kanten-barre.jpg
+verification: 2026-12-24, lu page par page ; dosage vérifié en ligne ; non testé
+planches: t22-kanten-barre.jpg | La barre de kanten : p.219; t22-tengusa-bol.jpg | L'algue tengusa séchée : p.219
 statut: à vérifier
-sources: 
-resume: Gélifiant tiré d’algues rouges.
+sources: https://www.rakuten.co.jp/kantenhonpo/contents/recipe/boukanten/
+resume: La gelée d'algue, vendue en barres, et son origine : la tengusa.
 
 ## L'essentiel
 Gelée ferme et nette, qui tient à température ambiante.
 
 ## Technique
 Doit bouillir pour se dissoudre. Le tokoroten en est la forme en filaments.
+
+## D'où il vient (tome 22)
+La barre de kanten est faite de tengusa (algue rouge) bouillie ; la gelée est gelée puis séchée pour en chasser l'eau. Elle est pratique, mais elle a perdu une partie de son parfum : cuite directement, l'algue donne un goût de mer bien plus net, voir [[tokoroten]].
+
+## Recette simple
+### Ingrédients
+- 1 barre de kanten (environ 8 g)
+- 500 à 600 ml d'eau
+
+### Étapes
+1. Rincez la barre et faites-la tremper dans l'eau froide jusqu'à ce qu'elle soit souple.
+2. Essorez-la, déchirez-la dans la casserole avec l'eau.
+3. Portez à ébullition et remuez jusqu'à ce qu'on ne la voie plus.
+4. Versez dans un moule mouillé et laissez prendre au frais.

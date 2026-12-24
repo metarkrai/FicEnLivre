@@ -7,20 +7,35 @@ francais:
 en_clair: tofu égoutté dans un panier
 autres_noms: 
 theme: tofu
-liens: tofu-momen, tofu-kinugoshi
+liens: tofu-momen, tofu-kinugoshi, kumidashi-dofu, fabrication-tofu
 pays: Japon
 saveur: salé
 familles: soja
 type: ingrédient
 etiquettes: 
 tome: 22
-chapitre: 
+chapitre: 201
 episode: 
-image: 
+image: t22-zaru-puiser.jpg
+verification: 2026-12-24, lu page par page ; non testé
+planches: t22-zaru-puiser.jpg | Puiser le caillé dans un panier garni d'une toile : p.85; t22-zaru-bloc.jpg | Égoutté par son propre poids : p.86
 statut: à vérifier
-sources: 
+sources: https://delishkitchen.tv/
 resume: Tofu égoutté dans un panier.
 conservation: à consommer tout de suite
 
 ## L'essentiel
 Le caillé frais est déposé dans un panier et s'égoutte seul : texture entre le soyeux et le ferme.
+
+## La version du manga (tome 22)
+Au duel du tofu, le caillé chaud est versé à la louche dans un panier garni d'une toile et s'égoutte 5 minutes par son propre poids, sans rien poser dessus. Une partie du petit-lait savoureux reste dans le tofu, plus ferme qu'un tofu soyeux et pourtant très moelleux. Sauces proposées : sauce soja, dashi de bonite et kombu, miso au poivre sansho. Très fragile, il peut se frire enveloppé dans un papier japonais fin.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- du caillé frais de [[kumidashi-dofu]] (500 ml de lait de soja et nigari)
+
+### Étapes
+1. Garnissez une petite passoire d'une toile fine humide.
+2. Déposez-y le caillé à la louche sans le briser.
+3. Laissez égoutter 5 minutes sans presser.
+4. Servez aussitôt avec la sauce choisie.

@@ -1,0 +1,54 @@
+nom: Baechu geotjeori : kimchi minute
+japonais: ベチュ・コッチョリ
+litteral: chou + salade assaisonnée sur le moment (coréen)
+romaji: bechu kotchori
+anglais: fresh napa cabbage kimchi
+francais: 
+en_clair: chou chinois pimenté, prêt en 30 minutes, sans fermentation
+autres_noms: 겉절이, geotjeori
+theme: coree
+liens: kimchi, mul-kimchi
+pays: Corée
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 203
+pages: p.128
+episode: 
+image: t22-geot-ingredients.jpg
+planches: t22-geot-ail.jpg | Écraser l'ail : p.128; t22-geot-ingredients.jpg | Chou chinois, ail, piment et sésame : p.128; t22-geot-assaisonner.jpg | Piment, vinaigre, sucre, sel, huile de sésame : p.128; t22-geot-masser.jpg | Masser sans forcer : p.128
+statut: à vérifier
+resume: Du chou chinois massé avec piment, ail, vinaigre et huile de sésame, mangé après 30 minutes.
+note_interne: 
+sources: https://koreanbapsang.com/baechu-geotjeori-fresh-kimchi
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+Un [[kimchi]] de dernière minute : chou chinois, ciboule, ail, piment en poudre et sésame grillé, avec un peu de vinaigre, de sucre, de sel et d'huile de sésame. Après 30 minutes, il se mange.
+
+## Technique
+Massez légèrement, sans écraser les feuilles. Le vinaigre et l'huile de sésame remplacent l'acidité que donnerait la fermentation.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 500 g de chou chinois
+- 2 ciboules, 1 gousse d'ail
+- 1 cuillère à soupe et demie de gochugaru (piment coréen en flocons)
+- 1 cuillère à café de vinaigre de riz, 1 cuillère à café de sucre, 1 cuillère à café de sel
+- 1 cuillère à soupe d'huile de sésame grillé, du sésame
+
+### Étapes
+1. Lavez le chou et coupez-le en morceaux d'une bouchée, puis essorez-le bien.
+2. Écrasez l'ail au mortier.
+3. Mélangez le chou avec l'ail, le piment, le vinaigre, le sucre et le sel.
+4. Ajoutez la ciboule, l'huile et le sésame, massez doucement.
+5. Laissez 30 minutes au frais avant de servir.
+
+## Recette détaillée
+Beaucoup de recettes coréennes salent d'abord le chou 40 à 60 minutes, le rincent, et ajoutent de la sauce de poisson. Gardez-le au réfrigérateur et mangez-le en quelques jours.
+
+## Lexique
+- 白菜 (はくさい) chou chinois
+- 唐辛子粉 (とうがらしこ) piment en poudre

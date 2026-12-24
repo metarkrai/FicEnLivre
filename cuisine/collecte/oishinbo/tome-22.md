@@ -1,20 +1,15 @@
-# Oishinbo, tome 22
+# Oishinbo, tome 22 (韓国食試合) — lu page par page (229 images, p.1-222), 2026-12-24
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-22/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Chapitres 198 à 207 : tables de composition des aliments ; duel du tofu (3) ; match de cuisine coréenne (4) ; pommes de terre nouvelles ; kanten.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 食品成分表の怪|Cuisine thaïe ; légumes avec ou sans pesticides (données anciennes) |
-| 豆腐勝負!!（前中後）|Oyako-dōfu, dip tofu-avocat, bol de tofu frit, hanpen-dōfu, akogi dengaku, kumidashi-dōfu, zaru-dōfu, daikon râpé ; livre ancien « Tōfu Hyakuchin » (cent recettes de tofu) |
-| 韓国食試合！（1-4）|Jjigae, cuisine familiale coréenne, yakiniku, côtes kalbi : marinade d'un jour contre 15 min ; bœuf saisi façon tataki |
-| 新ジャガの幸|Pommes de terre nouvelles à l'eau salée |
-| カンテンと恋|Tokoroten et kanten (agar-agar) |
+Fiches créées (18) : tom-yam-kung, yam-nua, composition-aliments, oyako-dofu, tofu-avocat, hanpen-dofu, akogi-dengaku, kumidashi-dofu, daikon-oroshi-meshi, jeon, yaksik, geotjeori, sujeonggwa, piment-coreen, yakiniku-bloc, shin-jaga, tokoroten, mitsumame.
+Complétées (10) : galbi, galbi-jjim-tako, jjigae, mul-kimchi, zaru-dofu, fabrication-tofu, natto, age-tofu-don, kanten, coree.
+110 vignettes t22-*.
 
-## Contexte ajouté (connaissances de Claude, à vérifier)
-- Tōfu Hyakuchin : recueil publié en 1782.
-- Zaru-dōfu : tofu égoutté dans un panier ; kumidashi : tofu puisé avant pressage.
-
-## Notes internes
-- Comparaisons nutritionnelles bio/conventionnel : à vérifier.
+À noter :
+- Recettes non testées ; quantités en partie reconstituées (voir `sources`/`verification`).
+- Tables de composition : la cause avancée par le manga (pesticides) n'est pas démontrée ; chiffres relevés dans le manga, non contrôlés sur les éditions d'origine.
+- yakiniku-bloc et yam nua : centre rosé non conforme à 75 °C / 1 min, signalé dans les fiches.
+- galbi-jjim au poulpe : « 1 heure à feu vif » remplacé par feu doux surveillé.
+- Non retenu : intrigue (police, étudiant thaï, travail forcé, faillite, fiançailles), pêche au tengusa hors geste de cuisine, écrevisses (gag final).
+- Colonne « episode » des chapitres 198-207 laissée vide. Page dossiers non modifiée.

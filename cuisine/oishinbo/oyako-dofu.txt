@@ -1,0 +1,48 @@
+nom: Oyako-dōfu : tofu et nattō
+japonais: 親子豆腐
+litteral: tofu « parent et enfant »
+romaji: oyako dōfu
+anglais: tofu with natto
+francais: 
+en_clair: tofu froid sous du nattō haché
+autres_noms: 
+theme: tofu
+liens: natto, tofu
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: fermentation
+tome: 22
+chapitre: 199
+pages: p.34-37
+episode: 
+image: t22-oyako-bol.jpg
+planches: t22-natto-hache.jpg | Hacher le nattō au couteau : p.35; t22-oyako-pose.jpg | Le nattō sur le cube de tofu : p.35; t22-oyako-bol.jpg | Le tout mélangé d'un coup : p.35; t22-oyako-tofu.jpg | Le tofu et les condiments : p.34
+statut: à vérifier
+resume: Du nattō haché fin posé sur un cube de tofu froid, mélangé d'un coup avec de la sauce soja.
+note_interne: Plat présenté comme tiré d'un rakugo ; le nom joue sur le soja, « parent » (nattō fait du grain) et « enfant » (tofu).
+sources: https://www.mhlw.go.jp/
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+Le [[natto|nattō]] (soja fermenté) est haché au couteau, posé sur un cube de [[tofu]] froid, puis le tout est mélangé vigoureusement. Un filet de sauce soja, encore un tour de baguettes : l'aspect est peu engageant, le goût convainc, surtout avec du riz.
+
+## Technique
+Hacher le nattō libère ses fils et lui donne une texture plus fine, qui enrobe le tofu écrasé.
+
+## Recette simple
+### Ingrédients (pour 1 personne)
+- 1 portion de nattō (40 à 50 g)
+- 150 g de tofu, bien froid
+- 1 cuillère à café de sauce soja
+
+### Étapes
+1. Posez le nattō sur une planche et hachez-le finement au couteau.
+2. Coupez le tofu en gros cube et posez-le dans un bol.
+3. Déposez le nattō dessus et mélangez vigoureusement avec les baguettes.
+4. Ajoutez la sauce soja, mélangez encore et mangez aussitôt, seul ou sur du riz.
+
+## Lexique
+- 親子 (おやこ) parent et enfant
+- 奴 (やっこ) tofu froid en cube

@@ -1,0 +1,48 @@
+nom: Trempette tofu et avocat
+japonais: 豆腐とアボカドのディップ
+litteral: trempette de tofu et avocat
+romaji: tōfu to abokado no dippu
+anglais: tofu avocado dip
+francais: 
+en_clair: avocat écrasé et tofu tamisé
+autres_noms: 
+theme: tofu
+liens: tofu
+pays: Japon
+saveur: salé
+familles: soja, légume
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 199
+pages: p.40-41
+episode: 
+image: t22-dip-coupe.jpg
+planches: t22-avocat-ecraser.jpg | Écraser la chair d'avocat : p.40; t22-tofu-tamis.jpg | Passer le tofu au tamis : p.40; t22-dip-assaisonner.jpg | Poivre et oignon haché : p.41; t22-dip-coupe.jpg | La trempette en coupe, avec des crackers : p.41
+statut: à vérifier
+resume: De l'avocat écrasé et du tofu égoutté puis tamisé, servis en coupe avec des crackers.
+note_interne: Le jus de citron est un ajout, absent du manga.
+sources: https://delishkitchen.tv/
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+L'avocat est écrasé, le [[tofu]] égoutté passé au tamis, puis les deux sont mêlés avec du sel, du poivre et un peu d'oignon haché. Le tofu allège le gras de l'avocat, et l'avocat ôte au tofu sa sécheresse.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 avocat mûr
+- 150 g de tofu ferme
+- 2 cuillères à soupe d'oignon haché très fin
+- 1/4 de cuillère à café de sel, du poivre du moulin
+- 1 cuillère à café de jus de citron (ajouté ici, pour la couleur)
+- des crackers
+
+### Étapes
+1. Enveloppez le tofu dans un linge et posez une assiette dessus pendant 20 minutes.
+2. Écrasez la chair de l'avocat dans un bol avec le citron.
+3. Passez le tofu à travers un tamis et mélangez-le à l'avocat.
+4. Ajoutez l'oignon, le sel et le poivre.
+5. Servez en coupes, avec des crackers pour puiser.
+
+## Lexique
+- 裏ごし (うらごし) passage au tamis

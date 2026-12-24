@@ -1,0 +1,56 @@
+nom: Tom yam kung aux boulettes de crevettes
+japonais: トム・ヤム・クーン
+litteral: bouillir + mélanger + crevette (thaï)
+romaji: tomu yamu kūn
+anglais: tom yum kung
+francais: 
+en_clair: soupe thaïe aux crevettes
+autres_noms: 
+theme: 
+liens: yam-nua, tofu
+pays: Thaïlande
+saveur: salé
+familles: crustacé, soupe
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 198
+pages: p.10-11
+episode: 
+image: t22-tomyam-bol.jpg
+planches: t22-tomyam-bol.jpg | La soupe aux boulettes de crevettes : p.10; t22-tomyam-ajouts.jpg | Ajout des boulettes et du tofu hors du feu : p.11; t22-coriandre.jpg | Coriandre fraîche : p.11
+statut: à vérifier
+resume: Une soupe thaïe douce et parfumée, avec des boulettes de crevettes, des shiitake et du tofu.
+note_interne: Le manga donne une version douce, sans piment ni citronnelle ; la recette thaïe courante est acide et pimentée. Orthographe thaïe usuelle : tom yam kung.
+sources: https://allabout.co.jp/gm/gc/412817/
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+Dans le restaurant thaïlandais du manga, la soupe est faite de boulettes de crevettes pochées dans un bouillon de poulet relevé de nuoc-mâm, avec des shiitake, de l'oignon, du tofu et des feuilles de coriandre. Elle est servie douce : elle surprend ceux qui attendaient un plat brûlant.
+
+## À savoir
+La tom yam kung la plus connue en Thaïlande est acide et pimentée : citronnelle, feuilles de combava, galanga, jus de citron vert et piment. Le nuoc-mâm (nam pla en thaï) est une sauce de poisson salée.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 200 g de chair de crevette crue décortiquée
+- 1 petite gousse d'ail, 1 cuillère à soupe de tiges de coriandre hachées, du poivre
+- 1 cuillère à soupe d'œuf battu (pour lier)
+- 600 ml de bouillon de poulet
+- 1 cuillère à soupe de nuoc-mâm (sauce de poisson)
+- 4 shiitake (champignons japonais), 1/4 d'oignon, 150 g de tofu soyeux
+- des feuilles de coriandre
+
+### Étapes
+1. Hachez finement les crevettes avec l'ail, la coriandre et le poivre, ajoutez l'œuf et malaxez longuement.
+2. Formez de petites boulettes et pochez-les dans de l'eau bouillante jusqu'à ce qu'elles soient cuites à cœur, environ 3 minutes.
+3. Portez le bouillon à ébullition avec le nuoc-mâm, ajoutez les shiitake émincés et les boulettes, laissez frémir 5 minutes.
+4. Retirez du feu, ajoutez l'oignon en fines lamelles et le tofu en dés.
+5. Parsemez de feuilles de coriandre et servez aussitôt.
+
+## Recette détaillée
+Pour une version plus proche de la Thaïlande, faites d'abord infuser dans le bouillon de la citronnelle écrasée, des feuilles de combava et du galanga, puis ajoutez du jus de citron vert et du piment hors du feu.
+
+## Lexique
+- ニョクマム nuoc-mâm (sauce de poisson)
+- 団子 (だんご) boulette

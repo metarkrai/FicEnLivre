@@ -1,0 +1,51 @@
+nom: Kumidashi-dōfu : tofu puisé
+japonais: 汲み出し豆腐
+litteral: tofu « puisé »
+romaji: kumidashi dōfu
+anglais: ladled tofu
+francais: 
+en_clair: caillé de tofu chaud, mangé dans son petit-lait
+autres_noms: oboro-dōfu
+theme: tofu
+liens: fabrication-tofu, zaru-dofu, nigari, tofu
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 201
+pages: p.66-73, 83
+episode: 
+image: t22-kumidashi-bol.jpg
+planches: t22-kumidashi-cuve.jpg | Le caillé dans son petit-lait : p.68; t22-kumidashi-louche.jpg | Puiser le caillé à la louche : p.70; t22-petit-lait.jpg | Le petit-lait, part du goût : p.71; t22-comparer.jpg | Kumidashi à gauche, bloc pressé à droite : p.73; t22-kumidashi-bol.jpg | Servi en bol laqué : p.83
+statut: à vérifier
+resume: Le caillé frais est puisé à la louche avant le moulage et mangé chaud, avec son petit-lait sucré.
+note_interne: 
+sources: https://delishkitchen.tv/
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+Quand le [[nigari]] a fait cailler le lait de soja, on puise les flocons avant de les mouler et de les presser. Le petit-lait qui les entoure est sucré et plein de parfum de soja : un tofu moulé en perd la plus grande partie.
+
+## À savoir
+Le nigari ne retient pas tout le goût du soja : ce qui reste dans le liquide compte autant que le caillé.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 500 ml de lait de soja épais, nature, sans additif
+- du nigari liquide, à la dose indiquée par le fabricant (environ 1 % du volume)
+- pour servir : sauce soja, dashi de bonite et kombu, ponzu (soja et agrumes) ou miso au poivre sansho
+
+### Étapes
+1. Chauffez le lait de soja vers 75 °C sans le faire bouillir.
+2. Hors du feu, versez le nigari et remuez très doucement 2 ou 3 fois.
+3. Couvrez et attendez 10 minutes que les flocons se forment.
+4. Puisez le caillé à la louche avec un peu de petit-lait et mangez-le chaud, avec la sauce de votre choix.
+
+## Recette détaillée
+La fabrication à partir du grain de soja est dans [[fabrication-tofu]] : arrêtez-vous avant le moulage. Pour obtenir un tofu un peu plus ferme sans le presser, voyez [[zaru-dofu]].
+
+## Lexique
+- 汲み出す (くみだす) puiser
+- にがり nigari (coagulant tiré du sel de mer)

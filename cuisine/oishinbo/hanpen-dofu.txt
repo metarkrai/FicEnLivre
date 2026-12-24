@@ -1,0 +1,47 @@
+nom: Hanpen-dōfu : tofu et igname à la vapeur
+japonais: ハンペン豆腐
+litteral: tofu façon hanpen
+romaji: hanpen dōfu
+anglais: hanpen-style tofu
+francais: 
+en_clair: mousse ferme de tofu et d'igname, à la vapeur
+autres_noms: 
+theme: tofu
+liens: tofu, akogi-dengaku
+pays: Japon
+saveur: salé
+familles: soja, légume
+type: plat
+etiquettes: vapeur
+tome: 22
+chapitre: 200
+pages: p.49
+episode: 
+image: t22-hanpen-plat.jpg
+planches: t22-hanpen-plat.jpg | Le tofu façon hanpen : p.49; t22-hanpen-melange.jpg | Nagaimo râpé et tofu tamisé, puis à la vapeur : p.49
+statut: à vérifier
+resume: Du tofu tamisé et de l'igname râpée, mêlés à parts égales puis cuits à la vapeur.
+note_interne: Le manga ne donne pas la durée de cuisson : 15 minutes reconstituées.
+sources: https://delishkitchen.tv/
+verification: 2026-12-24, lu page par page (p.1-222) ; quantités reconstituées depuis les sources citées ; non testé
+
+## L'essentiel
+Le hanpen est une pâte de poisson blanche et légère. Cette version, tirée du livre [[akogi-dengaku|Tōfu hyakuchin]], en imite le moelleux sans poisson : [[tofu]] égoutté et tamisé, igname (nagaimo) râpée, à peu près autant de l'un que de l'autre, puis cuisson à la vapeur.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 250 g de tofu ferme
+- 250 g de nagaimo (igname japonaise, en épicerie asiatique)
+- 1 pincée de sel
+- sauce soja et wasabi pour servir
+
+### Étapes
+1. Égouttez bien le tofu sous un poids, puis passez-le au tamis.
+2. Râpez le nagaimo pelé (avec des gants, sa sève peut irriter la peau).
+3. Mélangez les deux avec le sel et versez dans un petit moule tapissé.
+4. Cuisez à la vapeur environ 15 minutes, jusqu'à ce que la masse soit prise.
+5. Laissez tiédir, découpez en tranches et servez avec sauce soja et wasabi.
+
+## Lexique
+- 長芋 (ながいも) igname japonaise
+- 蒸す (むす) cuire à la vapeur
