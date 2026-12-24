@@ -14,7 +14,7 @@ familles: volaille
 type: ingrédient
 etiquettes: 
 tome: 1, 9, 15
-chapitre: 2, 74, 75
+chapitre: 2, 74, 75, 135
 episode: 1
 image: t01-foie-gras.jpg
 planches: t01-foie-gras-g1.jpg | La tranche et ses truffes

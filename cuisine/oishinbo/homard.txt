@@ -14,7 +14,7 @@ familles: crustacés
 type: ingrédient
 etiquettes: fraîcheur, wok
 tome: 15
-chapitre: 137, 139
+chapitre: 139
 pages: 
 episode: 
 image: t15-homard-sashimi.jpg

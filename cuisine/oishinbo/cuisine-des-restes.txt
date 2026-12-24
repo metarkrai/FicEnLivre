@@ -14,7 +14,7 @@ familles: riz
 type: thème
 etiquettes: restes
 tome: 15
-chapitre: 138, 140
+chapitre: 140
 pages: 
 episode: 
 image: t15-yudofu-don-bol.jpg

@@ -14,7 +14,7 @@ familles: poisson
 type: plat
 etiquettes: mijoté
 tome: 15
-chapitre: 135, 137
+chapitre: 137
 pages: 
 episode: 
 image: t15-kinme-nitsuke-plat.jpg

@@ -2,7 +2,7 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 179
+- Fiches à compléter pour au moins un tome : 178
 - Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 126
 
 ## Tome 9 (1)
@@ -20,10 +20,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 ## Tome 14 (1)
 
 - Fukucha (`fukucha`)
-
-## Tome 15 (1)
-
-- Foie gras (`foie-gras`)
 
 ## Tome 16 (1)
 

@@ -14,7 +14,7 @@ familles: algue
 type: plat
 etiquettes: restes, condiment
 tome: 15
-chapitre: 138, 140
+chapitre: 140
 pages: 
 episode: 
 image: t15-dashigara.jpg
