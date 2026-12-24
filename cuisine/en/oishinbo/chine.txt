@@ -1,0 +1,6 @@
+nom: Chinese cuisine
+en_clair: Chinese dishes encountered
+resume: Chinese dishes encountered.
+litteral: cuisine of the middle country
+## The essentials
+See [[congee|congee]], [[mapo-tofu|mapo tofu]], [[fotiaoqiang|fotiaoqiang]], [[daoxiaomian|daoxiaomian]], [[gyoza|gyoza]].

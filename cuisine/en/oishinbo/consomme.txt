@@ -1,0 +1,40 @@
+nom: Consommé
+en_clair: clarified beef broth, clear and very concentrated
+resume: Clarified beef broth: a big piece of lean meat simmered without clouding, skimmed and degreased.
+legendes:  | Clear consommé in a cup | Putting the pot on the heat |  | Simmering gently on low heat | Finishing the soup |  | Serving
+## The essentials
+Consommé is a beef broth made clear: a large piece of good lean meat simmers for a long time without the broth clouding, floating fats are carefully removed, and raw material and time matter as much as technique. The chapter contrasts it with [[suimono|suimono]], a clear broth obtained in minutes from [[dashi|dashi]].
+## Simple recipe
+### Ingredients
+- 500 g minced lean beef (shin or leg), 1 egg white, 1 leek, 1 carrot and 1 onion, sliced
+- 1.5 litres cold, degreased beef broth
+- Salt and peppercorns
+
+### Steps
+1. Mix the minced meat, egg white and vegetables in a pan, then pour in the cold broth while stirring.
+2. Bring slowly to a simmer, stirring now and then, until a crust (the "raft") forms on the surface.
+3. Make a hole in the raft and let simmer 1 hour very gently, without stirring.
+4. Strain the broth through a clean cloth set in a sieve, without pressing, then remove the fat with kitchen paper.
+5. Salt at the end and serve very hot in a rounded cup.
+## The DS game version
+The game clarifies a beef shin broth with bone, carrot, onion, celery, parsley and bay leaf by coating them in egg white before adding water: the white traps the impurities that rise as scum. Simmer about 3 hours without boiling, strain, add a dash of sherry, salt and pepper; serve with torn bread and an egg yolk in the centre.
+
+### DS game quantities (recipe no. 91, serves 3)
+- sandwich bread: to taste
+- egg yolks: 2
+- salt: a little
+- pepper: a little
+- sherry: a little
+- beef shin: 400 g
+- carrot: 1
+- onion: 1
+- celery: 1
+- parsley stalks: 1
+- bay leaves: 1–2
+- egg white: 1
+## Tip
+For a clear consommé, sandwich the ingredients in egg white and heat from cold water. The white sets the scum as it cooks: remove it well.
+## Glossary
+- コンソメ (こんそめ) consommé
+- 赤身 (あかみ) lean meat
+- 灰汁 (あく) scum

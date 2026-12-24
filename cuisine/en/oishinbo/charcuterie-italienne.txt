@@ -1,0 +1,5 @@
+nom: Italian cured meats
+en_clair: prosciutto, culatello, pancetta, coppa, lardo
+resume: Prosciutto, culatello, pancetta, coppa, lardo.
+## The essentials
+Salted then matured pork. Culatello: the heart of the ham, matured in a damp climate near Parma. Lardo: fatback with herbs.

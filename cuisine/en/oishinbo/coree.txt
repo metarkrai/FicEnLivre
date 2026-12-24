@@ -1,0 +1,7 @@
+nom: Korean cuisine
+en_clair: fermentation, chilli, grills, soups
+resume: Fermentation, chilli, grills, soups.
+## The essentials
+See [[kimchi|kimchi]], [[jjigae|jjigae]], [[samgyetang|samgyetang]], [[galbi|galbi]].
+## Background
+Chapter 84 gives shop kimchi, richer, for reference; see [[kimchi|kimchi]].

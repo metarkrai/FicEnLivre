@@ -1,0 +1,7 @@
+nom: Congee
+en_clair: Chinese rice porridge
+resume: Chinese rice porridge.
+## The essentials
+Rice cooked long, often in broth, with toppings.
+## Good to know (volume 8)
+At yum cha, the porridge is served with fish: 魚片粥 (yú piàn zhōu), thin slices of white fish laid in the hot porridge, with a savoury fritter (油条) and coriander. See [[yum-cha|yum cha]].
