@@ -1,0 +1,21 @@
+nom: Water
+en_clair: water changes the taste of dishes
+resume: Water changes the taste of dishes.
+legendes: Three waters, three tofus
+## The essentials
+The hardness and taste of water affect [[dashi|dashi]], [[riz|rice]], [[the|tea]] and [[tofu|tofu]].
+
+Three waters to recognise by taste: tap (smell of chlorine), well (a salty hint if the ground was once a seabed), mountain spring (taste of calcium, here Tanzawa).
+## Simple recipe
+### Ingredients
+- Three different waters, served in identical glasses marked underneath with a letter
+- Three small blocks of tofu from the same day, each kept in one of these waters
+
+### Steps
+1. Serve the three glasses at the same temperature, without saying which holds which water.
+2. Taste each water slowly and note the smell, sweetness, any salty or mineral hint.
+3. Then taste the tofus and work out which water goes with each, then reveal the letters.
+## Glossary
+- 水 (みず) water
+- 井戸水 (いどみず) well water
+- 水道水 (すいどうすい) tap water

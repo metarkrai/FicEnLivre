@@ -1,0 +1,36 @@
+nom: Making tofu
+en_clair: from soybean to block
+resume: From soybean to block.
+legendes: Ground soybeans cooked with water | Antifoam, grinder and vat: to avoid | Straining the soy milk through a cloth | Pouring the nigari into the hot milk | Stirring with a stick in the vat | Pouring into the moulds | Pressing the curd | Cutting into blocks | Moulds pressed under a weight
+## The essentials
+1. Soak the soybeans then grind them with water.
+2. Cook the slurry and strain: soy milk on one side, [[okara|okara]] on the other.
+3. Add the coagulant to the hot milk.
+4. Mould, pressed or not.
+## Artisan shop (chapter 57)
+- Soybeans: whole beans, grown without pesticide, sun-dried; machine-dried beans split when soaked. The well water is drawn from over 100 m deep.
+- Cooking: the soybeans ground with water are cooked under watch to avoid boiling over; many makers add an antifoam to the slurry, which this shop avoids.
+- Straining: everything is poured onto a cloth to separate the soy milk from the [[okara|okara]].
+- Coagulation: the [[nigari|nigari]] (magnesium chloride) is poured into the hot milk while stirring gently with a stick; it sets fast, which calls for a well concentrated soy milk and skill, or the curd keeps holes.
+- Moulding and pressing: the curd is poured into cloth-lined moulds, covered, pressed under a weight until water stops running, then turned out in water and cut into blocks with a knife.
+- Tasting: still warm, without soy sauce or condiments, the tofu has a cream colour and a marked soy flavour.
+## Technique
+The amount of [[nigari|nigari]] and the temperature set the firmness.
+## Simple recipe
+### Ingredients
+- 300 g dry yellow soybeans, soaked 15 to 24 hours in 3 times their volume of water
+- 1.5 litres water for grinding and 1 litre for cooking
+- 1 level teaspoon nigari (magnesium chloride) dissolved in 50 ml lukewarm water
+- 1 small perforated mould lined with cloth, 1 large fine cloth
+
+### Steps
+1. Drain the soybeans, then blend with 1.5 litres water in three batches into a fine slurry (nama-go).
+2. Pour into a 3 litre pan with 1 litre water, bring to the boil while stirring, and simmer 5 minutes, watching for boiling over.
+3. Strain the slurry through the cloth over another pan, then press firmly to collect the soy milk; keep the okara.
+4. Heat the milk to about 75 °C, take off the heat, then pour in the nigari in a trickle, stirring slowly 3 turns, no more.
+5. Cover 10 minutes, until flakes form, then pour the curd into the lined mould.
+6. Fold the cloth over, set a 1 kg weight on it for 15 minutes, then turn the block out into cold water.
+## Good to know
+Soybeans and soy milk are not eaten raw: they must be well cooked.
+## Details from the DS game
+According to the game: traditional nigari is magnesium chloride; some tofus use calcium sulphate or glucono-delta-lactone, which gives several times more tofu from the same soybeans: more watery, poorer. A real tofu of pesticide-free Japanese soybeans and real nigari has the cream colour of soy.

@@ -1,0 +1,29 @@
+nom: Making miso
+en_clair: cooked soybeans, koji and salt put in a vat and aged a year
+resume: Steamed soybeans, mixed with koji and salt, packed in a vat and left to ripen about a year.
+litteral: making miso
+legendes: The delivered soybeans, checked by hand | Spreading the soybeans to cool | Mixing soybeans, koji and salt in the vat | The miso vat ripening
+## The essentials
+Old-style miso starts from soybeans grown without pesticide, steamed, mixed with [[koji|koji]] and salt in strict proportions, then packed in a vat under stones and left to ripen a whole year. Industrial misos go faster, in about a month, by speeding up fermentation with technique or additives.
+## Technique
+The soybeans are washed then soaked a long time before cooking: a poorly rehydrated bean stays hard at the core. After steaming, they are spread on a large table to cool quickly in the open air, because soybeans too hot would kill the koji. They are crushed, the koji and salt are mixed in, then the paste is packed into the vat, driving out the air, and topped with a stone weight.
+## Simple recipe
+### Ingredients
+- Whole yellow soybeans, preferably pesticide-free, washed then soaked overnight in plenty of water
+- Fresh, good quality rice [[koji|koji]], in roughly the same proportion as the soybeans for a mild miso
+- Fine unrefined salt, weighed, never judged by eye
+
+### Steps
+1. Soak the soybeans overnight, then steam or braise them until they crush between thumb and little finger.
+2. Spread them to cool, then crush while still warm, without letting them get cold and dry.
+3. Mix by hand the crushed soybeans, crumbled koji and salt into an even paste that holds in a ball.
+4. Pack the paste in balls into a clean crock, driving out the air, smooth the surface and cover with film then a weight.
+5. Leave to ripen somewhere cool and dark for at least several months; a year gives a rounder miso.
+## Detailed recipe
+The proportions of soybeans, koji and salt are not read on the volume's page: the manga only insists on their strictness. To set the figures, see [[miso|miso]] and [[koji|koji]], and check against an official source before making it at home.
+## Background
+The manga contrasts this farmhouse miso, from organic soybeans delivered by a contracted farmer, with the factories' flash-fermented miso, which it judges has no aroma.
+## Glossary
+- 味噌 (みそ) miso
+- 麹 (こうじ) koji
+- 重石 (おもし) stone weight

@@ -1,0 +1,8 @@
+nom: Soft water, hard water
+en_clair: calcium and magnesium content
+resume: Calcium and magnesium content.
+litteral: soft water, hard water
+## The essentials
+Japanese water is mostly soft.
+## Technique
+For dashi, rice and green tea: low-mineral water. Very hard water draws little from kombu.
