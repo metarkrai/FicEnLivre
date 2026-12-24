@@ -1,0 +1,27 @@
+nom: French-toast pancakes
+en_clair: cold pancake dipped in egg and milk and browned in butter
+resume: Pancake doused in maple syrup, dipped in egg, milk and sugar, browned in butter.
+legendes:  | Soaking with syrup | Making the egg batter, Coating and cooking | 
+## The essentials
+The cooled pancake is treated like French toast: maple syrup, a bath of sweetened egg and milk, browned in butter on both sides.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- pancakes: 2
+- eggs: 1
+- milk: 100 ml
+- sugar: 1 tablespoon
+- maple syrup: 3 tablespoons
+- butter: 30 g
+
+### Steps
+1. Pour maple syrup over the pancakes.
+2. Dip them in the egg beaten with milk and sugar.
+3. Brown on both sides in butter.
+## Background
+According to the DS game, the recipe comes from volume 12, the 8th story of the volume, "おばあちゃんの味". A little girl looks for her mother who has left home; her crêpes are at the heart of the story.
+## Tip
+Pour plenty of syrup so it comes through in each bite: more luxurious. The pancake is better cold than straight from the pan.
+## Glossary
+- ホットケーキ pancake
+- フレンチトースト French toast
+- メープルシロップ maple syrup

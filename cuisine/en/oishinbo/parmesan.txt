@@ -1,0 +1,8 @@
+nom: Parmigiano Reggiano
+en_clair: Cheese from Parma made with part-skimmed milk.
+resume: Cheese from Parma made with part-skimmed milk.
+## The essentials
+Official name: Parmigiano Reggiano. Part-skimmed milk, low in fat, rich in calcium, easy to digest. The manga regrets that because of powdered grated cheese it is not taken for a great cheese; yet it is one of the best in the world.
+## Glossary
+- パルメザン parmesan
+- 粉チーズ grated cheese
