@@ -1,0 +1,35 @@
+nom: Katsuobushi
+en_clair: cooked, smoked and dried bonito
+resume: Cooked, smoked and dried bonito.
+litteral: piece of bonito
+legendes: The plane: checking the blade | Adjusting the blade with little taps | Scraping the block with a shard of glass | Shaving the bonito | Fish lined up to be filleted | Bonito fillet on the board | Smoking: fillets on racks, 8 to 15 days | Taking the racks out of the smokehouse | Sun-dried arabushi | Trimming the flesh around the arabushi | Racks of fillets under mould | Cross-section of a bonito fillet | Shaving the katsuobushi: p.7 | The blade of the plane: p.7
+## The essentials
+Fillets cooked and repeatedly smoked; the best (karebushi) are then seeded with moulds and sun-dried.
+
+The male piece (back, obushi) gives a clean broth.
+## Technique
+Shave at the last moment. For dashi: a brief infusion, without squeezing.
+
+A perfectly sharpened plane blade: shavings almost transparent. For dashi, take off the heat just before it returns to the boil and strain: overcooked, the broth smells of fish.
+
+Tools: a plane set on its drawer box and a small mallet to adjust the blade. Before shaving, the manga shows a trick: scraping the surface of the block with a shard of glass. At home, prefer the back of a knife: no risk of glass in the food.
+## Simple recipe
+### Ingredients
+- A very dry block of katsuobushi, which rings clear when struck
+- A bonito plane with a sharp blade, with its box to collect the shavings
+- A clean cloth and the back of a knife to clean the surface of the block
+
+### Steps
+1. Look at the blade against the light and adjust it with little mallet taps: it should protrude very little.
+2. Scrape the surface of the block to remove the powdery, greasy layer before starting to shave.
+3. Hold the block in your whole hand and slide it flat over the blade, in a long, even movement.
+4. Open the drawer and use the shavings at once, fine enough to let light through.
+## Production
+- Head removed by machine, fish cut into three fillets. Small fish give two whole fillets (kamebushi, 亀節); for large ones, each side is split into back (雄節, osubushi, cleaner in taste) and belly (雌節, mesubushi): these pieces are the honbushi (本節).
+- Boiling, then smoking (焙乾, baikan): the fillets on racks receive smoke from below, rest a night, and this is repeated 8 to 10 days, up to 15: this gives arabushi (荒節), hard and smoked.
+- Sun-drying and trimming, then moulding (カビ付け): 10 to 14 days of blue-green mould, brushed off then sun-dried, about five times; the block browns, the mould turns proteins into amino acids and the water content drops. The dry block rings clear when struck. Allow about 5 months in all.
+## Details from the DS game
+Katsuobushi contains inosinic acid and several amino acids. Inosinic acid is amplified by the glutamate of kombu: the pairing is therefore very logical. To make it: cook the fillet, smoke it, dry it, then mould it repeatedly, for about six months. Dashi is made quickly, but the katsuobushi took much work.
+## Glossary
+- 削る (けずる) to shave
+- 鰹 (かつお) bonito

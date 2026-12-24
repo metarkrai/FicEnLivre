@@ -1,0 +1,29 @@
+nom: Katsudon
+en_clair: rice bowl topped with breaded pork and egg
+resume: Tonkatsu simmered in a sweet-salty broth, bound with egg and laid on rice.
+litteral: cutlet bowl
+autres_noms: かつ丼
+legendes: Sliding it all onto the rice
+## The essentials
+Katsudon lays a sliced [[tonkatsu|tonkatsu]] on rice, after simmering it with onions in a sweet-salty broth and binding it with half-set egg. The coating soaks up the juice, the meat stays tender and the rice absorbs it all. The manga presents it as a comfort dish, made with care from simple produce.
+## Technique
+The broth (tsuyu) is made of katsuobushi [[dashi|dashi]], [[mirin|mirin]] and [[shoyu|shoyu]], reduced briefly in the pan. The finely sliced onions are softened in it, the sliced tonkatsu laid on top, then beaten egg poured in two goes: a first half that sets, a second, poured when the broth boils, which stays creamy. A lid for 30 seconds finishes cooking without setting the egg too much.
+## Good to know
+The dish is served in a wide bowl (donburi) with a few leaves of mitsuba, a herb with a freshness close to parsley and celery. It is made with freshly fried tonkatsu, as a reheated one has a soggy coating.
+## Simple recipe
+### Ingredients
+- 1 ready tonkatsu (see [[tonkatsu|tonkatsu]]), sliced into 2 cm strips
+- 1/2 onion, finely sliced
+- 120 ml dashi, 1 tablespoon mirin, 1 tablespoon soy sauce, 1 teaspoon sugar
+- 2 beaten eggs
+- 1 bowl of hot [[riz|rice]]; a few leaves of mitsuba or flat parsley
+
+### Steps
+1. Bring the dashi, mirin, soy sauce and sugar to a simmer in a small shallow pan.
+2. Add the onion and cook 2 minutes, until translucent.
+3. Lay the sliced tonkatsu on the onion without turning it, then pour about two thirds of the beaten egg in a circle.
+4. When the edge sets, pour in the rest of the egg, cover 30 seconds on low heat, then turn off: the centre should stay runny.
+5. Slide it all onto the hot rice, add the mitsuba and serve at once.
+## Glossary
+- 丼 (どん) topped rice bowl
+- 卵 (たまご) egg
