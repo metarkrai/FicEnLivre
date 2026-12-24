@@ -1,0 +1,32 @@
+nom: Dashi
+en_clair: Japanese basic stock, with a role close to our stocks
+resume: The basic stock of Japanese cooking.
+litteral: extracted (juice)
+legendes: The flakes falling into the water | Stopping at the first simmer | A big pinch of flakes | Straining without delay | Kombu in cold water, heated gently | Removing the kombu before the boil | Bonito added just before the boil | Straining through gauze
+## The essentials
+A quick stock, the base of soups, sauces and simmered dishes. Its sources: [[kombu|kombu]], [[katsuobushi|katsuobushi]], [[niboshi|niboshi]], dried shiitake. Its taste: [[umami|umami]].
+
+Choose the stock to suit the dish: [[kombu|kombu]] alone for a fish, kombu and [[katsuobushi|katsuobushi]] for a clear soup.
+
+For [[soba-tsuyu|soba tsuyu]], unlike a clear stock: thick flakes and long reduction.
+## Simple recipe
+### Ingredients
+- 1 litre water, preferably soft
+- 10 g kombu, a large dried seaweed sold in Japanese grocers
+- 20 g katsuobushi, flakes of dried smoked bonito
+
+### Steps
+1. Wipe the kombu gently without rubbing, then soak it 30 minutes in cold water.
+2. Heat gently and remove the seaweed before the boil, when small bubbles appear at the bottom.
+3. Bring to a simmer, shower the bonito flakes into the pan and turn off the heat at once.
+4. After 2 minutes, strain through a cloth-lined sieve, without pressing the flakes, to avoid bitterness.
+## Detailed recipe
+Flakes shaved at the last moment are more fragrant. Keep the kombu and bonito for a second stock or a furikake.
+
+A restaurant chef's method (chapter 50): put the kombu in cold water and heat; at about 10 minutes, before the boil, remove it (or it smells of seaweed) and turn the heat off for a moment. Turn it up again and add the bonito just before the boil; stop as soon as the flakes swirl, rise and start to sink (any longer and the stock smells fishy). Strain through 2 to 3 layers of gauze over a sieve, without pressing the flakes or returning their juice to the stock. Season with a little sake heated to drive off the alcohol, soy sauce and salt: see [[suimono|suimono]]. The taste comes from pairing the glutamate of kombu with the inosinate of bonito.
+## Details from the DS game
+Bonito moves (DS game): draw out the umami without the fishy smell, fast. Shave the katsuobushi as fine as possible, put it in the pan, turn off the heat just before the boil. When the flakes swirl and rise and fall, strain through a sieve lined with layered gauze. The game's marker: about 20 g bonito and a 10 cm square of kombu for 1 litre of water.
+## Glossary
+- 出汁 (だし) stock
+- 昆布 (こんぶ) kombu seaweed
+- 鰹節 (かつおぶし) dried bonito
