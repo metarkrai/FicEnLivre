@@ -1,0 +1,37 @@
+nom: Zōni
+en_clair: New Year mochi soup whose recipe changes by region
+resume: New Year mochi soup: clear broth in Edo, white miso in Kyoto, fish and ago dashi in Hakata.
+litteral: simmered mixture
+autres_noms: お雑煮 (ozōni)
+legendes: Edo zōni: clear broth, duck and komatsuna | Kyoto zōni with white miso | Zōni with salmon and ikura (Aomori according to the manga) | Hakata zōni
+## The essentials
+Zōni is a soup with [[mochi|mochi]] served at New Year; its base and toppings change from one region to another, and it is the mochi itself that draws the first border: round mochi in the west, square in the east. The four versions of the chapter differ in broth, mochi and toppings.
+
+- Edo (Tokyo): clear [[katsuobushi|katsuobushi]] broth, grilled square mochi, komatsuna, duck, two slices of [[kamaboko-maison|kamaboko]].
+- Kyoto: sweet white miso, round mochi simply boiled, taro (yatsugashira or taro head).
+- Hakata (Fukuoka): [[ago-dashi|ago dashi]] (stock of ago, flying fish dried and grilled) and a fish.
+- North (Aomori according to the manga): salmon with its roe ([[oeufs-de-poisson|fish roe]]), mushrooms, chicken and vegetables.
+## Technique
+For a clear zōni, the square mochi is first grilled until it puffs and is speckled brown, then placed in the bowl and covered with hot broth. For a white miso zōni, the round mochi is boiled in water, then put into the broth where the [[miso|miso]] has been dissolved off the heat, so that it keeps its fragrance. The toppings (duck, green vegetables, taro) are cooked separately so as not to cloud the broth.
+## Simple recipe
+### Ingredients
+- 800 ml bonito and kombu [[dashi|dashi]]
+- 4 square mochi (about 50 g each)
+- 150 g komatsuna, or spinach, and 100 g chicken or duck in thin slices
+- 1 teaspoon light soy sauce, 1 pinch salt and a few slices of kamaboko
+
+### Steps
+1. Boil the komatsuna 1 minute in salted water, run it under cold water, squeeze it and cut into 4 cm lengths.
+2. Poach the chicken or duck 3 minutes in the hot dashi, take it out and skim the broth before seasoning with light soy sauce and salt.
+3. Toast the mochi in the oven or a dry pan until golden and puffed, turning so they do not burn.
+4. Put one mochi per bowl, add chicken, komatsuna and kamaboko, then pour in the very hot broth.
+## Detailed recipe
+For the Kyoto version, allow 100 ml dashi per bowl and 2 tablespoons white miso for 400 ml, dissolved in a little lukewarm broth before adding to the pan, off the heat. The round mochi is boiled separately about 5 minutes, until soft. For Hakata, replace the bonito broth with ago dashi and add a seasonal oily fish (see the manga notes). The mochi in the manga's bowls (two per bowl in Edo) can be reduced to one.
+## Background
+Round mochi dominates west of Sekigahara and square mochi east of it. Zōni keeps its place in the New Year meal throughout the country, with local variants in almost every prefecture.
+## Glossary
+- 雑煮 (ぞうに) New Year mochi soup
+- 餅 (もち) mochi, glutinous rice cake
+- 丸餅 (まるもち) round mochi
+- 角餅 (かくもち) square mochi
+- 白味噌 (しろみそ) sweet white miso
