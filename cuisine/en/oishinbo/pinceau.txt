@@ -1,0 +1,8 @@
+nom: Kitchen brush
+en_clair: For brushing on egg, boiled soy sauce and so on.
+resume: For brushing on egg, boiled soy sauce and so on.
+## The essentials
+Glazes bread with egg, coats sushi with reduced shoyu (nikiri).
+## Glossary
+- 刷毛 (はけ) brush
+- 煮切り醤油 (にきりしょうゆ) boiled shoyu

@@ -1,0 +1,8 @@
+nom: Table griddle
+en_clair: Electric table griddle.
+resume: Electric table griddle.
+## The essentials
+By changing the plate, one cooks teppanyaki, takoyaki and others. Indispensable for grilling at the table with family.
+## Glossary
+- ホットプレート table griddle
+- 鉄板焼き teppanyaki
