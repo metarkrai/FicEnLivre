@@ -1,0 +1,8 @@
+nom: Fermentation
+en_clair: making the dough rise
+resume: Making the dough rise: yeast produces gas and aromas, temperature sets the pace.
+autres_noms: proofing
+## The essentials
+Yeasts produce gas and aromas. See [[levure|yeast]], [[levain|sourdough]], [[pousse-au-froid|cold proofing]].
+## Technique
+Bread dough usually has two rises: a first bulk rise until doubled, then a second after shaping. Yeast works best around 27 to 28 °C; cooler, it slows down, which develops more flavour. The finger test tells you the right moment to bake (see [[test-du-pouce|the poke test]]).

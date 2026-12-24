@@ -1,0 +1,17 @@
+nom: Gluten
+en_clair: elastic network in wheat dough
+resume: An elastic network formed by wheat proteins when dough is kneaded with water.
+legendes: Raw fruit juice poured into the dough: p.80 | Dough whose gluten is destroyed: p.126 | Gluten as the framework of bread: p.9
+## The essentials
+When wheat flour and water are mixed, two proteins join into an elastic network, gluten. It holds the gas produced by yeast, which makes the dough rise. The more the dough is kneaded, the stronger the network.
+## Technique
+Hand kneading takes about ten to fifteen minutes. Very wet dough builds its gluten through folds rather than kneading (see [[pate-tres-hydratee|very wet dough]]). The finger test shows whether the network is elastic enough (see [[test-du-pouce|the poke test]]).
+
+### Raw fruit and bread dough
+Raw juice of fig, pear, kiwi or papaya contains enzymes that cut up gluten: the dough collapses and can no longer be kneaded. To use such fruit in bread, cook the juice first. In volume 16, Azuma does the opposite on purpose to get a runny dough ([[pain-haniwa|haniwa bread]]).
+## Good to know
+Gluten can be isolated by washing dough under water: the starch goes, leaving an elastic ball (see [[lavage-gluten|washing out gluten]]). Powdered wheat gluten (vital gluten) is used to strengthen doughs made with low-gluten flours such as oat or rye; a commercial rule of thumb is to replace about 15% of the flour with wheat gluten.
+Gluten is excluded in coeliac disease. Strong flours contain more than cake flours.
+Some plant enzymes, such as papain in papaya or bromelain in pineapple, digest proteins; actinidin in kiwi also breaks down gluten proteins in the laboratory. These are simulated digestion trials: they do not make bread safe for a coeliac.
+## The framework (volume 25)
+One image says it: gluten is the framework of a house, and the gas from the yeast is the air it encloses. Good kneading builds a solid framework.

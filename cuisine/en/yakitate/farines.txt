@@ -1,0 +1,5 @@
+nom: Flours
+en_clair: wheat, rye, rice, buckwheat
+resume: Wheat, rye, rice, buckwheat.
+## The essentials
+See [[gluten|gluten]], [[farine-de-riz|rice flour bread]], [[ble-germe|sprouted wheat]].

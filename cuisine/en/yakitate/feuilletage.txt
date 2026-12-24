@@ -1,0 +1,14 @@
+nom: Lamination
+en_clair: alternating layers of dough and butter by folding and rolling
+resume: Making layers of dough and butter by folding and rolling several times, kept cold.
+litteral: "folding inwards"
+autres_noms: turns and folds
+## The essentials
+Folds multiply the layers: dough encloses butter, you roll it out, fold it in three, chill it and repeat. In the oven, the water in the dough and butter turns to steam and separates the layers. See [[croissant-324|croissant]].
+## Technique
+A single fold folds the dough in three and triples the number of layers; a double fold folds it in four. Three single folds give 27 layers of dough, four give 81. Keep the butter at the same consistency as the dough and wait twenty to thirty minutes in the cold between folds.
+## Good to know
+A fold on dough that is too warm, or with butter too soft, melts the butter into the dough: the layers are lost and the result is greasy. For croissants at home, three folds are enough.
+## Glossary
+- 折り込み (おりこみ) laminating
+- 生地 (きじ) dough

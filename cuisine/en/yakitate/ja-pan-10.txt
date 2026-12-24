@@ -1,0 +1,28 @@
+nom: Ja-pan 10, hard grain bread
+en_clair: bread where hard grains and fibres are soaked to become tender
+resume: Bread mixed with hard grains and fibres, made soft by soaking the grains beforehand.
+litteral: "Ja-pan No. 10"
+legendes: A dry grain bread, hard to knead: p.79 | The bread wrapped in the fridge then soaked: p.79
+## The essentials
+A hard grain bread (millet, oats, cracked rye, bran) is rich in fibre but dry and heavy if the grains are added as they are. Soaking in water softens them before they go into the dough (see [[trempage-grains|soaking grains]]).
+## Technique
+Pour water over the grains and soak several hours, or overnight in the fridge; the grains absorb water, swell and soften. Then mix this into the dough, counting its water in the total hydration.
+## Good to know
+Unsoaked grains take water from the dough and dry it out. A very high-fibre bread rises less: keep at least two thirds wheat flour for the gluten (see [[gluten|gluten]]).
+## Simple recipe
+### Ingredients (1 loaf of about 800 g)
+- 100 g mixed grains (oat flakes, millet, cracked rye, wheat bran)
+- 100 g boiling water
+- 300 g T80 or T65 flour
+- 190 g lukewarm water
+- 9 g salt and 4 g dried yeast
+
+### Steps
+1. Pour the boiling water over the grains, cover and let swell at least 3 hours (or overnight in the fridge).
+2. Mix flour, water and yeast, rest 20 minutes, add the salt, then the soaked grains; knead 10 minutes.
+3. Proof 1 h 30 at room temperature, then shape a loaf in a loaf tin.
+4. Proof 45 minutes and score the top.
+5. Bake 40 minutes at 220 °C conventional oven (200 °C fan).
+## Glossary
+- 雑穀 (ざっこく) mixed grains
+- 食物繊維 (しょくもつせんい) dietary fibre

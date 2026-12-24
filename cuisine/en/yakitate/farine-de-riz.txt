@@ -1,0 +1,5 @@
+nom: Rice flour bread
+en_clair: bread made from rice
+resume: Bread made from rice.
+## The essentials
+Without wheat gluten, the dough holds gas poorly, so a binder is added. Soft crumb.
