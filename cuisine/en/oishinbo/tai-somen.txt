@@ -1,0 +1,28 @@
+nom: Sea bream somen
+en_clair: sea bream flesh made into fine threads
+resume: Sea bream flesh worked into fine threads, served like somen.
+litteral: sea bream somen
+legendes: The sea bream somen
+## The essentials
+Sea bream noodles are made from flesh ground and pressed into fine threads, served cold in a clear broth like somen. The dish shows the lightness and finesse of [[tai-tomokawa|sea bream tomokawa]] and of sea bream in general.
+## Technique
+The very fresh flesh is minced or pounded, mixed with a little egg white, then pushed through a screen with small holes into simmering water. The threads firm up and are at once cooled in iced water before joining a cold broth.
+## Simple recipe
+### Ingredients
+- 200 g very fresh sea bream flesh without skin or bones
+- 1 egg white, 1 pinch salt, 1 teaspoon starch
+- 400 ml clear [[dashi|dashi]], chilled, seasoned with a little soy sauce
+- Spring onion, grated ginger
+
+### Steps
+1. Chop the flesh then pound it in a mortar with the salt to a sticky, smooth paste.
+2. Fold in the egg white and starch, then sieve the paste to make it fine.
+3. Push the paste into simmering water through a colander with large holes or a press, in a thin stream.
+4. Lift out the threads as soon as they rise, plunge into iced water, then drain.
+5. Serve in the cold dashi, with spring onion and a little ginger.
+## Detailed recipe
+The paste must stay cold throughout: set the pounding bowl on an ice bath. The manga does not give the detailed method: this one is reconstructed from a classic preparation and remains to be checked.
+## Background
+A refined restaurant dish, associated with the sea bream preparations of Kaibara's kaiseki.
+## Glossary
+- 素麺 (そうめん) thin wheat noodles

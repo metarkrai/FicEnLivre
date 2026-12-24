@@ -1,0 +1,34 @@
+nom: Wild or farmed sea bream
+en_clair: how to tell a wild sea bream from a farmed one, and why they taste different
+resume: A farmed sea bream is darker and fattier; the wild one has a pink body, firmer flesh and a white-fish taste.
+litteral: natural sea bream and farmed sea bream
+autres_noms: 真鯛 (madai)
+legendes: Dark-coated farmed sea bream and pink wild sea bream | Swim bladder swollen by the ascent | Floating farm cages | Sea bream sliced alive in its dish
+## The essentials
+The chapter contrasts two sea bream of the same species. The wild one lives in deep water, eats shrimp and white fish flesh: its coat is pink (the "cherry blossom colour"), its flesh firm, its taste clean white fish. The farmed one lives in a cage near the surface, exposed to ultraviolet light, which darkens its skin; fed on concentrate, it grows fast and fattens: its fattier flesh reminds the manga of the taste of farmed yellowtail.
+## Technique
+To choose at the market or fishmonger's:
+- Colour: pale pink for wild, darker and brownish for farmed.
+- Fins and tail: pointed, clean for wild; more rounded, damaged by the cage for farmed, according to an online source.
+- Flesh: the wild one has less fat (about 6 g per 100 g), the farmed clearly more (about 9 g per 100 g).
+- Deep catch: a fish brought up suddenly from the depths has its swim bladder swollen by the drop in pressure, which may come out of the mouth, while a farmed fish makes no ascent.
+## Simple recipe
+### Ingredients
+- 1 whole sea bream of about 800 g, gutted and scaled
+- 1 tablespoon fine salt and 1 lemon
+- 2 lemon slices to serve
+
+### Steps
+1. Salt the bream on both sides and inside, then rest 20 minutes in the cold.
+2. Pat off the moisture, then score the skin in two or three places on each side.
+3. Grill the fish 8 minutes a side under a hot grill, 5 cm from the heat, until the skin is golden and the flesh opaque.
+4. Serve with the lemon slices: the white-fish taste is best appreciated in simple cooking, without a heavy sauce.
+## Detailed recipe
+For sashimi, sea bream is cut in thin slices and served cold; for cooking, see the entries [[tai-tomokawa|sea bream tomokawa]] and [[tai-chazuke|sea bream chazuke]]. The chapter also shows a sea bream served alive, sliced as sashimi on a plate, with head and tail raised: it is then finished as soup.
+## Details from the DS game
+Among wild sea bream, those of Akashi have long been renowned: plentiful food, and the flesh firms in the strait. Farming is in shallow water, the skin blackens under UV, and forced growth gives a fatty fish. Pollution makes wild ones harder to find.
+## Glossary
+- 鯛 (たい) sea bream
+- 天然 (てんねん) wild, natural
+- 養殖 (ようしょく) farming
+- 浮袋 (うきぶくろ) swim bladder
