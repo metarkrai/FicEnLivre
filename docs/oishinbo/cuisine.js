@@ -2,8 +2,6 @@
 const el=(t,txt,c)=>{const e=document.createElement(t);if(txt)e.textContent=txt;if(c)e.className=c;return e};
 const net=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 const M=MANGAS.find(m=>m.cle===P.get('manga'))||MANGAS[0];
-/* en anglais : la fiche traduite remplace la française ; le texte français reste trouvable par la recherche */
-if(LANGUE==='en')for(const m of MANGAS)for(const r of m.recettes){const e=r.en;r.fr_texte=[r.nom,r.en_clair].join(' ');if(!e)continue;Object.assign(r,{nom:e.nom||r.nom,en_clair:e.en_clair||'',resume:e.resume||'',litteral:e.litteral??'',autres_noms:e.autres_noms??'',sections:e.sections,traduite:true});(r.planches||[]).forEach(p=>{if(p.en)p.legende=p.en})}
 const R=[...M.recettes].sort((a,b)=>a.nom.localeCompare(b.nom,LANGUE));
 /* textes fixes de la page */
 if(LANGUE==='en'){for(const e of document.querySelectorAll('header b,#bmenu,#theme,#tomes-titre,#vider,#ordre option,.chercher .btn:not(#plusf)'))e.textContent=tr(e.textContent);
@@ -30,8 +28,8 @@ $('chap').oninput=()=>liste();$('ordre').value=P.get('ordre')==='manga'?'manga':
 $('ordre').onchange=()=>{liste();const u=new URL(location);$('ordre').value==='manga'?u.searchParams.set('ordre','manga'):u.searchParams.delete('ordre');history.replaceState('','',u)};
 /* premier chapitre connu ; sinon à la fin (chapitre à préciser, puis fiches sans tome) */
 const rang=r=>r.chap.length?r.chap[0]:r.tome.length?10000+ +r.tome[0]:20000;
-const titreGroupe=r=>{if(!r.chap.length)return r.tome.length?'Tome '+r.tome[0]+' · chapitre à préciser':'Sans tome (jeu DS ou origine inconnue)';const c=CH.get(r.chap[0]);return c?'Tome '+c.tome+' · ch. '+c.n+' · '+(c.fr||c.en):'Tome '+(r.tome[0]||'?')+' · ch. '+r.chap[0]};
-function aide(ch){const c=ch&&CH.get(ch);let t='';if(c){t='Ch. '+ch+' : tome '+c.tome+(c.fr?', « '+c.fr+' »':', « '+c.en+' »');if(tomes.size&&!tomes.has(String(c.tome)))t+=' (ce tome n’est pas coché)'}$('aide-ch').textContent=t}
+const titreGroupe=r=>{if(!r.chap.length)return r.tome.length?tr('Tome ')+r.tome[0]+(LANGUE==='en'?' · chapter not yet known':' · chapitre à préciser'):LANGUE==='en'?'No volume (DS game or unknown origin)':'Sans tome (jeu DS ou origine inconnue)';const c=CH.get(r.chap[0]);return c?tr('Tome ')+c.tome+' · ch. '+c.n+' · '+(LANGUE==='en'?c.en:c.fr||c.en):tr('Tome ')+(r.tome[0]||'?')+' · ch. '+r.chap[0]};
+function aide(ch){const c=ch&&CH.get(ch);let t='';if(c){t=LANGUE==='en'?'Ch. '+ch+': volume '+c.tome+', "'+c.en+'"':'Ch. '+ch+' : tome '+c.tome+(c.fr?', « '+c.fr+' »':', « '+c.en+' »');if(tomes.size&&!tomes.has(String(c.tome)))t+=LANGUE==='en'?' (this volume is not ticked)':' (ce tome n’est pas coché)'}$('aide-ch').textContent=t}
 const tousTxt=r=>net([r.nom,r.en_clair,r.resume,r.japonais,r.romaji,r.fr_texte,...val(r,'etiquettes'),...val(r,'familles')].join(' '));
 const recette=r=>r.sections['Recette simple']||r.sections['Simple recipe'];
 const parties=s=>s.split(/### (?:Étapes|Steps)/);

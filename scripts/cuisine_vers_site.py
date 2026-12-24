@@ -142,9 +142,15 @@ def main():
             print("vignette absente :", fichier)
     with (SITE / "dossiers-donnees.js").open("a", encoding="utf-8") as f:
         f.write("const VIGNETTES=" + json.dumps(vig, ensure_ascii=False) + ";\n")
+    # anglais des dossiers et du quiz : remplace le français quand la langue est l'anglais
+    for donnee, source, code in (("dossiers-donnees.js", "dossiers.json", "for(const d of DOSSIERS){const e=DOSSIERS_EN[d.id];if(!e)continue;const{srcn,...t}=e;Object.assign(d,t);if(srcn)d.sources=d.sources.map((s,i)=>[srcn[i]||s[0],s[1]])}"),
+                                 ("quiz-donnees.js", "quiz.json", "if(QUIZ_EN.length===QUIZ.length)QUIZ.forEach((q,i)=>Object.assign(q,QUIZ_EN[i]))")):
+        nom = "DOSSIERS_EN" if source == "dossiers.json" else "QUIZ_EN"
+        with (SITE / donnee).open("a", encoding="utf-8") as f:
+            f.write(f"\nconst {nom}=" + (FICHES / "en" / source).read_text(encoding="utf-8") + f";\nif(typeof LANGUE!=='undefined'&&LANGUE==='en'){{{code}}}\n")
     for nom_page in ("index.html", "frise.html", "dossiers.html", "glossaire.html", "quiz.html"):
         page = (FICHES / "gabarit" / nom_page).read_text(encoding="utf-8")
-        for n in ("../assets/style.css", "cuisine.css", "langue.js", "donnees.js", "menu.js", "cuisine.js", "frise.js", "dossiers.js", "dossiers-donnees.js", "glossaire.js"):
+        for n in ("../assets/style.css", "cuisine.css", "langue.js", "donnees.js", "menu.js", "cuisine.js", "frise.js", "dossiers.js", "dossiers-donnees.js", "glossaire.js", "quiz.js", "quiz-donnees.js"):
             if f'"{n}"' in page:
                 page = page.replace(f'"{n}"', f'"{n}?v={empreinte(SITE / n)}"')
         (SITE / nom_page).write_text(page, encoding="utf-8")

@@ -1,0 +1,127 @@
+{
+"eau": {
+"titre": "Water quality",
+"manga": "From the very first story, water decides the taste of tofu, dashi, rice and tea; the chlorine in tap water is singled out. The subject returns with ice cream (volume 11) and sake brewing (volume 19). Volume 60 announces a duel over water.",
+"recul": ""
+},
+"industriel": {
+"titre": "Industrial farming and manufacturing",
+"manga": "The manga contrasts mass-produced goods (intensively reared chicken, tofu, canteen milk heated to very high temperature) with the work of artisans and farmers.",
+"recul": ""
+},
+"curry": {
+"titre": "Where does curry come from?",
+"manga": "Home-made powder (volume 5), thick Japanese curry against Indian curries (volume 12), then a long duel on the origins and spice blends (volume 24).",
+"recul": "Curry reached Japan from India by way of Great Britain, at the end of the Edo period and the start of Meiji. The Japanese navy, trained on British lines, helped to spread it. The flour-thickened sauce is a Japanese hallmark.",
+"srcn": [
+"Japanese navy (Ministry of Defense)",
+"Macaroni, history of curry",
+"Embassy of Japan in France"
+]
+},
+"pesticides": {
+"titre": "Pesticides and imported fruit",
+"manga": "Pesticide-free vegetables for the hamburger (volume 9), citrus treated after harvest (volume 14), imported rice (volume 36), then neonicotinoids and bees (volume 105).",
+"recul": ""
+},
+"glutamate": {
+"titre": "Glutamate and additives",
+"manga": "Added glutamate is criticised during a broth test (volume 9); then come the additives in pastry (volume 11) and in noodles (volume 38).",
+"recul": "The FAO/WHO expert committee did not consider it necessary to set a daily intake limit for glutamate. The European agency (EFSA) proposed one in 2017: 30 mg per kilo of body weight per day. The scientific debate on this figure continues.",
+"srcn": [
+"JECFA evaluation (PubMed)",
+"EFSA opinion 2017 (PMC)"
+]
+},
+"coree": {
+"titre": "Korea through the table",
+"manga": "Artisan kimchi against hotel kimchi (volume 10), Korean pancakes (volume 19), then a Korean cooking duel (volume 22).",
+"recul": ""
+},
+"riz": {
+"titre": "Rice: brown, white, imported",
+"manga": "Brown rice against white rice, with health and farming arguments (volume 12); then the \"rice war\" between Japan and the United States over imports and post-harvest pesticides (volume 36).",
+"recul": "In 1993, a poor harvest forced Japan to import rice urgently. The GATT agreements then imposed a minimum import volume, applied from 1995.",
+"srcn": [
+"nippon.com",
+"Ministry of Agriculture (MAFF)"
+]
+},
+"baleine": {
+"titre": "Whaling",
+"manga": "Five chapters in volume 13 defend whale as a Japanese culinary heritage against opponents of whaling. The subject returns in several volumes (post-war cooking, regional cuisines).",
+"recul": "Commercial whaling has been under an international moratorium since the 1980s. In 2014, the International Court of Justice ruled that the Japanese programme in the Antarctic was not scientific. Japan left the Whaling Commission and resumed commercial whaling on 1 July 2019, in its own waters. Opponents invoke the protection of species.",
+"srcn": [
+"Harvard International Review",
+"NPR"
+]
+},
+"cuisine-maison": {
+"titre": "Home cooking being lost",
+"manga": "The family table (volume 15), then homes without a kitchen knife and the decline of home cooking (volume 33).",
+"recul": ""
+},
+"cru": {
+"titre": "Raw meat",
+"manga": "A whole duel around raw beef (1988).",
+"recul": "In April 2011, a yukhoe food poisoning at a grill restaurant chain killed five people in Japan. Standards for raw beef came into force in October 2011, and raw beef liver was banned in July 2012.",
+"srcn": [
+"Ministry of Health (MHLW)"
+]
+},
+"biere": {
+"titre": "The \"dry\" beer war",
+"manga": "Two chapters criticise the craze for dry beers, their recipe and lack of taste, against all-malt beers.",
+"recul": ""
+},
+"tchernobyl": {
+"titre": "Chernobyl and food from Europe",
+"manga": "According to articles on the animated version of the spaghetti duel, the story rules out Italian ingredients because of Chernobyl fallout. This anime episode is no longer broadcast.",
+"recul": "The accident dates from 26 April 1986. Japan set a limit of 370 Bq/kg of caesium for imported food and sent back lots above it. Products such as dried Italian mushrooms were still being refused in 2001.",
+"srcn": [
+"ATOMICA (Japan Atomic Energy Agency)",
+"MHLW, lot refused in 2001",
+"Article on the withdrawn episodes"
+]
+},
+"nagara": {
+"titre": "The Nagara estuary dam",
+"manga": "The manga takes a stand against the dam, for the sake of the shijimi clam and the ayu (volume 39), and returns to it in volume 104.",
+"recul": "All the gates have been operating since July 1995. Local studies blame the dam for the fall in shijimi and ayu; the operator points to lower flood levels and fresh water for the towns.",
+"srcn": [
+"Aichi committee",
+"Water agency, 30-year review"
+]
+},
+"chien": {
+"titre": "Eating dog, whale or nothing",
+"manga": "A debate on what people accept to eat from one culture to another: dog in Canton, whale, vegetarianism.",
+"recul": ""
+},
+"securite": {
+"titre": "Food safety",
+"manga": "Nine chapters on safety: imported products, tsukemono, instant soups, takeaway food, soy sauce, seeds.",
+"recul": ""
+},
+"environnement": {
+"titre": "Food and the environment",
+"manga": "Dams and rivers, Toyosu market, nuclear power, then GMOs, neonicotinoids, pasture farming and managed forests.",
+"recul": "",
+"srcn": [
+"Publisher's presentation (volume 105)"
+]
+},
+"seisme": {
+"titre": "After the 2011 earthquake",
+"manga": "The recovery of fishers, growers and artisans in the affected areas.",
+"recul": ""
+},
+"fukushima": {
+"titre": "Fukushima",
+"manga": "Two volumes on the region, its dishes, contamination and the return to production. One passage shows nosebleeds attributed to radiation.",
+"recul": "This passage caused a heated controversy in 2014: protests from the town of Futaba, ministers and the prefecture, for whom no link was established. The publisher printed opinions for and against, changed lines in volume 111, and the series was suspended. The author maintained his position in a book in 2015.",
+"srcn": [
+"Imidas encyclopedia"
+]
+}
+}

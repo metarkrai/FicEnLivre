@@ -14,9 +14,11 @@ const UI_EN={
 'Japon':'Japan','Chine':'China','Corée':'Korea','France':'France','Italie':'Italy','Autres':'Other',
 'Tome ':'Volume ','chapitre ':'chapter ','Épisode ':'Episode ',
 'Pas encore traduite.':'Not yet translated.',
+'Dictionnaire':'Dictionary','Tout':'All','Produits':'Produce','Mots et histoire':'Words and history','Environnement':'Environment','Culture':'Culture','Santé':'Health','Société':'Society','Plats':'Dishes','Notions':'Concepts','Ustensiles':'Utensils','Autres pays':'Other countries','Tous':'All',
 'Plats, ingrédients et techniques tirés des mangas culinaires. Les recettes sont des versions maison.':'Dishes, ingredients and techniques from cooking manga. The recipes are home versions.'};
 const tr=s=>LANGUE==='en'?(UI_EN[s]??(typeof TERMES_EN!=='undefined'&&TERMES_EN[s])??s)||s:s;
-addEventListener('DOMContentLoaded',()=>{const b=document.createElement('button');b.type='button';b.id='bascule-langue';b.className='btn';
+addEventListener('DOMContentLoaded',()=>{if(LANGUE==='en')for(const e of document.querySelectorAll('[data-en]'))e.innerHTML=e.dataset.en;
+ const b=document.createElement('button');b.type='button';b.id='bascule-langue';b.className='btn';
  b.textContent=LANGUE==='en'?'Français':'English';b.lang=LANGUE==='en'?'fr':'en';
  b.onclick=()=>{try{localStorage.setItem('langue',LANGUE==='en'?'fr':'en')}catch(e){}location.reload()};
  (document.getElementById('top')||document.body).append(b)});
