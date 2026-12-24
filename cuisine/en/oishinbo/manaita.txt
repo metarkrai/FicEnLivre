@@ -1,0 +1,8 @@
+nom: Cutting board
+en_clair: Board for slicing food.
+resume: Board for slicing food.
+## The essentials
+In the past a side dish was called "na"; the main dish, "mana", and the board to cut it on, "mana-ita".
+## Glossary
+- まな板 (まないた) cutting board
+- 真菜 (まな) old word for the main dish

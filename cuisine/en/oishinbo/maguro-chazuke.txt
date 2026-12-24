@@ -1,0 +1,27 @@
+nom: Tuna chazuke
+en_clair: slices of tuna under green tea poured like a watering can
+resume: 1 cm slices of tuna on lukewarm rice, doused with tea just before the flesh whitens.
+legendes:  | Laying the tuna |  | Pouring the tea |  | 
+## The essentials
+The powdered tea, rinsed in a tea strainer, is poured all over: the heat reaches the tuna without cooking it. Wasabi to finish.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- tuna: 3 slices
+- grated daikon: 2 tablespoons
+- shoyu: 1 teaspoon
+- wasabi: to taste
+- powdered tea: 1 tablespoon
+- cooked rice: 100 g
+
+### Steps
+1. Lay the tuna on the rice, sprinkle with shoyu, grated daikon on the side.
+2. Put the powdered tea in a strainer, rinse the leaves with water, then pour the tea all over.
+3. Finish with wasabi before the tuna turns white.
+## Background
+According to the DS game, the recipe comes from volume 82, the 5th story of the volume, "魯山人のお茶漬け". A conjuror seeks a "very Japanese" magic trick; at the same time, a light Japanese-style dish is asked for.
+## Tip
+The basis of Rosanjin-style chazuke: powdered tea, rinsed once with water to wash the leaves. The rice must be neither too hot nor too cold: lukewarm, that is Rosanjin's wisdom.
+## Glossary
+- 鮪 (まぐろ) tuna
+- 茶漬け (ちゃづけ) tea over rice
+- 山葵 (わさび) wasabi
