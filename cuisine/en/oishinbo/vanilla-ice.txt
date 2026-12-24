@@ -1,0 +1,29 @@
+nom: Vanilla ice cream
+en_clair: home-made ice cream churned by hand in a bath of crushed ice and salt
+resume: Vanilla custard chilled over ice, frozen in a rolled mould in a bath of salted ice at -10 °C.
+legendes:  | Mixing the ingredients, Adding the vanilla | Adding the cream, Mixing and chilling in the bucket | Putting into the cylinder and turning it in the ice | Serving the ice cream | 
+## The essentials
+Yolks and sugar whisked over a bain-marie, hot milk, vanilla, chilling over ice, whipped cream; metal mould filled to one eighth and rolled in crushed ice and salt.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- milk: 100 ml
+- cream: 100 ml
+- egg yolks: 3
+- sugar: 60 g
+- vanilla pod: 1/2
+- salt: 200 g
+- ice: 2 kg
+
+### Steps
+1. Whisk yolks and sugar over a bain-marie.
+2. Add the hot milk, then the vanilla (seeds).
+3. Chill over iced water while mixing, fold in the whipped cream.
+4. Fill a cylindrical metal mould to one eighth, roll it in salted crushed ice.
+## Background
+According to the DS game, the recipe comes from volume 20, the 4th story of the volume, "アイスクリームの原点". Yuko, exhausted, wants only ice cream; Yamaoka looks for the best.
+## Tip
+When turning the tin in the ice, if it stays upright, the mixture stays at the bottom and freezes badly. Laying it down increases contact with the cold tin: the mixture freezes well and takes in air.
+## Glossary
+- バニラ vanilla
+- アイスクリーム ice cream
+- 氷 (こおり) ice

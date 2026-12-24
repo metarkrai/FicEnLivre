@@ -1,0 +1,12 @@
+nom: Umeboshi
+en_clair: salted and dried Japanese plum
+resume: Salted and dried Japanese plum.
+litteral: dried ume plum
+## The essentials
+Fruit of the ume (close to the apricot), salted, sometimes coloured with shiso, sun-dried.
+## Technique
+On rice, in onigiri, in ochazuke.
+## Good to know
+Low-salt versions go mouldy more easily: keep them cold.
+## Details from the DS game
+Traditionally, more than 20 % of the plums' weight in salt: the flesh reaches 20 to 25 % salt, very salty. Low-salt versions have become common. Eaten in moderation, the old-time salt content is not a problem (the game's opinion).

@@ -1,0 +1,54 @@
+nom: Uzume-meshi (rice that hides its filling)
+en_clair: bowl of small dice simmered in a clear broth, covered with rice, with wasabi and nori
+resume: Small dice of tofu, shiitake and carrot simmered in a dense dashi, covered with hot rice, flavoured with wasabi and nori.
+litteral: buried rice
+legendes:  | The finished bowl, nori and wasabi | Pouring in the broth, then the rice | Dashi with kombu, katsuobushi and soaking water | Making the dashi, Preparing the ingredients | Cooking in the pot, Serving in the bowl
+## The essentials
+The bowl looks like white rice in broth; on mixing, you discover underneath small dice of tofu, mushrooms and carrot, with wasabi and nori. The strength of the dish comes from the dashi: kombu, plenty of katsuobushi and the soaking water of dried shiitake, whose umami adds up (see [[dashi|dashi]] and [[umami|umami]]). It is eaten like tea over rice, quickly and in several bowls: the hot broth on the rice brings out the wasabi, the nori and the mitsuba leaf, whose aroma rises when the lid is opened.
+## Technique
+- Dashi: kombu and plenty of katsuobushi, plus the strained soaking water of the dried shiitake (see [[kombu|kombu]] and [[katsuobushi|katsuobushi]]).
+- Cutting: tofu in 1 cm cubes, shiitake in 5 mm cubes, carrot finer, so everything cooks at the same time; a firm tofu holds better.
+- Cooking: short simmer (a few minutes) in the dashi seasoned with shōyu and sake; the tofu must not boil.
+- Seasoning: a little stronger than a suimono, as the rice dilutes it.
+- Assembly: filling and broth in a bowl, hot rice on top, then grated wasabi, crumbled nori and mitsuba at the last moment.
+## Simple recipe
+### Ingredients
+- 5 g [[kombu|kombu]], 15 g [[katsuobushi|katsuobushi]], 2 dried shiitake
+- 1/4 block firm [[tofu|tofu]] (100 g), 1/3 carrot
+- 1 tablespoon [[shoyu|shoyu]], 1 tablespoon [[sake|sake]], a pinch of salt
+- 2 bowls hot [[riz|rice]], 1/2 teaspoon grated [[wasabi|wasabi]], nori, a few mitsuba leaves
+
+### Steps
+1. Soak the shiitake in 100 ml water 2 hours, then cut into 5 mm cubes and strain the soaking water.
+2. Heat 400 ml water with the kombu, remove it before boiling, add the katsuobushi, leave 2 minutes then strain, and add the soaking water.
+3. Put the shiitake and finely diced carrot in this dashi, add shōyu, sake and salt, and simmer 5 minutes.
+4. Add the tofu in 1 cm cubes and heat 2 more minutes without boiling.
+5. Pour filling and broth into two bowls, cover with hot rice and add the wasabi, crumbled nori and mitsuba.
+6. Serve covered, and mix at the table to release the aroma.
+## Detailed recipe
+The Tsuwano version adds diced kamaboko and is made with freshly cooked rice, whose steam keeps the scent of wasabi until the lid is opened. Tubers, such as taro, or diced chicken can replace the tofu. The wasabi is always added last.
+## Background
+This dish is a speciality of the town of Tsuwano, in [[shimane|Shimane]] prefecture. Its name is said to come from the practice of hiding good things under the rice, out of discretion at a time of restrictions.
+## The DS game version
+The game makes a kombu and bonito dashi, adds the soaking water of dried shiitake, then simmers shiitake in 5 mm dice, finer carrot and tofu in 1 cm cubes; it adds sake, lets it "rise" at the boil, seasons with light shoyu, and serves the filling on rice with nori, wasabi and mitsuba.
+
+### DS game quantities (recipe no. 32, serves 2)
+- tofu: 1 block
+- dried shiitake: 3
+- carrot: 1
+- light shoyu: 1.5 tablespoons
+- sake: 1 tablespoon
+- nori: to taste
+- wasabi: to taste
+- mitsuba: to taste
+- cooked rice: 800 g
+- kombu: 10 cm
+- dried bonito flakes (katsuobushi): 20 g
+## Tip
+Besides [[kombu|kombu]] and [[katsuobushi|katsuobushi]], the fragrance of dried shiitake lifts the taste. The harder an ingredient, the finer it must be chopped to even out the textures. Season lightly to let the [[dashi|dashi]] come through.
+## Glossary
+- うずめる to bury
+- 昆布 (こんぶ) kombu seaweed
+- 干し椎茸 (ほししいたけ) dried shiitake
+- 戻し汁 (もどしじる) soaking water
+- 三つ葉 (みつば) mitsuba

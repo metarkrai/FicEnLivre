@@ -1,0 +1,7 @@
+nom: Wagashi
+en_clair: Japanese confectionery
+resume: Japanese confectionery.
+litteral: Japanese sweet
+legendes: Seasonal assortment
+## The essentials
+Often based on [[anko|anko]], rice, agar and fine sugars. See [[yokan|yokan]], [[monaka|monaka]], [[wasanbon|wasanbon]], [[kanten|kanten]], [[konpeito|konpeito]].
