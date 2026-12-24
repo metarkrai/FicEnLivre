@@ -1,0 +1,12 @@
+nom: Shochu
+en_clair: Japanese spirit
+resume: Japanese spirit.
+litteral: burnt (distilled) alcohol
+## The essentials
+Distilled from sweet potato, barley, rice, brown sugar or buckwheat. Honkaku (single distillation) keeps the taste of the raw material.
+## Technique
+Neat, on ice, or lengthened with cold or hot water.
+## Good to know
+Alcohol: moderation.
+## Background
+The chapter separates type ko shochu (industrial alcohol obtained in a continuous column from sugar or molasses then diluted) from type otsu (single distillation of rice, sweet potato or barley, keeping the taste of the material). See [[awamori|awamori]].

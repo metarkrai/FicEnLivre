@@ -1,0 +1,26 @@
+nom: Donburi of shirasu, aburaage and grated daikon
+en_clair: warm shirasu and grilled aburaage on piping rice, daikon and shoyu
+resume: Warm shirasu (fry) mixed with grilled aburaage, on hot rice, under a cloud of grated daikon.
+legendes:  | Grilling and cutting the aburaage, Steaming the shirasu, Plating
+## The essentials
+The aburaage is dry grilled until coloured, cut into 5 mm strips. The shirasu, already cooked, is only warmed in a sieve over steam. Grated daikon and shoyu last.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- shirasu: 25 g
+- aburaage: 1/2 sheet
+- daikon: to taste
+- shoyu: 1 teaspoon
+- cooked rice: 200–250 g
+
+### Steps
+1. Grill the aburaage until lightly coloured, cut into 5 mm strips.
+2. Warm the shirasu in a sieve over steam, mix with the aburaage.
+3. Top the rice, cover with grated daikon, sprinkle with shoyu.
+## Background
+According to the DS game, the recipe comes from volume 68, the 5th story of the volume, "新入社員のお手柄！？". An insolent new employee reveals real cooking skill.
+## Tip
+Grill the [[aburaage|aburaage]] a little so it crisps, steam the shirasu lightly to make them soft. The freshness of the grated daikon balances the mildness of both.
+## Glossary
+- 釜揚げ (かまあげ) boiled in salted water
+- しらす fry
+- 大根おろし grated daikon
