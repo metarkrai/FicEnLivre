@@ -1,0 +1,420 @@
+/* dossiers culture, santé, société, environnement ; années de parution des tomes (sorties japonaises) */
+const ANNEES={"1": 1984, "2": 1985, "3": 1985, "4": 1985, "5": 1986, "6": 1986, "7": 1986, "8": 1986, "9": 1987, "10": 1987, "11": 1987, "12": 1987, "13": 1987, "14": 1988, "15": 1988, "16": 1988, "17": 1988, "18": 1988, "19": 1989, "20": 1989, "21": 1989, "22": 1989, "23": 1989, "24": 1990, "25": 1990, "26": 1990, "27": 1990, "28": 1990, "29": 1991, "30": 1991, "31": 1991, "32": 1991, "33": 1991, "34": 1992, "35": 1992, "36": 1992, "37": 1992, "38": 1993, "39": 1993, "40": 1993, "41": 1993, "42": 1993, "43": 1993, "44": 1994, "45": 1994, "46": 1994, "47": 1994, "48": 1994, "49": 1994, "50": 1995, "51": 1995, "52": 1995, "53": 1995, "54": 1995, "55": 1996, "56": 1996, "57": 1996, "58": 1996, "59": 1996, "60": 1997, "61": 1997, "62": 1997, "63": 1997, "64": 1997, "65": 1998, "66": 1998, "67": 1998, "68": 1998, "69": 1999, "70": 1999, "71": 1999, "72": 1999, "73": 1999, "74": 2000, "75": 2000, "76": 2000, "77": 2000, "78": 2000, "79": 2001, "80": 2001, "81": 2002, "82": 2002, "83": 2002, "84": 2003, "85": 2003, "86": 2003, "87": 2003, "88": 2004, "89": 2004, "90": 2004, "91": 2005, "92": 2005, "93": 2005, "94": 2006, "95": 2006, "96": 2006, "97": 2006, "98": 2007, "99": 2007, "100": 2007, "101": 2008, "102": 2008, "103": 2009, "104": 2010, "105": 2010, "106": 2011, "107": 2011, "108": 2012, "109": 2012, "110": 2013, "111": 2014};
+const DOSSIERS=[
+ {
+  "id": "eau",
+  "titre": "La qualité de l'eau",
+  "cat": "Santé",
+  "tomes": [
+   1,
+   11,
+   19,
+   60
+  ],
+  "ch": [
+   1,
+   92,
+   171
+  ],
+  "manga": "Dès le premier récit, l'eau décide du goût du tofu, du dashi, du riz et du thé ; le chlore de l'eau du robinet est pointé du doigt. Le sujet revient avec la glace (tome 11) et le brassage du saké (tome 19). Le tome 60 annonce un duel sur l'eau.",
+  "recul": "",
+  "fiches": [
+   "eau",
+   "durete-eau",
+   "sake",
+   "the"
+  ],
+  "sources": []
+ },
+ {
+  "id": "industriel",
+  "titre": "Élevage et fabrication industriels",
+  "cat": "Société",
+  "tomes": [
+   1,
+   7,
+   10
+  ],
+  "ch": [
+   9,
+   57,
+   88,
+   91
+  ],
+  "manga": "Le manga oppose les produits faits en grande série (poulet d'élevage intensif, tofu, lait de cantine chauffé à très haute température) au travail d'artisans et d'éleveurs.",
+  "recul": "",
+  "fiches": [
+   "jidori",
+   "fabrication-tofu",
+   "poulet-croustillant"
+  ],
+  "sources": []
+ },
+ {
+  "id": "curry",
+  "titre": "D'où vient le curry ?",
+  "cat": "Culture",
+  "tomes": [
+   5,
+   12,
+   24
+  ],
+  "ch": [
+   39,
+   108,
+   109
+  ],
+  "manga": "Poudre maison (tome 5), curry japonais épais face aux currys d'Inde (tome 12), puis un long duel sur les origines et les mélanges d'épices (tome 24).",
+  "recul": "Le curry est arrivé au Japon depuis l'Inde en passant par la Grande-Bretagne, à la fin de l'époque d'Edo et au début de Meiji. La marine japonaise, formée à l'anglaise, a aidé à le répandre. La sauce liée à la farine est une marque japonaise.",
+  "fiches": [
+   "curry-maison",
+   "curry-japonais",
+   "curry-os-a-moelle"
+  ],
+  "sources": [
+   [
+    "Marine japonaise (ministère de la Défense)",
+    "https://www.mod.go.jp/msdf/kanmeshi/tip2.html"
+   ],
+   [
+    "Macaroni, histoire du curry",
+    "https://macaro-ni.jp/59574"
+   ],
+   [
+    "Ambassade du Japon en France",
+    "https://www.fr.emb-japan.go.jp/files/100594015.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "pesticides",
+  "titre": "Pesticides et fruits importés",
+  "cat": "Santé",
+  "tomes": [
+   9,
+   14,
+   36,
+   105
+  ],
+  "ch": [
+   72,
+   73,
+   129
+  ],
+  "manga": "Légumes sans pesticides pour le hamburger (tome 9), agrumes traités après récolte (tome 14), riz importé (tome 36), puis néonicotinoïdes et abeilles (tome 105).",
+  "recul": "",
+  "fiches": [
+   "fruits-agrumes",
+   "hamburger"
+  ],
+  "sources": []
+ },
+ {
+  "id": "glutamate",
+  "titre": "Glutamate et additifs",
+  "cat": "Santé",
+  "tomes": [
+   9,
+   11,
+   38
+  ],
+  "ch": [
+   79,
+   98
+  ],
+  "manga": "Le glutamate ajouté est critiqué lors d'un test de bouillons (tome 9) ; puis viennent les additifs de la pâtisserie (tome 11) et ceux des nouilles (tome 38).",
+  "recul": "Le comité d'experts FAO/OMS n'a pas jugé nécessaire de fixer une dose journalière limite pour le glutamate. L'agence européenne (EFSA) en a proposé une en 2017 : 30 mg par kilo de poids et par jour. Le débat scientifique sur ce chiffre continue.",
+  "fiches": [
+   "glutamate-ajoute",
+   "ramen"
+  ],
+  "sources": [
+   [
+    "Évaluation JECFA (PubMed)",
+    "https://pubmed.ncbi.nlm.nih.gov/10736380/"
+   ],
+   [
+    "Avis EFSA 2017 (PMC)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7009848"
+   ]
+  ]
+ },
+ {
+  "id": "coree",
+  "titre": "La Corée à travers la table",
+  "cat": "Culture",
+  "tomes": [
+   10,
+   19,
+   22
+  ],
+  "ch": [
+   84,
+   173
+  ],
+  "manga": "Le kimchi d'artisan face à celui d'hôtel (tome 10), les galettes coréennes (tome 19), puis un duel de cuisine coréenne (tome 22).",
+  "recul": "",
+  "fiches": [
+   "kimchi",
+   "chijimi",
+   "coree"
+  ],
+  "sources": []
+ },
+ {
+  "id": "riz",
+  "titre": "Le riz : complet, blanc, importé",
+  "cat": "Société",
+  "tomes": [
+   12,
+   36
+  ],
+  "ch": [
+   105,
+   106
+  ],
+  "manga": "Riz complet contre riz blanc, avec des arguments de santé et d'agriculture (tome 12) ; puis la « guerre du riz » entre le Japon et les États-Unis sur l'importation et les pesticides après récolte (tome 36).",
+  "recul": "En 1993, une mauvaise récolte a forcé le Japon à importer du riz en urgence. Les accords du GATT lui ont ensuite imposé un volume minimum d'importation, appliqué à partir de 1995.",
+  "fiches": [
+   "hama-nabe",
+   "funazushi"
+  ],
+  "sources": [
+   [
+    "nippon.com",
+    "https://www.nippon.com/ja/japan-data/h02475/"
+   ],
+   [
+    "Ministère de l’Agriculture (MAFF)",
+    "https://www.maff.go.jp/j/syouan/keikaku/soukatu/pdf/ma_hokoku.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "baleine",
+  "titre": "La chasse à la baleine",
+  "cat": "Culture",
+  "tomes": [
+   13,
+   47,
+   56,
+   71,
+   75,
+   98
+  ],
+  "ch": [
+   112,
+   113,
+   114,
+   115,
+   116
+  ],
+  "manga": "Cinq chapitres au tome 13 défendent la baleine comme patrimoine culinaire japonais face aux opposants à la chasse. Le sujet revient ensuite dans plusieurs tomes (cuisine d'après-guerre, cuisines régionales).",
+  "recul": "La chasse commerciale est sous moratoire international depuis les années 1980. En 2014, la Cour internationale de justice a jugé que le programme japonais en Antarctique n'était pas scientifique. Le Japon a quitté la Commission baleinière et repris la chasse commerciale le 1er juillet 2019, dans ses eaux. Les opposants invoquent la protection des espèces.",
+  "fiches": [
+   "kujira"
+  ],
+  "sources": [
+   [
+    "Harvard International Review",
+    "https://hir.harvard.edu/a-whale-of-a-problem-japans-whaling-policies-and-the-international-order"
+   ],
+   [
+    "NPR",
+    "https://www.npr.org/2018/12/26/680143270/japan-embraces-commercial-whaling-pulls-out-of-global-alliance-that-banned-pract"
+   ]
+  ]
+ },
+ {
+  "id": "cuisine-maison",
+  "titre": "La cuisine familiale qui se perd",
+  "cat": "Société",
+  "tomes": [
+   15,
+   33
+  ],
+  "ch": [
+   135
+  ],
+  "manga": "La table familiale (tome 15), puis les foyers sans couteau et le recul de la cuisine maison (tome 33).",
+  "recul": "",
+  "fiches": [
+   "cuisine-des-restes"
+  ],
+  "sources": []
+ },
+ {
+  "id": "cru",
+  "titre": "La viande crue",
+  "cat": "Santé",
+  "tomes": [
+   18
+  ],
+  "ch": [
+   159,
+   160,
+   161
+  ],
+  "manga": "Un duel entier autour de la viande de bœuf crue (1988).",
+  "recul": "En avril 2011, une intoxication au yukhoe dans une chaîne de grillades a fait cinq morts au Japon. Des normes pour le bœuf cru sont entrées en vigueur en octobre 2011, et le foie de bœuf cru a été interdit en juillet 2012.",
+  "fiches": [
+   "yukke",
+   "boeuf-choix",
+   "foie-de-boeuf-cru"
+  ],
+  "sources": [
+   [
+    "Ministère de la Santé (MHLW)",
+    "https://www.mhlw.go.jp/topics/bukyoku/iyaku/syoku-anzen/dl/pamph01_05.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "biere",
+  "titre": "La guerre des bières « dry »",
+  "cat": "Société",
+  "tomes": [
+   18
+  ],
+  "ch": [
+   166,
+   167
+  ],
+  "manga": "Deux chapitres critiquent la vogue des bières sèches, leur recette et leur manque de goût, face aux bières pur malt.",
+  "recul": "",
+  "fiches": [
+   "biere-dry",
+   "biere-pur-malt",
+   "biere-service"
+  ],
+  "sources": []
+ },
+ {
+  "id": "tchernobyl",
+  "titre": "Tchernobyl et les aliments d'Europe",
+  "cat": "Environnement",
+  "tomes": [
+   25
+  ],
+  "ch": [],
+  "manga": "D'après les articles sur la version animée du duel des spaghettis, le récit écarte des ingrédients italiens à cause des retombées de Tchernobyl. Cet épisode de l'anime n'est plus diffusé.",
+  "recul": "L'accident date du 26 avril 1986. Le Japon a fixé une limite de 370 Bq/kg de césium pour les aliments importés et renvoyait les lots au-dessus. Des produits comme des champignons séchés italiens ont encore été refoulés en 2001.",
+  "fiches": [],
+  "sources": [
+   [
+    "ATOMICA (agence japonaise de l’énergie atomique)",
+    "https://atomica.jaea.go.jp/data/pdf/ATOMICA_09-01-04-07.pdf.zip"
+   ],
+   [
+    "MHLW, lot refusé en 2001",
+    "https://www.mhlw.go.jp/houdou/0111/h1108-2.html"
+   ],
+   [
+    "Article sur les épisodes retirés",
+    "https://keikenchi.com/summary-of-missed-treatment-oishinbo"
+   ]
+  ]
+ },
+ {
+  "id": "nagara",
+  "titre": "Le barrage de l'estuaire de la Nagara",
+  "cat": "Environnement",
+  "tomes": [
+   39,
+   104
+  ],
+  "ch": [],
+  "manga": "Le manga prend position contre le barrage, au nom de la palourde shijimi et de l'ayu (tome 39), et y revient au tome 104.",
+  "recul": "Toutes les vannes fonctionnent depuis juillet 1995. Des travaux locaux attribuent au barrage la chute des shijimi et de l'ayu ; l'exploitant met en avant la baisse du niveau des crues et l'eau douce pour les villes.",
+  "fiches": [
+   "ayu"
+  ],
+  "sources": [
+   [
+    "Comité d’Aichi",
+    "https://www.pref.aichi.jp/uploaded/attachment/24990.pdf"
+   ],
+   [
+    "Agence de l’eau, bilan de 30 ans",
+    "https://www.pref.aichi.jp/uploaded/attachment/605928.pdf"
+   ]
+  ]
+ },
+ {
+  "id": "chien",
+  "titre": "Manger du chien, de la baleine ou rien",
+  "cat": "Culture",
+  "tomes": [
+   56
+  ],
+  "ch": [],
+  "manga": "Un débat sur ce qu'on accepte de manger d'une culture à l'autre : chien à Canton, baleine, végétarisme.",
+  "recul": "",
+  "fiches": [],
+  "sources": []
+ },
+ {
+  "id": "securite",
+  "titre": "La sécurité des aliments",
+  "cat": "Santé",
+  "tomes": [
+   101
+  ],
+  "ch": [],
+  "manga": "Neuf chapitres sur la sécurité : produits importés, tsukemono, soupes instantanées, plats à emporter, sauce soja, semences.",
+  "recul": "",
+  "fiches": [],
+  "sources": []
+ },
+ {
+  "id": "environnement",
+  "titre": "Alimentation et environnement",
+  "cat": "Environnement",
+  "tomes": [
+   104,
+   105
+  ],
+  "ch": [],
+  "manga": "Barrages et rivières, marché de Toyosu, nucléaire, puis OGM, néonicotinoïdes, élevage au pâturage et forêts entretenues.",
+  "recul": "",
+  "fiches": [],
+  "sources": [
+   [
+    "Présentation de l’éditeur (tome 105)",
+    "https://www.shogakukan.co.jp/books/09183378"
+   ]
+  ]
+ },
+ {
+  "id": "seisme",
+  "titre": "Après le séisme de 2011",
+  "cat": "Société",
+  "tomes": [
+   108
+  ],
+  "ch": [],
+  "manga": "La reprise des pêcheurs, des cultivateurs et des artisans dans les zones touchées.",
+  "recul": "",
+  "fiches": [],
+  "sources": []
+ },
+ {
+  "id": "fukushima",
+  "titre": "Fukushima",
+  "cat": "Environnement",
+  "tomes": [
+   110,
+   111
+  ],
+  "ch": [],
+  "manga": "Deux tomes sur la région, ses plats, la contamination et le retour à la production. Un passage montre des saignements de nez attribués aux radiations.",
+  "recul": "Ce passage a provoqué en 2014 une vive polémique : protestation de la ville de Futaba, ministres et préfecture, pour qui aucun lien n'était établi. L'éditeur a publié des avis pour et contre, modifié des répliques dans le tome 111, et la série s'est interrompue. L'auteur a maintenu sa position dans un livre en 2015.",
+  "fiches": [],
+  "sources": [
+   [
+    "Encyclopédie Imidas",
+    "https://imidas.jp/genre/detail/L-130-0127.html"
+   ]
+  ]
+ }
+];

@@ -5,7 +5,7 @@ const lien=r=>{const a=el('a',r.nom);a.href='./#'+r.id;return a};
 const poids=(r,ns)=>(ns.includes(r.chap[0])?8:0)+(r.type==='plat'?4:0)+(r.image?2:0)+Math.min(1,(r.planches||[]).length/3);
 const tomes=new Map();for(const c of M.chapitres){if(!tomes.has(c.tome))tomes.set(c.tome,[]);tomes.get(c.tome).push(c)}
 const blocs=new Map();
-for(const [t,chs] of tomes){const d=el('details','','tome-f'),s=el('summary','Tome '+t+' · ch. '+chs[0].n+' à '+chs[chs.length-1].n);d.append(s);racine.append(d);blocs.set(t,d);
+for(const [t,chs] of tomes){const d=el('details','','tome-f'),s=el('summary','Tome '+t+' ('+ANNEES[t]+') · ch. '+chs[0].n+' à '+chs[chs.length-1].n);d.append(s);racine.append(d);blocs.set(t,d);
  let fait=false;const remplir=()=>{if(fait)return;fait=true;
   const arcs=[];for(const c of chs){const k=c.arc||'';if(!arcs.length||arcs[arcs.length-1][0]!==k||!k)arcs.push([k,[]]);arcs[arcs.length-1][1].push(c)}
   if(!chs[0].arc)d.append(el('p','Titres japonais, récits et thèmes à compléter quand ce tome sera lu.','surnom'));

@@ -8,7 +8,7 @@ $('titre').textContent=M.titre;$('bmenu').onclick=()=>document.body.classList.to
 $('theme').onclick=()=>{const r=document.documentElement,s=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;r.dataset.theme=s?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
 for(const m of MANGAS){const a=el('a',m.titre,'btn'+(m===M?' on':''));a.href='?manga='+m.cle;$('onglets').append(a);
  const n=el('a',m.titre,m===M?'on':'');n.href=a.href;n.append(el('em',String(m.recettes.length)));$('nav').append(n)}
-for(const [t,h] of [...(M.chapitres.length?[['Frise du manga','frise.html']]:[]),['Glossaire par pays','glossaire.html?manga='+M.cle],['Quiz de cuisine','quiz.html']]){const q=el('a',t);q.href=h;$('nav').append(q)}
+for(const [t,h] of [...(M.chapitres.length?[['Frise du manga','frise.html'],['Les dossiers','dossiers.html']]:[]),['Glossaire par pays','glossaire.html?manga='+M.cle],['Quiz de cuisine','quiz.html']]){const q=el('a',t);q.href=h;$('nav').append(q)}
 const SAISONS=['printemps','été','automne','hiver','toute l\'année'];
 for(const [k,tous] of CHAMPS){const v=[...new Set(R.flatMap(r=>val(r,k)))].sort(k==='saison'?(a,b)=>SAISONS.indexOf(a)-SAISONS.indexOf(b):(a,b)=>a.localeCompare(b,'fr',{numeric:true}));if(!v.length)continue;
  const s=el('select');s.setAttribute('aria-label',tous);s.add(new Option(tous,''));
@@ -76,6 +76,9 @@ const obs=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?proch
 function charger(){if(fond||!proches.size)return;let a=1e9,b=-1;tous.forEach((im,n)=>{if(proches.has(im)){a=Math.min(a,n);b=Math.max(b,n)}});
  for(let n=Math.max(0,a-AVANCE);n<=Math.min(tous.length-1,b+AVANCE);n++){const im=tous[n];if(im.dataset.src){im.src=im.dataset.src;delete im.dataset.src}}}
 function liste(){obs.disconnect();tous=[];proches.clear();const q=net($('q').value.trim()),pf=pret[$('rapide').value],ch=+$('chap').value,ordre=$('ordre').value==='manga',l=R.filter(r=>(!pf||pf(r))&&(pf||q||ch||tomes.size||ordre||r.type!=='technique')&&(!choisis.size||pa(r).some(p=>choisis.has(p)))&&(!ch||r.chap.includes(ch))&&(!tomes.size||r.tome.some(t=>tomes.has(t)))&&Object.entries(sel).every(([k,v])=>!v||val(r,k).includes(v))&&(!q||net(JSON.stringify(r)).includes(q)));
+/* dossiers correspondant à la recherche, au tome ou au chapitre demandés */
+ {const z=$('dossiers-lies');z.replaceChildren();const l2=M.cle==='oishinbo'&&(q||ch||tomes.size)?DOSSIERS.filter(d=>(!q||net(d.titre+' '+d.manga+' '+d.recul).includes(q))&&(!ch||d.ch.includes(ch))&&(!tomes.size||d.tomes.some(t=>tomes.has(String(t))))):[];
+  if(l2.length){z.append(el('b','Dossiers : '));l2.forEach(d=>{const a=el('a',d.titre);a.href='dossiers.html#'+d.id;z.append(a)})}}
  aide(ch);$('compte').textContent=l.length+' fiche'+(l.length>1?'s':'');$('liste').replaceChildren();$('lettres').replaceChildren();let c,g;
  if($('rapide').value==='tech'){techniques(l);return}
  const th=R.filter(r=>r.type==='thème');if(th.length&&!q&&!pf&&!ch&&!tomes.size&&!ordre&&!choisis.size&&!Object.values(sel).some(Boolean)){const d=el('div','','renvois'),g=el('details','','themes');th.forEach(r=>d.append(lien(r.id,r.nom)));g.append(el('summary','Grands thèmes culinaires ('+th.length+')'),d);$('liste').append(g)}

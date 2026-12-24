@@ -66,3 +66,9 @@ body.bloque #defil,body.bloque #haut,body.bloque #rail #bmenu{display:none!impor
 #pays button[aria-pressed=true]{border-color:currentColor;font-weight:700;box-shadow:inset 0 0 0 1px currentColor}#pays small{margin-left:5px;color:var(--muted)}
 .themes{margin:0 0 12px}.themes summary{cursor:pointer;list-style:none;font-weight:700;padding:8px 0}.themes summary::-webkit-details-marker{display:none}
 .themes summary::before{content:'+ '}.themes[open] summary::before{content:'− '}
+
+/* dossiers */
+#dcat{gap:6px;margin-top:8px;flex-wrap:wrap}#dcat button{min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:20px;background:var(--surface)}
+#dcat button[aria-pressed=true]{border-color:currentColor;font-weight:700;box-shadow:inset 0 0 0 1px currentColor}
+#dq{min-height:40px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+#dossiers-lies:not(:empty){margin:8px 0}

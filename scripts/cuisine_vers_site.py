@@ -116,11 +116,11 @@ def main():
         donnees.append({"cle": cle, "titre": titre, "recettes": fiches, "chapitres": table_chapitres(cle)})
         print(f"{titre} : {len(fiches)} fiches")
     (SITE / "donnees.js").write_text("const MANGAS=" + json.dumps(donnees, ensure_ascii=False) + ";\n", encoding="utf-8")
-    for n in ("cuisine.css", "cuisine.js", "frise.js", "glossaire.js", "quiz.js", "quiz-donnees.js", "quiz.html"):
+    for n in ("cuisine.css", "cuisine.js", "frise.js", "dossiers.js", "dossiers-donnees.js", "glossaire.js", "quiz.js", "quiz-donnees.js", "quiz.html"):
         shutil.copy(FICHES / "gabarit" / n, SITE / n)
-    for nom_page in ("index.html", "frise.html", "glossaire.html"):
+    for nom_page in ("index.html", "frise.html", "dossiers.html", "glossaire.html"):
         page = (FICHES / "gabarit" / nom_page).read_text(encoding="utf-8")
-        for n in ("../assets/style.css", "cuisine.css", "donnees.js", "cuisine.js", "frise.js", "glossaire.js"):
+        for n in ("../assets/style.css", "cuisine.css", "donnees.js", "cuisine.js", "frise.js", "dossiers.js", "dossiers-donnees.js", "glossaire.js"):
             if f'"{n}"' in page:
                 page = page.replace(f'"{n}"', f'"{n}?v={empreinte(SITE / n)}"')
         (SITE / nom_page).write_text(page, encoding="utf-8")
