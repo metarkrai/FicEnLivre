@@ -1,0 +1,39 @@
+nom: Pork and Chinese cabbage stir-fry
+en_clair: pork and cabbage stir-fried in a wok, the pork first passed through oil
+resume: A simple stir-fry whose secret is first passing the marinated pork through warm oil, then finishing it with the cabbage on high heat.
+legendes:  | Preparing, Making the seasoning | Passing through oil | Finishing
+## The essentials
+The game stresses "abura-doshi": the marinated pork spends a minute in oil at 120-140 °C, then the oil is poured off. The cabbage, added next, stays crunchy and the meat tender.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- Chinese cabbage: 1/4 head
+- pork leg: 200 g
+- oil: 500 ml
+- oil: to taste
+
+Sauce:
+- shoyu: 1 teaspoon
+- ginger: 1 piece
+- starch: 2/3 tablespoon
+- oil: 3 tablespoons
+
+Seasoning:
+- shoyu: 1.5 tablespoons
+- salt: a little
+- sugar: 1 tablespoon
+- sake: 1 tablespoon
+
+### Steps
+1. Marinate the pork 10 min in the marinade.
+2. Heat the wok, oil at 120-140 °C: pass the pork 1 min, drain it.
+3. Pour off most of the oil and heat the wok thoroughly.
+4. Fresh oil: sauté the pork, add the cabbage on high heat and toss quickly.
+5. When the cabbage softens a little, pour in the seasoning and toss fast.
+## Background
+According to the DS game, the recipe comes from volume 59, the 2nd story of the volume, "初恋の肉野菜炒め". An actress and the son of a Chinese restaurant meet again around their shared memory, a meat and vegetable stir-fry.
+## Tip
+For a Chinese stir-fry: season the meat, pass it through oil ([[cuissons-et-feu|abura-doshi]]), mix the seasonings in advance, then stir-fry in one go on high heat.
+## Glossary
+- 炒める (いためる) to stir-fry
+- 油通し (あぶらどおし) passing through oil
+- 白菜 (はくさい) Chinese cabbage

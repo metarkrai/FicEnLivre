@@ -1,0 +1,24 @@
+nom: Fried aubergine with nuoc mam
+en_clair: aubergine slices coated in fish sauce and browned in sesame oil
+resume: Aubergines peeled in stripes, coated in nuoc mam without crushing them, fried in sesame oil.
+legendes:  | Cutting the aubergines |  | Mixing with nuoc mam | Frying the aubergines | 
+## The essentials
+Nuoc mam gives salt and depth: it coats without crushing, then the slices are lightly patted. Fry on high heat.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- aubergine: 3
+- nuoc mam: 1 tablespoon
+- sesame oil: to taste
+
+### Steps
+1. Remove the calyx, peel in stripes, slice 1 cm thick.
+2. Coat gently with nuoc mam without crushing, pat lightly.
+3. Fry on high heat in hot sesame oil until golden.
+## Background
+According to the DS game, the recipe comes from volume 90, the 5th story of the volume, "胡麻豆腐を越えるゴマ！？" (part two). A friend who teaches at a cooking school, because of a French chef who wants to visit Kaibara's club, attempts suicide; Yamaoka goes to see his father.
+## Tip
+A quality first-pressed sesame oil is a luminous gold and smells at once of freshly ground sesame when heated. To preserve that aroma, do not over-season the aubergine at first and fry it crisp.
+## Glossary
+- 茄子 (なす) aubergine
+- ニョクマム nuoc mam
+- 魚醤 fish sauce

@@ -1,0 +1,35 @@
+nom: Straw-made natto
+en_clair: natto made the old way in a straw bundle, with the bacterium naturally present on the straw
+resume: Cooked soybeans packed piping hot into scalded straw, kept at about 40 °C for a day: the straw brings the natto bacterium.
+litteral: straw natto
+autres_noms: わらづと納豆
+legendes: Straw bundle and tray of natto | Opened bundle with the hot soybeans | Tightened bundle, kept at 40 °C | Two bowls of natto | Stringy natto and daitokuji
+## The essentials
+Traditional natto is made in rice straw, which naturally carries the bacterium. The straw is first scalded with boiling water to kill other germs, as the natto bacterium survives as a spore; then the bundle is opened and just-cooked, very hot soybeans poured in, which wakes the spore. The bundle is tightened at the top and kept at about 40 °C for a day. The chapter compares this natto with that of polystyrene trays: for the same food, the two have different smells, which leads the owner to say that packaging matters as much as the beans.
+## Technique
+- Straw: scalded with boiling water (resistant spores, other microbes eliminated), then the bundle opened in the middle.
+- Soybeans: cooked then poured hot into the straw, which is closed and tightened.
+- Temperature: about 40 °C (the bacterium works between 40 and 42 °C), for 15 to 24 hours.
+- Air: the bacterium needs oxygen; the bundle breathes through the straw.
+- Tray natto: the beans are seeded with cultured bacteria, without straw.
+## Simple recipe
+### Ingredients
+- 200 g dry soybeans, soaked overnight
+- 1 bundle of clean, untreated rice straw, or 3 handfuls of chopped straw
+- boiling water for scalding
+
+### Steps
+1. Cook the soaked beans until one crushes between two fingers, about 1 hour in a casserole or 20 minutes under pressure.
+2. Plunge the straw into boiling water a few minutes, then drain.
+3. Open the bundle in the middle and pour in the hot beans, without waiting, packing them with a spoon.
+4. Tighten the bundle at the top, wrap in a cloth and keep at about 40 °C for a day (cool box with a hot water bottle).
+5. The natto is ready when the beans pull into long strings; keep it cold.
+## Background
+The chapter contrasts daitokuji natto (dry fermented soybeans, without strings) with the stringy natto of Kantō, two fermentations of different kinds.
+## Details from the DS game
+According to the game: the straw is scalded to disinfect it, the still hot cooked beans are tied into it, it is closed and left at about 40 °C for a day.
+## Glossary
+- 納豆菌 (なっとうきん) natto bacterium
+- 藁 (わら) rice straw
+- 煮豆 (にまめ) cooked soybeans
+- 保温 (ほおん) keeping warm

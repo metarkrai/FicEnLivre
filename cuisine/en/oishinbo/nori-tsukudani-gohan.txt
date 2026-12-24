@@ -1,0 +1,27 @@
+nom: Rice with nori tsukudani and tatami-iwashi
+en_clair: rice topped with simmered nori and grilled dried sardines
+resume: Nori tsukudani made in three minutes in a pan, on rice with grilled dried sardines.
+legendes:  | Cooking the nori | Making the tsukudani |  |  | Grilling the tatami-iwashi | Plating
+## The essentials
+The torn nori, sake on low heat, broken up with chopsticks; shoyu as soon as it crumbles; stop when it catches on the bottom. The tatami-iwashi crunch after grilling both sides.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- tatami-iwashi: 2 sheets
+- nori: 4 sheets
+- shoyu: 2 tablespoons
+- sake: 2 tablespoons
+- cooked rice: 200 g
+
+### Steps
+1. Tear the nori into the pan, sake, low heat, break up with chopsticks.
+2. Add the shoyu, stop as soon as it catches on the bottom.
+3. Grill the tatami-iwashi, tear them up.
+4. Serve on rice with the tsukudani.
+## Background
+According to the DS game, the recipe comes from volume 25, the 1st story of the volume, "新入社員のお手柄！？". A young long-haired journalist wrecks a memoir project; Yamaoka helps him.
+## Tip
+Home-made [[asakusa-nori|nori]] tsukudani is incomparably more fragrant than shop bought, but overcooked it loses its aroma: do not cook it too long.
+## Glossary
+- 佃煮 tsukudani
+- 鰯 (いわし) sardine
+- 畳鰯 (たたみいわし) sheet-dried sardines

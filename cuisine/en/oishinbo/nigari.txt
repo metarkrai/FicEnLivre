@@ -1,0 +1,9 @@
+nom: Nigari
+en_clair: coagulant from sea water
+resume: Coagulant from sea water.
+## The essentials
+A liquid or salt rich in magnesium chloride, left after sea salt extraction. It curdles soy milk.
+
+The manga specifies that natural nigari is hardly used any more: the common coagulant is magnesium chloride extracted from sea salt or, most often, calcium sulphate, which coagulates slowly and yields many more blocks per kilo of soybeans (see [[fabrication-tofu|tofu making]]).
+## Technique
+Another common coagulant: calcium sulphate, gentler and easier to measure.
