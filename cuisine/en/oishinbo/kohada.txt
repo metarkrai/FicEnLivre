@@ -1,0 +1,10 @@
+nom: Kohada
+en_clair: small fish marinated for sushi
+resume: Small fish marinated for sushi.
+litteral: little skin
+## The essentials
+The classic test of a sushi chef's skill. The very young ones (shinko) are sought after in summer.
+## Technique
+Salt, rinse, marinate in vinegar: the amounts follow the size and fat.
+## Good to know
+Vinegar does not kill [[anisakis|anisakis]].

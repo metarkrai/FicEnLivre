@@ -1,0 +1,26 @@
+nom: Kinmedai hotpot
+en_clair: deep-sea fish scalded (yubiki) then cooked in a kombu dashi
+resume: Kinmedai in pieces, scalded to remove the smell, cooked in kombu dashi, yuzu sauce.
+legendes:  | Preparing | Making the kombu dashi, Finishing
+## The essentials
+Yu-biki: the fish, set on a colander skin up, is doused with boiling water. The kombu, removed just before boiling, gives a clean dashi.
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+- kinmedai (splendid alfonsino): 1
+- kombu: 60 g
+- yuzu juice: 60 ml
+- shoyu: 100 ml
+
+### Steps
+1. Scale, cut into three fillets, then into bite-size pieces.
+2. Put on a colander skin up and pour boiling water over.
+3. Heat the kombu in cold water, remove before boiling.
+4. Cook the fish on medium heat in the dashi, serve with shoyu and yuzu.
+## Background
+According to the DS game, the recipe comes from volume 78, the 4th story of the volume, "３０年目のおせち料理". A friend of the management has his osechi spoiled; Yamaoka must improvise a New Year meal.
+## Tip
+Just a [[kombu|kombu]] [[dashi|dashi]] and scalded slices: a simple dish. Do not overcook the flesh; let it swim a little at a time.
+## Glossary
+- 金目鯛 (きんめだい) kinmedai
+- 湯引き (ゆびき) to scald
+- 柚子 (ゆず) yuzu
