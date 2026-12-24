@@ -1,0 +1,33 @@
+nom: Fried salmon mochi
+en_clair: ball of wheat and glutinous rice dough, filled with chopped salmon
+resume: Fried balls of soft dough made with wheat starch and shiratamako, filled with salmon and spring onion.
+legendes:  | Cutting the salmon and making the filling | Making the mochi wrapper | Wrapping the filling | Frying
+## The essentials
+The dough mixes two doughs: wheat starch with hot water and sweetened shiratamako, softened with lard (as soft as an earlobe). The raw chopped salmon filling is sealed between two rounds, then fried at 170 °C.
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- salmon: 3 slices
+- Japanese leek (negi): 2/3
+- salt: 1 teaspoon
+- pepper: a little
+- sesame oil: 1 tablespoon
+- peanut oil: to taste
+- wheat starch (fuko): 100 g
+- shiratamako: 200 g
+- sugar: 50 g
+- lard: 50 g
+
+### Steps
+1. Mix salmon, leek, salt, pepper, sesame oil: the filling.
+2. Knead each dough, combine them, add the lard, knead until as soft as an earlobe.
+3. Roll into a log, cut into balls the size of a ping-pong ball, flatten to 5 mm.
+4. Enclose the filling between two rounds, seal well.
+5. Fry at 170 °C until the balls puff up and brown lightly.
+## Background
+According to the DS game, the recipe comes from volume 76, the 4th story of the volume, "鮭勝負！！" (middle part). Salmon duel: Yamaoka serves it raw despite the parasite risk, Kaibara separates skin and flesh.
+## Tip
+Use only the red flesh: the skin and fatty belly give a fishy smell. Serve with coriander or water spinach.
+## Glossary
+- 鮭 (さけ) salmon
+- 白玉粉 (しらたまこ) glutinous rice flour
+- ラード lard
