@@ -1,0 +1,9 @@
+nom: Nagoya Cochin
+en_clair: Local breed of hen with firm red meat and pink-shelled eggs.
+resume: Local breed of hen with firm red meat and pink-shelled eggs.
+autres_noms: 名古屋コーチン
+## The essentials
+Obtained in the Meiji era by crossing a local Nagoya breed with the Cochin that arrived around 1854-1860. Tender, springy, reddish meat with no smell; the fat is fragrant. Its eggs have a pale pink shell, a dark yolk, a rich, smooth taste; expensive, but worth the price.
+## Glossary
+- 名古屋 Nagoya
+- 地鶏 (じどり) local breed chicken

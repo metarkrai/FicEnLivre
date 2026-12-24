@@ -1,0 +1,10 @@
+nom: Japanese pot (nabe)
+en_clair: General term for any vessel for cooking over heat.
+resume: General term for any vessel for cooking over heat.
+autres_noms: yukihira
+## The essentials
+A word covering all cooking vessels: frying pan, deep-frying pot, shallow pan, oden pot… in iron, earthenware, or copper-tin alloy. In Japanese cooking, the most useful is the yukihira: a one-handled pan with a pouring spout, used for simmering, frying and boiling.
+## Glossary
+- 鍋 (なべ) pan, pot
+- 雪平鍋 (ゆきひらなべ) spouted pan
+- 寸胴鍋 (ずんどうなべ) stockpot

@@ -1,0 +1,8 @@
+nom: Narezushi
+en_clair: fermented ancestor of sushi
+resume: Fermented ancestor of sushi.
+litteral: matured sushi
+## The essentials
+Salted fish preserved in fermenting rice. The funazushi of Lake Biwa is a famous example.
+## Good to know
+Home fermentation is risky (botulism): buy from a producer.

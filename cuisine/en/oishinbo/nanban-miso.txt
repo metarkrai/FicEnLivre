@@ -1,0 +1,25 @@
+nom: Nanban miso
+en_clair: chopped green chillies sautéed then mixed with miso and sugar
+resume: Sautéed green chillies, sweetened, mixed with miso, finished with bonito.
+legendes:  | Preparing the ingredients | Frying the chillies | Putting back on the heat | Adding the katsuobushi
+## The essentials
+When the seeds pop, the sugar; without catching; miso on low heat until smooth; bonito at the end.
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- green chillies: 15
+- miso: 3–4 tablespoons
+- sugar: 2 tablespoons
+- dried bonito (katsuobushi): 3 tablespoons
+- oil: 1/2 tablespoon
+
+### Steps
+1. Sauté the chillies in the oil on medium heat.
+2. When the seeds pop, add the sugar without letting it catch, then the miso on low heat until smooth.
+3. Finish with bonito.
+## Background
+According to the DS game, the recipe comes from volume 85, the 2nd story of the volume, "日本全県味巡り山梨編" (episode 2 of the series). Tour of Japan, Yamanashi: testing whether Japanese wine pairs with Japanese cuisine.
+## Tip
+Green chilli nanban miso is hot and delicious. It serves as an onigiri filling or a condiment for noodles.
+## Glossary
+- 南蛮 (なんばん) chilli
+- 味噌 miso
