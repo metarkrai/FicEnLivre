@@ -7,22 +7,22 @@ francais: bol de riz à la côtelette
 en_clair: bol de riz garni de porc pané et d'œuf
 autres_noms: かつ丼
 theme: 
-liens: tonkatsu, riz, dashi, mirin, shoyu, katsuobushi
+liens: tonkatsu, riz, dashi, mirin, shoyu, katsuobushi, curry-nanban
 pays: Japon
 saveur: salé
 familles: viande
 type: plat
 etiquettes: donburi, œuf, porc
-tome: 4
-chapitre: 31
+tome: 4, 34
+chapitre: 31, 311
 episode: 20
 image: t04-katsudon-g2.jpg
-planches: t04-katsudon-g2.jpg | Glisser le tout sur le riz
+planches: t04-katsudon-g2.jpg | Glisser le tout sur le riz; t34-katsudon-nanban.jpg | Un bol de katsudon à côté d'un curry nanban : p.84; t34-katsudon-oeuf.jpg | Le porc pané pris dans l'œuf et le dashi : p.84
 statut: à vérifier
 resume: Tonkatsu mijoté dans un bouillon sucré-salé, lié à l'œuf et posé sur du riz.
 note_interne: 
 sources: 
-verification: 
+verification:
 
 ## L'essentiel
 Le katsudon pose un [[tonkatsu]] tranché sur du riz, après l'avoir fait mijoter avec des oignons dans un bouillon sucré-salé, puis lié à l'œuf à moitié pris. La panure s'imprègne du jus, la viande reste tendre et le riz absorbe l'ensemble. Le manga le présente comme un plat de réconfort, préparé avec soin et des produits simples.
@@ -47,6 +47,9 @@ Le plat est servi dans un bol large (donburi) avec quelques feuilles de mitsuba,
 3. Posez le tonkatsu tranché sur l'oignon, sans le retourner, puis versez environ les deux tiers de l'œuf battu en cercle.
 4. Quand le bord prend, versez le reste de l'œuf, couvrez 30 secondes à feu doux, puis éteignez : le centre doit rester coulant.
 5. Faites glisser le tout sur le riz chaud, ajoutez le mitsuba et servez aussitôt.
+
+## Une invention osée (tome 34)
+Pour le héros, le katsudon est un coup de génie : la côtelette, venue de la cuisine occidentale et frite à la façon du tempura, est mijotée dans un bouillon au soja, prise dans l'œuf et posée sur du riz. Voir aussi le [[curry-nanban]].
 
 ## Lexique
 - 丼 (どん) bol de riz garni

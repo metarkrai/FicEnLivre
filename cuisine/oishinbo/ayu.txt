@@ -13,11 +13,11 @@ saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
-tome: 1, 8, 13, 19
-chapitre: 4, 67, 117, 169
+tome: 1, 8, 13, 19, 34
+chapitre: 4, 67, 117, 169, 309
 episode: 2
 image: t01-ayu.jpg
-planches: t13-ayu-comparaison.jpg | Ayu sur le panier : p.122; t19-bassin-truites.jpg | Un ruisseau dans le jardin pour pêcher son poisson : p.20; t19-truites-brochettes.jpg | Poissons en brochettes sur le charbon : p.20; t19-poissons-grilles.jpg | Manger le poisson dès la sortie du feu : p.21
+planches: t13-ayu-comparaison.jpg | Ayu sur le panier : p.122; t19-bassin-truites.jpg | Un ruisseau dans le jardin pour pêcher son poisson : p.20; t19-truites-brochettes.jpg | Poissons en brochettes sur le charbon : p.20; t19-poissons-grilles.jpg | Manger le poisson dès la sortie du feu : p.21; t34-ayu-sel.jpg | Des ayu piqués en vague et grillés au sel : p.40; t34-ayu-vivier.jpg | La pêche du jour gardée vivante : p.39; t34-ayu-leurre.jpg | La pêche à l'ayu appelant sur la rivière : p.39
 statut: à vérifier
 sources: 
 resume: Poisson de rivière au parfum délicat.
@@ -39,6 +39,9 @@ L'ayu sauvage broute les algues au fond des rivières et défend son territoire 
 
 ## Grillé sur place (tome 19)
 Dans le projet d'un village, les clients pêchent au filet dans un petit cours d'eau du jardin les ayu et truites du lac, qui sont aussitôt mis en brochettes et grillés au charbon. Le poisson se mange dès la sortie du feu.
+
+## Au sel, sauvage contre élevage (tome 34)
+Le chef de service pêche à l'ayu appelant (tomo-zuri : un poisson vivant sert de leurre) sur la rivière Shimanto, garde sa prise vivante, puis la sert piquée en vague, salée et grillée sur la braise. Comparé à un poisson d'élevage, l'ayu sauvage l'emporte nettement pour le parfum et le foie. L'ayu vit un an ; les alevins pris dans le lac Biwa et relâchés en rivière ne sont pas tout à fait « naturels », et le bétonnage des berges dégrade les rivières.
 
 ## Lexique
 - 鮎 (あゆ) ayu, poisson de rivière

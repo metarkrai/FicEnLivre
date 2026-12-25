@@ -1,0 +1,64 @@
+nom: Mayonnaise maison, et pourquoi elle prend
+japonais: 手作りマヨネーズ
+litteral: mayonnaise faite à la main
+romaji: tezukuri mayonēzu
+anglais: homemade mayonnaise
+francais: mayonnaise maison
+en_clair: huile, vinaigre et jaune d'œuf montés en émulsion
+autres_noms: 
+theme: 
+liens: sauces-mayonnaise, su, huiles, mayonnaise-variantes
+pays: Japon
+saveur: salé
+familles: sauce
+type: technique
+etiquettes: 
+tome: 34
+chapitre: 312, 313
+pages: 91-134
+episode: 
+image: t34-salade-mayo.jpg
+planches: t34-salade-mayo.jpg | Une salade verte et sa bouteille de mayonnaise : p.91; t34-mayo-fouet.jpg | Huile, vinaigre et œuf cru montés au fouet : p.99; t34-mayo-ingredients.jpg | L'huile et le vinaigre versés dans le bol : p.118; t34-mayo-batteur.jpg | Le batteur électrique dans le bol : p.119; t34-mayo-jaune.jpg | Le jaune d'œuf ajouté : p.119; t34-mayo-emulsion.jpg | La sauce prise, qui ne se sépare plus : p.119; t34-mayo-microscope.jpg | Les gouttes d'huile vues au microscope : p.121; t34-mayo-schema.jpg | Le jaune d'œuf entoure chaque goutte d'huile : p.121; t34-mayo-huiles.jpg | Vinaigre de riz, huile d'olive, huile de colza et œufs : p.125; t34-mayo-bols.jpg | Des mayonnaises aux huiles et vinaigres différents : p.126
+statut: à vérifier
+resume: Huile et vinaigre se séparent ; un jaune d'œuf les fait tenir ensemble.
+note_interne: Quantités d'après recettes publiées, non testée. Liste JAS des ingrédients d'après le manga (1992), non recoupée.
+sources: https://allabout.co.jp/gm/gc/57108/ , https://delishkitchen.tv/recipes/151247326109761805 , https://www.anses.fr/en/content/salmonellosis-and-how-you-can-prevent-it
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La mayonnaise est une émulsion : des millions de gouttelettes d'huile dispersées dans le vinaigre. Elles restent séparées les unes des autres grâce au jaune d'œuf, qui entoure chacune d'elles : c'est un émulsifiant, dont une partie aime l'eau et l'autre l'huile.
+
+## Technique
+Huile et vinaigre fouettés seuls se séparent dès qu'on s'arrête. Avec le jaune, la sauce blanchit, épaissit et tient.
+
+- Tout à la même température.
+- L'huile en filet très mince au début.
+
+## À savoir
+Sauce à l'œuf cru : la préparer au dernier moment, la garder au réfrigérateur et la consommer dans les 24 heures (Anses) ; déconseillée aux femmes enceintes, jeunes enfants, personnes âgées ou fragiles. Le manga explique que l'acide du vinaigre freine les bactéries : cela ne permet pas pour autant de la garder plus longtemps. La mayonnaise du commerce contient en général assez d'acide pour se conserver avant ouverture : ne pas la confondre avec une mayonnaise maison.
+
+## Recette simple
+### Ingrédients (pour 1 bol (environ 180 g))
+- 1 jaune d'œuf très frais
+- 1 cuillère à soupe de vinaigre de riz
+- 1/2 cuillère à café de sel
+- 1/2 cuillère à café de moutarde
+- 150 ml d'huile neutre (colza, coton, tournesol)
+- Poivre
+
+### Étapes
+1. Mélanger le jaune, le vinaigre, le sel, la moutarde et le poivre dans un bol.
+2. Fouetter en ajoutant l'huile goutte à goutte, jusqu'à ce que la sauce prenne.
+3. Continuer en filet fin, sans cesser de battre, jusqu'à ce qu'elle soit ferme et pâle.
+4. Goûter, ajuster le sel et le vinaigre, puis mettre au frais sans attendre.
+
+## Recette détaillée
+Le manga en montre toute une gamme : huile d'olive et vinaigre de vin, huile de coton et vinaigre de riz avec jus de sudachi, moutarde japonaise (wakarashi) et sanshō, carthame mêlé à du coton. L'huile et l'acide changent le goût du tout au tout.
+
+## Repères
+Le label japonais JAS réserve à la mayonnaise une liste d'ingrédients précise, sans conservateur de synthèse.
+
+## Lexique
+- 乳化 (にゅうか) émulsion
+- 卵黄 (らんおう) jaune d'œuf
+- 酢 (す) vinaigre

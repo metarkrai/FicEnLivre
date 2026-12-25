@@ -1,0 +1,58 @@
+nom: Curry nanban : soba au bouillon de curry
+japonais: カレー南蛮
+litteral: curry « des barbares du Sud » (nanban : ici la ciboule ou les façons venues d'ailleurs)
+romaji: karē nanban
+anglais: curry nanban
+francais: 
+en_clair: soba dans un bouillon japonais lié au curry, avec porc et poireau
+autres_noms: 
+theme: nouilles
+liens: soba, dashi, katsudon, curry-japonais
+pays: Japon
+saveur: salé
+familles: nouilles
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 311
+pages: 69-90
+episode: 
+image: t34-curry-nanban-nouilles.jpg
+planches: t34-curry-nanban-nouilles.jpg | Les soba tirés du bouillon au curry : p.85
+statut: à vérifier
+resume: Des soba de tradition dans un bouillon au curry : un mariage qui a dû paraître culotté.
+note_interne: Quantités reconstituées, recette non testée. Étymologie de « nanban » discutée.
+sources: https://delishkitchen.tv/recipes/155709120521961875 , https://delishkitchen.tv/recipes/371591605393555748
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des soba servies dans un bouillon japonais (dashi et sauce soja) auquel on a ajouté du curry, lié pour être nappant, avec du porc et du poireau. Le héros y voit, comme dans le [[katsudon]], la preuve d'un esprit libre : oser verser du curry dans un plat traditionnel.
+
+## Technique
+La liaison à la fécule rend le bouillon épais : il accroche aux nouilles et reste chaud longtemps.
+
+## À savoir
+Verser la fécule délayée dans le bouillon frémissant en remuant, sinon elle fait des grumeaux. Le nom « nanban » désigne souvent, dans les soba, la présence de poireau.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 160 à 200 g de soba sèches
+- 150 g de poitrine de porc en tranches fines
+- 1 poireau fin (le naganegi japonais est un gros poireau doux)
+- 1 cuillère à soupe d'huile
+- 1 à 2 cuillères à soupe de poudre de curry
+- 700 ml de [[dashi]]
+- 3 cuillères à soupe de shōyu
+- 3 cuillères à soupe de mirin
+- 2 cuillères à soupe de fécule, délayées dans 3 cuillères à soupe d'eau
+
+### Étapes
+1. Faire revenir le porc dans l'huile, puis le poireau coupé en biais, jusqu'à ce qu'il soit doré.
+2. Ajouter la poudre de curry et la chauffer 1 minute pour développer son parfum.
+3. Verser le dashi, le shōyu et le mirin, puis laisser frémir 5 minutes.
+4. Ajouter la fécule délayée en remuant jusqu'à ce que le bouillon nappe la cuillère.
+5. Cuire les soba à part, les rincer, les réchauffer et les couvrir du bouillon.
+
+## Lexique
+- 南蛮 (なんばん) « barbares du Sud », façons venues d'ailleurs
+- かけそば soba en bouillon chaud

@@ -7,26 +7,31 @@ francais: vinaigre de riz
 en_clair: vinaigre doux de riz
 autres_noms: 
 theme: riz
-liens: nigirizushi
+liens: nigirizushi, dressings-salade
 pays: Japon
 saveur: 
 familles: fermentation
 type: fabrication
 etiquettes: 
-tome: 66
-chapitre: 
+tome: 66, 34
+chapitre: 314
 episode: 
-image: 
+image: t34-vinaigres-bouteilles.jpg
 statut: à vérifier
 sources: 
 resume: Vinaigre doux de riz.
 conservation: se garde longtemps
+
+planches: t34-vinaigres-bouteilles.jpg | Vinaigre de riz complet, de riz, de cidre et de vin : p.150; t34-su-cuve.jpg | La fermentation du riz en cuve : p.152; t34-su-bassin.jpg | La fermentation acétique dans le bac : p.153; t34-su-bouteilles.jpg | Deux vinaigres de riz à comparer : p.153
 
 ## L'essentiel
 Alcool de riz transformé en acide acétique. Le vinaigre noir (kurozu) vieillit plus longtemps.
 
 ## Technique
 « Junmai-su » : riz seul. Assaisonne le riz à sushi.
+
+## Vinaigre de riz : ce que dit l'étiquette (tome 34)
+Au Japon, un « vinaigre de riz » (komezu) doit contenir au moins 40 g de riz par litre ; le reste peut venir d'alcool de distillation, et des assaisonnements peuvent être ajoutés. Le « pur riz » (junmai-su) n'emploie que du riz, ce qui en demande beaucoup plus. La fabrication traditionnelle fait d'abord un moût de saké (environ un mois), puis une fermentation acétique avec un vinaigre « levain » (un à trois mois), puis un vieillissement de cinq mois à un an. La méthode rapide, en cuve brassée, prend quelques jours. En Europe, les salades se font plutôt au vinaigre de vin ou de cidre.
 
 ## Précisions du jeu DS
 Avis du jeu : le vinaigre vient du riz fermenté en alcool puis en acide acétique. Beaucoup de saké et de vinaigre vendus sont allongés d'alcool de brasserie, avec des nutriments artificiels.

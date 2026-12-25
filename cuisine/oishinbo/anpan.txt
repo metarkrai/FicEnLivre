@@ -1,0 +1,62 @@
+nom: Anpan : petit pain à la pâte de haricot rouge
+japonais: あんパン
+litteral: pain à l'anko
+romaji: anpan
+anglais: anpan (red bean bun)
+francais: 
+en_clair: petit pain brioché fourré d'anko, coiffé d'une fleur de cerisier salée ou de graines de pavot
+autres_noms: 
+theme: 
+liens: an-donut, kare-pan
+pays: Japon
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: viennoiserie
+tome: 34
+chapitre: 311
+pages: 69-90
+episode: 
+image: t34-pain-etal.jpg
+planches: t34-pain-etal.jpg | Le rayon d'une boulangerie : p.86; t34-anpan-sakura.jpg | L'anpan coiffé d'une fleur de cerisier salée : p.87; t34-anpan-coupe.jpg | L'anpan coupé sur sa pâte rouge : p.88; t34-anpan-pavot.jpg | L'anpan couvert de graines de pavot : p.88
+statut: à vérifier
+resume: Le pain fourré japonais, né quand le Japon a appris à faire du pain.
+note_interne: Quantités reconstituées, recette non testée. Origine de l'anpan : récit du manga, non recoupé.
+sources: https://allabout.co.jp/gm/gc/391009/ , https://macaro-ni.jp/85265
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un petit pain rond et moelleux fourré d'anko. Selon le manga, il serait né dès que les Japonais ont appris à faire du pain, peut-être en remplaçant par de la pâte à pain l'enveloppe des manjū. Deux versions sont célèbres : une fleur de cerisier salée posée au sommet, ou des graines de pavot.
+
+## Technique
+La fleur salée s'enfonce au doigt au centre du pain : le creux la retient et son acidité salée relève la douceur de l'anko.
+
+## À savoir
+Les fleurs de cerisier au sel (sakura no shiozuke) se rincent et trempent 10 minutes avant usage, sinon elles sont très salées. Sans elles, des graines de pavot ou de sésame conviennent.
+
+## Recette simple
+### Ingrédients (pour 6 pains)
+- 170 g de farine de force (riche en gluten)
+- 15 g de sucre
+- 3 g de levure boulangère sèche
+- 2 g de sel
+- 80 ml de lait tiède
+- 1 œuf battu (la moitié dans la pâte, le reste pour dorer)
+- 20 g de beurre mou
+- 180 g d'anko
+- 6 fleurs de cerisier au sel, ou des graines de pavot
+
+### Étapes
+1. Pétrir farine, sucre, levure, sel, lait et la moitié de l'œuf, puis incorporer le beurre jusqu'à une pâte lisse.
+2. Laisser lever couvert environ 60 minutes, jusqu'à ce que la pâte ait doublé.
+3. Diviser en 6, envelopper 30 g d'anko dans chaque morceau et bien souder dessous.
+4. Laisser lever à nouveau 30 minutes, creuser le centre au doigt et y placer la fleur rincée.
+5. Dorer à l'œuf et cuire 12 à 15 minutes à 190 °C en chaleur statique (170 °C en chaleur tournante).
+
+## Repères
+Le pain au curry et l'[[an-donut]] sont de la même famille d'idées : un produit d'ailleurs, une garniture d'ici.
+
+## Lexique
+- あん (餡) pâte sucrée de haricots
+- 桜の塩漬け fleurs de cerisier au sel
+- ケシの実 graines de pavot

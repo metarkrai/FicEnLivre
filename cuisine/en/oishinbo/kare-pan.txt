@@ -3,7 +3,7 @@ en_clair: breaded, fried dough filled with thick curry
 resume: Bread dough filled with curry, rolled in breadcrumbs and fried: a Japanese invention the heroes proudly claim.
 litteral: curry bread
 autres_noms: 
-legendes: Curry breads straight from the fryer | At the bakery
+legendes: Curry breads straight from the fryer | At the bakery | Curry bread opened on its filling
 
 ## The essentials
 Bought hot at the bakery, this fried bread shows how far Japanese curry has become a popular dish of its own: India has nothing like it.
@@ -28,6 +28,9 @@ The filling is scalding inside: wait a few minutes. See [[curry-japonais]].
 3. Put curry in the centre, fold over and seal very carefully.
 4. Dip in egg then crumbs and let rise for 20 minutes.
 5. Fry at 170 °C, seam side down first, about 3 minutes, turning.
+
+## A Japanese invention? (volume 34)
+Some link curry bread to the Russian pirozhki; the hero says he ate almost the same thing in Sri Lanka, but holds that wrapping a Japanese-style curry in bread dough and frying it is truly Japanese: curry, thought to belong on rice, changes its support.
 
 ## Glossary
 - カレーパン (karē pan) curry bread

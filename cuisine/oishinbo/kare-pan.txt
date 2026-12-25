@@ -7,18 +7,18 @@ francais: pain au curry
 en_clair: beignet de pâte à pain fourré de curry épais et pané
 autres_noms: 
 theme: 
-liens: curry-japonais, curry-aubergine
+liens: curry-japonais, curry-aubergine, anpan, an-donut
 pays: Japon
 saveur: salé
 familles: céréales
 type: plat
 etiquettes: curry, pain, friture
-tome: 24
-chapitre: 219
+tome: 24, 34
+chapitre: 219, 311
 pages: p.42
 episode: 
 image: t24-pan-grille.jpg
-planches: t24-pan-grille.jpg | Les pains au curry sortant de la friture : p.42; t24-pan-boulangerie.jpg | À la boulangerie : p.42
+planches: t24-pan-grille.jpg | Les pains au curry sortant de la friture : p.42; t24-pan-boulangerie.jpg | À la boulangerie : p.42; t34-kare-pan-coupe.jpg | Le pain au curry ouvert sur sa farce : p.86
 statut: à vérifier
 resume: Une pâte à pain fourrée de curry, roulée dans la chapelure et frite : une invention japonaise que les héros revendiquent avec fierté.
 note_interne: 
@@ -48,6 +48,9 @@ La garniture est brûlante à cœur : attendre quelques minutes. Voir [[curry-ja
 3. Déposez le curry au centre, repliez et soudez très soigneusement.
 4. Trempez dans l'œuf puis la chapelure et laissez lever 20 minutes.
 5. Faites frire à 170 °C, soudure vers le bas d'abord, environ 3 minutes en retournant.
+
+## Une invention japonaise ? (tome 34)
+Certains rattachent le pain au curry au pirojki russe ; le héros dit avoir mangé presque la même chose au Sri Lanka, mais juge que l'idée d'enrober un curry à la japonaise dans de la pâte à pain et de le frire est bien japonaise : le curry, qu'on croyait fait pour le riz, change de support.
 
 ## Lexique
 - カレーパン (karē pan) pain au curry

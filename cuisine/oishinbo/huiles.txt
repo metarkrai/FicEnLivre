@@ -7,17 +7,17 @@ francais:
 en_clair: Huile de sésame, olive, soja, coton, arachide, colza, ra-yu.
 autres_noms: 
 theme: 
-liens: huile-olive, goma-abura-tamashime, tempura, porc-morceaux
+liens: huile-olive, goma-abura-tamashime, tempura, porc-morceaux, dressings-salade
 pays: Japon
 saveur: 
 familles: huile
 type: ingrédient
 etiquettes: jeu DS, dictionnaire des ingrédients, huile
-tome: 
-chapitre: 
+tome: 34
+chapitre: 315
 episode: 
-image: 
-planches: 
+image: t34-huiles-salade.jpg
+planches: t34-huiles-salade.jpg | Trois huiles de table de trois marques : p.158; t34-huiles-pures.jpg | Huiles d'une seule plante : colza, coton, maïs : p.160
 statut: à vérifier
 resume: Huile de sésame, olive, soja, coton, arachide, colza, ra-yu.
 note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
@@ -51,6 +51,9 @@ Huile de sésame ou végétale chauffée avec du piment pour en extraire piquant
 
 ### Saindoux et graisse de bœuf
 Voir les fiches sur le porc et le bœuf.
+
+## « Huile à salade » : lire la composition (tome 34)
+Au Japon, la « salad oil » est le plus souvent un mélange d'huiles très raffinées (soja, maïs, coton, colza, tournesol, carthame…) sous un même nom. Le manga conseille de choisir une huile d'une seule plante, dont le nom est écrit, et de l'accorder aux légumes : sésame, olive, noix, amande…
 
 ## Lexique
 - 油 (あぶら) huile

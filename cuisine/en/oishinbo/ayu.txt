@@ -1,7 +1,7 @@
 nom: Ayu
 en_clair: river fish with a delicate fragrance
 resume: River fish with a delicate fragrance.
-legendes: Ayu on the basket: p.122 | A stream in the garden to catch your own fish: p.20 | Skewered fish over charcoal: p.20 | Eating the fish straight off the fire: p.21
+legendes: Ayu on the basket: p.122 | A stream in the garden to catch your own fish: p.20 | Skewered fish over charcoal: p.20 | Eating the fish straight off the fire: p.21 | The day's catch kept alive | Decoy ayu fishing on the river | Ayu skewered in a wave and salt-grilled
 ## The essentials
 A summer river fish. Before the fishing season opens (often early June), it comes from farming and lacks the expected fragrance.
 ## Technique
@@ -14,5 +14,8 @@ The taste of ayu depends on the river: current, width and algae on the stones ch
 Wild ayu grazes on the algae at the bottom of rivers and defends its territory: slim shape, marked jaw, pointed mouth. Farmed ayu, fed without effort, is rounder with soft features.
 ## Grilled on the spot (volume 19)
 In a village project, customers net the ayu and lake trout in a small stream in the garden; they are skewered at once and grilled over charcoal. The fish is eaten as soon as it leaves the fire.
+## Salted, wild against farmed (volume 34)
+The manga's manager fishes with a live decoy ayu (tomo-zuri) on the Shimanto river, keeps his catch alive, then serves it skewered in a wave shape, salted and grilled over charcoal. Beside farmed fish, wild ayu clearly wins for aroma and liver. Ayu live one year; fry taken from Lake Biwa and released into rivers are not quite “natural”, and concreting the banks damages rivers.
+
 ## Glossary
 - 鮎 (あゆ) ayu, river fish

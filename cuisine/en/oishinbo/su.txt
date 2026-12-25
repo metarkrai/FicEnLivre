@@ -1,9 +1,14 @@
 nom: Rice vinegar
 en_clair: mild rice vinegar
 resume: Mild rice vinegar.
+legendes: Brown rice, rice, cider and wine vinegar | Rice fermenting in the vat | Acetic fermentation in the trough | Two rice vinegars to compare
+
 ## The essentials
 Rice alcohol turned into acetic acid. Black vinegar (kurozu) ages longer.
 ## Technique
 "Junmai-su": rice only. Seasons sushi rice.
+## Rice vinegar: what the label says (volume 34)
+In Japan, a “rice vinegar” (komezu) must contain at least 40 g of rice per litre; the rest may come from distilled alcohol, and seasonings may be added. “Pure rice” (junmai-su) uses only rice, which takes far more. Traditional making first produces a sake mash (about a month), then an acetic fermentation started with mother vinegar (one to three months), then ageing for five months to a year. The fast method, in an aerated tank, takes a few days. In Europe, salads are more often made with wine or cider vinegar.
+
 ## Details from the DS game
 The game's opinion: vinegar comes from rice fermented into alcohol then acetic acid. Much sake and vinegar sold is stretched with brewer's alcohol, with artificial nutrients.

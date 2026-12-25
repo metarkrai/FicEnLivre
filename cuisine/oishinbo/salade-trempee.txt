@@ -1,0 +1,61 @@
+nom: Salade verte trempée puis essorée
+japonais: 究極のサラダ
+litteral: salade « ultime »
+romaji: kyūkyoku no sarada
+anglais: dipped and spun green salad
+francais: 
+en_clair: feuilles trempées quelques minutes dans une eau assaisonnée, sans huile ni vinaigre, puis essorées
+autres_noms: 
+theme: 
+liens: dressings-salade, tomate-mure
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 316
+pages: 179-200
+episode: 
+image: t34-salade-bol.jpg
+planches: t34-salade-bol.jpg | Le bol d'assaisonnement : sel, poivre, ail et piment : p.192; t34-salade-nuocmam.jpg | La sauce de poisson ou de soja : p.192; t34-salade-trempage.jpg | Les feuilles trempées quelques minutes : p.192; t34-salade-essorage.jpg | Le panier que l'on secoue pour essorer : p.192; t34-salade-verte.jpg | Laitue, endive et céleri : p.189
+statut: à vérifier
+resume: La salade « ultime » : assaisonnée sans vinaigre ni huile, et sans sauce dans l'assiette.
+note_interne: Procédé du manga ; concentration du bain reconstituée, non testée.
+sources: 
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Laitue, endive et céleri paraissent nus, pourtant ils sont assaisonnés : on les a plongés 2 à 3 minutes dans une eau salée, poivrée, parfumée à l'ail, au piment et à la sauce de poisson, puis essorés. L'idée : de très bons légumes n'ont pas besoin d'être « habillés » lourdement.
+
+## Technique
+Le bain court donne du goût à la surface sans détremper ni faire rendre d'eau. L'essorage énergique retire le liquide : rien ne reste au fond du saladier.
+
+## À savoir
+Il faut des légumes très frais, bien lavés et bien froids. La sauce de poisson contient beaucoup de sel : le bain remplace le sel de table.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 petite laitue
+- 2 endives
+- 3 branches tendres de céleri
+- 1 litre d'eau très froide
+- 4 cuillères à soupe de nuoc-mam (ou de shōyu)
+- 1 cuillère à café de sel
+- 1 gousse d'ail hachée fin
+- 1 petit piment sec
+- Poivre
+
+### Étapes
+1. Laver les légumes, les couper en morceaux et les garder au frais.
+2. Mettre sel, poivre, ail et piment dans un grand saladier, puis ajouter le nuoc-mam et l'eau.
+3. Plonger les légumes et les laisser 2 à 3 minutes, en remuant une fois.
+4. Les sortir et les essorer vigoureusement dans un panier ou une essoreuse.
+5. Servir aussitôt, sans rien ajouter dans l'assiette.
+
+## Repères
+Face à elle, la salade « suprême » du manga est une [[tomate-mure|tomate cueillie à table]]. Le duel se termine à égalité.
+
+## Lexique
+- ニョクマム nuoc-mam
+- 鷹の爪 (たかのつめ) petit piment sec

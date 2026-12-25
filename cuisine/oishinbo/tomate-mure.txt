@@ -7,17 +7,17 @@ francais: tomate mûrie sur pied
 en_clair: tomate cueillie rouge, très parfumée
 autres_noms: 
 theme: 
-liens: 
+liens: salade-trempee
 pays: Japon
 saveur: salé
 familles: légume
 type: ingrédient
 etiquettes: 
-tome: 1, 7
-chapitre: 8, 53
+tome: 1, 7, 34
+chapitre: 8, 53, 316
 episode: 3
 image: t01-tomate-mure.jpg
-planches: t07-tomate-g1.jpg | Tomate mûre coupée : chair douce, parfum de fruit
+planches: t07-tomate-g1.jpg | Tomate mûre coupée : chair douce, parfum de fruit; t34-tomate-pot.jpg | La tomate servie sur pied, en pot : p.194; t34-tomate-cueillie.jpg | Chacun cueille sa tomate à table : p.196
 statut: à vérifier
 sources: 
 resume: Tomate cueillie rouge, très parfumée.
@@ -28,6 +28,9 @@ Cueillie verte, la tomate rougit pendant le transport sans retrouver parfum ni g
 
 ## Culture à l'eau mesurée (chapitre 53)
 Le chapitre 53 montre une tomate de serre cultivée en eau comptée : on arrose très peu, juste assez pour que la plante ne flétrisse pas, de sorte que les feuilles se couvrent de poils fins qui captent l'humidité de l'air et que les racines s'étendent loin. Le cultivateur ajoute de l'engrais chimique à l'eau, très dilué, sur un sol pauvre, de la terre de montagne avec des cailloux. Résultat décrit : tomate d'un rouge profond, à la saveur d'un fruit et au parfum de pomme. Le manga lui attribue trente fois la vitamine C d'une tomate ordinaire et une plus grande récolte : chiffres non recoupés (voir a-verifier.md).
+
+## La salade « suprême » : la tomate sur pied (tome 34)
+À la fin d'un duel sur la salade, on apporte à table des plants en pot chargés de tomates mûres : chacun cueille la sienne et la croque, avec ou sans sel. L'idée : une salade sert à ouvrir l'appétit et à égayer la table, avec le légume de la saison, sans se croire obligé de prendre des feuilles et une sauce.
 
 ## Lexique
 - 完熟 (かんじゅく) mûri à point

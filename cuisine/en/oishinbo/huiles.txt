@@ -1,6 +1,8 @@
 nom: Cooking oils and fats
 en_clair: Sesame, olive, soybean, cottonseed, peanut, rapeseed oil, rayu.
 resume: Sesame, olive, soybean, cottonseed, peanut, rapeseed oil, rayu.
+legendes: Table oils from three brands | Single-plant oils: rapeseed, cottonseed, corn
+
 ## The essentials
 Notes from the game on oils.
 ## Details
@@ -27,6 +29,9 @@ Sesame or vegetable oil heated with chilli to extract heat and colour. In China 
 
 ### Lard and beef fat
 See the cards on pork and beef.
+## “Salad oil”: read the contents (volume 34)
+In Japan, “salad oil” is usually a blend of highly refined oils (soy, corn, cottonseed, rapeseed, sunflower, safflower…) under one name. The manga advises choosing an oil from a single plant, named on the label, and matching it to the vegetables: sesame, olive, walnut, almond…
+
 ## Glossary
 - 油 (あぶら) oil
 - 胡麻油 (ごまあぶら) sesame oil

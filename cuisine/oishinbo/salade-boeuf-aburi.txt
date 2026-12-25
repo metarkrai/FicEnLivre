@@ -1,0 +1,58 @@
+nom: Salade de bœuf juste saisi
+japonais: 牛肉サラダ
+litteral: salade de bœuf
+romaji: gyūniku sarada
+anglais: seared beef salad
+francais: 
+en_clair: fines tranches de bœuf à peine saisies sur laitue, oignon et pousses de daikon
+autres_noms: 
+theme: 
+liens: dressings-salade
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 315
+pages: 157-178
+episode: 
+image: t34-salade-boeuf.jpg
+planches: t34-salade-boeuf.jpg | Le bœuf juste saisi sur la salade : p.170
+statut: à vérifier
+resume: Du bœuf effleuré par la flamme sur des crudités, à la sauce japonaise.
+note_interne: Composition du manga ; quantités reconstituées, non testées.
+sources: https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Laitue, oignon émincé et kaiware (pousses de daikon piquantes), couverts de fines tranches de bœuf passées très vite au feu, avec la [[dressings-salade|sauce japonaise]] au sudachi et au dashi.
+
+## Technique
+Saisir très fort et très brièvement : l'extérieur grille, le cœur reste rouge comme dans le manga.
+
+## À savoir
+Le cœur reste cru : choisir une pièce entière très fraîche, la saisir sur toutes ses faces avant de trancher ; le ministère japonais de la santé recommande pour une viande sûre 75 °C pendant 1 minute à cœur, ce que ce plat n'atteint pas. À éviter pour les personnes fragiles.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 200 g de rumsteck en une pièce
+- 1/2 laitue
+- 1/2 oignon doux
+- 1 poignée de pousses de radis
+- 2 cuillères à soupe de shōyu
+- 1 cuillère à soupe de jus de citron vert
+- 1 cuillère à soupe de vinaigre de riz
+- 2 cuillères à soupe de dashi
+- 2 cuillères à soupe d'huile neutre
+
+### Étapes
+1. Émincer l'oignon très fin et le rafraîchir 10 minutes dans de l'eau glacée, puis l'égoutter.
+2. Saisir la pièce de bœuf dans une poêle brûlante, sur toutes ses faces.
+3. La refroidir rapidement, puis la trancher très finement contre les fibres.
+4. Dresser laitue, oignon et pousses, poser la viande par-dessus.
+5. Mélanger les ingrédients de la sauce et verser au dernier moment.
+
+## Lexique
+- 炙る (あぶる) passer à la flamme
+- カイワレ pousses de daikon

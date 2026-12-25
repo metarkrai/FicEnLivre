@@ -1,0 +1,55 @@
+nom: Vinaigrettes pour salade (dressing)
+japonais: ドレッシング
+litteral: assaisonnement « qui habille »
+romaji: doresshingu
+anglais: salad dressings
+francais: vinaigrettes
+en_clair: de la plus simple au kiwi, à la tomate, à la chinoise ou à la coréenne
+autres_noms: 
+theme: 
+liens: salade-trempee, sauces-mayonnaise, su, huiles
+pays: Japon
+saveur: salé
+familles: sauce
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 314, 315
+pages: 135-178
+episode: 
+image: t34-dressing-wafu.jpg
+planches: t34-dressing-wafu.jpg | La vinaigrette japonaise en pichet : p.167; t34-dressing-kiwi.jpg | La vinaigrette au kiwi : p.167; t34-dressing-chinois.jpg | La vinaigrette chinoise : p.168; t34-dressing-tomate.jpg | La sauce à la tomate : p.168; t34-dressing-simple.jpg | La plus simple : vinaigre, huile, sel et poivre : p.149; t34-dressing-pichets.jpg | La série de pichets de vinaigrettes : p.166; t34-salade-sel.jpg | Une pincée de sel sur les crudités : p.150
+statut: à vérifier
+resume: Sel, vinaigre, huile : la base, puis six variantes du manga.
+note_interne: Composition d'après le manga ; quantités reconstituées (ratio 3 parts d'huile pour 1 de vinaigre), non testées.
+sources: https://www.excite.co.jp/news/article/NichinichiMagazine_ID0013525/ , https://hugkum.sho.jp/475522
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Sans assaisonnement, peu de gens mangent beaucoup de crudités. La base du manga tient en trois éléments : le sel d'abord, le vinaigre ensuite, l'huile enfin, plus le poivre. Le mot « salade » viendrait du latin sal, le sel.
+
+## Technique
+Le sel réveille le légume, l'acide adoucit sa verdeur, l'huile enlève la sensation rêche. Assaisonner au dernier moment.
+
+## Recette simple
+### Ingrédients (pour 4 personnes (chaque sauce))
+- Base : 3 cuillères à soupe d'huile, 1 de vinaigre, 1/2 cuillère à café de sel, poivre
+- Japonaise : 2 cuillères à soupe de shōyu, 1 de jus de sudachi (ou citron vert), 1 de vinaigre de riz, 2 de dashi de katsuobushi, 2 d'huile de coton
+- Kiwi : 1 kiwi râpé, 2 cuillères à soupe de vin blanc, 1 de vinaigre, 2 d'huile de noix, sel
+- Chinoise : 2 cuillères à soupe de vinaigre rouge du Zhejiang, 1 de shōyu, 1 d'huile de sésame, poireau en fils, piment, coriandre
+- Coréenne : 1 cuillère à soupe d'huile de sésame, 1 de shōyu, 1 de vinaigre de riz, 1 cuillère à café de gochujang (pâte de piment fermentée), gingembre et ail
+- Tomate : 1 tomate pelée et épépinée, 1 cuillère à soupe de vinaigre, 2 d'huile d'olive, sel, poivre, basilic
+
+### Étapes
+1. Dissoudre le sel dans le vinaigre ou le jus avant d'ajouter l'huile.
+2. Ajouter l'huile en filet et fouetter jusqu'à ce que le mélange soit un peu trouble.
+3. Pour la tomate, mixer tous les éléments sauf le basilic, puis le parsemer haché.
+4. Secouer de nouveau juste avant de verser, car huile et eau se séparent.
+
+## À savoir
+Au Japon, l'« huile à salade » est un mélange d'huiles raffinées : on peut choisir une huile précise (voir [[huiles]]). Les vinaigrettes maison se gardent peu : celles au fruit ou à la tomate se consomment le jour même.
+
+## Lexique
+- ドレッシング dressing
+- 酢 (す) vinaigre
+- コチュジャン gochujang

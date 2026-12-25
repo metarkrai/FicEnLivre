@@ -1,0 +1,58 @@
+nom: Sept sauces à base de mayonnaise
+japonais: マヨネーズソース
+litteral: sauces à la mayonnaise
+romaji: mayonēzu sōsu
+anglais: mayonnaise-based sauces
+francais: 
+en_clair: tartare, sauce cocktail, shiso, soja, miso, œufs de saumon, curry
+autres_noms: 
+theme: 
+liens: mayonnaise-maison, mayonnaise-variantes, dressings-salade
+pays: Japon
+saveur: salé
+familles: sauce
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 315
+pages: 157-178
+episode: 
+image: t34-sauce-tartare.jpg
+planches: t34-sauce-tartare.jpg | La sauce tartare : p.164; t34-sauce-shiso.jpg | La mayonnaise au shiso rouge haché : p.164; t34-sauce-soja.jpg | La mayonnaise à la sauce soja : p.165; t34-sauce-ikura.jpg | La mayonnaise aux œufs de saumon : p.165; t34-sauces-bols.jpg | La série de sauces montées sur la même base : p.163
+statut: à vérifier
+resume: Une même base, sept sauces pour les crudités.
+note_interne: Composition d'après le manga ; toutes les quantités sont reconstituées, non testées.
+sources: https://dubocalalassiette.fr/blog/sauce-tartare-traditionnelle/ , https://www.anses.fr/en/content/salmonellosis-and-how-you-can-prevent-it
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le patron du journal et un chef montent sept sauces sur la même [[mayonnaise-maison|mayonnaise]] neutre (huile de coton et vinaigre de riz).
+
+## Technique
+Partir d'une base douce, puis ajouter un seul goût fort à la fois.
+
+## Recette simple
+### Ingrédients (pour 4 personnes (par sauce, pour 100 g de mayonnaise))
+- 100 g de mayonnaise
+- Tartare : 1 cuillère à soupe de cornichons, 1 d'oignon, 1/2 œuf dur, persil, jus de citron, poivre
+- Façon bistrot japonais : 1 cuillère à soupe de ketchup, 1 cuillère à café de sauce Worcestershire, 1 pointe de moutarde
+- Shiso : 1 cuillère à soupe de shiso rouge des umeboshi, haché très fin
+- Soja : 2 cuillères à café de shōyu
+- Miso : 1 cuillère à soupe de hatchō miso (miso noir de soja) délayé dans 1 cuillère à soupe de vin blanc sec, jus de sudachi
+- Ikura : 2 cuillères à soupe d'œufs de saumon marinés, 1 pointe de piment rouge
+- Curry : 1 cuillère à café de curry en poudre grillé à sec
+
+### Étapes
+1. Hacher finement tous les éléments solides avant de les mélanger à la mayonnaise.
+2. Pour le curry, chauffer la poudre à la poêle sans matière grasse jusqu'à ce qu'elle sente bon.
+3. Mélanger chaque sauce dans un bol séparé et ajuster avec quelques gouttes de citron.
+4. Ajouter les œufs de saumon en dernier, sans les écraser.
+5. Garder au frais et servir avec des crudités.
+
+## À savoir
+Sauces à base d'œuf cru si la mayonnaise est maison : 24 heures au froid au maximum (Anses). Les œufs de saumon du commerce se gardent au froid.
+
+## Lexique
+- タルタル tartare
+- 赤紫蘇 (あかじそ) shiso rouge
+- 八丁味噌 (はっちょうみそ) hatchō miso

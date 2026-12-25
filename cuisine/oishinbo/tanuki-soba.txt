@@ -1,0 +1,56 @@
+nom: Tanuki soba : soba aux miettes de friture
+japonais: たぬきそば
+litteral: soba « du blaireau » (étymologie discutée)
+romaji: tanuki soba
+anglais: tanuki soba
+francais: 
+en_clair: soba en bouillon chaud avec des miettes de pâte à tempura frites
+autres_noms: 
+theme: nouilles
+liens: soba, soba-tsuyu, dashi
+pays: Japon
+saveur: salé
+familles: nouilles
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 309
+pages: 25-46
+episode: 
+image: t34-soba-tanuki.jpg
+planches: t34-soba-tanuki.jpg | Le soba tanuki et ses miettes de friture : p.33
+statut: à vérifier
+resume: Le bol le plus économique : soba, bouillon et miettes de tempura.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://macaro-ni.jp/50249 , https://delishkitchen.tv/recipes/358515040422199737
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un bol de [[soba]] dans un [[soba-tsuyu|bouillon à la sauce soja]], couvert d'agedama (ou tenkasu), les petites miettes de pâte que l'on récupère quand on fait des tempura. D'anciens cadres du journal y voient une invention de génie : un reste devient une garniture.
+
+## Technique
+Les miettes s'ajoutent au dernier moment : une partie reste croustillante, l'autre boit le bouillon et l'enrichit.
+
+## À savoir
+Le nom change selon la région : à Osaka, « tanuki » désigne plutôt une soba avec de l'aburaage. Les agedama s'achètent en sachet dans les épiceries japonaises ; on les remplace par les gouttes d'une pâte farine-eau frites. Le sarrasin est un allergène.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 160 à 200 g de soba sèches
+- 600 ml de [[dashi]]
+- 3 cuillères à soupe de shōyu
+- 2 cuillères à soupe de mirin (vin de riz sucré)
+- 6 cuillères à soupe d'agedama (miettes de pâte frite)
+- 1 petite ciboule
+- Shichimi (mélange de sept épices), à volonté
+
+### Étapes
+1. Porter le dashi à frémissement avec le shōyu et le mirin, puis le garder bien chaud.
+2. Cuire les soba le temps indiqué sur le paquet dans beaucoup d'eau bouillante.
+3. Les rincer à l'eau froide en les frottant, puis les repasser quelques secondes dans l'eau chaude.
+4. Répartir les nouilles dans deux bols et verser le bouillon brûlant par-dessus.
+5. Ajouter les agedama et la ciboule, saupoudrer de shichimi et servir aussitôt.
+
+## Lexique
+- 揚げ玉 / 天かす miettes de friture
+- かけそば soba nappées de bouillon chaud

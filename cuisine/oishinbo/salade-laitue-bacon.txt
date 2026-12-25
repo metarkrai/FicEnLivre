@@ -1,0 +1,56 @@
+nom: Laitue au bacon croustillant et huile de noix
+japonais: ベーコンとレタスのサラダ
+litteral: salade de bacon et laitue
+romaji: bēkon to retasu no sarada
+anglais: warm bacon and lettuce salad
+francais: salade au lard
+en_clair: lardons brûlants versés sur la laitue, huile de noix
+autres_noms: 
+theme: 
+liens: dressings-salade
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 312
+pages: 91-112
+episode: 
+image: t34-salade-bacon.jpg
+planches: t34-salade-bacon.jpg | La laitue sous le bacon tout chaud : p.105; t34-salade-bacon-poele.jpg | Le bacon qui grésille dans la poêle : p.104; t34-salade-wakame.jpg | Variante : wakame et radis blanc : p.107; t34-salade-epinard.jpg | Variante : épinards et navet rouge : p.107
+statut: à vérifier
+resume: La salade du patron : lard grillé versé chaud sur la laitue, et deux variantes.
+note_interne: Composition du manga ; quantités reconstituées, non testées.
+sources: 
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Du bacon revenu jusqu'à croustiller est versé brûlant sur de la laitue, avec de l'huile de noix : le croquant de la feuille répond à celui du lard, et le fumé à la noix.
+
+## Technique
+Sécher parfaitement la laitue ; verser le bacon et sa sauce chaude au dernier moment pour qu'elle ne ramollisse pas.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 grosse laitue
+- 150 g de poitrine fumée en bâtonnets
+- 3 cuillères à soupe d'huile de noix
+- 1 cuillère à soupe de vinaigre
+- Sel, poivre du moulin
+
+### Étapes
+1. Laver, essorer et déchirer la laitue dans un grand saladier.
+2. Faire dorer la poitrine à sec dans une poêle jusqu'à ce qu'elle croustille.
+3. Hors du feu, ajouter le vinaigre dans la poêle, puis l'huile de noix.
+4. Verser sur la laitue, saler, poivrer, mélanger et servir aussitôt.
+
+## Recette détaillée
+Deux autres salades suivent au même repas :
+
+- wakame et radis blanc en fils, sauce au miso doux ;
+- épinards et navet rouge, sauce au sésame, vinaigre, soja et un peu d'ail.
+
+## Lexique
+- 胡桃油 (くるみゆ) huile de noix
+- 甘味噌 miso doux

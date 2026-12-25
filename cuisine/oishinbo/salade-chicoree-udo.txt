@@ -1,0 +1,52 @@
+nom: Salade d'endive et d'udo
+japonais: チコリとウドのサラダ
+litteral: salade de chicorée et d'udo
+romaji: chikori to udo no sarada
+anglais: endive and udo salad
+francais: 
+en_clair: feuilles d'endive en étoile garnies de lamelles d'udo
+autres_noms: 
+theme: 
+liens: dressings-salade, sauces-mayonnaise
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 315
+pages: 157-178
+episode: 
+image: t34-salade-udo.jpg
+planches: t34-salade-udo.jpg | Endives en étoile et lamelles d'udo : p.170
+statut: à vérifier
+resume: Deux amertumes douces : endive d'Europe et udo du Japon.
+note_interne: Composition du manga ; quantités reconstituées, non testées.
+sources: 
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les feuilles d'endive sont disposées en rayons et surmontées de fines lamelles d'udo, une tige blanche croquante et parfumée de printemps. On l'arrose de sauce au kiwi ou de sauce aux œufs de saumon.
+
+## Technique
+Plonger l'udo pelé et tranché dans de l'eau vinaigrée l'empêche de noircir et adoucit son âpreté.
+
+## À savoir
+L'udo est rare en France : des cœurs de céleri ou du fenouil très fins en donnent le croquant. L'endive s'appelle « chikori » au Japon.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 3 endives
+- 1 tige d'udo (ou 1 cœur de céleri)
+- 1 cuillère à soupe de vinaigre pour l'eau de trempage
+- La sauce au kiwi des [[dressings-salade|vinaigrettes]] ou la sauce aux œufs de saumon des [[sauces-mayonnaise]]
+
+### Étapes
+1. Peler l'udo largement, le couper en lamelles et le tremper 5 minutes dans l'eau vinaigrée.
+2. Effeuiller les endives et les disposer en étoile sur un plat.
+3. Égoutter et sécher l'udo, puis poser une lamelle sur chaque feuille.
+4. Napper de sauce juste avant de servir.
+
+## Lexique
+- ウド (独活) udo
+- チコリ endive

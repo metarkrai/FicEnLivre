@@ -1,0 +1,52 @@
+nom: Yaki tōmorokoshi : maïs grillé à la sauce soja
+japonais: 焼きとうもろこし
+litteral: maïs grillé
+romaji: yaki tōmorokoshi
+anglais: grilled corn on the cob
+francais: maïs grillé
+en_clair: épi grillé et badigeonné de sauce soja, vendu dans les fêtes
+autres_noms: 
+theme: 
+liens: mais-doux
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 310
+pages: 47-68
+episode: 
+image: t34-mais-epis.jpg
+planches: t34-mais-epis.jpg | Deux épis avec leurs soies : p.64; t34-mais-pinceau.jpg | Les épis badigeonnés de sauce soja sur le gril : p.65; t34-mais-gril.jpg | Le gril du marchand de maïs : p.67
+statut: à vérifier
+resume: Le maïs grillé des échoppes, badigeonné de sauce soja.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://macaro-ni.jp/57136 , https://delishkitchen.tv/recipes/202289709408322583
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un épi grillé, badigeonné de sauce soja qui caramélise. Dans le manga, une sœur se souvient de l'épi que son frère avait partagé avec elle, enfants et sans argent. Deux sortes y sont opposées : l'ancien maïs, plus goûteux, et le maïs doux Honey Bantam, plus sucré, devenu presque le seul.
+
+## Technique
+Précuire d'abord (micro-ondes ou eau), puis colorer au gril : on évite un épi brûlé dehors et cru dedans. La sauce s'ajoute à la fin, en plusieurs couches.
+
+## À savoir
+La sauce brûle vite : feu moyen. Plus un [[mais-doux|maïs doux]] est frais, plus il est sucré.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 épis de maïs frais
+- 2 cuillères à soupe de shōyu
+- 1 cuillère à soupe de mirin
+
+### Étapes
+1. Envelopper chaque épi avec ses feuilles ou dans un film adapté et cuire au micro-ondes 3 minutes.
+2. Retirer l'enveloppe et poser les épis sur un gril ou une poêle chaude.
+3. Les tourner jusqu'à ce que les grains soient dorés par endroits.
+4. Badigeonner du mélange shōyu et mirin, retourner, puis recommencer deux ou trois fois.
+5. Servir chaud, quand la sauce sent le grillé.
+
+## Lexique
+- とうもろこし maïs
+- 屋台 (やたい) échoppe de rue

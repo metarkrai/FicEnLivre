@@ -1,0 +1,48 @@
+nom: Kintarō-ame, le sucre d'orge au visage
+japonais: 金太郎飴
+litteral: bonbon de Kintarō (petit héros du folklore)
+romaji: Kintarō-ame
+anglais: Kintaro candy
+francais: 
+en_clair: bâton de sucre qui montre le même visage à chaque tranche
+autres_noms: 
+theme: wagashi
+liens: 
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: fabrication
+etiquettes: confiserie, artisanat
+tome: 34
+chapitre: 308
+pages: 3-24
+episode: 
+image: t34-kintaro-ateliers.jpg
+planches: t34-kintaro-ateliers.jpg | À l'atelier, les bandes de sucre coloré préparées une à une : p.20; t34-kintaro-traits.jpg | Les sourcils, les cils et les yeux en bandes de sucre : p.20; t34-kintaro-visage.jpg | Le visage assemblé : joues, cheveux et contour : p.21; t34-kintaro-rouleau.jpg | On enveloppe le tout : le gros rouleau « maître » : p.21; t34-kintaro-etirage.jpg | Le rouleau est étiré de plus en plus fin : p.21; t34-kintaro-tranches.jpg | Le même visage sur chaque tranche : p.22
+statut: à vérifier
+resume: Comment on fabrique un bonbon dont chaque tranche porte le même visage.
+note_interne: Histoire de la boutique d'après le manga, non recoupée. Pas de recette : procédé d'atelier.
+sources: 
+verification: 2026-12-25, tome 34 japonais lu page par page ; non recoupé en ligne
+
+## L'essentiel
+Le kintarō-ame est un long bâton de sucre cuit que l'on coupe en petites rondelles : chacune montre le même visage. Dans le manga, un lanceur qui manque d'énergie en mange avant ses matchs : le sucre est le carburant le plus rapide. Il en reçoit à l'effigie de sa femme et de son fils.
+
+## Technique
+On ne dessine pas le visage sur la tranche : on le construit en grand.
+
+- On prépare des bandes de sucre de couleurs différentes : sourcils, cils, yeux, nez, bouche.
+- On les assemble, puis on entoure le tout des joues, des cheveux et du contour. C'est le rouleau « maître ».
+- Encore chaud et souple, ce gros rouleau est étiré de plus en plus fin ; le dessin rétrécit sans se déformer.
+- On coupe en bâtons, puis en rondelles.
+
+## À savoir
+Ce travail demande du sucre cuit à très haute température et des années de métier : il n'y a pas de recette réaliste à la maison ici. La même idée se reproduit sans risque avec un sablé « à motif » : des boudins de pâtes de deux couleurs assemblés, refroidis, puis tranchés.
+
+## Repères
+La boutique du manga, à Tokyo, en est à sa cinquième génération ; la technique aurait été apprise dans le Kansai, où un bonbon voisin porte le visage d'Otafuku (otayan-ame).
+
+## Lexique
+- 金太郎 (きんたろう) Kintarō
+- 飴 (あめ) sucre cuit, bonbon
+- お多福 (おたふく) Otafuku, visage joufflu porte-bonheur

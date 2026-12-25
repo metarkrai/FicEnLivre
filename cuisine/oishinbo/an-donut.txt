@@ -1,0 +1,57 @@
+nom: An-dōnatsu : beignet à la pâte de haricot rouge
+japonais: あんドーナツ
+litteral: beignet à l'anko
+romaji: an dōnatsu
+anglais: sweet red bean paste doughnut
+francais: beignet fourré à la pâte de haricot rouge
+en_clair: beignet rond fourré d'anko (pâte sucrée de haricots azuki)
+autres_noms: 
+theme: 
+liens: anpan, kare-pan
+pays: Japon
+saveur: sucré
+familles: pâte
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 311
+pages: 69-90
+episode: 
+image: t34-an-donut-coupe.jpg
+planches: t34-an-donut-coupe.jpg | Le beignet ouvert sur sa pâte de haricot : p.87
+statut: à vérifier
+resume: Le beignet occidental fourré à la pâte de haricot rouge japonaise.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://macaro-ni.jp/145524 , https://delishkitchen.tv/recipes/216334936070685855
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un beignet fourré d'[[anko]], la pâte sucrée de haricots azuki. Le héros y admire le mélange d'une friture venue d'Occident et d'un goût japonais, inventé, dit-il, par quelqu'un qui avait de l'humour.
+
+## Technique
+Bien refermer la pâte autour de la boule d'anko : la moindre fente laisse sortir la garniture dans l'huile. Une huile autour de 170 °C dore le beignet sans le laisser cru au centre.
+
+## À savoir
+Ne jamais quitter une huile chaude des yeux. Consommer le jour même. On trouve l'anko tout prêt dans les épiceries asiatiques : « koshian » est lisse, « tsubuan » garde des morceaux.
+
+## Recette simple
+### Ingrédients (pour 10 petits beignets)
+- 200 g de préparation pour pancakes (avec sucre et levure chimique)
+- 1 œuf
+- 2 cuillères à soupe de lait
+- 1 cuillère à soupe d'huile
+- 300 g d'anko (pâte de haricot rouge)
+- Huile de friture
+- Sucre semoule pour enrober
+
+### Étapes
+1. Mélanger l'œuf, le lait et l'huile, puis ajouter la préparation jusqu'à obtenir une pâte souple.
+2. Partager l'anko en 10 boules et la pâte en 10 morceaux.
+3. Aplatir chaque morceau, y enfermer une boule d'anko et souder soigneusement.
+4. Frire à 170 °C pendant 3 à 4 minutes en retournant, jusqu'à une belle couleur dorée.
+5. Égoutter, puis rouler dans le sucre pendant que les beignets sont encore chauds.
+
+## Lexique
+- あん (餡) pâte sucrée de haricots
+- こしあん anko lisse
+- つぶあん anko avec morceaux

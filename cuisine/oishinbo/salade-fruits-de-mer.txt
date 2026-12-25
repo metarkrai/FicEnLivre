@@ -1,0 +1,54 @@
+nom: Salade aux trois coquillages
+japonais: 海の幸のサラダ
+litteral: salade des bienfaits de la mer
+romaji: umi no sachi no sarada
+anglais: three-shellfish salad
+francais: 
+en_clair: arche, panope et jambonneau sur endive, chicorée et fenouil
+autres_noms: 
+theme: 
+liens: dressings-salade
+pays: Japon
+saveur: salé
+familles: fruits de mer
+type: plat
+etiquettes: 
+tome: 34
+chapitre: 315
+pages: 157-178
+episode: 
+image: t34-salade-mer.jpg
+planches: t34-salade-mer.jpg | La salade aux trois coquillages : p.169
+statut: à vérifier
+resume: Trois coquillages japonais sur des feuilles amères et anisées.
+note_interne: Composition du manga ; quantités reconstituées, non testées.
+sources: 
+verification: 2026-12-25, tome 34 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Akagai (arche rouge), mirugai (panope) et tairagai (jambonneau) posés sur endive, chicorée et fenouil, avec huile d'olive, vinaigre, poivre noir et citron.
+
+## À savoir
+Coquillages servis crus : n'employer que des produits vendus pour être mangés crus, les garder au froid ; déconseillé aux femmes enceintes et aux personnes fragiles. En France, des noix de Saint-Jacques très fraîches remplacent au mieux.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 300 g de coquillages à manger crus (ou 12 noix de Saint-Jacques)
+- 2 endives
+- Quelques feuilles de chicorée frisée
+- 1 petit fenouil
+- 3 cuillères à soupe d'huile d'olive
+- 1 cuillère à soupe de vinaigre de vin
+- 1/2 citron
+- Sel, poivre noir
+
+### Étapes
+1. Émincer le fenouil très finement et séparer les feuilles d'endive et de chicorée.
+2. Fouetter le vinaigre et le sel, puis ajouter l'huile et le poivre noir.
+3. Trancher les coquillages en lamelles juste avant de servir.
+4. Dresser les feuilles, poser les coquillages, arroser de sauce et de jus de citron.
+
+## Lexique
+- 赤貝 (あかがい) arche
+- ミル貝 panope
+- タイラ貝 jambonneau
