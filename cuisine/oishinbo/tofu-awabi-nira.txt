@@ -1,0 +1,35 @@
+nom: Tofu farci à l'ormeau, en marmite
+japonais: アワビと黄ニラの詰め物豆腐
+litteral: tofu farci à l'ormeau et à la ciboule jaune
+romaji: awabi to ki-nira no tsumemono dōfu
+anglais: abalone-stuffed tofu in superior broth
+francais: 
+en_clair: bloc de tofu creusé, farci et cuit à la vapeur dans un bouillon chinois
+autres_noms: 
+theme: tofu
+liens: tofu, hoshi-awabi, chine
+pays: Japon / Chine
+saveur: salé
+familles: soja, coquillage
+type: plat
+etiquettes: tofu, vapeur, ormeau
+tome: 32
+chapitre: 297
+pages: 173-174
+episode: 
+image: t32-tofu-awabi-pot.jpg
+planches: t32-tofu-awabi-pot.jpg | Le tofu farci dans sa marmite de terre : p.173
+statut: à vérifier
+resume: Un tofu moelleux qui tient face à l'ormeau séché et au grand bouillon chinois.
+note_interne: Plat de compétition (ormeau séché, bouillon poulet et jambon chinois) : pas de recette maison proposée.
+sources: Procédé tiré du manga (p.173-174).
+verification: Non testé ; pas de recette.
+
+## L'essentiel
+On creuse le centre d'un bloc de tofu et on le remplit d'[[hoshi-awabi|ormeau séché]] réhydraté et haché avec de la ciboule de Chine jaune (cultivée à l'abri de la lumière), relevés de sauce soja et d'un peu de sauce d'huître. Le bloc est cuit à la vapeur dans sa marmite de terre, baigné d'un bouillon de poulet entier et de jambon chinois.
+
+## Technique
+Le tofu choisi est très concentré et pourtant souple : il garde son goût sans écraser la farce.
+
+## À savoir
+Le plat demande un ormeau séché, long à réhydrater et très cher : c'est un plat de fête plus qu'une recette de tous les jours. Le principe, un tofu évidé et farci, se retrouve dans [[tofu-caille-crevette]].

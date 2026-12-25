@@ -1,0 +1,52 @@
+nom: Nobiru (ail sauvage du Japon)
+japonais: 野蒜
+litteral: ail des champs
+romaji: nobiru
+anglais: wild Japanese garlic
+francais: 
+en_clair: petit allium sauvage à bulbe blanc, cueilli au printemps
+autres_noms: ノビル ; Allium macrostemon
+theme: 
+liens: karashi-su-miso, tsumikusa
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: cueillette, sauvage, printemps
+tome: 32
+chapitre: 290
+pages: 17-23
+episode: 
+image: t32-nobiru-botte.jpg
+planches: t32-nobiru-botte.jpg | Nobiru fraîchement cueillis, avec bulbes et racines : p.18; t32-nobiru-pousses.jpg | Les pousses fines dans l'herbe : p.20; t32-nobiru-ebouillante.jpg | Bulbes juste ébouillantés, à tremper dans le miso vinaigré : p.20
+statut: à vérifier
+resume: Un allium sauvage à croquer avec du miso vinaigré.
+note_interne: Les vertus « fortifiantes » évoquées par le manga ne sont pas reprises.
+sources: mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yuudoku/index.html (narcisse confondu avec nobiru) ; pref.ehime.jp/uploaded/attachment/52936.pdf (avis MHLW 2023 : intoxication par zéphyranthe pris pour du nobiru)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 32).
+
+## L'essentiel
+Plante sauvage de la famille de l'ail : de longues feuilles fines et un petit bulbe blanc au goût d'échalote, en plus vif. On l'arrache au printemps au bord des champs et des sentiers. Dans le manga, Yamaoka va le cueillir près de la mer pour l'offrir à un malade.
+
+## Technique
+Cru, il est très piquant. Un passage de quelques secondes dans l'eau bouillante fait ressortir sa douceur ; trop cuit, il devient mou et perd son parfum.
+
+## À savoir
+Ne jamais cueillir sans certitude : au Japon, le narcisse et le zéphyranthe (tamasudare), toxiques, ont été confondus avec le nobiru. Leurs feuilles froissées ne sentent pas l'ail. Au moindre doute, ne pas manger. En France, la ciboule ou un petit oignon nouveau le remplacent.
+
+## Recette simple
+### Ingrédients
+- 1 botte de nobiru (ou d'oignons nouveaux très fins)
+- 2 cuillères à soupe de miso blanc
+- 1 cuillère à soupe de vinaigre de riz
+- 1 cuillère à café de sucre
+
+### Étapes
+1. Lavez soigneusement les bulbes et retirez les racines ainsi que la fine peau terreuse.
+2. Plongez les bulbes une dizaine de secondes dans l'eau bouillante, puis égouttez-les aussitôt.
+3. Mélangez le miso, le vinaigre et le sucre jusqu'à obtenir une sauce lisse.
+4. Servez les bulbes tièdes et trempez-les dans la sauce au moment de les croquer.
+
+## Lexique
+- 野蒜 (のびる) ail sauvage
+- 酢味噌 (すみそ) miso vinaigré

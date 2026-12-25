@@ -1,0 +1,48 @@
+nom: Steak de tofu
+japonais: 豆腐のステーキ
+litteral: tofu en steak
+romaji: tōfu no sutēki
+anglais: tofu steak
+francais: 
+en_clair: tranche épaisse de tofu très ferme grillée et nappée d'une sauce au jus de bœuf
+autres_noms: 
+theme: tofu
+liens: tofu, tofu-momen, fabrication-tofu, fond-de-veau
+pays: Japon / Occident
+saveur: salé
+familles: soja
+type: plat
+etiquettes: tofu, grillade, sauce
+tome: 32
+chapitre: 297, 298
+pages: 175-199
+episode: 
+image: t32-tofu-steak.jpg
+planches: t32-tofu-steak.jpg | Le pavé de tofu marqué par le gril : p.175; t32-tofu-steak-sauce.jpg | Le cœur reste dense sous la croûte : p.176
+statut: à vérifier
+resume: Croustillant dehors, dense et moelleux dedans, avec une sauce de viande.
+note_interne: La version du manga utilise un tofu fabriqué exprès et un foie cuit écrasé dans la sauce ; sauce simplifiée ici.
+sources: delishkitchen.tv (steaks de tofu) ; mhlw.go.jp (foie de bœuf : cuire à cœur, 75 °C pendant 1 minute)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 32).
+
+## L'essentiel
+Le tofu, coupé à moitié épaisseur, est saisi sur braise vive puis nappé. La sauce du manga : un long bouillon d'os et de jarret de bœuf réduit, lié avec du foie de bœuf cuit et tamisé, vin rouge, poivre et sauce soja. Les convives saluent l'odeur du tofu réellement grillé, loin du décor fait au chalumeau.
+
+## Technique
+Partir d'un tofu fabriqué ferme plutôt que d'écraser un tofu ordinaire sous un poids : la presse chasse l'eau inégalement et le rend grumeleux (voir [[fabrication-tofu]]).
+
+## À savoir
+Le foie de bœuf ne se mange jamais cru ni rosé : cuire à cœur, au moins 75 °C pendant 1 minute.
+
+## Recette simple
+### Ingrédients
+- 1 bloc de tofu très ferme (400 g)
+- 1 cuillère à soupe d'huile
+- 200 ml de fond de bœuf
+- 50 ml de vin rouge, 2 cuillères à café de sauce soja, poivre
+
+### Étapes
+1. Coupez le tofu en deux dans l'épaisseur et séchez soigneusement ses faces avec du papier absorbant.
+2. Faites bouillir le vin, ajoutez le fond et réduisez de moitié, puis assaisonnez de sauce soja et de poivre.
+3. Saisissez les tranches sur un gril très chaud, 3 minutes par face, sans les déplacer.
+4. Nappez de sauce et servez immédiatement.

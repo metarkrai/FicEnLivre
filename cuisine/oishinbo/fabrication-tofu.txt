@@ -7,17 +7,17 @@ francais:
 en_clair: du grain de soja au bloc
 autres_noms: 
 theme: tofu
-liens: tofu, okara, nigari, tofu-momen, tofu-kinugoshi, yuba, kumidashi-dofu
+liens: tofu, okara, nigari, tofu-momen, tofu-kinugoshi, yuba, kumidashi-dofu, tofu-steak
 pays: Japon
 saveur: salé
 familles: soja
 type: fabrication
 etiquettes: 
-tome: 7, 22
-chapitre: 57, 201
+tome: 7, 22, 32
+chapitre: 57, 200, 201, 298
 episode: 42
 image: t07-tofu-g1.jpg
-planches: t07-tofu-g1.jpg | Soja moulu cuit avec l'eau ; t07-tofu-g2.jpg | Défoamant, broyeur et cuve : à éviter ; t07-tofu-g3.jpg | Filtrer le lait de soja dans une toile ; t07-tofu-g4.jpg | Verser le nigari dans le lait chaud ; t07-tofu-g5.jpg | Remuer au bâton dans la cuve ; t07-tofu-g6.jpg | Verser dans les moules ; t07-tofu-g7.jpg | Presser le caillé ; t07-tofu-g8.jpg | Découper en blocs ; t07-tofu-g9.jpg | Moules pressés sous poids; t22-go.jpg | La bouillie de soja (go) : p.66; t22-toile-presser.jpg | Presser le go dans une toile : p.66; t22-nigari.jpg | Verser le nigari dans le lait de soja : p.67; t22-caille.jpg | Le caillé se sépare : p.67; t22-moule-presse.jpg | Presser dans les moules : p.73; t22-demoulage.jpg | Démouler dans l'eau : p.73
+planches: t07-tofu-g1.jpg | Soja moulu cuit avec l'eau ; t07-tofu-g2.jpg | Défoamant, broyeur et cuve : à éviter ; t07-tofu-g3.jpg | Filtrer le lait de soja dans une toile ; t07-tofu-g4.jpg | Verser le nigari dans le lait chaud ; t07-tofu-g5.jpg | Remuer au bâton dans la cuve ; t07-tofu-g6.jpg | Verser dans les moules ; t07-tofu-g7.jpg | Presser le caillé ; t07-tofu-g8.jpg | Découper en blocs ; t07-tofu-g9.jpg | Moules pressés sous poids; t22-go.jpg | La bouillie de soja (go) : p.66; t22-toile-presser.jpg | Presser le go dans une toile : p.66; t22-nigari.jpg | Verser le nigari dans le lait de soja : p.67; t22-caille.jpg | Le caillé se sépare : p.67; t22-moule-presse.jpg | Presser dans les moules : p.73; t22-demoulage.jpg | Démouler dans l'eau : p.73; t32-tofu-nitori.jpg | Méthode « cuite » : la bouillie est chauffée avant filtrage : p.198; t32-tofu-namatori.jpg | Méthode « crue » : filtrer avant de cuire : p.198; t32-tofu-okara-cru.jpg | L'okara qui sort du broyeur : p.198; t32-tofu-lait-soja.jpg | Verser le lait de soja : p.194; t32-tofu-moules.jpg | Les moules du tofu soyeux et du tofu ferme : p.195; t32-tofu-caille-cuve.jpg | Le caillé qui se forme dans le lait de soja : p.190; t32-tofu-blocs-eau.jpg | Les blocs de tofu dans l'eau : p.190
 statut: à vérifier
 sources: osaka-c.ed.jp (trempage et broyage) ; city.asahikawa.hokkaido.jp (5 kg de soja, 3 fois d'eau, 15 à 24 h de trempage) ; honda.co.jp/kids/jiyuu-kenkyu/pdf/mg_28.pdf (nigari prend vite, sulfate de calcium plus lentement)
 resume: Du grain de soja au bloc.
@@ -62,3 +62,12 @@ Le soja et son lait ne se consomment pas crus : ils doivent être bien cuits.
 
 ## Précisions du jeu DS
 Selon le jeu : le nigari traditionnel est du chlorure de magnésium ; certains tofus emploient du sulfate de calcium ou du glucono-delta-lactone, ce qui donne plusieurs fois plus de tofu avec le même soja : plus aqueux, plus pauvre. Un vrai tofu de soja japonais sans pesticide et de vrai nigari a la couleur crème du soja.
+
+## Fabriquer le tofu pour le plat (tome 32)
+- Une eau bien répartie dans le caillé donne une texture lisse ; presser après coup un tofu ordinaire la chasse de façon inégale et le rend grumeleux. Pour un tofu ferme, mieux vaut le fabriquer ferme.
+- Tofu à griller : soja de Tanba riche en protéines, lait de soja 2 à 3 °C au-dessus des 70 à 75 °C habituels, coagulant proche du nigari naturel, pressage long et progressif.
+- Tofu de marmite : soja gras de Hokkaidō, lait aussi épais que pour le momen, coagulation au plus bas (68 °C) avec très peu de coagulant, pressage léger.
+- Tofu à napper : soja sucré d'Akita, lait plus épais, sulfate de calcium, pris sans pressage comme un [[tofu-kinugoshi]].
+
+## Lait « cru » ou « cuit » (tome 32)
+Méthode cuite (nitori) : on chauffe la bouillie puis on filtre ; goût dense, mais plus d'âpreté, les peaux cuisant avec. Méthode crue (namatori) : on filtre à cru, puis on cuit le lait seul ; goût plus léger et net. Dans les deux cas, le lait doit être cuit avant d'être consommé.

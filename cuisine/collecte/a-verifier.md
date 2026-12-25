@@ -299,3 +299,8 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - Crabe ivre : montré, sans recette (parasites).
 - Tochi-mochi : recette à partir de marrons déjà désamérisés seulement.
 - Zāsai : « surtout un ingrédient de cuisine en Chine » (dit par le manga) non vérifié.
+
+## Oishinbo, tome 32
+- Recettes reconstituées et non testées : boulettes de taro en yuba (aucune recette publiée trouvée), tofu au cheddar (panure supposée), steak de tofu (sauce simplifiée), tofu nappé.
+- Fabrication de la marmite en cuivre et réglages du tofu (températures, variétés de soja) : repris du manga, non recoupés.
+- Origine du navet Kuretsubo apporté par des marchands d'Ōmi : version du manga.

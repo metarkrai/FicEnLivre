@@ -1,0 +1,44 @@
+nom: Oroshi soba (soba au radis râpé)
+japonais: おろしそば
+litteral: soba au râpé
+romaji: oroshi soba
+anglais: buckwheat noodles with grated daikon
+francais: 
+en_clair: soba froids garnis de radis blanc râpé
+autres_noms: 
+theme: nouilles
+liens: soba, soba-tsuyu, daikon-frais, karami-daikon, mori-soba
+pays: Japon
+saveur: salé
+familles: céréale, légume
+type: plat
+etiquettes: soba, nouilles, radis
+tome: 32
+chapitre: 294
+pages: 94-106
+episode: 
+image: t32-oroshi-soba.jpg
+planches: t32-oroshi-soba.jpg | Soba au nori et son radis râpé : p.104
+statut: à vérifier
+resume: Des soba froids relevés par le piquant du radis râpé.
+note_interne: 
+sources: tabelog.com/matome/11616 (soba au radis râpé d'Echizen : radis, katsuobushi, ciboule, bouillon) ; recette usuelle
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 32).
+
+## L'essentiel
+Des nouilles de sarrasin froides, du radis blanc râpé et un peu de bouillon soyé. Le manga les découvre dans une vieille maison de soba de Kyoto, avec le [[karami-daikon]] ; au retour, les soba se servent avec nori et radis à part.
+
+## Technique
+Rincer les nouilles à l'eau froide pour retirer l'amidon, puis bien égoutter. Râper le radis à la dernière minute : le piquant s'évente vite.
+
+## Recette simple
+### Ingrédients
+- 200 g de soba secs
+- 10 cm de daikon (radis blanc), surtout le bout, le plus piquant
+- 200 ml de sauce pour soba froids (voir [[soba-tsuyu]])
+- Nori en lanières et ciboule
+
+### Étapes
+1. Cuisez les soba le temps indiqué sur le paquet, puis frottez-les sous l'eau froide.
+2. Râpez le daikon et égouttez-le à moitié pour qu'il reste humide.
+3. Répartissez les nouilles, posez le radis et le nori, puis versez la sauce bien fraîche.

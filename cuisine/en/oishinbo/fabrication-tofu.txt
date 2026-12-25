@@ -1,7 +1,7 @@
 nom: Making tofu
 en_clair: from soybean to block
 resume: From soybean to block.
-legendes: Ground soybeans cooked with water | Antifoam, grinder and vat: to avoid | Straining the soy milk through a cloth | Pouring the nigari into the hot milk | Stirring with a stick in the vat | Pouring into the moulds | Pressing the curd | Cutting into blocks | Moulds pressed under a weight | The soybean mash (go) | Pressing the go in a cloth | Pouring nigari into the soy milk | The curds separating | Pressing in the moulds | Unmoulding in water
+legendes: Ground soybeans cooked with water | Antifoam, grinder and vat: to avoid | Straining the soy milk through a cloth | Pouring the nigari into the hot milk | Stirring with a stick in the vat | Pouring into the moulds | Pressing the curd | Cutting into blocks | Moulds pressed under a weight | The soybean mash (go) | Pressing the go in a cloth | Pouring nigari into the soy milk | The curds separating | Pressing in the moulds | Unmoulding in water | "Cooked" method: the mash is heated before straining | "Raw" method: strain before cooking | Okara coming out of the grinder | Pouring the soy milk | The moulds for silken and firm tofu | Curds forming in the soy milk | Blocks of tofu in water
 ## The essentials
 1. Soak the soybeans then grind them with water.
 2. Cook the slurry and strain: soy milk on one side, [[okara|okara]] on the other.
@@ -37,3 +37,12 @@ The amount of [[nigari|nigari]] and the temperature set the firmness.
 Soybeans and soy milk are not eaten raw: they must be well cooked.
 ## Details from the DS game
 According to the game: traditional nigari is magnesium chloride; some tofus use calcium sulphate or glucono-delta-lactone, which gives several times more tofu from the same soybeans: more watery, poorer. A real tofu of pesticide-free Japanese soybeans and real nigari has the cream colour of soy.
+
+## Making tofu to suit the dish (volume 32)
+- Water spread evenly through the curd gives a smooth texture; pressing ordinary tofu afterwards drives it out unevenly and makes it grainy. For firm tofu, make it firm from the start.
+- Tofu for grilling: protein-rich Tanba soybeans, soy milk 2 to 3 °C above the usual 70 to 75 °C, a coagulant close to natural nigari, long gradual pressing.
+- Tofu for the pot: fatty Hokkaido soybeans, milk as thick as for momen, coagulation at the lowest point (68 °C) with very little coagulant, light pressing.
+- Tofu for sauces: sweet Akita soybeans, thicker milk, calcium sulfate, set without pressing like [[tofu-kinugoshi]].
+
+## "Raw" or "cooked" soy milk (volume 32)
+Cooked method (nitori): the mash is heated, then strained; a denser taste but more harshness, as the skins cook with it. Raw method (namatori): strain raw, then cook the milk alone; a lighter, cleaner taste. Either way, the milk must be cooked before it is consumed.

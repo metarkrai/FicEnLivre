@@ -1,0 +1,46 @@
+nom: Tofu frit au cheddar
+japonais: 豆腐のチーズはさみ揚げ
+litteral: tofu fourré au fromage et frit
+romaji: tōfu no chīzu hasami-age
+anglais: deep-fried cheese-filled tofu
+francais: 
+en_clair: bouchées de tofu fourrées de cheddar, panées en filaments et frites
+autres_noms: 
+theme: tofu
+liens: tofu, tofu-momen, fromages
+pays: Japon
+saveur: salé
+familles: soja, lait
+type: plat
+etiquettes: tofu, friture, fromage
+tome: 32
+chapitre: 296
+pages: 148-150
+episode: 
+image: t32-tofu-cheese-frit.jpg
+planches: t32-tofu-cheese-frit.jpg | Les bouchées de tofu frites : p.149; t32-tofu-cheese-coupe.jpg | Coupées : le fromage au milieu : p.149
+statut: à vérifier
+resume: Un tofu au goût assez fort pour tenir tête au cheddar.
+note_interne: L'enrobage exact n'est pas dit dans le manga ; panure reconstituée.
+sources: media.jreast.co.jp/articles/3903 (tofu fourré pané, friture à 170 °C) ; macaro-ni.jp/57020 (égouttage)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 32).
+
+## L'essentiel
+Une tranche de cheddar glissée entre deux morceaux de tofu, salés, enrobés et frits : on mange sans sauce. L'intérêt, dit le manga, est qu'un tofu de qualité garde son parfum face à un fromage puissant.
+
+## Technique
+Égoutter longtemps et fariner : l'enrobage tient et l'huile n'éclabousse pas.
+
+## Recette simple
+### Ingrédients
+- 1 bloc de tofu ferme (350 g)
+- 80 g de cheddar en tranches
+- Sel, farine, 1 œuf battu
+- 60 g de chapelure japonaise (panko) émiettée ou de vermicelles fins cassés
+- Huile de friture
+
+### Étapes
+1. Pressez le tofu 30 minutes, puis coupez-le en tranches d'un centimètre et salez légèrement.
+2. Glissez le cheddar entre deux tranches et coupez en bouchées.
+3. Passez-les dans la farine, l'œuf, puis la chapelure en pressant bien.
+4. Faites frire à 170 °C environ pendant 3 minutes, jusqu'à ce que la croûte soit dorée.

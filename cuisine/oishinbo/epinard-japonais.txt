@@ -7,17 +7,17 @@ francais:
 en_clair: Feuilles longues pointues, tige fine, racine très rouge.
 autres_noms: 
 theme: 
-liens: 
+liens: celeri
 pays: Japon
 saveur: 
 familles: légume
 type: ingrédient
 etiquettes: jeu DS, légume
-tome: 
-chapitre: 
+tome: 32
+chapitre: 295
 episode: 
-image: 
-planches: 
+image: t32-horenso-japonais.jpg
+planches: t32-horenso-japonais.jpg | L'épinard japonais : feuilles découpées et pointues : p.129; t32-horenso-occidental.jpg | L'épinard occidental : feuilles rondes : p.129; t32-horenso-salade.jpg | Salade d'épinards à l'huile de noix et au kabosu : p.128
 statut: à vérifier
 resume: Feuilles longues pointues, tige fine, racine très rouge.
 note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
@@ -27,6 +27,21 @@ saison: hiver
 
 ## L'essentiel
 L'épinard ancien : feuilles longues et pointues, tiges fines, racine bien rouge. L'épinard occidental, aujourd'hui dominant : feuilles rondes, tiges épaisses, racine pâle. Le premier est moins âpre et plus croquant ; le second se cultive toute l'année et rapporte plus, donc il l'a remplacé.
+
+## Au tome 32
+L'ancien épinard a des feuilles longues, profondément découpées et pointues, des tiges fines et une racine bien rouge. L'épinard occidental, à feuilles rondes et tiges épaisses, pousse toute l'année et rend davantage. L'ancien est meilleur en hiver ; semé pour l'été, il monte vite en graine. Yamaoka le sert en salade pour rendre l'appétit à un vieil homme.
+
+## Recette simple
+### Ingrédients
+- 150 g de jeunes épinards très frais
+- 3 cuillères à soupe d'huile de noix
+- 1 cuillère à soupe de jus de kabosu (agrume japonais vert ; à défaut, citron vert)
+- 1 pincée de sel
+
+### Étapes
+1. Lavez les feuilles à plusieurs eaux et essorez-les très soigneusement.
+2. Fouettez l'huile de noix avec le jus et le sel jusqu'à ce que la sauce épaississe un peu.
+3. Arrosez les épinards au dernier moment et mélangez avec les mains.
 
 ## Lexique
 - ほうれん草 épinard

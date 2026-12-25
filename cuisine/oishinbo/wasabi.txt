@@ -7,17 +7,17 @@ francais: wasabi
 en_clair: rhizome vert très piquant, râpé frais pour le sashimi et les sushis
 autres_noms: 本わさび (hon-wasabi) ; 沢わさび ; 水わさび
 theme: 
-liens: decoupes-et-outils, poisson-decoupe, nigirizushi, shoyu, poisson-cru
+liens: decoupes-et-outils, poisson-decoupe, nigirizushi, shoyu, poisson-cru, yakumi
 pays: Japon
 saveur: piquant
 familles: condiment
 type: ingrédient
 etiquettes: wasabi, rhizome, piquant, volatil, culture en eau
-tome: 6
-chapitre: 49
+tome: 6, 32
+chapitre: 49, 293
 episode: 
 image: t06-wasabi-terrasses-g1.jpg
-planches: t06-wasabi-terrasses-g1.jpg | Champs de wasabi en terrasses de pierre ; t06-wasabi-plante-g1.jpg | Pied de wasabi et ses feuilles ; t06-wasabi-recolte-g1.jpg | Arracher le wasabi dans l'eau ; t06-wasabi-eau-g1.jpg | Eau claire sur un fond de petit gravier ; t06-wasabi-g1.jpg | Râper le wasabi sur une râpe à dents ; t06-wasabi-g3.jpg | Wasabi entier avec feuilles et racines ; t06-wasabi-sashimi-g1.jpg | Une tranche posée sur le wasabi, trempée côté poisson ; t06-wasabi-soja-g1.jpg | Le geste à éviter : remuer le wasabi dans le soja
+planches: t06-wasabi-terrasses-g1.jpg | Champs de wasabi en terrasses de pierre ; t06-wasabi-plante-g1.jpg | Pied de wasabi et ses feuilles ; t06-wasabi-recolte-g1.jpg | Arracher le wasabi dans l'eau ; t06-wasabi-eau-g1.jpg | Eau claire sur un fond de petit gravier ; t06-wasabi-g1.jpg | Râper le wasabi sur une râpe à dents ; t06-wasabi-g3.jpg | Wasabi entier avec feuilles et racines ; t06-wasabi-sashimi-g1.jpg | Une tranche posée sur le wasabi, trempée côté poisson ; t06-wasabi-soja-g1.jpg | Le geste à éviter : remuer le wasabi dans le soja; t32-wasabi-rhizome.jpg | Un rhizome de wasabi entier : p.87
 statut: à vérifier
 resume: Rhizome cultivé en eau claire, râpé très fin à la dernière minute ; son piquant s'évapore vite, surtout dans la sauce soja.
 note_interne: Manga : cinq ans pour une grosse racine de première qualité. La préfecture de Shizuoka donne 12 à 18 mois selon la variété (voir a-verifier.md). L'ordre « ne pas dissoudre dans le soja » est le conseil du manga : certains cuisiniers le dissolvent sans dommage.
@@ -48,6 +48,9 @@ Le wasabi râpé perd son parfum en quelques minutes : râpez-en peu à la fois,
 
 ## Repères
 La culture en terrasses de pierre d'Izu s'est mise en place vers la fin du XIXe siècle, et le wasabi de rivière de Shizuoka figure au patrimoine agricole mondial de la FAO.
+
+## Face aux autres condiments (tome 32)
+Après avoir essayé kombu mijoté, moutarde, poutargue et radis râpé sur le thon, les personnages jugent que rien n'égale le wasabi pour en faire ressortir le goût (voir [[yakumi]]).
 
 ## Lexique
 - 山葵 (わさび) wasabi

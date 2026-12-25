@@ -1,0 +1,53 @@
+nom: Tofu mariné au miso
+japonais: 豆腐の味噌漬け
+litteral: tofu mis en miso
+romaji: tōfu no misozuke
+anglais: miso-cured tofu
+francais: 
+en_clair: tofu égoutté puis mariné dans le miso, dense comme un fromage frais
+autres_noms: 
+theme: tofu
+liens: tofu, miso, tofu-momen, tofuyo
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: tofu, miso, conservation, fermentation
+tome: 32
+chapitre: 296
+pages: 150-151
+episode: 
+image: t32-tofu-misozuke-tranches.jpg
+planches: t32-tofu-misozuke-tranches.jpg | Le tofu au miso, coupé en deux : p.150; t32-tofu-misozuke-gaze.jpg | Miso, gaze, tofu, gaze puis miso : p.151; t32-tofu-misozuke-grille.jpg | Une tranche passée au charbon : p.151
+statut: à vérifier
+resume: Quelques jours dans le miso et le tofu devient crémeux et concentré.
+note_interne: 
+sources: macaro-ni.jp/92805 (1 à 2 jours, environ une semaine au réfrigérateur) ; maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/toufuno-misozuke.html (spécialité de Kumamoto, tofu ferme)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 32).
+
+## L'essentiel
+Le tofu perd de l'eau et prend le sel et le parfum du miso : la texture devient lisse et collante, le goût profond. La cheffe du manga mélange 7 parts de miso de Sendai (rouge) pour 3 de miso Hatchō (noir, de soja pur), avec saké et mirin. On le sert en tranches fines, parfois passées au charbon.
+
+## Technique
+Une gaze entre le miso et le tofu, dessous et dessus : on retire le bloc propre. Bien égoutter d'abord, sinon la marinade se dilue.
+
+## À savoir
+Toujours au réfrigérateur, avec des ustensiles propres ; à manger dans la semaine.
+
+## Recette simple
+### Ingrédients
+- 1 bloc de tofu ferme (momen), environ 350 g
+- 140 g de miso rouge et 60 g de miso Hatchō (ou 200 g de miso rouge)
+- 2 cuillères à soupe de mirin et 1 cuillère à soupe de saké
+- 2 morceaux de gaze fine
+
+### Étapes
+1. Enveloppez le tofu de papier absorbant et pressez-le 30 minutes sous un poids léger.
+2. Travaillez les misos avec le mirin et le saké préalablement bouillis, puis étalez-en la moitié dans une boîte.
+3. Posez une gaze, le tofu, l'autre gaze, puis couvrez avec le reste de la pâte.
+4. Fermez et laissez au réfrigérateur 3 à 4 jours.
+5. Retirez la gaze, coupez en tranches fines et passez-les quelques instants au gril si vous le souhaitez.
+
+## Lexique
+- 味噌漬け (みそづけ) mariné au miso
+- 八丁味噌 (はっちょうみそ) miso de soja pur, très brun

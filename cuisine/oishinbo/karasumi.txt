@@ -7,14 +7,14 @@ francais: poutargue
 en_clair: œufs de mulet salés et séchés
 autres_noms: 
 theme: nagasaki
-liens: daikon-frais, oeufs-de-poisson, ika-kimo-shiokara, kuchiko
+liens: daikon-frais, oeufs-de-poisson, ika-kimo-shiokara, kuchiko, yakumi
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: insolite
-tome: 6, 35, 98, 20, 30
-chapitre: 48, 186, 275
+tome: 6, 20, 30, 32, 35, 98
+chapitre: 48, 186, 275, 293
 episode: 
 image: t30-karasumi-tranches.jpg
 statut: à vérifier
@@ -38,3 +38,6 @@ Grillée légèrement puis pilée au mortier, la poutargue sert de chapelure sal
 
 ## Au tome 30
 De la poutargue de Nagasaki, coupée en tranches, est apportée comme l'accompagnement digne d'un grand saké.
+
+## Au tome 32
+Grillée, râpée puis hachée fin avec du shiso ciselé, la poutargue enrobe des tranches de thon : sa richesse ne heurte pas le poisson, mais la poudre reste un peu sèche.

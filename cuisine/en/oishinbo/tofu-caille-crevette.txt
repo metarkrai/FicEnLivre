@@ -1,7 +1,7 @@
 nom: Tofu stuffed with quail and prawns
 en_clair: small hollowed and filled tofu cubes, simmered in a clear dashi
 resume: Tofu bites filled with minced quail or with prawns and Daitokuji natto, simmered in dashi.
-legendes:  | Mincing the quail, Preparing the prawns | Simmering | Filling the tofu | Cooking the tofu | 
+legendes:  | Mincing the quail, Preparing the prawns | Simmering | Filling the tofu | Cooking the tofu |  | The two stuffed cubes served in their broth | Warming the stuffed cubes in dashi
 ## The essentials
 Two fillings: minced quail with grated daikon bound with kuzu, and chopped prawns with Daitokuji natto (fermented, salty). The tofu is hollowed, filled, then cooked at a simmer in dashi with light shoyu.
 ## Simple recipe
@@ -21,7 +21,7 @@ Prawn filling:
 - silken tofu (kinugoshi): 1 block
 - shiba prawns: 20 g
 - Daitokuji natto: 1 teaspoon
-- mitsuba leaves (seri): a few
+- seri leaves (Japanese water dropwort): a few
 - kuzu starch: 1 tablespoon
 - bonito dashi: 2 cups of 200 ml
 - bonito dashi: 1/2 cup of 200 ml
@@ -29,7 +29,7 @@ Prawn filling:
 ### Steps
 1. Filling 1: simmer the quail and daikon just covered with dashi; when boiling add light shoyu and chilli, bind with kuzu.
 2. Filling 2: simmer prawns and natto in dashi, bind with kuzu.
-3. Hollow the centre of each tofu cube, fill with one of the two fillings, with a mitsuba leaf on the second.
+3. Hollow the centre of each tofu cube, fill with one of the two fillings, with a seri leaf on the second.
 4. Simmer all the cubes gently in dashi with light shoyu.
 ## Background
 According to the DS game, the recipe comes from volume 86, the 8th story of the volume, "新・豆腐勝負" (part one). Yamaoka announces he has perfected the ultimate tofu and presents it with dishes that make use of its softness and strength.
@@ -39,3 +39,6 @@ The two [[tofu|tofu]] fillings are each bound with a light thickener. Finish by 
 - 鶉 (うずら) quail
 - 葛 (くず) kuzu
 - 大徳寺納豆 (だいとくじなっとう) Daitokuji natto
+
+## In the manga (volume 32)
+The dish is served at the first attempt at the "ultimate tofu": quail and coarsely grated daikon with chilli, or chopped prawns with Daitokuji natto and seri leaves, all bound with kuzu. Each cube is eaten in one bite from a spoon.

@@ -13,11 +13,11 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, tofu farci, kuzu, insolite
-tome: 86
-chapitre: 
+tome: 32
+chapitre: 296
 episode: 
 image: ds-009-sq.jpg
-planches: ds-009-large.jpg |; ds-etape-0467.jpg | Hacher la caille, Préparer les crevettes; ds-etape-0468.jpg | Mijoter; ds-etape-0469.jpg | Garnir le tofu; ds-etape-0472.jpg | Cuire le tofu; ds-etape-0471.jpg | 
+planches: ds-009-large.jpg |; ds-etape-0467.jpg | Hacher la caille, Préparer les crevettes; ds-etape-0468.jpg | Mijoter; ds-etape-0469.jpg | Garnir le tofu; ds-etape-0472.jpg | Cuire le tofu; ds-etape-0471.jpg | ; t32-tofu-caille-bol.jpg | Les deux cubes farcis servis dans leur bouillon : p.152; t32-tofu-caille-mijote.jpg | Réchauffer les cubes farcis dans le dashi : p.153
 statut: à vérifier
 resume: Bouchées de tofu fourrées de caille hachée ou de crevettes au natto de Daitokuji, mijotées au dashi.
 note_interne: Fiche tirée du jeu DS (recette n°9) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
@@ -44,7 +44,7 @@ Farce aux crevettes :
 - tofu soyeux (kinugoshi) : 1 bloc(s)
 - crevettes shiba : 20 g
 - natto de Daitokuji : 1 c. à café
-- feuilles de mitsuba (seri) : un peu
+- feuilles de seri (persil japonais) : un peu
 - fécule de kuzu : 1 c. à soupe
 - dashi de bonite : 2 tasse(s) de 200 ml
 - dashi de bonite : 1/2 tasse(s) de 200 ml
@@ -52,14 +52,17 @@ Farce aux crevettes :
 ### Étapes
 1. Farce 1 : mijotez la caille et le daikon juste couverts de dashi ; à l'ébullition ajoutez shoyu clair et piment, liez au kuzu.
 2. Farce 2 : mijotez crevettes et natto dans du dashi, liez au kuzu.
-3. Creusez le centre de chaque cube de tofu, garnissez de l'une des deux farces, une feuille de mitsuba sur la seconde.
+3. Creusez le centre de chaque cube de tofu, garnissez de l'une des deux farces, une feuille de seri sur la seconde.
 4. Mijotez tous les cubes à frémissement dans un dashi au shoyu clair.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 86, histoire n°8 du tome, « 新・豆腐勝負 » (première partie). Yamaoka annonce avoir mis au point le tofu ultime et le présente avec des plats qui exploitent sa douceur et sa force.
+La recette apparaît au tome 32, dans « 新・豆腐勝負 » (première partie). Yamaoka annonce avoir mis au point le tofu ultime et le présente avec des plats qui exploitent sa douceur et sa force.
 
 ## Conseil
 Les deux farces du [[tofu|tofu]] sont liées chacune d'un léger épaississant. Finir en réchauffant simplement le tofu dans le [[dashi|dashi]].
+
+## Dans le manga (tome 32)
+Le plat est servi au premier essai du « tofu ultime » : caille et daikon grossièrement râpé relevés de piment, ou crevettes hachées au natto de Daitokuji avec des feuilles de seri, le tout liés au kuzu. On avale chaque cube d'une bouchée à la cuillère.
 
 ## Lexique
 - 鶉 (うずら) caille

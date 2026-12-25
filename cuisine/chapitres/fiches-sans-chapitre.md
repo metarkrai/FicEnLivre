@@ -2,8 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 178
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 126
+- Fiches à compléter pour au moins un tome : 162
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 123
 
 ## Tome 9 (1)
 
@@ -39,81 +39,49 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Glace à la vanille (`vanilla-ice`)
 
-## Tome 21 (5)
+## Tome 21 (2)
 
 - Congee (`congee`)
-- Nukazuke (`nukazuke`)
-- Okayu (`okayu`)
-- Soba (`soba`)
 - Bulbes de lys en forme de coquille (`yurine-kaigara`)
 
-## Tome 22 (9)
+## Tome 22 (4)
 
 - Champignons teriyaki (`champignon-teriyaki`)
-- Cuisine coréenne (`coree`)
-- Galbi (`galbi`)
-- Jjigae (`jjigae`)
 - Huîtres frites enveloppées de kimchi (`kaki-kimchi-tsutsumi`)
-- Kanten (agar-agar) (`kanten`)
 - Tempura de kawahagi et bardane (`kawahagi-gobo-ten`)
 - Croquettes de riz au fromage (`riz-croquettes-fromage`)
-- Zaru-dōfu (`zaru-dofu`)
 
-## Tome 23 (5)
+## Tome 23 (1)
 
-- Bonite en tataki (`katsuo-tataki`)
-- Matsutake (`matsutake`)
 - Salaison de calmar au miso et pommes de terre (`shiokara-miso-jaga`)
-- Soba (`soba`)
-- Umeboshi (`umeboshi`)
 
-## Tome 25 (2)
+## Tome 25 (1)
 
-- Dāoxiāomiàn (`daoxiaomian`)
 - Riz au tsukudani de nori et tatami-iwashi (`nori-tsukudani-gohan`)
 
-## Tome 26 (5)
+## Tome 26 (2)
 
-- Goma-dōfu (`goma-dofu`)
-- Monaka (`monaka`)
-- Onigiri (`onigiri`)
 - Wagashi (`wagashi`)
 - Yōkan (`yokan`)
 
-## Tome 27 (4)
+## Tome 27 (2)
 
 - Jus de carotte, gingembre et miel (`carrot-ginger-juice`)
-- Nattō (`natto`)
 - Pousses de pois sautées au tofu fermenté (`tomyo-itame`)
-- Yuba (`yuba`)
 
-## Tome 28 (2)
+## Tome 29 (2)
 
-- Awamori (`awamori`)
-- Tōfuyō (`tofuyo`)
-
-## Tome 29 (4)
-
-- Gyokuro (`gyokuro`)
 - Thé (`the`)
-- Udon express au katsuobushi (`udon-katsuobushi-umeboshi`)
 - Udon (`udon`)
 
-## Tome 30 (5)
+## Tome 30 (2)
 
-- Anisakis (`anisakis`)
-- Riz au beurre et shōyu (`butter-shoyu-gohan`)
 - Calmar frit en forme de koban (`ika-koban-age`)
 - Mapo tofu (`mapo-tofu`)
-- Sauce rice (`sauce-rice`)
 
 ## Tome 31 (1)
 
 - Mochi (`mochi`)
-
-## Tome 32 (1)
-
-- Oden (`oden`)
 
 ## Tome 33 (3)
 
@@ -343,10 +311,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Cuisine de Miyagi (`miyagi`)
 - Cuisines régionales du Japon (`regions`)
 
-## Tome 76 (1)
-
-- Mochi frit au saumon (`sake-age-mochi`)
-
 ## Tome 77 (2)
 
 - Cuisine d’Ōsaka (`osaka`)
@@ -398,13 +362,11 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Nanban-miso (`nanban-miso`)
 - Crêpe de Shanghai (`shanghai-crepe`)
 
-## Tome 86 (5)
+## Tome 86 (3)
 
 - Cocktail à la banane (`banana-cocktail`)
 - Riz aux saint-jacques (`hotate-meshi`)
 - Langouste en brochette, sauce truffe (`ise-ebi-truffe`)
-- Spaghetti à l'ail (`spaghetti-ail`)
-- Tofu farci à la caille et aux crevettes (`tofu-caille-crevette`)
 
 ## Tome 87 (4)
 
@@ -496,7 +458,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (126)
+## Sans tome (123)
 
 - Nori d'Asakusa (`asakusa-nori`)
 - Bac plat (`bac-inox`)
@@ -507,7 +469,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Bouillons et fonds : dashi, poulet, veau (`bouillons-et-fonds`)
 - Calendrier des saisons (`calendrier-saisons`)
 - Carotte biologique (`carotte-bio`)
-- Céleri ancien (`celeri`)
 - Filtre à thé (`chakoshi`)
 - Champignons : shiitaké, truffe, champignon de Paris (`champignons`)
 - Cuisine chinoise (`chine`)
@@ -523,7 +484,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Eau douce, eau dure (`durete-eau`)
 - Emporte-pièces (`emporte-piece`)
 - Épices et assaisonnements (`epices-et-assaisonnements`)
-- Épinard japonais ancien (`epinard-japonais`)
 - Farines et fécules (`farines-et-feculents`)
 - Film alimentaire (`film-alimentaire`)
 - Fouet (`fouet`)
@@ -542,7 +502,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Papier houshō (`houshogami`)
 - Huile d'olive extra vierge (`huile-olive`)
 - Huiles et graisses de cuisson (`huiles`)
-- Calmar fraîchement pêché (`ika-frais`)
 - Faux ikura (`ikura-artificiel`)
 - Meule de pierre (`ishiusu`)
 - Broche en métal (`kanagushi`)

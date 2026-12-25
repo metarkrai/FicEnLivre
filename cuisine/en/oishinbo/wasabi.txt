@@ -3,7 +3,7 @@ en_clair: very pungent green rhizome, freshly grated for sashimi and sushi
 resume: Rhizome grown in clear water, grated very fine at the last minute; its pungency evaporates fast, especially in soy sauce.
 litteral: mountain mallow
 autres_noms: 本わさび (hon-wasabi) ; 沢わさび ; 水わさび
-legendes: Wasabi fields on stone terraces | Wasabi plant and its leaves | Pulling up wasabi in the water | Clear water over a bed of fine gravel | Grating wasabi on a toothed grater | Whole wasabi with leaves and roots | A slice set on the wasabi, dipped fish side down | What to avoid: stirring wasabi into the soy sauce
+legendes: Wasabi fields on stone terraces | Wasabi plant and its leaves | Pulling up wasabi in the water | Clear water over a bed of fine gravel | Grating wasabi on a toothed grater | Whole wasabi with leaves and roots | A slice set on the wasabi, dipped fish side down | What to avoid: stirring wasabi into the soy sauce | A whole wasabi rhizome
 ## The essentials
 Wasabi (Eutrema japonicum) is a plant of mountain streams whose green rhizome is grated. The pungency does not exist in the whole root: it forms when the cells are crushed in contact with air, hence the very fine grater, used at the last moment. It is volatile: once dissolved in soy sauce, it loses its fragrance, so it is placed on the fish, without mixing it into the [[shoyu|shoyu]]. Not to be confused with horseradish (seiyō-wasabi), another plant of the cabbage family.
 ## Cultivation
@@ -29,3 +29,6 @@ Terraced cultivation in Izu took shape towards the end of the 19th century, and 
 - 辛味 (からみ) pungency
 - 鮫皮 (さめがわ) sharkskin
 - 刺身 (さしみ) sliced raw fish
+
+## Against other condiments (volume 32)
+After trying simmered kombu, mustard, bottarga and grated radish on tuna, the characters decide that nothing equals wasabi for bringing out its flavour (see [[yakumi]]).

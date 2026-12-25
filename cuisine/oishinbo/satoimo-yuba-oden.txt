@@ -1,0 +1,46 @@
+nom: Boulettes de taro en yuba (tane d'oden)
+japonais: 里芋の生ゆば包み
+litteral: taro enveloppé de yuba frais
+romaji: satoimo no nama-yuba zutsumi
+anglais: taro dumplings wrapped in fresh yuba
+francais: 
+en_clair: purée de taro au dashi enveloppée de peau de lait de soja, pochée dans l'oden
+autres_noms: 
+theme: 
+liens: oden, yuba, dashi, satoimo-renkon-nikkorogashi
+pays: Japon
+saveur: salé
+familles: légume, soja
+type: plat
+etiquettes: oden, yuba, hiver
+tome: 32
+chapitre: 291
+pages: 45-46
+episode: 
+image: t32-satoimo-yuba.jpg
+planches: t32-satoimo-yuba.jpg | Boulettes de satoimo enveloppées de yuba frais : p.45
+statut: à vérifier
+resume: Une garniture d'oden moelleuse : purée de taro dans du yuba frais.
+note_interne: Variante inventée par un personnage ; quantités reconstituées, non testées.
+sources: Recette reconstituée à partir du manga (p.45-46) et de la technique courante de l'oden ; aucune recette publiée identique trouvée.
+verification: Non testée ; quantités reconstituées (tome 32 lu page par page).
+
+## L'essentiel
+Une nouvelle garniture mise au point par le fils d'un patron d'oden : du taro (satoimo) écrasé, pétri avec du dashi et du sel, enveloppé dans du yuba frais. On goûte d'abord l'enveloppe souple, puis le cœur fondant et un peu collant.
+
+## Technique
+Le taro doit être assez sec pour tenir : ajouter le dashi par petites quantités. Réchauffer dans le bouillon sans jamais le faire bouillir, sinon l'enveloppe se défait.
+
+## Recette simple
+### Ingrédients
+- 400 g de taro (satoimo, racine collante vendue en épicerie asiatique, au besoin surgelée)
+- 2 à 3 cuillères à soupe de [[dashi]]
+- 1/2 cuillère à café de sel
+- 4 grandes feuilles de yuba frais (peau du lait de soja, voir [[yuba]])
+- 1 litre de bouillon d'[[oden]]
+
+### Étapes
+1. Faites cuire les taros à l'eau pendant 20 minutes, puis pelez-les encore chauds.
+2. Écrasez-les, puis pétrissez la purée avec le dashi et le sel jusqu'à ce qu'elle soit lisse et ferme.
+3. Formez huit boules et enveloppez chacune dans une demi-feuille de yuba.
+4. Déposez-les dans le bouillon frémissant et réchauffez doucement pendant 10 minutes.

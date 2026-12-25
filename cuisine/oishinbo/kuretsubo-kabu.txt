@@ -1,0 +1,38 @@
+nom: Kuretsubo kabu (navet long de Tōno)
+japonais: 暮坪かぶ
+litteral: navet de Kuretsubo
+romaji: kuretsubo kabu
+anglais: Kuretsubo turnip
+francais: 
+en_clair: navet ancien en forme de radis, râpé comme condiment
+autres_noms: 
+theme: 
+liens: karami-daikon, yakumi, soba, oroshi-soba
+pays: Japon
+saveur: piquant
+familles: légume, condiment
+type: ingrédient
+etiquettes: navet, piquant, Iwate
+tome: 32
+chapitre: 294
+pages: 106-109
+episode: 
+image: t32-kuretsubo-et-karami.jpg
+planches: t32-kuretsubo-et-karami.jpg | Le long navet Kuretsubo à côté du radis piquant rond : p.106; t32-kuretsubo-arrache.jpg | Un navet qui a la forme d'un radis : p.109; t32-kuretsubo-rape.jpg | Râper le navet Kuretsubo : p.109
+statut: à vérifier
+resume: Un navet d'Iwate en forme de radis, au parfum de terre.
+note_interne: 
+sources: rurubu.jp/andmore/spot/80002673 (cultivé à Tōno depuis environ 400 ans, servi râpé avec les soba)
+verification: Origine et usage recoupés en ligne le 25/12/2026.
+
+## L'essentiel
+Ce légume ressemble à un radis long, mais c'est un navet, cultivé à Tōno (préfecture d'Iwate) depuis des siècles. Selon le manga, des marchands d'Ōmi l'auraient apporté à l'époque d'Edo ; on le mangeait surtout en saumure. Râpé, il donne un condiment au piquant plus calme que le [[karami-daikon]], avec une odeur rustique de terre.
+
+## Technique
+Râper finement au dernier moment, pour du poisson gras ou des [[soba]] (on parle alors de soba de Kuretsubo).
+
+## À savoir
+Introuvable en France : un navet long râpé avec une pointe de raifort s'en approche de loin.
+
+## Lexique
+- 蕪 (かぶ) navet

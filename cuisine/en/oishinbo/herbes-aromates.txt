@@ -1,7 +1,7 @@
 nom: Fresh herbs and aromatics
 en_clair: Shiso, ginger, coriander, basil, parsley, thyme, chives, horseradish, wasabi.
 resume: Shiso, ginger, coriander, basil, parsley, thyme, chives, horseradish, wasabi.
-legendes: A peppermint plant: p.193: p.193 | Crumpling the leaf to smell it: p.193: p.193
+legendes: A peppermint plant | Crumpling the leaf to smell it | A small ball of sea bream sushi with shredded shiso
 ## The essentials
 Notes from the game on herbs and aromatics.
 ## Details
@@ -47,3 +47,6 @@ Mint (hakka in Japanese) is not just a chewing gum flavour: in Vietnam it accomp
 - パセリ parsley
 - タイム thyme
 - ワサビ wasabi
+
+## Shiso in the rice (volume 32)
+For temari-zushi (round sushi balls) with sea bream, green shiso is shredded finer than a needle and mixed into the rice. Wash the leaves carefully before cutting them.

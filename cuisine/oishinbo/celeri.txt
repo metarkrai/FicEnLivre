@@ -7,17 +7,17 @@ francais: céleri
 en_clair: Le céleri qui verdit seul est plus parfumé que le blanc d'emblée.
 autres_noms: 
 theme: 
-liens: 
+liens: epinard-japonais
 pays: Japon
 saveur: 
 familles: légume
 type: ingrédient
 etiquettes: jeu DS, légume
-tome: 
-chapitre: 
+tome: 32
+chapitre: 295
 episode: 
-image: 
-planches: 
+image: t32-celeri-deux-types.jpg
+planches: t32-celeri-deux-types.jpg | Les deux sortes de céleri blanc : p.131; t32-celeri-batonnets.jpg | Des bâtonnets de céleri servis dans un verre : p.130
 statut: à vérifier
 resume: Le céleri qui verdit seul est plus parfumé que le blanc d'emblée.
 note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
@@ -26,6 +26,9 @@ verification: Non recoupé en ligne (contenu du jeu DS).
 
 ## L'essentiel
 Les deux se ressemblent, mais le véritable céleri devient vert foncé à la longue ; l'autre est blanc dès le départ. Le premier a plus d'arôme et de goût, mais plus de travail, donc le second domine (point de vue du manga).
+
+## Au tome 32
+Deux céleris à tiges claires se ressemblent. L'un est d'une variété qui verdirait toute seule : on le blanchit en couvrant les tiges, au prix d'un gros travail ; son parfum est vif et son goût dense. L'autre est blanc dès le départ, plus simple à cultiver. On les compare crus, en bâtonnets.
 
 ## Lexique
 - セロリ céleri

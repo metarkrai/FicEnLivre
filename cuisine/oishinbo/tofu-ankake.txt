@@ -1,0 +1,46 @@
+nom: Tofu tiède nappé (prune salée ou bonite)
+japonais: 豆腐のあんかけ
+litteral: tofu nappé de sauce liée
+romaji: tōfu no ankake
+anglais: tofu with thickened sauce
+francais: 
+en_clair: tofu tiédi dans l'eau, couvert d'une sauce liée au kuzu
+autres_noms: 
+theme: tofu
+liens: tofu, tofu-kinugoshi, umeboshi, katsuobushi, hon-kuzu, dashi
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: tofu, kuzu, sauce
+tome: 32
+chapitre: 297
+pages: 172-173
+episode: 
+image: t32-tofu-ankake.jpg
+planches: t32-tofu-ankake.jpg | Deux nappages : prune salée et bonite : p.172
+statut: à vérifier
+resume: Deux sauces liées, prune et bonite, sur un tofu soyeux tiède.
+note_interne: 
+sources: Gestes et sauces tirés du manga (p.172) ; delishkitchen.tv/recipes/156273408693240300 (sauce à la prune)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 32).
+
+## L'essentiel
+Le tofu est seulement amené à la température du corps dans l'eau, coupé, puis nappé. Première sauce : chair d'[[umeboshi]] (prune salée) tamisée, détendue au dashi et liée au [[hon-kuzu|kuzu]]. Seconde : un dashi fait avec environ dix fois plus de [[katsuobushi]] que d'habitude, assaisonné de sauce soja et lié.
+
+## Technique
+Chauffer doucement : au-delà, le tofu durcit et perd sa douceur. Délayer le kuzu à froid avant de l'ajouter.
+
+## Recette simple
+### Ingrédients
+- 1 bloc de tofu soyeux (kinugoshi)
+- 2 grosses umeboshi
+- 100 ml de [[dashi]] pour la sauce à la prune
+- 150 ml d'eau, 10 g de copeaux de bonite et 1 cuillère à café de sauce soja pour l'autre
+- 2 cuillères à café de kuzu (ou de fécule de pomme de terre)
+
+### Étapes
+1. Placez le tofu dans une casserole d'eau et chauffez à feu doux jusqu'à ce qu'il soit tiède au cœur.
+2. Passez la chair de prune au tamis, ajoutez le dashi, puis liez avec la moitié du kuzu délayé.
+3. Infusez les copeaux dans l'eau très chaude 5 minutes, filtrez, ajoutez la sauce soja et liez de même.
+4. Coupez le tofu et versez une sauce différente sur chaque morceau.

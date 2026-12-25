@@ -1,0 +1,47 @@
+nom: Inari-zushi (poches de tofu frit au riz)
+japonais: 稲荷寿司
+litteral: sushi d'Inari, divinité associée au renard
+romaji: inari-zushi
+anglais: inari sushi
+francais: 
+en_clair: poche de tofu frit sucrée-salée remplie de riz vinaigré
+autres_noms: 
+theme: 
+liens: aburaage, riz, dashi, shoyu, su, kitsune-udon, cuisine-kansai-kanto
+pays: Japon
+saveur: salé
+familles: riz, soja
+type: plat
+etiquettes: sushi, riz, pique-nique, Osaka, Tokyo
+tome: 32
+chapitre: 292
+pages: 65-66
+episode: 
+image: t32-inari-kansai.jpg
+planches: t32-inari-kansai.jpg | Inari du Kansai, en triangle : p.65; t32-inari-kanto.jpg | Inari du Kantō : p.65; t32-inari-gomoku.jpg | Garniture de riz aux cinq ingrédients : p.66
+statut: à vérifier
+resume: En triangle et léger dans le Kansai, en sac et corsé dans le Kantō.
+note_interne: 
+sources: maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_03.html (formes et garnitures) ; macaro-ni.jp/157465 ; allabout.co.jp/gm/gc/473476
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 32).
+
+## L'essentiel
+Du tofu frit ouvert en poche, mijoté sucré-salé, puis garni de riz vinaigré. Dans le manga, la version du Kantō est rectangulaire, très sucrée et très soyée, avec un tofu à peine dégraissé ; celle du Kansai est triangulaire, bien dégraissée, peu soyée et remplie d'un riz aux cinq ingrédients (carotte, kanpyō, shiitake...). Chacun défend la sienne.
+
+## Technique
+Rouler une baguette sur le tofu avant de le couper en deux : la poche s'ouvre sans se déchirer. Bien presser après le mijotage, sinon le riz se noie.
+
+## Recette simple
+### Ingrédients
+- 5 aburaage (tofu frit fin), soit 10 poches
+- 250 ml de [[dashi]], 3 cuillères à soupe de sucre, 2 cuillères à soupe de sauce soja
+- 300 g de riz à sushi cru
+- 50 ml de vinaigre de riz, 1,5 cuillère à soupe de sucre, 1 cuillère à café de sel
+- 1 petite carotte et 3 shiitake, émincés et cuits dans un peu de jus
+
+### Étapes
+1. Roulez une baguette sur le tofu, coupez chaque tranche en deux et ouvrez délicatement les poches.
+2. Ébouillantez-les 3 minutes, puis pressez-les pour chasser l'eau et le gras.
+3. Mijotez-les 15 minutes avec le dashi, le sucre et la sauce soja, puis laissez-les refroidir dans le jus.
+4. Assaisonnez le riz cuit avec le vinaigre, le sucre et le sel, puis mélangez la carotte et les shiitake.
+5. Pressez légèrement les poches, garnissez-les de riz et rabattez le bord en donnant la forme voulue.

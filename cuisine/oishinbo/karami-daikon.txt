@@ -1,0 +1,46 @@
+nom: Karami-daikon (radis piquant)
+japonais: 辛味大根
+litteral: radis piquant
+romaji: karami daikon
+anglais: pungent daikon
+francais: 
+en_clair: petit radis japonais très piquant et peu juteux, à râper
+autres_noms: 
+theme: 
+liens: daikon-frais, yakumi, oroshi-soba, oroshigane, kuretsubo-kabu
+pays: Japon
+saveur: piquant
+familles: légume, condiment
+type: ingrédient
+etiquettes: radis, piquant, Kyoto
+tome: 32
+chapitre: 294
+pages: 94-103
+episode: 
+image: t32-karami-daikon-racine.jpg
+planches: t32-karami-daikon-racine.jpg | La racine ronde, proche d'un navet : p.98; t32-karami-daikon-champ.jpg | Le petit champ de Takagamine : p.97; t32-karami-daikon-rape.jpg | Râper très fin, sans que le jus coule : p.100; t32-karami-daikon-buri.jpg | Sériole grasse et radis piquant : p.100
+statut: à vérifier
+resume: Un radis rond qui pique franchement sans rendre d'eau.
+note_interne: Le manga décrit la variété de Takagamine (Kyoto), un seul producteur alors, et affirme qu'elle soigne la goutte : allégation santé non reprise.
+sources: serai.jp/gourmet/3525/2 (nom générique, petits radis piquants et peu aqueux, variétés locales)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 32).
+
+## L'essentiel
+Karami-daikon désigne plusieurs petits radis locaux, forts et secs. Le manga montre celui de Takagamine, à Kyoto : rond comme un navet, c'est pourtant un radis (ses feuilles le prouvent). Son piquant est net, sans amertume, et disparaît vite en laissant un goût doux.
+
+## Technique
+Le râper sur une râpe très fine, au dernier moment. Il ne rend presque pas de jus : on le pose tel quel sur le sashimi de sériole grasse ou sur des soba.
+
+## À savoir
+Rare hors du Japon. Un radis d'hiver noir ou la pointe d'un daikon (la partie la plus piquante), égouttée, en donnent une idée.
+
+## Recette simple
+### Ingrédients
+- 1 petit radis piquant (ou 10 cm de pointe de daikon)
+- 200 g de poisson gras préparé pour être mangé cru (voir [[poisson-cru]])
+- Un peu de sauce soja
+
+### Étapes
+1. Pelez le radis et râpez-le en petits cercles sur une râpe très fine.
+2. Égouttez légèrement la râpure dans une passoire, sans la presser.
+3. Posez une pincée sur chaque tranche de poisson, trempez à peine dans la sauce soja et mangez aussitôt.

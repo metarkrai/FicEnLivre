@@ -1,0 +1,47 @@
+nom: Yakumi (condiments qui révèlent un plat)
+japonais: 薬味
+litteral: saveur-remède
+romaji: yakumi
+anglais: Japanese condiments
+francais: 
+en_clair: petite garniture aromatique : wasabi, ciboule, radis râpé, moutarde...
+autres_noms: 
+theme: 
+liens: wasabi, karashi, daikon-frais, karami-daikon, kuretsubo-kabu, karasumi, kombu, herbes-aromates, soba
+pays: Japon
+saveur: 
+familles: condiment
+type: notion
+etiquettes: condiment, thon, sashimi
+tome: 32
+chapitre: 293, 294
+pages: 69-112
+episode: 
+image: t32-kombu-tsukudani.jpg
+planches: t32-kombu-tsukudani.jpg | Kombu émincé et mijoté, pour enrober le thon gras : p.79; t32-karashi-sake.jpg | Moutarde japonaise délayée au saké et à la sauce soja : p.81; t32-hiyayakko-yakumi.jpg | Le tofu froid, exemple même du rôle du yakumi : p.86; t32-daikon-oroshi-bol.jpg | Un bol de daikon râpé : p.87; t32-toro-oroshi.jpg | Le thon gras trempé dans le daikon râpé : p.88; t32-kinako-thon.jpg | La poudre de soja grillé essayée sur le thon : p.81; t32-karasumi-grille.jpg | Poutargue karasumi passée au gril : p.82
+statut: à vérifier
+resume: Le condiment ne cache pas une odeur : il déploie le goût.
+note_interne: 
+sources: Idées et essais tirés du manga (p.69-92) ; usage courant du hiyayakko et du daikon râpé.
+verification: Associations du manga, non testées.
+
+## L'essentiel
+Les yakumi sont les petites garnitures qu'on ajoute au moment de manger. Selon le manga, ils ne servent pas seulement à masquer une odeur : ils font ressortir et grandir le goût. Exemple : le tofu froid, qui n'a rien à cacher mais gagne avec la ciboule et le gingembre.
+
+## Technique
+Essais faits sur le thon gras cru, à la place du [[wasabi]] :
+
+- lanières de thon roulées dans du kombu très fin mijoté (shio-konbu, parfumé au poivre sanshō) ;
+- moutarde japonaise [[karashi]] délayée dans du saké dont l'alcool a bouilli et de la sauce soja ;
+- [[karasumi]] grillé puis râpé, avec du shiso ciselé : bon goût, mais poudre un peu sèche ;
+- radis blanc râpé et sauce soja : très piquant seul, adouci par le gras du thon, mais trop aqueux ;
+- poudre de soja grillé (kinako) : jugée mauvaise, elle absorbe le goût du poisson.
+
+Conclusion des personnages : le wasabi reste le meilleur, avec une réserve pour le [[karami-daikon]].
+
+## À savoir
+Sur des soba de la nouvelle récolte, le manga déconseille wasabi et poireau : ils couvrent le parfum du sarrasin frais.
+
+## Lexique
+- 薬味 (やくみ) condiment
+- 塩昆布 (しおこんぶ) kombu salé mijoté

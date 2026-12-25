@@ -1,0 +1,46 @@
+nom: Kitsune udon (udon au tofu frit sucré)
+japonais: きつねうどん
+litteral: udon du renard
+romaji: kitsune udon
+anglais: kitsune udon
+francais: 
+en_clair: udon en bouillon garnis d'une poche de tofu frit mijotée sucré-salé
+autres_noms: 
+theme: nouilles
+liens: udon, aburaage, dashi, shoyu, katsuobushi, kombu, inari-zushi, cuisine-kansai-kanto
+pays: Japon
+saveur: salé
+familles: céréale, soja
+type: plat
+etiquettes: udon, nouilles, Osaka, Tokyo
+tome: 32
+chapitre: 292
+pages: 47-62
+episode: 
+image: t32-kitsune-tokyo.jpg
+planches: t32-kitsune-tokyo.jpg | Version de Tokyo : bouillon sombre : p.51; t32-kitsune-osaka.jpg | Version d'Osaka : bouillon pâle : p.51; t32-kitsune-deux-bols.jpg | Les deux versions côte à côte : p.60
+statut: à vérifier
+resume: Le même bol à Tokyo et à Osaka : couleur du bouillon et tofu frit différents.
+note_interne: 
+sources: delishkitchen.tv/recipes/357774125982286118 et /428234573130761296 (kitsune udon) ; yomuno.jp/posts/141551 (aburaage mijoté de Doi Yoshiharu, dégraissage)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 32).
+
+## L'essentiel
+Des udon dans un bouillon, sous une grande tranche d'[[aburaage]] (tofu frit) mijotée au sucre et à la sauce soja. Le manga oppose deux bols : à Tokyo, bouillon presque noir et tofu salé ; à Osaka, bouillon pâle et douceur discrète. Le clair n'est pas moins salé : la sauce soja claire colore moins.
+
+## Technique
+Ébouillanter le tofu frit avant de le mijoter (abura-nuki) : sans ce dégraissage, il reste lourd et boit mal le jus. Le laisser refroidir dans sa cuisson pour qu'il s'en imprègne.
+
+## Recette simple
+### Ingrédients
+- 2 aburaage (tofu frit fin, en épicerie japonaise)
+- 200 ml de [[dashi]], 1,5 cuillère à soupe de sucre et 2 cuillères à café de sauce soja pour le tofu
+- 700 ml de [[dashi]] au [[katsuobushi]] et au [[kombu]]
+- 2 cuillères à soupe de sauce soja claire (usukuchi) et 1 cuillère à soupe de mirin
+- 2 portions d'udon et de la ciboule émincée
+
+### Étapes
+1. Plongez le tofu frit 2 minutes dans l'eau bouillante, puis pressez-le entre deux assiettes.
+2. Faites-le mijoter à feu doux sous un couvercle posé à même le liquide pendant 15 minutes avec le dashi, le sucre et la sauce soja.
+3. Portez à frémissement le grand bouillon avec la sauce soja claire et le mirin.
+4. Cuisez les udon, répartissez-les dans deux bols, versez le bouillon, puis posez le tofu et la ciboule.

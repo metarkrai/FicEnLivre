@@ -1,0 +1,40 @@
+nom: Marmite à oden en cuivre martelé
+japonais: 銅のおでん鍋
+litteral: marmite à oden en cuivre
+romaji: dō no oden-nabe
+anglais: hammered copper oden pan
+francais: 
+en_clair: large casserole rectangulaire en cuivre étamé, façonnée à la main
+autres_noms: 
+theme: 
+liens: oden, nabe, hocho
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: ustensile, cuivre, artisanat
+tome: 32
+chapitre: 291
+pages: 25-46
+episode: 
+image: t32-oden-nabe-fini.jpg
+planches: t32-oden-nabe-fini.jpg | La marmite à oden en cuivre martelé, terminée : p.41; t32-oden-nabe-plaque.jpg | La plaque de cuivre de 3 mm et le tracé : p.38; t32-oden-nabe-cisaille.jpg | Découper selon le patron à la cisaille : p.38; t32-oden-nabe-pliage.jpg | Plier la plaque en forme de marmite : p.38; t32-oden-nabe-soudure.jpg | Enduire le joint de pâte à braser : p.38; t32-oden-nabe-martelage.jpg | Marteler les agrafes du joint : p.38; t32-yukihira-martele.jpg | Casserole yukihira aux traces de marteau : p.42
+statut: à vérifier
+resume: Comment un artisan fabrique une marmite à oden, et comment la ménager.
+note_interne: 
+sources: kinarino.jp/cat2/37003 (entretien du cuivre étamé, l'étain fond vers 230 °C)
+verification: Entretien recoupé en ligne le 25/12/2026 ; fabrication telle que montrée dans le manga, non recoupée.
+
+## L'essentiel
+Le cuivre conduit très bien la chaleur : le bouillon chauffe également dans toute la largeur du bac. L'intérieur est étamé. Le manga visite un atelier de Kyoto qui fabrique ces marmites à la main, ainsi que des casseroles yukihira (à bec et manche de bois) couvertes de traces de marteau.
+
+## Technique
+Les étapes montrées : tracer le patron sur une plaque de cuivre de 3 mm ; la recuire (chauffer puis laisser refroidir à l'air) pour l'assouplir ; la découper à la cisaille ; la plier ; assembler les agrafes au marteau ; enduire le joint d'une pâte de borax mêlée de poudres de cuivre et d'étain, puis chauffer pour braser ; décaper ; marteler toute la surface, ce qui redurcit le métal ; poser les poignées et étamer.
+
+## À savoir
+Ne jamais chauffer à vide : l'étain fond vers 230 °C. Feu doux à moyen, pas de tampon abrasif, séchage immédiat après lavage. C'est le conseil répété par l'artisan du manga : un bon outil demande de l'attention.
+
+## Lexique
+- 銅 (どう) cuivre
+- なまし recuit du métal
+- 行平鍋 (ゆきひらなべ) casserole à bec et manche

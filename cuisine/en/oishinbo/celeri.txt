@@ -1,7 +1,11 @@
 nom: Old-style celery
 en_clair: Celery that turns green on its own is more fragrant than celery white from the start.
 resume: Celery that turns green on its own is more fragrant than celery white from the start.
+legendes: The two kinds of white celery | Celery sticks served in a glass
 ## The essentials
 The two look alike, but true celery turns dark green over time; the other is white from the start. The former has more aroma and taste but takes more work, so the latter dominates (the manga's point of view).
 ## Glossary
 - セロリ celery
+
+## In volume 32
+Two pale-stemmed celeries look alike. One is a variety that would turn green by itself: it is blanched by covering the stalks, at the cost of much work; its aroma is lively and its taste dense. The other is white from the start and easier to grow. They are compared raw, as sticks.

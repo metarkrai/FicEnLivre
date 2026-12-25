@@ -7,17 +7,17 @@ francais:
 en_clair: Shiso, gingembre, coriandre, basilic, persil, thym, ciboulette, raifort, wasabi.
 autres_noms: 
 theme: 
-liens: wasabi, decoupes-et-outils
+liens: wasabi, decoupes-et-outils, yakumi
 pays: Japon
 saveur: 
 familles: herbe
 type: ingrédient
 etiquettes: jeu DS, dictionnaire des ingrédients, herbe
-tome: 19
-chapitre: 177
+tome: 19, 32
+chapitre: 177, 295
 episode: 
 image: t19-menthe-pot.jpg
-planches: t19-menthe-pot.jpg | Un pied de menthe poivrée : p.193; t19-menthe-feuille.jpg | Froisser la feuille pour sentir : p.193
+planches: t19-menthe-pot.jpg | Un pied de menthe poivrée : p.193; t19-menthe-feuille.jpg | Froisser la feuille pour sentir : p.193; t32-temari-shiso.jpg | Petite boule de sushi à la daurade et au shiso ciselé : p.118
 statut: à vérifier
 resume: Shiso, gingembre, coriandre, basilic, persil, thym, ciboulette, raifort, wasabi.
 note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
@@ -63,6 +63,9 @@ Boutons de fleur confits au sel d'un câprier méditerranéen.
 
 ## La menthe au Vietnam (tome 19)
 La menthe (hakka en japonais) n'est pas qu'un parfum de chewing-gum : au Vietnam, elle accompagne les plats comme les [[cha-gio]]. Froissez une feuille pour sentir son parfum. Le tome montre aussi sauge, aneth, origan et thym.
+
+## Le shiso dans le riz (tome 32)
+Pour des temari-zushi (boulettes rondes de sushi) à la daurade, le shiso vert est ciselé plus fin qu'une aiguille et mêlé au riz. Laver les feuilles avec soin avant de les couper.
 
 ## Lexique
 - 紫蘇 (しそ) shiso

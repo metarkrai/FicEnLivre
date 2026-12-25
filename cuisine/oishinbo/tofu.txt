@@ -6,14 +6,14 @@ anglais: tofu
 francais: tofu
 en_clair: lait de soja caillé et moulé
 autres_noms: 
-liens: soupe-miso, mizutaki, eau, nigari, fabrication-tofu
+liens: soupe-miso, mizutaki, eau, nigari, fabrication-tofu, tofu-steak, tofu-ankake, tofu-misozuke, tofu-cheese-age, tofu-awabi-nira
 pays: Japon
 saveur: salé
 familles: soja
 type: thème
 etiquettes: tofu, eau, dégustation
-tome: 1, 7
-chapitre: 1, 57
+tome: 1, 7, 32
+chapitre: 1, 57, 296, 297, 298
 episode: 1
 image: t01-tofu.jpg
 statut: à vérifier
@@ -37,6 +37,9 @@ Le tofu perd vite son parfum après sa fabrication et supporte mal le voyage : l
 
 ## Recette détaillée
 Version hiyayakko. Pour comparer comme dans une dégustation : servir deux ou trois tofus différents à la même température, sans sauce à la première bouchée.
+
+## Un tofu pour chaque plat (tome 32)
+Pour le second duel du tofu, Yamaoka ne cherche pas un tofu unique : il fait varier soja, fermeté et goût selon la cuisson, pour [[tofu-steak|le steak]], [[tofu-awabi-nira|la marmite]] et [[tofu-ankake|le tofu nappé]]. Le père d'un artisan fâché avec son fils relève le défi.
 
 ## Lexique
 - 豆腐 (とうふ) tofu
