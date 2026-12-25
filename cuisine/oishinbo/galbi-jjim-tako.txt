@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, mijoté
-tome: 63, 22
+tome: 22
+tome_jeu_ds: 63
 chapitre: 203
 episode: 
 image: ds-086-sq.jpg
@@ -51,7 +52,7 @@ Bœuf en tranches de 5 mm mariné (vin de riz, shoyu, sucre, ciboule, ail, poivr
 4. Garnissez de ginkgo et de marrons.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 63, histoire n°4 du tome, « 韓国食試合！ » (épisode 2 de la série). Duel avec un cuisinier coréen : Yamaoka doit défendre le Japon.
+Selon le jeu DS, la recette vient de l'histoire « 韓国食試合！ » (épisode 2 de la série). Duel avec un cuisinier coréen : Yamaoka doit défendre le Japon.
 
 ## Conseil
 Pour un [[tako|poulpe]] vivant très gluant, le couvrir de sel et frotter chaque tentacule à la main pour ôter la bave. Viser une cuisson à l'étuvée dans l'eau rendue par le poulpe. Une casserole mince risque de brûler : vérifier l'eau, baisser le feu ou en rajouter.

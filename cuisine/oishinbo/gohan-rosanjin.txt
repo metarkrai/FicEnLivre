@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, kombu, dashi
-tome: 9
+tome: 
+tome_jeu_ds: 9
 chapitre: 
 episode: 
 image: ds-033-sq.jpg
@@ -41,7 +42,7 @@ Le dashi de bonite fraîchement râpée est versé en plusieurs fois sur du komb
 4. Assaisonnez de shoyu foncé et versez sur le riz.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 9, histoire n°8 du tome, « 魯山人のご飯 ». Pour le lancement d'un magazine sur « le fondement de l'alimentation », Yamaoka invite sa hiérarchie dans une maison de Shimbashi.
+Selon le jeu DS, la recette vient de l'histoire « 魯山人のご飯 ». Pour le lancement d'un magazine sur « le fondement de l'alimentation », Yamaoka invite sa hiérarchie dans une maison de Shimbashi.
 
 ## Conseil
 Produits de qualité et plat fait à la minute : [[katsuobushi|katsuobushi]] fraîchement râpé et riz tout juste cuit. Si le [[kombu|kombu]] infuse trop, le goût devient lourd : le remuer vite.

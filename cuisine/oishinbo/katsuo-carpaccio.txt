@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, poisson cru
-tome: 73, 23
+tome: 23
+tome_jeu_ds: 73
 chapitre: 211
 episode: 
 image: ds-117-sq.jpg
@@ -51,7 +52,7 @@ Vinaigrette française :
 3. Pilez le pesto au suribachi, nappez de vinaigrette et de pesto.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 73, histoire n°1 du tome, « カツオのたたき ». Au Kōchi, Yamaoka et Kaibara se retrouvent dans un restaurant ; Kaibara invite au duel sur la bonite.
+Selon le jeu DS, la recette vient de l'histoire « カツオのたたき ». Au Kōchi, Yamaoka et Kaibara se retrouvent dans un restaurant ; Kaibara invite au duel sur la bonite.
 
 ## La version du père (tome 23)
 Le pavé de bonite est badigeonné de shōyu, reposé un moment au froid, puis tranché très fin et disposé en rosace. Une pâte d'ail, câpres, shiso, basilic et thym, pilée à l'avance au mortier, est détendue avec une vinaigrette juste avant de napper. Le manga distingue la jeune bonite, maigre, de celle d'automne, plus grasse.

@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, sandwich
-tome: 47
+tome: 
+tome_jeu_ds: 47
 chapitre: 
 episode: 
 image: ds-038-sq.jpg
@@ -50,7 +51,7 @@ On réserve la garniture sautée, on fait la sauce dans la graisse restante (ket
 4. Faites frire à 180 °C, glissez entre pain beurré, nappez de sauce.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 47, histoire n°1 du tome, « 父のサンドイッチ ». Une mère et sa fille préparent l'ouverture d'une boutique de sandwichs.
+Selon le jeu DS, la recette vient de l'histoire « 父のサンドイッチ ». Une mère et sa fille préparent l'ouverture d'une boutique de sandwichs.
 
 ## Conseil
 Ajouter du [[tofu|tofu]] à la farce style hamburger donne de la légèreté en bouche. Le pain grillé relève le goût ; non grillé, il met en valeur la texture de la farce.

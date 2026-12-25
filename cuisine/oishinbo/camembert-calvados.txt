@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, fromage
-tome: 91
+tome: 
+tome_jeu_ds: 91
 chapitre: 
 episode: 
 image: ds-116-sq.jpg
@@ -39,7 +40,7 @@ Marinade au frais, 2-3 jours.
 3. Posez sur baguette, four quelques minutes.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 91, histoire n°5 du tome, « チーズ対決！！ » (épisode 5 de la série). Duel du fromage : Kaibara propose un menu complet de fromages ; l'équipe de Yamaoka passe en premier.
+Selon le jeu DS, la recette vient de l'histoire « チーズ対決！！ » (épisode 5 de la série). Duel du fromage : Kaibara propose un menu complet de fromages ; l'équipe de Yamaoka passe en premier.
 
 ## Conseil
 En cuisant au four le pain garni de fromage, ne pas trop cuire : sinon la graisse du camembert coule et le goût s'abîme.

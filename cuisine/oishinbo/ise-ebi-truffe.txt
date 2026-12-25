@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, langouste, truffe
-tome: 86
+tome: 
+tome_jeu_ds: 86
 chapitre: 
 episode: 
 image: ds-095-sq.jpg
@@ -61,7 +62,7 @@ Groupe B :
 5. Sauce réduite au beurre et à la truffe.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 86, histoire n°1 du tome, « 究極のスパイ！？ ». Un jeune journaliste admire Kaibara de près ; il est soupçonné d'espionnage.
+Selon le jeu DS, la recette vient de l'histoire « 究極のスパイ！？ ». Un jeune journaliste admire Kaibara de près ; il est soupçonné d'espionnage.
 
 ## Conseil
 Ce plat concentre l'umami de la langouste, le fumet de poisson, la salinité du beurre : pas besoin d'assaisonner davantage.

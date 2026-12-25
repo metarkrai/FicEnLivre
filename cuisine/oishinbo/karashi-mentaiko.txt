@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, œufs de poisson
-tome: 21, 92
+tome: 21
+tome_jeu_ds: 92
 chapitre: 196
 episode: 
 image: ds-114-sq.jpg
@@ -40,7 +41,7 @@ Excès de piment secoué.
 3. Roulez dans le piment, secouez l'excédent.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 92, histoire n°3 du tome, « 辛し明太子 ». Le mentaiko épicé déclenche une dispute entre deux amis.
+Selon le jeu DS, la recette vient de l'histoire « 辛し明太子 ». Le mentaiko épicé déclenche une dispute entre deux amis.
 
 ## Au tome 21
 Le manga détaille la méthode : mouiller de saké un bon kombu et en tapisser un plat, y ranger les œufs, recouvrir d'un second kombu, poser un couvercle léger et laisser 2 à 3 jours au réfrigérateur ; rouler ensuite dans du piment coréen et secouer l'excès. Le piment de Corée, à l'odeur douce, pique sans agresser. Les produits du commerce, trempés dans un assaisonnement, sont mous et humides ; le manga attribue la langue qui picote à un excès d'exhausteur de goût plutôt qu'au piment.

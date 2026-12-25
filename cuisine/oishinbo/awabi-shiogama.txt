@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, ormeau, croûte de sel
-tome: 41, 20
+tome: 20
+tome_jeu_ds: 41
 chapitre: 182
 episode: 
 image: ds-097-sq.jpg
@@ -55,7 +56,7 @@ Croûte de sel :
 L'ormeau, foie retiré, est emballé dans du wakame frais, couvert de sel et cuit au four. La sauce : le foie cuit à la vapeur de saké, passé au tamis, avec du jus de kabosu (agrume vert) et du soja à la bonite.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 41, histoire n°1 du tome, « 蒸し焼き勝負 » (seconde partie). Un poulet cuit à l'étouffée lors d'un anniversaire inspire un duel sur la cuisson à l'étuvée.
+Selon le jeu DS, la recette vient de l'histoire « 蒸し焼き勝負 » (seconde partie). Un poulet cuit à l'étouffée lors d'un anniversaire inspire un duel sur la cuisson à l'étuvée.
 
 ## Conseil
 La pâte du shiogama : sel gemme, farine de blé forte (environ 10 % du sel) et blanc d'œuf, un blanc à la fois, jusqu'à pouvoir former une boule. Pour une ormeau moelleux, cuire longtemps à four doux, à l'étuvée.

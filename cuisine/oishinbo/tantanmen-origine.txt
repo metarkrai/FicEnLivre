@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nouilles, cacahuètes
-tome: 88
+tome: 
+tome_jeu_ds: 88
 chapitre: 
 episode: 
 image: ds-046-sq.jpg
@@ -52,7 +53,7 @@ La sauce vient de cacahuètes grillées légèrement et concassées, mêlées à
 4. Mettez les nouilles dans la sauce, garnissez de porc et de ciboule.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 88, histoire n°3 du tome, « 坦々麺のルーツと元祖 » (première partie). Un restaurateur de ramen est critiqué pour avoir mis les tantanmen au menu ; l'équipe retrouve leur origine.
+Selon le jeu DS, la recette vient de l'histoire « 坦々麺のルーツと元祖 » (première partie). Un restaurateur de ramen est critiqué pour avoir mis les tantanmen au menu ; l'équipe retrouve leur origine.
 
 ## Conseil
 L'essentiel est de mélanger les ingrédients hachés avec assaisonnements et bouillon pour une sauce épaisse. Facile si l'on a tout : un goût authentique du Sichuan.

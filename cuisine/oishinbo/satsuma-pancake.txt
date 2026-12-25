@@ -13,7 +13,8 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, dessert
-tome: 78
+tome: 
+tome_jeu_ds: 78
 chapitre: 
 episode: 
 image: ds-099-sq.jpg
@@ -40,7 +41,7 @@ On secoue la poêle à feu moyen-doux ; retourner quand les bords dorent.
 3. Retournez quand les bords dorent, servez au kuromitsu.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 78, histoire n°6 du tome, « サツマイモキネマ ». Une actrice est photographiée en train de manger une patate douce rôtie.
+Selon le jeu DS, la recette vient de l'histoire « サツマイモキネマ ». Une actrice est photographiée en train de manger une patate douce rôtie.
 
 ## Conseil
 La peau de la patate douce contient calcium et vitamines : la râper avec sa peau. Meilleur pour la nutrition et pour la couleur.

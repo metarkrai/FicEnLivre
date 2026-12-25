@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, tofu
-tome: 19, 22
+tome: 22
+tome_jeu_ds: 19
 chapitre: 199
 episode: 
 image: ds-070-sq.jpg
@@ -52,7 +53,7 @@ Sauce don :
 Le tofu est pressé sous un poids pour rester moelleux, coupé en tranches, frit à l'huile d'arachide, puis frémi dans le dashi ; on verse l'œuf battu et la mitsuba, on fait glisser sur le riz et on parsème de nori en fils. Le riz et l'œuf doivent être servis aussitôt ; pour les personnes fragiles, cuisez l'œuf entièrement.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 19, histoire n°1 du tome, « 豆腐勝負！！ » (première partie). Duel du tofu : Yamaoka et ses amis cherchent à pousser le goût du tofu à l'extrême.
+Selon le jeu DS, la recette vient de l'histoire « 豆腐勝負！！ » (première partie). Duel du tofu : Yamaoka et ses amis cherchent à pousser le goût du tofu à l'extrême.
 
 ## Conseil
 Le [[tofu|tofu]] est gorgé d'eau : bien l'égoutter pour que l'huile ne gicle pas et que la texture reste moelleuse. Ne pas trop mijoter le tofu doré. À l'ébullition, verser l'œuf en cercle et le laisser à demi-cuit.

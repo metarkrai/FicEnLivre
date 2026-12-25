@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, omelette, tofu
-tome: 46
+tome: 
+tome_jeu_ds: 46
 chapitre: 
 episode: 
 image: ds-074-sq.jpg
@@ -45,7 +46,7 @@ Le tofu bien égoutté, émietté à la main, mijote avec carotte et shiitake en
 3. À mi-cuisson, garniture d'un côté, repliez l'autre côté.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 46, histoire n°4 du tome, « 父の卵料理 ». Une employée d'un glacier présente son fiancé à son père.
+Selon le jeu DS, la recette vient de l'histoire « 父の卵料理 ». Une employée d'un glacier présente son fiancé à son père.
 
 ## Conseil
 Le [[tofu|tofu]] de l'iri-ni se met à la fin pour une bonne texture. L'omelette est baveuse ; l'enrouler autour de l'iri-ni et manger chaud.

@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, marinade
-tome: 75
+tome: 
+tome_jeu_ds: 75
 chapitre: 
 episode: 
 image: ds-020-sq.jpg
@@ -44,7 +45,7 @@ Le miso dilué au mirin et au saké imprègne le bœuf une nuit. À la poêle, l
 3. Garnissez le riz de nori émietté, posez le bœuf en rayons, wasabi à côté.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 75, histoire n°4 du tome, « 父と子 » (première partie). Yamaoka craint de reproduire la relation avec son père ; une aide-cuisinière lui rappelle comment Kaibara adaptait les plats à ses goûts d'enfant.
+Selon le jeu DS, la recette vient de l'histoire « 父と子 » (première partie). Yamaoka craint de reproduire la relation avec son père ; une aide-cuisinière lui rappelle comment Kaibara adaptait les plats à ses goûts d'enfant.
 
 ## Conseil
 Le bœuf s'accorde au [[miso|miso]], à l'algue [[asakusa-nori|nori]] et au [[wasabi|wasabi]]. Le saisir vite : dessus parfumé, cœur rosé.

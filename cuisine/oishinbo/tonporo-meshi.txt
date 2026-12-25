@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, porc, vapeur
-tome: 91
+tome: 
+tome_jeu_ds: 91
 chapitre: 
 episode: 
 image: ds-096-sq.jpg
@@ -52,7 +53,7 @@ Marinade shoyu-saké 10 min, saisie, assaisonnement shoyu-mirin-sucre-bouillon-s
 5. Émiettez le porc, mêlez au riz, gingembre et ciboule.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 91, histoire n°8 du tome, « 内助の手 ». Pour réconforter l'épouse d'un dignitaire, Yamaoka l'emmène au marché de Tsukiji.
+Selon le jeu DS, la recette vient de l'histoire « 内助の手 ». Pour réconforter l'épouse d'un dignitaire, Yamaoka l'emmène au marché de Tsukiji.
 
 ## Conseil
 Avec du riz cuit au dongpo-rou (poitrine de porc braisée), le goût du riz se perd. Utiliser le jus de cuisson de la viande à la vapeur pour assaisonner le riz un peu plus fortement.

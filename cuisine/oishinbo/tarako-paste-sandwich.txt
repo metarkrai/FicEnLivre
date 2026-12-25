@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, sandwich
-tome: 54
+tome: 
+tome_jeu_ds: 54
 chapitre: 
 episode: 
 image: ds-079-sq.jpg
@@ -43,7 +44,7 @@ Le tarako cuit sans la peau devient pâte parfumée au basilic ; moutarde sur le
 3. Tartinez le pain de beurre et de moutarde, ajoutez la pâte.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 54, histoire n°4 du tome, « 父のサンドイッチ ». Suite de l'histoire des sandwichs : chacun apporte ses idées.
+Selon le jeu DS, la recette vient de l'histoire « 父のサンドイッチ ». Suite de l'histoire des sandwichs : chacun apporte ses idées.
 
 ## Conseil
 Pâte de tarako à la mayonnaise : simple et bonne. Le tarako étant salé, goûter et ajouter la mayonnaise peu à peu. Utilisable aussi en garniture d'onigiri.

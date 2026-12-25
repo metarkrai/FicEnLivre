@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, sandwich
-tome: 62
+tome: 
+tome_jeu_ds: 62
 chapitre: 
 episode: 
 image: ds-078-sq.jpg
@@ -47,7 +48,7 @@ Les crevettes salées, lavées et tapotées au couteau sont mêlées à l'œuf, 
 4. Refroidissez, ajoutez le persil, glissez entre deux tranches de pain.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 62, histoire n°2 du tome, « 父のサンドイッチ ». Une mère veut ouvrir un commerce de sandwichs ; chacun propose sa version.
+Selon le jeu DS, la recette vient de l'histoire « 父のサンドイッチ ». Une mère veut ouvrir un commerce de sandwichs ; chacun propose sa version.
 
 ## Conseil
 Omelette aux crevettes : moelleux de l'œuf et fermeté des crevettes. Ne pas hacher jusqu'à ce que ça devienne collant, pour garder le croquant.

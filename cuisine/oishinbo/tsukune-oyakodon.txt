@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi
-tome: 63
+tome: 
+tome_jeu_ds: 63
 chapitre: 
 episode: 
 image: ds-085-sq.jpg
@@ -49,7 +50,7 @@ Le blanc de poulet haché est malaxé au sel jusqu'au collant, puis lié au yama
 4. Servez sur le riz avec le mitsuba, jaune cru au centre si désiré.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 63, histoire n°4 du tome, « 東西新聞の危機 » (épisode 4 de la série). Un magnat attaque Kaibara, accusé de plagiat ; la fille du magnat adoucit la situation.
+Selon le jeu DS, la recette vient de l'histoire « 東西新聞の危機 » (épisode 4 de la série). Un magnat attaque Kaibara, accusé de plagiat ; la fille du magnat adoucit la situation.
 
 ## Conseil
 Ajouter de l'igname au tsukune et bien pétrir, jusqu'à une texture collante et onctueuse : moelleux garanti. Ne pas trop cuire à la fin pour garder le moelleux.

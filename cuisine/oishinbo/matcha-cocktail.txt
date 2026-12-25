@@ -13,7 +13,8 @@ saveur: amer-sucré
 familles: 
 type: plat
 etiquettes: jeu DS, cocktail
-tome: 18
+tome: 
+tome_jeu_ds: 18
 chapitre: 
 episode: 
 image: ds-107-sq.jpg
@@ -40,7 +41,7 @@ Le tamisage garde la boisson nette.
 2. Versez sur la glace, complétez d'eau gazeuse, rondelle de citron.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 18, histoire n°8 du tome, « 浮気計画！？ » (première partie). Yamaoka, privé de ses plats préférés par la grossesse de Yuko, partage ses soucis conjugaux.
+Selon le jeu DS, la recette vient de l'histoire « 浮気計画！？ » (première partie). Yamaoka, privé de ses plats préférés par la grossesse de Yuko, partage ses soucis conjugaux.
 
 ## Conseil
 Cocktail dont la saveur nette du [[matcha|matcha]] et l'arrière-goût frais rafraîchissent la gorge. Prendre un citron bio du Japon.

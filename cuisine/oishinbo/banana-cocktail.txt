@@ -13,7 +13,8 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, cocktail
-tome: 86
+tome: 
+tome_jeu_ds: 86
 chapitre: 
 episode: 
 image: ds-109-sq.jpg
@@ -39,7 +40,7 @@ verification:
 2. Ajoutez rhum, glace, vanille, mixez.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 86, histoire n°7 du tome, « 浮気計画！？ » (première partie). Yamaoka ne peut plus manger de kusaya à cause de la grossesse de Yuko.
+Selon le jeu DS, la recette vient de l'histoire « 浮気計画！？ » (première partie). Yamaoka ne peut plus manger de kusaya à cause de la grossesse de Yuko.
 
 ## Conseil
 La banane longue qui domine le marché japonais n'a ni acidité, ni parfum, ni douceur. Mieux vaut une banane courte (singe, finger).

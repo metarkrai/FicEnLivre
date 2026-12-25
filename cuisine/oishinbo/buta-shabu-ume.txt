@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nabe
-tome: 82
+tome: 
+tome_jeu_ds: 82
 chapitre: 
 episode: 
 image: ds-076-sq.jpg
@@ -51,7 +52,7 @@ Pour finir :
 4. Finissez avec le tofu et le riz au dashi.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 82, histoire n°6 du tome, « 最高の豚肉 » (première partie). Un peintre âgé malade demande un dernier repas de porc ; Yamaoka cuisine du vrai porc noir de Tanegashima.
+Selon le jeu DS, la recette vient de l'histoire « 最高の豚肉 » (première partie). Un peintre âgé malade demande un dernier repas de porc ; Yamaoka cuisine du vrai porc noir de Tanegashima.
 
 ## Conseil
 Le « nikiri » de [[sake|saké]] et d'[[umeboshi|umeboshi]] sert à relever le porc shabu-shabu. Le laisser reposer une journée avec les umeboshi accentue son acidité fraîche.

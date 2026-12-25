@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nouilles, Nagoya
-tome: 80
+tome: 
+tome_jeu_ds: 80
 chapitre: 
 episode: 
 image: ds-048-sq.jpg
@@ -46,7 +47,7 @@ Le bouillon vient de carcasses de poule Nagoya Cochin ; la cuisse en fines tranc
 4. Ajoutez le mizuna en fin de cuisson ; mochi, œuf ou riz si désiré.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 80, histoire n°3 du tome, « 夏バテ局長命令！ ». Deux chefs de service rivaux souffrent de la chaleur de l'été.
+Selon le jeu DS, la recette vient de l'histoire « 夏バテ局長命令！ ». Deux chefs de service rivaux souffrent de la chaleur de l'été.
 
 ## Conseil
 Préférer la cuisse de poulet, plus goûteuse, au blanc fade. Plutôt que d'être raffiné, viser un goût net avec beaucoup de hatchō-miso. L'œuf s'y marie très bien.

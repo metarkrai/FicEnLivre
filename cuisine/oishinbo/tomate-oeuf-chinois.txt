@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, wok, œuf
-tome: 91
+tome: 
+tome_jeu_ds: 91
 chapitre: 
 episode: 
 image: ds-056-sq.jpg
@@ -44,7 +45,7 @@ Beaucoup d'huile de sésame, ciboule à feu vif, œuf battu salé mêlé largeme
 4. Terminez de sucre et de sel.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 91, histoire n°4 du tome, « 料理人の幸福 ». Le chef de la cantine pourrait partir ; Yamaoka cherche la raison de son hésitation.
+Selon le jeu DS, la recette vient de l'histoire « 料理人の幸福 ». Le chef de la cantine pourrait partir ; Yamaoka cherche la raison de son hésitation.
 
 ## Conseil
 L'œuf doit rester moelleux, la tomate bien chaude mais encore fraîche : ne pas trop cuire. Une fois les ingrédients dans le wok, finir d'un trait, sans s'arrêter.

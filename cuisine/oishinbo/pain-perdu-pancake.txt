@@ -13,7 +13,8 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, petit-déjeuner
-tome: 12
+tome: 
+tome_jeu_ds: 12
 chapitre: 
 episode: 
 image: ds-050-sq.jpg
@@ -42,7 +43,7 @@ On traite le pancake refroidi comme du pain perdu : sirop d'érable, bain d'œuf
 3. Dorez des deux côtés dans le beurre.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 12, histoire n°8 du tome, « おばあちゃんの味 ». Une fillette cherche sa mère partie du foyer ; ses crêpes sont au cœur de l'histoire.
+Selon le jeu DS, la recette vient de l'histoire « おばあちゃんの味 ». Une fillette cherche sa mère partie du foyer ; ses crêpes sont au cœur de l'histoire.
 
 ## Conseil
 Verser beaucoup de sirop pour qu'il ressorte à la bouchée : plus luxueux. Le pancake est meilleur froid que sorti de la poêle.

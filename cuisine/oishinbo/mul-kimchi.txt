@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, fermentation, légumes
-tome: 82, 22
+tome: 22
+tome_jeu_ds: 82
 chapitre: 203
 episode: 
 image: ds-025-sq.jpg
@@ -45,7 +46,7 @@ Le sel (3 % du poids des légumes) fait sortir l'eau, qui sert de saumure ; une 
 Délayez un peu de farine dans de l'eau, cuisez en bouillie claire, puis allongez avec de l'eau bouillie refroidie. Ajoutez le piment en poudre, puis des fanes de daikon, de la ciboule fine, du minari (cousin aquatique du céleri), du piment rouge, de l'ail et du sel. Après 2 à 3 jours, on boit ce jus frais et acidulé. Utilisez un bocal propre, gardez les légumes immergés, passez au réfrigérateur dès que le goût devient acidulé et jetez en cas de moisissure ou d'odeur anormale.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 82, histoire n°1 du tome, « 黒いマスコミ王 » (épisode 1 de la série). Deux soupes anti-gueule de bois remettent Yamaoka d'aplomb avant un face-à-face avec l'adversaire de son journal.
+Selon le jeu DS, la recette vient de l'histoire « 黒いマスコミ王 » (épisode 1 de la série). Deux soupes anti-gueule de bois remettent Yamaoka d'aplomb avant un face-à-face avec l'adversaire de son journal.
 
 ## Conseil
 La recette coréenne authentique ajoute du piment ; sans piment, on goûte mieux la fermentation des légumes (acidulé, doux, net). Au frais, il continue de mûrir lentement.

@@ -13,7 +13,8 @@ saveur: acide
 familles: 
 type: plat
 etiquettes: jeu DS, cocktail
-tome: 69
+tome: 
+tome_jeu_ds: 69
 chapitre: 
 episode: 
 image: ds-108-sq.jpg
@@ -37,7 +38,7 @@ Chaud-froid 10 s pour peler.
 2. Versez la vodka dans un verre, complétez du jus.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 69, histoire n°2 du tome, « 太陽の味 ». Un collègue ruiné par un prêt à un ami est réconforté par Yamaoka.
+Selon le jeu DS, la recette vient de l'histoire « 太陽の味 ». Un collègue ruiné par un prêt à un ami est réconforté par Yamaoka.
 
 ## Conseil
 Le secret : un jus frais de tomates bien mûres. Le Bloody Mary ordinaire se fait avec du jus du commerce ; avec des tomates mûres, le goût est net et vif.

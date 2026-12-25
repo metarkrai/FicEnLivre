@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, poisson cru
-tome: 18, 45
+tome: 18
+tome_jeu_ds: 45
 chapitre: 163
 episode: 
 image: ds-065-sq.jpg
@@ -43,7 +44,7 @@ Les tranches de thon (8-10 mm) ne se chevauchent pas, couvertes de shoyu à haut
 4. Wasabi fraîchement râpé.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 45, histoire n°1 du tome, « 丼の小宇宙 ». Un éditeur veut présenter le « donburi » ; Yamaoka l'initie.
+Selon le jeu DS, la recette vient de l'histoire « 丼の小宇宙 ». Un éditeur veut présenter le « donburi » ; Yamaoka l'initie.
 
 ## Conseil
 Le thon se marine uniquement à la [[shoyu|sauce soja]], sans [[mirin|mirin]] ni [[sake|saké]]. S'il est trop mince, il sale trop : le trancher un peu épais en biseau.

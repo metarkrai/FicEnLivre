@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, crêpe
-tome: 85
+tome: 
+tome_jeu_ds: 85
 chapitre: 
 episode: 
 image: ds-047-sq.jpg
@@ -51,7 +52,7 @@ Pâte à crêpes :
 4. Garnissez de soboro et de ciboule, roulez par un bord.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 85, histoire n°1 du tome, « 山岡の新人教育！？ ». Un jeune employé blasé ne s'émeut de rien ; Yamaoka cherche un stimulus nouveau.
+Selon le jeu DS, la recette vient de l'histoire « 山岡の新人教育！？ ». Un jeune employé blasé ne s'émeut de rien ; Yamaoka cherche un stimulus nouveau.
 
 ## Conseil
 Superposer l'œuf à la pâte pour une crêpe moelleuse. Quand l'œuf est presque pris, poser le soboro et rouler vite. Le piquant croquant du poireau ressort.

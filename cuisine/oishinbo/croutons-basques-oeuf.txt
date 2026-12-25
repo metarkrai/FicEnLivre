@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, œuf, pain frit
-tome: 84
+tome: 
+tome_jeu_ds: 84
 chapitre: 
 episode: 
 image: ds-013-sq.jpg
@@ -45,7 +46,7 @@ Les croûtons sont frits à 180 °C, puis imprégnés d'huile d'olive à l'ail a
 4. Chauffez beaucoup d'huile d'olive, cassez l'œuf, arrosez-le jusqu'à blanc ferme et jaune coulant, posez sur les croûtons.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 84, histoire n°1 du tome, « 対決再開！オーストラリア » (épisode 1 de la série). Un cuisinier japonais refuse de partir en Australie ; son maître lui prépare un plat découvert en Espagne.
+Selon le jeu DS, la recette vient de l'histoire « 対決再開！オーストラリア » (épisode 1 de la série). Un cuisinier japonais refuse de partir en Australie ; son maître lui prépare un plat découvert en Espagne.
 
 ## Conseil
 Aucun assaisonnement : la salinité du [[bacon-nabe|bacon]] et du jambon cru suffit. Cuire l'œuf en arrosant d'huile jusqu'à fermer le blanc ; le jaune doit rester quasi cru.

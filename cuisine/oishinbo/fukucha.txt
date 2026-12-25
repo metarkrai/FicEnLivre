@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, thé, Nouvel An
-tome: 14, 27
+tome: 27
+tome_jeu_ds: 14
 chapitre: 246
 episode: 
 image: ds-104-sq.jpg
@@ -38,7 +39,7 @@ Haricots noirs grillés à sec jusqu'à ce que la peau craque ; kombu de 2 cm no
 3. Versez l'eau chaude sur le thé, un haricot et un nœud de kombu par tasse.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 14, histoire n°5 du tome, « 究極の披露宴 » (première partie). Le duel a lieu pendant un mariage ; le maître du marié est opposé aux banquets.
+Selon le jeu DS, la recette vient de l'histoire « 究極の披露宴 » (première partie). Le duel a lieu pendant un mariage ; le maître du marié est opposé aux banquets.
 
 ## Conseil
 Griller le [[kombu|kombu]] à la flamme ôte l'excès de goût de mer. Y ajouter des haricots noirs grillés renforce parfum et goût : le fukucha devient une vraie boisson et pas seulement un porte-bonheur.

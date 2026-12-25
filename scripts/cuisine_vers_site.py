@@ -13,7 +13,7 @@ def lire(p):
     r = {k.strip(): v.strip() for k, v in (l.split(":", 1) for l in tete.splitlines() if ":" in l)}
     if not r.get("nom"):
         raise SystemExit(f"{p} : ligne « nom: » manquante")
-    for k in ("note_interne", "sources", "verification", "pages"):
+    for k in ("note_interne", "sources", "verification", "pages", "tome_jeu_ds"):
         r.pop(k, None)
     for k in LISTES + ("liens",):
         r[k] = [x.strip() for x in r.get(k, "").split(",") if x.strip()]

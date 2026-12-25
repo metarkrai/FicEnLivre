@@ -13,7 +13,8 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, friture, confiserie
-tome: 58
+tome: 
+tome_jeu_ds: 58
 chapitre: 
 episode: 
 image: ds-053-sq.jpg
@@ -43,7 +44,7 @@ La pâte (farine, levure, 100 ml d'eau, sirop de malt) est coupée en bâtonnets
 4. Égouttez et roulez dans le sucre encore chauds.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 58, histoire n°1 du tome, « 家庭のおやつ自慢大会 ». Après un buffet de gâteaux qui a fait malade un collègue, le service redécouvre le goûter fait maison.
+Selon le jeu DS, la recette vient de l'histoire « 家庭のおやつ自慢大会 ». Après un buffet de gâteaux qui a fait malade un collègue, le service redécouvre le goûter fait maison.
 
 ## Conseil
 En pétrissant la pâte, ne pas la travailler comme celle des udon : la garder à la dureté d'un lobe d'oreille pour des karinto tendres.

@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, tomate
-tome: 87
+tome: 
+tome_jeu_ds: 87
 chapitre: 
 episode: 
 image: ds-119-sq.jpg
@@ -45,7 +46,7 @@ Séchage en four tiède.
 2. Posez sur la mozzarella avec la vinaigrette.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 87, histoire n°1 du tome, « 太陽の味 ». Un journaliste malchanceux depuis dix ans reçoit la force de l'été.
+Selon le jeu DS, la recette vient de l'histoire « 太陽の味 ». Un journaliste malchanceux depuis dix ans reçoit la force de l'été.
 
 ## Conseil
 Les tomates mi-séchées concentrent étonnamment umami et douceur. Les cuire longtemps jusqu'à ce que la surface soit moelleuse et l'intérieur plein de jus concentré.

@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nabe, soja
-tome: 68
+tome: 
+tome_jeu_ds: 68
 chapitre: 
 episode: 
 image: ds-027-sq.jpg
@@ -49,7 +50,7 @@ Le soja apparaît en trois états : lait, tofu et yuba (la peau du lait de soja)
 4. Servez avec gingembre en fils, nori et la sauce.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 68, histoire n°3 du tome, « 日本全県味巡り宮城編 » (épisode 1 de la série). Deuxième étape du tour du Japon (Miyagi), alors que Yuko est sur le point d'accoucher.
+Selon le jeu DS, la recette vient de l'histoire « 日本全県味巡り宮城編 » (épisode 1 de la série). Deuxième étape du tour du Japon (Miyagi), alors que Yuko est sur le point d'accoucher.
 
 ## Conseil
 Ne pas faire bouillir le [[dashi|dashi]], juste le chauffer doucement pour garder l'arôme. La qualité du [[tofu|tofu]], du [[yuba|yuba]] et du lait de soja se goûte directement : les choisir bons.

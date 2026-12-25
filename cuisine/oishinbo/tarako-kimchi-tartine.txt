@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, tartine
-tome: 43
+tome: 
+tome_jeu_ds: 43
 chapitre: 
 episode: 
 image: ds-040-sq.jpg
@@ -41,7 +42,7 @@ Le kimchi est pressé pour le rendre moins aqueux. Le tarako, sans peau, se mêl
 3. Tartinez sur le pain.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 43, histoire n°6 du tome, « サンドイッチ作戦 ». Pour obtenir l'accord de l'oncle professeur, Yamaoka lui apporte des sandwichs pendant qu'il écrit.
+Selon le jeu DS, la recette vient de l'histoire « サンドイッチ作戦 ». Pour obtenir l'accord de l'oncle professeur, Yamaoka lui apporte des sandwichs pendant qu'il écrit.
 
 ## Conseil
 Le [[tarako-paste-sandwich|tarako]] s'accorde au [[kimchi|kimchi]] et au pain. On peut tester divers pains (de mie, baguette…) selon le caractère voulu.

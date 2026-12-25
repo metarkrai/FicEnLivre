@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, sandwich, braise
-tome: 72, 28
+tome: 28
+tome_jeu_ds: 72
 chapitre: 254
 episode: 
 image: ds-062-sq.jpg
@@ -48,7 +49,7 @@ Sandwich au bacon :
 4. Montez en sandwich avec la moutarde.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 72, histoire n°3 du tome, « 残されたベーコン » (première partie). Un ami de la grand-mère de Yuko disparaît après une dispute.
+Selon le jeu DS, la recette vient de l'histoire « 残されたベーコン » (première partie). Un ami de la grand-mère de Yuko disparaît après une dispute.
 
 ## Conseil
 Le secret du charbon est de ne pas avoir de flammes : elles brûlent les aliments et gaspillent l'effet des infrarouges lointains. Éteindre les flammes à l'éventail et griller à la fumée. Le [[bacon-nabe|bacon]] croustillant se fait à feu doux, en attendant patiemment que la graisse sorte sans brûler.

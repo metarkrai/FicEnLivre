@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, riz cuit
-tome: 86
+tome: 
+tome_jeu_ds: 86
 chapitre: 
 episode: 
 image: ds-034-sq.jpg
@@ -47,7 +48,7 @@ Sauce :
 4. Posez-les sur le riz cuit, finissez 5 min de vapeur.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 86, histoire n°4 du tome, « 究極の結婚衣裳 ». Un styliste de mariage s'inquiète de l'orientation de son fils, que Yamaoka emmène chez Okaboshi.
+Selon le jeu DS, la recette vient de l'histoire « 究極の結婚衣裳 ». Un styliste de mariage s'inquiète de l'orientation de son fils, que Yamaoka emmène chez Okaboshi.
 
 ## Conseil
 L'essentiel est la cuisson des Saint-Jacques : seulement figer la surface. Les poser sur le riz juste avant la fin de la vapeur et laisser un dernier coup de vapeur, à l'instinct.

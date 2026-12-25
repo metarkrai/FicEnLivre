@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, toast
-tome: 18
+tome: 
+tome_jeu_ds: 18
 chapitre: 
 episode: 
 image: ds-066-sq.jpg
@@ -49,7 +50,7 @@ Toast au nori grillé :
 3. Variante : badigeonnez un côté du nori de shoyu, posez-le tout de suite sur le pain.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 18, histoire n°4 du tome, « 和洋中混淆料理自慢大会 ». Un couple de retour d'Europe, nostalgique de la cuisine japonaise, discute de miso et de baguette.
+Selon le jeu DS, la recette vient de l'histoire « 和洋中混淆料理自慢大会 ». Un couple de retour d'Europe, nostalgique de la cuisine japonaise, discute de miso et de baguette.
 
 ## Conseil
 Le tsukudani de [[kombu|kombu]] se pose sur du pain qui boit facilement : le cuire jusqu'à ce qu'il n'y ait plus de liquide.

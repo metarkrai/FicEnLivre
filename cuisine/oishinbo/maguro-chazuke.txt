@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, chazuke
-tome: 82
+tome: 
+tome_jeu_ds: 82
 chapitre: 
 episode: 
 image: ds-054-sq.jpg
@@ -43,7 +44,7 @@ Le thé en poudre, rincé dans une passoire à thé, est versé en arrosant part
 3. Terminez au wasabi avant que le thon blanchisse.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 82, histoire n°5 du tome, « 魯山人のお茶漬け ». Un illusionniste cherche une magie « très japonaise » ; en parallèle, un plat léger de style japonais est demandé.
+Selon le jeu DS, la recette vient de l'histoire « 魯山人のお茶漬け ». Un illusionniste cherche une magie « très japonaise » ; en parallèle, un plat léger de style japonais est demandé.
 
 ## Conseil
 Base du chazuke à la Rosanjin : thé en poudre, rincé une fois à l'eau pour laver les feuilles. Le riz ne doit être ni trop chaud ni trop froid : tiède, c'est la sagesse de Rosanjin.

@@ -13,7 +13,8 @@ saveur: gras
 familles: 
 type: plat
 etiquettes: jeu DS, sauce
-tome: 69
+tome: 
+tome_jeu_ds: 69
 chapitre: 
 episode: 
 image: ds-110-sq.jpg
@@ -54,7 +55,7 @@ Sauce à l'ikura :
 2. Séparez en bols et ajoutez la variante choisie.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 69, histoire n°2 du tome, « 究極ｖｓ至高サラダ勝負 » (épisode 4 de la série). Une jeune femme est critiquée pour avoir servi de la mayonnaise industrielle.
+Selon le jeu DS, la recette vient de l'histoire « 究極ｖｓ至高サラダ勝負 » (épisode 4 de la série). Une jeune femme est critiquée pour avoir servi de la mayonnaise industrielle.
 
 ## Précisions du jeu DS
 Selon le jeu : la mayonnaise du commerce contient assez d'acide acétique pour bien se conserver, avec du sucre et des assaisonnements, d'où un goût uniforme. Faite maison, on règle l'acidité et on peut prendre surtout du jus d'agrumes, moins antibactérien, et elle est plus fraîche.

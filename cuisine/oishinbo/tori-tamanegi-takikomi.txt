@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, riz cuit
-tome: 41
+tome: 
+tome_jeu_ds: 41
 chapitre: 
 episode: 
 image: ds-092-sq.jpg
@@ -46,7 +47,7 @@ Sauce :
 4. Bouillez saké et shoyu, enrobez le poulet, mêlez le riz à l'oignon.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 41, histoire n°3 du tome, « 凶器なお野菜 ». Un enfant jette des oignons hachés au visage de Yamaoka ; un détective retrouve son origine.
+Selon le jeu DS, la recette vient de l'histoire « 凶器なお野菜 ». Un enfant jette des oignons hachés au visage de Yamaoka ; un détective retrouve son origine.
 
 ## Conseil
 Riz cuit où la douceur de l'oignon et celle du riz s'additionnent. L'oignon contient beaucoup d'eau : ajuster l'eau de cuisson en conséquence.

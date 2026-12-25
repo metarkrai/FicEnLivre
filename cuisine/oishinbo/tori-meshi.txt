@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, riz
-tome: 45
+tome: 
+tome_jeu_ds: 45
 chapitre: 
 episode: 
 image: ds-035-sq.jpg
@@ -45,7 +46,7 @@ Peau et chair sont séparées : la peau rend sa graisse, la chair blanchit avec 
 5. Étalez sur le riz chaud, couvrez 1 min 30, laissez 15 min, mêlez.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 45, histoire n°4 du tome, « 日本全県味巡り大分編 » (épisode 3 de la série). Au cours d'une enquête dans le Ōita, Yamaoka découvre le riz au poulet de Yoshino, composé de poulet et de bardane seulement.
+Selon le jeu DS, la recette vient de l'histoire « 日本全県味巡り大分編 » (épisode 3 de la série). Au cours d'une enquête dans le Ōita, Yamaoka découvre le riz au poulet de Yoshino, composé de poulet et de bardane seulement.
 
 ## Conseil
 Bien faire fondre la graisse de la peau de poulet : elle enrobe chaque grain, qui devient moelleux et distinct. Assaisonner fermement pour tenir tête à la bardane.

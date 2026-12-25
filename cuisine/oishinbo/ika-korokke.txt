@@ -13,7 +13,8 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture, calmar
-tome: 16
+tome: 
+tome_jeu_ds: 16
 chapitre: 
 episode: 
 image: ds-090-sq.jpg
@@ -55,7 +56,7 @@ Mayonnaise :
 4. Mayonnaise : mixez les ingrédients dans un gobelet étroit.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 16, histoire n°3 du tome, « 機械ぎらい ». Le médecin de Yuko refuse tout appareil à l'accouchement.
+Selon le jeu DS, la recette vient de l'histoire « 機械ぎらい ». Le médecin de Yuko refuse tout appareil à l'accouchement.
 
 ## Conseil
 La chapelure faite de pain de mie frais est fine et moelleuse. En panant les croquettes, ne pas appuyer : la chapelure s'accrocherait trop. La poser en douceur sans l'écraser.
