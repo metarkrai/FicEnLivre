@@ -1,30 +1,30 @@
 tome	chapitre	japonais	anglais	français	page	arc	themes	episode
-1	1	豆腐と水	Tofu and Water	Le tofu et l'eau		L'eau et le tofu	tofu, eau	1
-1	2	味で勝負!!	A Battle of Flavors!!	Le duel des saveurs		Le duel des saveurs	foie de lotte, foie gras	1
-1	3	寿司の心	The Heart for Sushi	L'esprit du sushi		L'esprit du sushi	sushi, riz	9
-1	4	平凡の非凡	The Exceptional in The Unexceptional	L'extraordinaire dans l'ordinaire		L'extraordinaire dans l'ordinaire	riz, miso, dashi	2
-1	5	料理人のプライド	The Pride of a Chef	L'orgueil du cuisinier		L'orgueil du cuisinier	bœuf, beurre	
-1	6	油の音	The Sound of Oil	Le son de l'huile		Le son de l'huile	tempura	2
-1	7	ダシの秘密	The Secret to Dashi	Le secret du dashi		Le secret du dashi	dashi, katsuobushi	12
-1	8	野菜の鮮度	The Freshness of Vegetables	La fraîcheur des légumes		La fraîcheur des légumes	légumes, daikon	3
-1	9	舌の記憶	The Taste in Her Memories	La mémoire du palais		La mémoire du palais	poulet	25
-2	10	手間の価値	The Value of Patience	Le prix de la patience		Le prix de la patience	porc Dongpo, produits séchés	13
-2	11	活きた魚	A Fish That's Alive	Le poisson vivant		Le poisson vivant	poisson	4
-2	12	そばツユの深味	The Depth of Soba Tsuyu	La profondeur de la sauce à soba		La sauce à soba	soba	5
-2	13	日本の素材	The Ingredients of Japan	Les produits du Japon		Les produits japonais	cuisine française	
-2	14	包丁の基本	The Fundamentals of Knifework	Les bases du couteau		Les bases du couteau	découpe	21
-2	15	思い出のメニュー	The Memories in The Menu	Le menu des souvenirs		Les plats du souvenir	cuisine allemande	107
-2	16	幻の魚	The Fish of Legend	Le poisson introuvable		Le poisson introuvable	maquereau, sashimi	6
-2	17	中華そばの命	Life with Chuka Soba	L'âme des nouilles chinoises		L'âme des nouilles chinoises	nouilles	24
-3	18	炭火の魔力	The Magic of Charcoal	La magie du charbon de bois		La magie du charbon	anguille	7
-3	19	和菓子の創意	The Originality in Wagashi	L'invention en pâtisserie japonaise		La pâtisserie japonaise	wagashi	
-3	20	土鍋の力	The Power of Claypots	La force du pot de terre		Le pot de terre	fugu, tortue, pot de terre	11
-3	21	料理のルール	The Rules of Cuisine	Les règles de la cuisine		Les règles de la cuisine	canard, kaiseki	10
-3	22	醤油の神秘	The Miracle of Soy Sauce	Le mystère de la sauce soja		La sauce soja	sauce soja	55
-3	23	接待の妙	The Subtleties of Public Relations	L'art de recevoir		L'art de recevoir	réception, saké	8
-3	24	美声の源	The Source of Her Singing Voice	La source d'une belle voix		La source d'une belle voix	cuisine grecque	
-3	25	肉の旨味	The Succulence of Beef	Le goût de la viande		Le goût de la viande	viande, maturation	
-3	26	昼メシの効果	The Consequence of Having Lunch	L'effet du déjeuner		L'effet du déjeuner	boîtes-repas régionales	
+1	1	豆腐と水	Tofu and Water	Le tofu et l'eau	3	L'eau et le tofu	tofu, eau	1
+1	2	味で勝負!!	A Battle of Flavors!!	Le duel des saveurs	31	Le duel des saveurs	foie de lotte, foie gras	1
+1	3	寿司の心	The Heart for Sushi	L'esprit du sushi	59	L'esprit du sushi	sushi, riz	9
+1	4	平凡の非凡	The Exceptional in The Unexceptional	L'extraordinaire dans l'ordinaire	81	L'extraordinaire dans l'ordinaire	riz, miso, dashi	2
+1	5	料理人のプライド	The Pride of a Chef	L'orgueil du cuisinier	103	L'orgueil du cuisinier	bœuf, beurre	
+1	6	油の音	The Sound of Oil	Le son de l'huile	131	Le son de l'huile	tempura	2
+1	7	ダシの秘密	The Secret to Dashi	Le secret du dashi	155	Le secret du dashi	dashi, katsuobushi	12
+1	8	野菜の鮮度	The Freshness of Vegetables	La fraîcheur des légumes	179	La fraîcheur des légumes	légumes, daikon	3
+1	9	舌の記憶	The Taste in Her Memories	La mémoire du palais	204	La mémoire du palais	poulet	25
+2	10	手間の価値	The Value of Patience	Le prix de la patience	3	Le prix de la patience	porc Dongpo, produits séchés	13
+2	11	活きた魚	A Fish That's Alive	Le poisson vivant	29	Le poisson vivant	poisson	4
+2	12	そばツユの深味	The Depth of Soba Tsuyu	La profondeur de la sauce à soba	54	La sauce à soba	soba	5
+2	13	日本の素材	The Ingredients of Japan	Les produits du Japon	79	Les produits japonais	cuisine française	
+2	14	包丁の基本	The Fundamentals of Knifework	Les bases du couteau	107	Les bases du couteau	découpe	21
+2	15	思い出のメニュー	The Memories in The Menu	Le menu des souvenirs	135	Les plats du souvenir	cuisine allemande	107
+2	16	幻の魚	The Fish of Legend	Le poisson introuvable	159	Le poisson introuvable	maquereau, sashimi	6
+2	17	中華そばの命	Life with Chuka Soba	L'âme des nouilles chinoises	187	L'âme des nouilles chinoises	nouilles	24
+3	18	炭火の魔力	The Magic of Charcoal	La magie du charbon de bois	3	La magie du charbon	anguille	7
+3	19	和菓子の創意	The Originality in Wagashi	L'invention en pâtisserie japonaise	33	La pâtisserie japonaise	wagashi	
+3	20	土鍋の力	The Power of Claypots	La force du pot de terre	53	Le pot de terre	fugu, tortue, pot de terre	11
+3	21	料理のルール	The Rules of Cuisine	Les règles de la cuisine	75	Les règles de la cuisine	canard, kaiseki	10
+3	22	醤油の神秘	The Miracle of Soy Sauce	Le mystère de la sauce soja	99	La sauce soja	sauce soja	55
+3	23	接待の妙	The Subtleties of Public Relations	L'art de recevoir	125	L'art de recevoir	réception, saké	8
+3	24	美声の源	The Source of Her Singing Voice	La source d'une belle voix	154	La source d'une belle voix	cuisine grecque	
+3	25	肉の旨味	The Succulence of Beef	Le goût de la viande	178	Le goût de la viande	viande, maturation	
+3	26	昼メシの効果	The Consequence of Having Lunch	L'effet du déjeuner	208	L'effet du déjeuner	boîtes-repas régionales	
 4	27	直火の威力	The Power of Direct Flame	La force de la flamme		La flamme directe	riz sauté, wok	16
 4	28	女の華	The Elegance in Women	La fleur féminine		La fleur féminine	wasabi, sushi	44
 4	29	旅先の知恵	The Ingenuity for Travel	La sagesse du voyage		La sagesse du voyage	marmite de pêcheur, bambou	29
@@ -90,26 +90,26 @@ tome	chapitre	japonais	anglais	français	page	arc	themes	episode
 10	89	潮風の贈り物	A Blessing from The Sea Breeze	Le cadeau de la brise marine		Le cadeau de la brise marine	algue habanori	81
 10	90	乾物の滋味	The Modesty of Dried Foods	La saveur des produits séchés		La saveur des produits séchés	ormeau séché	
 10	91	フライドチキン	Fried Chicken	Le poulet frit		Le poulet frit	poulet	
-11	92	真夏の氷	Ice in Midsummer	De la glace en plein été		La glace en plein été	glace, eau, whisky	40
-11	93	魚の醍醐味（前編）	The Decadence in Fish (Part 1)	Le délice du poisson (1)		Le délice du poisson	laitance	52
-11	94	魚の醍醐味（後編）	The Decadence in Fish (Part 2)	Le délice du poisson (2)		Le délice du poisson	laitance	52
-11	95	香港味勝負（前編）	The Hong Kong Cooking Showdown (Part 1)	Le duel culinaire de Hong Kong (1)		Le duel de Hong Kong	cuisine chinoise	45
-11	96	香港味勝負（中編）	The Hong Kong Cooking Showdown (Part 2)	Le duel culinaire de Hong Kong (2)		Le duel de Hong Kong	cuisine chinoise	45
-11	97	香港味勝負（後編）	The Hong Kong Cooking Showdown (Part 3)	Le duel culinaire de Hong Kong (3)		Le duel de Hong Kong	cuisine chinoise	46
-11	98	お菓子と夢	Desserts and a Dream	Gâteaux et rêve		Gâteaux et rêve	pâtisserie, additifs	53
-11	99	トンカツ慕情	A Longing for Tonkatsu	La nostalgie du tonkatsu		La nostalgie du tonkatsu	tonkatsu	35
-11	100	フォン・ド・ヴォー（前編）	Fond de Veau (Part 1)	Le fond de veau (1)		Le fond de veau	fond de veau	57
-11	101	フォン・ド・ヴォー（後編）	Fond de Veau (Part 2)	Le fond de veau (2)		Le fond de veau	fond de veau	57
-12	102	暑中の味	The Taste of Summer Heat	Le goût des grandes chaleurs		La chaleur de l'été	bouillie de riz	39
-12	103	老舗の身上	To Expand on Tradition	Le bien d'une vieille maison		La fortune d'une vieille maison	senbei	
-12	104	黄金の意味	The Point of Gold	Le sens de l'or		Le sens de l'or	or, caviar	
-12	105	玄米VS白米（前編）	Brown Rice VS White Rice (Part 1)	Riz complet contre riz blanc (1)		Riz complet contre riz blanc	riz	70
-12	106	玄米VS白米（後編）	Brown Rice VS White Rice (Part 2)	Riz complet contre riz blanc (2)		Riz complet contre riz blanc	riz	70
-12	107	豆腐の花	The Flower of Tofu	La fleur du tofu		La fleur du tofu	yuba, soja	73
-12	108	日本風カレー（前編）	Japanese Curry (Part 1)	Le curry à la japonaise (1)		Le curry à la japonaise	curry	15
-12	109	日本風カレー（後編）	Japanese Curry (Part 2)	Le curry à la japonaise (2)		Le curry à la japonaise	curry	15
-12	110	熱烈小籠包	Piping Hot Xiao Long Bao	Passion xiaolongbao		Les xiaolongbao	raviolis chinois	
-12	111	非常食	Emergency Food	La nourriture d'urgence		La nourriture d'urgence	galette chinoise	61
+11	92	真夏の氷	Ice in Midsummer	De la glace en plein été	3	La glace en plein été	glace, eau, whisky	40
+11	93	魚の醍醐味（前編）	The Decadence in Fish (Part 1)	Le délice du poisson (1)	23	Le délice du poisson	laitance	52
+11	94	魚の醍醐味（後編）	The Decadence in Fish (Part 2)	Le délice du poisson (2)	45	Le délice du poisson	laitance	52
+11	95	香港味勝負（前編）	The Hong Kong Cooking Showdown (Part 1)	Le duel culinaire de Hong Kong (1)	67	Le duel de Hong Kong	cuisine chinoise	45
+11	96	香港味勝負（中編）	The Hong Kong Cooking Showdown (Part 2)	Le duel culinaire de Hong Kong (2)	89	Le duel de Hong Kong	cuisine chinoise	45
+11	97	香港味勝負（後編）	The Hong Kong Cooking Showdown (Part 3)	Le duel culinaire de Hong Kong (3)	111	Le duel de Hong Kong	cuisine chinoise	46
+11	98	お菓子と夢	Desserts and a Dream	Gâteaux et rêve	133	Gâteaux et rêve	pâtisserie, additifs	53
+11	99	トンカツ慕情	A Longing for Tonkatsu	La nostalgie du tonkatsu	155	La nostalgie du tonkatsu	tonkatsu	35
+11	100	フォン・ド・ヴォー（前編）	Fond de Veau (Part 1)	Le fond de veau (1)	177	Le fond de veau	fond de veau	57
+11	101	フォン・ド・ヴォー（後編）	Fond de Veau (Part 2)	Le fond de veau (2)	199	Le fond de veau	fond de veau	57
+12	102	暑中の味	The Taste of Summer Heat	Le goût des grandes chaleurs	3	La chaleur de l'été	bouillie de riz	39
+12	103	老舗の身上	To Expand on Tradition	Le bien d'une vieille maison	25	La fortune d'une vieille maison	senbei	
+12	104	黄金の意味	The Point of Gold	Le sens de l'or	49	Le sens de l'or	or, caviar	
+12	105	玄米VS白米（前編）	Brown Rice VS White Rice (Part 1)	Riz complet contre riz blanc (1)	71	Riz complet contre riz blanc	riz	70
+12	106	玄米VS白米（後編）	Brown Rice VS White Rice (Part 2)	Riz complet contre riz blanc (2)	91	Riz complet contre riz blanc	riz	70
+12	107	豆腐の花	The Flower of Tofu	La fleur du tofu	111	La fleur du tofu	yuba, soja	73
+12	108	日本風カレー（前編）	Japanese Curry (Part 1)	Le curry à la japonaise (1)	131	Le curry à la japonaise	curry	15
+12	109	日本風カレー（後編）	Japanese Curry (Part 2)	Le curry à la japonaise (2)	153	Le curry à la japonaise	curry	15
+12	110	熱烈小籠包	Piping Hot Xiao Long Bao	Passion xiaolongbao	173	Les xiaolongbao	raviolis chinois	
+12	111	非常食	Emergency Food	La nourriture d'urgence	193	La nourriture d'urgence	galette chinoise	61
 13	112	激闘鯨合戦（1）	The War for Whaling (Part 1)	La bataille de la baleine (1)	3	La bataille de la baleine	baleine	27
 13	113	激闘鯨合戦（2）	The War for Whaling (Part 2)	La bataille de la baleine (2)	27	La bataille de la baleine	baleine	27
 13	114	激闘鯨合戦（3）	The War for Whaling (Part 3)	La bataille de la baleine (3)	49	La bataille de la baleine	baleine	28
