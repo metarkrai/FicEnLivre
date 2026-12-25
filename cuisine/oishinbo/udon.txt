@@ -14,7 +14,7 @@ familles: céréale
 type: plat
 etiquettes: 
 tome: 4, 10, 29, 53, 25
-chapitre: 32, 83, 235
+chapitre: 32, 83, 235, 265
 episode: 30
 image: t10-udon-petrissage2.jpg
 planches: t10-udon-petrissage2.jpg | Lutteurs pétrissant la pâte à udon ; t10-udon-baquet.jpg | Udon servis dans un baquet

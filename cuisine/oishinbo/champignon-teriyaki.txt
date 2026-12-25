@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, brochette, charbon
-tome: 22
+tome: 
 chapitre: 
 episode: 
 image: ds-064-sq.jpg
 planches: ds-064-large.jpg |; ds-etape-0064.jpg | Embrocher les champignons; ds-etape-0065.jpg | Préparer la sauce; ds-etape-0066.jpg | Griller les champignons; ds-etape-0067.jpg | ; ds-etape-0068.jpg | Finir
 statut: à vérifier
 resume: Champignons embrochés, laqués plusieurs fois et grillés au charbon, finis au zeste de yuzu.
-note_interne: Fiche tirée du jeu DS (recette n°64) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+note_interne: Fiche tirée du jeu DS (recette n°64) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées.  Le jeu la situait au tome 22 (histoire n°2) : aucun chapitre de ce tome ne porte ce titre (vérifié le 25/12/2026), attribution retirée.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°64
 verification: 
 
@@ -41,7 +41,7 @@ Sauce : shoyu, mirin, saké. La surface se ride légèrement ; un zeste de yuzu 
 3. Quand la surface se ride légèrement, râpez du zeste de yuzu dessus.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 22, histoire n°2 du tome, « 和解の料理 » (première partie). À l'approche du mariage, Yamaoka propose de vivre séparés la moitié de la semaine ; une recette de champignons est servie chez Okaboshi.
+Recette du jeu DS, qui la rattache à l'histoire « 和解の料理 » (première partie). À l'approche du mariage, Yamaoka propose de vivre séparés la moitié de la semaine ; une recette de champignons est servie chez Okaboshi.
 
 ## Conseil
 Les champignons à la sauce soja-mirin vont bien avec le [[sake|saké]] et le riz. Badigeonner la sauce plusieurs fois au pinceau : elle imprègne et donne un beau brillant.

@@ -13,7 +13,7 @@ familles: boisson
 type: thème
 etiquettes: 
 tome: 19, 29, 66
-chapitre: 171
+chapitre: 171, 268
 episode: 
 image: t19-dobin-the.jpg
 statut: à vérifier

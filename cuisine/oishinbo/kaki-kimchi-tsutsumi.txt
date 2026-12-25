@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, huître, kimchi
-tome: 22
+tome: 
 chapitre: 
 episode: 
 image: ds-071-sq.jpg
 planches: ds-071-large.jpg |; ds-etape-0110.jpg | Préparer les huîtres; ds-etape-0111.jpg | Frire les huîtres; ds-etape-0112.jpg | ; ds-etape-0114.jpg | Enrober les huîtres de sauce; ds-etape-0115.jpg | Préparer le kimchi; ds-etape-0116.jpg | Rouler l'huître et le riz
 statut: à vérifier
 resume: Huîtres frites laquées, posées sur une boulette de riz et enroulées dans une tige de chou kimchi.
-note_interne: Fiche tirée du jeu DS (recette n°71) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+note_interne: Fiche tirée du jeu DS (recette n°71) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées.  Le jeu la situait au tome 22 (histoire n°2) : aucun chapitre de ce tome ne porte ce titre (vérifié le 25/12/2026), attribution retirée.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°71
 verification: 
 saison: automne, hiver, printemps
@@ -50,7 +50,7 @@ Sauce :
 3. Posez chaque huître sur une boulette de riz, enroulez de kimchi.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 22, histoire n°2 du tome, « 命名騒動！？ » (seconde partie). Un repas libre, sans règles, inspire le prénom d'une fille.
+Recette du jeu DS, qui la rattache à l'histoire « 命名騒動！？ » (seconde partie). Un repas libre, sans règles, inspire le prénom d'une fille.
 
 ## Conseil
 Frites à point, les huîtres sont moelleuses et laissent jaillir leur jus sous une fine panure. Secret : bien secouer l'excès de farine et frire vite à haute température.

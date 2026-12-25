@@ -14,7 +14,7 @@ familles: soja
 type: plat
 etiquettes: 
 tome: 30, 64
-chapitre: 
+chapitre: 272
 episode: 
 image: 
 statut: à vérifier

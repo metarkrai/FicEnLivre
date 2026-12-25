@@ -16,7 +16,7 @@ familles: confiserie
 type: thème
 etiquettes: 
 tome: 26, 56
-chapitre: 
+chapitre: 239, 240
 episode: 
 statut: à vérifier
 sources: 

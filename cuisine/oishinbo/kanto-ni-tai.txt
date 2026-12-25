@@ -13,14 +13,14 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, oden, daurade
-tome: 16, 35
+tome: 16
 chapitre: 144
 episode: 
 image: ds-089-sq.jpg
 planches: ds-089-large.jpg |; ds-etape-0229.jpg | Hacher et broyer la daurade; ds-etape-0230.jpg | Assaisonner et préparer la farce; ds-etape-0231.jpg | ; ds-etape-0232.jpg | Frire la farce; ds-etape-0233.jpg | Ajuster le dashi, Réduire les ingrédients; ds-etape-0228.jpg |; t16-daurade-filet.jpg | Lever les filets : p.86; t16-daurade-hacher.jpg | Hacher la chair au couteau : p.87; t16-daurade-suribachi.jpg | Broyer au suribachi : p.87; t16-daurade-friture.jpg | Frire les boulettes : p.87; t16-oden-donabe.jpg | Les boulettes dans la marmite : p.88
 statut: à vérifier
 resume: Boulettes de daurade frites mijotées longuement dans un dashi clair avec daikon, poulpe et chikuwa.
-note_interne: Fiche tirée du jeu DS (recette n°89) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+note_interne: Fiche tirée du jeu DS (recette n°89) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées.  Le jeu situait l'histoire au tome 35 : elle est au tome 16, ch. 144 (corrigé le 25/12/2026).
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°89
 verification: 
 
@@ -54,7 +54,7 @@ Dashi :
 4. Ajoutez les boulettes, mijotez longuement.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 35, histoire n°5 du tome, « 鯛勝負！！ ». Les amis rencontrent Kaibara avec un historien d'art dans un oden.
+Recette du jeu DS, liée à l'histoire « 鯛勝負！！ » (tome 16, chapitre 144). Les amis rencontrent Kaibara avec un historien d'art dans un oden.
 
 ## Conseil
 La chair ferme de la daurade met longtemps à se broyer. La hacher d'abord au couteau, puis la broyer au [[suribachi|suribachi]] jusqu'à ce qu'elle devienne collante : plus on prend de temps, plus la texture est agréable.

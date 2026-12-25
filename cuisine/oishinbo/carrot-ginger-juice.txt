@@ -13,14 +13,14 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, jus
-tome: 27
+tome: 
 chapitre: 
 episode: 
 image: ds-105-sq.jpg
 planches: ds-105-large.jpg |; ds-etape-0366.jpg | Râper les ingrédients; ds-etape-0367.jpg | Presser le jus; ds-etape-0364.jpg | Finir le jus
 statut: à vérifier
 resume: Carotte et gingembre râpés, pressés sur papier dans une passoire, miel.
-note_interne: Fiche tirée du jeu DS (recette n°105) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+note_interne: Fiche tirée du jeu DS (recette n°105) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées.  Le jeu la situait au tome 27 (histoire n°2) : aucun chapitre de ce tome ne porte ce titre (vérifié le 25/12/2026), attribution retirée.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°105
 verification: 
 
@@ -38,7 +38,7 @@ Boire frais.
 2. Mêlez le miel, buvez frais.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 27, histoire n°2 du tome, « ショウガの効きめ ». Un collègue enrhumé guérit par une boisson de gingembre ; son chef juge cela superstitieux.
+Recette du jeu DS, qui la rattache à l'histoire « ショウガの効きめ ». Un collègue enrhumé guérit par une boisson de gingembre ; son chef juge cela superstitieux.
 
 ## Conseil
 [[decoupes-et-outils|Gingembre]] râpé debout, il garde ses fibres ; couché, les fibres sont coupées plus fin. On en tire plus de principes actifs, et sans fibres gênantes il convient aux jus.

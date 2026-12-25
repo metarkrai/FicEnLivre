@@ -13,7 +13,7 @@ familles: cuisine
 type: thème
 etiquettes: 
 tome: 33, 37, 40, 44, 59
-chapitre: 336, 337, 338
+chapitre: 302, 303, 304, 336, 337, 338
 episode: 
 image: 
 statut: à vérifier

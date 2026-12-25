@@ -14,7 +14,7 @@ familles: poisson
 type: plat
 etiquettes: insolite
 tome: 36, 60, 103
-chapitre: 
+chapitre: 333
 episode: 
 image: 
 statut: à vérifier

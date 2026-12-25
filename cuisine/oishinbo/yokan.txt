@@ -14,7 +14,7 @@ familles: confiserie
 type: plat
 etiquettes: 
 tome: 26
-chapitre: 
+chapitre: 240
 episode: 
 image: 
 statut: à vérifier

@@ -14,7 +14,7 @@ familles: poisson
 type: plat
 etiquettes: poisson d'eau douce, carpe, vinaigre-miso, insolite
 tome: 5, 30
-chapitre: 36
+chapitre: 36, 279
 episode: 
 image: t05-koi-g1.jpg
 planches: t05-koi-g1.jpg | Écailler la carpe vivante ; t05-koi-g2.jpg | Le bol d'arai au vinaigre-miso; t30-koi-arai-assiette.jpg | La carpe en arai : p.168
