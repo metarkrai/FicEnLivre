@@ -1,15 +1,10 @@
-# Oishinbo, tome 34
+# Oishinbo tome 34 (サラダ勝負), ch. 308-316
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-34/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page (p.1-200), 2026-12-25.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 体のガソリン|Alimentation d'un lanceur ; kintarō-ame (bonbon à motif) |
-| 究極の意味|Ayu grillé ; nourriture réduite à l'énergie |
-| 兄のトウモロコシ|Maïs |
-| サラダ勝負（1-4）|Mayonnaise maison (huile, vinaigre, œuf) contre industrielle ; sel, vinaigre, huile ; salade verte ; tomate en pot |
+Fiches créées : kintaro-ame, tanuki-soba, curry-nanban, an-donut, anpan, yaki-tomorokoshi, mayonnaise-maison, sauces-mayonnaise, dressings-salade, salade-trempee, salade-fruits-de-mer, salade-boeuf-aburi, salade-chicoree-udo, salade-laitue-bacon.
+Fiches complétées : ayu, katsudon, kare-pan, su, huiles, tomate-mure.
 
-## Notes internes
-- Affirmation « le vinaigre tue E. coli et salmonelles » : ne pas publier, une mayonnaise maison reste à base d'œuf cru.
+Non retenu : boisson spéciale du sportif (poudre de foie de vipère…), intrigue et gags.
+
+À vérifier : quantités reconstituées (salades, vinaigrettes, sauces), recettes non testées. Histoire du kintarō-ame et de l'anpan d'après le manga seul. Liste JAS de la mayonnaise d'après le manga (1992).
