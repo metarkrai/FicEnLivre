@@ -1,18 +1,9 @@
-# Oishinbo, tome 29
+# Oishinbo, tome 29 (美味しい暗号), ch. 263-271
+Lu page par page (25/12/2026), images p0-p209.
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-29/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Fiches créées : kir, ramen-riz, aji-himono, cuisine-kansai-kanto, awabi-shabu-shabu, bonbochi-yakitori, ginnan-gohan-bambou, katsuo-nakaochi-shoga.
+Complétées : udon-katsuobushi-umeboshi, oyakodon, hojicha, gyokuro.
 
-## Récits
-| titre | éléments |
-|---|---|
-| フランス料理とラーメンライス|Se fier au service ; kir ; codes d'un restaurant français |
-| 天日の贈り物|Himono (poisson séché au soleil) : juger au nez |
-| 東西うどん合戦|Udon : bouillon du Kantō (sombre) contre Kansai |
-| 美味しい暗号|Shabu-shabu d'ormeau |
-| 親子のきずな|Oyakodon |
-| 灼熱のお茶|Gyokuro infusé à froid ; hospitalité selon l'invité |
-| 「究極」の弱点（前中後）|Bonbochi (croupion de poulet), riz au ginkgo, nakaochi de bonite mijoté au gingembre |
+Non retenu : boeuf rôti entier et thon entier débité (démonstrations), plats seulement cités (pétoncles à la vapeur, tourte à l'oursin, gratin de langouste), rappels des duels précédents, intrigue des ch. 269-270.
 
-## Contexte ajouté (connaissances de Claude, à vérifier)
-- Ginkgo : toxique en quantité, surtout chez l'enfant (à sourcer).
+À savoir : recettes reconstituées et non testées ; pas de recette recoupée pour ramen-riz et le shabu-shabu d'ormeau ; aji séché au réfrigérateur plutôt qu'au soleil.

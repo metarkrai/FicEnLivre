@@ -1,0 +1,56 @@
+nom: Riz aux noix de ginkgo en tube de bambou
+japonais: ギンナンご飯
+litteral: riz au ginnan
+romaji: ginnan gohan
+anglais: ginkgo nut rice
+francais: riz aux noix de ginkgo
+en_clair: riz cuit à la vapeur avec des noix de ginkgo dans un bambou
+autres_noms: ginnan gohan, riz au ginkgo
+theme: riz
+liens: 
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: automne
+tome: 29
+chapitre: 271
+pages: 185-190
+episode: 
+image: t29-ginnan-bambou.jpg
+planches: t29-ginnan-bambou.jpg | Le riz au ginkgo dans un tube de bambou : p.185; t29-ginnan-riz.jpg | Le riz et les noix de ginkgo : p.190; t29-ginnan-ramassage.jpg | Ramasser les ginkgos dans un parc : p.190
+statut: à vérifier
+resume: Du riz et des noix de ginkgo cuits à la vapeur dans un tube de bambou vert.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/426495276212028496 ; https://www.j-poison-ic.jp/wordpress/wp-content/uploads/ginkgo20230929-2.pdf
+verification: 2026-12-25, tome 29 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le riz et les noix de ginkgo sont mis dans un tube de bambou et cuits à la vapeur : le vert des noix et le parfum du bambou font tout. Dans le manga, ce plat rappelle le riz qu'une mère adoptive préparait avec des noix ramassées dans un parc.
+
+## Technique
+Casser la coque avec une pince, ôter la fine peau en faisant rouler les noix dans un peu d'eau chaude. Mêler au riz avec un peu de saké et de sel, puis cuire.
+
+## À savoir
+Les noix de ginkgo sont toxiques en quantité, et la cuisson ne détruit pas la toxine : quelques noix par personne seulement, et de grandes précautions pour les enfants, qui ne devraient pas en manger. Des convulsions ou des vomissements imposent d'appeler les secours. La chair qui entoure la noix, très malodorante, irrite la peau : porter des gants.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 2 mesures de riz japonais (300 g)
+- 12 à 20 noix de ginkgo (3 à 5 par adulte)
+- 1 c. à s. de saké
+- 1 c. à c. de sel
+- 1 morceau de kombu de 10 cm
+
+### Étapes
+1. Rincer le riz et le laisser tremper 30 minutes, puis l'égoutter.
+2. Casser les coques et retirer la peau des noix en les roulant dans un peu d'eau chaude.
+3. Mettre le riz, le saké, le sel et l'eau dans la cuve au niveau habituel, puis poser le kombu et les noix.
+4. Cuire au cuiseur, retirer le kombu et mélanger délicatement.
+
+## Recette détaillée
+La recette simple passe par le cuiseur à riz ; le tube de bambou du manga se remplit de riz trempé et de noix et se cuit à la vapeur.
+
+## Lexique
+- 銀杏 (ぎんなん) noix de ginkgo
+- 青竹 (あおだけ) bambou vert

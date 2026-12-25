@@ -1,0 +1,54 @@
+nom: Shabu-shabu d'ormeau
+japonais: アワビのしゃぶしゃぶ
+litteral: ormeau passé dans le bouillon
+romaji: awabi no shabu-shabu
+anglais: abalone shabu-shabu
+francais: 
+en_clair: fines tranches d'ormeau passées dans un bouillon chaud
+autres_noms: 
+theme: nabe
+liens: awabi, shabusuki
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: 
+tome: 29
+chapitre: 266
+pages: 86-89
+episode: 
+image: t29-awabi-table.jpg
+planches: t29-awabi-table.jpg | Les tranches d’ormeau et la marmite : p.86; t29-awabi-bouillon.jpg | Le bouillon de poulet et de jambon : p.87; t29-awabi-tremper.jpg | Passer une tranche dans le bouillon : p.87; t29-awabi-sauce.jpg | La sauce au shoyu et au nuoc-mâm : p.87; t29-awabi-filet.jpg | La petite passoire en fil métallique : p.88
+statut: à vérifier
+resume: Des tranches d'ormeau passées dans un bouillon de poulet et de jambon.
+note_interne: Recette reconstituée d'après les ingrédients montrés, non testée.
+sources: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/animal_16.html
+verification: 2026-12-25, tome 29 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On pose sur la table une marmite en terre avec un bouillon de poulet entier et de jambon chinois. Chacun y passe une tranche d'ormeau, puis la trempe dans une sauce. La chair devient ferme et moelleuse, et le bouillon se boit à la fin.
+
+## Technique
+Trancher l'ormeau très finement. Utiliser une petite passoire en fil métallique, comme en Chine, pour retenir la tranche. Ne pas la laisser longtemps : quelques secondes à peine après qu'elle a changé d'aspect.
+
+## À savoir
+Ne pas manger le foie ni les viscères de l'ormeau, surtout au printemps : ils peuvent contenir une substance qui provoque des brûlures de la peau au soleil. L'ormeau est un coquillage : pour les personnes fragiles, le cuire à cœur.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 2 à 3 ormeaux vivants, ou surgelés pour sashimi
+- 1,5 l de bouillon de poulet (avec un morceau de jambon sec chinois ou de jambon cru)
+- sauce : 4 c. à s. de shoyu, 1 c. à s. de nuoc-mâm
+- coriandre, poireau en filaments, piment rouge
+
+### Étapes
+1. Brosser les ormeaux, les décoquiller et jeter entièrement les viscères.
+2. Trancher la chair en lamelles très fines.
+3. Porter le bouillon à frémissement dans une marmite posée à table.
+4. Mêler le shoyu, le nuoc-mâm, la coriandre, le poireau et le piment dans de petits bols.
+5. Passer chaque tranche dans le bouillon, puis la tremper dans la sauce.
+
+## Lexique
+- 鮑 (あわび) ormeau
+- ニョクマム (nyokumamu) nuoc-mâm
+- 鷹の爪 (たかのつめ) piment rouge sec

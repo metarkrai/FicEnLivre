@@ -13,12 +13,12 @@ saveur: salé
 familles: volaille, œuf, riz
 type: plat
 etiquettes: donburi
-tome: 18
-chapitre: 163
+tome: 18, 29
+chapitre: 163, 267
 pages: 
 episode: 
 image: t18-oyako-poulet.jpg
-planches: t18-oyako-poulet.jpg | Le poulet mijote : p.106; t18-oyako-oeuf.jpg | Verser l’œuf battu : p.107; t18-oyako-bol.jpg | Oyakodon au mitsuba : p.107
+planches: t18-oyako-poulet.jpg | Le poulet mijote : p.106; t18-oyako-oeuf.jpg | Verser l’œuf battu : p.107; t18-oyako-bol.jpg | Oyakodon au mitsuba : p.107; t29-oyako-dashi.jpg | Verser le bouillon dans la petite poêle : p.106; t29-oyako-mijoter.jpg | Le poulet mijote dans le bouillon assaisonné : p.106; t29-oyako-verser.jpg | L’œuf battu versé en filet : p.106; t29-oyako-glisser.jpg | Glisser sur le riz tant que l’œuf est baveux : p.106; t29-oyako-final.jpg | L’oyakodon au mitsuba : p.107
 statut: à vérifier
 resume: Poulet mijoté au saké, mirin et soja, lié d’œuf, sur du riz.
 note_interne: recette non testée
@@ -52,3 +52,6 @@ Cuisez le poulet à cœur (75 °C pendant 1 minute). Pour les personnes fragiles
 3. Ajoutez l’oignon et le poulet, puis cuisez jusqu’à ce que la chair soit cuite à cœur.
 4. Versez l’œuf à peine battu en deux fois et couvrez un court instant.
 5. Faites glisser sur le riz chaud et parsemez de mitsuba.
+
+## Au tome 29
+Yamaoka prépare le bol pour une femme très abattue : dashi de kombu et de katsuobushi, assaisonné de shoyu, saké et mirin, petits morceaux de poulet pochés brièvement, œuf versé en cercle, puis le tout glissé sur le riz tant que l'œuf est encore moelleux, avec du mitsuba. Trop cuit, le poulet perd goût et parfum.

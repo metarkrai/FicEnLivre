@@ -6,17 +6,17 @@ francais:
 en_clair: udon, bonite, prune salée et eau chaude
 autres_noms: 
 theme: nouilles
-liens: 
+liens: katsuobushi, umeboshi, cuisine-kansai-kanto
 pays: Japon
 saveur: salé
 familles: 
 type: plat
 etiquettes: 
 tome: 29
-chapitre: 
+chapitre: 265
 episode: 
 image: ds-045-sq.jpg
-planches: ds-045-large.jpg |; ds-etape-0576.jpg | Disposer la garniture dans le bol, Cuire les nouilles et terminer; ds-etape-0577.jpg | 
+planches: ds-045-large.jpg |; ds-etape-0576.jpg | Disposer la garniture dans le bol, Cuire les nouilles et terminer; ds-etape-0577.jpg |; t29-udon-inaniwa.jpg | Des udon secs d’Inaniwa : p.63; t29-udon-rincer.jpg | Rincer les udon cuits : p.64; t29-udon-bol.jpg | Les nouilles égouttées dans le bol : p.64; t29-udon-bonite.jpg | Beaucoup de bonite râpée : p.64; t29-udon-eau.jpg | Ajouter l’eau bouillante : p.64; t29-udon-fini.jpg | L’udon prêt à mélanger : p.65
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Udon, bonite, prune salée et eau chaude.
@@ -39,6 +39,25 @@ Le jeu en fait un udon de nuit : dans le bol, ciboule hachée, umeboshi écrasé
 - shoyu : 2 c. à café
 
 Selon le jeu DS, la recette vient du tome 26, histoire n°7 du tome, « こだわり夜食自慢大会！ ». Yamaoka, en retard sur un article, échange des idées de plats pour dîner de nuit avec un inconnu rencontré au supermarché.
+
+## La version du manga (tome 29)
+Une recette pour paresseux ou pour qui vit seul : des udon secs (les Inaniwa d'Akita conviennent bien, des nouilles fraîches sont encore meilleures), rien à préparer comme bouillon.
+
+## Recette simple
+### Ingrédients (pour 1 personne)
+- 100 g d'udon secs
+- une grosse poignée de katsuobushi (copeaux de bonite)
+- 1 umeboshi (prune salée)
+- 1 ciboule ou un peu de poireau
+- 1 trait de shoyu
+- eau bouillante
+
+### Étapes
+1. Cuire les nouilles selon le paquet, dans beaucoup d'eau bouillante.
+2. Les rincer sous l'eau pour ôter l'odeur de sec, puis bien les égoutter et les mettre dans un bol.
+3. Ajouter beaucoup de bonite, la prune déchirée en morceaux et la ciboule hachée.
+4. Verser un trait de shoyu, puis juste assez d'eau bouillante pour détacher les nouilles.
+5. Bien mélanger et manger aussitôt.
 
 ## Conseil
 Pour un goût léger et des condiments bien enrobés, choisir des nouilles fermes mais fines et un peu larges. Beaucoup de garniture, de l'eau chaude juste pour couvrir, et bien mélanger.

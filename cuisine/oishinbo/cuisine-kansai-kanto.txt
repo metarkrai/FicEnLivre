@@ -1,0 +1,40 @@
+nom: Cuisine du Kansai et du Kanto
+japonais: 関西と関東
+litteral: l'ouest et l'est du Japon
+romaji: Kansai to Kantō
+anglais: Kansai and Kanto cooking
+francais: 
+en_clair: ce qui distingue la cuisine d'Osaka-Kyoto de celle de Tokyo
+autres_noms: Kansai, Kanto
+theme: 
+liens: tempura, unagi-kabayaki, udon, udon-katsuobushi-umeboshi
+pays: Japon
+saveur: salé
+familles: 
+type: thème
+etiquettes: 
+tome: 29
+chapitre: 265
+pages: 50-59
+episode: 
+image: t29-tempura-kansai.jpg
+planches: t29-tempura-kansai.jpg | La tempura pâle du Kansai : p.51; t29-tempura-kanto.jpg | La tempura plus colorée du Kanto : p.51; t29-unagi-kanto.jpg | L’anguille : vapeur puis gril : p.52
+statut: à vérifier
+resume: Tempura, anguille, udon : la querelle de l'ouest et de l'est.
+note_interne: 
+sources: 
+verification: 2026-12-25, tome 29 japonais lu page par page
+
+## L'essentiel
+Le Japon se partage, à table, entre le Kansai (Kyoto, Osaka) et le Kanto (Tokyo). Dans le manga, deux collègues se disputent à ce sujet ; les arguments sont ceux des personnages et non des vérités.
+
+## Technique
+Tempura : le Kansai frit dans une huile légère pour un résultat pâle, le Kanto dans l'huile de sésame, qui colore. Anguille : à l'est, on la passe à la vapeur entre deux grillades ; à l'ouest, on la grille sans vapeur. Udon : le bouillon de l'est est foncé, riche en shoyu ; celui de l'ouest est pâle, pour une teneur en sel voisine.
+
+## À savoir
+Aucune des deux écoles n'est meilleure : ce sont des goûts et des habitudes. « Edomae » désigne à l'origine les poissons de la baie devant Edo, l'ancienne Tokyo.
+
+## Lexique
+- 関西 (かんさい) Kansai
+- 関東 (かんとう) Kanto
+- 江戸前 (えどまえ) de la baie d'Edo

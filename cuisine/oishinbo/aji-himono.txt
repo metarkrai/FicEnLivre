@@ -1,0 +1,55 @@
+nom: Aji no himono : chinchard séché
+japonais: アジの干物
+litteral: poisson séché de chinchard
+romaji: aji no himono
+anglais: dried horse mackerel
+francais: chinchard séché
+en_clair: chinchard ouvert, salé à la saumure puis séché
+autres_noms: aji hiraki, chinchard en himono
+theme: 
+liens: himono-hone, tai-himono
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: séchage, conservation
+tome: 29
+chapitre: 264
+pages: 29-44
+episode: 
+image: t29-aji-grille.jpg
+planches: t29-aji-grille.jpg | Le chinchard séché sur le gril : p.29; t29-aji-frais.jpg | Des chinchards très frais dans le seau : p.34; t29-aji-nettoyage.jpg | Gratter la membrane noire sous l’eau : p.34; t29-aji-saumure.jpg | Tremper dans l’eau salée : p.34; t29-aji-sechage.jpg | Sécher sur une grille, chair vers le haut : p.35; t29-aji-usine.jpg | Des chinchards congelés pour l’industrie : p.37
+statut: à vérifier
+resume: Chinchard ouvert, trempé dans l'eau salée puis séché avant d'être grillé.
+note_interne: Le manga sèche au soleil ; la fiche recommande le réfrigérateur.
+sources: https://delishkitchen.tv/recipes/362271321662424127 ; https://serai.jp/gourmet/1155809 ; https://www.pref.chiba.lg.jp/suisan/sakana/kaimononikki/aji.html ; https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 29 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le himono est un poisson ouvert, salé puis séché. On le grille. Le manga oppose le séchage maison au soleil et au vent au produit d'usine, fait avec des chinchards congelés et un séchoir à air chaud.
+
+## Technique
+Partir d'un poisson très frais. L'ouvrir, le vider, frotter la membrane noire du ventre à la brosse sous l'eau. Le tremper dans une eau salée, puis le sécher sur une grille, chair vers le haut, dans un endroit venté, jusqu'à ce que la surface soit sèche. L'été, éviter le plein soleil, qui chauffe le poisson.
+
+## À savoir
+Dehors par temps chaud ou humide, le poisson peut se gâter : le séchage au réfrigérateur, sur une grille et non couvert, est plus sûr. Le poisson se mange bien cuit, ce qui détruit les parasites (au moins 60 °C pendant 1 minute pour l'anisakis). Manger vite, ou congeler.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 chinchards très frais
+- 500 ml d'eau et 30 à 50 g de sel (saumure de 6 à 10 %)
+
+### Étapes
+1. Ouvrir les chinchards par le ventre ou par le dos, les vider et les rincer soigneusement.
+2. Les tremper 60 minutes au réfrigérateur dans l'eau salée.
+3. Les rincer rapidement et les essuyer avec du papier absorbant.
+4. Les poser chair vers le haut sur une grille et les sécher au réfrigérateur, sans couvercle, jusqu'à ce que la surface soit sèche.
+5. Les griller à feu moyen jusqu'à cuisson complète.
+
+## Recette détaillée
+La force de la saumure dépend du gras du poisson et du goût : le manga utilise une eau salée comme la mer (environ 3 %) pendant deux heures, des recettes japonaises environ 10 % pendant 60 minutes.
+
+## Lexique
+- 干物 (ひもの) poisson séché
+- 天日干し (てんぴぼし) séchage au soleil
+- 腹開き (はらびらき) ouverture par le ventre

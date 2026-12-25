@@ -1,6 +1,7 @@
 nom: Oyakodon (chicken and egg rice bowl)
 en_clair: chicken and egg over rice
 resume: Chicken simmered in sake, mirin and soy sauce, bound with egg, served on rice.
+legendes:  |  |  | Pouring the stock into the small pan | The chicken simmers in the seasoned stock | Beaten egg poured in a stream | Sliding onto the rice while the egg is soft | Oyakodon with mitsuba
 
 ## The essentials
 Oyako means "parent and child": the chicken and the egg. The chicken simmers in a sweet and salty stock, beaten egg is poured in, and everything is slid onto rice.
@@ -29,3 +30,6 @@ Cook the chicken through (75 °C / 167 °F for 1 minute). For vulnerable people,
 3. Add the onion and chicken and cook until the meat is done through.
 4. Pour in the lightly beaten egg in two goes and cover briefly.
 5. Slide onto the hot rice and scatter with mitsuba.
+
+## In volume 29
+Yamaoka makes the bowl for a very downcast woman: kombu and katsuobushi dashi seasoned with shoyu, sake and mirin, small pieces of chicken briefly poached, egg poured in a circle, then everything slid onto rice while the egg is still soft, with mitsuba. Overcooked, the chicken loses taste and fragrance.

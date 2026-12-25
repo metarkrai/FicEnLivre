@@ -2,7 +2,7 @@ nom: Gyokuro
 en_clair: very mild shade-grown green tea
 resume: Very mild shade-grown green tea, rich in theanine.
 litteral: jade dew
-legendes: Gyokuro leaves | Pouring lukewarm water over the leaves
+legendes: Gyokuro leaves | Pouring lukewarm water over the leaves | The gyokuro set and spring water | Leaves as fine as needles | Pouring cold spring water
 ## The essentials
 Gyokuro is a green tea whose bushes are shaded for about three weeks before picking. Deprived of light, they accumulate theanine (a source of umami) and produce fewer bitter catechins. It is recognised by its fine needle-like leaves, dark green and glossy, covered with a thin down. The taste is mild, sweet, with a marine scent.
 ## Technique
@@ -20,6 +20,11 @@ Gyokuro is drunk in small quantities, in small cups; the wet leaves are sometime
 3. Put the leaves in the teapot and pour in the cooled water; infuse about 2 minutes.
 4. Pour alternating between the cups so each has the same strength, and drain the last drop, the most concentrated.
 5. For a second infusion, use cooled water and wait only about 30 seconds.
+## Cold-brewed gyokuro (mizudashi, volume 29)
+To taste the delicacy of gyokuro, the manga pours cold spring water over a lot of leaves in a small teapot and waits a long time. The result is emerald, sweet, barely bitter.
+
+At home: 10 g of leaves for 150 ml of cold drinking water, 60 to 120 minutes in the refrigerator (reconstructed ratio, untested). Brew cold, drink the same day and discard the rest: untreated spring water is not safe to drink.
+
 ## Glossary
 - 玉 (たま) pearl, jade
 - 露 (つゆ) dew

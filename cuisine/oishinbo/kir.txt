@@ -1,0 +1,52 @@
+nom: Kir
+japonais: キール
+litteral: d'après le chanoine Félix Kir, maire de Dijon
+romaji: kīru
+anglais: kir
+francais: kir
+en_clair: apéritif : vin blanc et crème de cassis
+autres_noms: blanc-cassis
+theme: alcools
+liens: 
+pays: France
+saveur: sucré
+familles: boisson
+type: plat
+etiquettes: apéritif
+tome: 29
+chapitre: 263
+pages: 8-16
+episode: 
+image: t29-table-francaise.jpg
+planches: t29-table-francaise.jpg | Un dîner à la française, avec le vin : p.6
+statut: à vérifier
+resume: Un apéritif de vin blanc et de cassis, facile à proposer au restaurant.
+note_interne: Proportion variable selon les sources (1 pour 9 à 1 pour 4).
+sources: https://en.wikipedia.org/wiki/Kir_(cocktail) ; https://www.diffordsguide.com/encyclopedia/460/cocktails/kir-and-kir-royale-cocktail
+verification: 2026-12-25, tome 29 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le kir mêle un vin blanc sec bien frais et un peu de crème de cassis. Dans le manga, Yamaoka le propose à un collègue qui ne sait pas quoi boire avant un repas français : c'est doux et il plaît à beaucoup de monde.
+
+## Technique
+Verser d'abord la crème de cassis dans le verre, puis le vin frais : le mélange se fait tout seul.
+
+## À savoir
+Le kir contient de l'alcool. Au restaurant français, on peut demander conseil au serveur ou au sommelier, dire ses goûts et demander comment un plat est préparé avant de choisir ; le menu dégustation permet de goûter à plusieurs plats en petites portions.
+
+## Recette simple
+### Ingrédients (pour 1 verre)
+- 1 à 2 cl de crème de cassis
+- 10 à 12 cl de vin blanc sec (bourgogne aligoté par exemple)
+
+### Étapes
+1. Mettre le vin, la liqueur et le verre au frais avant de servir.
+2. Verser la crème de cassis au fond d'un verre à vin.
+3. Compléter avec le vin blanc bien froid et servir aussitôt.
+
+## Repères
+À l'origine « blanc-cassis », la boisson a pris le nom du chanoine Kir. Avec du champagne ou un vin effervescent, c'est un kir royal.
+
+## Lexique
+- キール (kīru) kir
+- 食前酒 (しょくぜんしゅ) apéritif

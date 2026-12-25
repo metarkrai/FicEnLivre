@@ -1,7 +1,7 @@
 nom: Express udon with katsuobushi
 en_clair: udon, bonito, salted plum and hot water
 resume: Udon, bonito, salted plum and hot water.
-legendes:  | Arranging the toppings in the bowl, Cooking the noodles and finishing | 
+legendes:  | Arranging the toppings in the bowl, Cooking the noodles and finishing |  | Dried Inaniwa udon | Rinsing the cooked udon | The drained noodles in the bowl | Plenty of shaved bonito | Pouring the boiling water | The udon ready to mix
 ## The essentials
 Cooked udon, freshly shaved [[katsuobushi|katsuobushi]], [[umeboshi|umeboshi]], spring onion, shōyu, boiling water.
 ## The DS game version (recipe no. 45)
@@ -19,5 +19,24 @@ The game makes it a late-night udon: in the bowl, chopped spring onion, crushed 
 - shoyu: 2 teaspoons
 
 According to the DS game, the recipe comes from volume 26, the 7th story of the volume, "こだわり夜食自慢大会！". Yamaoka, late with an article, swaps ideas for late-night dishes with a stranger met at the supermarket.
+## The manga version (volume 29)
+A recipe for the lazy or those living alone: dried udon (Inaniwa from Akita is good, fresh noodles even better), with no stock to prepare.
+
+## Simple recipe
+### Ingredients (serves 1)
+- 100 g dried udon
+- a big handful of katsuobushi (bonito flakes)
+- 1 umeboshi (salted plum)
+- 1 spring onion or a little leek
+- a dash of shoyu
+- boiling water
+
+### Steps
+1. Cook the noodles as on the packet, in plenty of boiling water.
+2. Rinse them under water to remove the dried smell, drain well and put in a bowl.
+3. Add plenty of bonito, the torn plum and chopped spring onion.
+4. Pour a dash of shoyu, then just enough boiling water to loosen the noodles.
+5. Mix well and eat at once.
+
 ## Tip
 For a light taste and well-coated condiments, choose firm but thin, slightly wide noodles. Plenty of topping, hot water just to cover, and mix well.

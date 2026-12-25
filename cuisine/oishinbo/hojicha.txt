@@ -13,16 +13,16 @@ saveur: torréfié
 familles: 
 type: plat
 etiquettes: jeu DS, thé
-tome: 14, 18, 85
-chapitre: 122, 168
+tome: 14, 18, 85, 29
+chapitre: 122, 168, 268
 episode: 
 image: ds-106-sq.jpg
-planches: ds-106-large.jpg |; ds-etape-0368.jpg | Chauffer le bancha dans du papier hōsho; ds-etape-0369.jpg | ; ds-etape-0365.jpg | Mettre dans la théière et verser; t14-hojicha-tasse.jpg | Le hōjicha torréfié juste avant de servir : p.8; t18-hojicha-poelon.jpg | Le torréfacteur à thé : p.203; t18-hojicha-feuilles.jpg | Les feuilles torréfiées : p.205; t18-hojicha-hibachi.jpg | Torréfier sur la braise : p.210; t18-hojicha-papier.jpg | Le papier au-dessus de la braise : p.221; t18-hojicha-theiere.jpg | Verser dans la théière : p.221; t18-hojicha-tasse.jpg | Servir aussitôt : p.221; t18-hojicha-service.jpg | Des tasses fumantes : p.213; t18-bancha.jpg | Le bancha avant torréfaction : p.220
+planches: ds-106-large.jpg |; ds-etape-0368.jpg | Chauffer le bancha dans du papier hōsho; ds-etape-0369.jpg | ; ds-etape-0365.jpg | Mettre dans la théière et verser; t14-hojicha-tasse.jpg | Le hōjicha torréfié juste avant de servir : p.8; t18-hojicha-poelon.jpg | Le torréfacteur à thé : p.203; t18-hojicha-feuilles.jpg | Les feuilles torréfiées : p.205; t18-hojicha-hibachi.jpg | Torréfier sur la braise : p.210; t18-hojicha-papier.jpg | Le papier au-dessus de la braise : p.221; t18-hojicha-theiere.jpg | Verser dans la théière : p.221; t18-hojicha-tasse.jpg | Servir aussitôt : p.221; t18-hojicha-service.jpg | Des tasses fumantes : p.213; t18-bancha.jpg | Le bancha avant torréfaction : p.220; t29-hojicha-plateau.jpg | La bouilloire et les tasses : p.130; t29-hojicha-eau.jpg | Verser l’eau bouillante dans la théière : p.130; t29-hojicha-tasse.jpg | Un thé brûlant par forte chaleur : p.131
 statut: à vérifier
 resume: Feuilles de bancha torréfiées sur braise, infusées vite.
 note_interne: Fiche tirée du jeu DS (recette n°106) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°106
-verification: 
+verification:
 
 ## L'essentiel
 Dans du papier de torréfaction au-dessus d'une braise, on secoue jusqu'à ce que l'odeur monte.
@@ -46,6 +46,9 @@ Le récit insiste : des feuilles trop peu torréfiées gardent un goût d'herbe,
 
 ## Au tome 18 : torréfier à la main
 Le personnage part d’un bancha de tiges et feuilles du premier thé (« kawayanagi »), tient une feuille de papier japonais épais au-dessus de la braise et la secoue sans arrêt. Quand les feuilles brunissent et qu’un filet de fumée monte, elles sont prêtes. On les jette aussitôt dans la théière. Surveillez : le papier ne doit jamais toucher la braise.
+
+## Au tome 29 : brûlant par forte chaleur
+Par temps caniculaire, on sert un hōjicha brûlant à un visiteur qui arrive à pied : contre toute attente, il désaltère. L'eau bouillante est versée d'une bouilloire en fonte dans la théière. Laisser un peu tiédir avant de boire : une boisson très brûlante abîme la gorge.
 
 ## Lexique
 - 番茶 (ばんちゃ) thé ordinaire

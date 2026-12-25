@@ -1,0 +1,51 @@
+nom: Ramen-rice : ramen et bol de riz
+japonais: ラーメンライス
+litteral: ramen et riz
+romaji: rāmen raisu
+anglais: ramen with a bowl of rice
+francais: 
+en_clair: un bol de ramen mangé avec un bol de riz
+autres_noms: ramen raisu
+theme: riz
+liens: ramen
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: 
+tome: 29
+chapitre: 263
+pages: 18-21
+episode: 
+image: t29-ramen-riz-bol.jpg
+planches: t29-ramen-riz-bol.jpg | Un bol de ramen et un bol de riz : p.19; t29-ramen-bouillon.jpg | D’abord une gorgée de bouillon : p.20; t29-ramen-nouilles.jpg | Puis une bouchée de nouilles : p.20; t29-ramen-riz-bouchee.jpg | Une grosse bouchée de riz par-dessus : p.20; t29-ramen-nori-riz.jpg | Le nori du ramen enveloppe le riz : p.21; t29-ramen-menma.jpg | Le menma sert d’accompagnement au riz : p.21
+statut: à vérifier
+resume: Le repas des budgets serrés : ramen et riz, mangés ensemble.
+note_interne: Façon de manger tirée du manga ; pas de recette à recouper, renvoi à la fiche ramen.
+sources: 
+verification: 2026-12-25, tome 29 japonais lu page par page
+
+## L'essentiel
+On commande un bol de ramen et un bol de riz blanc, et on fait passer l'un avec l'autre. Le manga en tire trois « manières de manger », à la fois drôles et faciles à essayer.
+
+## Technique
+Première manière : une gorgée de bouillon, des nouilles aspirées, puis, les nouilles encore en bouche, une grosse bouchée de riz ; on mâche le tout et on fait suivre d'une gorgée de bouillon. Deuxième : prendre le nori du ramen, en envelopper du riz, l'accompagner de nouilles. Troisième : le menma (pousses de bambou assaisonnées) sert de garniture au riz.
+
+## À savoir
+Le plat est très copieux et salé : on peut laisser une partie du bouillon.
+
+## Recette simple
+### Ingrédients (pour 1 personne)
+- 1 portion de nouilles ramen avec son bouillon (voir [[ramen]])
+- 1 bol de riz blanc chaud (150 g)
+- garnitures : 2 tranches de porc chashu, 1 feuille de nori, un peu de menma
+
+### Étapes
+1. Cuire le riz à l'avance et le garder chaud.
+2. Cuire les nouilles à part et les mettre dans le bouillon bouillant.
+3. Poser les garnitures sur le ramen et servir aussitôt avec le bol de riz.
+4. Manger en alternant bouillon, nouilles et riz, puis enrouler du riz dans le nori.
+
+## Lexique
+- 海苔 (のり) algue nori
+- メンマ (menma) pousses de bambou fermentées et assaisonnées

@@ -14,15 +14,15 @@ familles: boisson
 type: ingrédient
 etiquettes: thé, ombrage
 tome: 4, 29
-chapitre: 34
+chapitre: 34, 268
 episode: 
 image: t04-gyokuro-g1.jpg
-planches: t04-gyokuro-g1.jpg | Les feuilles de gyokuro ; t04-gyokuro-g2.jpg | Verser l'eau tiède sur les feuilles
+planches: t04-gyokuro-g1.jpg | Les feuilles de gyokuro ; t04-gyokuro-g2.jpg | Verser l'eau tiède sur les feuilles; t29-gyokuro-plateau.jpg | Le service à gyokuro et l’eau de source : p.131; t29-gyokuro-feuilles.jpg | Des feuilles fines comme des aiguilles : p.131; t29-gyokuro-eau-froide.jpg | Verser l’eau de source froide : p.132
 statut: à vérifier
 resume: Thé vert d'ombre, très doux, riche en théanine.
 note_interne: Le manga donne « moins de 60 °C » ; les consignes officielles japonaises donnent 50 °C pour une qualité supérieure et 60 °C pour une qualité ordinaire.
 sources: 
-verification: 
+verification:
 
 ## L'essentiel
 Le gyokuro est un thé vert dont les théiers sont couverts d'un ombrage environ trois semaines avant la cueillette. Privés de lumière, ils accumulent de la théanine (source de l'umami) et produisent moins de catéchines amères. On le reconnaît à ses feuilles fines comme des aiguilles, vert foncé et brillantes, couvertes d'un fin duvet. Le goût est doux, sucré, marqué par un parfum marin.
@@ -44,6 +44,11 @@ Le gyokuro se boit en petites quantités, dans de petites tasses ; on mange parf
 3. Mettez les feuilles dans la théière et versez l'eau refroidie ; laissez infuser environ 2 minutes.
 4. Servez en alternant entre les tasses pour que chacune ait la même concentration, et égouttez la dernière goutte, qui est la plus concentrée.
 5. Pour une seconde infusion, utilisez de l'eau refroidie et attendez environ 30 secondes seulement.
+
+## Gyokuro à l'eau froide (mizudashi, tome 29)
+Pour goûter la finesse du gyokuro, le manga verse de l'eau de source froide sur beaucoup de feuilles dans une petite théière et attend longtemps. Le résultat est émeraude, doux, à peine amer.
+
+À la maison : 10 g de feuilles pour 150 ml d'eau potable froide, au réfrigérateur 60 à 120 minutes (proportion reconstituée, non testée). Infuser au froid, boire le jour même et jeter les restes : l'eau de source non traitée n'est pas sûre à boire.
 
 ## Lexique
 - 玉 (たま) perle, jade
