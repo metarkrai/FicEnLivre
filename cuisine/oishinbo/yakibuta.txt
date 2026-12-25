@@ -18,7 +18,7 @@ chapitre: 170
 pages: 
 episode: 
 image: t19-yakibuta.jpg
-planches: t19-yakibuta.jpg | Porc rôti suspendu, au lieu de bouilli : p.45 : p.45
+planches: t19-yakibuta.jpg | Porc rôti suspendu, au lieu de bouilli : p.45
 statut: à vérifier
 resume: La vraie tranche de porc du rāmen : rôtie, elle garde plus de goût que la viande pochée.
 note_interne: recette classique ajoutée, le manga ne donne pas de quantités ; non testée

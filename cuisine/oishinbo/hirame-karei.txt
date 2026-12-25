@@ -1,0 +1,55 @@
+nom: Hirame et karei : turbot-sole japonais et plie
+japonais: ヒラメとカレイ
+litteral: hirame (cardeau) et karei (plie)
+romaji: hirame to karei
+anglais: olive flounder and righteye flounder
+francais: cardeau et plie
+en_clair: deux poissons plats : les reconnaître et les goûter en fines tranches
+autres_noms: 
+theme: poisson-cru
+liens: hirame-engawa-saikyo, poisson-cru
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: sashimi
+tome: 26
+chapitre: 244
+pages: p.188-202
+episode: 
+image: t26-tetes.jpg
+planches: t26-hirame.jpg | Sashimi de hirame : p.188; t26-karei.jpg | Une grande plie au sortir de l'eau : p.194; t26-tetes.jpg | Tête à gauche, le hirame, tête à droite, le karei : p.197; t26-plats.jpg | Les deux poissons en fines tranches : p.198; t26-especes.jpg | Quatre espèces de karei : p.202
+statut: à vérifier
+resume: Yeux à gauche, hirame ; yeux à droite, karei. En sashimi, le premier est ferme et riche, le second léger.
+note_interne: Recette de découpe reconstituée. Kudoa : −20 °C 4 h ou 75 °C 5 min (MHLW) ; la règle anisakis (24 h), plus stricte, est retenue.
+sources: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000133250.html; https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Posé le dos en haut, le hirame a la tête à gauche, le karei à droite (avec quelques exceptions). Coupés en tranches très fines (usu-zukuri), le hirame a un grain plus fin, une mâche ferme et un goût riche ; le karei est plus léger et croquant.
+
+## À savoir
+La qualité dépend de l'espèce et de la saison : certains karei sont minces, grossiers ou sentent la vase, d'autres sont excellents. Le manga montre le mebaru-garei (meita-garei), le hoshi-garei, le maga-rei et l'ishi-garei, charnu en saison.
+
+Cru, le hirame peut porter un parasite (Kudoa septempunctata) et d'autres poissons l'anisakis. Ne mangez crus que des poissons vendus pour cela, ou congelés à −20 °C à cœur pendant au moins 24 heures.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 150 g de filet de cardeau, turbot ou barbue prévu pour être mangé cru
+- 2 cuillères à soupe de sauce ponzu (soja et agrumes)
+- 1 cébette finement ciselée
+- un peu de daikon râpé au piment
+
+### Étapes
+1. Gardez le filet très froid et essuyez-le bien.
+2. Avec un couteau long, tranchez très finement en biais, en tirant la lame vers vous.
+3. Disposez les tranches en rosace sur un plat froid, sans les empiler.
+4. Servez aussitôt avec la sauce, la cébette et le daikon.
+
+## Repères
+La nageoire du hirame cache aussi une bande de chair recherchée, l'engawa : voir [[hirame-engawa-saikyo]].
+
+## Lexique
+- 鮃 (ひらめ) hirame
+- 鰈 (かれい) karei
+- 薄造り (うすづくり) tranches très fines

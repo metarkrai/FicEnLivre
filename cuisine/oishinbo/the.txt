@@ -18,7 +18,7 @@ episode:
 image: t19-dobin-the.jpg
 statut: à vérifier
 sources: 
-planches: t19-dobin-the.jpg | Le pot de terre cuite à thé des gares : p.61 : p.61
+planches: t19-dobin-the.jpg | Le pot de terre cuite à thé des gares : p.61
 resume: Du thé vert japonais au thé noir.
 
 ## L'essentiel

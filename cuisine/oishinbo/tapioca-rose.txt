@@ -1,0 +1,53 @@
+nom: Perles de tapioca au sirop et à la rose
+japonais: バラのジャム入りタピオカ
+litteral: tapioca avec confiture de rose
+romaji: bara no jamu-iri tapioka
+anglais: tapioca in syrup with rose jam
+francais: 
+en_clair: dessert frais de petites perles de manioc dans un sirop parfumé à la rose
+autres_noms: 
+theme: 
+liens: tapioca-shiruko
+pays: Chine
+saveur: sucré
+familles: céréale
+type: plat
+etiquettes: dessert
+tome: 26
+chapitre: 237
+pages: p.43-45
+episode: 
+image: t26-bol-perles.jpg
+planches: t26-bol-perles.jpg | Les perles de tapioca au sirop : p.44; t26-perles.jpg | Les perles vues de près : p.44; t26-fin-tapioca.jpg | La fin du bol : p.45
+statut: à vérifier
+resume: Des perles de tapioca dans de l'eau sucrée, avec une pointe de confiture de rose.
+note_interne: Quantités reconstituées, non testées ; temps de cuisson selon le calibre des perles.
+sources: https://christieathome.com/wprm_print/2077; https://www.sbs.com.au/food/recipes/chilled-sago-palm-sugar-syrup-sago-gula-melaka
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le tapioca est une fécule de manioc façonnée en petites billes, sans odeur ni goût. Ici, il flotte dans un simple sirop ; la confiture de pétales de rose apporte un parfum frais. La version des desserts chinois utilise plutôt du lait de coco.
+
+## Technique
+Cuire les perles dans beaucoup d'eau en remuant, jusqu'à ce qu'elles deviennent transparentes, puis les rincer à l'eau froide pour qu'elles ne collent pas.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 60 g de petites perles de tapioca (épiceries asiatiques)
+- 1,5 litre d'eau pour la cuisson
+- 500 ml d'eau et 60 g de sucre pour le sirop
+- 4 cuillères à café de confiture de rose (épiceries orientales)
+
+### Étapes
+1. Faites fondre le sucre dans l'eau du sirop, portez à frémissement, puis laissez refroidir au réfrigérateur.
+2. Versez les perles en pluie dans l'eau bouillante et remuez souvent pendant 10 à 15 minutes, jusqu'à transparence.
+3. Égouttez, rincez à l'eau froide et égouttez de nouveau.
+4. Répartissez les perles et le sirop dans des bols, posez une cuillerée de confiture au centre.
+5. Servez frais, le jour même.
+
+## Recette détaillée
+Pour la version chinoise, remplacez la moitié du sirop par du lait de coco.
+
+## Lexique
+- タピオカ tapioca
+- バラのジャム confiture de rose

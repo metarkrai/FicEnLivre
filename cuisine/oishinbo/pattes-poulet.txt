@@ -18,7 +18,7 @@ chapitre: 176
 pages: 
 episode: 
 image: t19-poulet-pattes-soupe.jpg
-planches: t19-poulet-pattes-soupe.jpg | Pattes de poulet en soupe : p.176 : p.176
+planches: t19-poulet-pattes-soupe.jpg | Pattes de poulet en soupe : p.176
 statut: à vérifier
 resume: Les pattes donnent au bouillon son corps et un goût franc de volaille.
 note_interne: recette non testée

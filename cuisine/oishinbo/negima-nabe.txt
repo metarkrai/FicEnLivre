@@ -1,0 +1,57 @@
+nom: Negima-nabe : marmite de thon et de poireau
+japonais: ねぎま鍋
+litteral: marmite « ciboule entre » (negi-ma)
+romaji: negima-nabe
+anglais: tuna and leek hot pot
+francais: 
+en_clair: thon et gros poireau japonais mijotés au shoyu et au saké, mangés brûlants
+autres_noms: 
+theme: 
+liens: dashi, donabe, nabe
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: marmite, hiver, Edo
+tome: 26
+chapitre: 241
+pages: p.119-134
+episode: 
+image: t26-marmite.jpg
+planches: t26-marmite.jpg | La marmite de thon et de poireau : p.130; t26-thon.jpg | Les chutes de thon suffisent : p.130; t26-poireau.jpg | Un poireau japonais épais : p.131; t26-bouchee.jpg | Le tronçon à tenir avec précaution : p.131
+statut: à vérifier
+resume: Un plat populaire d'Edo : le poireau est la vedette, le thon en chutes suffit.
+note_interne: Proportions recoupées sur deux recettes, non testées.
+sources: https://macaro-ni.jp/47091; https://delishkitchen.tv/recipes/166862499180708243
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Une histoire de rakugo (récit comique) met en scène un seigneur qui découvre ce plat des petites gens. On fait bouillir fort, sur la table, des tronçons de poireau japonais (negi) et des morceaux de thon, dans un bouillon au saké, au shoyu et au jus de gingembre. Il se mange brûlant.
+
+## Technique
+Le negi de Fukaya, gros comme 2 à 2,5 cm, est le meilleur : on prend la partie où le blanc devient vert. On peut choisir des morceaux de thon bon marché, assez gras.
+
+## À savoir
+Attention : quand on mord un tronçon, le cœur brûlant du poireau peut jaillir dans la bouche. Soufflez et croquez doucement. Faites cuire le thon à cœur.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 200 g de thon en morceaux de 3 cm
+- 3 gros poireaux fins ou 2 negi japonais
+- 500 ml de dashi
+- 2 cuillères à soupe de saké
+- 2 cuillères à soupe et demie de shoyu
+- 2 cuillères à soupe de mirin (vin de riz doux)
+- 1 cuillère à café de jus de gingembre
+
+### Étapes
+1. Lavez les poireaux et coupez-les en tronçons de 3 cm.
+2. Portez à ébullition le dashi, le saké, le mirin, le shoyu et le gingembre dans une marmite de table.
+3. Rangez les poireaux et faites-les cuire à gros bouillons jusqu'à ce qu'ils soient tendres.
+4. Ajoutez le thon et laissez-le cuire complètement.
+5. Servez aussitôt, très chaud.
+
+## Lexique
+- ねぎま negi (poireau) et maguro (thon)
+- 鍋 (なべ) marmite
+- 落語 (らくご) récit comique

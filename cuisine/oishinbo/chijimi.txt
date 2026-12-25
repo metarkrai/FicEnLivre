@@ -18,7 +18,7 @@ chapitre: 173
 pages: 
 episode: 
 image: t19-nira-coupe.jpg
-planches: t19-nira-coupe.jpg | Couper la ciboule chinoise à 3 cm : p.109 : p.109; t19-carotte-julienne.jpg | Tailler la carotte à la même taille : p.109 : p.109; t19-chijimi-pate.jpg | Mêler à la farine délayée : p.110 : p.110; t19-chijimi-etaler.jpg | Étaler finement : p.110 : p.110; t19-chijimi-retourner.jpg | Retourner : p.110 : p.110; t19-chijimi-galette.jpg | La galette cuite : p.111 : p.111; t19-chijimi-kimchi.jpg | Kimchi haché sur la galette chaude : p.111 : p.111
+planches: t19-nira-coupe.jpg | Couper la ciboule chinoise à 3 cm : p.109; t19-carotte-julienne.jpg | Tailler la carotte à la même taille : p.109; t19-chijimi-pate.jpg | Mêler à la farine délayée : p.110; t19-chijimi-etaler.jpg | Étaler finement : p.110; t19-chijimi-retourner.jpg | Retourner : p.110; t19-chijimi-galette.jpg | La galette cuite : p.111; t19-chijimi-kimchi.jpg | Kimchi haché sur la galette chaude : p.111
 statut: à vérifier
 resume: Une galette très fine de ciboule chinoise et de carotte, servie avec du kimchi haché.
 note_interne: quantités d’après les recettes publiées, non testée

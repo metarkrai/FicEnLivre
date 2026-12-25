@@ -1,0 +1,53 @@
+nom: Brochettes d'agneau haché dans le pain
+japonais: 羊肉のケバブ
+litteral: kebab de mouton
+romaji: yōniku no kebabu
+anglais: lamb kebab
+francais: kebab d'agneau
+en_clair: agneau haché épicé grillé en brochette, roulé dans un pain plat
+autres_noms: 
+theme: 
+liens: agneau-mouton
+pays: autres
+saveur: salé
+familles: viande
+type: plat
+etiquettes: grill, rouleau
+tome: 26
+chapitre: 242
+pages: p.151-152
+episode: 
+image: t26-brochettes.jpg
+planches: t26-brochettes.jpg | Brochettes d'agneau haché et pains : p.151; t26-pain.jpg | La brochette roulée dans le pain : p.152
+statut: à vérifier
+resume: De l'agneau haché assaisonné, grillé puis enveloppé dans un naan avec oignon et tomate.
+note_interne: Quantités reconstituées, non testées.
+sources: https://www.kitchensanctuary.com/?p=29095; https://recipetineats.com/turkish-lamb-kebab-koftas/; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les brochettes sont bonnes seules ; dans un pain plat avec de la tomate et de l'oignon, elles changent de dimension : le pain boit le jus et la graisse. L'assaisonnement montré : sel, poivre et coriandre.
+
+## Technique
+Pétrir longuement la viande salée pour qu'elle tienne sur la brochette, puis la garder au frais avant de la mouler.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 500 g d'agneau haché
+- 1 petit oignon râpé et pressé
+- 1 cuillère à café de sel
+- 2 cuillères à café de coriandre moulue
+- 1 cuillère à café de cumin, facultatif
+- poivre noir
+- 4 naans ou pains plats, 2 tomates, 1 oignon
+
+### Étapes
+1. Pétrissez la viande avec l'oignon, le sel et les épices pendant 3 minutes, jusqu'à ce qu'elle soit collante.
+2. Laissez reposer au frais 30 minutes.
+3. Moulez-la en boudins autour de brochettes plates, mains mouillées.
+4. Grillez en retournant jusqu'à cuisson complète (75 °C à cœur pendant 1 minute).
+5. Posez la brochette dans le pain chaud avec tomate et oignon, retirez la tige et roulez.
+
+## Lexique
+- 羊肉 (ようにく) viande de mouton
+- ケバブ kebab

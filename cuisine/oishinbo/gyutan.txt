@@ -18,7 +18,7 @@ chapitre: 172
 pages: 
 episode: 
 image: t19-gyutan-plateau.jpg
-planches: t19-gyutan-plateau.jpg | Tranches de langue et petit gril : p.86 : p.86; t19-gyutan-oignon.jpg | Oignon haché et piment : p.88 : p.88; t19-gyutan-gril.jpg | Un seul côté sur la braise : p.88 : p.88; t19-gyutan-garniture.jpg | Garnir puis rouler : p.89 : p.89
+planches: t19-gyutan-plateau.jpg | Tranches de langue et petit gril : p.86; t19-gyutan-oignon.jpg | Oignon haché et piment : p.88; t19-gyutan-gril.jpg | Un seul côté sur la braise : p.88; t19-gyutan-garniture.jpg | Garnir puis rouler : p.89
 statut: à vérifier
 resume: Langue de bœuf grillée d’un seul côté, garnie d’oignon haché pimenté et roulée.
 note_interne: le manga grille un seul côté ; la fiche ajoute la cuisson des deux côtés par prudence

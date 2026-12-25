@@ -1,0 +1,54 @@
+nom: Dagashi : les friandises populaires
+japonais: 駄菓子
+litteral: bonbons sans valeur
+romaji: dagashi
+anglais: old-style Japanese penny sweets
+francais: 
+en_clair: petites sucreries bon marché de l'enfance : karintō, gokabō, mameita, sucre soufflé
+autres_noms: 
+theme: wagashi
+liens: karinto-blanc, wagashi
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: plat
+etiquettes: friandise, Sendai
+tome: 26
+chapitre: 239
+pages: p.88-96
+episode: 
+image: t26-corbeille.jpg
+planches: t26-corbeille.jpg | Une corbeille de douceurs populaires de Sendai : p.92; t26-karinto.jpg | Karintō : p.92; t26-gokabo.jpg | Gokabō : p.92; t26-mameita.jpg | Mameita : p.92; t26-sarashi.jpg | Sarashi-ame, bonbons de sucre étiré : p.93; t26-karumera.jpg | Karumera, sucre soufflé : p.93; t26-assiette.jpg | Un plateau de dagashi avec le thé : p.96
+statut: à vérifier
+resume: Des douceurs modestes, avec le thé : karintō, gokabō, mameita, sarashi-ame, karumera.
+note_interne: Karumera : recette recoupée, non testée.
+sources: https://delishkitchen.tv/recipes/210198153117303087; https://kdc.csj.jp/media/store/newsletter34_try.pdf
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Face aux pâtisseries raffinées, un plateau de friandises de campagne ramène à l'enfance. Celles de Sendai sont rassemblées par une vieille boutique qui est allée en chercher la recette dans tout le Japon.
+
+## À savoir
+- karintō : bâtonnets de pâte frite enrobés de sucre ;
+- gokabō : rouleau de riz soufflé au sirop, roulé dans la farine de soja grillé ;
+- mameita : plaquette de haricots ou cacahuètes pris dans du sucre ;
+- sarashi-ame : bonbon de sucre étiré, blanc ;
+- karumera : sucre soufflé à la levure chimique ou au bicarbonate.
+
+## Recette simple
+### Ingrédients (karumera, 1 pièce)
+- 2 cuillères à soupe de sucre cristallisé roux
+- 1 cuillère à soupe d'eau
+- 1 pincée de bicarbonate alimentaire
+
+### Étapes
+1. Mettez le sucre et l'eau dans une louche épaisse ou une petite casserole réservée à cet usage.
+2. Chauffez à feu doux sans remuer jusqu'à 125 °C (thermomètre à sucre).
+3. Retirez du feu, attendez environ 20 secondes que les bulles se calment.
+4. Ajoutez le bicarbonate et remuez vivement avec un petit bâton : le sucre gonfle.
+5. Cessez de remuer, laissez durcir, puis démoulez en réchauffant à peine le fond. Attention aux brûlures : le sucre dépasse 100 °C.
+
+## Lexique
+- 駄菓子 (だがし) friandises populaires
+- 五家宝 (ごかぼう) gokabō
+- 豆板 (まめいた) mameita

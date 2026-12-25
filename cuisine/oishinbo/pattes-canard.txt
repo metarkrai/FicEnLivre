@@ -18,7 +18,7 @@ chapitre: 176
 pages: 
 episode: 
 image: t19-canard-pattes.jpg
-planches: t19-canard-pattes.jpg | Pattes de canard désossées, servies froides : p.175 : p.175; t19-canard-vapeur.jpg | Fenouil, soja et vin de Shaoxing, à la vapeur : p.175 : p.175
+planches: t19-canard-pattes.jpg | Pattes de canard désossées, servies froides : p.175; t19-canard-vapeur.jpg | Fenouil, soja et vin de Shaoxing, à la vapeur : p.175
 statut: à vérifier
 resume: Les pattes palmées du canard, désossées, parfumées au fenouil, à la sauce soja et au vin de riz chinois, puis servies froides.
 note_interne: durées reconstituées, non testées

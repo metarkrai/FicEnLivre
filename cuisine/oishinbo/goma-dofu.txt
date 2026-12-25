@@ -7,22 +7,47 @@ francais:
 en_clair: flan de sésame, sans soja
 autres_noms: 
 theme: tofu
-liens: 
+liens: shojin
 pays: Japon
 saveur: salé
 familles: sésame
 type: plat
 etiquettes: 
 tome: 26, 50
-chapitre: 
+chapitre: 238
 episode: 
-image: 
+image: t26-griller.jpg
 statut: à vérifier
 sources: 
 resume: Flan de sésame, sans soja.
+
+planches: t26-griller.jpg | Griller le sésame blanc sans le brûler : p.63; t26-piler.jpg | Piler au mortier jusqu'à ce que l'huile perle : p.63; t26-presser.jpg | Malaxer dans l'eau, le sésame enveloppé d'un linge : p.63; t26-remuer.jpg | Cuire avec le kuzu en remuant sans arrêt : p.63; t26-mouler.jpg | Verser dans le moule et refroidir : p.63; t26-servir.jpg | Arroser d'un bouillon de kombu : p.64
 
 ## L'essentiel
 Malgré son nom, pas de lait de soja : pâte de sésame et fécule de kuzu.
 
 ## Technique
 Remuer longuement sur le feu jusqu'à une pâte lisse et élastique, puis mouler.
+
+## Le tofu de sésame du temple (tome 26)
+Au petit déjeuner d'un temple, servi avec une bouillie de riz et des légumes saumurés. Le sésame blanc est grillé à la main sans brûler, pilé au mortier jusqu'à ce que l'huile perle, enveloppé dans un linge et malaxé dans l'eau : on jette les peaux et on garde le lait. On le cuit avec du kuzu de Yoshino (fécule de racine) et du sel jusqu'à voir le fond de la marmite, on moule, on refroidit 1 à 2 heures. On l'arrose d'un bouillon de kombu seul, sans poisson (cuisine des temples). La pâte toute faite ou le robot laissent de l'amertume.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 60 g de pâte de sésame blanc (neri-goma)
+- 40 g de fécule de kuzu
+- 400 ml d'eau
+- 1 pincée de sel
+- 100 ml de bouillon de kombu
+- 1 cuillère à café de shoyu
+
+### Étapes
+1. Délayez le kuzu dans l'eau et filtrez, puis incorporez la pâte de sésame et le sel.
+2. Chauffez à feu moyen en remuant jusqu'à ce que la masse prenne.
+3. Baissez et remuez vigoureusement 15 à 20 minutes, jusqu'à ce qu'elle soit lisse et élastique.
+4. Versez dans un moule mouillé et refroidissez au réfrigérateur 1 à 2 heures.
+5. Coupez en cubes, arrosez de bouillon assaisonné et mangez le jour même.
+
+## Lexique
+- 胡麻豆腐 (ごまどうふ) tofu de sésame
+- 葛 (くず) kuzu

@@ -1,0 +1,55 @@
+nom: Age-onigiri au bouillon de bonite
+japonais: 揚げおにぎり
+litteral: boulette de riz frite
+romaji: age-onigiri
+anglais: deep-fried rice ball in broth
+francais: 
+en_clair: boulette à l'umeboshi frite puis servie dans un dashi bien corsé
+autres_noms: 
+theme: riz
+liens: onigiri, yaki-onigiri, umeboshi, katsuobushi, dashi
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: friture
+tome: 26
+chapitre: 243
+pages: p.178-179
+episode: 
+image: t26-bol.jpg
+planches: t26-friture.jpg | Frire les boulettes : p.178; t26-verser.jpg | Verser le bouillon : p.179; t26-bol.jpg | La boulette frite dans le bouillon : p.179; t26-ecraser.jpg | La défaire avant de manger : p.179
+statut: à vérifier
+resume: La boulette frite, plongée dans un dashi riche en bonite, se défait à la baguette.
+note_interne: Proportions reconstituées, non testées.
+sources: https://macaro-ni.jp/53384; https://delishkitchen.tv/recipes/226574807246831885
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+C'est le sommet d'un repas préparé par un cuisinier amateur pour apaiser un collectionneur. On frit la boulette, on la met dans un bol avec une feuille de shiso et un bouillon fort en katsuobushi (bonite séchée), puis on l'écrase : le riz croustillant s'imbibe et l'[[umeboshi]] parfume le tout.
+
+## Technique
+Frire des boulettes bien serrées et sèches en surface, pour qu'elles ne s'ouvrent pas et n'éclaboussent pas.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 300 g de riz japonais cuit
+- 2 umeboshi dénoyautées (prunes salées)
+- 400 ml d'eau et 10 g de katsuobushi
+- 2 cuillères à café de shoyu clair
+- 2 feuilles de shiso (ou un peu de ciboulette)
+- huile de friture
+
+### Étapes
+1. Façonnez deux boulettes serrées autour des umeboshi, laissez sécher 10 minutes à l'air.
+2. Portez l'eau à ébullition, ajoutez la bonite hors du feu, attendez 2 minutes, filtrez et salez au shoyu.
+3. Faites frire les boulettes à 170 °C jusqu'à ce qu'elles soient dorées.
+4. Posez une boulette par bol avec le shiso et versez le bouillon très chaud.
+5. Défaites la boulette avant de manger.
+
+## À savoir
+Une boulette humide fait éclabousser l'huile : ne remplissez la casserole qu'au tiers.
+
+## Lexique
+- 揚げ (あげ) frit
+- 紫蘇 (しそ) shiso

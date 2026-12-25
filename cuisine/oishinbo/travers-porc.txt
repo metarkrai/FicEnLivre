@@ -18,7 +18,7 @@ chapitre: 135, 169
 pages: 
 episode: 
 image: t15-travers-plateau.jpg
-planches: t15-travers-couverture.jpg | Travers de porc entiers sur le gril : couverture; t15-travers-plateau.jpg | Un carré de côtes entier : p.90; t15-travers-barbecue.jpg | Le foyer en briques : p.91; t15-travers-decoupe.jpg | Découper entre les os : p.91; t19-ribs-gril.jpg | Travers de porc sur le gril : p.22 : p.22; t19-ribs-sauces.jpg | Chacun complète la sauce à son goût : p.22 : p.22
+planches: t15-travers-couverture.jpg | Travers de porc entiers sur le gril : couverture; t15-travers-plateau.jpg | Un carré de côtes entier : p.90; t15-travers-barbecue.jpg | Le foyer en briques : p.91; t15-travers-decoupe.jpg | Découper entre les os : p.91; t19-ribs-gril.jpg | Travers de porc sur le gril : p.22; t19-ribs-sauces.jpg | Chacun complète la sauce à son goût : p.22
 statut: à vérifier
 resume: La pièce entière, côtes comprises, cuite doucement : la viande contre l’os est la meilleure.
 note_interne: 

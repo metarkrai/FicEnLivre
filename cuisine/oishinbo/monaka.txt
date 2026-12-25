@@ -14,15 +14,32 @@ familles: confiserie
 type: plat
 etiquettes: 
 tome: 26
-chapitre: 
+chapitre: 239
 episode: 
-image: 
+image: t26-plateau.jpg
 statut: à vérifier
 sources: 
 resume: Garniture entre deux gaufrettes de riz.
 
+planches: t26-plateau.jpg | Les monaka présentés sur un plateau : p.82; t26-muscat.jpg | Muscat au sauternes dans la coque de monaka : p.83
+
 ## L'essentiel
 Fines coques de mochi cuit, croustillantes, garnies d'[[anko]].
+
+## Le monaka au muscat (tome 26)
+Dans le duel des sucreries, la coque croustillante reçoit des grains de muscat trempés dans du sauternes (vin blanc doux). On garnit 5 minutes avant de manger pour que la coque reste craquante.
+
+## Recette simple
+### Ingrédients (pour 4 pièces)
+- 4 paires de coques à monaka (épiceries japonaises ou pâtissières)
+- 8 à 12 gros grains de muscat sans pépins
+- 100 ml de sauternes (alcool : pas pour les enfants ; jus de raisin blanc sinon)
+
+### Étapes
+1. Pelez les grains de muscat et couvrez-les de vin.
+2. Laissez-les macérer au réfrigérateur 2 heures.
+3. Égouttez et séchez soigneusement les grains sur du papier.
+4. Cinq minutes avant de servir, garnissez les coques et refermez-les.
 
 ## Technique
 Garnir au dernier moment pour garder le croquant.

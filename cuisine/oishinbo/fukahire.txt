@@ -1,0 +1,42 @@
+nom: Aileron de requin (fukahire)
+japonais: フカヒレ
+litteral: nageoire de requin
+romaji: fukahire
+anglais: shark fin
+francais: aileron de requin
+en_clair: ingrédient séché chinois, sans goût propre, apprécié pour sa texture
+autres_noms: 
+theme: chine
+liens: dashi
+pays: Chine
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: Chine, insolite
+tome: 26
+chapitre: 237
+pages: p.37-43
+episode: 
+image: t26-sugatani.jpg
+planches: t26-sugatani.jpg | Aileron braisé entier : p.39; t26-sec.jpg | L'aileron séché : p.42; t26-cuisson.jpg | Cuisson avec alcool de riz, poireau et gingembre : p.43; t26-bain.jpg | Remise à l'eau pour enlever toute odeur : p.43; t26-soupe.jpg | Servi dans un bouillon clair : p.41
+statut: à vérifier
+resume: Séché puis longuement réhydraté, l'aileron n'a ni goût ni odeur : il prend ceux du bouillon.
+note_interne: Pas de recette volontairement. Allégations nutritionnelles du manga non reprises comme faits.
+sources: https://citizens-initiative.europa.eu/stop-finning-stop-trade_fr; https://fr.euronews.com/2026/07/13/bruxelles-envisage-une-interdiction-totale-du-commerce-dailerons-de-requin-en-recul-dans-l
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Dans le manga, une femme enceinte que toutes les odeurs écœurent peut manger un aileron débarrassé de toute odeur et parfumé au bouillon clair. Il n'apporte que sa texture : des fils translucides qui glissent et croquent légèrement.
+
+## Technique
+Pour le plat entier braisé, l'aileron séché est mijoté longtemps à feu doux, débarrassé de sa peau, rincé à l'eau et de nouveau mijoté, sur 3 jours ou plus. Pour enlever toute odeur, on le cuit avec du vin de Shaoxing ou du saké, du poireau et du gingembre, puis on le remet dans l'eau claire. Il reste une chair neutre qu'on laisse s'imprégner d'un bouillon clair (sumashi-jiru).
+
+## À savoir
+Aucune recette n'est donnée ici : la pêche à l'aileron menace de nombreux requins. Certaines espèces sont protégées par la convention CITES et l'Union européenne impose de débarquer les requins avec leurs nageoires attachées. Les vertus « fortifiantes » que le récit lui attribue sont à prendre comme une opinion des personnages.
+
+Le même principe (un bouillon clair et une texture glissante) s'obtient avec des vermicelles de haricot mungo (harusame).
+
+## Lexique
+- フカヒレ aileron de requin
+- すまし汁 (すましじる) bouillon clair
+- 姿煮 (すがたに) braisé entier

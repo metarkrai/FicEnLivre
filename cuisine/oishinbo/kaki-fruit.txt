@@ -1,0 +1,44 @@
+nom: Kaki (le fruit)
+japonais: 柿
+litteral: kaki, plaqueminier du Japon
+romaji: kaki
+anglais: persimmon
+francais: kaki, plaquemine
+en_clair: fruit d'automne doux ou astringent, frais ou séché
+autres_noms: 
+theme: 
+liens: jiro-hoshigaki, kaki-yokan, kaki-no-ha-cha
+pays: Japon, Chine
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: fruit, automne, séchage
+tome: 26
+chapitre: 240
+pages: p.103-112
+episode: 
+image: t26-varietes.jpg
+planches: t26-varietes.jpg | Quelques variétés de kaki : p.105; t26-koro.jpg | Kakis séchés koro-gaki : p.105; t26-taru.jpg | Kaki désastringé au tonneau : p.110; t26-tonneau.jpg | Le tonneau qui a contenu de l'alcool : p.110
+statut: à vérifier
+resume: Originaire de Chine, le kaki compte au Japon une foule de variétés, douces ou astringentes.
+note_interne: Méthode maison à l'alcool d'après la préfecture de Wakayama ; non testée.
+sources: https://www.pref.wakayama.lg.jp/prefg/130300/20/21/kakou/index.html
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Venu de Chine à l'époque de Heian, le kaki a été tant sélectionné au Japon qu'il existe une multitude de variétés. Le manga en nomme plusieurs : Dōjō-hachiya (à sécher), Zenjimaru, Hiratane, Fuyū, Fude (en forme de pinceau) et Jirō.
+
+## Technique
+On distingue les kakis doux, qu'on croque mûrs, des kakis astringents, immangeables crus. L'astringence disparaît par séchage ou par un traitement à l'alcool : les fruits passent quelques jours dans un tonneau qui a contenu du shōchū ou du saké (taru-gaki). Le séchage donne les [[jiro-hoshigaki|kakis séchés]] ou les koro-gaki, ridés et de longue garde.
+
+## À savoir
+Autrefois, sa douceur en faisait la référence du sucré. Pour désastringer à la maison, on trempe le pédoncule dans un alcool fort, puis on enferme les fruits dans un sac fermé pendant 4 à 5 jours à température ambiante, jusqu'à disparition de l'âpreté.
+
+## Repères
+Le kaki fait aussi un dessert : voir [[kaki-yokan]]. Ses feuilles servent à préparer une [[kaki-no-ha-cha|infusion]].
+
+## Lexique
+- 渋柿 (しぶがき) kaki astringent
+- 甘柿 (あまがき) kaki doux
+- 樽柿 (たるがき) kaki désastringé au tonneau
+- ころ柿 (ころがき) kaki séché roulé

@@ -7,17 +7,17 @@ francais: boulette de riz
 en_clair: riz façonné à la main, nature ou garni
 autres_noms: 
 theme: riz
-liens: umeboshi
+liens: umeboshi, yaki-onigiri, age-onigiri
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
 tome: 1, 21, 26, 82, 23
-chapitre: 3, 195, 210
+chapitre: 3, 195, 210, 243
 episode: 9
 image: t01-onigiri.jpg
-planches: ds-044-large.jpg |; ds-etape-0571.jpg | Mouler l'onigiri et le frire; ds-etape-0572.jpg | Verser le dashi et servir; t21-onigiri.jpg | Onigiri sur feuille de bambou : p.170; t23-onigiri-bambou.jpg | Onigiri à l'umeboshi sur feuille de bambou : p.47; t23-onigiri-geant.jpg | Onigiri géant : p.60
+planches: ds-044-large.jpg |; ds-etape-0571.jpg | Mouler l'onigiri et le frire; ds-etape-0572.jpg | Verser le dashi et servir; t21-onigiri.jpg | Onigiri sur feuille de bambou : p.170; t23-onigiri-bambou.jpg | Onigiri à l'umeboshi sur feuille de bambou : p.47; t23-onigiri-geant.jpg | Onigiri géant : p.60; t26-faconner.jpg | Former la boulette avec le riz chaud : p.176; t26-umeboshi.jpg | L'umeboshi au centre : p.176; t26-sake.jpg | Onigiri et saké frais : p.177
 statut: à vérifier
 sources: 
 resume: Riz façonné à la main, nature ou garni.
@@ -39,6 +39,9 @@ Après un long dîner français, le plat qui fait mouche est le plus simple : de
 ## Au tome 23
 Un enfant ne supporte pas l'umeboshi du commerce mais dévore les onigiri garnis de prunes faites maison. Le manga montre l'onigiri sur une feuille de bambou, entouré d'une bande de nori, et un onigiri géant.
 
+## Au tome 26
+Pour calmer un collectionneur furieux, un cuisinier amateur façonne devant lui des boulettes à l'umeboshi, à boire avec du saké frais, puis des [[yaki-onigiri|boulettes grillées au miso]] et des [[age-onigiri|boulettes frites au bouillon]].
+
 ## Versions du jeu DS
 Le jeu propose notamment : onigiri farci de tsukudani de kombu et enveloppé de tororo kombu juste avant de manger ; riz au chirimen-jako et baies de sansho enveloppé de takana salé ; onigiri frit à l'umeboshi (180 °C) servi dans un dashi léger ; farce de sésame noir broyé, noix concassées et miel, saupoudrée de kinako ; onigiri au tsukudani de nori ou au poulet frit (cuisse marinée dans shoyu, ail et gingembre, 15 min) saupoudré de yukari.
 
@@ -52,7 +55,7 @@ Le jeu propose notamment : onigiri farci de tsukudani de kombu et enveloppé de 
 - mitsuba : selon le goût
 - riz cuit : 200 g
 
-Selon le jeu DS, la recette vient du tome 68, histoire n°7 du tome, « 猿蟹合戦 ». Un collectionneur furieux est invité pour être apaisé par un repas, après une histoire de statue de singe.
+La recette vient du tome 26, histoire « 猿蟹合戦 » (le singe et le crabe). Un collectionneur furieux est invité pour être apaisé par un repas, après une histoire de statue de singe.
 
 ## Conseil
 Un [[dashi|dashi]] riche en bonite donne du corps. Les grains de riz frits, imbibés de bouillon, ont une texture curieuse : les écraser avant de manger.

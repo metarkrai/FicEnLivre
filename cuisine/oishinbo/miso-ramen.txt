@@ -18,7 +18,7 @@ chapitre: 170
 pages: 
 episode: 
 image: t19-katsuobushi-rabot.jpg
-planches: t19-katsuobushi-rabot.jpg | Râper la bonite pour le bouillon : p.41 : p.41; t19-niku-miso-ail.jpg | Porc haché et légumes au sésame : p.41 : p.41; t19-niku-miso.jpg | Ajouter le miso délayé : p.41 : p.41; t19-ramen-bouillon.jpg | Verser le bouillon de bonite : p.42 : p.42; t19-ramen-negi.jpg | Poireau haché à volonté : p.42 : p.42; t19-ramen-bol.jpg | Le rāmen au poisson grillé séché : p.44 : p.44
+planches: t19-katsuobushi-rabot.jpg | Râper la bonite pour le bouillon : p.41; t19-niku-miso-ail.jpg | Porc haché et légumes au sésame : p.41; t19-niku-miso.jpg | Ajouter le miso délayé : p.41; t19-ramen-bouillon.jpg | Verser le bouillon de bonite : p.42; t19-ramen-negi.jpg | Poireau haché à volonté : p.42; t19-ramen-bol.jpg | Le rāmen au poisson grillé séché : p.44
 statut: à vérifier
 resume: Un rāmen rapide : bouillon de bonite léger, porc haché au miso foncé et beaucoup de poireau.
 note_interne: quantités reconstruites

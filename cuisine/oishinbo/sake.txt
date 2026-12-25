@@ -19,7 +19,7 @@ episode:
 image: t19-sake-eau-bols.jpg
 statut: à vérifier
 sources: 
-planches: t19-sake-eau-bols.jpg | Trois eaux à reconnaître pour un saké : p.65 : p.65
+planches: t19-sake-eau-bols.jpg | Trois eaux à reconnaître pour un saké : p.65
 resume: Boisson fermentée de riz.
 
 ## L'essentiel

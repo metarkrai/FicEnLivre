@@ -1,0 +1,54 @@
+nom: Bulgogi
+japonais: プルコギ (불고기)
+litteral: viande de feu
+romaji: purukogi
+anglais: bulgogi
+francais: bœuf mariné à la coréenne
+en_clair: fines tranches de bœuf marinées, grillées et enveloppées dans la laitue
+autres_noms: 
+theme: coree
+liens: coree
+pays: Corée
+saveur: salé, sucré
+familles: viande
+type: plat
+etiquettes: grill, marinade
+tome: 26
+chapitre: 242
+pages: p.153
+episode: 
+image: t26-plaque.jpg
+planches: t26-plaque.jpg | La viande sur la plaque bombée : p.153; t26-wrap.jpg | Dans la feuille avec ail et gochujang : p.153
+statut: à vérifier
+resume: Du bœuf fin mariné, grillé sur une plaque bombée et mangé dans une feuille de laitue avec ail et gochujang.
+note_interne: Quantités recoupées sur deux recettes, non testées.
+sources: https://www.maangchi.com/recipe/bulgogi; https://www.sbs.com.au/food/recipes/food-safaris-bulgogi
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le bulgogi cuit sur une plaque en dôme : le jus coule dans la gouttière. On pose la viande sur une feuille de salade (chisha, laitue coréenne), on ajoute de l'ail et de la pâte de piment (gochujang) et on roule.
+
+## Technique
+Tranches très fines, à contre-fil : la viande marine vite et cuit en un instant. La poire asiatique de la marinade adoucit et attendrit.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 600 g de bœuf en tranches très fines
+- 120 ml de sauce soja
+- 2 cuillères à soupe de sucre
+- 1 cuillère à soupe d'ail haché
+- 1 poire asiatique (nashi) râpée
+- 2 cuillères à soupe d'huile de sésame
+- 1 oignon émincé
+- laitue, ail en lamelles, gochujang (pâte de piment coréenne)
+
+### Étapes
+1. Mélangez soja, sucre, ail, poire et huile de sésame, puis ajoutez le bœuf et l'oignon.
+2. Laissez mariner 30 minutes au réfrigérateur.
+3. Chauffez fort une plaque ou une grande poêle.
+4. Saisissez la viande en petites quantités jusqu'à ce qu'elle soit cuite, sans la remettre dans la marinade crue.
+5. Servez avec les feuilles, l'ail et la pâte de piment pour faire des bouchées.
+
+## Lexique
+- 불고기 bulgogi
+- 고추장 gochujang

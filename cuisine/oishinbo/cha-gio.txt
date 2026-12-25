@@ -13,12 +13,12 @@ saveur: salé
 familles: viande, poisson
 type: plat
 etiquettes: friture
-tome: 19
-chapitre: 177
+tome: 19, 26
+chapitre: 177, 242
 pages: 
 episode: 
 image: t19-nems-plat.jpg
-planches: t19-nems-plat.jpg | Nems, herbes et sauce : p.196 : p.196; t19-nems-friture.jpg | Crevette, porc et légumes, puis friture : p.197 : p.197; t19-nems-menthe.jpg | La menthe avant de rouler : p.198 : p.198; t19-nems-tremper.jpg | Tremper dans le nuoc-mâm : p.198 : p.198
+planches: t19-nems-plat.jpg | Nems, herbes et sauce : p.196; t19-nems-friture.jpg | Crevette, porc et légumes, puis friture : p.197; t19-nems-menthe.jpg | La menthe avant de rouler : p.198; t19-nems-tremper.jpg | Tremper dans le nuoc-mâm : p.198; t26-plat.jpg | Les nems et leur montagne de feuilles : p.154; t26-feuille.jpg | Un nem sur sa feuille de laitue : p.155; t26-sauce.jpg | La sauce au nuoc-mâm : p.155
 statut: à vérifier
 resume: Petits rouleaux de galette de riz frits, roulés dans la laitue avec coriandre et menthe, puis trempés.
 note_interne: proportions reconstituées, non testées
@@ -30,6 +30,9 @@ Pour se faire pardonner, un personnage offre un pied de menthe à un cuisinier v
 
 ## Technique
 La farce : crevettes fraîches et porc bien hachés, cacahuètes, pousses de soja, ciboule chinoise. On pose le nem chaud sur une feuille de laitue, on ajoute coriandre et menthe, on roule et on trempe dans la sauce : [[nuoc-mam]] allongé de citron vert, vinaigre, sucre, ail et piment.
+
+## Au tome 26
+Au dîner « envelopper le monde », les nems sont farcis de porc haché et de pâte de crevette, dans une galette de farine de blé. On les roule dans une feuille de laitue avec menthe, coriandre et dokudami (houttuynia, herbe au parfum marqué), puis on les trempe dans une sauce au [[nuoc-mam]] allongé d'eau, de citron, de sucre et de piment.
 
 ## Recette simple
 ### Ingrédients

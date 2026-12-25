@@ -1,0 +1,51 @@
+nom: Yaki-onigiri au miso
+japonais: 焼きおにぎり
+litteral: boulette de riz grillée
+romaji: yaki-onigiri
+anglais: grilled rice ball
+francais: boulette de riz grillée
+en_clair: boulette de riz enduite de miso, grillée, avec du daikon au miso au centre
+autres_noms: 
+theme: riz
+liens: onigiri, age-onigiri
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: grill
+tome: 26
+chapitre: 243
+pages: p.178
+episode: 
+image: t26-grill.jpg
+planches: t26-grill.jpg | Les boulettes au miso sur le gril : p.178; t26-coeur.jpg | Au cœur : du daikon au miso : p.178
+statut: à vérifier
+resume: Une boulette de riz au miso grillée sur les braises, qui cache des bâtonnets de daikon mariné.
+note_interne: Proportions reconstituées, non testées.
+sources: https://delishkitchen.tv/recipes/226574807246831885
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Après les onigiri nature à l'umeboshi vient la version grillée : une croûte de miso parfumée et, au cœur, la surprise croquante d'un daikon (radis blanc) mariné au miso et taillé en filaments.
+
+## Technique
+Serrer la boulette un peu plus que d'habitude, la sécher sur le gril avant de l'enduire : le miso brûle vite.
+
+## Recette simple
+### Ingrédients (pour 4 boulettes)
+- 400 g de riz japonais cuit, chaud
+- 40 g de daikon au miso (misozuke) ou de radis mariné japonais
+- 2 cuillères à soupe de miso
+- 1 cuillère à soupe de mirin
+- 1 cuillère à café d'huile
+
+### Étapes
+1. Taillez le daikon en fins bâtonnets.
+2. Mains mouillées et salées, enfermez-en une pincée dans chaque boule de riz et façonnez un disque épais.
+3. Faites sécher les boulettes sur un gril huilé ou à la poêle, 5 minutes par face.
+4. Mélangez miso et mirin, étalez une fine couche sur chaque face.
+5. Grillez encore 1 minute par face, jusqu'à ce que le miso embaume, sans le noircir.
+
+## Lexique
+- 焼きおにぎり (やきおにぎり) boulette grillée
+- 味噌漬け (みそづけ) marinade au miso

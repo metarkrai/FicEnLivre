@@ -1,0 +1,51 @@
+nom: Infusion de feuilles de kaki
+japonais: 柿の葉茶
+litteral: thé de feuilles de kaki
+romaji: kaki no ha-cha
+anglais: persimmon leaf tea
+francais: tisane de feuilles de plaqueminier
+en_clair: infusion douce faite de jeunes feuilles de kaki passées à la vapeur et séchées
+autres_noms: 
+theme: the
+liens: kaki-fruit, the
+pays: Japon
+saveur: 
+familles: fruit
+type: plat
+etiquettes: infusion, séchage
+tome: 26
+chapitre: 243
+pages: p.175
+episode: 
+image: t26-kakinoha.jpg
+planches: t26-kakinoha.jpg | Infusion de feuilles de kaki et crackers kaki-no-tane : p.175
+statut: à vérifier
+resume: Servie avec des crackers kaki-no-tane pour ouvrir un repas placé sous le signe du singe et du kaki.
+note_interne: Méthode recoupée, non testée.
+sources: https://delishkitchen.tv/recipes/476509289301673089; https://www1.pref.shimane.lg.jp/industry/norin/gijutsu/nougyo_tech/kenyui/kenkyu_seika/tokimeki/355.data/355.pdf
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le cuisinier compose tout son menu sur le conte « le singe et le crabe » : infusion de feuilles de kaki et crackers en forme de graines de kaki (kaki-no-tane) pour commencer, puis des boulettes de riz.
+
+## Technique
+La vapeur, avant le séchage, aide à conserver la vitamine C de la feuille.
+
+## Recette simple
+### Ingrédients
+- 100 g de feuilles de kaki non traitées, cueillies de juin à août
+- 1 litre d'eau par poignée de feuilles sèches (environ 5 g)
+
+### Étapes
+1. Lavez les feuilles et laissez-les sécher à l'ombre 2 à 3 jours.
+2. Retirez la nervure centrale et coupez les feuilles en lanières.
+3. Passez-les à la vapeur 2 minutes environ.
+4. Étalez et séchez complètement à l'ombre, puis gardez en boîte hermétique.
+5. Infusez 5 minutes dans l'eau chaude.
+
+## À savoir
+N'utilisez que des feuilles d'un plaqueminier non traité, sans taches ni moisissures.
+
+## Lexique
+- 柿の葉 (かきのは) feuille de kaki
+- 柿の種 (かきのたね) crackers « graines de kaki »

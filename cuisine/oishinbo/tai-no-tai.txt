@@ -1,0 +1,41 @@
+nom: Tai-no-tai : l'os « daurade » de la daurade
+japonais: 鯛の鯛
+litteral: la daurade de la daurade
+romaji: tai no tai
+anglais: the sea bream inside the sea bream
+francais: 
+en_clair: petit os de la nageoire qui a la forme d'un poisson
+autres_noms: 
+theme: 
+liens: tai-joues
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+etiquettes: daurade, porte-bonheur
+tome: 26
+chapitre: 236
+pages: p.22-24
+episode: 
+image: t26-os.jpg
+planches: t26-nageoire.jpg | La chair de la nageoire pectorale : p.22; t26-os.jpg | L'os « daurade dans la daurade » : p.22; t26-porte.jpg | L'os porte-bonheur : p.24
+statut: à vérifier
+resume: Un petit os de la ceinture pectorale, en forme de daurade avec son œil, gardé comme porte-bonheur.
+note_interne: 
+sources: 
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Quand on a fini de manger proprement la nageoire pectorale d'une daurade, il reste un os plat percé d'un trou : il ressemble à un petit poisson avec son œil. Chaque daurade en a deux, un par côté.
+
+## Technique
+1. Détachez la nageoire pectorale de la tête ou du collier cuit.
+2. Mangez toute la chair autour : c'est un muscle très savoureux, aussi bon que la joue.
+3. Nettoyez l'os plat du bout des baguettes, rincez-le et laissez-le sécher.
+
+## Repères
+« Tai » évoque « medetai » (heureux) : deux « tai » l'un dans l'autre portent donc doublement chance. On le garde comme amulette.
+
+## Lexique
+- 鯛 (たい) daurade
+- 胸びれ (むなびれ) nageoire pectorale

@@ -2,7 +2,7 @@ nom: Onigiri
 en_clair: hand-shaped rice, plain or filled
 resume: Hand-shaped rice, plain or filled.
 litteral: pressed in the hand
-legendes:  | Shaping the onigiri and frying it | Pouring the dashi and serving | Onigiri on a bamboo leaf | Umeboshi onigiri on a bamboo leaf | Giant onigiri
+legendes:  | Shaping the onigiri and frying it | Pouring the dashi and serving | Onigiri on a bamboo leaf | Umeboshi onigiri on a bamboo leaf | Giant onigiri | Shaping the ball with hot rice | Umeboshi in the middle | Onigiri and chilled sake
 ## The essentials
 With salt, umeboshi, grilled with shoyu or miso.
 
@@ -17,6 +17,9 @@ After a long French dinner, the dish that hits home is the simplest one: plain r
 ## In volume 23
 A child cannot stand shop umeboshi but devours onigiri filled with home-made plums. The manga shows the onigiri on a bamboo leaf, wrapped in a band of nori, and a giant onigiri.
 
+## In volume 26
+To calm a furious collector, an amateur cook shapes umeboshi rice balls before him, to go with cold sake, then [[yaki-onigiri|miso-grilled balls]] and [[age-onigiri|fried balls in broth]].
+
 ## DS game versions
 The game offers among others: onigiri filled with kombu tsukudani and wrapped in tororo kombu just before eating; rice with chirimen-jako and sansho berries wrapped in salted takana; onigiri with umeboshi, fried (180 °C) and served in a light dashi; filling of ground black sesame, crushed walnuts and honey, dusted with kinako; onigiri with nori tsukudani or fried chicken (leg marinated 15 min in shoyu, garlic and ginger) sprinkled with yukari.
 ## The DS game version (recipe no. 44)
@@ -29,7 +32,7 @@ The game offers among others: onigiri filled with kombu tsukudani and wrapped in
 - mitsuba: to taste
 - cooked rice: 200 g
 
-According to the DS game, the recipe comes from volume 68, the 7th story of the volume, "猿蟹合戦". A furious collector is invited to be calmed by a meal, after an affair involving a monkey statue.
+The recipe comes from volume 26, story “猿蟹合戦” (the monkey and the crab). A furious collector is invited to be calmed by a meal, after an affair involving a monkey statue.
 ## Tip
 A [[dashi|dashi]] rich in bonito gives body. The fried grains of rice, soaked in stock, have a curious texture: crush them before eating.
 ## Glossary

@@ -1,0 +1,60 @@
+nom: Joues de daurade
+japonais: 鯛の頬肉
+litteral: chair des joues de la daurade
+romaji: tai no hohoniku
+anglais: sea bream cheeks
+francais: joues de daurade
+en_clair: le petit muscle des joues, moelleux et élastique
+autres_noms: 
+theme: 
+liens: tai-no-tai, kombu, tai-kama-shioyaki
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: daurade, Nouvel An
+tome: 26
+chapitre: 236
+pages: p.18-25
+episode: 
+image: t26-boite.jpg
+planches: t26-boite.jpg | Les joues de daurade dans leur coupe de porcelaine : p.18; t26-tete.jpg | La tête de daurade, où se prennent les joues : p.20; t26-joues.jpg | Un seul petit plat pour une grande daurade : p.23
+statut: à vérifier
+resume: Seules les joues d'une grande daurade, relevées de bouillon de kombu, de shoyu et de sudachi.
+note_interne: Recette de cuisson reconstituée (sakamushi), non testée ; le manga ne décrit que l'assaisonnement.
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La joue est un muscle : la chair est moelleuse, humide et souple, légèrement plus colorée que le reste du poisson. Pour le repas du Nouvel An, un grand amateur ne sert que les joues de daurades d'Akashi. La réponse du héros : on peut savourer aussi les autres parties de la tête et des nageoires.
+
+## Technique
+La tête cuite, on soulève la peau sous l'œil et on sort le petit morceau de chair d'un seul tenant. On l'assaisonne après cuisson d'un peu de bouillon de [[kombu]], de shoyu et de jus de sudachi (petit agrume vert japonais, proche du citron vert).
+
+## À savoir
+Une tête ne donne que deux joues : on garde le reste pour le manger à la tête de poisson mijotée (kabuto-ni) ou grillée (kabuto-yaki). La chair autour de la nageoire pectorale est aussi très bonne : voir [[tai-no-tai]].
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 têtes de daurade fendues en deux, écaillées et sans branchies (à demander au poissonnier)
+- 2 cuillères à café de sel
+- 3 cuillères à soupe de saké
+- 10 cm de kombu (grande algue séchée)
+- 3 cuillères à soupe de bouillon de kombu
+- 1 cuillère à café de shoyu (sauce soja japonaise)
+- 1 cuillère à café de jus de sudachi ou de citron vert
+
+### Étapes
+1. Salez les têtes, laissez-les au frais 20 minutes, puis rincez-les à l'eau chaude et retirez les écailles restantes.
+2. Posez-les sur le kombu dans un plat creux, arrosez de saké et cuisez à la vapeur 15 minutes, jusqu'à ce que la chair soit opaque à cœur.
+3. Soulevez la peau sous chaque œil et détachez délicatement la joue avec des baguettes ou une petite cuillère.
+4. Mélangez bouillon, shoyu et jus d'agrume, versez sur les joues et servez tiède.
+5. Mangez ensuite le reste de la tête, en faisant attention aux arêtes.
+
+## Repères
+Au Japon, la daurade du Nouvel An (nirami-dai) reste entière sur la table sans qu'on y touche les premiers jours. Akashi, près de Kobe, est réputée pour ses daurades.
+
+## Lexique
+- 頬肉 (ほほにく) chair de la joue
+- 兜煮 (かぶとに) tête de poisson mijotée
+- にらみ鯛 (にらみだい) daurade « qu'on regarde »

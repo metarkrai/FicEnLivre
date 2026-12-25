@@ -9,7 +9,7 @@ francais:
 en_clair: pâtisseries japonaises
 autres_noms: 
 theme: 
-liens: 
+liens: dagashi, kaki-yokan
 pays: Japon
 saveur: sucré
 familles: confiserie
@@ -24,3 +24,6 @@ resume: Pâtisseries japonaises.
 
 ## L'essentiel
 Souvent à base de [[anko]], riz, agar et sucres fins. Voir [[yokan]], [[monaka]], [[wasanbon]], [[kanten]], [[konpeito]].
+
+## Au tome 26
+Un duel oppose les meilleures douceurs : [[monaka]] au muscat, [[dagashi|friandises populaires]], puis deux préparations de kaki, la [[kaki-yokan|gelée]] et le [[jiro-hoshigaki|fruit mi-séché]].

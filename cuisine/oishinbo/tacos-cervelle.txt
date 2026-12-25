@@ -1,0 +1,54 @@
+nom: Tacos de cervelle grillée
+japonais: タコス (仔牛の脳みそ)
+litteral: tacos à la cervelle de veau
+romaji: takosu
+anglais: brain tacos
+francais: tacos de cervelle
+en_clair: galette de maïs garnie de cervelle de veau grillée et de salsa
+autres_noms: 
+theme: 
+liens: 
+pays: autres
+saveur: salé
+familles: viande
+type: plat
+etiquettes: abats, rouleau, insolite
+tome: 26
+chapitre: 242
+pages: p.156-157
+episode: 
+image: t26-table.jpg
+planches: t26-table.jpg | Tortillas, cervelles grillées et deux salsas : p.156; t26-garnir.jpg | Garnir la tortilla : p.156; t26-enveloppes.jpg | Crêpe, pain, feuilles et tortilla : p.157
+statut: à vérifier
+resume: Une tortilla de maïs autour de cervelle de veau grillée au charbon, avec salsa verte ou rouge.
+note_interne: Recette reconstituée, non testée.
+sources: https://andrewzimmern.com/recipes/veal-brain-tacos; https://atlasobscura.com/foods/tacos-de-sesos-brains; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La tortilla (galette de maïs cuite) enveloppe de la cervelle de veau salée et grillée ; on relève avec une salsa verte (piment vert et vinaigre) ou rouge. Comme pour les autres rouleaux du dîner, la galette et la garniture se renforcent.
+
+## Technique
+La cervelle est fragile : on la dégorge à l'eau froide, on retire la membrane et on la poche doucement pour la raffermir avant de la griller.
+
+## À savoir
+Abat très périssable : achetez-le frais chez le boucher, cuisinez-le le jour même et cuisez-le à cœur (75 °C pendant 1 minute).
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 2 cervelles de veau ou 4 d'agneau
+- 1 litre d'eau, 2 cuillères à soupe de vinaigre, sel, 1 feuille de laurier
+- 8 tortillas de maïs
+- salsa verde ou rouge
+- coriandre et oignon hachés
+
+### Étapes
+1. Faites dégorger les cervelles 1 heure dans l'eau froide au réfrigérateur en changeant l'eau.
+2. Retirez délicatement la membrane et les traces de sang.
+3. Pochez-les 12 minutes dans l'eau vinaigrée et aromatisée, à petit frémissement, puis égouttez.
+4. Coupez en gros morceaux, huilez, salez et grillez jusqu'à coloration.
+5. Garnissez les tortillas chaudes avec la cervelle, la salsa, la coriandre et l'oignon.
+
+## Lexique
+- タコス tacos
+- サルサ・ベルデ salsa verde

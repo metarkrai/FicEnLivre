@@ -1,0 +1,55 @@
+nom: Canard laqué de Pékin
+japonais: 北京鴨 (ペキンダック)
+litteral: canard de Pékin
+romaji: Pekin dakku
+anglais: Peking duck
+francais: canard laqué de Pékin
+en_clair: peau croustillante roulée dans une crêpe avec poireau, concombre et sauce sucrée
+autres_noms: 
+theme: chine
+liens: chine
+pays: Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: rouleau, fête
+tome: 26
+chapitre: 242
+pages: p.143-145
+episode: 
+image: t26-entier.jpg
+planches: t26-entier.jpg | Le canard laqué entier : p.143; t26-rouleau.jpg | Peau, poireau et concombre dans la crêpe : p.144; t26-crepe.jpg | La crêpe refermée : p.145
+statut: à vérifier
+resume: La peau dorée et croustillante enveloppée dans une fine crêpe avec poireau, concombre et pâte sucrée.
+note_interne: Version maison simplifiée, non testée.
+sources: https://redhousespice.com/peking-duck/; https://www.saq.com/fr/canard-pekinoise; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Au dîner « envelopper le monde », le canard laqué illustre une idée : certains aliments deviennent bien meilleurs enroulés dans autre chose que mangés seuls. On pose la peau, des bâtonnets de poireau et de concombre et de la sauce sucrée (tian mian jiang) sur une crêpe fine.
+
+## Technique
+La peau croustille parce qu'elle est ébouillantée, enduite d'un sirop sucré puis bien séchée avant d'être rôtie.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 canard d'environ 2 kg, vidé
+- 2 litres d'eau bouillante
+- 3 cuillères à soupe de miel ou de maltose
+- 5 cuillères à soupe de sauce soja
+- 24 petites crêpes fines (mandarin pancakes, épiceries asiatiques)
+- 1 concombre et 4 cébettes en bâtonnets
+- sauce hoisin ou pâte de haricot sucrée
+
+### Étapes
+1. Posez le canard sur une grille et versez lentement l'eau bouillante sur toute la peau.
+2. Essuyez-le, badigeonnez-le du mélange miel et soja.
+3. Laissez sécher à découvert au réfrigérateur une nuit, sur une grille posée au-dessus d'un plat.
+4. Rôtissez à 180 °C en chaleur statique (160 °C en chaleur tournante) pendant 90 minutes environ, jusqu'à au moins 75 °C à cœur pendant 1 minute ; couvrez la peau d'aluminium si elle brunit trop.
+5. Tranchez la peau et la chair, servez avec les crêpes chaudes, les légumes et la sauce.
+
+## À savoir
+Une volaille doit être cuite à cœur. Ne lavez pas le canard cru à l'évier et nettoyez tout ce qu'il a touché.
+
+## Lexique
+- 北京鴨 (ペキンダック) canard de Pékin

@@ -13,19 +13,19 @@ saveur: salé
 familles: coquillage
 type: plat
 etiquettes: huître,wok,vapeur,huile chaude,gingembre
-tome: 20
-chapitre: 185,186
+tome: 20, 26
+chapitre: 185, 186, 242
 pages: 164, 194-195
 episode: 
 image: t20-huitre-saute.jpg
-planches: t20-huitre-saute.jpg | Sautées au gingembre et poireau : p.164; t20-huitre-vapeur.jpg | Vapeur, poireau et coriandre : p.194; t20-huitre-huile.jpg | Verser l'huile bouillante : p.194
+planches: t20-huitre-saute.jpg | Sautées au gingembre et poireau : p.164; t20-huitre-vapeur.jpg | Vapeur, poireau et coriandre : p.194; t20-huitre-huile.jpg | Verser l'huile bouillante : p.194; t26-huitres.jpg | Huîtres à la vapeur à la cantonaise : p.139
 statut: à vérifier
 resume: Deux gestes chinois : le sauté aux poireaux et douchi, la vapeur arrosée d'huile fumante.
 note_interne: 
 sources: https://delishkitchen.tv/recipes/163828265562145260 ; https://president.jp/articles/-/19421 ; https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/norovirus.html
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: automne,hiver
-conservation: 
+conservation:
 
 ## L'essentiel
 Sautées : huîtres, poireau et gingembre au wok, assaisonnées de douchi (haricots noirs fermentés). À la vapeur : huîtres dans leur coquille mouillées de soja et de vin de Shaoxing, couvertes de poireau en fils et de coriandre, puis arrosées d'huile d'arachide bouillante. Cette seconde version gagne le duel du tome.
@@ -35,6 +35,9 @@ Ne pas trop cuire à la vapeur, sinon la chair rétrécit. L'huile très chaude 
 
 ## À savoir
 L'huile bouillante éclabousse : versez à la louche, bras tendu, plat stable. Cuisez les huîtres à 85-90 °C à cœur pendant 90 secondes au moins.
+
+## Au tome 26
+Les huîtres à la vapeur à la cantonaise (qīng zhēng) ouvrent le dîner servi à des journalistes américains, après un assortiment froid.
 
 ## Recette simple
 ### Ingrédients (sauté, 2 personnes)

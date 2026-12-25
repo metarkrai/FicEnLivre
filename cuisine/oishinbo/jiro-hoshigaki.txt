@@ -1,0 +1,55 @@
+nom: Kakis mi-séchés au cœur crémeux
+japonais: 次郎柿の干し柿
+litteral: kaki séché de variété Jirō
+romaji: Jirō-gaki no hoshigaki
+anglais: semi-dried persimmon
+francais: 
+en_clair: un kaki doux pelé et séché quelques jours : sec dehors, fondant dedans
+autres_noms: 
+theme: 
+liens: kaki-fruit
+pays: Japon
+saveur: sucré
+familles: fruit
+type: plat
+etiquettes: séchage, dessert, automne
+tome: 26
+chapitre: 240
+pages: p.100-108
+episode: 
+image: t26-hoshi.jpg
+planches: t26-hoshi.jpg | Le kaki séché à cœur crémeux : p.100; t26-creme.jpg | Sec dehors, crémeux dedans : p.101; t26-arbre.jpg | Le kaki jirō sur l'arbre : p.106; t26-sechage.jpg | Les fruits pelés mis à sécher : p.106
+statut: à vérifier
+resume: Un kaki Jirō bien mûr, pelé et séché 2 à 3 jours seulement, dont le cœur reste crémeux.
+note_interne: Durées de séchage court et de garde non validées par une source officielle ; recette non testée.
+sources: https://www.pref.wakayama.lg.jp/prefg/130300/20/21/kakou/index.html; https://macaro-ni.jp/64019
+verification: 2026-12-25, tome 26 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+C'est la sucrerie « suprême » du duel des desserts : un seul fruit. Le Jirō est présenté comme le plus sucré des kakis doux. Cueilli quand la peau rougit, pelé, séché 2 à 3 jours et retiré avant que l'humidité ne tombe sous 70 %, il donne un extérieur ferme et un cœur en crème.
+
+## Technique
+Alors que le kaki séché classique se fait avec des fruits astringents, on part ici d'un fruit déjà doux : le séchage court concentre le sucre sans durcir la chair. Le récit précise qu'il a fallu 15 ans à un producteur de Mori, à Shizuoka, pour l'obtenir.
+
+## À savoir
+Mi-séché, le fruit se garde mal : il faut le mettre au réfrigérateur et le manger vite. Jetez tout fruit qui moisit.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 4 kakis doux, mûrs mais fermes, avec un bout de tige
+- 4 morceaux de ficelle de cuisine
+- de l'eau bouillante
+
+### Étapes
+1. Lavez les kakis, pelez-les finement en laissant la collerette et la tige.
+2. Attachez la ficelle à la tige et plongez chaque fruit 5 à 10 secondes dans l'eau bouillante pour limiter les moisissures.
+3. Suspendez-les dehors à l'abri de la pluie, dans un endroit sec et aéré, sans qu'ils se touchent, par temps froid.
+4. Surveillez chaque jour : au bout de 2 à 3 jours, la surface est sèche et le centre reste très mou.
+5. Placez au réfrigérateur et mangez dans les 2 jours.
+
+## Recette détaillée
+Pour des kakis séchés de longue garde, on continue environ 3 semaines en les massant une ou deux fois pour répartir l'humidité.
+
+## Lexique
+- 干し柿 (ほしがき) kaki séché
+- 次郎柿 (じろうがき) variété Jirō

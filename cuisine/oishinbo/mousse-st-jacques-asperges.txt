@@ -18,7 +18,7 @@ chapitre: 175
 pages: 
 episode: 
 image: t19-mousse-assiettes.jpg
-planches: t19-mousse-assiettes.jpg | Mousse couronnée d’asperges, deux sauces : p.143 : p.143; t19-sauce-beurre.jpg | Sauce au jaune d’œuf, citron et beurre : p.145 : p.145; t19-asperges-bas.jpg | Le bas des tiges, gardé pour la sauce : p.148 : p.148; t19-asperges-puree.jpg | Passer la purée dans la sauce : p.148 : p.148
+planches: t19-mousse-assiettes.jpg | Mousse couronnée d’asperges, deux sauces : p.143; t19-sauce-beurre.jpg | Sauce au jaune d’œuf, citron et beurre : p.145; t19-asperges-bas.jpg | Le bas des tiges, gardé pour la sauce : p.148; t19-asperges-puree.jpg | Passer la purée dans la sauce : p.148
 statut: à vérifier
 resume: Le truc d’un chef : ajouter à la sauce le bas des asperges, mixé et passé.
 note_interne: quantités et cuisson de la mousse reconstituées, non testées

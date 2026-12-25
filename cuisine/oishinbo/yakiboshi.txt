@@ -18,7 +18,7 @@ chapitre: 170
 pages: 
 episode: 
 image: t19-yakiboshi-claie.jpg
-planches: t19-yakiboshi-claie.jpg | Poissons grillés puis séchés : p.45 : p.45; t19-himemasu.jpg | Le himemasu, truite de lac : p.45 : p.45
+planches: t19-yakiboshi-claie.jpg | Poissons grillés puis séchés : p.45; t19-himemasu.jpg | Le himemasu, truite de lac : p.45
 statut: à vérifier
 resume: Du poisson grillé puis séché, qui donne un bouillon plus rond que le poisson simplement bouilli et séché.
 note_interne: recette de bouillon non testée

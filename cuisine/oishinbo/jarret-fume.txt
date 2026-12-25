@@ -18,7 +18,7 @@ chapitre: 176
 pages: 
 episode: 
 image: t19-jarret-marmite.jpg
-planches: t19-jarret-marmite.jpg | Jarret fumé mijoté avec ses légumes : p.177 : p.177
+planches: t19-jarret-marmite.jpg | Jarret fumé mijoté avec ses légumes : p.177
 statut: à vérifier
 resume: Le bas de la patte, fumé, puis mijoté dans beaucoup de vin rouge avec oignon, ail, pommes de terre et céleri.
 note_interne: durées reconstituées, non testées

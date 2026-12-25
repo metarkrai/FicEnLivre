@@ -17,7 +17,7 @@ tome: 19
 chapitre: 177
 episode: 
 image: t19-menthe-pot.jpg
-planches: t19-menthe-pot.jpg | Un pied de menthe poivrée : p.193 : p.193; t19-menthe-feuille.jpg | Froisser la feuille pour sentir : p.193 : p.193
+planches: t19-menthe-pot.jpg | Un pied de menthe poivrée : p.193; t19-menthe-feuille.jpg | Froisser la feuille pour sentir : p.193
 statut: à vérifier
 resume: Shiso, gingembre, coriandre, basilic, persil, thym, ciboulette, raifort, wasabi.
 note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.

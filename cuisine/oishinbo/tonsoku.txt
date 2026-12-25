@@ -18,7 +18,7 @@ chapitre: 176
 pages: 
 episode: 
 image: t19-tonsoku-tranches.jpg
-planches: t19-tonsoku-tranches.jpg | Peau et chair émincées, miso au piment : p.176 : p.176
+planches: t19-tonsoku-tranches.jpg | Peau et chair émincées, miso au piment : p.176
 statut: à vérifier
 resume: Pieds de porc longuement bouillis, chair et peau émincées, trempées dans un miso au piment.
 note_interne: sauce reconstituée, non testée
