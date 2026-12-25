@@ -1,0 +1,51 @@
+nom: Aigamo : canard croisé
+japonais: 合鴨
+litteral: canard croisé
+romaji: aigamo
+anglais: aigamo duck
+francais: aigamo
+en_clair: un croisement de canard sauvage et de canard domestique, élevé pour sa chair
+autres_noms: kamo
+theme: 
+liens: pattes-canard
+pays: Japon
+saveur: salé
+familles: volaille
+type: ingrédient
+etiquettes: 
+tome: 25
+chapitre: 230
+pages: p.69-90
+episode: 
+image: t25-aigamo-rosace.jpg
+planches: t25-canard-vol.jpg | Canards sauvages en vol : p.71; t25-aigamo-oiseau.jpg | L'aigamo, croisé de canard sauvage et de canard domestique : p.83; t25-aigamo-rosace.jpg | La viande tranchée dressée en rosace : p.80; t25-aigamo-grill.jpg | Les tranches saisies sur la plaque : p.82; t25-canard-pendu.jpg | Canards suspendus après la chasse : p.83; t25-canard-leurres.jpg | Des leurres posés sur l'eau pour la chasse : p.70
+statut: à vérifier
+resume: Croisé de sauvage et de domestique, l'aigamo remplace le canard chassé à la table.
+note_interne: 
+sources: https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Au Japon, « kamo » désigne le canard, et l'aigamo est un croisement entre le colvert et le canard domestique. Il a un goût proche du gibier et se trouve toute l'année. Dans le manga, ses tranches sont dressées en rosace puis saisies à table.
+
+## Technique
+La chair se tranche finement, un peu en biais, et passe quelques instants sur une plaque bien chaude. La graisse sous la peau parfume les légumes cuits à côté, en particulier le poireau.
+
+## À savoir
+La chasse au canard sauvage est encadrée et a sa saison (elle ouvre à la mi-novembre au Japon). Un canard servi rosé n'est pas cuit à cœur : pour la sécurité, comptez 75 °C pendant 1 minute au centre, comme pour toute volaille.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 1 magret ou 300 g de filet de canard
+- 1 poireau
+- sel, sauce soja
+
+### Étapes
+1. Quadrillez la peau, salez, et laissez la viande revenir à température.
+2. Saisissez côté peau à feu moyen jusqu'à ce que la graisse fonde, puis retournez.
+3. Laissez cuire à couvert jusqu'à 75 °C à cœur pendant 1 minute, puis reposer 5 minutes.
+4. Tranchez fin et servez avec le poireau grillé dans la graisse et un peu de sauce soja.
+
+## Lexique
+- 鴨 (かも) canard
+- 合鴨 (あいがも) canard croisé

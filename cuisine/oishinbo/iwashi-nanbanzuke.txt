@@ -1,0 +1,50 @@
+nom: Sardines en nanban-zuke (marinade vinaigrée)
+japonais: いわしの南蛮漬け
+litteral: marinade « des barbares du Sud » de sardine
+romaji: iwashi no nanban-zuke
+anglais: sardine nanban-zuke
+francais: sardines en marinade vinaigrée
+en_clair: des sardines à demi séchées, marinées une journée au vinaigre et au piment
+autres_noms: nanbanzuke
+theme: 
+liens: iwashi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 25
+chapitre: 234
+pages: p.179
+episode: 
+image: t25-nanban.jpg
+planches: t25-nanban.jpg | Les sardines en marinade vinaigrée : p.177
+statut: à vérifier
+resume: Sardines marinées un jour et une nuit au frais, arête comprise.
+note_interne: 
+sources: https://macaro-ni.jp/97853
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On ôte la tête, on garde l'arête, on sèche à demi le poisson, puis on le plonge dans du vinaigre relevé d'un peu de sucre, de sauce soja et de piment. Après un jour et une nuit, les arêtes sont tendres.
+
+## Technique
+Le séchage partiel raffermit la chair. La version courante farine et frit les sardines avant de les plonger chaudes dans la marinade : c'est celle-ci qui est donnée ci-dessous, plus sûre que la marinade à cru du manga.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 8 petites sardines vidées, sans tête
+- farine, huile de friture
+- 150 ml de vinaigre de riz, 100 ml d'eau
+- 3 cuillères à soupe de sauce soja, 2 de sucre
+- 1 piment sec, 1/2 oignon
+
+### Étapes
+1. Mélangez vinaigre, eau, sauce soja, sucre, piment émincé et oignon en lamelles.
+2. Séchez les sardines, farinez-les et faites-les frire à 170 °C jusqu'à ce qu'elles soient bien cuites.
+3. Plongez-les chaudes dans la marinade.
+4. Laissez au réfrigérateur 1 jour et 1 nuit avant de servir.
+
+## Lexique
+- 南蛮漬け (なんばんづけ) friture ou poisson mariné au vinaigre et au piment
+- 鷹の爪 (たかのつめ) petit piment sec

@@ -1,0 +1,41 @@
+nom: Beaujolais nouveau
+japonais: ボージョレー・ヌーボー
+litteral: nouveau du Beaujolais
+romaji: Bōjorē Nūbō
+anglais: Beaujolais Nouveau
+francais: beaujolais nouveau
+en_clair: le vin rouge de l'année, mis en vente le troisième jeudi de novembre
+autres_noms: 
+theme: alcools
+liens: aigamo
+pays: France
+saveur: 
+familles: 
+type: ingrédient
+etiquettes: 
+tome: 25
+chapitre: 230
+pages: p.79-90
+episode: 
+image: t25-bj-carte.jpg
+planches: t25-bj-tonneau.jpg | Le beaujolais nouveau tiré au tonneau : p.80; t25-bj-carte.jpg | Le Beaujolais sur la carte de France : p.77; t25-bj-verres.jpg | Deux rouges d'un éclat différent : p.87; t25-bj-bouteilles.jpg | Du nouveau aux crus : la hiérarchie du Beaujolais : p.84; t25-bj-moulin.jpg | Moulin-à-Vent, un cru charpenté : p.85
+statut: à vérifier
+resume: Un rouge jeune et fruité, à boire vite, sorti chaque troisième jeudi de novembre.
+note_interne: Le manga attribue la couleur du nouveau à un additif collant : faux, non repris.
+sources: https://www.agriculture.gouv.fr/les-vins-du-beaujolais; https://www.inao.gouv.fr/produit/beaujolais-rouge-nouveau-ou-primeur-17207
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Vin primeur du Beaujolais, au sud de la Bourgogne, fait avec le cépage gamay. Il est mis en vente dans le monde le troisième jeudi de novembre, quelques semaines après la vendange. Très populaire au Japon à l'époque du manga.
+
+## Technique
+La courte macération des grappes entières dans le gaz carbonique donne des arômes de fruits, une couleur vive et peu de tanins.
+
+## À savoir
+Le manga classe les vins de la région : Beaujolais, puis Supérieur, puis Villages, puis les **crus** qui portent le nom d'une commune (Morgon, Juliénas, Moulin-à-Vent…). Les crus sont plus charpentés et se gardent. Le nouveau se sert frais, avec des charcuteries ou une volaille. L'alcool se consomme avec modération.
+
+## Repères
+La tradition du vin nouveau vient des fêtes qui closent les vendanges ; la date fixe date d'un décret de 1985.
+
+## Lexique
+- 新酒 (しんしゅ) vin ou saké de l'année

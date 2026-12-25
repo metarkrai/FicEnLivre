@@ -1,0 +1,48 @@
+nom: Yukke de sardine
+japonais: いわしのユッケ
+litteral: tartare de sardine à la coréenne
+romaji: iwashi no yukke
+anglais: sardine yukhoe-style tartare
+francais: tartare de sardine à la coréenne
+en_clair: de la sardine crue hachée, inspirée du tartare de bœuf coréen
+autres_noms: 
+theme: 
+liens: iwashi, yukke
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: cru
+tome: 25
+chapitre: 234
+pages: p.180
+episode: 
+image: t25-iwashi-yukke.jpg
+planches: t25-iwashi-yukke.jpg | La sardine hachée façon tartare coréen : p.178
+statut: à vérifier
+resume: Le tartare coréen de bœuf, refait avec de la sardine.
+note_interne: 
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La chair crue, coupée en petits morceaux, est relevée à la façon du [[yukke]] coréen et servie en dôme sur une feuille de shiso.
+
+## À savoir
+Sardine crue : risque de ver parasite (anisakis). Congelez à −20 °C au moins 24 heures avant de la manger crue, ou cuisez-la (60 °C pendant 1 minute). Œuf, poisson et coquillage crus : produits extra-frais, et à éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 4 sardines très fraîches, levées et congelées à −20 °C au moins 24 heures
+- 1 cuillère à soupe de sauce soja, 1 cuillère à café d'huile de sésame
+- un peu de gingembre, d'ail et de ciboule
+- sésame, piment (facultatif)
+
+### Étapes
+1. Décongelez les filets au réfrigérateur et ôtez la peau.
+2. Coupez la chair en petits dés au couteau.
+3. Mélangez avec la sauce soja, l'huile et les aromates juste avant de servir.
+4. Dressez en dôme et mangez aussitôt.
+
+## Lexique
+- ユッケ de la coréenne yukhoe (viande crue assaisonnée)

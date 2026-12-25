@@ -1,0 +1,53 @@
+nom: Nabeyaki udon : udon en marmite de terre
+japonais: 鍋焼きうどん
+litteral: udon cuits à la marmite
+romaji: nabeyaki udon
+anglais: nabeyaki udon
+francais: udon en marmite
+en_clair: des udon mijotés et servis bouillants dans une petite marmite individuelle
+autres_noms: 
+theme: nouilles
+liens: udon, suppon, suppon-nabe, dashi, donabe, soba
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 25
+chapitre: 235
+pages: p.183-205
+episode: 
+image: t25-nabeyaki-riche.jpg
+planches: t25-nabeyaki-riche.jpg | Le nabeyaki udon de fête : p.184; t25-nabeyaki-nouilles.jpg | Les udon dans leur marmite : p.185; t25-nabeyaki-bouillon.jpg | Le bouillon de tortue à la cuillère : p.185; t25-nabeyaki-produits.jpg | Poissons et crabe du jour : p.190; t25-nabeyaki-marmite.jpg | La marmite en terre : p.187; t25-nabeyaki-nature.jpg | Sans garniture : des nouilles dans le bouillon : p.200
+statut: à vérifier
+resume: La version de fête du manga réunit les meilleurs produits d'hiver dans un bouillon de tortue.
+note_interne: 
+sources: https://www.ajinomoto.co.jp/event/otodemirurecipe/recipe/123; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des [[udon]] cuits et servis dans la même petite marmite en terre, très chaude. Simple repas de cantine, ou plat de luxe : au manga, canard, tempura de crevette, anguille de mer grillée, crabe, poisson plat et daurade à demi cuits, dans un bouillon de [[suppon|tortue à carapace molle]].
+
+## Technique
+Pour que tant d'ingrédients ne troublent pas le goût, le bouillon reste **léger et discret**. Les produits fragiles entrent en dernier. Sans garniture, il ne reste que les nouilles et le bouillon : c'est là qu'on juge le cuisinier.
+
+## Repères
+Au réveillon, les Japonais mangent des nouilles longues pour souhaiter une longue vie : d'ordinaire des soba (toshikoshi soba) ; le manga propose des udon en marmite (toshikoshi udon). Voir [[suppon-nabe]].
+
+## Recette simple
+### Ingrédients (pour 1 personne)
+- 1 portion d'udon cuits (200 g)
+- 350 ml de dashi
+- 1 cuillère à soupe de sauce soja, 2 cuillères à café de mirin
+- 1 crevette en tempura, 1 shiitake, 3 tranches de poisson ou de poulet
+- 1 œuf, ciboule, mitsuba
+
+### Étapes
+1. Versez dashi, sauce soja et mirin dans la marmite et portez à frémissement.
+2. Ajoutez les udon, le shiitake et la viande, puis cuisez 4 minutes.
+3. Cassez l'œuf, couvrez 2 minutes.
+4. Posez la tempura et les herbes juste avant d'apporter la marmite à table.
+
+## Lexique
+- 鍋焼き (なべやき) cuit dans la marmite
+- 年越し (としこし) passage d'une année à l'autre

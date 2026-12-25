@@ -1,17 +1,22 @@
-# Oishinbo, tome 25
+# Oishinbo, tome 25 « 対決!!スパゲッティ » (ch. 227-235)
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-25/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page (japonais), p.0-210, le 25/12/2026.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 対決!!スパゲッティ（前中後）|Carbonara : œuf trop chauffé qui graine ; pepperoncino, sauce tomate ; oursin et œufs de saumon ; ormeau ; tarako et nattō |
-| 初もの好き|Marmite de canard et beaujolais nouveau |
-| スイトン騒動（前後）|Suiton (boulettes de pâte en soupe), aliment de pénurie ; dāoxiāomiàn (nouilles taillées du Shanxi) ; version riche d'Iwate |
-| 画伯とブリ|Buri daikon |
-| いわしの心|Cuisine de la sardine |
-| 年越しうどん|Nabeyaki udon de luxe : canard, crevette, anago, crabe matsuba, bouillon de suppon |
+## Chapitres
+227-229 Le duel des spaghettis ; 230 Les premiers de la saison (canard, beaujolais nouveau) ; 231-232 L'affaire du suiton ; 233 Le peintre et la sériole ; 234 L'esprit de la sardine ; 235 Les udon du Nouvel An.
 
-## Contexte ajouté (connaissances de Claude, à vérifier)
-- Carbonara : lier hors du feu avec un peu d'eau de cuisson.
+## Fiches créées
+spaghetti-carbonara, spaghetti-tomate-fraiche, spaghetti-uni-ikura, spaghetti-awabi, aigamo, beaujolais-nouveau, suiton, buri-daikon, iwashi, iwashi-nanbanzuke, iwashi-tsumire, iwashi-yukke, nabeyaki-udon.
+
+## Fiches complétées
+daoxiaomian (fiche presque vide réécrite), spaghetti-ail (images ajoutées ; « tome 86 » venu du jeu DS corrigé en tome 25), udon (lien et chapitre 235).
+
+## Non retenu ou adapté
+- Canard faisandé « jusqu'aux vers » : non publié. Canard rosé : cuisson à cœur indiquée.
+- Affirmation sur un additif qui fixerait la couleur du beaujolais nouveau : fausse, non reprise.
+- Nanban-zuke : la recette publiée frit les sardines (le manga les marine à cru après demi-séchage).
+- Sardine crue : congélation ajoutée (anisakis). Foie d'ormeau : avertissement de février à mai.
+- Radioactivité des pâtes importées (Tchernobyl), intrigue du restaurant : hors sujet culinaire.
+
+## À garder en tête
+Quantités recoupées sur le web ou reconstituées ; aucune recette testée. Tomate, oursin et ormeau : reconstitutions à partir des cases du manga.

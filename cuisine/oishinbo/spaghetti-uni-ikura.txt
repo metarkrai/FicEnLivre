@@ -1,0 +1,53 @@
+nom: Spaghetti à l'oursin et aux œufs de saumon
+japonais: ウニとイクラのスパゲッティ
+litteral: spaghetti à l'oursin et à l'ikura
+romaji: uni to ikura no supagetti
+anglais: sea urchin and salmon roe spaghetti
+francais: spaghetti à l'oursin et aux œufs de saumon
+en_clair: de l'oursin cru délayé à la crème, des œufs de saumon marinés dessus
+autres_noms: 
+theme: nouilles
+liens: uni, spaghetti-awabi
+pays: Japon
+saveur: salé
+familles: céréale, poisson
+type: plat
+etiquettes: pâtes, cru
+tome: 25
+chapitre: 229
+pages: p.62
+episode: 
+image: t25-uni-assiette.jpg
+planches: t25-uni-assiette.jpg | Spaghettis à la sauce d'oursin, œufs de saumon dessus : p.60; t25-uni-sauce.jpg | L'oursin délayé au vin blanc et à la crème : p.60
+statut: à vérifier
+resume: L'oursin cru délayé devient la sauce ; les œufs de saumon marinés font le dessus.
+note_interne: 
+sources: 
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Une version japonaise des pâtes : les langues d'oursin, délayées avec de la crème et un peu de vin blanc, forment une sauce onctueuse. Des œufs de saumon marinés au saké et à la sauce soja sont posés par-dessus.
+
+## Technique
+L'[[uni|oursin]] ne cuit pas : on le lisse à froid, puis les pâtes chaudes le réchauffent juste assez. Les œufs de saumon (ikura) se posent au dernier moment pour ne pas durcir.
+
+## À savoir
+Deux produits crus : achetez-les très frais, prévus pour être mangés crus, et ne les gardez pas. À éviter pour les femmes enceintes et les personnes fragiles.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 200 g de spaghetti
+- 60 g de langues d'oursin
+- 80 ml de crème liquide
+- 1 cuillère à soupe de vin blanc
+- 60 g d'œufs de saumon déjà marinés
+
+### Étapes
+1. Écrasez l'oursin avec la crème et le vin blanc dans un grand bol.
+2. Cuisez les spaghettis al dente dans l'eau salée, puis égouttez-les.
+3. Mélangez vivement les pâtes chaudes à la sauce, hors du feu.
+4. Dressez et posez les œufs de saumon au centre, puis servez aussitôt.
+
+## Lexique
+- ウニ oursin
+- イクラ œufs de saumon (du russe ikra)

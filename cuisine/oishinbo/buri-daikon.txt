@@ -1,0 +1,58 @@
+nom: Buri daikon : sériole mijotée au radis blanc
+japonais: ぶり大根
+litteral: sériole et radis blanc
+romaji: buri daikon
+anglais: simmered yellowtail and daikon
+francais: sériole mijotée au daikon
+en_clair: des parures de sériole et de grosses rondelles de daikon mijotées à la sauce soja
+autres_noms: 
+theme: 
+liens: shoyu, sake
+pays: Japon
+saveur: salé
+familles: poisson, légume
+type: plat
+etiquettes: 
+tome: 25
+chapitre: 233
+pages: p.135-156
+episode: 
+image: t25-buri-daikon-bol.jpg
+planches: t25-buri-couper.jpg | La rondelle cède sous les baguettes : p.151; t25-buri-daikon-bol.jpg | Le daikon seul, gorgé du goût de la sériole : p.150; t25-buri-marmite.jpg | Les parties savoureuses et le daikon chanfreiné : p.154; t25-buri-poisson.jpg | La sériole d'hiver : p.152; t25-buri-sashimi.jpg | La sériole en sashimi : p.141; t25-buri-teriyaki.jpg | La sériole en teriyaki : p.141
+statut: à vérifier
+resume: Le daikon boit tout le goût de la sériole : c'est lui que l'on attend.
+note_interne: 
+sources: https://www.city.oita.oita.jp/o158/shigotosangyo/norinsuisangyo/documents/buridaikonrecipe.pdf; https://allabout.co.jp/gm/gc/60102/
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Plat d'hiver, quand la sériole est la plus grasse. Têtes, collets et morceaux savoureux mijotent avec du daikon. Dans le manga, on ne sert à la fin que la rondelle de radis, si tendre qu'elle cède sous les baguettes.
+
+## Technique
+- Rondelles épaisses, **arêtes biseautées** pour qu'elles ne se défassent pas.
+- Le poisson est ébouillanté puis rincé, pour ôter l'odeur.
+- Saké, sauce soja et un peu de gingembre ; après un long mijotage, on **laisse reposer** : c'est en refroidissant que le daikon s'imprègne.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 700 g de parures et morceaux de sériole
+- 1 daikon (environ 800 g)
+- 100 ml de saké, 2 cuillères à soupe de mirin, 1 de sucre
+- 80 ml de sauce soja
+- 20 g de gingembre
+- sel
+
+### Étapes
+1. Coupez le daikon en rondelles de 3 cm, pelez-les épais, biseautez les bords et précuisez-les 30 minutes à l'eau de riz.
+2. Salez le poisson, attendez 15 minutes, ébouillantez-le puis rincez le sang et les écailles.
+3. Couvrez poisson et daikon de 600 ml d'eau avec le saké et le gingembre, portez à ébullition et écumez.
+4. Ajoutez sucre, mirin et sauce soja, couvrez d'un papier et mijotez 40 à 60 minutes.
+5. Laissez refroidir dans le jus, puis réchauffez doucement avant de servir.
+
+## Repères
+La sériole change de nom en grandissant ; « buri » est l'adulte. La sériole d'hiver s'appelle kan-buri. On la mange aussi en sashimi ou en teriyaki.
+
+## Lexique
+- 鰤 (ぶり) sériole du Japon
+- 面取り (めんとり) biseauter les arêtes
+- 霜降り (しもふり) ébouillanter un poisson avant cuisson

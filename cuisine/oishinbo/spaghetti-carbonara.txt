@@ -1,0 +1,57 @@
+nom: Spaghetti à la carbonara
+japonais: スパゲッティ・カルボナーラ
+litteral: spaghetti à la charbonnière
+romaji: supagetti karubonāra
+anglais: spaghetti alla carbonara
+francais: spaghetti à la carbonara
+en_clair: pâtes au lard salé, liées hors du feu avec de l'œuf
+autres_noms: 
+theme: nouilles
+liens: spaghetti-ail, spaghetti-tomate-fraiche
+pays: Italie
+saveur: salé
+familles: céréale, œuf
+type: plat
+etiquettes: pâtes
+tome: 25
+chapitre: 227, 229
+pages: p.3-68
+episode: 
+image: t25-carbo-reussie.jpg
+planches: t25-carbo-reussie.jpg | La carbonara réussie : une sauce lisse qui enrobe : p.29; t25-carbo-ratee.jpg | La carbonara ratée : l'œuf a pris en grumeaux : p.28; t25-carbo-oeufs.jpg | Les œufs et la crème dans le bol : p.20; t25-carbo-fromage.jpg | Le fromage râpé fouetté avec les œufs : p.20; t25-carbo-marmite.jpg | Les spaghettis dans un grand volume d'eau : p.20; t25-carbo-lard.jpg | Le lard salé taillé en bâtonnets : p.20; t25-carbo-lardons.jpg | Les lardons rissolés : p.21; t25-carbo-egoutter.jpg | Les pâtes égouttées encore fermes : p.21; t25-carbo-mise-en-place.jpg | Lard, œufs, crème et pâtes prêts près de la poêle : p.31; t25-pates-italie.jpg | Les spaghettis, une petite partie de la cuisine italienne : p.7
+statut: à vérifier
+resume: La sauce se fait avec l'œuf, qui doit napper les pâtes sans jamais cuire en grumeaux.
+note_interne: 
+sources: https://www.larousse.fr/articles/cuisine/la-vraie-carbonara-italienne-devoilee-pas-doeufs-brouilles-pas-de-creme-mais-un-plaisir-fondant-absolu
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des spaghettis, du lard salé rissolé, de l'œuf, du fromage et beaucoup de poivre noir. Tout se joue à la fin : la chaleur des pâtes doit épaissir l'œuf sans le faire prendre. C'est le plat sur lequel un restaurant est mis à l'épreuve dans le manga.
+
+## Technique
+- **La version du manga** : lard ou poitrine salée dorés, beurre fondu dans la poêle, pâtes égouttées, puis mélange d'œuf et de crème, poivre et parmesan.
+- **Les deux erreurs montrées** : verser la sauce sur une poêle trop chaude (l'œuf fait des grumeaux) et mettre les blancs (la sauce devient aqueuse). Il faut des **jaunes seuls**, et la poêle hors du feu.
+
+## À savoir
+La recette romaine n'emploie ni crème ni beurre : joue de porc séchée (guanciale), pecorino, œufs et poivre suffisent. La crème, courante hors d'Italie, rend la liaison plus facile. L'œuf reste très peu cuit : œufs extra-frais, et plat à éviter pour les personnes fragiles.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 200 g de spaghetti
+- 80 g de guanciale (joue de porc séchée) ou de poitrine salée
+- 3 jaunes d'œufs
+- 3 cuillères à soupe de crème liquide (version du manga, facultative)
+- 40 g de pecorino ou de parmesan râpé
+- poivre noir en grains, sel
+
+### Étapes
+1. Coupez le lard en bâtonnets et faites-le dorer doucement à la poêle.
+2. Fouettez les jaunes avec la crème, le fromage et beaucoup de poivre.
+3. Cuisez les spaghettis al dente dans l'eau peu salée et gardez une louche d'eau.
+4. Mettez les pâtes égouttées dans la poêle, mélangez, puis retirez du feu.
+5. Attendez 30 secondes, versez la sauce et remuez vivement en ajoutant un peu d'eau de cuisson.
+
+## Lexique
+- カルボナーラ carbonara
+- 卵黄 (らんおう) jaune d'œuf
+- 生クリーム (なまくりーむ) crème liquide

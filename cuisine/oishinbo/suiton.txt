@@ -1,0 +1,57 @@
+nom: Suiton : pâtons de blé en soupe
+japonais: すいとん
+litteral: boulettes de farine en bouillon
+romaji: suiton
+anglais: Japanese wheat dumpling soup
+francais: soupe aux pâtons de farine
+en_clair: des morceaux de pâte de blé cuits dans un bouillon avec des légumes
+autres_noms: hittsumi
+theme: 
+liens: dashi, udon, daoxiaomian
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 25
+chapitre: 231, 232
+pages: p.91-134
+episode: 
+image: t25-suiton-bol.jpg
+planches: t25-suiton-bol.jpg | Un bol de suiton à la mode d'Iwate : p.129; t25-suiton-marmite.jpg | Le suiton d'après-guerre : des boulettes dans un bouillon pauvre : p.105; t25-suiton-ustensiles.jpg | Farine, eau et quelques légumes : p.103; t25-suiton-pate-liquide.jpg | La farine simplement délayée dans l'eau : p.104; t25-suiton-paton.jpg | La pâte ferme, reposée : p.117; t25-suiton-petrir.jpg | Pétrir : p.117; t25-suiton-pincer.jpg | Détacher un morceau avec les doigts : p.117; t25-suiton-etirer.jpg | L'étirer très fin avant de le jeter dans le bouillon : p.117; t25-suiton-legumes.jpg | Daikon, carotte, taro et poireau : p.116; t25-suiton-champignons.jpg | Armillaires et pleurotes : p.116; t25-suiton-cuillere.jpg | La pâte coulée à la cuillère, à ras du bouillon : p.130; t25-suiton-voiles.jpg | En voiles minces, le bouillon pénètre : p.131; t25-suiton-boules.jpg | En grosses boules, il reste en surface : p.131
+statut: à vérifier
+resume: Plat de disette devenu plat de famille : de la pâte de blé déchirée ou coulée dans un bouillon.
+note_interne: 
+sources: https://www.pref.iwate.jp/agri/_res/projects/project_agri/_page_/002/011/582/1.pdf; https://www.jp-life.japanpost.jp/kosodate/recipe/list/hittumi.html
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+De la farine et de l'eau, cuites par morceaux dans la soupe. Pour beaucoup de Japonais, c'est le souvenir de l'après-guerre : une pâte sans goût dans de l'eau salée. Bien fait, avec un bon bouillon, c'est tout autre chose.
+
+## Technique
+Le manga oppose trois façons.
+- **La disette** : farine délayée, versée à la cuillère en grosses masses dans l'eau salée, avec un peu de daikon et de poireau, sans [[dashi]] ni sauce soja.
+- **À l'iwatienne (hittsumi)** : pâte un peu plus ferme que celle des [[udon]], reposée 1 heure, puis pincée entre les doigts et étirée très fin avant de tomber dans le bouillon. Elle devient lisse et souple, comme une peau de ravioli épaisse.
+- **En voiles** : pâte coulante, versée en déplaçant la cuillère à ras du bouillon, pour former des feuilles minces que le bouillon pénètre.
+
+Bouillon : [[katsuobushi]] et [[kombu]], ou petits poissons séchés ([[niboshi]]) ; daikon, carotte, taro, poireau et champignons de saison.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 200 g de farine de blé (type 55)
+- 100 à 120 ml d'eau tiède
+- 1,5 l de dashi
+- 200 g de daikon, 1 carotte, 4 taros (ou pommes de terre), 1 poireau
+- 100 g de champignons (shiitake, pleurotes)
+- 3 cuillères à soupe de sauce soja, 1 de saké, sel
+
+### Étapes
+1. Pétrissez la farine et l'eau jusqu'à une pâte souple et lisse, puis laissez reposer 1 heure sous film.
+2. Faites cuire les légumes coupés dans le dashi jusqu'à ce qu'ils soient tendres.
+3. Assaisonnez avec le saké, la sauce soja et le sel.
+4. Détachez des morceaux de pâte, étirez-les très fin entre les doigts et jetez-les dans le bouillon frémissant.
+5. Quand tous remontent, cuisez encore 2 minutes et servez avec le poireau.
+
+## Lexique
+- すいとん (水団) pâtons en bouillon
+- ひっつみ « pincé » : le nom du plat en Iwate

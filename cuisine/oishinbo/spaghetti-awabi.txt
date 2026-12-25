@@ -1,0 +1,51 @@
+nom: Spaghetti à l'ormeau et à son foie
+japonais: アワビのスパゲッティ
+litteral: spaghetti à l'ormeau
+romaji: awabi no supagetti
+anglais: abalone spaghetti
+francais: spaghetti à l'ormeau
+en_clair: une sauce au foie d'ormeau cuit à la vapeur, des tranches d'ormeau dessus
+autres_noms: 
+theme: nouilles
+liens: awabi, awabi-mushi, dashi, wasabi
+pays: Japon
+saveur: salé
+familles: céréale, coquillage
+type: plat
+etiquettes: pâtes
+tome: 25
+chapitre: 229
+pages: p.63
+episode: 
+image: t25-awabi-assiette.jpg
+planches: t25-awabi-assiette.jpg | Spaghettis au foie d'ormeau et tranches d'ormeau vapeur : p.61; t25-awabi-sauce.jpg | La sauce dans la poêle et l'ormeau en coquille : p.61; t25-awabi-wasabi.jpg | Le wasabi servi à part : p.61
+statut: à vérifier
+resume: Le foie de l'ormeau, cuit puis tamisé avec un jaune et du dashi, sert de sauce.
+note_interne: 
+sources: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/poison/animal_16.html
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+L'[[awabi|ormeau]] est cuit à la vapeur ([[awabi-mushi]]). Son foie, passé au tamis, est lié d'un jaune d'œuf et détendu au [[dashi]] : c'est la sauce. La chair, coupée en tranches fines, garnit les pâtes. Un peu de [[wasabi]] est servi à part.
+
+## À savoir
+La glande digestive (le « foie ») des ormeaux pêchés de février à mai peut contenir une substance qui rend la peau sensible au soleil (avis du ministère japonais de la Santé) : à cette saison, ne la mangez pas.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 ormeaux vivants
+- 1 cuillère à soupe de saké
+- 1 jaune d'œuf
+- 3 cuillères à soupe de dashi
+- 200 g de spaghetti
+- wasabi, sel
+
+### Étapes
+1. Brossez les ormeaux au sel, posez-les dans un plat avec le saké et cuisez-les à la vapeur 40 minutes.
+2. Décoquillez, réservez le foie, coupez la chair en tranches fines.
+3. Passez le foie au tamis, ajoutez le jaune et le dashi tiède.
+4. Cuisez les pâtes, enrobez-les de sauce hors du feu, posez l'ormeau dessus.
+
+## Lexique
+- 肝 (きも) foie
+- 蒸しアワビ (むしアワビ) ormeau à la vapeur

@@ -1,8 +1,30 @@
-nom: Dāoxiāomiàn
+nom: Dāoxiāomiàn: knife-cut noodles
 en_clair: shavings of dough sliced over the pot
-resume: Shavings of dough sliced over the pot.
+resume: A Shanxi speciality: a block of firm dough shaved straight into boiling water.
 litteral: knife-shaved noodles
+autres_noms: 
+legendes: The bowl of shaved noodles | The curved blade and the block of dough | The block held on the forearm | Shaving the dough over the wok | The shavings fall into boiling water | Lifting out with a skimmer | Wide, even ribbons
+
 ## The essentials
-A speciality of Shanxi.
+A speciality of China’s Shanxi province. The cook holds a block of dough on the forearm and shaves ribbons with a curved blade; they fly straight into a wok of boiling water and are lifted out with a skimmer.
+
 ## Technique
-A block of firm dough, shaved straight into boiling water.
+The dough must be firm, or the blade sticks. Each shaving is thick in the middle and thin at the edges, which gives bite. The manga distinguishes these noodles from [[suiton]]: here you slice, there you pinch and stretch with the fingers.
+
+## Simple recipe
+### Ingredients (serves 2)
+- 300 g bread flour
+- 130 ml water
+- 3 g salt
+
+### Steps
+1. Mix, then knead 10 minutes into a very firm, smooth dough.
+2. Rest 1 hour wrapped.
+3. Shape a long loaf and set it on a small board.
+4. Over boiling water, shave ribbons with a flexible knife or a wide vegetable peeler.
+5. Cook 3 minutes, drain and serve in broth or with a sauce.
+
+## Glossary
+- 刀 (dāo) knife
+- 削 (xiāo) to shave
+- 面 (miàn) noodles

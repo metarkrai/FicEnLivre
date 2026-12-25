@@ -1,0 +1,50 @@
+nom: Spaghetti à la tomate fraîche
+japonais: トマトソースのスパゲッティ
+litteral: spaghetti à la sauce tomate
+romaji: tomato sōsu no supagetti
+anglais: fresh tomato spaghetti
+francais: spaghetti à la tomate fraîche
+en_clair: des tomates bien mûres passées au tamis, réduites avec un oignon
+autres_noms: 
+theme: nouilles
+liens: spaghetti-carbonara, spaghetti-ail
+pays: Italie
+saveur: salé
+familles: céréale, légume
+type: plat
+etiquettes: pâtes
+tome: 25
+chapitre: 229
+pages: p.59-61
+episode: 
+image: t25-tomate-assiette.jpg
+planches: t25-tomate-assiette.jpg | La sauce tomate sur les pâtes juste cuites : p.57; t25-tomate-poele.jpg | La tomate passée versée sur l'oignon revenu : p.58; t25-tomate-tamis.jpg | La tomate mûre écrasée au tamis : p.58; t25-tomate-italie.jpg | La tomate italienne allongée : p.11
+statut: à vérifier
+resume: Des tomates très mûres, un oignon à l'huile d'olive et une réduction : la sauce garde sa fraîcheur.
+note_interne: 
+sources: 
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les tomates allongées d'Italie donnent une sauce épaisse et sucrée. Pour un goût plus vif, le cuisinier du manga prend des tomates japonaises rondes, cueillies bien mûres.
+
+## Technique
+La chair est écrasée et passée au tamis pour ôter peaux et pépins. L'oignon haché revient à l'huile d'olive, puis la tomate réduit jusqu'à napper la cuillère. Le sel, le basilic et le fromage viennent à la fin.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 600 g de tomates très mûres
+- 1/2 oignon
+- 3 cuillères à soupe d'huile d'olive
+- 200 g de spaghetti
+- sel, poivre, basilic
+
+### Étapes
+1. Coupez les tomates, écrasez-les et passez-les au tamis ou au moulin à légumes.
+2. Faites fondre l'oignon haché dans l'huile d'olive à feu doux sans le colorer.
+3. Ajoutez la tomate et laissez réduire 20 à 30 minutes jusqu'à consistance épaisse, puis salez.
+4. Cuisez les pâtes al dente et nappez-les de sauce, avec basilic et poivre.
+
+## Lexique
+- 完熟トマト (かんじゅくトマト) tomate mûre à point
+- 裏ごし (うらごし) passer au tamis

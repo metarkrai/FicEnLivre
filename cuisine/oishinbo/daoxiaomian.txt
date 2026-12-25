@@ -1,28 +1,50 @@
-nom: Dāoxiāomiàn
+nom: Dāoxiāomiàn : nouilles rabotées
 japonais: 刀削麺
 litteral: nouilles rabotées au couteau
 romaji: dāoxiāomiàn
 anglais: knife-cut noodles
 francais: nouilles taillées au couteau
-en_clair: copeaux de pâte tranchés au-dessus de la marmite
+en_clair: des copeaux de pâte tranchés au-dessus de la marmite
 autres_noms: 
 theme: chine
-liens: nouilles
+liens: nouilles, udon, suiton
 pays: Chine
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
 tome: 25
-chapitre: 
+chapitre: 232
+pages: p.124-131
 episode: 
-image: 
+image: t25-dao-bol.jpg
+planches: t25-dao-outils.jpg | La lame courbe et le bloc de pâte : p.123; t25-dao-cuisinier.jpg | Le bloc de pâte tenu sur l'avant-bras : p.124; t25-dao-raboter.jpg | Raboter la pâte au-dessus du wok : p.125; t25-dao-wok.jpg | Les copeaux tombent dans l'eau bouillante : p.125; t25-dao-ecumoire.jpg | Repêcher à l'écumoire : p.126; t25-dao-bol.jpg | Le bol de nouilles rabotées : p.126; t25-dao-baguettes.jpg | Des rubans larges et réguliers : p.127
 statut: à vérifier
-sources: 
-resume: Copeaux de pâte tranchés au-dessus de la marmite.
+resume: Spécialité du Shanxi : un bloc de pâte ferme raboté directement dans l'eau bouillante.
+note_interne: Proportions reconstituées à partir de pâtes à nouilles (eau 43 à 50 %).
+sources: https://macaro-ni.jp/70286
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
 
 ## L'essentiel
-Spécialité du Shanxi.
+Spécialité de la province chinoise du Shanxi. Le cuisinier tient un bloc de pâte sur l'avant-bras et en rabote des rubans avec une lame courbe ; ils volent droit dans le wok d'eau bouillante. On les repêche à l'écumoire.
 
 ## Technique
-Un bloc de pâte ferme, taillé directement dans l'eau bouillante.
+La pâte doit être ferme, sinon la lame s'y colle. Chaque copeau est épais au milieu et fin sur les bords, ce qui donne du mordant. Le manga distingue ces nouilles des [[suiton]] : ici on tranche, là on pince et on étire avec les doigts.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 300 g de farine de blé (type 65)
+- 130 ml d'eau
+- 3 g de sel
+
+### Étapes
+1. Mélangez, puis pétrissez 10 minutes jusqu'à une pâte très ferme et lisse.
+2. Laissez reposer 1 heure sous film.
+3. Façonnez un pain allongé et posez-le sur une petite planche.
+4. Au-dessus de l'eau bouillante, taillez des rubans avec un couteau à lame souple ou un rabot à légumes large.
+5. Cuisez 3 minutes, égouttez et servez dans un bouillon ou avec une sauce.
+
+## Lexique
+- 刀 (dāo) couteau
+- 削 (xiāo) raboter
+- 面 (miàn) nouilles

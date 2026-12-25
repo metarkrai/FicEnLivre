@@ -1,0 +1,50 @@
+nom: Iwashi : la sardine au Japon
+japonais: 鰯
+litteral: poisson faible
+romaji: iwashi
+anglais: sardine
+francais: sardine
+en_clair: un petit poisson bleu bon marché, qui se prête à beaucoup de préparations
+autres_noms: 
+theme: 
+liens: iwashi-nanbanzuke, iwashi-tsumire, iwashi-yukke, anisakis, wasabi
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: cru
+tome: 25
+chapitre: 234
+pages: p.157-182
+episode: 
+image: t25-iwashi-sardine.jpg
+planches: t25-iwashi-sardine.jpg | La sardine, longtemps tenue pour un poisson de peu : p.179; t25-iwashi-ouvrir.jpg | Ouvrir la sardine à la main : p.180; t25-iwashi-sashimi.jpg | En sashimi, avec du gingembre : p.176
+statut: à vérifier
+resume: Longtemps jugée poisson de peu, la sardine fraîche peut tenir la table d'un grand restaurant.
+note_interne: 
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le manga monte un repas entier de sardine pour un restaurant : sashimi, marinade, palets frits, soupe de boulettes, steak haché, tartare. La fraîcheur décide de tout, car sa chair grasse s'abîme vite.
+
+## Technique
+La sardine s'ouvre **à la main** : on ôte la tête et les viscères, puis on glisse le pouce le long de l'arête pour lever la chair. Pour le sashimi, le manga préfère le gingembre râpé au [[wasabi]].
+
+## À savoir
+Sardine crue : risque de ver parasite (anisakis). Congelez à −20 °C au moins 24 heures avant de la manger crue, ou cuisez-la (60 °C pendant 1 minute). Voir [[anisakis]].
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 6 sardines très fraîches
+- 1 morceau de gingembre
+- sauce soja
+
+### Étapes
+1. Ouvrez les sardines à la main, retirez l'arête et parez les côtés.
+2. Congelez les filets à −20 °C au moins 24 heures, puis décongelez au réfrigérateur.
+3. Ôtez la peau, coupez en lanières et servez avec le gingembre râpé et la sauce soja.
+
+## Lexique
+- 鰯 (いわし) sardine
+- 手開き (てびらき) ouvrir à la main

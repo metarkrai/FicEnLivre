@@ -1,0 +1,51 @@
+nom: Tsumire : boulettes et palets de sardine
+japonais: いわしのつみれ
+litteral: chair « cueillie » de sardine
+romaji: iwashi no tsumire
+anglais: sardine fish balls
+francais: boulettes de sardine
+en_clair: de la sardine hachée au gingembre et au poireau, pochée, frite ou poêlée
+autres_noms: tsumire-jiru, koban-age
+theme: 
+liens: iwashi, miso
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 25
+chapitre: 234
+pages: p.179-180
+episode: 
+image: t25-tsumire.jpg
+planches: t25-koban.jpg | Les palets de sardine frits : p.177; t25-tsumire.jpg | Le bouillon aux boulettes de sardine : p.178; t25-iwashi-hamburg.jpg | Le steak haché de sardine : p.178
+statut: à vérifier
+resume: Une même farce de sardine donne une soupe, des palets frits ou un steak.
+note_interne: 
+sources: https://www.pref.chiba.lg.jp/sj-katsuura/documents/iwasi4.pdf
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La chair de sardine hachée, assaisonnée de gingembre et de poireau, se façonne de trois façons dans le manga : boulettes pochées en soupe (tsumire-jiru), palets ovales frits (koban-age) et steak haché à la poêle.
+
+## Technique
+Pour les palets, on n'ôte que la tête et les viscères : les arêtes sont broyées avec le reste. Pour la soupe, on lève les filets et on retire la peau, pour une texture plus fine.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 8 sardines
+- 1 cuillère à soupe de miso, 1 de fécule, 1 petit œuf
+- 10 g de gingembre, 1/2 poireau
+- 1 l d'eau, 75 g de daikon, 3 shiitake
+- 1 cuillère à soupe de sauce soja, sel
+
+### Étapes
+1. Levez les filets, ôtez la peau et hachez la chair finement au couteau.
+2. Ajoutez miso, gingembre, poireau haché, œuf et fécule, puis travaillez la pâte.
+3. Faites bouillir l'eau avec le daikon et les champignons.
+4. Façonnez des boulettes à la cuillère et pochez-les jusqu'à ce qu'elles remontent, puis 2 minutes de plus.
+5. Assaisonnez avec la sauce soja et le sel.
+
+## Lexique
+- つみれ boulette de poisson
+- 小判揚げ (こばんあげ) palet frit en forme de pièce ancienne

@@ -7,14 +7,14 @@ francais: udon
 en_clair: grosses nouilles de blé, élastiques
 autres_noms: 
 theme: nouilles
-liens: shoyu, dashi, riz-pates-desserts, chanko-udon, houtou
+liens: shoyu, dashi, riz-pates-desserts, chanko-udon, houtou, nabeyaki-udon, suiton
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 4, 10, 29, 53
-chapitre: 32, 83
+tome: 4, 10, 29, 53, 25
+chapitre: 32, 83, 235
 episode: 30
 image: t10-udon-petrissage2.jpg
 planches: t10-udon-petrissage2.jpg | Lutteurs pétrissant la pâte à udon ; t10-udon-baquet.jpg | Udon servis dans un baquet
@@ -22,7 +22,7 @@ statut: à vérifier
 resume: Grosses nouilles de blé dont la qualité se mesure au koshi, leur fermeté élastique.
 note_interne: 
 sources: 
-verification: 
+verification:
 
 ## L'essentiel
 L'udon est une nouille épaisse de farine de blé, d'eau et de sel. Sa qualité tient au koshi : une mâche ferme et élastique, ni dure ni molle, sur une surface lisse presque translucide qui glisse dans la gorge. Pour l'obtenir, on pétrit longtemps, on laisse reposer la pâte et on la coupe régulièrement.

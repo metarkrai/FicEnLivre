@@ -13,16 +13,16 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, pâtes
-tome: 86
-chapitre: 
+tome: 25
+chapitre: 229
 episode: 
 image: ds-059-sq.jpg
-planches: ds-059-large.jpg |; ds-etape-0032.jpg | Cuire les spaghettis; ds-etape-0033.jpg | Faire revenir l'ail; ds-etape-0034.jpg | ; ds-etape-0036.jpg | Finir
+planches: ds-059-large.jpg |; ds-etape-0032.jpg | Cuire les spaghettis; ds-etape-0033.jpg | Faire revenir l'ail; ds-etape-0034.jpg | ; ds-etape-0036.jpg | Finir; t25-ail-poele.jpg | Ail et oignon dans la poêle, les pâtes ajoutées avec le basilic : p.57; t25-ail-assiette.jpg | Les spaghettis à l'ail, sans autre garniture : p.56
 statut: à vérifier
 resume: Ail doré à feu doux, oignon fondu, beurre, spaghettis et basilic éteint à la fin.
-note_interne: Fiche tirée du jeu DS (recette n°59) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+note_interne: Le jeu DS indiquait « tome 86 » ; la scène est au tome 25 (lu page par page), corrigé. Fiche tirée du jeu DS (recette n°59) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°59
-verification: 
+verification:
 
 ## L'essentiel
 Eau salée à 1 %, ail haché à feu doux dans l'huile d'olive puis oignon jusqu'à translucidité, beurre, spaghettis égouttés vite mêlés ; basilic feu éteint.
@@ -44,7 +44,7 @@ Eau salée à 1 %, ail haché à feu doux dans l'huile d'olive puis oignon jusqu
 4. Feu éteint, ajoutez le basilic, salez.
 
 ## Repères
-Selon le jeu DS, la recette vient du tome 86, histoire n°1 du tome, « 対決！！スパゲッティ » (seconde partie). Un cuisinier ouvre un restaurant de spaghettis ; Kaibara refuse même de goûter sa carbonara.
+La recette vient du tome 25, histoire « 対決！！スパゲッティ ». Un cuisinier ouvre un restaurant de spaghettis ; Kaibara refuse même de goûter sa carbonara.
 
 ## Conseil
 L'ail brûle facilement ; à peine brûlé, il gâte tout d'odeur et d'amertume. Le mettre dans la poêle avec l'huile, à feu doux, pour tirer son parfum doucement.
