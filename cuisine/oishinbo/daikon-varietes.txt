@@ -1,0 +1,46 @@
+nom: Les variétés de daikon
+japonais: 大根の品種
+litteral: variétés de grande racine
+romaji: daikon no hinshu
+anglais: Japanese radish varieties
+francais: 
+en_clair: du radis rond géant au radis de deux mètres : à chacun son usage
+autres_noms: 
+theme: 
+liens: daikon-frais
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: 
+tome: 35
+chapitre: 324
+pages: 157-178
+episode: 
+image: t35-daikon-aokubi.jpg
+planches: t35-daikon-aokubi.jpg | Aokubi, au collet vert : p.167; t35-daikon-nerima.jpg | Nerima, long et fin : p.167; t35-daikon-miura.jpg | Miura : p.168; t35-daikon-shogoin.jpg | Shōgoin, rond, de Kyōto : p.168; t35-daikon-sakurajima.jpg | Sakurajima, le géant : p.169; t35-daikon-moriguchi.jpg | Moriguchi, mince et très long : p.169
+statut: à vérifier
+resume: Six radis japonais et ce qu'on en fait.
+note_interne: 
+sources: 
+verification: 2026-12-25, tome 35 japonais lu page par page ; non recoupé en ligne
+
+## L'essentiel
+Le manga en présente plusieurs au marché de gros de Tokyo. Venu de Chine par la Corée, le [[daikon-frais|daikon]] compte aujourd'hui plus de cent variétés.
+
+## Technique
+- **Aokubi** (collet vert) : le plus courant, issu surtout du miyashige d'Aichi.
+- **Nerima** : long, effilé ; l'urbanisation a déplacé sa culture hors de Tokyo.
+- **Miura** : descendant du nerima, gros en bas ; bien pour les plats mijotés.
+- **Kameido** : petit, chair serrée, fanes bonnes, saison vers mars et avril.
+- **Shōgoin** (Kyōto) : rond, doux, très bon cuit.
+- **Sakurajima** (Kagoshima) : énorme, tendre et sucré.
+- **Moriguchi** : 2 à 2,5 cm de diamètre pour près de 2 m, surtout en marinade à la lie de saké.
+
+## À savoir
+Il existe aussi des radis rouges, noirs, ou verts à cœur rouge. En France, à défaut, le radis blanc long des épiceries asiatiques ressemble à l'aokubi.
+
+## Lexique
+- 青首 (あおくび) collet vert
+- 聖護院 (しょうごいん) Shōgoin
+- 桜島 (さくらじま) Sakurajima

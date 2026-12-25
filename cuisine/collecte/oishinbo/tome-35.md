@@ -1,17 +1,18 @@
-# Oishinbo, tome 35
+# Oishinbo tome 35 (おかず対決)
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-35/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page (p.0-206), 2026-12-25. Chapitres 317-325.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 低塩の害!?|Umeboshi moisies : peu de sel |
-| 豊饒なる大地（前中後）|Australie : larve witchetty grillée, kangourou au vin rouge, tendon de requin, porto centenaire, tempura |
-| 栗騒動|Marrons glacés |
-| 感動の料理|Arche (akagai) au kiwi |
-| おかず対決（前中後）|Riz parfumé ; débat sur le riz importé ; huit daikon (aokubi, miyashige, nerima, miura, kameido, shōgoin, sakurajima, moriguchi) ; daikon en steak, avec poutargue, konowata, saumon salé ; riz au daikon râpé |
+## Fiches créées (16)
+faisan-en-croute, pigeon-roti, cervelle-agneau, fish-and-chips, porto, tempura-biere, marron-glace, akagai-kiwi, riz-parfume, odorat-et-saveur, daikon-varietes, ohitsu, daikon-karasumi, daikon-steak, sake-soboro-daikon, nuka-oroshi-meshi
 
-## Contexte ajouté (connaissances de Claude, à vérifier)
-- Konowata : entrailles de concombre de mer salées.
-- Sakurajima : daikon géant rond ; moriguchi : très long et fin.
+## Fiches complétées (8)
+umeboshi, kangourou, witchetty, tempura, karasumi, oni-oroshi, hagama, daikon-frais
+
+## Cuissons
+Pigeon et kangourou rosés comme dans le manga, risque dit dans « À savoir ».
+
+## Non retenu ou signalé
+- Élevage de cerfs, marché aux poissons d'Adélaïde, bière au pub : pas de recette.
+- Repas kaiseki du ch. 322 (hassun, dobin-mushi, takiawase, homard, caille) : cités par le manga sans recette.
+- Jus de daikon dans le nez (fin du tome) : gag, signalé comme à ne pas faire.
+- Variétés de riz parfumé, rendement, chimie des arômes : d'après le manga, non recoupés.

@@ -1,0 +1,41 @@
+nom: L'odorat fait la saveur
+japonais: 嗅覚と風味
+litteral: odorat et « goût du vent »
+romaji: kyūkaku to fūmi
+anglais: smell and flavour
+francais: 
+en_clair: sans le nez, on distingue mal un aliment d'un autre
+autres_noms: 
+theme: 
+liens: tabac-et-gout
+pays: Japon
+saveur: salé
+familles: 
+type: qualité
+etiquettes: 
+tome: 35
+chapitre: 324
+pages: 157-178
+episode: 
+image: t35-nez-pince.jpg
+planches: t35-nez-pince.jpg | Nez pincé : l’air ne remonte plus vers le nez : p.161; t35-nez-schema.jpg | La muqueuse olfactive au fond du nez : p.158
+statut: à vérifier
+resume: L'expérience du nez pincé, avec du thon et un poisson blanc.
+note_interne: Ajouter un avertissement sur le remède montré : volontaire.
+sources: 
+verification: 2026-12-25, tome 35 japonais lu page par page ; non recoupé en ligne
+
+## L'essentiel
+Le héros perd l'odorat après un choc et ne reconnaît plus le riz parfumé. Une grande part de ce qu'on appelle le goût vient des odeurs qui remontent de la bouche vers le nez : la saveur.
+
+## Technique
+À essayer : deux morceaux de goût différent, les yeux fermés et le nez pincé, puis nez libre. Le manga compare du thon rouge maigre et du turbot : la texture reste, la différence de goût s'efface presque.
+
+Nez pincé, l'air de la bouche ne passe plus vers le fond du nez, et les molécules odorantes n'atteignent pas la muqueuse.
+
+## À savoir
+Une perte d'odorat soudaine ou qui dure (rhume, choc à la tête…) se montre à un médecin. Le remède de la fin du chapitre (jus de radis dans le nez) est un gag de bonne femme : ne pas le faire.
+
+## Lexique
+- 嗅覚 (きゅうかく) odorat
+- 風味 (ふうみ) saveur

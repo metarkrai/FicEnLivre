@@ -1,0 +1,55 @@
+nom: Tendon à la pâte à la bière
+japonais: ビール衣の天丼
+litteral: bol de tempura à enrobage de bière
+romaji: bīru-goromo no tendon
+anglais: beer-batter tempura rice bowl
+francais: 
+en_clair: tempura de jeune requin en pâte à la bière, sur du riz
+autres_noms: 
+theme: 
+liens: tempura, same, dashi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 35
+chapitre: 320
+pages: 69-90
+episode: 
+image: t35-requin-tendon.jpg
+planches: t35-requin-tendon.jpg | Le bol de tempura de requin : p.86; t35-biere-pate.jpg | La bière versée dans la farine : p.88
+statut: à vérifier
+resume: La réponse du journal en Australie : un tendon de requin à la bière.
+note_interne: Quantités reconstituées, recette non testée.
+sources: 
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La partie du héros sert un [[tempura|tendon]] dont la pâte contient de la bière, garni de jeune [[same|requin]] pêché sur place. La pâte est légère, avec une pointe d'amertume, habitude australienne pour frire crevettes et calamars.
+
+## Technique
+Farine, œuf et bière froide, mélangés très brièvement.
+
+## À savoir
+Le requin doit être très frais, sinon il sent l'ammoniac. C'est un grand prédateur, riche en mercure : à éviter pour les femmes enceintes et les jeunes enfants.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 300 g de saumonette (petit requin vendu pelé), en morceaux
+- 80 g de farine
+- 1 œuf
+- 100 ml de bière blonde très froide
+- 2 bols de riz japonais chaud
+- 4 cuillères à soupe de shōyu, 4 de mirin (vin de riz sucré), 1 cuillère à soupe de sucre, 100 ml de [[dashi]]
+- Huile de friture
+
+### Étapes
+1. Faire frémir le dashi, le shōyu, le mirin et le sucre pendant 3 minutes pour obtenir la sauce.
+2. Battre l'œuf avec la bière, ajouter la farine et mélanger à peine, en laissant des grumeaux.
+3. Sécher le poisson, le fariner légèrement, le tremper dans la pâte et le frire à 175 °C environ 4 minutes, jusqu'à cuisson à cœur.
+4. Poser la friture sur le riz, arroser de sauce et servir aussitôt.
+
+## Lexique
+- 天丼 (てんどん) bol de riz à la tempura
+- 鮫 (さめ) requin

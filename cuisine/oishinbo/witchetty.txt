@@ -13,15 +13,20 @@ familles: insecte
 type: ingrédient
 etiquettes: insolite
 tome: 35, 59
-chapitre: 
+chapitre: 319
 episode: 
-image: 
+image: t35-larve-dessin.jpg
 statut: à vérifier
 sources: 
 resume: Grosse larve, aliment aborigène.
+
+planches: t35-larve-dessin.jpg | La larve dessinée : p.46; t35-larve-main.jpg | Une larve sortie de la racine : p.51; t35-larve-poele.jpg | Les larves jetées dans le beurre fondu : p.53; t35-larve-grillee.jpg | Grillées, salées et poivrées : p.54
 
 ## L'essentiel
 Larve vivant dans les racines ; goût souvent comparé à l'œuf et à la noix.
 
 ## Technique
 Grillée dans la cendre, ou en potage.
+
+## La larve à la poêle (tome 35)
+Larve d'un grand papillon de nuit qui vit dans les racines, aliment protéiné des Aborigènes d'Australie. Dans le manga, elle est roulée dans du beurre fondu jusqu'à dorer et gonfler, puis salée et poivrée. La tête, dure, se laisse ; le goût rappelle la cervelle d'agneau ou la laitance. En manger suppose une filière sûre ; personne ne doit en goûter sans guide, et les insectes peuvent déclencher des allergies (proches de celles aux crustacés).

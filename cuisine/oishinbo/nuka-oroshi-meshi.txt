@@ -1,0 +1,50 @@
+nom: Riz au radis mariné au son, râpé gros
+japonais: 糠漬け大根おろしご飯
+litteral: riz au radis râpé de la marinade au son
+romaji: nukazuke daikon-oroshi gohan
+anglais: rice with grated bran-pickled daikon
+francais: 
+en_clair: radis passé une nuit dans le son salé, râpé gros sur du riz, avec une sauce à la bonite
+autres_noms: 
+theme: 
+liens: nukadoko, nukazuke, oni-oroshi, daikon-oroshi-meshi, dashi
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 35
+chapitre: 325
+pages: 179-197
+episode: 
+image: t35-onioroshi-sauce.jpg
+planches: t35-onioroshi-sauce.jpg | La sauce versée sur le riz : p.195; t35-nukazuke-baquet.jpg | Le radis dans le son de riz : p.196; t35-katsuobushi-dashi.jpg | Le bouillon de bonite très généreux : p.196
+statut: à vérifier
+resume: Un simple radis râpé, au goût aigre-doux que le radis cru n'a pas.
+note_interne: Quantités reconstituées, recette non testée.
+sources: 
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un [[daikon-frais|daikon]] entier passe une nuit dans le [[nukadoko]] (son de riz fermenté et salé), puis il est râpé à l'[[oni-oroshi]] et posé sur le riz. On verse dessus une sauce au soja et au dashi très chargé en bonite, puis on mélange.
+
+## Technique
+La fermentation de la nuit donne l'aigre-doux ; la râpe à grosses dents garde des morceaux croquants et du jus. On parle aussi de « mizore-oroshi », râpé « neige fondue ».
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 300 g de daikon mariné une nuit au son (ou du commerce : nukazuke)
+- 300 ml d'eau
+- 20 g de copeaux de bonite (katsuobushi)
+- 2 cuillères à soupe de shōyu
+- 2 bols de riz japonais chaud
+
+### Étapes
+1. Porter l'eau à ébullition, couper le feu, ajouter la bonite, attendre 3 minutes puis filtrer.
+2. Ajouter le shōyu au bouillon et le garder chaud.
+3. Rincer le radis, le râper gros et le laisser s'égoutter un instant.
+4. Couvrir le riz de radis, arroser de sauce et mélanger.
+
+## Lexique
+- 糠漬け (ぬかづけ) légume mariné au son
+- 鬼おろし (おにおろし) râpe à grosses dents

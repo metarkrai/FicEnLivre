@@ -1,0 +1,56 @@
+nom: Faisan en croûte, sauce au foie
+japonais: キジ肉のパイ皮包み
+litteral: chair de faisan enveloppée dans une pâte
+romaji: kiji-niku no pai-gawa-tsutsumi
+anglais: pheasant, mushroom and walnut pie
+francais: faisan en croûte
+en_clair: faisan, champignons et noix sous une pâte feuilletée
+autres_noms: 
+theme: australie
+liens: 
+pays: autres
+saveur: salé
+familles: viande
+type: plat
+etiquettes: gibier
+tome: 35
+chapitre: 318
+pages: 25-46
+episode: 
+image: t35-faisan-oiseau.jpg
+planches: t35-faisan-oiseau.jpg | Un faisan : p.36; t35-faisan-tourte.jpg | Le faisan sous sa pâte feuilletée : p.38; t35-faisan-coupe.jpg | La pâte ouverte sur la sauce : p.39
+statut: à vérifier
+resume: Une tourte de gibier d'élevage australien, avec une sauce liée au foie et au sang.
+note_interne: La recette simple remplace la sauce au foie et au sang par de la crème. Temps de cuisson non testé.
+sources: https://www.hachette-vins.com/cuisine-vins/144/tourtes-de-faisan-au-foie-gras/ , https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Faisan, champignons et noix enfermés dans une pâte, posés sur une sauce sombre. Le manga le mange dans un restaurant d'Australie-Méridionale qui travaille le gibier d'élevage de la région.
+
+## Technique
+La sauce du manga : le foie du faisan pilé, mélangé à son sang et à du vin. Elle se chauffe doucement, sans bouillir, sinon elle tourne.
+
+## À savoir
+Le faisan est une volaille maigre qui sèche vite. Volaille, foie et sang se cuisent à cœur : repère officiel japonais, 75 °C pendant 1 minute.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 400 g de chair de faisan (ou de pintade), en dés
+- 200 g de champignons
+- 50 g de noix concassées
+- 1 échalote et 20 g de beurre
+- 2 cuillères à soupe de crème
+- 2 rouleaux de pâte feuilletée
+- 1 jaune d'œuf
+- Sel, poivre
+
+### Étapes
+1. Saisir rapidement les dés de faisan dans le beurre, les réserver, puis faire fondre l'échalote et les champignons dans la même poêle.
+2. Mélanger la viande, les champignons, les noix et la crème, assaisonner, puis laisser refroidir complètement avant de garnir.
+3. Découper quatre disques de pâte, garnir, couvrir de quatre autres disques et souder les bords.
+4. Dorer au jaune d'œuf et cuire à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 30 minutes, jusqu'à ce que le cœur soit bien cuit.
+
+## Lexique
+- 雉 (きじ) faisan
+- パイ皮 (パイがわ) pâte à tarte

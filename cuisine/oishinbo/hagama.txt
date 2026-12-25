@@ -7,14 +7,14 @@ francais:
 en_clair: Grande marmite à riz à collerette, pour le fourneau à bois.
 autres_noms: 
 theme: 
-liens: gohan-kamado, riz
+liens: gohan-kamado, riz, ohitsu
 pays: Japon
 saveur: 
 familles: ustensile
 type: ustensile
 etiquettes: jeu DS, riz, cuisson
-tome: 
-chapitre: 
+tome: 35
+chapitre: 324
 episode: 
 image: 
 planches: 
@@ -26,6 +26,9 @@ verification: Non recoupé en ligne (contenu du jeu DS).
 
 ## L'essentiel
 Pour le jeu, le meilleur riz se cuit au fourneau à bois (kamado) dans un hagama, car toute la marmite chauffe d'un coup. À la maison, il recommande un cuiseur à induction : il chauffe toute la cuve, comme le kamado, d'où un riz brillant, moelleux et plus sucré qu'avec un cuiseur dont seul le fond chauffe (avis du jeu).
+
+## Au feu de bois (tome 35)
+Du Koshihikari de Niigata cultivé sans pesticides, cuit au feu de bois sous un lourd couvercle de bois, puis aussitôt transféré dans un [[ohitsu]].
 
 ## Lexique
 - 羽釜 (はがま) marmite à collerette

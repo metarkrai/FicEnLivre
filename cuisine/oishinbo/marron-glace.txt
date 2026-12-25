@@ -1,0 +1,60 @@
+nom: Marrons glacés
+japonais: マロン・グラッセ
+litteral: marron recouvert d'une glace de sucre
+romaji: maron gurasse
+anglais: marrons glacés (candied chestnuts)
+francais: marrons glacés
+en_clair: châtaignes confites dans des sirops de plus en plus sucrés
+autres_noms: 
+theme: 
+liens: 
+pays: France
+saveur: sucré
+familles: confiserie
+type: plat
+etiquettes: confiserie, conservation
+tome: 35
+chapitre: 321
+pages: 91-112
+episode: 
+image: t35-chataigne-bogue.jpg
+planches: t35-chataigne-bogue.jpg | Des châtaignes dans leur bogue : p.91; t35-marron-boite.jpg | Une boîte de marrons glacés : p.102; t35-chataigne-ouverte.jpg | La châtaigne mûre tombée au sol : p.106; t35-chataigne-pieds.jpg | La bogue s'ouvre sous les pieds : p.106; t35-chataigne-pelage.jpg | La peau brune retirée au couteau : p.109; t35-chataigne-cuisson.jpg | Les châtaignes cuites à l'eau : p.109; t35-chataigne-sirop.jpg | La mise au sirop : p.109; t35-marron-fini.jpg | Les marrons voilés de sucre : p.110; t35-marron-liqueur.jpg | Un trait de liqueur dans le sirop : p.110
+statut: à vérifier
+resume: La version maison du manga : de vraies châtaignes fraîches et plusieurs jours de patience.
+note_interne: Paliers de sirop tels que dans le manga ; recette non testée.
+sources: https://www.larousse.fr/articles/cuisine/ces-marrons-glaces-maison-ont-un-gout-de-luxe-et-de-noel-mais-ne-coutent-presque-rien-a-faire-soi-meme , https://ileauxepices.com/blog/2015/09/24/recette-marrons-glaces-maison/wpid9397/ , https://www.deliciousmagazine.co.uk/how-to-make-your-own-marrons-glaces/
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des châtaignes entières confites. Le manga part de châtaignes de Tanzawa tombées d'elles-mêmes, mûres, et les oppose aux châtaignes importées déjà pelées, qui trempent dans l'eau et perdent leur parfum.
+
+## Technique
+- Ouvrir la bogue en marchant dessus avec les deux pieds (chaussures épaisses).
+- Tremper les fruits : ceux qui flottent sont souvent véreux.
+- Retirer au couteau l'écorce et la peau brune.
+- Cuire avec un peu de farine, qui ôte l'âpreté et aide à les garder entières.
+- Confire en sirops de plus en plus concentrés : pour 1 litre d'eau, environ 250 g de sucre (2 jours), puis 300, 350, 470 et jusqu'à 560 g.
+- Un trait de liqueur parfume le sirop ; en séchant, un voile de sucre se forme.
+
+## À savoir
+Les châtaignes se brisent facilement : les envelopper une à une dans de la mousseline aide. Au frais entre deux bains, et jeter tout sirop qui fermente ou moisit.
+
+## Recette simple
+### Ingrédients (pour environ 20 pièces)
+- 600 g de grosses châtaignes fraîches
+- 1 cuillère à soupe de farine
+- 1 litre d'eau
+- 560 g de sucre au total
+- 1 cuillère à soupe de rhum (facultatif)
+
+### Étapes
+1. Entailler les châtaignes, les blanchir quelques minutes et les peler chaudes, écorce et peau brune comprises.
+2. Les cuire à petits frémissements avec la farine délayée jusqu'à ce qu'une aiguille les traverse, puis les laisser refroidir.
+3. Préparer un sirop avec 1 litre d'eau et 250 g de sucre, y déposer les châtaignes et garder 2 jours au frais.
+4. Chaque jour suivant, égoutter, ajouter une partie du sucre restant au sirop, le porter à ébullition et le reverser sur les fruits.
+5. Au dernier bain, ajouter le rhum, puis laisser sécher les marrons sur une grille.
+
+## Lexique
+- 栗 (くり) châtaigne
+- 鬼皮 (おにかわ) écorce dure
+- 渋皮 (しぶかわ) peau brune et âpre

@@ -1,7 +1,7 @@
 nom: Kangaroo
 en_clair: very lean red meat
 resume: Very lean red meat.
-legendes: Saddle of kangaroo with wine and blackberry sauce | A tender, fat-free piece | The blackberries for the sauce
+legendes: Saddle of kangaroo with wine and blackberry sauce | A tender, fat-free piece | The blackberries for the sauce | The roast kangaroo with asparagus | The whole cut in red wine
 ## The essentials
 A gamey flavour.
 ## Technique
@@ -21,3 +21,8 @@ The manga shows it as real table meat, not dog food. The saddle (the back, above
 2. Sear it 2 to 3 minutes per side, keeping the centre pink.
 3. Rest it under foil for 5 minutes while you make the sauce.
 4. Deglaze with the wine, add the stock and blackberries, reduce by half and finish with butter.
+
+## Marinated and roasted pink (volume 35)
+A block of loin spends a night in Pinot Noir with spices and herbs, then roasts in the oven: browned edge, pink centre. The sauce takes the pan juices with cream and a dash of very old [[porto|port]]. The recipe keeps the pink cooking; meat not cooked through can carry bacteria, so reserve it for healthy adults.
+
+Home version (untested): marinate 400 g of loin overnight in the fridge in 200 ml red wine; pat dry, sear all over, roast 12 minutes at 200 °C conventional (180 °C fan), rest 10 minutes; deglaze with a little boiled marinade, 100 ml cream and 1 tablespoon port.

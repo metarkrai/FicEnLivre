@@ -1,0 +1,56 @@
+nom: Arche marinée à la sauce kiwi
+japonais: 赤貝のキウイソース
+litteral: coquillage rouge à la sauce kiwi
+romaji: akagai no kiui sōsu
+anglais: ark shell with kiwi sauce
+francais: 
+en_clair: arche (coquillage rouge) marinée au saké et au soja, nappée de kiwi et de sudachi
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: coquillage, fruits de mer
+type: plat
+etiquettes: 
+tome: 35
+chapitre: 322
+pages: 113-134
+episode: 
+image: t35-kiwi-bizen.jpg
+planches: t35-kiwi-bizen.jpg | Un kiwi coupé sur un plat de Bizen : p.129; t35-akagai-plat.jpg | L'arche à la sauce au kiwi : p.132
+statut: à vérifier
+resume: Un fruit étranger à la cuisine japonaise, choisi pour aller avec un grand plat ancien.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Sur un plat de Bizen (grès sans émail) vieux de plusieurs siècles, un cuisinier sert de l'arche marinée sous une purée de kiwi vert. La couleur et l'acidité réveillent la terre sombre du plat.
+
+## Technique
+Mariner environ 1 heure dans saké et sauce soja, puis napper de kiwi passé au tamis et relevé de sudachi (petit agrume vert).
+
+## À savoir
+Coquillage servi cru : très frais, d'un poissonnier qui le destine à être mangé cru, gardé au froid. À éviter pour les femmes enceintes et les personnes fragiles. Le kiwi attendrit les protéines : napper au dernier moment.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 8 arches ou, à défaut, 8 noix de Saint-Jacques extra-fraîches
+- 2 cuillères à soupe de saké
+- 2 cuillères à soupe de shōyu
+- 1 kiwi vert
+- Le jus d'un demi-citron vert (à la place du sudachi)
+
+### Étapes
+1. Faire bouillir le saké quelques secondes pour ôter l'alcool, ajouter le shōyu et laisser refroidir complètement.
+2. Faire mariner les coquillages nettoyés pendant 1 heure au réfrigérateur.
+3. Écraser le kiwi à travers un tamis et ajouter le jus d'agrume.
+4. Égoutter, dresser et napper de sauce juste avant de servir.
+
+## Repères
+La poterie de Bizen est cuite longtemps au bois, sans émail ; le manga montre un plat de l'époque Momoyama.
+
+## Lexique
+- 赤貝 (あかがい) arche, coquillage à chair rouge
+- 備前 (びぜん) Bizen

@@ -1,0 +1,53 @@
+nom: Poitrine de pigeon rôtie rosée
+japonais: ハトの胸肉のロースト
+litteral: rôti de poitrine de pigeon
+romaji: hato no munaniku no rōsuto
+anglais: rare roasted pigeon breast
+francais: suprêmes de pigeon rôtis
+en_clair: suprêmes de pigeon saisis puis laissés rosés
+autres_noms: 
+theme: australie
+liens: 
+pays: autres
+saveur: salé
+familles: viande
+type: plat
+etiquettes: gibier
+tome: 35
+chapitre: 318
+pages: 25-46
+episode: 
+image: t35-pigeon-plat.jpg
+planches: t35-pigeon-plat.jpg | Le pigeon rôti rosé et ses raisins : p.38
+statut: à vérifier
+resume: Le pigeon servi rosé, avec des raisins et des haricots verts.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://kissmychef.com/wp-content/uploads/2020/02/Le-pigeon-ro%CC%82ti-a%CC%80-la-broche.pdf , https://www.spain.info/fr/recette/pigeonneaux-grilles-au-vin-rouge/
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les blancs de pigeon, rôtis brièvement et tranchés rosés. La chair rouge foncé a un goût marqué, proche du gibier.
+
+## Technique
+Cuire le pigeon entier sur os, le laisser reposer, puis seulement lever les suprêmes : la chair garde son jus.
+
+## À savoir
+Rosé comme dans le manga : une volaille pas cuite à cœur peut porter des bactéries, à éviter pour les jeunes enfants, femmes enceintes, personnes âgées ou fragiles.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 pigeons vidés d'environ 400 g
+- 20 g de beurre et 1 cuillère à soupe d'huile
+- 10 cl de vin rouge et 10 cl de fond de volaille
+- 20 grains de raisin
+- Sel, poivre
+
+### Étapes
+1. Sortir les pigeons 20 minutes à l'avance, les saler, les poivrer et les dorer en cocotte sur toutes les faces.
+2. Enfourner à 210 °C en chaleur statique (190 °C en chaleur tournante) pendant 12 minutes pour une chair rosée.
+3. Couvrir et laisser reposer 10 minutes, puis lever les suprêmes avec un couteau fin.
+4. Déglacer la cocotte au vin, ajouter le fond et les raisins, réduire de moitié et napper.
+
+## Lexique
+- 鳩 (はと) pigeon
+- 胸肉 (むねにく) poitrine, blanc

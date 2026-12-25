@@ -1,0 +1,43 @@
+nom: Ohitsu : le baquet à riz en bois
+japonais: おひつ
+litteral: coffre à riz
+romaji: ohitsu
+anglais: wooden rice tub
+francais: 
+en_clair: baquet en bois qui garde le riz cuit sans le ramollir ni le dessécher
+autres_noms: 
+theme: riz
+liens: hagama, gohan-kamado
+pays: Japon
+saveur: 
+familles: ustensile
+type: technique
+etiquettes: 
+tome: 35
+chapitre: 324
+pages: 157-178
+episode: 
+image: t35-ohitsu-baquet.jpg
+planches: t35-ohitsu-baquet.jpg | Le baquet à riz en bois et son linge : p.175; t35-ohitsu-riz.jpg | Le riz transféré dans le bois : p.176; t35-ohitsu-hagama.jpg | La marmite à collerette et son couvercle lourd : p.175
+statut: à vérifier
+resume: Ce qu'on fait du riz après la cuisson compte autant que la cuisson.
+note_interne: 
+sources: 
+verification: 2026-12-25, tome 35 japonais lu page par page ; non recoupé en ligne
+
+## L'essentiel
+Sitôt cuit, le riz passe de la marmite dans un baquet de bois, couvert d'un linge puis du couvercle.
+
+## Technique
+Le bois absorbe la vapeur en trop ; le linge arrête les gouttes qui retomberaient sur le riz. Chaque grain reste gonflé et moelleux.
+
+## À savoir
+Selon le manga, un cuiseur qui garde au chaud des heures dessèche le riz, le colore et lui ôte son parfum. Pour la sécurité, ne pas laisser du riz cuit des heures à température ambiante : le réfrigérer ou le congeler rapidement. Rincer le baquet à l'eau, sans détergent, et bien le sécher.
+
+## Repères
+Le riz bien blanc et brillant se dit « ginshari ».
+
+## Lexique
+- おひつ baquet à riz
+- 布巾 (ふきん) torchon
+- 銀舎利 (ぎんしゃり) riz blanc brillant

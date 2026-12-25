@@ -1,0 +1,51 @@
+nom: Radis fourré à la poutargue
+japonais: 大根のカラスミはさみ
+litteral: daikon pinçant la poutargue
+romaji: daikon no karasumi-hasami
+anglais: daikon sandwiched with karasumi
+francais: 
+en_clair: fines tranches de radis à peine salées, fourrées de poutargue grillée
+autres_noms: 
+theme: 
+liens: karasumi, daikon-varietes
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 35
+chapitre: 325
+pages: 179-197
+episode: 
+image: t35-daikon-karasumi-plat.jpg
+planches: t35-daikon-karasumi-plat.jpg | Le radis fourré à la poutargue : p.188; t35-konowata-assiette.jpg | Variante : konowata haché : p.189; t35-daikon-coupe.jpg | Les rondelles coupées en quatre : p.189
+statut: à vérifier
+resume: La première bouchée du duel : radis croquant et œufs de mulet salés.
+note_interne: Quantités reconstituées, recette non testée.
+sources: 
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Du radis de Kyōto (Shōgoin) en tranches, légèrement salé une nuit, pincé autour de [[karasumi]] (poutargue japonaise) grillée et émiettée. On le mange avant une bouchée de riz. Variante : du konowata (intestins de concombre de mer salés) haché.
+
+## Technique
+Le sel tire l'eau et fait ressortir le sucre du radis ; la chair fine du Shōgoin se plie mieux que celle, plus aqueuse, de l'aokubi.
+
+## À savoir
+La poutargue est déjà très salée : saler le radis légèrement.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 200 g de daikon à chair serrée (ou radis blanc rond)
+- 3 g de sel
+- 40 g de poutargue
+
+### Étapes
+1. Couper le radis en rondelles de 2 mm, les saler légèrement et les laisser une nuit au réfrigérateur.
+2. Passer la poutargue quelques instants sous le gril, puis l'émietter.
+3. Éponger les rondelles, en garnir la moitié de poutargue et couvrir avec les autres.
+4. Couper chaque disque en quatre et servir avec du riz chaud.
+
+## Lexique
+- 唐墨 (からすみ) poutargue
+- 聖護院大根 (しょうごいんだいこん) radis de Shōgoin

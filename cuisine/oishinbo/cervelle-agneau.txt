@@ -1,0 +1,55 @@
+nom: Cervelle d'agneau au beurre citronné
+japonais: 小羊の脳みそ
+litteral: cervelle de jeune mouton
+romaji: kohitsuji no nōmiso
+anglais: brains of lamb pan-fried in lemon butter
+francais: cervelle d'agneau meunière
+en_clair: cervelle poêlée dans un beurre au citron
+autres_noms: 
+theme: australie
+liens: 
+pays: autres
+saveur: salé
+familles: viande
+type: plat
+etiquettes: abats
+tome: 35
+chapitre: 318
+pages: 25-46
+episode: 
+image: t35-cervelle-plat.jpg
+planches: t35-cervelle-plat.jpg | La cervelle poêlée au beurre citronné : p.38
+statut: à vérifier
+resume: Un abat à la texture crémeuse, simplement poêlé au beurre et au citron.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://www.cuisine-des-gones.com/recettes-bouchon/Cervelle-d-agneau-meuniere-hugon.pdf , https://www.qooq.com/printpdf/140706 , https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le manga la sert dans un restaurant d'Australie : poêlée dans le beurre, avec du citron. La texture est très fondante.
+
+## Technique
+Pocher d'abord la cervelle pour la raffermir, puis la fariner : elle se tient à la poêle.
+
+## À savoir
+Abat très périssable : l'acheter du jour, bien ferme et nacré, et la cuire à cœur (repère officiel japonais : 75 °C pendant 1 minute). Vérifier auprès du boucher qu'elle est vendue légalement pour la consommation.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 4 cervelles d'agneau
+- 50 g de farine
+- 75 g de beurre
+- 1 citron
+- 1 cuillère à soupe d'huile
+- Persil, sel, poivre
+- 1 cuillère à soupe de vinaigre
+
+### Étapes
+1. Faire tremper les cervelles 1 heure dans l'eau froide, au frais, puis retirer délicatement la fine membrane.
+2. Les pocher 5 minutes dans une eau frémissante vinaigrée et salée, puis les égoutter et les sécher.
+3. Les fariner et les dorer dans l'huile et un peu de beurre, environ 4 minutes par face.
+4. Faire mousser le reste du beurre jusqu'à couleur noisette, ajouter le jus de citron et le persil, et verser.
+
+## Lexique
+- 小羊 (こひつじ) agneau
+- 脳みそ (のうみそ) cervelle

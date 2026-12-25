@@ -1,0 +1,54 @@
+nom: Fish and chips
+japonais: フィッシュ・アンド・チップス
+litteral: poisson et frites
+romaji: fisshu ando chippusu
+anglais: fish and chips
+francais: 
+en_clair: poisson blanc en pâte épaisse, frit, avec des frites
+autres_noms: 
+theme: australie
+liens: tempura, tempura-biere
+pays: autres
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 35
+chapitre: 319
+pages: 47-68
+episode: 
+image: t35-fish-chips.jpg
+planches: t35-fish-chips.jpg | Poisson pané et pommes de terre frites : p.67
+statut: à vérifier
+resume: Le poisson frit en pâte épaisse : bon seulement s'il est frais.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://recipetineats.com/crispy-beer-battered-fish , https://www.coles.com.au/recipes-inspiration/recipes/traditional-fish-and-chips
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un filet de poisson blanc dans une pâte épaisse, frit et servi avec des frites et du citron. Le manga le cite à propos de la friture : avec un poisson vieux, l'odeur ressort malgré la pâte.
+
+## Technique
+La pâte à la bière, bien froide, gonfle et protège le poisson, qui cuit à la vapeur à l'intérieur.
+
+## À savoir
+Sécher le poisson avant de le fariner. Ne pas remplir la casserole d'huile à plus de la moitié et ne jamais la laisser sans surveillance.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 filets de cabillaud ou de merlu de 150 g
+- 120 g de farine et 30 g de farine de riz
+- 1 cuillère à café de levure chimique
+- 200 ml de bière blonde très froide
+- 3 pommes de terre
+- Huile de friture, sel, citron
+
+### Étapes
+1. Couper les pommes de terre en bâtonnets, les rincer, les sécher et les cuire une première fois 5 minutes à 160 °C.
+2. Mélanger les farines, la levure, le sel et la bière juste avant la friture, sans chercher à lisser.
+3. Sécher le poisson, le fariner, l'enrober de pâte et le frire à 180 °C pendant 5 à 6 minutes.
+4. Frire à nouveau les pommes de terre 3 minutes à 190 °C, égoutter, saler et servir avec le citron.
+
+## Lexique
+- 白身魚 (しろみざかな) poisson à chair blanche
+- 衣 (ころも) pâte d'enrobage

@@ -1,7 +1,12 @@
 nom: Witchetty grub
 en_clair: large grub, an Aboriginal food
 resume: Large grub, an Aboriginal food.
+legendes: The grub drawn | A grub taken from the root | The grubs dropped into melted butter | Grilled, salted and peppered
+
 ## The essentials
 A grub living in roots; its taste is often compared to egg and nuts.
 ## Technique
 Roasted in ash, or in soup.
+
+## The grub in the pan (volume 35)
+The larva of a large moth that lives in roots, a protein food of Aboriginal Australians. In the manga it is rolled in melted butter until golden and swollen, then salted and peppered. The hard head is left; the taste recalls lamb brain or fish milt. Eating it requires a safe source; no one should try one without a guide, and insects can trigger allergies (similar to shellfish allergy).

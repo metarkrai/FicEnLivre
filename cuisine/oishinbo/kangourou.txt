@@ -6,20 +6,20 @@ francais: viande de kangourou
 en_clair: viande rouge très maigre
 autres_noms: 
 theme: australie
-liens: 
+liens: porto
 pays: Australie
 saveur: salé
 familles: viande
 type: ingrédient
 etiquettes: 
 tome: 33, 35
-chapitre: 302
+chapitre: 302, 318, 320
 episode: 
 image: t33-kangourou-plat.jpg
 statut: à vérifier
 sources: foodsafety.asn.au/safe-cooking-temperatures (pièces entières : 63 °C puis repos)
 resume: Viande rouge très maigre.
-planches: t33-kangourou-plat.jpg | Selle de kangourou, sauce au vin et aux mûres : p.89; t33-kangourou-coupe.jpg | Un morceau tendre et sans gras : p.90; t33-kangourou-mures.jpg | Les mûres de la sauce : p.91
+planches: t33-kangourou-plat.jpg | Selle de kangourou, sauce au vin et aux mûres : p.89; t33-kangourou-coupe.jpg | Un morceau tendre et sans gras : p.90; t33-kangourou-mures.jpg | Les mûres de la sauce : p.91; t35-kangourou-roti.jpg | Le rôti de kangourou et ses asperges : p.82; t35-kangourou-marinade.jpg | La viande entière dans le vin rouge : p.84
 
 ## L'essentiel
 Saveur de gibier.
@@ -41,3 +41,8 @@ Le manga le montre comme une vraie viande de table, et non un aliment pour chien
 2. Saisissez-la 2 à 3 minutes par face, en gardant le cœur rosé.
 3. Laissez-la reposer 5 minutes sous une feuille, le temps de faire la sauce.
 4. Déglacez au vin, ajoutez le fond et les mûres, réduisez de moitié et liez au beurre.
+
+## Mariné et rôti rosé (tome 35)
+Un bloc de filet passe une nuit dans un vin rouge de pinot noir avec épices et herbes, puis rôtit au four : bord bruni, cœur rosé. La sauce reprend les sucs de cuisson avec de la crème et un trait de [[porto]] très vieux. La recette garde la cuisson rosée ; une viande pas cuite à cœur peut porter des bactéries, à réserver aux adultes en bonne santé.
+
+Version à la maison (non testée) : 400 g de filet mariné une nuit au frais dans 20 cl de vin rouge ; éponger, saisir sur toutes les faces, cuire 12 minutes à 200 °C en chaleur statique (180 °C en chaleur tournante), reposer 10 minutes ; déglacer avec un peu de marinade bouillie, 10 cl de crème et 1 cuillère à soupe de porto.

@@ -1,0 +1,54 @@
+nom: Steak de daikon au bouillon de bœuf
+japonais: 大根のステーキ
+litteral: steak de radis
+romaji: daikon no sutēki
+anglais: daikon steak
+francais: 
+en_clair: grosse rondelle de radis mijotée dans un bouillon de bœuf, puis grillée au beurre et au soja
+autres_noms: 
+theme: 
+liens: daikon-varietes, daikon-fumiyaki, shoyu
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 35
+chapitre: 325
+pages: 179-197
+episode: 
+image: t35-steak-plat.jpg
+planches: t35-steak-plat.jpg | La grosse rondelle grillée : p.190; t35-steak-tranches.jpg | Le radis coupé en tronçons : p.191; t35-steak-bouillon.jpg | Le long bouillon de bœuf : p.191; t35-steak-egoutte.jpg | Les tronçons égouttés : p.192; t35-steak-beurre.jpg | Beurre fondu au pinceau sur le gril : p.192
+statut: à vérifier
+resume: Le plat le plus frappant du duel : le goût du bœuf dans un radis.
+note_interne: Version simple avec fond du commerce ; non testée.
+sources: https://delishkitchen.tv/recipes/232556871066584164 , https://www.meiji.co.jp/meiji-shokuiku/nofoodloss/sustaina-recipe/recipe/10/
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Une épaisse tranche de radis de Miura boit un bouillon de bœuf très concentré, puis dore sur la braise. Dehors, l'odeur d'une viande grillée ; dedans, un jus abondant.
+
+## Technique
+Le bouillon du manga : os (fémur, côtes) concassés, cartilages, gros morceaux de viande maigre et même filet et aloyau, tous dégraissés. On filtre, on dégraisse, on réduit, sans assaisonner.
+
+Le radis, d'abord blanchi, y mijote doucement ; on l'égoutte, on le pose sur la grille, on le beurre au pinceau, puis on le laque au soja jusqu'à surface sèche.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 4 rondelles de daikon de 4 cm
+- 800 ml de fond de bœuf non salé
+- 20 g de beurre
+- 1 cuillère à soupe de shōyu
+
+### Étapes
+1. Peler les rondelles, les blanchir 10 minutes à l'eau, puis les égoutter.
+2. Les mijoter à petit feu dans le fond pendant 40 minutes, jusqu'à ce qu'elles soient très tendres.
+3. Les égoutter sur une grille et bien éponger la surface.
+4. Les dorer à la poêle-gril avec le beurre, puis ajouter le shōyu et les retourner jusqu'à ce qu'elles soient laquées.
+
+## Recette détaillée
+Le fond qui reste sert de base à une soupe.
+
+## Lexique
+- 大根 (だいこん) radis blanc
+- 炭火 (すみび) braise de charbon de bois

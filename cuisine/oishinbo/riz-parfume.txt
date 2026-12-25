@@ -1,0 +1,54 @@
+nom: Riz parfumé japonais (kaori-mai)
+japonais: 香り米
+litteral: riz qui sent
+romaji: kaori-mai
+anglais: Japanese aromatic rice
+francais: riz parfumé
+en_clair: riz très odorant, ajouté en petite part au riz ordinaire
+autres_noms: 
+theme: riz
+liens: riz-nature
+pays: Japon
+saveur: salé
+familles: céréale
+type: ingrédient
+etiquettes: 
+tome: 35
+chapitre: 323, 325
+pages: 135-156, 179-197
+episode: 
+image: t35-riz-grains.jpg
+planches: t35-riz-grains.jpg | Un grain de riz parfumé : p.151; t35-riz-plant.jpg | Les hautes tiges du riz parfumé : p.152; t35-riz-bols.jpg | Deux bols à comparer : p.153
+statut: à vérifier
+resume: Un peu de riz parfumé dans le riz de tous les jours change tout.
+note_interne: Variétés, rendement et explication chimique d'après le manga, non recoupés.
+sources: 
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des variétés japonaises au parfum puissant, presque trop quand on les cuit seules. Le manga en cite une de Kōchi (Hieri, qui pousse dans l'eau froide) et une de Yamagata (Jakō-mai, « riz au musc »). Les grains sont plus colorés et plus frustes que le Sasanishiki.
+
+## Technique
+Ajouter environ 10 % de riz parfumé au riz ordinaire avant de le laver et de le cuire. Il couvre aussi l'odeur d'un riz de l'année précédente.
+
+## À savoir
+Selon le manga, la plante est haute, verse facilement et donne environ un tiers d'un riz ordinaire : d'où son prix. À défaut, un riz basmati ou thaï donne un parfum différent.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 270 g de riz rond japonais
+- 30 g de riz parfumé
+- Environ 360 ml d'eau
+
+### Étapes
+1. Mélanger les deux riz, les rincer dans plusieurs eaux jusqu'à ce qu'elle soit presque claire.
+2. Faire tremper 30 minutes dans l'eau de cuisson.
+3. Couvrir, porter à ébullition, puis cuire 12 minutes à feu doux sans soulever le couvercle.
+4. Laisser reposer 10 minutes et aérer avec une spatule.
+
+## Repères
+Pour le manga, des composés soufrés donnent au riz chaud une odeur que certains Occidentaux n'aiment pas, alors que le riz parfumé apporte des composés proches des odeurs de café et de pain. Ces chapitres de 1991 s'inquiètent aussi de l'ouverture du marché au riz importé.
+
+## Lexique
+- 香り米 (かおりまい) riz parfumé
+- 麝香米 (じゃこうまい) riz au musc

@@ -1,0 +1,50 @@
+nom: Riz au saumon émietté dans une feuille de daikon
+japonais: 塩鮭のソボロの大根包み
+litteral: émietté de saumon salé enveloppé de radis
+romaji: shiojake no soboro no daikon-zutsumi
+anglais: salted salmon crumble and rice wrapped in daikon
+francais: 
+en_clair: riz et saumon salé émietté, roulés à la main dans une fine tranche de radis
+autres_noms: 
+theme: 
+liens: soboro-universel, daikon-varietes
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 35
+chapitre: 325
+pages: 179-197
+episode: 
+image: t35-saumon-soboro.jpg
+planches: t35-saumon-soboro.jpg | Le riz et le saumon émietté dans le radis : p.194; t35-soboro-plateau.jpg | Les tranches de radis et la boîte de saumon : p.193
+statut: à vérifier
+resume: Saumon salé et riz, le duo le plus japonais, emballé dans le radis.
+note_interne: Si le saumon salé manque, saler un filet frais la veille. Non testé.
+sources: https://delishkitchen.tv/recipes/211379209396815066 , https://macaro-ni.jp/2878
+verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On étale une fine tranche de radis, on y pose du riz et du saumon émietté, on referme et on mange à la main. Le sucre et le parfum du radis affinent un goût un peu rustique.
+
+## Technique
+Griller le saumon, l'effeuiller et le faire sécher à la poêle ; griller la peau à part, la hacher ; mêler avec nori grillé ciselé et sésame.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 2 pavés de saumon salé (environ 160 g)
+- 1 feuille de nori grillé
+- 1 cuillère à soupe de sésame grillé
+- 12 tranches très fines de daikon
+- 2 bols de riz japonais chaud
+
+### Étapes
+1. Cuire le saumon à cœur à la poêle couverte, puis retirer la peau et les arêtes.
+2. Effeuiller la chair et la remuer à sec à feu doux jusqu'à ce qu'elle soit en miettes.
+3. Griller la peau jusqu'à ce qu'elle croustille et la hacher.
+4. Mélanger saumon, peau, nori et sésame ; chacun garnit sa tranche de radis de riz et d'émietté.
+
+## Lexique
+- 塩鮭 (しおじゃけ) saumon salé
+- そぼろ émietté sec

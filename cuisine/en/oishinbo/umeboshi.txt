@@ -2,7 +2,7 @@ nom: Umeboshi
 en_clair: salted and dried Japanese plum
 resume: Salted and dried Japanese plum.
 litteral: dried ume plum
-legendes: Home jar and shop tubs | Two umeboshi to compare | Salted ume in the jar
+legendes: Home jar and shop tubs | Two umeboshi to compare | Salted ume in the jar | Fruit and salt before going into the jar | Ume in their salted juice | Shop ume in bag and tub | A jar of old-style plums
 
 ## The essentials
 Fruit of the ume (close to the apricot), salted, sometimes coloured with shiso, sun-dried.
@@ -15,3 +15,6 @@ The manga contrasts two products. The traditional plum holds only ume and salt: 
 
 ## Details from the DS game
 Traditionally, more than 20 % of the plums' weight in salt: the flesh reaches 20 to 25 % salt, very salty. Low-salt versions have become common. Eaten in moderation, the old-time salt content is not a problem (the game's opinion).
+
+## The danger of “low salt” (volume 35)
+The old method uses at least 20% salt by weight of fruit: the salt draws out water, which becomes ume juice (ume-su). Many shop “low-salt” plums are first salted, then desalted in water, which also removes acidity and taste, then re-seasoned (glutamate, acetic acid, colouring) and sometimes dosed with alcohol to keep. At 4 or 5% salt they mould quickly once opened: the manga shows mould on a packed-lunch plum left in the heat. Keep them in the fridge and throw away any mouldy fruit.

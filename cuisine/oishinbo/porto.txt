@@ -1,0 +1,42 @@
+nom: Le porto, et le « port » australien
+japonais: ポート・ワイン
+litteral: vin « port »
+romaji: pōto wain
+anglais: port wine (fortified wine)
+francais: porto
+en_clair: vin doux renforcé à l'eau-de-vie de raisin
+autres_noms: 
+theme: alcools
+liens: 
+pays: autres
+saveur: sucré
+familles: boisson
+type: ingrédient
+etiquettes: 
+tome: 35
+chapitre: 320
+pages: 69-90
+episode: 
+image: t35-porto-chai.jpg
+planches: t35-porto-chai.jpg | Les grands fûts d'un chai de la Barossa : p.75; t35-porto-verse.jpg | Un porto de cent ans versé au verre : p.76
+statut: à vérifier
+resume: Un vin muté qui vieillit très longtemps et fonce avec les années.
+note_interne: Faits d'après le manga (1991) ; la réglementation des noms a pu évoluer depuis.
+sources: 
+verification: 2026-12-25, tome 35 japonais lu page par page ; non recoupé en ligne
+
+## L'essentiel
+On ajoute de l'eau-de-vie de raisin au vin pendant la fermentation : elle l'arrête, le vin reste sucré et se conserve des décennies. Le manga visite un chai de la vallée de la Barossa et goûte un porto de cent ans, devenu brun comme du café et épais.
+
+## Technique
+En cuisine, un trait de porto finit une sauce : ici, le jus de rôtissage du [[kangourou]] avec de la crème.
+
+## À savoir
+Le nom « porto » appartient aux vins de la région du Douro, au Portugal. Le manga note que les Australiens gardaient « port » chez eux et exportaient sous le nom de vin muté (fortified wine). Alcool : à consommer avec modération.
+
+## Repères
+La maison visitée garde un fût de chaque année depuis le XIXe siècle.
+
+## Lexique
+- ポート pōto, porto
+- 葡萄酒 (ぶどうしゅ) vin
