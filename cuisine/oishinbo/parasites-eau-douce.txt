@@ -1,0 +1,41 @@
+nom: Parasites des poissons, coquillages et crabes d'eau douce
+japonais: 淡水の寄生虫
+litteral: parasites d'eau douce
+romaji: tansui no kiseichū
+anglais: freshwater parasites
+francais: 
+en_clair: douves et vers des escargots, poissons de rivière, crabes et écrevisses mangés crus
+autres_noms: douves, parasites d'eau douce
+theme: poisson-cru
+liens: anisakis, koi-arai
+pays: Japon
+saveur: salé
+familles: poisson, crustacé, mollusque
+type: risque
+etiquettes: 
+tome: 30
+chapitre: 279
+pages: 158-172
+episode: 
+image: t30-eau-tanishi.jpg
+planches: t30-eau-tanishi.jpg | Les tanishi, escargots de rizière : p.159; t30-eau-shirauo.jpg | Le shirauo, parfois mangé vivant : p.169; t30-eau-truites.jpg | Ombles et truites : p.169; t30-eau-crustaces.jpg | Écrevisses et crabes d'eau douce : p.169
+statut: à vérifier
+resume: Escargots de rizière, shirauo, truites, crabes d'eau douce : à ne pas manger crus.
+note_interne: L'anecdote sur la mort de Rosanjin est celle du manga, non vérifiée.
+sources: https://www.city.hiroshima.lg.jp/business/shokuhin-eisei/1053247/1053264.html ; https://www.fsc.go.jp/sonota/hazard/H22_30.pdf ; https://www.city.osaka.lg.jp/kenko/cmsfiles/contents/0000621/621609/2023v2.pdf
+verification: 2026-12-25, tome 30 japonais lu page par page ; sécurité recoupée sur des sources officielles japonaises
+
+## L'essentiel
+Les animaux d'eau douce portent souvent des parasites. Le manga raconte que le gourmet Rosanjin, amateur d'escargots de rizière (tanishi) à peine cuits, serait mort d'une douve du foie.
+
+## Technique
+La parade est la cuisson complète, au moins 75 °C à cœur pendant 1 minute, et le lavage soigneux du couteau et de la planche, qui peuvent transporter des larves.
+
+## À savoir
+À ne pas manger crus : tanishi (douve du foie), shirauo, ayu et cyprins (douve de Yokogawa), truites et saumons (ténia), crabes et écrevisses d'eau douce (douve du poumon, qui donne toux et douleurs thoraciques). La carpe en [[koi-arai|arai]] se mange seulement dans une maison de confiance, et le risque n'est pas nul. En cas de symptômes après avoir mangé cru, consulter un médecin.
+
+## Lexique
+- 肝臓ジストマ (かんぞうじすとま) douve du foie
+- 肺吸虫 (はいきゅうちゅう) douve du poumon
+- 横川吸虫 (よこがわきゅうちゅう) douve de Yokogawa
+- 田螺 (たにし) escargot de rizière

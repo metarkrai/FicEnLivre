@@ -7,19 +7,21 @@ francais: anisakis
 en_clair: ver parasite des poissons et calmars crus
 autres_noms: 
 theme: poisson-cru
-liens: 
+liens: parasites-eau-douce
 pays: Japon
 saveur: salé
 familles: poisson
 type: risque
 etiquettes: 
 tome: 30
-chapitre: 
+chapitre: 279
 episode: 
-image: 
+image: t30-anisakis-cycle.jpg
 statut: à vérifier
-sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf ; https://www.pref.osaka.lg.jp/documents/637/anisakisu_1.pdf
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf ; https://www.pref.osaka.lg.jp/documents/637/anisakisu_1.pdf ; https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
 resume: Parasite des poissons et calmars crus.
+
+planches: t30-anisakis-cycle.jpg | Le cycle de l'anisakis : p.147; t30-anisakis-loupe.jpg | Les tranches fines inspectées par transparence : p.164
 
 ## L'essentiel
 Ver blanc de 2 à 3 cm, notamment chez maquereau, chinchard, saumon, bonite, sardine, calmar.
@@ -29,3 +31,6 @@ Congélation à -20 °C à cœur pendant au moins 24 h, ou cuisson à 60 °C à 
 
 ## À savoir
 Sel, vinaigre et wasabi ne le tuent pas. L'examen à l'œil ne suffit pas. Vérifier que son congélateur atteint réellement -20 °C. Douleur vive au ventre après du poisson cru : consulter.
+
+## Le cycle et la maison
+Les vers adultes vivent chez les dauphins, les baleines et les otaries ; les œufs passent à la mer, puis dans le krill, puis dans les poissons et les calmars. Au congélateur domestique, l'Anses recommande de garder le poisson 7 jours avant de le manger cru : c'est plus prudent que les 24 heures à −20 °C, que beaucoup d'appareils n'atteignent pas à cœur. Regarder les tranches par transparence aide, mais ne garantit rien.

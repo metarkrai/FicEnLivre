@@ -1,0 +1,58 @@
+nom: Peau et ventre de saumon grillés en rouleaux
+japonais: 鮭の皮と腹身の焼き物
+litteral: peau et ventre de saumon grillés
+romaji: sake no kawa to harami no yakimono
+anglais: grilled salmon skin and belly rolls
+francais: 
+en_clair: le ventre gras du saumon entouré de sa peau, piqué et grillé au charbon
+autres_noms: kawa-maki
+theme: 
+liens: sake-age-mochi, saumon-chrysantheme, anisakis
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 30
+chapitre: 278
+pages: 135-139
+episode: 
+image: t30-saumon-roules.jpg
+planches: t30-saumon-roules.jpg | Peau et ventre enroulés, sur feuille de bambou : p.137; t30-saumon-ventre.jpg | La darne : le ventre et la peau : p.138; t30-saumon-gril.jpg | Peau et ventre au charbon de bois : p.139; t30-saumon-cure-dent.jpg | Roulés et piqués : p.139
+statut: à vérifier
+resume: La partie la plus grasse du saumon, roulée dans sa peau et grillée, salée ou laquée.
+note_interne: Quantités reconstituées.
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 30 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On garde seulement ce que le saumon a de meilleur : la peau et le ventre gras. La peau est enroulée autour d'un morceau de ventre, maintenue par un cure-dent, puis grillée. La peau devient croustillante et le gras fond dans la bouche.
+
+## Technique
+Deux versions : salée (le ventre et la peau reposent avec du sel 2 à 3 heures au réfrigérateur) ou marinée une nuit dans du shōyu et du saké. On enroule sans déchirer la peau, puis on grille au charbon de bois jusqu'à ce qu'elle soit bien dorée.
+
+## À savoir
+La peau de saumon est très fine : il faut la manipuler avec soin. Bien cuire à cœur (au moins 60 °C pendant 1 minute) ; les parasites sont alors détruits. La marinade et le sel ne les tuent pas.
+
+## Recette simple
+### Ingrédients (pour 4 rouleaux)
+- la peau d'un filet de saumon (bande d'environ 4 cm de large)
+- 4 morceaux de ventre gras
+- version salée : 1 cuillère à café de sel
+- version marinée : 2 cuillères à soupe de shōyu et 2 de saké
+- 4 cure-dents
+
+### Étapes
+1. Grattez les écailles de la peau et essuyez-la avec soin.
+2. Salez le ventre et la peau, ou mettez-les dans la marinade, au réfrigérateur.
+3. Laissez reposer 2 à 3 heures pour le sel, une nuit pour la marinade.
+4. Essuyez, enroulez la peau autour de chaque morceau de ventre et maintenez avec un cure-dent.
+5. Grillez à feu moyen en retournant, jusqu'à ce que la peau soit croustillante et le cœur bien cuit.
+
+## Repères
+Dans le manga, un seigneur du Hokuriku aurait tant aimé la peau de saumon qu'il disait : un saumon à la peau épaisse d'un pied vaudrait un million de koku de riz. Le reste du poisson ne doit pas être jeté : voir [[sake-age-mochi]].
+
+## Lexique
+- 腹身 (はらみ) ventre
+- 皮 (かわ) peau
+- 塩焼き (しおやき) grillé au sel

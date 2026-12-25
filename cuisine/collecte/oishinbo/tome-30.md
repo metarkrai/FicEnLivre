@@ -1,17 +1,12 @@
-# Oishinbo, tome 30
+# Oishinbo tome 30 (鮭勝負！！, ch. 272-280)
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-30/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page (japonais), 2026-12-25.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 大食い自慢|Plats de cantine (maquereau au sel, foie-ciboulette, mapo tofu, tonjiru) ; hamo-nabe |
-| 成り上がり（前後）|Caviar sans assaisonnement, pain noir ; caviar sur riz au thé |
-| 野生の味|Mukago (bulbilles d'igname) |
-| イカメシ|Ikameshi : calmar farci de riz (Hokkaidō) |
-| 鮭勝負!!（前中後）|Saumon : parasites, cru autrefois évité ; tranches contrôlées à la lumière et au microscope ; chrysanthème ; peau grillée roulée ; mochi frit au saumon |
-| 恥ずかしい料理|Riz à la sauce (« sōraisu »), riz au beurre et shōyu ; cantine scolaire |
+Fiches créées (11) : hamo-nabe, tonburi, caviar-chazuke, mukago, ikameshi, saumon-chrysantheme, saumon-peau-ventre, nandemo-yaki, pan-mimi-frits, sake-kan-mayo, parasites-eau-douce.
+Complétées (7) : sauce-rice, butter-shoyu-gohan, sake-age-mochi (tome corrigé : 30 au lieu de 76), karasumi, caviar-service-russe, anisakis, koi-arai.
 
-## Notes internes
-- Saumon sauvage cru : anisakis ; l'examen visuel ne suffit pas, congélation selon source officielle.
+Sécurité ajoutée : saumon cru congelé 7 jours (Anses), aussi indiqué dans anisakis ; eau douce cuite à 75 °C.
+
+Non retenu : ohitsu-chazuke (thé dans le seau à riz), daifuku-chazuke, gags des plats « honteux » (noyau d'umeboshi, peau de manju), croûte de tonkatsu mangée seule, ramen livré, vins et sakés seulement cités.
+
+Recettes reconstituées, non testées.

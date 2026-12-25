@@ -1,0 +1,52 @@
+nom: Mukago : bulbilles d'igname
+japonais: むかご
+litteral: bulbilles de l'igname
+romaji: mukago
+anglais: yam bulbils
+francais: bulbilles d'igname
+en_clair: petites boules qui poussent sur la liane de l'igname, à la chair farineuse
+autres_noms: mukago, bulbilles de yamaimo
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: insolite, automne
+tome: 30
+chapitre: 275
+pages: 86-89
+episode: 
+image: t30-mukago-bol.jpg
+planches: t30-mukago-bol.jpg | Les mukago, bulbilles de l'igname : p.86; t30-mukago-liane.jpg | Sur la liane : p.87; t30-mukago-sel.jpg | Bouillis, servis avec du sel : p.88
+statut: à vérifier
+resume: Les petites boules de la liane d'igname, simplement bouillies et salées.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/262260372323434981 ; https://delishkitchen.tv/recipes/262260541739762837 ; https://agri.mynavi.jp/2024_11_16_287653
+verification: 2026-12-25, tome 30 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La liane de l'igname porte à la base de ses feuilles de petites boules brunes, des bulbilles : les mukago. Tombées au sol, elles donnent de nouvelles ignames. Leur goût rappelle celui de l'igname, en plus concentré.
+
+## Technique
+Les laver et les faire bouillir avec leur peau jusqu'à ce qu'elles soient tendres, puis les manger avec du sel. Dans le manga, ce plat tout simple s'accompagne de saké plutôt que de vin.
+
+## À savoir
+Les mukago se récoltent en automne et se trouvent dans les épiceries japonaises ou chez certains maraîchers. Ne pas manger de bulbilles cueillies sans être sûr de la plante : certaines ignames sauvages sont toxiques.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 150 g de mukago
+- sel
+
+### Étapes
+1. Lavez soigneusement les mukago en les frottant entre les mains.
+2. Plongez-les dans l'eau, portez à ébullition et laissez cuire 5 à 6 minutes, jusqu'à ce qu'ils soient tendres.
+3. Égouttez-les et servez-les chauds avec du sel.
+
+## Recette détaillée
+On peut aussi les cuire avec le riz (mukago gohan), les faire sauter au beurre et au shōyu, ou les mettre dans des beignets.
+
+## Lexique
+- むかご (mukago) bulbilles
+- 山芋 (やまいも) igname

@@ -1,0 +1,54 @@
+nom: Nandemo-yaki : galette de restes
+japonais: なんでも焼き
+litteral: cuit-tout à la poêle
+romaji: nandemo-yaki
+anglais: leftover pancake
+francais: galette de restes
+en_clair: les restes du réfrigérateur hachés, liés à la farine et cuits à la poêle
+autres_noms: nandemo yaki
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: farine, légume
+type: plat
+etiquettes: anti-gaspillage
+tome: 30
+chapitre: 280
+pages: 198
+episode: 
+image: t30-nandemo-galette.jpg
+planches: t30-nandemo-galette.jpg | La galette de restes : p.198; t30-nandemo-restes.jpg | Les restes à recycler : p.198
+statut: à vérifier
+resume: Une galette qui vide le réfrigérateur : restes coupés fin, farine, poêle.
+note_interne: Recette du manga complétée de proportions de pâte usuelles, non recoupées.
+sources: 
+verification: 2026-12-25, tome 30 japonais lu page par page ; quantités reconstituées, recette non testée
+
+## L'essentiel
+Légumes mijotés, restes de beignets, épinards assaisonnés, fond de ragoût : tout est coupé petit, mélangé avec de la farine délayée et cuit à la poêle. Le manga la présente comme un plat « honteux » mais très bon.
+
+## Technique
+Couper les restes en petits morceaux, les enrober d'une pâte assez épaisse, étaler et cuire à feu moyen des deux côtés.
+
+## À savoir
+N'utiliser que des restes récents et gardés au réfrigérateur, et bien cuire la galette jusqu'au centre.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- environ 250 g de restes cuits (légumes, viande, friture)
+- 80 g de farine
+- 100 ml d'eau
+- 1 œuf (facultatif)
+- 1 cuillère à soupe d'huile
+- sel ou shōyu
+
+### Étapes
+1. Coupez les restes en petits morceaux.
+2. Délayez la farine avec l'eau et l'œuf, puis ajoutez les restes.
+3. Versez dans la poêle huilée et étalez en galette.
+4. Cuisez à feu moyen jusqu'à ce que le dessous soit doré, retournez et cuisez jusqu'au centre.
+5. Assaisonnez et servez chaud.
+
+## Lexique
+- 残り物 (のこりもの) restes

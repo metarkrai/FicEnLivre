@@ -1,0 +1,64 @@
+nom: Marmite de hamo (hamo-nabe)
+japonais: 鱧鍋
+litteral: marmite de hamo
+romaji: hamo nabe
+anglais: pike conger hot pot
+francais: 
+en_clair: hamo finement incisé et matsutake, pochés dans un bouillon d'arêtes grillées
+autres_noms: hamo chiri
+theme: nabe
+liens: hamo-kuzutataki, matsutake, suppon-nabe, fugu, dashi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 30
+chapitre: 272
+pages: 17-25
+episode: 
+image: t30-hamo-assiette.jpg
+planches: t30-hamo-assiette.jpg | Le hamo ciselé, dressé en rosace : p.17; t30-hamo-matsutake.jpg | Matsutake et légumes pour la marmite : p.17; t30-hamo-marmite.jpg | Hamo et matsutake dans le bouillon : p.19; t30-hamo-baguettes.jpg | La chair poachée s'ouvre : p.19; t30-hamo-arete.jpg | L'arête grillée qui parfume le bouillon : p.18
+statut: à vérifier
+resume: Le hamo et le matsutake pochés à table dans un bouillon d'arêtes grillées, puis un zōsui.
+note_interne: Quantités reconstituées d'après deux recettes de hamo-nabe en ligne ; matsutake et arêtes grillées d'après le manga.
+sources: https://delishkitchen.tv/recipes/453611922911134739 ; https://delishkitchen.tv/recipes/450692607316591696
+verification: 2026-12-25, tome 30 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On poche à table des tranches de [[hamo-kuzutataki|hamo]] finement incisées, du [[matsutake]] et des feuilles de kikuna de Kyoto, dans un bouillon parfumé à l'arête grillée. On presse un agrume japonais (sudachi) par-dessus, et on finit en zōsui, une soupe de riz faite dans le bouillon restant.
+
+## Technique
+Griller les arêtes du hamo avant de les mettre dans l'eau : elles donnent un très bon bouillon. Comme leur odeur est forte, on les associe à du kombu et à de la bonite séchée. La chair ne fait qu'un court passage dans le bouillon : elle s'ouvre et reste fondante.
+
+## À savoir
+Le hamo est rare en France et doit être incisé par un poissonnier qui connaît le geste ; un poisson blanc ferme le remplace, sans donner le même résultat. Le kikuna de Kyoto est plus doux et plus tendre que le shungiku ordinaire (chrysanthème comestible).
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 300 g de filet de hamo incisé (ou de poisson blanc ferme en tranches)
+- les arêtes du poisson
+- 800 ml d'eau, 10 g de kombu, 15 g de bonite séchée (katsuobushi)
+- 100 g de matsutake (ou de shiitake)
+- 100 g de kikuna ou de shungiku
+- 2 cuillères à soupe de saké, 1 cuillère à soupe de shōyu clair, sel
+- 1 sudachi ou 1 citron vert
+- 150 g de riz cuit pour le zōsui
+
+### Étapes
+1. Grillez les arêtes jusqu'à ce qu'elles soient bien dorées sans brûler.
+2. Mettez-les dans l'eau froide avec le kombu, chauffez doucement et retirez le kombu avant l'ébullition.
+3. Ajoutez la bonite séchée, laissez infuser quelques minutes puis filtrez.
+4. Assaisonnez le bouillon avec le saké, le shōyu et le sel, et portez-le à frémissement sur la table.
+5. Pochez les champignons, puis le poisson jusqu'à ce qu'il soit opaque à cœur, puis les feuilles quelques secondes.
+6. Servez dans des bols avec quelques gouttes de sudachi.
+7. Terminez en ajoutant le riz au bouillon restant et en le laissant mijoter quelques minutes.
+
+## Repères
+Le maître cuisinier du manga range la marmite de hamo, avec celles de tortue [[suppon-nabe|suppon]] et de [[fugu]], parmi les trois grandes marmites.
+
+## Lexique
+- 鱧 (はも) hamo
+- 京菊菜 (きょうきくな) chrysanthème comestible de Kyoto
+- 酢橘 (すだち) sudachi
+- 雑炊 (ぞうすい) soupe de riz

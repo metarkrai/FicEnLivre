@@ -1,0 +1,50 @@
+nom: Croûtes de pain de mie frites et sucrées
+japonais: パンの耳の揚げ菓子
+litteral: friandise d'oreilles de pain
+romaji: pan no mimi no agegashi
+anglais: fried sugared bread crusts
+francais: 
+en_clair: les croûtes de pain de mie frites puis roulées dans le sucre
+autres_noms: pan no mimi
+theme: 
+liens: 
+pays: Japon
+saveur: sucré
+familles: pain
+type: plat
+etiquettes: anti-gaspillage, friture
+tome: 30
+chapitre: 280
+pages: 198
+episode: 
+image: t30-panmimi-croutes.jpg
+planches: t30-panmimi-croutes.jpg | Les croûtes de pain de mie frites : p.198
+statut: à vérifier
+resume: Un goûter économique fait avec les croûtes du pain de mie.
+note_interne: Préparation décrite par le manga ; non recoupée.
+sources: 
+verification: 2026-12-25, tome 30 japonais lu page par page ; recette non testée
+
+## L'essentiel
+Les boulangers coupent les bords du pain de mie pour les sandwichs et les vendent pour presque rien. Frits puis roulés dans le sucre, ils deviennent un goûter croquant : un souvenir d'enfance raconté dans le manga.
+
+## Technique
+Frire peu de croûtes à la fois, à feu moyen : elles brunissent très vite. Sucrer tant qu'elles sont chaudes.
+
+## À savoir
+Surveiller l'huile, qui ne doit pas fumer.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- les croûtes de 6 tranches de pain de mie
+- huile de friture
+- 2 cuillères à soupe de sucre
+
+### Étapes
+1. Coupez les croûtes en bâtonnets d'environ 8 cm et laissez-les sécher un peu.
+2. Chauffez l'huile et faites frire les croûtes par petites quantités, jusqu'à ce qu'elles soient dorées.
+3. Égouttez-les sur du papier absorbant.
+4. Roulez-les dans le sucre tant qu'elles sont encore chaudes.
+
+## Lexique
+- パンの耳 (ぱんのみみ) croûtes du pain de mie, « oreilles »

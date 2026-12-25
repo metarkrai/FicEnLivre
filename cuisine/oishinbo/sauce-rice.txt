@@ -7,19 +7,33 @@ francais:
 en_clair: riz chaud arrosé de sauce Worcestershire japonaise
 autres_noms: 
 theme: riz
-liens: 
+liens: butter-shoyu-gohan
 pays: Japon
 saveur: salé
 familles: 
 type: plat
 etiquettes: 
 tome: 30
-chapitre: 
+chapitre: 280
 episode: 
-image: 
+image: t30-sorice-assiette.jpg
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Riz chaud arrosé de sauce Worcestershire japonaise.
 
+planches: t30-sorice-assiette.jpg | Du riz et la bouteille de sauce : p.187; t30-sorice-verser.jpg | La sauce versée sur le riz : p.188
+
 ## L'essentiel
 Un bol de riz chaud et un filet de sauce : plat de fortune.
+
+## À savoir
+La sauce « Worcester » japonaise est plus douce et plus fruitée que la sauce anglaise. Dans le manga, c'est le plat préféré d'un jeune chef de chantier, qui le trouve honteux devant la femme qu'il aime.
+
+## Recette simple
+### Ingrédients (pour 1 personne)
+- 1 assiette de riz chaud (200 g)
+- 1 à 2 cuillères à soupe de sauce Worcester japonaise
+
+### Étapes
+1. Étalez le riz chaud dans une assiette.
+2. Arrosez de sauce et mélangez à la cuillère au moment de manger.

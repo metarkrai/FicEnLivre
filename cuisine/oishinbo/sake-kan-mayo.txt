@@ -1,0 +1,50 @@
+nom: Riz au saumon en boîte, mayonnaise et shōyu
+japonais: 鮭缶のマヨ醤油
+litteral: saumon en boîte à la mayonnaise et au soja
+romaji: sake-kan no mayo shōyu
+anglais: canned salmon with mayonnaise and soy sauce
+francais: 
+en_clair: saumon en conserve mélangé à la mayonnaise et au shōyu, sur du riz
+autres_noms: sake-kan don
+theme: riz
+liens: butter-shoyu-gohan
+pays: Japon
+saveur: salé
+familles: poisson, riz
+type: plat
+etiquettes: 
+tome: 30
+chapitre: 280
+pages: 194-199
+episode: 
+image: t30-sakekan-boite.jpg
+planches: t30-sakekan-boite.jpg | Saumon en boîte, mayonnaise et sauce soja : p.199; t30-sakekan-arete.jpg | Les arêtes fondantes de la conserve : p.194
+statut: à vérifier
+resume: Une boîte de saumon, de la mayonnaise, du shōyu : un bol de riz de célibataire.
+note_interne: Recette du manga ; quantités reconstituées.
+sources: 
+verification: 2026-12-25, tome 30 japonais lu page par page ; recette non testée
+
+## L'essentiel
+On écrase le contenu d'une boîte de saumon avec de la mayonnaise et un filet de shōyu, et on le pose sur un grand bol de riz. L'allure n'est pas fameuse, mais c'est bon.
+
+## Technique
+Garder les arêtes de la conserve : cuites sous pression, elles sont tendres et s'écrasent sous la dent ; une collègue du journal avoue les adorer.
+
+## À savoir
+Après ouverture, mettre le reste au frais et le manger rapidement.
+
+## Recette simple
+### Ingrédients (pour 2 bols)
+- 1 boîte de saumon (environ 180 g)
+- 1 cuillère à soupe de mayonnaise
+- 1 cuillère à café de shōyu
+- 300 g de riz chaud
+
+### Étapes
+1. Égouttez la boîte et émiettez le saumon avec ses arêtes tendres.
+2. Ajoutez la mayonnaise et le shōyu, puis mélangez bien.
+3. Posez le tout sur le riz chaud.
+
+## Lexique
+- 鮭缶 (さけかん) saumon en boîte

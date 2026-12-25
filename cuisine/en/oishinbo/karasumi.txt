@@ -2,6 +2,8 @@ nom: Karasumi
 en_clair: salted and dried mullet roe
 resume: Salted and dried mullet roe.
 litteral: Chinese ink stick (after its shape)
+legendes: Bottarga in slices | The slices up close
+
 ## The essentials
 Close to Mediterranean bottarga.
 ## Technique
@@ -10,3 +12,6 @@ Thin slices, with daikon.
 Quality depends on when the mullet is caught: roe from mullet taken in October-November (Nagasaki) or November-December (Taiwan) is fine, that of an over-ripe mullet bigger and coarser. An inexpensive substitute: [[ika-kimo-shiokara|salted squid liver]]. See also [[oeufs-de-poisson|fish roe]].
 ## In volume 20
 Lightly grilled then pounded in a mortar, bottarga serves as salty crumbs around an oyster coated with a sansho sauce ([[kaki-grilles|grilled oysters]]).
+
+## In volume 30
+Bottarga from Nagasaki, cut into slices, is brought out as the accompaniment worthy of a great sake.

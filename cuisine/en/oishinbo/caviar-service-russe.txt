@@ -1,7 +1,7 @@
 nom: Caviar served Russian style
 en_clair: salted sturgeon eggs, served fresh on black bread, with iced vodka
 resume: Caviar is served very fresh, with a spoon that does not distort its taste, on thin slices of black bread, with iced vodka.
-legendes: Caviar by the spoon, on black bread | The open tin, the bread in thin slices
+legendes: Caviar by the spoon, on black bread | The open tin, the bread in thin slices | Caviar and its accompaniments | Onion, egg white and yolk, black bread | Plain caviar by the spoon
 ## The essentials
 Caviar is sturgeon eggs, lightly salted and sold in tins. The Russian way is to serve it chilled with vodka, on thin slices of black bread: the fine salty taste of caviar stands out all the more as the bread is neutral and firm.
 ## Technique
@@ -22,6 +22,9 @@ Caviar is sturgeon eggs, lightly salted and sold in tins. The Russian way is to 
 3. Open the tin at the last moment, without stirring the caviar, and lift it with a mother-of-pearl or horn spoon.
 4. Put a large spoonful of caviar on each slice of bread, without crushing it.
 5. Serve at once with a small glass of iced vodka.
+## In volume 30
+Two schools face off. The first serves caviar with chopped onion, crushed hard-boiled egg white and yolk, lemon and black bread, then vodka. The second holds that these garnishes suit average caviar: a very good one is eaten alone, set on the tongue with a gold spoon. See also [[caviar-chazuke|caviar ochazuke]] and [[tonburi]].
+
 ## Glossary
 - キャビア caviar
 - 黒パン (くろパン) black bread

@@ -1,0 +1,60 @@
+nom: Saumon cru aplati aux pétales de chrysanthème
+japonais: 鮭の菊花仕立て
+litteral: saumon dressé aux chrysanthèmes
+romaji: sake no kikka-jitate
+anglais: thin raw salmon with chrysanthemum petals
+francais: 
+en_clair: très fines tranches de saumon cru, vinaigrette citron-échalote et pétales de chrysanthème
+autres_noms: carpaccio de saumon aux chrysanthèmes
+theme: poisson-cru
+liens: anisakis, saumon-peau-ventre, sake-age-mochi, parasites-eau-douce
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 30
+chapitre: 277
+pages: 130-133
+episode: 
+image: t30-saumon-kikka.jpg
+planches: t30-saumon-kikka.jpg | Saumon fin aux pétales de chrysanthème : p.130; t30-saumon-peler.jpg | La peau ôtée, le saumon tranché en biais : p.131; t30-saumon-battre.jpg | Aplati entre deux papiers : p.132; t30-saumon-sauce.jpg | La sauce citron, huile d'olive, échalote : p.132; t30-saumon-plat.jpg | Étalé sur l'assiette : p.132
+statut: à vérifier
+resume: Le plat « Ultime » du duel du saumon : cru, très fin, aux pétales de chrysanthème.
+note_interne: Le manga sert le poisson sans congélation préalable après une inspection à la loupe par un parasitologue ; la fiche impose la congélation (Anses). Ne pas reproduire l'inspection visuelle comme garantie.
+sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf ; https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 30 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le saumon, levé en filets et débarrassé de sa peau, est coupé en biais en tranches de 5 mm, puis aplati entre deux feuilles de papier cuisson jusqu'à être presque transparent. On l'arrose d'une vinaigrette au citron, à l'huile d'olive et à l'échalote, et on parsème de pétales de chrysanthème hachés.
+
+## Technique
+Frapper doucement à travers le papier pour ne pas déchirer la chair. Rafraîchir au réfrigérateur avant de retourner le tout sur l'assiette. Le parfum des pétales masque l'odeur du poisson ; choisir une variété peu odorante.
+
+## À savoir
+**Le saumon sauvage cru peut porter des parasites**, dont l'[[anisakis]] et un ténia : c'est le sujet même du duel, et ce plat y est critiqué pour cela. Avant de le servir cru, congelez le poisson au moins 7 jours dans un congélateur domestique (recommandation de l'Anses). Des pétales de qualité alimentaire seulement, jamais de fleurs de fleuriste.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 300 g de filet de saumon sans peau ni arêtes, préalablement congelé 7 jours
+- le jus d'un demi-citron
+- 3 cuillères à soupe d'huile d'olive
+- 1 petite échalote
+- sel
+- les pétales de 2 chrysanthèmes comestibles
+
+### Étapes
+1. Décongelez le saumon au réfrigérateur dans une boîte fermée, pendant une nuit.
+2. Coupez-le en biais en tranches d'environ 5 mm.
+3. Placez les tranches entre deux feuilles de papier cuisson et frappez-les doucement jusqu'à les amincir.
+4. Gardez au froid, puis retirez le papier et étalez le saumon sur l'assiette.
+5. Hachez l'échalote très finement et mélangez-la au jus de citron, à l'huile et au sel.
+6. Nappez le saumon de cette sauce, parsemez de pétales hachés et servez aussitôt.
+
+## Repères
+La version adverse, qui l'emporte, cuit le saumon : [[saumon-peau-ventre]] et [[sake-age-mochi]]. Dans le manga, les saumons sont des keta pêchés en mer avant leur remontée des rivières, où ils s'épuisent et perdent leur saveur.
+
+## Lexique
+- 菊花 (きっか) fleur de chrysanthème
+- 白鮭 (しろざけ) saumon keta
+- エシャレット échalote

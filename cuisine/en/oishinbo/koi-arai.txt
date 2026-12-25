@@ -2,7 +2,7 @@ nom: Carp arai
 en_clair: slices of very fresh carp, firmed in iced water
 resume: Thin slices of live carp, washed in iced water then dipped in a vinegar miso.
 litteral: washed carp
-legendes: Scaling the live carp | The bowl of arai with vinegar miso
+legendes: Scaling the live carp | The bowl of arai with vinegar miso | The carp as arai
 ## The essentials
 Carp as [[poisson-decoupe|Arai]] is made with a fish just killed: it is scaled, filleted, sliced very thin, then rinsed in iced water to firm the flesh before dipping it in [[karashi-su-miso|karashi su-miso]]. The fish must be very fresh with no muddy smell, which only a fish kept alive guarantees.
 ## Technique
@@ -24,6 +24,9 @@ Raw freshwater fish can carry parasites. Serve this recipe only with fish of saf
 The bowl of iced water must stay very cold: add ice during rinsing and do not leave the slices in more than a minute, or the flesh turns washed out. Karashi su-miso (miso, vinegar, mustard) neutralises the slight smell of freshwater flesh.
 ## Background
 A cuisine of river and lake inns, where live carp is kept in a tank to be prepared to order.
+## In volume 30
+River fish often carry flukes: carp as arai should be eaten only at a trusted house. See [[parasites-eau-douce|freshwater parasites]].
+
 ## Glossary
 - 鯉 (こい) carp
 - 洗い (あらい) slices rinsed in iced water

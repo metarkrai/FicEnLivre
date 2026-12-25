@@ -1,0 +1,52 @@
+nom: Tonburi avec ikura et igname râpée
+japonais: とんぶり
+litteral: graines de la kochia
+romaji: tonburi
+anglais: tonburi, field caviar
+francais: 
+en_clair: petites graines vertes croquantes, dites caviar des champs
+autres_noms: graines de kochia, caviar des champs
+theme: 
+liens: caviar-service-russe, caviar-chazuke
+pays: Japon
+saveur: salé
+familles: légume, œuf de poisson
+type: ingrédient
+etiquettes: insolite
+tome: 30
+chapitre: 274
+pages: 59-65
+episode: 
+image: t30-tonburi-bol.jpg
+planches: t30-tonburi-bol.jpg | Ikura, igname râpée et tonburi : p.61; t30-tonburi-baguettes.jpg | La bouchée aux trois textures : p.61; t30-tonburi-plante.jpg | La kochia, dont on mange les graines : p.62
+statut: à vérifier
+resume: Les graines de kochia, servies avec des œufs de saumon et de l'igname râpée.
+note_interne: Quantités reconstituées.
+sources: https://macaro-ni.jp/35736?page=3
+verification: 2026-12-25, tome 30 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le tonburi est la graine d'une plante buissonnante, la kochia, dont les tiges servaient autrefois à faire des balais. Ces petites billes vert foncé croquent sous la dent : on les surnomme « caviar des champs ».
+
+## Technique
+Dans le manga, un petit bol superpose trois textures : des œufs de saumon (ikura) au fond, de l'igname râpée (yamaimo) par-dessus, et le tonburi au sommet. On obtient du fondant, du gluant et du croquant.
+
+## À savoir
+Le tonburi se vend déjà préparé, en bocal ou en sachet, dans les épiceries japonaises. Choisir des œufs de saumon du commerce, traités par le froid. L'igname crue peut irriter la peau : la tenir avec un papier.
+
+## Recette simple
+### Ingrédients (pour 2 petits bols)
+- 40 g d'œufs de saumon (ikura)
+- 100 g d'igname japonaise (nagaimo ou yamaimo)
+- 2 cuillères à soupe de tonburi
+- quelques gouttes de shōyu
+
+### Étapes
+1. Déposez les œufs de saumon au fond de chaque petit bol.
+2. Pelez l'igname, râpez-la et versez-la sur les œufs.
+3. Posez le tonburi sur le dessus et ajoutez quelques gouttes de shōyu au dernier moment.
+
+## Lexique
+- とんぶり (tonburi) graines de kochia
+- 箒木 (ほうきぎ) kochia, plante à balais
+- 山芋 (やまいも) igname

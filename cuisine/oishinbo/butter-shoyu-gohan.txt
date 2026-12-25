@@ -7,19 +7,35 @@ francais:
 en_clair: riz chaud, beurre fondant et sauce soja
 autres_noms: 
 theme: riz
-liens: 
+liens: sauce-rice
 pays: Japon
 saveur: salé
 familles: 
 type: plat
 etiquettes: 
 tome: 30
-chapitre: 
+chapitre: 280
 episode: 
-image: 
+image: t30-butter-assiette.jpg
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Riz chaud, beurre fondant et sauce soja.
 
+planches: t30-butter-assiette.jpg | Le riz chaud, le beurre et la sauce soja : p.191; t30-butter-fondre.jpg | Le beurre dans le riz brûlant : p.191; t30-butter-shoyu.jpg | La sauce soja par-dessus : p.191
+
 ## L'essentiel
 Une noix de beurre dans le riz brûlant, quelques gouttes de [[shoyu]], on mélange.
+
+## Technique
+Poser le beurre sur le riz très chaud pour qu'il fonde, puis verser le shōyu par-dessus : la douceur du riz et du beurre est relevée d'un coup.
+
+## Recette simple
+### Ingrédients (pour 1 personne)
+- 1 bol de riz brûlant (150 à 200 g)
+- 10 g de beurre
+- 1 cuillère à café de shōyu
+
+### Étapes
+1. Servez le riz bien chaud.
+2. Posez le beurre au centre et laissez-le fondre.
+3. Versez le shōyu dessus, mélangez et mangez aussitôt.

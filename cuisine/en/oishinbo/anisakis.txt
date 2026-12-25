@@ -1,9 +1,14 @@
 nom: Anisakis
 en_clair: parasitic worm of raw fish and squid
 resume: Parasite of raw fish and squid.
+legendes: The anisakis life cycle | Thin slices checked against the light
+
 ## The essentials
 A white worm of 2 to 3 cm, found notably in mackerel, horse mackerel, salmon, bonito, sardine and squid.
 ## Technique
 Freezing to -20 °C at the core for at least 24 hours, or cooking to 60 °C at the core for at least 1 minute. Gut fish quickly.
 ## Good to know
 Salt, vinegar and wasabi do not kill it. Checking by eye is not enough. Make sure your freezer really reaches -20 °C. Sharp stomach pain after raw fish: see a doctor.
+
+## The cycle and at home
+The adult worms live in dolphins, whales and sea lions; the eggs pass into the sea, then into krill, then into fish and squid. In a home freezer, ANSES (the French food safety agency) advises keeping fish for 7 days before eating it raw: safer than 24 hours at −20 °C, which many appliances do not reach at the core. Holding slices against the light helps, but guarantees nothing.

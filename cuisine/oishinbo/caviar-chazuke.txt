@@ -1,0 +1,56 @@
+nom: Ochazuke au caviar
+japonais: キャヴィアの茶漬け
+litteral: riz au thé au caviar
+romaji: kyabia no chazuke
+anglais: caviar chazuke
+francais: 
+en_clair: riz, caviar, nori et wasabi arrosés de thé hojicha brûlant
+autres_noms: caviar chazuke
+theme: riz
+liens: caviar-service-russe, tonburi, hojicha, tai-chazuke
+pays: Japon
+saveur: salé
+familles: poisson, riz
+type: plat
+etiquettes: 
+tome: 30
+chapitre: 274
+pages: 62-66
+episode: 
+image: t30-caviar-chazuke.jpg
+planches: t30-caviar-chazuke.jpg | Le thé brûlant versé sur le caviar : p.63; t30-caviar-bol.jpg | Riz, caviar, nori et wasabi : p.63
+statut: à vérifier
+resume: Une façon japonaise de servir le caviar : sur du riz, arrosé de thé torréfié.
+note_interne: Quantités reconstituées.
+sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
+verification: 2026-12-25, tome 30 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Sur un bol de riz chaud, on pose du caviar, des lanières de nori et une pointe de wasabi, puis on verse du [[hojicha]] brûlant. Dans le manga, ce plat montre que le caviar n'est au fond qu'un œuf de poisson, comme ceux qu'on met sur le riz tous les jours.
+
+## Technique
+Verser le thé très chaud sur le bord du bol pour ne pas disperser le caviar, et manger tout de suite.
+
+## À savoir
+Le caviar est un produit cru et salé : mieux vaut l'éviter pendant la grossesse et pour les personnes fragiles. Un substitut bien moins cher (œufs de lompe, ikura) marche sur le même principe.
+
+## Recette simple
+### Ingrédients (pour 1 bol)
+- 150 g de riz chaud
+- 10 à 15 g de caviar
+- quelques lanières de nori
+- une pointe de wasabi
+- 150 ml de hojicha très chaud
+
+### Étapes
+1. Remplissez un bol de riz chaud.
+2. Parsemez de nori, posez le caviar au centre et le wasabi dessus.
+3. Versez le thé brûlant autour du caviar et servez aussitôt.
+
+## Repères
+Le même repas propose ensuite le duo ikura, igname râpée et [[tonburi]] : des produits de tous les jours valent bien le caviar.
+
+## Lexique
+- 茶漬け (ちゃづけ) riz au thé
+- 焙じ茶 (ほうじちゃ) thé torréfié
+- 海苔 (のり) algue nori
