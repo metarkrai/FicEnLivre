@@ -21,7 +21,7 @@ image: t31-blanche-bouillon.jpg
 planches: t31-blanche-bouillon.jpg | Le bouillon à la sauce blanche : p.106; t31-blanche-ingredients.jpg | Huîtres, tiges de chou chinois, oignon et turbot : p.107; t31-blanche-huitre.jpg | L'huître dans la petite passoire : p.107; t31-blanche-bol.jpg | Servir avec un peu de bouillon : p.108; t31-blanche-turbot.jpg | Le turbot dans la passoire : p.108; t31-blanche-ojiya.jpg | La soupe de riz finale : p.110
 statut: à vérifier
 resume: La marmite de Yamaoka : une sauce blanche légère où l'on poche huîtres et turbot.
-note_interne: Quantités reconstituées, recette non testée. Proportions de la béchamel reconstituées.
+note_interne: Quantités reconstituées, recette non testée. Proportions de la béchamel reconstituées. Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026).
 sources: https://delishkitchen.tv/recipes/518103468251021666 ; https://delishkitchen.tv/recipes/430568879652078672 ; https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/norovirus.html
 verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
 
@@ -32,7 +32,7 @@ Une béchamel (beurre, farine, lait) est détendue avec un bouillon d'os de veau
 Mettre l'oignon en premier, puis les tiges de chou. Poser chaque huître ou tranche de poisson dans la petite passoire et la remuer dans le bouillon. Servir dans un bol avec un peu de sauce, poivre ou piment.
 
 ## À savoir
-Les huîtres doivent cuire à cœur : au moins 90 secondes avec une température à cœur de 85 à 90 °C contre le norovirus. Le manga les aime à peine cuites : ce n'est pas sûr. Ne pas laisser bouillir fort la sauce, qui attache au fond.
+Les huîtres se mangent à peine cuites. Prenez-les alors parmi celles vendues pour être mangées crues ; pour les personnes fragiles, cuisez-les à 85-90 °C à cœur pendant 90 secondes (norovirus). Ne pas laisser bouillir fort la sauce, qui attache au fond.
 
 ## Recette simple
 ### Ingrédients (pour 3 à 4 personnes)
@@ -50,7 +50,7 @@ Les huîtres doivent cuire à cœur : au moins 90 secondes avec une température
 2. Versez le lait peu à peu en fouettant, puis détendez avec le bouillon jusqu'à une soupe nappante.
 3. Salez, ajoutez le beurre et posez la marmite sur le réchaud à frémissement doux.
 4. Ajoutez l'oignon émincé, puis les tiges de chou en lanières.
-5. Cuisez les huîtres à cœur et le turbot jusqu'à ce qu'il soit opaque, avec la passoire.
+5. Pochez à peine les huîtres, puis cuisez le turbot jusqu'à ce qu'il soit opaque, avec la passoire.
 6. Terminez en ajoutant le riz à la sauce restante et laissez mijoter 5 minutes.
 
 ## Repères

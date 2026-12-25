@@ -21,7 +21,7 @@ image: t33-ayu-sugata.jpg
 planches: t33-ayu-sugata.jpg | Jeune ayu entier sur son riz : p.168
 statut: à vérifier
 resume: Un plat de début d'été qui garde la forme du poisson sur son riz.
-note_interne: Recette simplifiée en version cuite pour la sécurité ; non testée.
+note_interne: Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026). Ayu au vinaigre (p.168). Temps de sel et de vinaigre reconstitués, non testés.
 sources: pref.wakayama.lg.jp (ayu-zushi : grillé puis mijoté avant d'être pressé) ; pref.okayama.jp (sugata-zushi mariné) ; macaro-ni.jp/75598 (parasite de l'ayu cru)
 verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
 
@@ -32,19 +32,21 @@ Le poisson, ouvert et désarêté, retrouve sa forme de la tête à la queue sur
 Poser le poisson peau dessus, puis serrer doucement dans un torchon humide pour épouser le riz.
 
 ## À savoir
-L'[[ayu]] peut porter un petit parasite : à la maison, préférer un poisson cuit.
+L'[[ayu]] est ici mariné au vinaigre, sans cuisson. C'est un poisson d'eau douce qui peut porter un petit parasite : congelez-le plusieurs jours à -20 °C au préalable, ce qui réduit le risque sans le garantir. À éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.
 
 ## Recette simple
 ### Ingrédients
-- 4 petits ayu (ou petites truites)
-- 2 cuillères à soupe de sauce soja, 2 de saké, 1 de sucre
+- 4 petits ayu très frais (ou petites truites)
+- Sel
+- 200 ml de vinaigre de riz, 2 cuillères à soupe de sucre
 - 300 g de riz à sushi cuit et assaisonné au vinaigre
 
 ### Étapes
-1. Grillez les poissons, ouvrez-les par le dos et retirez délicatement l'arête centrale.
-2. Laissez-les mijoter à feu doux 15 minutes avec la sauce soja, le saké, le sucre et un verre d'eau.
-3. Façonnez quatre boudins de riz à la longueur des poissons.
-4. Posez un poisson sur chaque boudin, peau dessus, pressez dans un torchon et coupez en bouchées.
+1. Ouvrez les poissons par le dos en gardant la tête et la queue, puis retirez les entrailles et l'arête.
+2. Salez-les des deux côtés et laissez-les 1 heure au réfrigérateur.
+3. Rincez-les, séchez-les et faites-les mariner 30 minutes au froid dans le vinaigre sucré.
+4. Façonnez quatre boudins de riz à la longueur des poissons.
+5. Posez un poisson sur chaque boudin, peau dessus, pressez dans un torchon et coupez en bouchées.
 
 ## Lexique
 - 姿寿司 (すがたずし) sushi au poisson entier

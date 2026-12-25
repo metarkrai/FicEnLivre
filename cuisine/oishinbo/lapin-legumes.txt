@@ -21,7 +21,7 @@ image: t33-lapin-dome.jpg
 planches: t33-lapin-dome.jpg | Le dôme de lapin sur légumes : p.133; t33-lapin-assiette.jpg | L'assiette et son décor de légumes : p.134
 statut: à vérifier
 resume: Le plat d'un chef de la campagne de Victoria : des légumes au goût dense sous de fines tranches de lapin.
-note_interne: Le manga sert le lapin mariné et presque cru : remplacé par une cuisson à cœur. Recette reconstituée, non testée.
+note_interne: Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026). Lapin mariné, à peine cuit, presque cru (p.134). Recette reconstituée, non testée.
 sources: Montage tiré du manga (p.133-135) ; quebec.ca (lapin : 74 °C à cœur)
 verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
 
@@ -32,7 +32,7 @@ Des légumes variés mijotés sont moulés dans des lamelles d'aubergine, démou
 Bien réduire le jus des légumes : un dôme mouillé s'affaisse au démoulage.
 
 ## À savoir
-Le lapin se mange cuit à cœur (74 °C) : ne pas le servir cru ou seulement mariné.
+Comme au restaurant du manga, le lapin est mariné puis à peine saisi, presque cru. Il faut une viande très fraîche ; à éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.
 
 ## Recette simple
 ### Ingrédients
@@ -45,5 +45,5 @@ Le lapin se mange cuit à cœur (74 °C) : ne pas le servir cru ou seulement mar
 1. Coupez les aubergines en lamelles fines dans la longueur et faites-les griller jusqu'à ce qu'elles soient souples.
 2. Coupez les légumes en petits dés et laissez-les compoter jusqu'à évaporation presque complète du jus.
 3. Tapissez quatre ramequins d'aubergine, remplissez de légumes, rabattez les bords et tassez.
-4. Cuisez le lapin à la poêle puis à couvert jusqu'à 74 °C au centre, et laissez-le reposer.
-5. Démoulez les dômes, posez les tranches de lapin dessus et arrosez d'un filet d'huile.
+4. Faites mariner le râble 30 minutes au froid avec l'huile, le thym et le poivre, puis saisissez-le brièvement à feu vif en gardant le cœur presque cru.
+5. Tranchez finement le lapin, démoulez les dômes, posez les tranches dessus et arrosez d'un filet d'huile.

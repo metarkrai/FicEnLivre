@@ -21,7 +21,7 @@ image: t20-huitre-grille-pose.jpg
 planches: t20-huitre-grille-pose.jpg | Huîtres prêtes à griller : p.155; t20-huitre-grille.jpg | Les huîtres sur la grille : p.156; t20-huitre-miso.jpg | Grillées, sauce au miso : p.163; t20-huitre-sansho.jpg | Au sanshō et à la karasumi : p.192; t33-huitres-safran.jpg | Huîtres tièdes au safran et à la citronnelle : p.119
 statut: à vérifier
 resume: Trois sauces pour l'huître grillée : soja et agrume, miso, feuilles de sanshō et poutargue.
-note_interne: Le manga apprécie des huîtres mi-crues : la recette impose une cuisson à cœur.
+note_interne: Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026). Huîtres mi-crues (tome 20), à peine tièdes (tome 33).
 sources: https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/norovirus.html ; https://getfish.com.au/ja/blogs/recipes/miso-glazed-baked-oysters-recipe
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: automne,hiver
@@ -31,7 +31,7 @@ conservation:
 L'huître grillée s'arrose de son propre jus. Le manga propose trois accompagnements : une sauce soja, saké, jus de sudachi (petit agrume vert), sésame et ciboule ; un miso rouge de Sendai détendu au mirin et au sudachi ; une réduction du jus avec des feuilles de sanshō râpées, sous de la poutargue en poudre.
 
 ## À savoir
-Pour écarter le norovirus, chauffez à 85-90 °C à cœur pendant 90 secondes au moins. Des huîtres « à cuire » ne se mangent jamais crues.
+Le manga aime l'huître à peine cuite, encore moelleuse. Elle reste alors crue pour les microbes (norovirus) : prenez des huîtres vendues pour être mangées crues. Pour les personnes fragiles, chauffez à 85-90 °C à cœur pendant 90 secondes.
 
 ## Recette simple
 ### Ingrédients (12 huîtres)
@@ -41,7 +41,7 @@ Pour écarter le norovirus, chauffez à 85-90 °C à cœur pendant 90 secondes a
 
 ### Étapes
 1. Ouvrez les huîtres ou posez-les fermées sur la grille, partie creuse en bas.
-2. Cuisez à feu vif jusqu'à ce que le jus bouillonne et que la chair soit ferme et opaque.
+2. Chauffez à feu vif jusqu'à ce que le jus frémisse sur les bords, en gardant le centre de la chair à peine pris.
 3. Ajoutez la sauce choisie et laissez-la chauffer un instant dans la coquille.
 4. Servez aussitôt, avec la pince : les coquilles brûlent.
 
@@ -49,7 +49,7 @@ Pour écarter le norovirus, chauffez à 85-90 °C à cœur pendant 90 secondes a
 Version au sanshō : badigeonnez de saké et de soja, passez au four, retirez la chair, réduisez le jus avec des feuilles de sanshō râpées, roulez l'huître dans de la [[karasumi]] grillée et pilée, puis nappez.
 
 ## Au safran et à la citronnelle (tome 33)
-Dans un restaurant franco-chinois de Melbourne, des huîtres de roche sont parfumées d'une liqueur, d'un peu de sauce soja, de safran et de citronnelle, puis passées au four. Le restaurant les sert à peine tièdes ; à la maison, mieux vaut les cuire à cœur comme indiqué ci-dessus.
+Dans un restaurant franco-chinois de Melbourne, des huîtres de roche sont parfumées d'une liqueur, d'un peu de sauce soja, de safran et de citronnelle, puis passées au four. Elles sont servies à peine tièdes : ni crues ni cuites, avec le moelleux et le parfum de l'huître crue.
 
 ## Lexique
 - 酢橘 (すだち) sudachi

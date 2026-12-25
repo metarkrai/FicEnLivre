@@ -306,7 +306,10 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - Origine du navet Kuretsubo apporté par des marchands d'Ōmi : version du manga.
 
 ## Oishinbo, tome 33
-- Recettes reconstituées et non testées : san choi bao de foie, carré d'agneau char siu, dôme de lapin, daikon fumiyaki ; ayu en version cuite au lieu de mariné ; précuisson vapeur ajoutée aux petits taros.
-- Lapin presque cru et huîtres à peine tièdes dans le manga : les fiches imposent la cuisson à cœur.
+- Recettes reconstituées et non testées : san choi bao de foie, carré d'agneau char siu, dôme de lapin, daikon fumiyaki, ayu au vinaigre (temps reconstitués) ; précuisson vapeur ajoutée aux petits taros.
+- Lapin, huîtres, ayu : cuissons du manga rétablies (25/12/2026), avec une mention courte du risque.
 - Kohada : temps de sel et de vinaigre indicatifs.
 - Sel au Japon : date de fin du monopole (1997) donnée de mémoire, à confirmer (transition jusqu'en 2002).
+
+## Règle de cuisson (demande de l’utilisateur, 25/12/2026)
+- Garder la cuisson voulue par le manga (rosé, mi-cru, mariné) dans la recette ; le risque se dit en une phrase dans « À savoir ». Ne pas imposer « cuit à cœur ».

@@ -21,7 +21,7 @@ image: t19-gyutan-plateau.jpg
 planches: t19-gyutan-plateau.jpg | Tranches de langue et petit gril : p.86; t19-gyutan-oignon.jpg | Oignon haché et piment : p.88; t19-gyutan-gril.jpg | Un seul côté sur la braise : p.88; t19-gyutan-garniture.jpg | Garnir puis rouler : p.89
 statut: à vérifier
 resume: Langue de bœuf grillée d’un seul côté, garnie d’oignon haché pimenté et roulée.
-note_interne: le manga grille un seul côté ; la fiche ajoute la cuisson des deux côtés par prudence
+note_interne: Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026). Un seul côté grillé.
 sources: https://delishkitchen.tv/recipes/198914460805497190 ; https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
 
@@ -32,7 +32,7 @@ Pour réconcilier deux journaux après des mots malheureux (une « affaire de la
 Salez et poivrez juste avant de poser sur la braise, sinon le jus sort trop tôt. Le personnage ne grille qu'un côté, jusqu'à ce que la tranche se courbe et que du jus perle : on évite ainsi de dessécher la viande. À part, il mélange de l'oignon très finement haché avec du piment coréen en poudre (moins fort et plus doux que le piment japonais), et de l'ail selon le goût. On pose ce mélange sur la tranche et on roule.
 
 ## À savoir
-La langue est un abat, à cuire le jour de l'achat. Les jeunes enfants, femmes enceintes, personnes âgées ou immunodéprimées doivent la manger cuite à cœur des deux côtés (70 °C).
+La langue est un abat, à cuire le jour de l'achat. Les jeunes enfants, femmes enceintes, personnes âgées ou immunodéprimées doivent la manger cuite à cœur, des deux côtés (70 °C).
 
 ## Recette simple
 ### Ingrédients
@@ -45,5 +45,5 @@ La langue est un abat, à cuire le jour de l'achat. Les jeunes enfants, femmes e
 ### Étapes
 1. Hachez l'oignon très finement et mélangez-le avec le piment et l'ail.
 2. Salez et poivrez les tranches au dernier moment.
-3. Grillez-les sur un gril très chaud, puis retournez-les brièvement pour que les deux côtés soient cuits.
+3. Grillez-les d'un seul côté sur un gril très chaud, jusqu'à ce que la tranche se courbe et que le jus perle.
 4. Posez un peu d'oignon pimenté sur chaque tranche, roulez et mangez aussitôt.
