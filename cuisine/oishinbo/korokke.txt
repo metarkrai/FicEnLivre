@@ -1,0 +1,60 @@
+nom: Korokke de pomme de terre
+japonais: ジャガイモコロッケ
+litteral: croquette de pomme de terre
+romaji: jagaimo korokke
+anglais: Japanese potato croquette
+francais: croquette japonaise
+en_clair: galette de purée à la viande hachée, panée et frite
+autres_noms: 
+theme: 
+liens: cream-korokke, ika-korokke
+pays: Japon
+saveur: salé
+familles: légume, viande
+type: plat
+etiquettes: friture, cantine
+tome: 27
+chapitre: 249
+pages: p.104-114
+episode: 
+image: t27-assiette.jpg
+planches: t27-assiettes.jpg | Des croquettes de plusieurs sortes : p.95; t27-assiette.jpg | La croquette de pomme de terre et son chou : p.114; t27-marmite.jpg | Les pommes de terre cuites avec leur peau : p.113; t27-ecraser.jpg | Écraser vite, pour éviter que la purée colle : p.113; t27-hachis.jpg | La viande hachée et l'oignon à la poêle : p.113; t27-paner.jpg | La chapelure fraîche du jour : p.113; t27-friture.jpg | La friture au saindoux : p.113
+statut: à vérifier
+resume: La croquette de cantine qui gagne un concours face à des croquettes de luxe, grâce à des ingrédients choisis et des gestes soignés.
+note_interne: Recette reconstituée, non testée.
+sources: https://www.meiji.co.jp/meiji-shokuiku/shokuikurecipe/recipe/0448.html, https://delishkitchen.tv/recipes/202087750483051543, https://securite-alimentaire.public.lu/dam-assets/fr/publications/conseils/f-234-glycoalcaloides.pdf
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un chef de cantine d'entreprise gagne avec la plus simple : pommes de terre, viande hachée, oignon. « Korokke » vient du français croquette, mais le plat est devenu japonais.
+
+## Technique
+- Choisir une pomme de terre farineuse (la variété japonaise Danshaku ; chez nous, une Bintje).
+- La cuire entière avec sa peau, après l'avoir seulement grattée.
+- L'écraser vite et sans la travailler, sinon elle devient collante.
+- Paner avec une chapelure fraîche du jour et frire au saindoux de bon gras de porc, parfumé.
+
+## À savoir
+Retirez germes et parties vertes des pommes de terre. La viande hachée doit être bien cuite à la poêle avant d'être mêlée.
+
+## Recette simple
+### Ingrédients (pour 4 personnes (8 croquettes))
+- 500 g de pommes de terre farineuses
+- 150 g de viande hachée (porc ou porc et bœuf)
+- 1 oignon
+- farine, 1 œuf battu et chapelure panko (chapelure japonaise en flocons)
+- sel et poivre
+- huile de friture ou saindoux
+
+### Étapes
+1. Cuisez les pommes de terre entières dans l'eau environ 30 minutes, jusqu'à ce qu'une pointe les traverse.
+2. Faites revenir l'oignon haché, puis la viande jusqu'à ce qu'elle ne soit plus rose ; salez et poivrez.
+3. Pelez les pommes de terre brûlantes, écrasez-les rapidement et mélangez avec la viande.
+4. Laissez refroidir, puis façonnez 8 galettes d'environ 1,5 cm d'épaisseur.
+5. Passez-les dans la farine, l'œuf puis la chapelure, en appuyant légèrement.
+6. Faites frire à 180 °C pendant 3 minutes, en les retournant à mi-cuisson, jusqu'à ce qu'elles soient dorées.
+
+## Lexique
+- コロッケ korokke, du français croquette
+- ラード saindoux
+- パン粉 (ぱんこ) chapelure

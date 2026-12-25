@@ -1,0 +1,53 @@
+nom: Nuta de wakame et de ciboule
+japonais: わかめとわけぎのぬた
+litteral: wakame et ciboule en sauce miso
+romaji: wakame to wakegi no nuta
+anglais: wakame and scallion nuta
+francais: 
+en_clair: salade d'algue et de ciboule nappée de miso vinaigré
+autres_noms: 
+theme: 
+liens: gochiso
+pays: Japon
+saveur: salé
+familles: algue, légume
+type: plat
+etiquettes: miso, algue, salade
+tome: 27
+chapitre: 245
+pages: p.16
+episode: 
+image: t27-nuta.jpg
+planches: t27-nuta.jpg | La salade de wakame et de ciboule au miso : p.16
+statut: à vérifier
+resume: Algue tendre et ciboule ébouillantée, liées par du miso, du vinaigre et un peu de sucre.
+note_interne: Quantités reconstituées, non testées.
+sources: https://delishkitchen.tv/recipes/525070211959751010, https://macaro-ni.jp/51664
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le nuta est une salade tiède ou froide liée à une sauce au miso vinaigré. Ici : wakame nouveau et wakegi, une ciboule fine et douce.
+
+## Technique
+On ébouillante la ciboule en commençant par le blanc, puis on la presse pour chasser son mucilage et l'eau, sinon la sauce se délaie. La sauce s'ajoute au dernier moment.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 200 g de wakegi ou de cébette fine
+- 50 g de wakame réhydraté (algue souple)
+- 3 cuillères à soupe de miso blanc
+- 1 cuillère à soupe de vinaigre de riz
+- 1 cuillère à soupe de sucre
+- 1 cuillère à soupe de saké
+- 1 cuillère à café de moutarde japonaise en pâte, facultative
+
+### Étapes
+1. Chauffez le miso, le sucre et le saké 2 minutes à feu très doux en remuant, puis laissez refroidir.
+2. Ajoutez le vinaigre et la moutarde à la pâte froide et mélangez jusqu'à ce qu'elle soit lisse.
+3. Plongez les blancs de ciboule 1 minute dans l'eau bouillante, puis les verts 30 secondes.
+4. Égouttez, pressez doucement avec le dos d'un couteau et coupez en tronçons de 4 cm.
+5. Mêlez avec le wakame bien essoré et nappez de sauce juste avant de servir.
+
+## Lexique
+- ぬた (ぬた) salade au miso vinaigré
+- わけぎ (わけぎ) ciboule douce

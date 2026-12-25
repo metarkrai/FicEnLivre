@@ -1,0 +1,59 @@
+nom: Pizza de Chicago (deep dish)
+japonais: シカゴ・ピザ
+litteral: pizza de Chicago
+romaji: shikago piza
+anglais: Chicago deep-dish pizza
+francais: pizza de Chicago
+en_clair: pizza épaisse cuite dans un moule profond, fromage dedans et sauce dessus
+autres_noms: 
+theme: 
+liens: chanko-nabe
+pays: autres
+saveur: salé
+familles: pain, fromage
+type: plat
+etiquettes: pizza, sumō
+tome: 27
+chapitre: 251
+pages: p.155-158
+episode: 
+image: t27-coupe.jpg
+planches: t27-haute.jpg | La pizza haute, au bord relevé : p.157; t27-coupe.jpg | Une part : la garniture en plusieurs couches : p.158; t27-fine.jpg | Une part de pizza ordinaire, pour comparer : p.155
+statut: à vérifier
+resume: Une pâte foncée dans un moule haut, deux couches de garniture, puis la tomate et la mozzarella.
+note_interne: Recette reconstituée, non testée.
+sources: https://www.americastestkitchen.com/cooksillustrated/recipes/5033-chicago-style-deep-dish-pizza, https://www.onceuponachef.com/recipes/deep-dish-pizza.html
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On l'appelle ici le « yokozuna » (grand champion de sumo) des pizzas. La pâte tapisse un plat creux, on y tasse la garniture en deux couches, puis sauce tomate et mozzarella, et on cuit beaucoup plus longtemps qu'une pizza fine.
+
+## Technique
+Dans les recettes américaines, le fromage va souvent au fond et la sauce par-dessus, pour éviter de brûler le fromage pendant la longue cuisson.
+
+## À savoir
+Très riche : une part suffit pour la plupart des gens.
+
+## Recette simple
+### Ingrédients (pour 4 personnes (un moule de 23 cm))
+- 250 g de farine riche en protéines
+- 7 g de levure de boulanger
+- 150 ml d'eau tiède
+- 40 g de beurre fondu
+- 5 g de sel
+- 300 g de mozzarella
+- 150 g de saucisse cuite et émiettée ou de légumes sautés
+- 300 g de coulis de tomate épais
+- 30 g de parmesan
+
+### Étapes
+1. Pétrissez la farine, la levure, l'eau, le beurre et le sel, puis laissez lever 1 heure.
+2. Foncez un moule beurré en remontant la pâte sur 3 cm le long des bords.
+3. Étalez la moitié de la mozzarella, puis la garniture, puis le reste du fromage.
+4. Couvrez de coulis et saupoudrez de parmesan, sans déborder sur la pâte.
+5. Cuisez au bas du four à 220 °C en chaleur statique (200 °C en chaleur tournante) pendant 30 minutes.
+6. Laissez reposer 10 minutes avant de couper, pour que les couches se tiennent.
+
+## Lexique
+- 横綱 (よこづな) grand champion de sumo
+- 生地 (きじ) pâte

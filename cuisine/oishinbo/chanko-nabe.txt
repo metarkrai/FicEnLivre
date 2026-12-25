@@ -13,11 +13,11 @@ saveur: salé
 familles: bouillon
 type: plat
 etiquettes: sumō, marmite, poulet, boulettes, bouillon
-tome: 10
-chapitre: 82
+tome: 10, 27
+chapitre: 82, 251
 episode: 14
 image: t10-chanko.jpg
-planches: t10-chanko.jpg | La marmite de chanko servie
+planches: t10-chanko.jpg | La marmite de chanko servie; t27-chanko.jpg | La marmite qui bout à table : p.151
 statut: à vérifier
 resume: Pot-au-feu des écuries de sumō : bouillon généreux de volaille, boulettes de poulet et beaucoup de légumes, relevé au sel, au shoyu ou au miso.
 note_interne: Le chapitre sert de point de départ (chanko aux boulettes de poulet dans une écurie) ; la recette détaillée vient de sources japonaises. L'usage de la volaille « parce qu'elle ne touche pas le sol avec les mains » est une explication de coutume, pas un fait de cuisine.
@@ -48,6 +48,9 @@ Le chanko-nabe est le repas commun des écuries de sumō, cuit dans une grande m
 
 ## Repères
 Les trois saveurs de base sont le shoyu (dit soppu, souvent légèrement sucré), le sel (plus clair, avec poivre et huile de sésame) et le miso (souvent avec du porc).
+
+## Chanko et pizza (tome 27)
+Dans une écurie de sumo, le maître veut que ses lutteurs prennent du poids avec le chanko et se méfie de la cuisine occidentale. Voir la [[pizza-chicago]].
 
 ## Lexique
 - ちゃんこ (ちゃんこ) repas des lutteurs

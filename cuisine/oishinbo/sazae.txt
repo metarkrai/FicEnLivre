@@ -1,0 +1,54 @@
+nom: Sazae : en sashimi ou grillé dans sa coquille
+japonais: サザエの壺焼き
+litteral: sazae cuit en pot
+romaji: sazae no tsuboyaki
+anglais: grilled turban shell
+francais: turbo grillé
+en_clair: coquillage à opercule, cru et croquant ou grillé avec un filet de shoyu
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: coquillage, gril
+tome: 27
+chapitre: 252
+pages: p.165-167
+episode: 
+image: t27-tsuboyaki.jpg
+planches: t27-sashimi.jpg | Le sashimi de sazae servi sur les coquilles : p.165; t27-tsuboyaki.jpg | Les coquilles sur le gril : p.167
+statut: à vérifier
+resume: Le même coquillage donne un sashimi croquant ou une grillade iodée, et un couple s'en dispute.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/312998003046614253, https://macaro-ni.jp/87647
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le sazae est un gros escargot de mer à coquille épineuse. Cru, il croque et sent la marée ; grillé, son jus se concentre et le foie apporte une pointe amère.
+
+## Technique
+Pour le tsuboyaki, on pose les coquilles sur le gril, ouverture vers le haut. Quand le jus bouillonne autour de l'opercule, on l'entrouvre, on verse un peu de shoyu et on laisse chauffer encore.
+
+## À savoir
+Achetez les coquillages vivants (opercule bien fermé) et cuisinez-les le jour même. Le sashimi ne se prépare qu'avec une pièce de qualité et très fraîche.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 4 sazae vivants (turbos)
+- 2 cuillères à café de shoyu
+- 1 cuillère à soupe de saké
+- gros sel pour caler les coquilles
+
+### Étapes
+1. Brossez les coquilles sous l'eau froide pour ôter le sable.
+2. Calez-les sur un lit de gros sel, l'ouverture vers le haut, sur le gril chaud.
+3. Laissez cuire jusqu'à ce que le jus bouillonne autour de l'opercule.
+4. Versez saké et shoyu, puis poursuivez 5 minutes pour cuire le coquillage à cœur.
+5. Sortez la chair en la faisant tourner avec une pique, et mangez aussitôt, sans vous brûler.
+
+## Lexique
+- 栄螺 (さざえ) turbo cornu
+- 壺焼き (つぼやき) cuit dans sa coquille
+- 肝 (きも) foie

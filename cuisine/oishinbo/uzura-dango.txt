@@ -1,0 +1,54 @@
+nom: Boulettes de caille en bouillon clair
+japonais: うずらのたたきのお椀
+litteral: bol de caille hachée
+romaji: uzura no tataki no owan
+anglais: quail dumpling clear soup
+francais: 
+en_clair: boulettes de caille hachée, os compris, servies dans un bouillon limpide
+autres_noms: 
+theme: 
+liens: gochiso
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: caille, boulettes
+tome: 27
+chapitre: 245
+pages: p.16, p.19
+episode: 
+image: t27-caille.jpg
+planches: t27-caille.jpg | Les boulettes de caille en bouillon clair : p.16
+statut: à vérifier
+resume: La caille est hachée longuement au couteau avec ses petits os, façonnée en boulettes et pochée.
+note_interne: Recette reconstituée, non testée ; les os sont remplacés par la chair seule, à dessein.
+sources: https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La chair et les os tendres de la caille sont battus au couteau jusqu'à devenir une pâte ; le bouillon reste clair et les boulettes croquent légèrement.
+
+## À savoir
+Hacher des os demande un couteau lourd et un hachage très fin ; les éclats sont dangereux. Chez soi, mieux vaut hacher la chair seule. La volaille hachée doit être cuite à cœur : 75 °C pendant 1 minute.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 300 g de chair de caille désossée (ou de cuisse de poulet)
+- 1 blanc d'œuf
+- 1 cuillère à café de jus de gingembre
+- 1 cuillère à café de fécule
+- 800 ml de dashi (bouillon de bonite et de kombu)
+- 1 cuillère à café de sel
+- 1 cuillère à café de shoyu clair
+- quelques brins de mitsuba ou de ciboulette
+
+### Étapes
+1. Hachez la chair au couteau jusqu'à obtenir une pâte encore un peu grumeleuse.
+2. Travaillez-la avec le blanc d'œuf, le gingembre, la fécule et une pincée de sel.
+3. Pochez des boulettes dans de l'eau frémissante pendant 8 minutes, jusqu'à ce que le cœur ne soit plus rosé.
+4. Portez le dashi à frémissement et assaisonnez-le avec le sel et le shoyu clair.
+5. Déposez deux boulettes par bol, versez le bouillon et posez les brins verts.
+
+## Lexique
+- 叩き (たたき) haché au couteau
+- お椀 (おわん) soupe en bol laqué

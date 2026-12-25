@@ -1,0 +1,54 @@
+nom: Gratin de yuba
+japonais: ユバのグラタン
+litteral: gratin de peau de lait de soja
+romaji: yuba no guratan
+anglais: yuba gratin
+francais: 
+en_clair: du yuba en béchamel aux champignons, gratiné au fromage
+autres_noms: 
+theme: tofu
+liens: yuba
+pays: Japon
+saveur: salé
+familles: soja, lait
+type: plat
+etiquettes: gratin, fusion
+tome: 27
+chapitre: 252
+pages: p.178-182
+episode: 
+image: t27-gratin.jpg
+planches: t27-gratin.jpg | Le gratin de yuba sorti du four : p.180; t27-ingredients.jpg | Oignon, champignons et feuille de yuba : p.181; t27-sauce.jpg | La sauce avant de passer au four : p.181
+statut: à vérifier
+resume: La peau de soja japonaise et la sauce au lait française s'accordent sans heurt.
+note_interne: Proportions reconstituées, non testées.
+sources: https://www.meiji.co.jp/meiji-shokuiku/shokuikurecipe/recipe/0543.html
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le cuisinier propose un plat de réconciliation : du yuba, ingrédient très japonais, dans un gratin. La sauce au lait et au beurre et le lait de soja ont en commun leur douceur.
+
+## Technique
+La sauce est assaisonnée puis portée brièvement à ébullition avec la garniture avant de passer au four : le yuba reste moelleux.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 150 g de yuba frais (ou 30 g de yuba sec réhydraté)
+- 1 oignon
+- 100 g de champignons de Paris
+- 20 g de beurre
+- 20 g de farine
+- 300 ml de lait
+- 20 g de parmesan râpé
+- sel et poivre
+
+### Étapes
+1. Émincez l'oignon et les champignons, et coupez le yuba en morceaux d'une bouchée.
+2. Faites fondre le beurre, cuisez l'oignon puis les champignons pendant 5 minutes.
+3. Poudrez de farine, remuez 1 minute, puis versez le lait peu à peu jusqu'à épaississement.
+4. Ajoutez le yuba, salez, poivrez et laissez frémir 1 minute.
+5. Versez dans un plat, couvrez de parmesan et cuisez à 220 °C en chaleur statique (200 °C en chaleur tournante) pendant 12 minutes, jusqu'à coloration.
+
+## Lexique
+- 湯葉 (ゆば) peau de lait de soja
+- 豆乳 (とうにゅう) lait de soja

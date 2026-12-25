@@ -2,7 +2,7 @@ nom: Tempura
 en_clair: deep-frying in a very light batter
 resume: Fish, shellfish and vegetables fried in a very light batter.
 litteral: probably from Portuguese, linked to fasting days
-legendes: The worktop before frying | Rinsing the hands | Breaking the egg into the bowl | Beating the batter, briefly | Frying in the cast iron pot | Tray of tempura and bowl of rice | Frying: p.103 | The drained prawns: p.103 | Pouring the sauce over the tendon: p.104 | The tendon being uncovered: p.105
+legendes: The worktop before frying | Rinsing the hands | Breaking the egg into the bowl | Beating the batter, briefly | Frying in the cast iron pot | Tray of tempura and bowl of rice | Frying: p.103 | The drained prawns: p.103 | Pouring the sauce over the tendon: p.104 | The tendon being uncovered: p.105 | Young leaves fried in a thin batter
 ## The essentials
 A cook is judged even before the frying: hands, mouth, teeth, no perfume or tobacco.
 ## Technique
@@ -29,6 +29,9 @@ The cold batter and minimal mixing limit the gluten. The crackling changes as th
 Volume 18 describes a tendon in the style of eastern Japan: frying in sesame oil, a slightly thicker batter, a sweet-salty sauce darker than the tempura one, and a lid set on for a moment to steam it.
 
 Quick sauce for 2 bowls: 2 tablespoons double-strength mentsuyu, 1 tablespoon soy sauce, 1 tablespoon mirin, ½ tablespoon sugar, 3 tablespoons water, to be heated gently (untested).
+## Thin leaves (volume 27)
+For dandelion and young leaves the batter must be very light: dip quickly, drain, fry at once. A thick batter hides the leaf.
+
 ## Glossary
 - 油 (あぶら) oil
 - 揚げる (あげる) to deep-fry

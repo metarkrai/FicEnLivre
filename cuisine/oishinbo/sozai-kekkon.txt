@@ -1,0 +1,58 @@
+nom: Banquet de noces en cuisine familiale
+japonais: 惣菜の披露宴
+litteral: noces aux petits plats de la maison
+romaji: sōzai no hirōen
+anglais: home-style wedding banquet
+francais: 
+en_clair: les plats du quotidien de chaque famille, servis à la place d'un banquet de luxe
+autres_noms: 
+theme: 
+liens: korokke, gochiso
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: mariage, bento, cuisine familiale
+tome: 27
+chapitre: 248
+pages: p.73-81
+episode: 
+image: t27-boites.jpg
+planches: t27-saba.jpg | Le maquereau au miso, plat de tous les jours : p.7; t27-hijiki.jpg | Hijiki et épinards, les petits plats familiaux : p.7; t27-nikujaga.jpg | Le nikujaga, bœuf et pommes de terre mijotés : p.7; t27-boite-mariee.jpg | La boîte de la mariée : les plats de son enfance : p.74; t27-boite-marie.jpg | La boîte du marié : les plats de son enfance : p.75; t27-boites.jpg | Les deux boîtes laquées posées côte à côte : p.77
+statut: à vérifier
+resume: Deux boîtes laquées à neuf cases présentent ce que les mariés ont mangé enfants.
+note_interne: Recette de porc et daikon reconstituée, non testée ; le manga ne donne que la liste des plats.
+sources: https://delishkitchen.tv/recipes/383987280374661472
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Au lieu de la langouste, de la grande daurade et du rosbif, chaque invité reçoit deux boîtes laquées : l'une réunit les plats familiaux du marié, l'autre ceux de la mariée. Les recettes et l'assaisonnement de base sont ceux des deux foyers, avec des ingrédients très soignés.
+
+## Les plats cités
+- Côté mariée : omelette roulée au dashi, hijiki-carotte-tofu frit, épinards au sésame, petites croquettes, porc et daikon mijotés, daurade amadai marinée à la lie de saké, légumes-racines et konjac mijotés, riz aux petits pois, chou et shiso massés au sel.
+- Côté marié : tofu émietté sauté, wakame et ciboule au miso, feuilles vertes et tofu frit au bouillon, [[korokke|nikujaga et pommes de terre]], bœuf en tranches fines, maquereau au miso, kinpira de bardane et carotte, riz aux pousses de bambou, daikon au son de riz.
+
+## À savoir
+L'idée est reprise facilement chez soi : une boîte à compartiments, de petites portions, un plat froid, un mijoté, un grillé, un riz.
+
+## Recette simple
+### Ingrédients (pour 4 personnes (une case par plat))
+- 300 g de porc dans la poitrine, en tranches épaisses
+- 300 g de daikon (gros radis blanc japonais)
+- 2 cuillères à soupe de shoyu (sauce soja japonaise)
+- 2 cuillères à soupe de saké
+- 1 cuillère à soupe de mirin (vin de riz doux)
+- 1 cuillère à soupe de sucre
+- 400 ml de dashi (bouillon de bonite et de kombu)
+
+### Étapes
+1. Coupez le daikon en demi-rondelles épaisses, puis faites-le blanchir 10 minutes à l'eau.
+2. Faites dorer le porc à sec dans une cocotte et retirez la graisse rendue.
+3. Ajoutez le daikon, le dashi, le saké, le mirin et le sucre, puis portez à frémissement.
+4. Couvrez à moitié et laissez mijoter 30 minutes à petit feu en écumant.
+5. Versez le shoyu et poursuivez 15 minutes, puis laissez tiédir avant de garnir les cases.
+
+## Lexique
+- 惣菜 (そうざい) plat de tous les jours
+- 重箱 (じゅうばこ) boîte laquée à étages
+- おふくろの味 le goût de la cuisine de maman

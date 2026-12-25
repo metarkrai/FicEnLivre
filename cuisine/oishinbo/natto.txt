@@ -7,17 +7,17 @@ francais:
 en_clair: soja fermenté filant
 autres_noms: 
 theme: soja-fermente
-liens: natto-wara, riz-nature, paigu-douchi, oyako-dofu
+liens: natto-wara, riz-nature, paigu-douchi, oyako-dofu, nori-gohan
 pays: Japon
 saveur: salé
 familles: soja
 type: ingrédient
 etiquettes: 
 tome: 8, 27, 48, 22
-chapitre: 66, 199
+chapitre: 66, 199, 245
 episode: 63
 image: t08-natto-bols.jpg
-planches: ds-055-large.jpg |; ds-etape-0006.jpg | Mélanger le natto; ds-etape-0007.jpg | Mélanger encore le natto; ds-etape-0008.jpg | Verser le thé; t22-natto-fils.jpg | Les fils du nattō haché : p.35
+planches: ds-055-large.jpg |; ds-etape-0006.jpg | Mélanger le natto; ds-etape-0007.jpg | Mélanger encore le natto; ds-etape-0008.jpg | Verser le thé; t22-natto-fils.jpg | Les fils du nattō haché : p.35; t27-natto-fils.jpg | Les fils du nattō bien mélangé : p.9; t27-shoyu.jpg | La sauce soja vient seulement après : p.9
 statut: à vérifier
 sources: chapitre 66 (tome 8) ; voir [[natto-wara]]
 resume: Soja fermenté filant.
@@ -48,3 +48,6 @@ Le jeu bat le natto sans shoyu jusqu'à ce qu'il fasse des fils, puis ajoute un 
 - moutarde japonaise en pâte : selon le goût
 - thé en poudre : 1 c. à soupe
 - riz cuit : 100 g
+
+## Battre avant de saler (tome 27)
+Battre d'abord le nattō seul, jusqu'à ce que des fils blancs enveloppent tous les grains ; le shoyu ne vient qu'ensuite. Versé au début, il empêche les fils de se former et le goût s'en ressent.

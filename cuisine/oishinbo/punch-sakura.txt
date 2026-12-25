@@ -1,0 +1,55 @@
+nom: Punch aux fleurs de cerisier
+japonais: 桜の花を浮かべた祝いの飲み物
+litteral: boisson de fête aux fleurs de cerisier
+romaji: sakurambo-shu no panchi
+anglais: cherry blossom celebration punch
+francais: 
+en_clair: liqueur de cerise allongée d'eau, fleurs de cerisier salées et cannelle
+autres_noms: 
+theme: alcools
+liens: fukucha
+pays: Japon
+saveur: sucré
+familles: fruit, fleur
+type: plat
+etiquettes: mariage, cerisier, liqueur
+tome: 27
+chapitre: 247
+pages: p.59-63
+episode: 
+image: t27-bol-punch.jpg
+planches: t27-bol-punch.jpg | Le saladier de cristal aux fleurs de cerisier : p.59; t27-tasse.jpg | Deux fleurs de cerisier dans la tasse : p.60; t27-bocal.jpg | Les cerises macérées dans l'alcool : p.61; t27-sakurayu.jpg | L'infusion de fleurs de cerisier salées : p.62; t27-table.jpg | Le punch installé sur la table de fête : p.63
+statut: à vérifier
+resume: Une boisson rose pâle pour les noces, parfumée à la cerise, à la fleur de cerisier et à la cannelle.
+note_interne: Proportions du punch reconstituées, non testées.
+sources: https://macaro-ni.jp/61969, https://delishkitchen.tv/recipes/410418643080315312
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Une liqueur de cerise très vieillie est allongée d'eau et servie dans un grand saladier. Des fleurs de cerisier à fleurs doubles, conservées au sel puis dessalées, flottent à la surface, saupoudrées d'un peu de cannelle.
+
+## Technique
+La liqueur : cerises de qualité et sucre candi dans du shochu (eau-de-vie japonaise neutre). On retire les fruits quand le parfum est passé dans l'alcool, puis on laisse vieillir longtemps ; le manga parle de dix ans, les recettes courantes de 2 à 5 mois.
+
+## À savoir
+Alcool à consommer avec modération, à exclure pour les enfants et les femmes enceintes. L'alcool de macération doit titrer au moins 20 degrés. Pour ceux qui ne boivent pas, proposez le sakura-yu : une fleur salée dessalée dans de l'eau chaude, servie traditionnellement aux mariages.
+
+## Recette simple
+### Ingrédients (pour 8 verres)
+- 200 ml de liqueur de cerise
+- 800 ml d'eau très froide
+- 8 fleurs de cerisier salées (sakura no shiozuke, en épicerie japonaise)
+- 1 pincée de cannelle en poudre
+
+### Étapes
+1. Faites tremper les fleurs 10 minutes dans un bol d'eau froide pour ôter le sel.
+2. Égouttez-les délicatement sur du papier, sans froisser les pétales.
+3. Mélangez la liqueur et l'eau dans un saladier et goûtez avant d'ajuster.
+4. Posez les fleurs à la surface, saupoudrez à peine de cannelle et servez à la louche.
+
+## Recette détaillée
+Pour préparer la liqueur : 500 g de cerises lavées et bien séchées, 100 g de sucre candi, 900 ml d'alcool neutre à 35 degrés dans un bocal ébouillanté. Gardez au frais et à l'ombre, et retirez les fruits après 2 à 3 mois.
+
+## Lexique
+- 桜湯 (さくらゆ) infusion de fleurs de cerisier
+- 肉桂 (にっけい) cannelle

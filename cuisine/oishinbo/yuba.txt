@@ -7,17 +7,17 @@ francais: peau de lait de soja
 en_clair: pellicule formée sur le lait de soja chaud
 autres_noms: 
 theme: tofu
-liens: gojiru, soja-et-legumineuses
+liens: gojiru, soja-et-legumineuses, yuba-gratin
 pays: Japon
 saveur: salé
 familles: soja
 type: ingrédient
 etiquettes: 
 tome: 12, 27, 53
-chapitre: 107
+chapitre: 107, 252
 episode: 73
 image: ds-005-sq.jpg
-planches: ds-005-large.jpg |; ds-etape-0444.jpg | Préparer la sauce du gratin; ds-etape-0446.jpg | ; ds-etape-0448.jpg | ; ds-etape-0449.jpg | Ajuster la sauce; ds-etape-0450.jpg | Mélanger les ingrédients, Cuire au four ; t12-yuba-g2.jpg | Lever la peau aux baguettes ; t12-yuba-g3.jpg | Une marmite de soja, sur le feu doux
+planches: ds-005-large.jpg |; ds-etape-0444.jpg | Préparer la sauce du gratin; ds-etape-0446.jpg | ; ds-etape-0448.jpg | ; ds-etape-0449.jpg | Ajuster la sauce; ds-etape-0450.jpg | Mélanger les ingrédients, Cuire au four ; t12-yuba-g2.jpg | Lever la peau aux baguettes ; t12-yuba-g3.jpg | Une marmite de soja, sur le feu doux; t27-frit.jpg | Le yuba frit et salé : p.174; t27-farci.jpg | Le paquet de yuba farci, dans son bouillon : p.174; t27-farce.jpg | Les ingrédients de la farce : p.175; t27-vapeur.jpg | La cuisson à l'étouffée, avec du fenouil : p.175; t27-feuilles.jpg | Les feuilles de yuba suspendues : p.182
 statut: à vérifier
 sources: 
 resume: Pellicule formée sur le lait de soja chaud.
@@ -64,3 +64,7 @@ Sauce béchamel :
 ## Conseil
 La douceur du yuba s'accorde au gratin onctueux. La consistance de la béchamel est libre, mais l'allonger au bouillon respecte mieux la délicatesse du yuba.
 
+## Frit ou farci (tome 27)
+- Frit : les feuilles sont passées à l'huile et salées, croustillantes, avec le saké.
+- Farci : crevette, châtaigne d'eau (kuwai), shiitake, pousse de bambou et porc hachés, enveloppés dans le yuba, puis cuits à l'étouffée dans un bouillon de volaille avec des graines de fenouil au parfum chinois.
+- En gratin : voir [[yuba-gratin]].

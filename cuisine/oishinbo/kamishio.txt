@@ -1,0 +1,60 @@
+nom: Kami-jio : saler à travers le papier
+japonais: 紙塩
+litteral: sel à travers le papier
+romaji: kamijio
+anglais: paper salting
+francais: salage au papier
+en_clair: saler très légèrement un filet à travers une feuille de papier japonais
+autres_noms: 
+theme: poisson-cru
+liens: poisson-decoupe
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+etiquettes: sashimi, daurade, salage
+tome: 27
+chapitre: 253
+pages: p.195-207
+episode: 
+image: t27-couvrir.jpg
+planches: t27-washi.jpg | La fabrication du papier japonais : p.205; t27-sel.jpg | Le sel, le papier, puis l'eau et le saké : p.206; t27-couvrir.jpg | Le filet entre deux feuilles : p.206; t27-tsukuri.jpg | Les tranches de daurade salées au papier : p.202
+statut: à vérifier
+resume: Le sel et la brume d'eau et de saké traversent le papier et relèvent la douceur de la daurade.
+note_interne: Quantités de sel reconstituées, non testées.
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Salé directement, un filet fin reçoit trop de sel et par plaques. À travers une feuille de washi (papier japonais fait à la main), la salaison est faible et régulière. C'est la réponse à un critique pour qui le sashimi n'est pas de la cuisine.
+
+## Technique
+1. Saupoudrer de sel une planche et y poser une feuille.
+2. Vaporiser un mélange à parts égales d'eau et de saké.
+3. Poser le filet, le couvrir d'une seconde feuille, saler et vaporiser de nouveau.
+4. Laisser le sel pénétrer, puis trancher.
+
+## À savoir
+Utilisez un papier alimentaire sans encre ni traitement. Ce léger salage ne détruit aucun parasite : pour manger cru, le poisson doit avoir été congelé à −20 °C pendant au moins 24 heures (anisakis). Faites le salage au réfrigérateur.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 filet de daurade très frais, déjà congelé puis décongelé au froid
+- 2 feuilles de papier alimentaire japonais (ou papier de cuisson fin, perméable)
+- 1 cuillère à café de sel fin
+- 2 cuillères à soupe d'eau et 2 de saké
+
+### Étapes
+1. Mélangez l'eau et le saké dans un petit vaporisateur propre.
+2. Saupoudrez un plat d'une fine pincée de sel, posez une feuille et humectez-la.
+3. Posez le filet, couvrez de la seconde feuille, salez à peine et humectez.
+4. Placez au réfrigérateur 2 heures, comme le fait le cuisinier.
+5. Retirez le papier, épongez et tranchez finement en tirant la lame.
+
+## Repères
+Le papier cité vient du village de Mitsumata, à Tosa (Shikoku), fait de fibres de mûrier à papier (kōzo).
+
+## Lexique
+- 紙塩 (かみじお) salage au papier
+- 和紙 (わし) papier japonais
+- 楮 (こうぞ) mûrier à papier

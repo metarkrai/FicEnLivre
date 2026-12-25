@@ -1,0 +1,44 @@
+nom: Gochisō : le vrai sens d'un repas offert
+japonais: ご馳走
+litteral: courir en tous sens
+romaji: gochisō
+anglais: a feast, a treat
+francais: festin
+en_clair: un repas pour lequel on s'est démené afin d'honorer son invité
+autres_noms: 
+theme: 
+liens: nuta-wakame, uzura-dango, nori-gohan
+pays: Japon
+saveur: 
+familles: 
+type: thème
+etiquettes: hospitalité, vocabulaire
+tome: 27
+chapitre: 245
+pages: p.16-23
+episode: 
+image: t27-nimono.jpg
+planches: t27-braise.jpg | Le peintre cuisine lui-même pour ses invités : p.17; t27-nimono.jpg | Le poulet mijoté avec des légumes : p.16
+statut: à vérifier
+resume: Le mot désigne la peine prise pour l'invité, pas la richesse des mets.
+note_interne: 
+sources: 
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un peintre sert des plats très simples : légumes de son potager, volaille de son poulailler, poissons qu'il a pêchés, ciboule tout juste arrachée, miso maison. Ses invités les trouvent ordinaires, jusqu'à ce qu'on leur rappelle le sens du mot : 馳走 veut dire courir en tous sens pour rassembler ce qui fera plaisir.
+
+## Le repas servi
+- [[nuta-wakame|wakame et ciboule au miso vinaigré]] ;
+- poulet et légumes mijotés ;
+- [[uzura-dango|boulettes de caille en bouillon clair]] ;
+- daikon mijoté nappé de miso (furofuki daikon, à ne pas confondre avec le daikon de l'oden) ;
+- [[nori-gohan|nori grillé sur la braise avec du riz]].
+
+## À savoir
+Avant de passer à table, on dit « itadakimasu » ; en sortant, « gochisōsama », merci pour la peine prise.
+
+## Lexique
+- 馳走 (ちそう) course, puis régal offert
+- ご馳走様 (ごちそうさま) merci pour ce repas
+- ふろふき大根 (ふろふきだいこん) daikon fondant au miso

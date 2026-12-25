@@ -1,0 +1,62 @@
+nom: Megochi et sillago en tempura
+japonais: メゴチとシロギスの天ぷら
+litteral: friture de megochi et de sillago
+romaji: megochi to shirogisu no tenpura
+anglais: flathead and whiting tempura
+francais: 
+en_clair: petits poissons blancs de la pêche au lancer, parés et frits sur la plage
+autres_noms: 
+theme: 
+liens: tempura, poisson-decoupe
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: friture, pêche, parage
+tome: 27
+chapitre: 250
+pages: p.130-136
+episode: 
+image: t27-tempura.jpg
+planches: t27-kisu.jpg | Le sillago (kisu), la prise recherchée : p.130; t27-megochi.jpg | Le megochi, petit poisson plat et gluant : p.131; t27-brosser.jpg | Brosser le mucus sous l'eau courante : p.136; t27-arete.jpg | Inciser de chaque côté de l'arête : p.136; t27-queue.jpg | Trancher l'arête à la base de la queue : p.136; t27-tempura.jpg | Le megochi frit, en aiguilles de pin : p.134; t27-kisu-tempura.jpg | Le sillago en tempura : p.134
+statut: à vérifier
+resume: Le megochi, rejeté par les pêcheurs parce qu'il est gluant, se pare facilement et surprend en friture.
+note_interne: 
+sources: https://macaro-ni.jp/37027, https://macaro-ni.jp/153509
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le sillago (kisu) est la prise recherchée. Le megochi, petit poisson plat attrapé par hasard, est souvent jeté : une fois frit, sa chair est ferme, élégante et savoureuse.
+
+## Technique
+Pour parer le megochi :
+1. le saisir avec un torchon pour décrocher l'hameçon ;
+2. brosser le mucus sous l'eau courante ;
+3. couper la tête ;
+4. inciser de chaque côté de l'arête ;
+5. trancher l'arête à la base de la queue : le poisson s'ouvre en « aiguilles de pin » ;
+6. nettoyer le ventre.
+
+## À savoir
+Attention aux piquants du megochi. Gardez la pêche au frais et cuisez-la le jour même.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 12 megochi ou sillagos parés (ou petits merlans)
+- 100 g de farine à faible teneur en gluten
+- 1 jaune d'œuf
+- 150 ml d'eau glacée
+- huile de friture
+- sel ou sauce tentsuyu (bouillon, shoyu et mirin)
+
+### Étapes
+1. Essuyez soigneusement chaque poisson et farinez-le très légèrement.
+2. Battez le jaune avec l'eau glacée, puis ajoutez la farine en quelques coups de baguettes, avec des grumeaux.
+3. Chauffez l'huile à 180 °C et trempez les poissons un par un dans la pâte, en tenant la queue.
+4. Faites frire 2 minutes, jusqu'à ce que les bulles se calment et que la pâte soit croustillante.
+5. Égouttez sur une grille et servez aussitôt avec du sel ou la sauce.
+
+## Lexique
+- メゴチ megochi, petit poisson plat
+- 白鱚 (しろぎす) sillago blanc
+- 松葉おろし (まつばおろし) parage en aiguilles de pin

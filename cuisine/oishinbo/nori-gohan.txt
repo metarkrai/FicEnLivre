@@ -1,0 +1,48 @@
+nom: Nori grillé et riz : ne pas le détremper
+japonais: 焼き海苔とご飯
+litteral: nori grillé et riz
+romaji: yaki-nori to gohan
+anglais: toasted nori with rice
+francais: 
+en_clair: la bonne façon de rouler une bouchée de riz dans une feuille de nori croquante
+autres_noms: 
+theme: 
+liens: asakusa-nori, gochiso
+pays: Japon
+saveur: salé
+familles: algue, riz
+type: technique
+etiquettes: nori, riz
+tome: 27
+chapitre: 245
+pages: p.10, p.20
+episode: 
+image: t27-lache.jpg
+planches: t27-riz-soupe.jpg | Un bol de riz et une soupe claire : p.20; t27-griller.jpg | La feuille de nori passée sur la braise : p.20; t27-nori-assiette.jpg | Le nori grillé, à garder au sec : p.10; t27-serre.jpg | Trop serré et trempé, le nori ramollit : p.10; t27-lache.jpg | Roulé lâche, le nori reste croquant : p.10
+statut: à vérifier
+resume: Rouler lâche et ne tremper que le bord dans le shoyu garde le nori croquant et parfumé.
+note_interne: 
+sources: https://weathernews.jp/news/202511/180136/
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Tremper toute la feuille dans la sauce soja puis la serrer autour du riz la ramollit en quelques secondes : parfum et croquant sont perdus.
+
+## Technique
+On pose la feuille sur la bouchée de riz et on la roule en laissant un vide entre les deux. La sauce ne touche qu'un bord. Le nori se garde fermé, à l'abri de l'humidité, et se repasse vite au-dessus de la braise ou d'une flamme douce.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 bols de riz japonais chaud
+- 4 petites feuilles de nori grillé (algue en feuille, au rayon japonais)
+- 1 cuillère à soupe de shoyu (sauce soja japonaise)
+
+### Étapes
+1. Passez chaque feuille quelques secondes au-dessus d'une flamme douce, sans la laisser brûler.
+2. Versez un fond de shoyu dans une petite coupelle, juste de quoi mouiller un bord.
+3. Trempez seulement le bord de la feuille, puis posez-la sur une bouchée de riz avec les baguettes.
+4. Enroulez sans serrer, en gardant de l'air entre le riz et l'algue, et mangez aussitôt.
+
+## Lexique
+- 焼き海苔 (やきのり) nori grillé
+- 湿気る (しける) prendre l'humidité

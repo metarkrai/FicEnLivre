@@ -1,0 +1,57 @@
+nom: Croquettes à la crème, au crabe ou au curry
+japonais: クリームコロッケ・蟹コロッケ・カレーコロッケ
+litteral: croquettes à la crème, au crabe, au curry
+romaji: kurīmu korokke, kani korokke, karē korokke
+anglais: cream, crab and curry croquettes
+francais: 
+en_clair: trois variantes riches de la croquette japonaise
+autres_noms: 
+theme: 
+liens: korokke
+pays: Japon
+saveur: salé
+familles: poisson, volaille
+type: plat
+etiquettes: friture, béchamel
+tome: 27
+chapitre: 249
+pages: p.106-108
+episode: 
+image: t27-trois.jpg
+planches: t27-trois.jpg | Les trois croquettes : crème, crabe et curry : p.108; t27-crabe.jpg | La croquette au crabe et au riz : p.108; t27-curry.jpg | La croquette au curry : p.109
+statut: à vérifier
+resume: Béchamel ferme au poulet, au crabe avec un peu de riz, ou purée au curry.
+note_interne: Recette au crabe reconstituée, non testée.
+sources: https://www.meiji.co.jp/meiji-shokuiku/shokuikurecipe/recipe/0119.html, https://cookpad.com/recipe/235076
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+- Crème : béchamel cuite avec du blanc de poulet, de l'oignon et des champignons, plus épaisse, enrichie de crème et de jaune d'œuf.
+- Crabe : la béchamel refroidie reçoit un peu de riz et la chair d'un crabe bleu grillé dans sa carapace.
+- Curry : porc haché et légumes mijotés au roux de curry, mêlés à des pommes de terre écrasées.
+
+## Technique
+La sauce doit être très épaisse puis bien refroidie : tiède, elle éclate dans l'huile. On met peu de riz pour garder le moelleux.
+
+## Recette simple
+### Ingrédients (pour 4 personnes (8 croquettes))
+- 40 g de beurre
+- 50 g de farine
+- 300 ml de lait
+- 1 oignon finement haché
+- 120 g de chair de crabe
+- farine, 1 œuf, chapelure panko
+- sel, poivre, huile de friture
+
+### Étapes
+1. Faites fondre le beurre et cuisez l'oignon 5 minutes sans le colorer.
+2. Ajoutez la farine, remuez 2 minutes, puis versez le lait petit à petit en fouettant.
+3. Cuisez jusqu'à une pâte très épaisse, incorporez le crabe, salez et poivrez.
+4. Étalez dans un plat, filmez au contact et réfrigérez au moins 2 heures.
+5. Façonnez 8 cylindres avec les mains farinées, puis passez-les dans la farine, l'œuf et la chapelure.
+6. Faites frire à 180 °C pendant 2 minutes, par petites quantités, jusqu'à ce qu'elles soient dorées.
+
+## Lexique
+- 蟹 (かに) crabe
+- ワタリガニ (わたりがに) crabe bleu
+- ホワイトソース sauce blanche

@@ -13,12 +13,12 @@ saveur: salé
 familles: poisson
 type: plat
 etiquettes: friture, sashimi
-tome: 13
-chapitre: 117
+tome: 13, 27
+chapitre: 117, 253
 pages: 105-117
 episode: 
 image: t13-okoze-usuzukuri.jpg
-planches: t13-okoze-vivant.jpg | L'okoze vivant : p.110; t13-okoze-peau.jpg | Retirer la peau : p.110; t13-okoze-filet.jpg | Lever le filet : p.110; t13-okoze-friture.jpg | Frire la peau : p.110; t13-okoze-peau-frite.jpg | Peau frite et sa sauce : p.111; t13-okoze-usuzukuri.jpg | Chair en tranches fines : p.111
+planches: t13-okoze-vivant.jpg | L'okoze vivant : p.110; t13-okoze-peau.jpg | Retirer la peau : p.110; t13-okoze-filet.jpg | Lever le filet : p.110; t13-okoze-friture.jpg | Frire la peau : p.110; t13-okoze-peau-frite.jpg | Peau frite et sa sauce : p.111; t13-okoze-usuzukuri.jpg | Chair en tranches fines : p.111; t27-okoze-usu.jpg | La rascasse en tranches très fines : p.200; t27-okoze-hira.jpg | La même chair en tranches épaisses : p.200
 statut: à vérifier
 resume: La peau est ôtée et frite à part, pour son moelleux gélatineux ; la chair est servie en tranches fines avec une sauce ponzu.
 note_interne: Chapitre 料理と絵ごころ. Proportions de la sauce et températures reconstituées, non testées.
@@ -54,6 +54,9 @@ L'okoze est un poisson de fond au physique grotesque et à la chair raffinée. P
 
 ## Recette détaillée
 La tête et les arêtes donnent un excellent bouillon : blanchissez-les, puis faites frémir 20 minutes avec une feuille de kombu.
+
+## Fin ou épais (tome 27)
+La même chair change de goût selon la coupe : en tranches épaisses, sa fermeté gêne et la saveur sort mal ; en tranches très fines, elle se déploie sur la langue.
 
 ## Lexique
 - 虎魚 (おこぜ) okoze

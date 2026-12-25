@@ -1,7 +1,7 @@
 nom: Fish: killing, cutting and sashimi
 en_clair: from live fish to sashimi: killing, filleting, slicing, marinating
 resume: All the raw fish and cutting techniques, together.
-legendes: Ikejime: The spike to the head | Ikejime: Cut at the tail | Ikejime: Bleeding | Ikezukuri (sashimi from a live fish): Sashimi compared | Ikezukuri (sashimi from a live fish): Filleting | Cutting sashimi (yanagiba): Blade drawn: clean cut | Cutting sashimi (yanagiba): Blade pushed: crushed cut | Matsukawa-zukuri: The tightened skin | Matsukawa-zukuri: The matsukawa-zukuri platter | Bled and unbled sea bass: p.124
+legendes: Ikejime: The spike to the head | Ikejime: Cut at the tail | Ikejime: Bleeding | Ikezukuri (sashimi from a live fish): Sashimi compared | Ikezukuri (sashimi from a live fish): Filleting | Cutting sashimi (yanagiba): Blade drawn: clean cut | Cutting sashimi (yanagiba): Blade pushed: crushed cut | Matsukawa-zukuri: The tightened skin | Matsukawa-zukuri: The matsukawa-zukuri platter | Bled and unbled sea bass: p.124 | Matsukawa: boiling water over gauze, then iced water | Sea bream skin, tightened | Yanagiba and the thinner fugu knife
 ## The essentials
 This entry gathers the fish skills: killing (ikejime), sashimi from a live fish, three-piece filleting, cutting sashimi, washing in iced water (arai), scalded skin (matsukawa-zukuri), the prawn's vein and soy-marinated tuna.
 ## Technique
@@ -76,6 +76,10 @@ Too long, and the flesh hardens. From 2 to 3 hours, the taste is just right.
 
 ### Telling an ikejime fish (volume 13)
 On a sea bass bled when caught, a cut shows behind the head and another at the base of the tail. A fish that died without this (nojime) looks intact, but is far less good and cheaper.
+## Matsukawa and knives (volume 27)
+Lay the sea bream fillet skin up, cover with gauze, pour boiling water just long enough for the skin to tighten, then plunge at once into iced water and pat dry. The skin becomes tender, the flesh stays raw.
+For very thin slices of firm-fleshed fish (fugu, scorpionfish), a thinner, more supple knife than the yanagiba is used: a thick blade cannot cut finely enough. See also [[kamishio]].
+
 ## Glossary
 - 締める (しめる) to kill, to firm
 - 血抜き (ちぬき) bleeding

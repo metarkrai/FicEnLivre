@@ -1,7 +1,7 @@
 nom: Okoze (venomous scorpionfish): fried skin and thin slices
 en_clair: a very ugly and delicious rockfish: skin deep-fried, flesh in very thin slices
 resume: The skin is removed and fried separately, for its gelatinous softness; the flesh is served in thin slices with a ponzu sauce.
-legendes: The live okoze: p.110 | Removing the skin: p.110 | Filleting: p.110 | Frying the skin: p.110 | Fried skin and its sauce: p.111 | Flesh in thin slices: p.111
+legendes: The live okoze: p.110 | Removing the skin: p.110 | Filleting: p.110 | Frying the skin: p.110 | Fried skin and its sauce: p.111 | Flesh in thin slices: p.111 | Scorpionfish in very thin slices | The same flesh in thick slices
 ## The essentials
 Okoze is a bottom fish with grotesque looks and refined flesh. Rather than frying it whole, the manga's cook separates skin and flesh: the first is fried, the second cut thin.
 ## Technique
@@ -27,6 +27,9 @@ Okoze is a bottom fish with grotesque looks and refined flesh. Rather than fryin
 6. Serve the flesh with the chilli daikon and ponzu sauce.
 ## Detailed recipe
 The head and bones give an excellent stock: blanch them, then simmer 20 minutes with a leaf of kombu.
+## Thin or thick (volume 27)
+The same flesh tastes different depending on the cut: in thick slices its firmness gets in the way and the flavour comes out poorly; in very thin slices it spreads on the tongue.
+
 ## Glossary
 - 虎魚 (おこぜ) okoze
 - 唐揚げ (からあげ) starch frying

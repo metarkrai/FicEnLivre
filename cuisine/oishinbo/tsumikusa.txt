@@ -1,0 +1,55 @@
+nom: Tsumikusa : cueillette et repas d'herbes sauvages
+japonais: 摘み草
+litteral: cueillir les herbes
+romaji: tsumikusa
+anglais: spring foraging
+francais: cueillette de printemps
+en_clair: cueillir les jeunes herbes du printemps et les servir à table
+autres_noms: 
+theme: 
+liens: kogomi-kurumi, tempura
+pays: Japon
+saveur: salé
+familles: légume, herbe
+type: thème
+etiquettes: cueillette, printemps, sauvage
+tome: 27
+chapitre: 248
+pages: p.86-92
+episode: 
+image: t27-plantes.jpg
+planches: t27-plantes.jpg | Les herbes à reconnaître, avec leurs noms japonais : p.89; t27-boite.jpg | La boîte aux herbes sauvages préparées : p.89; t27-cueillette.jpg | Les mariés cueillent eux-mêmes : p.91; t27-panier.jpg | Taranome, pissenlit et pousses de bambou à frire : p.91
+statut: à vérifier
+resume: Des noces au jardin : les mariés ont cueilli la veille les herbes servies aux invités.
+note_interne: Recette de riz à l'armoise reconstituée, non testée.
+sources: https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/shokuhin/yuudoku/pdf/yuudoku.pdf
+verification: 2026-12-25, tome 27 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Aux beaux jours, on ramasse les jeunes pousses : hémérocalle (kanzō), nobiru (ail sauvage), armoise (yomogi), aster (yomena), prêle en tige fertile (tsukushi), céleri d'eau (seri), crosses de fougère (kogomi).
+
+## Le repas
+- prêle mijotée au tofu broyé ; pétasite (fuki) mijoté ; pousses d'hémérocalle au bouillon ;
+- [[kogomi-kurumi|crosses de fougère à la noix]] ; pousses de bambou en sashimi ; riz à l'armoise ;
+- friture de feuilles de pissenlit, de pousses d'aralie (taranome) et de bambou : voir [[tempura]].
+
+## À savoir
+Des plantes toxiques ressemblent à des comestibles (le narcisse passe pour du nobiru ou de la ciboulette, la grande ciguë pour du céleri d'eau). Si l'identification n'est pas certaine : ne pas cueillir, ne pas manger, ne pas donner. Évitez aussi les bords de route et les parcs privés sans autorisation.
+
+## Recette simple
+### Ingrédients (pour 4 personnes (riz à l'armoise))
+- 300 g de riz japonais
+- 40 g de jeunes feuilles d'armoise (yomogi), identifiées avec certitude
+- 1 pincée de bicarbonate
+- 1 cuillère à café de sel
+
+### Étapes
+1. Faites cuire le riz comme d'habitude, avec la même quantité d'eau.
+2. Plongez les feuilles 1 minute dans de l'eau bouillante avec le bicarbonate, puis rafraîchissez-les.
+3. Essorez-les fortement et hachez-les très finement au couteau.
+4. Mélangez l'armoise et le sel au riz chaud avec une spatule, sans écraser les grains.
+
+## Lexique
+- 摘み草 (つみくさ) herbes à cueillir
+- 土筆 (つくし) tige de prêle
+- 蓬 (よもぎ) armoise

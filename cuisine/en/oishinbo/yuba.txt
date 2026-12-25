@@ -2,7 +2,7 @@ nom: Yuba
 en_clair: skin formed on hot soy milk
 resume: Skin formed on hot soy milk.
 litteral: hot water skin (etymology debated)
-legendes:  | Preparing the gratin sauce |  |  | Adjusting the sauce | Mixing the ingredients, Baking in the oven | Lifting the skin with chopsticks | A pot of soy milk on low heat
+legendes:  | Preparing the gratin sauce |  |  | Adjusting the sauce | Mixing the ingredients, Baking in the oven | Lifting the skin with chopsticks | A pot of soy milk on low heat | Fried salted yuba | Stuffed yuba parcel in its broth | Ingredients of the stuffing | Braise-steaming with fennel | Sheets of yuba hung up
 ## The essentials
 The skin that forms on the surface is lifted off. Fresh or dried.
 ## Technique
@@ -39,3 +39,8 @@ Béchamel sauce:
 - milk: 800 ml
 ## Tip
 The sweetness of yuba suits a creamy gratin. The consistency of the béchamel is up to you, but thinning it with stock better respects the delicacy of yuba.
+
+## Fried or stuffed (volume 27)
+- Fried: the sheets are fried in oil and salted, crisp, with sake.
+- Stuffed: minced shrimp, water chestnut (kuwai), shiitake, bamboo shoot and pork, wrapped in yuba, then braise-steamed in chicken stock with fennel seeds for a Chinese aroma.
+- As a gratin: see [[yuba-gratin]].

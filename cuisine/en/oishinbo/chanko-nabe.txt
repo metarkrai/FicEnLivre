@@ -3,7 +3,7 @@ en_clair: large simmered pot of meat or fish, tofu and vegetables, shared by sum
 resume: The stew of sumo stables: a rich poultry broth, chicken balls and lots of vegetables, seasoned with salt, shoyu or miso.
 litteral: chanko pot
 autres_noms: ソップ炊き (soppu-daki, chicken broth), 塩ちゃんこ, 味噌ちゃんこ
-legendes: The chanko pot served
+legendes: The chanko pot served | The pot boiling at the table
 ## The essentials
 Chanko-nabe is the shared meal of sumo stables, cooked in a large pot with plenty of meat or fish, tofu, mushrooms and vegetables. Its most classic base is a long-simmered chicken carcass broth called "soppu", to which salt, shoyu or miso is added depending on the stable. In the chapter, the pot holds chicken balls, vegetables and tofu, served in a large cast iron pot in the middle of the table.
 ## Technique
@@ -25,6 +25,9 @@ Chanko-nabe is the shared meal of sumo stables, cooked in a large pot with plent
 5. Serve straight from the pot and keep the broth for noodles or rice.
 ## Background
 The three basic flavours are shoyu (called soppu, often slightly sweet), salt (clearer, with pepper and sesame oil) and miso (often with pork).
+## Chanko and pizza (volume 27)
+In a sumo stable, the master wants his wrestlers to gain weight on chanko and distrusts Western food. See [[pizza-chicago]].
+
 ## Glossary
 - ちゃんこ (ちゃんこ) wrestlers' meal
 - 鶏団子 (とりだんご) chicken balls
