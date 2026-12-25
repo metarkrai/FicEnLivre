@@ -1,0 +1,44 @@
+nom: Petits taros grillés en robe
+japonais: 小芋の網焼き
+litteral: petit taro au gril
+romaji: koimo no amiyaki
+anglais: grilled baby taro
+francais: 
+en_clair: jeunes taros grillés dans leur peau, qu'on pèle à table
+autres_noms: 
+theme: shojin
+liens: shojin, uni, satoimo-renkon-nikkorogashi
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: taro, grillade, simplicité
+tome: 33
+chapitre: 307
+pages: 199
+episode: 
+image: t33-koimo-gril.jpg
+planches: t33-koimo-gril.jpg | Petits taros sur le gril : p.199; t33-koimo-peler.jpg | La peau grillée s'enlève d'elle-même : p.199; t33-koimo-uni.jpg | Une pointe de pâte d'oursin salée : p.199
+statut: à vérifier
+resume: Salés ou avec une pointe de pâte d'oursin, les premiers taros de la saison.
+note_interne: Précuisson ajoutée pour garantir la cuisson ; non testé.
+sources: delishkitchen.tv/recipes/206158158266106260 (taros en peau, vapeur 10 minutes)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+De petits taros encore jeunes, posés sur un gril : la peau dore et s'enlève toute seule. On les mange au sel, ou avec un peu d'[[uni]] salé et maturé, dont la force s'accorde à la douceur du taro.
+
+## Technique
+Laver sans peler. Une précuisson à la vapeur évite un cœur cru quand la peau brûle.
+
+## Recette simple
+### Ingrédients
+- 12 très petits taros (épicerie asiatique)
+- Sel
+- Pâte d'oursin salée (facultatif)
+
+### Étapes
+1. Brossez les taros et incisez la peau tout autour avec la pointe d'un couteau.
+2. Cuisez-les à la vapeur 10 minutes, jusqu'à ce qu'ils soient presque tendres.
+3. Posez-les sur un gril à feu moyen 10 minutes, en les tournant souvent.
+4. Retirez la peau et mangez aussitôt avec le sel.

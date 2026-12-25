@@ -1,0 +1,44 @@
+nom: Radis blanc grillé et laqué
+japonais: 大根の風味焼き
+litteral: radis grillé parfumé
+romaji: daikon no fūmi-yaki
+anglais: glazed grilled daikon
+francais: 
+en_clair: épaisse rondelle de daikon attendrie puis laquée au soja sur le gril
+autres_noms: 
+theme: shojin
+liens: shojin, daikon-frais, shoyu, mirin, dashi
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: daikon, grillade, laqué
+tome: 33
+chapitre: 307
+pages: 200
+episode: 
+image: t33-daikon-fumiyaki.jpg
+planches: t33-daikon-fumiyaki.jpg | La rondelle de radis laquée et grillée : p.200
+statut: à vérifier
+resume: Une rondelle de radis traitée comme une grillade de fête.
+note_interne: Recette reconstituée, non testée.
+sources: delishkitchen.tv/recipes/210399925010171098 (daikon laqué) ; yomuno.jp/posts/144668 (précuisson)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+Une grosse tranche de radis blanc, grillée jusqu'à prendre un parfum de laque, est servie avec une feuille aromatique. Le manga en fait l'exemple d'un légume ordinaire qu'un peu d'attention rend remarquable.
+
+## Technique
+Cuire d'abord doucement dans l'eau : le gril sert seulement à colorer et parfumer.
+
+## Recette simple
+### Ingrédients
+- 4 rondelles de daikon de 3 cm
+- 1 cuillère à soupe d'huile
+- 2 cuillères à soupe de sauce soja, 2 de mirin, 1 de saké
+
+### Étapes
+1. Pelez les rondelles assez épais et quadrillez légèrement une face.
+2. Cuisez-les à petits bouillons 25 minutes, jusqu'à ce qu'un pic les traverse, puis épongez.
+3. Faites-les dorer à la poêle-gril dans l'huile, sur les deux faces.
+4. Versez soja, mirin et saké, puis retournez les tranches jusqu'à ce qu'elles soient brillantes.

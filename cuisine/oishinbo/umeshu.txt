@@ -13,14 +13,15 @@ saveur: sucré
 familles: boisson
 type: fabrication
 etiquettes: 
-tome: 103
-chapitre: 
+tome: 33, 103
+chapitre: 307
 episode: 
-image: 
+image: t33-umeshu-verre.jpg
 statut: à vérifier
 sources: 
 resume: Prunes ume macérées dans l’alcool et le sucre.
 conservation: se garde longtemps
+planches: t33-umeshu-verre.jpg | Un verre d'umeshu en apéritif : p.197
 
 ## L'essentiel
 Prunes vertes, sucre candi, alcool.
@@ -30,3 +31,6 @@ Laver, sécher, ôter les pédoncules, laisser macérer des mois à l'abri de la
 
 ## À savoir
 Alcool : modération.
+
+## Au tome 33
+Un verre d'umeshu maison, fait avec les prunes du jardin et gardé dix ans, ouvre le repas : le parfum s'est arrondi et la fin de bouche reste fraîche.

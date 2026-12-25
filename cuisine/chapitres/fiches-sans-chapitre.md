@@ -3,7 +3,7 @@
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
 - Fiches à compléter pour au moins un tome : 162
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 123
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 122
 
 ## Tome 9 (1)
 
@@ -83,11 +83,9 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Mochi (`mochi`)
 
-## Tome 33 (3)
+## Tome 33 (1)
 
 - Cuisine d’Australie (`australie`)
-- Kangourou (`kangourou`)
-- Kohada (`kohada`)
 
 ## Tome 34 (1)
 
@@ -458,7 +456,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (123)
+## Sans tome (122)
 
 - Nori d'Asakusa (`asakusa-nori`)
 - Bac plat (`bac-inox`)
@@ -553,7 +551,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Sauces et condiments fermentés (`sauces-et-ferments`)
 - Panier-vapeur (`seiro`)
 - Chinchard de Seki (`seki-aji`)
-- Sel naturel (`sel-naturel`)
 - Sencha (`sencha`)
 - Spatule à riz (`shamoji`)
 - Réchaud à charbon (`shichirin`)

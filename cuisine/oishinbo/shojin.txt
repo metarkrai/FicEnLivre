@@ -7,22 +7,28 @@ francais: cuisine bouddhique végétale
 en_clair: cuisine des temples, sans chair animale
 autres_noms: 
 theme: 
-liens: kombu, goma-dofu
+liens: kombu, goma-dofu, ohitashi-horenso, koimo-amiyaki, daikon-fumiyaki
 pays: Japon
 saveur: salé
 familles: légume
 type: thème
 etiquettes: 
-tome: 55, 106
-chapitre: 
+tome: 33, 55, 106
+chapitre: 307
 episode: 
-image: 
+image: t33-shojin-plats.jpg
 statut: à vérifier
 sources: 
 resume: Cuisine des temples, sans chair animale.
+planches: t33-shojin-plats.jpg | Des petits plats de légumes : p.196
 
 ## L'essentiel
 Légumes, [[tofu]], algues, graines. Dashi de kombu et shiitake.
 
 ## Technique
 Principe : ne rien gaspiller, respecter la saison.
+
+## « Manger la terre » (tome 33)
+Le manga s'appuie sur un livre du romancier Mizukami Tsutomu, qui a vécu enfant dans un temple zen : « 土を喰ふ日々 » (les jours où l'on mange la terre), une année de sa cuisine végétale. On y « consulte le potager » avant de choisir le menu, on ne méprise ni les racines ni les épluchures, et l'on ne change pas d'attitude selon le prix du produit. L'effort (shōjin) consiste à tirer le meilleur de chaque ingrédient, pas seulement à écarter la viande.
+
+Exemples du repas : [[ohitashi-horenso|épinards avec leurs racines]], [[koimo-amiyaki|petits taros grillés]], [[daikon-fumiyaki|radis laqué]].

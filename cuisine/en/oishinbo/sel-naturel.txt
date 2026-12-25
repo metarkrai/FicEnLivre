@@ -1,8 +1,15 @@
 nom: Natural salt
 en_clair: Sea salt that keeps its minerals.
 resume: Sea salt that keeps its minerals.
+legendes: The tower of blocks down which sea water runs | The old salt field: watering the sand | Racks of bamboo branches | The greenhouse where the salt crystallises | Crystals in the tray | The finished salt, coarse-grained
 ## The essentials
 Salt produced electrochemically is almost pure sodium chloride; it loses the other elements of sea water. Natural salt gives, besides saltiness, roundness thanks to traces of other minerals, which no other seasoning replaces.
 ## Glossary
 - 塩 (しお) salt
 - 天然 (てんねん) natural
+
+## How it is made (volume 33)
+An association in Kochi prefecture produces sea salt by sunshine alone. Sea water is pumped and poured several times over a tower of openwork blocks, which concentrates it; after filtering, it goes into trays in a greenhouse. Slow crystallisation gives large grains. The liquid on top is [[nigari]], used to curdle tofu; the crystals are then spun dry.
+
+## From one method to another
+People first burned seaweed, then watered the sand of seaside salt fields, then trickled the water over bamboo racks. From 1972 Japan moved to electric membranes, and the state kept its salt monopoly until 1997. Some salts sold as "natural" are imported refined salt with minerals added back: read the label.

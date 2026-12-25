@@ -1,0 +1,46 @@
+nom: Houmous et pain garni à la libanaise
+japonais: ホモス
+litteral: 
+romaji: homosu
+anglais: hummus and filled flatbread
+francais: houmous
+en_clair: purée de pois chiches au sésame et au citron, et pain plat garni de mezzés
+autres_noms: 
+theme: 
+liens: 
+pays: Liban
+saveur: salé
+familles: légumineuse, légume
+type: plat
+etiquettes: pois chiche, aubergine, mezzé
+tome: 33
+chapitre: 303
+pages: 106-108
+episode: 
+image: t33-mezze-table.jpg
+planches: t33-mezze-table.jpg | Une table de mezzés avec pain plat : p.106; t33-houmous-bol.jpg | Le houmous et son filet de jus de citron : p.108; t33-mezze-caviar.jpg | Tartiner le pain de caviar d'aubergine : p.107; t33-mezze-taboule.jpg | Garnir de taboulé : p.107
+statut: à vérifier
+resume: Au marché de Melbourne, un pain plat ouvert et rempli de caviar d'aubergine, taboulé et viande grillée.
+note_interne: 
+sources: routard.com/contenu-dossier/cid139285-recette-du-hommos.html ; savourer.ca/recette/houmous-maison
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+À Melbourne, les héros mangent libanais : on ouvre un pain plat, on y tartine du caviar d'aubergine (baba ghanouj), une sauce au yaourt ou les deux, puis on ajoute du taboulé, du kebab ou des saucisses et une sauce piquante. Le houmous, pois chiches écrasés relevés de citron, accompagne le tout.
+
+## Technique
+Mixer longtemps les pois chiches, en détendant avec un peu d'eau de cuisson : la crème devient lisse.
+
+## Recette simple
+### Ingrédients
+- 250 g de pois chiches cuits et égouttés
+- 3 cuillères à soupe de tahin (pâte de sésame)
+- Le jus d'un citron
+- 1 petite gousse d'ail, sel
+- 3 à 4 cuillères à soupe d'eau de cuisson, huile d'olive
+
+### Étapes
+1. Mixez longuement les pois chiches seuls jusqu'à obtenir une purée aussi fine que possible.
+2. Ajoutez le tahin, le jus de citron, l'ail écrasé et le sel, puis mixez de nouveau.
+3. Détendez avec l'eau de cuisson, cuillère par cuillère, jusqu'à ce que la texture soit souple.
+4. Étalez dans une assiette, creusez un sillon, versez l'huile et servez avec du pain plat.

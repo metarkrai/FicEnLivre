@@ -7,19 +7,21 @@ francais: alose japonaise
 en_clair: petit poisson mariné pour les sushis
 autres_noms: 
 theme: poisson-cru
-liens: nigirizushi, su
+liens: nigirizushi, su, sel-naturel, anisakis
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
 tome: 33, 45
-chapitre: 
+chapitre: 300, 301
 episode: 
-image: 
+image: t33-kohada-panier.jpg
 statut: à vérifier
-sources: 
+note_interne: Durées de sel et de vinaigre indicatives, non testées.
+sources: maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/34_21_tokyo.html ; pref.mie.lg.jp/suigi/hp/78772017341.htm ; anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
 resume: Petit poisson mariné pour les sushis.
+planches: t33-kohada-panier.jpg | Les filets de kohada salés sur un tamis : p.37; t33-kohada-taille.jpg | Parer le filet avant le sushi : p.37; t33-kohada-nigiri.jpg | Un nigiri de kohada : p.38; t33-kohada-salage.jpg | Saler les filets à la main : p.47; t33-kohada-riz-sel.jpg | Sel pour le riz vinaigré et pour le poisson : p.62
 
 ## L'essentiel
 Test classique du savoir-faire d'un sushiya. Les tout jeunes (shinko) sont recherchés en été.
@@ -29,3 +31,18 @@ Saler, rincer, mariner au vinaigre : le dosage suit la taille et le gras.
 
 ## À savoir
 Le vinaigre ne tue pas l'[[anisakis]].
+
+## Le sel avant tout (tome 33)
+Pour le sushi de kohada, le manga juge le goût mince et mou tant que le sel est mauvais : ni le vinaigre ni les autres assaisonnements ne remplacent cette base, ici comme dans le riz vinaigré.
+
+## Recette simple
+### Ingrédients
+- 6 petits filets de kohada (ou de sardine très fraîche), préalablement congelés
+- Du sel de mer
+- Du vinaigre de riz
+
+### Étapes
+1. Congelez d'abord les filets 7 jours à -20 °C, puis décongelez-les au réfrigérateur.
+2. Posez-les sur un tamis, salez les deux faces et laissez 30 minutes au frais.
+3. Rincez vite, épongez, puis rincez avec un peu de vinaigre.
+4. Couvrez de vinaigre 15 minutes, égouttez et gardez au froid avant de servir.

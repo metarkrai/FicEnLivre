@@ -2,7 +2,7 @@ nom: Grilled oysters and their sauces
 en_clair: oysters cooked on the grill or in the oven, with soy-sudachi, miso or sansho
 resume: Three sauces for grilled oysters: soy and citrus, miso, sansho leaves and bottarga.
 litteral: grilled oysters
-legendes: Oysters ready to grill: p.155 | The oysters on the grill: p.156 | Grilled, with miso sauce: p.163 | With sansho and karasumi: p.192
+legendes: Oysters ready to grill: p.155 | The oysters on the grill: p.156 | Grilled, with miso sauce: p.163 | With sansho and karasumi: p.192 | Warm oysters with saffron and lemongrass
 ## The essentials
 A grilled oyster is basted with its own juice. The manga proposes three accompaniments: a sauce of soy, sake, sudachi juice (small green citrus), sesame and spring onion; a red Sendai miso loosened with mirin and sudachi; a reduction of the juice with grated sansho leaves, under powdered bottarga.
 ## Good to know
@@ -23,3 +23,6 @@ Sansho version: brush with sake and soy, put in the oven, remove the flesh, redu
 ## Glossary
 - 酢橘 (すだち) sudachi
 - 山椒 (さんしょう) Japanese pepper
+
+## With saffron and lemongrass (volume 33)
+In a French-Chinese restaurant in Melbourne, rock oysters are flavoured with a liqueur, a little soy sauce, saffron and lemongrass, then put in the oven. The restaurant serves them barely warm; at home, cook them through as described above.

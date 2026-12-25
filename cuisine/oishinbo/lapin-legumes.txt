@@ -1,0 +1,49 @@
+nom: Dôme de légumes en aubergine au lapin
+japonais: 野菜のパテとウサギの薄切り
+litteral: pâté de légumes et tranches de lapin
+romaji: yasai no pate to usagi
+anglais: vegetable dome with rabbit
+francais: 
+en_clair: légumes mijotés moulés dans de fines tranches d'aubergine, coiffés de lapin
+autres_noms: 
+theme: australie
+liens: 
+pays: Australie
+saveur: salé
+familles: légume, viande
+type: plat
+etiquettes: lapin, aubergine, entrée
+tome: 33
+chapitre: 304
+pages: 133-135
+episode: 
+image: t33-lapin-dome.jpg
+planches: t33-lapin-dome.jpg | Le dôme de lapin sur légumes : p.133; t33-lapin-assiette.jpg | L'assiette et son décor de légumes : p.134
+statut: à vérifier
+resume: Le plat d'un chef de la campagne de Victoria : des légumes au goût dense sous de fines tranches de lapin.
+note_interne: Le manga sert le lapin mariné et presque cru : remplacé par une cuisson à cœur. Recette reconstituée, non testée.
+sources: Montage tiré du manga (p.133-135) ; quebec.ca (lapin : 74 °C à cœur)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+Des légumes variés mijotés sont moulés dans des lamelles d'aubergine, démoulés en petit dôme, puis recouverts de fines tranches de lapin. Autour, de petites bouchées de légumes. L'intérêt vient de la fraîcheur des produits locaux.
+
+## Technique
+Bien réduire le jus des légumes : un dôme mouillé s'affaisse au démoulage.
+
+## À savoir
+Le lapin se mange cuit à cœur (74 °C) : ne pas le servir cru ou seulement mariné.
+
+## Recette simple
+### Ingrédients
+- 2 aubergines longues
+- 500 g de légumes (courgette, poivron, tomate, oignon)
+- 1 râble de lapin désossé
+- Huile d'olive, sel, poivre, thym
+
+### Étapes
+1. Coupez les aubergines en lamelles fines dans la longueur et faites-les griller jusqu'à ce qu'elles soient souples.
+2. Coupez les légumes en petits dés et laissez-les compoter jusqu'à évaporation presque complète du jus.
+3. Tapissez quatre ramequins d'aubergine, remplissez de légumes, rabattez les bords et tassez.
+4. Cuisez le lapin à la poêle puis à couvert jusqu'à 74 °C au centre, et laissez-le reposer.
+5. Démoulez les dômes, posez les tranches de lapin dessus et arrosez d'un filet d'huile.

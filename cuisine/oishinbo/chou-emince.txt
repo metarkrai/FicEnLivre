@@ -1,0 +1,46 @@
+nom: Chou émincé (senkiri kyabetsu)
+japonais: 千切りキャベツ
+litteral: chou en mille tranches
+romaji: sengiri kyabetsu
+anglais: shredded cabbage
+francais: 
+en_clair: chou cru coupé en fils très fins, rafraîchi à l'eau puis égoutté
+autres_noms: 
+theme: 
+liens: tonkatsu, decoupes-et-outils
+pays: Japon
+saveur: 
+familles: légume
+type: technique
+etiquettes: chou, découpe, couteau, salade
+tome: 33
+chapitre: 305
+pages: 150-157
+episode: 
+image: t33-chou-salades.jpg
+planches: t33-chou-salades.jpg | Deux salades : légumes achetés coupés et coupés sur place : p.151; t33-chou-sautes.jpg | Les mêmes légumes sautés : p.152; t33-tonkatsu-chou.jpg | Le tonkatsu et sa montagne de chou : p.153; t33-chou-couteau.jpg | Émincer très fin au couteau : p.154; t33-chou-eau.jpg | Le bain d'eau qui raffermit : p.154; t33-chou-egoutter.jpg | Égoutter dans une passoire : p.155
+statut: à vérifier
+resume: Le croquant du chou des restaurants de tonkatsu vient d'une coupe fraîche et d'un bain d'eau.
+note_interne: 
+sources: jstage.jst.go.jp/article/cookeryscience1968/19/3 (trempage : 10 minutes jugées les meilleures, perte de vitamine C) ; jprime.jp/articles/-/38114
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+Le manga compare des légumes achetés déjà coupés avec des légumes coupés au dernier moment : les seconds ont plus de goût. Au restaurant de porc pané, le chou est émincé au couteau, plongé dans l'eau, puis égoutté : il devient ferme et léger.
+
+## Technique
+Retirer les grosses côtes, empiler quelques feuilles, les rouler serré et trancher en travers, très finement. Dans l'eau froide, les cellules se gorgent et se raidissent. Le sel fait l'inverse : il tire l'eau et ramollit, on assaisonne donc au dernier moment.
+
+## À savoir
+Un long trempage fait fuir goût et vitamines solubles : 5 à 10 minutes suffisent.
+
+## Recette simple
+### Ingrédients
+- 1/4 de chou blanc ou pointu
+- Un saladier d'eau très froide
+
+### Étapes
+1. Lavez les feuilles entières, puis ôtez les côtes les plus épaisses.
+2. Roulez quelques feuilles ensemble et émincez-les en fils de 1 à 2 millimètres.
+3. Plongez-les dans l'eau froide pendant 5 à 10 minutes, jusqu'à ce qu'ils se redressent.
+4. Égouttez soigneusement dans une passoire, essorez et servez aussitôt.

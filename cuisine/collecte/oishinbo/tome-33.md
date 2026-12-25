@@ -1,16 +1,12 @@
-# Oishinbo, tome 33
+# Oishinbo, tome 33 (lu page par page, images 1-209, décembre 2026)
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-33/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Chapitres 299 à 307 : 春の息吹, 塩梅, 魅惑の大陸, 包丁のない家庭, 驚きの味. Ces notes remplacent celles tirées d'un résumé web du 05/12/2026.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 春の息吹|Asperge verte |
-| 塩梅（前後）|Sushi de kohada (alose japonaise) et sel ; sel de Kōchi, différences entre sels |
-| 魅惑の大陸（前中後）|Australie : kangourou ; filet de requin ; lapin et légumes |
-| 包丁のない家庭|Foyers sans couteau, recul de la cuisine maison |
-| 驚きの味（前後）|Réception sans budget ; potager |
+## Fiches créées
+asperge, houmous, san-choi-bao, agneau-char-siu, lapin-legumes, chou-emince, ayu-sugatazushi, amadai-takenokawa, ohitashi-horenso, koimo-amiyaki, daikon-fumiyaki (français et anglais).
 
-## Contexte ajouté (connaissances de Claude, à vérifier)
-- Japon : monopole d'État sur le sel jusqu'en 1997, d'où l'intérêt pour les sels artisanaux.
+## Fiches complétées
+kohada, sel-naturel, kangourou, kaki-grilles, same, boeuf-choix, shojin, umeshu, wasabi.
+
+## Non retenu
+Intrigue (débat hommes/femmes, concours de livre culinaire), affirmations de santé.

@@ -7,18 +7,18 @@ francais:
 en_clair: le requin, poisson qui se garde longtemps et qu’on mange cru, frit ou en gelée
 autres_noms: 
 theme: 
-liens: nikogori, same-orange
+liens: nikogori, same-orange, uni
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: insolite, conservation
-tome: 17
-chapitre: 153, 154, 155
+tome: 17, 33
+chapitre: 153, 154, 155, 304
 pages: 
 episode: 
 image: t17-requin-mer.jpg
-planches: t17-requin-mer.jpg | Requins au large : p.70; t17-requin-nikogori-plateau.jpg | Gelée de requin vendue au détail : p.86; t17-requin-nikogori.jpg | Parts de gelée de requin : p.87; t17-requin-etal.jpg | Requins débarqués : p.103; t17-requin-sashimi.jpg | Sashimi de requin : p.104; t17-requin-plats.jpg | Requin frit, mariné et blanchi : p.105; t17-requin-chazuke.jpg | Chazuke au requin : p.106
+planches: t17-requin-mer.jpg | Requins au large : p.70; t17-requin-nikogori-plateau.jpg | Gelée de requin vendue au détail : p.86; t17-requin-nikogori.jpg | Parts de gelée de requin : p.87; t17-requin-etal.jpg | Requins débarqués : p.103; t17-requin-sashimi.jpg | Sashimi de requin : p.104; t17-requin-plats.jpg | Requin frit, mariné et blanchi : p.105; t17-requin-chazuke.jpg | Chazuke au requin : p.106; t33-requin-tranches.jpg | Fines tranches et boulettes de requin : p.130; t33-requin-entier.jpg | Un petit requin présenté entier : p.130; t33-requin-sauce-oursin.jpg | La sauce à l'oursin : p.131
 statut: à vérifier
 resume: Dans les montagnes de Hiroshima, le requin, appelé « wani », était le poisson frais : il se gardait bien mieux que les autres.
 note_interne: Recette de nanbanzuke adaptée d’une recette au saumon ; non testée. Aucune recette maison de requin cru conservé.
@@ -55,6 +55,9 @@ Dans la région de Chūgoku, « wani » (mot qui veut aussi dire crocodile) dés
 - L’Anses déconseille le requin (saumonette comprise) aux femmes enceintes ou allaitantes et aux enfants de moins de 3 ans, à cause du mercure.
 - Une légère odeur est normale ; une forte odeur d’ammoniac signale un poisson qui n’est plus frais : ne le consommez pas.
 - Poisson cru ou seulement saisi : congelez-le d’abord 7 jours à -20 °C (recommandation de l’Anses contre le parasite anisakis), ou cuisez-le à cœur à 60 °C au moins 1 minute. Femmes enceintes, jeunes enfants et personnes fragiles : pas de poisson cru.
+
+## Le requin en Australie (tome 33)
+Il sert couramment au fish and chips. Le plat de Yuzan associe de fines tranches trempées un instant dans l'eau bouillante et des boulettes de chair hachée cuites à la vapeur, coiffées de crevette ou de crabe. La sauce : [[uni|oursin]] détendu au saké dont l'alcool a bouilli, sauce soja et wasabi râpé. À la maison, cuire le poisson à cœur.
 
 ## Lexique
 - 鮫 (さめ) requin

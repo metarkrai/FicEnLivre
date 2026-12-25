@@ -13,15 +13,31 @@ familles: viande
 type: ingrédient
 etiquettes: 
 tome: 33, 35
-chapitre: 
+chapitre: 302
 episode: 
-image: 
+image: t33-kangourou-plat.jpg
 statut: à vérifier
-sources: 
+sources: foodsafety.asn.au/safe-cooking-temperatures (pièces entières : 63 °C puis repos)
 resume: Viande rouge très maigre.
+planches: t33-kangourou-plat.jpg | Selle de kangourou, sauce au vin et aux mûres : p.89; t33-kangourou-coupe.jpg | Un morceau tendre et sans gras : p.90; t33-kangourou-mures.jpg | Les mûres de la sauce : p.91
 
 ## L'essentiel
 Saveur de gibier.
 
 ## Technique
 Saisir vite et laisser reposer ; trop cuite, elle durcit.
+
+## En Australie (tome 33)
+Le manga le montre comme une vraie viande de table, et non un aliment pour chiens. La selle (le dos, au-dessus des reins) est tendre comme un filet de bœuf et très maigre. Sa mauvaise réputation venait de viande mal saignée, mal découpée ou mal décongelée. La sauce associe le jus de la viande, du vin rouge et des mûres, comme pour un gibier ; Yuzan aurait préféré des baies australiennes.
+
+## Recette simple
+### Ingrédients
+- 2 pavés de kangourou de 150 g
+- 100 ml de vin rouge, 100 ml de fond
+- 80 g de mûres, 1 noix de beurre, sel, poivre
+
+### Étapes
+1. Sortez la viande 20 minutes à l'avance, séchez-la, puis huilez et salez-la.
+2. Saisissez-la 2 à 3 minutes par face, jusqu'à 63 °C au centre.
+3. Laissez-la reposer 5 minutes sous une feuille, le temps de faire la sauce.
+4. Déglacez au vin, ajoutez le fond et les mûres, réduisez de moitié et liez au beurre.

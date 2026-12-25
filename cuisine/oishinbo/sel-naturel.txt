@@ -7,26 +7,32 @@ francais: sel de mer
 en_clair: Sel de mer qui garde ses minéraux.
 autres_noms: 
 theme: 
-liens: 
+liens: kohada, nigari
 pays: Japon
 saveur: 
 familles: condiment
 type: ingrédient
 etiquettes: jeu DS, sel
-tome: 
-chapitre: 
+tome: 33
+chapitre: 300, 301
 episode: 
-image: 
-planches: 
+image: t33-sel-tour.jpg
+planches: t33-sel-tour.jpg | La tour de blocs où ruisselle l'eau de mer : p.52; t33-sel-plage.jpg | L'ancienne saline : on arrose le sable : p.53; t33-sel-claies.jpg | Les claies de branches de bambou : p.53; t33-sel-serre.jpg | La serre où le sel cristallise : p.59; t33-sel-cristaux.jpg | Les cristaux dans le bac : p.60; t33-sel-blanc.jpg | Le sel obtenu, à gros grains : p.55
 statut: à vérifier
 resume: Sel de mer qui garde ses minéraux.
 note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
-sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique » ; cas.go.jp/jp/tpp/tppinfo/sonota/pdf/dantaiiken2/125.pdf (membranes à partir de 1972)
 verification: Non recoupé en ligne (contenu du jeu DS).
 conservation: se garde longtemps
 
 ## L'essentiel
 Le sel produit par voie électrochimique est presque du chlorure de sodium pur ; il perd les autres éléments de l'eau de mer. Le sel naturel donne, en plus du salé, de la rondeur grâce aux traces d'autres minéraux, qu'aucun autre assaisonnement ne remplace.
+
+## Comment il se fait (tome 33)
+Une association de la préfecture de Kōchi produit un sel de mer par le seul soleil. L'eau de mer est pompée et versée plusieurs fois sur une tour de blocs ajourés, ce qui la concentre ; filtrée, elle part dans des bacs sous serre. La cristallisation lente donne de gros grains. Le liquide qui surnage est le [[nigari]], qui sert à faire cailler le tofu ; les cristaux sont ensuite essorés.
+
+## D'une méthode à l'autre
+On a d'abord brûlé des algues, puis arrosé le sable de salines de bord de mer, puis fait ruisseler l'eau sur des claies de bambou. À partir de 1972, le Japon est passé aux membranes électriques, et l'État a gardé le monopole du sel jusqu'en 1997. Certains sels vendus comme « naturels » sont du sel importé raffiné auquel on a rajouté des minéraux : lire l'étiquette.
 
 ## Lexique
 - 塩 (しお) sel

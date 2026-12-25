@@ -1,0 +1,47 @@
+nom: Amadai vapeur en gaine de bambou
+japonais: 甘鯛の竹の皮蒸し
+litteral: dorade douce cuite en peau de bambou
+romaji: amadai no takenokawa-mushi
+anglais: tilefish steamed in bamboo sheath
+francais: 
+en_clair: filet de poisson blanc sur des pois gourmands, cuit à la vapeur en paquet
+autres_noms: 
+theme: 
+liens: hon-kuzu, wasabi, dashi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: vapeur, papillote, kuzu
+tome: 33
+chapitre: 306
+pages: 170-171
+episode: 
+image: t33-amadai-paquet.jpg
+planches: t33-amadai-paquet.jpg | Le paquet en gaine de bambou : p.170; t33-amadai-ouvert.jpg | L'amadai sur son lit de pois gourmands : p.170; t33-amadai-kuzu.jpg | La sauce au kuzu à part : p.171
+statut: à vérifier
+resume: Un paquet qui libère son parfum à table, avec sa sauce liée.
+note_interne: Non testé.
+sources: honda.co.jp/fishing/picture-book/amadai (vapeur 12 à 13 minutes) ; pref.kyoto.jp/shokuiku (sauce liée à l'amadai)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+L'amadai (poisson blanc très doux, apprécié à Kyoto) est posé sur des pois gourmands coupés en fils, enveloppé dans une gaine de bambou et cuit à la vapeur. Les pois prennent le goût du poisson. On nappe de sauce liée au [[hon-kuzu|kuzu]] et on ajoute un peu de [[wasabi]].
+
+## Technique
+La durée se joue à peu : trop cuit, le poisson durcit et perd son jus ; pas assez, il reste cru.
+
+## Recette simple
+### Ingrédients
+- 2 filets de bar ou de daurade, avec la peau
+- 100 g de pois gourmands
+- 2 gaines de bambou trempées dans l'eau (ou du papier cuisson)
+- Sel, 2 cuillères à soupe de saké
+- 150 ml de [[dashi]], 1 cuillère à café de sauce soja claire, 2 cuillères à café de fécule
+
+### Étapes
+1. Salez légèrement les filets et laissez-les reposer 10 minutes avant de les éponger.
+2. Émincez les pois gourmands en fils et posez-les sur les gaines, puis le poisson.
+3. Arrosez de saké, fermez les paquets et cuisez à la vapeur environ 12 minutes, à cœur.
+4. Portez le dashi et la sauce soja à ébullition, puis liez avec la fécule délayée.
+5. Ouvrez les paquets à table et versez la sauce.

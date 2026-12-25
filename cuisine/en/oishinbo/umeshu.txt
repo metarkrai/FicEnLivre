@@ -2,9 +2,13 @@ nom: Umeshu
 en_clair: ume plums steeped in alcohol and sugar
 resume: Ume plums steeped in alcohol and sugar.
 litteral: ume plum liquor
+legendes: A glass of umeshu as an aperitif
 ## The essentials
 Green plums, rock sugar, alcohol.
 ## Technique
 Wash, dry, remove the stems, leave to steep for months away from light.
 ## Good to know
 Alcohol: in moderation.
+
+## In volume 33
+A glass of homemade umeshu, made with plums from the garden and kept for ten years, opens the meal: the aroma has mellowed and the finish stays fresh.

@@ -1,0 +1,46 @@
+nom: Carré d'agneau façon char siu
+japonais: 仔羊のチャーシュー
+litteral: agneau rôti à la chinoise
+romaji: kohitsuji no chāshū
+anglais: char siu lamb rack
+francais: 
+en_clair: carré d'agneau laqué à la sauce chinoise, rôti entier puis coupé côte à côte
+autres_noms: 
+theme: australie
+liens: agneau-mouton, chine
+pays: Australie / Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: agneau, rôti, laqué
+tome: 33
+chapitre: 304
+pages: 121
+episode: 
+image: t33-agneau-char-siu.jpg
+planches: t33-agneau-char-siu.jpg | Côtes d'agneau façon char siu : p.121
+statut: à vérifier
+resume: La laque du porc rôti cantonais appliquée à un carré d'agneau.
+note_interne: Marinade reconstituée, non testée.
+sources: nzherald.co.nz/eatwell (carré d'agneau au hoisin) ; foodsafety.asn.au (63 °C puis repos) ; recipetineats.com/chinese-barbecue-pork-char-siu
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+Le char siu est le porc laqué et rôti des Cantonais. Ici, on traite de même un carré d'agneau d'un seul bloc, qu'on ne découpe entre les os qu'après cuisson : la viande reste juteuse.
+
+## Technique
+Laisser mariner au froid, rebadigeonner en cours de cuisson, puis laisser reposer avant de couper.
+
+## Recette simple
+### Ingrédients
+- 1 carré d'agneau de 8 côtes
+- 3 cuillères à soupe de sauce hoisin (sauce chinoise sucrée aux haricots)
+- 1 cuillère à soupe de sauce soja et 1 cuillère à soupe de miel
+- 1/2 cuillère à café de cinq-épices, 1 gousse d'ail
+
+### Étapes
+1. Mélangez la marinade, enrobez-en le carré et laissez au réfrigérateur au moins 2 heures.
+2. Préchauffez le four à 220 °C en chaleur statique (200 °C en chaleur tournante).
+3. Rôtissez le carré sur une grille 20 à 25 minutes, en le badigeonnant à mi-cuisson.
+4. Vérifiez qu'il atteint au moins 63 °C au centre, couvrez et laissez reposer 5 minutes.
+5. Découpez côte par côte et servez avec le jus.

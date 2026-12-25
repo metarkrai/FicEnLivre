@@ -304,3 +304,9 @@ Les quantités des fiches Ja-pan 1, 2, 3, 12, 28, 32, 55, 57, 59, 60 viennent d'
 - Recettes reconstituées et non testées : boulettes de taro en yuba (aucune recette publiée trouvée), tofu au cheddar (panure supposée), steak de tofu (sauce simplifiée), tofu nappé.
 - Fabrication de la marmite en cuivre et réglages du tofu (températures, variétés de soja) : repris du manga, non recoupés.
 - Origine du navet Kuretsubo apporté par des marchands d'Ōmi : version du manga.
+
+## Oishinbo, tome 33
+- Recettes reconstituées et non testées : san choi bao de foie, carré d'agneau char siu, dôme de lapin, daikon fumiyaki ; ayu en version cuite au lieu de mariné ; précuisson vapeur ajoutée aux petits taros.
+- Lapin presque cru et huîtres à peine tièdes dans le manga : les fiches imposent la cuisson à cœur.
+- Kohada : temps de sel et de vinaigre indicatifs.
+- Sel au Japon : date de fin du monopole (1997) donnée de mémoire, à confirmer (transition jusqu'en 2002).

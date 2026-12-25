@@ -1,0 +1,50 @@
+nom: Foie de canard en feuilles de laitue (san choy bau)
+japonais: 鴨の肝のサン・チョイ・バオ
+litteral: feuille de légume en paquet
+romaji: san choi bao
+anglais: duck liver san choy bau
+francais: 
+en_clair: foie de canard sauté, sauce relevée à la crème et au basilic, roulé dans la laitue
+autres_noms: 
+theme: australie
+liens: chine
+pays: Australie / Chine
+saveur: salé
+familles: volaille, légume
+type: plat
+etiquettes: abats, laitue, fusion
+tome: 33
+chapitre: 304
+pages: 120
+episode: 
+image: t33-foie-laitue.jpg
+planches: t33-foie-laitue.jpg | Foies de canard sur feuilles de laitue : p.120
+statut: à vérifier
+resume: Une idée chinoise revue à Melbourne avec de la crème et du basilic.
+note_interne: Quantités reconstituées, non testées.
+sources: quebec.ca (cuisson des foies de volaille à 74 °C) ; recipetineats.com/san-choy-bow ; sbs.com.au/food/recipes/peking-style-sang-choy-bao
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+Du foie de canard sauté, assaisonné d'une pâte pimentée de haricots fermentés (miso du Sichuan), de crème et de basilic, puis servi dans une feuille de laitue croquante qu'on referme à la main. Le restaurant du manga, franco-chinois, mêle ainsi deux cuisines.
+
+## Technique
+Feu vif et poêle chaude pour colorer, puis quelques minutes de plus pour cuire à cœur avant d'ajouter la crème.
+
+## À savoir
+Les foies de volaille se mangent bien cuits : 74 °C à cœur, sans rose.
+
+## Recette simple
+### Ingrédients
+- 300 g de foies de canard (ou de volaille)
+- 1 échalote et 1 gousse d'ail
+- 1 à 2 cuillères à café de doubanjiang (pâte pimentée de fèves fermentées)
+- 3 cuillères à soupe de crème, quelques feuilles de basilic
+- 8 feuilles de laitue bien fraîches
+
+### Étapes
+1. Parez les foies, séchez-les et coupez-les en petits dés réguliers.
+2. Faites revenir l'échalote et l'ail, puis saisissez les foies à feu vif.
+3. Poursuivez la cuisson jusqu'à ce qu'il ne reste aucune trace rose au centre.
+4. Ajoutez la pâte pimentée et la crème, laissez épaissir 1 minute, puis parsemez de basilic.
+5. Déposez une cuillerée dans chaque feuille et mangez aussitôt.

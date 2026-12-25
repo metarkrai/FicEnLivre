@@ -1,0 +1,50 @@
+nom: Sushi d'ayu entier (sugata-zushi)
+japonais: 若鮎の姿寿司
+litteral: sushi à l'image du poisson
+romaji: ayu no sugata-zushi
+anglais: whole sweetfish sushi
+francais: 
+en_clair: ayu ouvert posé en entier sur du riz vinaigré
+autres_noms: 
+theme: riz
+liens: ayu, su, riz
+pays: Japon
+saveur: salé
+familles: poisson, riz
+type: plat
+etiquettes: sushi, été, ayu
+tome: 33
+chapitre: 306
+pages: 168
+episode: 
+image: t33-ayu-sugata.jpg
+planches: t33-ayu-sugata.jpg | Jeune ayu entier sur son riz : p.168
+statut: à vérifier
+resume: Un plat de début d'été qui garde la forme du poisson sur son riz.
+note_interne: Recette simplifiée en version cuite pour la sécurité ; non testée.
+sources: pref.wakayama.lg.jp (ayu-zushi : grillé puis mijoté avant d'être pressé) ; pref.okayama.jp (sugata-zushi mariné) ; macaro-ni.jp/75598 (parasite de l'ayu cru)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+Le poisson, ouvert et désarêté, retrouve sa forme de la tête à la queue sur un boudin de riz vinaigré. Le manga apprécie un riz pressé sans excès, contrairement aux sushis en moule très tassés du Kansai, et l'équilibre entre la douceur de la chair et le vinaigre.
+
+## Technique
+Poser le poisson peau dessus, puis serrer doucement dans un torchon humide pour épouser le riz.
+
+## À savoir
+L'[[ayu]] peut porter un petit parasite : à la maison, préférer un poisson cuit.
+
+## Recette simple
+### Ingrédients
+- 4 petits ayu (ou petites truites)
+- 2 cuillères à soupe de sauce soja, 2 de saké, 1 de sucre
+- 300 g de riz à sushi cuit et assaisonné au vinaigre
+
+### Étapes
+1. Grillez les poissons, ouvrez-les par le dos et retirez délicatement l'arête centrale.
+2. Laissez-les mijoter à feu doux 15 minutes avec la sauce soja, le saké, le sucre et un verre d'eau.
+3. Façonnez quatre boudins de riz à la longueur des poissons.
+4. Posez un poisson sur chaque boudin, peau dessus, pressez dans un torchon et coupez en bouchées.
+
+## Lexique
+- 姿寿司 (すがたずし) sushi au poisson entier

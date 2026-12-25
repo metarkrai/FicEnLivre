@@ -1,0 +1,53 @@
+nom: Asperges vertes à la japonaise
+japonais: グリーンアスパラガス
+litteral: 
+romaji: gurīn asuparagasu
+anglais: green asparagus, Japanese style
+francais: asperges vertes
+en_clair: asperges juste ébouillantées ou grillées, avec des sauces japonaises douces
+autres_noms: 
+theme: 
+liens: wasabi, dashi, miso, shoyu
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: asperge, printemps, sésame, noix
+tome: 33
+chapitre: 299
+pages: 3-24
+episode: 
+image: t33-asperge-crabe.jpg
+planches: t33-asperge-crabe.jpg | Asperges vertes sautées à la chair de crabe : p.8; t33-asperge-crues.jpg | Deux asperges vertes : p.10; t33-asperge-francaise.jpg | Asperges à la française, en sauce : p.10; t33-asperge-noix.jpg | Assaisonnées à la sauce aux noix : p.17; t33-asperge-kabayaki.jpg | Laquées et grillées en brochette : p.17; t33-asperge-sesame.jpg | Au sésame blanc, à tremper avec les doigts : p.21; t33-wasabi-feuille-asperge.jpg | Feuilles de wasabi marinées sous les asperges grillées : p.22
+statut: à vérifier
+resume: Noix au miso blanc, sésame blanc, feuilles de wasabi ou laquage grillé : quatre façons de servir l'asperge verte.
+note_interne: Dosages des sauces reconstitués.
+sources: delishkitchen.tv/recipes/295876282065880142 (cuisson 1 minute à 1 min 30) ; delishkitchen.tv/recipes/200340672073434193 (feuilles de wasabi)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+Le manga cherche des sauces pour l'asperge verte japonaise, plus douce que la française : un assaisonnement trop puissant l'écrase. Comme les Français, on peut ne manger que les pointes tendres, en tenant la tige avec les doigts.
+
+## Technique
+- **Aux noix (kurumi-ae)** : noix pilées, miso blanc et un peu de [[dashi]], sur des asperges à peine ébouillantées.
+- **Au sésame blanc** : sésame grillé puis broyé, sucre et dashi jusqu'à consistance de crème ; la sauce se met à côté.
+- **Aux feuilles de [[wasabi]]** : feuilles et tiges hachées, marinées 3 à 4 jours dans la sauce soja et le saké, mêlées de rhizome râpé, sous des asperges saisies au charbon.
+- **Façon kabayaki** : en brochettes, badigeonnées plusieurs fois de soja, saké et mirin en grillant, puis sanshō.
+- **Sautées au crabe** : sauté rapide, chair et corail de crabe détendus au dashi, liaison légère à la fécule.
+
+## Recette simple
+### Ingrédients
+- 12 asperges vertes
+- 40 g de cerneaux de noix
+- 1,5 cuillère à soupe de miso blanc (miso doux et clair)
+- 2 à 3 cuillères à soupe de [[dashi]] (bouillon japonais)
+
+### Étapes
+1. Coupez la base dure des asperges et pelez le tiers inférieur avec un économe.
+2. Plongez-les de 1 minute à 1 minute 30 dans l'eau bouillante salée, puis refroidissez-les vite.
+3. Pilez finement les noix, incorporez le miso, puis ajoutez le dashi jusqu'à obtenir une sauce épaisse.
+4. Séchez les asperges, nappez les tiges et servez sans attendre.
+
+## Lexique
+- 胡桃和え (くるみあえ) assaisonnement aux noix
+- 蒲焼 (かばやき) laqué et grillé

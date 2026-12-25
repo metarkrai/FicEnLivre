@@ -1,0 +1,49 @@
+nom: Ohitashi d'épinards, racines comprises
+japonais: ホウレン草のおひたし
+litteral: épinard trempé
+romaji: hōrensō no ohitashi
+anglais: spinach ohitashi with the roots
+francais: 
+en_clair: épinards blanchis et imbibés de bouillon, avec leurs racines rouges
+autres_noms: 
+theme: shojin
+liens: shojin, epinard-japonais, dashi, shoyu, katsuobushi, umeboshi
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: épinard, sans gaspillage, shojin
+tome: 33
+chapitre: 307
+pages: 194-198
+episode: 
+image: t33-epinard-lavage.jpg
+planches: t33-epinard-lavage.jpg | Laver les épinards avec leurs racines : p.194; t33-epinard-ohitashi.jpg | L'ohitashi, racines rouges dessus : p.198
+statut: à vérifier
+resume: La racine rouge, souvent jetée, est la partie la plus sucrée.
+note_interne: 
+sources: delishkitchen.tv/recipes/153819018292101523 et /390846387756991532 (blanchiment, rinçage)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+Le manga reprend une leçon de temple : la base rouge de l'épinard, qu'on jette parce qu'elle est dure à laver, est délicieuse. Les racines, émincées, se posent sur les feuilles : le rouge sur le vert, le croquant avec le tendre. Le bouillon cache un filet de vinaigre de prune (le jus des [[umeboshi]]).
+
+## Technique
+Fendre les bases en croix et les secouer dans l'eau pour chasser la terre. Blanchir les racines plus longtemps que les feuilles.
+
+## Recette simple
+### Ingrédients
+- 1 botte d'épinards avec leurs racines
+- 100 ml de [[dashi]] au [[katsuobushi]]
+- 2 cuillères à café de sauce soja
+- Quelques gouttes de vinaigre de prune (umezu)
+
+### Étapes
+1. Coupez l'extrémité des racines, incisez la base en croix et lavez à grande eau.
+2. Plongez d'abord les bases 30 secondes dans l'eau bouillante, puis les feuilles 10 secondes.
+3. Refroidissez à l'eau froide et pressez fermement entre les mains.
+4. Arrosez du mélange dashi, soja et vinaigre de prune, puis laissez 10 minutes.
+5. Coupez, rangez en petits fagots et posez les racines émincées dessus.
+
+## Lexique
+- お浸し (おひたし) légume imbibé de bouillon

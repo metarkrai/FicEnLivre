@@ -2,9 +2,25 @@ nom: Kohada
 en_clair: small fish marinated for sushi
 resume: Small fish marinated for sushi.
 litteral: little skin
+legendes: Salted kohada fillets on a basket | Trimming the fillet for sushi | A kohada nigiri | Salting the fillets by hand | Salt for the vinegared rice and for the fish
 ## The essentials
 The classic test of a sushi chef's skill. The very young ones (shinko) are sought after in summer.
 ## Technique
 Salt, rinse, marinate in vinegar: the amounts follow the size and fat.
 ## Good to know
 Vinegar does not kill [[anisakis|anisakis]].
+
+## Salt first (volume 33)
+For kohada sushi, the manga finds the taste thin and slack as long as the salt is poor: neither vinegar nor other seasonings replace that base, here as in vinegared rice.
+
+## Simple recipe
+### Ingredients
+- 6 small fillets of kohada (or very fresh sardine), frozen beforehand
+- Sea salt
+- Rice vinegar
+
+### Steps
+1. First freeze the fillets for 7 days at -20 °C, then thaw them in the fridge.
+2. Lay them on a sieve, salt both sides and leave 30 minutes in the cold.
+3. Rinse quickly, pat dry, then rinse with a little vinegar.
+4. Cover with vinegar for 15 minutes, drain and keep cold until serving.

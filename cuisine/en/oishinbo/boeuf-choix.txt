@@ -2,7 +2,7 @@ nom: Choosing good beef
 en_clair: age, sex, rearing and ageing that make the taste of the meat
 resume: A heifer that has not calved, raised at least three years, slaughtered then aged ten to fifteen days: that is the beef the manga judges good.
 litteral: how to choose beef
-legendes: Heavily marbled beef as sashimi: p.8 | The network of fat in marbled beef: p.17 | Tuna fat melts in the mouth: p.18 | Beef fat melts at a higher temperature: p.18 | The cuts of beef: p.39 | Five raw meats to recognise: p.134
+legendes: Heavily marbled beef as sashimi: p.8 | The network of fat in marbled beef: p.17 | Tuna fat melts in the mouth: p.18 | Beef fat melts at a higher temperature: p.18 | The cuts of beef: p.39 | Five raw meats to recognise: p.134 | Cubes of fillet, pink in the middle, in a little broth
 ## The essentials
 The good beef of the chapter is a female that has never calved, raised with care for at least three years; meat from a castrated male, or from an animal too young, is less good. An animal slaughtered at about 18 months after quick fattening has pale, tasteless flesh, close to veal. The meat must also be aged: once rigor has passed, its proteins break down into amino acids, and the taste gains depth.
 ## Technique
@@ -33,3 +33,6 @@ During a test, the heroes tell venison (dark red, fine grain), horse, beef (by i
 - 熟成 (じゅくせい) ageing
 - 雌牛 (めうし) cow, heifer
 - 去勢 (きょせい) castrated
+
+## A fillet served in cubes (volume 33)
+A cook grills a fillet of Sanda beef slowly, trims off all the outside and keeps only the heart, cut into cubes. Pink but hot and juicy, they are served in a bowl with a little broth, one with soy sauce and mustard, the other with soy sauce and wasabi.

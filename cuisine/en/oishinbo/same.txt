@@ -1,7 +1,7 @@
 nom: Shark (wani): the cuisine of the Hiroshima mountains
 en_clair: shark, a fish that keeps a long time and is eaten raw, fried or in jelly
 resume: In the Hiroshima mountains, shark, called "wani", was the fresh fish: it kept much better than others.
-legendes: Sharks at sea: p.70 | Shark jelly sold by the piece: p.86 | Portions of shark jelly: p.87 | Sharks landed: p.103 | Shark sashimi: p.104 | Fried, marinated and blanched shark: p.105 | Shark chazuke: p.106
+legendes: Sharks at sea: p.70 | Shark jelly sold by the piece: p.86 | Portions of shark jelly: p.87 | Sharks landed: p.103 | Shark sashimi: p.104 | Fried, marinated and blanched shark: p.105 | Shark chazuke: p.106 | Thin slices and shark balls | A small whole shark | The sea urchin sauce
 ## The essentials
 In the Chugoku region, "wani" (a word that also means crocodile) is the shark. Shark builds up urea in its flesh, which turns into ammonia: this delayed putrefaction, enough to carry it up to mountain villages and eat it raw. That same smell often makes people shun it.
 ## Technique
@@ -34,3 +34,6 @@ In the Chugoku region, "wani" (a word that also means crocodile) is the shark. S
 - わに local name of the shark
 - 湯引き (ゆびき) flash blanching
 - 南蛮漬け (なんばんづけ) fried and marinated in vinegar
+
+## Shark in Australia (volume 33)
+It is commonly used for fish and chips. Yuzan's dish pairs thin slices dipped for a moment in boiling water with steamed balls of minced flesh topped with shrimp or crab. The sauce: [[uni|sea urchin]] loosened with sake whose alcohol has been boiled off, soy sauce and grated wasabi. At home, cook the fish through.

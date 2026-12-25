@@ -13,12 +13,12 @@ saveur: salé
 familles: coquillage
 type: plat
 etiquettes: huître,grill,barbecue,miso,hiver
-tome: 20
-chapitre: 184,185,186
+tome: 20, 33
+chapitre: 184, 185, 186, 304
 pages: 156-163, 192
 episode: 
 image: t20-huitre-grille-pose.jpg
-planches: t20-huitre-grille-pose.jpg | Huîtres prêtes à griller : p.155; t20-huitre-grille.jpg | Les huîtres sur la grille : p.156; t20-huitre-miso.jpg | Grillées, sauce au miso : p.163; t20-huitre-sansho.jpg | Au sanshō et à la karasumi : p.192
+planches: t20-huitre-grille-pose.jpg | Huîtres prêtes à griller : p.155; t20-huitre-grille.jpg | Les huîtres sur la grille : p.156; t20-huitre-miso.jpg | Grillées, sauce au miso : p.163; t20-huitre-sansho.jpg | Au sanshō et à la karasumi : p.192; t33-huitres-safran.jpg | Huîtres tièdes au safran et à la citronnelle : p.119
 statut: à vérifier
 resume: Trois sauces pour l'huître grillée : soja et agrume, miso, feuilles de sanshō et poutargue.
 note_interne: Le manga apprécie des huîtres mi-crues : la recette impose une cuisson à cœur.
@@ -47,6 +47,9 @@ Pour écarter le norovirus, chauffez à 85-90 °C à cœur pendant 90 secondes a
 
 ## Recette détaillée
 Version au sanshō : badigeonnez de saké et de soja, passez au four, retirez la chair, réduisez le jus avec des feuilles de sanshō râpées, roulez l'huître dans de la [[karasumi]] grillée et pilée, puis nappez.
+
+## Au safran et à la citronnelle (tome 33)
+Dans un restaurant franco-chinois de Melbourne, des huîtres de roche sont parfumées d'une liqueur, d'un peu de sauce soja, de safran et de citronnelle, puis passées au four. Le restaurant les sert à peine tièdes ; à la maison, mieux vaut les cuire à cœur comme indiqué ci-dessus.
 
 ## Lexique
 - 酢橘 (すだち) sudachi
