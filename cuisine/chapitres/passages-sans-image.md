@@ -38,3 +38,6 @@ Passages où aucune vignette ne s’affiche. « ailleurs » : des fiches liées 
 
 ## Mise à jour du 24 décembre
 Vignettes ajoutées pour les ch. 129 (tome 14), 135 (tome 15) et 168 (tome 18), via `vignettes.tsv`. Restent les tomes 4, 7, 10, 11 et 12.
+
+## 25 décembre
+Ch. 180 (tome 20) illustré via `vignettes.tsv`. Restent les tomes 4, 7, 10, 11 et 12 : scans nécessaires.
