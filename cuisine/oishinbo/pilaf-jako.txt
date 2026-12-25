@@ -1,0 +1,52 @@
+nom: Pilaf japonais aux petits poissons et crevettes
+japonais: 和風ピラフ
+litteral: pilaf à la japonaise
+romaji: wafū pirafu
+anglais: Japanese pilaf with baby sardines and shrimp
+francais: pilaf japonais
+en_clair: riz sauté avec un peu de beurre, petits poissons séchés et crevettes
+autres_noms: 
+theme: 
+liens: sakura-ebi, riz, dashi
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: enfants, en-cas
+tome: 37
+chapitre: 340
+pages: 129
+episode: 
+image: t37-pilaf.jpg
+planches: t37-pilaf.jpg | Le pilaf japonais : p.129
+statut: à vérifier
+resume: Un en-cas du soir nourrissant mais léger : peu de beurre, beaucoup de calcium.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://delishkitchen.tv/recipes/336195062876602670 , https://delishkitchen.tv/recipes/174977630657839526
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Préparé pour des enfants qui étudient tard : riz revenu avec chirimen-jako (très petites sardines séchées), sakura-ebi (crevettes roses séchées), carotte et oignon hachés fin, puis cuit dans un bouillon.
+
+## Technique
+Limiter le beurre pour que le plat ne pèse pas la nuit ; hacher les légumes très fin, pour qu'ils se fondent dans le riz.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 300 g de riz japonais
+- 10 g de beurre
+- 30 g de chirimen-jako
+- 15 g de sakura-ebi séchées
+- 1/2 carotte et 1/2 oignon
+- 36 cl de bouillon (dashi ou volaille)
+- 1/2 cuillère à café de sel
+
+### Étapes
+1. Laver le riz, l'égoutter 30 minutes, puis hacher très finement la carotte et l'oignon.
+2. Fondre le beurre, faire suer l'oignon et la carotte, puis ajouter le riz jusqu'à ce qu'il devienne translucide.
+3. Verser dans le cuiseur ou la cocotte avec le bouillon, le sel, les petits poissons et les crevettes.
+4. Cuire couvert, à feu doux pendant 12 minutes après l'ébullition, puis laisser reposer 10 minutes et mélanger.
+
+## Lexique
+- 縮緬雑魚 (ちりめんじゃこ) petites sardines séchées
+- 桜海老 (さくらえび) crevette sakura

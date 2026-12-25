@@ -1,7 +1,7 @@
 nom: Salted fatty tuna skewers
 en_clair: cubes of tuna belly seared over embers, just salted
 resume: Tuna belly in cubes, seared briskly: golden outside, warm and raw inside.
-legendes: A whole bluefin tuna: p.172 | Cubes of fatty belly: p.174 | Skewers over the embers: p.174
+legendes: A whole bluefin tuna: p.172 | Cubes of fatty belly: p.174 | Skewers over the embers: p.174 | Fatty tuna skewers
 ## The essentials
 The fattiest part of the tuna (ōtoro), usually served raw, is here seared over charcoal with salt only. The fat half melts. The lesson of the chapter: a good cook does not throw away the rest of the fish.
 ## Simple recipe
@@ -18,3 +18,6 @@ The fattiest part of the tuna (ōtoro), usually served raw, is here seared over 
 ## Good to know
 - Raw or only seared fish: freeze it first for 7 days at -20 °C (Anses recommendation against the anisakis parasite), or cook it through at 60 °C for at least 1 minute. Pregnant women, young children and vulnerable people: no raw fish.
 - Tuna is a large predator: limit it during pregnancy and before age 3.
+
+## Volume 37
+Cubes of fatty tuna are passed briefly over charcoal and served with salt only.

@@ -1,0 +1,37 @@
+nom: Susudake : le bambou fumé des ustensiles de thé
+japonais: 煤竹
+litteral: bambou de suie
+romaji: susudake
+anglais: smoked bamboo
+francais: bambou fumé
+en_clair: un bambou noirci pendant des décennies au-dessus d'un foyer
+autres_noms: 
+theme: the
+liens: iburigakko
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: insolite
+tome: 37
+chapitre: 341
+pages: 154-155
+episode: 
+image: t37-claie-bambou.jpg
+planches: t37-claie-bambou.jpg | La claie de bambou enfumé : p.154; t37-chashaku.jpg | La cuillère à thé en bambou : p.155; t37-the-ceremonie.jpg | La préparation du thé : p.155
+statut: à vérifier
+resume: Au-dessus de l'irori, la fumée teinte le bambou pendant plus de cent ans : il devient cuillère à thé ou vase.
+note_interne: 
+sources: manga
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les claies et les charpentes en bambou des vieilles maisons à foyer ouvert se sont patinées à la fumée. Ce bois brun, sec et dur est recherché pour le chashaku (la petite cuillère à thé vert en poudre), les vases et la vannerie.
+
+## À savoir
+La couleur vient du temps : les bambous teints ou chauffés imitent le susudake. La suie vaut ici pour la matière, pas pour le goût.
+
+## Lexique
+- 煤 (すす) suie
+- 茶杓 (ちゃしゃく) cuillère à thé
+- 囲炉裏 (いろり) foyer creusé dans le sol

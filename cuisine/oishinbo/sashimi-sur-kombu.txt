@@ -1,0 +1,53 @@
+nom: Poisson posé quelques minutes sur le kombu
+japonais: 昆布締め
+litteral: serré dans le kombu
+romaji: konbujime
+anglais: quick kombu-cured sashimi
+francais: sashimi affiné au kombu
+en_clair: de fines tranches laissées sur une belle algue pour prendre son goût
+autres_noms: 
+theme: poisson-cru
+liens: kombu, fugu
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+etiquettes: insolite
+tome: 37
+chapitre: 339
+pages: 106-112
+episode: 
+image: t37-sashimi-kombu.jpg
+planches: t37-sashimi-kombu.jpg | Les tranches posées sur le kombu : p.111; t37-kombu-plateau.jpg | Une belle feuille de kombu : p.110; t37-sashimi-plat.jpg | Le plat de tranches fines : p.109
+statut: à vérifier
+resume: Quatre à cinq minutes sur un bon kombu : la chair se raffermit et prend de l'umami.
+note_interne: 
+sources: https://www.suntory.co.jp/beer/kinmugi/recipe/000070.html , https://delishkitchen.tv/recipes/330965809734091794 , https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le chef du manga pose chaque tranche de sashimi de fugu sur un kombu d'Osatsube (Hokkaidō), attend quelques minutes et sert avec un ponzu. L'algue tire un peu d'eau et donne son parfum.
+
+## Technique
+Essuyer le kombu avec un linge à peine humide, étaler les tranches sans les superposer. Pour un effet plus marqué, on peut aller de 1 heure à 6 heures au réfrigérateur, avec un peu de sel.
+
+## À savoir
+**Le fugu ne se prépare pas chez soi** : appliquer le geste à un autre poisson blanc. Poisson cru : le kombu ne tue pas l'anisakis. Prendre un poisson congelé à −20 °C pendant au moins 24 heures.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 150 g de daurade ou de turbot prévus pour être mangés crus
+- 2 feuilles de kombu
+- 1 pincée de sel
+- Ponzu et un peu de radis râpé pimenté
+
+### Étapes
+1. Essuyer le kombu et l'étaler sur un plat froid.
+2. Trancher le poisson très fin, en biais, avec un couteau bien affûté.
+3. Poser les tranches à plat sur le kombu, saler à peine et couvrir.
+4. Laisser 5 minutes pour un goût léger, ou 1 heure au réfrigérateur pour une chair plus ferme.
+5. Servir aussitôt avec le ponzu et le radis râpé.
+
+## Lexique
+- 昆布締め (こぶじめ) affinage au kombu
+- 尾札部 (おさつべ) terroir de kombu à Hokkaidō

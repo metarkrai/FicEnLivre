@@ -13,12 +13,12 @@ saveur: salé
 familles: crustacés
 type: ingrédient
 etiquettes: fraîcheur, wok
-tome: 15
-chapitre: 139
+tome: 15, 37
+chapitre: 139, 342
 pages: 
 episode: 
 image: t15-homard-sashimi.jpg
-planches: t15-homard-bouilli.jpg | Homard servi à San Francisco : p.171; t15-homard-sashimi.jpg | Homard australien en sashimi : p.178; t15-homard-saute.jpg | Têtes et pattes sautées au gingembre : p.182
+planches: t15-homard-bouilli.jpg | Homard servi à San Francisco : p.171; t15-homard-sashimi.jpg | Homard australien en sashimi : p.178; t15-homard-saute.jpg | Têtes et pattes sautées au gingembre : p.182; t37-homard-negi.jpg | Homard sauté au gingembre et à la ciboule : p.165
 statut: à vérifier
 resume: Une odeur forte signale un crustacé qui n’est plus frais ; frais, il ne sent presque rien.
 note_interne: 
@@ -49,6 +49,9 @@ Acheter vivant ou surgelé. Le sashimi demande une fraîcheur absolue et ne conv
 4. Ajoutez gingembre et ciboule, puis le vin, le soja et le bouillon.
 5. Couvrez et mijotez 3 à 5 minutes, jusqu’à ce que la chair soit opaque.
 6. Liez avec la fécule et servez.
+
+## Au tome 37
+Au retour d'Australie, la langouste ou le homard est sauté au poireau et au gingembre.
 
 ## Lexique
 - 生臭い (なまぐさい) qui sent le poisson cru

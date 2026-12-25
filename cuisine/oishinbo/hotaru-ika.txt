@@ -1,0 +1,55 @@
+nom: Calmar luciole (hotaruika)
+japonais: ホタルイカ
+litteral: calmar luciole
+romaji: hotaru ika
+anglais: firefly squid
+francais: calmar luciole
+en_clair: un tout petit calmar qui émet de la lumière, pêché au printemps à Toyama
+autres_noms: 
+theme: 
+liens: ika-frais, sauces-et-ferments
+pays: Japon
+saveur: salé
+familles: mollusque, céphalopode
+type: ingrédient
+etiquettes: insolite, printemps
+tome: 37
+chapitre: 342
+pages: 170-178
+episode: 
+image: t37-hotaruika-sac.jpg
+planches: t37-hotaruika-sac.jpg | Calmars lucioles vivants : p.170; t37-hotaruika-peche.jpg | La pêche de nuit au filet : p.173; t37-hotaruika-filet.jpg | L'épuisette qui brille : p.174; t37-hotaruika-main.jpg | Au creux de la main : p.174; t37-hotaruika-caisses.jpg | Les caisses à la sortie de l'eau : p.176
+statut: à vérifier
+resume: Il monte des profondeurs la nuit au printemps ; bouilli, il se mange avec une sauce au miso vinaigrée.
+note_interne: Recette de sauce recoupée sur allabout ; non testée.
+sources: https://www.pref.tottori.lg.jp/228508.htm , https://allabout.co.jp/gm/gc/43636 , https://delishkitchen.tv/recipes/401274857255339190
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Long de quelques centimètres, il vit entre 200 et 600 mètres et remonte pondre près des côtes. À Namerikawa, des filets fixes le ramènent avant l'aube. Des centaines d'organes lumineux couvrent son corps : le manga en compte environ mille.
+
+## Technique
+Bouilli, il gonfle et reste tendre. On retire les yeux, le bec et la petite plume, puis on le sert avec un miso vinaigré et moutardé.
+
+## À savoir
+À bord, le manga le mange vivant (odorigui). **Cru, il peut transmettre un ver parasite (spirurine)**, cause d'occlusion intestinale : la règle japonaise impose une congélation à −30 °C pendant au moins 4 jours pour le cru, sinon une cuisson de 30 secondes dans l'eau bouillante ou 60 °C à cœur.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 150 g de calmars lucioles
+- 2 cuillères à soupe de miso blanc
+- 1 cuillère à soupe de vinaigre de riz
+- 1 cuillère à soupe de sucre
+- 1/2 cuillère à café de moutarde forte
+- 1 poignée de ciboule ou de wakame
+
+### Étapes
+1. Porter à ébullition une casserole d'eau salée et y plonger les calmars pendant 1 minute au moins.
+2. Égoutter, laisser tiédir, puis retirer les yeux, le bec et la plume avec une pince.
+3. Mélanger le miso, le vinaigre, le sucre et la moutarde jusqu'à obtenir une sauce lisse.
+4. Disposer les calmars sur la ciboule ou le wakame et napper de sauce.
+
+## Lexique
+- 蛍烏賊 (ほたるいか) calmar luciole
+- 踊り食い (おどりぐい) manger vivant
+- 酢味噌 (すみそ) miso vinaigré

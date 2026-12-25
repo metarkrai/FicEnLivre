@@ -1,0 +1,39 @@
+nom: Aliments « acides » ou « alcalins » : ce qu'il en est
+japonais: アルカリ性食品
+litteral: aliments alcalins
+romaji: arukari-sei shokuhin
+anglais: acid and alkaline foods
+francais: aliments acides et alcalins
+en_clair: l'idée que la nourriture changerait l'acidité du sang est fausse
+autres_noms: 
+theme: 
+liens: umeboshi
+pays: Japon
+saveur: 
+familles: 
+type: notion
+etiquettes: idée reçue, santé
+tome: 37
+chapitre: 343
+pages: 179-202
+episode: 
+image: t37-bento-salade.jpg
+planches: t37-bento-salade.jpg | Le déjeuner tout en crudités : p.192; t37-menu-soir.jpg | Le repas du soir du régime : p.193; t37-umeboshi-citron.jpg | Citron et umeboshi, acides au goût : p.196; t37-repas-complet.jpg | Un repas avec de tout : p.201
+statut: à vérifier
+resume: Le sang reste entre pH 7,35 et 7,45 quoi que l'on mange : c'est l'équilibre du repas qui compte.
+note_interne: 
+sources: https://vitalrecord.tamu.edu/alkaline-diet , https://www.mcgill.ca/oss/article/food-quackery/alkaline-food-bunk , https://www.k-state.edu/news/you-asked-it/articles/2017/10/myths-about-the-alkaline-diet.html
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le classement vient des minéraux qui restent après avoir brûlé l'aliment : soufre, chlore et phosphore d'un côté, sodium, potassium, calcium et magnésium de l'autre. Il ne dit rien du sang, que les tampons, la respiration et les reins maintiennent stable. L'alimentation change surtout l'acidité de l'urine.
+
+## À savoir
+Un sang vraiment trop acide relève d'une maladie grave (respiration, diabète, rein) et se soigne à l'hôpital. Se nourrir seulement de salades pour « s'alcaliniser » expose à des carences. Le manga conseille un repas varié : riz, poisson ou viande, légumes, soupe.
+
+## Repères
+Curiosité relevée par le manga : citron, vinaigre et [[umeboshi]] sont classés « alcalins » malgré leur goût acide. Il renvoie au livre de Yamaguchi Michio sur cette erreur.
+
+## Lexique
+- 酸性 (さんせい) acide
+- アルカリ性 (アルカリせい) alcalin

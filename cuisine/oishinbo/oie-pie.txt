@@ -1,0 +1,39 @@
+nom: Oie-pie des marais, cuite sur les braises
+japonais: カササギガン
+litteral: oie pie
+romaji: magupai gīsu
+anglais: magpie goose
+francais: oie-pie
+en_clair: gibier d'eau du nord de l'Australie, flambé puis cuit au feu
+autres_noms: magpie goose, マグパイ・ギース
+theme: australie
+liens: cuisine-aborigene
+pays: Australie
+saveur: salé
+familles: volaille
+type: ingrédient
+etiquettes: braise, gibier, insolite
+tome: 37
+chapitre: 336
+pages: 42-47
+episode: 
+image: t37-oie.jpg
+planches: t37-oie.jpg | L'oie pie : p.43; t37-oie-flamme.jpg | Flamber le duvet : p.43; t37-oie-braise.jpg | L'oie sur le feu : p.43; t37-oie-decoupe.jpg | Ouvrir l'oie sur des feuilles : p.44; t37-oie-cuite.jpg | Les oies cuites sur des feuilles : p.45; t37-oie-abats.jpg | Les abats cuits : p.45
+statut: à vérifier
+resume: Plumée, passée à la flamme, vidée sur un lit de feuilles puis cuite dans les braises, sans sel.
+note_interne: Japonais du manga : マグパイ・ギース.
+sources: manga , https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Grand oiseau noir et blanc des zones marécageuses. La chair cuite au feu est juteuse, le foie est le morceau apprécié. Le manga la mange sans aucun assaisonnement.
+
+## Technique
+Plumer, brûler le duvet restant sur les flammes, ouvrir et vider sur des feuilles propres, puis cuire sur les braises avec les abats à part.
+
+## À savoir
+La chasse est encadrée : ce gibier ne se prépare chez soi que s'il vient d'un circuit autorisé. Une volaille se cuit à cœur : repère officiel japonais, 75 °C pendant 1 minute. Pour retrouver l'esprit, un canard entier rôti lentement au barbecue convient.
+
+## Lexique
+- 雁 (がん) oie sauvage
+- 肝 (きも) foie

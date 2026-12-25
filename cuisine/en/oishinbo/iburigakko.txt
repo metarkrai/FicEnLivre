@@ -2,7 +2,12 @@ nom: Iburigakko
 en_clair: smoked then pickled daikon, from Akita
 resume: Smoked then pickled daikon, from Akita.
 litteral: smoked pickle (Akita dialect)
+legendes: A whole smoked daikon | Sliced | Daikon hanging | Above the hearth | The sunken hearth
+
 ## The essentials
 Smoking replaces outdoor drying in a region with a cold, damp climate.
 ## Technique
 Thin slices; very good with fresh cheese.
+
+## Volume 37
+Elsewhere daikon is dried outdoors under the eaves; in Akita it hangs above the irori, the sunken hearth. The smoke gives its dark colour and aroma, then comes pickling as for takuan.

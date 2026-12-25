@@ -1,7 +1,7 @@
 nom: Garlic soup with beef fat
 en_clair: wakame broth with garlic browned in beef fat
 resume: A quick broth whose garlic is browned in beef fat before the water is poured in.
-legendes:  | Frying the garlic |  | Making the soup | Browning the garlic in beef fat: p.208 | Adding the stock: p.208 | The wakame soup: p.208
+legendes:  | Frying the garlic |  | Making the soup | Browning the garlic in beef fat: p.208 | Adding the stock: p.208 | The wakame soup: p.208 | Garlic and wakame soup
 ## The essentials
 Beef fat is melted on low heat, thick slices of garlic browned in it, then liquid added. Wakame, salt, pepper, a few drops of sesame oil.
 ## Simple recipe
@@ -25,6 +25,9 @@ The recipe comes from the story "にんにくパワー" (volume 13). A baseball 
 Garlic burns fast on high heat and turns bitter: cook it gently, a long time, so it is soft and more fragrant.
 ## In volume 13
 The soup comes from the chapter "にんにくパワー": beef fat is melted, each clove cut in 3 or 4 browned in it, chicken or beef stock (or water) added, then rehydrated wakame, salt, pepper and a dash of sesame oil. See [[ail|garlic]].
+## Volume 37
+A garlic and wakame soup on a stock of lean beef and bones: the vegetables and meat are first stir-fried in a wok.
+
 ## Glossary
 - にんにく garlic
 - わかめ wakame

@@ -1,0 +1,56 @@
+nom: Crocodile au curry en croûte
+japonais: ワニのパイ包み焼き
+litteral: tourte de crocodile
+romaji: wani no pai tsutsumiyaki
+anglais: crocodile curry pie
+francais: tourte de crocodile au curry
+en_clair: viande de crocodile et légumes au curry sous une pâte feuilletée
+autres_noms: 
+theme: australie
+liens: cuisine-aborigene
+pays: Australie
+saveur: salé
+familles: viande
+type: plat
+etiquettes: four, curry, insolite
+tome: 37
+chapitre: 338
+pages: 77-79
+episode: 
+image: t37-croute-crocodile.jpg
+planches: t37-croute-crocodile.jpg | Le crocodile en croûte : p.77; t37-crocodile.jpg | Un crocodile d'élevage : p.78; t37-croute-ouverte.jpg | La garniture au curry : p.78; t37-curry.jpg | La garniture dans la casserole : p.79
+statut: à vérifier
+resume: Une viande claire, entre le poulet et le porc, mijotée au curry puis enfermée dans la pâte.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://www.cookeatshare.com/recipes/crocodile-puff-with-kaffir-lime-sauce-133173 , https://www.sbs.com.au/food/recipes/chicken-curry-pie , https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Plat du « menu ultime » australien : de la viande de la queue ou du dos d'un crocodile d'élevage, revenue avec des légumes et de la poudre de curry, liée au lait de coco si l'on veut, puis cuite au four sous une pâte feuilletée.
+
+## Technique
+Couper la viande en petits dés, la saisir avec les légumes, ajouter le curry et laisser réduire : la garniture doit être froide et peu liquide avant d'être enfermée, sinon la pâte se détrempe.
+
+## À savoir
+Les crocodiles sauvages sont protégés ; on ne trouve que de la viande d'élevage, souvent surgelée. Elle se cuit à cœur (75 °C pendant 1 minute). Le poulet (haut de cuisse) la remplace très bien.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 400 g de viande de crocodile d'élevage (ou de haut de cuisse de poulet)
+- 1 oignon et 1 carotte
+- 1 cuillère à soupe de curry en poudre
+- 15 cl de lait de coco
+- 2 pâtes feuilletées
+- 1 œuf pour dorer
+- Sel, poivre, huile
+
+### Étapes
+1. Couper la viande en dés d'un centimètre et les légumes en petits morceaux réguliers.
+2. Saisir la viande dans l'huile, puis ajouter l'oignon et la carotte jusqu'à ce qu'ils soient tendres.
+3. Poudrer de curry, verser le lait de coco et mijoter 15 minutes, puis laisser refroidir.
+4. Foncer un moule avec une pâte, garnir, couvrir avec la seconde, souder les bords et percer un trou.
+5. Dorer à l'œuf et cuire à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 35 minutes.
+
+## Lexique
+- ワニ crocodile
+- カレー粉 (カレーこ) curry en poudre

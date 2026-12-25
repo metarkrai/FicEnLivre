@@ -1,0 +1,50 @@
+nom: Tartinade de tofu et crackers au calcium
+japonais: 豆腐のディップ
+litteral: trempette de tofu
+romaji: tōfu no dippu
+anglais: tofu and cottage cheese dip with calcium crackers
+francais: tartinade de tofu
+en_clair: tofu écrasé avec du fromage blanc grumeleux, à ramasser avec des biscuits salés au poisson séché
+autres_noms: 
+theme: tofu
+liens: tofu
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: enfants, en-cas
+tome: 37
+chapitre: 340
+pages: 130
+episode: 
+image: t37-dip-crackers.jpg
+planches: t37-dip-crackers.jpg | La tartinade et les crackers : p.130; t37-sandwich-senbei.jpg | Des galettes de riz en sandwich : p.130
+statut: à vérifier
+resume: Une collation sans friture : tofu et cottage cheese, sur des biscuits enrichis de poudre de petits poissons.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://www.walderwellness.com/herbed-tofu-dip/ , https://loveandlemons.com/cottage-cheese-dip/
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le tofu est écrasé, mêlé à du cottage cheese et assaisonné. Les crackers associent farine de blé et poudre de petits poissons séchés. Le même repas compte des galettes de riz complet fourrées à la pâte de foie.
+
+## Technique
+Bien égoutter le tofu avant de l'écraser, sinon la tartinade rend de l'eau.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 200 g de tofu ferme
+- 150 g de cottage cheese
+- Sel, poivre, ciboulette
+- Pour les crackers : 120 g de farine, 20 g de petits poissons séchés réduits en poudre, 2 cuillères à soupe d'huile, 5 cl d'eau, 1 pincée de sel
+
+### Étapes
+1. Envelopper le tofu dans un linge et le presser sous un poids pendant 20 minutes.
+2. L'écraser avec le cottage cheese, saler, poivrer, ajouter la ciboulette et garder au frais.
+3. Pétrir la farine, la poudre de poisson, le sel, l'huile et l'eau en une pâte lisse.
+4. L'abaisser très fin, découper des carrés et les piquer à la fourchette.
+5. Cuire à 180 °C en chaleur statique (160 °C en chaleur tournante) pendant 15 minutes, jusqu'à coloration.
+
+## Lexique
+- 豆腐 (とうふ) tofu
+- 玄米煎餅 (げんまいせんべい) galette de riz complet

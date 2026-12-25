@@ -6,14 +6,14 @@ francais:
 en_clair: produits australiens et aborigènes
 autres_noms: 
 theme: 
-liens: 
+liens: cuisine-aborigene, crocodile-en-croute
 pays: Australie
 saveur: salé
 familles: cuisine
 type: thème
 etiquettes: 
 tome: 33, 37, 40, 44, 59
-chapitre: 
+chapitre: 336, 337, 338
 episode: 
 image: 
 statut: à vérifier
@@ -22,3 +22,6 @@ resume: Produits australiens et aborigènes.
 
 ## L'essentiel
 Voir [[barramundi]], [[marron]], [[witchetty]], [[kangourou]].
+
+## Au tome 37
+Dans le nord du pays : [[cuisine-aborigene|la cuisine aborigène]], [[crocodile-en-croute|le crocodile en croûte]], [[barramundi]], [[raie-aborigene|la raie]] et [[fourmis-comestibles|les fourmis]].

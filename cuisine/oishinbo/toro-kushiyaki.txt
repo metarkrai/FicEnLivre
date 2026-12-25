@@ -13,12 +13,12 @@ saveur: salé
 familles: poisson
 type: plat
 etiquettes: 
-tome: 17
-chapitre: 157
+tome: 17, 37
+chapitre: 157, 342
 pages: 
 episode: 
 image: t17-thon-entier.jpg
-planches: t17-thon-entier.jpg | Un thon rouge entier : p.172; t17-toro-cubes.jpg | Cubes de ventre gras : p.174; t17-toro-braise.jpg | Brochettes sur la braise : p.174
+planches: t17-thon-entier.jpg | Un thon rouge entier : p.172; t17-toro-cubes.jpg | Cubes de ventre gras : p.174; t17-toro-braise.jpg | Brochettes sur la braise : p.174; t37-toro-braise.jpg | Brochettes de thon gras : p.165
 statut: à vérifier
 resume: Du ventre de thon en cubes, saisi vivement : doré dehors, tiède et cru dedans.
 note_interne: Durée de saisie choisie par nous ; non testée.
@@ -43,3 +43,6 @@ La partie la plus grasse du thon (ōtoro), qu’on sert d’ordinaire crue, est 
 ## À savoir
 - Poisson cru ou seulement saisi : congelez-le d’abord 7 jours à -20 °C (recommandation de l’Anses contre le parasite anisakis), ou cuisez-le à cœur à 60 °C au moins 1 minute. Femmes enceintes, jeunes enfants et personnes fragiles : pas de poisson cru.
 - Le thon est un grand prédateur : à limiter pendant la grossesse et avant 3 ans.
+
+## Au tome 37
+Des cubes de thon gras sont passés brièvement sur la braise et servis avec du sel seul.

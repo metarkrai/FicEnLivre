@@ -1,0 +1,54 @@
+nom: Patate douce confite au sucre et au miel
+japonais: さつまいもの甘納豆
+litteral: patate douce confite
+romaji: satsumaimo no amanattō
+anglais: candied sweet potato
+francais: patate douce confite
+en_clair: rondelles cuites à la vapeur, confites puis séchées et roulées dans le sucre
+autres_noms: 
+theme: 
+liens: ishiyaki-imo
+pays: Japon
+saveur: sucré
+familles: légume
+type: plat
+etiquettes: séchage, enfants, confiserie
+tome: 37
+chapitre: 340
+pages: 134
+episode: 
+image: t37-patate-confite.jpg
+planches: t37-patate-confite.jpg | La patate douce confite : p.134
+statut: à vérifier
+resume: Une friandise maison : vapeur, sirop, séchage, puis une couche de sucre.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://macaro-ni.jp/158108 , https://delishkitchen.tv/recipes/471843483020166273
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des rondelles de patate douce cuites à la vapeur, mijotées dans le sucre et le miel jusqu'à ce que le sirop les ait pénétrées, puis séchées et roulées dans le sucre.
+
+## Technique
+La vapeur avant le sirop garde les rondelles entières. Sécher assez longtemps pour que le sucre final ne fonde pas.
+
+## À savoir
+Le miel ne se donne pas avant l'âge de 1 an.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 500 g de patate douce
+- 150 g de sucre
+- 2 cuillères à soupe de miel
+- 20 cl d'eau
+- 50 g de sucre pour enrober
+
+### Étapes
+1. Couper la patate douce en rondelles d'un centimètre et les rincer pour ôter l'amidon.
+2. Cuire à la vapeur 10 minutes : la pointe d'un couteau doit entrer sans que la rondelle casse.
+3. Porter l'eau, le sucre et le miel à frémissement, ajouter les rondelles et réduire à feu doux 15 minutes.
+4. Égoutter sur une grille et laisser sécher plusieurs heures dans un endroit sec.
+5. Rouler les rondelles dans le sucre juste avant de les ranger en boîte, sans les superposer.
+
+## Lexique
+- 薩摩芋 (さつまいも) patate douce
+- 甘納豆 (あまなっとう) confiserie de haricots ou de légumes au sucre

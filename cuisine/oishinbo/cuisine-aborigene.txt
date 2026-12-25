@@ -1,0 +1,43 @@
+nom: Cuisine aborigène du nord de l'Australie
+japonais: アボリジニー料理
+litteral: cuisine des Aborigènes
+romaji: Aborijinī ryōri
+anglais: Aboriginal Australian food
+francais: cuisine aborigène
+en_clair: ce que l'on pêche, chasse et cueille, cuit au feu et dans les braises
+autres_noms: 
+theme: australie
+liens: australie, barramundi, witchetty, oie-pie, raie-aborigene, fourmis-comestibles
+pays: Australie
+saveur: salé
+familles: cuisine
+type: thème
+etiquettes: braise, chasse, cueillette, insolite
+tome: 37
+chapitre: 336, 337, 338
+pages: 26-92
+episode: 
+image: t37-marais.jpg
+planches: t37-marais.jpg | Le marais aux nénuphars : p.42; t37-tortue-pechee.jpg | La tortue sortie de l'eau : p.54; t37-igname.jpg | L'igname sauvage déterrée : p.60; t37-tortue-feu.jpg | La tortue sur les braises : p.61; t37-tortue-cuite.jpg | La tortue cuite, ouverte : p.62; t37-goanna.jpg | Brochettes de grand lézard : p.84
+statut: à vérifier
+resume: Une cuisine de chasse, de pêche et de cueillette : peu d'assaisonnement, un feu puis des braises.
+note_interne: Récit d'un manga des années 1990 : présenter avec prudence les généralités sur les peuples aborigènes.
+sources: manga
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Dans le Territoire du Nord, l'équipe du journal pêche, chasse et cueille avec des familles aborigènes, dont l'histoire sur ce continent compte plus de 40 000 ans. On y mange [[oie-pie|de l'oie des marais]], du poisson, de la tortue, des fruits du bush et l'igname sauvage.
+
+## Technique
+On fait un grand feu, on attend les braises, puis on y enfouit la nourriture, sans ustensile : la tortue cuit dans sa carapace, qui retient son bouillon. La chaleur des braises est douce et garde la chair juteuse, comme au charbon de bois.
+
+## À savoir
+Beaucoup de ces gibiers sont protégés ou réservés aux droits de chasse des Aborigènes : ils ne se ramassent pas. Ne goûter aucun fruit, racine ou tubercule sauvage sans un connaisseur.
+
+## Repères
+Le bush apple est une petite racine ou un bulbe déterré, croquant comme la châtaigne d'eau. Le serpent d'eau pêché petit est relâché. Voir aussi [[raie-aborigene]], [[fourmis-comestibles]], [[barramundi]] et [[witchetty]].
+
+## Lexique
+- 熾火 (おきび) braises
+- ヤマイモ igname
+- 沼 (ぬま) marais

@@ -1,0 +1,51 @@
+nom: Sandwich à l'omelette aux oignons verts et petits pois
+japonais: オムレツ・サンドイッチ
+litteral: sandwich à l'omelette
+romaji: omuretsu sandoicchi
+anglais: green onion and pea omelette sandwich
+francais: sandwich à l'omelette
+en_clair: omelette aux oignons verts et petits pois dans du pain complet
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: œuf
+type: plat
+etiquettes: enfants, en-cas
+tome: 37
+chapitre: 340
+pages: 130
+episode: 
+image: t37-sandwich-omelette.jpg
+planches: t37-sandwich-omelette.jpg | Le sandwich à l'omelette : p.130
+statut: à vérifier
+resume: Une omelette garnie, glissée entre deux tranches de pain à la farine complète.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://delishkitchen.tv/recipes/377940483277586707 , https://delishkitchen.tv/recipes/350123671378985252
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un des en-cas préparés pour les enfants : œuf, oignon vert et petits pois cuits en omelette, dans un pain de blé entier qui garde le germe et le son.
+
+## Technique
+Cuire l'omelette dans une petite poêle, à la taille du pain, et la laisser tiédir avant de garnir pour ne pas ramollir la mie.
+
+## Recette simple
+### Ingrédients (pour 2 sandwichs)
+- 4 tranches de pain complet
+- 4 œufs
+- 2 oignons verts
+- 60 g de petits pois cuits
+- 10 g de beurre
+- Sel, poivre, un peu de mayonnaise
+
+### Étapes
+1. Battre les œufs avec le sel, le poivre, l'oignon vert émincé et les petits pois.
+2. Fondre le beurre dans une petite poêle carrée ou ronde et verser la moitié de l'appareil.
+3. Cuire à feu doux jusqu'à ce que l'œuf soit bien pris, puis plier à la taille du pain.
+4. Recommencer, tartiner le pain d'un peu de mayonnaise, garnir et couper en deux.
+
+## Lexique
+- 青葱 (あおねぎ) oignon vert
+- 全粒粉 (ぜんりゅうふん) farine complète

@@ -1,0 +1,55 @@
+nom: Raie effilochée au foie, en feuilles de laitue
+japonais: エイのレタス包み
+litteral: raie roulée dans la laitue
+romaji: ei no retasu-zutsumi
+anglais: stingray and liver lettuce wraps
+francais: raie effilochée en feuilles de laitue
+en_clair: raie pochée, effilochée et mêlée à son foie, roulée dans la salade
+autres_noms: 
+theme: australie
+liens: cuisine-aborigene
+pays: Australie
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: pochage, insolite
+tome: 37
+chapitre: 338
+pages: 83-87
+episode: 
+image: t37-raie-pecheur.jpg
+planches: t37-raie-pecheur.jpg | Un pêcheur et sa raie : p.85; t37-raie-ailes.jpg | Les ailes de raie pochées : p.86; t37-raie-foie.jpg | Le foie de raie : p.86; t37-raie-melange.jpg | La chair mêlée au foie : p.86; t37-raie-laitue.jpg | Servie dans des feuilles de laitue : p.85
+statut: à vérifier
+resume: Les deux ailes sont bouillies, débarrassées du cartilage, puis la chair est enrobée du foie fondu.
+note_interne: Quantités reconstituées, recette non testée. Version domestique : beurre en remplacement du foie, non testée.
+sources: https://meilleurduchef.com/fr/recette/aile-raie-capres.html , https://www.normandiefraicheurmer.fr/media/fiche_recette_raie_5.pdf
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Recette de bord de mer : on coupe les deux ailes, on les fait bouillir, on retire le cartilage et l'on effiloche. Le foie, écrasé dans la marmite, fond et enrobe la chair. Yamaoka ajoute un peu de sel, de poivre et de nuoc-mâm, puis roule le tout dans une feuille de laitue.
+
+## Technique
+La graisse du foie sert de sauce : on la chauffe doucement, puis on y mêle la chair bien égouttée.
+
+## À savoir
+La raie se conserve mal et prend vite une odeur d'ammoniaque : la choisir très fraîche. Le foie se trouve rarement chez le poissonnier ; une noix de beurre le remplace. Certaines raies sont menacées : demander l'espèce et l'origine.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 800 g d'aile de raie pelée
+- 1 foie de raie frais, facultatif (ou 40 g de beurre)
+- 1 cuillère à soupe de nuoc-mâm
+- Sel, poivre
+- 2 laitues
+- 1 citron vert
+
+### Étapes
+1. Couvrir la raie d'eau froide salée, porter au frémissement et pocher environ 10 minutes sans gros bouillons.
+2. Égoutter, gratter la chair de chaque côté du cartilage et l'effilocher à la fourchette.
+3. Écraser le foie dans une casserole à feu doux et le cuire entièrement, ou faire fondre le beurre.
+4. Ajouter la chair, le nuoc-mâm et le poivre, puis mêler jusqu'à ce que tout soit bien chaud.
+5. Servir avec les feuilles de laitue lavées, où chacun roule sa bouchée, avec un peu de citron.
+
+## Lexique
+- エイ raie
+- 生菜包 (サンチョイバオ) bouchée roulée dans la laitue

@@ -1,0 +1,39 @@
+nom: Fourmis vertes et fourmis à miel
+japonais: ミツツボアリ
+litteral: fourmi pot de miel
+romaji: mitsutsubo ari
+anglais: green tree ants and honeypot ants
+francais: fourmis vertes et fourmis à miel
+en_clair: deux fourmis mangées en douceur : l'une acidulée, l'autre gorgée de miel
+autres_noms: green ant, honey ant, 蜜蟻
+theme: australie
+liens: cuisine-aborigene, miel
+pays: Australie
+saveur: sucré
+familles: insecte
+type: ingrédient
+etiquettes: insolite, sucre sauvage
+tome: 37
+chapitre: 338
+pages: 81-90
+episode: 
+image: t37-fourmis-vertes.jpg
+planches: t37-fourmis-vertes.jpg | Les fourmis vertes sur leurs feuilles : p.81; t37-fourmis-nid.jpg | Le nid de feuilles : p.82; t37-fourmi-miel.jpg | Une fourmi à miel : p.87; t37-fourmis-bol.jpg | Des fourmis à miel en dessert : p.87; t37-fourmiliere.jpg | La fourmilière souterraine : p.89
+statut: à vérifier
+resume: La fourmi verte pique la langue comme un agrume ; la fourmi à miel a l'abdomen gonflé de sirop.
+note_interne: 
+sources: manga
+verification: 2026-12-25, tome 37 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Deux desserts du désert et de la brousse. La fourmi verte vit dans des nids de feuilles cousues : on ne croque que l'abdomen, vert et acide. La fourmi à miel est une ouvrière réservoir : les autres la nourrissent et son abdomen devient une bille sucrée, qu'on déterre.
+
+## À savoir
+Ce n'est pas un ingrédient à ramasser : les fourmis à miel se récoltent selon des savoirs et des droits locaux. Les insectes peuvent provoquer des allergies, notamment chez les personnes allergiques aux crustacés. Aucune recette n'est donnée.
+
+## Repères
+Dans le manga, les fourmis vertes apporteraient de la vitamine C ; l'un des personnages dit avoir découvert les fourmis à miel enfant, dans une bande dessinée de Tezuka Osamu.
+
+## Lexique
+- 蟻 (あり) fourmi
+- 蜜 (みつ) miel

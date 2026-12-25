@@ -13,16 +13,16 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, soupe
-tome: 13
-chapitre: 121
+tome: 13, 37
+chapitre: 121, 335
 episode: 
 image: ds-010-sq.jpg
-planches: ds-010-large.jpg |; ds-etape-0474.jpg | Faire revenir l'ail; ds-etape-0475.jpg | ; ds-etape-0476.jpg | Préparer la soupe; t13-soupe-ail-dorer.jpg | Dorer l'ail dans le gras de bœuf : p.208; t13-soupe-ail-mouiller.jpg | Ajouter le bouillon : p.208; t13-soupe-ail-bol.jpg | La soupe au wakame : p.208
+planches: ds-010-large.jpg |; ds-etape-0474.jpg | Faire revenir l'ail; ds-etape-0475.jpg | ; ds-etape-0476.jpg | Préparer la soupe; t13-soupe-ail-dorer.jpg | Dorer l'ail dans le gras de bœuf : p.208; t13-soupe-ail-mouiller.jpg | Ajouter le bouillon : p.208; t13-soupe-ail-bol.jpg | La soupe au wakame : p.208; t37-soupe-ail-wakame.jpg | Soupe à l'ail et au wakame : p.6
 statut: à vérifier
 resume: Bouillon court dont l'ail est doré dans du gras de bœuf avant d'y verser l'eau.
 note_interne: Fiche tirée du jeu DS (recette n°10) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°10
-verification: 
+verification:
 
 ## L'essentiel
 On fait fondre le gras de bœuf à feu doux, on y dore des tranches épaisses d'ail, puis on mouille. Wakame, sel, poivre, quelques gouttes d'huile de sésame.
@@ -51,6 +51,9 @@ L'ail brûle vite à feu fort et devient amer : le cuire doucement, longtemps, p
 
 ## Au tome 13
 La soupe vient du chapitre « にんにくパワー » : on fait fondre du gras de bœuf, on y dore chaque gousse coupée en 3 ou 4, on mouille au bouillon de poulet ou de bœuf (ou à l'eau), on ajoute le wakame réhydraté, puis sel, poivre et un filet d'huile de sésame. Voir [[ail]].
+
+## Au tome 37
+Une soupe d'ail et de wakame sur un bouillon de bœuf maigre et d'os : les légumes et la viande sont d'abord sautés au wok.
 
 ## Lexique
 - にんにく ail

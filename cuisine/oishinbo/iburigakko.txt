@@ -7,22 +7,27 @@ francais:
 en_clair: daikon fumé puis mariné, d’Akita
 autres_noms: 
 theme: tsukemono
-liens: daikon-frais
+liens: daikon-frais, susudake
 pays: Japon
 saveur: salé
 familles: légume
 type: ingrédient
 etiquettes: 
 tome: 37
-chapitre: 
+chapitre: 341
 episode: 
-image: 
+image: t37-iburigakko-plat.jpg
 statut: à vérifier
 sources: 
 resume: Daikon fumé puis mariné, d’Akita.
+
+planches: t37-iburigakko-plat.jpg | Un daikon fumé entier : p.147; t37-iburigakko-tranches.jpg | En tranches : p.148; t37-daikon-pendus.jpg | Les daikon suspendus : p.149; t37-daikon-irori.jpg | Au-dessus du foyer : p.149; t37-irori.jpg | Le foyer creusé dans le sol : p.149
 
 ## L'essentiel
 Le fumage remplace le séchage dehors dans une région au climat froid et humide.
 
 ## Technique
 Tranches fines ; très bon avec un fromage frais.
+
+## Au tome 37
+Ailleurs, on sèche le daikon dehors sous l'avant-toit ; à Akita, il est suspendu au-dessus de l'irori, le foyer creusé dans le sol. La fumée lui donne sa couleur sombre et son parfum, puis vient la mise en saumure comme pour le takuan.
