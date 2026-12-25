@@ -1,0 +1,52 @@
+nom: Riz complet aux châtaignes
+japonais: 玄米の栗飯
+litteral: riz brun aux châtaignes
+romaji: genmai kuri-meshi
+anglais: brown rice with chestnuts
+francais: riz complet aux châtaignes
+en_clair: riz complet et châtaignes cuits ensemble à l'autocuiseur
+autres_noms: kuri gohan
+theme: riz
+liens: imo-genmai-gayu
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 261
+pages: 175
+episode: 
+image: t28-kuri-bogues.jpg
+planches: t28-kuri-bogues.jpg | Les châtaignes dans leur bogue : p.175; t28-kuri-autocuiseur.jpg | L'autocuiseur pour le riz complet : p.175; t28-kuri-bol.jpg | Le riz complet aux châtaignes : p.174
+statut: à vérifier
+resume: Le riz complet devient moelleux sous pression.
+note_interne: 
+sources: https://macaro-ni.jp/137629 ; https://delishkitchen.tv/recipes/189204656172303392
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le riz complet cuit avec des châtaignes entières. À l'autocuiseur, les deux deviennent tendres et digestes.
+
+## Technique
+Sans pression, le riz complet reste dur : tremper longtemps ou cuire sous pression.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 2 gō de riz complet (300 g)
+- 12 châtaignes épluchées
+- 420 ml d'eau
+- 1/2 c. à c. de sel
+
+### Étapes
+1. Laver le riz et le laisser tremper au moins une heure.
+2. Le mettre avec l'eau, le sel et les châtaignes dans l'autocuiseur.
+3. Fermer et cuire 20 minutes à petit feu après la montée en pression.
+4. Couper le feu, laisser reposer 15 minutes puis ouvrir quand la pression est retombée.
+
+## Recette détaillée
+Suivre la notice de l'autocuiseur pour le remplissage maximal. Le manga recommande un riz cultivé sans pesticides.
+
+## Lexique
+- 玄米 (げんまい) riz complet
+- 栗 (くり) châtaigne

@@ -1,0 +1,52 @@
+nom: Petits chinchards frits au vinaigre
+japonais: 小鯵の南蛮漬け
+litteral: chinchards à la « manière des étrangers du sud »
+romaji: koaji no nanban-zuke
+anglais: fried small horse mackerel in vinegar marinade
+francais: chinchards en escabèche
+en_clair: petits poissons frits puis marinés avec de l'oignon cru
+autres_noms: 
+theme: 
+liens: iwashi-nanbanzuke
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 262
+pages: 195
+episode: 
+image: t28-koaji-plat.jpg
+planches: t28-koaji-plat.jpg | Les petits chinchards au vinaigre et à l'oignon : p.195
+statut: à vérifier
+resume: Frits puis marinés, ils se mangent avec les arêtes.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/303985241943442566 ; https://delishkitchen.tv/recipes/191221448545666129
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des petits chinchards sont frits puis plongés dans une marinade vinaigrée avec de fines rondelles d'oignon : une escabèche japonaise.
+
+## Technique
+Frire à 170 °C jusqu'à ce qu'ils soient bien croustillants, et mariner encore chauds.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 12 petits chinchards de 10 cm
+- 1 oignon
+- 100 ml de dashi, 4 c. à s. de vinaigre, 3 c. à s. de shoyu, 2 c. à s. de sucre
+- 1 piment sec
+- fécule, huile de friture
+
+### Étapes
+1. Vider les poissons, ôter les écailles dures du flanc et les sécher.
+2. Mélanger la marinade avec l'oignon en rondelles fines et le piment.
+3. Enrober les poissons de fécule et les frire à 170 °C jusqu'à ce qu'ils soient dorés et craquants.
+4. Les plonger aussitôt dans la marinade et attendre au moins 30 minutes au réfrigérateur.
+
+## Recette détaillée
+Pour manger les arêtes, frire lentement et longtemps. Se garde un jour ou deux au froid.
+
+## Lexique
+- 南蛮漬け (なんばんづけ) marinade vinaigrée à la portugaise

@@ -1,0 +1,53 @@
+nom: Daikon séché et kombu mijotés
+japonais: 切干し大根と昆布の煮物
+litteral: mijoté de radis séché et kombu
+romaji: kiriboshi daikon to kombu no nimono
+anglais: simmered dried daikon and kelp
+francais: 
+en_clair: lanières de radis séché et d'algue kombu au bouillon
+autres_noms: 
+theme: regions
+liens: kombu, shinji-okinawa
+pays: Japon
+saveur: salé
+familles: algue, légume
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 257
+pages: 82-84
+episode: 
+image: t28-kiriboshi-bol.jpg
+planches: t28-kiriboshi-bol.jpg | Daikon séché et kombu en lanières, mijotés : p.82; t28-kiriboshi-baguettes.jpg | Les lanières, tendres mais fermes : p.83; t28-kiriboshi-algue.jpg | Le kombu, qu'à Okinawa on mange en entier : p.84
+statut: à vérifier
+resume: Le kombu n'est pas qu'un bouillon : ici on le mange.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/210650250015146406 ; https://panasonic.jp/cooking/recipe/0690.html
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Du kiriboshi daikon (radis blanc séché en filaments) et du kombu en lanières mijotent avec un assaisonnement léger.
+
+## Technique
+Réhydrater le radis, le faire revenir, ajouter le kombu et mouiller à hauteur.
+
+## À savoir
+À Okinawa on mange le kombu entier ; un kombu de deuxième ou troisième choix convient très bien. Riche en calcium et en iode : avec une maladie de la thyroïde, demander l'avis d'un médecin avant d'en manger souvent.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 40 g de kiriboshi daikon
+- 10 g de kombu en lanières
+- 300 ml de dashi
+- 2 c. à s. de shoyu, 1 c. à s. de saké, 1 c. à s. de mirin
+- 1 c. à s. d'huile
+
+### Étapes
+1. Frotter le radis séché sous l'eau puis le tremper dix minutes et le presser.
+2. Rincer le kombu et le couper en tronçons.
+3. Faire revenir les deux dans l'huile pendant deux minutes.
+4. Ajouter le liquide et mijoter à couvert environ 15 minutes en remuant.
+
+## Lexique
+- 切干し大根 (きりぼしだいこん) radis séché
+- 昆布 (こんぶ) laminaire

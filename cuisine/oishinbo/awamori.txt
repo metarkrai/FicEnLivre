@@ -7,23 +7,28 @@ francais: awamori
 en_clair: eau-de-vie de riz d’Okinawa
 autres_noms: 
 theme: alcools
-liens: tofuyo, koji, kusu, shochu
+liens: tofuyo, koji, kusu, shochu, awamori-kanten
 pays: Japon
 saveur: 
 familles: boisson
 type: ingrédient
 etiquettes: 
 tome: 10, 28
-chapitre: 85
+chapitre: 85, 256
 episode: 
-image: 
+image: t28-awamori-jarres.jpg
 statut: à vérifier
 sources: 
 resume: Eau-de-vie de riz d’Okinawa.
 conservation: se garde longtemps
+
+planches: t28-awamori-jarres.jpg | Les jarres où vieillit l'awamori : p.64
 
 ## L'essentiel
 Riz (souvent long, thaï) fermenté au kōji noir puis distillé. Vieilli, il devient kūsu.
 
 ## Repères
 Distillé de riz fermenté au koji noir, l'awamori peut être vieilli en jarre pendant des années : on parle alors de [[kusu]].
+
+## À savoir
+Le tome 28 sert un kūsu de quarante ans, conservé en jarre, et met l'awamori dans une gelée de dessert : [[awamori-kanten]].

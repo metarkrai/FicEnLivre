@@ -1,0 +1,39 @@
+nom: Soupe d'irabu (serpent de mer)
+japonais: イラブー汁
+litteral: soupe au serpent de mer
+romaji: irabū-jiru
+anglais: sea snake soup
+francais: 
+en_clair: soupe d'Okinawa au serpent de mer fumé, au kombu et au porc
+autres_noms: irabu shinji, erabu umi-hebi
+theme: regions
+liens: shinji-okinawa, ashi-tebichi, kombu
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: insolite
+tome: 28
+chapitre: 257, 258
+pages: 90-99
+episode: 
+image: t28-irabu-tasse.jpg
+planches: t28-irabu-tasse.jpg | Un tronçon d'irabu dans son bouillon : p.90; t28-irabu-mer.jpg | Le tricot rayé dans les herbiers : p.96; t28-irabu-fume.jpg | L'irabu fumé et le kombu : p.97; t28-irabu-marmite.jpg | Avec les pieds de porc dans la marmite : p.99
+statut: à vérifier
+resume: Un mets de prestige et de santé d'Okinawa, à connaître plus qu'à refaire.
+note_interne: Le manga cite aussi le nachōra (digénée, algue autrefois vermifuge) bouilli avec du boeuf : non retenu, algue à principe actif.
+sources: 
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+L'irabu est un serpent de mer rayé (erabu umi-hebi), séché par fumage. Son bouillon, très long à préparer, passe à Okinawa pour fortifiant.
+
+## Technique
+Décrit dans le manga : les serpents sont gardés environ trois mois sans nourriture, cuits à la vapeur ou bouillis, puis fumés. Le fumé mijote 4 à 5 heures avec du kombu en écumant, puis 2 à 3 heures avec des pieds de porc préalablement cuits.
+
+## À savoir
+Aucune recette n'est donnée ici : animal venimeux vivant, produit rare et cher, préparation réservée aux spécialistes. Ne jamais capturer ni manipuler un serpent de mer.
+
+## Lexique
+- イラブー (irabū) serpent de mer (dialecte d'Okinawa)
+- 燻製 (くんせい) fumaison

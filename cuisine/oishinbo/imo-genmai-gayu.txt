@@ -1,0 +1,48 @@
+nom: Gruau de riz complet à la patate douce
+japonais: サツマイモ玄米粥
+litteral: gruau de riz brun à la patate douce
+romaji: satsumaimo genmai-gayu
+anglais: brown rice and sweet potato porridge
+francais: 
+en_clair: riz complet et patate douce cuits longuement
+autres_noms: 
+theme: riz
+liens: okayu, kuri-gohan-genmai
+pays: Japon
+saveur: salé
+familles: riz, légume
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 262
+pages: 197
+episode: 
+image: t28-imo-gayu.jpg
+planches: t28-imo-gayu.jpg | La bouillie de riz complet à la patate douce : p.197; t28-imo-patates.jpg | Les patates douces : p.197
+statut: à vérifier
+resume: La douceur de la patate douce fait passer le riz complet.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/542883312583050369 ; https://delishkitchen.tv/recipes/370698199196762404
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le riz complet mijote avec des morceaux de patate douce jusqu'au gruau : doux et tendre, même pour qui n'aime pas le riz complet.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 100 g de riz complet
+- 600 ml d'eau
+- 150 g de patate douce
+- sel
+
+### Étapes
+1. Faire tremper le riz au moins deux heures puis l'égoutter.
+2. Le cuire avec l'eau à couvert, à tout petit feu, pendant 40 minutes en remuant parfois.
+3. Ajouter la patate douce en cubes et poursuivre 20 minutes.
+4. Saler légèrement et servir.
+
+## Recette détaillée
+Le manga souligne que la vitamine C de la patate douce résiste assez bien à la cuisson.
+
+## Lexique
+- 粥 (かゆ) gruau de riz

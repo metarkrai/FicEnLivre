@@ -1,0 +1,51 @@
+nom: Tiges d'ail sautées
+japonais: ニンニクの芽の炒め物
+litteral: sauté de « germes » d'ail
+romaji: ninniku no me no itamemono
+anglais: stir-fried garlic stems
+francais: 
+en_clair: tiges d'ail sautées, sauce de poisson et soja noir fermenté
+autres_noms: 
+theme: chine
+liens: toumyou-itame
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 261
+pages: 174
+episode: 
+image: t28-ninniku-assiette.jpg
+planches: t28-ninniku-assiette.jpg | Les tiges d'ail sautées : p.174; t28-ninniku-sauces.jpg | Sauce de poisson et soja noir fermenté : p.174
+statut: à vérifier
+resume: Des hampes d'ail sautées à la sauce de poisson.
+note_interne: quantités reconstituées, non testées
+sources: https://delishkitchen.tv/recipes/203108379483178218 ; https://delishkitchen.tv/recipes/216332958607343899
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les hampes florales de l'ail se sautent comme des haricots. On les assaisonne de sauce de poisson (nuoc-mâm, nam pla) et de soja noir fermenté.
+
+## Technique
+Couper en tronçons, saisir à feu vif, garder du croquant.
+
+## À savoir
+Elles contiennent des fibres ; en saison chez les maraîchers ou en épicerie asiatique.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 250 g de tiges d'ail
+- 1 c. à s. d'huile
+- 2 c. à c. de sauce de poisson
+- 1 c. à s. de soja noir fermenté, rincé et haché
+
+### Étapes
+1. Couper les tiges en tronçons de 4 cm en ôtant le bouton.
+2. Les saisir dans l'huile chaude pendant trois minutes.
+3. Ajouter le soja noir puis la sauce de poisson et mêler une minute.
+
+## Lexique
+- 芽 (め) pousse
+- 魚醤 (ぎょしょう) sauce de poisson

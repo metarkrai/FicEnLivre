@@ -7,22 +7,22 @@ francais:
 en_clair: pot-au-feu rapide de bacon, pommes de terre et chou chinois
 autres_noms: 
 theme: 
-liens: 
+liens: bacon-maison
 pays: Japon
 saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, nabe
-tome: 57
-chapitre: 
+tome: 57, 28
+chapitre: 255
 episode: 
 image: ds-029-sq.jpg
-planches: ds-029-large.jpg |; ds-etape-0531.jpg | Cuire les pommes de terre dans la soupe; ds-etape-0532.jpg | Ajouter les ingrédients et mijoter
+planches: ds-029-large.jpg |; ds-etape-0531.jpg | Cuire les pommes de terre dans la soupe; ds-etape-0532.jpg | Ajouter les ingrédients et mijoter; t28-bacon-pommes.jpg | Pommes de terre et oignons cuisent d'abord dans le bouillon : p.42; t28-bacon-marmite.jpg | Le chou chinois ajouté en dernier : p.42; t28-bacon-poivre.jpg | Servi en bol, poivre noir du moulin : p.43; t28-bacon-patate.jpg | Les pommes de terre gorgées des sucs : p.46
 statut: à vérifier
 resume: Bouillon de bœuf aux pommes de terre, bacon et chou chinois, poivre noir à table.
 note_interne: Fiche tirée du jeu DS (recette n°29) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°29
-verification: 
+verification:
 
 ## L'essentiel
 Le bacon en fines tranches ajouté tard : quand son gras devient translucide, on met le chou. Poivre noir au moulin à table.
@@ -47,6 +47,9 @@ Selon le jeu DS, la recette vient du tome 57, histoire n°6 du tome, « 残さ�
 
 ## Conseil
 Couper le bacon un peu épais : source d'umami et de mâche. Couper aussi pommes de terre et oignons gros pour un pot-au-feu généreux.
+
+## Repères
+- Dans le manga (tome 28), la marmite vient d'une amie, Kimura Tomoko : bouillon de carcasse de poulet et de bœuf maigre ; pommes de terre et oignons d'abord, bacon quand elles sont cuites, chou chinois quand le gras devient translucide, poivre noir dans le bol. Les pommes de terre boivent les sucs. Il faut un bon bacon.
 
 ## Lexique
 - ベーコン bacon

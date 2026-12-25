@@ -1,0 +1,57 @@
+nom: Gōya chanpurū
+japonais: ゴーヤーチャンプルー
+litteral: sauté mélangé au gōya
+romaji: gōyā chanpurū
+anglais: bitter melon stir-fry
+francais: 
+en_clair: sauté d'Okinawa : melon amer, tofu ferme et œuf
+autres_noms: champuru, goya chanpuru, margose sautée
+theme: regions
+liens: shinji-okinawa, ashi-tebichi
+pays: Japon
+saveur: salé
+familles: légume, soja
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 259, 262
+pages: 121-123, 199-200
+episode: 
+image: t28-champuru-assiette.jpg
+planches: t28-champuru-assiette.jpg | Le gōyā chanpurū : p.121; t28-champuru-goya.jpg | Le gōyā entier et ses tranches évidées : p.122; t28-champuru-wok.jpg | Au wok, l'œuf battu versé à la fin : p.122; t28-champuru-plat.jpg | Le plat qui clôt le duel : p.199; t28-champuru-jus.jpg | Le jus de gōyā, très amer : p.123
+statut: à vérifier
+resume: Le plat d'Okinawa qui remporte le duel de longévité.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/142662346819502579 ; https://allabout.co.jp/gm/gc/383478
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le gōya (melon amer, ou margose) est un légume vert bosselé. On le saute avec du tofu ferme doré et souvent du porc, puis on lie avec un œuf battu.
+
+## Technique
+Dorer d'abord le tofu, puis sauter le gōya épépiné en tranches fines, et verser l'œuf à la fin. Certains préfèrent sans œuf.
+
+## À savoir
+Le gōya est très amer : le frotter de sel (ou de sel et sucre) dix minutes puis le presser adoucit. On le trouve dans les épiceries asiatiques et antillaises. Un tofu très ferme, pressé, remplace le tofu d'Okinawa.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 1 gōya (margose) d'environ 250 g
+- 300 g de tofu ferme
+- 100 g de poitrine de porc en fines lamelles
+- 1 à 2 œufs
+- 1 c. à s. d'huile, 1 c. à c. de shoyu, sel
+
+### Étapes
+1. Fendre le gōya, ôter graines et moelle blanche à la cuillère, puis le trancher finement.
+2. Le saler légèrement, attendre dix minutes et presser pour enlever l'eau.
+3. Presser le tofu dans un linge puis le dorer en gros morceaux à la poêle et le réserver.
+4. Sauter le porc jusqu'à cuisson complète, ajouter le gōya et le saisir deux minutes.
+5. Remettre le tofu, assaisonner, verser l'œuf battu et couper le feu dès qu'il prend.
+
+## Recette détaillée
+Le manga sert aussi le jus de gōya passé au mixeur, extrêmement amer, réputé bon pour l'estomac. Au duel, la force du plat est d'être fait d'ingrédients du pays, bons à manger tous les jours.
+
+## Lexique
+- 苦瓜 (にがうり) melon amer
+- チャンプルー sauté mélangé (dialecte d'Okinawa)

@@ -1,0 +1,61 @@
+nom: Bacon fait maison
+japonais: 自家製ベーコン
+litteral: bacon maison
+romaji: jikasei bēkon
+anglais: home-made bacon
+francais: bacon maison
+en_clair: poitrine de porc salée, dessalée, séchée puis fumée
+autres_noms: bacon fumé maison
+theme: 
+liens: bacon-croustillant, bacon-nabe
+pays: Japon
+saveur: salé
+familles: porc
+type: fabrication
+etiquettes: conservation, fumage
+tome: 28
+chapitre: 255
+pages: 36-40
+episode: 
+image: t28-bacon-epices.jpg
+planches: t28-bacon-epices.jpg | La poitrine de porc et les épices du salage : p.36; t28-bacon-frotter.jpg | Sel et épices frottés sur toute la pièce : p.36; t28-bacon-frigo.jpg | Dans un plat filmé, au réfrigérateur : p.37; t28-bacon-dessalage.jpg | Dessalage sous un filet d'eau : p.37; t28-bacon-crochets.jpg | La pièce suspendue à des crochets sur une tige : p.38; t28-bacon-fumoir.jpg | Les pièces pendues dans le fumoir : p.39; t28-bacon-copeaux.jpg | Les copeaux de bois à fumer : p.39; t28-bacon-bidon.jpg | Un fumoir improvisé dans un bidon, dessiné dans le manga : p.40; t28-bacon-fini.jpg | Le bacon fumé, prêt : p.40
+statut: à vérifier
+resume: Poitrine de porc salée aux épices, puis fumée aux bois fruitiers.
+note_interne: Le manga sèche à l'air et fume à 50-60 °C avec sel ordinaire (plus de 30 g/kg) ; recette adaptée : sel nitrité, séchage au froid, cuisson obligatoire. Le raccourci à la fumée liquide est critiqué dans le manga.
+sources: https://extension.oregonstate.edu/catalog/pnw-784-making-cured-bacon-home ; https://www.mhlw.go.jp/content/000991923.pdf ; https://nchfp.uga.edu/publications/nchfp-publications/literature-reviews/cure-smoke-review-preservation/
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Une poitrine de porc est frottée de sel et d'épices, gardée au froid plusieurs jours, dessalée, essuyée, puis pendue dans un fumoir.
+
+## Technique
+Laver et sécher la viande. La frotter de sel et d'épices (poivre, girofle, muscade, sauge, piment de la Jamaïque). La garder filmée au réfrigérateur en la retournant, au moins 3 à 4 jours. Dessaler 2 à 3 heures sous un filet d'eau, essuyer, faire sécher quelques heures, suspendre.
+
+Dans le manga, on sèche 2 heures à 50-60 °C sans fumée, puis on fume 4 à 5 heures. Le bois change le goût : chêne et pommier sont doux ; le mandarinier seul, fumé longtemps, est puissant.
+
+## À savoir
+Cette méthode sans sel nitrité ne protège pas contre la bactérie du botulisme comme le fait un sel de salaison dosé. Garder la viande à 4 °C ou moins pendant le salage, employer de préférence du sel nitrité selon la notice, et considérer le bacon fini comme une viande crue : le fumage à 50-60 °C ne le cuit pas. Le cuire à cœur avant de le manger (75 °C pendant 1 minute, repère officiel japonais pour la viande) et le congeler s'il n'est pas mangé vite.
+
+## Recette simple
+### Ingrédients (pour environ 1 kg)
+- 1 kg de poitrine de porc très fraîche, sans os
+- 30 g de sel nitrité (ou la dose indiquée par son fabricant)
+- 1 c. à s. de poivre concassé
+- 1 c. à c. de sauge, 1/2 c. à c. de muscade, 2 clous de girofle, 1/2 c. à c. de piment de la Jamaïque
+- copeaux de chêne et de pommier
+
+### Étapes
+1. Frotter toute la pièce avec le sel et les épices, sur des mains et un plan propres.
+2. La filmer dans un plat et la garder au réfrigérateur 4 à 5 jours en la retournant chaque jour.
+3. La dessaler 2 à 3 heures à l'eau froide courante puis l'essuyer soigneusement.
+4. La laisser sécher sur une grille au réfrigérateur pendant une nuit.
+5. La fumer dans un fumoir prévu pour cela, en suivant les consignes du fabricant.
+6. La refroidir aussitôt au réfrigérateur et la cuire à cœur avant de la manger.
+
+## Recette détaillée
+Un repos d'un à deux jours au froid après le fumage améliore le goût. Le manga dessine un fumoir de fortune (bidon à pétrole, réchaud électrique, plat de copeaux) : ne pas fumer en intérieur, risque d'incendie et de monoxyde de carbone.
+
+## Lexique
+- 燻製 (くんせい) fumaison
+- 塩抜き (しおぬき) dessalage
+- バラ肉 (ばらにく) poitrine

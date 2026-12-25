@@ -1,0 +1,51 @@
+nom: Sōki soba
+japonais: ソーキそば
+litteral: nouilles aux côtes de porc
+romaji: sōki soba
+anglais: pork rib noodle soup
+francais: 
+en_clair: nouilles d'Okinawa garnies de côtes de porc fondantes
+autres_noms: 
+theme: nouilles
+liens: shinji-okinawa, ashi-tebichi
+pays: Japon
+saveur: salé
+familles: porc, farine
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 259
+pages: 117
+episode: 
+image: t28-soki-bol.jpg
+planches: t28-soki-bol.jpg | Le sōki soba : des côtes de porc fondantes sur les nouilles : p.117
+statut: à vérifier
+resume: Le bol de nouilles d'Okinawa aux côtes mijotées.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/375009570247934246 ; https://delishkitchen.tv/recipes/219797038139704536 ; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les nouilles d'Okinawa (au blé, malgré le mot soba) baignent dans un bouillon, avec des côtes de porc mijotées (sōki).
+
+## Technique
+Blanchir les côtes, les cuire tendres, puis les laquer avec shoyu, sucre noir et awamori. Leur eau de cuisson sert au bouillon.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 400 g de travers de porc avec cartilage
+- 2 portions de nouilles d'Okinawa (ou de udon)
+- 3 c. à s. d'awamori (ou saké)
+- 2 c. à s. de sucre noir, 2 c. à s. de shoyu
+- 500 ml de dashi, gingembre, sel
+- ciboule, gingembre rouge mariné
+
+### Étapes
+1. Blanchir les travers quelques minutes puis les rincer.
+2. Les mijoter avec le gingembre environ 90 minutes, jusqu'à ce qu'ils soient tendres.
+3. Les laquer à petit feu avec awamori, sucre, shoyu et un peu de bouillon.
+4. Chauffer le dashi avec une louche de cuisson, saler, puis y verser les nouilles cuites à part.
+5. Poser la viande sur le dessus avec la ciboule.
+
+## Lexique
+- ソーキ (sōki) côtes de porc (dialecte d'Okinawa)

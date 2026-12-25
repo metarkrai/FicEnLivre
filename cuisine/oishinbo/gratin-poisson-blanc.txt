@@ -1,0 +1,46 @@
+nom: Gratin de poisson blanc
+japonais: 白身魚のグラタン
+litteral: gratin de poisson à chair blanche
+romaji: shiromi-zakana no guratan
+anglais: white fish gratin
+francais: gratin de poisson blanc
+en_clair: sole ou merlan en sauce blanche au lait, parmesan
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson, lait
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 262
+pages: 196
+episode: 
+image: t28-gratin-plat.jpg
+planches: t28-gratin-plat.jpg | Le gratin de poisson blanc : p.196
+statut: à vérifier
+resume: Du lait pour ceux qui n'en boivent pas.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/142002002124079578 ; https://media.jreast.co.jp/articles/3791
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des poissons blancs (cardeau hirame, kisu) mijotent dans une sauce blanche riche en lait, puis gratinent au parmesan. Le poisson rend le laitage plus facile à manger.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 400 g de filets de poisson blanc (merlan, sole, cabillaud)
+- 40 g de beurre, 40 g de farine, 500 ml de lait
+- 30 g de parmesan râpé
+- sel, poivre
+
+### Étapes
+1. Préparer une béchamel avec le beurre, la farine et le lait, puis la saler.
+2. Y pocher doucement les filets en gros morceaux quelques minutes.
+3. Verser dans un plat et couvrir de parmesan.
+4. Gratiner à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 15 minutes, jusqu'à ce que le poisson soit cuit à cœur et la surface dorée.
+
+## Lexique
+- ヒラメ (hirame) cardeau
+- キス (kisu) pêche-madame

@@ -1,0 +1,47 @@
+nom: Kombu et soja mijotés
+japonais: 昆布と大豆の煮つけ
+litteral: mijoté de kombu et soja
+romaji: kombu to daizu no nitsuke
+anglais: simmered kelp and soybeans
+francais: 
+en_clair: lanières de kombu et graines de soja à l'assaisonnement léger
+autres_noms: 
+theme: dashi
+liens: kombu, soja-et-legumineuses
+pays: Japon
+saveur: salé
+familles: algue, soja
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 262
+pages: 194
+episode: 
+image: t28-kombu-soja.jpg
+planches: t28-kombu-soja.jpg | Lanières de kombu et graines de soja : p.194
+statut: à vérifier
+resume: Deux aliments de garde qui se complètent.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/344611511861248302
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des lanières de kombu et du soja cuit mijotent avec peu de sel, pour pouvoir en manger beaucoup.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 150 g de soja cuit
+- 10 g de kombu
+- 300 ml d'eau
+- 1 c. à s. de shoyu, 1 c. à s. de mirin, 2 c. à c. de sucre
+
+### Étapes
+1. Tremper le kombu 30 minutes dans l'eau puis le couper en petits carrés.
+2. Le remettre dans son eau avec le soja et l'assaisonnement.
+3. Mijoter à couvert environ 20 minutes, jusqu'à ce qu'il reste peu de jus.
+
+## À savoir
+Le kombu est très riche en iode : prudence avec une maladie de la thyroïde.
+
+## Lexique
+- 大豆 (だいず) soja

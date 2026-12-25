@@ -1,7 +1,7 @@
 nom: Bird's nest and xuehama in coconut milk
 en_clair: warm dessert of dried nest and snow frog jelly, in coconut milk
 resume: A sweet Hong Kong dessert: a dried gelatinous product, rehydrated, served warm in sweetened coconut milk, light and not greasy.
-legendes: Bird's nest in coconut milk | Xuehama: dried snow frog fat | A spoonful
+legendes: Bird's nest in coconut milk | Xuehama: dried snow frog fat | A spoonful | Bird's nest with rock sugar, served cold | The raw nest and seaweed
 ## The essentials
 Two rare dried products, sold rehydrated or to be soaked, give desserts with a smooth texture and almost no taste, which take on that of what goes with them: coconut milk and sugar.
 - **Bird's nest**: built by certain seabirds with their saliva mixed with seaweed; after soaking, it becomes gelatinous strands like clear vermicelli.
@@ -21,6 +21,8 @@ Both products are soaked in cold water, then rinsed. According to the chapter, t
 4. Serve at once with a small spoon.
 ## Background
 One character first criticises Chinese desserts for being too simple; another replies that Chinese dessert also aims to do the body good.
+- Volume 28: the nest is put in a bowl with rock sugar, steamed and then served cold. According to the manga, swiftlets build it with seaweed; it is very expensive.
+
 ## Glossary
 - 燕の巣 (つばめのす) bird's nest
 - 雪蛤 (すうこう) xuehama

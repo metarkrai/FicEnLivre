@@ -1,0 +1,51 @@
+nom: Salade de nigana au thon
+japonais: 苦菜の和え物
+litteral: salade d'herbe amère
+romaji: njana no aemono
+anglais: bitter herb and tuna salad
+francais: 
+en_clair: feuilles amères ciselées, vinaigre, sésame et thon
+autres_noms: njana, nigana-ae
+theme: regions
+liens: shinji-okinawa, ika-sumi-jiru
+pays: Japon
+saveur: salé
+familles: légume, poisson
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 257
+pages: 81
+episode: 
+image: t28-nigana-bol.jpg
+planches: t28-nigana-bol.jpg | La salade de nigana au thon : p.81; t28-nigana-feuilles.jpg | Les feuilles de nigana : p.81
+statut: à vérifier
+resume: Une entrée amère et acidulée d'Okinawa.
+note_interne: quantités reconstituées, non testées
+sources: 
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La nigana (« herbe amère », njana à Okinawa) est ciselée et mêlée à du vinaigre, de l'huile de sésame et du thon au naturel.
+
+## Technique
+Couper les feuilles en fines lanières contre la fibre, puis assaisonner juste avant de servir.
+
+## À savoir
+La tradition locale lui prête des vertus contre la fièvre et le mal de ventre : ce n'est pas un médicament. Remplacer par de la roquette, des endives ou de jeunes pissenlits.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 150 g de feuilles amères (roquette, trévise, pissenlit)
+- 1 boîte de thon au naturel (140 g)
+- 1 c. à s. de vinaigre de riz
+- 2 c. à c. d'huile de sésame
+- sel, sésame
+
+### Étapes
+1. Laver et sécher les feuilles puis les couper en très fines lanières.
+2. Égoutter le thon et l'émietter dans un saladier.
+3. Ajouter vinaigre, huile et sel, mêler aux feuilles et parsemer de sésame.
+
+## Lexique
+- 苦菜 (にがな / ンジャナ) herbe amère

@@ -1,0 +1,36 @@
+nom: Sashimi de poisson-licorne et tsunarā
+japonais: ツノマンの刺身
+litteral: sashimi de « tsunoman »
+romaji: tsunoman no sashimi
+anglais: unicornfish sashimi
+francais: 
+en_clair: poisson de récif cru, shoyu ou miso vinaigré, feuilles sauvages
+autres_noms: tsunoman, nason
+theme: poisson-cru
+liens: shinji-okinawa
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: cru
+tome: 28
+chapitre: 260
+pages: 148-150
+episode: 
+image: t28-peche-langouste.jpg
+planches: t28-peche-langouste.jpg | La pêche au harpon : langouste et mérou : p.148; t28-peche-tsunoman.jpg | Le tsunoman, un poisson-chirurgien à long museau : p.148; t28-tsunoman-plat.jpg | Le sashimi de tsunoman : p.149; t28-tsunara-feuilles.jpg | Les feuilles de tsunarā hachées : p.150
+statut: à vérifier
+resume: La pêche du jour à Ishigaki, mangée crue.
+note_interne: 
+sources: https://agriculture.gouv.fr/telecharger/154308 ; https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Au retour d'une pêche au harpon, on tranche le tsunoman (un nason, poisson-chirurgien à long nez) et on le mange avec du shoyu ou du su-miso, et des feuilles de tsunarā ciselées, herbe sauvage aromatique de la région.
+
+## À savoir
+Les poissons de récifs tropicaux peuvent porter la ciguatera, une toxine que ni la cuisson ni la congélation ne détruisent : ne manger que des poissons vendus comme sûrs par un professionnel local, et jamais sa propre pêche sans conseil. Le cru expose aussi aux parasites (anisakis). C'est pourquoi aucune recette n'est donnée.
+
+## Lexique
+- 酢味噌 (すみそ) miso vinaigré
+- ツナラー (tsunarā) feuille sauvage d'Ishigaki et Miyako

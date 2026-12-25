@@ -1,17 +1,23 @@
-# Oishinbo, tome 28
+# Oishinbo, tome 28 « 長寿料理対決!! » (japonais)
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-28/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page, p.0-210, le 25 décembre 2026.
 
-## Récits
-| titre | éléments |
-|---|---|
-| 残されたベーコン|Bacon maison ; sandwich grillé au charbon ; marmite au bacon, pommes de terre, oignons |
-| 長寿料理対決!!|Okinawa et longévité : kiriboshi daikon et kombu, ashi tebichi (pied de porc), serpent marin erabu, gōya champurū, soupe à l'encre de seiche, tsunomata/algue ou poisson à identifier, tōfuyō (tofu fermenté), agar à l'awamori, poulet à peau noire, suppon et aileron, nid d'hirondelle, riz aux châtaignes ; critique des produits miracle ; corail de Shiraho et ruissellement des terres |
+## Chapitres
+- 254-255 : le bacon oublié (bacon croustillant, bacon au charbon, bacon maison, marmite au bacon)
+- 256-262 : le duel de la longévité (cuisine d'Okinawa, menu de Yūzan, douze plats du quotidien)
 
-## Contexte ajouté (connaissances de Claude, à vérifier)
-- Ashi tebichi : pied de porc longuement mijoté.
-- Irabu-jiru : soupe de serpent marin fumé.
+## Fiches créées (26)
+bacon-croustillant, bacon-maison, goya-champuru, ashi-tebichi, mimiga, ika-sumi-jiru, nigana-thon, kiriboshi-kombu, awamori-kanten, irabu-jiru, shinji-okinawa, soki-soba, tsunoman-sashimi, ukokkei-soupe, toumyou-itame, ninniku-me-itame, kuri-gohan-genmai, repas-zen, kombu-daizu, kabocha-beurre-ail, poivron-feuilles-piment, hitashi-mame, koaji-nanban, gratin-poisson-blanc, sanneri, imo-genmai-gayu
 
-## Notes internes
-- Allégations de longévité : à vérifier. « Tsunoman », « tuyashigūsui » non identifiés. Serpent marin et nid d'hirondelle : réglementation à vérifier.
+## Fiches complétées (7)
+bacon-nabe, bacon-charbon-sandwich, tofuyo, awamori, suppon-nabe, dessert-nid-hirondelle, nuta-wakame
+
+## Adapté ou non retenu
+- Bacon maison : le manga sale au sel ordinaire et fume à 50-60 °C ; la recette publiée ajoute sel nitrité, séchage au froid et cuisson obligatoire.
+- Irabu (serpent de mer) et sashimi de poisson de récif : pas de recette (venin, ciguatera).
+- Nachōra (algue autrefois vermifuge) : non retenue.
+- Récif de Shiraho et projet d'aéroport : intrigue, non culinaire.
+
+## À garder en tête
+- Les vertus de santé sont présentées comme des croyances ou des propos du manga.
+- Recettes reconstituées, non testées.

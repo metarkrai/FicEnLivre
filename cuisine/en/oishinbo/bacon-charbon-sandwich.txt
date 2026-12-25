@@ -1,7 +1,7 @@
 nom: Charcoal-smoked bacon and bacon and eggs
 en_clair: bacon grilled over embers or in a pan, with eggs fried in its fat
 resume: Bacon smoked on a rack over embers, sandwich with mustard; pan version with eggs in the fat.
-legendes:  | Grilling the bacon | Filling the bread with bacon | Grilling the bacon |  | Frying the egg
+legendes:  | Grilling the bacon | Filling the bread with bacon | Grilling the bacon |  | Frying the egg | Bacon laid on the grid over charcoal | Fat dripping on the embers smokes it on the way | Grilled slices laid on mustard bread | The toasted sandwich filled with bacon alone
 ## The essentials
 Over embers, the fat drips and the smoke soaks in; the bacon is ready when it has shrunk a little and its fat is translucent. In a pan: low heat, turn until crisp, then cook the eggs in the fat.
 ## Simple recipe
@@ -25,6 +25,8 @@ Bacon and eggs:
 4. Make the sandwich with the mustard.
 ## Background
 According to the DS game, the recipe comes from volume 72, the 3rd story of the volume, "残されたベーコン" (part one). A friend of Yuko's grandmother disappears after a quarrel.
+- Volume 28: on a grid over charcoal, the dripping fat smokes the slice; take it off when the fat is translucent, without drying it out. On toast generously spread with mustard, bacon is enough, with no lettuce or tomato.
+
 ## Tip
 The secret with charcoal is to have no flames: they burn the food and waste the far-infrared effect. Put out the flames with a fan and grill in the smoke. Crisp [[bacon-nabe|bacon]] is made over low heat, waiting patiently for the fat to come out without burning.
 ## Glossary

@@ -1,0 +1,48 @@
+nom: Le repas de moine : gruau et takuan
+japonais: 禅僧の粗食
+litteral: repas frugal de moine zen
+romaji: zensō no soshoku
+anglais: a Zen monk's frugal meal
+francais: 
+en_clair: gruau de riz, radis mariné et un peu de légumes
+autres_noms: 
+theme: shojin
+liens: shojin, okayu
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 261, 262
+pages: 178, 183
+episode: 
+image: t28-zen-plateau.jpg
+planches: t28-zen-plateau.jpg | Le repas du moine : gruau, takuan et peu de chose : p.178; t28-zen-bols.jpg | Gruau de riz et radis mariné : p.183
+statut: à vérifier
+resume: Au cœur d'un débat : vivre vieux, est-ce manger peu et pauvre ?
+note_interne: quantités reconstituées, non testées
+sources: 
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Gruau de riz (kayu), takuan (radis mariné) et quelques feuilles : l'image du repas des grands moines zen, dont beaucoup ont vécu vieux.
+
+## À savoir
+Le manga conteste l'idée : quelques moines âgés ne prouvent rien sur la moyenne, et un régime aussi pauvre, suivi depuis l'enfance, manquerait de protéines, de calcium et de vitamines.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 100 g de riz
+- 600 ml d'eau
+- 6 tranches de takuan
+- une poignée de fanes ou d'épinards, sel
+
+### Étapes
+1. Rincer le riz puis le mettre avec l'eau dans une marmite épaisse.
+2. Porter à frémissement et cuire à tout petit feu environ 40 minutes sans trop remuer.
+3. Servir avec le takuan et les feuilles blanchies, salées.
+
+## Lexique
+- 粗食 (そしょく) nourriture frugale
+- 素食 (そしょく) nourriture simple, naturelle : même prononciation, autre sens

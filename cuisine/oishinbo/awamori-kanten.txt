@@ -1,0 +1,53 @@
+nom: Gelée d'awamori aux baies de goji
+japonais: 泡盛寒天
+litteral: kanten à l'awamori
+romaji: awamori kanten
+anglais: awamori agar jelly
+francais: 
+en_clair: gelée rose pâle au jus de goji, parfumée à l'eau-de-vie de riz
+autres_noms: 
+theme: regions
+liens: kanten, awamori
+pays: Japon
+saveur: sucré
+familles: fruit, algue
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 257, 258
+pages: 89-93
+episode: 
+image: t28-kanten-bol.jpg
+planches: t28-kanten-bol.jpg | La gelée rose pâle à l'awamori : p.89; t28-kanten-goji.jpg | La jarre d'awamori et les baies de goji : p.93; t28-kanten-cuillere.jpg | Une cuillerée de gelée : p.93
+statut: à vérifier
+resume: Un dessert d'Okinawa à l'awamori.
+note_interne: quantités reconstituées, non testées
+sources: https://delishkitchen.tv/recipes/394016041644065270 ; https://delishkitchen.tv/articles/2361
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un jus de baies de goji sucré est pris au kanten (gélifiant d'algue) ; l'awamori est ajouté juste avant la prise, ce qui garde son parfum.
+
+## Technique
+Faire bouillir le kanten une à deux minutes pour qu'il prenne, ajouter l'alcool hors du feu.
+
+## À savoir
+Dessert alcoolisé : l'alcool n'est pas cuit, ne pas en donner aux enfants, aux femmes enceintes ni à qui ne doit pas boire. Les baies de goji peuvent interférer avec la warfarine (anticoagulant).
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 20 g de baies de goji
+- 400 ml d'eau
+- 3 g de kanten en poudre
+- 50 g de sucre
+- 40 ml d'awamori
+
+### Étapes
+1. Faire tremper les baies dans l'eau puis les mixer et filtrer le jus.
+2. Chauffer le jus, verser le kanten et laisser bouillir deux minutes en remuant.
+3. Dissoudre le sucre, retirer du feu et incorporer l'awamori.
+4. Verser dans des coupes et réfrigérer au moins deux heures.
+
+## Lexique
+- 寒天 (かんてん) agar-agar
+- 枸杞 (くこ) goji

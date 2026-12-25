@@ -1,0 +1,47 @@
+nom: Poivron rouge et feuilles de piment sautés
+japonais: 赤ピーマンとトウガラシの葉の油炒め
+litteral: sauté de poivron et feuilles de piment
+romaji: aka pīman to tōgarashi no ha no itame
+anglais: stir-fried red pepper and chilli leaves
+francais: 
+en_clair: sauté relevé à la sauce de poisson
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 262
+pages: 194
+episode: 
+image: t28-poivron-sautes.jpg
+planches: t28-poivron-sautes.jpg | Poivron rouge et feuilles de piment sautés : p.194
+statut: à vérifier
+resume: Des feuilles qu'on jette d'habitude, avec du poivron rouge.
+note_interne: quantités reconstituées, non testées
+sources: 
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Poivron rouge et jeunes feuilles de piment sont sautés à l'huile et salés au nuoc-mâm. Le manga souligne que ces légumes colorés sont riches en vitamines et minéraux.
+
+## À savoir
+Ne prendre que des feuilles de piment ou de poivron non traitées, et toujours bien cuites ; ne pas les confondre avec les feuilles de tomate ou de pomme de terre. En cas de doute, les remplacer par des feuilles de blette.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 poivrons rouges
+- 50 g de jeunes feuilles de piment (ou de blette)
+- 1 c. à s. d'huile
+- 2 c. à c. de sauce de poisson
+
+### Étapes
+1. Couper les poivrons en lanières et laver les feuilles.
+2. Sauter les poivrons trois minutes à feu vif.
+3. Ajouter les feuilles, cuire encore deux minutes puis assaisonner.
+
+## Lexique
+- 唐辛子 (とうがらし) piment

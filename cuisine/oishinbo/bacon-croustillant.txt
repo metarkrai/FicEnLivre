@@ -1,0 +1,51 @@
+nom: Bacon croustillant à la poêle
+japonais: カリカリベーコン
+litteral: bacon craquant
+romaji: karikari bēkon
+anglais: crispy bacon
+francais: bacon croustillant
+en_clair: tranches cuites longuement dans leur propre gras
+autres_noms: 
+theme: 
+liens: bacon-maison, bacon-charbon-sandwich, bacon-nabe
+pays: Japon
+saveur: salé
+familles: porc
+type: technique
+etiquettes: 
+tome: 28
+chapitre: 254
+pages: 14-18
+episode: 
+image: t28-bacon-assiette.jpg
+planches: t28-bacon-assiette.jpg | Le bacon croustillant : maigre couleur brique, gras qui craque : p.17; t28-bacon-barquette.jpg | Le bacon en tranches, prêt à passer à la poêle : p.16; t28-bacon-friture.jpg | Il finit par frire dans le gras qu'il a rendu : p.17; t28-bacon-oeuf.jpg | Avec un œuf au plat, à tremper dans le jaune coulant : p.18; t28-bacon-brouille.jpg | Posé sur des œufs brouillés : p.18
+statut: à vérifier
+resume: Du bacon qui frit doucement dans le gras qu'il rend.
+note_interne: Pas de temps donné dans le manga ; le repère est visuel.
+sources: 
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On pose les tranches dans une poêle chaude et on laisse le gras fondre. Elles finissent par frire dedans : le maigre devient brun brique, le gras craque sous la dent.
+
+## Technique
+Poser les tranches côte à côte, les retourner de temps en temps, surveiller le feu pour ne pas brûler. C'est prêt quand le gras a rendu presque toute sa graisse.
+
+## À savoir
+Un bacon de bonne qualité, réellement salé et fumé, fait toute la différence. Avec un œuf au plat, on trempe la tranche dans le jaune coulant ; avec des œufs brouillés, on pose ceux-ci dessus.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 6 à 8 tranches fines de poitrine fumée (bacon)
+- 2 œufs (au plat ou brouillés)
+- poivre
+
+### Étapes
+1. Chauffer la poêle à feu moyen puis y ranger les tranches sans les superposer.
+2. Les retourner de temps en temps pendant que le gras fond et s'accumule.
+3. Baisser le feu si les bords noircissent et poursuivre jusqu'à ce qu'elles soient raides.
+4. Servir aussitôt avec les œufs cuits dans une partie du gras.
+
+## Lexique
+- ベーコン (bēkon) bacon
+- 脂身 (あぶらみ) le gras de la viande

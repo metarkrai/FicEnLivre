@@ -7,22 +7,27 @@ francais:
 en_clair: tofu fermenté d’Okinawa
 autres_noms: 
 theme: tofu
-liens: 
+liens: awamori, shinji-okinawa
 pays: Japon
 saveur: salé
 familles: soja
 type: ingrédient
 etiquettes: insolite
 tome: 28, 47, 67
-chapitre: 
+chapitre: 256
 episode: 
-image: 
+image: t28-tofuyo-bol.jpg
 statut: à vérifier
 sources: 
 resume: Tofu fermenté d’Okinawa.
+
+planches: t28-tofuyo-bol.jpg | Un cube de tōfuyō, qu'on entame du bout d'un bâtonnet : p.65; t28-tofuyo-etapes.jpg | Séchage des cubes, koji et jarre d'affinage : p.66; t28-tofuyo-coupe.jpg | La chair orangée sous la surface : p.67
 
 ## L'essentiel
 Cubes séchés puis affinés dans un mélange au koji rouge et à l'awamori. Pâte fondante, puissante.
 
 ## Technique
 Se déguste en très petites bouchées.
+
+## À savoir
+Le tofu est coupé en cubes, séché à l'ombre en le retournant toutes les 2 à 3 heures jusqu'à devenir collant, lavé à l'awamori, puis immergé dans du koji de riz et du koji rouge délayés à l'awamori. Six mois d'affinage sont réputés idéals. Le goût évoque un fromage pétri au saké ; la teinte orangée vient du koji rouge. On n'en prélève que de tout petits morceaux. Pas de recette maison : la fermentation demande une vraie maîtrise, et le koji rouge peut contenir une toxine (citrinine) s'il est mal produit.

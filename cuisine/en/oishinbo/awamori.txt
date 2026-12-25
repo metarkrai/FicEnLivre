@@ -2,7 +2,12 @@ nom: Awamori
 en_clair: Okinawan rice spirit
 resume: Okinawan rice spirit.
 litteral: piled foam (origin debated)
+legendes: The jars where awamori ages
+
 ## The essentials
 Rice (often long-grain, Thai) fermented with black koji then distilled. Aged, it becomes kūsu.
 ## Background
 Distilled from rice fermented with black koji, awamori can be aged in jars for years: it is then called [[kusu|kūsu]].
+
+## Good to know
+Volume 28 serves a forty-year-old kūsu kept in a jar, and puts awamori in a dessert jelly: [[awamori-kanten]].

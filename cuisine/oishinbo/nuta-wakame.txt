@@ -13,12 +13,12 @@ saveur: salé
 familles: algue, légume
 type: plat
 etiquettes: miso, algue, salade
-tome: 27
-chapitre: 245
+tome: 27, 28
+chapitre: 245, 262
 pages: p.16
 episode: 
 image: t27-nuta.jpg
-planches: t27-nuta.jpg | La salade de wakame et de ciboule au miso : p.16
+planches: t27-nuta.jpg | La salade de wakame et de ciboule au miso : p.16; t28-nuta-aoyagi.jpg | Version au coquillage aoyagi : p.193
 statut: à vérifier
 resume: Algue tendre et ciboule ébouillantée, liées par du miso, du vinaigre et un peu de sucre.
 note_interne: Quantités reconstituées, non testées.
@@ -47,6 +47,9 @@ On ébouillante la ciboule en commençant par le blanc, puis on la presse pour c
 3. Plongez les blancs de ciboule 1 minute dans l'eau bouillante, puis les verts 30 secondes.
 4. Égouttez, pressez doucement avec le dos d'un couteau et coupez en tronçons de 4 cm.
 5. Mêlez avec le wakame bien essoré et nappez de sauce juste avant de servir.
+
+## Repères
+- Tome 28 : version au coquillage aoyagi (mactre), avec wakame et ciboule wakegi. Coquillage à acheter très frais et à cuire.
 
 ## Lexique
 - ぬた (ぬた) salade au miso vinaigré

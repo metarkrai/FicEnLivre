@@ -1,0 +1,51 @@
+nom: Mimigā : salade d'oreille de porc
+japonais: ミミガー
+litteral: oreille
+romaji: mimigā
+anglais: Okinawan pig's ear salad
+francais: 
+en_clair: oreille de porc bouillie, en lamelles, avec concombre et noix
+autres_noms: mimiga, oreille de porc
+theme: regions
+liens: ashi-tebichi, shinji-okinawa
+pays: Japon
+saveur: salé
+familles: porc
+type: plat
+etiquettes: insolite
+tome: 28
+chapitre: 262
+pages: 193
+episode: 
+image: t28-mimiga-bol.jpg
+planches: t28-mimiga-bol.jpg | Le mimigā en salade : p.193; t28-mimiga-oreille.jpg | L'oreille de porc avant découpe : p.193
+statut: à vérifier
+resume: Une entrée croquante à l'oreille de porc.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/220212352115541151 ; https://delishkitchen.tv/articles/2675 ; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+L'oreille de porc, bouillie puis détaillée en très fines lamelles, garde un cartilage croquant. On l'accompagne de concombre et d'une sauce aux noix.
+
+## Technique
+Bien nettoyer et griller les poils, cuire jusqu'à ce que la lame entre facilement, refroidir puis trancher le plus fin possible.
+
+## À savoir
+Plus légère que le pied de porc. On la trouve chez le boucher sur commande, ou déjà cuite chez le charcutier.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 oreille de porc nettoyée
+- 1 concombre
+- 40 g de noix (ou de cacahuètes)
+- 1 c. à s. de vinaigre de riz, 1 c. à s. de shoyu, 1 c. à c. de sucre, gingembre râpé
+
+### Étapes
+1. Flamber les poils restants puis gratter et laver l'oreille à fond.
+2. La cuire à petits bouillons environ 60 minutes avec une tranche de gingembre.
+3. La refroidir rapidement au réfrigérateur puis la couper en lamelles très fines.
+4. Saler le concombre en fines rondelles, le presser, puis mêler le tout avec la sauce aux noix pilées.
+
+## Lexique
+- 耳皮 (みみがー) oreille (dialecte d'Okinawa)

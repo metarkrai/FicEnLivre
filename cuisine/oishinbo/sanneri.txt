@@ -1,0 +1,51 @@
+nom: Sanneri : okra, nattō et igname
+japonais: 三ねり
+litteral: les trois mélanges
+romaji: san-neri
+anglais: okra, natto and yam mix
+francais: 
+en_clair: trois aliments gluants battus ensemble
+autres_noms: 
+theme: 
+liens: natto
+pays: Japon
+saveur: salé
+familles: légume, soja
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 262
+pages: 196-197
+episode: 
+image: t28-sanneri-bol.jpg
+planches: t28-sanneri-bol.jpg | Les trois « gluants » mélangés : p.196; t28-sanneri-okra.jpg | Okra, nattō et igname : p.196
+statut: à vérifier
+resume: Un bol gluant qui en dit plus qu'il n'en a l'air.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/487319418653639010 ; https://delishkitchen.tv/recipes/436766639833220176
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Okra (gombo), nattō (soja fermenté) et igname japonaise (yamaimo) sont hachés ou râpés et battus ensemble.
+
+## Technique
+Battre d'abord le nattō seul, puis ajouter le gombo cuit haché et l'igname.
+
+## À savoir
+L'igname japonaise crue (nagaimo) peut irriter la peau des mains. Ne pas remplacer par une igname d'une autre espèce, qui peut être toxique crue. Le nattō est très riche en vitamine K : prudence sous anticoagulant.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 6 gombos
+- 1 barquette de nattō (40 g)
+- 80 g de nagaimo
+- shoyu
+
+### Étapes
+1. Frotter les gombos de sel, les blanchir une minute puis les hacher.
+2. Râper le nagaimo et battre le nattō avec la sauce.
+3. Mélanger les trois et servir sur du riz chaud.
+
+## Lexique
+- ねばねば (nebaneba) gluant, filant
+- 山芋 (やまいも) igname du Japon

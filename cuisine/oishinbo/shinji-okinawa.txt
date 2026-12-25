@@ -1,0 +1,42 @@
+nom: Shinji ryōri : manger pour sa santé à Okinawa
+japonais: シンジ料理
+litteral: cuisine qui fortifie (décoction)
+romaji: shinji ryōri
+anglais: Okinawan health food
+francais: 
+en_clair: porc entier, kombu, herbes amères et patate douce
+autres_noms: nuchi gusui, cuisine d'Okinawa, longévité
+theme: regions
+liens: goya-champuru, ashi-tebichi, mimiga, soki-soba, ika-sumi-jiru, tofuyo
+pays: Japon
+saveur: salé
+familles: 
+type: thème
+etiquettes: longévité
+tome: 28
+chapitre: 257, 259, 262
+pages: 84-87, 115-118, 191
+episode: 
+image: t28-nakami-soupe.jpg
+planches: t28-nakami-soupe.jpg | Soupe d'abats de bœuf aux herbes : p.86; t28-okinawa-herbes.jpg | Herbes et racines : fenouil, réglisse, curcuma, armoise, nigana : p.87; t28-okinawa-porc.jpg | Le porc, pilier de la table : p.115; t28-okinawa-patates.jpg | La patate douce, longtemps l'aliment de base : p.115; t28-okinawa-fetes.jpg | Les plats de porc des jours de fête : p.116; t28-menu-plateau.jpg | Le plateau des douze plats du quotidien : p.191
+statut: à vérifier
+resume: La table quotidienne d'Okinawa, présentée comme un secret de longévité.
+note_interne: 
+sources: 
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+À Okinawa, on appelle shinji des plats ordinaires censés soigner et fortifier. Le porc y est mangé en entier, avec beaucoup de kombu, du tofu ferme, des herbes amères et autrefois surtout de la patate douce.
+
+## Technique
+Le porc cuit longuement et dégraissé ; les herbes (fenouil, réglisse, curcuma, armoise fūchiba, nigana) parfument les soupes, comme celle aux abats de bœuf.
+
+## À savoir
+La patate douce faisait l'essentiel de l'alimentation ordinaire au début du XXe siècle. Les vertus de santé annoncées reflètent les idées de l'époque : la longévité dépend aussi de bien d'autres facteurs.
+
+## Repères
+Plats à découvrir : [[goya-champuru]], [[ashi-tebichi]], [[mimiga]], [[soki-soba]], [[ika-sumi-jiru]], [[nigana-thon]], [[kiriboshi-kombu]], [[awamori-kanten]], [[tofuyo]], [[irabu-jiru]].
+
+## Lexique
+- フーチバー (fūchibā) armoise d'Okinawa
+- 中身 (なかみ) abats

@@ -1,0 +1,47 @@
+nom: Pousses de pois sautées
+japonais: 豆苗の炒め物
+litteral: sauté de pousses de pois
+romaji: tōmyō no itamemono
+anglais: stir-fried pea shoots
+francais: 
+en_clair: jeunes pousses de petits pois saisies à l'huile d'arachide
+autres_noms: dou miao
+theme: chine
+liens: ninniku-me-itame
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 261
+pages: 174
+episode: 
+image: t28-toumyou-plats.jpg
+planches: t28-toumyou-plats.jpg | Les pousses de pois sautées : p.174; t28-toumyou-feuilles.jpg | Seulement les jeunes pousses tendres : p.174
+statut: à vérifier
+resume: Les seules feuilles tendres, saisies très vite.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/156579976580170220
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le tōmyō, ce sont les pousses et vrilles de pois. On ne garde que les pointes tendres, sautées vivement à l'huile d'arachide, avec au service un filet de sauce de petites crevettes salées.
+
+## Technique
+Feu très vif, moins de deux minutes : les feuilles doivent rester vertes.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 250 g de pousses de pois
+- 1 gousse d'ail
+- 1 c. à s. d'huile d'arachide
+- 1 c. à c. de saumure ou de pâte de crevettes, ou sel
+
+### Étapes
+1. Laver les pousses, ôter les tiges dures et bien les sécher.
+2. Chauffer fortement le wok avec l'huile et l'ail écrasé.
+3. Jeter les pousses, remuer une à deux minutes puis assaisonner.
+
+## Lexique
+- 豆苗 (とうみょう) pousses de pois

@@ -1,0 +1,47 @@
+nom: Potiron à l'ail et au beurre
+japonais: カボチャとニンニクのバター焼き
+litteral: kabocha poêlé au beurre
+romaji: kabocha no batā-yaki
+anglais: butter-fried pumpkin with garlic
+francais: 
+en_clair: fines tranches de potiron et d'ail dorées au beurre
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 262
+pages: 194
+episode: 
+image: t28-kabocha-beurre.jpg
+planches: t28-kabocha-beurre.jpg | Potiron et ail poêlés au beurre : p.194
+statut: à vérifier
+resume: Un légume jaune-vert doré au beurre.
+note_interne: quantités reconstituées, non testées
+sources: https://delishkitchen.tv/recipes/296470380783075834
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des tranches minces de potiron (kabocha, ou potimarron) et d'ail cuisent au beurre.
+
+## Technique
+Trancher sur 5 mm et cuire à feu doux pour que le cœur soit tendre sans brûler l'ail.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 200 g de potimarron
+- 2 gousses d'ail
+- 15 g de beurre
+- sel
+
+### Étapes
+1. Épépiner la courge et la couper en tranches de 5 mm.
+2. Les dorer au beurre à feu doux, environ quatre minutes par face.
+3. Ajouter l'ail en lamelles en fin de cuisson puis saler.
+
+## Lexique
+- カボチャ (kabocha) courge japonaise

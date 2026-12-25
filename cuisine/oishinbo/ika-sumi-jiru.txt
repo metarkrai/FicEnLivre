@@ -1,0 +1,54 @@
+nom: Ika sumi-jiru : soupe à l'encre de seiche
+japonais: イカのスミ汁
+litteral: soupe à l'encre de calmar
+romaji: ika no sumi-jiru
+anglais: squid ink soup
+francais: soupe à l'encre de seiche
+en_clair: soupe noire d'Okinawa : calmar, gras de porc et herbe amère
+autres_noms: soupe à l'encre de calmar
+theme: regions
+liens: shinji-okinawa, nigana-thon
+pays: Japon
+saveur: salé
+familles: poisson, porc
+type: plat
+etiquettes: insolite
+tome: 28
+chapitre: 259, 262
+pages: 123-124, 195
+episode: 
+image: t28-sumi-bol.jpg
+planches: t28-sumi-bol.jpg | La soupe à l'encre : p.123; t28-sumi-duel.jpg | La version servie au duel : p.195
+statut: à vérifier
+resume: Une soupe noire, dense, d'Okinawa.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/359837098179560466 ; https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/3957/index.html
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Du calmar, du gras de porc et de la nigana (herbe amère) mijotent ; l'encre est ajoutée à la toute fin.
+
+## Technique
+Cuire longuement jusqu'à ce que le calmar redevienne tendre, assaisonner, puis seulement verser l'encre.
+
+## À savoir
+La nigana se remplace par de la roquette, de la trévise ou des feuilles de pissenlit. L'encre se vend en sachets chez le poissonnier ; elle teinte dents et langue.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 500 g de calmar (ou seiche) nettoyé
+- 150 g de poitrine de porc
+- 1 grosse poignée de roquette ou de trévise
+- 1 litre de dashi
+- 16 g d'encre de seiche
+- sel ou un peu de miso
+
+### Étapes
+1. Couper le calmar en anneaux et le porc en petites bandes.
+2. Faire mijoter le porc dans le dashi 20 minutes puis ajouter le calmar.
+3. Cuire à tout petit feu environ 30 minutes, jusqu'à ce que le calmar soit tendre.
+4. Saler, ajouter les feuilles amères puis délayer l'encre et servir aussitôt.
+
+## Lexique
+- 墨 (すみ) encre
+- 汁 (しる) soupe

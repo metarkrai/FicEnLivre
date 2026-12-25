@@ -1,0 +1,53 @@
+nom: Soupe médicinale à la poule soie
+japonais: 烏骨鶏のスープ
+litteral: soupe de poule à os noirs
+romaji: ukokkei sūpu
+anglais: silkie chicken medicinal soup
+francais: bouillon de poule soie
+en_clair: poule soie, ginseng et coquilles Saint-Jacques cuits à la vapeur
+autres_noms: poule soie, yakuzen
+theme: chine
+liens: suppon-nabe
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: longévité
+tome: 28
+chapitre: 261
+pages: 168-169
+episode: 
+image: t28-ukokkei-ingredients.jpg
+planches: t28-ukokkei-ingredients.jpg | Poule soie, ginseng, pétoncles, vessie natatoire et goji : p.169; t28-ukokkei-bol.jpg | Le bouillon servi dans son bol : p.168
+statut: à vérifier
+resume: Le bouillon fortifiant qui ouvre le menu de Yūzan.
+note_interne: quantités reconstituées, non testées ; vessie natatoire omise
+sources: https://cookidoo.ch/recipes/recipe/en/r791500 ; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La poule soie (ukokkei), au plumage blanc et à la peau noire, est cuite à la vapeur plus de 4 heures avec des pétoncles séchés, une vessie natatoire de poisson, des baies de goji et du ginseng.
+
+## Technique
+Tout va dans un pot couvert posé dans un cuit-vapeur : le bouillon reste limpide et concentré.
+
+## À savoir
+Le ginseng interagit avec certains médicaments : prudence sous anticoagulant ou antidiabétique, et pendant la grossesse. La poule soie se trouve en épicerie chinoise, souvent surgelée.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 500 g de poule soie en morceaux (ou de poulet fermier)
+- 4 pétoncles séchés
+- 1 racine de ginseng
+- 1 c. à s. de baies de goji
+- 1 litre d'eau, sel
+
+### Étapes
+1. Tremper les pétoncles dans un peu d'eau pendant une nuit au réfrigérateur.
+2. Blanchir la volaille deux minutes puis la rincer.
+3. Mettre tous les ingrédients et les eaux dans un pot résistant à la chaleur, couvert.
+4. Cuire à la vapeur douce pendant 4 heures en surveillant le niveau d'eau, puis saler.
+
+## Lexique
+- 薬膳 (やくぜん) cuisine médicinale
+- 烏骨鶏 (うこっけい) poule soie

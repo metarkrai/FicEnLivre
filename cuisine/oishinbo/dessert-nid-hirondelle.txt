@@ -13,16 +13,16 @@ saveur: sucré
 familles: dessert
 type: plat
 etiquettes: dessert, lait de coco, produit séché
-tome: 11
-chapitre: 96, 97
+tome: 11, 28
+chapitre: 96, 97, 261
 episode: 45, 46
 image: t11-dessert-nid-hirondelle-g2.jpg
-planches: t11-dessert-nid-hirondelle-g2.jpg | Nid d'hirondelle au lait de coco ; t11-dessert-nid-hirondelle-g3.jpg | Xuehama : ventre de grenouille séché ; t11-dessert-nid-hirondelle-g4.jpg | Une bouchée à la cuillère
+planches: t11-dessert-nid-hirondelle-g2.jpg | Nid d'hirondelle au lait de coco ; t11-dessert-nid-hirondelle-g3.jpg | Xuehama : ventre de grenouille séché ; t11-dessert-nid-hirondelle-g4.jpg | Une bouchée à la cuillère; t28-nid-bol.jpg | Le nid d'hirondelle au sucre candi, servi froid : p.176; t28-nid-brut.jpg | Le nid brut et les algues : p.176
 statut: à vérifier
 resume: Dessert sucré de Hong Kong : produit gélatineux séché, réhydraté, servi tiède dans un lait de coco sucré, léger sans être gras.
 note_interne: Chapitre : nid d'hirondelle fait de salive d'oiseaux marins mêlée d'algues, xuehama = tissu gras de grenouille des neiges séché, réhydraté. Sert à l'argument « desserts chinois = aliments nourrissants et peu gras ». Aucun dosage ni temps lu. Provenance sérieuse du nid (rareté, importation) non traitée.
 sources: 
-verification: 
+verification:
 
 ## L'essentiel
 Deux produits séchés rares, vendus réhydratés ou à réhydrater, donnent des desserts à la texture lisse, presque sans goût, qui prennent celui de ce qui les accompagne : lait de coco et sucre.
@@ -47,6 +47,9 @@ Les deux produits se trempent dans de l'eau froide, puis se rincent. Selon le ch
 
 ## Repères
 Un personnage reproche d'abord aux desserts chinois d'être trop simples ; un autre répond que le dessert chinois cherche aussi à faire du bien au corps.
+
+## Repères
+- Tome 28 : le nid est mis en bol avec du sucre candi, cuit à la vapeur puis servi froid. Ce nid, bâti par des salanganes avec des algues selon le manga, est très coûteux.
 
 ## Lexique
 - 燕の巣 (つばめのす) nid d'hirondelle

@@ -3,7 +3,7 @@ en_clair: seaweed and scallion salad dressed with vinegared miso
 resume: Tender seaweed and blanched scallion bound with miso, vinegar and a little sugar.
 litteral: wakame and wakegi nuta
 autres_noms: 
-legendes: Wakame and scallion salad with miso
+legendes: Wakame and scallion salad with miso | Version with aoyagi clam
 
 ## The essentials
 Nuta is a warm or cold salad bound with a vinegared miso sauce. Here: young wakame and wakegi, a thin, mild scallion.
@@ -27,6 +27,9 @@ Blanch the scallion starting with the white part, then press it to remove its mu
 3. Plunge the scallion whites into boiling water for 1 minute, then the greens for 30 seconds.
 4. Drain, press gently with the back of a knife and cut into 4 cm lengths.
 5. Mix with the well-squeezed wakame and dress just before serving.
+
+## Background
+- Volume 28: a version with aoyagi clam (a surf clam), with wakame and wakegi scallion. Buy the shellfish very fresh and cook it.
 
 ## Glossary
 - ぬた salad with vinegared miso

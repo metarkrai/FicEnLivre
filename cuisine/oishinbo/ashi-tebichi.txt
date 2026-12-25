@@ -1,0 +1,59 @@
+nom: Ashi-tebichi : pied de porc d'Okinawa
+japonais: 足テビチ
+litteral: pied (de porc) mijoté
+romaji: ashi tebichi
+anglais: Okinawan braised pig's trotters
+francais: 
+en_clair: pieds de porc mijotés des heures avec kombu et daikon
+autres_noms: tebichi, rafute de pieds
+theme: regions
+liens: shinji-okinawa, soki-soba, mimiga, awamori
+pays: Japon
+saveur: salé
+familles: porc
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 257, 262
+pages: 85, 192-193
+episode: 
+image: t28-tebichi-bol.jpg
+planches: t28-tebichi-bol.jpg | Le pied de porc mijoté avec daikon et kombu : p.85; t28-tebichi-marmite.jpg | La longue cuisson en marmite : p.85; t28-tebichi-duel.jpg | Le pied de porc du duel : p.192
+statut: à vérifier
+resume: Pieds de porc fondants, au sucre noir et à l'awamori.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/375009570247934246 ; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Les pieds de porc sont d'abord bouillis, puis mijotés longuement avec sucre noir, awamori, shoyu et bouillon, jusqu'à ce que la peau et les tendons deviennent gélatineux.
+
+## Technique
+Environ 2 heures de première cuisson, changement de marmite, puis environ 4 heures avec l'assaisonnement ; le kombu et le daikon entrent en cours de route. La graisse s'en va dans les eaux de cuisson. Des lamelles d'ail parfument au service.
+
+## À savoir
+Demander au boucher des pieds flambés et coupés. Malgré l'aspect, le plat bien dégraissé n'est pas lourd. Le porc doit être cuit à cœur.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1,2 kg de pieds de porc coupés
+- 20 cm de kombu et 400 g de daikon
+- 150 ml d'awamori (ou de saké)
+- 40 g de sucre noir
+- 4 c. à s. de shoyu
+- 1 litre de dashi
+- 2 gousses d'ail
+
+### Étapes
+1. Blanchir les pieds cinq minutes, jeter l'eau et les rincer soigneusement.
+2. Les couvrir d'eau propre et les faire bouillir doucement pendant 2 heures en écumant.
+3. Les transférer avec le dashi, l'awamori, le sucre et le shoyu, puis mijoter 3 à 4 heures.
+4. Ajouter le kombu trempé et le daikon en gros tronçons à mi-cuisson.
+5. Dégraisser le dessus et servir avec des lamelles d'ail.
+
+## Recette détaillée
+Une cocotte-minute raccourcit beaucoup le temps : suivre la notice. Refroidi une nuit, le plat se dégraisse facilement.
+
+## Lexique
+- テビチ (tebichi) pied de porc (dialecte d'Okinawa)
+- 黒砂糖 (くろざとう) sucre noir de canne

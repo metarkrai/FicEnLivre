@@ -1,0 +1,43 @@
+nom: Fèves de soja vertes au dashi
+japonais: ひたし豆
+litteral: grains trempés
+romaji: hitashi-mame
+anglais: edamame in dashi
+francais: 
+en_clair: edamame écossés, baignés dans un bouillon léger
+autres_noms: ohitashi d'edamame
+theme: dashi
+liens: kuro-edamame
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: 
+tome: 28
+chapitre: 262
+pages: 195
+episode: 
+image: t28-edamame-dashi.jpg
+planches: t28-edamame-dashi.jpg | Les fèves de soja vertes dans le dashi : p.195
+statut: à vérifier
+resume: La même graine que le soja, tendre pour les dents fragiles.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/296508703249531197
+verification: 2026-12-25, tome 28 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des edamame cuits puis écossés trempent dans du dashi légèrement salé. Tendres, ils apportent les qualités du soja à ceux qui mâchent mal.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 300 g d'edamame en cosses (frais ou surgelés)
+- 200 ml de dashi
+- 1 c. à c. de shoyu clair, 1 pincée de sel
+
+### Étapes
+1. Cuire les edamame dans l'eau salée puis les rafraîchir et les écosser.
+2. Mélanger le dashi, le shoyu et le sel.
+3. Y plonger les grains et garder au réfrigérateur au moins une heure, à manger dans la journée.
+
+## Lexique
+- 枝豆 (えだまめ) soja vert

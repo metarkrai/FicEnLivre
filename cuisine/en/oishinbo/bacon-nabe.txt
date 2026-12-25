@@ -1,7 +1,7 @@
 nom: Bacon hot pot
 en_clair: quick stew of bacon, potatoes and Chinese cabbage
 resume: Beef broth with potatoes, bacon and Chinese cabbage, black pepper at the table.
-legendes:  | Cooking the potatoes in the soup | Adding the ingredients and simmering
+legendes:  | Cooking the potatoes in the soup | Adding the ingredients and simmering | Potatoes and onions cook first in the stock | Chinese cabbage added last | Served in a bowl with freshly ground black pepper | Potatoes soaked in the juices
 ## The essentials
 Thinly sliced bacon added late: when its fat turns translucent, the cabbage goes in. Freshly ground black pepper at the table.
 ## Simple recipe
@@ -20,6 +20,8 @@ Thinly sliced bacon added late: when its fat turns translucent, the cabbage goes
 3. Serve with black pepper.
 ## Background
 According to the DS game, the recipe comes from volume 57, the 6th story of the volume, "残されたベーコン" (part two). Two elderly friends disappear; the food left in the kitchen leads to them.
+- In volume 28, the pot comes from a friend, Kimura Tomoko: chicken carcass and lean beef stock; potatoes and onions first, bacon once they are cooked, Chinese cabbage when the fat turns translucent, black pepper in the bowl. The potatoes soak up the juices. It takes good bacon.
+
 ## Tip
 Cut the bacon a little thick: a source of umami and bite. Cut the potatoes and onions large too for a generous stew.
 ## Glossary
