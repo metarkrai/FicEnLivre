@@ -2,7 +2,7 @@ nom: Onigiri
 en_clair: hand-shaped rice, plain or filled
 resume: Hand-shaped rice, plain or filled.
 litteral: pressed in the hand
-legendes:  | Shaping the onigiri and frying it | Pouring the dashi and serving | Onigiri on a bamboo leaf | Umeboshi onigiri on a bamboo leaf | Giant onigiri | Shaping the ball with hot rice | Umeboshi in the middle | Onigiri and chilled sake
+legendes:  | Shaping the onigiri and frying it | Pouring the dashi and serving | Onigiri on a bamboo leaf | Umeboshi onigiri on a bamboo leaf | Giant onigiri | Shaping the ball with hot rice | Umeboshi in the middle | Onigiri and chilled sake | Three onigiri on a bamboo leaf
 ## The essentials
 With salt, umeboshi, grilled with shoyu or miso.
 
@@ -35,5 +35,8 @@ The game offers among others: onigiri filled with kombu tsukudani and wrapped in
 The recipe comes from volume 26, story “猿蟹合戦” (the monkey and the crab). A furious collector is invited to be calmed by a meal, after an affair involving a monkey statue.
 ## Tip
 A [[dashi|dashi]] rich in bonito gives body. The fried grains of rice, soaked in stock, have a curious texture: crush them before eating.
+## Volume 36
+It is all about the rice: a Californian-rice onigiri serves as an argument in the negotiation, and the volume closes on onigiri of carefully grown Japanese rice, wrapped in a bamboo leaf.
+
 ## Glossary
 - お握り (おにぎり) rice ball

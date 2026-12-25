@@ -7,14 +7,14 @@ francais: vinaigre de riz
 en_clair: vinaigre doux de riz
 autres_noms: 
 theme: riz
-liens: nigirizushi, dressings-salade
+liens: nigirizushi, dressings-salade, akagai-sunomono
 pays: Japon
 saveur: 
 familles: fermentation
 type: fabrication
 etiquettes: 
-tome: 66, 34
-chapitre: 314
+tome: 66, 34, 36
+chapitre: 314, 333
 episode: 
 image: t34-vinaigres-bouteilles.jpg
 statut: à vérifier
@@ -22,7 +22,7 @@ sources:
 resume: Vinaigre doux de riz.
 conservation: se garde longtemps
 
-planches: t34-vinaigres-bouteilles.jpg | Vinaigre de riz complet, de riz, de cidre et de vin : p.150; t34-su-cuve.jpg | La fermentation du riz en cuve : p.152; t34-su-bassin.jpg | La fermentation acétique dans le bac : p.153; t34-su-bouteilles.jpg | Deux vinaigres de riz à comparer : p.153
+planches: t34-vinaigres-bouteilles.jpg | Vinaigre de riz complet, de riz, de cidre et de vin : p.150; t34-su-cuve.jpg | La fermentation du riz en cuve : p.152; t34-su-bassin.jpg | La fermentation acétique dans le bac : p.153; t34-su-bouteilles.jpg | Deux vinaigres de riz à comparer : p.153; t36-komezu-bouteille.jpg | Le vinaigre de riz : p.167
 
 ## L'essentiel
 Alcool de riz transformé en acide acétique. Le vinaigre noir (kurozu) vieillit plus longtemps.
@@ -36,3 +36,5 @@ Au Japon, un « vinaigre de riz » (komezu) doit contenir au moins 40 g de riz p
 ## Précisions du jeu DS
 Avis du jeu : le vinaigre vient du riz fermenté en alcool puis en acide acétique. Beaucoup de saké et de vinaigre vendus sont allongés d'alcool de brasserie, avec des nutriments artificiels.
 
+## Avec les produits de la mer (tome 36)
+Pour les coquillages et les algues, le manga préfère le vinaigre de riz aux vinaigres de vin ou de cidre, qui accentuent selon lui l'odeur marine.

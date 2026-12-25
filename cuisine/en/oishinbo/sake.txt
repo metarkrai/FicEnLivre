@@ -1,7 +1,7 @@
 nom: Sake
 en_clair: fermented rice drink
 resume: Fermented rice drink.
-legendes: Three waters to recognise for a sake: p.65: p.65
+legendes: Three waters to recognise for a sake: p.65: p.65 | The saké vat
 ## The essentials
 Polished rice, water, [[koji|koji]], yeasts. Junmai: no added alcohol. Ginjo and daiginjo: more polished rice, fine aromas.
 ## Technique
@@ -12,3 +12,6 @@ Alcohol: consume in moderation.
 Junmai contains only rice, koji and water. A mild, fresh fragrance, a firm but not heavy taste, it pairs with many dishes: it lacks the organic salts that accentuate the smell of fish, and its residual sugars add taste (the game's opinion).
 ## Water and the master brewer (volume 19)
 The toji, master brewer, directs everything: polishing, washing the rice, koji, fermentation. In the story, one of them refuses to work for a boss who drinks without flinching a tea steeped in plastic and tank water smelling of mould: water is the first raw material of sake. The boss proves himself by recognising, among three bowls, the water used for brewing.
+
+## Volume 36
+Yūzan's meal opens with a junmai saké, made from rice alone. It goes with the funazushi and is drunk from Bizen cups.

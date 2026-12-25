@@ -1,0 +1,39 @@
+nom: Nameko
+japonais: なめこ
+litteral: champignon visqueux
+romaji: nameko
+anglais: nameko mushroom
+francais: nameko
+en_clair: petit champignon brun à la peau glissante
+autres_noms: 
+theme: 
+liens: hiratake, champignons, soupe-miso
+pays: Japon
+saveur: salé
+familles: champignon
+type: ingrédient
+etiquettes: insolite
+tome: 36
+chapitre: 326
+pages: 3-24
+episode: 
+image: t36-bol-champignons.jpg
+planches: t36-bol-champignons.jpg | Champignons en bouillon : p.10; t36-nameko-gros.jpg | Un gros nameko sauvage : p.12; t36-nameko-souche.jpg | Nameko sur une souche : p.17; t36-nameko-chapeau.jpg | Le chapeau ouvert : p.18
+statut: à vérifier
+resume: En sachet, le nameko est un bouton fermé ; dans la forêt, il devient large, ouvert et bien plus parfumé.
+note_interne: 
+sources: https://www.rinya.maff.go.jp/j/tokuyou/kinoko/ , https://www.pref.fukushima.lg.jp/uploaded/attachment/567127.pdf
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Champignon couvert d'un gel naturel, classique de la soupe miso. Ceux du commerce sont cultivés et cueillis encore fermés. Le manga fait goûter à la montagne des nameko sauvages, au chapeau large et plat.
+
+## Technique
+On le rince à peine, pour garder le gel, et on l'ajoute en fin de cuisson dans un bouillon ou une marmite : il épaissit légèrement le liquide.
+
+## À savoir
+C'est un champignon du bois mort, comme le shiitake et le pleurote : il se cultive donc facilement, sur bûches ou sur sciure. Un champignon se mange bien cuit. Ne pas cueillir sans l'avoir fait identifier.
+
+## Lexique
+- 滑子 (なめこ) nameko
+- 朽ち木 (くちき) bois mort

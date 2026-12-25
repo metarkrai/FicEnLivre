@@ -1,0 +1,40 @@
+nom: Hiratake et shimeji : deux champignons à ne pas confondre
+japonais: ヒラタケ
+litteral: champignon plat
+romaji: hiratake
+anglais: oyster mushroom
+francais: pleurote en huître
+en_clair: un pleurote vendu jeune sous le nom de shimeji
+autres_noms: 
+theme: 
+liens: nameko, shimeji-saute, matsutake, champignons
+pays: Japon
+saveur: salé
+familles: champignon
+type: ingrédient
+etiquettes: 
+tome: 36
+chapitre: 326
+pages: 3-24
+episode: 
+image: t36-shimeji-baguettes.jpg
+planches: t36-shimeji-baguettes.jpg | Ce qu'on vend sous le nom de shimeji : p.11; t36-shimeji-sauvage.jpg | Le shimeji sauvage : p.19; t36-hiratake-bois.jpg | Le hiratake sur son bois : p.19; t36-hiratake-bouteille.jpg | La culture en bouteille : p.20; t36-champignons-nabe.jpg | La marmite de champignons sur le feu : p.21
+statut: à vérifier
+resume: Au moment du manga, le « shimeji » des étals était souvent un jeune pleurote cultivé en bouteille.
+note_interne: 
+sources: https://www.pref.ibaraki.jp/nourinsuisan/ringyose/seikkinoko/koza/kinoko2.html , https://www.hro.or.jp/upload/9961/26153040001.pdf , https://www.rinya.maff.go.jp/j/tokuyou/kinoko/
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le pleurote pousse sur le bois, en chapeaux plats qui se chevauchent. Cultivé serré en bouteille et cueilli tout petit, il prend la forme d'un bouquet qu'on a longtemps vendu comme « shimeji ».
+
+## Technique
+Le vrai shimeji sort du sol, près de chênes et de pins : il vit avec les racines, comme le matsutake, et se cultive mal. D'où le dicton « pour le parfum le matsutake, pour le goût le shimeji ».
+
+## À savoir
+Depuis 1991, une consigne japonaise demande de vendre les champignons sous leur vrai nom. Le « shimeji » courant aujourd'hui est surtout le buna-shimeji, une autre espèce cultivée. Voir [[shimeji-saute|les shimeji sautés]].
+
+## Lexique
+- 平茸 (ひらたけ) pleurote
+- 占地 (しめじ) shimeji
+- 香りマツタケ、味シメジ : parfum au matsutake, goût au shimeji

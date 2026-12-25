@@ -1,0 +1,16 @@
+nom: Post-harvest treatments
+en_clair: chemicals applied to grain or fruit after harvest
+resume: Treating grain after harvest, for transport, leaves more residue than treating in the field.
+litteral: post-harvest pesticide
+autres_noms: 
+legendes: Grain travels by cargo ship
+
+## The essentials
+The manga warns about chemicals applied after harvest against mould and insects during the sea voyage. It also attacks spraying on Japanese paddies.
+
+## Good to know
+Since 2006 Japan has used a “positive list”: food with residues above the set limit may not be sold or imported, and a very low default limit (0.01 ppm) applies where none is set. The story's claims, including a link with monkeys born deformed, reflect the concern of 1991 and are not presented here as established.
+
+## Glossary
+- 農薬 (nōyaku) pesticide
+- 残留 (zanryū) residue

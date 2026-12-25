@@ -1,0 +1,54 @@
+nom: Wakame et arche rouge au vinaigre
+japonais: 赤貝とわかめの酢の物
+litteral: plat vinaigré d'arche et d'algue
+romaji: akagai to wakame no sunomono
+anglais: ark shell and wakame in vinegar dressing
+francais: salade vinaigrée d'arche et de wakame
+en_clair: coquillage et algue relevés au vinaigre de riz
+autres_noms: 
+theme: 
+liens: su, akagai-kiwi, bizen-yaki
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: 
+tome: 36
+chapitre: 333
+pages: 157-179
+episode: 
+image: t36-sunomono-bol.jpg
+planches: t36-sunomono-bol.jpg | Wakame et arche au vinaigre : p.162; t36-akagai-chair.jpg | L'arche et le wakame : p.167
+statut: à vérifier
+resume: Avec les produits de la mer, le manga ne veut que du vinaigre de riz.
+note_interne: Proportions 2:1:3 (sucre, soja, vinaigre). Quantités reconstituées, recette non testée.
+sources: https://macaro-ni.jp/128488 , https://delishkitchen.tv/recipes/164728194958623123
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Un hors-d'œuvre frais : arche rouge et wakame, assaisonnés au vinaigre de riz, servis dans un bol de Bizen qui imite une baie de sanshō éclatée.
+
+## Technique
+Assaisonner au dernier moment pour que le coquillage reste ferme. Les vinaigres de vin ou de cidre font ressortir, selon le manga, une odeur marine désagréable.
+
+## À savoir
+Coquillage cru : ne prendre que de la chair vendue pour être mangée crue, très fraîche et gardée au froid. À éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 arches ouvertes et nettoyées, pour sashimi (ou noix de Saint-Jacques)
+- 10 g de wakame séché
+- 1 cuillère à soupe et demie de vinaigre de riz
+- 1 cuillère à soupe de sucre
+- 1/2 cuillère à soupe de sauce soja
+
+### Étapes
+1. Réhydrater le wakame à l'eau froide, l'égoutter et le presser dans la main.
+2. Mélanger le vinaigre, le sucre et la sauce soja jusqu'à ce que le sucre soit dissous.
+3. Trancher finement le coquillage, l'arroser d'un trait de l'assaisonnement et l'égoutter aussitôt.
+4. Dresser avec le wakame, verser le reste juste avant de servir.
+
+## Lexique
+- 赤貝 (あかがい) arche rouge
+- 酢の物 (すのもの) plat au vinaigre
+- 三杯酢 (さんばいず) sauce vinaigre, soja et sucre

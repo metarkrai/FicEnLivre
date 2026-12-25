@@ -2,7 +2,7 @@ nom: Funazushi
 en_clair: crucian carp salted then fermented in rice, with a cheese-like aroma
 resume: Crucian carp from Lake Biwa salted for months, then fermented in rice.
 litteral: crucian carp sushi
-legendes: Stuffing the fish with rice | Washing the salted fish | Layers of rice and fish in the barrel
+legendes: Stuffing the fish with rice | Washing the salted fish | Layers of rice and fish in the barrel | The funazushi served | Crucian carp in the rice
 ## The essentials
 Funazushi is a crucian carp (nigorobuna) from Lake Biwa, caught in spring, full of roe, salted a few months then fermented several months or more in rice under a weight. The result is a sour fish, fragrant like a cheese, whose bones have turned soft.
 ## Technique
@@ -27,6 +27,9 @@ Official sources (Shiga prefecture) recommend starting from salted fish sold by 
 Lactic fermentation softens the bones: the fish is eaten with its rice, which is left on the plate or used in ochazuke with hot tea. This recipe is a transposition of the method published by the prefecture; follow it only after reading the full official source.
 ## Background
 A traditional product of the Lake Biwa region (Shiga), considered the ancestor of sushi (see [[narezushi|narezushi]]), made for centuries for festivals.
+## Volume 36
+Yūzan serves it as an opener, with a pure-rice saké, on a Bizen dish shaped like a thread spool. The carp are salted first, then packed back into rice, whose fermentation preserves them and gives a taste close to cheese.
+
 ## Glossary
 - 鮒 (ふな) crucian carp
 - 飯漬け (いいづけ) packing in rice

@@ -1,7 +1,7 @@
 nom: Rice vinegar
 en_clair: mild rice vinegar
 resume: Mild rice vinegar.
-legendes: Brown rice, rice, cider and wine vinegar | Rice fermenting in the vat | Acetic fermentation in the trough | Two rice vinegars to compare
+legendes: Brown rice, rice, cider and wine vinegar | Rice fermenting in the vat | Acetic fermentation in the trough | Two rice vinegars to compare | Rice vinegar
 
 ## The essentials
 Rice alcohol turned into acetic acid. Black vinegar (kurozu) ages longer.
@@ -12,3 +12,6 @@ In Japan, a “rice vinegar” (komezu) must contain at least 40 g of rice per l
 
 ## Details from the DS game
 The game's opinion: vinegar comes from rice fermented into alcohol then acetic acid. Much sake and vinegar sold is stretched with brewer's alcohol, with artificial nutrients.
+
+## With seafood (volume 36)
+For shellfish and seaweed, the manga prefers rice vinegar to wine or cider vinegar, which it says stress the sea smell.

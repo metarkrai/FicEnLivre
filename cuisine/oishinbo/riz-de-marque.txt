@@ -1,0 +1,40 @@
+nom: Riz japonais de marque et riz de Californie
+japonais: 銘柄米
+litteral: riz de variété réputée
+romaji: meigara-mai
+anglais: named Japanese rice varieties and Californian rice
+francais: riz de cru
+en_clair: des variétés japonaises réputées face au riz importé
+autres_noms: 
+theme: riz
+liens: riz, riz-nature, onigiri, pesticides-apres-recolte
+pays: Japon
+saveur: autres
+familles: céréale
+type: ingrédient
+etiquettes: 
+tome: 36
+chapitre: 330, 331, 332, 333, 334
+pages: 91-202
+episode: 
+image: t36-onigiri-californie.jpg
+planches: t36-onigiri-californie.jpg | Des onigiri au riz de Californie : p.137; t36-riz-cuit.jpg | Le bol de riz : p.138; t36-riziere.jpg | Le travail à la rizière : p.197
+statut: à vérifier
+resume: Koshihikari, Akitakomachi, Sasanishiki, Hitomebore : au Japon, on choisit son riz comme un cru.
+note_interne: 
+sources: https://www.maff.go.jp/j/syouan/keikaku/soukatu/pdf/ma_hokoku.pdf , https://www.nippon.com/ja/japan-data/h02475/ , https://www.tkfd.or.jp/files/product/2013-05.pdf
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La longue histoire du tome oppose le riz japonais au riz de Californie, au moment où les États-Unis demandaient l'ouverture du marché. Un sénateur américain sert des onigiri de riz californien pour prouver qu'il est bon.
+
+## Technique
+Au Japon, les sélectionneurs font passer le goût avant le rendement ou la résistance au froid. Pour comparer deux riz, les cuire de la même façon et les goûter tièdes, sans accompagnement.
+
+## À savoir
+Le manga date de 1991-1992. Depuis 1995, le Japon importe chaque année une quantité minimale de riz (environ 770 000 tonnes de riz complet), et le riz est soumis à un tarif douanier depuis 1999. Les débats du récit sur la sécurité du riz importé sont ceux de l'époque.
+
+## Lexique
+- 米 (こめ) riz cru
+- 銘柄米 (めいがらまい) riz de variété réputée
+- 水田 (すいでん) rizière inondée

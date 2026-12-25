@@ -3,7 +3,7 @@ en_clair: a moist, fermented paste of salted rice bran in which vegetables are b
 resume: Dry-toasted rice bran mixed with cooled salted water, flavoured with kombu, chilli and iron; it takes about two weeks to ferment well.
 litteral: bran bed
 autres_noms: ぬか床
-legendes: Bran bed in its barrel | Turning the bran by hand | Bran toasted in the wok | Cooled salted water poured over the bran | Additions for flavour | Barrel with vegetables
+legendes: Bran bed in its barrel | Turning the bran by hand | Bran toasted in the wok | Cooled salted water poured over the bran | Additions for flavour | Barrel with vegetables | Stirring the bran bed
 ## The essentials
 The bran bed is the basis of nukazuke. In the chapter, rice bran is first dry-toasted in a wok, then cooled boiled salted water is poured over it and it is mixed by hand into a moist paste. The taste depends on two things: the bran (the chapter wants it from rice grown without chemicals) and the micro-organisms of the house, which vary from home to home. It takes about two weeks before real vegetables can go in.
 ## Technique
@@ -27,6 +27,9 @@ The bran bed is the basis of nukazuke. In the chapter, rice bran is first dry-to
 5. Turn every day, change the vegetables every 3 days for about 2 weeks, then start pickling real vegetables.
 ## Background
 The chapter specifies that the fermentation is lactic and that the bacteria differ from house to house, which explains the different tastes.
+## Volume 36
+Bran is the layer removed from the grain by polishing, along with the germ: it is rich and not thrown away. A neglected bran bed gets contaminated and smells bad: stir it and keep it clean.
+
 ## Glossary
 - 糠 (ぬか) rice bran
 - 床 (どこ) bed

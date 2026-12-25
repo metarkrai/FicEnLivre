@@ -1,0 +1,60 @@
+nom: Sushi pressé au chinchard
+japonais: アジの押し寿司
+litteral: sushi pressé de chinchard
+romaji: aji no oshizushi
+anglais: pressed horse mackerel sushi
+francais: sushi pressé de chinchard
+en_clair: chinchard mariné au vinaigre pressé sur du riz vinaigré
+autres_noms: 
+theme: riz
+liens: honenuki, poisson-decoupe, anisakis, su
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 36
+chapitre: 328
+pages: 47-68
+episode: 
+image: t36-aji-poisson.jpg
+planches: t36-aji-poisson.jpg | Les chinchards : p.47; t36-aji-filet.jpg | Les chinchards dans le filet : p.53; t36-aji-sushi.jpg | Le sushi pressé : p.53; t36-aji-lever.jpg | Lever les filets : p.64; t36-aji-vinaigre.jpg | La marinade au vinaigre : p.65; t36-aji-filets.jpg | Les filets marinés : p.65
+statut: à vérifier
+resume: Des petits chinchards salés, marinés, désarêtés un à un puis pressés sur le riz.
+note_interne: Quantités du riz d'après Delish Kitchen, marinade d'après le manga, non testé. Congélation ajoutée pour la sécurité.
+sources: https://delishkitchen.tv/recipes/471844658884903335 , https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le filet de chinchard est salé, mariné au vinaigre, débarrassé de ses petites arêtes, pelé puis pressé sur du riz à sushi dans une boîte.
+
+## Technique
+Choisir des poissons qui tiennent dans la paume. Lever en trois, saler 1 à 2 heures au frais, rincer, mariner dans un vinaigre préparé la veille (kombu, piment, mirin, saké). Trois à quatre heures suffisent pour de petits poissons : plus long, le goût part. Retirer les arêtes après la marinade, quand la chair est ferme, avec une [[honenuki|pince]].
+
+## À savoir
+Poisson cru : le vinaigre et le sel ne tuent pas le ver anisakis. Congeler à −20 °C pendant au moins 24 heures avant de préparer, ou prendre un poisson déjà congelé pour être mangé cru.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 4 petits chinchards
+- 1 cuillère à café de sel
+- 10 cl de vinaigre de riz
+- 1 cuillère à soupe de mirin et 1 de saké
+- 5 cm de kombu et 1 petit piment
+- 700 g de riz cuit chaud
+- Pour le riz : 4 cuillères à soupe de vinaigre, 2 de sucre, 2/3 de cuillère à café de sel
+- 6 feuilles de shiso
+
+### Étapes
+1. La veille, mélanger le vinaigre, le mirin, le saké, le kombu et le piment, puis garder au frais.
+2. Lever les filets, retirer les côtes, saler les deux faces et laisser 1 heure au réfrigérateur.
+3. Rincer, sécher, puis plonger les filets dans la marinade pendant 3 heures au frais.
+4. Retirer les petites arêtes une à une vers la tête, puis peler de la tête vers la queue.
+5. Assaisonner le riz chaud avec le vinaigre, le sucre et le sel en le coupant à la spatule.
+6. Tapisser un moule de film, poser les filets côté peau en dessous, le shiso, le riz, puis presser avec un poids 30 minutes.
+7. Démouler et trancher avec un couteau mouillé.
+
+## Lexique
+- 鯵 (あじ) chinchard
+- 押し寿司 (おしずし) sushi pressé
+- 酢締め (すじめ) raffermir au vinaigre

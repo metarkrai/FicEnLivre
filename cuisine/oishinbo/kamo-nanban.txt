@@ -1,0 +1,59 @@
+nom: Kamo nanban : soba au canard et au poireau
+japonais: 鴨南蛮
+litteral: canard à la façon « barbare »
+romaji: kamo nanban
+anglais: duck and leek soba in hot broth
+francais: soba au canard
+en_clair: soba en bouillon chaud avec canard saisi et poireau grillé
+autres_noms: 
+theme: nouilles
+liens: soba, soba-tsuyu, aigamo, curry-nanban
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: 
+tome: 36
+chapitre: 329
+pages: 69-90
+episode: 
+image: t36-soba-etaler.jpg
+planches: t36-soba-etaler.jpg | Étaler la pâte : p.72; t36-soba-couper.jpg | Couper les nouilles : p.73; t36-soba-cuire.jpg | La cuisson à grande eau : p.73; t36-kamo-nanban-bol.jpg | Le bol de kamo nanban : p.84; t36-kamo-tranche.jpg | Le canard resté rose : p.85; t36-kamo-negi.jpg | Le poireau grillé : p.85; t36-soba-zaru.jpg | Les soba sur leur claie : p.73; t36-kamo-boulette.jpg | La boulette de canard : p.85
+statut: à vérifier
+resume: Le plat de la Saint-Sylvestre du manga : canard rosé, poireau grillé dans sa graisse et boulette.
+note_interne: Quantités d'après Delish Kitchen, simplifiées (sans boulette ni os), non testées.
+sources: https://delishkitchen.tv/recipes/208065298815779220 , https://delishkitchen.tv/recipes/414614702027440560 , https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des soba dans un bouillon corsé, avec du canard à peine saisi, des poireaux grillés et une boulette de canard. Dans l'histoire, un ancien maître soba ouvre sa maison un seul soir par an.
+
+## Technique
+Bouillon de katsuobushi et de sababushi, renforcé d'un jus de canard. Saisir la peau jusqu'à ce qu'elle brunisse, pour le parfum et pour fondre l'excès de gras. Griller les poireaux dans cette graisse. La boulette contient les parures et les os hachés très fin. Étaler la pâte, couper fin, cuire à grande eau.
+
+## À savoir
+Le manga laisse la viande à demi cuite et préfère le colvert mâle, peu gras et intense, au canard croisé. Une volaille rosée peut porter des bactéries, à éviter pour les jeunes enfants, femmes enceintes, personnes âgées ou fragiles. La boulette, hachée, se cuit à cœur.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 portions de soba cuites (environ 400 g)
+- 200 g de magret de canard
+- 1/2 gros poireau
+- 60 cl de dashi
+- 2 cuillères à soupe et demie de sauce soja
+- 2 cuillères à soupe de mirin
+- 1 cuillère à soupe de saké
+- Sel, shichimi (mélange de sept épices)
+
+### Étapes
+1. Couper le poireau en tronçons de 4 cm et saler légèrement le canard côté chair.
+2. Poser le canard côté peau dans une poêle froide, chauffer à feu moyen et dorer 4 minutes, puis 2 minutes sur l'autre face.
+3. Envelopper la viande et la laisser reposer 15 minutes, pendant que le poireau grille dans la graisse rendue.
+4. Porter à ébullition le dashi, le soja, le mirin et le saké, puis y laisser le poireau 5 minutes à feu doux.
+5. Trancher le canard en lamelles de 7 mm et les réchauffer un instant dans le bouillon.
+6. Verser sur les soba rincés et réchauffés, ajouter le shichimi et servir aussitôt.
+
+## Lexique
+- 鴨 (かも) canard
+- 南蛮 (なんばん) « barbare du sud », plat au poireau
+- 年越し (としこし) passage à la nouvelle année

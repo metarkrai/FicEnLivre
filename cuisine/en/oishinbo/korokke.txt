@@ -3,7 +3,7 @@ en_clair: a patty of mashed potato and minced meat, breaded and fried
 resume: A canteen croquette wins against luxury ones thanks to chosen ingredients and careful work.
 litteral: potato croquette
 autres_noms: 
-legendes: Several kinds of croquettes | Potato croquette with cabbage | Potatoes boiled in their skins | Mash quickly so it does not turn gluey | Minced meat and onion in the pan | Fresh breadcrumbs of the day | Frying in lard
+legendes: Several kinds of croquettes | Potato croquette with cabbage | Potatoes boiled in their skins | Mash quickly so it does not turn gluey | Minced meat and onion in the pan | Fresh breadcrumbs of the day | Frying in lard | Plain potato croquettes
 
 ## The essentials
 A company canteen cook wins with the simplest one: potatoes, minced meat, onion. “Korokke” comes from the French croquette, but the dish has become Japanese.
@@ -33,6 +33,9 @@ Remove sprouts and green parts from potatoes. Minced meat must be fully cooked i
 4. Let cool, then shape 8 patties about 1.5 cm thick.
 5. Dip in flour, egg, then breadcrumbs, pressing lightly.
 6. Fry at 180 °C for 3 minutes, turning halfway, until golden.
+
+## Volume 36
+Yamaoka brings the Deputy Prime Minister butcher-shop croquettes: potato only, no meat, eaten straight from the fryer.
 
 ## Glossary
 - コロッケ korokke, from French croquette

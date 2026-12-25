@@ -7,17 +7,17 @@ francais: boulette de riz
 en_clair: riz façonné à la main, nature ou garni
 autres_noms: 
 theme: riz
-liens: umeboshi, yaki-onigiri, age-onigiri
+liens: umeboshi, yaki-onigiri, age-onigiri, riz-de-marque
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 1, 21, 26, 82, 23
-chapitre: 3, 195, 210, 243
+tome: 1, 21, 26, 82, 23, 36
+chapitre: 3, 195, 210, 243, 331, 334
 episode: 9
 image: t01-onigiri.jpg
-planches: ds-044-large.jpg |; ds-etape-0571.jpg | Mouler l'onigiri et le frire; ds-etape-0572.jpg | Verser le dashi et servir; t21-onigiri.jpg | Onigiri sur feuille de bambou : p.170; t23-onigiri-bambou.jpg | Onigiri à l'umeboshi sur feuille de bambou : p.47; t23-onigiri-geant.jpg | Onigiri géant : p.60; t26-faconner.jpg | Former la boulette avec le riz chaud : p.176; t26-umeboshi.jpg | L'umeboshi au centre : p.176; t26-sake.jpg | Onigiri et saké frais : p.177
+planches: ds-044-large.jpg |; ds-etape-0571.jpg | Mouler l'onigiri et le frire; ds-etape-0572.jpg | Verser le dashi et servir; t21-onigiri.jpg | Onigiri sur feuille de bambou : p.170; t23-onigiri-bambou.jpg | Onigiri à l'umeboshi sur feuille de bambou : p.47; t23-onigiri-geant.jpg | Onigiri géant : p.60; t26-faconner.jpg | Former la boulette avec le riz chaud : p.176; t26-umeboshi.jpg | L'umeboshi au centre : p.176; t26-sake.jpg | Onigiri et saké frais : p.177; t36-onigiri-trois.jpg | Trois onigiri sur une feuille de bambou : p.202
 statut: à vérifier
 sources: 
 resume: Riz façonné à la main, nature ou garni.
@@ -59,6 +59,9 @@ La recette vient du tome 26, histoire « 猿蟹合戦 » (le singe et le crabe).
 
 ## Conseil
 Un [[dashi|dashi]] riche en bonite donne du corps. Les grains de riz frits, imbibés de bouillon, ont une texture curieuse : les écraser avant de manger.
+
+## Au tome 36
+Le riz fait tout : un onigiri au riz de Californie sert d'argument dans la négociation, et le tome se ferme sur des onigiri d'un riz japonais cultivé avec soin, emballés dans une feuille de bambou.
 
 ## Lexique
 - お握り (おにぎり) boulette de riz

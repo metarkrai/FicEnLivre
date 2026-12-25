@@ -1,0 +1,39 @@
+nom: Pince à arêtes
+japonais: 骨抜き
+litteral: retire-os
+romaji: honenuki
+anglais: fish bone tweezers
+francais: pince à désarêter
+en_clair: une pince plate pour tirer les petites arêtes
+autres_noms: 
+theme: 
+liens: aji-oshizushi, poisson-decoupe
+pays: Japon
+saveur: autres
+familles: ustensile
+type: technique
+etiquettes: 
+tome: 36
+chapitre: 328
+pages: 47-68
+episode: 
+image: t36-aji-leve.jpg
+planches: t36-aji-leve.jpg | Le filet avec ses arêtes : p.54; t36-honenuki-tirer.jpg | Retirer les arêtes une à une : p.54; t36-honenuki-grande.jpg | La pince à arêtes : p.60; t36-kenuki-artisan.jpg | La pince à épiler d'artisan : p.62
+statut: à vérifier
+resume: Une pince aux bouts larges et plats saisit l'arête sans la casser.
+note_interne: 
+sources: 
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Pour les petites arêtes qui restent au milieu d'un filet. Dans le manga, une grand-mère dont les doigts faiblissent ne peut plus s'en servir : on lui offre une pince à épiler faite par un artisan, large, plate et très précise.
+
+## Technique
+Chercher l'arête du bout du doigt, la pincer à la base et la tirer vers la tête, dans son sens. Des bouts bien jointifs serrent fort sans la sectionner.
+
+## À savoir
+Après usage, laver à l'eau chaude, sécher, puis passer un voile d'huile pour éviter la rouille.
+
+## Lexique
+- 骨抜き (ほねぬき) pince à arêtes
+- 毛抜き (けぬき) pince à épiler

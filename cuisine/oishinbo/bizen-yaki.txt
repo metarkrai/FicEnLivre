@@ -1,0 +1,40 @@
+nom: Grès de Bizen
+japonais: 備前焼
+litteral: poterie de Bizen
+romaji: Bizen-yaki
+anglais: Bizen ware
+francais: grès de Bizen
+en_clair: une vaisselle sans émail, cuite au bois
+autres_noms: 
+theme: 
+liens: sake, funazushi
+pays: Japon
+saveur: autres
+familles: ustensile
+type: fabrication
+etiquettes: 
+tome: 36
+chapitre: 333
+pages: 157-179
+episode: 
+image: t36-bizen-bol.jpg
+planches: t36-bizen-bol.jpg | Un grand bol peint : p.158; t36-bizen-four.jpg | Le four à bois en pente : p.160; t36-bizen-coupe.jpg | Une coupe à saké : p.160; t36-bizen-tokkuri.jpg | La bouteille à saké de Bizen : p.159; t36-bizen-paille.jpg | La paille dessine les traits rouges : p.164
+statut: à vérifier
+resume: Terre et feu seulement : la cendre et la paille dessinent le décor de cette vaisselle.
+note_interne: 
+sources: https://online.bunka.go.jp/index.php/heritages/detail/204243 , https://www.okayama-kanko.jp/feature/bizenyaki/2 , https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-17750199/177501992005jisseki
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Kaibara Yūzan sert tout un repas dans ses propres pièces de Bizen : plat, coupes, bouteille à saké. Le grès n'a ni émail ni peinture.
+
+## Technique
+Les pièces sont cuites plusieurs jours dans un four à bois en pente, au pin rouge. La cendre se dépose et fond en mouchetures. La paille posée entre deux pièces laisse des traits rouges, appelés hidasuki.
+
+## À savoir
+La terre traditionnelle est prise sous les rizières et longuement reposée, d'où le choix du plat dans l'histoire : une vaisselle née du riz.
+
+## Lexique
+- 備前焼 (びぜんやき) grès de Bizen
+- 緋襷 (ひだすき) traits rouges laissés par la paille
+- 田土 (たつち) terre de rizière

@@ -1,0 +1,57 @@
+nom: Sardines mijotées au son fermenté
+japonais: いわしのぬかみそ煮
+litteral: sardine mijotée au miso de son
+romaji: iwashi no nukamiso-ni
+anglais: sardines simmered with fermented rice bran
+francais: sardines au son fermenté
+en_clair: sardines mijotées au soja avec une cuillerée de son fermenté
+autres_noms: 
+theme: 
+liens: iwashi, nukadoko, nukazuke
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: fermentation
+tome: 36
+chapitre: 333
+pages: 157-179
+episode: 
+image: t36-iwashi-assiette.jpg
+planches: t36-iwashi-assiette.jpg | Les sardines et le radis au son : p.163; t36-iwashi-marmite.jpg | La cuisson avec une cuillère de nukamiso : p.165
+statut: à vérifier
+resume: Une cuillerée du lit de son des légumes efface l'odeur forte de la sardine.
+note_interne: Quantités de la ville de Kitakyūshū. Non testé.
+sources: https://www.city.kitakyushu.lg.jp/files/000042227.pdf , https://www.city.kitakyushu.lg.jp/san-kei/10500023.html
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Spécialité du nord de Kyūshū : la sardine mijote avec soja, mirin, saké, gingembre et un peu de [[nukadoko|son fermenté]]. Le manga la sert avec du radis mis dans ce même son.
+
+## Technique
+Ajouter la cuillerée de son pendant la cuisson : elle gomme l'odeur, rend la chair moelleuse et donne du brillant.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 4 petites sardines (environ 160 g nettoyées)
+- 30 g de son fermenté
+- 1 grosse cuillère à soupe de sucre roux
+- 1 cuillère à soupe de sauce soja
+- 1/2 cuillère à soupe de saké
+- 1 petite cuillère à café de mirin
+- 3 rondelles de gingembre
+- De l'eau
+
+### Étapes
+1. Retirer la tête et les entrailles des sardines, les rincer puis les essuyer soigneusement.
+2. Faire frémir dans une petite casserole le son, le sucre, le soja, le saké, le mirin, le gingembre et un peu d'eau.
+3. Ranger les sardines et ajouter de l'eau jusqu'à les recouvrir tout juste.
+4. Porter à ébullition, puis baisser et mijoter environ 60 minutes en arrosant, jusqu'à ce que les arêtes soient tendres.
+
+## Recette détaillée
+La même méthode vaut pour le maquereau. Sans lit de son, on ne le remplace pas vraiment : un peu de miso donne un autre plat.
+
+## Lexique
+- 鰯 (いわし) sardine
+- 糠味噌 (ぬかみそ) son de riz salé et fermenté
+- じんだ煮 (じんだに) autre nom du plat

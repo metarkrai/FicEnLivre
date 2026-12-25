@@ -7,17 +7,17 @@ francais: lit de son de riz
 en_clair: pâte de son de riz salé, humide et fermentée, dans laquelle on enfouit les légumes à mariner
 autres_noms: ぬか床
 theme: tsukemono
-liens: nukazuke, tsukemono, riz, tempura
+liens: nukazuke, tsukemono, riz, tempura, iwashi-nukamiso-ni
 pays: Japon
 saveur: salé, acide
 familles: céréale
 type: fabrication
 etiquettes: son, riz, fermentation, sel, lactique
-tome: 8
-chapitre: 71
+tome: 8, 36
+chapitre: 71, 333
 episode: 105
 image: t08-nuka-tonneau.jpg
-planches: t08-nuka-tonneau.jpg | Lit de son dans son tonneau ; t08-nuka-main.jpg | Brasser le son à la main ; t08-nuka-poele.jpg | Son grillé dans le wok ; t08-nuka-eau-sel.jpg | Eau salée refroidie versée sur le son ; t08-nuka-ajouts.jpg | Ajouts pour parfumer ; t08-nuka-tonneau2.jpg | Tonneau avec légumes
+planches: t08-nuka-tonneau.jpg | Lit de son dans son tonneau ; t08-nuka-main.jpg | Brasser le son à la main ; t08-nuka-poele.jpg | Son grillé dans le wok ; t08-nuka-eau-sel.jpg | Eau salée refroidie versée sur le son ; t08-nuka-ajouts.jpg | Ajouts pour parfumer ; t08-nuka-tonneau2.jpg | Tonneau avec légumes; t36-nukadoko-mains.jpg | Brasser le lit de son : p.164
 statut: à vérifier
 resume: Son de riz grillé à sec, mélangé à de l'eau salée refroidie, parfumé de kombu, piment et fer ; il faut une quinzaine de jours pour qu'il fermente bien.
 note_interne: Le manga insiste sur le riz et le son sans pesticide : chiffre de 6 à 7 fois plus de pesticide par surface qu'en Occident, non recoupé. Recettes japonaises : le son grillé n'est pas indispensable (certains préfèrent le son frais), mais le chapitre le fait griller.
@@ -51,6 +51,9 @@ Le lit de son est la base du nukazuke. Dans le chapitre, on grille d'abord le so
 
 ## Repères
 Le chapitre précise que la fermentation est lactique et que les bactéries diffèrent selon les maisons, ce qui explique les goûts différents.
+
+## Au tome 36
+Le son est la couche du grain que l'on retire au polissage, avec le germe : riche, il ne se jette pas. Mal entretenu, le lit de son se contamine et sent mauvais : le remuer et le tenir propre.
 
 ## Lexique
 - 糠 (ぬか) son de riz

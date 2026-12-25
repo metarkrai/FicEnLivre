@@ -1,0 +1,36 @@
+nom: Traitements après récolte
+japonais: ポストハーベスト農薬
+litteral: pesticide d'après moisson
+romaji: posuto hābesuto nōyaku
+anglais: post-harvest pesticides
+francais: traitements après récolte
+en_clair: des produits appliqués sur les grains ou les fruits déjà récoltés
+autres_noms: 
+theme: 
+liens: riz-de-marque, composition-aliments
+pays: Japon
+saveur: autres
+familles: céréale
+type: risque
+etiquettes: 
+tome: 36
+chapitre: 332, 334
+pages: 135-202
+episode: 
+image: t36-cargo.jpg
+planches: t36-cargo.jpg | Les grains voyagent par cargo : p.139
+statut: à vérifier
+resume: Traiter un grain après la récolte, pour le transport, laisse plus de résidus qu'au champ.
+note_interne: 
+sources: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/zanryu/ , https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000152246.pdf
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le manga alerte sur les produits appliqués après la moisson contre les moisissures et les insectes pendant le voyage en cargo. Il vise aussi les pulvérisations des rizières japonaises.
+
+## À savoir
+Depuis 2006, le Japon applique une « liste positive » : un aliment dont les résidus dépassent la limite fixée ne peut être ni vendu ni importé, et une limite par défaut très basse (0,01 ppm) vaut quand aucune n'est prévue. Les affirmations du récit, dont le lien avec des singes nés malformés, reflètent l'inquiétude de 1991 et ne sont pas reprises ici comme établies.
+
+## Lexique
+- 農薬 (のうやく) pesticide
+- 残留 (ざんりゅう) résidu

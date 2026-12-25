@@ -13,12 +13,12 @@ saveur: salé
 familles: légume, viande
 type: plat
 etiquettes: friture, cantine
-tome: 27
-chapitre: 249
+tome: 27, 36
+chapitre: 249, 331
 pages: p.104-114
 episode: 
 image: t27-assiette.jpg
-planches: t27-assiettes.jpg | Des croquettes de plusieurs sortes : p.95; t27-assiette.jpg | La croquette de pomme de terre et son chou : p.114; t27-marmite.jpg | Les pommes de terre cuites avec leur peau : p.113; t27-ecraser.jpg | Écraser vite, pour éviter que la purée colle : p.113; t27-hachis.jpg | La viande hachée et l'oignon à la poêle : p.113; t27-paner.jpg | La chapelure fraîche du jour : p.113; t27-friture.jpg | La friture au saindoux : p.113
+planches: t27-assiettes.jpg | Des croquettes de plusieurs sortes : p.95; t27-assiette.jpg | La croquette de pomme de terre et son chou : p.114; t27-marmite.jpg | Les pommes de terre cuites avec leur peau : p.113; t27-ecraser.jpg | Écraser vite, pour éviter que la purée colle : p.113; t27-hachis.jpg | La viande hachée et l'oignon à la poêle : p.113; t27-paner.jpg | La chapelure fraîche du jour : p.113; t27-friture.jpg | La friture au saindoux : p.113; t36-korokke-trois.jpg | Des croquettes de pomme de terre seule : p.117
 statut: à vérifier
 resume: La croquette de cantine qui gagne un concours face à des croquettes de luxe, grâce à des ingrédients choisis et des gestes soignés.
 note_interne: Recette reconstituée, non testée.
@@ -53,6 +53,9 @@ Retirez germes et parties vertes des pommes de terre. La viande hachée doit êt
 4. Laissez refroidir, puis façonnez 8 galettes d'environ 1,5 cm d'épaisseur.
 5. Passez-les dans la farine, l'œuf puis la chapelure, en appuyant légèrement.
 6. Faites frire à 180 °C pendant 3 minutes, en les retournant à mi-cuisson, jusqu'à ce qu'elles soient dorées.
+
+## Au tome 36
+Yamaoka apporte au vice-Premier ministre des croquettes de boucher : uniquement de la pomme de terre, sans viande, mangées sortant de la friture.
 
 ## Lexique
 - コロッケ korokke, du français croquette

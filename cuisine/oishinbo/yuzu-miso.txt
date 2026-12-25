@@ -1,0 +1,58 @@
+nom: Yuzu-miso grillé dans son écorce
+japonais: 柚子味噌
+litteral: miso au yuzu
+romaji: yuzu miso
+anglais: yuzu miso baked in its shell
+francais: miso au yuzu
+en_clair: un miso garni, grillé dans le fruit évidé
+autres_noms: 
+theme: 
+liens: yubeshi
+pays: Japon
+saveur: salé
+familles: fruit
+type: plat
+etiquettes: 
+tome: 36
+chapitre: 327
+pages: 25-46
+episode: 
+image: t36-yuzu-fruits.jpg
+planches: t36-yuzu-fruits.jpg | Deux yuzu : p.25; t36-yuzu-gril.jpg | Le yuzu rempli sur la braise : p.44; t36-yuzu-rempli.jpg | Le miso qui bouillonne dans l'écorce : p.44
+statut: à vérifier
+resume: Le fruit devient un petit pot qui parfume le miso pendant qu'il grille.
+note_interne: Quantités reconstituées, recette non testée. Ginkgo à manger en petite quantité.
+sources: https://yomuno.jp/posts/46842 , https://macaro-ni.jp/133703 , https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La pulpe du yuzu est retirée, hachée et mêlée à du miso détendu au saké, avec poulet, ginkgo, sésame et shiitake. Le tout retourne dans l'écorce et cuit sur la braise.
+
+## Technique
+Griller lentement jusqu'à ce que la peau cloque et noircisse par endroits : c'est le signal.
+
+## À savoir
+Le poulet doit être cuit à cœur avant de garnir : repère officiel japonais, 75 °C pendant 1 minute.
+
+## Recette simple
+### Ingrédients (pour 4 yuzu)
+- 4 gros yuzu
+- 120 g de miso
+- 2 cuillères à soupe de saké
+- 1 cuillère à soupe de mirin
+- 1 cuillère à soupe de sucre
+- 80 g de poulet haché
+- 2 shiitake
+- 8 noix de ginkgo cuites
+- 1 cuillère à soupe de sésame
+
+### Étapes
+1. Couper le haut des yuzu, les évider et hacher finement la pulpe en retirant tous les pépins.
+2. Cuire à fond le poulet et les shiitake émincés dans une petite casserole, sans matière grasse.
+3. Ajouter le miso, le saké, le mirin et le sucre, puis remuer à feu doux jusqu'à obtenir une pâte brillante.
+4. Hors du feu, mêler la pulpe, le ginkgo et le sésame, puis remplir les écorces.
+5. Griller sur la braise, ou au four à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 15 minutes.
+
+## Lexique
+- 味噌 (みそ) miso
+- 銀杏 (ぎんなん) noix de ginkgo

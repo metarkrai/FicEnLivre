@@ -7,17 +7,17 @@ francais: sushi de carassin fermenté
 en_clair: carassin salé puis fermenté dans le riz, au parfum de fromage
 autres_noms: 
 theme: poisson-cru
-liens: narezushi, kusaya, livarot, fromages
+liens: narezushi, kusaya, livarot, fromages, sake, bizen-yaki
 pays: Japon
 saveur: acide
 familles: poisson
 type: fabrication
 etiquettes: fermentation, lac Biwa, nigorobuna, insolite
-tome: 5
-chapitre: 40
+tome: 5, 36
+chapitre: 40, 333
 episode: 
 image: t05-funazushi-g2.jpg
-planches: t05-funazushi-g2.jpg | Farcir de riz le poisson ; t05-funazushi-g3.jpg | Laver les poissons salés ; t05-funazushi-g4.jpg | Couches de riz et de poisson dans le fût
+planches: t05-funazushi-g2.jpg | Farcir de riz le poisson ; t05-funazushi-g3.jpg | Laver les poissons salés ; t05-funazushi-g4.jpg | Couches de riz et de poisson dans le fût; t36-funazushi-assiette.jpg | Le funazushi servi : p.161; t36-funazushi-riz.jpg | Les carassins dans le riz : p.166
 statut: à vérifier
 resume: Carassin du lac Biwa salé pendant des mois, puis fermenté dans le riz.
 note_interne: 
@@ -54,6 +54,9 @@ La fermentation lactique rend les arêtes tendres : on mange le poisson avec son
 
 ## Repères
 Produit traditionnel de la région du lac Biwa (Shiga), considéré comme l'ancêtre du sushi (voir [[narezushi]]), fabriqué depuis des siècles pour les fêtes.
+
+## Au tome 36
+Yūzan le sert en ouverture, avec un saké pur riz, sur un plat de Bizen en forme de bobine de fil. Les carassins sont d'abord salés, puis remis dans le riz, dont la fermentation les conserve et leur donne ce goût proche du fromage.
 
 ## Lexique
 - 鮒 (ふな) carassin

@@ -6,22 +6,27 @@ francais: riz
 en_clair: le grain central de la table japonaise
 autres_noms: 
 theme: 
-liens: riz-nature
+liens: riz-nature, riz-de-marque, nukadoko
 pays: Japon
 saveur: salé
 familles: céréale
 type: thème
 etiquettes: 
 tome: 36, 49
-chapitre: 
+chapitre: 330, 333
 episode: 
-image: 
+image: t36-riz-grain.jpg
 statut: à vérifier
 sources: 
 resume: Le grain central de la table japonaise.
+
+planches: t36-riz-grain.jpg | Le grain de riz et ses enveloppes : p.167
 
 ## L'essentiel
 Riz japonais à grain court, collant. Cuit nature ([[riz-nature]]), en bouillie ([[okayu]]), pilé ([[mochi]]) ou fermenté ([[sake]], [[su]]).
 
 ## Technique
 Rincer, tremper, cuire à couvert, laisser étuver. Le riz long thaï se cuit autrement : à grande eau, égoutté puis étuvé.
+
+## Le grain (tome 36)
+Le riz complet garde ses enveloppes et son germe. Le polissage les retire : il reste le riz blanc, et le son, qui sert aux légumes fermentés.

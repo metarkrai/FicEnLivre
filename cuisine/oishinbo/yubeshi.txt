@@ -1,0 +1,57 @@
+nom: Yubeshi : yuzu farci, cuit et séché
+japonais: 柚餅子
+litteral: gâteau de yuzu
+romaji: yubeshi
+anglais: yubeshi (stuffed dried yuzu)
+francais: yubeshi
+en_clair: un yuzu évidé, farci, cuit à la vapeur puis séché
+autres_noms: 
+theme: 
+liens: yuzu-miso
+pays: Japon
+saveur: autres
+familles: fruit
+type: fabrication
+etiquettes: séchage, conservation, insolite
+tome: 36
+chapitre: 327
+pages: 25-46
+episode: 
+image: t36-yubeshi-tranches.jpg
+planches: t36-yubeshi-tranches.jpg | Le yubeshi en tranches : p.27; t36-yubeshi-remplir.jpg | Les yuzu évidés puis remplis : p.29; t36-yubeshi-vapeur.jpg | La cuisson à la vapeur : p.29; t36-yubeshi-sechage.jpg | Le séchage au froid : p.29; t36-yubeshi-assiette.jpg | Servi en fines tranches : p.35
+statut: à vérifier
+resume: Une conserve d'hiver : le yuzu sert de boîte à une pâte au miso et au riz gluant.
+note_interne: Proportions reconstituées à partir du manga et de la recette de Kanagawa (40 min de vapeur). Non testé. Séchage maison : climat froid et sec nécessaire.
+sources: https://www.pref.kanagawa.jp/docs/cf7/cnt/f450009/p580759.html , https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/maruyubesi.html , https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/yubeshi.html
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On évide un yuzu, on le remplit d'une pâte parfumée, on le recouvre de son chapeau, on le cuit à la vapeur puis on le fait sécher au froid. Il se mange en tranches très fines, ici avec un vin blanc sec.
+
+## Technique
+Couper environ 1,5 cm sous la queue, vider sans percer la peau, garnir, refermer, cuire jusqu'à ce que la peau devienne ambrée, puis suspendre dehors pendant la saison froide.
+
+## À savoir
+Les recettes changent d'une région à l'autre : sucrée à Wajima, au miso et au piment à Hitoyoshi. Le manga indique une garde d'environ trois mois, et toute l'année sous vide au frais : durées non vérifiées. Au moindre signe de moisissure, jeter.
+
+## Recette simple
+### Ingrédients (pour 6 yuzu)
+- 6 yuzu non traités
+- 150 g de miso rouge
+- 60 g de sucre
+- 60 g de farine de riz gluant (mochiko)
+- 30 g de sésame blanc
+- 1 cuillère à soupe de miel
+- 1 pincée de sanshō (poivre japonais)
+
+### Étapes
+1. Laver les yuzu, couper le chapeau à un quart de la hauteur, puis retirer la pulpe et les pépins à la cuillère sans déchirer l'écorce.
+2. Mélanger le miso, le sucre, la farine, le sésame, le miel, le sanshō et un peu de jus des yuzu en une pâte ferme.
+3. Remplir les écorces aux sept dixièmes, car la farce gonfle, puis reposer les chapeaux sur les fruits.
+4. Cuire à la vapeur environ 40 minutes, jusqu'à ce que la peau soit tendre et ambrée, puis laisser refroidir.
+5. Envelopper d'un papier qui respire et suspendre au froid, au sec et au courant d'air, pendant plusieurs semaines, en surveillant chaque jour.
+
+## Lexique
+- 柚子 (ゆず) yuzu
+- 干す (ほす) sécher
+- 釜 (かま) l'écorce évidée qui sert de récipient
