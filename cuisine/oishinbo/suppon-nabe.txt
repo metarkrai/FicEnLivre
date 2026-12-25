@@ -7,17 +7,17 @@ francais: marmite de tortue à carapace molle
 en_clair: bouillon de tortue en pot de terre, puis soupe de riz
 autres_noms: 
 theme: 
-liens: suppon, shoyu, riz-nature, fukahire
+liens: suppon, shoyu, riz-nature, fukahire, man-nabe
 pays: Japon
 saveur: salé
 familles: bouillon
 type: plat
 etiquettes: 
-tome: 3, 28
-chapitre: 20, 261
+tome: 3, 28, 31
+chapitre: 20, 261, 289
 episode: 
 image: t03-suppon-nabe-1.jpg
-planches: t03-suppon-nabe-1.jpg | La marmite sur feu très vif ; t03-suppon-nabe-2.jpg | La marmite imprégnée ; t03-suppon-nabe-3.jpg | Eau et shōyu à ébullition ; t03-suppon-nabe-4.jpg | Le riz cuit ajouté; t28-suppon-aileron.jpg | La marmite de tortue garnie d'un aileron de requin : p.172
+planches: t03-suppon-nabe-1.jpg | La marmite sur feu très vif ; t03-suppon-nabe-2.jpg | La marmite imprégnée ; t03-suppon-nabe-3.jpg | Eau et shōyu à ébullition ; t03-suppon-nabe-4.jpg | Le riz cuit ajouté; t28-suppon-aileron.jpg | La marmite de tortue garnie d'un aileron de requin : p.172; t31-suppon-coke.jpg | Le suppon-nabe servi brûlant : p.181
 statut: à vérifier
 sources: 
 resume:
@@ -45,6 +45,9 @@ N'achetez que de la tortue d'élevage alimentaire autorisé, préparée par un p
 
 ## Repères
 - Tome 28 : Yūzan ajoute à la marmite de tortue un aileron de requin sec, réhydraté à la chinoise, pour la gélatine et les minéraux ; il la présente comme un plat de longévité. La pêche à l'aileron menace les requins.
+
+## Au tome 31
+Dans la version de Kaibara, la tortue cuit très vite à feu de coke ardent, dans un liquide de saké, de shōyu et de jus de gingembre, sans autre bouillon.
 
 ## Lexique
 - 鍋 (なべ) marmite

@@ -1,0 +1,40 @@
+nom: Aubergine japonaise : la choisir
+japonais: 茄子
+litteral: aubergine
+romaji: nasu
+anglais: Japanese eggplant
+francais: aubergine japonaise
+en_clair: petite aubergine longue à peau fine : comment reconnaître la bonne
+autres_noms: 
+theme: 
+liens: nasu-itame, nasu-mushi, nukazuke, legumes-fruits
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: 
+tome: 31
+chapitre: 282
+pages: 34-37
+episode: 
+image: t31-nasu-deux.jpg
+planches: t31-nasu-deux.jpg | Deux aubergines japonaises : p.36; t31-nasu-bonne-coupe.jpg | La bonne : peau fine, chair serrée : p.36; t31-nasu-mauvaise-coupe.jpg | La mauvaise : peau épaisse, chair spongieuse : p.37; t31-nasu-nukazuke.jpg | La différence se voit au nukazuke : p.37
+statut: à vérifier
+resume: Souple, brillante et à peau fine : les signes d'une bonne aubergine.
+note_interne: Critères donnés par le manga, non recoupés.
+sources: 
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Dans le manga, ceux qui n'aiment pas l'aubergine ont surtout mangé de mauvaises aubergines. Une bonne aubergine est souple et élastique dans la main, brillante, à la peau fine. Coupée, sa chair est serrée, humide et couleur ambre pâle.
+
+## Technique
+La mauvaise est terne, sans élasticité, légère pour sa taille. Sa peau est épaisse, sa chair spongieuse avec des vides. Elle reste dure et fade, et n'absorbe pas bien l'huile. La différence se voit très vite dans un pickle au son de riz ([[nukazuke]]).
+
+## À savoir
+En France, choisir des aubergines fermes, lisses, au pédoncule vert. Les variétés longues et fines se rapprochent le mieux des aubergines japonaises.
+
+## Lexique
+- 茄子 (なす) aubergine
+- 灰汁 (あく) âcreté
+- 糠漬け (ぬかづけ) pickle au son de riz

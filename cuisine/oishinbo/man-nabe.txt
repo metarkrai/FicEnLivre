@@ -1,0 +1,59 @@
+nom: Man-nabe : la marmite à tout
+japonais: 万鍋
+litteral: marmite à tout
+romaji: man-nabe
+anglais: everything hot pot
+francais: 
+en_clair: marmite à l'eau claire où chacun cuit ce qu'il aime, avec de nombreuses sauces
+autres_noms: nandemo nabe
+theme: nabe
+liens: tare-nabe, nabe, suppon-nabe, fugu, awabi-shabu-shabu, hamo-nabe, kani-nabe, agneau-mouton
+pays: Japon
+saveur: salé
+familles: viande, poisson, légume
+type: plat
+etiquettes: 
+tome: 31
+chapitre: 287,288
+pages: 150-171
+episode: 
+image: t31-man-table.jpg
+planches: t31-man-viandes.jpg | Bœuf, agneau, canard, porc et poulet : p.153; t31-man-poissons.jpg | Poissons, laitance et crevettes : p.152; t31-man-pates.jpg | Kiritanpo, mochi et udon : p.153; t31-man-boulettes.jpg | Boulettes et quenelles : p.153; t31-man-legumes.jpg | Légumes et konjac : p.153; t31-man-gyoza.jpg | Gyōza, wonton et shūmai : p.153; t31-man-table.jpg | La table dressée : p.158; t31-man-eau.jpg | De l'eau seule au départ : p.159; t31-man-daikon.jpg | Le daikon au fond dès le début : p.161; t31-man-agneau.jpg | Noix d'agneau en tranches fines : p.161; t31-man-dango.jpg | Plonger les boulettes : p.162; t31-man-kinme.jpg | Kinme dans la petite passoire : p.162
+statut: à vérifier
+resume: La marmite « ultime » de Yamaoka : de l'eau, des dizaines d'ingrédients et des sauces au choix.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://www.mhlw.go.jp/content/000991923.pdf ; https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On met sur la table de l'eau claire, sans bouillon, et un grand choix : bœuf, agneau, canard, porc, poulet, turbot, kinme, morue, lotte, laitance, crevettes, boulettes, gyōza, wonton, shūmai, udon, kiritanpo, mochi, légumes, konjac. Chacun cuit à sa façon et assaisonne avec ses sauces ([[tare-nabe]]). L'eau devient peu à peu un bouillon.
+
+## Technique
+Le daikon se met au fond dès le début. Les boulettes et le porc, qui doivent bien cuire, aussi. L'agneau et le poisson blanc font juste un aller-retour, comme en [[shabusuki|shabu-shabu]] ; une petite passoire évite que le poisson ne se défasse ni ne trouble le liquide.
+
+## À savoir
+Porc, poulet, boulettes et crustacés doivent être cuits à cœur (75 °C pendant au moins 1 minute pour la viande). Le manga dit aussi que l'agneau et le kinme se mangent mi-crus : ce n'est sûr qu'avec des produits vendus pour cela. Utiliser des baguettes différentes pour la viande crue et pour manger.
+
+## Recette simple
+### Ingrédients (pour 6 personnes)
+- 1,5 à 2 litres d'eau
+- 400 g de daikon en rondelles, 1 chou chinois, 2 poireaux, 12 shiitake, konjac
+- 600 g de viandes en tranches fines (agneau, porc, canard, poulet)
+- 400 g de poisson blanc en tranches et 12 crevettes
+- des boulettes de porc, de crevette ou de poisson
+- udon et mochi pour finir
+
+### Étapes
+1. Mettez l'eau et le daikon dans la marmite et portez à frémissement sur la table.
+2. Ajoutez les boulettes, puis les ingrédients longs à cuire.
+3. Chacun trempe viandes et poisson et vérifie que le porc et la volaille sont cuits à cœur.
+4. Écumez de temps en temps.
+5. Terminez avec les nouilles ou le riz dans le bouillon devenu riche.
+
+## Repères
+Pour Yamaoka, le cœur d'une marmite est d'inviter sans rien imposer. Kaibara juge au contraire cette abondance trop apprêtée et gagne avec cinq marmites simples ([[suppon-nabe]], [[fugu]], [[awabi-shabu-shabu]], [[hamo-nabe]], [[kani-nabe]]).
+
+## Lexique
+- 万鍋 (まんなべ) marmite à tout
+- 鍋奉行 (なべぶぎょう) « magistrat » de la marmite, celui qui dirige la cuisson
+- 闇鍋 (やみなべ) marmite à l'aveugle

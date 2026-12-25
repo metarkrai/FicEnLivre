@@ -1,0 +1,53 @@
+nom: Karami-mochi (mochi au daikon râpé)
+japonais: 辛味餅
+litteral: mochi piquant
+romaji: karami mochi
+anglais: mochi with grated daikon
+francais: 
+en_clair: mochi chaud couvert de daikon râpé et d'un filet de shōyu
+autres_noms: 
+theme: riz
+liens: mochi, shoyu, natto
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 31
+chapitre: 283
+pages: 61-64
+episode: 
+image: t31-karami-mochi.jpg
+planches: t31-karami-mochi.jpg | Mochi couvert de daikon râpé : p.62; t31-karami-garnitures.jpg | Les garnitures préparées à côté : p.62
+statut: à vérifier
+resume: Le premier mochi à manger quand on vient de le piler : avec du daikon râpé.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://delishkitchen.tv/recipes/296924358037734525 ; https://cookpad.com/recipe/708295
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Juste après le pilage, on pince le [[mochi]] en petites boules et on les mange avec beaucoup de daikon râpé et un peu de [[shoyu|shōyu]]. Le piquant frais du radis fait ressortir la douceur du riz.
+
+## À savoir
+Le mochi est collant et peut provoquer un étouffement : couper en petits morceaux, mâcher lentement, surveiller les enfants et les personnes âgées.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 4 mochi (frais, ou blocs secs kiri-mochi)
+- 200 g de daikon
+- 1 cuillère à soupe de shōyu
+- facultatif : bonite séchée, ciboule
+
+### Étapes
+1. Râpez le daikon et égouttez-le légèrement, sans le presser à sec.
+2. Si vous utilisez des blocs secs, ramollissez-les quelques minutes dans de l'eau bouillante.
+3. Posez les mochi dans des bols et couvrez-les de daikon.
+4. Arrosez de shōyu, ajoutez la bonite et mangez chaud.
+
+## Recette détaillée
+À la même table du manga : nattō, kinako (farine de soja grillé) et pâte d'azuki, à préparer à côté des mochi.
+
+## Lexique
+- 辛味 (からみ) piquant
+- 大根おろし (だいこんおろし) daikon râpé
+- つきたて (tsukitate) tout juste pilé

@@ -1,0 +1,62 @@
+nom: Marmite à la sauce blanche, huîtres et turbot
+japonais: 白ソース仕立ての鍋
+litteral: marmite à la sauce blanche
+romaji: shiro sōsu jitate no nabe
+anglais: white sauce hot pot
+francais: 
+en_clair: shabu-shabu d'huîtres et de turbot dans une béchamel détendue au bouillon
+autres_noms: 
+theme: nabe
+liens: kaki-cru, nabe, shabusuki, man-nabe
+pays: Japon
+saveur: salé
+familles: coquillage, poisson
+type: plat
+etiquettes: 
+tome: 31
+chapitre: 285
+pages: 106-112
+episode: 
+image: t31-blanche-bouillon.jpg
+planches: t31-blanche-bouillon.jpg | Le bouillon à la sauce blanche : p.106; t31-blanche-ingredients.jpg | Huîtres, tiges de chou chinois, oignon et turbot : p.107; t31-blanche-huitre.jpg | L'huître dans la petite passoire : p.107; t31-blanche-bol.jpg | Servir avec un peu de bouillon : p.108; t31-blanche-turbot.jpg | Le turbot dans la passoire : p.108; t31-blanche-ojiya.jpg | La soupe de riz finale : p.110
+statut: à vérifier
+resume: La marmite de Yamaoka : une sauce blanche légère où l'on poche huîtres et turbot.
+note_interne: Quantités reconstituées, recette non testée. Proportions de la béchamel reconstituées.
+sources: https://delishkitchen.tv/recipes/518103468251021666 ; https://delishkitchen.tv/recipes/430568879652078672 ; https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/norovirus.html
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Une béchamel (beurre, farine, lait) est détendue avec un bouillon d'os de veau, puis relevée de beurre et de sel. On y cuit à table de l'oignon et des tiges de chou chinois, puis des huîtres et des filets de turbot, avec une petite passoire. La fin du repas est une soupe de riz (ojiya) dans la sauce.
+
+## Technique
+Mettre l'oignon en premier, puis les tiges de chou. Poser chaque huître ou tranche de poisson dans la petite passoire et la remuer dans le bouillon. Servir dans un bol avec un peu de sauce, poivre ou piment.
+
+## À savoir
+Les huîtres doivent cuire à cœur : au moins 90 secondes avec une température à cœur de 85 à 90 °C contre le norovirus. Le manga les aime à peine cuites : ce n'est pas sûr. Ne pas laisser bouillir fort la sauce, qui attache au fond.
+
+## Recette simple
+### Ingrédients (pour 3 à 4 personnes)
+- 40 g de beurre et 40 g de farine
+- 500 ml de lait
+- 500 à 700 ml de bouillon de veau (ou de volaille)
+- sel, 15 g de beurre en plus
+- 1 oignon
+- 300 g de tiges de chou chinois
+- 12 huîtres pour cuisson, 300 g de turbot en tranches
+- 200 g de riz cuit, poivre
+
+### Étapes
+1. Faites fondre le beurre, ajoutez la farine et cuisez 2 minutes sans colorer.
+2. Versez le lait peu à peu en fouettant, puis détendez avec le bouillon jusqu'à une soupe nappante.
+3. Salez, ajoutez le beurre et posez la marmite sur le réchaud à frémissement doux.
+4. Ajoutez l'oignon émincé, puis les tiges de chou en lanières.
+5. Cuisez les huîtres à cœur et le turbot jusqu'à ce qu'il soit opaque, avec la passoire.
+6. Terminez en ajoutant le riz à la sauce restante et laissez mijoter 5 minutes.
+
+## Repères
+Le gourmet à qui elle est servie la trouve excellente, mais pas assez forte pour battre Kaibara.
+
+## Lexique
+- 白ソース sauce blanche
+- 雑炊・おじや (おじや) soupe de riz
+- 網 (あみ) petite passoire à pocher

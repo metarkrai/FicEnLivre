@@ -13,11 +13,11 @@ saveur: sucré, salé
 familles: cuisine
 type: thème
 etiquettes: nouvel an, jūbako, conservation, fête
-tome: 10, 20
-chapitre: 86, 187
+tome: 10, 20, 31
+chapitre: 86, 187, 284
 episode: 88
 image: t20-osechi-luxe.jpg
-planches: t20-osechi-luxe.jpg | Une boîte de luxe : p.203; t20-osechi-jubako.jpg | Les boîtes empilées : p.205
+planches: t20-osechi-luxe.jpg | Une boîte de luxe : p.203; t20-osechi-jubako.jpg | Les boîtes empilées : p.205; t31-osechi-table.jpg | Un repas d'osechi : p.73; t31-osechi-kazunoko.jpg | Kazunoko : p.75; t31-osechi-kobumaki.jpg | Kobu-maki : p.75; t31-osechi-tai.jpg | Tai : p.75; t31-osechi-gomame.jpg | Gomame : p.75; t31-osechi-kuromame.jpg | Kuromame : p.75
 statut: à vérifier
 resume: Plats préparés à l'avance, mijotés ou marinés, rangés dans des boîtes laquées : chacun porte un souhait pour l'année.
 note_interne: Le chapitre parle surtout du kuromame ; une scène montre un osechi « de daimyō d'Edo » fait de cuisse de grue et de tortue, évoqué à titre d'anecdote (viande de grue interdite aujourd'hui, d'après le personnage).
@@ -38,6 +38,9 @@ Deux visions s'opposent : des boîtes de luxe (gratin de langouste, canard laqu�
 
 ## Repères
 Les osechi portent des souhaits (santé, abondance, longévité) selon les plats. On les accompagne généralement d'une soupe de [[zoni]] et de [[mochi]] le matin du Nouvel An.
+
+## Les vœux des plats (tome 31)
+Le kazunoko (œufs de hareng) souhaite une nombreuse descendance. Le kobu-maki (rouleau de kombu) joue sur « yorokobu », se réjouir. La daurade (tai) évoque « medetai », l'heureux événement. Le gomame (petites sardines séchées caramélisées) souhaite d'être en bonne santé (mame), et le [[kuromame]] de travailler avec ardeur. Un personnage du manga s'amuse à retourner chacun de ces souhaits.
 
 ## Lexique
 - 重箱 (じゅうばこ) boîte laquée à étages

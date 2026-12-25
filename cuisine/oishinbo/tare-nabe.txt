@@ -1,0 +1,54 @@
+nom: Sauces et condiments pour la marmite
+japonais: 鍋のタレと薬味
+litteral: sauces et condiments de marmite
+romaji: nabe no tare to yakumi
+anglais: hot pot dipping sauces
+francais: 
+en_clair: une dizaine de sauces de trempage : ponzu, sésame, umeboshi, vin rouge, etc.
+autres_noms: 
+theme: nabe
+liens: man-nabe, nabe, umeboshi, natto
+pays: Japon
+saveur: salé
+familles: condiment
+type: plat
+etiquettes: 
+tome: 31
+chapitre: 288
+pages: 160-169
+episode: 
+image: t31-tare-ponzu.jpg
+planches: t31-tare-ponzu.jpg | Ponzu : p.160; t31-tare-ume.jpg | Umeboshi au dashi : p.160; t31-tare-negi.jpg | Sauce au poireau et au sésame noir : p.160; t31-tare-yakumi.jpg | Piments au vinaigre et condiments : p.160; t31-tare-sesame.jpg | Pâte de sésame au dashi : p.166; t31-tare-shottsuru.jpg | Shottsuru : p.166; t31-tare-daitokuji.jpg | Daitokuji nattō : p.166; t31-tare-sudachi.jpg | Ponzu relevé de sudachi : p.163; t31-tare-vinaigre.jpg | Gyōza au vinaigre rouge : p.165; t31-tare-negi-goma.jpg | Crevette dans la sauce au poireau : p.167
+statut: à vérifier
+resume: Les sauces de la marmite à tout : du ponzu au vin rouge, en passant par le daitokuji nattō.
+note_interne: Quantités reconstituées, recette non testée. Proportions reconstituées.
+sources: 
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le plaisir d'une marmite tient aussi aux sauces. Chacun compose la sienne : ponzu (agrume et soja), umeboshi détendue au dashi, pâte de sésame au dashi, shottsuru (sauce de poisson d'Akita) adouci au saké débarrassé de son alcool, sauce vin rouge, soja et jus de gingembre, poireau haché et sésame noir, soja et huile de sésame, vinaigre rouge.
+
+## Technique
+Ajouter des condiments : piments au vinaigre d'Okinawa, daikon râpé, kimchi haché, coriandre, piment en aiguilles, sudachi. Changer un seul condiment change tout le caractère d'une sauce. Le daitokuji nattō (soja fermenté salé de Kyoto), écrasé au dashi avec du gingembre en aiguilles, donne un goût légèrement astringent.
+
+## À savoir
+Les sauces au vin ou au saké non chauffées contiennent de l'alcool : les chauffer pour les enfants. Ne pas retremper de viande crue dans une sauce qu'on boit.
+
+## Recette simple
+### Ingrédients (pour 6 personnes)
+- ponzu : 4 cuillères à soupe de jus d'agrume, 4 de shōyu
+- sésame : 3 cuillères à soupe de pâte de sésame, 6 de dashi, 1 de shōyu
+- umeboshi : 3 prunes dénoyautées passées au tamis, 4 cuillères à soupe de dashi
+- vin rouge : 3 cuillères à soupe de vin rouge réduit, 3 de shōyu, 1 cuillère à café de jus de gingembre
+- poireau : 1/2 blanc haché, 1 cuillère à soupe de sésame noir moulu, 3 de shōyu
+
+### Étapes
+1. Préparez chaque sauce dans un petit bol.
+2. Réunissez les condiments dans de petites coupes à côté.
+3. Laissez chaque convive composer et ajuster son mélange.
+
+## Lexique
+- たれ sauce de trempage
+- 薬味 (やくみ) condiments
+- ポン酢 (ぽんず) sauce à l'agrume
+- 大徳寺納豆 (だいとくじなっとう) nattō sec de Kyoto

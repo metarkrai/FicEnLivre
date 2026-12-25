@@ -2,8 +2,13 @@ nom: Japanese pot (nabe)
 en_clair: General term for any vessel for cooking over heat.
 resume: General term for any vessel for cooking over heat.
 autres_noms: yukihira
+legendes: The pot hung over the hearth | Shabu-shabu | The pot in the middle of the table
+
 ## The essentials
 A word covering all cooking vessels: frying pan, deep-frying pot, shallow pan, oden pot… in iron, earthenware, or copper-tin alloy. In Japanese cooking, the most useful is the yukihira: a one-handled pan with a pouring spout, used for simmering, frying and boiling.
+## Hot pot in volume 31
+Volume 31 pits two ideas against each other. Hot pot is the regional dish everyone holds dear, and it cooks on the table: it is eaten at once, very hot. Here we meet the “nabe bugyo” (who runs the cooking), the yami-nabe (each person secretly brings an ingredient, dropped into the pot with the lights off) and shabu-shabu, where the liquid only serves to cook the meat just enough.
+
 ## Glossary
 - 鍋 (なべ) pan, pot
 - 雪平鍋 (ゆきひらなべ) spouted pan

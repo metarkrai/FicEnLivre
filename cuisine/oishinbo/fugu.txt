@@ -13,13 +13,13 @@ saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
-tome: 11, 15, 16, 37, 62
-chapitre: 93, 94, 138, 146
+tome: 11, 15, 16, 37, 62, 31
+chapitre: 93, 94, 138, 146, 285, 289
 episode: 
 image: t15-fugu-karaage-plat.jpg
 statut: à vérifier
 sources: 
-planches: t15-fugu-karaage-plat.jpg | Morceaux de fugu frits : p.157; t15-fugu-tete.jpg | Tête de fugu fendue : p.158; t15-fugu-os.jpg | Ce qu’il reste : les os : p.159; t16-chou-farci.jpg | Chou farci sur sa sauce : p.133; t16-chou-farci-coupe.jpg | La laitance à l’intérieur : p.133
+planches: t15-fugu-karaage-plat.jpg | Morceaux de fugu frits : p.157; t15-fugu-tete.jpg | Tête de fugu fendue : p.158; t15-fugu-os.jpg | Ce qu’il reste : les os : p.159; t16-chou-farci.jpg | Chou farci sur sa sauce : p.133; t16-chou-farci-coupe.jpg | La laitance à l’intérieur : p.133; t31-fuguchiri-table.jpg | Le fugu-chiri, marmite de fugu : p.93; t31-fugu-shirako.jpg | La laitance de fugu : p.94; t31-fuguchiri-plat.jpg | Fugu découpé, sudachi et condiments : p.182; t31-fugu-ponzu.jpg | Ponzu pressé à la minute : p.182; t31-fugu-shabu.jpg | Tranches épaisses passées dans le bouillon : p.183
 resume: Poisson toxique réservé aux préparateurs qualifiés.
 
 ## L'essentiel
@@ -33,3 +33,6 @@ Fendue puis coupée en quartiers, la tête du fugu tigre est frite : chair ferme
 
 ## Laitance de fugu en feuille de chou (tome 16)
 Un des camps enveloppe de la laitance de fugu dans une feuille de chou, la cuit à la vapeur et la sert sur un bouillon lié au kuzu. **Aucune recette** : le fugu est interdit à la préparation domestique. Le plat est jugé trop savant : la laitance efface le chou.
+
+## Fugu-chiri (tome 31)
+Le fugu-chiri est la marmite de fugu : des morceaux pochés dans une eau de source sans bouillon, servis avec un ponzu pressé à la minute et un peu de piment doux. Des tranches plus épaisses que pour le sashimi peuvent aussi passer quelques secondes dans le liquide. **Plat de restaurant seulement** : le fugu ne se découpe pas à la maison.

@@ -1,0 +1,57 @@
+nom: Kurosoi : poisson de roche mijoté ou ébouillanté
+japonais: 黒曹以
+litteral: sébaste noir
+romaji: kurosoi
+anglais: black rockfish
+francais: sébaste
+en_clair: poisson de roche du nord du Japon à la chair ferme et grasse
+autres_noms: sébaste noir
+theme: 
+liens: umeboshi, anisakis, hoya, kinmedai-nitsuke
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 31
+chapitre: 281
+pages: 9-20
+episode: 
+image: t31-kurosoi-poisson.jpg
+planches: t31-kurosoi-poisson.jpg | Le kurosoi, poisson de roche du Nord : p.12; t31-kurosoi-nitsuke.jpg | Kurosoi mijoté au soja sucré : p.20
+statut: à vérifier
+resume: Un sébaste du nord : mijoté au soja sucré, ou juste ébouillanté avec de l'umeboshi.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://delishkitchen.tv/recipes/481160731501266049 ; https://delishkitchen.tv/recipes/175551487160615316 ; https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le kurosoi est un poisson de roche sombre, proche des sébastes, pêché de Hokkaidō à la côte du Sanriku. Le manga le sert de deux façons : mijoté dans une sauce sucrée-salée (nitsuke), ou en tranches passées à l'eau bouillante (yubiki) avec une purée d'[[umeboshi]].
+
+## Technique
+Pour le nitsuke, porter le liquide à ébullition avant d'y poser le poisson, couvrir d'un couvercle posé sur le poisson et arroser. Ne pas cuire trop longtemps : la chair durcit.
+
+## À savoir
+Pour le yubiki, l'eau bouillante ne fait que blanchir la surface : le poisson reste cru à l'intérieur et peut porter des parasites ([[anisakis]]). N'utiliser qu'un poisson vendu pour être mangé cru, ou congelé à -20 °C au moins 24 heures. En France, la rascasse ou la dorade sébaste conviennent pour le mijoté.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 petits sébastes vidés (ou 2 filets épais avec peau)
+- 150 ml d'eau
+- 3 cuillères à soupe de saké
+- 2 cuillères à soupe de mirin
+- 2 cuillères à soupe de shōyu
+- 1 cuillère à soupe de sucre
+- quelques tranches de gingembre
+
+### Étapes
+1. Entaillez la peau du poisson, ébouillantez-le quelques secondes puis rincez-le pour ôter les écailles restantes.
+2. Portez à ébullition l'eau, le saké, le mirin, le shōyu, le sucre et le gingembre.
+3. Posez le poisson, peau vers le haut, et couvrez d'un papier cuisson ou d'un couvercle plus petit que la casserole.
+4. Laissez mijoter 10 à 12 minutes à feu moyen en arrosant, jusqu'à ce que la chair soit opaque à cœur.
+5. Servez avec le jus réduit.
+
+## Lexique
+- 黒曹以 (くろそい) kurosoi
+- 煮付け (につけ) poisson mijoté au soja
+- 湯引き (ゆびき) passage à l'eau bouillante

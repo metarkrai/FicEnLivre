@@ -7,18 +7,18 @@ francais:
 en_clair: hamo finement incisé et matsutake, pochés dans un bouillon d'arêtes grillées
 autres_noms: hamo chiri
 theme: nabe
-liens: hamo-kuzutataki, matsutake, suppon-nabe, fugu, dashi
+liens: hamo-kuzutataki, matsutake, suppon-nabe, fugu, dashi, man-nabe, kani-nabe
 pays: Japon
 saveur: salé
 familles: poisson
 type: plat
 etiquettes: 
-tome: 30
-chapitre: 272
+tome: 30, 31
+chapitre: 272, 289
 pages: 17-25
 episode: 
 image: t30-hamo-assiette.jpg
-planches: t30-hamo-assiette.jpg | Le hamo ciselé, dressé en rosace : p.17; t30-hamo-matsutake.jpg | Matsutake et légumes pour la marmite : p.17; t30-hamo-marmite.jpg | Hamo et matsutake dans le bouillon : p.19; t30-hamo-baguettes.jpg | La chair poachée s'ouvre : p.19; t30-hamo-arete.jpg | L'arête grillée qui parfume le bouillon : p.18
+planches: t30-hamo-assiette.jpg | Le hamo ciselé, dressé en rosace : p.17; t30-hamo-matsutake.jpg | Matsutake et légumes pour la marmite : p.17; t30-hamo-marmite.jpg | Hamo et matsutake dans le bouillon : p.19; t30-hamo-baguettes.jpg | La chair poachée s'ouvre : p.19; t30-hamo-arete.jpg | L'arête grillée qui parfume le bouillon : p.18; t31-hamo31-plat.jpg | Hamo incisé et matsutake : p.185; t31-hamo31-bouillon.jpg | Le bouillon : p.186; t31-hamo31-marmite.jpg | Le hamo s'ouvre dans la marmite : p.186; t31-hamo31-kikuna.jpg | Le kikuna pour finir : p.187
 statut: à vérifier
 resume: Le hamo et le matsutake pochés à table dans un bouillon d'arêtes grillées, puis un zōsui.
 note_interne: Quantités reconstituées d'après deux recettes de hamo-nabe en ligne ; matsutake et arêtes grillées d'après le manga.
@@ -56,6 +56,9 @@ Le hamo est rare en France et doit être incisé par un poissonnier qui connaît
 
 ## Repères
 Le maître cuisinier du manga range la marmite de hamo, avec celles de tortue [[suppon-nabe|suppon]] et de [[fugu]], parmi les trois grandes marmites.
+
+## Au tome 31
+La marmite revient parmi les cinq de Kaibara : dashi de bonite et de kombu enrichi d'arêtes de hamo grillées, hamo à incisions fines et matsutake, puis kikuna de Kyoto juste trempé.
 
 ## Lexique
 - 鱧 (はも) hamo

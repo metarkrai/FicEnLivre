@@ -7,17 +7,17 @@ francais: casserole
 en_clair: Terme général pour tout récipient de cuisson à feu.
 autres_noms: yukihira
 theme: 
-liens: oden
+liens: oden, man-nabe, tare-nabe, kani-nabe
 pays: Japon
 saveur: 
 familles: ustensile
 type: ustensile
 etiquettes: jeu DS, casserole
-tome: 
-chapitre: 
+tome: 31
+chapitre: 287, 288, 289
 episode: 
-image: 
-planches: 
+image: t31-nabe-yami.jpg
+planches: t31-nabe-yami.jpg | La marmite pendue au-dessus de l'âtre : p.154; t31-nabe-shabu.jpg | Shabu-shabu : p.155; t31-nabe-table.jpg | La marmite au centre de la table : p.170
 statut: à vérifier
 resume: Terme général pour tout récipient de cuisson à feu.
 note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
@@ -26,6 +26,9 @@ verification: Non recoupé en ligne (contenu du jeu DS).
 
 ## L'essentiel
 Mot qui couvre tous les récipients de cuisson : poêle, marmite à friture, casserole basse, marmite à oden… en fer, en terre, ou en alliage cuivre-étain. En cuisine japonaise, la plus utile est la yukihira : casserole à une anse avec bec verseur, qui sert à mijoter, frire et bouillir.
+
+## La marmite au tome 31
+Le tome 31 fait s'affronter deux conceptions. La marmite est le plat régional auquel chacun tient, et elle se cuit sur la table : on mange aussitôt, très chaud. On y trouve le « nabe bugyō » (celui qui dirige la cuisson), le yami-nabe (chacun apporte en secret un ingrédient, jeté dans la marmite lumières éteintes), et le shabu-shabu, où le liquide ne sert qu'à cuire la viande juste ce qu'il faut.
 
 ## Lexique
 - 鍋 (なべ) casserole, marmite

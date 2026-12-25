@@ -3,7 +3,7 @@ en_clair: Kyushu fish cut into big pieces, simmered with vegetables and tofu
 resume: In Kyushu, "ara" means a large fish of the grouper family (kue): it is cut at the joints and simmered with vegetables, the eye and lips being the most sought-after pieces.
 litteral: ara hot pot
 autres_noms: クエ鍋 (kue-nabe), アラ鍋
-legendes: The whole fish on the board | Taking the fish apart with a deba | Blade between the bones of the fish | The boned fish on the board | The hot pot served with vegetables and tofu
+legendes: The whole fish on the board | Taking the fish apart with a deba | Blade between the bones of the fish | The boned fish on the board | The hot pot served with vegetables and tofu | The ara and its pot
 ## The essentials
 In Kyushu, "ara" is the name of a large rockfish, the kue (Epinephelus bruneus, a grouper with firm, fatty flesh). This rare, expensive fish is mostly eaten in winter, in hot pot, very thin sashimi or broth. In the chapter, guests first think they will be served fish trimmings, before discovering the whole fish on the board. Several related fish (kijihata, akahata, etc.) are also sold under the name ara, at much lower prices.
 ## Technique
@@ -26,6 +26,9 @@ In Kyushu, "ara" is the name of a large rockfish, the kue (Epinephelus bruneus, 
 5. Serve each piece with ponzu mixed with grated radish and spring onion, and finish with rice or noodles cooked in the broth.
 ## Background
 Kue is a slow-growing fish, caught in small numbers, which explains its price: the manga mainly stresses that a whole fish, well cut, is still better than trimmings.
+## In volume 31
+In Hakata, on the island of Kyushu, ara hot pot is held to be the best. The example shows that every region stands up for its own pot.
+
 ## Glossary
 - 荒 (あら) fish trimmings, also the name of kue in Kyushu (あら)
 - 鍋 (なべ) pot, simmered dish

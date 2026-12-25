@@ -1,0 +1,59 @@
+nom: Hoya (ascidie) au concombre et au vinaigre
+japonais: 海鞘・真海鞘
+litteral: ascidie vraie
+romaji: hoya (maboya)
+anglais: sea pineapple
+francais: violet de mer (cousin méditerranéen : le violet)
+en_clair: animal marin à la tunique bosselée, à la chair orange au goût très iodé
+autres_noms: 
+theme: 
+liens: su, kurosoi
+pays: Japon
+saveur: salé
+familles: fruits de mer
+type: ingrédient
+etiquettes: insolite, été, cru
+tome: 31
+chapitre: 281
+pages: 11-21
+episode: 
+image: t31-hoya-plat.jpg
+planches: t31-hoya-caisse.jpg | Des hoya en caisse sur le port : p.13; t31-hoya-vivantes.jpg | Hoya vivantes dans le bac à eau : p.15; t31-hoya-entiere.jpg | La maboya entière : p.18; t31-hoya-couper.jpg | Couper les pointes et recueillir l'eau : p.18; t31-hoya-doigt.jpg | Passer le doigt et détacher la chair : p.18; t31-hoya-rincer.jpg | Rincer la chair dans son eau : p.19; t31-hoya-morceaux.jpg | Couper la chair en morceaux : p.19; t31-hoya-concombre.jpg | Émincer le concombre : p.19; t31-hoya-plat.jpg | Hoya et concombre au vinaigre : p.19
+statut: à vérifier
+resume: L'ascidie du nord du Japon : comment l'ouvrir et la servir avec du concombre.
+note_interne: Quantités reconstituées, recette non testée. Proportions du sanbaizu d'après les sites cités.
+sources: https://macaro-ni.jp/128488 ; https://delishkitchen.tv/recipes/154683032987500947
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La hoya (maboya) est un animal marin fixé, couvert d'une tunique épaisse et bosselée, qu'on appelle parfois ananas de mer. Sa chair orange pâle a un parfum très fort de marée et laisse la bouche fraîche. On la mange surtout en été, crue, avec du [[su|vinaigre]] et du concombre.
+
+## Technique
+Couper les deux pointes du dessus et recueillir dans un bol l'eau qui s'en écoule. Glisser un doigt par l'ouverture, faire tourner la chair et la détacher de la tunique. Fendre la chair dans la longueur, retirer les viscères noirs, puis la rincer dans l'eau recueillie, et non à l'eau douce : c'est le secret du manga pour garder le goût.
+
+## À savoir
+La hoya doit être vivante ou tout juste ouverte : quelques heures après sa mort, une odeur désagréable apparaît. Elle se mange crue : éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles. En France, on trouve parfois le violet, une ascidie de Méditerranée, au goût proche.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 hoya vivantes (ou violets), avec leur eau
+- 1 petit concombre
+- 1 pincée de sel
+- 3 cuillères à soupe de vinaigre de riz
+- 1 cuillère à soupe de shōyu
+- 2 cuillères à soupe de sucre ou de mirin (sanbaizu, sauce vinaigrée à trois éléments)
+
+### Étapes
+1. Ouvrez les hoya, recueillez leur eau et détachez la chair comme décrit plus haut.
+2. Retirez les viscères noirs, rincez la chair dans son eau et coupez-la en gros morceaux.
+3. Émincez finement le concombre, salez-le et attendez 10 minutes avant de bien le presser.
+4. Mélangez le vinaigre, le shōyu et le sucre jusqu'à dissolution.
+5. Réunissez la chair et le concombre, arrosez de sauce et servez aussitôt.
+
+## Repères
+Au Japon, un dicton cité dans le manga conseille de ne pas manger la hoya sans concombre.
+
+## Lexique
+- 海鞘 (ほや) ascidie
+- 真海鞘 (まぼや) ascidie vraie, la plus consommée
+- 三杯酢 (さんばいず) vinaigre à trois éléments

@@ -1,19 +1,20 @@
-# Oishinbo, tome 31
+# Oishinbo tome 31 (鍋対決!!, ch. 281-289)
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-31/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page le 2026-12-25 (scan japonais, 209 images ; page imprimée = index − 2).
 
-## Récits
-| titre | éléments |
-|---|---|
-| 能あるホヤ|Hoya (ascidie, « violet ») |
-| 良いナス、悪いナス|Aubergine |
-| お祖父ちゃんのおモチ|Mochi |
-| 死出の料理|Têtes de poulet, d'agneau, de veau rôties |
-| 鍋対決!!（1-5）|Ultime : « yorozu-nabe », bouillons, garnitures et sauces au choix, l'hospitalité ; Suprême : cinq marmites (suppon, fugu-chiri, ormeau shabu-shabu, hamo-matsutake, crabe) ; prix contre accueil |
+## Chapitres
+281 hoya · 282 aubergines · 283 mochi · 284 repas de Nouvel An · 285-289 duel des marmites.
 
-## Contexte ajouté (connaissances de Claude, à vérifier)
-- Mochi : risque d'étouffement, surtout âgés et jeunes enfants.
+## Fiches créées (11)
+hoya, kurosoi, nasu-choisir, nasu-itame, nasu-mushi, karami-mochi, nabe-sauce-blanche, tedorigama, man-nabe, tare-nabe, kani-nabe.
 
-## Notes internes
-- Suppon : tortue d'eau douce. 万鍋 : lecture à confirmer.
+## Fiches complétées (10)
+mochi, osechi, fugu, ara-nabe, matcha, okayu, suppon-nabe, hamo-nabe, awabi-shabu-shabu, nabe.
+
+## Non retenu
+Têtes de poulet, tête d'agneau et tête de veau grillées au charbon (ch. 284, p.82-87) ; scènes sans cuisine.
+
+## À garder en tête
+- Quantités reconstituées, recettes non testées ; critères de choix de l'aubergine non recoupés.
+- Sources en ligne générales (sanbaizu, poisson mijoté, sauce blanche, kani) : elles donnent des proportions proches, pas les plats exacts du manga. Tare-nabe sans source en ligne.
+- Sécurité ajoutée : hoya crue, yubiki (anisakis), huîtres peu cuites, viandes mi-crues, étouffement avec le mochi, fugu au restaurant seulement.

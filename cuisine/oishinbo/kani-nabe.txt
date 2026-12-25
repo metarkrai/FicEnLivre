@@ -1,0 +1,58 @@
+nom: Kani-nabe : marmite de matsuba-gani
+japonais: 松葉ガニの鍋
+litteral: marmite de crabe des neiges
+romaji: matsuba-gani no nabe
+anglais: snow crab hot pot
+francais: crabe des neiges
+en_clair: pattes et corps de crabe des neiges pochés juste à point dans un dashi
+autres_noms: kani suki, matsuba gani
+theme: nabe
+liens: crabes, nabe, man-nabe, dashi
+pays: Japon
+saveur: salé
+familles: crustacé
+type: plat
+etiquettes: 
+tome: 31
+chapitre: 287,289
+pages: 140-143,189-191
+episode: 
+image: t31-kani-fleur.jpg
+planches: t31-kani-matsuba.jpg | Les matsuba-gani : p.189; t31-kani-pocher.jpg | Pocher une patte : p.190; t31-kani-fleur.jpg | La chair qui s'ouvre : p.190; t31-kani-miso.jpg | L'intérieur de la carapace : p.191; t31-kani-marmite.jpg | La marmite : p.191; t31-kani-luxe.jpg | Fugu, tortue et crabe : les produits de luxe : p.141
+statut: à vérifier
+resume: Des pattes de crabe des neiges passées dans un dashi, à peine le temps qu'elles s'ouvrent.
+note_interne: Quantités reconstituées, recette non testée.
+sources: https://delishkitchen.tv/recipes/233599880218542559 ; https://cookpad.com/recipe/966769
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le matsuba-gani est le nom donné, dans l'ouest du Japon, au crabe des neiges mâle. Le cuisinier de la marmite du manga fait un dashi de bonite, de kombu et de pinces de crabe, puis y passe les pattes et le corail (kani miso).
+
+## Technique
+La patte décortiquée s'ouvre en « fleur » quand elle est juste cuite. Tout se joue à quelques secondes : trop peu, elle reste crue ; trop, elle durcit et perd son jus. On finit avec du kikuna de Kyoto, qui rafraîchit.
+
+## À savoir
+Cuire le crabe à cœur, sa chair devenant opaque. Les branchies et la poche noire ne se mangent pas. Le crabe frais est cher ; des pattes surgelées pour shabu-shabu conviennent, décongelées au réfrigérateur.
+
+## Recette simple
+### Ingrédients (pour 3 personnes)
+- 1 crabe des neiges cuit ou cru, ou 800 g de pattes
+- 800 ml d'eau, 10 g de kombu, 15 g de bonite séchée
+- sel, un peu de shōyu clair
+- 200 g de kikuna ou de shungiku
+- sudachi ou citron vert
+
+### Étapes
+1. Préparez un dashi avec le kombu et la bonite séchée, en ajoutant les pinces.
+2. Salez légèrement et portez à frémissement sur la table.
+3. Passez les pattes décortiquées quelques dizaines de secondes, jusqu'à ce que la chair soit opaque.
+4. Ajoutez le corps et le corail en les laissant cuire à cœur.
+5. Terminez par les herbes quelques secondes, puis un zōsui avec du riz.
+
+## Recette détaillée
+La marmite du manga compte parmi les cinq de Kaibara, mais il la doit à Nishi, patron du restaurant Kyōmi de Shinbashi.
+
+## Lexique
+- 松葉蟹 (まつばがに) crabe des neiges
+- 蟹味噌 (かにみそ) corail du crabe
+- 京菊菜 (きょうきくな) chrysanthème comestible de Kyoto

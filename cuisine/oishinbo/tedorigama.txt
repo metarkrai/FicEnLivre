@@ -1,0 +1,40 @@
+nom: Tedori-gama : la bouilloire-marmite en fonte
+japonais: 手取り釜
+litteral: chaudron à anse
+romaji: tedorigama
+anglais: iron pot-kettle
+francais: bouilloire en fonte
+en_clair: petit chaudron en fonte à anse, qui sert à l'eau du thé comme à la soupe
+autres_noms: 
+theme: 
+liens: okayu, matcha, tetsunabe
+pays: Japon
+saveur: salé
+familles: ustensile
+type: ingrédient
+etiquettes: ustensile
+tome: 31
+chapitre: 286
+pages: 116-127
+episode: 
+image: t31-tedori-gama.jpg
+planches: t31-tedori-gama.jpg | La bouilloire-marmite en fonte : p.116; t31-tedori-eau.jpg | Puiser l'eau dans la jarre : p.117
+statut: à vérifier
+resume: Un petit chaudron en fonte à anse : pour l'eau du thé et le gruau de riz.
+note_interne: Fiche d'après le manga.
+sources: 
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le tedorigama est un chaudron en fonte trapu, muni d'une anse, qu'on pose sur le feu ou qu'on suspend au-dessus de l'âtre. Le vieux maître de thé Hechikan n'a que celui-là : il y fait son gruau de riz, le lave, puis chauffe l'eau du thé.
+
+## Technique
+La fonte, épaisse, garde une chaleur régulière. C'est l'un des éléments que Yamaoka relève dans la qualité du gruau, avec le riz, le rinçage, l'eau et le feu.
+
+## À savoir
+Une bouilloire japonaise en fonte émaillée (tetsubin) joue un rôle proche. La fonte brute rouille : sécher après chaque usage.
+
+## Lexique
+- 手取り釜 (てどりがま) chaudron à anse
+- 囲炉裏 (いろり) âtre au sol
+- 茶人 (ちゃじん) maître de thé

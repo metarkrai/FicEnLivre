@@ -7,25 +7,33 @@ francais:
 en_clair: pâte élastique de riz gluant
 autres_noms: 
 theme: riz
-liens: 
+liens: karami-mochi, natto
 pays: Japon
 saveur: 
 familles: céréale
 type: ingrédient
 etiquettes: 
 tome: 31, 53
-chapitre: 
+chapitre: 283
 episode: 
-image: 
+image: t31-mochi-pilon.jpg
 statut: à vérifier
 sources: 
 resume: Pâte élastique de riz gluant.
+
+planches: t31-mochi-pilon.jpg | Le pilon dans le mortier : p.60; t31-mochi-mortier.jpg | Retourner la pâte entre deux coups : p.61; t31-mochi-maillet.jpg | Le maillet de bois : p.61; t31-mochi-pincer.jpg | Pincer des boules à la main : p.62; t31-mochi-natto.jpg | Mochi au nattō : p.63; t31-mochi-anko.jpg | Mochi à la pâte d'azuki : p.64; t31-mochi-kinako.jpg | Mochi au kinako : p.64; t31-isobe-nori.jpg | Poser le mochi sur du nori : p.64; t31-isobe-beurre.jpg | Ajouter du beurre : p.64; t31-isobe-shoyu.jpg | Verser le shōyu : p.64; t31-isobe-rouler.jpg | Rouler : p.64
 
 ## L'essentiel
 Riz gluant cuit à la vapeur puis pilé. Grillé, en soupe de Nouvel An (ozōni) ou sucré.
 
 ## Technique
 Le kagami mochi, offrande du Nouvel An, se mange ensuite frit ou en soupe.
+
+## Pilage (tome 31)
+Le riz gluant cuit à la vapeur est pilé avec un maillet en bois (kine) dans un mortier (usu) pendant qu'une autre personne le retourne entre les coups. La pâte tout juste pilée, pincée à la main en petites boules, a une élasticité et une douceur que le mochi industriel, parfois seulement extrudé par un tube, n'a pas.
+
+## Façons de le manger (tome 31)
+Avec du daikon râpé ([[karami-mochi]]), du nattō, du kinako, de la pâte d'azuki. Façon du manga : poser un mochi chaud sur une feuille de nori, l'aplatir un peu, ajouter une noisette de beurre et un filet de shōyu, rouler et croquer. Le mochi colle : petites bouchées, surtout pour les enfants et les personnes âgées.
 
 ## À savoir
 Risque réel d'étouffement : petits morceaux, bien mâcher, vigilance avec les enfants et les personnes âgées.

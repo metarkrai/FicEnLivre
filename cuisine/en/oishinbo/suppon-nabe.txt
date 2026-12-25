@@ -1,6 +1,6 @@
 nom: Suppon nabe and its zosui
 en_clair: turtle broth in an earthenware pot, then rice soup
-legendes: The pot on a very fierce fire | The seasoned pot | Water and shoyu at the boil | The cooked rice added | The turtle pot topped with a shark fin
+legendes: The pot on a very fierce fire | The seasoned pot | Water and shoyu at the boil | The cooked rice added | The turtle pot topped with a shark fin | The suppon-nabe served piping hot
 ## The essentials
 Cooked on a very fierce coke fire, until the bottom of the pot glows red. The gelatinous edge of the shell and the neck are sought-after pieces.
 ## Technique
@@ -20,6 +20,9 @@ Buy only authorised farmed food turtle, prepared by a professional. Do not heat 
 4. Pour in the beaten egg in a thin stream, turn off the heat, wait a moment and scatter with spring onion.
 ## Background
 - Volume 28: Yūzan adds a dried shark fin, rehydrated Chinese style, to the turtle pot for gelatine and minerals, and presents it as a longevity dish. Finning threatens sharks.
+
+## In volume 31
+In Kaibara's version, the turtle cooks very quickly over a fierce coke fire, in a liquid of sake, shoyu and ginger juice, with no other stock.
 
 ## Glossary
 - 鍋 (なべ) pot

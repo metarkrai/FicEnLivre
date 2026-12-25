@@ -2,7 +2,12 @@ nom: Matcha
 en_clair: shade-grown green tea ground to powder
 resume: Shade-grown green tea ground to powder.
 litteral: ground tea
+legendes: Water heated on a makeshift brazier | Whisking the matcha
+
 ## The essentials
 Shaded leaves, stripped of their veins and ground.
 ## Technique
 Sieve, add a little hot water, whisk with a chasen (bamboo whisk).
+
+## Tea without ceremony (volume 31)
+Hechikan heats his water on a brazier under a bridge and offers whisked tea to homeless people, with no tea room and no rules. What matters to him is the heart of the person receiving it.

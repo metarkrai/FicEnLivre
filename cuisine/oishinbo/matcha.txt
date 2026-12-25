@@ -7,22 +7,27 @@ francais: matcha
 en_clair: thé vert d’ombre moulu en poudre
 autres_noms: 
 theme: the
-liens: 
+liens: tedorigama, okayu
 pays: Japon
 saveur: 
 familles: boisson
 type: ingrédient
 etiquettes: 
-tome: 
-chapitre: 
+tome: 31
+chapitre: 286
 episode: 
-image: 
+image: t31-matcha-feu.jpg
 statut: à vérifier
 sources: 
 resume: Thé vert d’ombre moulu en poudre.
+
+planches: t31-matcha-feu.jpg | L'eau chauffée sur un brasero de fortune : p.120; t31-matcha-fouet.jpg | Fouetter le matcha : p.120
 
 ## L'essentiel
 Feuilles ombragées, débarrassées des nervures et moulues.
 
 ## Technique
 Tamiser, ajouter un peu d'eau chaude, fouetter au chasen.
+
+## Le thé sans cérémonie (tome 31)
+Hechikan chauffe son eau sur un brasero sous un pont et offre du thé fouetté à des sans-abri, sans salon de thé ni règles. Ce qui compte pour lui est le cœur de celui qui reçoit.

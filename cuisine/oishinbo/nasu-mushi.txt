@@ -1,0 +1,54 @@
+nom: Aubergine vapeur marinée, et aubergine mijotée au yuba
+japonais: 蒸し茄子の胡麻酢漬け
+litteral: aubergine vapeur au sésame vinaigré
+romaji: mushi nasu
+anglais: steamed marinated eggplant
+francais: 
+en_clair: aubergine cuite à la vapeur, marinée au soja, sésame et vinaigre, servie froide
+autres_noms: 
+theme: 
+liens: nasu-choisir, nasu-itame, yuba, dashi, shoyu
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 31
+chapitre: 282
+pages: 40-44
+episode: 
+image: t31-nasu-marinee.jpg
+planches: t31-nasu-marinee.jpg | Aubergine vapeur marinée et fraîche : p.43; t31-nasu-takiawase.jpg | Aubergine passée à l'huile, mijotée avec du yuba : p.44; t31-nasu-mijotee.jpg | Mijoter l'aubergine est plus délicat : p.42
+statut: à vérifier
+resume: Une entrée fraîche d'aubergine vapeur, et un mijoté au bouillon après passage à l'huile.
+note_interne: Quantités reconstituées, recette non testée. Version mijotée entièrement reconstituée.
+sources: https://delishkitchen.tv/recipes/295901425358078458 ; https://delishkitchen.tv/recipes/306471660519686557
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+On cuit l'aubergine à la vapeur, puis on la laisse dans une sauce de [[shoyu|shōyu]], d'huile de sésame et de vinaigre, au frais. Elle glisse toute seule et donne envie de boire un saké.
+
+## Technique
+Pour un mijoté, l'âcreté de l'aubergine peut gâcher les autres ingrédients. La cuisine japonaise classique la passe d'abord quelques instants dans l'huile (abura-dōshi) : la couleur reste belle, puis elle boit le bouillon ([[dashi]]) avec lequel on la fait cuire à côté de [[yuba]].
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 petites aubergines
+- 1 cuillère à soupe et demie de shōyu
+- 1 cuillère à soupe de vinaigre de riz
+- 1 cuillère à café d'huile de sésame
+
+### Étapes
+1. Faites cuire les aubergines entières ou fendues à la vapeur 10 minutes, jusqu'à ce qu'elles soient tendres.
+2. Laissez tiédir, essorez doucement et coupez en morceaux.
+3. Mélangez le shōyu, le vinaigre et l'huile, puis enrobez l'aubergine.
+4. Placez au réfrigérateur au moins 30 minutes et servez froid.
+
+## Recette détaillée
+Version mijotée : fendez la peau en croisillons, plongez les aubergines 1 minute dans de l'huile à 170 °C, égouttez, puis faites frémir 8 à 10 minutes dans 300 ml de dashi avec 1 cuillère à soupe de shōyu clair et 1 cuillère à soupe de mirin, avec du yuba. Laissez refroidir dans le jus.
+
+## Lexique
+- 蒸し (むし) à la vapeur
+- 油通し (あぶらどおし) passage rapide à l'huile
+- 炊き合わせ (たきあわせ) mijotés servis ensemble
+- 湯葉 (ゆば) peau de lait de soja

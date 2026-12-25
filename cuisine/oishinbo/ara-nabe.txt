@@ -13,11 +13,11 @@ saveur: salé, umami
 familles: poisson
 type: plat
 etiquettes: mérou, kue, marmite, hiver, kyūshū, hakata, découpe
-tome: 10
-chapitre: 82
+tome: 10, 31
+chapitre: 82, 285
 episode: 14
 image: t10-ara-entier.jpg
-planches: t10-ara-entier.jpg | Le poisson entier posé sur la planche ; t10-ara-decoupe.jpg | Démontage du poisson au déba ; t10-ara-d3.jpg | Lames entre les os du poisson ; t10-ara-d4.jpg | Le poisson désossé sur la planche ; t10-ara-nabe.jpg | La marmite servie avec légumes et tofu
+planches: t10-ara-entier.jpg | Le poisson entier posé sur la planche ; t10-ara-decoupe.jpg | Démontage du poisson au déba ; t10-ara-d3.jpg | Lames entre les os du poisson ; t10-ara-d4.jpg | Le poisson désossé sur la planche ; t10-ara-nabe.jpg | La marmite servie avec légumes et tofu; t31-ara-poisson.jpg | L'ara et sa marmite : p.98
 statut: à vérifier
 resume: Au Kyūshū, « ara » désigne un gros poisson de la famille des mérous (kue) : on le découpe aux articulations et on le mijote avec des légumes, l'œil et les lèvres étant les morceaux les plus recherchés.
 note_interne: Dans le chapitre, un quiproquo : « ara » signifie aussi les parures de poisson (arêtes, tête) dans le langage courant, d'où la confusion des invités. Le propos « meilleur que le fugu » est celui d'un personnage et d'un restaurateur de Fukuoka, pas un constat général. La dégustation de l'œil et des lèvres est relue dans le chapitre, non vérifiée ailleurs.
@@ -49,6 +49,9 @@ Au Kyūshū, « ara » est le nom d'un grand poisson de roche, le kue (Epinephel
 
 ## Repères
 Le kue est un poisson à croissance lente, pêché en peu de quantité, ce qui explique son prix : le manga souligne surtout qu'un poisson entier, bien découpé, reste meilleur que des parures.
+
+## Au tome 31
+À Hakata, sur l'île de Kyūshū, on tient la marmite d'ara pour la meilleure. L'exemple sert à montrer que chaque région défend sa propre marmite.
 
 ## Lexique
 - 荒 (あら) parures de poisson, aussi nom du kue au Kyūshū (あら)

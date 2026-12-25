@@ -1,0 +1,54 @@
+nom: Aubergines sautées à l'huile
+japonais: 茄子の油焼き
+litteral: aubergines cuites à l'huile
+romaji: nasu no abura-yaki
+anglais: pan-fried eggplant
+francais: 
+en_clair: aubergines en tranches fines sautées au sésame ou dorées à l'arachide
+autres_noms: aubergines au sésame
+theme: 
+liens: nasu-choisir, nasu-mushi, shoyu
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 31
+chapitre: 282
+pages: 38-41
+episode: 
+image: t31-nasu-sautee.jpg
+planches: t31-nasu-tranches.jpg | Tranches de 5 mm : p.39; t31-nasu-huile.jpg | Beaucoup d'huile de sésame dans le wok : p.39; t31-nasu-wok.jpg | Sauter à feu vif : p.39; t31-nasu-shoyu.jpg | Le shōyu versé à la fin : p.40; t31-nasu-sautee.jpg | Aubergines sautées au shōyu : p.40; t31-nasu-poele.jpg | Variante : tranches en long à la poêle : p.41; t31-nasu-gingembre.jpg | Avec gingembre râpé et shōyu cru : p.41
+statut: à vérifier
+resume: Deux cuissons à l'huile : au wok avec shōyu, ou à la poêle avec gingembre.
+note_interne: Quantités reconstituées, recette non testée. Durées estimées.
+sources: https://delishkitchen.tv/recipes/431735234812183018 ; https://kyounoryouri.jp/recipe/16788_%E7%84%BC%E3%81%8D%E3%81%AA%E3%81%99.html?mode=print
+verification: 2026-12-25, tome 31 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+L'aubergine s'accorde très bien avec l'huile. Le manga montre deux façons très simples, sans viande ni autre légume, pour faire goûter l'aubergine elle-même à un enfant qui la déteste.
+
+## Technique
+Au wok : chauffer beaucoup d'huile de sésame, sauter des tranches de 5 mm à feu vif, vite, pour que chacune prenne l'huile, jusqu'à ce qu'elles soient souples et dorées, puis verser le shōyu en une fois. À la poêle : un film d'huile d'arachide, neutre, des tranches coupées en long, feu moyen, retournées à mi-cuisson.
+
+## À savoir
+Trop cuire durcit la peau et gâche le goût. L'huile de sésame, au goût fort, répond à l'âcreté de l'aubergine ; l'huile d'arachide laisse le goût du légume plus doux.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 aubergines (environ 400 g)
+- 4 cuillères à soupe d'huile de sésame (version wok)
+- 1 cuillère à soupe et demie de shōyu
+- ou 3 cuillères à soupe d'huile d'arachide, 1 cuillère à café de gingembre râpé et du shōyu cru (version poêle)
+
+### Étapes
+1. Coupez les aubergines en rondelles de 5 mm, ou en longues tranches de 8 mm pour la poêle.
+2. Version wok : faites chauffer l'huile de sésame, ajoutez les rondelles et sautez à feu vif 4 à 5 minutes.
+3. Versez le shōyu sur le bord du wok, mélangez et servez.
+4. Version poêle : chauffez un film d'huile d'arachide et dorez les tranches à feu moyen 3 minutes par face.
+5. Servez avec le gingembre râpé et un filet de shōyu.
+
+## Lexique
+- 胡麻油 (ごまあぶら) huile de sésame
+- 落花生油 (らっかせいゆ) huile d'arachide
+- 生醤油 (きじょうゆ) shōyu nature, non cuit

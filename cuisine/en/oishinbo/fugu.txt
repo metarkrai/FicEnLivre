@@ -2,7 +2,7 @@ nom: Fugu
 en_clair: toxic fish reserved for qualified preparers
 resume: Toxic fish reserved for qualified preparers.
 litteral: river pig
-legendes: Fried fugu pieces: p.157 | Split fugu head: p.158 | What is left: the bones: p.159 | Stuffed cabbage on its sauce: p.133 | The milt inside: p.133
+legendes: Fried fugu pieces: p.157 | Split fugu head: p.158 | What is left: the bones: p.159 | Stuffed cabbage on its sauce: p.133 | The milt inside: p.133 | Fugu-chiri, the fugu hot pot | Fugu milt | Cut fugu, sudachi and condiments | Ponzu squeezed to order | Thick slices passed through the broth
 ## The essentials
 Very firm, delicate flesh, in translucent slices, in hot pot or fried.
 ## Good to know
@@ -11,3 +11,6 @@ Some organs hold a deadly poison with no antidote. Never prepare it yourself.
 Split then quartered, the head of the tiger fugu is fried: firm, fragrant flesh clinging to the bones. **Fugu is never prepared at home**: its poison survives cooking, and cutting it is reserved for licensed people. Its sale is banned in the European Union. No recipe is given.
 ## Fugu milt in a cabbage leaf (volume 16)
 One side wraps fugu milt in a cabbage leaf, steams it and serves it on a kuzu-thickened broth. **No recipe**: fugu may not be prepared at home. The dish is judged too clever: the milt smothers the cabbage.
+
+## Fugu-chiri (volume 31)
+Fugu-chiri is the fugu hot pot: pieces poached in spring water without stock, served with freshly squeezed ponzu and a little mild chilli. Slices thicker than for sashimi can also be passed through the liquid for a few seconds. **Restaurant dish only**: fugu is never cut up at home.
