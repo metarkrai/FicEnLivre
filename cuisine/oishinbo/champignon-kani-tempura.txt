@@ -1,0 +1,48 @@
+nom: Tempura de champignons, dont le gros farci au crabe
+japonais: マッシュルームの天ぷら
+litteral: 
+romaji: 
+anglais: Mushroom tempura, including a crab-stuffed large cap
+francais: 
+en_clair: des champignons frits dans une pâte légère ; le plus gros est rempli de crabe
+autres_noms: 
+theme: 
+liens: champignons, tempura, champignon-salade-goma
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: champignon, tempura, crabe, friture
+tome: 45
+chapitre: 405
+pages: 
+episode: 
+image: t45-champ-tempura-citron.jpg
+planches: t45-champ-tempura-citron.jpg | Tempura de champignons, citron et sel : p.20; t45-champ-crabe-tempura.jpg | Gros champignon farci au crabe, en tempura : p.22
+statut: à vérifier
+resume: Petits au citron et au sel, puis un grand chapeau ouvert farci de chair de crabe.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: 
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Deux tempuras dans le même repas. D’abord des champignons entiers, avec le jus d’un citron non traité et du sel de mer : la friture en dégage la douceur et un parfum quand on croque. Puis un grand chapeau bien ouvert, dont le dessous est rempli de chair de crabe nageur (watarigani), pané et frit, servi avec une sauce tentsuyu. Au Japon on connaît surtout le champignon fermé ; à l’étranger, on apprécie aussi les grands chapeaux ouverts. Pâte et friture : voir [[tempura]].
+
+## À savoir
+Le crabe farci doit être cuit ou bien chauffé à cœur. Séchez les champignons avant la pâte pour limiter les projections.
+
+## Recette simple
+### Ingrédients
+- 4 grands champignons à chapeau ouvert
+- 100 g de chair de crabe cuite
+- 80 g de farine
+- 1 jaune d’œuf et 130 ml d’eau glacée
+- Huile de friture
+- Citron non traité et sel de mer, ou tentsuyu
+
+### Étapes
+1. Retirez les pieds et essuyez les chapeaux.
+2. Tassez le crabe bien égoutté dans le creux et farinez légèrement.
+3. Mélangez à peine l’eau glacée, le jaune et la farine.
+4. Enrobez et faites frire à 170 °C environ 3 minutes en retournant une fois.
+5. Égouttez et servez aussitôt.

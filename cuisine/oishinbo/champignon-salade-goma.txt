@@ -1,0 +1,47 @@
+nom: Salade de champignons et de chisha, sauce sésame-miso
+japonais: マッシュルームのサラダ
+litteral: 
+romaji: 
+anglais: Mushroom and chisha salad with sesame-miso dressing
+francais: 
+en_clair: des champignons de Paris très frais sur une salade japonaise, sauce aigre-douce au sésame
+autres_noms: 
+theme: 
+liens: champignons, champignon-kani-tempura
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: champignon, salade, sésame, miso
+tome: 45
+chapitre: 405
+pages: 
+episode: 
+image: t45-champ-salade.jpg
+planches: t45-champ-salade.jpg | Salade de champignons et de chisha : p.20
+statut: à vérifier
+resume: La première assiette du repas tout champignons chez Okaboshi.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des champignons de Paris très frais, à chapeau fermé, sur de la chisha, une salade japonaise ancienne au goût plus marqué que la laitue. La sauce aigre-douce au miso et au sésame tient tête à cette saveur. Voir aussi [[champignons|les champignons]] et [[champignon-kani-tempura|la tempura]] du même repas.
+
+## À savoir
+Pour manger les champignons crus, prenez-les très frais, sans taches, et essuyez-les. Les personnes fragiles les cuiront.
+
+## Recette simple
+### Ingrédients
+- 8 champignons de Paris très frais
+- 1 petite salade (chisha, ou feuille de chêne)
+- 1 cuillère à soupe de pâte de sésame
+- 1 cuillère à soupe de miso blanc
+- 1 cuillère à soupe de vinaigre de riz
+- 1 cuillère à café de sucre
+
+### Étapes
+1. Essuyez les champignons et coupez le bas du pied.
+2. Mélangez la pâte de sésame, le miso, le vinaigre et le sucre ; détendez avec un peu d’eau.
+3. Lavez et séchez la salade, disposez-la dans un bol.
+4. Posez les champignons entiers ou coupés en deux et versez la sauce au dernier moment.

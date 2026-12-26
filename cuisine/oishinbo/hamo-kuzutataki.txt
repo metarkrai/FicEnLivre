@@ -7,18 +7,18 @@ francais:
 en_clair: poisson long japonais incisé, poudré de fécule de kuzu et poché : la chair s’ouvre en fleur
 autres_noms: 
 theme: poisson-cru
-liens: umeboshi, dashi, hon-kuzu, poisson-decoupe, dobin-mushi, matsutake
+liens: umeboshi, dashi, hon-kuzu, poisson-decoupe, dobin-mushi, matsutake, hamo-kabayaki, junsai
 pays: Japon
 saveur: salé
 familles: poisson
 type: plat
 etiquettes: kyoto, été
-tome: 13, 23
-chapitre: 118, 215
+tome: 13, 23, 45
+chapitre: 118, 215, 408
 pages: 130-131
 episode: 
 image: t13-hamo-bol.jpg
-planches: t13-hamo-botan.jpg | Hamo en fleur et sauce à la prune : p.130; t13-hamo-bol.jpg | Hamo poudré de kuzu en bouillon : p.130; t23-hamo-botan.jpg | Botan-hamo et sauce à l'umeboshi : p.171
+planches: t13-hamo-botan.jpg | Hamo en fleur et sauce à la prune : p.130; t13-hamo-bol.jpg | Hamo poudré de kuzu en bouillon : p.130; t23-hamo-botan.jpg | Botan-hamo et sauce à l'umeboshi : p.171; t45-hamo-filets.jpg | Filets de hamo incisés : p.84; t45-hamo-pocher.jpg | Pocher le hamo : p.84; t45-hamo-pivoine.jpg | Hamo en pivoine et sauce à la prune : p.85; t45-hamo-bol.jpg | Bol de hamo et junsai : p.86; t45-hamo-couteau.jpg | Le couteau à honekiri : p.88; t45-hamo-honekiri.jpg | Les incisions serrées du honekiri : p.88; t45-hamo-compare.jpg | Honekiri maladroit et réussi : p.89
 statut: à vérifier
 resume: L’été à Kyōto : le hamo, poisson long aux mille petites arêtes, finement incisé puis poché, en bouillon ou avec une purée de prune salée.
 note_interne: Fiche courte dans le manga (ouverture du chapitre du saba-zushi). « Morey » : le hamo est un murénésocidé ; aucun nom français usuel.
@@ -57,6 +57,9 @@ Pour la version froide, plongez les morceaux pochés dans l'eau glacée quelques
 
 ## Au tome 23
 Le hamo d'Akashi est servi en « pivoine » (botan-hamo), rafraîchissant par temps chaud, avec une sauce à la prune salée. Il entre aussi dans le [[dobin-mushi]] avec le matsutake.
+
+## Le honekiri, et le bon bouillon (tome 45)
+Le couteau à honekiri est long et lourd. La peau est plaquée à la planche ; on pose la pointe et on tranche en poussant, lame parallèle à la planche, sans jamais couper la peau. On vise plus de 7 incisions par centimètre : si la lame penche, les entailles sont sales et la chair comme arrachée. Chez Okaboshi, un hamo ciselé par l’apprenti donne une chair rugueuse qui se défait au pochage. Refaite par le maître, la soupe est moelleuse sous un voile de kuzu, avec du [[junsai]] pour la couleur. La « pivoine » (botan-hamo) se trempe dans une purée d’umeboshi détendue de saké et de mirin, avec un peu de soja clair. Voir aussi [[hamo-kabayaki]].
 
 ## Lexique
 - 鱧 (はも) hamo

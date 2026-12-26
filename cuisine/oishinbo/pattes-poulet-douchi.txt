@@ -1,0 +1,49 @@
+nom: Pattes de poulet à la cantonaise, vapeur aux haricots noirs
+japonais: 鶏の足の蒸しもの
+litteral: 
+romaji: 
+anglais: Cantonese steamed chicken feet with black beans
+francais: 
+en_clair: des pattes de poulet frites puis cuites à la vapeur, fondantes et parfumées
+autres_noms: 
+theme: 
+liens: pattes-poulet, paigu-douchi
+pays: Chine
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: pattes de poulet, haricots noirs, vapeur, dim sum
+tome: 45
+chapitre: 407
+pages: 
+episode: 
+image: t45-pattes-douchi.jpg
+planches: t45-pattes-douchi.jpg | Pattes de poulet à la cantonaise : p.61
+statut: à vérifier
+resume: La réponse de Yamaoka : partir d’une patte boueuse et en faire un mets de prince.
+note_interne: La source citée ajoute trempage glacé et mijotage, absents du manga.
+sources: https://www.madewithlau.com/recipes/chicken-feet
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On frit d’abord les pattes à l’huile, on les laisse refroidir, on les range dans un plat creux, on les couvre d’une sauce de douchi, saké et soja avec ail, fenouil (le manga) et piment, et on passe à la vapeur. La gélatine devient fondante sous la dent. Voir aussi [[pattes-poulet|la soupe de pattes]].
+
+## À savoir
+Coupez les griffes. Séchez très bien avant de frire, l’huile saute fort : couvrez. Beaucoup de petits os : pas pour les jeunes enfants.
+
+## Recette simple
+### Ingrédients
+- 600 g de pattes de poulet
+- Huile de friture
+- 30 g de douchi
+- 3 gousses d’ail, 1 à 2 piments, 2 étoiles d’anis ou des graines de fenouil
+- 2 cuillères à soupe de saké ou vin de Shaoxing
+- 2 cuillères à soupe de sauce de soja, 1 cuillère à soupe de sucre
+
+### Étapes
+1. Coupez les griffes, lavez, blanchissez 2 minutes et séchez parfaitement.
+2. Faites frire à 175 °C jusqu’à ce qu’elles soient dorées, en couvrant.
+3. Plongez-les 10 minutes dans l’eau glacée, puis égouttez.
+4. Faites revenir ail, piment et douchi, ajoutez saké, soja, sucre, épices, les pattes et de l’eau chaude à hauteur.
+5. Mijotez à couvert 45 minutes.
+6. Placez dans un plat creux avec la sauce et passez 10 minutes à la vapeur.

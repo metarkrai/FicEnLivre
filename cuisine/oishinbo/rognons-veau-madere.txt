@@ -1,0 +1,50 @@
+nom: Rognons de veau sautés, sauce madère
+japonais: 仔牛の腎臓のソテー マディラ酒のソース
+litteral: 
+romaji: 
+anglais: Sautéed veal kidneys in Madeira sauce
+francais: 
+en_clair: des tranches de rognon de veau saisies, nappées d’une sauce au vin de Madère
+autres_noms: 
+theme: 
+liens: abats-preparation, terrine-foie-volaille, rognons-porc-celeri
+pays: France
+saveur: salé
+familles: abats
+type: plat
+etiquettes: rognons, veau, madère, sauce
+tome: 45
+chapitre: 406, 407
+pages: 
+episode: 
+image: t45-rognons-veau.jpg
+planches: t45-rognons-veau.jpg | Rognons de veau sauce madère : p.45
+statut: à vérifier
+resume: Un classique français, dont la sauce fine ne cache aucun défaut.
+note_interne: Recette d’après la source citée, non testée.
+sources: https://www.greatbritishchefs.com/recipes/rognon-de-veau-sauce-madere-recipe
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le troisième plat du repas de Yuzan et la couverture du tome. La sauce est fine, donc elle ne couvre rien : un rognon mal nettoyé garde toute son odeur. Voir [[abats-preparation|préparer foie et rognons]].
+
+## À savoir
+La cuisine française le sert souvent rosé ; les abats peu cuits sont déconseillés aux femmes enceintes, aux enfants et aux personnes fragiles, qui le mangeront bien cuit.
+
+## Recette simple
+### Ingrédients
+- 1 rognon de veau
+- 1 cuillère à soupe d’huile et 50 g de beurre
+- 2 cuillères à soupe d’échalote ciselée
+- 75 ml de madère sec
+- 100 ml de fond de veau brun
+- 25 ml de crème, 1/2 cuillère à café de moutarde à l’ancienne
+- Persil, sel
+
+### Étapes
+1. Retirez la graisse, la peau et les canaux blancs ; coupez en 6 morceaux.
+2. Salez et saisissez à l’huile bien chaude sur les deux faces, puis gardez au chaud.
+3. Faites fondre l’échalote dans le beurre.
+4. Déglacez au madère et réduisez de moitié.
+5. Ajoutez le fond, la moutarde, la crème et le persil, portez à ébullition.
+6. Remettez le rognon et son jus un instant et servez.

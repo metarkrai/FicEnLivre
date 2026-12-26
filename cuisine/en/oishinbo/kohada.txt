@@ -2,7 +2,7 @@ nom: Kohada
 en_clair: small fish marinated for sushi
 resume: Small fish marinated for sushi.
 litteral: little skin
-legendes: Salted kohada fillets on a basket | Trimming the fillet for sushi | A kohada nigiri | Salting the fillets by hand | Salt for the vinegared rice and for the fish
+legendes: Salted kohada fillets on a basket | Trimming the fillet for sushi | A kohada nigiri | Salting the fillets by hand | Salt for the vinegared rice and for the fish | Shinko nigiri: p.164 | Shinko on their tray: p.179 | Shinko, kohada, konoshiro: p.184 | Opening a shinko: p.195 | Shinko in vinegar: p.195 | Draining the fillets: p.196
 ## The essentials
 The classic test of a sushi chef's skill. The very young ones (shinko) are sought after in summer.
 ## Technique
@@ -24,3 +24,8 @@ For kohada sushi, the manga finds the taste thin and slack as long as the salt i
 2. Lay them on a sieve, salt both sides and leave 30 minutes in the cold.
 3. Rinse quickly, pat dry, then rinse with a little vinegar.
 4. Cover with vinegar for 15 minutes, drain and keep cold until serving.
+
+## Shinko, kohada, konoshiro (volume 45)
+Around Tokyo the fish is shinko when tiny (about 5 cm), kohada around 10 cm and konoshiro when adult, up to 25 cm, the size for grilling or frying. Shinko last only a few weeks: two nigiri are enough for an old customer to feel ready to live another year. Yamaoka loses his bet: outside sushi nothing shows it off.
+
+The work is minute: each little fish is opened from the belly and the backbone and ribs removed. Dry salt would ruin shinko: they are soaked in brine as strong as sea water (tate-jio), then in vinegar cut with water and sugar for about 30 minutes. They are gently pressed, laid on a tray and chilled until shaping. The same approach serves [[bouze-sushi|Tokushima boze]].

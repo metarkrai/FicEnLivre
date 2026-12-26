@@ -1,0 +1,49 @@
+nom: Rognons de porc et céleri sautés aux haricots noirs
+japonais: 豚の腎臓とセロリのいためもの
+litteral: 
+romaji: 
+anglais: Stir-fried pork kidneys and celery with black bean sauce
+francais: 
+en_clair: des rognons de porc sautés vite avec du céleri et une sauce de soja noir fermenté
+autres_noms: 
+theme: 
+liens: abats-preparation, terrine-foie-volaille, rognons-veau-madere
+pays: Chine
+saveur: salé
+familles: abats
+type: plat
+etiquettes: rognons, porc, céleri, haricots noirs, sauté
+tome: 45
+chapitre: 406, 407
+pages: 
+episode: 
+image: t45-rognons-porc.jpg
+planches: t45-rognons-porc.jpg | Rognons de porc et céleri : p.44
+statut: à vérifier
+resume: Façon chinoise : le céleri et les haricots noirs tiennent l’odeur en respect.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Plat chinois du repas de Yuzan. Raté, il empeste ; réussi, le goût est fort mais sans rien de terreux ni de trouble. Tout se joue avant le feu : voir [[abats-preparation|préparer foie et rognons]]. La sauce est à base de douchi, des haricots de soja noirs fermentés et salés.
+
+## À savoir
+Cuisez les rognons à cœur : ils ne doivent plus être roses. Les douchi sont très salés.
+
+## Recette simple
+### Ingrédients
+- 2 rognons de porc
+- 2 branches de céleri
+- 1 cuillère à soupe de douchi
+- 1 gousse d’ail et un peu de gingembre
+- 1 cuillère à soupe de vin de Shaoxing ou de saké
+- 1 cuillère à café de sauce de soja, une pincée de sucre
+- 2 cuillères à soupe d’huile
+
+### Étapes
+1. Fendez les rognons en deux, ôtez toutes les parties blanches, quadrillez et coupez en lamelles.
+2. Faites-les tremper dans l’eau froide 30 à 60 minutes en changeant l’eau, puis épongez.
+3. Sautez le céleri coupé en biais et réservez.
+4. Chauffez l’huile avec ail, gingembre et douchi rincés, saisissez les rognons 2 à 3 minutes.
+5. Remettez le céleri, ajoutez vin, soja et sucre ; servez dès que les rognons sont cuits à cœur.

@@ -1,0 +1,46 @@
+nom: Hamo en kabayaki
+japonais: ハモのかば焼き
+litteral: 
+romaji: 
+anglais: Pike conger kabayaki
+francais: 
+en_clair: du congre-brochet laqué à la sauce soja sucrée et grillé, avec du poivre sansho
+autres_noms: 
+theme: 
+liens: hamo-kuzutataki, hamo-nabe
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: hamo, kabayaki, sansho, sudachi
+tome: 45
+chapitre: 408
+pages: 
+episode: 
+image: t45-hamo-kabayaki.jpg
+planches: t45-hamo-kabayaki.jpg | Kabayaki de hamo et sudachi : p.86
+statut: à vérifier
+resume: Grillé et laqué comme l’anguille, relevé de sansho et de sudachi.
+note_interne: Recette d’après la source citée (à la poêle), non testée.
+sources: https://delishkitchen.tv/recipes/218477095989281830
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Dans la suite de plats tout hamo d’Okaboshi, le filet incisé est grillé avec la sauce sucrée-salée ; la poudre de sansho s’accorde très bien et un demi-sudachi l’accompagne. Découpe : voir [[hamo-kuzutataki]].
+
+## À savoir
+Sans honekiri serré, les arêtes piquent : achetez le filet déjà incisé.
+
+## Recette simple
+### Ingrédients
+- 200 g de filet de hamo incisé
+- 1 cuillère à soupe de farine
+- 1 cuillère à soupe de saké, de mirin et de sauce de soja
+- 1 cuillère à café de sucre
+- Poudre de sansho, sudachi ou citron vert
+
+### Étapes
+1. Coupez le filet en morceaux et farinez légèrement.
+2. Saisissez à la poêle huilée, retournez quand c’est doré.
+3. Ajoutez saké, mirin, sucre et soja et nappez jusqu’à ce que la sauce brille.
+4. Vérifiez que la chair est opaque à cœur, saupoudrez de sansho et servez avec l’agrume.

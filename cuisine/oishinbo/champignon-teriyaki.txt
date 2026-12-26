@@ -7,17 +7,17 @@ francais:
 en_clair: champignons de Paris laqués shoyu-mirin-saké sur braise, zeste de yuzu
 autres_noms: 
 theme: 
-liens: shoyu, mirin, sake
+liens: shoyu, mirin, sake, champignon-kani-tempura
 pays: Japon
 saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, brochette, charbon
-tome: 
-chapitre: 
+tome: 45
+chapitre: 405
 episode: 
 image: ds-064-sq.jpg
-planches: ds-064-large.jpg |; ds-etape-0064.jpg | Embrocher les champignons; ds-etape-0065.jpg | Préparer la sauce; ds-etape-0066.jpg | Griller les champignons; ds-etape-0067.jpg | ; ds-etape-0068.jpg | Finir
+planches: ds-064-large.jpg |; ds-etape-0064.jpg | Embrocher les champignons; ds-etape-0065.jpg | Préparer la sauce; ds-etape-0066.jpg | Griller les champignons; ds-etape-0067.jpg | ; ds-etape-0068.jpg | Finir; t45-champ-brochettes.jpg | Champignons teriyaki sur le charbon : p.21
 statut: à vérifier
 resume: Champignons embrochés, laqués plusieurs fois et grillés au charbon, finis au zeste de yuzu.
 note_interne: Fiche tirée du jeu DS (recette n°64) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées.  Le jeu la situait au tome 22 (histoire n°2) : aucun chapitre de ce tome ne porte ce titre (vérifié le 25/12/2026), attribution retirée.
@@ -45,6 +45,9 @@ Recette du jeu DS, qui la rattache à l'histoire « 和解の料理 » (premièr
 
 ## Conseil
 Les champignons à la sauce soja-mirin vont bien avec le [[sake|saké]] et le riz. Badigeonner la sauce plusieurs fois au pinceau : elle imprègne et donne un beau brillant.
+
+## Chez Okaboshi (tome 45)
+Les champignons en brochettes sont badigeonnés au pinceau d’une sauce de saké, mirin et soja, grillés sur le charbon, puis saupoudrés au dernier moment d’un zeste de yuzu râpé. Le champignon de Paris ne sert pas qu’à la cuisine occidentale.
 
 ## Lexique
 - 照り焼き (てりやき) laqué

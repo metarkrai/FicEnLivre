@@ -1,0 +1,50 @@
+nom: Terrine de foies de volaille
+japonais: 鶏のレバーのテリーヌ
+litteral: 
+romaji: 
+anglais: Chicken liver terrine
+francais: 
+en_clair: un pâté de foies de volaille cuit doucement au four, servi en tranches
+autres_noms: 
+theme: 
+liens: abats-preparation, rognons-porc-celeri, rognons-veau-madere
+pays: France
+saveur: salé
+familles: abats
+type: plat
+etiquettes: terrine, foie, volaille, saignée
+tome: 45
+chapitre: 406, 407
+pages: 
+episode: 
+image: t45-terrine.jpg
+planches: t45-terrine.jpg | Terrine de foies de volaille : p.42
+statut: à vérifier
+resume: La même terrine, infecte puis excellente : toute la différence vient de la saignée.
+note_interne: Recette d’après la source e-sante (four abaissé), non testée.
+sources: https://www.e-sante.fr/terrine-foies-volaille/recette/1496 ; https://www.city.minato.tokyo.jp/shokuhinanzensuishin/kurashi/shokuhin/anzen/joho/toriniku.html
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au repas de Yuzan, la même terrine est servie deux fois : la première est crue d’odeur et rugueuse, la seconde a un parfum net, riche sans lourdeur. Les deux ont les mêmes ingrédients ; seuls diffèrent la saignée et le soin de la préparation : voir [[abats-preparation|préparer foie et rognons]].
+
+## À savoir
+Le foie de volaille peut porter des bactéries : la terrine doit atteindre 75 °C à cœur au moins 1 minute. Vérifiez au thermomètre.
+
+## Recette simple
+### Ingrédients
+- 300 g de foies de volaille
+- 3 œufs
+- 2 tranches de pain de mie et un petit verre de lait
+- 4 échalotes
+- 2 cuillères à soupe de cognac
+- 6 cuillères à soupe de crème
+- Sel, poivre, beurre pour le moule
+
+### Étapes
+1. Parez les foies, retirez le fiel et les caillots, faites-les tremper et épongez-les ; marinez avec le cognac, le sel et le poivre.
+2. Faites fondre les échalotes à feu doux.
+3. Mixez avec les œufs, la crème et le pain trempé, en gardant un peu de grain.
+4. Versez dans une terrine beurrée, posez dans un bain d’eau chaude.
+5. Cuisez à 180 °C (chaleur tournante 160 °C) environ 1 heure, jusqu’à 75 °C à cœur.
+6. Laissez refroidir et gardez au frais une nuit avant de trancher.

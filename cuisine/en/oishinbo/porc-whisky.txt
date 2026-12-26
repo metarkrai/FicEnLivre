@@ -2,7 +2,7 @@ nom: Pork sautéed with whisky
 en_clair: pork sautéed with soy sauce and whisky, with onion, tomato and mushrooms
 resume: Pork sautéed with soy sauce and whisky, with onion, tomato and shiitake.
 litteral: whisky sautéed pork
-legendes:  | Pork sautéed in two pans | Preparing the meat, Cutting the ingredients | Making the sautéed pork | Making the topping | Plating
+legendes: | Pork sautéed in two pans | Preparing the meat, Cutting the ingredients | Making the sautéed pork | Making the topping | Plating | Pork chop with onion and shiitake: p.133
 ## The essentials
 Thinly sliced pork sautéed briskly with onion, tomato and shiitake, seasoned with soy sauce and [[whisky|whisky]]: the alcohol flavours the meat and binds the sauce. The dish gives off a strong smell of onion and tomato, which explains why the pan used must never serve for eggs (see [[oeuf-frais|fresh egg]]).
 ## Simple recipe
@@ -34,6 +34,23 @@ The game scores the white fat of the pork so the meat does not shrink, salts and
 - oil: 1 tablespoon
 ## Tip
 Pouring in alcohol and letting the flame into the pan to drive off the alcohol: that is [[cuissons-et-feu|flambéing]], which gives taste and fragrance. One turn of the bottle is enough. Watch out for the flames.
+
+## Tamami’s pork chop (volume 45)
+A thick pork chop is pan-fried with sliced onion and shiitake; at the end whisky goes in, the alcohol boils off and soy sauce seasons it: a Japanese-style pork chop. At the contest of failed dishes, Tamami had mistaken for whisky the barley tea her mother kept chilled in an empty bottle, and drowned the meat.
+
+### Ingredients
+- 2 thick pork chops
+- 1/2 onion, 4 shiitake
+- 2 tablespoons whisky
+- 1 tablespoon soy sauce, 1 teaspoon sugar, 10 g butter
+- Oil, salt, pepper, flour
+
+### Steps
+1. Nick the fat, season and flour.
+2. Brown in oil on both sides over medium heat; wipe out the fat, add onion and shiitake and cover until cooked through.
+3. Lower the heat (switch off the hood if flaming), add the whisky and let it boil.
+4. Add soy, sugar and butter, reduce 30 seconds and coat.
+
 ## Glossary
 - 豚肉 (ぶたにく) pork
 - 炒める (いためる) to sauté

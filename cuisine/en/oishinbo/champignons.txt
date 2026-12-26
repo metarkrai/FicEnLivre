@@ -1,6 +1,8 @@
 nom: Mushrooms: shiitake, truffle, button mushroom
 en_clair: Shiitake, truffle, button mushroom and its giant version.
 resume: Shiitake, truffle, button mushroom and its giant version.
+legendes: Open-cap button mushrooms: p.22 | Open cap and closed cap: p.25
+
 ## The essentials
 The game's notes on mushrooms.
 ## Details
@@ -15,6 +17,10 @@ In English "mushroom" means all mushrooms; in Japan it is the tsukuritake. In Fr
 
 ### Giant button mushroom
 The common mushroom is a "young one": left in place, the cap opens and taste and aroma intensify. Fleshy and tender, very pleasant to chew, fine-grained.
+
+## Closed or open (volume 45)
+In Japan button mushrooms are mostly eaten before the cap opens. Left to grow until open they gain a deeper, grown-up flavour: Yamaoka uses them to apologise, saying he has matured. These large caps come from Australia. See [[champignon-salade-goma|the salad]], [[champignon-kani-tempura|the tempuras]] and [[champignon-gratin-blanc|the gratin]].
+
 ## Glossary
 - 椎茸 (しいたけ) shiitake
 - トリュフ truffle

@@ -2,12 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 64
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 185
-
-## Tome 45 (1)
-
-- Kohada (`kohada`)
+- Fiches à compléter pour au moins un tome : 63
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 183
 
 ## Tome 47 (2)
 
@@ -219,7 +215,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (185)
+## Sans tome (183)
 
 - Bac plat (`bac-inox`)
 - Cocktail à la banane (`banana-cocktail`)
@@ -238,9 +234,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Carotte biologique (`carotte-bio`)
 - Jus de carotte, gingembre et miel (`carrot-ginger-juice`)
 - Filtre à thé (`chakoshi`)
-- Champignons teriyaki (`champignon-teriyaki`)
 - Champignons farcis gratinés à la sauce tomate (`champignons-farcis-gratin`)
-- Champignons : shiitaké, truffe, champignon de Paris (`champignons`)
 - Cuisine chinoise (`chine`)
 - Wok (`chukanabe`)
 - Ciseaux de cuisine (`ciseaux-cuisine`)

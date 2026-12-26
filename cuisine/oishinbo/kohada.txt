@@ -7,21 +7,21 @@ francais: alose japonaise
 en_clair: petit poisson mariné pour les sushis
 autres_noms: 
 theme: poisson-cru
-liens: nigirizushi, su, sel-naturel, anisakis
+liens: nigirizushi, su, sel-naturel, anisakis, bouze-sushi
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
 tome: 33, 45
-chapitre: 300, 301
+chapitre: 300, 301, 412, 413
 episode: 
 image: t33-kohada-panier.jpg
 statut: à vérifier
 note_interne: Durées de sel et de vinaigre indicatives, non testées.
 sources: maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/34_21_tokyo.html ; pref.mie.lg.jp/suigi/hp/78772017341.htm ; anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
 resume: Petit poisson mariné pour les sushis.
-planches: t33-kohada-panier.jpg | Les filets de kohada salés sur un tamis : p.37; t33-kohada-taille.jpg | Parer le filet avant le sushi : p.37; t33-kohada-nigiri.jpg | Un nigiri de kohada : p.38; t33-kohada-salage.jpg | Saler les filets à la main : p.47; t33-kohada-riz-sel.jpg | Sel pour le riz vinaigré et pour le poisson : p.62
+planches: t33-kohada-panier.jpg | Les filets de kohada salés sur un tamis : p.37; t33-kohada-taille.jpg | Parer le filet avant le sushi : p.37; t33-kohada-nigiri.jpg | Un nigiri de kohada : p.38; t33-kohada-salage.jpg | Saler les filets à la main : p.47; t33-kohada-riz-sel.jpg | Sel pour le riz vinaigré et pour le poisson : p.62; t45-shinko-nigiri.jpg | Nigiri de shinko : p.164; t45-shinko-panier.jpg | Les shinko sur leur tamis : p.179; t45-konoshiro.jpg | Shinko, kohada, konoshiro : p.184; t45-shinko-ouvrir.jpg | Ouvrir un shinko : p.195; t45-shinko-vinaigre.jpg | Les shinko au vinaigre : p.195; t45-shinko-egoutter.jpg | Égoutter les filets : p.196
 
 ## L'essentiel
 Test classique du savoir-faire d'un sushiya. Les tout jeunes (shinko) sont recherchés en été.
@@ -46,3 +46,8 @@ Pour le sushi de kohada, le manga juge le goût mince et mou tant que le sel est
 2. Posez-les sur un tamis, salez les deux faces et laissez 30 minutes au frais.
 3. Rincez vite, épongez, puis rincez avec un peu de vinaigre.
 4. Couvrez de vinaigre 15 minutes, égouttez et gardez au froid avant de servir.
+
+## Shinko, kohada, konoshiro (tome 45)
+Autour de Tokyo, le poisson s’appelle shinko tout petit (environ 5 cm), kohada vers 10 cm, et konoshiro adulte, jusqu’à 25 cm, taille où il se grille ou se frit. Le shinko n’existe que quelques semaines : deux nigiris suffisent à un vieux client pour se dire prêt à vivre un an de plus. Yamaoka perd son pari : hors du sushi, rien ne le met en valeur.
+
+Sa préparation est minutieuse : on ouvre chaque petit poisson par le ventre, on ôte l’arête et les côtes. Trop salés à sec, les shinko seraient ruinés : on les trempe dans une saumure à la force de l’eau de mer (tate-jio), puis dans du vinaigre coupé d’eau et sucré environ 30 minutes. On presse doucement, on range sur un tamis et on garde au frais jusqu’au moment de former. Même démarche pour le [[bouze-sushi|bōze de Tokushima]].

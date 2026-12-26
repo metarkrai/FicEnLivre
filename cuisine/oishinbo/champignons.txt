@@ -7,17 +7,17 @@ francais:
 en_clair: Shiitaké, truffe, champignon de Paris et sa version géante.
 autres_noms: 
 theme: 
-liens: champignons-farcis-gratin, soupe-champignons, champignon-teriyaki, ise-ebi-truffe
+liens: champignons-farcis-gratin, soupe-champignons, champignon-teriyaki, ise-ebi-truffe, champignon-salade-goma, champignon-kani-tempura, champignon-gratin-blanc
 pays: Japon
 saveur: 
 familles: champignon
 type: ingrédient
 etiquettes: jeu DS, dictionnaire des ingrédients, champignon
-tome: 
-chapitre: 
+tome: 45
+chapitre: 405
 episode: 
-image: 
-planches: 
+image: t45-champ-ouverts.jpg
+planches: t45-champ-ouverts.jpg | Champignons de Paris à chapeau ouvert : p.22; t45-champ-ouvert-ferme.jpg | Chapeau ouvert et chapeau fermé : p.25
 statut: à vérifier
 resume: Shiitaké, truffe, champignon de Paris et sa version géante.
 note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
@@ -39,6 +39,9 @@ Champignon qui pousse au pied des arbres, très parfumé ; récolté dans des zo
 
 ### Champignon de Paris géant
 Le champignon courant est un « jeune » : laissé sur place, le chapeau s'ouvre, le goût et l'arôme s'intensifient. Charnu et tendre, très agréable à mâcher, grain fin.
+
+## Fermé ou ouvert (tome 45)
+Au Japon on mange surtout le champignon de Paris avant l’ouverture du chapeau. Laissé grandir jusqu’à s’ouvrir, il prend un goût plus profond, « adulte » : Yamaoka s’en sert pour présenter ses excuses, en disant avoir mûri. Ces grands chapeaux viennent d’Australie. Voir [[champignon-salade-goma|la salade]], [[champignon-kani-tempura|les tempuras]] et [[champignon-gratin-blanc|le gratin]].
 
 ## Lexique
 - 椎茸 (しいたけ) shiitaké

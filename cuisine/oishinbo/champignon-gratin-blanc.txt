@@ -1,0 +1,49 @@
+nom: Grand champignon gratiné au bacon et au chou-fleur
+japonais: マッシュルームのグラタン
+litteral: 
+romaji: 
+anglais: Gratinéed large mushroom with bacon and cauliflower
+francais: 
+en_clair: un gros chapeau rempli d’une farce à la sauce blanche, gratiné au fromage
+autres_noms: 
+theme: 
+liens: champignons, champignons-farcis-gratin
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: champignon, gratin, sauce blanche, fromage
+tome: 45
+chapitre: 405
+pages: 
+episode: 
+image: t45-champ-gratin.jpg
+planches: t45-champ-gratin.jpg | Champignon gratiné : p.23
+statut: à vérifier
+resume: Le plat qui ne peut se faire qu’avec un grand champignon mûr.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source citée sert pour la sauce blanche (autre plat).
+sources: https://delishkitchen.tv/recipes/232585451188257892
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Sur le dessous d’un grand chapeau ouvert, on tasse du bacon, de l’oignon et du chou-fleur coupés fin et mijotés dans une sauce blanche, puis du fromage, et on dore au four. La version à la sauce tomate est [[champignons-farcis-gratin|ici]].
+
+## À savoir
+Le plat sort brûlant : laissez reposer quelques minutes.
+
+## Recette simple
+### Ingrédients
+- 4 grands champignons à chapeau ouvert
+- 50 g de bacon
+- 1/2 oignon
+- 100 g de chou-fleur
+- 20 g de beurre, 20 g de farine, 200 ml de lait
+- 40 g de fromage râpé
+- Sel, poivre
+
+### Étapes
+1. Préchauffez le four à 220 °C (chaleur tournante 200 °C).
+2. Coupez fin le bacon, l’oignon et le chou-fleur ; faites-les revenir au beurre.
+3. Ajoutez la farine, puis le lait, et mijotez jusqu’à épaississement ; assaisonnez.
+4. Remplissez les chapeaux, couvrez de fromage.
+5. Enfournez 10 à 15 minutes, jusqu’à belle coloration.

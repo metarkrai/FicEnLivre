@@ -1,0 +1,46 @@
+nom: Ciboule enroulée d’engawa de turbot, grillée
+japonais: 平目の縁側のネギ巻き
+litteral: 
+romaji: 
+anglais: Grilled scallion wrapped in flounder engawa
+francais: 
+en_clair: de fines ciboules entourées du muscle de nageoire d’un poisson plat, puis grillées
+autres_noms: 
+theme: 
+liens: hirame-karei, hirame-engawa-saikyo
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: engawa, turbot, ciboule, grillade
+tome: 45
+chapitre: 411
+pages: 
+episode: 
+image: t45-engawa-negi.jpg
+planches: t45-engawa-negi.jpg | Ciboule enroulée d’engawa, grillée : p.154
+statut: à vérifier
+resume: Une idée de Yuichi qui fait griller un morceau d’habitude mangé cru.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+L’engawa est le muscle qui longe les nageoires du [[hirame-karei|hirame]] ; on le mange surtout cru. Enroulé autour d’une botte de fines ciboules, badigeonné de soja et de saké puis grillé un instant sur le charbon, il donne l’arôme de la ciboule brûlée et celui du poisson. Sansho ou shichimi à volonté.
+
+## À savoir
+Cuisez jusqu’à ce que le poisson soit opaque, ou utilisez un poisson préalablement congelé.
+
+## Recette simple
+### Ingrédients
+- 100 g d’engawa de turbot
+- 1 botte de ciboules fines
+- 1 cuillère à soupe de saké et 1 de sauce de soja
+- Sansho ou shichimi
+
+### Étapes
+1. Coupez les ciboules en tronçons et réunissez-les en petites bottes.
+2. Enroulez les bandes d’engawa autour et piquez avec deux brochettes.
+3. Badigeonnez de saké et soja.
+4. Grillez à feu vif 1 à 2 minutes par face.
+5. Saupoudrez et servez.

@@ -1,0 +1,47 @@
+nom: Sushi de jeune bōze (ibodai)
+japonais: ボウゼの寿司
+litteral: 
+romaji: 
+anglais: Young boze (butterfish) sushi
+francais: 
+en_clair: un petit poisson argenté salé puis mariné au vinaigre, servi sur le riz
+autres_noms: 
+theme: poisson-cru
+liens: kohada, nigirizushi, ayu-sugatazushi, anisakis
+pays: Japon
+saveur: acide
+familles: poisson
+type: plat
+etiquettes: bōze, ibodai, sushi, Tokushima, sudachi
+tome: 45
+chapitre: 413
+pages: 
+episode: 
+image: t45-bouze.jpg
+planches: t45-bouze.jpg | Le bōze (ibodai) : p.189; t45-bouze-caisse.jpg | Jeunes bōze du marché : p.192; t45-bouze-filet.jpg | Lever en filets et désarêter : p.192; t45-bouze-sel.jpg | Saler les filets : p.192; t45-bouze-su.jpg | Les filets dans le vinaigre adouci : p.193; t45-bouze-entaille.jpg | Entailler la peau avant de former : p.193; t45-bouze-nigiri.jpg | Nigiri de bōze et sudachi : p.190; t45-bouze-sugata.jpg | Sushi « entier » de bōze : p.191
+statut: à vérifier
+resume: La spécialité de Tokushima, en nigiri pour les jeunes, entière pour les grands.
+note_interne: Les sources donnent le sugata-zushi ; le nigiri vient du manga. Non testé.
+sources: https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/44_2_tokushima.html ; https://local-cuisine.maff.go.jp/en/recipe/712/
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+À Tokushima, l’ibodai se nomme bōze. Le sugata-zushi, un des grands plats de la région, se fait avec un poisson de plus de 20 cm, ouvert et gardé avec la tête, posé sur le riz. Sa peau et sa chair, devenues fermes, ne vont pas au nigiri. Des jeunes de 10 cm, au contraire, ont peau tendre et chair épaisse juste ce qu’il faut : un chef de Tokushima en fait un nigiri frais et fin, avec un peu de jus de sudachi. Les jeunes se vendent peu (500 yens la caisse dans le manga) : c’est le travail qui en fait le prix. Voir [[kohada|le shinko de kohada]].
+
+## À savoir
+Poisson cru : le vinaigre et le sel ne tuent pas l’[[anisakis]]. Congelez les filets à -20 °C pendant 7 jours avant de les servir crus.
+
+## Recette simple
+### Ingrédients
+- 8 petits ibodai (ou petites dorades très fraîches), congelés au préalable
+- Sel
+- Vinaigre de riz, un peu d’eau et de sucre
+- 300 g de riz à sushi cuit et vinaigré
+- Sudachi ou citron vert
+
+### Étapes
+1. Levez les filets, retirez les côtes et les fines arêtes.
+2. Salez et laissez au frais 30 minutes à 1 heure (le manga : environ 5 heures), en épongeant l’eau rendue.
+3. Rincez, puis marinez 30 minutes à 1 heure dans le vinaigre coupé d’un peu d’eau sucrée, sans trop : le poisson est peu gras.
+4. Égouttez et gardez au frais.
+5. Au moment de servir, entaillez la peau, passez au jus d’agrume et posez sur des boulettes de riz.

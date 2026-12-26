@@ -1,0 +1,48 @@
+nom: Boulette de crevette frite au cœur de caviar
+japonais: びっくり海老しんじょ
+litteral: 
+romaji: 
+anglais: Fried shrimp dumpling with a caviar centre
+francais: 
+en_clair: une boulette de crevette pilée, frite, qui cache du caviar
+autres_noms: 
+theme: 
+liens: kurumaebi-shioyaki, caviar-chazuke
+pays: Japon
+saveur: salé
+familles: crustacé
+type: plat
+etiquettes: crevette, shinjo, caviar, friture
+tome: 45
+chapitre: 411
+pages: 
+episode: 
+image: t45-shinjo-boules.jpg
+planches: t45-shinjo-boules.jpg | Boulettes de crevette frites : p.151; t45-shinjo-caviar.jpg | La surprise : du caviar au cœur : p.152
+statut: à vérifier
+resume: La « shinjo surprise » inventée par Yuichi, l’apprenti d’Okaboshi.
+note_interne: Recette reconstituée d’après le manga seul, non testée. La source ne donne pas de quantités.
+sources: 
+verification: tome 45 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La chair de crevettes kuruma vivantes est hachée puis pilée, liée à l’œuf et bien travaillée, roulée autour de caviar et frite dans l’huile d’arachide. La douceur de la crevette met en valeur la richesse du caviar. Voir aussi [[kurumaebi-shioyaki|la crevette kuruma]].
+
+## À savoir
+Fermez bien la boulette pour que le caviar ne fuie pas. Allergies : crustacés, œuf, arachide.
+
+## Recette simple
+### Ingrédients
+- 250 g de crevettes crues décortiquées
+- 1/2 blanc d’œuf
+- 1 cuillère à soupe de fécule
+- Une pincée de sel
+- 30 g de caviar ou d’œufs de poisson
+- Huile d’arachide
+
+### Étapes
+1. Retirez la veine, épongez, hachez au couteau puis pilez.
+2. Ajoutez blanc d’œuf, fécule et sel et travaillez jusqu’à ce que la pâte colle.
+3. Formez 8 disques, posez un peu de caviar froid au centre et refermez.
+4. Faites frire à 170 °C 3 à 4 minutes, jusqu’à ce que la crevette soit cuite.
+5. Servez aussitôt.

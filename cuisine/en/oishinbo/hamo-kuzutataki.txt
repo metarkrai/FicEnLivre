@@ -1,7 +1,7 @@
 nom: Kuzu-coated hamo in broth
 en_clair: long Japanese fish, scored, dusted with kuzu starch and poached: the flesh opens like a flower
 resume: Summer in Kyoto: hamo, the long fish with a thousand small bones, finely scored then poached, in broth or with a salted plum purée.
-legendes: Flowering hamo and plum sauce: p.130 | Kuzu-dusted hamo in broth: p.130 | Flowering hamo and umeboshi sauce
+legendes: Flowering hamo and plum sauce: p.130 | Kuzu-dusted hamo in broth: p.130 | Flowering hamo and umeboshi sauce | Scored pike conger fillets: p.84 | Poaching the pike conger: p.84 | Peony pike conger with plum sauce: p.85 | Pike conger and water shield soup: p.86 | The bone-cutting knife: p.88 | The close cuts of honekiri: p.88 | Clumsy and good bone-cutting: p.89
 ## The essentials
 Hamo (pike conger) is an eel-shaped fish with long teeth, an emblem of summer in Kyoto. Its flesh is riddled with small bones. Scalded after scoring, it opens like a peony (botan-hamo).
 ## Technique
@@ -29,6 +29,9 @@ Hamo is rare in France. Conger does not really replace it; the recipe works with
 For the cold version, dip the poached pieces in iced water a few seconds, drain, and serve with the plum purée loosened with a little dashi.
 ## In volume 23
 Akashi hamo is served as a “peony” (botan-hamo), refreshing in warm weather, with a salted plum sauce. It also goes into [[dobin-mushi]] with matsutake.
+
+## Bone-cutting, and a good soup (volume 45)
+The honekiri knife is long and heavy. The skin is pressed to the board; you set the tip and cut with a pushing stroke, blade level with the board, never through the skin. The aim is over 7 cuts per centimetre: tilt the blade and the cuts are ragged, the flesh torn. At Okaboshi a hamo scored by the apprentice is rough and falls apart when poached. Redone by the master, the soup is soft under its kuzu veil, with [[junsai]] for colour. The “peony” (botan-hamo) is dipped in umeboshi paste thinned with sake and mirin and a little light soy. See also [[hamo-kabayaki]].
 
 ## Glossary
 - 鱧 (はも) hamo

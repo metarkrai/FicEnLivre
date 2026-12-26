@@ -13,15 +13,15 @@ saveur: salé
 familles: porc
 type: plat
 etiquettes: porc, whisky, sauté
-tome: 6
-chapitre: 46
+tome: 6, 45
+chapitre: 46, 410
 episode: 68
 image: t06-porc-whisky-g1.jpg
-planches: ds-067-large.jpg |; t06-porc-whisky-g1.jpg | Porc sauté dans deux poêles; ds-etape-0081.jpg | Préparer la viande, Couper les ingrédients; ds-etape-0082.jpg | Faire le porc sauté; ds-etape-0085.jpg | Préparer la garniture à napper; ds-etape-0080.jpg | Dresser
+planches: ds-067-large.jpg |; t06-porc-whisky-g1.jpg | Porc sauté dans deux poêles; ds-etape-0081.jpg | Préparer la viande, Couper les ingrédients; ds-etape-0082.jpg | Faire le porc sauté; ds-etape-0085.jpg | Préparer la garniture à napper; ds-etape-0080.jpg | Dresser; t45-porc-chop.jpg | Côte de porc aux oignons et shiitaké : p.133
 statut: à vérifier
 resume: Porc sauté avec de la sauce soja et du whisky, accompagné d'oignon, de tomate et de shiitake.
 note_interne: Plat de l'apprenti du chapitre ; quantités et durée absentes du manga, proportions de départ à confirmer. Sert surtout d'exemple d'odeurs qui contaminent la poêle à œufs.
-sources: 
+sources: https://delishkitchen.tv/recipes/239522278990152018
 verification: Non recoupé en ligne : recette courte du manga, proportions de départ.
 
 ## L'essentiel
@@ -59,6 +59,22 @@ Le jeu incise le gras blanc du porc pour que la viande ne se rétracte pas, sale
 
 ## Conseil
 Verser de l'alcool, faire passer la flamme dans la poêle pour en chasser l'alcool : c'est le [[cuissons-et-feu|flambage]], qui donne goût et parfum. Un tour de bouteille suffit. Attention aux flammes.
+
+## La côte de porc de Tamami (tome 45)
+Une épaisse côte de porc est poêlée avec oignon et shiitaké émincés ; à la fin on verse du whisky, on laisse partir l’alcool et on assaisonne de soja : une côte de porc à la japonaise. Au concours des plats ratés, Tamami avait pris pour du whisky le thé d’orge que sa mère gardait au frais dans une bouteille vide, et avait noyé la viande.
+
+### Ingrédients
+- 2 côtes de porc épaisses
+- 1/2 oignon, 4 shiitaké
+- 2 cuillères à soupe de whisky
+- 1 cuillère à soupe de sauce de soja, 1 cuillère à café de sucre, 10 g de beurre
+- Huile, sel, poivre, farine
+
+### Étapes
+1. Entaillez le gras, salez, poivrez, farinez.
+2. Dorez à l’huile à feu moyen des deux côtés ; épongez le gras, ajoutez oignon et shiitaké et couvrez jusqu’à cuisson à cœur.
+3. Feu baissé, hotte éteinte pour flamber ou non, versez le whisky et laissez bouillir.
+4. Ajoutez soja, sucre et beurre, réduisez 30 secondes et nappez.
 
 ## Lexique
 - 豚肉 (ぶたにく) porc

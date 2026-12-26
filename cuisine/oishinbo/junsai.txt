@@ -13,12 +13,13 @@ saveur: salé
 familles: légume
 type: ingrédient
 etiquettes: 
-tome: 1
-chapitre: 4
+tome: 1, 45
+chapitre: 4, 408, 409
 episode: 2
 image: t01-junsai.jpg
+planches: t45-junsai-etang.jpg | L’étang à junsai : p.108; t45-junsai-bourgeon.jpg | La pousse dans son gel : p.109; t45-junsai-bol.jpg | Junsai au sudachi et wasabi : p.112
 statut: à vérifier
-sources: 
+sources: https://delishkitchen.tv/recipes/154683032987500947
 resume: Jeunes pousses d’une plante d’eau, enrobées d’un gel.
 
 ## L'essentiel
@@ -26,6 +27,22 @@ Plante aquatique dont les jeunes feuilles sont entourées d'un mucilage. Texture
 
 ## Technique
 Le produit frais de saison surpasse nettement celui en bocal.
+
+## La cueillette à Kyoto (tome 45)
+Le junsai est une plante aquatique vivace (la brasénie) ; on la confond avec le nénuphar. Les étangs de Kyoto qui en donnaient ont presque tous disparu. On le cueille en barque : sous la feuille et le long de la tige, une gelée transparente entoure les jeunes pousses, les meilleures. Frais, il est surprenant de finesse : presque pas de goût, et pourtant une saveur réelle. Chez Okaboshi, on le sert avec du jus de sudachi et du soja au mirin, et un peu de wasabi râpé ; le vinaigre de riz écraserait son parfum.
+
+## Recette simple
+### Ingrédients
+- 100 g de junsai (en bocal ou sachet)
+- 1 cuillère à soupe de mirin
+- 1 cuillère à soupe de sauce de soja
+- Le jus d’un sudachi ou d’un demi-citron vert
+- Un peu de wasabi
+
+### Étapes
+1. Chauffez le mirin quelques secondes pour évaporer l’alcool, laissez refroidir, ajoutez le soja et mettez au froid.
+2. Rincez vite le junsai à l’eau froide et égouttez.
+3. Mélangez avec l’agrume et la sauce, servez très frais avec un peu de wasabi.
 
 ## Lexique
 - 蓴菜 (じゅんさい) jeune pousse aquatique

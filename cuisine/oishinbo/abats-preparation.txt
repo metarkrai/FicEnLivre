@@ -1,0 +1,38 @@
+nom: Préparer foie et rognons : saigner et parer
+japonais: 内臓の下ごしらえ
+litteral: 
+romaji: 
+anglais: Preparing liver and kidneys: bleeding and trimming
+francais: 
+en_clair: les gestes à faire avant de cuire des abats pour qu’ils ne sentent pas fort
+autres_noms: 
+theme: 
+liens: terrine-foie-volaille, rognons-porc-celeri, rognons-veau-madere
+pays: Japon
+saveur: salé
+familles: abats
+type: technique
+etiquettes: foie, rognons, saignée, parage, technique
+tome: 45
+chapitre: 407
+pages: 
+episode: 
+image: t45-foie-saigner.jpg
+planches: t45-foie-saigner.jpg | Ouvrir le foie pour le saigner : p.64; t45-rein-porc.jpg | Le rein de porc, en forme de fève : p.64; t45-rein-ouvert.jpg | Rein coupé : les parties blanches à ôter : p.65; t45-rein-veau.jpg | Retirer la graisse et la peau du rein de veau : p.65; t45-rein-parage.jpg | Ôter les canaux, la graisse et les nerfs : p.66
+statut: à vérifier
+resume: La saignée et le parage décident du goût, avant toute recette.
+note_interne: La source citée porte sur les foies de volaille (eau, lait ou sel).
+sources: https://macaro-ni.jp/104991
+verification: tome 45 lu page par page ; non testé
+
+## L'essentiel
+Yamaoka montre que les trois plats ratés et les trois plats réussis ne diffèrent que par la préparation : le sang et l’urine restés dans la chair donnent une odeur d’ammoniaque que ni les aromates ni la sauce ne cachent. Voir [[terrine-foie-volaille|la terrine]], [[rognons-porc-celeri|les rognons de porc]] et [[rognons-veau-madere|les rognons de veau]].
+
+## Technique
+- Saignée à l’abattage : le foie reçoit beaucoup de sang ; l’animal doit être bien saigné (le manga le montre à l’abattoir), sinon il est impossible de tout retirer ensuite.
+- Foie : ouvrir les vaisseaux, retirer les caillots, puis tremper.
+- Rognon : ôter la graisse et la membrane qui l’entoure, l’ouvrir en deux, enlever soigneusement les canaux et les parties blanches, qui sont les conduits de l’urine.
+- Trancher, puis faire tremper dans l’eau froide changée plusieurs fois.
+
+## À savoir
+Abats très périssables : achetez-les du jour, gardez l’eau de trempage froide, au réfrigérateur, et lavez planche, couteau et mains.
