@@ -2,6 +2,7 @@ nom: Soy sauce (shoyu)
 en_clair: liquid seasoning of fermented soybeans and wheat
 resume: Liquid seasoning of fermented soybeans and wheat.
 litteral: oil (juice) of fermented sauce
+legendes: The bottle of soy sauce: p.199 | Long-aged soy sauce: p.200
 ## The essentials
 Soybeans, wheat, salt and [[koji|koji]]; fermentation in brine then pressing.
 ## Technique
@@ -10,3 +11,5 @@ Koikuchi: common, dark. Usukuchi: light but saltier. Tamari: almost without whea
 Quick versions add hydrolysed protein, sugar or flavourings: read the ingredient list (honjozo = brewing).
 ## Details from the DS game
 The game's opinion: two families, honjozo (traditional fermentation) and blends with soy residues or additives. Naturally fermented shoyu, ripened two summers with daily stirring of the moromi, with Japanese soybeans and no additive, is the truest.
+## Against fish sauce (volume 38)
+To beat a broth seasoned with nam pla, the answer is a naturally brewed, long-aged soy sauce: whole soybeans, two summers of fermentation and one more. It brings plenty of glutamate, with a rounder taste and no marine smell.

@@ -7,17 +7,17 @@ francais: ramen
 en_clair: nouilles en bouillon d’origine chinoise
 autres_noms: 
 theme: nouilles
-liens: fabrication-chukamen, hiyashi-chuka, zhusheng-mian, kansui
+liens: fabrication-chukamen, hiyashi-chuka, zhusheng-mian, kansui, bouillon-ramen, shoyu-ramen, shio-ramen, miso-ramen, menma, nibuta
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
 tome: 2, 8, 38, 70
-chapitre: 17, 68, 69, 70
+chapitre: 17, 68, 69, 70, 344, 345, 346, 350, 351
 episode: 24
 image: ds-069-sq.jpg
-planches: ds-069-large.jpg |; ds-etape-0095.jpg | Préparer le miso de viande; ds-etape-0097.jpg | ; ds-etape-0098.jpg | ; ds-etape-0099.jpg | Préparer la soupe; ds-etape-0100.jpg | ; ds-etape-0094.jpg | Dresser
+planches: ds-069-large.jpg |; ds-etape-0095.jpg | Préparer le miso de viande; ds-etape-0097.jpg |; ds-etape-0098.jpg |; ds-etape-0099.jpg | Préparer la soupe; ds-etape-0100.jpg |; ds-etape-0094.jpg | Dresser; t38-camion-ryusei.jpg | La camionnette-échoppe de ramen : p.15; t38-bol-yatai.jpg | Le bol de ramen de l'échoppe ambulante : p.16; t38-egoutter.jpg | Égoutter les nouilles à la passoire : p.25; t38-bol-ramen-porc.jpg | Un bol de ramen au porc : p.61; t38-ramen-hache.jpg | Le ramen à la viande hachée : p.122; t38-ramen-boeuf.jpg | Le ramen au bœuf mijoté : p.123; t38-bol-kaibara.jpg | Le ramen servi à Kaibara : p.155
 statut: à vérifier
 sources: 
 resume: Nouilles en bouillon d’origine chinoise.
@@ -55,3 +55,9 @@ Selon le jeu DS, la recette vient de l'histoire « 対決！村おこし » (sec
 ## Conseil
 Au sauté, tout préparer avant de commencer. Les ingrédients rendent de l'eau : cuire à feu vif pour l'évaporer et obtenir un hachis au [[miso|miso]] concentré. Ce ramen tient au miso de viande : lui donner un goût bien marqué.
 
+## La guerre des ramen (tome 38)
+Une échoppe ambulante à succès menace une petite boutique familiale. Pour la défendre, on reconstruit le bol élément par élément : [[bouillon-ramen|bouillon]], nouilles ([[fabrication-chukamen]]), garnitures, puis assaisonnement.
+
+Cinq bols d'essai sont comparés : [[shoyu-ramen|sauce soja façon Tokyo]], [[miso-ramen|miso]], [[shio-ramen|sel]], un bol à la viande hachée (porc et bœuf sautés au gingembre, à l'ail et à l'huile de sésame, avec miso Hatchō et sauce soja) et un bol au bœuf longuement mijoté au soja, au saké et au gingembre.
+
+Au service : l'assaisonnement dans le bol chaud, le bouillon, les nouilles égouttées, puis les garnitures.

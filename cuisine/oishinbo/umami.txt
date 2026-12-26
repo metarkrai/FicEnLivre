@@ -7,16 +7,17 @@ francais: umami
 en_clair: la saveur savoureuse, avec sucré, salé, acide, amer
 autres_noms: 
 theme: dashi
-liens: 
+liens: ramen, bouillon-ramen, shoyu, nuoc-mam
 pays: Japon
 saveur: salé
 familles: bouillon
 type: notion
 etiquettes: 
-tome: 
-chapitre: 
+tome: 38
+planches: t38-cinq-flacons.jpg | Cinq flacons : trois bouillons et deux sauces : p.180
+chapitre: 352
 episode: 
-image: 
+image: t38-cinq-flacons.jpg
 statut: à vérifier
 sources: 
 resume: La saveur savoureuse, avec sucré, salé, acide, amer.
@@ -26,3 +27,6 @@ Portée par le glutamate ([[kombu]]), l'inosinate ([[katsuobushi]], viandes) et 
 
 ## Technique
 Associer glutamate et inosinate renforce nettement la saveur : principe du dashi mixte. Identifiée par Kikunae Ikeda en 1908.
+
+## Glutamate et inosinate (tome 38)
+La viande, la volaille et le poisson séché apportent l'inosinate ; la sauce soja, la sauce de poisson, le kombu et les légumes apportent le glutamate. Ensemble, ils se renforcent : c'est la clé d'un bouillon de ramen. Cinq flacons le montrent : dashi japonais, bouillon chinois au jambon, fond de veau, sauce soja crue et nam pla.

@@ -1,0 +1,56 @@
+nom: Bouillon de ramen : les sept familles d’ingrédients
+japonais: ラーメンのダシ
+litteral: 
+romaji: rāmen no dashi
+anglais: ramen broth
+francais: bouillon de ramen
+en_clair: volaille, porc, bœuf, poisson, légumes, kombu, shiitake
+autres_noms: 
+theme: nouilles
+liens: ramen, shoyu-ramen, shio-ramen, miso-ramen, katsuobushi, niboshi, yakiboshi, kombu, dashi, nuoc-mam
+pays: Japon
+saveur: salé
+familles: viande, poisson, légume
+type: fabrication
+etiquettes: bouillon, rāmen, os
+tome: 38
+chapitre: 346, 347
+pages: 
+episode: 
+image: t38-marmite-poulet.jpg
+planches: t38-marmite-poulet.jpg | La marmite de bouillon de volaille : p.50; t38-louche-bouillon.jpg | Remplir les bols à la louche : p.55; t38-poulet-entier.jpg | Le poulet entier, sans les abats : p.77; t38-carcasses.jpg | Les carcasses de poulet : p.77; t38-tetes-pattes.jpg | Têtes et pattes de poulet : p.77; t38-tete-porc.jpg | La tête de porc : p.77; t38-os-porc.jpg | Les os de porc : p.77; t38-jambon-chinois.jpg | Le jambon chinois : p.78; t38-os-boeuf.jpg | Les os de bœuf : p.79; t38-tendons.jpg | Les tendons de bœuf : p.79; t38-poissons-seches.jpg | Bonite, maquereau, chinchard et petits poissons séchés : p.80; t38-legumes-bouillon.jpg | Les légumes du bouillon : p.81; t38-shiitake-kombu.jpg | Shiitake séchés et kombu : p.82
+statut: à vérifier
+resume: Ce que chaque ingrédient apporte à un bouillon de ramen.
+note_interne: Sept familles et usages d’après le manga (p.50-51, 76-83). Quantités de la recette reconstituées, non testées.
+sources: https://delishkitchen.tv/recipes/458676655804646529 ; https://macaro-ni.jp/50277
+verification: sources consultées le 26/12/2026 ; tome 38 lu page par page ; recette non testée
+
+## L'essentiel
+Le manga range les bases d'un bouillon de ramen en sept familles : volaille, porc, bœuf, poisson séché, légumes, kombu et shiitake séché. On n'en prend que quelques-unes, choisies selon le goût visé.
+
+## Technique
+- **Volaille** : la carcasse donne le bouillon le plus léger ; la poule entière, vidée, donne plus de fond ; têtes et pattes renforcent un bouillon trop maigre.
+- **Porc** : les os, laissés entiers ou cuits jusqu'à se défaire ; la tête ; la viande maigre pour un goût net ; le gras de dos pour la richesse ; le jambon chinois, luxueux et raffiné.
+- **Bœuf** : os, tête, maigre pour un bouillon clair, tendons (à tremper dans plusieurs eaux) pour le gélatineux.
+- **Poisson** : bonite séchée ([[katsuobushi]]), maquereau et chinchard séchés, petits poissons séchés ([[niboshi]]) ou grillés puis séchés ([[yakiboshi]]).
+- **Légumes** : ail, gingembre, long poireau, oignon, céleri, pour la douceur et contre les odeurs.
+- **[[kombu]] et shiitake séché** : moins courants ; le shiitake écrase vite les autres saveurs.
+
+Dans un ramen, le poisson reste un appoint : copeaux fins, retirés vite, sinon le bouillon se trouble et sent le poisson. Un bouillon de porc cuit jusqu'à devenir blanc s'accorde mal avec le poisson mais bien avec le kombu.
+
+## À savoir
+Écumez au début et ne laissez pas frémir trop fort si vous voulez un bouillon clair. Un bouillon se refroidit vite, couvert puis au froid, ; il ne se garde que peu de temps, congelez ce qui reste.
+
+## Recette simple
+### Ingrédients
+- 1 carcasse de poulet (environ 500 g)
+- 2 litres d'eau
+- 1 vert de long poireau et 3 tranches de gingembre
+- 1 gousse d'ail
+- 15 g de copeaux de bonite séchée (katsuobushi, épiceries japonaises)
+
+### Étapes
+1. Rincez la carcasse, plongez-la quelques instants dans l'eau bouillante, puis nettoyez le sang resté sur les os.
+2. Couvrez-la d'eau froide avec le poireau, le gingembre et l'ail, portez à frémissement et écumez soigneusement.
+3. Laissez cuire à petit feu pendant 1 heure, en ajoutant un peu d'eau si les os dépassent.
+4. Ajoutez la bonite, attendez 2 minutes hors du feu, puis filtrez le bouillon à travers une passoire fine.

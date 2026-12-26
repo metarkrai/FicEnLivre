@@ -1,0 +1,45 @@
+nom: Nibuta : porc mijoté pour les ramen
+japonais: 煮豚
+litteral: porc mijoté
+romaji: nibuta
+anglais: simmered pork (nibuta)
+francais: porc mijoté
+en_clair: porc cuit dans une sauce soja, à trancher sur les ramen
+autres_noms: 
+theme: 
+liens: ramen, yakibuta, shoyu-ramen, miso-ramen
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: porc, rāmen, mijoté
+tome: 38
+chapitre: 349
+pages: 
+episode: 
+image: t38-porc-tranche.jpg
+planches: t38-porc-tranche.jpg | Porc tranché pour les ramen : p.130
+statut: à vérifier
+resume: Un porc fondant et bien imprégné, préféré au rôti chinois sur les ramen.
+note_interne: Choix du nibuta d’après le manga p.130. Proportions reprises de macaro-ni ; durée reconstituée, non testée. Température à cœur : règle japonaise (MHLW).
+sources: https://macaro-ni.jp/81010 ; https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000087849.pdf
+verification: sources consultées le 26/12/2026 ; tome 38 lu page par page ; recette non testée
+
+## L'essentiel
+Sur les ramen, le porc mijoté tendre et parfumé convient souvent mieux que le porc rôti à la chinoise (voir [[yakibuta]]), plus ferme et plus sucré.
+
+## À savoir
+Le porc doit être cuit à cœur : au moins 63 °C pendant 30 minutes, ou 75 °C pendant 1 minute. Refroidissez-le dans son jus, couvert, au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 500 g d'échine de porc ficelée
+- 80 ml de sauce soja, 120 ml de saké, 50 ml de mirin (vin de riz doux)
+- 3 cuillères à soupe de sucre et 300 ml d'eau
+- 1 vert de poireau, 2 tranches de gingembre, 1 gousse d'ail, 1 cuillère à soupe d'huile
+
+### Étapes
+1. Faites dorer la viande sur toutes ses faces dans l'huile chaude, puis essuyez le gras.
+2. Ajoutez l'eau, les assaisonnements et les aromates, portez à ébullition et écumez.
+3. Couvrez et laissez mijoter à petit feu environ 60 minutes en retournant la viande de temps en temps.
+4. Laissez refroidir dans le jus, puis coupez en tranches et réchauffez-les au moment de servir.

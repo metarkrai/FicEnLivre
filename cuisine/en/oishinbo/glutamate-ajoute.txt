@@ -3,7 +3,7 @@ en_clair: glutamate powder that boosts the savoury taste of a broth
 resume: A clear broth with more or less added glutamate is tasted blind; a strong dose crushes the nuances.
 litteral: chemical seasoning
 autres_noms: うま味調味料, グルタミン酸ナトリウム, 味の素
-legendes: The three bowls marked イ, ロ and ハ | A bowl of clear broth close up
+legendes: The three bowls marked イ, ロ and ハ | A bowl of clear broth close up | The empty seasoning shaker: p.182
 ## The essentials
 Monosodium glutamate is the powdered form of one of the umami tastes, also drawn from [[kombu|kombu]] seaweed and ripe vegetables. Inosinate comes from fish and meat: [[katsuobushi|katsuobushi]] holds a lot. A good [[dashi|dashi]] brings the two together. Added in too large a quantity to a clear broth, glutamate gives a full but flat taste that covers the other subtle flavours; added very little, it is barely noticed.
 ## Technique
@@ -28,3 +28,6 @@ Glutamate was isolated from kombu in 1908 by the Japanese chemist Kikunae Ikeda,
 - 旨味 (うまみ) savoury taste
 - グルタミン酸 (グルタミンさん) glutamic acid
 - イノシン酸 (イノシンさん) inosinic acid
+## In ramen (volume 38)
+Many stalls use a lot of it, partly to cover the bitterness of kansui. The manga's shop does without: bones, meat, fish, vegetables and good soy sauce are enough.
+The "Chinese restaurant syndrome" mentioned by the manga is not scientifically established; added glutamate is a permitted additive.

@@ -7,18 +7,18 @@ francais:
 en_clair: porc rôti (et non bouilli)
 autres_noms: 
 theme: 
-liens: miso-ramen, porc-morceaux
+liens: miso-ramen, porc-morceaux, nibuta
 pays: Japon
 saveur: salé
 familles: viande
 type: plat
 etiquettes: rôtissage
-tome: 19
-chapitre: 170
+tome: 19, 38
+chapitre: 170, 349
 pages: 
 episode: 
 image: t19-yakibuta.jpg
-planches: t19-yakibuta.jpg | Porc rôti suspendu, au lieu de bouilli : p.45
+planches: t19-yakibuta.jpg | Porc rôti suspendu, au lieu de bouilli : p.45; t38-chashu.jpg | Le chāshū à la chinoise : p.130
 statut: à vérifier
 resume: La vraie tranche de porc du rāmen : rôtie, elle garde plus de goût que la viande pochée.
 note_interne: recette classique ajoutée, le manga ne donne pas de quantités ; non testée
@@ -45,3 +45,6 @@ Le porc se mange bien cuit : au moins 71 °C à cœur.
 2. Laissez la viande dans ce mélange au réfrigérateur toute une nuit.
 3. Faites rôtir sur une grille à 180 °C en chaleur statique (160 °C en chaleur tournante) environ 60 minutes en arrosant.
 4. Vérifiez qu'il y a au moins 71 °C à cœur, puis laissez reposer 15 minutes avant de trancher.
+
+## Tome 38 : rôti ou mijoté ?
+Le porc rôti à la chinoise est délicieux, mais jugé ferme et sucré pour un ramen de Tokyo ; on lui préfère ici le [[nibuta|porc mijoté]].

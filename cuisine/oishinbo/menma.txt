@@ -1,0 +1,45 @@
+nom: Menma : pousses de bambou fermentées
+japonais: メンマ
+litteral: « nouilles » et « bambou mā » (étymologie discutée)
+romaji: menma
+anglais: menma (fermented bamboo shoots)
+francais: pousses de bambou fermentées
+en_clair: garniture de bambou fermenté des ramen
+autres_noms: shinachiku, 支那竹
+theme: 
+liens: ramen, shoyu-ramen, shio-ramen
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: bambou, fermentation, rāmen
+tome: 38
+chapitre: 349
+pages: 
+episode: 
+image: t38-menma.jpg
+planches: t38-menma.jpg | Le menma : p.128
+statut: à vérifier
+resume: Des pousses de bambou fermentées à Taïwan, garniture classique des ramen.
+note_interne: Origine et ancien nom d’après le manga p.128-129 ; recette avec bambou en boîte = imitation, non testée.
+sources: https://delishkitchen.tv/recipes/196897096194851220 ; https://weathernews.jp/s/topics/202304/110175/
+verification: sources consultées le 26/12/2026 ; tome 38 lu page par page ; recette non testée
+
+## L'essentiel
+Des pousses d'un grand bambou (machiku) préparées à Taïwan : cuites, fermentées, puis séchées ou salées. On les posait autrefois sous le nom de « shinachiku » ; le mot menma s'est imposé après la guerre.
+
+## À savoir
+Un menma médiocre gâche le bol : choisissez-le de bonne qualité et préparez-le avec soin. Les pousses de bambou fraîches doivent toujours être cuites longuement avant d'être mangées.
+
+## Recette simple
+### Ingrédients
+- 250 g de pousses de bambou cuites en boîte (version « façon menma », sans fermentation)
+- 1 cuillère à soupe d'huile de sésame et 1 cuillère à café pour finir
+- 2 cuillères à soupe de sauce soja, 1 de saké, une demi-cuillère de sucre
+- 200 ml d'eau et un peu de bouillon de volaille en poudre
+
+### Étapes
+1. Rincez les pousses et coupez-les en lanières de 2 à 3 mm d'épaisseur dans le sens des fibres.
+2. Faites-les revenir dans l'huile de sésame jusqu'à ce qu'elles soient bien enrobées.
+3. Ajoutez l'eau et les assaisonnements, couvrez et laissez mijoter 15 minutes à petit feu.
+4. Découvrez, faites réduire jusqu'à ce qu'il ne reste plus de jus et parfumez d'huile de sésame.

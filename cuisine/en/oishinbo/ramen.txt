@@ -2,7 +2,7 @@ nom: Ramen
 en_clair: noodles in broth, of Chinese origin
 resume: Noodles in broth, of Chinese origin.
 litteral: pulled noodles (from Chinese lamian)
-legendes:  | Making the meat miso |  |  | Making the soup |  | Plating
+legendes: | Making the meat miso |  |  | Making the soup |  | Plating | The ramen food truck: p.15 | The bowl from the food truck: p.16 | Draining the noodles in a strainer: p.25 | A bowl of ramen with pork: p.61 | Ramen with minced meat: p.122 | Ramen with simmered beef: p.123 | The ramen served to Kaibara: p.155
 ## The essentials
 Four elements: broth, base seasoning, noodles, toppings.
 
@@ -31,3 +31,7 @@ Oishinbo-style miso ramen (game): niku-miso (garlic in sesame oil, onion, pork, 
 According to the DS game, the recipe comes from the story "対決！村おこし" (part two). A duel to revive a village: Yamaoka proposes rearing poultry, pigs and cattle safely; Kaibara thinks of reconciling two villages.
 ## Tip
 For stir-frying, prepare everything before starting. The ingredients give off water: cook on high heat to evaporate it and get a concentrated [[miso|miso]] mince. This ramen rests on the meat miso: give it a well-marked taste.
+## The ramen war (volume 38)
+A successful food truck threatens a small family shop. To defend it, the bowl is rebuilt element by element: [[bouillon-ramen|broth]], noodles ([[fabrication-chukamen]]), toppings, then seasoning.
+Five trial bowls are compared: [[shoyu-ramen|Tokyo-style soy sauce]], [[miso-ramen|miso]], [[shio-ramen|salt]], a minced meat bowl (pork and beef fried with ginger, garlic and sesame oil, with Hatchō miso and soy sauce) and a bowl of beef simmered long in soy sauce, sake and ginger.
+To serve: seasoning in the hot bowl, broth, drained noodles, then toppings.

@@ -7,17 +7,17 @@ francais: glutamate ajouté
 en_clair: poudre de glutamate qui renforce le goût salé-savoureux d'un bouillon
 autres_noms: うま味調味料, グルタミン酸ナトリウム, 味の素
 theme: umami
-liens: umami, dashi, kombu, katsuobushi, suppon, consomme
+liens: umami, dashi, kombu, katsuobushi, suppon, consomme, ramen
 pays: Japon
 saveur: umami
 familles: condiment
 type: notion
 etiquettes: umami, glutamate, dégustation, bouillon, test
-tome: 9
-chapitre: 79
+tome: 9, 38
+chapitre: 79, 348, 352
 episode: 
 image: t09-suppon-g1.jpg
-planches: t09-suppon-g1.jpg | Les trois bols marqués イ, ロ et ハ ; t09-suppon-g2.jpg | Bol de bouillon clair vu de près
+planches: t09-suppon-g1.jpg | Les trois bols marqués イ, ロ et ハ; t09-suppon-g2.jpg | Bol de bouillon clair vu de près; t38-saliere.jpg | Le flacon de glutamate, resté vide : p.182
 statut: à vérifier
 resume: Un bouillon clair auquel on ajoute plus ou moins de glutamate se goûte à l'aveugle ; une dose forte écrase les nuances.
 note_interne: Le test est montré avec trois bols de bouillon de tortue clair marqués イ, ロ, ハ : イ avec un quart de petite cuillère de poudre, ロ avec trois cuillères à oreille, ハ sans rien. Sur trente dégustateurs, 24 préfèrent イ et 25 donnent ハ pour le moins bon ; deux Américains répondent à l'inverse. Les proportions sont du récit, non vérifiées ; le glutamate de sodium est un additif autorisé et sans danger aux doses d'usage, nous ne reprenons pas ici les propos du manga sur la santé. Aucune source officielle consultée : voir a-verifier.
@@ -53,3 +53,8 @@ Le glutamate a été isolé de l'algue kombu en 1908 par le chimiste japonais Ki
 - 旨味 (うまみ) saveur savoureuse
 - グルタミン酸 (グルタミンさん) acide glutamique
 - イノシン酸 (イノシンさん) acide inosinique
+
+## Dans les ramen (tome 38)
+Beaucoup d'échoppes en mettent beaucoup, entre autres pour couvrir l'amertume du kansui. La boutique du manga s'en passe : os, viande, poisson, légumes et bonne sauce soja suffisent.
+
+Le « syndrome du restaurant chinois » évoqué par le manga n'est pas établi scientifiquement ; le glutamate ajouté est un additif autorisé.

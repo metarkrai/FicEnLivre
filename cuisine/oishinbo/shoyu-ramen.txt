@@ -1,0 +1,47 @@
+nom: Ramen à la sauce soja, façon Tokyo
+japonais: 東京風醤油ラーメン
+litteral: 
+romaji: Tōkyō-fū shōyu rāmen
+anglais: Tokyo-style shoyu ramen
+francais: ramen à la sauce soja
+en_clair: bouillon de poulet et poisson séché relevé de sauce soja
+autres_noms: 
+theme: nouilles
+liens: ramen, bouillon-ramen, menma, nibuta, shoyu, fabrication-chukamen
+pays: Japon
+saveur: salé
+familles: céréale, viande
+type: plat
+etiquettes: rāmen, sauce soja, bouillon
+tome: 38
+chapitre: 347, 349, 350
+pages: 
+episode: 
+image: t38-bol-kingin.jpg
+planches: t38-bol-kingin.jpg | Un bol à l'ancienne, avec narutomaki : p.70; t38-ramen-tokyo.jpg | Le ramen façon Tokyo : p.122; t38-deux-bols.jpg | Deux bols prêts à servir : p.139; t38-bol-kingin-fini.jpg | Le bol terminé : p.141
+statut: à vérifier
+resume: Le ramen classique de Tokyo : bouillon clair, soja, porc, menma et nori.
+note_interne: Composition d’après le manga p.122 ; quantités reconstituées, non testées.
+sources: https://macaro-ni.jp/50277 ; https://delishkitchen.tv/recipes/458676655804646529
+verification: sources consultées le 26/12/2026 ; tome 38 lu page par page ; recette non testée
+
+## L'essentiel
+Un bouillon de poulet (carcasse et poule) avec bonite, petits poissons séchés et légumes, assaisonné à la sauce soja. Dessus : porc, [[menma]], tranche de pâte de poisson à spirale (narutomaki), épinards, algue nori et ciboule.
+
+## Technique
+On verse d'abord l'assaisonnement dans le bol chaud, puis le bouillon, puis les nouilles bien égouttées, et enfin les garnitures. Voir [[bouillon-ramen]].
+
+## Recette simple
+### Ingrédients
+- 2 portions de nouilles chinoises fraîches (chūkamen)
+- 600 ml de [[bouillon-ramen|bouillon de poulet à la bonite]]
+- 3 cuillères à soupe de sauce soja et 1 cuillère à café de saké
+- 4 tranches de [[nibuta|porc mijoté]]
+- Un peu de menma, 4 rondelles de narutomaki, 2 feuilles de nori
+- Une poignée d'épinards blanchis et de la ciboule émincée
+
+### Étapes
+1. Chauffez le bouillon et ébouillantez les deux bols pour qu'ils restent chauds pendant le repas.
+2. Versez dans chaque bol la moitié de la sauce soja et du saké, puis 300 ml de bouillon très chaud.
+3. Cuisez les nouilles dans une grande quantité d'eau, le temps indiqué sur le paquet, et secouez-les fort dans la passoire.
+4. Glissez les nouilles dans le bouillon, rangez les garnitures dessus et servez aussitôt.

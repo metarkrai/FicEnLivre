@@ -7,16 +7,17 @@ francais: sauce soja
 en_clair: assaisonnement liquide de soja et de blé fermentés
 autres_noms: 
 theme: soja-fermente
-liens: koji
+liens: koji, ramen, umami
 pays: Japon
 saveur: salé
 familles: soja
 type: fabrication
 etiquettes: 
-tome: 
-chapitre: 
+tome: 38
+planches: t38-bouteille-shoyu.jpg | La bouteille de sauce soja : p.199; t38-shoyu-bol.jpg | La sauce soja de longue maturation : p.200
+chapitre: 352
 episode: 
-image: 
+image: t38-bouteille-shoyu.jpg
 statut: à vérifier
 sources: 
 resume: Assaisonnement liquide de soja et de blé fermentés.
@@ -34,3 +35,5 @@ Les versions rapides ajoutent des protéines hydrolysées, du sucre ou des arôm
 ## Précisions du jeu DS
 Avis du jeu : deux familles, honjōzō (fermentation traditionnelle) et mélange avec des résidus de soja ou des additifs. Le shōyu de fermentation naturelle, mûri deux étés avec brassage quotidien du moromi, avec du soja japonais et sans additif, est le plus vrai.
 
+## Contre la sauce de poisson (tome 38)
+Pour battre un bouillon au nam pla, la réponse est une sauce soja naturelle de longue maturation : soja entier, deux étés de fermentation et un de plus. Elle apporte beaucoup de glutamate, avec un goût plus rond et sans odeur marine.

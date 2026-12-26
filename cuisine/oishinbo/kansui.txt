@@ -14,9 +14,10 @@ familles: additif
 type: ingrédient
 etiquettes: 
 tome: 2, 38
-chapitre: 17
+planches: t38-trois-bols.jpg | Trois nouilles, trois eaux alcalines : p.91; t38-trois-bouteilles.jpg | Les trois préparations de kansui : p.103; t38-cuisson-essai.jpg | Cuire et comparer les trois essais : p.107
+chapitre: 17, 347, 348
 episode: 24
-image: 
+image: t38-trois-bols.jpg
 statut: à vérifier
 sources: 
 resume: Sels alcalins des nouilles ramen.
@@ -32,3 +33,9 @@ Il favorise la formation du gluten. Trop dosé : nouilles trop jaunes, odeur de 
 ## Précisions du jeu DS
 Avis du jeu : le kansui (polyphosphates) servait à donner du corps quand la farine était mal raffinée ; la farine actuelle n'en a plus besoin avec du sel seul. Il donne une odeur de bicarbonate et affaiblirait os et dents. À vérifier : le kansui usuel est surtout composé de carbonates.
 
+## L'épreuve des trois bouteilles (tome 38)
+Le nom viendrait des eaux alcalines des lacs salés du nord-ouest de la Chine. Le kansui actuel est un mélange de carbonate de sodium, carbonate de potassium et polyphosphates. L'alcali fait jaunir les pigments (flavonoïdes) de la farine : la couleur ne vient donc pas forcément de l'œuf.
+
+Trois pâtes sont comparées : avec le mélange complet, la nouille ordinaire ; avec les seuls polyphosphates, une nouille souple et élastique, sans odeur ; avec les seuls carbonates, une pâte dure et cassante qu'on ne peut pas étirer. Conclusion du manga : avec une bonne farine, le sel suffit.
+
+Le manga juge les polyphosphates mauvais pour les os et les dents : c'est son avis. Les phosphates sont des additifs autorisés, avec une dose journalière à ne pas dépasser. N'utilisez jamais de soude ménagère à la place du kansui alimentaire.

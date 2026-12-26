@@ -7,17 +7,17 @@ francais: nouilles étirées à la main
 en_clair: pâte pétrie, reposée, étirée et repliée
 autres_noms: 
 theme: nouilles
-liens: kansui, ramen
+liens: kansui, ramen, bouillon-ramen
 pays: Japon
 saveur: salé
 familles: céréale
 type: fabrication
 etiquettes: 
-tome: 2
-chapitre: 17
+tome: 2, 38
+chapitre: 17, 345, 347, 348, 349
 episode: 24
 image: t02-fabrication-chukamen-1.jpg
-planches: t02-fabrication-chukamen-1.jpg | La pâte ; t02-fabrication-chukamen-2.jpg | Premier étirage ; t02-fabrication-chukamen-3.jpg | Étirer et replier ; t02-fabrication-chukamen-4.jpg | Les fils se multiplient ; t02-fabrication-chukamen-5.jpg | Pochage
+planches: t02-fabrication-chukamen-1.jpg | La pâte; t02-fabrication-chukamen-2.jpg | Premier étirage; t02-fabrication-chukamen-3.jpg | Étirer et replier; t02-fabrication-chukamen-4.jpg | Les fils se multiplient; t02-fabrication-chukamen-5.jpg | Pochage; t38-caisse-nouilles.jpg | Les nouilles rangées en caisse pour maturer : p.43; t38-petrir.jpg | Pétrir la pâte à nouilles : p.58; t38-mache-nouilles.jpg | La tenue des nouilles sous la dent : p.86; t38-eau-farine.jpg | Ajouter l'eau et le kansui à la farine : p.104; t38-etirer.jpg | Étirer le boudin de pâte : p.104; t38-etirer-fils.jpg | Les fils se multiplient : p.105; t38-couper.jpg | Couper la pâte abaissée : p.105; t38-udon-comparaison.jpg | L'udon, plus moelleux, pour comparer : p.115; t38-sac-prime-hard.jpg | La farine australienne Prime Hard : p.116; t38-farine-main.jpg | La farine à nouilles : p.117; t38-bambou.jpg | Presser la pâte avec une perche de bambou : p.118; t38-essai-abc.jpg | Comparer les nouilles avec et sans œuf : p.120
 statut: à vérifier
 sources: 
 resume: Pâte pétrie, reposée, étirée et repliée.
@@ -47,3 +47,10 @@ Pétrir, laisser reposer, étirer et replier jusqu'à des fils fins. Cuire en gr
 - 練る (ねる) pétrir
 - 腰 (こし) tenue, nerf
 - 梘水 (かんすい) eau alcaline
+
+## Ce que le tome 38 ajoute
+- **La tenue** (koshi) a quatre visages : la coupure nette (putsuri), la coupure brusque (puttsun), la résistance moelleuse avant de céder (mochimochi) et le ferme qui rebondit (shikoshiko).
+- **La farine** : le manga recommande la Prime Hard d'Australie, riche en protéines (13 % ou plus) ; l'udon demande une farine moyenne, plus riche en moelleux d'amidon.
+- **Le sel et le repos** : les nouilles d'une échoppe mûrissent un à deux jours avant d'être cuites.
+- **La perche de bambou** : on presse la pâte en s'asseyant sur un long bambou, pour un réseau de gluten serré sans étirer à la main.
+- **Avec ou sans œuf** : trois essais sont goûtés ; la boutique retient une pâte à l'œuf, un peu plus fine, plus salée et plus travaillée.

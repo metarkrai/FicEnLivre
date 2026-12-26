@@ -1,9 +1,15 @@
-# Oishinbo, tome 38
+# Oishinbo, tome 38 « La guerre des ramen »
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-38/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page le 26/12/2026 (images 0-208, page imprimée = image − 2). Un seul récit, ch. 344-352.
 
-## Récits
-| titre | éléments |
-|---|---|
-| ラーメン戦争（1-9）|Nouilles : texture (koshi), farine, kansui (sels alcalins), polyphosphates, bouillon, sauce de poisson ; stand ambulant |
+## Fiches
+- Créées : bouillon-ramen, shoyu-ramen, shio-ramen, menma, nibuta.
+- Complétées : ramen, miso-ramen, yakibuta, kansui, fabrication-chukamen, nuoc-mam, shoyu, umami, glutamate-ajoute.
+
+## Non repris
+Intrigue (rivalité avec la chaîne de food trucks, Kaibara), clients recrutés au début pour lancer la boutique, affirmations de santé du manga présentées comme son avis.
+
+Recettes reconstituées, non testées.
+
+## Ancienne source (avant lecture)
+https://igmonostone.com/oishinbo-tomy-38/ (résumé en ligne lu le 05/12/2026).

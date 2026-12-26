@@ -1,7 +1,7 @@
 nom: Hand-pulled Chinese noodles
 en_clair: dough kneaded, rested, stretched and folded
 resume: Dough kneaded, rested, stretched and folded.
-legendes: The dough | First stretch | Stretching and folding | The strands multiply | Boiling
+legendes: The dough | First stretch | Stretching and folding | The strands multiply | Boiling | Noodles resting in their box: p.43 | Kneading the noodle dough: p.58 | The bite of the noodles: p.86 | Adding water and kansui to the flour: p.104 | Stretching the dough rope: p.104 | The strands multiply: p.105 | Cutting the rolled dough: p.105 | Udon, softer, for comparison: p.115 | Australian Prime Hard flour: p.116 | The noodle flour: p.117 | Pressing the dough with a bamboo pole: p.118 | Comparing noodles with and without egg: p.120
 ## The essentials
 The body comes from gluten (gliadin + glutenin). [[kansui|Kansui]], alkaline water, strengthens it; in excess it yellows the dough and leaves a taste of baking soda.
 ## Technique
@@ -24,3 +24,9 @@ Knead, rest, stretch and fold to fine strands. Cook in plenty of water: too viol
 - 練る (ねる) to knead
 - 腰 (こし) body, bite
 - 梘水 (かんすい) alkaline water
+## What volume 38 adds
+- **Bite** (koshi) has four faces: the clean cut (putsuri), the sudden snap (puttsun), the chewy resistance before giving way (mochimochi) and the firm bounce (shikoshiko).
+- **Flour**: the manga recommends Australian Prime Hard, high in protein (13 % or more); udon needs a medium flour with more starchy softness.
+- **Salt and rest**: a stall's noodles mature for one to two days before cooking.
+- **The bamboo pole**: the dough is pressed by sitting on a long bamboo, giving a tight gluten network without hand pulling.
+- **With or without egg**: three trials are tasted; the shop keeps an egg dough, slightly thinner, saltier and more kneaded.

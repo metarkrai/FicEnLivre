@@ -2,6 +2,7 @@ nom: Kansui
 en_clair: alkaline salts for ramen noodles
 resume: Alkaline salts for ramen noodles.
 litteral: alkaline water
+legendes: Three noodles, three alkaline waters: p.91 | The three kansui solutions: p.103 | Cooking and comparing the three tests: p.107
 ## The essentials
 Sodium and potassium carbonates, sometimes phosphates. They give yellow colour, elasticity and aroma.
 
@@ -10,3 +11,7 @@ It helps gluten form. Too much: noodles too yellow, a smell of baking soda, loss
 To be measured precisely; food-grade product only.
 ## Details from the DS game
 The game's opinion: kansui (polyphosphates) served to give body when flour was poorly refined; present-day flour no longer needs it, salt alone being enough. It gives a smell of baking soda and is said to weaken bones and teeth. To be verified: the usual kansui is mainly made of carbonates.
+## The three-bottle test (volume 38)
+The name is said to come from the alkaline water of the salt lakes of north-western China. Today's kansui is a mix of sodium carbonate, potassium carbonate and polyphosphates. The alkali turns the flour's pigments (flavonoids) yellow, so the colour does not necessarily come from egg.
+Three doughs are compared: the full mix gives the ordinary noodle; polyphosphates alone give a supple, elastic noodle with no smell; carbonates alone give a hard, brittle dough that cannot be pulled. The manga's conclusion: with good flour, salt is enough.
+The manga holds that polyphosphates are bad for bones and teeth: that is its opinion. Phosphates are permitted additives with a daily intake limit. Never use household washing soda instead of food-grade kansui.

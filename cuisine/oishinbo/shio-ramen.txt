@@ -1,0 +1,46 @@
+nom: Ramen au sel (shio ramen)
+japonais: 塩ラーメン
+litteral: ramen au sel
+romaji: shio rāmen
+anglais: salt ramen
+francais: ramen au sel
+en_clair: bouillon clair de poulet assaisonné au sel
+autres_noms: 
+theme: nouilles
+liens: ramen, bouillon-ramen, shoyu-ramen, menma, nibuta
+pays: Japon
+saveur: salé
+familles: céréale, viande
+type: plat
+etiquettes: rāmen, sel, bouillon
+tome: 38
+chapitre: 349
+pages: 
+episode: 
+image: t38-ramen-sel.jpg
+planches: t38-ramen-sel.jpg | Le ramen au sel : p.124
+statut: à vérifier
+resume: Un bouillon de poulet limpide, au sel, parfumé de sésame grillé.
+note_interne: Méthode du poulet entier haché avec les os d’après le manga p.124 ; recette maison simplifiée avec viande hachée, non testée.
+sources: https://macaro-ni.jp/79514 ; https://www.justonecookbook.com/shio-ramen/
+verification: sources consultées le 26/12/2026 ; tome 38 lu page par page ; recette non testée
+
+## L'essentiel
+Un ramen simple d'apparence mais profond : bouillon de poulet, légumes et shiitake séché, assaisonné au sel. Garnitures : porc, menma, omelette fine en lanières, ciboule et sésame blanc grillé.
+
+## Technique
+La version du manga passe une poule entière, os compris, au hachoir : le bouillon reste clair et prend un goût dense. À la maison, sans hachoir adapté, prenez de la viande de poulet hachée et des ailes.
+
+## Recette simple
+### Ingrédients
+- 200 g de poulet haché et 300 g d'ailes de poulet
+- 1 litre d'eau, 2 shiitakes séchés, 1 vert de poireau, 3 tranches de gingembre
+- 2 portions de nouilles chinoises fraîches
+- Sel : environ 1 cuillère à café par bol, à ajuster
+- Porc mijoté, menma, 1 œuf en omelette fine, ciboule, 1 cuillère à soupe de sésame blanc
+
+### Étapes
+1. Délayez le poulet haché dans l'eau froide, ajoutez les ailes, les shiitakes, le poireau et le gingembre.
+2. Portez doucement à frémissement, écumez, puis laissez cuire 45 minutes à tout petit feu sans remuer.
+3. Filtrez, assaisonnez au sel petit à petit en goûtant, et versez dans deux bols chauds.
+4. Ajoutez les nouilles cuites et égouttées, les garnitures et le sésame grillé à la poêle.
