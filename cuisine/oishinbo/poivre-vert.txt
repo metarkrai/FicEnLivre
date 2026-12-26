@@ -1,0 +1,32 @@
+nom: Poivre (vert, noir, blanc)
+japonais: 胡椒（こしょう）
+litteral: 
+romaji: 
+anglais: Pepper (green, black, white)
+francais: 
+en_clair: les baies d’une liane, cueillies à différents stades
+autres_noms: 
+theme: australie
+liens: autruche-steak-poivre-vert
+pays: Australie
+saveur: salé
+familles: épice
+type: ingrédient
+etiquettes: poivre, poivre vert, steak
+tome: 44
+chapitre: 398
+pages: 
+episode: 
+image: t44-poivrier.jpg
+planches: t44-poivrier.jpg | Le poivrier chargé de grappes : p.38; t44-poivre-grappe.jpg | Une grappe de poivre vert : p.38
+statut: à vérifier
+resume: Le poivre vert frais, inoubliable sur un steak.
+note_interne: 
+sources: 
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+Le poivrier de la ferme vient d’Inde. Le vert est le fruit mûr mais encore vert, mangé cru ; le noir est ce même vert séché avec la peau ; le blanc est la graine du fruit rouge bien mûr. Le plus cher est le vert frais, au parfum vif, qui fait la sauce de l’[[autruche-steak-poivre-vert|autruche]].
+
+## À savoir
+Le poivre vert frais se conserve peu : en saumure, il dure plus longtemps.

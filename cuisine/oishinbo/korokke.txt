@@ -7,14 +7,14 @@ francais: croquette japonaise
 en_clair: galette de purée à la viande hachée, panée et frite
 autres_noms: 
 theme: 
-liens: cream-korokke, ika-korokke
+liens: cream-korokke, ika-korokke, korokke-surprise
 pays: Japon
 saveur: salé
 familles: légume, viande
 type: plat
 etiquettes: friture, cantine
-tome: 27, 36
-chapitre: 249, 331
+tome: 27, 36, 44
+chapitre: 249, 331, 403
 pages: p.104-114
 episode: 
 image: t27-assiette.jpg
@@ -56,6 +56,9 @@ Retirez germes et parties vertes des pommes de terre. La viande hachée doit êt
 
 ## Au tome 36
 Yamaoka apporte au vice-Premier ministre des croquettes de boucher : uniquement de la pomme de terre, sans viande, mangées sortant de la friture.
+
+## Les farces d’Okaboshi (tome 44)
+Une farce de palourdes mijotées ou de daikon au miso sous la purée : voir [[korokke-surprise|les croquettes surprise]].
 
 ## Lexique
 - コロッケ korokke, du français croquette

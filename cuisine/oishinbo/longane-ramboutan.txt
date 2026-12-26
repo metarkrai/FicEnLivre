@@ -1,0 +1,32 @@
+nom: Longane et ramboutan
+japonais: ロンガンとランブータン
+litteral: 
+romaji: 
+anglais: Longan and rambutan
+francais: 
+en_clair: deux cousins du litchi, l’un lisse et l’autre chevelu
+autres_noms: 
+theme: australie
+liens: litchi, fruits-queensland
+pays: Australie
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: longane, ramboutan, litchi
+tome: 44
+chapitre: 397
+pages: 
+episode: 
+image: t44-ramboutan.jpg
+planches: t44-ramboutan.jpg | Le ramboutan à l’écorce chevelue : p.23; t44-longane.jpg | Les longanes en grappes : p.23; t44-longane-pelee.jpg | La longane pelée : p.24
+statut: à vérifier
+resume: Sous la peau repoussante, une chair blanche et fine.
+note_interne: 
+sources: 
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+Le ramboutan a une écorce hérissée de filaments qui fait penser à une chenille ; la chair blanche est fine, élégante, inattendue. La longane (« œil de dragon » en chinois) est un fruit cher, réputé en Chine pour la longévité ; sa chair ressemble à celle du ramboutan, en beaucoup plus sucré.
+
+## À savoir
+Retirez le noyau avant de donner à un enfant.

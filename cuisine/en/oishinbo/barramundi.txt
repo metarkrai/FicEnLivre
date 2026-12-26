@@ -1,7 +1,7 @@
 nom: Barramundi
 en_clair: large fish of tropical waters
 resume: Large fish of tropical waters.
-legendes: A hooked barramundi | Barramundi served with coriander | In the caul fat | The lotus parcel in the embers
+legendes: A hooked barramundi | Barramundi served with coriander | In the caul fat | The lotus parcel in the embers | A barramundi: p.90
 
 ## The essentials
 White, firm flesh.
@@ -26,3 +26,6 @@ A fish of northern rivers and estuaries that grows past 1 metre. The menu salts 
 3. Wrap in the caul, then close the two leaves tightly around it and tie.
 4. Cook on a tray at 200 °C conventional (180 °C fan) for 40 minutes.
 5. Check the flesh comes off the bone, open the parcel and cover with chopped coriander.
+
+## In tree bark (volume 44)
+On the ultimate menu it is baked in paperbark: see [[barramundi-paperbark|barramundi in bark]].

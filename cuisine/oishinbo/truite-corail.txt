@@ -1,0 +1,32 @@
+nom: Truite de corail (coral trout)
+japonais: コーラル・トラウト
+litteral: 
+romaji: 
+anglais: Coral trout
+francais: 
+en_clair: un poisson rouge à points bleus des récifs, à chair blanche et fine
+autres_noms: 
+theme: australie
+liens: 
+pays: Australie
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: truite de corail, poisson de récif, Australie
+tome: 44
+chapitre: 398
+pages: 
+episode: 
+image: t44-truite-grillee.jpg
+planches: t44-truite-grillee.jpg | La truite de corail grillée au sel : p.36; t44-perroquet.jpg | Le filet de poisson-perroquet au beurre : p.36
+statut: à vérifier
+resume: Le « miibai » rouge de la Grande Barrière, grillé au sel.
+note_interne: 
+sources: https://www.qld.gov.au/health/staying-healthy/food-pantry/food-safety-for-consumers/food-warnings-and-advice/seafood/naturally-occurring-seafood-toxins
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+Poisson rouge à points bleus du récif, parent du mérou d’Okinawa (akamiibai). Malgré son nom anglais, ce n’est pas une truite. Au marché, on le choisit entier et on le fait cuire sur place. Servi grillé au sel, avec un filet de poisson-perroquet au beurre : chair blanche, fine mais grasse. Yamaoka pense qu’il serait excellent à la vapeur à la chinoise.
+
+## À savoir
+Les gros poissons de récif prédateurs, dont la truite de corail, peuvent porter la ciguatéra, que la cuisson ne détruit pas : évitez les très gros poissons (plus de 6 kg) et leurs viscères.

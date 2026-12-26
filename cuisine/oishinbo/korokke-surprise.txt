@@ -1,0 +1,49 @@
+nom: Croquettes surprise : palourdes et radis au miso
+japonais: コロッケ（ハマグリ時雨煮・大根味噌漬け）
+litteral: 
+romaji: 
+anglais: Surprise croquettes (clam and miso radish)
+francais: 
+en_clair: des croquettes de pomme de terre à la farce cachée, servies sans sauce
+autres_noms: 
+theme: 
+liens: korokke
+pays: Japon
+saveur: salé
+familles: coquillage, légume, céréale
+type: plat
+etiquettes: croquette, pomme de terre, shigure-ni, Okaboshi
+tome: 44
+chapitre: 403
+pages: 
+episode: 
+image: t44-korokke.jpg
+planches: t44-korokke.jpg | Deux croquettes servies sans sauce : p.162; t44-korokke-hamaguri.jpg | La farce aux palourdes : p.163; t44-korokke-daikon.jpg | La farce au radis mariné au miso : p.163
+statut: à vérifier
+resume: Un plat de cantine devenu délicat : la farce japonaise sous la panure française.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/194864751711355302 (shigure-ni de hamaguri) ; https://delishkitchen.tv/recipes/381112821485666798 (croquettes)
+verification: tome 44 lu page par page ; recette non testée
+
+## L'essentiel
+Okaboshi sert deux korokke à ne pas arroser. Dans la première, des palourdes hamaguri mijotées à la shigure et finement hachées, enveloppées de purée ; dans la seconde, du daikon mariné au miso haché, avec un soupçon de sanshō. Les convives découvrent que cuisine occidentale et japonaise s’accordent. Voir [[korokke|korokke]].
+
+## À savoir
+Coquillages : ne cuisez que des palourdes vivantes et fermées ; jetez celles qui ne s’ouvrent pas. Huile chaude.
+
+## Recette simple
+### Ingrédients
+- 450 g de pommes de terre
+- sel, poivre
+- farine, 1 œuf, chapelure panko
+- huile
+- farce 1 : 500 g de palourdes, gingembre, 40 ml de saké, 2 cuillères à soupe de mirin, 1 de sucre, 3 de soja
+- farce 2 : 60 g de daikon au miso, sanshō
+
+### Étapes
+1. Ouvrez les palourdes au saké, hachez la chair et mijotez 5 minutes avec leur jus filtré, le gingembre et l’assaisonnement.
+2. Égouttez la farce.
+3. Cuisez et écrasez les pommes de terre, salez.
+4. Hachez le daikon, ajoutez le sanshō.
+5. Enveloppez chaque farce de purée et refroidissez.
+6. Panez et frisez à 170 °C jusqu’à dorure.

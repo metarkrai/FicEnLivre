@@ -7,18 +7,18 @@ francais:
 en_clair: des raviolis farcis d’une noix, nappés d’une sauce tomate à la crème et au basilic
 autres_noms: 
 theme: 
-liens: hotate-butter-shoyu
+liens: hotate-butter-shoyu, crabe-spanner
 pays: Italie
 saveur: salé
 familles: coquillage, mollusque, céréale, lait
 type: plat
 etiquettes: saint-jacques, raviolis, tomate, basilic
-tome: 42
-chapitre: 388
+tome: 42, 44
+chapitre: 388, 398, 399, 400
 pages: 
 episode: 
 image: t42-hotate-ravioli.jpg
-planches: t42-hotate-ravioli.jpg | Les raviolis à la sauce tomate et crème : p.197
+planches: t42-hotate-ravioli.jpg | Les raviolis à la sauce tomate et crème : p.197; t44-petoncles.jpg | Les coquilles Saint-Jacques sauvages : p.42; t44-ravioli.jpg | Les raviolis de Saint-Jacques en sauce blanche : p.57
 statut: à vérifier
 resume: La saint-jacques à l’italienne.
 note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
@@ -47,3 +47,6 @@ La farce crue doit cuire à cœur : ne faites pas des raviolis trop gros.
 3. Abaissez finement, garnissez et soudez les bords.
 4. Faites réduire échalote, coulis et crème.
 5. Pochez 3 à 4 minutes, nappez, ajoutez le basilic.
+
+## Les raviolis du Queensland (tome 44)
+Au menu suprême, des raviolis de noix de Saint-Jacques sauvages entourées d’un hachis de crevettes, dans une sauce blanche : chaud, doux, profond. Le menu ultime riposte avec la même pâte, mais farcie de [[crabe-spanner|spanner crab]].

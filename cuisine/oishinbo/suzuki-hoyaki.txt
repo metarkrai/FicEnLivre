@@ -7,17 +7,17 @@ francais: bar en papillote de papier hōsho
 en_clair: bar cuit à l'étuvée dans un papier japonais mouillé
 autres_noms: 
 theme: shimane
-liens: shimane, suzuki-arai, sake, shoyu
+liens: shimane, suzuki-arai, sake, shoyu, barramundi-paperbark
 pays: Japon
 saveur: salé
 familles: poisson
 type: plat
 etiquettes: poisson, papillote, papier, Matsue
-tome: 5
-chapitre: 37
+tome: 5, 44
+chapitre: 37, 400
 episode: 43
 image: t05-suzuki-hosho-g1.jpg
-planches: t05-suzuki-hosho-g1.jpg | Le bar enveloppé dans le papier ; t05-suzuki-hosho-g2.jpg | Ouvrir le paquet à table
+planches: t05-suzuki-hosho-g1.jpg | Le bar enveloppé dans le papier ; t05-suzuki-hosho-g2.jpg | Ouvrir le paquet à table; t44-hosho.jpg | Le poisson ficelé dans sa papillote : p.87
 statut: à vérifier
 resume: Bar enveloppé de papier hōsho mouillé et cuit sans perdre ses arômes, servi au ponzu.
 note_interne: 
@@ -49,6 +49,9 @@ Plus le papier est mouillé, plus la cuisson est douce ; si le papier commence �
 
 ## Repères
 Spécialité de Matsue (Shimane), cuite pour le seigneur Matsudaira Fumai selon la légende : les pêcheurs lui auraient servi un poisson dans du papier pour ne pas lui donner du poisson couvert de cendres.
+
+## Le souvenir de Matsue (tome 44)
+En voyant l’écorce souple du paperbark, Kurita se rappelle le bar en papier hōsho dégusté à Matsue. Le papier est le seul à donner cette saveur, mais l’écorce offre un parfum neuf : voir [[barramundi-paperbark|barramundi en écorce]].
 
 ## Lexique
 - 奉書 (ほうしょ) papier japonais épais

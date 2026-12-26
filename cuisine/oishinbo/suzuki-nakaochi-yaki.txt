@@ -1,0 +1,46 @@
+nom: Arêtes de bar grillées (nakaochi)
+japonais: スズキの中落ち焼き
+litteral: 
+romaji: 
+anglais: Grilled sea bass frames (nakaochi)
+francais: 
+en_clair: l’arête centrale d’un bar, grillée et rongée à la main
+autres_noms: 
+theme: 
+liens: suzuki-ushio-jiru
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: bar, grillade, Okaboshi
+tome: 44
+chapitre: 403
+pages: 
+episode: 
+image: t44-nakaochi.jpg
+planches: t44-nakaochi.jpg | Les arêtes de bar grillées : p.161
+statut: à vérifier
+resume: On ronge à la main, et la chair sur l’arête est la meilleure.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 44 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La chair qui reste sur l’arête centrale est grillée et se mange à la main, en la suçant. Le manga juge que la proximité de l’os donne le meilleur goût.
+
+## À savoir
+Attention aux arêtes fines. Cuisez à cœur.
+
+## Recette simple
+### Ingrédients
+- 1 arête de bar avec chair
+- sel
+- huile
+- citron
+
+### Étapes
+1. Coupez l’arête en tronçons.
+2. Salez et laissez 15 minutes, épongez.
+3. Huilez la grille.
+4. Grillez 8 à 10 minutes en retournant une fois.
+5. Servez avec le citron, à manger avec les doigts.

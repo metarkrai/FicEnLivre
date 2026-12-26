@@ -1,7 +1,7 @@
 nom: Scallop ravioli in tomato cream
 en_clair: ravioli filled with scallop in a tomato cream and basil sauce
 resume: Scallop, Italian style.
-legendes: Ravioli in tomato cream sauce: p.197
+legendes: Ravioli in tomato cream sauce: p.197 | Wild scallops: p.42 | Scallop ravioli in white sauce: p.57
 ## The essentials
 The scallop is wrapped in pasta; when bitten its juice bursts into the sauce. The tomato cream is rich but its acidity keeps it clean; chopped basil scents it.
 
@@ -24,3 +24,6 @@ The raw filling must cook through: do not make them too big.
 3. Roll thinly, fill and seal the edges.
 4. Reduce shallot, passata and cream.
 5. Poach 3 to 4 minutes, coat with sauce, add basil.
+
+## The Queensland ravioli (volume 44)
+The supreme menu serves wild scallops wrapped in shrimp mousse in ravioli with white sauce: warm, gentle, deep. The ultimate menu replies with the same ravioli filled with [[crabe-spanner|spanner crab]].

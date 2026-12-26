@@ -2,7 +2,7 @@ nom: Karasumi
 en_clair: salted and dried mullet roe
 resume: Salted and dried mullet roe.
 litteral: Chinese ink stick (after its shape)
-legendes: Bottarga in slices | The slices up close
+legendes: Bottarga in slices | The slices up close | Bottarga drying in Australia: p.40
 ## The essentials
 Close to Mediterranean bottarga.
 ## Technique
@@ -20,3 +20,6 @@ Grilled, grated then finely chopped with shredded shiso, bottarga coats slices o
 
 ## With radish (volume 35)
 Lightly grilled then crumbled, it fills thin salted radish slices: see [[daikon-karasumi]].
+
+## Australian bottarga (volume 44)
+Mullet abound in Australia; learning that bottarga is prized in Japan, producers make it for export: colour and aroma excellent, a match for the home country’s.

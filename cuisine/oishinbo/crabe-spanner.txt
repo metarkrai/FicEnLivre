@@ -1,0 +1,32 @@
+nom: Crabe-grenouille (spanner crab)
+japonais: スパナー・クラブ
+litteral: 
+romaji: 
+anglais: Spanner crab
+francais: 
+en_clair: un crabe à carapace en éventail, à la chair sucrée et tendre
+autres_noms: 
+theme: australie
+liens: hotate-raviolis, cigale-de-mer
+pays: Australie
+saveur: salé
+familles: crustacé
+type: ingrédient
+etiquettes: crabe, spanner crab, ravioli
+tome: 44
+chapitre: 398, 400
+pages: 
+episode: 
+image: t44-crabe-spanner.jpg
+planches: t44-crabe-spanner.jpg | Le spanner crab, à la carapace en éventail : p.42
+statut: à vérifier
+resume: Étrange d’aspect, moelleux et délicat à la dégustation.
+note_interne: 
+sources: 
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+Spécialité du Queensland. Le pêcheur le dit « le meilleur bouilli ». L’équipe l’utilise en farce de [[hotate-raviolis|raviolis]] à la place des Saint-Jacques et crevettes, pour se démarquer du menu adverse : on le mange sans imaginer d’après sa forme une chair aussi tendre.
+
+## À savoir
+Cuisez à cœur et mangez vite : le crabe se gâte vite.

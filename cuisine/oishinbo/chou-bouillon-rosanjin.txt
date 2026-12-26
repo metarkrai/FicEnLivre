@@ -1,0 +1,51 @@
+nom: Chou au bouillon de carcasses, façon Rosanjin
+japonais: キャベツのスープ煮（魯山人風）
+litteral: 
+romaji: 
+anglais: Cabbage in chicken-bone broth, Rosanjin style
+francais: 
+en_clair: des feuilles de chou attachées au mitsuba, mijotées dans un bouillon de carcasses et de dashi
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume, volaille
+type: plat
+etiquettes: chou, Rosanjin, bouillon, menu suprême
+tome: 44
+chapitre: 404
+pages: 
+episode: 
+image: t44-chou-bol.jpg
+planches: t44-chou-bol.jpg | Le chou seul dans son bouillon : p.183; t44-os.jpg | La carcasse tranchée pour le bouillon : p.185; t44-bouillon.jpg | Le bouillon qui tourne à petit feu : p.185; t44-chou-pique.jpg | Le chou plongé dans l’eau au bout d’une broche : p.186; t44-chou-bottes.jpg | Les feuilles liées au mitsuba : p.186; t44-chou-mijote.jpg | Les petits paquets dans le bouillon : p.186
+statut: à vérifier
+resume: La « leçon » qu’Unzan adresse à son fils : un bol de rien, parfait.
+note_interne: Temps du manga (bouillon 1 h 30, chou 1 à 3 min puis 20 min).
+sources: https://delishkitchen.tv/recipes/295477188067590554 (préparation des carcasses)
+verification: tome 44 lu page par page ; recette non testée
+
+## L'essentiel
+Inspiré du chou chinois à la soupe de Kitaōji Rosanjin. Pour le bouillon, on utilise des carcasses seules, sans viande (qui rendrait le goût vulgaire), débarrassées de tout reste, coupées en rondelles, concassées et mises à l’eau froide. Eau seule : trop d’odeur et trouble ; on ajoute autant de dashi de bonite et kombu, puis 1 heure 30 à frémissement, jamais à gros bouillons. Les feuilles de chou sont détachées en les plongeant au bout d’une broche dans l’eau bouillante : celles de l’intérieur 1 minute, de l’extérieur 3 minutes, rafraîchies, empilées, coupées et liées au mitsuba, puis mijotées 20 minutes. Rosanjin salait sans soja, pour ne pas ternir la couleur ; le manga ajoute un soja très clair de Hiroshima. Le bol ne contient que du chou, et pourtant il renverse le palais.
+
+## À savoir
+Volaille crue : lavez planche et couteau après les carcasses, et gardez le bouillon au froid puis réchauffez-le à ébullition.
+
+## Recette simple
+### Ingrédients
+- 2 carcasses de poulet
+- 1 litre d’eau
+- 1 litre de dashi (bonite et kombu)
+- 1 petit chou
+- brins de mitsuba
+- sel
+- 1 cuillère à café de sauce soja très claire
+
+### Étapes
+1. Grattez la viande des carcasses, lavez-les et ébouillantez.
+2. Coupez-les et concassez-les.
+3. Mettez à l’eau froide avec le dashi et frémissez 1 heure 30.
+4. Filtrez.
+5. Blanchissez les feuilles 1 à 3 minutes et rafraîchissez.
+6. Empilez, coupez en carrés et liez au mitsuba.
+7. Mijotez 20 minutes dans le bouillon, salez.

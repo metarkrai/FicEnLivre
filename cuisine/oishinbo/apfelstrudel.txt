@@ -1,0 +1,52 @@
+nom: Strudel aux pommes (Apfelstrudel)
+japonais: アップル・ストゥリューデル
+litteral: 
+romaji: 
+anglais: Apple strudel
+francais: 
+en_clair: des pommes acidulées roulées dans une pâte étirée aussi fine que du papier
+autres_noms: 
+theme: 
+liens: sachertorte, tarte-tatin
+pays: Autriche
+saveur: sucré
+familles: céréale, fruit
+type: dessert
+etiquettes: pommes, strudel, Vienne, dessert
+tome: 44
+chapitre: 402
+pages: 
+episode: 
+image: t44-strudel-pate.jpg
+planches: t44-strudel-pate.jpg | La pâte reposée : p.139; t44-strudel-etirer.jpg | La pâte étirée à la main : p.139; t44-strudel-fin.jpg | La pâte devenue fine comme du papier : p.140; t44-strudel-garniture.jpg | Les pommes, les raisins et la génoise : p.140; t44-strudel-rouler.jpg | On enroule le strudel avec le linge : p.140; t44-strudel-fer.jpg | Le strudel courbé en fer à cheval : p.123; t44-strudel-part.jpg | Une part de strudel : p.142
+statut: à vérifier
+resume: La pâte étirée sur une table entière, puis courbée en fer à cheval.
+note_interne: 
+sources: https://www.wien.info/de/essen-trinken/wiener-kueche/rezepte/suessspeisen-und-desserts/apfelstrudel-339136
+verification: tome 44 lu page par page ; recette non testée
+
+## L'essentiel
+Une pâte de farine, eau tiède, sel et huile, longuement pétrie, reposée, puis étirée à la main sur la table (1 m sur 1,80 m) jusqu’à devenir presque transparente. Beurre fondu, fine génoise, pommes acides (kōgyoku), raisins au rhum et jus de citron ; on roule avec le linge et, à Vienne, on courbe parfois en fer à cheval. Cette pâte, sans beurre dans la détrempe, laisse sentir son propre goût au lieu du feuilletage.
+
+## À savoir
+La pâte sèche vite : travaillez-la couverte. Les raisins au rhum contiennent de l’alcool.
+
+## Recette simple
+### Ingrédients
+- pâte : 250 g de farine, 1 pincée de sel, 1 cuillère à soupe d’huile, 125 ml d’eau tiède
+- 1,5 kg de pommes acides
+- jus de 1 citron
+- 60 g de raisins au rhum
+- 200 g de beurre fondu
+- 100 g de sucre
+- 100 g de chapelure de biscuit
+- cannelle
+- sucre glace
+
+### Étapes
+1. Pétrissez la pâte lisse, huilez-la et laissez reposer au moins 1 heure.
+2. Émincez les pommes, mêlez-les au citron, aux raisins et au sucre.
+3. Dorez la chapelure au beurre avec la cannelle.
+4. Étirez la pâte sur un linge jusqu’à la transparence, beurrez.
+5. Étalez chapelure et pommes, roulez avec le linge.
+6. Cuisez à 180 °C statique (160 °C tournant) 30 à 40 minutes et poudrez.

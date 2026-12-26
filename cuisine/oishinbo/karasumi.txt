@@ -13,8 +13,8 @@ saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: insolite
-tome: 6, 20, 30, 32, 35, 98
-chapitre: 48, 186, 275, 293, 325
+tome: 6, 20, 30, 32, 35, 44, 98
+chapitre: 48, 186, 275, 293, 325, 398
 episode: 
 image: t30-karasumi-tranches.jpg
 statut: à vérifier
@@ -22,7 +22,7 @@ sources:
 resume: Œufs de mulet salés et séchés.
 conservation: se garde longtemps
 
-planches: t30-karasumi-tranches.jpg | La poutargue en tranches : p.82; t30-karasumi-pres.jpg | Les tranches de près : p.82
+planches: t30-karasumi-tranches.jpg | La poutargue en tranches : p.82; t30-karasumi-pres.jpg | Les tranches de près : p.82; t44-karasumi.jpg | La poutargue qui sèche en Australie : p.40
 
 ## L'essentiel
 Proche de la poutargue méditerranéenne.
@@ -44,3 +44,6 @@ Grillée, râpée puis hachée fin avec du shiso ciselé, la poutargue enrobe de
 
 ## Avec le radis (tome 35)
 Légèrement grillée puis émiettée, elle garnit de fines tranches de radis salées : voir [[daikon-karasumi]].
+
+## La poutargue d’Australie (tome 44)
+Le mulet abonde en Australie ; apprenant que la poutargue est très recherchée au Japon, des producteurs en font pour l’exportation : couleur et parfum excellents, « à en remontrer au pays d’origine ».

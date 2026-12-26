@@ -1,0 +1,46 @@
+nom: Barramundi en écorce de paperbark
+japonais: バラマンディのペーパー・バーク包み焼き
+litteral: 
+romaji: 
+anglais: Barramundi baked in paperbark
+francais: 
+en_clair: un poisson entier enveloppé dans de l’écorce d’arbre souple et cuit dans la braise
+autres_noms: 
+theme: australie
+liens: barramundi, suzuki-hoyaki, sugiita-yaki
+pays: Australie
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: barramundi, paperbark, papillote
+tome: 44
+chapitre: 400
+pages: 
+episode: 
+image: t44-paperbark-paquet.jpg
+planches: t44-paperbark-paquet.jpg | Le paquet d’écorce posé à table : p.84; t44-barramundi-ouvert.jpg | Le barramundi découvert dans son écorce : p.85; t44-paperbark-arbre.jpg | L’arbre à écorce de papier : p.86
+statut: à vérifier
+resume: L’écorce-papier à la place des feuilles de lotus.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 44 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La trouvaille de Kurita et de son collègue : le paperbark, un arbre dont l’écorce se détache en grandes feuilles souples comme du papier. On y enferme un [[barramundi|barramundi]] pour le cuire ; il sent le feu et le bois. Les juges trouvent que le même poisson, déjà servi en feuilles de lotus au tome 37, prend ici un tout autre parfum. L’écorce rappelle aussi le papier hōsho (voir [[suzuki-hoyaki|hōsho-yaki]]) et la planchette de cèdre ([[sugiita-yaki|sugiita-yaki]]).
+
+## À savoir
+N’utilisez que de l’écorce alimentaire ou des feuilles de cuisson : ne prélevez pas l’écorce d’un arbre inconnu. Cuisez à cœur.
+
+## Recette simple
+### Ingrédients
+- 1 barramundi ou bar de 1 kg, vidé
+- sel, poivre
+- écorce de paperbark alimentaire (ou feuilles de bananier)
+- ficelle
+
+### Étapes
+1. Humidifiez l’écorce 30 minutes.
+2. Salez et poivrez le poisson.
+3. Enveloppez et ficelez serré.
+4. Cuisez au four à 200 °C statique (180 °C tournant) 30 à 40 minutes, ou sur braises douces.
+5. Ouvrez à table quand la chair se détache.

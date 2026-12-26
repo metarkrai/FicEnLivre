@@ -1,0 +1,32 @@
+nom: Litchi
+japonais: ライチ（荔枝）
+litteral: 
+romaji: 
+anglais: Lychee
+francais: 
+en_clair: un fruit à écorce rouge et à chair blanche juteuse
+autres_noms: 
+theme: australie
+liens: longane-ramboutan, fruits-queensland
+pays: Australie
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: litchi, dessert, Chine, Australie
+tome: 44
+chapitre: 397, 399
+pages: 
+episode: 
+image: t44-litchi-branche.jpg
+planches: t44-litchi-branche.jpg | Les litchis d’un rouge vif sur la branche : p.24; t44-litchi-pele.jpg | Le litchi épluché : p.24; t44-litchi-pot.jpg | Le litchi servi sur sa branche : p.62
+statut: à vérifier
+resume: Cueilli sur la branche, bien au-delà du litchi qui voyage.
+note_interne: 
+sources: 
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+Originaire de Chine, le litchi est cultivé en Australie, avec 1 500 tonnes par an et des exportations. Sur la branche, il est rouge vif ; en voyageant congelé, il brunit et perd sa couleur. Les graines des fruits australiens sont petites, la chair abondante. Le manga en sert au menu suprême avec la branche : il le compare au goût préféré de Yang Guifei, qui le faisait porter frais jusqu’à la capitale des Tang.
+
+## À savoir
+Le noyau est toxique, ne le mangez pas. Retirez-le pour les jeunes enfants.

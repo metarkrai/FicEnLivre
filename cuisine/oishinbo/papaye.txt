@@ -1,0 +1,32 @@
+nom: Papaye
+japonais: パパイア
+litteral: 
+romaji: 
+anglais: Papaya
+francais: 
+en_clair: un fruit à chair orange, plein de graines noires
+autres_noms: 
+theme: australie
+liens: fruits-queensland
+pays: Australie
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: papaye, Australie, dessert
+tome: 44
+chapitre: 397
+pages: 
+episode: 
+image: t44-papaye.jpg
+planches: t44-papaye.jpg | La papaye ouverte, pleine de graines : p.20
+statut: à vérifier
+resume: Soixante à soixante-dix fruits par arbre, pour le dessert comme pour la cuisine.
+note_interne: 
+sources: 
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+La papaye cultivée en Australie vient d’Amérique centrale ; il en existe plusieurs sortes (Green Hybrid, Yellow Inifsfile, Small Sunrise, Solo). Un arbre porte 60 à 70 fruits. Sa saveur particulière convient au dessert et pourrait servir en cuisine.
+
+## À savoir
+Lavez la peau avant de couper.

@@ -1,0 +1,32 @@
+nom: Autruche (viande)
+japonais: ダチョウ
+litteral: 
+romaji: 
+anglais: Ostrich meat
+francais: 
+en_clair: une viande rouge sombre, maigre, entre gibier et volaille
+autres_noms: 
+theme: australie
+liens: autruche-steak-poivre-vert, autruche-steak-rhum
+pays: Australie
+saveur: salé
+familles: volaille, viande
+type: ingrédient
+etiquettes: autruche, élevage, gibier
+tome: 44
+chapitre: 398, 399
+pages: 
+episode: 
+image: t44-autruche-piece.jpg
+planches: t44-autruche-piece.jpg | La viande d’autruche, sombre et maigre : p.41; t44-autruches.jpg | Les autruches d’élevage : p.40
+statut: à vérifier
+resume: Élevée surtout pour la peau, excellente à manger.
+note_interne: 
+sources: 
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+L’autruche, venue d’Afrique, est élevée près de Brisbane d’abord pour son cuir, cher ; la viande est un produit secondaire. Rouge foncé, fibreuse mais très peu grasse, elle évoque le cheval ou le chevreuil, avec une saveur plus franche que la volaille. Voir le [[autruche-steak-poivre-vert|steak au poivre vert]] et le [[autruche-steak-rhum|steak au rhum]].
+
+## À savoir
+Maigre, elle durcit vite : saisir peu et laisser reposer ; pour une viande sûre, cuisez à cœur les morceaux attendris ou hachés.

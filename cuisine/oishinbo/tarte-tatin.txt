@@ -1,0 +1,47 @@
+nom: Tarte Tatin
+japonais: タルト・タタン
+litteral: 
+romaji: 
+anglais: Tarte Tatin
+francais: 
+en_clair: une tarte aux pommes caramélisées cuite à l’envers
+autres_noms: 
+theme: 
+liens: apfelstrudel, tarte-pommes-kogyoku
+pays: France
+saveur: sucré
+familles: céréale, fruit
+type: dessert
+etiquettes: pommes, caramel, Paris, dessert
+tome: 44
+chapitre: 401, 402
+pages: 
+episode: 
+image: t44-tatin.jpg
+planches: t44-tatin.jpg | La tarte Tatin entière : p.126; t44-apple-pie.jpg | La tarte aux pommes à l’américaine : p.118
+statut: à vérifier
+resume: Pour une gourmande de Paris, la seule bonne tarte aux pommes.
+note_interne: 
+sources: https://meilleurduchef.com/fr/recette/tarte-tatin.html
+verification: tome 44 lu page par page ; recette non testée
+
+## L'essentiel
+Takako, passée à Paris par la pâtisserie, tient la tarte Tatin pour la meilleure des douceurs aux pommes, et juge l’apple pie américaine et le strudel trop rustiques. Le strudel du tome finit par la faire changer d’avis. Une tarte aux pommes moins chic ([[tarte-pommes-kogyoku|kōgyoku]]) figure aussi dans la collection.
+
+## À savoir
+Caramel brûlant : retournez le moule avec des torchons épais.
+
+## Recette simple
+### Ingrédients
+- 8 pommes fermes
+- 150 g de beurre
+- 150 g de sucre
+- 200 g de pâte brisée
+
+### Étapes
+1. Épluchez et coupez les pommes en deux.
+2. Faites un caramel blond avec beurre et sucre dans le moule.
+3. Serrez les pommes et cuisez 10 minutes à feu moyen.
+4. Couvrez de pâte, rentrez les bords et percez au centre.
+5. Cuisez à 190 °C statique (170 °C tournant) 20 à 25 minutes.
+6. Retournez et servez tiède.

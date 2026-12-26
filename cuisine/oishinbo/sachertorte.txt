@@ -1,0 +1,52 @@
+nom: Sachertorte
+japonais: ザッハ・トルテ
+litteral: 
+romaji: 
+anglais: Sachertorte
+francais: 
+en_clair: un gâteau au chocolat viennois, fourré et glacé
+autres_noms: 
+theme: 
+liens: apfelstrudel
+pays: Autriche
+saveur: sucré
+familles: céréale, œuf, fruit
+type: dessert
+etiquettes: chocolat, Vienne, abricot, dessert
+tome: 44
+chapitre: 401, 402
+pages: 
+episode: 
+image: t44-gateau-choco.jpg
+planches: t44-gateau-choco.jpg | Le gâteau au chocolat du salon de thé : p.116; t44-gateaux-paris.jpg | Des gâteaux au chocolat de Paris : p.126; t44-blancs.jpg | On monte les blancs avec le sucre : p.137; t44-melange.jpg | On réunit les deux appareils : p.137; t44-moule.jpg | La pâte versée dans le moule : p.137; t44-choco-reduit.jpg | Le chocolat cuit avec le sirop : p.137; t44-choco-travail.jpg | Le glaçage travaillé sur le marbre : p.138; t44-glacage.jpg | Le glaçage étalé sur le gâteau : p.138; t44-sacher-part.jpg | La part de Sachertorte : p.141
+statut: à vérifier
+resume: Le gâteau de Vienne que la chef refait à la façon Demel.
+note_interne: Dosages du site Sacher ; la méthode du manga (chocolat réduit au sirop) est résumée dans « L’essentiel ».
+sources: https://sacher.com/en/original-sacher-Torte/recipe
+verification: tome 44 lu page par page ; recette non testée
+
+## L'essentiel
+Une pâtisserie de Kawasaki (Lilienberg) dont le chef s’est formé chez Demel, à Vienne, la refait devant le couple : beurre ramolli à 26 °C avec le sucre glace, chocolat doux fondu et jaunes, puis les blancs montés au sucre, la farine, et au four. Le glaçage est un chocolat bouilli à sirop, travaillé sur le marbre (« recristallisation ») puis versé sur le gâteau. Le manga l’attribue à Eduard Sacher, fondateur de l’hôtel Sacher (on la crédite d’ordinaire à son père Franz), et raconte qu’un mariage l’a fait passer chez Demel, d’où une longue dispute. La version du chef, moins sucrée, mélange chocolat doux et amer.
+
+## À savoir
+Sirop brûlant : évitez la projection. Le chocolat ne doit pas trop chauffer, sinon il reste mat.
+
+## Recette simple
+### Ingrédients
+- 130 g de chocolat noir (55 % ou plus)
+- 150 g de beurre mou
+- 100 g de sucre glace
+- 6 œufs
+- 100 g de sucre
+- 140 g de farine
+- 200 g de confiture d’abricot
+- glaçage : 200 g de sucre, 125 ml d’eau, 150 g de chocolat noir
+
+### Étapes
+1. Battez beurre et sucre glace, ajoutez les jaunes puis le chocolat fondu tiède.
+2. Montez les blancs avec le sucre, incorporez avec la farine tamisée.
+3. Versez dans un moule beurré de 23 cm.
+4. Cuisez à 170 °C statique (150 °C tournant) 50 à 60 minutes.
+5. Refroidissez, coupez en deux, tartinez d’abricot tiède dedans et dehors.
+6. Cuisez sucre et eau 5 minutes, fondez-y le chocolat et glacez.
+7. Laissez prendre quelques heures.

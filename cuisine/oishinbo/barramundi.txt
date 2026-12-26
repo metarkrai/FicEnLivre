@@ -6,21 +6,21 @@ francais: barramundi
 en_clair: grand poisson des eaux tropicales
 autres_noms: 
 theme: australie
-liens: cuisine-aborigene
+liens: cuisine-aborigene, barramundi-paperbark
 pays: Australie
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
 tome: 37, 44
-chapitre: 337, 338
+chapitre: 337, 338, 400
 episode: 
 image: t37-barramundi-peche.jpg
 statut: à vérifier
 sources: 
 resume: Grand poisson des eaux tropicales.
 
-planches: t37-barramundi-peche.jpg | Un barramundi ferré : p.59; t37-barramundi-plat.jpg | Le barramundi servi avec de la coriandre : p.79; t37-crepine.jpg | Dans la crépine : p.80; t37-lotus.jpg | Le paquet de lotus dans la braise : p.80
+planches: t37-barramundi-peche.jpg | Un barramundi ferré : p.59; t37-barramundi-plat.jpg | Le barramundi servi avec de la coriandre : p.79; t37-crepine.jpg | Dans la crépine : p.80; t37-lotus.jpg | Le paquet de lotus dans la braise : p.80; t44-barramundi-entier.jpg | Le barramundi : p.90
 
 ## L'essentiel
 Chair blanche, ferme.
@@ -46,3 +46,6 @@ Poisson des rivières et des estuaires du nord, qui dépasse 1 mètre. Le menu l
 3. L'envelopper de crépine, puis serrer les deux feuilles autour et ficeler le paquet.
 4. Cuire sur une plaque à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 40 minutes.
 5. Vérifier que la chair se détache de l'arête, ouvrir le paquet et couvrir de coriandre ciselée.
+
+## En écorce d’arbre (tome 44)
+Au menu ultime, il est cuit dans une écorce de paperbark : voir [[barramundi-paperbark|barramundi en écorce]].

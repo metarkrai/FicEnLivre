@@ -2,13 +2,17 @@ nom: Sea bass arai
 en_clair: thin slices of sea bass firmed in iced water
 resume: Thin slices of sea bass firmed in iced water.
 litteral: "washed sea bass"
-legendes: Ice and fish | Shaving the ice | Arai in its bowl | Bowl set on ice
+legendes: Ice and fish | Shaving the ice | Arai in its bowl | Bowl set on ice | Sea bass sashimi: p.161
 ## The essentials
 Very thin slices are swished in iced water: the flesh firms and turns crisp. Served on ice.
 ## Technique
 The cut decides everything: with a crushed cut, the juice leaves and water gets in. Finely shaved ice: it cools faster.
 ## Good to know
 Raw or ice-seared fish: risk of [[anisakis|anisakis]]. Ice, vinegar and salt do not kill it.
+
+## Sashimi at Okaboshi (volume 44)
+After the clear soup comes sea bass sashimi: rich yet clean. See [[suzuki-ushio-jiru|the soup]] and [[suzuki-nakaochi-yaki|the grilled frames]].
+
 ## Glossary
 - 鱸 (すずき) sea bass
 - 洗い (あらい) slices rinsed in iced water

@@ -1,0 +1,46 @@
+nom: Steak d’autruche à la sauce au rhum
+japonais: ダチョウのステーキ ラム酒ソース
+litteral: 
+romaji: 
+anglais: Ostrich steak with rum sauce
+francais: 
+en_clair: un steak d’autruche passé au rhum, avec une sauce tirée de la poêle
+autres_noms: 
+theme: australie
+liens: autruche, autruche-steak-poivre-vert
+pays: Australie
+saveur: salé
+familles: volaille, viande
+type: plat
+etiquettes: autruche, rhum, sucre de canne
+tome: 44
+chapitre: 400
+pages: 
+episode: 
+image: t44-autruche-rhum.jpg
+planches: t44-autruche-rhum.jpg | Le steak d’autruche à la sauce au rhum : p.92; t44-rhum.jpg | Deux rhums du Queensland : p.93
+statut: à vérifier
+resume: Le rhum brut du Queensland contre le goût franc de la viande.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 44 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La réponse du menu ultime : avant la poêle, la viande trempe dans le rhum ; à la fin de la cuisson, on arrose encore, on flambe l’alcool, on dissout les sucs collés à la poêle, on ajoute un peu de crème et on sale. Le rhum vient de la mélasse restante après le sucre de canne, colorée au caramel : une boisson rude, parfumée, qui répond à la viande forte.
+
+## À savoir
+Flamber présente un risque d’incendie : hors du feu vif, sans hotte en marche, couvercle à portée. La sauce garde un peu d’alcool.
+
+## Recette simple
+### Ingrédients
+- 2 steaks d’autruche
+- 100 ml de rhum brun
+- 3 cuillères à soupe de crème
+- beurre, huile, sel
+
+### Étapes
+1. Laissez les steaks 30 minutes avec la moitié du rhum, au frais.
+2. Épongez-les et saisissez-les 2 à 3 minutes par face.
+3. Versez le reste du rhum, flambez avec précaution.
+4. Grattez les sucs, ajoutez la crème et salez.
+5. Nappez.

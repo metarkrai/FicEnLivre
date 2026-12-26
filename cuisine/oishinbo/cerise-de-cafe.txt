@@ -1,0 +1,32 @@
+nom: Cerises de café
+japonais: コーヒーの実
+litteral: 
+romaji: 
+anglais: Coffee cherries
+francais: 
+en_clair: le fruit rouge du caféier, dont on grignote la pulpe autour du grain
+autres_noms: 
+theme: australie
+liens: 
+pays: Australie
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: café, cerise, dessert, Australie
+tome: 44
+chapitre: 398, 400
+pages: 
+episode: 
+image: t44-cafe-branche.jpg
+planches: t44-cafe-branche.jpg | Les fruits mûrs du caféier : p.37; t44-cafe-grains.jpg | La cerise et les grains qu’elle renferme : p.37; t44-cafe-coupe.jpg | Les cerises de café servies en dessert : p.94
+statut: à vérifier
+resume: Le dessert surprise du menu : sucré, avec une pointe d’acidité.
+note_interne: 
+sources: 
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+On connaît le grain de café, moins son fruit : une baie rouge dont on ne mange que le peu de chair autour des graines, en la raclant avec les dents. Sucrée, légèrement acide, « comme une cornouille en plus élégant ». Une fois la peau et la pulpe retirées, les graines séchées sont le café.
+
+## À savoir
+La pulpe contient de la caféine : n’en abusez pas, surtout le soir, pendant la grossesse ou pour un enfant.

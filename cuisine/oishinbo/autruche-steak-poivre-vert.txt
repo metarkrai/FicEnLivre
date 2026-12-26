@@ -1,0 +1,50 @@
+nom: Steak d’autruche sauce au poivre vert
+japonais: ダチョウのステーキ グリーンペッパーソース
+litteral: 
+romaji: 
+anglais: Ostrich steak with green pepper sauce
+francais: 
+en_clair: un steak d’autruche saisi, nappé d’une sauce au poivre vert frais
+autres_noms: 
+theme: australie
+liens: autruche, poivre-vert, autruche-steak-rhum
+pays: Australie
+saveur: salé
+familles: volaille, viande, épice
+type: plat
+etiquettes: autruche, poivre vert, menu suprême
+tome: 44
+chapitre: 399
+pages: 
+episode: 
+image: t44-autruche-poivre.jpg
+planches: t44-autruche-poivre.jpg | Le steak d’autruche au poivre vert : p.61
+statut: à vérifier
+resume: La viande d’Afrique, le poivre d’Inde et la technique française.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://www.food.com/amp/recipe/steak-au-poivre-vert-237951 (sauce au poivre vert)
+verification: tome 44 lu page par page ; recette non testée
+
+## L'essentiel
+Le plat de viande du menu suprême : un steak d’autruche maigre avec une sauce au poivre vert cueilli à la ferme, puis des spaghettis en garniture. Selon les juges, la fraîcheur du poivre relève une saveur plus franche que la volaille.
+
+## À savoir
+Servez l’autruche rosée mais à cœur chaud ; n’attendrissez pas en piquant la viande.
+
+## Recette simple
+### Ingrédients
+- 2 steaks d’autruche de 180 g
+- 2 cuillères à soupe de poivre vert
+- 20 g de beurre
+- 3 cuillères à soupe de cognac
+- 150 ml de fond de bœuf
+- 100 ml de crème
+- sel
+- huile
+
+### Étapes
+1. Salez les steaks à température ambiante.
+2. Saisissez-les 2 à 3 minutes par face et laissez reposer sous papier.
+3. Déglacez au cognac, faites réduire avec le fond.
+4. Ajoutez le poivre vert écrasé à moitié et la crème, 3 minutes.
+5. Nappez les steaks tranchés.

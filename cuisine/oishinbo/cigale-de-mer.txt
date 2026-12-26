@@ -1,0 +1,32 @@
+nom: Cigale de mer de la baie de Moreton (Moreton Bay bug)
+japonais: モートン・ベイ・バッグ
+litteral: 
+romaji: 
+anglais: Moreton Bay bug
+francais: 
+en_clair: un petit crustacé plat à la queue charnue
+autres_noms: 
+theme: australie
+liens: 
+pays: Australie
+saveur: salé
+familles: crustacé
+type: ingrédient
+etiquettes: cigale de mer, Australie
+tome: 44
+chapitre: 398
+pages: 
+episode: 
+image: t44-cigale.jpg
+planches: t44-cigale.jpg | La cigale de mer de la baie de Moreton : p.43
+statut: à vérifier
+resume: Laide de forme, fine de goût.
+note_interne: 
+sources: 
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+Crustacé plat proche de l’asahi-ebi japonais : on ne mange que la queue, bouillie ou sautée. Yamaoka rêve de la faire sauter à la chinoise.
+
+## À savoir
+Allergie aux crustacés. Gardez au froid et cuisez le jour même.

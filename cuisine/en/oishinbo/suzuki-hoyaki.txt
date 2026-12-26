@@ -2,7 +2,7 @@ nom: Sea bass in hosho paper (hosho-yaki)
 en_clair: sea bass steamed in wet Japanese paper
 resume: Sea bass wrapped in wet hosho paper and cooked without losing its aromas, served with ponzu.
 litteral: sea bass grilled in hosho paper
-legendes: The sea bass wrapped in the paper | Opening the parcel at the table
+legendes: The sea bass wrapped in the paper | Opening the parcel at the table | The fish tied in its parcel: p.87
 ## The essentials
 In hosho-yaki, the sea bass is wrapped in several sheets of wet Japanese hosho paper and cooked over a gentle heat: the paper holds the steam and all the aromas, and the fish steams in its own juices. It is served at the table by opening the paper, with ponzu.
 ## Technique
@@ -24,6 +24,10 @@ Wet paper does not burn as long as it keeps its moisture, which allows cooking u
 The wetter the paper, the gentler the cooking; if the paper begins to scorch, sprinkle a little water on it. Lagoon sea bass sometimes keeps a muddy smell: choose it very fresh, and gut it without delay.
 ## Background
 A speciality of Matsue (Shimane), cooked for the lord Matsudaira Fumai according to legend: fishers are said to have served him a fish in paper so as not to give him a fish covered in ash.
+
+## A memory of Matsue (volume 44)
+Seeing the supple paperbark, Kurita remembers the sea bass in hōsho paper eaten at Matsue. Paper alone gives that flavour, but bark brings a new scent: see [[barramundi-paperbark|barramundi in bark]].
+
 ## Glossary
 - 奉書 (ほうしょ) thick Japanese paper
 - 蒸し焼き (むしやき) cooked in its own steam

@@ -1,0 +1,48 @@
+nom: Soupe claire de bar (ushio-jiru)
+japonais: スズキのうしお汁
+litteral: 
+romaji: 
+anglais: Sea bass ushio-jiru (clear salt soup)
+francais: 
+en_clair: un bouillon clair et salé tiré d’un bar
+autres_noms: 
+theme: 
+liens: suzuki-arai, suzuki-nakaochi-yaki
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: bar, soupe, Okaboshi
+tome: 44
+chapitre: 403
+pages: 
+episode: 
+image: t44-ushio.jpg
+planches: t44-ushio.jpg | La soupe claire de bar au sel : p.160
+statut: à vérifier
+resume: Servie d’entrée, pour ouvrir un repas tout en bar.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/189940589020578848 (ushio-jiru de daurade, même méthode)
+verification: tome 44 lu page par page ; recette non testée
+
+## L'essentiel
+Chez Okaboshi, le patron sert en premier une soupe claire de [[suzuki-arai|bar]] avec des ciboules, puis le sashimi et les [[suzuki-nakaochi-yaki|arêtes grillées]]. Gras mais sans lourdeur, le bar y donne tout.
+
+## À savoir
+Le bar peut garder une odeur de pétrole des eaux polluées : choisissez-le frais et d’origine claire. Attention aux arêtes.
+
+## Recette simple
+### Ingrédients
+- 1 tête et arêtes de bar
+- sel
+- 10 cm de kombu
+- 500 ml d’eau
+- 1 cuillère à soupe de saké
+- 2 ciboules
+
+### Étapes
+1. Salez les parures 10 minutes.
+2. Ébouillantez 30 secondes, rincez et ôtez le sang.
+3. Chauffez eau et kombu, ôtez le kombu avant l’ébullition.
+4. Ajoutez arêtes et saké, 5 minutes à petit feu en écumant.
+5. Salez et servez avec la ciboule.

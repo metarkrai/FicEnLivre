@@ -1,0 +1,32 @@
+nom: Fruits tropicaux du Queensland
+japonais: クイーンズランドの果物
+litteral: 
+romaji: 
+anglais: Tropical fruits of Queensland
+francais: 
+en_clair: prunes, yuvira et pomme-cannelle cueillies au verger
+autres_noms: 
+theme: australie
+liens: papaye, durian, longane-ramboutan, litchi
+pays: Australie
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: prune, yuvira, pomme-cannelle, Australie
+tome: 44
+chapitre: 397
+pages: 
+episode: 
+image: t44-prune.jpg
+planches: t44-prune.jpg | Une prune cueillie à maturité, d’un rouge sombre : p.18; t44-yuvira.jpg | La yuvira, venue d’Amazonie : p.21; t44-anone.jpg | La pomme-cannelle sur sa branche : p.22
+statut: à vérifier
+resume: Le verger subtropical que Yamaoka visite pour le menu des desserts.
+note_interne: 
+sources: 
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+Le nord du Queensland est subtropical : des prunes d’un rouge violet, cueillies à la main pour ne pas les marquer ; la yuvira, rapportée d’Amazonie, à l’équilibre acide et sucré ; la pomme-cannelle (custard apple), à la texture différente de la pomme mais acidulée. Voir aussi [[papaye|la papaye]], [[durian|le durian]], [[longane-ramboutan|longane et ramboutan]] et [[litchi|le litchi]].
+
+## À savoir
+Lavez les fruits. Les pépins et noyaux de pomme-cannelle ne se mangent pas : crachez-les.

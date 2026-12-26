@@ -1,0 +1,32 @@
+nom: Durian
+japonais: ドリアン
+litteral: 
+romaji: 
+anglais: Durian
+francais: 
+en_clair: un gros fruit à épines, à l’odeur très forte et à la chair crémeuse
+autres_noms: 
+theme: australie
+liens: fruits-queensland
+pays: Australie
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: durian, odeur, Asie du Sud-Est
+tome: 44
+chapitre: 397
+pages: 
+episode: 
+image: t44-durian-arbre.jpg
+planches: t44-durian-arbre.jpg | Le durian sur l’arbre : p.22; t44-durian-ouvert.jpg | Le durian ouvert : p.22
+statut: à vérifier
+resume: Le « roi des fruits » interdit dans les grands hôtels.
+note_interne: 
+sources: 
+verification: tome 44 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+Fruit hérissé de pointes, à l’odeur puissante, que Kurita compare au kusaya et aux vieux radis marinés. La chair est peu sucrée, complexe, collante. En Asie du Sud-Est, on l’appelle le roi des fruits, mais les bons hôtels l’interdisent à cause de l’odeur.
+
+## À savoir
+Transportez-le bien emballé. Évitez l’excès, surtout avec de l’alcool, selon une précaution répandue.

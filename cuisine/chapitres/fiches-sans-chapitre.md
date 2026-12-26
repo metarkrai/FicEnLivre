@@ -2,13 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 65
+- Fiches à compléter pour au moins un tome : 64
 - Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 185
-
-## Tome 44 (2)
-
-- Cuisine d’Australie (`australie`)
-- Barramundi (`barramundi`)
 
 ## Tome 45 (1)
 
