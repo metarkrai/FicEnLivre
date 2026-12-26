@@ -14,7 +14,7 @@ familles: céréale, œuf
 type: plat
 etiquettes: pâtes
 tome: 25
-chapitre: 227, 229
+chapitre: 227, 228, 229
 pages: p.3-68
 episode: 
 image: t25-carbo-reussie.jpg

@@ -14,7 +14,7 @@ familles: céréale, légume
 type: plat
 etiquettes: pâtes
 tome: 25
-chapitre: 229
+chapitre: 227, 229
 pages: p.59-61
 episode: 
 image: t25-tomate-assiette.jpg

@@ -12,7 +12,7 @@ saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 12, 21, 63, 65, 31
+tome: 12, 21, 31, 63, 65
 chapitre: 102, 188, 286
 episode: 39
 image: t12-okayu-g1.jpg

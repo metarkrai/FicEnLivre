@@ -1,0 +1,42 @@
+nom: Salade de shijimi et de laitue
+japonais: しじみとレタスのサラダ
+litteral: 
+romaji: 
+anglais: clam and lettuce salad
+francais: 
+en_clair: shijimi sur laitue croquante, sauce sésame, riz vinaigré, ail et gingembre
+autres_noms: 
+theme: 
+liens: shijimi
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: salade, sésame, vinaigre
+tome: 39
+chapitre: 359
+pages: 
+episode: 
+image: t39-shijimi-salade.jpg
+planches: t39-shijimi-salade.jpg | Shijimi sur un lit de laitue : p.150
+statut: à vérifier
+resume: Le croquant de la laitue contre le goût dense du coquillage.
+note_interne: Proportions reconstituées.
+sources: https://delishkitchen.tv/recipes/171536365689766291
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+La chair est posée sur de la laitue et arrosée d'une sauce d'huile de sésame, de vinaigre de riz, d'ail et de gingembre râpés.
+
+## Recette simple
+### Ingrédients (pour 2)
+- 500 g de shijimi, une demi-laitue
+- 1 cuillère à soupe d'huile de sésame, 1 cuillère à soupe de vinaigre de riz, 1 cuillère à soupe de sauce soja, un peu d'ail et de gingembre râpés
+
+### Étapes
+1. Cuisez les shijimi à la vapeur jusqu'à ouverture, décoquillez et refroidissez.
+2. Déchirez la laitue, essorez-la.
+3. Mélangez la sauce, disposez la chair sur les feuilles et arrosez.
+
+## Lexique
+- レタス laitue

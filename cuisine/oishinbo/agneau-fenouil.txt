@@ -1,0 +1,45 @@
+nom: Agneau mijoté au fenouil
+japonais: 肉の煮込み
+litteral: viande mijotée
+romaji: niku no nikomi
+anglais: fennel braised lamb
+francais: 
+en_clair: jarrets d'agneau longuement mijotés, parfumés au fenouil
+autres_noms: 
+theme: 
+liens: agneau-mouton, soupe-poulet-chrysantheme
+pays: Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: agneau, mijoté, fenouil
+tome: 39
+chapitre: 353
+pages: 
+episode: 
+image: t39-agneau-mijote.jpg
+planches: t39-agneau-mijote.jpg | La viande mijotée dans sa sauce : p.20
+statut: à vérifier
+resume: Le fenouil couvre l'odeur de la viande : un mijoté tendre.
+note_interne: Le manga sert cette viande comme un « bras de singe » qui est en réalité le membre avant du mouton. Version sauce soja adaptée d’une recette au vin : assaisonnement reconstitué.
+sources: https://metro.ca/en/recipes-occasions/recipes/braised-lamb-shanks-with-fennel
+verification: tome 39 lu page par page ; assaisonnement reconstitué d’après une seule recette ; non testée
+
+## L'essentiel
+La patte avant d'agneau, mijotée jusqu'à tomber de l'os et parfumée au fenouil, qui masque l'odeur forte de la viande.
+
+## Recette simple
+### Ingrédients
+- 4 jarrets d'agneau (300 à 400 g chacun)
+- 1 cuillère à café de graines de fenouil, 4 tranches de gingembre, 2 gousses d'ail
+- 100 ml de saké (ou de vin de Shaoxing), 3 cuillères à soupe de sauce soja, 1 cuillère à soupe de sucre
+- 1 litre d'eau ou de bouillon, 2 cuillères à soupe d'huile
+
+### Étapes
+1. Faites dorer les jarrets dans l'huile.
+2. Ajoutez fenouil, gingembre, ail, saké, puis la sauce soja, le sucre et le liquide.
+3. Couvrez et mijotez à petit feu 2 heures, ou au four à 160 °C (140 °C en chaleur tournante, 1 heure 30 à 1 heure 50), en retournant à mi-cuisson.
+4. Dégraissez et faites réduire la sauce.
+
+## Lexique
+- ういきょう fenouil

@@ -7,14 +7,14 @@ francais: soupe de miso aux shijimi
 en_clair: soupe de miso aux petites palourdes d'eau douce, miso broyé avec un pilon de sansho
 autres_noms: 
 theme: soupe-miso
-liens: soupe-miso, miso, dashi, katsuobushi, gohan-kamado
+liens: soupe-miso, miso, dashi, katsuobushi, gohan-kamado, shijimi, shijimi-takikomi-gohan
 pays: Japon
 saveur: salé
 familles: coquillage
 type: plat
 etiquettes: miso, shijimi, sansho, dashi
-tome: 5
-chapitre: 43
+tome: 5, 39
+chapitre: 43, 359
 episode: 
 image: t05-shijimi-misoshiru-g1.jpg
 planches: t05-shijimi-misoshiru-g1.jpg | Un bol de soupe aux shijimi ; t05-suribachi-sansho-g1.jpg | Le miso broyé au pilon de sansho ; t05-shijimi-tri-g1.jpg | Trier les shijimi par taille
@@ -49,6 +49,9 @@ Les shijimi s'ouvrent à 70 à 80 °C : ne laissez pas le bouillon bouillir, sin
 
 ## Repères
 Les shijimi de Matsue, au bord du lac Shinji, sont réputés. Le katsuobushi mâle (osubushi) est la moitié dorsale du filet de bonite séchée.
+
+## Pour clore le repas (tome 39)
+La soupe miso aux [[shijimi]] accompagne le [[shijimi-takikomi-gohan|riz aux shijimi]].
 
 ## Lexique
 - 蜆 (しじみ) shijimi

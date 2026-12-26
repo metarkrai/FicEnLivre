@@ -1,0 +1,47 @@
+nom: Biwa (nèfle du Japon)
+japonais: 枇杷
+litteral: 
+romaji: biwa
+anglais: loquat
+francais: nèfle du Japon
+en_clair: fruit orangé de début d’été, à gros noyaux et chair juteuse
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: fruit, été
+tome: 39
+chapitre: 354
+pages: 
+episode: 
+image: t39-biwa-arbre.jpg
+planches: t39-biwa-arbre.jpg | Les nèfles mûres sur l'arbre : p.27; t39-biwa-coupe.jpg | Peu de chair autour de gros noyaux : p.35; t39-biwa-panier.jpg | Un panier de nèfles : p.41; t39-biwa-pelee.jpg | La peau s'enlève à la main : p.43
+statut: à vérifier
+resume: Un fruit à éplucher à la main et à manger sans façons.
+note_interne: Histoire du maître de thé mort pour des biwa : fiction du manga.
+sources: https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/naturaltoxin/loquat_kernels.html
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+Un biwa bien mûr se pèle tout seul avec les doigts : la peau glisse et le jus coule. Les noyaux prennent beaucoup de place et la chair est mince : on la racle avec les dents.
+
+## Technique
+Choisir des fruits bien colorés, à la peau tendue et couverte de duvet. Les peler au moment de manger.
+
+## À savoir
+Mangez la chair mûre, jamais les noyaux, ni leur poudre : ils contiennent de l'amygdaline, qui libère du cyanure. Les fruits verts aussi. Le manga, lui, met en scène le plaisir de manger sans façons, contre les usages compassés de la cérémonie du thé.
+
+## Recette simple
+### Ingrédients
+- des biwa mûrs
+
+### Étapes
+1. Rincez-les sans frotter le duvet.
+2. Pincez la queue et tirez la peau vers le bas.
+3. Croquez la chair autour des noyaux, ou ouvrez le fruit en deux et retirez-les avec la fine membrane.
+
+## Lexique
+- 琵琶 / 枇杷 (びわ) biwa

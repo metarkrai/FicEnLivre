@@ -1,0 +1,44 @@
+nom: Croquettes aux shijimi
+japonais: しじみコロッケ
+litteral: 
+romaji: 
+anglais: shijimi croquettes
+francais: 
+en_clair: purée de pomme de terre autour d’un cœur de shijimi mijotés
+autres_noms: 
+theme: 
+liens: shijimi, ika-korokke
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: croquette, friture
+tome: 39
+chapitre: 359
+pages: 
+episode: 
+image: t39-shijimi-korokke.jpg
+planches: t39-shijimi-korokke.jpg | Les croquettes de shijimi : p.151
+statut: à vérifier
+resume: Au cœur, les coquillages hachés cuits au saké, à la sauce soja et au gingembre.
+note_interne: Assaisonnement d’après un shigure-ni publié ; assemblage reconstitué.
+sources: https://delishkitchen.tv/recipes/138052122380861709
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+Les shijimi mijotés au saké, à la sauce soja et au gingembre sont hachés, formés en boulette, enrobés de purée, panés et frits. Pas besoin de sauce.
+
+## Recette simple
+### Ingrédients (8 croquettes)
+- 600 g de shijimi, 2 cuillères à soupe de saké, 1 cuillère à soupe de sauce soja, 1 petit morceau de gingembre
+- 500 g de pommes de terre farineuses, sel
+- farine, 1 œuf, chapelure, huile
+
+### Étapes
+1. Ouvrez les shijimi avec le saké, décoquillez, puis mijotez la chair avec la sauce soja et le gingembre jusqu'à évaporation ; hachez.
+2. Cuisez et écrasez les pommes de terre, salez peu.
+3. Formez des boules de purée autour d'une cuillerée de hachis.
+4. Passez dans la farine, l'œuf, la chapelure et faites frire à 180 °C jusqu'à doré.
+
+## Lexique
+- コロッケ croquette

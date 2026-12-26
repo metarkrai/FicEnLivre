@@ -1,0 +1,43 @@
+nom: Nuta de shijimi
+japonais: しじみのぬた
+litteral: 
+romaji: 
+anglais: clam nuta
+francais: 
+en_clair: chair de shijimi et ciboule à la sauce de miso vinaigrée
+autres_noms: 
+theme: 
+liens: shijimi, nuta-wakame
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: nuta, miso, vinaigre
+tome: 39
+chapitre: 359
+pages: 
+episode: 
+image: t39-shijimi-nuta.jpg
+planches: t39-shijimi-nuta.jpg | Le nuta de shijimi : p.146
+statut: à vérifier
+resume: Une entrée qui montre combien le shijimi a du goût.
+note_interne: Proportions de sauce miso-vinaigre usuelles, non recoupées.
+sources: https://delishkitchen.tv/recipes/171536365689766291
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+La chair, sortie des coquilles après une courte cuisson à la vapeur, est mêlée à de la ciboule et à une sauce de miso au vinaigre.
+
+## Recette simple
+### Ingrédients (pour 4)
+- 1 kg de shijimi (environ 150 g de chair), 1 botte de ciboule
+- 3 cuillères à soupe de miso blanc, 1 cuillère à soupe de sucre, 2 cuillères à soupe de vinaigre de riz, 1 pointe de moutarde
+
+### Étapes
+1. Cuisez les shijimi à la vapeur 3 à 5 minutes, jusqu'à ouverture ; décoquillez.
+2. Blanchissez la ciboule 30 secondes, refroidissez, essorez, coupez en tronçons de 3 cm.
+3. Mélangez miso, sucre, vinaigre et moutarde.
+4. Enrobez juste avant de servir.
+
+## Lexique
+- ぬた plat à la sauce de miso vinaigrée

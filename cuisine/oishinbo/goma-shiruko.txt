@@ -1,0 +1,45 @@
+nom: Shiruko au sésame noir
+japonais: 黒胡麻汁粉
+litteral: 
+romaji: kuro-goma shiruko
+anglais: black sesame sweet soup
+francais: 
+en_clair: soupe sucrée de sésame noir avec des boulettes de riz
+autres_noms: 
+theme: 
+liens: sesame
+pays: Japon
+saveur: sucré
+familles: sésame
+type: plat
+etiquettes: dessert, sésame, shiratama
+tome: 39
+chapitre: 355
+pages: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Le dessert du repas « tout sésame ».
+note_interne: p.63.
+sources: https://delishkitchen.tv/recipes/314883364521772166
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+Du sésame noir broyé avec du sucre, délayé et chauffé, où flottent des boulettes de farine de riz gluant (shiratama).
+
+## Recette simple
+### Ingrédients (pour 4)
+- 100 g de pâte de sésame noir, 500 ml d'eau, 4 cuillères à soupe de sucre, 1 pincée de sel
+- 1 cuillère à soupe de fécule délayée dans autant d'eau
+- 100 g de farine de riz gluant et environ 90 ml d'eau
+
+### Étapes
+1. Pétrissez la farine et l'eau jusqu'à la souplesse d'un lobe d'oreille, formez des boules de 2 cm.
+2. Pochez-les : 1 minute après qu'elles remontent, puis passez-les à l'eau froide.
+3. Délayez la pâte de sésame avec l'eau, le sucre et le sel, chauffez à frémissement et liez à la fécule.
+4. Versez dans les bols et ajoutez les boulettes.
+
+## Lexique
+- 汁粉 (しるこ) soupe sucrée
+- 白玉 (しらたま) boulettes de riz gluant

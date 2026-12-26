@@ -1,0 +1,47 @@
+nom: Pastèque (suika)
+japonais: 西瓜
+litteral: 
+romaji: suika
+anglais: watermelon
+francais: pastèque
+en_clair: gros fruit d’été, rouge ou jaune, de formes variées
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: fruit, été, découpe
+tome: 39
+chapitre: 361
+pages: 
+episode: 
+image: t39-pasteque-tranches.jpg
+planches: t39-pasteque-tranches.jpg | Des tranches en quartiers : p.194; t39-pasteque-longue.jpg | La variété allongée : p.197; t39-pasteque-couper.jpg | Couper d'un seul geste : p.198; t39-pasteque-kodama.jpg | La petite pastèque kodama : p.198; t39-pasteque-jaune.jpg | La pastèque à chair jaune : p.198; t39-pasteque-kurobe.jpg | La géante de Kurobe : p.199
+statut: à vérifier
+resume: De nombreuses variétés ; la couper d’un seul geste.
+note_interne: p.194-201.
+sources: 
+verification: tome 39 lu page par page ; variétés non recoupées
+
+## L'essentiel
+Le manga aligne les variétés : la ronde classique, une longue (dite « rabbit », venue des États-Unis), la petite kodama, la jaune dite « crème », la pastèque sans pépins et la géante de Kurobe, qui peut dépasser 20 kg.
+
+## Technique
+Couper d'un seul geste, sans aller et venir avec la lame : la tranche reste nette. Présenter de belles faces et servir bien fraîche.
+
+## À savoir
+Lavez l'écorce avant de couper, gardez les tranches au réfrigérateur et mangez-les vite. La morale du récit : une famille, comme un champ de pastèques, gagne à mêler des variétés différentes.
+
+## Recette simple
+### Ingrédients
+- 1 pastèque
+
+### Étapes
+1. Rincez et essuyez l'écorce ; rafraîchissez le fruit 2 à 3 heures.
+2. Posez-le stable, calé sur un torchon, et fendez-le en deux d'un seul geste.
+3. Taillez des quartiers en partant du centre.
+
+## Lexique
+- 西瓜 (すいか) pastèque

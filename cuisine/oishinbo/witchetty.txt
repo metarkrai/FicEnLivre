@@ -13,7 +13,7 @@ familles: insecte
 type: ingrédient
 etiquettes: insolite
 tome: 35, 59
-chapitre: 319
+chapitre: 318, 319
 episode: 
 image: t35-larve-dessin.jpg
 statut: à vérifier

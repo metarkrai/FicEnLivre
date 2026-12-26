@@ -7,17 +7,17 @@ francais: foie gras
 en_clair: foie gras d’oie ou de canard
 autres_noms: 
 theme: 
-liens: ankimo, boeuf-nicoise-foie-gras, foie-gras-chou
+liens: ankimo, boeuf-nicoise-foie-gras, foie-gras-chou, sesame
 pays: France
 saveur: salé
 familles: volaille
 type: ingrédient
 etiquettes: 
-tome: 1, 9, 15, 21
-chapitre: 2, 74, 75, 135, 195
+tome: 1, 9, 15, 21, 39
+chapitre: 2, 74, 75, 135, 195, 355
 episode: 1
 image: t01-foie-gras.jpg
-planches: t01-foie-gras-g1.jpg | La tranche et ses truffes; t21-foie-oie.jpg | Tranches de foie gras : p.167
+planches: t01-foie-gras-g1.jpg | La tranche et ses truffes; t21-foie-oie.jpg | Tranches de foie gras : p.167; t39-terrine-sesame.jpg | Terrine de foie gras enrobée de sésame : p.61
 statut: à vérifier
 sources: 
 resume: Foie gras d’oie ou de canard.
@@ -30,6 +30,9 @@ Cru, en tranches de 1 cm bien froides, il se sale puis se saisit environ 1 minut
 
 ## Le foie gras d'oie sauvage (tome 21)
 Un dîner du manga sert un foie d'oie sauvage, non gavée, et le compare au foie gras courant : parfum plus net, goût profond mais fin de bouche légère. C'est une rareté, sans rapport avec le produit d'élevage.
+
+## En terrine au sésame (tome 39)
+Une terrine de foie gras est roulée dans le sésame avant d'être tranchée : la graine croquante contraste avec le fondant. Servir bien froid ; une terrine maison suit une cuisson et une chaîne du froid rigoureuses, ou s'achète toute prête et se roule simplement dans du sésame grillé.
 
 ## Lexique
 - 肝 (きも) foie

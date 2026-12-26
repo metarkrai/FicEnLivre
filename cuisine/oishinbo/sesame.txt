@@ -1,0 +1,42 @@
+nom: Sésame (goma)
+japonais: 胡麻
+litteral: 
+romaji: goma
+anglais: sesame
+francais: sésame
+en_clair: graine oléagineuse blanche ou noire
+autres_noms: 
+theme: 
+liens: goma-dofu, goma-yogoshi, goma-shiruko, goma-abura-tamashime, shabu-shabu-kochi, poulet-fume-mochi-sesame
+pays: Japon
+saveur: torréfié
+familles: sésame
+type: ingrédient
+etiquettes: graine, huile, broyage
+tome: 39
+chapitre: 355
+pages: 
+episode: 
+image: t39-sesame-plant.jpg
+planches: t39-sesame-plant.jpg | La plante et sa capsule : p.63; t39-sesame-graines.jpg | Graines blanches et noires : p.64; t39-sesame-piler.jpg | Broyer le sésame pour mieux le digérer : p.64
+statut: à vérifier
+resume: Entier pour le parfum, broyé pour le profit nutritif.
+note_interne: Affirmations de santé présentées comme celles du manga. Histoire : d’après le manga p.63.
+sources: 
+verification: tome 39 lu page par page ; affirmations du manga non vérifiées
+
+## L'essentiel
+La graine est entourée d'une enveloppe dure : avalée entière, elle se digère mal. Broyée au mortier (suribachi), elle livre son huile et son parfum ; laissée entière, elle éclate sous la dent et embaume la bouche.
+
+## Technique
+Griller à sec à feu doux, puis broyer juste avant l'usage. En japonais, « moudre le sésame » (goma suri) veut aussi dire flatter quelqu'un : tout le récit joue sur ce double sens.
+
+## À savoir
+Selon le manga, l'huile de sésame, riche en acide oléique, s'oxyde moins vite que l'huile de soja et aide contre le cholestérol. Le sésame est un allergène courant.
+
+## Repères
+Selon le manga, on le cultivait déjà vers 3000 avant notre ère dans la vallée du Nil et en Mésopotamie, puis en Chine.
+
+## Lexique
+- すり胡麻 (すりごま) sésame moulu
+- 練り胡麻 (ねりごま) pâte de sésame

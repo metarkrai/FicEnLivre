@@ -14,7 +14,7 @@ familles: riz
 type: plat
 etiquettes: mariage, bento, cuisine familiale
 tome: 27
-chapitre: 248
+chapitre: 245, 248
 pages: p.73-81
 episode: 
 image: t27-boites.jpg

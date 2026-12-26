@@ -1,0 +1,52 @@
+nom: Yakitori
+japonais: 焼き鳥
+litteral: volaille grillée
+romaji: yakitori
+anglais: yakitori
+francais: 
+en_clair: brochettes de poulet grillées, au sel ou à la sauce
+autres_noms: 
+theme: 
+liens: bonbochi-yakitori, volaille-morceaux, jidori
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: brochette, gril, charbon, abats
+tome: 39
+chapitre: 353
+pages: 
+episode: 
+image: t39-brochettes-gril.jpg
+planches: t39-brochettes-gril.jpg | Des brochettes variées sur le charbon : p.7; t39-gesiers.jpg | Brochettes de gésiers : p.8; t39-foie-tare.jpg | Le foie nappé de sauce : p.10
+statut: à vérifier
+resume: Brochettes de poulet élevé en liberté, grillées à feu direct.
+note_interne: Sauce et gestes reconstitués d’après deux recettes à la poêle ; le manga ne donne pas de quantités.
+sources: https://delishkitchen.tv/recipes/201100468313653606 ; https://delishkitchen.tv/recipes/236761925420057720 ; https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000087849.pdf
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+La brochette doit son parfum à un poulet élevé en liberté et à la cuisson directe sur la braise, la méthode la plus simple et celle qui met le mieux en valeur le goût de la viande.
+
+## Technique
+Gésiers (sunagimo) au sel ; foie nappé de la sauce de la maison. Des morceaux de même taille cuisent au même rythme.
+
+## À savoir
+La volaille et ses abats se mangent cuits à cœur (75 °C pendant 1 minute) : la bactérie Campylobacter est fréquente sur le poulet cru ou rosé. Ne remettez pas sur la viande cuite la sauce qui a touché la viande crue sans l'avoir fait bouillir.
+
+## Recette simple
+### Ingrédients
+- 300 g de cuisse de poulet, 200 g de gésiers, 200 g de foies
+- 2 cuillères à soupe de mirin, 1 cuillère à soupe de sucre, 2 cuillères à soupe de sauce soja (sauce)
+- sel, brochettes en bambou trempées dans l'eau
+
+### Étapes
+1. Coupez la cuisse en 15 morceaux, les gésiers en deux (retirez les parties blanches), les foies en bouchées (retirez caillots et graisse).
+2. Piquez chaque sorte séparément sur les brochettes, sans laisser de vide.
+3. Faites bouillir la sauce 1 à 2 minutes jusqu'à ce qu'elle nappe.
+4. Grillez sur braise ou sous le gril : salez les gésiers ; nappez foies et cuisse de sauce en fin de cuisson.
+5. Vérifiez que l'intérieur n'est plus rose avant de servir.
+
+## Lexique
+- 砂肝 (すなぎも) gésier
+- 直火 (じかび) feu direct

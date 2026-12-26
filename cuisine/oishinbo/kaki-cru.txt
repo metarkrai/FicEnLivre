@@ -14,7 +14,7 @@ familles: coquillage
 type: plat
 etiquettes: huître, fraîcheur, citron
 tome: 5, 16, 20
-chapitre: 44, 143, 184,186
+chapitre: 44, 143, 184, 186
 episode: 18
 image: t05-kaki-nama-g1.jpg
 planches: t05-kaki-nama-g1.jpg | Huîtres crues et citron; t16-huitres-plateau.jpg | Huîtres crues sur leur coquille : p.59; t16-sake-verre-huitre.jpg | Le saké versé dans un verre à vin : p.59; t16-huitre-main.jpg | L’huître à la main : p.62; t16-chablis.jpg | La bouteille de chablis : p.62; t16-sake-bouteille.jpg | Saké yamahai junmai ginjō non pasteurisé : p.66; t20-huitre-crue-citron.jpg | Huîtres crues au citron : p.147; t20-huitre-coupe-tomate.jpg | Huître crue, sauce tomate à l'estragon : p.190

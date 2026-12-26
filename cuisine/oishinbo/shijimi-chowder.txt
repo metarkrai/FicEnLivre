@@ -1,0 +1,43 @@
+nom: Chowder aux shijimi
+japonais: しじみのチャウダー
+litteral: 
+romaji: 
+anglais: shijimi chowder
+francais: 
+en_clair: soupe crémeuse au lait, au beurre et aux légumes
+autres_noms: 
+theme: 
+liens: shijimi, soupe-mais-crabe
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: soupe, lait, beurre
+tome: 39
+chapitre: 359
+pages: 
+episode: 
+image: t39-shijimi-chowder.jpg
+planches: t39-shijimi-chowder.jpg | Le chowder aux shijimi : p.150
+statut: à vérifier
+resume: La version occidentale : beurre et crème flattent le coquillage.
+note_interne: 
+sources: https://media.jreast.co.jp/articles/4036
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+Comme le chowder aux palourdes, mais avec des shijimi : leur jus donne une soupe très parfumée.
+
+## Recette simple
+### Ingrédients (pour 2)
+- 150 g de shijimi dégorgés
+- ½ oignon, ¼ de carotte, 1 pomme de terre
+- 20 g de beurre, 400 ml d'eau, 200 ml de lait, 2 cuillères à soupe de miso
+
+### Étapes
+1. Faites revenir au beurre l'oignon et la carotte hachés et la pomme de terre en dés.
+2. Ajoutez l'eau et cuisez jusqu'à ce que la pomme de terre soit tendre.
+3. Ajoutez les shijimi ; quand ils s'ouvrent, ajoutez le lait et le miso et portez juste à frémissement.
+
+## Lexique
+- チャウダー chowder

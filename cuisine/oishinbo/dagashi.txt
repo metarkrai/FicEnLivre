@@ -14,7 +14,7 @@ familles: confiserie
 type: plat
 etiquettes: friandise, Sendai
 tome: 26
-chapitre: 239
+chapitre: 239, 240
 pages: p.88-96
 episode: 
 image: t26-corbeille.jpg

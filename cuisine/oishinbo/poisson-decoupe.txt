@@ -13,7 +13,7 @@ saveur:
 familles: technique
 type: technique
 etiquettes: poisson, découpe, daurade, peau, eau chaude, glace, crevette, préparation, marinade
-tome: 2, 5, 13, 40, 60, 62, 27
+tome: 2, 5, 13, 27, 40, 60, 62
 chapitre: 11, 14, 38, 117, 253
 episode: 4, 21
 image: t02-ikejime-1.jpg

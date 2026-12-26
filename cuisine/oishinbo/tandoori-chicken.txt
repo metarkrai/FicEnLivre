@@ -14,7 +14,7 @@ familles: volaille
 type: plat
 etiquettes: four,épices,yaourt,marinade
 tome: 20
-chapitre: 182
+chapitre: 181, 182
 pages: 90-97
 episode: 
 image: t20-tandoor-four.jpg

@@ -13,7 +13,7 @@ saveur: salé
 familles: champignon
 type: ingrédient
 etiquettes: 
-tome: 17, 23, 105, 20
+tome: 17, 20, 23, 105
 chapitre: 158, 180, 215
 episode: 
 image: t17-matsutake-panier.jpg

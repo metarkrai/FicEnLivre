@@ -13,11 +13,11 @@ saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
-tome: 1, 8, 13, 19, 34
-chapitre: 4, 67, 117, 169, 309
+tome: 1, 8, 13, 19, 34, 39
+chapitre: 4, 67, 117, 169, 309, 358, 360
 episode: 2
 image: t01-ayu.jpg
-planches: t13-ayu-comparaison.jpg | Ayu sur le panier : p.122; t19-bassin-truites.jpg | Un ruisseau dans le jardin pour pêcher son poisson : p.20; t19-truites-brochettes.jpg | Poissons en brochettes sur le charbon : p.20; t19-poissons-grilles.jpg | Manger le poisson dès la sortie du feu : p.21; t34-ayu-sel.jpg | Des ayu piqués en vague et grillés au sel : p.40; t34-ayu-vivier.jpg | La pêche du jour gardée vivante : p.39; t34-ayu-leurre.jpg | La pêche à l'ayu appelant sur la rivière : p.39
+planches: t13-ayu-comparaison.jpg | Ayu sur le panier : p.122; t19-bassin-truites.jpg | Un ruisseau dans le jardin pour pêcher son poisson : p.20; t19-truites-brochettes.jpg | Poissons en brochettes sur le charbon : p.20; t19-poissons-grilles.jpg | Manger le poisson dès la sortie du feu : p.21; t34-ayu-sel.jpg | Des ayu piqués en vague et grillés au sel : p.40; t34-ayu-vivier.jpg | La pêche du jour gardée vivante : p.39; t34-ayu-leurre.jpg | La pêche à l'ayu appelant sur la rivière : p.39; t39-ayu-cormorans.jpg | La pêche au cormoran sur la Nagara : p.120; t39-ayu-poisson.jpg | Un ayu : comparer les nageoires : p.130; t39-ayu-nageoire.jpg | La petite nageoire adipeuse : p.131; t39-ayu-bassins.jpg | Les bassins d'élevage : p.132; t39-ayu-grilles.jpg | Ayu grillés au sel : p.179
 statut: à vérifier
 sources: 
 resume: Poisson de rivière au parfum délicat.
@@ -42,6 +42,9 @@ Dans le projet d'un village, les clients pêchent au filet dans un petit cours d
 
 ## Au sel, sauvage contre élevage (tome 34)
 Le chef de service pêche à l'ayu appelant (tomo-zuri : un poisson vivant sert de leurre) sur la rivière Shimanto, garde sa prise vivante, puis la sert piquée en vague, salée et grillée sur la braise. Comparé à un poisson d'élevage, l'ayu sauvage l'emporte nettement pour le parfum et le foie. L'ayu vit un an ; les alevins pris dans le lac Biwa et relâchés en rivière ne sont pas tout à fait « naturels », et le bétonnage des berges dégrade les rivières.
+
+## La rivière Nagara (tome 39)
+L'ayu né en rivière descend à la mer puis remonte en mai. On distingue, selon le manga, le poisson sauvage de celui qu'on a relâché : nageoires plus grandes, corps plus effilé, petite nageoire adipeuse couleur azuki (noirâtre chez l'élevage, qui rougit après une alimentation naturelle). Sur la Nagara, les pêcheurs au cormoran tuent aussitôt le poisson pris, réputé meilleur ainsi. Un barrage à l'estuaire couperait la remontée : le manga en fait un plaidoyer.
 
 ## Lexique
 - 鮎 (あゆ) ayu, poisson de rivière

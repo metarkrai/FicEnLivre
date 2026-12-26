@@ -14,7 +14,7 @@ familles: coquillage
 type: plat
 etiquettes: huître,champagne,beurre,gril,fête
 tome: 20
-chapitre: 185,186
+chapitre: 185, 186
 pages: 168-169, 191
 episode: 
 image: t20-champagne-verser.jpg

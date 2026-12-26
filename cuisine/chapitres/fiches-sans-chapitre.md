@@ -2,120 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 162
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 122
-
-## Tome 9 (1)
-
-- Riz de Rosanjin (kombu gluant) (`gohan-rosanjin`)
-
-## Tome 12 (1)
-
-- Pancakes à la française (`pain-perdu-pancake`)
-
-## Tome 13 (1)
-
-- Saint-jacques vapeur à la chinoise (`hotate-seijo`)
-
-## Tome 14 (1)
-
-- Fukucha (`fukucha`)
-
-## Tome 16 (1)
-
-- Croquettes de calmar (`ika-korokke`)
-
-## Tome 18 (3)
-
-- Huîtres frites sur riz au kimchi (`kaki-karaage-kimchi-don`)
-- Toasts au tsukudani de kombu ou au nori grillé (`kombu-tsukudani-toast`)
-- Cocktail au matcha (`matcha-cocktail`)
-
-## Tome 19 (1)
-
-- Donburi de tofu frit (`age-tofu-don`)
-
-## Tome 20 (1)
-
-- Glace à la vanille (`vanilla-ice`)
-
-## Tome 21 (2)
-
-- Congee (`congee`)
-- Bulbes de lys en forme de coquille (`yurine-kaigara`)
-
-## Tome 22 (4)
-
-- Champignons teriyaki (`champignon-teriyaki`)
-- Huîtres frites enveloppées de kimchi (`kaki-kimchi-tsutsumi`)
-- Tempura de kawahagi et bardane (`kawahagi-gobo-ten`)
-- Croquettes de riz au fromage (`riz-croquettes-fromage`)
-
-## Tome 23 (1)
-
-- Salaison de calmar au miso et pommes de terre (`shiokara-miso-jaga`)
-
-## Tome 25 (1)
-
-- Riz au tsukudani de nori et tatami-iwashi (`nori-tsukudani-gohan`)
-
-## Tome 26 (2)
-
-- Wagashi (`wagashi`)
-- Yōkan (`yokan`)
-
-## Tome 27 (2)
-
-- Jus de carotte, gingembre et miel (`carrot-ginger-juice`)
-- Pousses de pois sautées au tofu fermenté (`tomyo-itame`)
-
-## Tome 29 (2)
-
-- Thé (`the`)
-- Udon (`udon`)
-
-## Tome 30 (2)
-
-- Calmar frit en forme de koban (`ika-koban-age`)
-- Mapo tofu (`mapo-tofu`)
-
-## Tome 31 (1)
-
-- Mochi (`mochi`)
-
-## Tome 33 (1)
-
-- Cuisine d’Australie (`australie`)
-
-## Tome 34 (1)
-
-- Confiture de pruneaux (`prune-jam`)
-
-## Tome 35 (5)
-
-- Kangourou (`kangourou`)
-- Boulettes de daurade frites, kantō-ni (`kanto-ni-tai`)
-- Karasumi (`karasumi`)
-- Umeboshi (`umeboshi`)
-- Larve witchetty (`witchetty`)
-
-## Tome 36 (2)
-
-- Narezushi (`narezushi`)
-- Riz (`riz`)
-
-## Tome 37 (5)
-
-- Cuisine d’Australie (`australie`)
-- Barramundi (`barramundi`)
-- Fugu (`fugu`)
-- Iburigakko (`iburigakko`)
-- Wasanbon (`wasanbon`)
-
-## Tome 38 (2)
-
-- Kansui (`kansui`)
-- Ramen (`ramen`)
+- Fiches à compléter pour au moins un tome : 67
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 192
 
 ## Tome 40 (3)
 
@@ -123,40 +11,25 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Marron (écrevisse) (`marron`)
 - Poisson : abattage, découpe et sashimi (`poisson-decoupe`)
 
-## Tome 41 (3)
+## Tome 41 (1)
 
-- Ormeau en croûte de sel à la vapeur (`awabi-shiogama`)
 - Nukazuke (`nukazuke`)
-- Riz cuit au poulet et à l'oignon (`tori-tamanegi-takikomi`)
 
-## Tome 42 (2)
-
-- Itoko-ni (`itoko-ni`)
-- Mitarashi mochi (`mitarashi-mochi`)
-
-## Tome 43 (2)
+## Tome 43 (1)
 
 - Soba (`soba`)
-- Tartine de tarako et de kimchi (`tarako-kimchi-tartine`)
 
 ## Tome 44 (2)
 
 - Cuisine d’Australie (`australie`)
 - Barramundi (`barramundi`)
 
-## Tome 45 (3)
+## Tome 45 (1)
 
 - Kohada (`kohada`)
-- Tekkadon mariné (`tekka-don-zuke`)
-- Riz au poulet (`tori-meshi`)
 
-## Tome 46 (1)
+## Tome 47 (2)
 
-- Omelette fourrée au tofu sauté (`tofu-iri-omelette`)
-
-## Tome 47 (3)
-
-- Sandwich de galette de bœuf et tofu (`hikiniku-tofu-sandwich`)
 - Konpeitō (`konpeito`)
 - Tōfuyō (`tofuyo`)
 
@@ -168,9 +41,8 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Riz (`riz`)
 
-## Tome 50 (5)
+## Tome 50 (4)
 
-- Marmite de boulettes de porc (`butaniku-dango-nabe`)
 - Cuisine coréenne (`coree`)
 - Goma-dōfu (`goma-dofu`)
 - Kimchi (`kimchi`)
@@ -186,13 +58,10 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Udon (`udon`)
 - Yuba (`yuba`)
 
-## Tome 54 (5)
+## Tome 54 (2)
 
 - Alcools (`alcools`)
-- Sandwich au bœuf tsukudani (`gyuniku-tsukudani-sandwich`)
-- Pommes de terre mijotées au beurre (`jagaimo-butter-ni`)
 - Saké (`sake`)
-- Sandwich à la pâte de tarako (`tarako-paste-sandwich`)
 
 ## Tome 55 (1)
 
@@ -203,20 +72,14 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Anko (`anko`)
 - Wagashi (`wagashi`)
 
-## Tome 57 (3)
+## Tome 57 (2)
 
-- Marmite au bacon (`bacon-nabe`)
 - Gyōza (`gyoza`)
 - Konnyaku (`konnyaku`)
 
-## Tome 58 (1)
-
-- Karintō blanc (`karinto-blanc`)
-
-## Tome 59 (3)
+## Tome 59 (2)
 
 - Cuisine d’Australie (`australie`)
-- Sauté de porc et chou chinois (`niku-yasai-itame`)
 - Larve witchetty (`witchetty`)
 
 ## Tome 60 (4)
@@ -230,19 +93,14 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Aburaage (`aburaage`)
 
-## Tome 62 (5)
+## Tome 62 (2)
 
-- Sandwich crevettes et œuf (`ebi-tamago-sandwich`)
 - Fugu (`fugu`)
-- Pain vapeur au maïs et confiture de myrtilles (`mushipan-mais`)
 - Poisson : abattage, découpe et sashimi (`poisson-decoupe`)
-- Soupe de maïs et de crabe (`soupe-mais-crabe`)
 
-## Tome 63 (4)
+## Tome 63 (2)
 
-- Galbi-jjim au poulpe (`galbi-jjim-tako`)
 - Okayu (`okayu`)
-- Oyakodon aux tsukune (`tsukune-oyakodon`)
 - Umeboshi (`umeboshi`)
 
 ## Tome 64 (2)
@@ -250,35 +108,24 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Aburaage (`aburaage`)
 - Mapo tofu (`mapo-tofu`)
 
-## Tome 65 (2)
+## Tome 65 (1)
 
 - Okayu (`okayu`)
-- Kishimen sauté (`yaki-kishimen`)
 
-## Tome 66 (5)
+## Tome 66 (3)
 
-- Beignets italiens au fromage (`beignets-fromage-italiens`)
-- Champignons farcis gratinés à la sauce tomate (`champignons-farcis-gratin`)
 - Vinaigre de riz (`su`)
 - Thé noir (`the-noir`)
 - Thé (`the`)
 
-## Tome 67 (4)
+## Tome 67 (3)
 
 - Castella (`castella`)
 - Niboshi (`niboshi`)
-- Saumon en rouleaux de laitue et furikake (`sake-lettuce-furikake`)
 - Tōfuyō (`tofuyo`)
 
-## Tome 68 (2)
+## Tome 69 (1)
 
-- Marmite aux trois soja (`sandai-mame-nabe`)
-- Donburi de shirasu, aburaage et daikon râpé (`shirasu-aburaage-don`)
-
-## Tome 69 (3)
-
-- Bloody Mary à la tomate fraîche (`bloody-mary-frais`)
-- Mayonnaises variées (`mayonnaise-variantes`)
 - Nukazuke (`nukazuke`)
 
 ## Tome 70 (3)
@@ -287,25 +134,17 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Ramen (`ramen`)
 - Whisky écossais (`whisky`)
 
-## Tome 71 (3)
+## Tome 71 (2)
 
 - Cuisine d’Ōita (`oita`)
 - Cuisines régionales du Japon (`regions`)
-- Sandwich de maquereau mariné (`shime-saba-sandwich`)
 
-## Tome 72 (1)
-
-- Bacon fumé au charbon et œuf au bacon (`bacon-charbon-sandwich`)
-
-## Tome 73 (3)
+## Tome 73 (1)
 
 - Fromages (`fromages`)
-- Carpaccio de bonite (`katsuo-carpaccio`)
-- Soupe simple de fèves (`soupe-feves`)
 
-## Tome 75 (3)
+## Tome 75 (2)
 
-- Donburi de bœuf mariné au miso (`miso-zuke-gyu-don`)
 - Cuisine de Miyagi (`miyagi`)
 - Cuisines régionales du Japon (`regions`)
 
@@ -314,92 +153,35 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Cuisine d’Ōsaka (`osaka`)
 - Cuisines régionales du Japon (`regions`)
 
-## Tome 78 (2)
+## Tome 79 (1)
 
-- Marmite de kinmedai (`kinmedai-nabe`)
-- Pancake de patate douce (`satsuma-pancake`)
-
-## Tome 79 (2)
-
-- Omelette aux huîtres lavées au daikon (`kaki-omelette`)
 - Oden (`oden`)
 
-## Tome 80 (4)
+## Tome 80 (2)
 
-- Udon kishimen mijoté de Nagoya (`kishimen-nikomi-udon`)
 - Cuisines régionales du Japon (`regions`)
-- Soboro polyvalent (`soboro-universel`)
 - Cuisine de Yamanashi (`yamanashi`)
 
 ## Tome 81 (1)
 
 - Charcuteries d’Italie (`charcuterie-italienne`)
 
-## Tome 82 (5)
+## Tome 82 (1)
 
-- Shabu-shabu de porc, sauce à l'ume (`buta-shabu-ume`)
-- Chazuke de thon (`maguro-chazuke`)
-- Mul-kimchi (`mul-kimchi`)
 - Onigiri (`onigiri`)
-- Manju au riz rouge (`sekihan-manju`)
 
-## Tome 83 (1)
+## Tome 84 (2)
 
-- Pajeon de Busan (`pajeon-busan`)
-
-## Tome 84 (3)
-
-- Croûtons basques à l'œuf frit (`croutons-basques-oeuf`)
 - Cuisines régionales du Japon (`regions`)
 - Cuisine de Toyama (`toyama`)
 
-## Tome 85 (4)
+## Tome 87 (2)
 
-- Hōjicha (`hojicha`)
-- Jarret de bœuf mijoté au vin rouge (`jarret-boeuf-vin-rouge`)
-- Nanban-miso (`nanban-miso`)
-- Crêpe de Shanghai (`shanghai-crepe`)
-
-## Tome 86 (3)
-
-- Cocktail à la banane (`banana-cocktail`)
-- Riz aux saint-jacques (`hotate-meshi`)
-- Langouste en brochette, sauce truffe (`ise-ebi-truffe`)
-
-## Tome 87 (4)
-
-- Caprese aux tomates séchées (`caprese-tomates-sechees`)
 - Cuisine de Kōchi (`kochi`)
 - Cuisines régionales du Japon (`regions`)
-- Filets de poulet marinés au miso (`sasami-miso-zuke`)
 
-## Tome 88 (3)
+## Tome 92 (1)
 
-- Donburi de bœuf sur riz à l'ail (`garlic-rice-gyu-don`)
-- Ancêtre des tantanmen (`tantanmen-origine`)
-- Shiruko au tapioca (`tapioca-shiruko`)
-
-## Tome 89 (1)
-
-- Toast aux pommes (`ringo-toast`)
-
-## Tome 90 (1)
-
-- Aubergine frite au nuoc-mam (`nasu-nuoc-mam`)
-
-## Tome 91 (5)
-
-- Camembert au calvados (`camembert-calvados`)
-- Chazuke de natto (`natto-chazuke`)
-- Onigiri au tsukudani de nori et au poulet frit (`nori-tsukudani-onigiri`)
-- Sauté chinois de tomates et d'œufs (`tomate-oeuf-chinois`)
-- Riz au porc tonpōrō (`tonporo-meshi`)
-
-## Tome 92 (4)
-
-- Galettes de riz au sésame (`goma-meshi-koban`)
-- Brochettes de bœuf frites en trois versions (`gyu-kushiage`)
-- Mentaiko épicé (`karashi-mentaiko`)
 - Sakura ebi (`sakura-ebi`)
 
 ## Tome 93 (1)
@@ -456,30 +238,42 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (122)
+## Sans tome (192)
 
 - Nori d'Asakusa (`asakusa-nori`)
 - Bac plat (`bac-inox`)
+- Cocktail à la banane (`banana-cocktail`)
 - Batteur électrique (`batteur`)
+- Beignets italiens au fromage (`beignets-fromage-italiens`)
+- Bloody Mary à la tomate fraîche (`bloody-mary-frais`)
 - Bœuf : les morceaux (`boeuf-morceaux`)
 - Boîte hermétique en plastique (`boite-plastique`)
 - Bol à mélanger (`bol-melange`)
 - Bouillons et fonds : dashi, poulet, veau (`bouillons-et-fonds`)
+- Shabu-shabu de porc, sauce à l'ume (`buta-shabu-ume`)
+- Marmite de boulettes de porc (`butaniku-dango-nabe`)
 - Calendrier des saisons (`calendrier-saisons`)
+- Camembert au calvados (`camembert-calvados`)
+- Caprese aux tomates séchées (`caprese-tomates-sechees`)
 - Carotte biologique (`carotte-bio`)
+- Jus de carotte, gingembre et miel (`carrot-ginger-juice`)
 - Filtre à thé (`chakoshi`)
+- Champignons teriyaki (`champignon-teriyaki`)
+- Champignons farcis gratinés à la sauce tomate (`champignons-farcis-gratin`)
 - Champignons : shiitaké, truffe, champignon de Paris (`champignons`)
 - Cuisine chinoise (`chine`)
 - Wok (`chukanabe`)
 - Ciseaux de cuisine (`ciseaux-cuisine`)
 - Concombre à fleur de cire (`concombre-bloom`)
 - Salaisons, pickles et condiments secs (`conserves-et-pickles`)
+- Croûtons basques à l'œuf frit (`croutons-basques-oeuf`)
 - Crustacés, coquillages, oursin (`crustaces-coquillages`)
 - Cuillère à melon (`cuillere-parisienne`)
 - Cuillères doseuses (`cuilleres-doseuses`)
 - Cylindre à glace maison (`cylindre-glace`)
 - Marmite en terre (`donabe`)
 - Eau douce, eau dure (`durete-eau`)
+- Sandwich crevettes et œuf (`ebi-tamago-sandwich`)
 - Emporte-pièces (`emporte-piece`)
 - Épices et assaisonnements (`epices-et-assaisonnements`)
 - Farines et fécules (`farines-et-feculents`)
@@ -488,46 +282,77 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Four (`four`)
 - Marmite profonde (`fukanabe`)
 - Torchon (`fukin`)
+- Donburi de bœuf sur riz à l'ail (`garlic-rice-gyu-don`)
+- Riz de Rosanjin (kombu gluant) (`gohan-rosanjin`)
 - Huile de sésame tamashime (`goma-abura-tamashime`)
+- Galettes de riz au sésame (`goma-meshi-koban`)
 - Grille-pain (`grille-pain`)
+- Brochettes de bœuf frites en trois versions (`gyu-kushiage`)
+- Sandwich au bœuf tsukudani (`gyuniku-tsukudani-sandwich`)
 - Bol creux (`hachi`)
-- Marmite à riz à rebord (`hagama`)
 - Maquereau de Hayama (`hayama-saba`)
+- Sandwich de galette de bœuf et tofu (`hikiniku-tofu-sandwich`)
 - Couteau de cuisine (`hocho`)
 - Vraie fécule de kudzu (`hon-kuzu`)
 - Thon rouge (hon-maguro) (`honmaguro`)
 - Plat en terre à griller (`horokunabe`)
+- Riz aux saint-jacques (`hotate-meshi`)
+- Saint-jacques vapeur à la chinoise (`hotate-seijo`)
 - Papier houshō (`houshogami`)
 - Huile d'olive extra vierge (`huile-olive`)
-- Huiles et graisses de cuisson (`huiles`)
+- Calmar frit en forme de koban (`ika-koban-age`)
+- Croquettes de calmar (`ika-korokke`)
 - Faux ikura (`ikura-artificiel`)
+- Langouste en brochette, sauce truffe (`ise-ebi-truffe`)
 - Meule de pierre (`ishiusu`)
+- Itoko-ni (`itoko-ni`)
+- Pommes de terre mijotées au beurre (`jagaimo-butter-ni`)
+- Jarret de bœuf mijoté au vin rouge (`jarret-boeuf-vin-rouge`)
+- Huîtres frites sur riz au kimchi (`kaki-karaage-kimchi-don`)
+- Huîtres frites enveloppées de kimchi (`kaki-kimchi-tsutsumi`)
+- Omelette aux huîtres lavées au daikon (`kaki-omelette`)
 - Broche en métal (`kanagushi`)
 - Moutarde japonaise (`karashi`)
+- Karintō blanc (`karinto-blanc`)
 - Écumoire à tempura (`kasuage`)
+- Tempura de kawahagi et bardane (`kawahagi-gobo-ten`)
 - Rabot à katsuobushi (`kezuriki`)
+- Marmite de kinmedai (`kinmedai-nabe`)
+- Udon kishimen mijoté de Nagoya (`kishimen-nikomi-udon`)
 - Petit bol (`kobachi`)
 - Kōji (`koji`)
+- Toasts au tsukudani de kombu ou au nori grillé (`kombu-tsukudani-toast`)
 - Kōya-dōfu (`koya-dofu`)
 - Théière japonaise (`kyusu`)
 - Légumes-feuilles et tiges (`legumes-feuilles`)
 - Légumes-fruits : concombre, aubergine, tomate, poivron, maïs (`legumes-fruits`)
+- Chazuke de thon (`maguro-chazuke`)
 - Maïs doux (`mais-doux`)
 - Planche à découper (`manaita`)
-- Matcha (`matcha`)
+- Cocktail au matcha (`matcha-cocktail`)
+- Mayonnaises variées (`mayonnaise-variantes`)
+- Donburi de bœuf mariné au miso (`miso-zuke-gyu-don`)
+- Mitarashi mochi (`mitarashi-mochi`)
 - Blender (`mixeur`)
 - Moutarde de Dijon (`moutarde-dijon`)
-- Casserole japonaise (`nabe`)
+- Pain vapeur au maïs et confiture de myrtilles (`mushipan-mais`)
 - Nagoya Cochin (`nagoya-cochin`)
+- Nanban-miso (`nanban-miso`)
+- Aubergine frite au nuoc-mam (`nasu-nuoc-mam`)
+- Chazuke de natto (`natto-chazuke`)
+- Sauté de porc et chou chinois (`niku-yasai-itame`)
+- Riz au tsukudani de nori et tatami-iwashi (`nori-tsukudani-gohan`)
+- Onigiri au tsukudani de nori et au poulet frit (`nori-tsukudani-onigiri`)
 - Nouilles (`nouilles`)
 - Œufs, lait, crème, beurre, fromages (`oeufs-et-laitages`)
 - Okara (`okara`)
 - Baquet en bois (`oke`)
-- Râpe oni en bambou (`oni-oroshi`)
 - Râpe (`oroshigane`)
 - Louche (`otama`)
 - Couvercle flottant (`otoshibuta`)
 - Poêle à oyakodon (`oyakonabe`)
+- Pancakes à la française (`pain-perdu-pancake`)
+- Pajeon de Busan (`pajeon-busan`)
 - Papier absorbant (`papier-absorbant`)
 - Papier sulfurisé (`papier-cuisson`)
 - Parmigiano Reggiano (`parmesan`)
@@ -542,21 +367,35 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Presse-purée (`presse-puree`)
 - Salaisons et produits de la mer transformés (`produits-de-mer-conserves`)
 - Prosciutto de Parme (`prosciutto-parme`)
+- Confiture de pruneaux (`prune-jam`)
 - Légumes-racines, bulbes et tubercules (`racines-bulbes`)
+- Toast aux pommes (`ringo-toast`)
+- Croquettes de riz au fromage (`riz-croquettes-fromage`)
 - Riz, nouilles, pains et pâtes (`riz-et-nouilles`)
 - Robot de cuisine (`robot-cuisine`)
 - Rouleau à pâtisserie (`rouleau`)
 - Baguettes de cuisine (`saibashi`)
+- Saumon en rouleaux de laitue et furikake (`sake-lettuce-furikake`)
 - Saumon sakeji (`sakeji`)
+- Marmite aux trois soja (`sandai-mame-nabe`)
+- Filets de poulet marinés au miso (`sasami-miso-zuke`)
+- Pancake de patate douce (`satsuma-pancake`)
 - Sauces et condiments fermentés (`sauces-et-ferments`)
 - Panier-vapeur (`seiro`)
 - Chinchard de Seki (`seki-aji`)
+- Manju au riz rouge (`sekihan-manju`)
 - Sencha (`sencha`)
 - Spatule à riz (`shamoji`)
+- Crêpe de Shanghai (`shanghai-crepe`)
 - Réchaud à charbon (`shichirin`)
-- Sauce soja (shōyu) (`shoyu`)
+- Sandwich de maquereau mariné (`shime-saba-sandwich`)
+- Salaison de calmar au miso et pommes de terre (`shiokara-miso-jaga`)
+- Donburi de shirasu, aburaage et daikon râpé (`shirasu-aburaage-don`)
+- Soboro polyvalent (`soboro-universel`)
 - Soja, haricots et légumineuses (`soja-et-legumineuses`)
 - Soja fermenté (`soja-fermente`)
+- Soupe simple de fèves (`soupe-feves`)
+- Soupe de maïs et de crabe (`soupe-mais-crabe`)
 - Spatules (`spatule`)
 - Sucres, sel, vinaigres, miel (`sucre-sel-vinaigre`)
 - Mortier japonais (`suribachi`)
@@ -565,19 +404,32 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Brochettes en bambou (`takegushi`)
 - Tamis à purée (`tamis-fin`)
 - Tamis (`tamis`)
+- Ancêtre des tantanmen (`tantanmen-origine`)
+- Shiruko au tapioca (`tapioca-shiruko`)
+- Tartine de tarako et de kimchi (`tarako-kimchi-tartine`)
+- Sandwich à la pâte de tarako (`tarako-paste-sandwich`)
 - Brosse végétale (`tawashi`)
 - Marmite en fer (`tetsunabe`)
 - Théière à bec (`theiere`)
 - Thés et boissons alcoolisées (`thes-et-alcools`)
+- Omelette fourrée au tofu sauté (`tofu-iri-omelette`)
 - Tofu soyeux (kinugoshi) (`tofu-kinugoshi`)
 - Tofu momen (`tofu-momen`)
+- Sauté chinois de tomates et d'œufs (`tomate-oeuf-chinois`)
+- Pousses de pois sautées au tofu fermenté (`tomyo-itame`)
+- Riz au porc tonpōrō (`tonporo-meshi`)
+- Riz au poulet (`tori-meshi`)
 - Marmite d'abats de poulet (`tori-motsu-nabe`)
+- Riz cuit au poulet et à l'oignon (`tori-tamanegi-takikomi`)
+- Oyakodon aux tsukune (`tsukune-oyakodon`)
 - Éventail (`uchiwa`)
-- Umami (`umami`)
+- Glace à la vanille (`vanilla-ice`)
 - Verre à mélange (`verre-melange`)
 - Verre doseur (`verre-mesure`)
 - Poulet : morceaux et abats (`volaille-morceaux`)
+- Kishimen sauté (`yaki-kishimen`)
 - Grille à griller (`yakiami`)
+- Bulbes de lys en forme de coquille (`yurine-kaigara`)
 - Écumoire chinoise (`zaren`)
 - Passoire en bambou (`zaru`)
 

@@ -1,0 +1,52 @@
+nom: Tofu à l’eau thermale (onsen yudofu)
+japonais: 温泉湯豆腐
+litteral: 
+romaji: onsen yudōfu
+anglais: hot spring tofu
+francais: 
+en_clair: tofu chauffé dans une eau légèrement alcaline qui le fait fondre en surface
+autres_noms: 
+theme: tofu
+liens: tofu, fabrication-tofu
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: tofu, marmite, bicarbonate, Saga
+tome: 39
+chapitre: 357
+pages: 
+episode: 
+image: t39-yudofu-marmite.jpg
+planches: t39-yudofu-marmite.jpg | Le tofu chaud à la marmite : p.99; t39-yudofu-onsen.jpg | Le bouillon devenu laiteux : p.104; t39-yudofu-cuillere.jpg | Les angles du tofu ont fondu : p.105
+statut: à vérifier
+resume: Le tofu de Saga qui fond et blanchit le bouillon ; à la maison avec du bicarbonate.
+note_interne: Bicarbonate : substitution maison non dite par le manga, qui emploie l’eau d’Ureshino. p.99-110.
+sources: https://delishkitchen.tv/recipes/378675848653308943 ; https://www.mlit.go.jp/tagengo-db/en/R2-01969.html
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+À Ureshino (préfecture de Saga), le tofu cuit dans l'eau de la source : les angles s'arrondissent, il devient moelleux et le bouillon se trouble comme du lait. L'eau, faiblement alcaline, dissout un peu les protéines du soja.
+
+## Technique
+Selon le manga, un lait de soja alcalin prend mal et un milieu acide le fait prendre vite ; le tofu au [[nigari]] a un pH de 6,7 à 6,1. Dans l'eau à pH 7 et plus, il ramollit et tient moins sa forme. On mange le tofu avec son bouillon, condiments mis directement dans la marmite.
+
+## À savoir
+Peu de bicarbonate suffit : un excès donne de l'amertume, de la mousse, et le tofu se défait.
+
+## Recette simple
+### Ingrédients (pour 2)
+- 1 bloc de tofu soyeux ou ferme (300 g)
+- 500 ml d'eau, 5 cm de kombu, 1 cuillère à café de bicarbonate alimentaire
+- ciboule, ponzu ou sauce soja
+
+### Étapes
+1. Laissez le kombu 30 minutes dans l'eau.
+2. Ajoutez le tofu coupé en 4 à 6 morceaux et chauffez à feu moyen.
+3. Juste avant l'ébullition, retirez le kombu, ajoutez le bicarbonate.
+4. Mijotez à feu doux environ 10 minutes, jusqu'à ce que le bouillon blanchisse.
+5. Servez avec le bouillon, la ciboule et le ponzu.
+
+## Lexique
+- 湯豆腐 (ゆどうふ) tofu en marmite
+- 温泉 (おんせん) source chaude

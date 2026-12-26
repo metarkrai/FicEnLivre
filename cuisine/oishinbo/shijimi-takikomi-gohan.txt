@@ -1,0 +1,44 @@
+nom: Riz aux shijimi (takikomi gohan)
+japonais: しじみの炊き込みご飯
+litteral: 
+romaji: 
+anglais: shijimi rice
+francais: 
+en_clair: riz cuit dans le jus des shijimi, chair ajoutée
+autres_noms: 
+theme: 
+liens: shijimi, shijimi-misoshiru, shijimi-okowa
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: riz, cuiseur, shijimi
+tome: 39
+chapitre: 359
+pages: 
+episode: 
+image: t39-shijimi-gohan.jpg
+planches: t39-shijimi-gohan.jpg | Riz aux shijimi et soupe miso : p.152
+statut: à vérifier
+resume: La fin du repas, avec la soupe miso aux shijimi.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/173524456038203795
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+Le riz cuit dans le jus des coquillages ; la chair est ajoutée à la fin pour rester moelleuse. Le manga le sert avec la [[shijimi-misoshiru|soupe miso aux shijimi]].
+
+## Recette simple
+### Ingrédients (pour 4)
+- 360 ml de riz japonais (2 go), 200 g de shijimi dégorgés
+- 50 ml de saké, 50 ml d'eau, 2 cuillères à soupe de mirin, 1 cuillère à soupe de sauce soja, ¼ de cuillère à café de sel
+- gingembre en fils
+
+### Étapes
+1. Rincez le riz et laissez-le tremper 30 minutes, égouttez.
+2. Ouvrez les shijimi avec le saké et l'eau, couverts ; filtrez le jus, décoquillez.
+3. Versez dans la cuve le riz, le jus, l'assaisonnement et de l'eau jusqu'au repère de 2 go.
+4. Cuisez ; ajoutez la chair et le gingembre 10 minutes avant de servir, couvercle fermé.
+
+## Lexique
+- 炊き込みご飯 (たきこみごはん) riz cuit assaisonné

@@ -14,7 +14,7 @@ familles: viande, poisson, légume
 type: plat
 etiquettes: 
 tome: 31
-chapitre: 287,288
+chapitre: 287, 288
 pages: 150-171
 episode: 
 image: t31-man-table.jpg

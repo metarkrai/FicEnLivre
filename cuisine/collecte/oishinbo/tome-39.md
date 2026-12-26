@@ -1,15 +1,33 @@
-# Oishinbo, tome 39
+# Oishinbo, tome 39 « Sauver la Nagara »
 
-Source des récits : https://igmonostone.com/oishinbo-tomy-39/ (lu le 05/12/2026 via un outil de résumé).
-Notes reformulées, non vérifiées sur le manga.
+Lu page par page le 26/12/2026 (images 0-208, page imprimée = image − 2). Chapitres 353 à 361.
 
-## Récits
-| titre | éléments |
-|---|---|
-| ゲテモノ合戦|Mets déroutants : cuisine thaïe, yakitori de foie, lézard, larves |
-| ビワの呪い|Nèfle du Japon |
-| ゴマすり|Sésame |
-| シャンパンの悲劇|Champagne |
-| 温泉湯豆腐|Tofu en marmite à l'eau thermale (Saga) |
-| 長良川を救え（前中後）|Corbicules (shijimi), ayu sauvage ou d'élevage ; barrage d'estuaire |
-| 新種のスイカ|Pastèque |
+## Fiches
+
+Créées :
+- [[yakitori]], [[soupe-poulet-chrysantheme]], [[agneau-fenouil]] (ch. 353)
+- [[biwa]] (ch. 354)
+- [[sesame]], [[goma-yogoshi]], [[shabu-shabu-kochi]], [[poulet-fume-mochi-sesame]], [[goma-shiruko]] (ch. 355)
+- [[champagne]] (ch. 356)
+- [[onsen-yudofu]] (ch. 357)
+- [[shijimi-taiwan]] (ch. 358)
+- [[shijimi]], [[shijimi-nuta]], [[shijimi-salade]], [[shijimi-chowder]], [[shijimi-kakiage]], [[shijimi-korokke]], [[shijimi-takikomi-gohan]] (ch. 359)
+- [[pasteque]] (ch. 361)
+
+Complétées :
+- [[goma-dofu]], [[foie-gras]], [[udon]] (ch. 355)
+- [[fabrication-tofu]] (ch. 357)
+- [[ayu]] (ch. 358, 360)
+- [[shijimi-misoshiru]] (ch. 359)
+
+## Non repris
+
+- Les mets « étranges » introuvables ou interdits (serpent, lézard, larves, etc.) : seules les versions de substitution sont gardées.
+- Le barrage d'estuaire de la Nagara : débat politique, présenté comme l'avis du manga.
+- Les affirmations de santé (sésame, champagne) : attribuées au manga, non vérifiées.
+
+Recettes reconstituées, non testées.
+
+## Ancienne source
+
+Résumé externe lu avant le manga : https://igmonostone.com/oishinbo-tomy-39/ (05/12/2026).

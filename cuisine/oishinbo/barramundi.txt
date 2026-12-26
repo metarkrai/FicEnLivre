@@ -13,7 +13,7 @@ familles: poisson
 type: ingrédient
 etiquettes: 
 tome: 37, 44
-chapitre: 338
+chapitre: 337, 338
 episode: 
 image: t37-barramundi-peche.jpg
 statut: à vérifier

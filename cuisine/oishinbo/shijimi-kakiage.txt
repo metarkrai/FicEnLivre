@@ -1,0 +1,45 @@
+nom: Kakiage de shijimi au mitsuba
+japonais: しじみと三つ葉のかき揚げ
+litteral: 
+romaji: 
+anglais: clam and mitsuba kakiage
+francais: 
+en_clair: beignets de chair de shijimi et de mitsuba
+autres_noms: 
+theme: 
+liens: shijimi, tempura
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: friture, tempura, mitsuba
+tome: 39
+chapitre: 359
+pages: 
+episode: 
+image: t39-shijimi-kakiage.jpg
+planches: t39-shijimi-kakiage.jpg | Kakiage et sauce à tremper : p.151
+statut: à vérifier
+resume: Servi avec daikon râpé et sauce tentsuyu.
+note_interne: 
+sources: https://www.pref.ibaraki.jp/nourinsuisan/suishi/kanri/recipe/sijimi/documents/sijimi3.pdf
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+La chair de shijimi, cuite à la vapeur, est mêlée à du mitsuba et frite en petites galettes. Le mitsuba relève le coquillage.
+
+## Recette simple
+### Ingrédients (pour 4)
+- 1 kg de shijimi, 1 botte de mitsuba (ou de cerfeuil et persil)
+- 120 g de farine à tempura, eau ou bouillon de cuisson refroidi, huile
+- daikon râpé et sauce tentsuyu
+
+### Étapes
+1. Ouvrez les shijimi à la vapeur, décoquillez et épongez.
+2. Coupez le mitsuba en tronçons de 3 cm.
+3. Mélangez farine et liquide froid, ajoutez chair et mitsuba sans trop travailler.
+4. Faites frire à 180 °C à la louche, jusqu'à ce que ce soit doré et croustillant.
+5. Servez avec le daikon râpé et la sauce.
+
+## Lexique
+- かき揚げ (かきあげ) beignets mélangés

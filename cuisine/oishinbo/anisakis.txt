@@ -14,7 +14,7 @@ familles: poisson
 type: risque
 etiquettes: 
 tome: 30
-chapitre: 279
+chapitre: 278, 279
 episode: 
 image: t30-anisakis-cycle.jpg
 statut: à vérifier

@@ -14,7 +14,7 @@ familles: crustacé
 type: plat
 etiquettes: 
 tome: 31
-chapitre: 287,289
+chapitre: 287, 289
 pages: 140-143,189-191
 episode: 
 image: t31-kani-fleur.jpg

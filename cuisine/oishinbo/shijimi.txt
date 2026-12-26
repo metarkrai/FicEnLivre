@@ -1,0 +1,42 @@
+nom: Shijimi (corbicule)
+japonais: 蜆
+litteral: 
+romaji: shijimi
+anglais: freshwater clam
+francais: corbicule
+en_clair: petite palourde d’eau douce ou saumâtre au goût concentré
+autres_noms: 
+theme: 
+liens: shijimi-taiwan, shijimi-nuta, shijimi-salade, shijimi-chowder, shijimi-kakiage, shijimi-korokke, shijimi-takikomi-gohan, shijimi-misoshiru
+pays: Japon
+saveur: salé
+familles: coquillage
+type: ingrédient
+etiquettes: coquillage, rivière, Nagara
+tome: 39
+chapitre: 358, 359
+pages: 
+episode: 
+image: t39-shijimi-panier.jpg
+planches: t39-shijimi-panier.jpg | Des shijimi frais : p.148; t39-shijimi-bouillir.jpg | Bouillis, ils cèdent leur goût à l'eau : p.148; t39-shijimi-decoquiller.jpg | Sortir la chair avec une pique : p.148; t39-shijimi-main.jpg | Un shijimi au creux de la main : p.154
+statut: à vérifier
+resume: Petite et très goûteuse, si on ne laisse pas tout son goût dans l’eau.
+note_interne: Barrage de l’estuaire de la Nagara (p.154-177) : positions du manga, non repris comme faits.
+sources: https://delishkitchen.tv/recipes/171536365689766291
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+Les shijimi ne se reproduisent que dans les eaux saumâtres, là où le fleuve et la mer se mêlent. Ceux de l'estuaire de la Nagara, dit le manga, sont d'un goût bien supérieur à ceux de la rivière voisine, la Kiso.
+
+## Technique
+Cuits longtemps à l'eau, ils donnent un bouillon mais perdent leur goût. Pour garder une chair savoureuse : les mettre dans un plat creux et les cuire à la vapeur, ou au four, juste le temps qu'ils s'ouvrent, puis sortir la chair avec une pique.
+
+## À savoir
+Faites dégorger 3 à 4 heures dans une eau très peu salée, à l'ombre. Jetez les coquilles cassées et celles qui restent fermées après cuisson. Cuisez-les toujours.
+
+## Repères
+Le manga consacre trois chapitres à la défense de la Nagara contre un barrage d'estuaire, qui priverait le fleuve d'eau saumâtre.
+
+## Lexique
+- 蜆 (しじみ) shijimi
+- 汽水 (きすい) eau saumâtre

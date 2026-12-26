@@ -1,0 +1,42 @@
+nom: Champagne
+japonais: シャンパン
+litteral: 
+romaji: shanpan
+anglais: champagne
+francais: champagne
+en_clair: vin effervescent de Champagne, pris de mousse en bouteille
+autres_noms: 
+theme: alcools
+liens: alcools, kaki-champagne
+pays: France
+saveur: autres
+familles: boisson
+type: ingrédient
+etiquettes: vin, effervescent, service
+tome: 39
+chapitre: 356
+pages: 
+episode: 
+image: t39-champagne-dom.jpg
+planches: t39-champagne-dom.jpg | Une bouteille de champagne : p.83; t39-champagne-flute.jpg | La flûte garde le parfum : p.84; t39-champagne-vignes.jpg | Les vignes de Champagne : p.87; t39-champagne-pupitres.jpg | Les bouteilles la tête en bas : p.86; t39-champagne-krug.jpg | Une cuvée de prestige : p.88
+statut: à vérifier
+resume: Seconde fermentation en bouteille, flûte et pas de glaçons.
+note_interne: Le manga dit que le champagne est le vin qui donne le moins la gueule de bois et que la méthode aurait été inventée en Angleterre : présenté comme son avis. p.80-89.
+sources: https://champagne.education/sites/default/files/2024-05/Fiche-Elaboration-Champagne-FR.pdf ; https://champagne.education/sites/default/files/2024-05/Fiche-Service-Champagne-FR.pdf
+verification: élaboration et service vérifiés (comité Champagne) ; avis du manga non vérifiés
+
+## L'essentiel
+Seul un vin de la région de Champagne, fait de cépages définis et pris de mousse en bouteille, porte ce nom. Les autres vins à bulles sont des « mousseux » ou des « effervescents ». Le manga rappelle qu'au Japon on a vendu sous ce nom des boissons aromatisées et gazéifiées.
+
+## Technique
+Un vin de base fermente une seconde fois en bouteille : le gaz reste prisonnier. Les bouteilles sont tournées tête en bas pour faire descendre le dépôt dans le goulot (remuage), puis on l'expulse après avoir gelé le col (dégorgement). Vieillissement d'au moins 15 mois (36 pour un millésime).
+
+## À savoir
+Servir à 8 à 10 °C, après 30 minutes dans un seau d'eau et de glace, dans un verre haut resserré (la flûte garde mieux le parfum que la coupe large). Jamais de glaçons dans le verre. Ouvrir en tenant le bouchon et en tournant la bouteille, loin des visages. L'alcool se consomme avec modération : l'idée du manga, que le champagne donnerait moins la gueule de bois, n'est pas établie.
+
+## Repères
+Dom Pérignon, moine, est le nom attaché au vin ; le manga cite aussi Krug, vinifié en tonneaux et longuement vieilli.
+
+## Lexique
+- 泡 (あわ) bulle
+- 二次発酵 (にじはっこう) seconde fermentation

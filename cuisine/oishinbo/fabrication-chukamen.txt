@@ -14,7 +14,7 @@ familles: céréale
 type: fabrication
 etiquettes: 
 tome: 2, 38
-chapitre: 17, 345, 347, 348, 349
+chapitre: 17, 345, 346, 347, 348, 349
 episode: 24
 image: t02-fabrication-chukamen-1.jpg
 planches: t02-fabrication-chukamen-1.jpg | La pâte; t02-fabrication-chukamen-2.jpg | Premier étirage; t02-fabrication-chukamen-3.jpg | Étirer et replier; t02-fabrication-chukamen-4.jpg | Les fils se multiplient; t02-fabrication-chukamen-5.jpg | Pochage; t38-caisse-nouilles.jpg | Les nouilles rangées en caisse pour maturer : p.43; t38-petrir.jpg | Pétrir la pâte à nouilles : p.58; t38-mache-nouilles.jpg | La tenue des nouilles sous la dent : p.86; t38-eau-farine.jpg | Ajouter l'eau et le kansui à la farine : p.104; t38-etirer.jpg | Étirer le boudin de pâte : p.104; t38-etirer-fils.jpg | Les fils se multiplient : p.105; t38-couper.jpg | Couper la pâte abaissée : p.105; t38-udon-comparaison.jpg | L'udon, plus moelleux, pour comparer : p.115; t38-sac-prime-hard.jpg | La farine australienne Prime Hard : p.116; t38-farine-main.jpg | La farine à nouilles : p.117; t38-bambou.jpg | Presser la pâte avec une perche de bambou : p.118; t38-essai-abc.jpg | Comparer les nouilles avec et sans œuf : p.120

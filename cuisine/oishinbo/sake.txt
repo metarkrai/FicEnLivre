@@ -13,7 +13,7 @@ saveur: salé
 familles: boisson
 type: fabrication
 etiquettes: 
-tome: 19, 54, 36
+tome: 19, 36, 54
 chapitre: 171, 333
 episode: 
 image: t19-sake-eau-bols.jpg

@@ -14,7 +14,7 @@ familles: soja
 type: plat
 etiquettes: 
 tome: 22
-chapitre: 201
+chapitre: 200, 201
 pages: p.66-73, 83
 episode: 
 image: t22-kumidashi-bol.jpg

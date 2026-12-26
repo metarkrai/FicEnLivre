@@ -13,7 +13,7 @@ saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 1, 21, 26, 82, 23, 36, 37
+tome: 1, 21, 23, 26, 36, 37, 82
 chapitre: 3, 195, 210, 243, 331, 334, 340
 episode: 9
 image: t01-onigiri.jpg

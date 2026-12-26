@@ -1,0 +1,43 @@
+nom: Shijimi à la taïwanaise
+japonais: しじみの台湾風
+litteral: 
+romaji: 
+anglais: Taiwanese-style clams
+francais: 
+en_clair: shijimi saisis à feu vif, arrosés de saké et de sauce soja
+autres_noms: 
+theme: 
+liens: shijimi
+pays: Japon / Chine
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: shijimi, ail, sauté
+tome: 39
+chapitre: 358
+pages: 
+episode: 
+image: t39-shijimi-taiwan.jpg
+planches: t39-shijimi-taiwan.jpg | Shijimi sautés à la taïwanaise : p.117
+statut: à vérifier
+resume: Simple et très parfumé.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/171536365689766291
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+On saisit les coquillages à feu vif jusqu'à ce qu'ils s'ouvrent, puis on verse d'un coup un mélange de sauce soja et de saké et on remue.
+
+## Recette simple
+### Ingrédients (pour 2)
+- 300 g de shijimi dégorgés
+- 1 cuillère à soupe d'huile de sésame, 1 gousse d'ail, quelques tranches de gingembre
+- 2 cuillères à soupe de saké, 1 cuillère à soupe de sauce soja
+
+### Étapes
+1. Chauffez l'huile à feu vif avec l'ail et le gingembre.
+2. Ajoutez les shijimi et remuez jusqu'à ce que les premiers s'ouvrent.
+3. Versez saké et sauce soja, couvrez 2 à 3 minutes, jusqu'à ce que toutes les coquilles soient ouvertes. Jetez celles qui restent fermées.
+
+## Lexique
+- 台湾風 (たいわんふう) à la taïwanaise

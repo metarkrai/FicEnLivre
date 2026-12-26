@@ -13,7 +13,7 @@ saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: 
-tome: 11, 15, 16, 37, 62, 31
+tome: 11, 15, 16, 31, 37, 62
 chapitre: 93, 94, 138, 146, 285, 289, 339
 episode: 
 image: t15-fugu-karaage-plat.jpg

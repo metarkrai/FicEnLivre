@@ -7,21 +7,21 @@ francais:
 en_clair: flan de sésame, sans soja
 autres_noms: 
 theme: tofu
-liens: shojin
+liens: shojin, sesame, goma-yogoshi
 pays: Japon
 saveur: salé
 familles: sésame
 type: plat
 etiquettes: 
-tome: 26, 50
-chapitre: 238
+tome: 26, 39, 50
+chapitre: 238, 355
 episode: 
 image: t26-griller.jpg
 statut: à vérifier
 sources: 
 resume: Flan de sésame, sans soja.
 
-planches: t26-griller.jpg | Griller le sésame blanc sans le brûler : p.63; t26-piler.jpg | Piler au mortier jusqu'à ce que l'huile perle : p.63; t26-presser.jpg | Malaxer dans l'eau, le sésame enveloppé d'un linge : p.63; t26-remuer.jpg | Cuire avec le kuzu en remuant sans arrêt : p.63; t26-mouler.jpg | Verser dans le moule et refroidir : p.63; t26-servir.jpg | Arroser d'un bouillon de kombu : p.64
+planches: t26-griller.jpg | Griller le sésame blanc sans le brûler : p.63; t26-piler.jpg | Piler au mortier jusqu'à ce que l'huile perle : p.63; t26-presser.jpg | Malaxer dans l'eau, le sésame enveloppé d'un linge : p.63; t26-remuer.jpg | Cuire avec le kuzu en remuant sans arrêt : p.63; t26-mouler.jpg | Verser dans le moule et refroidir : p.63; t26-servir.jpg | Arroser d'un bouillon de kombu : p.64; t39-gomadofu-miso.jpg | Goma-dōfu nappé de miso blanc : p.60
 
 ## L'essentiel
 Malgré son nom, pas de lait de soja : pâte de sésame et fécule de kuzu.
@@ -47,6 +47,9 @@ Au petit déjeuner d'un temple, servi avec une bouillie de riz et des légumes s
 3. Baissez et remuez vigoureusement 15 à 20 minutes, jusqu'à ce qu'elle soit lisse et élastique.
 4. Versez dans un moule mouillé et refroidissez au réfrigérateur 1 à 2 heures.
 5. Coupez en cubes, arrosez de bouillon assaisonné et mangez le jour même.
+
+## Au menu tout sésame (tome 39)
+Il ouvre le repas avec les [[goma-yogoshi|épinards au sésame]], nappé de miso blanc.
 
 ## Lexique
 - 胡麻豆腐 (ごまどうふ) tofu de sésame

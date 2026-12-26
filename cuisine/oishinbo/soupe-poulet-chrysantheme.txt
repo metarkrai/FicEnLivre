@@ -1,0 +1,51 @@
+nom: Soupe de poulet aux pétales de chrysanthème
+japonais: 菊花入りのスープ
+litteral: 
+romaji: kikka iri no sūpu
+anglais: chicken and chrysanthemum soup
+francais: 
+en_clair: bouillon de poulet effiloché parfumé de pétales de fleurs
+autres_noms: 
+theme: 
+liens: agneau-fenouil
+pays: Chine
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: soupe, chrysanthème, poulet
+tome: 39
+chapitre: 353
+pages: 
+episode: 
+image: t39-soupe-marmite.jpg
+planches: t39-soupe-marmite.jpg | La soupe servie dans sa marmite : p.17; t39-petales-chrysantheme.jpg | Des pétales de chrysanthème en garniture : p.18
+statut: à vérifier
+resume: La soupe chinoise « au serpent », refaite avec du blanc de poulet.
+note_interne: Aucune recette publiée de cette soupe trouvée : proportions entièrement reconstituées (liaison d’après une soupe au chrysanthème). p.16-18 et p.23.
+sources: https://delishkitchen.tv/recipes/188925920294207892
+verification: tome 39 lu page par page ; proportions reconstituées sans recette de référence ; non testée
+
+## L'essentiel
+En Chine, la soupe de serpent se sert avec des pétales de chrysanthème, qui masquent l'odeur de la chair. Dans le manga, le « serpent » est en réalité du blanc de poulet (sasami) en fines lanières.
+
+## Technique
+Les pétales s'ajoutent à table, au dernier moment, pour garder leur parfum.
+
+## À savoir
+N'utilisez que des chrysanthèmes vendus comme comestibles, jamais ceux des fleuristes (traitements). Les autres plats du même repas imitaient eux aussi un interdit : poitrine de porc pour le chat, épaule d'agneau pour le singe.
+
+## Recette simple
+### Ingrédients
+- 200 g de blancs ou d'aiguillettes de poulet
+- 800 ml de bouillon de poulet, 1 cuillère à soupe de saké, 2 tranches de gingembre
+- 1 cuillère à soupe de fécule délayée dans 2 cuillères à soupe d'eau
+- sel, pétales d'un ou deux chrysanthèmes comestibles
+
+### Étapes
+1. Pochez le poulet 8 à 10 minutes dans le bouillon frémissant avec le saké et le gingembre, jusqu'à ce qu'il soit cuit à cœur.
+2. Sortez-le, effilochez-le en lanières et remettez-le dans le bouillon.
+3. Salez, liez avec la fécule en remuant, 1 minute.
+4. Servez et laissez chacun ajouter les pétales.
+
+## Lexique
+- 菊花 (きくか) fleur de chrysanthème

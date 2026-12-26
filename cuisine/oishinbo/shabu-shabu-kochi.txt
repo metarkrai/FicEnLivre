@@ -1,0 +1,50 @@
+nom: Shabu-shabu de platycéphale, sauce sésame
+japonais: コチのしゃぶしゃぶ
+litteral: 
+romaji: kochi no shabu-shabu
+anglais: flathead shabu-shabu
+francais: 
+en_clair: fines tranches de poisson blanc passées dans le bouillon, sauce au sésame blanc
+autres_noms: 
+theme: 
+liens: sesame, awabi-shabu-shabu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: fondue, poisson, sésame
+tome: 39
+chapitre: 355
+pages: 
+episode: 
+image: t39-shabu-kochi.jpg
+planches: t39-shabu-kochi.jpg | Le bouillon et le poisson en tranches fines : p.61
+statut: à vérifier
+resume: Le poisson n’est blanchi qu’en surface, puis trempé dans la sauce sésame.
+note_interne: Le manga garde l’intérieur cru (yubiki) : respecté ; risque dit dans À savoir. p.61.
+sources: https://delishkitchen.tv/recipes/335881803749392686
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+On agite chaque tranche un instant dans l'eau bouillante : la surface blanchit, le centre reste ferme et croquant. Le goût du poisson ressort mieux que cru.
+
+## Technique
+La sauce : pâte de sésame blanc longuement broyée, puis détendue avec dashi, vinaigre, sauce soja et saké.
+
+## À savoir
+Le cœur du poisson reste cru : risque de parasites (anisakis). Prenez un poisson d'une fraîcheur irréprochable, déclaré bon pour être mangé cru ou préalablement congelé 7 jours à −20 °C, ou cuisez-le à cœur. Sans platycéphale, prenez une daurade ou un bar.
+
+## Recette simple
+### Ingrédients (pour 4)
+- 400 g de filet de poisson blanc en tranches fines
+- 1 litre d'eau avec un morceau de kombu
+- 3 cuillères à soupe de pâte de sésame blanc, 1 cuillère à soupe de sésame blanc moulu, 1 cuillère à café de sucre, 1 pincée de sel
+- 1 cuillère à soupe de vinaigre, 1 cuillère à soupe de sauce soja, 3 cuillères à soupe de dashi, 1 cuillère à soupe de saké (bouilli)
+
+### Étapes
+1. Mélangez la pâte, le sésame, le sucre et le sel ; ajoutez peu à peu le vinaigre, la sauce soja, le saké et le dashi.
+2. Portez l'eau au kombu à frémissement, retirez le kombu.
+3. Passez chaque tranche quelques secondes dans le bouillon et trempez-la dans la sauce.
+
+## Lexique
+- 湯引き (ゆびき) blanchir en surface

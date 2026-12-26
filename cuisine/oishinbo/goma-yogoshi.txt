@@ -1,0 +1,42 @@
+nom: Épinards au sésame (goma-yogoshi)
+japonais: 胡麻よごし
+litteral: sali au sésame
+romaji: goma-yogoshi
+anglais: spinach with sesame dressing
+francais: 
+en_clair: épinards blanchis enrobés de sésame noir moulu
+autres_noms: 
+theme: 
+liens: sesame, epinard-japonais
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: épinard, sésame, accompagnement
+tome: 39
+chapitre: 355
+pages: 
+episode: 
+image: t39-epinards-sesame.jpg
+planches: t39-epinards-sesame.jpg | Épinards au sésame : p.60
+statut: à vérifier
+resume: Un petit plat d’épinards noircis de sésame.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/216434051030974747
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+Des épinards blanchis, bien essorés, mêlés à du sésame noir moulu, du sucre et de la sauce soja. Le nom évoque la couleur sombre qui « salit » les feuilles.
+
+## Recette simple
+### Ingrédients (pour 2)
+- 200 g d'épinards
+- 3 cuillères à soupe de sésame noir moulu, 1 cuillère à café de sucre, 1 cuillère à soupe et demie de sauce soja
+
+### Étapes
+1. Blanchissez les épinards dans l'eau salée, environ 30 secondes, en commençant par les tiges.
+2. Refroidissez à l'eau froide, essorez fermement, coupez en tronçons de 4 cm.
+3. Mélangez sésame, sucre et sauce soja, puis enrobez les épinards.
+
+## Lexique
+- ほうれん草 (ほうれんそう) épinard

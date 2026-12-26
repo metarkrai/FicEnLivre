@@ -14,7 +14,7 @@ familles: riz, fruit à coque
 type: plat
 etiquettes: vapeur
 tome: 22
-chapitre: 203
+chapitre: 203, 204
 pages: p.125-126, 131, 137
 episode: 
 image: t22-yaksik-boite.jpg

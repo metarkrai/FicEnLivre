@@ -1,0 +1,47 @@
+nom: Poulet fumé et galettes au sésame noir
+japonais: 若鶏の燻製
+litteral: 
+romaji: wakadori no kunsei
+anglais: smoked chicken with black sesame wrappers
+francais: 
+en_clair: poulet fumé à peau croustillante roulé dans de fines galettes au sésame
+autres_noms: 
+theme: 
+liens: sesame
+pays: Japon / Chine
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: fumage, galette, sésame
+tome: 39
+chapitre: 355
+pages: 
+episode: 
+image: t39-poulet-fume.jpg
+planches: t39-poulet-fume.jpg | Poulet fumé à la peau croustillante : p.62; t39-mochi-sesame.jpg | Les galettes au sésame noir : p.62
+statut: à vérifier
+resume: Le croustillant du poulet fumé dans une galette moelleuse au sésame.
+note_interne: Galettes reconstituées d’après une pâte à l’eau chaude. p.62.
+sources: https://macaro-ni.jp/75486 ; https://delishkitchen.tv/recipes/314883364521772166
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+Un jeune poulet fumé jusqu'à ce que la peau soit croustillante, taillé en tranches fines, puis enveloppé dans une galette chinoise piquée de sésame noir.
+
+## À savoir
+Le fumage seul ne garantit pas la cuisson : vérifiez 75 °C à cœur pendant 1 minute, sinon terminez au four. Fumez dans un récipient réservé à cet usage, fenêtre ouverte.
+
+## Recette simple
+### Ingrédients
+- 2 cuisses de poulet (600 g), 2 cuillères à café de sel, poivre, 2 poignées de copeaux à fumer
+- Galettes : 50 g de farine T65, 50 g de farine T45, 70 ml d'eau chaude, 1 pincée de sel, 2 cuillères à soupe de sésame noir, huile de sésame
+
+### Étapes
+1. Salez et poivrez le poulet, laissez au réfrigérateur 30 minutes à une demi-journée, à découvert sur une grille.
+2. Fumez sur les copeaux, couvert, à feu doux à moyen, 30 minutes, en épongeant le jus toutes les 10 minutes.
+3. Vérifiez la cuisson ; au besoin, finissez au four à 180 °C (160 °C en chaleur tournante), environ 15 minutes.
+4. Pétrissez farines, eau, sel et sésame ; laissez reposer 30 minutes ; étalez très fin en petits disques et cuisez à la poêle légèrement huilée, 1 minute par face.
+5. Tranchez le poulet et roulez-le dans les galettes.
+
+## Lexique
+- 燻製 (くんせい) fumage

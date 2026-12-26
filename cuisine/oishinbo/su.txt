@@ -13,7 +13,7 @@ saveur:
 familles: fermentation
 type: fabrication
 etiquettes: 
-tome: 66, 34, 36
+tome: 34, 36, 66
 chapitre: 314, 333
 episode: 
 image: t34-vinaigres-bouteilles.jpg
