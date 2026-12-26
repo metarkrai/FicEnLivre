@@ -14,10 +14,10 @@ familles: soja
 type: ingrédient
 etiquettes: 
 tome: 8, 22, 27, 48
-chapitre: 66, 199, 245
+chapitre: 66, 199, 245, 435
 episode: 63
 image: t08-natto-bols.jpg
-planches: ds-055-large.jpg |; ds-etape-0006.jpg | Mélanger le natto; ds-etape-0007.jpg | Mélanger encore le natto; ds-etape-0008.jpg | Verser le thé; t22-natto-fils.jpg | Les fils du nattō haché : p.35; t27-natto-fils.jpg | Les fils du nattō bien mélangé : p.9; t27-shoyu.jpg | La sauce soja vient seulement après : p.9
+planches: ds-055-large.jpg |; ds-etape-0006.jpg | Mélanger le natto; ds-etape-0007.jpg | Mélanger encore le natto; ds-etape-0008.jpg | Verser le thé; t22-natto-fils.jpg | Les fils du nattō haché : p.35; t27-natto-fils.jpg | Les fils du nattō bien mélangé : p.9; t27-shoyu.jpg | La sauce soja vient seulement après : p.9; t48-natto.jpg | Le natto qu’on mélange : p.12
 statut: à vérifier
 sources: chapitre 66 (tome 8) ; voir [[natto-wara]]
 resume: Soja fermenté filant.
@@ -51,3 +51,6 @@ Le jeu bat le natto sans shoyu jusqu'à ce qu'il fasse des fils, puis ajoute un 
 
 ## Battre avant de saler (tome 27)
 Battre d'abord le nattō seul, jusqu'à ce que des fils blancs enveloppent tous les grains ; le shoyu ne vient qu'ensuite. Versé au début, il empêche les fils de se former et le goût s'en ressent.
+
+## Dans le manga (tome 48)
+Le natto du matin est mêlé longuement aux baguettes jusqu’à former des fils. Au cours de la dispute, Yamaoka soutient qu’on n’a pas à y ajouter de jaune d’œuf ni de ciboule.

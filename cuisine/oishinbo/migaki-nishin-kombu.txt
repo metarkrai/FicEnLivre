@@ -1,0 +1,47 @@
+nom: Hareng séché et kombu mijotés
+japonais: 身欠きニシンと昆布の炊き合わせ
+litteral: 
+romaji: 
+anglais: Simmered dried herring and kombu
+francais: 
+en_clair: du hareng à demi séché et de l’algue mijotés dans une sauce assez corsée
+autres_noms: 
+theme: 
+liens: kombu, okayu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: hareng, kombu, mijoté, petit-déjeuner
+tome: 48
+chapitre: 435
+pages: 
+episode: 
+image: t48-nishin-kombu.jpg
+planches: t48-nishin-kombu.jpg | Hareng séché et kombu mijotés : p.21
+statut: à vérifier
+resume: Le goût fort du hareng et celui du kombu s’équilibrent.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source mijote le hareng avec du daikon ; le kombu vient du manga.
+sources: https://delishkitchen.tv/recipes/297331476578435578
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au petit-déjeuner servi chez Okaboshi, le hareng séché (migaki nishin), courant à Kyoto et devenu plus rare ailleurs, est mijoté avec du kombu dans un assaisonnement un peu soutenu. Le caractère marqué du hareng couvre l’odeur d’algue du kombu, et la douceur du kombu adoucit la lourdeur du hareng : l’ensemble gagne en rondeur.
+
+## À savoir
+La peau et les arêtes du hareng séché sont coupantes et fines : mâchez prudemment, surtout les enfants.
+
+## Recette simple
+### Ingrédients
+- 2 harengs séchés souples (180 g)
+- 20 cm de kombu
+- 250 ml d’eau
+- 2 cuillères à soupe de saké, 2 de mirin, 2 de sauce de soja
+- 1/2 cuillère à soupe de sucre
+- 4 tranches de gingembre
+
+### Étapes
+1. Trempez le kombu dans l’eau 30 minutes puis coupez-le en lanières à nouer.
+2. Passez le hareng à l’eau bouillante, rincez les écailles, ôtez les arêtes du ventre et coupez en tronçons de 3 cm.
+3. Mettez tout en casserole avec l’eau de trempage et les assaisonnements.
+4. Portez à frémissement, écumez, couvrez à moitié et cuisez à feu doux 30 minutes.

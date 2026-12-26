@@ -12,11 +12,11 @@ saveur: salé
 familles: soja, poisson
 type: plat
 etiquettes: miso, dashi
-tome: 1
-chapitre: 4
+tome: 1, 48
+chapitre: 4, 435
 episode: 2
 image: t01-soupe-miso.jpg
-planches: t01-soupe-miso-g1.jpg | Le bol de soupe au tofu
+planches: t01-soupe-miso-g1.jpg | Le bol de soupe au tofu; t48-miso-wakame-tofu.jpg | Miso au tofu et au wakame : p.11
 statut: à vérifier
 resume: Bouillon dashi lié au miso.
 
@@ -38,6 +38,9 @@ Version de référence : miso de soja japonais et sel naturel, dashi du cœur de
 
 ## Recette détaillée
 Ne jamais faire bouillir après le miso, qui perd son parfum. Mélanger deux misos donne plus de profondeur.
+
+## Dans le manga (tome 48)
+Chez Yûko, la soupe du matin contient plusieurs garnitures, ici tofu et wakame. Yamaoka préfère une seule garniture : à plusieurs, le goût se brouille. Elle répond qu’à plusieurs on mange plus varié.
 
 ## Lexique
 - 味噌汁 (みそしる) soupe miso

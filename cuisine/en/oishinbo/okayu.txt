@@ -1,7 +1,7 @@
 nom: Okayu
 en_clair: rice cooked in plenty of water
 resume: Rice cooked in plenty of water.
-legendes: Okayu in an earthenware pot | Water mill polishing rice | Rice stored in a cold room | Seven-herb porridge | White porridge and its small side dishes | Crumbled beef with ginger | Hama-natto | Simmered butterbur stalks and clams | Simmered kombu cut into needles | Rice poured into the iron kettle | The bowl of okayu, with just salt
+legendes: Okayu in an earthenware pot | Water mill polishing rice | Rice stored in a cold room | Seven-herb porridge | White porridge and its small side dishes | Crumbled beef with ginger | Hama-natto | Simmered butterbur stalks and clams | Simmered kombu cut into needles | Rice poured into the iron kettle | The bowl of okayu, with just salt | Sweet potato rice porridge: p.21
 ## The essentials
 Mild and easy to digest. Chinese cousin: congee (粥).
 ## Technique
@@ -27,6 +27,9 @@ For a tired stomach, the manga lines up very tasty little side dishes to put on 
 The chapter starts with summer fatigue and with rice from Miyagi, slowly polished by water mill and sun dried.
 ## Hechikan's gruel (volume 31)
 An old tea master cooks rice in plenty of water in his cast-iron kettle ([[tedorigama]]) and serves it with only salt. The simplicity shows the care given to the rice, the washing, the water and the fire.
+
+## In the manga (volume 48)
+At Haru’s breakfast, imo-gayu is served: a rice porridge with cubes of sweet potato (satsuma-imo), sweet and comforting.
 
 ## Glossary
 - 粥 (かゆ) rice porridge

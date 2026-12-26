@@ -13,12 +13,12 @@ saveur: salé
 familles: légume
 type: ingrédient
 etiquettes: asperge, printemps, sésame, noix
-tome: 33
-chapitre: 299
+tome: 33, 48
+chapitre: 299, 442
 pages: 3-24
 episode: 
 image: t33-asperge-crabe.jpg
-planches: t33-asperge-crabe.jpg | Asperges vertes sautées à la chair de crabe : p.8; t33-asperge-crues.jpg | Deux asperges vertes : p.10; t33-asperge-francaise.jpg | Asperges à la française, en sauce : p.10; t33-asperge-noix.jpg | Assaisonnées à la sauce aux noix : p.17; t33-asperge-kabayaki.jpg | Laquées et grillées en brochette : p.17; t33-asperge-sesame.jpg | Au sésame blanc, à tremper avec les doigts : p.21; t33-wasabi-feuille-asperge.jpg | Feuilles de wasabi marinées sous les asperges grillées : p.22
+planches: t33-asperge-crabe.jpg | Asperges vertes sautées à la chair de crabe : p.8; t33-asperge-crues.jpg | Deux asperges vertes : p.10; t33-asperge-francaise.jpg | Asperges à la française, en sauce : p.10; t33-asperge-noix.jpg | Assaisonnées à la sauce aux noix : p.17; t33-asperge-kabayaki.jpg | Laquées et grillées en brochette : p.17; t33-asperge-sesame.jpg | Au sésame blanc, à tremper avec les doigts : p.21; t33-wasabi-feuille-asperge.jpg | Feuilles de wasabi marinées sous les asperges grillées : p.22; t48-asperges.jpg | Les asperges du potager : p.170
 statut: à vérifier
 resume: Noix au miso blanc, sésame blanc, feuilles de wasabi ou laquage grillé : quatre façons de servir l'asperge verte.
 note_interne: Dosages des sauces reconstitués.
@@ -47,6 +47,9 @@ Le manga cherche des sauces pour l'asperge verte japonaise, plus douce que la fr
 2. Plongez-les de 1 minute à 1 minute 30 dans l'eau bouillante salée, puis refroidissez-les vite.
 3. Pilez finement les noix, incorporez le miso, puis ajoutez le dashi jusqu'à obtenir une sauce épaisse.
 4. Séchez les asperges, nappez les tiges et servez sans attendre.
+
+## Dans le manga (tome 48)
+Au restaurant, les asperges viennent du potager de la maison : la couleur verte est profonde et vive, et le goût est tel qu’un convive dit qu’il n’y a rien à y ajouter.
 
 ## Lexique
 - 胡桃和え (くるみあえ) assaisonnement aux noix

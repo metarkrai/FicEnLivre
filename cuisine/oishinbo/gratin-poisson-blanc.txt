@@ -13,12 +13,12 @@ saveur: salé
 familles: poisson, lait
 type: plat
 etiquettes: 
-tome: 28
-chapitre: 262
+tome: 28, 48
+chapitre: 262, 435
 pages: 196
 episode: 
 image: t28-gratin-plat.jpg
-planches: t28-gratin-plat.jpg | Le gratin de poisson blanc : p.196
+planches: t28-gratin-plat.jpg | Le gratin de poisson blanc : p.196; t48-gratin.jpg | Le gratin de cardeau de Haru : p.20
 statut: à vérifier
 resume: Du lait pour ceux qui n'en boivent pas.
 note_interne: 
@@ -40,6 +40,9 @@ Des poissons blancs (cardeau hirame, kisu) mijotent dans une sauce blanche riche
 2. Y pocher doucement les filets en gros morceaux quelques minutes.
 3. Verser dans un plat et couvrir de parmesan.
 4. Gratiner à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 15 minutes, jusqu'à ce que le poisson soit cuit à cœur et la surface dorée.
+
+## Dans le manga (tome 48)
+Chez Haru, un gratin de cardeau (hirame) est servi au petit-déjeuner, dans un caquelon métallique, pour montrer qu’un plat occidental trouve sa place le matin.
 
 ## Lexique
 - ヒラメ (hirame) cardeau

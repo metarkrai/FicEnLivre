@@ -2,7 +2,7 @@ nom: Fugu
 en_clair: toxic fish reserved for qualified preparers
 resume: Toxic fish reserved for qualified preparers.
 litteral: river pig
-legendes: Fried fugu pieces: p.157 | Split fugu head: p.158 | What is left: the bones: p.159 | Stuffed cabbage on its sauce: p.133 | The milt inside: p.133 | Fugu-chiri, the fugu hot pot | Fugu milt | Cut fugu, sudachi and condiments | Ponzu squeezed to order | Thick slices passed through the broth | Thinly sliced fugu | Fugu to grill under chilli radish | On the grill, one side only | The grilled bones
+legendes: Fried fugu pieces: p.157 | Split fugu head: p.158 | What is left: the bones: p.159 | Stuffed cabbage on its sauce: p.133 | The milt inside: p.133 | Fugu-chiri, the fugu hot pot | Fugu milt | Cut fugu, sudachi and condiments | Ponzu squeezed to order | Thick slices passed through the broth | Thinly sliced fugu | Fugu to grill under chilli radish | On the grill, one side only | The grilled bones | The copper shabu-shabu pot: p.31 | The trimmed fugu fillet: p.41 | Fugu slices and the pot: p.42 | A quick swish in the broth: p.44
 ## The essentials
 Very firm, delicate flesh, in translucent slices, in hot pot or fried.
 ## Good to know
@@ -17,3 +17,6 @@ Fugu-chiri is the fugu hot pot: pieces poached in spring water without stock, se
 
 ## Grilled fugu (volume 37)
 **Restaurant dish only**: thick slices covered in chilli grated radish and spring onion are grilled on one side only, without turning, then dipped in ponzu. The bones, grilled on both sides without radish, are gnawed like a harmonica. The other use shown: slices left a few minutes on kombu (see [[sashimi-sur-kombu]]).
+
+## In the manga (volume 48)
+**The “ultimate” fugu shabu-shabu.** Trimmed fillets are sliced very thin and arranged in a rosette. In a copper chimney pot each slice is barely passed through the broth: the surface turns white, the centre stays raw, which is the point, since overcooking spoils it. It is eaten with ponzu, spring onion and chilli radish. Cutting and selling fugu is reserved for licensed people: never try at home with a whole fish.

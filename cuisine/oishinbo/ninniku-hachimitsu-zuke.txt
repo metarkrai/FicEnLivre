@@ -1,0 +1,44 @@
+nom: Ail au miel
+japonais: ニンニクの蜂蜜づけ
+litteral: 
+romaji: 
+anglais: Garlic preserved in honey
+francais: 
+en_clair: des gousses d’ail confites dans le miel, servies en dessert
+autres_noms: 
+theme: 
+liens: ail, ninniku-shoyu-zuke
+pays: Japon
+saveur: sucré
+familles: dessert
+type: fabrication
+etiquettes: ail, miel, dessert
+tome: 48
+chapitre: 440
+pages: 
+episode: 
+image: t48-ail-miel.jpg
+planches: t48-ail-miel.jpg | L’ail au miel : p.132
+statut: à vérifier
+resume: Le dessert du menu à l’ail.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: https://www.pref.hiroshima.lg.jp/soshiki/248/nyuujiboturinusu.html
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Pour finir son repas provocateur, Yamaoka sert des gousses d’ail au miel.
+
+## À savoir
+Pas de miel avant 1 an (risque de botulisme). L’ail cru ou insuffisamment acide dans un liquide peut aussi porter la bactérie du botulisme : blanchissez les gousses, gardez au réfrigérateur et consommez en quelques semaines.
+
+## Recette simple
+### Ingrédients
+- 1 tête d’ail
+- Environ 150 g de miel
+- 1 bocal ébouillanté
+
+### Étapes
+1. Pelez les gousses.
+2. Faites-les bouillir 5 minutes, égouttez et séchez-les bien.
+3. Couvrez de miel dans le bocal.
+4. Gardez au réfrigérateur 2 semaines avant de goûter.

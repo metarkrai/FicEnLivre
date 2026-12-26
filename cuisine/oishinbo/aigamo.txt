@@ -7,18 +7,18 @@ francais: aigamo
 en_clair: un croisement de canard sauvage et de canard domestique, élevé pour sa chair
 autres_noms: kamo
 theme: 
-liens: pattes-canard
+liens: pattes-canard, aigamo-rosu-ni, aigamo-kunsei, aigamo-orange
 pays: Japon
 saveur: salé
 familles: volaille
 type: ingrédient
 etiquettes: 
-tome: 25
-chapitre: 230
+tome: 25, 48
+chapitre: 230, 444
 pages: p.69-90
 episode: 
 image: t25-aigamo-rosace.jpg
-planches: t25-canard-vol.jpg | Canards sauvages en vol : p.71; t25-aigamo-oiseau.jpg | L'aigamo, croisé de canard sauvage et de canard domestique : p.83; t25-aigamo-rosace.jpg | La viande tranchée dressée en rosace : p.80; t25-aigamo-grill.jpg | Les tranches saisies sur la plaque : p.82; t25-canard-pendu.jpg | Canards suspendus après la chasse : p.83; t25-canard-leurres.jpg | Des leurres posés sur l'eau pour la chasse : p.70
+planches: t25-canard-vol.jpg | Canards sauvages en vol : p.71; t25-aigamo-oiseau.jpg | L'aigamo, croisé de canard sauvage et de canard domestique : p.83; t25-aigamo-rosace.jpg | La viande tranchée dressée en rosace : p.80; t25-aigamo-grill.jpg | Les tranches saisies sur la plaque : p.82; t25-canard-pendu.jpg | Canards suspendus après la chasse : p.83; t25-canard-leurres.jpg | Des leurres posés sur l'eau pour la chasse : p.70; t48-kamo-nabe.jpg | Le plat de canard pour la nabe : p.211; t48-kamo-grill.jpg | Les tranches sur la plaque de fer : p.212; t48-sauce-ume.jpg | Le saké à la prune salée et au soja : p.212
 statut: à vérifier
 resume: Croisé de sauvage et de domestique, l'aigamo remplace le canard chassé à la table.
 note_interne: 
@@ -45,6 +45,9 @@ La chasse au canard sauvage est encadrée et a sa saison (elle ouvre à la mi-no
 2. Saisissez côté peau à feu moyen jusqu'à ce que la graisse fonde, puis retournez.
 3. Laissez cuire 2 à 3 minutes côté chair pour garder le cœur rosé, puis reposer 5 minutes.
 4. Tranchez fin et servez avec le poireau grillé dans la graisse et un peu de sauce soja.
+
+## Dans le manga (tome 48)
+L’aigamo, croisé de canard domestique et de colvert, réunit leurs qualités : moins lourd qu’un canard de ferme, moins puissant qu’un colvert sauvage, et d’élevage régulier. La grande marmite au canard sauvage est jugée supérieure, mais l’aigamo offre un goût plus léger. On frotte la plaque de fer avec du gras, on grille la viande avec du poireau, et l’on trempe dans un saké dont l’alcool a été évaporé avec une prune salée, allongé de soja.
 
 ## Lexique
 - 鴨 (かも) canard

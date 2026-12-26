@@ -1,0 +1,48 @@
+nom: Yuba, pétasite et taro mijotés
+japonais: ゆばとフキとサトイモの煮つけ
+litteral: 
+romaji: 
+anglais: Simmered yuba, butterbur and taro
+francais: 
+en_clair: peau de lait de soja, tiges de pétasite et taro cuits doucement ensemble
+autres_noms: 
+theme: 
+liens: yuba, shojin
+pays: Japon
+saveur: salé
+familles: legume
+type: plat
+etiquettes: yuba, taro, fuki, shojin, temple
+tome: 48
+chapitre: 440
+pages: 
+episode: 
+image: t48-yuba-satoimo.jpg
+planches: t48-yuba-satoimo.jpg | Yuba, fuki et taro mijotés : p.128
+statut: à vérifier
+resume: Le mijoté admiré au repas du temple.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/198044984757191078
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au temple, le yuba (peau du lait de soja), les tiges de fuki (pétasite) et le taro sont mijotés dans un bouillon léger. Voir [[yuba]] et [[shojin|la cuisine des temples]].
+
+## À savoir
+Le fuki doit être blanchi avant cuisson (il est amer et naturellement toxique cru). Le taro cru irrite la peau et la bouche.
+
+## Recette simple
+### Ingrédients
+- 8 petits taros
+- 100 g de fuki
+- 60 g de yuba
+- 300 ml de dashi de kombu
+- 1 cuillère à soupe de sauce de soja claire, 2 de mirin
+- Sel
+
+### Étapes
+1. Pelez les taros, frottez-les de sel, rincez, puis blanchissez 3 minutes.
+2. Frottez le fuki de sel, blanchissez-le 3 minutes, pelez les fils et coupez en tronçons.
+3. Mijotez les taros dans le dashi assaisonné 15 minutes à couvert.
+4. Ajoutez fuki et yuba et cuisez encore 3 minutes.
+5. Laissez tiédir dans le jus.

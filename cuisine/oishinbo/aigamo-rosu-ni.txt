@@ -1,0 +1,48 @@
+nom: Magret d’aigamo grillé puis cuit à la vapeur dans un bouillon
+japonais: 合鴨の胸肉のロースト
+litteral: 
+romaji: 
+anglais: Duck breast seared, then steamed in seasoned broth
+francais: 
+en_clair: un magret saisi côté peau puis cuit doucement à la vapeur dans une sauce japonaise
+autres_noms: 
+theme: 
+liens: aigamo, aigamo-orange
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: canard, aigamo, vapeur, soja
+tome: 48
+chapitre: 444
+pages: 
+episode: 
+image: t48-rosu.jpg
+planches: t48-rosu.jpg | Le magret en tranches : p.208
+statut: à vérifier
+resume: Rosé, juteux, et débarrassé d’une partie du gras.
+note_interne: Recette reconstituée d’après le manga seul, non testée. Quantités et durées reconstituées.
+sources: https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000087849.pdf
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Okaboshi saisit la peau à la poêle jusqu’à coloration, place le magret dans un récipient avec soja, saké, mirin et dashi, le passe légèrement à la vapeur (le gras fond et la viande s’assaisonne), le laisse refroidir et le tranche fin. On le mange tel quel ou avec une sauce soja au dashi, avec moutarde japonaise ou wasabi. Voir [[aigamo]].
+
+## À savoir
+La chair reste rosée dans le manga. La cuisson douce ne détruit les bactéries que si le cœur atteint 63 °C pendant au moins 30 minutes, ou 75 °C pendant 1 minute : vérifiez avec un thermomètre, surtout pour les personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 1 magret (300 à 400 g)
+- 100 ml de dashi
+- 3 cuillères à soupe de sauce de soja
+- 3 de saké
+- 2 de mirin
+- Moutarde japonaise ou wasabi
+
+### Étapes
+1. Quadrillez la peau et saisissez-la à la poêle 6 minutes, puis dorez brièvement les autres faces.
+2. Faites bouillir saké, mirin, soja et dashi.
+3. Placez le magret dans un plat creux avec la sauce et cuisez à la vapeur douce environ 15 minutes, jusqu’à la température voulue au cœur.
+4. Refroidissez vite dans le jus, au réfrigérateur.
+5. Tranchez fin.

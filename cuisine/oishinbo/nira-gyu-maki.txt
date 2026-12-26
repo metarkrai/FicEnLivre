@@ -1,0 +1,47 @@
+nom: Ciboule de Chine roulée dans le bœuf
+japonais: ニラの牛肉巻き
+litteral: 
+romaji: 
+anglais: Garlic chives rolled in beef
+francais: 
+en_clair: des bouquets de ciboule de Chine enroulés de bœuf fin et grillés
+autres_noms: 
+theme: 
+liens: shojin, ninniku-hatsu-kushiyaki, reba-ninniku-itame
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: nira, bœuf, ail, temple
+tome: 48
+chapitre: 440
+pages: 
+episode: 
+image: t48-nira-boeuf.jpg
+planches: t48-nira-boeuf.jpg | La ciboule de Chine roulée dans le bœuf : p.131
+statut: à vérifier
+resume: Le premier plat de la « cuisine pour l’éveil » de Yamaoka.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source utilise du porc.
+sources: https://delishkitchen.tv/recipes/293686085035229594
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Pour défier le moine, Yamaoka sert exprès les aliments que la cuisine des temples proscrit : la viande et les herbes à odeur forte. Ici, la ciboule de Chine est roulée dans de fines tranches de bœuf puis grillée. Voir [[shojin|la cuisine des temples]].
+
+## À savoir
+Cuisez la viande roulée jusqu’au cœur du rouleau, car la surface intérieure a été manipulée.
+
+## Recette simple
+### Ingrédients
+- 8 fines tranches de bœuf (160 g)
+- 1 botte de ciboule de Chine (100 g)
+- Sel, poivre, un peu de farine
+- 1/2 cuillère à soupe d’huile
+- 1 cuillère à soupe de saké, 1 de mirin, 1 de sauce de soja, 1/2 cuillère à café de sucre
+
+### Étapes
+1. Coupez la ciboule en tronçons de 6 cm.
+2. Salez, poivrez et farinez les tranches, puis enroulez-les autour de petits bouquets.
+3. Posez la soudure en bas dans l’huile chaude et dorez de tous côtés.
+4. Couvrez 3 minutes à feu doux.
+5. Ajoutez la sauce et nappez.

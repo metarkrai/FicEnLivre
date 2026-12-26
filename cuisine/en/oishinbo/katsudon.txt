@@ -3,7 +3,7 @@ en_clair: rice bowl topped with breaded pork and egg
 resume: Tonkatsu simmered in a sweet-salty broth, bound with egg and laid on rice.
 litteral: cutlet bowl
 autres_noms: かつ丼
-legendes: Sliding it all onto the rice | A bowl of katsudon beside a curry nanban | The breaded pork set in egg and dashi
+legendes: Sliding it all onto the rice | A bowl of katsudon beside a curry nanban | The breaded pork set in egg and dashi | Long-handled donburi pans: p.31
 ## The essentials
 Katsudon lays a sliced [[tonkatsu|tonkatsu]] on rice, after simmering it with onions in a sweet-salty broth and binding it with half-set egg. The coating soaks up the juice, the meat stays tender and the rice absorbs it all. The manga presents it as a comfort dish, made with care from simple produce.
 ## Technique
@@ -26,6 +26,9 @@ The dish is served in a wide bowl (donburi) with a few leaves of mitsuba, a herb
 5. Slide it all onto the hot rice, add the mitsuba and serve at once.
 ## A daring invention (volume 34)
 For the hero, katsudon is a stroke of genius: the cutlet, borrowed from Western cooking and fried the tempura way, is simmered in soy broth, set with egg and laid on rice. See also [[curry-nanban]].
+
+## In the manga (volume 48)
+The manga shows the handled pans used for katsudon and oyakodon: a straight handle or an upright one. The upright handle lets you slide the contents onto the bowl in one move.
 
 ## Glossary
 - 丼 (どん) topped rice bowl

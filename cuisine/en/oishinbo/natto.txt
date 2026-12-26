@@ -2,7 +2,7 @@ nom: Natto
 en_clair: stringy fermented soybeans
 resume: Stringy fermented soybeans.
 litteral: beans put by (etymology debated)
-legendes:  | Mixing the natto | Mixing the natto again | Pouring the tea | The threads of chopped natto | Well-mixed natto threads | Soy sauce comes only afterwards
+legendes: | Mixing the natto | Mixing the natto again | Pouring the tea | The threads of chopped natto | Well-mixed natto threads | Soy sauce comes only afterwards | Stirring the natto: p.12
 ## The essentials
 Cooked beans fermented by Bacillus subtilis var. natto. Strong smell, sticky texture.
 ## Technique
@@ -27,3 +27,6 @@ The game beats the natto without shoyu until it forms strings, then adds a littl
 - Japanese mustard paste: to taste
 - powdered tea: 1 tablespoon
 - cooked rice: 100 g
+
+## In the manga (volume 48)
+The morning natto is stirred with chopsticks until stringy. During the quarrel Yamaoka argues that there is no need to add egg yolk or spring onion.

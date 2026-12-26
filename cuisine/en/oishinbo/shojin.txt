@@ -2,7 +2,7 @@ nom: Shojin ryori
 en_clair: temple cuisine, without animal flesh
 resume: Temple cuisine, without animal flesh.
 litteral: cuisine of diligent practice
-legendes: Small vegetable dishes
+legendes: Small vegetable dishes | The temple meal tray: p.127
 ## The essentials
 Vegetables, [[tofu|tofu]], seaweed, seeds. Kombu and shiitake dashi.
 ## Technique
@@ -12,3 +12,6 @@ Principle: waste nothing, respect the season.
 The manga draws on a book by the novelist Mizukami Tsutomu, who lived in a Zen temple as a child: 「土を喰ふ日々」 (days of eating the soil), a year of his plant-based cooking. You "consult the vegetable garden" before choosing the menu, you despise neither roots nor peelings, and you do not change your attitude according to the price of an ingredient. The effort (shojin) lies in getting the best out of each ingredient, not only in leaving out meat.
 
 Examples from the meal: [[ohitashi-horenso|spinach with its roots]], [[koimo-amiyaki|grilled baby taro]], [[daikon-fumiyaki|glazed radish]].
+
+## In the manga (volume 48)
+The temple serves a shojin meal: rice, miso soup with tofu, sesame tofu, hijiki with fried tofu, simmered yuba, butterbur and taro, pickled radish, with miso and takuan made on site. The monk calls it nourishing and calming. Yamaoka replies that, to reach enlightenment, it is better to master one’s desires while eating everything than to flee meat and strong herbs.

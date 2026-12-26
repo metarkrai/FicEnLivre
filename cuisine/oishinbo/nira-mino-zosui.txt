@@ -1,0 +1,48 @@
+nom: Zōsui à la ciboule de Chine et à la panse
+japonais: ニラ雑炊
+litteral: 
+romaji: 
+anglais: Rice soup with garlic chives and tripe
+francais: 
+en_clair: une soupe de riz avec ciboule de Chine et panse de bœuf hachée
+autres_noms: 
+theme: 
+liens: nira-gyu-maki
+pays: Japon
+saveur: salé
+familles: riz-nouille
+type: plat
+etiquettes: zosui, nira, panse, abats
+tome: 48
+chapitre: 440
+pages: 
+episode: 
+image: t48-zosui.jpg
+planches: t48-zosui.jpg | Le zosui à la ciboule et à la panse : p.132
+statut: à vérifier
+resume: Le plat de riz du menu « pour l’éveil ».
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/383018481647354895 ; https://delishkitchen.tv/articles/1002
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La ciboule de Chine hachée et de la panse de bœuf (mino) bouillie puis assaisonnée de soja et coupée très fin sont mêlées à une soupe de riz.
+
+## À savoir
+La panse crue se nettoie et se cuit longuement : achetez-la de préférence déjà précuite.
+
+## Recette simple
+### Ingrédients
+- 200 g de riz cuit
+- 100 g de panse précuite
+- 1/2 botte de ciboule de Chine
+- 500 ml de dashi
+- 1 cuillère à soupe de sauce de soja
+- 1 cuillère à soupe de saké
+
+### Étapes
+1. Si la panse n’est pas cuite, faites-la bouillir, rincez, puis mijotez avec gingembre et poireau jusqu’à tendreté.
+2. Hachez-la et assaisonnez de soja et de saké.
+3. Rincez le riz cuit.
+4. Portez le dashi à ébullition avec le riz 2 minutes.
+5. Ajoutez panse et ciboule hachée, une minute, et servez.

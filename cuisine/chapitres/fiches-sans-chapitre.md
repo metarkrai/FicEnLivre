@@ -2,17 +2,13 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 63
+- Fiches à compléter pour au moins un tome : 62
 - Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 181
 
 ## Tome 47 (2)
 
 - Konpeitō (`konpeito`)
 - Tōfuyō (`tofuyo`)
-
-## Tome 48 (1)
-
-- Nattō (`natto`)
 
 ## Tome 49 (1)
 

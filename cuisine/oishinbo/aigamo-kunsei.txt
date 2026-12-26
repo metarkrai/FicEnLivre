@@ -1,0 +1,47 @@
+nom: Canard aigamo fumé au cerisier, avec hanamaki
+japonais: 合鴨の燻製
+litteral: 
+romaji: 
+anglais: Cherry-smoked aigamo duck with hanamaki buns
+francais: 
+en_clair: un canard mariné, séché, fumé puis passé au four, servi avec des petits pains vapeur
+autres_noms: 
+theme: 
+liens: aigamo, aigamo-rosu-ni
+pays: Chine
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: canard, fumé, hanamaki, chinois
+tome: 48
+chapitre: 444
+pages: 
+episode: 
+image: t48-fume.jpg
+planches: t48-fume.jpg | Le canard fumé : p.209; t48-hanamaki.jpg | Les petits pains hanamaki : p.210
+statut: à vérifier
+resume: Peau parfumée, chair moelleuse : une recette d’origine chinoise.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source fume le canard sans marinade, environ 30 à 40 minutes.
+sources: https://www.bepal.net/archives/20441 ; https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000087849.pdf
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le canard macère une journée entière au réfrigérateur dans saké, soja, mirin, gingembre, poireau et fenouil ; il est séché au vent, fumé aux copeaux de cerisier, puis passé au four juste avant de servir. Il se mange seul ou avec des hanamaki, petits pains vapeur sans farce d’origine chinoise, qui font ressortir le goût de la viande. Le manga note que les canards domestiques employés en Chine sont souvent très gras, tandis que l’aigamo est plus net.
+
+## À savoir
+Le fumage ne cuit pas forcément à cœur : le four doit amener la viande à 75 °C pendant 1 minute. Ne séchez pas la volaille crue à l’air ambiant chez vous : faites-le au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 1 cuisse ou 1 magret de canard par personne
+- 100 ml de sauce de soja, 100 de saké, 50 de mirin
+- Gingembre, poireau, 1 étoile de badiane ou graines de fenouil
+- Copeaux de cerisier
+- Hanamaki du commerce
+
+### Étapes
+1. Portez la marinade à ébullition, refroidissez-la, plongez-y le canard 24 heures au réfrigérateur.
+2. Égouttez et laissez sécher à découvert au réfrigérateur une nuit.
+3. Fumez environ 30 minutes dans un fumoir ou un wok fermé, dehors ou sous une hotte puissante.
+4. Terminez au four à 180 °C (tournante 160 °C) environ 25 minutes, jusqu’à 75 °C à cœur.
+5. Servez avec les hanamaki réchauffés à la vapeur.

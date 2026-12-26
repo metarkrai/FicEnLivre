@@ -2,7 +2,7 @@ nom: Miso soup
 en_clair: broth with fermented soybean paste
 resume: Dashi broth bound with miso.
 autres_noms: お味噌汁
-legendes: The bowl of tofu soup
+legendes: The bowl of tofu soup | Miso soup with tofu and wakame: p.11
 ## The essentials
 The stock is a [[dashi|dashi]]; the commonest garnish is [[tofu|tofu]].
 
@@ -19,5 +19,9 @@ Reference version: Japanese soybean miso and natural salt, dashi from the heart 
 3. Add the spring onion and serve at once in bowls, without letting the soup boil again.
 ## Detailed recipe
 Never boil after adding the miso, which loses its fragrance. Mixing two misos gives more depth.
+
+## In the manga (volume 48)
+At Yûko’s the morning soup has several ingredients, here tofu and wakame. Yamaoka prefers a single one: with several, the taste gets muddy. She answers that several give more variety.
+
 ## Glossary
 - 味噌汁 (みそしる) miso soup

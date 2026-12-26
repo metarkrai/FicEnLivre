@@ -12,11 +12,11 @@ saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 12, 21, 31, 63, 65
-chapitre: 102, 188, 286
+tome: 12, 21, 31, 48, 63, 65
+chapitre: 102, 188, 286, 435
 episode: 39
 image: t12-okayu-g1.jpg
-planches: t12-okayu-g1.jpg | Okayu en marmite de terre ; t12-okayu-g2.jpg | Moulin à eau pour polir le riz ; t12-okayu-g3.jpg | Riz stocké en chambre froide; t21-nanakusa.jpg | Bouillie aux sept herbes : p.16; t21-kayu-garnitures.jpg | Bouillie blanche et ses petits accompagnements : p.17; t21-soboro.jpg | Bœuf émietté au gingembre : p.18; t21-hamanatto.jpg | Hama-nattō : p.18; t21-kyarabuki.jpg | Kyarabuki et palourdes mijotés : p.19; t21-kombu-aiguilles.jpg | Kombu mijoté coupé en aiguilles : p.19; t31-okayu-riz.jpg | Le riz versé dans la bouilloire en fonte : p.125; t31-okayu-sel.jpg | Le bol d'okayu, avec seulement du sel : p.125
+planches: t12-okayu-g1.jpg | Okayu en marmite de terre ; t12-okayu-g2.jpg | Moulin à eau pour polir le riz ; t12-okayu-g3.jpg | Riz stocké en chambre froide; t21-nanakusa.jpg | Bouillie aux sept herbes : p.16; t21-kayu-garnitures.jpg | Bouillie blanche et ses petits accompagnements : p.17; t21-soboro.jpg | Bœuf émietté au gingembre : p.18; t21-hamanatto.jpg | Hama-nattō : p.18; t21-kyarabuki.jpg | Kyarabuki et palourdes mijotés : p.19; t21-kombu-aiguilles.jpg | Kombu mijoté coupé en aiguilles : p.19; t31-okayu-riz.jpg | Le riz versé dans la bouilloire en fonte : p.125; t31-okayu-sel.jpg | Le bol d'okayu, avec seulement du sel : p.125; t48-imo-gayu.jpg | Le gruau à la patate douce : p.21
 statut: à vérifier
 sources: 
 resume: Riz cuit dans beaucoup d’eau.
@@ -51,6 +51,9 @@ Le chapitre commence par la fatigue de l'été et par un riz de Miyagi, polissag
 
 ## Le gruau de Hechikan (tome 31)
 Un vieux maître de thé cuit le riz avec beaucoup d'eau dans sa bouilloire en fonte ([[tedorigama]]) et le sert avec seulement du sel. La simplicité laisse voir le soin mis au riz, au rinçage, à l'eau et au feu.
+
+## Dans le manga (tome 48)
+Au petit-déjeuner chez Haru, on sert un imo-gayu : un gruau de riz avec des cubes de patate douce (satsuma-imo), doux et réconfortant.
 
 ## Lexique
 - 粥 (かゆ) bouillie de riz

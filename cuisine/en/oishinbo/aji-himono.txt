@@ -3,7 +3,7 @@ en_clair: horse mackerel split, brined and dried
 resume: Horse mackerel split open, soaked in salt water, dried, then grilled.
 litteral: dried fish of horse mackerel
 autres_noms: aji hiraki
-legendes: Dried horse mackerel on the grill | Very fresh horse mackerel in the bucket | Scrubbing the black membrane under water | Soaking in salt water | Drying on a rack, flesh side up | Frozen horse mackerel for industry | Dried horse mackerel for breakfast: p.112 | Dried butterfish: p.113 | Dried barracuda: p.113 | Whole dried sardine: p.113
+legendes: Dried horse mackerel on the grill | Very fresh horse mackerel in the bucket | Scrubbing the black membrane under water | Soaking in salt water | Drying on a rack, flesh side up | Frozen horse mackerel for industry | Dried horse mackerel for breakfast: p.112 | Dried butterfish: p.113 | Dried barracuda: p.113 | Whole dried sardine: p.113 | Yûko’s Japanese breakfast: p.10 | Dried saury with the head on: p.13 | Dried horse mackerel without the head: p.14
 
 ## The essentials
 Himono is fish split open, salted and dried, then grilled. The manga sets home drying in sun and wind against the factory product, made from frozen fish with a hot-air dryer.
@@ -31,6 +31,9 @@ Brine strength depends on how fatty the fish is and on taste: the manga uses wat
 
 ## The tray of dried fish (volume 42)
 Next to the horse mackerel, Okaboshi lines up a barracuda, a butterfish, a whole sardine and a [[kusaya|kusaya]]. The butterfish has a pleasant edge. Yuzan serves only wild horse mackerel sun-dried: most dried fish today, he says, are machine-dried.
+
+## In the manga (volume 48)
+Yûko’s Japanese breakfast includes dried saury (sanma) and horse mackerel. She removes the mackerel’s head because she finds it unpleasant, which starts a quarrel: Yamaoka holds that head and belly bones are part of the pleasure, and a headless mackerel is not the same.
 
 ## Glossary
 - 干物 (ひもの) dried fish

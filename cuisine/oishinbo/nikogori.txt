@@ -13,12 +13,12 @@ saveur: salé
 familles: poisson
 type: plat
 etiquettes: restes, gelée
-tome: 15, 17
-chapitre: 140, 153, 154, 155
+tome: 15, 17, 48
+chapitre: 140, 153, 154, 155, 435
 pages: 
 episode: 
 image: t15-nikogori.jpg
-planches: t15-nikogori.jpg | Le jus de poisson pris en gelée : p.188
+planches: t15-nikogori.jpg | Le jus de poisson pris en gelée : p.188; t48-nikogori.jpg | La gelée de cardeau sur le riz chaud : p.22
 statut: à vérifier
 resume: Le jus restant d’un poisson mijoté prend tout seul en gelée au réfrigérateur.
 note_interne: 
@@ -46,6 +46,9 @@ Seuls les jus riches en gélatine prennent ; sinon, un peu de gélatine aide.
 
 ## Nikogori de requin (tome 17)
 La peau du requin est très riche en gélatine : chair et peau mijotées à la sauce soja prennent toutes seules au froid. C’était une gelée vendue dans les quartiers populaires de Tōkyō.
+
+## Dans le manga (tome 48)
+Haru sert la gelée d’un cardeau (hirame) mijoté, en cubes, à poser sur le riz chaud. Elle vaut aussi bien comme accompagnement que comme en-cas avec le saké.
 
 ## Lexique
 - 煮こごり (にこごり) jus figé

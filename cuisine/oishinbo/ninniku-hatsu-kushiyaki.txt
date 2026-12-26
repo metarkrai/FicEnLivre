@@ -1,0 +1,47 @@
+nom: Brochettes d’ail et de cœurs de poulet
+japonais: ニンニクと鶏のハツの串焼き
+litteral: 
+romaji: 
+anglais: Garlic and chicken heart skewers
+francais: 
+en_clair: gousses d’ail et cœurs de poulet grillés sur la même pique
+autres_noms: 
+theme: 
+liens: yakitori, ail, nira-gyu-maki
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: ail, cœur, brochette, abats
+tome: 48
+chapitre: 440
+pages: 
+episode: 
+image: t48-hatsu-ail.jpg
+planches: t48-hatsu-ail.jpg | Brochettes d’ail et de cœur : p.131
+statut: à vérifier
+resume: Ail et abats grillés, à l’opposé de la cuisine des temples.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/236764012740608479 ; https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000087849.pdf
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des gousses d’ail alternent avec des cœurs de poulet sur des brochettes grillées. Voir [[yakitori]].
+
+## À savoir
+Cuisez les cœurs à cœur (75 °C pendant 1 minute) : Campylobacter est fréquent sur la volaille.
+
+## Recette simple
+### Ingrédients
+- 150 g de cœurs de poulet
+- 8 gousses d’ail
+- 1 cuillère à soupe d’huile
+- Sel
+- Piment en poudre (shichimi)
+
+### Étapes
+1. Ôtez le gras et les gros vaisseaux des cœurs, fendez-les, rincez les caillots et épongez.
+2. Blanchissez l’ail 2 minutes.
+3. Alternez sur des piques.
+4. Cuisez 3 minutes par face à feu moyen, couvrez 2 minutes.
+5. Salez et pimentez.

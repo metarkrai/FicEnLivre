@@ -7,18 +7,18 @@ francais:
 en_clair: brochettes de poulet grillées, au sel ou à la sauce
 autres_noms: 
 theme: 
-liens: bonbochi-yakitori, volaille-morceaux, jidori
+liens: bonbochi-yakitori, volaille-morceaux, jidori, tsukune-oyakodon
 pays: Japon
 saveur: salé
 familles: volaille
 type: plat
 etiquettes: brochette, gril, charbon, abats
-tome: 39, 43
-chapitre: 353, 394
+tome: 39, 43, 48
+chapitre: 353, 394, 437
 pages: 
 episode: 
 image: t39-brochettes-gril.jpg
-planches: t39-brochettes-gril.jpg | Des brochettes variées sur le charbon : p.7; t39-gesiers.jpg | Brochettes de gésiers : p.8; t39-foie-tare.jpg | Le foie nappé de sauce : p.10; t43-shamo-broches.jpg | Cuisse, gésier et foie de coq shamo : p.131
+planches: t39-brochettes-gril.jpg | Des brochettes variées sur le charbon : p.7; t39-gesiers.jpg | Brochettes de gésiers : p.8; t39-foie-tare.jpg | Le foie nappé de sauce : p.10; t43-shamo-broches.jpg | Cuisse, gésier et foie de coq shamo : p.131; t48-gril.jpg | Les brochettes sur la braise : p.49; t48-tsukune.jpg | Les tsukune, au tare et au sel : p.55; t48-poulet-tendre.jpg | Les brochettes tendres au poulet étuvé : p.66; t48-foie.jpg | Foie au sel et boulettes : p.67
 statut: à vérifier
 resume: Brochettes de poulet élevé en liberté, grillées à feu direct.
 note_interne: Sauce et gestes reconstitués d’après deux recettes à la poêle ; le manga ne donne pas de quantités.
@@ -49,6 +49,9 @@ La volaille et ses abats se mangent cuits à cœur (75 °C pendant 1 minute) : l
 
 ## Les brochettes de shamo (tome 43)
 Cuisse, gésier et foie d’un coq shamo élevé au grand air, grillés : le convive parle de « yakitori de platine ».
+
+## Dans le manga (tome 48)
+Le maître des brochettes, en échoppe puis comparé aux grandes maisons, grille sur une longue braise. Les tsukune (boulettes de poulet) sont servies l’une au tare et l’autre au sel. Les brochettes de poulet tendre sont d’abord passées à la vapeur, puis grillées vivement, ce qui les garde moelleuses.
 
 ## Lexique
 - 砂肝 (すなぎも) gésier

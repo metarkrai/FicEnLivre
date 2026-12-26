@@ -7,20 +7,20 @@ francais: cuisine bouddhique végétale
 en_clair: cuisine des temples, sans chair animale
 autres_noms: 
 theme: 
-liens: kombu, goma-dofu, ohitashi-horenso, koimo-amiyaki, daikon-fumiyaki
+liens: kombu, goma-dofu, ohitashi-horenso, koimo-amiyaki, daikon-fumiyaki, hijiki-aburaage-ni, yuba-fuki-satoimo
 pays: Japon
 saveur: salé
 familles: légume
 type: thème
 etiquettes: 
-tome: 33, 55, 106
-chapitre: 307
+tome: 33, 48, 55, 106
+chapitre: 307, 440
 episode: 
 image: t33-shojin-plats.jpg
 statut: à vérifier
 sources: 
 resume: Cuisine des temples, sans chair animale.
-planches: t33-shojin-plats.jpg | Des petits plats de légumes : p.196
+planches: t33-shojin-plats.jpg | Des petits plats de légumes : p.196; t48-plateau-temple.jpg | Le plateau de cuisine du temple : p.127
 
 ## L'essentiel
 Légumes, [[tofu]], algues, graines. Dashi de kombu et shiitake.
@@ -32,3 +32,6 @@ Principe : ne rien gaspiller, respecter la saison.
 Le manga s'appuie sur un livre du romancier Mizukami Tsutomu, qui a vécu enfant dans un temple zen : « 土を喰ふ日々 » (les jours où l'on mange la terre), une année de sa cuisine végétale. On y « consulte le potager » avant de choisir le menu, on ne méprise ni les racines ni les épluchures, et l'on ne change pas d'attitude selon le prix du produit. L'effort (shōjin) consiste à tirer le meilleur de chaque ingrédient, pas seulement à écarter la viande.
 
 Exemples du repas : [[ohitashi-horenso|épinards avec leurs racines]], [[koimo-amiyaki|petits taros grillés]], [[daikon-fumiyaki|radis laqué]].
+
+## Dans le manga (tome 48)
+Le temple sert un repas shojin : riz, soupe miso au tofu, tofu de sésame, hijiki au tofu frit, yuba, fuki et taro mijotés, radis mariné, miso et takuan faits sur place. Le moine le dit nourrissant et propre à apaiser l’esprit. Yamaoka réplique que, pour atteindre l’éveil, mieux vaut maîtriser ses désirs en mangeant de tout que de fuir viandes et herbes fortes.

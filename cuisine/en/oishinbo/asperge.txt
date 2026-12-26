@@ -1,7 +1,7 @@
 nom: Green asparagus, Japanese style
 en_clair: asparagus briefly blanched or grilled, with gentle Japanese sauces
 resume: Walnut and white miso, white sesame, wasabi leaves or glazed grilling: four ways to serve green asparagus.
-legendes: Green asparagus stir-fried with crab: p.8 | Two green asparagus spears: p.10 | Asparagus the French way, with sauce: p.10 | Dressed with walnut sauce: p.17 | Glazed and grilled on skewers: p.17 | With white sesame, dipped by hand: p.21 | Pickled wasabi leaves under grilled asparagus: p.22
+legendes: Green asparagus stir-fried with crab: p.8 | Two green asparagus spears: p.10 | Asparagus the French way, with sauce: p.10 | Dressed with walnut sauce: p.17 | Glazed and grilled on skewers: p.17 | With white sesame, dipped by hand: p.21 | Pickled wasabi leaves under grilled asparagus: p.22 | Home-grown asparagus: p.170
 ## The essentials
 The manga looks for sauces for Japanese green asparagus, milder than the French kind: too strong a seasoning crushes it. As the French do, you can eat only the tender tips, holding the stalk with your fingers.
 ## Technique
@@ -22,6 +22,10 @@ The manga looks for sauces for Japanese green asparagus, milder than the French 
 2. Plunge them into salted boiling water for 1 to 1.5 minutes, then cool them quickly.
 3. Grind the walnuts finely, work in the miso, then add dashi until you have a thick sauce.
 4. Dry the asparagus, coat the stalks and serve without waiting.
+
+## In the manga (volume 48)
+At the restaurant the asparagus comes from the house garden: deep bright green, and so tasty that a guest says nothing need be added.
+
 ## Glossary
 - 胡桃和え (くるみあえ) walnut dressing
 - 蒲焼 (かばやき) glazed and grilled

@@ -1,0 +1,48 @@
+nom: Foie de bœuf sauté à l’ail et au piment
+japonais: 牛レバーとニンニクのいためもの
+litteral: 
+romaji: 
+anglais: Beef liver stir-fried with garlic and chilli
+francais: 
+en_clair: du foie et de fines lames d’ail sautés avec du piment
+autres_noms: 
+theme: 
+liens: foie-de-boeuf-cru, ail
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: foie, abats, ail, piment
+tome: 48
+chapitre: 440
+pages: 
+episode: 
+image: t48-reba-ail.jpg
+planches: t48-reba-ail.jpg | Foie de bœuf sauté à l’ail : p.132
+statut: à vérifier
+resume: Foie, ail et piment : un sauté vif.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source utilise du foie de poulet.
+sources: https://delishkitchen.tv/recipes/153711269508022675
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le foie de bœuf est sauté avec de l’ail en lamelles et relevé de piment.
+
+## À savoir
+Cuisez le foie jusqu’au cœur, sans partie rose : le foie de bœuf cru est interdit à la vente comme tel au Japon depuis 2012 à cause de bactéries (voir [[foie-de-boeuf-cru]]).
+
+## Recette simple
+### Ingrédients
+- 200 g de foie de bœuf
+- 3 gousses d’ail
+- 1 piment sec
+- Fécule, 2 cuillères à soupe d’huile
+- 1 cuillère à soupe de saké, 1 1/2 de sauce de soja, 1 cuillère à café de sucre
+- Gingembre râpé
+
+### Étapes
+1. Faites tremper le foie 10 minutes, épongez et tranchez.
+2. Marinez 10 minutes avec gingembre, saké et un trait de soja, puis enrobez de fécule.
+3. Faites dorer l’ail à feu doux et réservez-le.
+4. Saisissez le foie, couvrez 4 minutes jusqu’à cuisson à cœur.
+5. Ajoutez sauce, piment et ail.

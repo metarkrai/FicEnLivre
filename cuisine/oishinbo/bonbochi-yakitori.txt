@@ -13,12 +13,12 @@ saveur: salé
 familles: volaille
 type: plat
 etiquettes: 
-tome: 29
-chapitre: 271
+tome: 29, 48
+chapitre: 271, 437
 pages: 182-188
 episode: 
 image: t29-bonbochi-brasero.jpg
-planches: t29-bonbochi-brasero.jpg | Les brochettes sur un petit brasero : p.182; t29-bonbochi-poulet.jpg | La pointe du croupion du poulet : p.184; t29-bonbochi-cloche.jpg | Le couvercle garde les brochettes chaudes : p.184; t29-bonbochi-gril.jpg | Sel et poivre seulement : p.187; t29-poules.jpg | Des poules élevées avec soin : p.188
+planches: t29-bonbochi-brasero.jpg | Les brochettes sur un petit brasero : p.182; t29-bonbochi-poulet.jpg | La pointe du croupion du poulet : p.184; t29-bonbochi-cloche.jpg | Le couvercle garde les brochettes chaudes : p.184; t29-bonbochi-gril.jpg | Sel et poivre seulement : p.187; t29-poules.jpg | Des poules élevées avec soin : p.188; t48-bonbochi.jpg | Le bonbochi au sel : p.55
 statut: à vérifier
 resume: Croupion de poulet en brochette, avec sel et poivre pour tout assaisonnement.
 note_interne: 
@@ -45,6 +45,9 @@ La qualité du poulet compte beaucoup : le manga dit que le croupion d'un poulet
 2. Enfiler les morceaux sur les brochettes sans trop les serrer.
 3. Saler et poivrer juste avant la cuisson.
 4. Griller à feu moyen-doux en retournant souvent, jusqu'à ce que la peau soit dorée et l'intérieur cuit.
+
+## Dans le manga (tome 48)
+Le bonbochi (croupion) est servi salé, grillé jusqu’à ce que sa graisse croustille.
 
 ## Lexique
 - ぼんじり (bonjiri) croupion de volaille

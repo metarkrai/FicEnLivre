@@ -13,15 +13,15 @@ saveur: salé
 familles: sésame
 type: plat
 etiquettes: 
-tome: 26, 39, 50
-chapitre: 238, 355
+tome: 26, 39, 48, 50
+chapitre: 238, 355, 440
 episode: 
 image: t26-griller.jpg
 statut: à vérifier
 sources: 
 resume: Flan de sésame, sans soja.
 
-planches: t26-griller.jpg | Griller le sésame blanc sans le brûler : p.63; t26-piler.jpg | Piler au mortier jusqu'à ce que l'huile perle : p.63; t26-presser.jpg | Malaxer dans l'eau, le sésame enveloppé d'un linge : p.63; t26-remuer.jpg | Cuire avec le kuzu en remuant sans arrêt : p.63; t26-mouler.jpg | Verser dans le moule et refroidir : p.63; t26-servir.jpg | Arroser d'un bouillon de kombu : p.64; t39-gomadofu-miso.jpg | Goma-dōfu nappé de miso blanc : p.60
+planches: t26-griller.jpg | Griller le sésame blanc sans le brûler : p.63; t26-piler.jpg | Piler au mortier jusqu'à ce que l'huile perle : p.63; t26-presser.jpg | Malaxer dans l'eau, le sésame enveloppé d'un linge : p.63; t26-remuer.jpg | Cuire avec le kuzu en remuant sans arrêt : p.63; t26-mouler.jpg | Verser dans le moule et refroidir : p.63; t26-servir.jpg | Arroser d'un bouillon de kombu : p.64; t39-gomadofu-miso.jpg | Goma-dōfu nappé de miso blanc : p.60; t48-goma-dofu.jpg | Le tofu de sésame du temple : p.128
 
 ## L'essentiel
 Malgré son nom, pas de lait de soja : pâte de sésame et fécule de kuzu.
@@ -50,6 +50,9 @@ Au petit déjeuner d'un temple, servi avec une bouillie de riz et des légumes s
 
 ## Au menu tout sésame (tome 39)
 Il ouvre le repas avec les [[goma-yogoshi|épinards au sésame]], nappé de miso blanc.
+
+## Dans le manga (tome 48)
+Le tofu de sésame est servi au repas du temple, entier dans un bol.
 
 ## Lexique
 - 胡麻豆腐 (ごまどうふ) tofu de sésame

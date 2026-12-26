@@ -1,0 +1,44 @@
+nom: Ail au soja
+japonais: ニンニクの醤油漬け
+litteral: 
+romaji: 
+anglais: Garlic pickled in soy sauce
+francais: 
+en_clair: des gousses d’ail conservées dans la sauce soja
+autres_noms: 
+theme: 
+liens: ail, ninniku-hachimitsu-zuke
+pays: Japon
+saveur: salé
+familles: assaisonnement
+type: fabrication
+etiquettes: ail, soja, saumure
+tome: 48
+chapitre: 440
+pages: 
+episode: 
+image: t48-boeuf-laitue.jpg
+planches: t48-boeuf-laitue.jpg | Bœuf et ail au soja en feuille de laitue : p.132
+statut: à vérifier
+resume: Dans le manga, mangé avec du bœuf roulé dans la laitue.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/357542872527930502
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des gousses macèrent dans la sauce soja ; elles prennent une couleur dorée et s’adoucissent. Yamaoka les sert avec du bœuf enveloppé dans des feuilles de laitue.
+
+## À savoir
+Le manga sert le bœuf cru : ne le faites pas avec de la viande de boucherie ordinaire, saisissez-la et cuisez-la à cœur ou prenez du rôti cuit. Gardez l’ail au soja au réfrigérateur ; il peut verdir sans danger.
+
+## Recette simple
+### Ingrédients
+- 1 tête d’ail
+- Environ 150 ml de sauce de soja
+- 1 bocal propre et ébouillanté
+
+### Étapes
+1. Pelez les gousses et coupez la base dure.
+2. Mettez-les en bocal et couvrez de soja.
+3. Gardez 1 semaine au frais, en secouant de temps en temps.
+4. Placez ensuite au réfrigérateur ; c’est prêt au bout d’1 mois.

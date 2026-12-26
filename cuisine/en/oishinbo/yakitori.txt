@@ -2,7 +2,7 @@ nom: Yakitori
 en_clair: grilled chicken skewers, salted or sauced
 resume: Free-range chicken skewers grilled over direct heat.
 litteral: grilled bird
-legendes: Assorted skewers over charcoal: p.7 | Gizzard skewers: p.8 | Liver glazed with sauce: p.10 | Shamo thigh, gizzard and liver: p.131
+legendes: Assorted skewers over charcoal: p.7 | Gizzard skewers: p.8 | Liver glazed with sauce: p.10 | Shamo thigh, gizzard and liver: p.131 | Skewers over charcoal: p.49 | Tsukune with tare and salt: p.55 | Tender skewers of steamed chicken: p.66 | Salted liver and meatballs: p.67
 ## The essentials
 The skewers owe their aroma to free-range chicken and to direct grilling over charcoal, the simplest method and the one that best brings out the taste of the meat.
 
@@ -27,6 +27,9 @@ Poultry and giblets must be cooked through (75 °C for 1 minute): Campylobacter 
 
 ## Shamo skewers (volume 43)
 Thigh, gizzard and liver of a free-range shamo cock, grilled: the guest calls them platinum yakitori.
+
+## In the manga (volume 48)
+The skewer master, first at a stall then compared with the great houses, grills over a long bed of embers. Tsukune (chicken meatballs) are served one with tare, one with salt. Tender chicken skewers are steamed first, then grilled briskly, which keeps them moist.
 
 ## Glossary
 - 砂肝 (すなぎも) gizzard

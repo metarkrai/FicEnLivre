@@ -13,11 +13,11 @@ saveur: salé
 familles: viande
 type: plat
 etiquettes: donburi, œuf, porc
-tome: 4, 34
-chapitre: 31, 311
+tome: 4, 34, 48
+chapitre: 31, 311, 436
 episode: 20
 image: t04-katsudon-g2.jpg
-planches: t04-katsudon-g2.jpg | Glisser le tout sur le riz; t34-katsudon-nanban.jpg | Un bol de katsudon à côté d'un curry nanban : p.84; t34-katsudon-oeuf.jpg | Le porc pané pris dans l'œuf et le dashi : p.84
+planches: t04-katsudon-g2.jpg | Glisser le tout sur le riz; t34-katsudon-nanban.jpg | Un bol de katsudon à côté d'un curry nanban : p.84; t34-katsudon-oeuf.jpg | Le porc pané pris dans l'œuf et le dashi : p.84; t48-oyako-nabe.jpg | Les poêlons à manche pour les donburi : p.31
 statut: à vérifier
 resume: Tonkatsu mijoté dans un bouillon sucré-salé, lié à l'œuf et posé sur du riz.
 note_interne: 
@@ -50,6 +50,9 @@ Le plat est servi dans un bol large (donburi) avec quelques feuilles de mitsuba,
 
 ## Une invention osée (tome 34)
 Pour le héros, le katsudon est un coup de génie : la côtelette, venue de la cuisine occidentale et frite à la façon du tempura, est mijotée dans un bouillon au soja, prise dans l'œuf et posée sur du riz. Voir aussi le [[curry-nanban]].
+
+## Dans le manga (tome 48)
+Le manga montre les poêlons à manche utilisés pour le katsudon et l’oyakodon : manche droit dans le prolongement ou manche dressé à la verticale. Le manche vertical permet de faire glisser le contenu sur le bol d’un seul geste.
 
 ## Lexique
 - 丼 (どん) bol de riz garni

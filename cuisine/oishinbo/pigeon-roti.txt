@@ -13,12 +13,12 @@ saveur: salé
 familles: viande
 type: plat
 etiquettes: gibier
-tome: 35
-chapitre: 318
+tome: 35, 48
+chapitre: 318, 442
 pages: 25-46
 episode: 
 image: t35-pigeon-plat.jpg
-planches: t35-pigeon-plat.jpg | Le pigeon rôti rosé et ses raisins : p.38
+planches: t35-pigeon-plat.jpg | Le pigeon rôti rosé et ses raisins : p.38; t48-pigeon-salade.jpg | La salade de poitrine de pigeon : p.170
 statut: à vérifier
 resume: Le pigeon servi rosé, avec des raisins et des haricots verts.
 note_interne: Quantités reconstituées, recette non testée.
@@ -47,6 +47,9 @@ Rosé comme dans le manga : une volaille pas cuite à cœur peut porter des bact
 2. Enfourner à 210 °C en chaleur statique (190 °C en chaleur tournante) pendant 12 minutes pour une chair rosée.
 3. Couvrir et laisser reposer 10 minutes, puis lever les suprêmes avec un couteau fin.
 4. Déglacer la cocotte au vin, ajouter le fond et les raisins, réduire de moitié et napper.
+
+## Dans le manga (tome 48)
+La maison sert la poitrine d’un pigeon de son élevage en salade, sur des feuilles. La viande a un goût sauvage que le poulet n’a pas ; les légumes ordinaires ne tiendraient pas face à lui.
 
 ## Lexique
 - 鳩 (はと) pigeon

@@ -1,7 +1,7 @@
 nom: Nikogori (fish jelly)
 en_clair: simmered fish liquid set to jelly in the cold
 resume: The liquid left from simmered fish sets by itself into jelly in the fridge.
-legendes: Fish liquid set to jelly: p.188
+legendes: Fish liquid set to jelly: p.188 | Flounder jelly with hot rice: p.22
 ## The essentials
 The gelatine of skin and bones sets the cooled liquid. It is put on hot rice, where it melts.
 ## Technique
@@ -20,6 +20,10 @@ Only liquids rich in gelatine set; otherwise a little gelatine helps.
 5. Cut into cubes and serve cold, to be eaten soon.
 ## Shark nikogori (volume 17)
 Shark skin is very rich in gelatine: flesh and skin simmered in soy sauce set by themselves in the cold. It was a jelly sold in the working-class districts of Tokyo.
+
+## In the manga (volume 48)
+Haru serves the jelly of a simmered flounder in cubes to set on hot rice. It works as a side and as a snack with sake.
+
 ## Glossary
 - 煮こごり (にこごり) set liquid
 - 煮汁 (にじる) cooking liquid

@@ -13,12 +13,12 @@ saveur: salé
 familles: poisson
 type: plat
 etiquettes: séchage, conservation
-tome: 29, 42
-chapitre: 264, 384, 387
+tome: 29, 42, 48
+chapitre: 264, 384, 387, 435
 pages: 29-44
 episode: 
 image: t29-aji-grille.jpg
-planches: t29-aji-grille.jpg | Le chinchard séché sur le gril : p.29; t29-aji-frais.jpg | Des chinchards très frais dans le seau : p.34; t29-aji-nettoyage.jpg | Gratter la membrane noire sous l’eau : p.34; t29-aji-saumure.jpg | Tremper dans l’eau salée : p.34; t29-aji-sechage.jpg | Sécher sur une grille, chair vers le haut : p.35; t29-aji-usine.jpg | Des chinchards congelés pour l’industrie : p.37; t42-aji-himono.jpg | Le chinchard séché du matin : p.112; t42-himono-ibodai.jpg | L’ibodai séché : p.113; t42-himono-kamasu.jpg | Le kamasu séché : p.113; t42-himono-iwashi.jpg | La sardine entière séchée : p.113
+planches: t29-aji-grille.jpg | Le chinchard séché sur le gril : p.29; t29-aji-frais.jpg | Des chinchards très frais dans le seau : p.34; t29-aji-nettoyage.jpg | Gratter la membrane noire sous l’eau : p.34; t29-aji-saumure.jpg | Tremper dans l’eau salée : p.34; t29-aji-sechage.jpg | Sécher sur une grille, chair vers le haut : p.35; t29-aji-usine.jpg | Des chinchards congelés pour l’industrie : p.37; t42-aji-himono.jpg | Le chinchard séché du matin : p.112; t42-himono-ibodai.jpg | L’ibodai séché : p.113; t42-himono-kamasu.jpg | Le kamasu séché : p.113; t42-himono-iwashi.jpg | La sardine entière séchée : p.113; t48-petit-dejeuner.jpg | Le petit-déjeuner japonais de Yûko : p.10; t48-sanma-himono.jpg | Sanma séché, tête comprise : p.13; t48-aji-sans-tete.jpg | Chinchard séché sans la tête : p.14
 statut: à vérifier
 resume: Chinchard ouvert, trempé dans l'eau salée puis séché avant d'être grillé.
 note_interne: Le manga sèche au soleil ; la fiche recommande le réfrigérateur.
@@ -51,6 +51,9 @@ La force de la saumure dépend du gras du poisson et du goût : le manga utilise
 
 ## Le plateau des poissons séchés (tome 42)
 À côté du chinchard, Okaboshi aligne un kamasu (barracuda), un ibodai, une sardine entière (maruboshi) et une [[kusaya|kusaya]]. L’ibodai a une pointe d’âpreté appréciée. Yūzan, lui, ne sert que du chinchard de pêche sauvage séché au soleil : la plupart des poissons séchés sont aujourd’hui passés à la machine, dit-il.
+
+## Dans le manga (tome 48)
+Au petit-déjeuner japonais de Yûko figurent du sanma (balaou) et du chinchard séchés. Elle retire la tête du chinchard parce qu’elle la trouve désagréable, ce qui provoque une dispute : Yamaoka tient que tête et arêtes du ventre font partie du plaisir, et qu’un chinchard sans tête n’en est plus un.
 
 ## Lexique
 - 干物 (ひもの) poisson séché

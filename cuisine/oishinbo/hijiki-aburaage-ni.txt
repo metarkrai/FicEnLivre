@@ -1,0 +1,48 @@
+nom: Hijiki et tofu frit mijotés
+japonais: ヒジキと油揚げの煮物
+litteral: 
+romaji: 
+anglais: Simmered hijiki and fried tofu
+francais: 
+en_clair: une algue noire mijotée avec des lanières de tofu frit
+autres_noms: 
+theme: 
+liens: shojin, goma-dofu
+pays: Japon
+saveur: salé
+familles: legume
+type: plat
+etiquettes: hijiki, shojin, algue, temple
+tome: 48
+chapitre: 440
+pages: 
+episode: 
+image: t48-hijiki.jpg
+planches: t48-hijiki.jpg | Hijiki et tofu frit mijotés : p.128
+statut: à vérifier
+resume: L’un des plats du repas végétarien du temple.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/328368260875551022
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au repas servi par le temple, le mijoté d’algue hijiki et de tofu frit (abura-age) accompagne le tofu de sésame, la soupe miso, le riz et le radis mariné. C’est de la cuisine shojin, sans viande ni poisson. Voir [[shojin|la cuisine des temples]].
+
+## À savoir
+Faites tremper puis rincez bien la hijiki sèche et jetez l’eau : cela réduit l’arsenic qu’elle contient. N’en mangez pas de grandes quantités chaque jour. Pour un plat strictement végétarien, remplacez le dashi de poisson par un dashi de kombu.
+
+## Recette simple
+### Ingrédients
+- 15 g de hijiki sèche
+- 1 feuille de tofu frit (abura-age)
+- 30 g de carotte
+- 1 cuillère à café d’huile
+- 100 ml de dashi de kombu
+- 1 cuillère à soupe de saké, 1 de mirin, 1 de sauce de soja
+- 1 cuillère à café de sucre
+
+### Étapes
+1. Trempez la hijiki 30 minutes, rincez et égouttez.
+2. Ébouillantez le tofu frit et coupez-le en lanières, ainsi que la carotte.
+3. Faites revenir hijiki et carotte dans l’huile.
+4. Ajoutez le tofu et les liquides, couvrez 3 minutes à feu doux, puis réduisez à découvert.

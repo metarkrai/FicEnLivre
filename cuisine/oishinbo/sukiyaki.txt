@@ -1,0 +1,51 @@
+nom: Sukiyaki, façons du Kansai et du Kantō
+japonais: すき焼き
+litteral: 
+romaji: 
+anglais: Sukiyaki, Kansai and Kanto styles
+francais: 
+en_clair: du bœuf fin cuit dans une marmite en fer avec sucre et soja, puis des légumes
+autres_noms: 
+theme: 
+liens: tetsunabe, shabusuki
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: sukiyaki, bœuf, nabe, sauce
+tome: 48
+chapitre: 441
+pages: 
+episode: 
+image: t48-sukiyaki-titre.jpg
+planches: t48-sukiyaki-titre.jpg | Le sukiyaki dans sa marmite de fonte : p.137; t48-warishita.jpg | La sauce warishita du Kantô : p.151; t48-sucre.jpg | Le sucre directement sur la viande : p.156; t48-soja.jpg | Un filet de sauce soja : p.156; t48-legumes.jpg | Les légumes après la viande : p.157
+statut: à vérifier
+resume: Au Kantō on verse une sauce ; au Kansai on grille la viande avec sucre et soja.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/184115574924641407
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au Kantō, on emploie le warishita (soja allongé de dashi) : il est versé dans la marmite avant la viande, qui mijote plus qu’elle ne grille. Au Kansai, pas de warishita : on fait fondre le gras de bœuf, on étale la viande, on la saupoudre d’un peu de sucre, puis, quand elle grésille, on ajoute un filet de soja. Le chef du manga insiste : peu de sucre, sinon tout est gâché. Les légumes, le tofu grillé et les shirataki viennent après la viande, en prenant garde de ne pas les faire bouillir comme un ragoût. Celui qui mène la marmite tient à ce que tout le monde soit là.
+
+## À savoir
+Si vous trempez dans de l’œuf cru, prenez des œufs extra frais ; évitez-le pour les enfants, personnes âgées et femmes enceintes.
+
+## Recette simple
+### Ingrédients
+- 200 g de bœuf en tranches très fines
+- Un morceau de gras de bœuf
+- 2 cuillères à soupe de sucre
+- 3 de sauce de soja
+- 3 de saké
+- 150 g de tofu grillé
+- 100 g de shirataki
+- Poireau, chou chinois, shiitake, feuilles de chrysanthème
+- 2 œufs (facultatif)
+
+### Étapes
+1. Coupez les légumes et le tofu ; blanchissez les shirataki 1 minute.
+2. Faites fondre le gras dans la marmite bien chaude.
+3. Étalez la viande, saupoudrez d’un peu de sucre, retournez, ajoutez un filet de soja et mangez la première tournée.
+4. Ajoutez légumes, tofu et shirataki, puis saké, sucre et soja en plusieurs fois.
+5. Trempez dans l’œuf si vous le souhaitez.

@@ -1,0 +1,48 @@
+nom: Canard aigamo rôti à l’orange
+japonais: 合鴨のロースト・オレンジソース
+litteral: 
+romaji: 
+anglais: Roast aigamo duck with orange sauce
+francais: 
+en_clair: un canard rôti servi avec une sauce sucrée à l’orange
+autres_noms: 
+theme: 
+liens: aigamo, aigamo-rosu-ni, aigamo-kunsei
+pays: France
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: canard, aigamo, orange, rôti
+tome: 48
+chapitre: 443
+pages: 
+episode: 
+image: t48-canard-orange.jpg
+planches: t48-canard-orange.jpg | Le canard rôti à l’orange : p.182
+statut: à vérifier
+resume: La viande au goût soutenu et l’orange parfumée.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. Le manga rôtit l’oiseau entier sans donner de recette.
+sources: https://www.zwilling.com/fr/magazine/recettes/fresh-and-save-recipes/duck-breast-a-l-orange-sous-vide.html
+verification: tome 48 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le canard entier rôti, bien doré, est découpé et nappé d’une sauce à l’orange. Le manga souligne que ce mélange de viande et de fruit sucré surprend des palais japonais et qu’on s’y attache ensuite. Voir [[aigamo]].
+
+## À savoir
+La version ci-dessous utilise des magrets, rosés (à cœur vers 58 à 60 °C) ; pour les personnes fragiles, cuisez à 75 °C à cœur pendant 1 minute.
+
+## Recette simple
+### Ingrédients
+- 2 magrets
+- 2 échalotes
+- 20 g de beurre
+- 500 ml de jus d’orange
+- 2 cuillères à soupe de liqueur d’orange
+- Sel, poivre
+- 1 orange en tranches
+
+### Étapes
+1. Quadrillez la peau, salez, poivrez.
+2. Cuisez côté peau à feu moyen 10 minutes en ôtant la graisse, puis 3 minutes côté chair ; laissez reposer 10 minutes.
+3. Faites suer l’échalote au beurre, ajoutez liqueur et jus, réduisez de deux tiers.
+4. Tranchez et nappez, garnissez d’orange.

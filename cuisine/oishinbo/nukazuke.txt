@@ -13,11 +13,11 @@ saveur: salé
 familles: légume
 type: fabrication
 etiquettes: 
-tome: 8, 21, 41, 42, 69
-chapitre: 71, 195, 375, 384, 387
+tome: 8, 21, 41, 42, 48, 69
+chapitre: 71, 195, 375, 384, 387, 435
 episode: 105
 image: t08-nuka-tonneau.jpg
-planches: ds-088-large.jpg |; ds-etape-0225.jpg | Mettre le radis dans le lit de son; ds-etape-0226.jpg | Râper le radis à l'oni-oroshi; ds-etape-0227.jpg | Préparer la sauce de dashi et de sauce soja; ds-etape-0224.jpg | Dresser; t21-nuka-concombre.jpg | Concombre sorti du son : p.171; t41-tsukemono-pot.jpg | Hakusai, daikon et concombre au son : p.104; t41-nuka-sachet.jpg | Les légumes en sachet avec leur son : p.105; t42-nukazuke-matin.jpg | Daikon au son et chou chinois salé : p.112; t42-nuka-mains.jpg | Les mains dans le son : p.170
+planches: ds-088-large.jpg |; ds-etape-0225.jpg | Mettre le radis dans le lit de son; ds-etape-0226.jpg | Râper le radis à l'oni-oroshi; ds-etape-0227.jpg | Préparer la sauce de dashi et de sauce soja; ds-etape-0224.jpg | Dresser; t21-nuka-concombre.jpg | Concombre sorti du son : p.171; t41-tsukemono-pot.jpg | Hakusai, daikon et concombre au son : p.104; t41-nuka-sachet.jpg | Les légumes en sachet avec leur son : p.105; t42-nukazuke-matin.jpg | Daikon au son et chou chinois salé : p.112; t42-nuka-mains.jpg | Les mains dans le son : p.170; t48-concombre.jpg | Concombre pressé au son de riz : p.12; t48-navet.jpg | Le navet en saumure : p.15
 statut: à vérifier
 sources: 
 resume: Légumes fermentés dans le son de riz.
@@ -58,3 +58,6 @@ Chinatown offre du daikon et du hakusai, mais des concombres et aubergines diff�
 
 ## Daikon du matin et danger du son (tome 42)
 Au petit-déjeuner, daikon au son et chou chinois salé rafraîchissent la bouche. Yūzan garde les feuilles de daikon, riches et bonnes, mais seulement sans pesticides. Le son est la couche extérieure du grain : les résidus s’y concentrent, choisissez donc un son aussi propre que les légumes.
+
+## Dans le manga (tome 48)
+Au petit-déjeuner, le concombre et le navet du saumurage au son sont de qualité : le concombre se coupe en tronçons épais. Le même repas sert une saumure de navet.
