@@ -1,0 +1,45 @@
+nom: Consommé au pain et au jaune d’œuf
+japonais: パンのスープ
+litteral: 
+romaji: 
+anglais: bread soup with egg yolk
+francais: 
+en_clair: un consommé corsé où flottent des morceaux de pain et un jaune cru
+autres_noms: 
+theme: 
+liens: consomme
+pays: Japon
+saveur: salé
+familles: céréale, œuf
+type: plat
+etiquettes: soupe, pain, consommé, petit déjeuner
+tome: 41
+chapitre: 373
+pages: 
+episode: 
+image: t41-soupe-pain.jpg
+planches: t41-soupe-pain.jpg | Le consommé au pain et au jaune d’œuf : p.64; t41-soupe-pain-cuillere.jpg | Le pain gorgé de bouillon : p.65
+statut: à vérifier
+resume: La trouvaille du petit déjeuner de Yamaoka : simple d’aspect, riche à manger.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Un [[consomme|consommé]] bien relevé reçoit du pain déchiré et un jaune d’œuf cru au milieu, que le convive crève et mêle. Léger pour l’estomac, il donne pourtant des forces pour débattre.
+
+## À savoir
+Jaune cru : prenez un œuf très frais, et cuit pour enfants, femmes enceintes et personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 400 ml de consommé
+- 2 tranches de pain de mie ou de campagne
+- 2 jaunes d’œufs très frais
+- sel
+
+### Étapes
+1. Salez le consommé un peu plus que d’habitude et portez-le à frémissement.
+2. Déchirez le pain et mettez-le dans les bols chauds.
+3. Versez le bouillon.
+4. Posez un jaune au centre ; crevez et mélangez à table.

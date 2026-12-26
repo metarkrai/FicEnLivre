@@ -5,10 +5,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Fiches à compléter pour au moins un tome : 66
 - Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 192
 
-## Tome 41 (1)
-
-- Nukazuke (`nukazuke`)
-
 ## Tome 43 (1)
 
 - Soba (`soba`)

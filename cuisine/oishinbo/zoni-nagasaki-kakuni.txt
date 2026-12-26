@@ -1,0 +1,47 @@
+nom: Zōni au porc braisé de Nagasaki
+japonais: 長崎の豚の角煮雑煮
+litteral: 
+romaji: 
+anglais: nagasaki braised pork zoni
+francais: 
+en_clair: bouillon clair à la bonite, poitrine de porc braisée et mochi rond
+autres_noms: 
+theme: 
+liens: zoni, mochi, dashi
+pays: Japon
+saveur: salé
+familles: viande, céréale
+type: plat
+etiquettes: zōni, Nouvel An, mochi, Nagasaki
+tome: 41
+chapitre: 379
+pages: 
+episode: 
+image: t41-zoni-nagasaki.jpg
+planches: t41-zoni-nagasaki.jpg | Le zōni au porc braisé : p.197
+statut: à vérifier
+resume: Le porc braisé, héritage de la table shippoku.
+note_interne: Quantités reconstituées d’après la description du manga.
+sources: city.nagasaki.lg.jp/kosodate/530000/536000/p039661.html (zōni de Nagasaki, autre garniture)
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le [[dongpo-rou|porc braisé]] vient de la cuisine [[shippoku]] de Nagasaki ; sans le fenouil chinois, il s’accorde au dashi de bonite, avec des épinards et des mochi ronds. Le manga précise qu’une bonne partie de la graisse est partie, ce qui convient aux personnes âgées.
+
+## À savoir
+Le mochi est un risque d’étouffement : petits morceaux, lentement, surtout pour les enfants et les personnes âgées.
+
+## Recette simple
+### Ingrédients
+- 800 ml de dashi
+- 1 cuillère à soupe de soja clair, sel
+- 4 morceaux de porc braisé
+- 100 g d’épinards
+- 4 mochi ronds
+
+### Étapes
+1. Blanchissez les épinards.
+2. Bouillez les mochi 3 à 4 minutes jusqu’à ce qu’ils soient tendres.
+3. Réchauffez le porc.
+4. Assaisonnez le dashi.
+5. Dressez et versez.

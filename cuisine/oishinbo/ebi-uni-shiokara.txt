@@ -1,0 +1,44 @@
+nom: Crevettes à l’oursin salé
+japonais: 車海老のウニ塩辛和え
+litteral: 
+romaji: 
+anglais: prawns with salted sea urchin
+francais: 
+en_clair: de petites crevettes kuruma pochées et liées à l’oursin salé
+autres_noms: 
+theme: 
+liens: uni
+pays: Japon
+saveur: salé
+familles: crustacé
+type: plat
+etiquettes: osechi, oursin, crevette
+tome: 41
+chapitre: 376
+pages: 
+episode: 
+image: t41-ebi-uni.jpg
+planches: t41-ebi-uni.jpg | Les crevettes à l’oursin salé : p.123
+statut: à vérifier
+resume: Deux douceurs de la mer qui se renforcent, au frais pour trois jours.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les crevettes sont ébouillantées, étêtées, décortiquées puis mêlées à du shiokara d’oursin. Le manga précise qu’un oursin salé, et non frais, donne le bon goût.
+
+## À savoir
+Gardez au réfrigérateur et mangez dans les 3 jours, comme le dit le manga.
+
+## Recette simple
+### Ingrédients
+- 12 petites crevettes
+- sel
+- 2 cuillères à soupe d’oursin salé (uni shiokara)
+
+### Étapes
+1. Pochez les crevettes 2 minutes dans l’eau salée, refroidissez dans la glace.
+2. Étêtez et décortiquez en laissant la queue.
+3. Enrobez d’oursin salé.
+4. Réfrigérez.

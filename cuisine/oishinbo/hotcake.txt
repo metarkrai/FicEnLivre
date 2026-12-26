@@ -1,0 +1,46 @@
+nom: Hotcake japonais
+japonais: ホットケーキ
+litteral: 
+romaji: 
+anglais: japanese hotcake
+francais: 
+en_clair: une grosse crêpe levée et dorée, au beurre et au sirop
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: sucré
+familles: céréale
+type: plat
+etiquettes: pancake, petit déjeuner, sucré
+tome: 41
+chapitre: 373
+pages: 
+episode: 
+image: t41-hotcake.jpg
+planches: t41-hotcake.jpg | Le grand hotcake au beurre : p.58
+statut: à vérifier
+resume: Le « hotcake » japonais, que l’Europe appelle pancake.
+note_interne: Proportions courantes, non sourcées.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le manga précise que « hotcake » est un mot japonais : en Amérique et en Europe, on dit pancake. Yamaoka le propose pour le petit déjeuner et se fait encore gronder.
+
+## À savoir
+Feu doux pour cuire à cœur sans brûler.
+
+## Recette simple
+### Ingrédients
+- 150 g de farine, 2 cuillères à café de levure
+- 2 cuillères à soupe de sucre, 1 pincée de sel
+- 1 œuf, 130 ml de lait
+- beurre, sirop
+
+### Étapes
+1. Mélangez les secs, puis œuf et lait sans trop remuer.
+2. Chauffez une poêle antiadhésive à feu doux.
+3. Versez de haut et cuisez 3 minutes jusqu’aux bulles.
+4. Retournez, cuisez 2 à 3 minutes.
+5. Servez avec beurre et sirop.

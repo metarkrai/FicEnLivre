@@ -1,0 +1,47 @@
+nom: Soupe coréenne à la queue de bœuf
+japonais: 韓国風テールスープ
+litteral: 
+romaji: 
+anglais: korean oxtail soup
+francais: 
+en_clair: bouillon de queue de bœuf dégraissé à l’ail croustillant
+autres_noms: 
+theme: 
+liens: coree
+pays: Corée
+saveur: salé
+familles: viande
+type: plat
+etiquettes: soupe, bœuf, Corée
+tome: 41
+chapitre: 372
+pages: 
+episode: 
+image: t41-soupe-queue.jpg
+planches: t41-soupe-queue.jpg | La soupe coréenne à la queue de bœuf : p.40
+statut: à vérifier
+resume: Une des soupes essayées à l’hôpital.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+De l’ail est rissolé dans du gras de bœuf, puis ajouté à un long bouillon de queue dégraissé. On sale et poivre généreusement.
+
+## À savoir
+Dégraissez après une nuit au froid ; faites refroidir vite.
+
+## Recette simple
+### Ingrédients
+- 800 g de queue de bœuf
+- 2 l d’eau, ciboule, gingembre
+- 4 gousses d’ail
+- 1 cuillère à soupe de gras de bœuf
+- sel, poivre
+
+### Étapes
+1. Trempez la queue 30 minutes dans l’eau froide, blanchissez 5 minutes.
+2. Mijotez 3 à 4 heures en écumant.
+3. Refroidissez, retirez la graisse figée.
+4. Rissolez l’ail émincé dans le gras.
+5. Réchauffez le bouillon, ajoutez l’ail, sel et poivre.

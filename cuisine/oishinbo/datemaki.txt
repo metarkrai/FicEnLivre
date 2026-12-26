@@ -1,0 +1,47 @@
+nom: Datemaki (omelette roulée à la crevette)
+japonais: 伊達巻き
+litteral: 
+romaji: 
+anglais: datemaki
+francais: 
+en_clair: omelette sucrée à la chair de crevette, roulée dans une natte
+autres_noms: 
+theme: 
+liens: osechi
+pays: Japon
+saveur: salé
+familles: œuf, crustacé
+type: plat
+etiquettes: osechi, omelette, roulé
+tome: 41
+chapitre: 377
+pages: 
+episode: 
+image: t41-datemaki-crevettes.jpg
+planches: t41-datemaki-crevettes.jpg | Les crevettes de la pâte : p.138; t41-datemaki-mortier.jpg | La chair broyée au mortier : p.138; t41-datemaki-roule.jpg | Le datemaki roulé dans sa natte : p.139; t41-tamagoyaki-charbon.jpg | La poêle à omelette sur la braise : p.143
+statut: à vérifier
+resume: L’incontournable du Nouvel An, moelleux comme un gâteau.
+note_interne: Proportions à la crevette reconstituées.
+sources: https://delishkitchen.tv/recipes/175564158673093012 (datemaki au hanpen) ; meiji.co.jp/meiji-shokuiku/shokuikurecipe/recipe/0561.html
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La chair de crevette est broyée au mortier, mêlée aux œufs et au sucre, cuite dans une poêle carrée puis roulée chaude. Le manga décrit la version du Bishoku Club : crevettes très fraîches, en quantité, cuisson sur charbon de bois dont le rayonnement cuit l’œuf sans le brûler. Deux à trois jours au réfrigérateur arrondissent le goût.
+
+## À savoir
+Cuisez à cœur. Mangez dans les 3 jours.
+
+## Recette simple
+### Ingrédients
+- 150 g de crevettes décortiquées
+- 4 œufs
+- 40 g de sucre
+- 1 cuillère à soupe de mirin, 1 pincée de sel
+- un peu d’huile
+
+### Étapes
+1. Broyez les crevettes jusqu’à pâte lisse.
+2. Ajoutez sucre, mirin, sel, puis les œufs un à un.
+3. Huilez une poêle carrée, versez, couvrez d’aluminium.
+4. Cuisez à feu très doux 8 à 10 minutes, retournez 2 minutes.
+5. Roulez chaud dans une natte, maintenez avec des élastiques et laissez refroidir.

@@ -2,7 +2,7 @@ nom: Whole sweetfish sushi (sugata-zushi)
 en_clair: opened sweetfish laid whole on vinegared rice
 resume: An early summer dish that keeps the shape of the fish on its rice.
 litteral: sushi in the shape of the fish
-legendes: A whole young ayu on its rice: p.168
+legendes: A whole young ayu on its rice: p.168 | Sweetfish fermented in rice: p.166
 ## The essentials
 The fish, opened and boned, takes back its shape from head to tail on a roll of vinegared rice. The manga likes rice that is not packed too hard, unlike the tightly pressed box sushi of Kansai, and the balance between the sweetness of the flesh and the vinegar.
 ## Technique
@@ -22,5 +22,9 @@ The [[ayu]] is marinated in vinegar here, not cooked. It is a freshwater fish th
 3. Rinse, pat dry and marinate 30 minutes in the cold in the sweetened vinegar.
 4. Shape four rolls of rice the length of the fish.
 5. Place a fish on each roll, skin side up, press in a cloth and cut into bites.
+
+## Tottori’s New Year version (volume 41)
+Sweetfish caught in summer are salted; around 20 December they are desalted, stuffed with rice mixed with koji and layered with rice in a tub. About five days later they are ready: a strong-smelling narezushi. A risky fermentation: do not try it without know-how.
+
 ## Glossary
 - 姿寿司 (すがたずし) sushi with the whole fish

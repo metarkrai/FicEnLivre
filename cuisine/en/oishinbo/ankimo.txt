@@ -1,7 +1,7 @@
 nom: Ankimo
 en_clair: steamed monkfish liver
 resume: Monkfish liver rolled and steamed, often called the foie gras of the sea.
-legendes: Washing the liver in sake | The steamer pot | The served slice
+legendes: Washing the liver in sake | The steamer pot | The served slice | Sliced monkfish liver: p.165
 ## The essentials
 Compared with [[foie-gras|foie gras]]: rich but clean on the palate. Freshness removes the fishy smell.
 ## Technique
@@ -21,6 +21,10 @@ Shipboard version: liver washed in sake then simply steamed.
 6. Cool completely in the fridge, slice, and serve with ponzu, spring onion and daikon.
 ## Detailed recipe
 Drawing out with salt, then in milk or salted water, removes bitterness. After rolling, prick the film to let out the air. Cook through, then leave overnight in the cold: the slices hold together better.
+
+## Volume 41
+Ibaraki’s speciality: a fat monkfish liver, steamed while fresh, for a dense taste with no fishy smell.
+
 ## Glossary
 - 肝 (きも) liver
 - 酒 (さけ) sake

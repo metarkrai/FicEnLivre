@@ -6,17 +6,17 @@ francais:
 en_clair: l’eau change le goût des plats
 autres_noms: 
 theme: 
-liens: australie
+liens: australie, sel-naturel
 pays: Japon
 saveur: 
 familles: boisson
 type: thème
 etiquettes: 
-tome: 1, 40, 60
-chapitre: 1, 366
+tome: 1, 40, 41, 60
+chapitre: 1, 366, 378
 episode: 1
 image: t01-eau.jpg
-planches: t01-eau-g1.jpg | Trois eaux, trois tofu; t40-trois-eaux.jpg | Trois verres d’eau à comparer : p.94; t40-citerne.jpg | L’eau de pluie tirée de la citerne : p.96
+planches: t01-eau-g1.jpg | Trois eaux, trois tofu; t40-trois-eaux.jpg | Trois verres d’eau à comparer : p.94; t40-citerne.jpg | L’eau de pluie tirée de la citerne : p.96; t41-wakamizu.jpg | Les trois verres d’eau à goûter : p.158
 statut: à vérifier
 sources: 
 resume: L’eau change le goût des plats.
@@ -38,6 +38,9 @@ Trois eaux à reconnaître au goût : robinet (odeur de chlore), puits (une poin
 
 ## L’eau de pluie de Tasmanie (tome 40)
 À l’aveugle, des convives préfèrent une eau de pluie, douce, à deux eaux minérales. Dans les campagnes, elle est recueillie du toit par des gouttières vers une cuve dont le robinet est placé au-dessus du fond. Ne buvez pas d’eau de pluie sans traitement ni analyse : toit, gouttières et cuve peuvent la contaminer, même dans un air propre.
+
+## Wakamizu, la première eau de l’année (tome 41)
+Au Nouvel An, l’eau puisée au petit matin passait pour écarter les malheurs. Yūzan sert trois verres à l’aveugle : une eau de rivière du mont Rausu (Shiretoko), douce et sans rien qui gêne ; une eau de puits du flanc du mont Iwate, bonne mais plus dure en fin de bouche ; et l’eau du robinet de Tokyo, à l’odeur de chlore et de moisi. Ne buvez pas d’eau de source sans analyse.
 
 ## Lexique
 - 水 (みず) eau

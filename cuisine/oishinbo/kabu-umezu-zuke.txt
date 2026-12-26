@@ -1,0 +1,43 @@
+nom: Navet au vinaigre de prune
+japonais: カブの梅酢漬け
+litteral: 
+romaji: 
+anglais: turnip in plum vinegar
+francais: 
+en_clair: du navet mariné au vinaigre d’umeboshi, rouge au bord et blanc au cœur
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: pickles, umezu, osechi
+tome: 41
+chapitre: 376
+pages: 
+episode: 
+image: t41-kabu-umezu.jpg
+planches: t41-kabu-umezu.jpg | Le navet au vinaigre de prune : p.124
+statut: à vérifier
+resume: Un hors-d’œuvre frais qui repose l’estomac au Nouvel An.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le navet est trempé dans l’umezu puis tranché : la couleur part du bord et pâlit vers le centre.
+
+## À savoir
+L’umezu est salé : pas de sel en plus.
+
+## Recette simple
+### Ingrédients
+- 4 petits navets
+- 100 ml d’umezu rouge
+
+### Étapes
+1. Pelez les navets, piquez-les ou coupez-les en deux.
+2. Mettez avec l’umezu dans un sachet sans air.
+3. Réfrigérez une nuit.
+4. Tranchez fin et dressez.

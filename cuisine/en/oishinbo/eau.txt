@@ -1,7 +1,7 @@
 nom: Water
 en_clair: water changes the taste of dishes
 resume: Water changes the taste of dishes.
-legendes: Three waters, three tofus | Three glasses of water to compare: p.94 | Rainwater drawn from the tank: p.96
+legendes: Three waters, three tofus | Three glasses of water to compare: p.94 | Rainwater drawn from the tank: p.96 | Three glasses of water to taste: p.158
 ## The essentials
 The hardness and taste of water affect [[dashi|dashi]], [[riz|rice]], [[the|tea]] and [[tofu|tofu]].
 
@@ -18,6 +18,9 @@ Three waters to recognise by taste: tap (smell of chlorine), well (a salty hint 
 
 ## Tasmanian rainwater (volume 40)
 Blind, guests prefer soft rainwater to two mineral waters. In the countryside it is collected off the roof through gutters into a tank whose tap sits above the bottom. Do not drink rainwater untreated or untested: roof, gutters and tank can contaminate it, even in clean air.
+
+## Wakamizu, the first water of the year (volume 41)
+At New Year, water drawn at dawn was said to ward off misfortune. Yuzan serves three glasses blind: stream water from Mount Rausu (Shiretoko), soft and clean; well water from the slope of Mount Iwate, good but harder at the finish; and Tokyo tap water, smelling of chlorine and mould. Do not drink untested spring water.
 
 ## Glossary
 - 水 (みず) water

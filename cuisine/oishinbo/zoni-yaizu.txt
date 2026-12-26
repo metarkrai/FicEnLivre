@@ -1,0 +1,48 @@
+nom: Zōni des pêcheurs de Yaizu
+japonais: 焼津の漁師雑煮
+litteral: 
+romaji: 
+anglais: yaizu fishermen’s zoni
+francais: 
+en_clair: bouillon clair très chargé en bonite, avec hanpen noir
+autres_noms: 
+theme: 
+liens: zoni, mochi, dashi
+pays: Japon
+saveur: salé
+familles: poisson, céréale
+type: plat
+etiquettes: zōni, Nouvel An, mochi, Shizuoka
+tome: 41
+chapitre: 379
+pages: 
+episode: 
+image: t41-zoni-yaizu.jpg
+planches: t41-zoni-yaizu.jpg | Le zōni des pêcheurs de Yaizu : p.197
+statut: à vérifier
+resume: Présenté en premier au concours de zōni.
+note_interne: Quantités reconstituées d’après la description du manga.
+sources: kurohanpen de Shizuoka : pref.shizuoka.jp/_res/projects/default_project/_page_/001/050/902/0301.pdf
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Yaizu, port du [[katsuobushi]], donne un bouillon clair à la bonite, des kurohanpen (pâte de maquereau et de sardine non blanchie, moulée en ovale et pochée), du komatsuna, des mochi carrés grillés et une grosse pincée de copeaux de bonite au-dessus.
+
+## À savoir
+Le mochi est un risque d’étouffement : petits morceaux, lentement, surtout pour les enfants et les personnes âgées.
+
+## Recette simple
+### Ingrédients
+- 800 ml de dashi de bonite
+- 1 cuillère à soupe de sauce soja claire, sel
+- 4 kurohanpen
+- 100 g de komatsuna
+- 4 mochi carrés
+- copeaux de bonite
+
+### Étapes
+1. Blanchissez le komatsuna et pressez-le.
+2. Grillez les mochi.
+3. Réchauffez les hanpen dans le dashi assaisonné.
+4. Dressez mochi, hanpen et légume, versez le bouillon.
+5. Couvrez largement de bonite.

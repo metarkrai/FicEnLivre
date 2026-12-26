@@ -13,11 +13,11 @@ saveur: salé
 familles: poisson
 type: plat
 etiquettes: vapeur, poisson, nuoc-mam
-tome: 11
-chapitre: 95, 96, 97
+tome: 11, 41
+chapitre: 95, 96, 97, 371
 episode: 45, 46
 image: t11-poisson-vapeur-cantonais-g1.jpg
-planches: t11-poisson-vapeur-cantonais-g1.jpg | Poisson entier à la vapeur, gingembre en aiguilles ; t11-poisson-vapeur-cantonais-g2.jpg | Lèvres et joues, seuls morceaux servis ; t11-poisson-vapeur-cantonais-g3.jpg | La sauce de poisson, à part
+planches: t11-poisson-vapeur-cantonais-g1.jpg | Poisson entier à la vapeur, gingembre en aiguilles ; t11-poisson-vapeur-cantonais-g2.jpg | Lèvres et joues, seuls morceaux servis ; t11-poisson-vapeur-cantonais-g3.jpg | La sauce de poisson, à part; t41-miibai-cru.jpg | Le mérou rouge d’Okinawa : p.17; t41-miibai-vapeur.jpg | Le mérou à la vapeur et à la coriandre : p.22
 statut: à vérifier
 resume: Gros poisson cuit à la vapeur juste à point ; le manga sert aussi les seules lèvres et joues, à tremper dans un nuoc-mam.
 note_interne: Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026). Mérou cuit avec un reste de rose le long de l’arête. Deuxième plat : lèvres et joues, nuoc-mam. Aucun temps ni quantité dans le chapitre.
@@ -50,6 +50,9 @@ Un poisson entier cuit à la vapeur : l'art est de le cuire exactement à point,
 
 ## Repères
 Le poisson du chapitre est un mérou rare des mers du sud, devenu très cher à Hong Kong.
+
+## Le mérou rouge à la ciboule (tome 41)
+La femme d’un diplomate choisit au marché un mérou rouge d’Okinawa (aka-mībai) et le cuit à la vapeur avec beaucoup de ciboule, de gingembre et de coriandre. Un poisson entier aussi grand demande un brûleur et une marmite de restaurant : à la maison, prenez une pièce plus petite (environ 500 g, 12 à 15 minutes à la vapeur, jusqu’à ce que la chair se détache de l’arête).
 
 ## Lexique
 - 清蒸 (せいじょう) vapeur nature

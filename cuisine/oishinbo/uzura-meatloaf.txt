@@ -1,0 +1,47 @@
+nom: Pain de viande de caille à la japonaise
+japonais: ウズラのミートローフ
+litteral: 
+romaji: 
+anglais: japanese quail meatloaf
+francais: 
+en_clair: une boule de caille (uzura-gan) étirée en pain de viande, sans épices occidentales
+autres_noms: 
+theme: 
+liens: uzura-dango
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: caille, osechi, pain de viande
+tome: 41
+chapitre: 377
+pages: 
+episode: 
+image: t41-uzura-loaf.jpg
+planches: t41-uzura-loaf.jpg | Le pain de viande de caille : p.140; t41-uzura-loaf-tranche.jpg | Une tranche à la baguette : p.141
+statut: à vérifier
+resume: La technique japonaise de la boulette, en tranches.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La viande de caille hachée est pétrie avec du jus de gingembre, shiitake, carotte et blanc de poireau hachés, puis formée en pain, cuite et tranchée.
+
+## À savoir
+Volaille hachée : cuisez à cœur à 75 °C.
+
+## Recette simple
+### Ingrédients
+- 300 g de chair de caille hachée (ou poulet)
+- 2 shiitake, 1/4 de carotte, 1/2 poireau
+- 1 cuillère à soupe de jus de gingembre
+- 1 œuf, 1 cuillère à soupe de fécule
+- 1 cuillère à soupe de saké, 2 cuillères à café de soja, 1 cuillère à café de sucre
+
+### Étapes
+1. Hachez très fin les légumes.
+2. Pétrissez tout jusqu’à pâte collante.
+3. Façonnez un boudin sur du papier.
+4. Cuisez au four à 180 °C (160 °C tournant) environ 30 minutes, jusqu’à 75 °C à cœur.
+5. Refroidissez et tranchez.

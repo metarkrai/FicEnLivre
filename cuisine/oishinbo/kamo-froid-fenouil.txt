@@ -1,0 +1,46 @@
+nom: Canard froid au fenouil, façon chinoise
+japonais: 鴨の冷製
+litteral: 
+romaji: 
+anglais: cold duck with fennel
+francais: 
+en_clair: magret mariné au saké, soja et fenouil, cuit à la vapeur puis tranché froid
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: canard, osechi, vapeur
+tome: 41
+chapitre: 376
+pages: 
+episode: 
+image: t41-kamo-froid.jpg
+planches: t41-kamo-froid.jpg | Le canard froid au fenouil : p.122
+statut: à vérifier
+resume: Un mets froid qui tient bien dans la boîte du Nouvel An.
+note_interne: Quantités et temps reconstitués.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La poitrine de canard trempe dans un récipient avec saké, soja et fenouil (uikyō), cuit à la vapeur dans ce même récipient, refroidit puis se tranche fin.
+
+## À savoir
+Cuisez à cœur (70 °C) ou, si vous la voulez rosée, réservez-la à des adultes en bonne santé et mangez vite.
+
+## Recette simple
+### Ingrédients
+- 2 magrets
+- 100 ml de saké, 80 ml de sauce soja
+- 1 cuillère à café de graines de fenouil (ou anis étoilé)
+- gingembre
+
+### Étapes
+1. Piquez la peau, saisissez-la 3 minutes.
+2. Marinez 2 heures au réfrigérateur.
+3. Cuisez le plat à la vapeur 20 minutes jusqu’à 70 °C à cœur.
+4. Refroidissez dans le jus au réfrigérateur.
+5. Tranchez fin.

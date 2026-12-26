@@ -1,0 +1,46 @@
+nom: Zōni au fugu de la mer Intérieure
+japonais: 瀬戸内ふぐ雑煮
+litteral: 
+romaji: 
+anglais: pufferfish zoni
+francais: 
+en_clair: soupe au miso mêlé, morceaux de fugu, mochi grillé, shiitake et mizuna de Kyoto
+autres_noms: 
+theme: 
+liens: zoni, mochi, dashi
+pays: Japon
+saveur: salé
+familles: poisson, céréale
+type: plat
+etiquettes: zōni, Nouvel An, mochi
+tome: 41
+chapitre: 379
+pages: 
+episode: 
+image: t41-zoni-fugu.jpg
+planches: t41-zoni-fugu.jpg | Le zōni au poisson-globe : p.199
+statut: à vérifier
+resume: Un luxe au goût sans odeur.
+note_interne: Quantités reconstituées d’après la description du manga.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée d’après le manga seul, sans référence publiée ; non testée
+
+## L'essentiel
+Le bouillon vient du fugu lui-même, avec un mélange de miso blanc et rouge, des mochi ronds grillés, des shiitake et de la mizuna.
+
+## À savoir
+DANGER : le fugu est mortel s’il est mal préparé. Ne le préparez jamais vous-même ; n’utilisez que de la chair découpée par un professionnel agréé (la vente est interdite dans l’Union européenne). Un autre poisson blanc ferme le remplace.
+
+## Recette simple
+### Ingrédients
+- 400 g de fugu préparé par un professionnel, ou de lotte
+- 800 ml de dashi kombu et bonite
+- 40 g de miso blanc, 20 g de miso rouge
+- 4 mochi ronds
+- 4 shiitake, mizuna
+
+### Étapes
+1. Pochez le poisson et les shiitake dans le dashi, 8 minutes, en écumant.
+2. Grillez les mochi.
+3. Délayez les miso hors du feu.
+4. Dressez avec la mizuna.

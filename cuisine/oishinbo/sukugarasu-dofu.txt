@@ -1,0 +1,44 @@
+nom: Tofu au sukugarasu
+japonais: スクガラス豆腐
+litteral: 
+romaji: 
+anglais: salted rabbitfish fry on tofu
+francais: 
+en_clair: des alevins de poisson-lapin salés posés sur un tofu ferme d’Okinawa
+autres_noms: 
+theme: 
+liens: tofu, awamori, osechi
+pays: Japon
+saveur: salé
+familles: poisson, soja
+type: plat
+etiquettes: Okinawa, shiokara, tofu
+tome: 41
+chapitre: 378
+pages: 
+episode: 
+image: t41-sukugarasu.jpg
+planches: t41-sukugarasu.jpg | Les petits poissons salés sur le tofu : p.168
+statut: à vérifier
+resume: Le mets rare d’Okinawa.
+note_interne: 
+sources: delishkitchen.tv/articles/1687
+verification: tome 41 lu page par page ; recette non testée
+
+## L'essentiel
+Les petits poissons pêchés début juin sur les récifs sont salés. Posés sur un tofu dense et garnis d’un piment macéré à l’awamori, leur sel est porté par le tofu.
+
+## À savoir
+Très salé. Les nageoires épineuses : placez le poisson dans le sens de la tête pour manger.
+
+## Recette simple
+### Ingrédients
+- 1 bloc de tofu ferme (shima-dofu)
+- 8 sukugarasu en bocal
+- 1 piment macéré à l’awamori
+
+### Étapes
+1. Égouttez et pressez le tofu 20 minutes.
+2. Coupez-le en 8 cubes.
+3. Posez un poisson sur chacun.
+4. Ajoutez une rondelle de piment.

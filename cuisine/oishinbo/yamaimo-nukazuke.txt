@@ -1,0 +1,44 @@
+nom: Igname au son de riz
+japonais: 山芋の糠漬け
+litteral: 
+romaji: 
+anglais: yam pickled in rice bran
+francais: 
+en_clair: de l’igname marinée dans le lit de son, croquante et un peu collante
+autres_noms: 
+theme: 
+liens: nukazuke, nukadoko, jinenjo
+pays: Japon
+saveur: salé
+familles: légume, tubercule
+type: plat
+etiquettes: nukazuke, igname
+tome: 41
+chapitre: 375
+pages: 
+episode: 
+image: t41-yamaimo-nuka.jpg
+planches: t41-yamaimo-nuka.jpg | L’igname au son, tranchée : p.108; t41-yamaimo-cru.jpg | L’igname crue : p.109
+statut: à vérifier
+resume: Une surprise : le légume qu’on croit connaître change dans le son.
+note_interne: Durée reconstituée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+L’igname, qu’on mange d’ordinaire râpée ou en filaments au vinaigre, est mise telle quelle dans le [[nukadoko|lit de son]]. Elle prend une douceur, un parfum de terre et de son, et un croquant un peu visqueux. Le manga en attribue la recette au chef Nozaki, du restaurant Tokuyama à Nishi-Azabu.
+
+## À savoir
+L’igname crue irrite la peau : manipulez-la avec des gants. Lit de son à tenir propre et remué chaque jour.
+
+## Recette simple
+### Ingrédients
+- 1 tronçon de yamaimo de 15 cm
+- un lit de son (nukadoko) entretenu
+- sel
+
+### Étapes
+1. Pelez l’igname et frottez-la d’un peu de sel.
+2. Enfouissez-la dans le son.
+3. Laissez 6 à 12 heures au frais.
+4. Essuyez, tranchez et servez.

@@ -1,0 +1,47 @@
+nom: Homard sauté à la ciboule et au gingembre
+japonais: ロブスターの葱姜炒め
+litteral: 
+romaji: 
+anglais: lobster with spring onion and ginger
+francais: 
+en_clair: morceaux de homard sautés vivement avec beaucoup de ciboule et de gingembre
+autres_noms: 
+theme: 
+liens: homard
+pays: Chine
+saveur: salé
+familles: crustacé
+type: plat
+etiquettes: homard, wok, cantonais
+tome: 41
+chapitre: 371
+pages: 
+episode: 
+image: t41-homard-negi.jpg
+planches: t41-homard-negi.jpg | Le homard sauté à la ciboule et au gingembre : p.20
+statut: à vérifier
+resume: La cuisine maison d’une femme de diplomate.
+note_interne: 
+sources: thewoksoflife.com/?p=7609 (homard au gingembre et à la ciboule)
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le homard est tronçonné puis saisi à feu très vif avec la ciboule et le gingembre.
+
+## À savoir
+Tuez le homard rapidement (congélateur 30 minutes puis lame dans la tête) et cuisez-le à cœur, la chair bien blanche.
+
+## Recette simple
+### Ingrédients
+- 1 homard de 600 g
+- 2 cuillères à soupe de fécule
+- 6 lamelles de gingembre, 4 ciboules
+- 1 cuillère à soupe de saké de cuisine, 1 cuillère à café de sauce d’huître, 1 pincée de sucre
+- huile
+
+### Étapes
+1. Découpez le homard en tronçons et poudrez la chair de fécule.
+2. Saisissez les morceaux 2 minutes dans l’huile très chaude, réservez.
+3. Faites revenir gingembre et blanc de ciboule.
+4. Remettez le homard, saké et sauce d’huître, couvrez 2 minutes.
+5. Ajoutez le vert de ciboule.

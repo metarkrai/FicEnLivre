@@ -1,0 +1,45 @@
+nom: Porc noir mariné à la lie de saké
+japonais: 黒豚の粕漬け
+litteral: 
+romaji: 
+anglais: black pork in sake lees
+francais: 
+en_clair: du porc noir mariné à la lie de saké, grillé et coupé en lanières, bon même froid
+autres_noms: 
+theme: 
+liens: kurobuta, amazake-sake-kasu, osechi
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: porc, sakekasu, osechi
+tome: 41
+chapitre: 378
+pages: 
+episode: 
+image: t41-kurobuta-kasu.jpg
+planches: t41-kurobuta-kasu.jpg | Le porc noir à la lie de saké : p.167
+statut: à vérifier
+resume: La pièce de Nagasaki.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/384715397070324787
+verification: tome 41 lu page par page ; recette non testée
+
+## L'essentiel
+La longe de porc noir ([[kurobuta]]) est enduite de lie de saké, grillée puis détaillée. Refroidie, elle reste savoureuse : la graisse fond sur la langue.
+
+## À savoir
+Essuyez la lie avant cuisson (elle brûle) et cuisez le porc à cœur. La lie contient de l’alcool.
+
+## Recette simple
+### Ingrédients
+- 2 côtes de porc dans l’échine ou la longe
+- 50 g de lie de saké, 50 g de miso
+- 2 cuillères à soupe de mirin, 1 de saké
+
+### Étapes
+1. Mélangez la marinade, enduisez la viande en sachet.
+2. Réfrigérez au moins une demi-journée.
+3. Essuyez.
+4. Cuisez à feu moyen-doux 2 minutes par face, puis 2 minutes à couvert, jusqu’à cuisson à cœur.
+5. Tranchez.

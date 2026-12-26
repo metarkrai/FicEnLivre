@@ -1,0 +1,47 @@
+nom: Soupe aux lanières de crêpe (Flädlesuppe)
+japonais: パンケーキのスープ
+litteral: 
+romaji: 
+anglais: pancake strip soup (flädlesuppe)
+francais: 
+en_clair: des crêpes très fines au persil, émincées et plongées dans un consommé
+autres_noms: 
+theme: 
+liens: consomme
+pays: Allemagne
+saveur: salé
+familles: céréale, œuf
+type: plat
+etiquettes: soupe, crêpe, consommé, Bavière
+tome: 41
+chapitre: 372
+pages: 
+episode: 
+image: t41-fladle-coupe.jpg
+planches: t41-fladle-coupe.jpg | La galette fine qu’on émince : p.37; t41-fladle-soupe.jpg | La soupe aux lanières de crêpe : p.42; t41-fladle-poele.jpg | La crêpe au persil dans la poêle : p.43
+statut: à vérifier
+resume: La soupe bavaroise que la mère de Yamaoka avait rapportée d’Europe.
+note_interne: 
+sources: daringgourmet.com/flaedlesuppe-german-pancake-soup (proportions, avec lait)
+verification: tome 41 lu page par page ; recette non testée
+
+## L'essentiel
+Farine, œuf, eau et persil donnent une pâte très claire, cuite en crêpes fines puis taillée en lanières que l’on met dans un consommé. Gorgées de bouillon, elles sont riches et douces pour un estomac fatigué.
+
+## À savoir
+Le manga sale le bouillon un peu plus pour que l’ensemble avec la crêpe soit juste : salez au service. Une malade au cœur fragile se voit proposer moins de sel : demandez l’avis du médecin.
+
+## Recette simple
+### Ingrédients
+- 50 g de farine
+- 1 œuf
+- 80 ml d’eau, 1 pincée de sel
+- 1 cuillère à soupe de persil haché
+- beurre
+- 500 ml de consommé
+
+### Étapes
+1. Fouettez farine, œuf, eau, sel et persil.
+2. Cuisez de très fines crêpes au beurre, 1 minute par face.
+3. Laissez tiédir, roulez et émincez en lanières.
+4. Répartissez dans les bols et versez le consommé bouillant.

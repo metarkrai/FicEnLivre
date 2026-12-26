@@ -1,0 +1,46 @@
+nom: Udon sautés au bœuf
+japonais: 焼きうどん
+litteral: 
+romaji: 
+anglais: stir-fried udon
+francais: 
+en_clair: des nouilles épaisses sautées à la poêle avec bœuf et légumes
+autres_noms: 
+theme: 
+liens: udon
+pays: Japon
+saveur: salé
+familles: céréale, viande
+type: plat
+etiquettes: udon, poêlée
+tome: 41
+chapitre: 376
+pages: 
+episode: 
+image: t41-yaki-udon.jpg
+planches: t41-yaki-udon.jpg | Les udon sautés au bœuf : p.120
+statut: à vérifier
+resume: Le plat de fierté d’Ochiyo, qui donne faim même après le dîner.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/370247364063003742
+verification: tome 41 lu page par page ; recette non testée
+
+## L'essentiel
+Les udon cuits sont saisis avec du bœuf émincé et un peu de légumes, puis assaisonnés au soja.
+
+## À savoir
+Passez les udon surgelés au micro-ondes avant la poêle.
+
+## Recette simple
+### Ingrédients
+- 2 portions d’udon cuits
+- 160 g de bœuf émincé
+- 4 feuilles de chou, 2 poivrons verts
+- 1 cuillère à soupe d’huile, 10 g de beurre
+- 2 cuillères à soupe de saké, 4 cuillères à café de sauce soja
+
+### Étapes
+1. Émincez chou et poivrons.
+2. Saisissez le bœuf, ajoutez les légumes 2 à 3 minutes.
+3. Ajoutez les udon réchauffés et faites sauter.
+4. Versez saké et soja, finissez au beurre.

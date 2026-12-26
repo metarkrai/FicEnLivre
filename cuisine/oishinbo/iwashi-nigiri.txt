@@ -1,0 +1,48 @@
+nom: Nigiri de sardine à la sauce pimentée
+japonais: イワシのにぎり寿司
+litteral: 
+romaji: 
+anglais: sardine nigiri
+francais: 
+en_clair: des sushis de sardine marinée au vinaigre, trempés dans une sauce à la chinoise
+autres_noms: 
+theme: 
+liens: iwashi, nigirizushi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: sardine, sushi
+tome: 41
+chapitre: 371
+pages: 
+episode: 
+image: t41-iwashi-nigiri.jpg
+planches: t41-iwashi-nigiri.jpg | Les sushis de sardine et leur sauce : p.7
+statut: à vérifier
+resume: La sardine au goût fort mariée à une sauce relevée.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La sardine est levée en filets, raffermie au vinaigre et posée sur le riz. Au lieu du gingembre et du soja, le manga propose de la coriandre hachée et du doubanjiang délayés dans la sauce soja.
+
+## À savoir
+Le poisson cru peut porter des parasites : ne prenez qu’un poisson donné pour être mangé cru, ou congelé au préalable à -20 °C au moins 24 heures. Le vinaigre ne les tue pas.
+
+## Recette simple
+### Ingrédients
+- 8 filets de sardine très fraîche (congelés au préalable)
+- sel, vinaigre de riz
+- 200 g de riz à sushi
+- 2 cuillères à soupe de sauce soja
+- 1 cuillère à café de doubanjiang
+- coriandre hachée
+
+### Étapes
+1. Salez les filets 20 minutes, rincez.
+2. Trempez-les 10 minutes dans le vinaigre, épongez.
+3. Façonnez des boules de riz et posez un filet.
+4. Mélangez soja, doubanjiang et coriandre.
+5. Trempez le poisson juste avant de manger.

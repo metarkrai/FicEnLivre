@@ -1,0 +1,43 @@
+nom: Lis en fleur (bulbe de lis)
+japonais: 百合根の花
+litteral: 
+romaji: 
+anglais: lily bulb flower
+francais: 
+en_clair: des écailles de bulbe de lis taillées en fleur et mijotées dans un dashi léger
+autres_noms: 
+theme: 
+liens: osechi, yurine-kaigara
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: osechi, lis, Nagano
+tome: 41
+chapitre: 378
+pages: 
+episode: 
+image: t41-yurine-fleur.jpg
+planches: t41-yurine-fleur.jpg | Le bulbe de lis en fleur : p.166
+statut: à vérifier
+resume: La spécialité de Nagano dans la boîte du Nouvel An.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On garde le bulbe entier, on façonne ses écailles en pétales et on le cuit à petit feu dans un dashi à peine salé au soja.
+
+## À savoir
+Seuls les bulbes de lis comestibles (yurine) se mangent : beaucoup de lis d’ornement sont toxiques, surtout pour les chats.
+
+## Recette simple
+### Ingrédients
+- 2 bulbes de lis comestibles
+- 400 ml de dashi
+- 1 cuillère à café de soja clair, 1 cuillère à soupe de mirin, sel
+
+### Étapes
+1. Nettoyez les bulbes et taillez la pointe des écailles en arrondi.
+2. Cuisez 8 à 10 minutes à la vapeur ou à frémissement, sans défaire.
+3. Laissez reposer dans le dashi assaisonné.

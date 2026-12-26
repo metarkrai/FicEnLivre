@@ -1,0 +1,47 @@
+nom: Bœuf mijoté jusqu’au sec
+japonais: 牛肉のカラカラ煮
+litteral: 
+romaji: 
+anglais: dry-simmered beef
+francais: 
+en_clair: de fines tranches de bœuf maigre réduites à sec et aplaties en plaques
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, conservation, osechi
+tome: 41
+chapitre: 376
+pages: 
+episode: 
+image: t41-gyu-karakara.jpg
+planches: t41-gyu-karakara.jpg | Le bœuf mijoté jusqu’au sec : p.124
+statut: à vérifier
+resume: Dur à l’œil, tendre sous la dent.
+note_interne: Séchage au four reconstitué.
+sources: https://delishkitchen.tv/recipes/256057483263476905 (shigure-ni, assaisonnement voisin)
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le bœuf maigre tranché fin cuit avec saké, soja et gingembre, puis réduit à feu doux. On étale chaque tranche à plat, on sèche sans brûler et on laisse refroidir : cela donne des plaques sombres. Une semaine de repos développe le goût.
+
+## À savoir
+Le manga suggère d’attendre plus d’une semaine : gardez au réfrigérateur dans une boîte propre, ou congelez.
+
+## Recette simple
+### Ingrédients
+- 300 g de bœuf maigre en tranches fines
+- 100 ml de saké
+- 3 cuillères à soupe de sauce soja
+- 20 g de gingembre
+- 1 cuillère à soupe de sucre
+
+### Étapes
+1. Portez saké, soja, sucre et gingembre en julienne à ébullition.
+2. Ajoutez la viande et écumez.
+3. Mijotez à feu doux jusqu’à ce que le liquide disparaisse, sans attacher.
+4. Étalez à plat sur une grille et laissez sécher au four à 100 °C (90 °C tournant) environ 30 minutes.
+5. Refroidissez et rangez.

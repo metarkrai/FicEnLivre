@@ -7,18 +7,18 @@ francais: bouillon de poule soie
 en_clair: poule soie, ginseng et coquilles Saint-Jacques cuits à la vapeur
 autres_noms: poule soie, yakuzen
 theme: chine
-liens: suppon-nabe
+liens: suppon-nabe, flaedlesuppe
 pays: Japon
 saveur: salé
 familles: volaille
 type: plat
 etiquettes: longévité
-tome: 28
-chapitre: 261
+tome: 28, 41
+chapitre: 261, 372
 pages: 168-169
 episode: 
 image: t28-ukokkei-ingredients.jpg
-planches: t28-ukokkei-ingredients.jpg | Poule soie, ginseng, pétoncles, vessie natatoire et goji : p.169; t28-ukokkei-bol.jpg | Le bouillon servi dans son bol : p.168
+planches: t28-ukokkei-ingredients.jpg | Poule soie, ginseng, pétoncles, vessie natatoire et goji : p.169; t28-ukokkei-bol.jpg | Le bouillon servi dans son bol : p.168; t41-soupe-chinoise-medicinale.jpg | La soupe chinoise à la poule soie : p.39
 statut: à vérifier
 resume: Le bouillon fortifiant qui ouvre le menu de Yūzan.
 note_interne: quantités reconstituées, non testées ; vessie natatoire omise
@@ -47,6 +47,9 @@ Le ginseng interagit avec certains médicaments : prudence sous anticoagulant ou
 2. Blanchir la volaille deux minutes puis la rincer.
 3. Mettre tous les ingrédients et les eaux dans un pot résistant à la chaleur, couvert.
 4. Cuire à la vapeur douce pendant 4 heures en surveillant le niveau d'eau, puis saler.
+
+## Une version chinoise pour une convalescente (tome 41)
+Poulet, jambon chinois, vessie de poisson, ginseng, baies de goji, shiitake, ail et poule soie cuits à la vapeur. La malade n’y reconnaît pas la soupe qu’elle voulait : voir [[flaedlesuppe]].
 
 ## Lexique
 - 薬膳 (やくぜん) cuisine médicinale

@@ -13,12 +13,12 @@ saveur: salé
 familles: viande
 type: plat
 etiquettes: 
-tome: 34
-chapitre: 315
+tome: 34, 41
+chapitre: 315, 371
 pages: 157-178
 episode: 
 image: t34-salade-boeuf.jpg
-planches: t34-salade-boeuf.jpg | Le bœuf juste saisi sur la salade : p.170
+planches: t34-salade-boeuf.jpg | Le bœuf juste saisi sur la salade : p.170; t41-boeuf-laitue.jpg | Le bœuf saisi sur laitue : p.8
 statut: à vérifier
 resume: Du bœuf effleuré par la flamme sur des crudités, à la sauce japonaise.
 note_interne: Composition du manga ; quantités reconstituées, non testées.
@@ -52,6 +52,9 @@ Le cœur reste cru : choisir une pièce entière très fraîche, la saisir sur t
 3. La refroidir rapidement, puis la trancher très finement contre les fibres.
 4. Dresser laitue, oignon et pousses, poser la viande par-dessus.
 5. Mélanger les ingrédients de la sauce et verser au dernier moment.
+
+## En feuille de laitue (tome 41)
+Le bœuf mariné au mirin, au saké et au soja est saisi sur la braise, tranché, garni de ciboule en filaments trempée dans du vinaigre sucré, puis roulé dans une feuille de laitue avec un peu de piment.
 
 ## Lexique
 - 炙る (あぶる) passer à la flamme

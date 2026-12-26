@@ -1,0 +1,45 @@
+nom: Tofu chaud en marmite (yudofu)
+japonais: 湯豆腐
+litteral: 
+romaji: 
+anglais: yudofu
+francais: 
+en_clair: des cubes de tofu chauffés dans une eau au kombu, mangés avec sauce et condiments
+autres_noms: 
+theme: 
+liens: tofu, kombu, onsen-yudofu
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: tofu, donabe, kombu
+tome: 41
+chapitre: 373
+pages: 
+episode: 
+image: t41-yudofu-nabe.jpg
+planches: t41-yudofu-nabe.jpg | Le tofu chaud dans sa marmite : p.57
+statut: à vérifier
+resume: Le meilleur remède d’un lendemain de fête, selon Yamaoka.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le [[tofu]] est chauffé doucement dans une marmite au [[kombu]], puis trempé dans la sauce avec gingembre, ciboule et algue.
+
+## À savoir
+Ne laissez pas bouillir : le tofu durcit et se troue.
+
+## Recette simple
+### Ingrédients
+- 600 g de tofu soyeux ou ferme
+- 1 morceau de kombu de 10 cm
+- sauce soja, mirin, bonite
+- gingembre râpé, ciboule, nori
+
+### Étapes
+1. Faites tremper le kombu 30 minutes dans la marmite.
+2. Ajoutez le tofu en cubes et chauffez à feu doux environ 10 minutes.
+3. Servez dès que le tofu remue.
+4. Trempez dans la sauce avec les condiments.

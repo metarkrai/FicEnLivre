@@ -1,0 +1,47 @@
+nom: Gelée de raie (nikogori)
+japonais: エイの煮こごり
+litteral: 
+romaji: 
+anglais: skate aspic
+francais: 
+en_clair: des morceaux d’aile de raie mijotés au saké et au soja, pris dans leur jus
+autres_noms: 
+theme: 
+liens: nikogori, toyama, osechi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: gelée, raie, Toyama
+tome: 41
+chapitre: 378
+pages: 
+episode: 
+image: t41-ei-nikogori.jpg
+planches: t41-ei-nikogori.jpg | La raie prise en gelée : p.168
+statut: à vérifier
+resume: La curiosité de Toyama.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/224413350493159901
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le cartilage des ailes donne la gélatine : coupées en petits morceaux, mijotées puis refroidies, elles se figent avec le jus. Voir [[nikogori]].
+
+## À savoir
+La raie sent vite l’ammoniac : prenez-la très fraîche. Conservez au froid 2 à 3 jours.
+
+## Recette simple
+### Ingrédients
+- 300 g d’aile de raie
+- 3 cuillères à soupe de saké
+- 1 de mirin, 1 de sucre, 1,5 de soja
+- 2 lamelles de gingembre
+- 100 ml d’eau
+
+### Étapes
+1. Arrosez de saké 5 minutes, essuyez.
+2. Portez la sauce à ébullition, ajoutez la raie.
+3. Couvrez et mijotez 15 minutes.
+4. Émiettez dans un moule avec le jus.
+5. Réfrigérez 4 heures et coupez en cubes.

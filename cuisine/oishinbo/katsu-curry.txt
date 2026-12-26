@@ -1,0 +1,46 @@
+nom: Curry au porc pané (katsu curry)
+japonais: カツカレー
+litteral: 
+romaji: 
+anglais: katsu curry
+francais: 
+en_clair: du curry japonais sur riz avec une côtelette de porc panée
+autres_noms: 
+theme: 
+liens: curry-japonais, tonkatsu
+pays: Japon
+saveur: salé
+familles: viande, céréale
+type: plat
+etiquettes: curry, tonkatsu
+tome: 41
+chapitre: 373
+pages: 
+episode: 
+image: t41-katsu-curry.jpg
+planches: t41-katsu-curry.jpg | Le curry au porc pané du petit déjeuner refusé : p.56
+statut: à vérifier
+resume: Le plat proposé par erreur pour un petit déjeuner de travail.
+note_interne: Reprise des fiches curry et tonkatsu.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Du riz, un [[curry-japonais|curry japonais]] épais et un [[tonkatsu]] tranché. Yamaoka, distrait, le propose pour un petit déjeuner de réunion et se fait renvoyer.
+
+## À savoir
+Trop lourd pour le matin avant une réunion, c’est toute la leçon de l’épisode.
+
+## Recette simple
+### Ingrédients
+- 300 g de riz cuit
+- 2 louches de curry japonais
+- 1 côte de porc
+- farine, œuf, chapelure
+- huile de friture
+
+### Étapes
+1. Incisez le gras, salez, poivrez.
+2. Passez dans farine, œuf, chapelure.
+3. Faites frire à 170 °C environ 5 minutes, jusqu’à cuisson à cœur.
+4. Tranchez, posez sur le riz et nappez de curry chaud.

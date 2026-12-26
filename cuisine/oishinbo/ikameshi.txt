@@ -7,18 +7,18 @@ francais: calmar farci au riz
 en_clair: petits calmars remplis de riz gluant, mijotés dans une sauce sucrée-salée
 autres_noms: ika-meshi
 theme: riz
-liens: anisakis, ika-frais
+liens: anisakis, ika-frais, osechi
 pays: Japon
 saveur: salé
 familles: mollusque, céphalopode, riz
 type: plat
 etiquettes: 
-tome: 30
-chapitre: 276
+tome: 30, 41
+chapitre: 276, 378
 pages: 104-108
 episode: 
 image: t30-ikameshi-boite.jpg
-planches: t30-ikameshi-boite.jpg | Les calmars farcis, tranchés : p.104; t30-ikameshi-calmar.jpg | Un calmar de petite taille : p.105; t30-ikameshi-laver.jpg | L'intérieur lavé : p.106; t30-ikameshi-farcir.jpg | Le riz glissé dans le manteau : p.106; t30-ikameshi-cure-dent.jpg | L'ouverture fermée au cure-dent : p.106; t30-ikameshi-prets.jpg | Les calmars prêts à cuire : p.106; t30-ikameshi-marmite.jpg | Dans l'assaisonnement bouillant : p.107; t30-ikameshi-couvercle.jpg | Le couvercle tombant : p.107; t30-ikameshi-tranche.jpg | La coupe, riz gonflé : p.107
+planches: t30-ikameshi-boite.jpg | Les calmars farcis, tranchés : p.104; t30-ikameshi-calmar.jpg | Un calmar de petite taille : p.105; t30-ikameshi-laver.jpg | L'intérieur lavé : p.106; t30-ikameshi-farcir.jpg | Le riz glissé dans le manteau : p.106; t30-ikameshi-cure-dent.jpg | L'ouverture fermée au cure-dent : p.106; t30-ikameshi-prets.jpg | Les calmars prêts à cuire : p.106; t30-ikameshi-marmite.jpg | Dans l'assaisonnement bouillant : p.107; t30-ikameshi-couvercle.jpg | Le couvercle tombant : p.107; t30-ikameshi-tranche.jpg | La coupe, riz gonflé : p.107; t41-ikameshi41.jpg | Le calmar farci de riz gluant : p.165
 statut: à vérifier
 resume: Des petits calmars farcis de riz gluant et mijotés au shōyu, spécialité de Hakodate.
 note_interne: Méthode du manga ; quantités reconstituées d'après trois recettes publiées.
@@ -55,6 +55,9 @@ Des calmars très frais, ou bien surgelés, donnent une chair tendre et sans ode
 
 ## Recette détaillée
 Les tentacules hachés peuvent se glisser dans le riz. En autocuiseur, la cuisson est bien plus courte. Pour des calmars entiers, comptez environ un tiers de riz en moins si le corps est large.
+
+## Dans la boîte du Nouvel An (tome 41)
+Petits calmars vidés, tentacules hachés et mêlés au riz gluant, farcis puis mijotés au saké, au gingembre et au soja : une spécialité de Hakodate, servie en rondelles.
 
 ## Lexique
 - イカ (いか) calmar

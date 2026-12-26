@@ -1,0 +1,47 @@
+nom: Tofu frit farci de crevette au consommé
+japonais: 厚揚げの海老団子 洋風コンソメ
+litteral: 
+romaji: 
+anglais: fried tofu with shrimp balls in consommé
+francais: 
+en_clair: des cubes de tofu frit creusés, garnis de crevette et cuits à la vapeur, servis dans un consommé
+autres_noms: 
+theme: 
+liens: consomme
+pays: Japon
+saveur: salé
+familles: soja, crustacé
+type: plat
+etiquettes: tofu, crevette, consommé
+tome: 41
+chapitre: 371
+pages: 
+episode: 
+image: t41-atsuage-ebi.jpg
+planches: t41-atsuage-ebi.jpg | L’aburaage épais farci de crevette : p.6
+statut: à vérifier
+resume: Une entrée mi-chinoise mi-française.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: https://delishkitchen.tv/recipes/168483134357111276 (atsuage garni, proportions voisines)
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+L’atsuage est évidé, rempli d’une boulette de crevette hachée et cuit à la vapeur. Le plat serait chinois, mais il baigne dans un [[consomme|consommé]] de bœuf corsé qui donne au tofu un goût de grande maison.
+
+## À savoir
+Cuisez la farce à cœur. Le convive du manga trouve l’accord « déséquilibré mais harmonieux ».
+
+## Recette simple
+### Ingrédients
+- 2 aburaage épais (atsuage)
+- 200 g de crevettes décortiquées
+- 1 cuillère à café de fécule
+- 1 cuillère à café de saké, sel
+- 400 ml de consommé de bœuf
+
+### Étapes
+1. Ébouillantez l’atsuage, coupez-le en 4 et creusez chaque morceau.
+2. Hachez les crevettes au couteau, liez avec fécule, saké et sel.
+3. Garnissez les creux d’une boulette.
+4. Cuisez 8 à 10 minutes à la vapeur.
+5. Posez dans des bols et versez le consommé chaud.

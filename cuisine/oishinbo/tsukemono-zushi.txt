@@ -1,0 +1,45 @@
+nom: Sushis de légumes au son
+japonais: 漬け物のにぎり寿司
+litteral: 
+romaji: 
+anglais: pickle nigiri
+francais: 
+en_clair: des sushis dont la garniture est un légume mariné au son de riz
+autres_noms: 
+theme: 
+liens: nukazuke, nigirizushi
+pays: Japon
+saveur: salé
+familles: légume, céréale
+type: plat
+etiquettes: sushi, nukazuke
+tome: 41
+chapitre: 375
+pages: 
+episode: 
+image: t41-tsukemono-sushi.jpg
+planches: t41-tsukemono-sushi.jpg | Les sushis aux légumes au son : p.97
+statut: à vérifier
+resume: Un interlude frais au milieu d’un repas.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des tranches de [[nukazuke|daikon et de carotte au son]] sont posées sur le riz, avec un peu de gingembre râpé à la place du wasabi.
+
+## À savoir
+Essuyez bien le son et séchez les tranches.
+
+## Recette simple
+### Ingrédients
+- 200 g de riz à sushi
+- 8 tranches fines de daikon et de carotte au son
+- 1 lanière de nori par sushi (facultatif)
+- gingembre râpé
+
+### Étapes
+1. Rincez et épongez les légumes, taillez-les en tranches longues.
+2. Façonnez le riz.
+3. Posez un peu de gingembre puis la tranche.
+4. Ceinturez de nori et servez.

@@ -1,0 +1,44 @@
+nom: Rouleau de yuba frit et mijoté
+japonais: 京都の湯葉の揚げ煮
+litteral: 
+romaji: 
+anglais: fried and simmered yuba roll
+francais: 
+en_clair: une peau de soja roulée, frite puis mijotée au saké et au mirin
+autres_noms: 
+theme: 
+liens: yuba, osechi
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: yuba, Kyoto, osechi
+tome: 41
+chapitre: 378
+pages: 
+episode: 
+image: t41-yuba-roule.jpg
+planches: t41-yuba-roule.jpg | Le rouleau de yuba frit et mijoté : p.166
+statut: à vérifier
+resume: La part de Kyoto, à couper en bouchées.
+note_interne: 
+sources: panasonic.jp/cooking/recipe/1469.html
+verification: tome 41 lu page par page ; recette non testée
+
+## L'essentiel
+La yuba est roulée et pliée, frite dans l’huile, mijotée longuement dans du saké et du mirin, puis détaillée.
+
+## À savoir
+Ébouillantez pour ôter l’excès d’huile.
+
+## Recette simple
+### Ingrédients
+- 12 petits rouleaux de yuba frit (agemaki yuba)
+- 300 ml de dashi
+- 2 cuillères à soupe de soja clair, 2 de mirin, 1 de sucre
+
+### Étapes
+1. Pochez la yuba 10 minutes à feu doux, égouttez en pressant.
+2. Rincez, égouttez à nouveau.
+3. Mijotez 15 minutes dans le dashi assaisonné, papier posé dessus.
+4. Laissez refroidir dans le jus.

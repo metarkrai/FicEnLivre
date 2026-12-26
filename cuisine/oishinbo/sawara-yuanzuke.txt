@@ -1,0 +1,45 @@
+nom: Thazard mariné au yuzu (yūan-zuke)
+japonais: サワラの幽庵漬け
+litteral: 
+romaji: 
+anglais: spanish mackerel yuan style
+francais: 
+en_clair: du thazard mariné au soja, saké, mirin et yuzu, puis grillé
+autres_noms: 
+theme: 
+liens: osechi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: yuzu, grillé, osechi
+tome: 41
+chapitre: 378
+pages: 
+episode: 
+image: t41-sawara-yuan.jpg
+planches: t41-sawara-yuan.jpg | La bonite d’Espagne au yuzu : p.167
+statut: à vérifier
+resume: La pièce d’Okayama.
+note_interne: 
+sources: city.oita.oita.jp/o158/shigotosangyo/norinsuisangyo/documents/sawaranoyuanyaki.pdf
+verification: tome 41 lu page par page ; recette non testée
+
+## L'essentiel
+Le poisson prend le parfum du yuzu dans la marinade. Bon chaud, il le reste refroidi.
+
+## À savoir
+Cuisez à cœur.
+
+## Recette simple
+### Ingrédients
+- 4 pavés de thazard (sawara)
+- sel
+- 3 cuillères à soupe de sauce soja, 3 de saké, 3 de mirin
+- 1/2 yuzu en rondelles
+
+### Étapes
+1. Salez 30 minutes, rincez et essuyez.
+2. Marinez 30 minutes avec le yuzu.
+3. Cuisez au four à 200 °C (180 °C tournant) 10 à 12 minutes.
+4. Lustrez trois fois avec la marinade réduite.

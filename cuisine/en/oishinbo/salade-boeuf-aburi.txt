@@ -3,7 +3,7 @@ en_clair: thin slices of barely seared beef on lettuce, onion and daikon sprouts
 resume: Beef kissed by the flame on raw vegetables, with Japanese dressing.
 litteral: beef salad
 autres_noms: 
-legendes: Barely seared beef on the salad
+legendes: Barely seared beef on the salad | Seared beef on lettuce: p.8
 
 ## The essentials
 Lettuce, sliced onion and kaiware (peppery daikon sprouts), covered with thin slices of beef passed very quickly over the fire, with the [[dressings-salade|Japanese dressing]] of sudachi and dashi.
@@ -32,6 +32,9 @@ The centre stays raw: choose a very fresh whole piece and sear all sides before 
 3. Cool it quickly, then slice very thinly across the grain.
 4. Arrange lettuce, onion and sprouts and lay the meat on top.
 5. Mix the dressing ingredients and pour at the last moment.
+
+## In a lettuce leaf (volume 41)
+Beef marinated in mirin, sake and soy is seared over charcoal, sliced, topped with shredded spring onion dipped in sweet vinegar, then wrapped in lettuce with a little chilli.
 
 ## Glossary
 - 炙る (aburu) to pass over a flame

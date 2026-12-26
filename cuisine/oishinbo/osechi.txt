@@ -7,17 +7,17 @@ francais:
 en_clair: plats froids et conservables servis dans des boîtes laquées à étages pour le Nouvel An
 autres_noms: 御節料理
 theme: 
-liens: kuromame, zoni, mochi, kombu, marron
+liens: kuromame, zoni, mochi, kombu, marron, haze-kanroni, datemaki, kaburazushi
 pays: Japon
 saveur: sucré, salé
 familles: cuisine
 type: thème
 etiquettes: nouvel an, jūbako, conservation, fête
-tome: 10, 20, 31
-chapitre: 86, 187, 284
+tome: 10, 20, 31, 41
+chapitre: 86, 187, 284, 376, 377, 378, 379
 episode: 88
 image: t20-osechi-luxe.jpg
-planches: t20-osechi-luxe.jpg | Une boîte de luxe : p.203; t20-osechi-jubako.jpg | Les boîtes empilées : p.205; t31-osechi-table.jpg | Un repas d'osechi : p.73; t31-osechi-kazunoko.jpg | Kazunoko : p.75; t31-osechi-kobumaki.jpg | Kobu-maki : p.75; t31-osechi-tai.jpg | Tai : p.75; t31-osechi-gomame.jpg | Gomame : p.75; t31-osechi-kuromame.jpg | Kuromame : p.75
+planches: t20-osechi-luxe.jpg | Une boîte de luxe : p.203; t20-osechi-jubako.jpg | Les boîtes empilées : p.205; t31-osechi-table.jpg | Un repas d'osechi : p.73; t31-osechi-kazunoko.jpg | Kazunoko : p.75; t31-osechi-kobumaki.jpg | Kobu-maki : p.75; t31-osechi-tai.jpg | Tai : p.75; t31-osechi-gomame.jpg | Gomame : p.75; t31-osechi-kuromame.jpg | Kuromame : p.75; t41-osechi-regions.jpg | Les spécialités de tout le Japon réunies : p.164; t41-osechi-boites.jpg | Les boîtes d’osechi offertes au travail : p.182
 statut: à vérifier
 resume: Plats préparés à l'avance, mijotés ou marinés, rangés dans des boîtes laquées : chacun porte un souhait pour l'année.
 note_interne: Le chapitre parle surtout du kuromame ; une scène montre un osechi « de daimyō d'Edo » fait de cuisse de grue et de tortue, évoqué à titre d'anecdote (viande de grue interdite aujourd'hui, d'après le personnage).
@@ -41,6 +41,9 @@ Les osechi portent des souhaits (santé, abondance, longévité) selon les plats
 
 ## Les vœux des plats (tome 31)
 Le kazunoko (œufs de hareng) souhaite une nombreuse descendance. Le kobu-maki (rouleau de kombu) joue sur « yorokobu », se réjouir. La daurade (tai) évoque « medetai », l'heureux événement. Le gomame (petites sardines séchées caramélisées) souhaite d'être en bonne santé (mame), et le [[kuromame]] de travailler avec ardeur. Un personnage du manga s'amuse à retourner chacun de ces souhaits.
+
+## Le duel des repas de Nouvel An (tome 41)
+D’abord des plats faits d’avance pour tenir trois jours sans rallumer le feu : [[haze-kanroni|gobies confits]], [[ebi-uni-shiokara|crevettes à l’oursin]], [[kamo-froid-fenouil|canard froid]], [[gyuniku-karakara-ni|bœuf séché]], [[kabu-umezu-zuke|navet au vinaigre de prune]], [[datemaki]], [[uzura-meatloaf|pain de caille]]. Puis l’équipe d’en face sert seulement eau, sel, daurade, riz et soupe miso, pour alerter sur la pollution. L’équipe de Yamaoka répond par des spécialités régionales : [[ikameshi]], [[ankimo]], [[yurine-hana]], [[yuba-age-ni]], [[ayu-sugatazushi]], [[yamaimo-kazunoko]], [[kurobuta-kasuzuke]], [[sawara-yuanzuke]], [[kaburazushi]], [[sukugarasu-dofu]], [[ei-nikogori]].
 
 ## Lexique
 - 重箱 (じゅうばこ) boîte laquée à étages

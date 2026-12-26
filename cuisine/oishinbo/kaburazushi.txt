@@ -1,0 +1,47 @@
+nom: Kaburazushi de Kanazawa
+japonais: かぶら寿司
+litteral: 
+romaji: 
+anglais: kaburazushi
+francais: 
+en_clair: de la sériole salée glissée dans des tranches de navet et fermentée au koji
+autres_noms: 
+theme: 
+liens: koji, narezushi, osechi
+pays: Japon
+saveur: salé
+familles: poisson, légume
+type: plat
+etiquettes: Kanazawa, koji, fermentation
+tome: 41
+chapitre: 378
+pages: 
+episode: 
+image: t41-kaburazushi.jpg
+planches: t41-kaburazushi.jpg | Le kaburazushi de Kanazawa : p.168
+statut: à vérifier
+resume: Un sushi fermenté long à faire.
+note_interne: 
+sources: maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/kabura_zusi.html
+verification: tome 41 lu page par page ; méthode résumée de la fiche du ministère, non testée
+
+## L'essentiel
+Des rondelles de navet fendues et salées reçoivent une fine tranche de sériole d’hiver salée, puis sont rangées en tonneau avec un koji sucré, de la carotte, du yuzu et du gingembre, sous un poids, environ deux semaines.
+
+## À savoir
+Fermentation de poisson cru : risque réel (parasites, bactéries). Congelez le poisson au préalable, gardez tout entre 0 et 5 °C et n’essayez pas sans expérience ; mieux vaut l’acheter.
+
+## Recette simple
+### Ingrédients
+- 6 navets
+- 200 g de sériole à sashimi congelée
+- sel
+- 300 g d’amazake de koji
+- carotte, yuzu, gingembre
+
+### Étapes
+1. Fendez des tranches de navet de 2 cm et salez une nuit.
+2. Salez le poisson et tranchez-le.
+3. Farcissez le navet.
+4. Alternez koji, navets et garniture dans une boîte, avec un poids.
+5. Laissez environ 2 semaines au froid.

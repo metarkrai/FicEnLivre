@@ -3,7 +3,7 @@ en_clair: cold, keeping dishes served in tiered lacquer boxes for the New Year
 resume: Dishes prepared ahead, simmered or marinated, arranged in lacquer boxes: each carries a wish for the year.
 litteral: festive dishes
 autres_noms: 御節料理
-legendes: A luxury box: p.203 | The stacked boxes: p.205 | An osechi meal | Kazunoko | Kobu-maki | Tai (sea bream) | Gomame | Kuromame
+legendes: A luxury box: p.203 | The stacked boxes: p.205 | An osechi meal | Kazunoko | Kobu-maki | Tai (sea bream) | Gomame | Kuromame | Specialities from all over Japan: p.164 | Osechi boxes brought to work: p.182
 ## The essentials
 Osechi are the dishes made before the New Year, packed into tiered lacquer boxes (jubako) so that there is no cooking in the first days of the year. Many are strongly sweetened, salted or vinegared to keep: kuromame, herring roe, prawns, quail eggs, candied chestnuts, marinated fish. The chapter shows a great array of boxed dishes, a home osechi and a so-called "old lord's" osechi, and stresses the time each dish demands.
 ## Technique
@@ -17,6 +17,10 @@ Kazunoko (herring roe) wishes for many descendants. Kobu-maki (kombu roll) plays
 
 ## Background
 Osechi carry wishes (health, plenty, long life) depending on the dish. They are usually accompanied by [[zoni|zoni]] soup and [[mochi|mochi]] on New Year's morning.
+
+## The New Year meal duel (volume 41)
+First, dishes made ahead to last three days without relighting the stove: [[haze-kanroni|candied gobies]], [[ebi-uni-shiokara|prawns with urchin]], [[kamo-froid-fenouil|cold duck]], [[gyuniku-karakara-ni|dried beef]], [[kabu-umezu-zuke|plum-vinegar turnip]], [[datemaki|datemaki]], [[uzura-meatloaf|quail loaf]]. Then the rival side serves only water, salt, sea bream, rice and miso soup to warn about pollution. Yamaoka’s team answers with regional dishes: [[ikameshi|ikameshi]], [[ankimo|monkfish liver]], [[yurine-hana|lily bulb]], [[yuba-age-ni|yuba]], [[ayu-sugatazushi|sweetfish sushi]], [[yamaimo-kazunoko|yam with roe]], [[kurobuta-kasuzuke|black pork]], [[sawara-yuanzuke|mackerel]], [[kaburazushi|kaburazushi]], [[sukugarasu-dofu|sukugarasu]], [[ei-nikogori|skate aspic]].
+
 ## Glossary
 - 重箱 (じゅうばこ) tiered lacquer box
 - 正月 (しょうがつ) New Year

@@ -1,0 +1,47 @@
+nom: Gobies confits (kanroni)
+japonais: ハゼの甘露煮
+litteral: 
+romaji: 
+anglais: candied gobies
+francais: 
+en_clair: de petits gobies mijotés longuement au saké, mirin et soja jusqu’à manger entiers
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: osechi, kanroni, conservation
+tome: 41
+chapitre: 376
+pages: 
+episode: 
+image: t41-haze-kanroni.jpg
+planches: t41-haze-kanroni.jpg | Les gobies confits : p.123
+statut: à vérifier
+resume: Un plat de Nouvel An fait avec la pêche de l’automne.
+note_interne: 
+sources: cookpad.com/jp/recipes/17519934 (kanroni d’ayu, même méthode)
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les gobies pêchés en novembre et décembre sont confits puis congelés. Sortis quatre à cinq heures avant le repas, ils se mangent de la tête à la queue, arête comprise.
+
+## À savoir
+Videz-les et mijotez longtemps. Décongelez au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 12 petits poissons (gobies ou ayu)
+- thé vert pour couvrir
+- 200 ml de saké, 200 ml de mirin
+- 2 cuillères à soupe de soja, 45 g de sucre roux, 70 g de sirop mizuame
+- gingembre
+
+### Étapes
+1. Videz, rincez à l’eau salée et essuyez.
+2. Grillez-les à blanc, sans les colorer beaucoup.
+3. Couvrez de thé avec le gingembre et mijotez à couvert jusqu’à réduction au tiers.
+4. Ajoutez saké, mirin, soja et sucre, réduisez encore au tiers.
+5. Glacez avec le mizuame.

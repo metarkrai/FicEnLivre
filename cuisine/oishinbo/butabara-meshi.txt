@@ -1,0 +1,45 @@
+nom: Riz à la poitrine de porc en cocotte
+japonais: 豚バラ飯
+litteral: 
+romaji: 
+anglais: pork belly rice in a clay pot
+francais: 
+en_clair: riz cuit en donabe sous des tranches de porc Dongpo
+autres_noms: 
+theme: 
+liens: dongpo-rou, riz-nature
+pays: Japon
+saveur: salé
+familles: céréale, viande
+type: plat
+etiquettes: riz, takikomi, porc, donabe
+tome: 41
+chapitre: 371
+pages: 
+episode: 
+image: t41-butabara-meshi.jpg
+planches: t41-butabara-meshi.jpg | Le riz à la poitrine de porc en cocotte : p.9
+statut: à vérifier
+resume: Le gras fondant du porc parfume tout le riz.
+note_interne: Cuisson en donabe reconstituée.
+sources: https://delishkitchen.tv/recipes/187015463593575456 (riz au kakuni)
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On prépare d’abord du [[dongpo-rou|porc Dongpo]], puis on le pose sur du riz bien lavé dans une cocotte de terre et on cuit ensemble. Avant de servir, on défait la viande et on la mêle au riz.
+
+## À savoir
+Un plat riche : le manga le sert en petite entrée, trois ou quatre bouchées par personne. Refroidissez vite les restes (Bacillus cereus).
+
+## Recette simple
+### Ingrédients
+- 2 go de riz (300 g)
+- 200 g de porc Dongpo et 100 ml de son jus
+- eau, ciboule
+
+### Étapes
+1. Lavez le riz et laissez-le tremper 30 minutes.
+2. Mettez-le en donabe avec le jus complété d’eau jusqu’à 360 ml.
+3. Posez les tranches de porc dessus.
+4. Couvrez, portez à ébullition, puis feu doux 12 minutes.
+5. Laissez reposer 10 minutes, défaites la viande, mélangez.

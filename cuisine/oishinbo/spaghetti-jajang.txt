@@ -1,0 +1,46 @@
+nom: Spaghettis à la sauce zhajiang au hatcho
+japonais: 炸醤スパゲティ
+litteral: 
+romaji: 
+anglais: zhajiang spaghetti with hatcho miso
+francais: 
+en_clair: des spaghettis nappés d’une sauce de viande au miso de soja
+autres_noms: 
+theme: 
+liens: miso
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: pâtes, hatcho, miso
+tome: 41
+chapitre: 371
+pages: 
+episode: 
+image: t41-jajang-spaghetti.jpg
+planches: t41-jajang-spaghetti.jpg | Les spaghettis à la sauce au miso : p.7
+statut: à vérifier
+resume: Les nouilles zhajiang passées à l’italienne, avec une touche japonaise.
+note_interne: Version au hatcho reconstituée.
+sources: https://delishkitchen.tv/recipes/153851543207018899 (sauce de viande pour spaghettis)
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La sauce des nouilles zhajiang (pousses de bambou, oignon, poireau, shiitake, ail, nira) est revenue à l’huile de sésame, mouillée au saké et au hatchō-miso, puis versée sur des spaghettis.
+
+## À savoir
+Le hatchō est très salé : ne salez pas la sauce avant d’avoir goûté.
+
+## Recette simple
+### Ingrédients
+- 200 g de spaghettis
+- 150 g de porc haché
+- 4 shiitake, 1/2 oignon, 80 g de pousses de bambou, 1 gousse d’ail, quelques tiges de nira
+- 1 cuillère à soupe d’huile de sésame
+- 2 cuillères à soupe de hatchō-miso, 3 de saké, 1 cuillère à café de sucre
+
+### Étapes
+1. Hachez les légumes.
+2. Faites revenir ail et porc à l’huile de sésame, puis les légumes 3 à 4 minutes.
+3. Ajoutez le miso délayé au saké et au sucre, faites bouillir 2 minutes.
+4. Cuisez les spaghettis et nappez.

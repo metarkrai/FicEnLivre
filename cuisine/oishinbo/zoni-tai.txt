@@ -1,0 +1,45 @@
+nom: Zōni à la daurade crue
+japonais: 大原の鯛雑煮
+litteral: 
+romaji: 
+anglais: sea bream zoni
+francais: 
+en_clair: bouillon brûlant versé sur un mochi grillé, couvert de sashimi de daurade
+autres_noms: 
+theme: 
+liens: zoni, mochi, dashi
+pays: Japon
+saveur: salé
+familles: poisson, céréale
+type: plat
+etiquettes: zōni, Nouvel An, mochi
+tome: 41
+chapitre: 379
+pages: 
+episode: 
+image: t41-zoni-tai.jpg
+planches: t41-zoni-tai.jpg | Le zōni au sashimi de daurade : p.199
+statut: à vérifier
+resume: Comme un chazuke de daurade, en plus riche.
+note_interne: Quantités reconstituées d’après la description du manga.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée d’après le manga seul, sans référence publiée ; non testée
+
+## L'essentiel
+Zōni d’Ōhara (Chiba) : mochi carré grillé, dashi de kombu et bonite, tranches de daurade qui blanchissent au bord, nori grillé froissé et wasabi.
+
+## À savoir
+Le poisson cru peut porter des parasites : ne prenez qu’un poisson donné pour être mangé cru, ou congelé au préalable à -20 °C au moins 24 heures. La chaleur du bouillon ne cuit pas le cœur des tranches. Le mochi est un risque d’étouffement : petits morceaux, lentement, surtout pour les enfants et les personnes âgées.
+
+## Recette simple
+### Ingrédients
+- 160 g de daurade à sashimi
+- 4 mochi carrés
+- 600 ml de dashi, 1 cuillère à soupe de soja clair, sel
+- nori, wasabi
+
+### Étapes
+1. Grillez les mochi.
+2. Tranchez la daurade fin.
+3. Posez le mochi, versez le bouillon bouillant.
+4. Couvrez de daurade, nori et wasabi.

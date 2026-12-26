@@ -3,7 +3,7 @@ en_clair: small squid filled with glutinous rice, simmered in a sweet-salty sauc
 resume: Small squid stuffed with glutinous rice and simmered in shōyu, a Hakodate speciality.
 litteral: squid rice
 autres_noms: ika-meshi
-legendes: The stuffed squid, sliced | A small squid | Rinsing the inside | Slipping rice into the body | Closing with a toothpick | Ready to cook | In the boiling seasoning | The drop lid | Cut open, the swollen rice
+legendes: The stuffed squid, sliced | A small squid | Rinsing the inside | Slipping rice into the body | Closing with a toothpick | Ready to cook | In the boiling seasoning | The drop lid | Cut open, the swollen rice | Squid stuffed with glutinous rice: p.165
 
 ## The essentials
 The body of a small squid is filled with glutinous rice and simmered in shōyu, sake, mirin and sugar. The rice swells and soaks up the squid juices. Sliced, it is a dish from Hakodate, on the island of Hokkaido.
@@ -35,6 +35,9 @@ Very fresh squid, or else frozen, give tender flesh with no smell. The long simm
 
 ## Detailed recipe
 The chopped tentacles can be slipped into the rice. In a pressure cooker the cooking is much shorter. For wide squid bodies, use about a third less rice.
+
+## In the New Year box (volume 41)
+Small squid cleaned, tentacles chopped and mixed with glutinous rice, stuffed and simmered with sake, ginger and soy: a Hakodate speciality, served in rounds.
 
 ## Glossary
 - イカ (いか) squid

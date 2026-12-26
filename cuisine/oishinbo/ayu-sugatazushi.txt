@@ -7,18 +7,18 @@ francais:
 en_clair: ayu ouvert posé en entier sur du riz vinaigré
 autres_noms: 
 theme: riz
-liens: ayu, su, riz
+liens: ayu, su, riz, narezushi, osechi
 pays: Japon
 saveur: salé
 familles: poisson, riz
 type: plat
 etiquettes: sushi, été, ayu
-tome: 33
-chapitre: 306
+tome: 33, 41
+chapitre: 306, 378
 pages: 168
 episode: 
 image: t33-ayu-sugata.jpg
-planches: t33-ayu-sugata.jpg | Jeune ayu entier sur son riz : p.168
+planches: t33-ayu-sugata.jpg | Jeune ayu entier sur son riz : p.168; t41-ayu-narezushi.jpg | L’ayu fermenté dans le riz : p.166
 statut: à vérifier
 resume: Un plat de début d'été qui garde la forme du poisson sur son riz.
 note_interne: Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026). Ayu au vinaigre (p.168). Temps de sel et de vinaigre reconstitués, non testés.
@@ -47,6 +47,9 @@ L'[[ayu]] est ici mariné au vinaigre, sans cuisson. C'est un poisson d'eau douc
 3. Rincez-les, séchez-les et faites-les mariner 30 minutes au froid dans le vinaigre sucré.
 4. Façonnez quatre boudins de riz à la longueur des poissons.
 5. Posez un poisson sur chaque boudin, peau dessus, pressez dans un torchon et coupez en bouchées.
+
+## La version du Nouvel An de Tottori (tome 41)
+Les ayu pêchés l’été sont salés ; vers le 20 décembre on les dessale, on les farcit de riz mêlé de koji et on les empile en tonneau avec du riz. Après environ cinq jours, ils sont prêts : c’est un narezushi à l’odeur forte. Fermentation à risque : ne l’essayez pas sans savoir-faire.
 
 ## Lexique
 - 姿寿司 (すがたずし) sushi au poisson entier

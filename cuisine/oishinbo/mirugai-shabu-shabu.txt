@@ -1,0 +1,46 @@
+nom: Shabu-shabu de mirugai
+japonais: ミル貝のシャブシャブ
+litteral: 
+romaji: 
+anglais: geoduck-style shabu-shabu
+francais: 
+en_clair: de fines tranches de mirugai à peine pochées, sauce au soja et au sésame
+autres_noms: 
+theme: 
+liens: awabi-shabu-shabu
+pays: Japon
+saveur: salé
+familles: mollusque
+type: plat
+etiquettes: shabu-shabu, coquillage, nabe
+tome: 41
+chapitre: 374
+pages: 
+episode: 
+image: t41-mirugai-prepa.jpg
+planches: t41-mirugai-prepa.jpg | Le nettoyage et la découpe du coquillage : p.84; t41-mirugai-plat.jpg | Les tranches prêtes à pocher : p.86; t41-mirugai-sauce.jpg | La sauce au soja, ciboule et gingembre : p.87
+statut: à vérifier
+resume: Un goût net, à la fin tranchante, qui réconcilie un sculpteur avec les autres.
+note_interne: 
+sources: macaro-ni.jp/51085 (nettoyage et blanchiment du mirugai)
+verification: tome 41 lu page par page ; durées reconstituées, non testées
+
+## L'essentiel
+Le mirugai est paré, la peau du siphon ôtée après un passage éclair dans l’eau chaude, puis tranché finement. Chaque convive passe une tranche dans le bouillon sans la laisser durcir, et la trempe dans du soja à l’huile de sésame avec ciboule et gingembre (piment au goût). Chauffé, le coquillage gagne en douceur et perd de son odeur marine. Le manga n’en ressert pas, pour garder l’arrière-goût.
+
+## À savoir
+Prenez des coquillages très frais, à manger crus ; en Europe, vérifiez leur origine et jetez ceux qui sont ouverts ou sentent mauvais. La variante à l’ormeau est en [[awabi-shabu-shabu]].
+
+## Recette simple
+### Ingrédients
+- 2 mirugai (ou siphons de panope)
+- 1 l d’eau, 1 morceau de kombu
+- sauce soja, quelques gouttes d’huile de sésame
+- blanc de ciboule et gingembre en filaments, piment
+
+### Étapes
+1. Ouvrez la coquille et séparez le siphon.
+2. Plongez-le 10 secondes dans l’eau frémissante, puis dans l’eau glacée, et pelez.
+3. Fendez, rincez et tranchez en biais.
+4. Portez l’eau au kombu à frémissement.
+5. Passez chaque tranche 3 à 5 secondes et trempez.

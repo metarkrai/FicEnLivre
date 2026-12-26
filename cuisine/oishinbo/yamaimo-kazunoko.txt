@@ -1,0 +1,45 @@
+nom: Fleur d’igname aux œufs de hareng
+japonais: 山芋と数の子
+litteral: 
+romaji: 
+anglais: yam flower with herring roe
+francais: 
+en_clair: un tronçon d’igname taillé en fleur de prunier, creusé et rempli de kazunoko au soja
+autres_noms: 
+theme: 
+liens: jinenjo, osechi
+pays: Japon
+saveur: salé
+familles: légume, poisson
+type: plat
+etiquettes: igname, kazunoko, osechi
+tome: 41
+chapitre: 378
+pages: 
+episode: 
+image: t41-yamaimo-kazunoko.jpg
+planches: t41-yamaimo-kazunoko.jpg | La fleur d’igname aux œufs de hareng : p.167
+statut: à vérifier
+resume: La pièce de Niigata.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 41 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Un tronçon d’environ 10 cm est taillé en fleur, percé au vide-pomme à la place des pétales et du cœur, puis garni de kazunoko émiettés. Le croquant sucré de l’igname crue accompagne les œufs ; le manga suggère aussi le mentaiko.
+
+## À savoir
+L’igname crue peut irriter la peau et la gorge.
+
+## Recette simple
+### Ingrédients
+- 10 cm de yamaimo
+- 80 g de kazunoko dessalé
+- 2 cuillères à soupe de dashi, 1 de soja
+
+### Étapes
+1. Dessalez le kazunoko plusieurs heures, puis marinez dans dashi et soja.
+2. Pelez l’igname et sculptez cinq lobes.
+3. Creusez six trous au vide-pomme.
+4. Garnissez d’œufs émiettés.
+5. Tranchez en rondelles.

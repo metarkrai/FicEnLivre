@@ -1,7 +1,7 @@
 nom: Whole steamed fish (Cantonese style)
 en_clair: whole fish steamed, topped with ginger and spring onion
 resume: A large fish steamed just to the point; the manga also serves the lips and cheeks alone, to dip in nuoc mam.
-legendes: Whole steamed fish, ginger in needles | Lips and cheeks, the only pieces served | The fish sauce, on the side
+legendes: Whole steamed fish, ginger in needles | Lips and cheeks, the only pieces served | The fish sauce, on the side | Red grouper from Okinawa: p.17 | Steamed grouper with coriander: p.22
 ## The essentials
 A whole steamed fish: the art is to cook it exactly to the point, just to the bone. The bigger the fish, the harder it is. The most tender parts are the cheeks, lips and around the eyes: the chapter serves them alone, with a nuoc mam.
 ## Technique
@@ -24,6 +24,10 @@ A whole steamed fish: the art is to cook it exactly to the point, just to the bo
 5. Serve at once, with the nuoc mam lifted with coriander and green chilli for dipping the cheeks.
 ## Background
 The fish in the chapter is a rare grouper from the southern seas, which has become very expensive in Hong Kong.
+
+## Red grouper with spring onion (volume 41)
+A diplomat’s wife picks an Okinawan red grouper (aka-mibai) at the market and steams it with plenty of spring onion, ginger and coriander. A whole fish that size needs a restaurant burner and pot: at home use a smaller one (about 500 g, 12 to 15 minutes of steam, until the flesh leaves the bone).
+
 ## Glossary
 - 清蒸 (せいじょう) plain steaming
 - 魚 (さかな) fish

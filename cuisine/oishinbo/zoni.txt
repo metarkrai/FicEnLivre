@@ -7,14 +7,14 @@ francais:
 en_clair: soupe de mochi du Nouvel An dont la recette change selon la région
 autres_noms: お雑煮 (ozōni)
 theme: 
-liens: mochi, dashi, ago-dashi, katsuobushi, miso, kamaboko-maison, oeufs-de-poisson, aomori
+liens: mochi, dashi, ago-dashi, katsuobushi, miso, kamaboko-maison, oeufs-de-poisson, aomori, zoni-buri-ago, zoni-tai
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: Nouvel An, mochi, régions, soupe
-tome: 6
-chapitre: 45
+tome: 6, 41
+chapitre: 45, 379
 episode: 54
 image: t06-zoni-edo-g1.jpg
 planches: t06-zoni-edo-g1.jpg | Zōni d'Edo : bouillon clair, canard et komatsuna ; t06-zoni-kyoto-g1.jpg | Zōni de Kyoto au miso blanc ; t06-zoni-aomori-g1.jpg | Zōni au saumon et ikura (Aomori selon le manga) ; t06-zoni-hakata-g1.jpg | Zōni de Hakata
@@ -53,6 +53,9 @@ Pour la version de Kyoto, comptez 100 ml de dashi par bol et 2 cuillères à sou
 
 ## Repères
 Le mochi rond domine à l'ouest de Sekigahara et le mochi carré à l'est. Le zōni garde sa place dans le repas du Nouvel An dans tout le pays, avec des variantes locales presque à chaque préfecture.
+
+## Le concours de zōni du tome 41
+Sept versions jugées dans un grand magasin : [[zoni-yaizu|Yaizu]], [[zoni-nagasaki-kakuni|Nagasaki]], [[zoni-ise-ebi|Ise]], [[zoni-fugu|mer Intérieure]], [[zoni-tai|Ōhara]], [[zoni-gyu|Sanda]], et la sériole au [[zoni-buri-ago|bouillon d’ago]] qui permet à une jeune femme de retrouver le goût de son enfance.
 
 ## Lexique
 - 雑煮 (ぞうに) soupe de mochi du Nouvel An
