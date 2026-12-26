@@ -14,7 +14,7 @@ familles: condiment
 type: notion
 etiquettes: condiment, thon, sashimi
 tome: 32, 46
-chapitre: 293, 294, 420, 421
+chapitre: 293, 294, 421
 pages: 69-112
 episode: 
 image: t32-kombu-tsukudani.jpg
