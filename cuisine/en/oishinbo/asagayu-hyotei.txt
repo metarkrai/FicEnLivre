@@ -3,7 +3,7 @@ en_clair: white rice porridge topped with a dashi sauce thickened with kuzu
 resume: A very plain rice porridge, topped at the table with a hot sauce of dashi, shoyu and kuzu.
 litteral: morning rice porridge
 autres_noms: 
-legendes: Bonito dashi and kuzu thickening | The porridge and its little pot of sauce | Pouring the sauce on the porridge
+legendes: Bonito dashi and kuzu thickening | The porridge and its little pot of sauce | Pouring the sauce on the porridge | The morning congee tray: p.110 | Thick sauce poured over the congee: p.111
 
 ## The essentials
 A plain white rice porridge, served with a small pot of hot sauce (“an”): a very good bonito dashi, seasoned with shoyu and thickened with kuzu. Everyone pours the sauce on their own bowl. The manga presents it as a morning speciality of the Hyotei restaurant in Kyoto.
@@ -26,6 +26,9 @@ The porridge gets almost no seasoning: all the flavor comes from the sauce. [[ho
 3. Bring the dashi to a simmer with the shoyu and mirin, then pour in the mixed kuzu while stirring.
 4. Cook for 1 to 2 minutes, until the sauce turns clear and coats the spoon.
 5. Serve the porridge very hot with the sauce on the side.
+
+## Okaboshi’s version (volume 42)
+The chef admits he only imitates the Kyoto house: bonito stock, soy, kuzu, poured over white congee to bring out all the flavour of rice. Three centuries of history, he says, cannot be copied.
 
 ## Glossary
 - 朝がゆ (asagayu) morning porridge

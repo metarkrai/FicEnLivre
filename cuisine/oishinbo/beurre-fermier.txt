@@ -7,17 +7,17 @@ francais: crème et beurre
 en_clair: crème séparée du lait d’une seule vache, battue sur place
 autres_noms: 
 theme: 
-liens: 
+liens: pain-frais
 pays: Japon
 saveur: salé
 familles: laitage
 type: fabrication
 etiquettes: 
-tome: 1
-chapitre: 5
+tome: 1, 42
+chapitre: 5, 386
 episode: 
 image: t01-beurre-fermier.jpg
-planches: t01-beurre-fermier-g1.jpg | Le bocal et le beurre emballé ; t01-beurre-fermier-g2.jpg | Le poisson à la sauce au beurre
+planches: t01-beurre-fermier-g1.jpg | Le bocal et le beurre emballé ; t01-beurre-fermier-g2.jpg | Le poisson à la sauce au beurre; t42-beurre-coupe.jpg | Le beurre baratté juste avant le repas : p.154; t42-beurre-emballage.jpg | Le beurre du commerce s’oxyde une fois ouvert : p.157
 statut: à vérifier
 sources: 
 resume: Crème séparée du lait d’une seule vache, battue sur place.
@@ -41,6 +41,9 @@ Utiliser du lait et de la crème pasteurisés à la maison.
 2. Secouez énergiquement jusqu’à ce que des grains jaunes se séparent d’un liquide clair, le babeurre.
 3. Égouttez, puis pétrissez le beurre dans l’eau glacée en changeant l’eau jusqu’à ce qu’elle reste claire.
 4. Salez si vous le souhaitez, emballez dans du papier et gardez au réfrigérateur quelques jours seulement.
+
+## Le beurre baratté avant le repas (tome 42)
+Au duel, le beurre n’a rien d’ajouté : il a été fait 15 minutes avant avec le lait du matin, dans une machine apportée à la cuisine. Selon Kurita, le beurre s’oxyde dès sa fabrication, et encore plus vite une fois déballé : à traiter comme un poisson cru. Le goût disparaît au-delà d’environ 30 minutes, dit-elle.
 
 ## Lexique
 - 牛乳 (ぎゅうにゅう) lait de vache

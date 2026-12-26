@@ -1,0 +1,44 @@
+nom: Boulettes shiratama
+japonais: 白玉団子
+litteral: 
+romaji: 
+anglais: Shiratama dumplings
+francais: 
+en_clair: de petites boulettes de farine de riz gluant, blanches, lisses et élastiques
+autres_noms: 
+theme: 
+liens: inaka-shiruko, anko
+pays: Japon
+saveur: sucré
+familles: riz
+type: dessert
+etiquettes: shiratama, riz gluant, dessert
+tome: 42
+chapitre: 383
+pages: 
+episode: 
+image: t42-shiruko-shiratama.jpg
+planches: t42-shiruko-shiratama.jpg | Le shiruko aux boulettes shiratama : p.74
+statut: à vérifier
+resume: Les billes blanches qui allègent un dessert d’azuki.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/362726912851706158
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+Dans le shiruko, elles remplacent le mochi : lisses, élastiques, au goût net. Leur blancheur ressort sur les haricots.
+
+## À savoir
+Comme le mochi, elles peuvent provoquer un étouffement : faites-les petites pour les enfants.
+
+## Recette simple
+### Ingrédients
+- 100 g de farine shiratama (riz gluant)
+- 80 à 90 ml d’eau
+
+### Étapes
+1. Pétrissez en ajoutant l’eau peu à peu, jusqu’à la souplesse d’un lobe d’oreille.
+2. Roulez de petites boules, creusez-les un peu au centre.
+3. Plongez-les dans l’eau bouillante.
+4. Laissez-les 1 minute après qu’elles remontent.
+5. Rafraîchissez à l’eau froide et égouttez.

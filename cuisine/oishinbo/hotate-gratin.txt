@@ -1,0 +1,50 @@
+nom: Gratin de saint-jacques en coquille
+japonais: ホタテのグラタン
+litteral: 
+romaji: 
+anglais: Scallop gratin in the shell
+francais: 
+en_clair: des saint-jacques en sauce blanche au vin, gratinées au fromage
+autres_noms: 
+theme: 
+liens: hotate-butter-shoyu
+pays: France
+saveur: salé
+familles: coquillage, mollusque, lait, céréale
+type: plat
+etiquettes: saint-jacques, gratin, fromage
+tome: 42
+chapitre: 388
+pages: 
+episode: 
+image: t42-hotate-gratin.jpg
+planches: t42-hotate-gratin.jpg | Le gratin en coquille : p.198
+statut: à vérifier
+resume: Une sauce blanche au vin, du fromage et un four.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://www.meiji.co.jp/meiji-shokuiku/shokuikurecipe/recipe/0247.html (sauce mornay aux saint-jacques)
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+La sauce blanche est relevée de vin blanc, puis le tout est saupoudré de fromage et doré au four. Beurre, fromage et crème « jouent un concerto » autour du sucré de la noix.
+
+## À savoir
+La coquille doit résister au four ; sinon prenez des ramequins.
+
+## Recette simple
+### Ingrédients
+- 8 noix et 4 coquilles
+- 20 g de beurre
+- 2 cuillères à soupe de farine
+- 250 ml de lait
+- 50 ml de vin blanc
+- 2 cuillères à soupe de crème
+- 50 g de fromage râpé
+- sel, poivre
+
+### Étapes
+1. Faites un roux de beurre et farine.
+2. Ajoutez vin puis lait, épaississez, puis la crème.
+3. Saisissez les noix 1 minute, posez-les dans les coquilles.
+4. Nappez et couvrez de fromage.
+5. Gratinez à 220 °C (tournante 200 °C) 8 à 10 minutes.

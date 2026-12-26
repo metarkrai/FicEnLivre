@@ -1,0 +1,47 @@
+nom: Mizunamasu : chinchard au miso et à l’eau glacée
+japonais: アジの水なます（漁師汁）
+litteral: 
+romaji: 
+anglais: Aji mizunamasu (fisherman’s iced miso soup)
+francais: 
+en_clair: du chinchard cru haché avec du miso, noyé d’eau glacée : une soupe froide de pêcheurs
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson, soja
+type: plat
+etiquettes: chinchard, cru, soupe froide, miso
+tome: 42
+chapitre: 381
+pages: 
+episode: 
+image: t42-aji-frais.jpg
+planches: t42-aji-frais.jpg | Des chinchards très frais : p.43; t42-aji-hache.jpg | La chair hachée au couteau : p.43; t42-aji-eau-glacee.jpg | L’eau glacée versée sur le poisson au miso : p.44; t42-riz-froid.jpg | Avec du riz froid et du saké frais : p.45
+statut: à vérifier
+resume: La soupe froide que les pêcheurs font sur le bateau.
+note_interne: 
+sources: https://www.pref.chiba.lg.jp/suisan/sakana/sakana-variety/aji-mizunamasu.html
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+Le chinchard très frais est levé, haché au couteau avec du miso, mis en marmite avec des glaçons ; on verse de l’eau glacée et on mélange. Le manga l’appelle la vraie soupe de pêcheur, faite à bord avec le poisson tout juste pris. Elle se mange avec du riz froid et un saké junmai servi frais.
+
+## À savoir
+Le poisson cru peut porter des parasites : prenez un poisson vendu pour être mangé cru, ou congelé à -20 °C à cœur au moins 24 heures (beaucoup de congélateurs de maison ne descendent pas assez). Le miso et le hachage ne les tuent pas. L’eau doit être potable et la soupe mangée aussitôt.
+
+## Recette simple
+### Ingrédients
+- 4 chinchards très frais, pour sashimi
+- 4 cuillères à soupe de miso
+- 1 morceau de gingembre
+- 600 ml d’eau froide et des glaçons
+- concombre, myōga ou shiso
+
+### Étapes
+1. Levez les filets, retirez peau et arêtes.
+2. Hachez la chair avec le gingembre et le miso.
+3. Mettez dans un saladier avec des glaçons.
+4. Versez l’eau froide et mélangez bien.
+5. Goûtez (la glace dilue) et servez avec les herbes.

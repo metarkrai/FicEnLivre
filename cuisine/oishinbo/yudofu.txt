@@ -7,18 +7,18 @@ francais:
 en_clair: des cubes de tofu chauffés dans une eau au kombu, mangés avec sauce et condiments
 autres_noms: 
 theme: 
-liens: tofu, kombu, onsen-yudofu
+liens: tofu, kombu, onsen-yudofu, petit-dejeuner-japonais
 pays: Japon
 saveur: salé
 familles: soja
 type: plat
 etiquettes: tofu, donabe, kombu
-tome: 41
-chapitre: 373
+tome: 41, 42
+chapitre: 373, 384
 pages: 
 episode: 
 image: t41-yudofu-nabe.jpg
-planches: t41-yudofu-nabe.jpg | Le tofu chaud dans sa marmite : p.57
+planches: t41-yudofu-nabe.jpg | Le tofu chaud dans sa marmite : p.57; t42-yudofu.jpg | Le yudōfu servi au petit-déjeuner : p.111
 statut: à vérifier
 resume: Le meilleur remède d’un lendemain de fête, selon Yamaoka.
 note_interne: Recette reconstituée d’après le manga seul, non testée.
@@ -43,3 +43,6 @@ Ne laissez pas bouillir : le tofu durcit et se troue.
 2. Ajoutez le tofu en cubes et chauffez à feu doux environ 10 minutes.
 3. Servez dès que le tofu remue.
 4. Trempez dans la sauce avec les condiments.
+
+## Le yudōfu du matin (tome 42)
+Au petit-déjeuner, ce plat d’ordinaire compagnon du saké du soir donne une impression de luxe.

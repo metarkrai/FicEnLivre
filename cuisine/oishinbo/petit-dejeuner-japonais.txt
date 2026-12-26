@@ -1,0 +1,32 @@
+nom: Le petit-déjeuner japonais
+japonais: 和食の朝食
+litteral: 
+romaji: 
+anglais: Japanese breakfast
+francais: 
+en_clair: riz, soupe miso, poisson séché et pickles, et la version de Yūzan
+autres_noms: 
+theme: 
+liens: asagayu-hyotei, yudofu, dashimaki, nukazuke, aji-himono, tsukudani-matin, umeboshi, asakusa-nori, ohitashi-horenso, tamago-kake-gohan, eau
+pays: Japon
+saveur: salé
+familles: riz, poisson, soja, légume
+type: thème
+etiquettes: petit-déjeuner, menu, duel
+tome: 42
+chapitre: 384, 387
+pages: 
+episode: 
+image: t42-dejeuner-simple.jpg
+planches: t42-dejeuner-simple.jpg | Riz, miso au wakame, chinchard séché, nattō et pickles : p.97; t42-dejeuner-supreme.jpg | Le petit-déjeuner japonais de Yūzan : p.166
+statut: à vérifier
+resume: La base japonaise du matin, et sa version d’exception.
+note_interne: 
+sources: 
+verification: tome 42 lu page par page ; fiche de repères
+
+## L'essentiel
+La base montrée par le chef Okaboshi : riz ou gruau, soupe miso au wakame et au tofu frit, omelette au dashi, légumes au son et chou salé, poisson séché et condiments mijotés. Pour le duel, Yūzan présente riz, soupe miso au tofu, nori, daikon au son, épinards en ohitashi, chinchard séché, œuf dur au jaune mollet et umeboshi de dix ans, précédés d’un verre d’eau. Ses produits coûtent peu en apparence, mais il les fait cultiver ou préparer sans pesticides. Le jury donne la victoire au menu à l’occidentale ([[pain-frais|pain]], [[beurre-fermier|beurre]], [[marmelade-natsumikan|marmelade]], [[lait-pasteurise|lait]], salade, [[yaourt-maison|yaourt]]) parce qu’il propose une réponse en plus du constat.
+
+## À savoir
+Les avis sur les pesticides et l’agriculture sont ceux du manga de 1993.

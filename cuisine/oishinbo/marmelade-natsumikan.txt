@@ -7,18 +7,18 @@ francais:
 en_clair: marmelade d’agrume japonais amer
 autres_noms: 
 theme: 
-liens: confiture-fraise-entiere
+liens: confiture-fraise-entiere, pain-frais
 pays: Japon
 saveur: sucré
 familles: fruit
 type: plat
 etiquettes: confiture, conservation, fruit
-tome: 18
-chapitre: 162
+tome: 18, 42
+chapitre: 162, 386
 pages: 
 episode: 
 image: t18-agrumes-coupe.jpg
-planches: t18-agrumes-coupe.jpg | Couper les agrumes : p.80; t18-marmelade-cracker.jpg | Marmelade sur un biscuit : p.80; t18-natsumikan.jpg | Le natsumikan : p.86; t18-natsumikan-zeste.jpg | Émincer l’écorce épaisse : p.86; t18-marmelade-toast.jpg | La marmelade sur une tartine : p.88
+planches: t18-agrumes-coupe.jpg | Couper les agrumes : p.80; t18-marmelade-cracker.jpg | Marmelade sur un biscuit : p.80; t18-natsumikan.jpg | Le natsumikan : p.86; t18-natsumikan-zeste.jpg | Émincer l’écorce épaisse : p.86; t18-marmelade-toast.jpg | La marmelade sur une tartine : p.88; t42-marmelade.jpg | La marmelade de natsumikan : p.155
 statut: à vérifier
 resume: Marmelade au natsumikan, un agrume à écorce épaisse, très acide.
 note_interne: le manga (1988) cite des traitements des agrumes importés : non repris faute de source actuelle ; recette non testée
@@ -45,3 +45,6 @@ Comme on mange l’écorce, choisissez des fruits non traités. En France, des o
 3. Retirez les membranes et les pépins, puis mêlez la chair aux écorces pendant 1 heure.
 4. Faites cuire à feu doux jusqu’à ce que l’écorce soit tendre.
 5. Ajoutez le sucre et poursuivez la cuisson jusqu’à la consistance voulue, puis gardez au frais.
+
+## La marmelade du duel (tome 42)
+Kurita utilise des peaux de natsumikan japonais sans pesticides plutôt que des oranges importées : plus légère et plus fraîche, elle convient au palais japonais. Même un convive qui n’aimait pas la marmelade, amère et au parfum lourd, la trouve bonne.

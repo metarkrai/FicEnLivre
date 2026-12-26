@@ -1,7 +1,7 @@
 nom: Chinese-style steamed scallops
 en_clair: steamed scallops doused with smoking oil
 resume: Scallops on the shell with ginger and spring onion, steamed 3 minutes, doused with very hot oil.
-legendes:  | Preparing the scallops | Steaming the scallops | Finishing
+legendes: | Preparing the scallops | Steaming the scallops | Finishing | Steamed scallop with spring onion and ginger: p.197
 ## The essentials
 Three minutes of steam, then boiling oil over ginger and spring onion: the heat releases the aromas. Coriander at the end.
 ## Simple recipe
@@ -21,6 +21,10 @@ Three minutes of steam, then boiling oil over ginger and spring onion: the heat 
 According to the DS game, the recipe comes from the story "無理な注文". To keep an editor-in-chief who wants to resign, Yamaoka cooks scallops several ways.
 ## Tip
 Steam the scallops, then douse them with hot oil: the oil brings its mildness and concentrates the umami while livening up the aromatics. No seasoning is needed.
+
+## In the all-scallop meal (volume 42)
+For the resigning editor this is the Chinese version: steamed with spring onion and ginger, smoking oil, coriander. One guest will not leave a drop of the juice.
+
 ## Glossary
 - 帆立 (ほたて) scallop
 - 清蒸 (チンジョン) clear steaming

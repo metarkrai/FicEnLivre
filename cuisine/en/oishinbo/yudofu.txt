@@ -1,7 +1,7 @@
 nom: Yudofu
 en_clair: tofu cubes warmed in kombu water and eaten with sauce and condiments
 resume: Yamaoka’s best cure for a hangover.
-legendes: Hot tofu in its pot: p.57
+legendes: Hot tofu in its pot: p.57 | Yudofu served at breakfast: p.111
 ## The essentials
 [[tofu|Tofu]] is gently warmed in a pot with [[kombu]], then dipped in sauce with ginger, spring onion and nori.
 
@@ -20,3 +20,6 @@ Do not boil: the tofu toughens and pits.
 2. Add cubed tofu and heat gently about 10 minutes.
 3. Serve as soon as the tofu starts to move.
 4. Dip in sauce with condiments.
+
+## Morning yudofu (volume 42)
+At breakfast this dish, usually a companion of evening sake, feels like a luxury.

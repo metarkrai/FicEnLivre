@@ -1,7 +1,7 @@
 nom: Shiruko with tapioca
 en_clair: sweet azuki soup with tapioca pearls still white at the centre
 resume: Azuki cooked on low heat, sweetened, served hot with drained tapioca pearls.
-legendes:  | Cooking the azuki and removing the harshness, Preparing the shiruko |  | Cooking the tapioca |  | Plating
+legendes: | Cooking the azuki and removing the harshness, Preparing the shiruko |  | Cooking the tapioca |  | Plating | Shiruko with tapioca pearls: p.89 | Cassava root, the source of tapioca: p.89 | The translucent pearls: p.90
 ## The essentials
 Azuki soaked overnight, boiled in two changes of water, cooked until they crush between the fingers; white sugar, granulated sugar, salt. The tapioca is taken out while the centre is still white, rinsed under running water.
 ## Simple recipe
@@ -21,6 +21,10 @@ Azuki soaked overnight, boiled in two changes of water, cooked until they crush 
 According to the DS game, the recipe comes from the story "恋とお汁粉" (part two). Yuko receives marriage proposals and cannot manage to talk to Yamaoka.
 ## Tip
 Leave the shiruko to rest overnight and reheat it the next day: the taste becomes stronger and richer. Tapioca pearls make the aftertaste refreshing. In large quantities, the beans are better.
+
+## The manga version (volume 42)
+Tapioca, starch from a tropical root (cassava), is added to shiruko so that the beans and sweetness never tire the palate: the aftertaste stays fresh. The recipe is revised at the same time: beans cooked in triple quantity, rested overnight, then reboiled over the following days; coarse zarame added to white sugar and a little more salt. The fiancé’s father finds it generous enough at last.
+
 ## Glossary
 - 汁粉 (しるこ) azuki soup
 - 小豆 azuki

@@ -1,0 +1,47 @@
+nom: Les tsukudani du petit-déjeuner
+japonais: 朝食の佃煮
+litteral: 
+romaji: 
+anglais: Breakfast tsukudani
+francais: 
+en_clair: de petits condiments mijotés au soja : algue et champignons, baies de sanshō, fukinotō
+autres_noms: 
+theme: 
+liens: kombu-tsukudani-toast, fukinoto
+pays: Japon
+saveur: salé
+familles: algue, champignon, épice
+type: plat
+etiquettes: tsukudani, sansho, kombu, petit-déjeuner
+tome: 42
+chapitre: 384
+pages: 
+episode: 
+image: t42-tsukudani-kombu.jpg
+planches: t42-tsukudani-kombu.jpg | Kombu au shiitake et au matsutake : p.113; t42-tsukudani-sansho.jpg | Les baies de sanshō et le fukinotō : p.113
+statut: à vérifier
+resume: Quatre condiments qui font manger le riz.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/199909880377639270
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+Le plateau japonais aligne du kombu au shiitake, du kombu au matsutake, des baies de sanshō entières et des bourgeons de pétasite (fukinotō), piquants et amers, qui réveillent la bouche. La recette ci-dessous est celle des baies de sanshō.
+
+## À savoir
+Le sanshō engourdit la langue : allez-y par petites quantités. Ne cueillez le fukinotō que si vous le connaissez avec certitude, et évitez d’en manger souvent (alcaloïdes).
+
+## Recette simple
+### Ingrédients
+- 100 g de baies de sanshō vertes
+- 2 cuillères à soupe de saké
+- 2 cuillères à soupe de mirin
+- 1 cuillère à soupe de sucre
+- 2 cuillères à soupe de sauce soja
+
+### Étapes
+1. Détachez les baies et lavez-les.
+2. Cuisez 7 minutes à l’eau salée frémissante.
+3. Faites-les dégorger 2 à 3 heures en changeant l’eau.
+4. Épongez.
+5. Mijotez avec l’assaisonnement environ 15 minutes, jusqu’à sec.

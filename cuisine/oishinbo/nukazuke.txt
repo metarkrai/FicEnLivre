@@ -7,17 +7,17 @@ francais:
 en_clair: légumes fermentés dans le son de riz
 autres_noms: 
 theme: tsukemono
-liens: nukadoko, tsukemono, tempura, tsukemono-zushi, yamaimo-nukazuke
+liens: nukadoko, tsukemono, tempura, tsukemono-zushi, yamaimo-nukazuke, petit-dejeuner-japonais
 pays: Japon
 saveur: salé
 familles: légume
 type: fabrication
 etiquettes: 
-tome: 8, 21, 41, 69
-chapitre: 71, 195, 375
+tome: 8, 21, 41, 42, 69
+chapitre: 71, 195, 375, 384, 387
 episode: 105
 image: t08-nuka-tonneau.jpg
-planches: ds-088-large.jpg |; ds-etape-0225.jpg | Mettre le radis dans le lit de son; ds-etape-0226.jpg | Râper le radis à l'oni-oroshi; ds-etape-0227.jpg | Préparer la sauce de dashi et de sauce soja; ds-etape-0224.jpg | Dresser; t21-nuka-concombre.jpg | Concombre sorti du son : p.171; t41-tsukemono-pot.jpg | Hakusai, daikon et concombre au son : p.104; t41-nuka-sachet.jpg | Les légumes en sachet avec leur son : p.105
+planches: ds-088-large.jpg |; ds-etape-0225.jpg | Mettre le radis dans le lit de son; ds-etape-0226.jpg | Râper le radis à l'oni-oroshi; ds-etape-0227.jpg | Préparer la sauce de dashi et de sauce soja; ds-etape-0224.jpg | Dresser; t21-nuka-concombre.jpg | Concombre sorti du son : p.171; t41-tsukemono-pot.jpg | Hakusai, daikon et concombre au son : p.104; t41-nuka-sachet.jpg | Les légumes en sachet avec leur son : p.105; t42-nukazuke-matin.jpg | Daikon au son et chou chinois salé : p.112; t42-nuka-mains.jpg | Les mains dans le son : p.170
 statut: à vérifier
 sources: 
 resume: Légumes fermentés dans le son de riz.
@@ -55,3 +55,6 @@ L'[[oni-oroshi|oni-oroshi]] est une râpe à radis en bambou à dents nombreuses
 
 ## Envoyer des pickles à New York (tome 41)
 Chinatown offre du daikon et du hakusai, mais des concombres et aubergines différents, et les pickles envoyés sous vide ont le goût des additifs. La solution proposée : sortir les légumes du son après 4 heures, les mettre en sachet sans essuyer, et les consommer 20 heures plus tard, le temps du voyage. Attention : les États-Unis interdisent d’importer sans contrôle de nombreux végétaux frais ; vérifiez la douane, et gardez au froid.
+
+## Daikon du matin et danger du son (tome 42)
+Au petit-déjeuner, daikon au son et chou chinois salé rafraîchissent la bouche. Yūzan garde les feuilles de daikon, riches et bonnes, mais seulement sans pesticides. Le son est la couche extérieure du grain : les résidus s’y concentrent, choisissez donc un son aussi propre que les légumes.

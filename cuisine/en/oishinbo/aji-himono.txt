@@ -3,7 +3,7 @@ en_clair: horse mackerel split, brined and dried
 resume: Horse mackerel split open, soaked in salt water, dried, then grilled.
 litteral: dried fish of horse mackerel
 autres_noms: aji hiraki
-legendes: Dried horse mackerel on the grill | Very fresh horse mackerel in the bucket | Scrubbing the black membrane under water | Soaking in salt water | Drying on a rack, flesh side up | Frozen horse mackerel for industry
+legendes: Dried horse mackerel on the grill | Very fresh horse mackerel in the bucket | Scrubbing the black membrane under water | Soaking in salt water | Drying on a rack, flesh side up | Frozen horse mackerel for industry | Dried horse mackerel for breakfast: p.112 | Dried butterfish: p.113 | Dried barracuda: p.113 | Whole dried sardine: p.113
 
 ## The essentials
 Himono is fish split open, salted and dried, then grilled. The manga sets home drying in sun and wind against the factory product, made from frozen fish with a hot-air dryer.
@@ -28,6 +28,9 @@ Outdoors in hot or humid weather the fish can spoil: drying uncovered on a rack 
 
 ## Detailed recipe
 Brine strength depends on how fatty the fish is and on taste: the manga uses water as salty as the sea (about 3 %) for two hours, Japanese recipes about 10 % for 60 minutes.
+
+## The tray of dried fish (volume 42)
+Next to the horse mackerel, Okaboshi lines up a barracuda, a butterfish, a whole sardine and a [[kusaya|kusaya]]. The butterfish has a pleasant edge. Yuzan serves only wild horse mackerel sun-dried: most dried fish today, he says, are machine-dried.
 
 ## Glossary
 - 干物 (ひもの) dried fish

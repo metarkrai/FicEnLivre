@@ -1,0 +1,46 @@
+nom: Ruibe de saumon
+japonais: 鮭のルイベ
+litteral: 
+romaji: 
+anglais: Ruibe (frozen salmon slices)
+francais: 
+en_clair: du saumon congelé, tranché et mangé encore glacé, à la mode de Hokkaidō
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: saumon, cru, Hokkaidō
+tome: 42
+chapitre: 381
+pages: 
+episode: 
+image: t42-ruibe.jpg
+planches: t42-ruibe.jpg | Le saumon congelé tranché, en ruibe : p.41
+statut: à vérifier
+resume: Le saumon tranché gelé qui croque puis fond.
+note_interne: 
+sources: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/ruibe.html
+verification: tome 42 lu page par page ; méthode recoupée avec la page du ministère japonais de l’Agriculture ; non testée
+
+## L'essentiel
+Pour faire oublier à un frileux l’hiver de Tokyo, on lui sert un repas « à la mode de Sapporo » dans une pièce surchauffée. Le ruibe est un saumon congelé dès la pêche puis tranché : sous la dent il craque, son gras est sucré. Au Japon, on le mange avec du wasabi et de la sauce soja.
+
+## À savoir
+Le poisson cru peut porter des parasites : prenez un poisson vendu pour être mangé cru, ou congelé à -20 °C à cœur au moins 24 heures (beaucoup de congélateurs de maison ne descendent pas assez).
+
+## Recette simple
+### Ingrédients
+- 200 g de filet de saumon vendu pour être mangé cru, sans peau
+- wasabi
+- sauce soja
+- quelques feuilles de shiso
+
+### Étapes
+1. Épongez le filet, filmez-le serré.
+2. Congelez-le à -20 °C au moins 24 heures.
+3. Laissez-le 10 minutes hors du congélateur.
+4. Tranchez-le finement en travers des fibres.
+5. Servez aussitôt avec wasabi et sauce soja.

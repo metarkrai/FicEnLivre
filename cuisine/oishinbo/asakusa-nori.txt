@@ -7,17 +7,17 @@ francais:
 en_clair: Nori historiquement cultivé près d'Asakusa.
 autres_noms: 
 theme: 
-liens: nori-tsukudani-gohan
+liens: nori-tsukudani-gohan, petit-dejeuner-japonais
 pays: Japon
 saveur: 
 familles: algue
 type: ingrédient
 etiquettes: jeu DS, algue, Tokyo
-tome: 
-chapitre: 
+tome: 42
+chapitre: 387
 episode: 
-image: 
-planches: 
+image: t42-nori-filets.jpg
+planches: t42-nori-filets.jpg | La culture du nori sur filets : p.169
 statut: à vérifier
 resume: Nori historiquement cultivé près d'Asakusa.
 note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
@@ -27,6 +27,9 @@ saison: hiver
 
 ## L'essentiel
 Le nom vient de l'élevage de nori près de la côte d'Asakusa. Aujourd'hui il n'y en a plus dans la baie de Tokyo et la variété a été remplacée par d'autres qui poussent vite, plus grandes et plus productives, mais moins bonnes. Le vrai est devenu rare.
+
+## Le nori d’Izumi (tome 42)
+Yūzan explique que le vrai nori d’Asakusa, pêché devant Edo, a presque disparu avec la pollution de la baie de Tokyo. L’élevage a gagné les besoins du pays avec des variétés plus productives (le manga cite l’Asakusa nori remplacé par du susabi-nori). Il sert un nori d’Asakusa cultivé à Izumi (Kagoshima).
 
 ## Lexique
 - 浅草海苔 (あさくさのり) nori d'Asakusa

@@ -6,17 +6,17 @@ francais:
 en_clair: l’eau change le goût des plats
 autres_noms: 
 theme: 
-liens: australie, sel-naturel
+liens: australie, sel-naturel, petit-dejeuner-japonais
 pays: Japon
 saveur: 
 familles: boisson
 type: thème
 etiquettes: 
-tome: 1, 40, 41, 60
-chapitre: 1, 366, 378
+tome: 1, 40, 41, 42, 60
+chapitre: 1, 366, 378, 387
 episode: 1
 image: t01-eau.jpg
-planches: t01-eau-g1.jpg | Trois eaux, trois tofu; t40-trois-eaux.jpg | Trois verres d’eau à comparer : p.94; t40-citerne.jpg | L’eau de pluie tirée de la citerne : p.96; t41-wakamizu.jpg | Les trois verres d’eau à goûter : p.158
+planches: t01-eau-g1.jpg | Trois eaux, trois tofu; t40-trois-eaux.jpg | Trois verres d’eau à comparer : p.94; t40-citerne.jpg | L’eau de pluie tirée de la citerne : p.96; t41-wakamizu.jpg | Les trois verres d’eau à goûter : p.158; t42-verre-eau.jpg | Le premier verre d’eau du matin : p.164
 statut: à vérifier
 sources: 
 resume: L’eau change le goût des plats.
@@ -41,6 +41,9 @@ Trois eaux à reconnaître au goût : robinet (odeur de chlore), puits (une poin
 
 ## Wakamizu, la première eau de l’année (tome 41)
 Au Nouvel An, l’eau puisée au petit matin passait pour écarter les malheurs. Yūzan sert trois verres à l’aveugle : une eau de rivière du mont Rausu (Shiretoko), douce et sans rien qui gêne ; une eau de puits du flanc du mont Iwate, bonne mais plus dure en fin de bouche ; et l’eau du robinet de Tokyo, à l’odeur de chlore et de moisi. Ne buvez pas d’eau de source sans analyse.
+
+## Le premier verre du matin (tome 42)
+Yūzan ouvre son petit-déjeuner par de l’eau : ce qui compte le plus pour le corps le matin, avant le lait ou le thé, et un test de santé, car une eau sans goût annonce un corps mal en point. Il fait venir une eau souterraine d’Australie pasteurisée à basse température. Il rappelle qu’on puisait autrefois une telle eau au puits, et que l’on achète désormais son eau de boisson. Une eau de puits ou de source non contrôlée ne se boit pas.
 
 ## Lexique
 - 水 (みず) eau

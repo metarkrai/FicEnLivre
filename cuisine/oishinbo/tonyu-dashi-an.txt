@@ -1,0 +1,49 @@
+nom: Lait de soja chaud à la sauce au dashi
+japonais: 豆乳のだしあんかけ
+litteral: 
+romaji: 
+anglais: Hot soy milk with dashi sauce
+francais: 
+en_clair: du lait de soja chaud, nappé d’une sauce liée au bouillon japonais, avec du pain frit chinois
+autres_noms: 
+theme: 
+liens: asagayu-hyotei
+pays: Japon
+saveur: salé
+familles: soja, poisson
+type: plat
+etiquettes: lait de soja, youtiao, petit-déjeuner
+tome: 42
+chapitre: 385
+pages: 
+episode: 
+image: t42-soja-chaud.jpg
+planches: t42-soja-chaud.jpg | Le lait de soja versé chaud dans le bol : p.133; t42-an-casserole.jpg | La sauce au dashi en casserole : p.133; t42-tonyu-bol.jpg | Le bol garni de tranches de youtiao : p.134; t42-youtiao-asatsuki.jpg | Youtiao et ciboulette : p.135
+statut: à vérifier
+resume: Le petit-déjeuner qu’un lendemain de cuite ne refuse pas.
+note_interne: Sauce inspirée de la fiche asagayu-hyotei ; proportions reconstituées.
+sources: https://macaro-ni.jp/59512 (lait de soja façon Taïwan) ; https://delishkitchen.tv/recipes/164715745224163820
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+Créé autrefois par la mère de Yamaoka pour un mari qui n’avait plus d’appétit, ce plat croise la Chine et le Japon : du lait de soja chaud, une sauce au katsuobushi et au soja liée au kuzu, des tranches de pain frit youtiao et de la ciboulette. La sauce est celle du gruau du [[asagayu-hyotei|Hyōtei]]. Yamaoka le trouve meilleur que du tofu liquide.
+
+## À savoir
+Le lait de soja doit être bouilli ou du commerce déjà traité : le soja cru est indigeste. Chauffez sans le laisser déborder.
+
+## Recette simple
+### Ingrédients
+- 500 ml de lait de soja nature
+- 200 ml de dashi
+- 1 cuillère à soupe de sauce soja
+- 1 cuillère à café de mirin
+- 1 cuillère à soupe de kuzu ou fécule
+- 1 youtiao
+- ciboulette
+
+### Étapes
+1. Portez le dashi avec soja et mirin à frémissement.
+2. Liez avec le kuzu délayé, en remuant.
+3. Chauffez le lait de soja sans bouillir fort.
+4. Versez-le dans les bols, puis la sauce.
+5. Ajoutez le youtiao en tranches et la ciboulette.

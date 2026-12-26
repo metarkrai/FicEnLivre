@@ -7,18 +7,18 @@ francais: vinaigrettes
 en_clair: de la plus simple au kiwi, à la tomate, à la chinoise ou à la coréenne
 autres_noms: 
 theme: 
-liens: salade-trempee, sauces-mayonnaise, su, huiles
+liens: salade-trempee, sauces-mayonnaise, su, huiles, petit-dejeuner-japonais
 pays: Japon
 saveur: salé
 familles: sauce
 type: plat
 etiquettes: 
-tome: 34
-chapitre: 314, 315
+tome: 34, 42
+chapitre: 314, 315, 386
 pages: 135-178
 episode: 
 image: t34-dressing-wafu.jpg
-planches: t34-dressing-wafu.jpg | La vinaigrette japonaise en pichet : p.167; t34-dressing-kiwi.jpg | La vinaigrette au kiwi : p.167; t34-dressing-chinois.jpg | La vinaigrette chinoise : p.168; t34-dressing-tomate.jpg | La sauce à la tomate : p.168; t34-dressing-simple.jpg | La plus simple : vinaigre, huile, sel et poivre : p.149; t34-dressing-pichets.jpg | La série de pichets de vinaigrettes : p.166; t34-salade-sel.jpg | Une pincée de sel sur les crudités : p.150
+planches: t34-dressing-wafu.jpg | La vinaigrette japonaise en pichet : p.167; t34-dressing-kiwi.jpg | La vinaigrette au kiwi : p.167; t34-dressing-chinois.jpg | La vinaigrette chinoise : p.168; t34-dressing-tomate.jpg | La sauce à la tomate : p.168; t34-dressing-simple.jpg | La plus simple : vinaigre, huile, sel et poivre : p.149; t34-dressing-pichets.jpg | La série de pichets de vinaigrettes : p.166; t34-salade-sel.jpg | Une pincée de sel sur les crudités : p.150; t42-salade.jpg | La salade du matin : p.151
 statut: à vérifier
 resume: Sel, vinaigre, huile : la base, puis six variantes du manga.
 note_interne: Composition d'après le manga ; quantités reconstituées (ratio 3 parts d'huile pour 1 de vinaigre), non testées.
@@ -48,6 +48,9 @@ Le sel réveille le légume, l'acide adoucit sa verdeur, l'huile enlève la sens
 
 ## À savoir
 Au Japon, l'« huile à salade » est un mélange d'huiles raffinées : on peut choisir une huile précise (voir [[huiles]]). Les vinaigrettes maison se gardent peu : celles au fruit ou à la tomate se consomment le jour même.
+
+## La salade du matin (tome 42)
+Légumes de saison verts, jaunes et rouges, avec une vinaigrette à la japonaise : vinaigre, huile de sésame et un peu de sauce soja.
 
 ## Lexique
 - ドレッシング dressing

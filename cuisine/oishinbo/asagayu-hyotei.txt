@@ -7,18 +7,18 @@ francais: bouillie de riz du matin à la sauce liée
 en_clair: bouillie de riz blanche nappée d’une sauce au dashi épaissie au kuzu
 autres_noms: 
 theme: riz
-liens: okayu,dashi,hon-kuzu
+liens: okayu, dashi, hon-kuzu, tonyu-dashi-an, petit-dejeuner-japonais
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: riz, petit-déjeuner, Kyoto, kuzu, bouillie
-tome: 21
-chapitre: 188
+tome: 21, 42
+chapitre: 188, 384
 pages: p.20-21
 episode: 
 image: t21-hyotei-an.jpg
-planches: t21-hyotei-an.jpg | Dashi à la bonite et liaison au kuzu : p.21; t21-hyotei-bol.jpg | La bouillie et sa jatte de sauce : p.20; t21-hyotei-verser.jpg | La sauce versée sur la bouillie : p.20
+planches: t21-hyotei-an.jpg | Dashi à la bonite et liaison au kuzu : p.21; t21-hyotei-bol.jpg | La bouillie et sa jatte de sauce : p.20; t21-hyotei-verser.jpg | La sauce versée sur la bouillie : p.20; t42-asagayu.jpg | Le plateau du gruau du matin : p.110; t42-an-verse.jpg | La sauce liée versée sur le gruau : p.111
 statut: à vérifier
 resume: Bouillie de riz toute simple, sur laquelle on verse à table une sauce chaude au dashi, shoyu et kuzu.
 note_interne: Le manga cite le restaurant Hyōtei de Kyoto. Quantités reconstituées, à tester.
@@ -46,6 +46,9 @@ La bouillie ne reçoit presque aucun assaisonnement : tout le goût vient de la 
 3. Faites frémir le dashi avec le shoyu et le mirin, puis versez le kuzu délayé en remuant.
 4. Laissez cuire 1 à 2 minutes, jusqu'à ce que la sauce devienne transparente et nappe la cuillère.
 5. Servez la bouillie très chaude et la sauce à part.
+
+## La version d’Okaboshi (tome 42)
+Le chef reconnaît qu’il ne fait qu’imiter la maison de Kyoto : bouillon de bonite, sauce soja, kuzu, versé sur le gruau blanc, qui fait ressortir toute la saveur du riz. Trois siècles d’histoire, dit-il, ne se copient pas.
 
 ## Lexique
 - 朝がゆ (あさがゆ) bouillie du matin

@@ -3,7 +3,7 @@ en_clair: well-known Japanese varieties versus imported rice
 resume: Koshihikari, Akitakomachi, Sasanishiki, Hitomebore: in Japan rice is chosen like a vintage.
 litteral: named-variety rice
 autres_noms: 
-legendes: Onigiri made with Californian rice | A bowl of rice | Work in the paddy
+legendes: Onigiri made with Californian rice | A bowl of rice | Work in the paddy | Rice grown without pesticides: p.168
 
 ## The essentials
 The volume's long story sets Japanese rice against Californian rice, when the United States was asking Japan to open its market. An American senator serves Californian-rice onigiri to prove it is good.
@@ -13,6 +13,9 @@ Japanese breeders put taste before yield or cold resistance. To compare two rice
 
 ## Good to know
 The manga dates from 1991-1992. Since 1995 Japan has imported a minimum quantity of rice every year (about 770,000 tonnes of brown rice), and rice has had a tariff since 1999. The story's arguments about the safety of imported rice belong to that time.
+
+## The duel’s rice (volume 42)
+Yuzan warns that rice sold as Sasanishiki or Koshihikari is often blended. He contracts farmers to grow without pesticides or herbicides, pays for the labour as well as the rice and buys the whole crop.
 
 ## Glossary
 - 米 (kome) raw rice

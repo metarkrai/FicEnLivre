@@ -1,0 +1,46 @@
+nom: Saint-jacques au beurre et à la sauce soja
+japonais: ホタテのバター醤油焼き
+litteral: 
+romaji: 
+anglais: Scallop with butter and soy sauce
+francais: 
+en_clair: des noix de saint-jacques saisies au beurre, avec un filet de soja
+autres_noms: 
+theme: 
+liens: hotate-seijo, hotate-teriyaki, hotate-gratin, hotate-raviolis, kaibashira-tomyo
+pays: Japon
+saveur: salé
+familles: coquillage, mollusque, lait
+type: plat
+etiquettes: saint-jacques, beurre, soja
+tome: 42
+chapitre: 388
+pages: 
+episode: 
+image: t42-hotate-sashimi.jpg
+planches: t42-hotate-sashimi.jpg | La même noix d’abord en sashimi : p.196; t42-hotate-beurre.jpg | La saint-jacques au beurre et à la sauce soja : p.196; t42-hotate-crue.jpg | La noix dans sa coquille : p.200
+statut: à vérifier
+resume: Le plus simple des plats d’un repas tout saint-jacques.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/467350296289346689
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+Pour retenir un rédacteur en chef, on lui sert la saint-jacques en série, à commencer par le sashimi. Le beurre et la sauce soja font ressortir son goût : chauffée, la chair se raffermit et s’enrichit.
+
+## À savoir
+Ne surcuisez pas : la noix durcit. Pour le sashimi, prenez des saint-jacques vendues pour être mangées crues ; retirez la poche noire, qui n’est pas comestible.
+
+## Recette simple
+### Ingrédients
+- 8 noix de saint-jacques
+- 20 g de beurre
+- 2 cuillères à café de sauce soja
+- poivre
+
+### Étapes
+1. Épongez bien les noix.
+2. Faites mousser le beurre à feu moyen.
+3. Saisissez 1 à 2 minutes par face.
+4. Ajoutez la sauce soja sur le bord de la poêle.
+5. Poivrez et servez.

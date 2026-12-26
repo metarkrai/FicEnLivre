@@ -7,18 +7,18 @@ francais: chinchard séché
 en_clair: chinchard ouvert, salé à la saumure puis séché
 autres_noms: aji hiraki, chinchard en himono
 theme: 
-liens: himono-hone, tai-himono
+liens: himono-hone, tai-himono, kusaya, petit-dejeuner-japonais
 pays: Japon
 saveur: salé
 familles: poisson
 type: plat
 etiquettes: séchage, conservation
-tome: 29
-chapitre: 264
+tome: 29, 42
+chapitre: 264, 384, 387
 pages: 29-44
 episode: 
 image: t29-aji-grille.jpg
-planches: t29-aji-grille.jpg | Le chinchard séché sur le gril : p.29; t29-aji-frais.jpg | Des chinchards très frais dans le seau : p.34; t29-aji-nettoyage.jpg | Gratter la membrane noire sous l’eau : p.34; t29-aji-saumure.jpg | Tremper dans l’eau salée : p.34; t29-aji-sechage.jpg | Sécher sur une grille, chair vers le haut : p.35; t29-aji-usine.jpg | Des chinchards congelés pour l’industrie : p.37
+planches: t29-aji-grille.jpg | Le chinchard séché sur le gril : p.29; t29-aji-frais.jpg | Des chinchards très frais dans le seau : p.34; t29-aji-nettoyage.jpg | Gratter la membrane noire sous l’eau : p.34; t29-aji-saumure.jpg | Tremper dans l’eau salée : p.34; t29-aji-sechage.jpg | Sécher sur une grille, chair vers le haut : p.35; t29-aji-usine.jpg | Des chinchards congelés pour l’industrie : p.37; t42-aji-himono.jpg | Le chinchard séché du matin : p.112; t42-himono-ibodai.jpg | L’ibodai séché : p.113; t42-himono-kamasu.jpg | Le kamasu séché : p.113; t42-himono-iwashi.jpg | La sardine entière séchée : p.113
 statut: à vérifier
 resume: Chinchard ouvert, trempé dans l'eau salée puis séché avant d'être grillé.
 note_interne: Le manga sèche au soleil ; la fiche recommande le réfrigérateur.
@@ -48,6 +48,9 @@ Dehors par temps chaud ou humide, le poisson peut se gâter : le séchage au ré
 
 ## Recette détaillée
 La force de la saumure dépend du gras du poisson et du goût : le manga utilise une eau salée comme la mer (environ 3 %) pendant deux heures, des recettes japonaises environ 10 % pendant 60 minutes.
+
+## Le plateau des poissons séchés (tome 42)
+À côté du chinchard, Okaboshi aligne un kamasu (barracuda), un ibodai, une sardine entière (maruboshi) et une [[kusaya|kusaya]]. L’ibodai a une pointe d’âpreté appréciée. Yūzan, lui, ne sert que du chinchard de pêche sauvage séché au soleil : la plupart des poissons séchés sont aujourd’hui passés à la machine, dit-il.
 
 ## Lexique
 - 干物 (ひもの) poisson séché

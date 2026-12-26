@@ -1,0 +1,47 @@
+nom: Shiruko de campagne au mochi grillé
+japonais: 田舎汁粉
+litteral: 
+romaji: 
+anglais: Country-style shiruko with grilled mochi
+francais: 
+en_clair: une soupe sucrée d’haricots azuki aux grains entiers, avec du gâteau de riz grillé
+autres_noms: 
+theme: 
+liens: anko, mochi, kuri-zenzai, shiratama, tapioca-shiruko
+pays: Japon
+saveur: sucré
+familles: légumineuse, riz
+type: dessert
+etiquettes: shiruko, azuki, mochi, dessert
+tome: 42
+chapitre: 382, 383
+pages: 
+episode: 
+image: t42-shiruko-mochi.jpg
+planches: t42-shiruko-mochi.jpg | Le shiruko au mochi grillé : p.64; t42-mochi-charbon.jpg | Le mochi grillé sur la braise : p.65; t42-mochi-mortier.jpg | Le mochi pilé à la maison : p.65; t42-shiruko-kayo.jpg | Le shiruko de campagne, grains visibles : p.72; t42-azuki-casserole.jpg | Les azuki qui cuisent : p.91
+statut: à vérifier
+resume: La spécialité d’une maison de douceurs, et comment lui donner plus de force.
+note_interne: Proportions recoupées sur la recette de tsubuan ; repos et mélange de sucres tirés du manga.
+sources: https://delishkitchen.tv/recipes/367495801116557606 (cuisson des azuki) ; https://delishkitchen.tv/recipes/181978763179852180 (shiruko et mochi)
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+La boutique cuit des azuki dainagon de Tokachi et sert le shiruko avec du mochi pilé par la maison et grillé sur la braise. Un client juge le tout juste mais trop discret pour qui vient « avec une faim de sucre ». La version améliorée : les haricots cuits la veille en trois fois la quantité, gardés une nuit puis recuits, du sucre cristallisé zarame mêlé au sucre blanc et un peu plus de sel. Selon les régions, le même bol s’appelle shiruko ou zenzai.
+
+## À savoir
+Le mochi est collant et provoque chaque année des étouffements au Japon : coupez-le petit, mâchez bien, surtout pour les enfants et les personnes âgées. Laissé une nuit, le shiruko se garde au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 200 g d’azuki secs
+- 100 g de sucre blanc
+- 60 g de sucre cristallisé roux
+- 1 pincée de sel
+- 4 mochi
+
+### Étapes
+1. Couvrez les azuki d’eau, portez à ébullition 15 minutes et jetez l’eau.
+2. Remettez 600 ml d’eau et cuisez 40 à 60 minutes, jusqu’à ce qu’un grain s’écrase entre les doigts.
+3. Ajoutez les sucres en deux fois, puis le sel, et laissez 10 minutes.
+4. Laissez une nuit au frais, puis réchauffez.
+5. Grillez les mochi 3 à 5 minutes et posez-les dans les bols.

@@ -2,7 +2,7 @@ nom: Fresh cream and butter
 en_clair: cream separated from the milk of a single cow, churned on the spot
 resume: Cream separated from the milk of a single cow, churned on the spot.
 litteral: "raw cream and butter"
-legendes: The jar and the wrapped butter | Fish with butter sauce
+legendes: The jar and the wrapped butter | Fish with butter sauce | Butter churned just before the meal: p.154 | Shop butter oxidises once unwrapped: p.157
 ## The essentials
 The foundation of French cooking: if cream and butter are bad, so is the dish. Shop milk mixes many herds.
 ## Technique
@@ -19,6 +19,10 @@ Use pasteurised milk and cream at home.
 2. Shake hard until yellow grains separate from a clear liquid, the buttermilk.
 3. Drain, then knead the butter in iced water, changing the water until it stays clear.
 4. Salt if you wish, wrap in paper and keep in the fridge for a few days only.
+
+## Butter churned just before the meal (volume 42)
+At the duel the butter has nothing added: it was made 15 minutes before from that morning’s milk, on a churn brought into the kitchen. Kurita says butter oxidises from the moment it is made, and faster once unwrapped: treat it like raw fish. The taste is gone after about 30 minutes, she says.
+
 ## Glossary
 - 牛乳 (ぎゅうにゅう) cow's milk
 - 牧場 (ぼくじょう) livestock farm

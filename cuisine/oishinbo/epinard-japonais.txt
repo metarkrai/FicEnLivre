@@ -7,17 +7,17 @@ francais:
 en_clair: Feuilles longues pointues, tige fine, racine très rouge.
 autres_noms: 
 theme: 
-liens: celeri
+liens: celeri, ohitashi-horenso
 pays: Japon
 saveur: 
 familles: légume
 type: ingrédient
 etiquettes: jeu DS, légume
-tome: 32
-chapitre: 295
+tome: 32, 42
+chapitre: 295, 387
 episode: 
 image: t32-horenso-japonais.jpg
-planches: t32-horenso-japonais.jpg | L'épinard japonais : feuilles découpées et pointues : p.129; t32-horenso-occidental.jpg | L'épinard occidental : feuilles rondes : p.129; t32-horenso-salade.jpg | Salade d'épinards à l'huile de noix et au kabosu : p.128
+planches: t32-horenso-japonais.jpg | L'épinard japonais : feuilles découpées et pointues : p.129; t32-horenso-occidental.jpg | L'épinard occidental : feuilles rondes : p.129; t32-horenso-salade.jpg | Salade d'épinards à l'huile de noix et au kabosu : p.128; t42-epinards-deux.jpg | Épinard japonais et épinard occidental : p.171
 statut: à vérifier
 resume: Feuilles longues pointues, tige fine, racine très rouge.
 note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
@@ -42,6 +42,9 @@ L'ancien épinard a des feuilles longues, profondément découpées et pointues,
 1. Lavez les feuilles à plusieurs eaux et essorez-les très soigneusement.
 2. Fouettez l'huile de noix avec le jus et le sel jusqu'à ce que la sauce épaississe un peu.
 3. Arrosez les épinards au dernier moment et mélangez avec les mains.
+
+## Japonais contre occidental (tome 42)
+Pour l’ohitashi, l’épinard japonais ancien est meilleur, dit Yūzan, mais l’épinard occidental l’a presque remplacé. Le dessin montre les deux : feuilles découpées et pointues d’un côté, feuilles plus larges de l’autre.
 
 ## Lexique
 - ほうれん草 épinard

@@ -1,0 +1,32 @@
+nom: Le lait pasteurisé à basse température
+japonais: 低温殺菌牛乳
+litteral: 
+romaji: 
+anglais: Low-temperature pasteurised milk
+francais: 
+en_clair: un lait chauffé doucement et non standardisé, qui garde son goût
+autres_noms: 
+theme: 
+liens: beurre-fermier, yaourt-maison
+pays: Japon
+saveur: 
+familles: lait
+type: ingrédient
+etiquettes: lait, petit-déjeuner
+tome: 42
+chapitre: 386
+pages: 
+episode: 
+image: t42-lait.jpg
+planches: t42-lait.jpg | Un verre de lait non standardisé : p.150
+statut: à vérifier
+resume: Le verre qui ouvre le petit-déjeuner à l’occidentale.
+note_interne: 
+sources: 
+verification: tome 42 lu page par page ; repères de température courants, non vérifiés ici
+
+## L'essentiel
+Pour le duel, le menu à l’occidentale commence par un verre de lait pasteurisé à basse température, à la composition non ajustée : les jurés y retrouvent le goût et l’odeur du vrai lait. Repère : la basse température correspond à environ 63 à 65 °C pendant 30 minutes, contre quelques secondes au-delà de 120 °C pour l’UHT.
+
+## À savoir
+Le lait cru peut transmettre des bactéries graves : il est déconseillé aux jeunes enfants, aux femmes enceintes et aux personnes fragiles. Un lait pasteurisé se garde au froid et peu de jours.

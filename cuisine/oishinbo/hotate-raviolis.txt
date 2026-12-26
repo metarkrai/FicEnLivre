@@ -1,0 +1,49 @@
+nom: Raviolis de saint-jacques à la tomate et crème
+japonais: ホタテのラビオリ
+litteral: 
+romaji: 
+anglais: Scallop ravioli in tomato cream
+francais: 
+en_clair: des raviolis farcis d’une noix, nappés d’une sauce tomate à la crème et au basilic
+autres_noms: 
+theme: 
+liens: hotate-butter-shoyu
+pays: Italie
+saveur: salé
+familles: coquillage, mollusque, céréale, lait
+type: plat
+etiquettes: saint-jacques, raviolis, tomate, basilic
+tome: 42
+chapitre: 388
+pages: 
+episode: 
+image: t42-hotate-ravioli.jpg
+planches: t42-hotate-ravioli.jpg | Les raviolis à la sauce tomate et crème : p.197
+statut: à vérifier
+resume: La saint-jacques à l’italienne.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://www.rtbf.be/article/recette-de-candice-pates-fraiches-inratables-8272447 (pâte et repos)
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+La noix est enveloppée de pâte ; à la morsure, son jus gicle dans la sauce. La crème tomatée reste dense mais son acidité la garde nette ; du basilic haché parfume le tout.
+
+## À savoir
+La farce crue doit cuire à cœur : ne faites pas des raviolis trop gros.
+
+## Recette simple
+### Ingrédients
+- 200 g de farine
+- 2 œufs
+- 6 noix de saint-jacques
+- 200 g de coulis de tomate
+- 100 ml de crème
+- 1 échalote
+- basilic, sel, poivre
+
+### Étapes
+1. Pétrissez farine et œufs, laissez reposer 30 minutes.
+2. Coupez les noix en dés, salez.
+3. Abaissez finement, garnissez et soudez les bords.
+4. Faites réduire échalote, coulis et crème.
+5. Pochez 3 à 4 minutes, nappez, ajoutez le basilic.

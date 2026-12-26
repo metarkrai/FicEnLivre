@@ -1,0 +1,45 @@
+nom: Yaourt maison, confiture de fraise et miel
+japonais: 自家製ヨーグルト
+litteral: 
+romaji: 
+anglais: Homemade yogurt with strawberry jam and honey
+francais: 
+en_clair: un yaourt fait chez soi, servi avec une confiture à peine cuite ou du miel
+autres_noms: 
+theme: 
+liens: lait-pasteurise, confiture-fraise-entiere
+pays: Japon
+saveur: sucré
+familles: lait, fruit
+type: dessert
+etiquettes: yaourt, confiture, miel, petit-déjeuner
+tome: 42
+chapitre: 386
+pages: 
+episode: 
+image: t42-yaourt.jpg
+planches: t42-yaourt.jpg | Yaourt maison, confiture de fraise et miel : p.158
+statut: à vérifier
+resume: La fin sucrée et fraîche du menu du matin.
+note_interne: 
+sources: https://macaro-ni.jp/63140 (température et durée)
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+Le menu finit par un yaourt maison. La confiture de fraise est à peine cuite, pour garder couleur et parfum, et le miel vient du leatherwood, un arbre de Tasmanie. Un sucré frais le matin aide à travailler, dit Kurita.
+
+## À savoir
+Ébouillantez récipients et cuillère. Jetez un yaourt qui sent mauvais ou présente des moisissures ; gardez-le au froid et mangez-le sous 3 jours. Pas de miel avant 1 an.
+
+## Recette simple
+### Ingrédients
+- 1 litre de lait entier pasteurisé
+- 100 g de yaourt nature avec ferments vivants
+- confiture de fraise peu cuite ou miel
+
+### Étapes
+1. Chauffez le lait à environ 45 °C.
+2. Délayez le yaourt dans un peu de lait, puis mélangez.
+3. Versez en pots ébouillantés.
+4. Maintenez à 40 à 42 °C pendant 6 à 10 heures.
+5. Refroidissez au réfrigérateur avant de servir.

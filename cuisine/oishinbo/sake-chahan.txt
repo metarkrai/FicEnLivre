@@ -1,0 +1,48 @@
+nom: Riz sauté au saumon salé
+japonais: 鮭チャーハン
+litteral: 
+romaji: 
+anglais: Salted salmon fried rice
+francais: 
+en_clair: un riz sauté aux miettes de saumon grillé, à la ciboule et à l’œuf, fait avec les restes du réfrigérateur
+autres_noms: 
+theme: 
+liens: chahan
+pays: Japon
+saveur: salé
+familles: riz, poisson, œuf
+type: plat
+etiquettes: riz sauté, saumon, restes
+tome: 42
+chapitre: 380
+pages: 
+episode: 
+image: t42-saumon-oeufs.jpg
+planches: t42-saumon-oeufs.jpg | Saumon salé, ciboule et œufs tirés du réfrigérateur : p.23; t42-saumon-grille.jpg | Le saumon grillé avant d’être émietté : p.23; t42-oeufs-brouilles.jpg | Les œufs saisis encore baveux : p.23; t42-chahan-saumon.jpg | Le riz sauté au saumon : p.24
+statut: à vérifier
+resume: Le premier vrai plat d’un débutant, avec les restes du frigo.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/369846018210006162 (riz sauté au saumon salé et à l’œuf)
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+Un invité doit prouver qu’il sait cuisiner avec ce qu’il y a : du saumon salé, de la ciboule, des œufs. Le saumon est grillé puis émietté, la ciboule hachée en quantité, les œufs saisis encore baveux et mis de côté. Dans un wok très chaud et fumant : huile de sésame, ciboule, puis riz, saumon et enfin les œufs ; sel et poivre, et un dernier passage sur la flamme.
+
+## À savoir
+Mangez le riz sauté tout de suite. Du riz cuit laissé à température ambiante peut développer une bactérie qui résiste à la cuisson : gardez-le au froid. L’huile de sésame brûle vite : ne la laissez pas fumer longtemps.
+
+## Recette simple
+### Ingrédients
+- 400 g de riz cuit
+- 1 darne de saumon salé (environ 80 g)
+- 2 œufs
+- 1 poireau japonais (negi) ou 1 petit poireau
+- 2 cuillères à soupe d’huile de sésame
+- sel, poivre
+
+### Étapes
+1. Grillez le saumon à cœur, retirez peau et arêtes, émiettez.
+2. Hachez finement le poireau.
+3. Brouillez les œufs à la poêle, retirez-les encore moelleux.
+4. Chauffez fort l’huile de sésame, faites sauter le poireau puis le riz.
+5. Ajoutez saumon et œufs, salez, poivrez et servez.

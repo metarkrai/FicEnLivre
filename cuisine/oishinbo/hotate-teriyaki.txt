@@ -1,0 +1,47 @@
+nom: Saint-jacques teriyaki au sanshō
+japonais: ホタテの照り焼き
+litteral: 
+romaji: 
+anglais: Teriyaki scallop with sansho leaves
+francais: 
+en_clair: des noix saisies sur la braise et laquées, avec une feuille de sanshō
+autres_noms: 
+theme: 
+liens: hotate-butter-shoyu
+pays: Japon
+saveur: salé
+familles: coquillage, mollusque, soja
+type: plat
+etiquettes: saint-jacques, teriyaki, braise
+tome: 42
+chapitre: 388
+pages: 
+episode: 
+image: t42-hotate-teriyaki.jpg
+planches: t42-hotate-teriyaki.jpg | La saint-jacques teriyaki aux feuilles de sanshō : p.199
+statut: à vérifier
+resume: Le plat qui referme le repas de saint-jacques.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/172948995633578387 (proportions de la laque)
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+La surface est saisie sur la braise, puis laquée ; on pose sur chaque noix une feuille de poivre du Japon (kinome).
+
+## À savoir
+La laque sucrée brûle vite : appliquez-la à la fin.
+
+## Recette simple
+### Ingrédients
+- 8 noix de saint-jacques
+- 1 cuillère à soupe de sauce soja
+- 1 cuillère à soupe de mirin
+- 1 cuillère à soupe de saké
+- feuilles de sanshō
+
+### Étapes
+1. Faites réduire soja, mirin et saké jusqu’à sirupeux.
+2. Épongez les noix.
+3. Grillez 1 à 2 minutes par face sur braise ou gril.
+4. Badigeonnez deux fois de laque en fin de cuisson.
+5. Décorez d’une feuille de sanshō.

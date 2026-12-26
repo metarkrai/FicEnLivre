@@ -1,7 +1,7 @@
 nom: Natsumikan marmalade
 en_clair: marmalade of a bitter Japanese citrus
 resume: Marmalade made with natsumikan, a thick-skinned, very sour citrus.
-legendes: Cutting the citrus: p.80 | Marmalade on a biscuit: p.80 | The natsumikan: p.86 | Shredding the thick peel: p.86 | The marmalade on bread: p.88
+legendes: Cutting the citrus: p.80 | Marmalade on a biscuit: p.80 | The natsumikan: p.86 | Shredding the thick peel: p.86 | The marmalade on bread: p.88 | Natsumikan marmalade: p.155
 ## The essentials
 Natsumikan is a Japanese citrus with thick peel and a thick, soft white pith. Its marmalade is paler than orange marmalade, with a milder scent and a fresh bitterness.
 ## Technique
@@ -19,3 +19,6 @@ As the peel is eaten, choose untreated fruit. Bitter oranges or grapefruit can r
 3. Remove membranes and pips, then mix the flesh with the peel for 1 hour.
 4. Cook on low heat until the peel is tender.
 5. Add the sugar and continue cooking to the desired consistency, then keep cool.
+
+## The duel marmalade (volume 42)
+Kurita uses pesticide-free Japanese natsumikan peel rather than imported oranges: lighter and fresher, it suits Japanese taste. Even a guest who disliked marmalade as bitter and heavy finds it good.

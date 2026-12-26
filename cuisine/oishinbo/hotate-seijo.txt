@@ -7,18 +7,18 @@ francais:
 en_clair: noix de saint-jacques vapeur, arrosées d'huile fumante
 autres_noms: 
 theme: 
-liens: 
+liens: hotate-butter-shoyu
 pays: Chine
 saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, vapeur
-tome: 
+tome: 42
 tome_jeu_ds: 13
-chapitre: 
+chapitre: 388
 episode: 
 image: ds-011-sq.jpg
-planches: ds-011-large.jpg |; ds-etape-0479.jpg | Préparer les Saint-Jacques; ds-etape-0480.jpg | Cuire les Saint-Jacques à la vapeur; ds-etape-0481.jpg | Finir
+planches: ds-011-large.jpg |; ds-etape-0479.jpg | Préparer les Saint-Jacques; ds-etape-0480.jpg | Cuire les Saint-Jacques à la vapeur; ds-etape-0481.jpg | Finir; t42-hotate-vapeur.jpg | La saint-jacques vapeur à la ciboule et au gingembre : p.197
 statut: à vérifier
 resume: Saint-jacques sur leur coquille avec gingembre et ciboule, vapeur 3 minutes, arrosées d'huile très chaude.
 note_interne: Fiche tirée du jeu DS (recette n°11) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
@@ -48,6 +48,9 @@ Selon le jeu DS, la recette vient de l'histoire « 無理な注文 ». Pour rete
 
 ## Conseil
 Cuire les Saint-Jacques à la vapeur, puis les arroser d'huile chaude : l'huile apporte sa douceur et concentre l'umami, tout en avivant les aromates. Aucun assaisonnement n'est nécessaire.
+
+## Dans le repas tout saint-jacques (tome 42)
+Pour le rédacteur en chef qui démissionne, c’est la version chinoise : noix vapeur avec ciboule et gingembre, huile brûlante, coriandre. L’un des convives ne veut pas laisser une goutte du jus.
 
 ## Lexique
 - 帆立 (ほたて) saint-jacques

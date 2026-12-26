@@ -1,8 +1,14 @@
 nom: Asakusa nori
 en_clair: Nori historically farmed near Asakusa.
 resume: Nori historically farmed near Asakusa.
+legendes: Nori farmed on nets: p.169
+
 ## The essentials
 The name comes from nori farming near the Asakusa coast. Today there is none left in Tokyo Bay, and the variety has been replaced by others that grow fast, larger and more productive, but less good. The real thing has become rare.
+
+## Izumi nori (volume 42)
+Yuzan explains that true Asakusa nori, gathered off old Edo, has nearly vanished with Tokyo Bay pollution. Farming meets demand with more productive varieties (the manga says susabi-nori replaced it). He serves Asakusa nori grown at Izumi (Kagoshima).
+
 ## Glossary
 - 浅草海苔 (あさくさのり) Asakusa nori
 - 海苔 (のり) nori seaweed

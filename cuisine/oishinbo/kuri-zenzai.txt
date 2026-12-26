@@ -1,0 +1,45 @@
+nom: Zenzai aux marrons confits
+japonais: 栗ぜんざい
+litteral: 
+romaji: 
+anglais: Chestnut zenzai
+francais: 
+en_clair: une soupe d’azuki passés, très lisse, avec des marrons au sirop
+autres_noms: 
+theme: 
+liens: inaka-shiruko, anko
+pays: Japon
+saveur: sucré
+familles: légumineuse, fruit à coque
+type: dessert
+etiquettes: zenzai, azuki, marron, dessert
+tome: 42
+chapitre: 383
+pages: 
+episode: 
+image: t42-zenzai.jpg
+planches: t42-zenzai.jpg | La zenzai lisse au marron : p.75
+statut: à vérifier
+resume: La version lisse et dense, réveillée par le marron.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/269409215196430718 (shiruko à la pâte lisse)
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+Dans ce magasin du Kansai, la zenzai est faite d’haricots passés au tamis : le fond dense fait paraître le marron, cuit à l’automne et gardé en bocal, plutôt frais. Attention au vocabulaire : à Tokyo, on appelle « shiruko » la soupe lisse et « zenzai » une préparation à grains ; dans l’ouest, c’est l’inverse.
+
+## À savoir
+Des bocaux maison de marrons au sirop demandent une stérilisation sérieuse ; les marrons du commerce évitent le risque.
+
+## Recette simple
+### Ingrédients
+- 200 g de pâte d’azuki lisse (koshian)
+- 200 ml d’eau
+- 1 pincée de sel
+- 6 à 8 marrons au sirop
+
+### Étapes
+1. Délayez la pâte dans l’eau à feu doux.
+2. Portez à frémissement en remuant.
+3. Ajoutez le sel.
+4. Mettez les marrons dans les bols et versez la soupe.

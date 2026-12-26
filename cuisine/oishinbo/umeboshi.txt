@@ -7,14 +7,14 @@ francais: prune salée
 en_clair: prune japonaise salée et séchée
 autres_noms: 
 theme: tsukemono
-liens: onigiri
+liens: onigiri, petit-dejeuner-japonais
 pays: Japon
 saveur: salé
 familles: fruit
 type: ingrédient
 etiquettes: 
-tome: 23, 35, 63
-chapitre: 210, 317
+tome: 23, 35, 42, 63
+chapitre: 210, 317, 383, 387
 episode: 
 image: t23-umeboshi-pots.jpg
 statut: à vérifier
@@ -22,7 +22,7 @@ sources:
 resume: Prune japonaise salée et séchée.
 conservation: se garde longtemps
 
-planches: t23-umeboshi-pots.jpg | Jarre maison et barquettes du commerce : p.63; t23-umeboshi-assiettes.jpg | Deux umeboshi à comparer : p.63; t23-umeboshi-jarre.jpg | Ume au sel dans la jarre : p.64; t35-ume-sel.jpg | Les fruits et le sel avant la mise en jarre : p.19; t35-ume-macere.jpg | Les ume dans leur jus salé : p.19; t35-ume-barquettes.jpg | Des prunes du commerce en sachet et en barquette : p.15; t35-ume-jarre.jpg | Une jarre de prunes à l'ancienne : p.17
+planches: t23-umeboshi-pots.jpg | Jarre maison et barquettes du commerce : p.63; t23-umeboshi-assiettes.jpg | Deux umeboshi à comparer : p.63; t23-umeboshi-jarre.jpg | Ume au sel dans la jarre : p.64; t35-ume-sel.jpg | Les fruits et le sel avant la mise en jarre : p.19; t35-ume-macere.jpg | Les ume dans leur jus salé : p.19; t35-ume-barquettes.jpg | Des prunes du commerce en sachet et en barquette : p.15; t35-ume-jarre.jpg | Une jarre de prunes à l'ancienne : p.17; t42-koume.jpg | Les petites prunes salées contre le trop sucré : p.76; t42-umeboshi-dix.jpg | Des umeboshi de dix ans : p.172
 
 ## L'essentiel
 Fruit de l'ume (proche de l'abricot), salé, parfois coloré au shiso, séché au soleil.
@@ -41,3 +41,6 @@ Traditionnellement, plus de 20 % du poids des prunes en sel : la chair atteint 2
 
 ## Le danger du « peu salé » (tome 35)
 La méthode ancienne met au moins 20 % de sel sur le poids des fruits : le sel tire l'eau, qui devient le jus d'ume (ume-su). Beaucoup de prunes « peu salées » du commerce sont d'abord salées, puis dessalées à l'eau, ce qui emporte aussi l'acidité et le goût, puis réassaisonnées (glutamate, acide acétique, colorant) et parfois additionnées d'alcool pour tenir. À 4 ou 5 % de sel, elles moisissent vite une fois ouvertes : le manga montre des moisissures sur la prune d'un repas emporté resté au chaud. Les garder au réfrigérateur et jeter tout fruit moisi.
+
+## Les petites prunes et les dix ans (tome 42)
+Contre le trop sucré du shiruko, la boutique sert des petites prunes (koume) salées maison. Pour le duel, Yūzan présente des umeboshi de son club affinés 10 ans : sel toujours présent, mais enveloppé par le goût de prune, doux et rond. Il dit que beaucoup d’umeboshi du commerce sont faits de prunes salées importées puis assaisonnées au glutamate.

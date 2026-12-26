@@ -1,0 +1,45 @@
+nom: Œuf sur riz chaud (et jaune mollet de Yūzan)
+japonais: 卵かけご飯
+litteral: 
+romaji: 
+anglais: Egg over hot rice
+francais: 
+en_clair: du riz brûlant avec un œuf cru, ou avec un œuf dur au jaune encore coulant
+autres_noms: 
+theme: 
+liens: oeuf-frais
+pays: Japon
+saveur: salé
+familles: œuf, riz
+type: plat
+etiquettes: œuf, riz, petit-déjeuner
+tome: 42
+chapitre: 384, 387
+pages: 
+episode: 
+image: t42-tamago-kake.jpg
+planches: t42-tamago-kake.jpg | L’œuf cru cassé sur le riz brûlant : p.97; t42-oeuf-mimosa.jpg | Jaune d’œuf mollet et blanc haché, sur le riz : p.167
+statut: à vérifier
+resume: Deux façons de manger un œuf sur le riz du matin.
+note_interne: 
+sources: 
+verification: tome 42 lu page par page ; méthode tirée du manga, durée de cuisson courante, non testée
+
+## L'essentiel
+Un collègue réclame l’œuf cru cassé sur le riz fumant, avec de la sauce soja. Yūzan préfère un œuf dur dont le blanc est pris et le jaune encore mollet : on émiette le jaune dans un bol, on hache le blanc fin, on enrobe le blanc de jaune, on ajoute de la sauce soja et on pose le tout sur le riz. Il faut pour cela un œuf au blanc ferme et au jaune parfumé.
+
+## À savoir
+L’œuf cru comme le jaune coulant peuvent porter la salmonelle : œufs très frais, coquille intacte, et jaune bien pris pour les enfants, femmes enceintes et personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 2 bols de riz chaud
+- 2 œufs très frais
+- sauce soja
+
+### Étapes
+1. Plongez les œufs sortis du froid dans l’eau bouillante.
+2. Cuisez 6 à 7 minutes.
+3. Refroidissez sous l’eau, écalez.
+4. Émiettez le jaune, hachez le blanc, mêlez.
+5. Ajoutez la sauce soja et posez sur le riz.

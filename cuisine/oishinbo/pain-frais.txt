@@ -1,0 +1,46 @@
+nom: Le pain tout juste cuit
+japonais: 焼き立てのパン
+litteral: 
+romaji: 
+anglais: Freshly baked bread
+francais: 
+en_clair: un pain à la levure, cuit le matin même, à manger avec beurre et marmelade
+autres_noms: 
+theme: 
+liens: beurre-fermier, marmelade-natsumikan
+pays: Japon
+saveur: 
+familles: céréale
+type: plat
+etiquettes: pain, levure, petit-déjeuner
+tome: 42
+chapitre: 386, 387
+pages: 
+episode: 
+image: t42-pain-beurre.jpg
+planches: t42-pain-beurre.jpg | Pain, beurre et marmelade : p.152; t42-pain-corbeille.jpg | Le pain tout juste cuit : p.177
+statut: à vérifier
+resume: Un pain simple, fait de farine non blanchie et de levure.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://www.iterroir.fr/pdf/pain-blanc-a-la-main-i-terroir.pdf
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+Le menu de Kurita mise sur la fraîcheur : farine japonaise non blanchie, sans poudre levante, levure de boulanger, pain sorti du four juste avant le repas. Croûte croustillante, mie moelleuse ; son parfum « réveille mieux que cent cafés ». La recette ci-dessous est celle d’un pain blanc simple, pas celle du manga, qui n’en donne aucune.
+
+## À savoir
+La vapeur au four peut brûler : ouvrez la porte avec prudence.
+
+## Recette simple
+### Ingrédients
+- 500 g de farine de blé non blanchie
+- 300 ml d’eau tiède
+- 20 g de levure fraîche
+- 8 g de sel
+
+### Étapes
+1. Pétrissez 10 minutes.
+2. Laissez lever environ 1 heure.
+3. Façonnez et laissez lever 45 minutes.
+4. Préchauffez à 220 °C (tournante 200 °C), avec un récipient d’eau pour la buée.
+5. Cuisez 35 à 45 minutes, laissez tiédir sur grille.

@@ -2,7 +2,7 @@ nom: Sea bream somen
 en_clair: sea bream flesh made into fine threads
 resume: Sea bream flesh worked into fine threads, served like somen.
 litteral: sea bream somen
-legendes: The sea bream somen
+legendes: The sea bream somen | Sea bream noodles in clear broth: p.41 | The paste pushed through small holes into hot water: p.42
 ## The essentials
 Sea bream noodles are made from flesh ground and pressed into fine threads, served cold in a clear broth like somen. The dish shows the lightness and finesse of [[tai-tomokawa|sea bream tomokawa]] and of sea bream in general.
 ## Technique
@@ -24,5 +24,9 @@ The very fresh flesh is minced or pounded, mixed with a little egg white, then p
 The paste must stay cold throughout: set the pounding bowl on an ice bath. The manga does not give the detailed method: this one is reconstructed from a classic preparation and remains to be checked.
 ## Background
 A refined restaurant dish, associated with the sea bream preparations of Kaibara's kaiseki.
+
+## Sea bream fish noodles in clear broth (volume 42)
+White fish paste, well kneaded with egg, is pushed through small holes into hot water to make “fish somen”. They are served in a clear kombu and bonito broth with mitsuba and yuzu peel, chilled until it hurts the teeth, with iced junmai ginjo sake.
+
 ## Glossary
 - 素麺 (そうめん) thin wheat noodles

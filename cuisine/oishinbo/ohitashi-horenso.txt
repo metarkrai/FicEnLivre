@@ -7,18 +7,18 @@ francais:
 en_clair: épinards blanchis et imbibés de bouillon, avec leurs racines rouges
 autres_noms: 
 theme: shojin
-liens: shojin, epinard-japonais, dashi, shoyu, katsuobushi, umeboshi
+liens: shojin, epinard-japonais, dashi, shoyu, katsuobushi, umeboshi, petit-dejeuner-japonais
 pays: Japon
 saveur: salé
 familles: légume
 type: plat
 etiquettes: épinard, sans gaspillage, shojin
-tome: 33
-chapitre: 307
+tome: 33, 42
+chapitre: 307, 387
 pages: 194-198
 episode: 
 image: t33-epinard-lavage.jpg
-planches: t33-epinard-lavage.jpg | Laver les épinards avec leurs racines : p.194; t33-epinard-ohitashi.jpg | L'ohitashi, racines rouges dessus : p.198
+planches: t33-epinard-lavage.jpg | Laver les épinards avec leurs racines : p.194; t33-epinard-ohitashi.jpg | L'ohitashi, racines rouges dessus : p.198; t42-ohitashi.jpg | L’ohitashi d’épinards : p.171
 statut: à vérifier
 resume: La racine rouge, souvent jetée, est la partie la plus sucrée.
 note_interne: 
@@ -44,6 +44,9 @@ Fendre les bases en croix et les secouer dans l'eau pour chasser la terre. Blanc
 3. Refroidissez à l'eau froide et pressez fermement entre les mains.
 4. Arrosez du mélange dashi, soja et vinaigre de prune, puis laissez 10 minutes.
 5. Coupez, rangez en petits fagots et posez les racines émincées dessus.
+
+## L’ohitashi du duel (tome 42)
+Les tiges bien rangées, surmontées de bonite râpée, font partie du petit-déjeuner de Yūzan.
 
 ## Lexique
 - お浸し (おひたし) légume imbibé de bouillon

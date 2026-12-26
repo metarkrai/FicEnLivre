@@ -1,0 +1,48 @@
+nom: Noix de saint-jacques séchées aux pousses de pois
+japonais: 干し貝柱と豆苗の炒めもの
+litteral: 
+romaji: 
+anglais: Dried scallop stir-fried with pea shoots
+francais: 
+en_clair: un sauté chinois de pousses de pois avec de la saint-jacques séchée réhydratée
+autres_noms: 
+theme: 
+liens: tomyo-itame, hotate-butter-shoyu
+pays: Chine
+saveur: salé
+familles: coquillage, mollusque, légume
+type: plat
+etiquettes: saint-jacques séchée, toumiao, sauté
+tome: 42
+chapitre: 388
+pages: 
+episode: 
+image: t42-hotate-tomyo.jpg
+planches: t42-hotate-tomyo.jpg | Noix séchées et pousses de pois sautées : p.198
+statut: à vérifier
+resume: La saint-jacques séchée donne un goût que la fraîche n’a pas.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://macaro-ni.jp/51585 (trempage) ; https://delishkitchen.tv/recipes/172980173069615596 (sauté aux pousses de pois)
+verification: tome 42 lu page par page ; recette non testée
+
+## L'essentiel
+La noix séchée, très prisée en Chine, est d’abord trempée dans l’eau, puis sautée avec le toumiao, légume chinois. Séchage et pousses donnent un goût complexe.
+
+## À savoir
+Gardez l’eau de trempage pour la sauce ; les noix se trempent au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 4 noix de saint-jacques séchées
+- 1 barquette de pousses de pois (300 g)
+- 1 cuillère à soupe d’huile
+- 1 gousse d’ail
+- 1 cuillère à soupe de vin de cuisine
+- sel
+
+### Étapes
+1. Trempez les noix 12 à 24 heures au frais dans de l’eau.
+2. Effilochez-les et gardez le liquide.
+3. Chauffez fort l’huile et l’ail.
+4. Sautez noix puis pousses 1 à 2 minutes.
+5. Arrosez de vin et de 2 cuillères de liquide, salez.

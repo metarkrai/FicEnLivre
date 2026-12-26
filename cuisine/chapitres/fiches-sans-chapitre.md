@@ -3,7 +3,7 @@
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
 - Fiches à compléter pour au moins un tome : 66
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 192
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 189
 
 ## Tome 43 (1)
 
@@ -228,9 +228,8 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (192)
+## Sans tome (189)
 
-- Nori d'Asakusa (`asakusa-nori`)
 - Bac plat (`bac-inox`)
 - Cocktail à la banane (`banana-cocktail`)
 - Batteur électrique (`batteur`)
@@ -287,7 +286,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Thon rouge (hon-maguro) (`honmaguro`)
 - Plat en terre à griller (`horokunabe`)
 - Riz aux saint-jacques (`hotate-meshi`)
-- Saint-jacques vapeur à la chinoise (`hotate-seijo`)
 - Papier houshō (`houshogami`)
 - Huile d'olive extra vierge (`huile-olive`)
 - Calmar frit en forme de koban (`ika-koban-age`)
@@ -395,7 +393,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Tamis à purée (`tamis-fin`)
 - Tamis (`tamis`)
 - Ancêtre des tantanmen (`tantanmen-origine`)
-- Shiruko au tapioca (`tapioca-shiruko`)
 - Tartine de tarako et de kimchi (`tarako-kimchi-tartine`)
 - Sandwich à la pâte de tarako (`tarako-paste-sandwich`)
 - Brosse végétale (`tawashi`)

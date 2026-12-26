@@ -13,11 +13,11 @@ saveur: salé
 familles: poisson
 type: plat
 etiquettes: daurade, nouilles de poisson
-tome: 5
-chapitre: 38
+tome: 5, 42
+chapitre: 38, 381
 episode: 
 image: t05-tai-somen-g1.jpg
-planches: t05-tai-somen-g1.jpg | La daurade somen
+planches: t05-tai-somen-g1.jpg | La daurade somen; t42-uo-somen-bol.jpg | Les sōmen de daurade au bouillon clair : p.41; t42-uo-somen-presse.jpg | La chair passée par de petits trous dans l’eau chaude : p.42
 statut: à vérifier
 resume: Chair de daurade travaillée pour former de fins filaments, servie comme des somen.
 note_interne: 
@@ -50,6 +50,9 @@ La pâte doit rester froide pendant tout le travail : posez le bol de pilage sur
 
 ## Repères
 Plat de restaurant raffiné, associé aux préparations de daurade du kaiseki de Kaibara.
+
+## Les uo-sōmen de daurade au bouillon clair (tome 42)
+Chair de poisson blanc pilée, bien travaillée avec un œuf, puis poussée par de petits trous dans l’eau chaude : on obtient des « sōmen de poisson ». Ils sont servis dans un bouillon clair de kombu et de bonite, avec du mitsuba et un zeste de yuzu, le tout refroidi jusqu’à faire mal aux dents, avec un saké junmai ginjō glacé.
 
 ## Lexique
 - 素麺 (そうめん) nouilles fines de blé

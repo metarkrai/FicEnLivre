@@ -7,17 +7,17 @@ francais: lotte, baudroie
 en_clair: poisson d'hiver mou, découpé pendu à un crochet
 autres_noms: 吊るし切り (tsurushi-giri)
 theme: 
-liens: ankimo, foie-gras
+liens: ankimo, foie-gras, sake-ruibe, aji-mizunamasu
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: découpe, foie, couteaux
-tome: 1
-chapitre: 2
+tome: 1, 42
+chapitre: 2, 381
 episode: 1
 image: t01-anko.jpg
-planches: t01-anko-g1.jpg | La lotte remontée dans le filet ; t01-anko-g2.jpg | La trousse de couteaux ; t01-anko-g3.jpg | Le couteau sorti de son étui ; t01-anko-g4.jpg | Eau versée par la bouche ; t01-anko-g5.jpg | Première incision, pendue ; t01-anko-g6.jpg | Ouvrir autour de la gueule ; t01-anko-g7.jpg | Décoller la peau ; t01-anko-g8.jpg | Vider le poisson suspendu ; t01-anko-g9.jpg | Détacher le foie
+planches: t01-anko-g1.jpg | La lotte remontée dans le filet ; t01-anko-g2.jpg | La trousse de couteaux ; t01-anko-g3.jpg | Le couteau sorti de son étui ; t01-anko-g4.jpg | Eau versée par la bouche ; t01-anko-g5.jpg | Première incision, pendue ; t01-anko-g6.jpg | Ouvrir autour de la gueule ; t01-anko-g7.jpg | Décoller la peau ; t01-anko-g8.jpg | Vider le poisson suspendu ; t01-anko-g9.jpg | Détacher le foie; t42-anko-nabe.jpg | La marmite de lotte d’une soirée froide : p.35
 statut: à vérifier
 sources: 
 resume: Poisson à chair molle que l'on découpe suspendu, le ventre lesté d'eau.
@@ -43,6 +43,9 @@ Sans côtes et très mou, il glisse sur la planche. Pendu à un crochet, le vent
 
 ## À savoir
 À la maison, laissez cette découpe au poissonnier. Consommez la lotte et son foie cuits à cœur.
+
+## La marmite d’une soirée glaciale (tome 42)
+Par un soir froid, la lotte en nabe est d’abord servie à un homme qui ne supporte plus l’hiver de Tokyo. Elle ne suffit pas : on lui prépare ensuite un repas façon Sapporo, pièce surchauffée, bière et plats glacés.
 
 ## Lexique
 - 鮟鱇 (あんこう) lotte
