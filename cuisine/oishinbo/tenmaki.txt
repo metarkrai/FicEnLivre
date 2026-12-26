@@ -14,7 +14,7 @@ familles: riz-nouille
 type: plat
 etiquettes: tempura, temaki, crevette, nori
 tome: 46
-chapitre: 419, 420
+chapitre: 419
 pages: 
 episode: 
 image: t46-tenmaki.jpg
