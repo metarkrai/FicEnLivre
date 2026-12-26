@@ -7,17 +7,17 @@ francais: ragoût d’abats
 en_clair: abats longuement mijotés
 autres_noms: 
 theme: 
-liens: 
+liens: foie-de-boeuf-cru
 pays: Japon
 saveur: salé
 familles: abats
 type: plat
 etiquettes: insolite
-tome: 1
-chapitre: 5
+tome: 1, 43
+chapitre: 5, 394
 episode: 
 image: t01-motsu-nikomi.jpg
-planches: t01-motsu-nikomi-g1.jpg | Le bol d’abats mijotés
+planches: t01-motsu-nikomi-g1.jpg | Le bol d’abats mijotés; t43-gyu-motsu.jpg | La marmite d’abats de bœuf, à verser sur le riz : p.133
 statut: à vérifier
 sources: 
 resume: Abats longuement mijotés.
@@ -42,6 +42,9 @@ Abats toujours cuits à cœur ; refroidir vite et garder au froid entre deux mij
 2. Rincez les morceaux, coupez-les en bouchées, couvrez-les d'eau propre et portez doucement à frémissement.
 3. Laissez mijoter plusieurs heures en écumant et en rajoutant de l'eau, jusqu'à ce qu'ils soient très tendres.
 4. Assaisonnez avec la sauce soja en fin de cuisson et servez brûlant, parsemé de ciboule émincée.
+
+## Les abats de bœuf sur le riz (tome 43)
+Les abats d’un même bœuf que le foie et le faux-filet sont mijotés dans une petite marmite puis versés sur le riz : gras du gros intestin, « à faire passer le persillé pour un goût d’enfant ».
 
 ## Lexique
 - 煮込み (にこみ) mijoté

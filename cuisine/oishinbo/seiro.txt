@@ -7,14 +7,14 @@ francais: panier-vapeur
 en_clair: Panier en bois ou bambou posé sur un récipient pour cuire à la vapeur.
 autres_noms: 
 theme: 
-liens: sekihan-manju, shumai
+liens: sekihan-manju, shumai, mushi-soba
 pays: Japon
 saveur: 
 familles: ustensile
 type: ustensile
 etiquettes: jeu DS, cuisson vapeur
-tome: 
-chapitre: 
+tome: 43
+chapitre: 396
 episode: 
 image: 
 planches: 
@@ -26,6 +26,9 @@ verification: Non recoupé en ligne (contenu du jeu DS).
 
 ## L'essentiel
 Se pose sur une marmite d'eau frémissante ; la vapeur monte à travers. Pour le riz gluant (sekihan), le chawanmushi, les brioches farcies (manju) et les dim sum, souvent servis dans leur petit panier. Convient aussi à la viande ou au poisson sur assiette.
+
+## Le seiro des soba (tome 43)
+Le plateau à claie sur lequel arrivent les soba froides garde le nom du panier-vapeur, souvenir d’une époque où elles cuisaient à la vapeur.
 
 ## Lexique
 - 蒸籠 (せいろ) panier-vapeur

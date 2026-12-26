@@ -2,10 +2,13 @@ nom: Reba-sashi (raw beef liver)
 en_clair: beef liver eaten raw
 resume: Now banned. Raw beef liver, eaten like sashimi.
 autres_noms: レバーの刺身
-legendes: The reba-sashi of the past: p.67
+legendes: The reba-sashi of the past: p.67 | Beef liver served raw in the manga: p.131
 ## A dish of the past
 In Japan, selling and serving beef liver to be eaten raw has been banned since 1 July 2012.
 ## Why
 Bacteria (enterohaemorrhagic E. coli) can be inside the liver itself. No safe way of eating it raw was known at the time of the ban.
 ## Today
 Beef liver is eaten cooked through: at least 75 °C for 1 minute, or 63 °C for 30 minutes (Japanese health ministry).
+
+## On the brother’s menu (volume 43)
+Beef liver is served as sashimi, perfectly bled according to the manga. Selling raw beef liver has been banned in Japan since 2012: do not eat it raw.

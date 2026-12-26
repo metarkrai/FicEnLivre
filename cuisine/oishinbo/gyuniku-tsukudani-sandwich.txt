@@ -7,15 +7,15 @@ francais:
 en_clair: bœuf mijoté réduit, émietté, mêlé à la mayonnaise, avec concombre
 autres_noms: 
 theme: 
-liens: shoyu, sake
+liens: shoyu, sake, sandwichs-professeur
 pays: Japon
 saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, sandwich
-tome: 
+tome: 43
 tome_jeu_ds: 54
-chapitre: 
+chapitre: 395
 episode: 
 image: ds-039-sq.jpg
 planches: ds-039-large.jpg |; ds-etape-0564.jpg | Laisser mijoter le bœuf dans la sauce, Préparer le soboro, Garnir le pain de mie
@@ -50,6 +50,9 @@ Selon le jeu DS, la recette vient de l'histoire « サンドイッチ作戦 ». 
 
 ## Conseil
 Le tsukudani de bœuf se garde très longtemps et s'emploie de mille façons. Après cuisson, le laisser reposer deux jours : goût et parfum s'améliorent.
+
+## Le sandwich du savant (tome 43)
+Sur des tranches de concombre, du tsukudani de bœuf émietté et lié à la mayonnaise : « à mettre au menu de la maison », dit le professeur.
 
 ## Lexique
 - 佃煮 (つくだに) tsukudani

@@ -1,0 +1,22 @@
+nom: Peanut butter and chocolate sandwich
+en_clair: peanut butter kneaded with chocolate shavings on bread
+resume: The sweet break that rests the head.
+legendes: Peanut butter studded with chocolate: p.153
+## The essentials
+Grated chocolate is worked into peanut butter: a treat for a tired head.
+
+## Good to know
+Peanut allergy: take care.
+
+## Simple recipe
+### Ingredients
+- 2 tablespoons peanut butter
+- 20 g dark chocolate
+- 4 slices bread
+
+### Steps
+1. Grate or chop the chocolate.
+2. Mix into the peanut butter.
+3. Spread.
+4. Close.
+5. Cut.

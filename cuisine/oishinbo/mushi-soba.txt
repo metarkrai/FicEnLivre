@@ -1,0 +1,44 @@
+nom: Soba cuites à la vapeur (mushi soba)
+japonais: 蒸しそば
+litteral: 
+romaji: 
+anglais: Mushi soba (steamed soba)
+francais: 
+en_clair: des nouilles de sarrasin cuites à la vapeur au lieu d’être pochées, comme autrefois
+autres_noms: 
+theme: 
+liens: soba, seiro
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: soba, vapeur, histoire
+tome: 43
+chapitre: 396
+pages: 
+episode: 
+image: t43-soba-coupe.jpg
+planches: t43-soba-coupe.jpg | La pâte de sarrasin pur coupée : p.182; t43-soba-etuve.jpg | Les paniers-vapeur empilés : p.182; t43-mushi-soba-servi.jpg | Les soba cuites à la vapeur et leur sauce : p.183; t43-mushi-soba-sec.jpg | En refroidissant, les nouilles sèchent et cassent : p.185
+statut: à vérifier
+resume: L’ancienne manière, et la raison pour laquelle on l’a abandonnée.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: https://gendai.media/articles/-/98517 (les soba d’autrefois étaient cuites à la vapeur)
+verification: tome 43 lu page par page ; histoire recoupée avec un article ; non testé
+
+## L'essentiel
+Le mot seiro désigne un panier à vapeur, or les soba froides arrivent sur un seiro. Yamaoka montre que les soba ont d’abord été cuites à la vapeur, ce que confirme au moins un texte de 1600 environ. À Osaka, chez Mimiu, on fait l’essai avec une pâte de pur sarrasin, moins de 5 minutes : la saveur est là, mais la bouchée est rêche et sans ressort, et en refroidissant la nouille sèche et casse. Pochée dans beaucoup d’eau, elle s’imbibe et devient lisse : c’est pourquoi l’eau a remplacé la vapeur.
+
+## À savoir
+Vapeur brûlante : ouvrez le couvercle loin de vous. Les soba sont un allergène grave.
+
+## Recette simple
+### Ingrédients
+- 200 g de soba fraîches pur sarrasin
+- huile (facultatif)
+- sauce pour soba
+
+### Étapes
+1. Séparez les nouilles sur une claie huilée.
+2. Cuisez à la vapeur vive 4 à 5 minutes.
+3. Servez aussitôt.
+4. Comparez avec des soba pochées 1 minute et rincées.

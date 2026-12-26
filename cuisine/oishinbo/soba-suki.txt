@@ -1,0 +1,44 @@
+nom: Sobasuki : soba passées au bouillon d’udonsuki
+japonais: そばすき
+litteral: 
+romaji: 
+anglais: Sobasuki (soba swished in hot-pot broth)
+francais: 
+en_clair: des soba fraîches à peine trempées dans le bouillon chaud de la marmite
+autres_noms: 
+theme: 
+liens: udonsuki, soba
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: soba, nabe, Osaka
+tome: 43
+chapitre: 396
+pages: 
+episode: 
+image: t43-sobasuki-pot.jpg
+planches: t43-sobasuki-pot.jpg | La marmite de bouillon et les soba : p.186; t43-sobasuki-tremper.jpg | On passe les soba dans le bouillon : p.188
+statut: à vérifier
+resume: La trouvaille d’Osaka : plus frais que dans la sauce froide.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 43 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Après l’[[udonsuki|udonsuki]], le bouillon, riche des garnitures, sert à la « soba-suki » : on prend des soba à peine cuites, on les passe une seconde dans la marmite et on les retire. Plus complexe que la sauce habituelle, et la nouille y paraît plus juteuse.
+
+## À savoir
+Servez les soba aussitôt cuites : elles gonflent vite.
+
+## Recette simple
+### Ingrédients
+- 200 g de soba fraîches
+- 1 marmite de bouillon d’udonsuki chaud
+- ciboule, yuzu
+
+### Étapes
+1. Pochez les soba 1 minute à grande eau et rincez.
+2. Portez le bouillon à frémissement.
+3. Prenez une bouchée et passez-la quelques secondes.
+4. Mettez dans le bol avec ciboule et yuzu.

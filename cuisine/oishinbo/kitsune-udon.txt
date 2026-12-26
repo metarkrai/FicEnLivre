@@ -13,12 +13,12 @@ saveur: salé
 familles: céréale, soja
 type: plat
 etiquettes: udon, nouilles, Osaka, Tokyo
-tome: 32
-chapitre: 292
+tome: 32, 43
+chapitre: 292, 396
 pages: 47-62
 episode: 
 image: t32-kitsune-tokyo.jpg
-planches: t32-kitsune-tokyo.jpg | Version de Tokyo : bouillon sombre : p.51; t32-kitsune-osaka.jpg | Version d'Osaka : bouillon pâle : p.51; t32-kitsune-deux-bols.jpg | Les deux versions côte à côte : p.60
+planches: t32-kitsune-tokyo.jpg | Version de Tokyo : bouillon sombre : p.51; t32-kitsune-osaka.jpg | Version d'Osaka : bouillon pâle : p.51; t32-kitsune-deux-bols.jpg | Les deux versions côte à côte : p.60; t43-kitsune.jpg | Le kitsune udon d’Osaka : p.169
 statut: à vérifier
 resume: Le même bol à Tokyo et à Osaka : couleur du bouillon et tofu frit différents.
 note_interne: 
@@ -44,3 +44,6 @@ Des udon dans un bouillon, sous une grande tranche d'[[aburaage]] (tofu frit) mi
 2. Faites-le mijoter à feu doux sous un couvercle posé à même le liquide pendant 15 minutes avec le dashi, le sucre et la sauce soja.
 3. Portez à frémissement le grand bouillon avec la sauce soja claire et le mirin.
 4. Cuisez les udon, répartissez-les dans deux bols, versez le bouillon, puis posez le tofu et la ciboule.
+
+## Le débat des nouilles (tome 43)
+Le Tokyoïte trouve le kitsune lent et lourd ; l’Osakien répond que c’est tout Osaka.

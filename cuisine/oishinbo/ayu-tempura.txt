@@ -7,17 +7,17 @@ francais: tempura d'ayu
 en_clair: petits ayu entiers, frits dans une pâte très légère à l'huile de sésame
 autres_noms: 稚鮎の天ぷら
 theme: 
-liens: ayu, ayu-papillote, tempura
+liens: ayu, ayu-papillote, tempura, chiayu-abura-ni
 pays: Japon
 saveur: salé
 familles: poisson
 type: plat
 etiquettes: ayu, tempura, sésame, huile, rivière
-tome: 8
-chapitre: 67
+tome: 8, 43
+chapitre: 67, 394
 episode: 31
 image: t08-ayu-feuilles.jpg
-planches: t08-ayu-feuilles.jpg | Ayu sur la feuille ; t08-ayu-pate.jpg | Plongé dans la pâte ; t08-ayu-friture.jpg | Dans le bain d'huile ; t08-ayu-tempura.jpg | Tempura égoutté sur du papier ; t08-ayu-tempura2.jpg | Deuxième tempura d'ayu
+planches: t08-ayu-feuilles.jpg | Ayu sur la feuille ; t08-ayu-pate.jpg | Plongé dans la pâte ; t08-ayu-friture.jpg | Dans le bain d'huile ; t08-ayu-tempura.jpg | Tempura égoutté sur du papier ; t08-ayu-tempura2.jpg | Deuxième tempura d'ayu; t43-chiayu-tempura.jpg | Un jeune ayu en tempura : p.129
 statut: à vérifier
 resume: Choisir un ayu d'environ 10 cm d'une bonne rivière et le frire dans une huile de sésame légère donne un tempura où l'amertume des entrailles reste douce.
 note_interne: Le chapitre met deux cuisiniers en concurrence, chacun avec ses ayu ; seule la préparation du héros est détaillée. La taille de 10 cm et le choix de la rivière sont dans le texte ; la température d'huile vient de sites de cuisine.
@@ -51,6 +51,9 @@ L'ayu entier se mange avec ses os et ses entrailles, d'où l'importance de la ta
 
 ## À savoir
 Dans le chapitre, deux tempuras d'ayu de rivières différentes sont comparés par les convives, qui les jugent d'un niveau très proche ; la différence se perçoit surtout au parfum.
+
+## Les tout jeunes ayu (tome 43)
+Le manga sert des ayu encore petits en tempura : on les mange tête et arêtes comprises, chair délicate mais goût bien présent.
 
 ## Lexique
 - 鮎 (あゆ) ayu, poisson de rivière

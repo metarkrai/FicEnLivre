@@ -1,0 +1,45 @@
+nom: Beurre de cacahuète au chocolat râpé
+japonais: ピーナッツバターとチョコレートのサンドイッチ
+litteral: 
+romaji: 
+anglais: Peanut butter and chocolate sandwich
+francais: 
+en_clair: du beurre de cacahuète pétri de chocolat en copeaux, sur pain
+autres_noms: 
+theme: 
+liens: sandwichs-professeur
+pays: Japon
+saveur: sucré
+familles: fruit à coque, céréale
+type: plat
+etiquettes: sandwich, cacahuète, chocolat
+tome: 43
+chapitre: 395
+pages: 
+episode: 
+image: t43-sandwich-chocolat.jpg
+planches: t43-sandwich-chocolat.jpg | Beurre de cacahuète piqué de chocolat : p.153
+statut: à vérifier
+resume: La pause sucrée qui « repose la tête ».
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 43 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Du chocolat râpé est incorporé au beurre de cacahuète : une douceur pour un cerveau fatigué.
+
+## À savoir
+Allergie à l’arachide : attention.
+
+## Recette simple
+### Ingrédients
+- 2 cuillères à soupe de beurre de cacahuète
+- 20 g de chocolat noir
+- 4 tranches de pain
+
+### Étapes
+1. Râpez ou hachez le chocolat.
+2. Mêlez-le au beurre de cacahuète.
+3. Tartinez.
+4. Refermez.
+5. Coupez.

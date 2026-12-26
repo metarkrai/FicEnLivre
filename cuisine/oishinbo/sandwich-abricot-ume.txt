@@ -1,0 +1,45 @@
+nom: Sandwich à l’abricot et à la prune de liqueur
+japonais: アンズのジャムと梅酒の梅のサンドイッチ
+litteral: 
+romaji: 
+anglais: Apricot jam and plum-liqueur sandwich
+francais: 
+en_clair: de la confiture d’abricot mêlée de prunes d’umeshu hachées
+autres_noms: 
+theme: 
+liens: sandwichs-professeur
+pays: Japon
+saveur: sucré
+familles: fruit, céréale
+type: plat
+etiquettes: sandwich, confiture, umeshu
+tome: 43
+chapitre: 395
+pages: 
+episode: 
+image: t43-sandwich-abricot.jpg
+planches: t43-sandwich-abricot.jpg | Confiture d’abricot et prune de liqueur : p.155
+statut: à vérifier
+resume: Une fin sucrée et acidulée, par surprise.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 43 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les prunes restées au fond de l’[[umeshu|umeshu]] sont hachées et mêlées à la confiture d’abricot : sucré et acidulé.
+
+## À savoir
+Les prunes de liqueur contiennent de l’alcool : pas pour les enfants.
+
+## Recette simple
+### Ingrédients
+- 3 cuillères à soupe de confiture d’abricot
+- 2 prunes d’umeshu
+- 4 tranches de pain
+
+### Étapes
+1. Dénoyautez les prunes.
+2. Hachez-les.
+3. Mêlez à la confiture.
+4. Tartinez.
+5. Refermez et coupez.

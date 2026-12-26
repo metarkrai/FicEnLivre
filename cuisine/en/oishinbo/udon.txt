@@ -1,7 +1,7 @@
 nom: Udon
 en_clair: thick, springy wheat noodles
 resume: Thick wheat noodles whose quality is measured by the koshi, their springy firmness.
-legendes: Wrestlers kneading udon dough | Udon served in a tub
+legendes: Wrestlers kneading udon dough | Udon served in a tub | Kamaage: udon served in its cooking water: p.170
 ## The essentials
 Udon is a thick noodle of wheat flour, water and salt. Its quality lies in the koshi: a firm, springy bite, neither hard nor soft, with a smooth, almost translucent surface that slides down the throat. To get it, the dough is kneaded at length, rested and cut evenly.
 ## Technique
@@ -25,6 +25,9 @@ A dough that is too hard lacks water: the bite becomes excessive, lumpy, difficu
 
 ## Kama-age with sesame sauce (volume 39)
 Hand-made udon are served kama-age: lifted from the cooking water without rinsing, then dipped in a [[sesame|sesame]] sauce. For the sauce, count 3 tablespoons sesame paste loosened with 150 ml stock and 2 tablespoons soy sauce (reconstructed proportions).
+
+## The Osaka way (volume 43)
+Against a Tokyoite’s scorn an Osaka man defends udon: kamaage, served plain in its water; cold, in plenty of iced water; or [[kitsune-udon|kitsune]] and [[nabeyaki-udon|hot pot]].
 
 ## Glossary
 - 腰 (こし) springy firmness of noodles

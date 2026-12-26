@@ -1,0 +1,47 @@
+nom: Petits poissons de rivière grillés à la sauce au saké
+japonais: 川魚の串焼き
+litteral: 
+romaji: 
+anglais: Grilled river fish with sake-soy sauce
+francais: 
+en_clair: des petits poissons de rivière en brochettes, grillés puis arrosés de saké et soja
+autres_noms: 
+theme: 
+liens: nobiru
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: oikawa, poisson de rivière, braise
+tome: 43
+chapitre: 390
+pages: 
+episode: 
+image: t43-poisson-grille.jpg
+planches: t43-poisson-grille.jpg | Les petits poissons de rivière en brochettes sur la braise : p.42; t43-poisson-sauce.jpg | La sauce au saké et au soja versée à chaud : p.42; t43-poisson-plat.jpg | La montagne de brochettes, avec riz et soupe : p.43
+statut: à vérifier
+resume: L’oikawa et l’ugui croustillants, arêtes comprises.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://www.bepal.net/?p=470024 (brochettes et cuisson)
+verification: tome 43 lu page par page ; recette non testée
+
+## L'essentiel
+Le vieil homme piège les poissons avec une bouteille à fond conique garnie de son grillé. Les petits oikawa et ugui sont enfilés sur des brochettes et grillés ; à la sortie de la braise, on les arrose d’un mélange de saké et de sauce soja qui grésille. On les croque entiers avec du riz et de la soupe.
+
+## À savoir
+Les poissons de rivière peuvent porter des parasites : ne les mangez jamais crus, cuisez-les à cœur. Attention aux arêtes. La pêche au piège est réglementée.
+
+## Recette simple
+### Ingrédients
+- 16 petits poissons de rivière vidés
+- sel
+- 3 cuillères à soupe de saké
+- 2 cuillères à soupe de sauce soja
+- brochettes
+
+### Étapes
+1. Rincez et épongez les poissons.
+2. Enfilez-les en ondulation sur les brochettes.
+3. Salez légèrement, queues et nageoires un peu plus.
+4. Grillez à bonne distance de la braise 20 minutes environ, en tournant.
+5. Posez au plat et arrosez du mélange saké-soja chauffé.

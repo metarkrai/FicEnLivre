@@ -7,14 +7,14 @@ francais:
 en_clair: un consommé corsé où flottent des morceaux de pain et un jaune cru
 autres_noms: 
 theme: 
-liens: consomme
+liens: consomme, sugomori-pain-soupe
 pays: Japon
 saveur: salé
 familles: céréale, œuf
 type: plat
 etiquettes: soupe, pain, consommé, petit déjeuner
-tome: 41
-chapitre: 373
+tome: 41, 43
+chapitre: 373, 391
 pages: 
 episode: 
 image: t41-soupe-pain.jpg
@@ -43,3 +43,6 @@ Jaune cru : prenez un œuf très frais, et cuit pour enfants, femmes enceintes e
 2. Déchirez le pain et mettez-le dans les bols chauds.
 3. Versez le bouillon.
 4. Posez un jaune au centre ; crevez et mélangez à table.
+
+## La version « nid d’oiseau » (tome 43)
+La mère de Yamaoka en avait fait une autre pour son mari affaibli : le toast est creusé et garni d’un jaune avant de repasser au four. Voir [[sugomori-pain-soupe|soupe de pain nid d’oiseau]].

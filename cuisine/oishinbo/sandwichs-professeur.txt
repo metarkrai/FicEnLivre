@@ -1,0 +1,32 @@
+nom: Les sandwichs du professeur
+japonais: サンドイッチ作戦
+litteral: 
+romaji: 
+anglais: The professor’s sandwiches
+francais: 
+en_clair: une semaine de sandwichs variés pour un savant qui ne quitte pas son bureau
+autres_noms: 
+theme: 
+liens: gyuniku-tsukudani-sandwich, tarako-kimchi-tartine, sandwich-kimo-hirame, sandwich-wasabi-shirasu, sandwich-cacahuete-chocolat, sandwich-ise-ebi, sandwich-miso-boeuf-kimchi, sandwich-abricot-ume
+pays: Japon
+saveur: salé
+familles: céréale
+type: thème
+etiquettes: sandwich, pain de mie, menu
+tome: 43
+chapitre: 395
+pages: 
+episode: 
+image: t43-sandwichs-plateau.jpg
+planches: t43-sandwichs-plateau.jpg | Les sandwichs portés au bureau : p.149; t43-sandwich-salami.jpg | Salami pimenté et laitue : p.150; t43-sandwich-canard.jpg | Canard laqué entre deux tranches : p.155
+statut: à vérifier
+resume: Onze garnitures pour amadouer un homme en colère.
+note_interne: 
+sources: 
+verification: tome 43 lu page par page ; fiche de repères
+
+## L'essentiel
+Un professeur ne mange que des sandwichs tant qu’il écrit. Yamaoka se sert de cette habitude pour l’apprivoiser : bœuf tsukudani émietté à la mayonnaise sur concombre ([[gyuniku-tsukudani-sandwich|voir]]), salami espagnol pimenté et laitue, [[sandwich-kimo-hirame|pâte de foie de turbot]], [[sandwich-wasabi-shirasu|wasabi et alevins]], [[tarako-kimchi-tartine|tarako et kimchi]], [[sandwich-cacahuete-chocolat|cacahuète et chocolat]], [[sandwich-ise-ebi|langouste]], canard laqué, [[sandwich-miso-boeuf-kimchi|bœuf au miso et kimchi]], [[sandwich-abricot-ume|abricot et prune]]. Le savant finit son article plus vite que prévu.
+
+## À savoir
+Les sandwichs garnis de produits frais se gardent au froid et peu d’heures.

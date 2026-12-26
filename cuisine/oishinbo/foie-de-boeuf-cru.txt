@@ -12,12 +12,12 @@ saveur: salé
 familles: viande
 type: histoire
 etiquettes: interdit aujourd'hui, abats, tradition
-tome: 18
-chapitre: 161
+tome: 18, 43
+chapitre: 161, 394
 episode: 
 image: t18-reba-plat.jpg
 statut: 
-planches: t18-reba-plat.jpg | Le reba-sashi d’autrefois : p.67
+planches: t18-reba-plat.jpg | Le reba-sashi d’autrefois : p.67; t43-reba.jpg | Le foie de bœuf servi cru dans le manga : p.131
 resume: Interdit aujourd'hui. Foie de bœuf mangé cru, à la façon d'un sashimi.
 conservation: à consommer tout de suite
 
@@ -29,3 +29,6 @@ Des bactéries (E. coli entérohémorragiques) peuvent se trouver à l'intérieu
 
 ## Aujourd'hui
 Le foie de bœuf se mange cuit à cœur : au moins 75 °C pendant 1 minute, ou 63 °C pendant 30 minutes (ministère japonais de la Santé).
+
+## Au menu du frère (tome 43)
+Le foie de bœuf est servi en sashimi, parfaitement saigné selon le manga. La vente de foie cru de bœuf est interdite au Japon depuis 2012 : ne le mangez pas cru.

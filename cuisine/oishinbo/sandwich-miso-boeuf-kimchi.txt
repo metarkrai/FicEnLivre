@@ -1,0 +1,48 @@
+nom: Sandwich au bœuf au miso et kimchi de daikon
+japonais: 牛肉の味噌漬けと大根キムチのサンドイッチ
+litteral: 
+romaji: 
+anglais: Miso beef and daikon kimchi sandwich
+francais: 
+en_clair: du bœuf mariné au miso, grillé au charbon, et du kimchi de daikon
+autres_noms: 
+theme: 
+liens: sandwichs-professeur
+pays: Japon
+saveur: salé
+familles: viande, légume, céréale
+type: plat
+etiquettes: sandwich, miso, kimchi, braise
+tome: 43
+chapitre: 395
+pages: 
+episode: 
+image: t43-sandwich-boeuf-miso.jpg
+planches: t43-sandwich-boeuf-miso.jpg | Bœuf mariné au miso et kimchi de daikon : p.155
+statut: à vérifier
+resume: Le salé du miso contre le piquant du kimchi.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: 
+verification: tome 43 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le bœuf mariné au miso est grillé sur la braise, tranché finement et mêlé à des lanières de kimchi de daikon.
+
+## À savoir
+Le miso brûle vite : essuyez la viande avant de la griller.
+
+## Recette simple
+### Ingrédients
+- 200 g de bœuf en tranches épaisses
+- 3 cuillères à soupe de miso
+- 1 cuillère à soupe de mirin
+- 1 cuillère à soupe de saké
+- 60 g de kimchi de daikon
+- 4 tranches de pain
+
+### Étapes
+1. Mêlez miso, mirin et saké et enrobez le bœuf.
+2. Laissez au froid une nuit.
+3. Essuyez et grillez 2 à 3 minutes par face.
+4. Tranchez fin, mêlez au kimchi haché.
+5. Garnissez le pain.

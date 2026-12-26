@@ -7,18 +7,18 @@ francais:
 en_clair: pain beurré tartiné de tarako et de kimchi haché
 autres_noms: 
 theme: 
-liens: kimchi, oeufs-de-poisson
+liens: kimchi, oeufs-de-poisson, sandwichs-professeur
 pays: Japon / Corée
 saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, tartine
-tome: 
+tome: 43
 tome_jeu_ds: 43
-chapitre: 
+chapitre: 395
 episode: 
 image: ds-040-sq.jpg
-planches: ds-040-large.jpg |; ds-etape-0562.jpg | Mêler le kimchi et le tarako, Tartiner le pain
+planches: ds-040-large.jpg |; ds-etape-0562.jpg | Mêler le kimchi et le tarako, Tartiner le pain; t43-sandwich-kimchi.jpg | Kimchi haché et œufs de colin : p.152
 statut: à vérifier
 resume: Kimchi pressé et haché, mêlé au tarako sans peau, tartiné sur pain beurré ou baguette.
 note_interne: Fiche tirée du jeu DS (recette n°40) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
@@ -46,6 +46,9 @@ Selon le jeu DS, la recette vient de l'histoire « サンドイッチ作戦 ». 
 
 ## Conseil
 Le [[tarako-paste-sandwich|tarako]] s'accorde au [[kimchi|kimchi]] et au pain. On peut tester divers pains (de mie, baguette…) selon le caractère voulu.
+
+## Le sandwich pimenté (tome 43)
+Du kimchi maison haché et du tarako peu salé, mêlés sur le pain : « piquant et bon », apprécie le professeur.
 
 ## Lexique
 - たらこ œufs de morue

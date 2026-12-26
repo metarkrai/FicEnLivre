@@ -1,0 +1,46 @@
+nom: Jeunes ayu à l’huile de sésame et à l’ail
+japonais: 稚鮎のゴマ油煮
+litteral: 
+romaji: 
+anglais: Young ayu in garlic sesame oil
+francais: 
+en_clair: de petits ayu poêlés dans un fond d’huile de sésame chaude à l’ail
+autres_noms: 
+theme: 
+liens: ayu-tempura
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: ayu, sésame, ail, printemps
+tome: 43
+chapitre: 394
+pages: 
+episode: 
+image: t43-chiayu-huile.jpg
+planches: t43-chiayu-huile.jpg | L’huile de sésame et l’ail chauffés à table : p.129
+statut: à vérifier
+resume: Moins une friture qu’un confit tiède à l’ail.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/149645630950605274 (autre friture de jeunes ayu)
+verification: tome 43 lu page par page ; recette non testée
+
+## L'essentiel
+Au fond d’un petit pot, on verse environ 2 cm d’huile de sésame avec de l’ail en morceaux et on chauffe ; on y plonge les jeunes ayu, qui cuisent comme s’ils mijotaient. On les prend quand ils sont à peine dorés : fondants et sucrés, mangés tête et arêtes comprises.
+
+## À savoir
+L’huile chaude brûle et peut s’enflammer : petit feu, jamais sans surveillance, un couvercle à portée. N’utilisez que des ayu frais et bien égouttés.
+
+## Recette simple
+### Ingrédients
+- 8 très jeunes ayu
+- huile de sésame (environ 2 cm de fond)
+- 4 gousses d’ail
+- sel
+
+### Étapes
+1. Rincez et épongez parfaitement les ayu.
+2. Coupez l’ail en morceaux.
+3. Chauffez l’huile et l’ail à feu moyen (environ 160 °C).
+4. Plongez les ayu et cuisez 4 à 6 minutes, jusqu’à légère dorure.
+5. Égouttez, salez et mangez aussitôt.

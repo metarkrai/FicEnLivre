@@ -1,0 +1,47 @@
+nom: Concombre de mer au vinaigre (namako-su)
+japonais: ナマコの酢の物
+litteral: 
+romaji: 
+anglais: Sea cucumber in vinegar (namako-su)
+francais: 
+en_clair: des rondelles de concombre de mer cru, croquantes, dans une sauce vinaigrée
+autres_noms: 
+theme: 
+liens: konowata, kuchiko
+pays: Japon
+saveur: salé
+familles: mollusque, poisson
+type: plat
+etiquettes: concombre de mer, sunomono, saké
+tome: 43
+chapitre: 389
+pages: 
+episode: 
+image: t43-namako-bol.jpg
+planches: t43-namako-bol.jpg | Une grande jatte de concombre de mer au vinaigre : p.14; t43-akanamako.jpg | Le concombre de mer rouge, à la chair plus épaisse : p.18
+statut: à vérifier
+resume: Le mets d’hiver croquant qu’un vieil homme ne peut plus mâcher.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/179228762007667793 ; https://www.pref.yamaguchi.lg.jp/uploaded/attachment/168871.pdf
+verification: tome 43 lu page par page ; recette non testée
+
+## L'essentiel
+Le concombre de mer est coupé en morceaux et mis au vinaigre : sa chair reste ferme et craquante. Un vieil homme qui l’adore n’arrive plus à le mâcher et y voit la fin de sa vie ; Yamaoka l’emmène à Nanao, dans le Noto, pour lui montrer d’autres délices du même animal, [[konowata|konowata]] et [[kuchiko|kuchiko]]. Dans le Noto, on pêche surtout le rouge (aka-namako), à la chair plus épaisse, et le vert.
+
+## À savoir
+Achetez un concombre de mer très frais et préparez-le aussitôt. Sa texture dure est un risque d’étouffement pour les personnes âgées ou qui mâchent mal : coupez-le très fin ou attendrissez-le d’un bain de thé chaud.
+
+## Recette simple
+### Ingrédients
+- 1 concombre de mer cru (environ 250 g)
+- 1 cuillère à café de sel
+- 150 g de daikon râpé
+- ponzu
+- piment en poudre
+
+### Étapes
+1. Coupez les deux bouts, fendez et retirez les entrailles.
+2. Tranchez finement.
+3. Malaxez avec le sel, rincez et épongez.
+4. Essorez le daikon râpé et mêlez-le.
+5. Arrosez de ponzu, saupoudrez de piment.

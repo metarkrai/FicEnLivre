@@ -1,0 +1,47 @@
+nom: Amadai grillé façon Wakasa (écailles gardées)
+japonais: 若狭焼き
+litteral: 
+romaji: 
+anglais: Wakasa-yaki (tilefish grilled with its scales)
+francais: 
+en_clair: un poisson salé légèrement, grillé avec ses écailles puis arrosé de saké et soja
+autres_noms: 
+theme: 
+liens: amadai
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: amadai, grillade, Kyoto, Wakasa
+tome: 43
+chapitre: 393
+pages: 
+episode: 
+image: t43-wakasa-servi.jpg
+planches: t43-wakasa-servi.jpg | L’amadai rouge grillé à la mode de Wakasa : p.105; t43-wakasa-ecailles.jpg | Les écailles hérissées : la cuisson ratée : p.99; t43-wakasa-sale.jpg | L’amadai salé légèrement avant cuisson : p.103; t43-wakasa-broches.jpg | Le poisson ouvert, piqué de broches, écailles gardées : p.104; t43-wakasa-feu.jpg | Le feu fort tenu à distance : p.104
+statut: à vérifier
+resume: Des écailles qui se dressent et croustillent, au prix d’un feu bien réglé.
+note_interne: Temps et dosages reconstitués.
+sources: https://www.pref.fukui.lg.jp/doc/021033/syun/con-18_d/fil/_18_19_.pdf (principe : écailles gardées, léger sel)
+verification: tome 43 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Cas rare : on ne retire pas les écailles. Le poisson (800 g à 1 kg, le mieux selon le maître de Heihachi-chaya à Kyoto) est salé d’une nuit, ouvert, piqué de broches, puis grillé « à feu fort, de loin » : la peau doit cuire doucement. Raté, les écailles se hérissent comme une pomme de pin et restent immangeables ; réussi, elles sont croustillantes et savoureuses. On finit en l’arrosant d’un mélange de saké et de sauce soja. C’est la manière dont Kyoto traite le guji pêché à Wakasa.
+
+## À savoir
+Les écailles doivent être bien croustillantes, sinon elles piquent la gorge : au moindre doute, retirez la peau. Attention aux arêtes.
+
+## Recette simple
+### Ingrédients
+- 1 amadai rouge de 800 g, écailles gardées
+- sel
+- 2 cuillères à soupe de saké
+- 1 cuillère à soupe de sauce soja claire
+- broches
+
+### Étapes
+1. Videz et ouvrez le poisson sans écailler.
+2. Salez légèrement, côté chair, et laissez une nuit au froid.
+3. Épongez et piquez les broches.
+4. Grillez à distance d’un feu vif, côté peau, jusqu’à peau croustillante, puis retournez : 20 à 30 minutes.
+5. Badigeonnez de saké-soja et repassez 1 minute.

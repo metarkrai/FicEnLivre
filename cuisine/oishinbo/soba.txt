@@ -7,19 +7,19 @@ francais: nouilles de sarrasin
 en_clair: nouilles de sarrasin, froides ou chaudes
 autres_noms: 
 theme: nouilles
-liens: mori-soba, soba-tsuyu, sobagaki, oroshi-soba, yakumi
+liens: mori-soba, soba-tsuyu, sobagaki, oroshi-soba, yakumi, mushi-soba, seiro, soba-suki
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
 tome: 2, 15, 21, 23, 32, 43
-chapitre: 12, 139, 197, 214, 293, 294
+chapitre: 12, 139, 197, 214, 293, 294, 396
 episode: 5
 image: t15-toshikoshi-boites.jpg
 statut: à vérifier
 sources: 
-planches: t15-toshikoshi-boites.jpg | Soba de fin d’année livrés en boîtes : p.162; t23-soba-graines.jpg | Grains de sarrasin : p.135; t23-soba-seiro.jpg | Zaru soba : p.142; t23-soba-champ.jpg | Sarrasin en fleur : p.145; t23-soba-nouveau.jpg | Le soba nouveau, verdâtre : p.150; t23-soba-sac.jpg | Sac de sarrasin de Tasmanie : p.154; t23-soba-cuisson.jpg | Cuisson en grande marmite : p.155; t32-zaru-soba-plateau.jpg | Soba froids sur claie, avec la sauce : p.71
+planches: t15-toshikoshi-boites.jpg | Soba de fin d’année livrés en boîtes : p.162; t23-soba-graines.jpg | Grains de sarrasin : p.135; t23-soba-seiro.jpg | Zaru soba : p.142; t23-soba-champ.jpg | Sarrasin en fleur : p.145; t23-soba-nouveau.jpg | Le soba nouveau, verdâtre : p.150; t23-soba-sac.jpg | Sac de sarrasin de Tasmanie : p.154; t23-soba-cuisson.jpg | Cuisson en grande marmite : p.155; t32-zaru-soba-plateau.jpg | Soba froids sur claie, avec la sauce : p.71; t43-soba-boite.jpg | Les soba fraîches sur leur boîte à claie : p.168; t43-soba-pochage.jpg | La cuisson dans beaucoup d’eau bouillante : p.185
 resume: Nouilles de sarrasin, froides ou chaudes.
 
 ## L'essentiel
@@ -43,3 +43,6 @@ Le sarrasin se récolte à l'automne : le plus parfumé est le soba nouveau (shi
 
 ## La nouvelle récolte (tome 32)
 Avec des soba frais de la nouvelle récolte (shin-soba), ici de Nagano, le manga déconseille wasabi et poireau : leur odeur efface le parfum et la douceur du sarrasin. Voir [[oroshi-soba]] et [[yakumi]].
+
+## Pourquoi les soba sont pochées (tome 43)
+Elles ont d’abord été cuites à la vapeur (voir [[mushi-soba|mushi soba]]), d’où le plateau appelé seiro. La cuisson dans beaucoup d’eau les rend lisses et fermes.

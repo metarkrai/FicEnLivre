@@ -2,7 +2,7 @@ nom: Kuchiko
 en_clair: sea cucumber ovaries, dried or salted
 resume: Sea cucumber ovaries, thin and concentrated, that accompany sake.
 autres_noms: クチコ, このこ (konoko)
-legendes: Kuchiko, sea urchin and karasumi on a plate
+legendes: Kuchiko, sea urchin and karasumi on a plate | Ovaries hung to dry on cords: p.20 | Kuchiko triangles in the winter sun: p.21 | Kuchiko toasted on the rack: p.21 | Fresh kuchiko eaten as it is: p.23
 ## The essentials
 Kuchiko is made from the ovaries of the sea cucumber (namako). Fresh, they are called kuchiko; dried, konoko. They come as thin, flat, hard ribbons, lightly grilled and cut into strips. Their iodine, salty and very concentrated taste goes well with sake and badly with white wine.
 ## Technique
@@ -16,6 +16,10 @@ It is bought already dried, in the shape of a flattened triangle. It is toasted 
 1. Gently heat the kuchiko over a grill flame, 10 seconds a side, to wake its aroma.
 2. Let it cool to lukewarm, then cut into thin slices with a sharp knife.
 3. Serve as it is on a small plate, with the sake.
+
+## Drying in Noto (volume 43)
+At Ono Otomatsu’s in Nanao the ovary (kuchiko or konoko), orange in females, is told from the white testes. The ovaries are rinsed and hung as triangles on strings, fingers wet with salt water only to slide them, with no other seasoning, then dried in the weak winter sun for 10 to 20 days depending on the weather, never in rain or strong sun. Briefly toasted before eating they become fragrant and complex: the manga ranks them with mullet roe and sea urchin among Japan’s three great delicacies. Fresh and raw they are softer than dried, and the old man says he now prefers them to vinegared namako.
+
 ## Glossary
 - 海鼠 (なまこ) sea cucumber
 - 子 (こ) roe, young

@@ -1,0 +1,49 @@
+nom: Chinchard frit (aji-fry)
+japonais: アジフライ
+litteral: 
+romaji: 
+anglais: Aji-fry (breaded horse mackerel)
+francais: 
+en_clair: un filet de chinchard pané et frit
+autres_noms: 
+theme: 
+liens: aji-himono
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: chinchard, friture, populaire
+tome: 43
+chapitre: 394
+pages: 
+episode: 
+image: t43-aji-fry.jpg
+planches: t43-aji-fry.jpg | Le chinchard pané et frit : p.130
+statut: à vérifier
+resume: Le plat « justice » que l’on arrose de sauce sans façon.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/146710763396923891
+verification: tome 43 lu page par page ; recette non testée
+
+## L'essentiel
+Le chinchard ouvert, pané et frit est la favorite du frère de Kurita : on y verse la sauce sans retenue. Pour Yamaoka, ce plat « sans chichis » vaut mieux que le luxe.
+
+## À savoir
+Cuisez à cœur : le poisson peut contenir des parasites. Surveillez l’huile chaude.
+
+## Recette simple
+### Ingrédients
+- 4 filets de chinchard (ou 2 poissons ouverts)
+- sel, poivre
+- farine
+- 1 œuf
+- chapelure panko
+- huile de friture
+- sauce Worcester ou tonkatsu
+
+### Étapes
+1. Retirez les arêtes, salez et poivrez.
+2. Farinez, passez à l’œuf puis à la panure.
+3. Chauffez 1 cm d’huile à 170 °C.
+4. Frisez 2 à 3 minutes par côté.
+5. Égouttez et servez avec la sauce.

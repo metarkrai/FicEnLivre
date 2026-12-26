@@ -3,7 +3,7 @@ en_clair: three things to judge an egg and look after the egg pan
 resume: A fresh egg is judged broken on a plate: domed yolk, thick white that does not spread; the egg pan is used for eggs only.
 litteral: fresh egg
 autres_noms: 卵 (tamago)
-legendes: Two eggs, rough or smooth shell | Fresh egg broken on a plate | Old egg, spread white | Wiping the egg pan with a cloth | Cage farming: p.54 | Heritage hen reared outdoors: p.54 | Hens in the henhouse: p.56 | A first egg: p.55
+legendes: Two eggs, rough or smooth shell | Fresh egg broken on a plate | Old egg, spread white | Wiping the egg pan with a cloth | Cage farming: p.54 | Heritage hen reared outdoors: p.54 | Hens in the henhouse: p.56 | A first egg: p.55 | An egg: cheap and nourishing, but to be watched: p.64
 ## The essentials
 An egg is judged once broken: on a plate, a fresh egg keeps a domed yolk surrounded by a thick white that stays together; an old egg spreads, its yolk flattens and its white turns watery. A pan reserved for eggs completes the rule: it cooks nothing but eggs and is never used for onions, tomatoes, garlic or ginger.
 ## Technique
@@ -26,6 +26,10 @@ A pan reserved for eggs should smell of neither onion nor garlic: the smell of a
 Hens in narrow cages, fed on feed with antibiotics, which see neither soil nor sun, lay bad-smelling eggs; free hens, which eat worms, insects and leaves, give better eggs (the game's opinion).
 ## Farming and first egg (volume 15)
 The story contrasts battery hens with a hardy hen (Goto 130) reared outdoors, fed rice, wheat and bran: it lays less but the yolk is richer in colour. It also praises the "first egg" of a young hen, reputed to be rich; the manga itself admits this reputation lacks proof. What counts is the health and care of the animal.
+
+## Salmonella and raw eggs (volume 43)
+After a meal full of raw eggs Yamaoka falls seriously ill: the manga explains that an infected hen can lay an already contaminated egg, that salmonella dies on cooking, and that the risk then came mostly from abroad. Today too frail people (babies, pregnant women, the elderly, the sick) should avoid raw or runny egg; cook food to 70 °C at the core.
+
 ## Glossary
 - 新鮮 (しんせん) fresh
 - 卵黄 (らんおう) egg yolk

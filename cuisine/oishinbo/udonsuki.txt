@@ -1,0 +1,51 @@
+nom: Udonsuki
+japonais: うどんすき
+litteral: 
+romaji: 
+anglais: Udonsuki (udon hot pot)
+francais: 
+en_clair: une grande marmite de bouillon clair avec fruits de mer, volaille, légumes et gros udon
+autres_noms: 
+theme: 
+liens: udon, soba-suki, nabeyaki-udon
+pays: Japon
+saveur: salé
+familles: céréale, poisson, coquillage, volaille
+type: plat
+etiquettes: udon, nabe, Osaka
+tome: 43
+chapitre: 396
+pages: 
+episode: 
+image: t43-udonsuki-plat.jpg
+planches: t43-udonsuki-plat.jpg | Les garnitures de l’udonsuki : p.186; t43-udonsuki-udon.jpg | Les udon tirés du bouillon le long du bord : p.187
+statut: à vérifier
+resume: La marmite d’Osaka, mise au point dans la maison Mimiu.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://www.asahi-net.or.jp/~ut5k-hnhr/cooking/wasyoku/udon_suki/udon_suki_nabe.htm
+verification: tome 43 lu page par page ; recette non testée
+
+## L'essentiel
+Le manga raconte que le père du patron de Mimiu a imaginé le plat après avoir goûté des udon dans le fond d’un sukiyaki. Le bouillon est tiré de kombu et de bonite (avec un sasame-jika) et affiné dans une jarre de Tanba ; on y ajoute volaille, palourdes, anguille de mer, yuba, crevettes, légumes et udon. Les nouilles se tirent le long du bord pour passer dans un bol.
+
+## À savoir
+Cuisez à cœur volaille et fruits de mer, avec des ustensiles séparés pour le cru.
+
+## Recette simple
+### Ingrédients
+- 1,5 l de dashi
+- 3 cuillères à soupe de sauce soja claire
+- 3 cuillères à soupe de mirin
+- 300 g de poulet
+- 8 palourdes
+- 8 crevettes
+- 200 g d’anguille de mer cuite
+- yuba, champignons shiitake, chou chinois, ciboule
+- 4 portions d’udon
+
+### Étapes
+1. Portez le dashi assaisonné à frémissement dans une marmite large.
+2. Ajoutez le poulet, 10 minutes.
+3. Ajoutez légumes et coquillages.
+4. Puis crevettes, anguille et yuba.
+5. Ajoutez les udon et servez au bol.

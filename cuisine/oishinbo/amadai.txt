@@ -1,0 +1,32 @@
+nom: Amadai (guji)
+japonais: 甘鯛（ぐじ）
+litteral: 
+romaji: 
+anglais: Tilefish (amadai, guji)
+francais: 
+en_clair: un poisson blanc à chair douce, rouge, blanc ou jaune
+autres_noms: 
+theme: 
+liens: wakasa-yaki, amadai-takenokawa
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: amadai, guji, Kyoto
+tome: 43
+chapitre: 392, 393
+pages: 
+episode: 
+image: t43-amadai-tas.jpg
+planches: t43-amadai-tas.jpg | La pêche d’amadai blancs : p.86; t43-amadai-un.jpg | Un amadai blanc entier : p.87; t43-amadai-repas.jpg | Tout un repas d’amadai : soupe, mijoté, vapeur, grillé : p.95; t43-amadai-ecaillage.jpg | On ouvre le poisson : p.89
+statut: à vérifier
+resume: Le « guji » de Kyoto, dont les trois couleurs n’ont pas la même valeur.
+note_interne: 
+sources: 
+verification: tome 43 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+Il existe trois amadai : rouge, blanc et jaune. À Kyoto, où on l’appelle guji, les bonnes maisons prennent le rouge, le meilleur ; le blanc lui est inférieur et le jaune encore plus. Dans la baie de Sagami, on pêche souvent du blanc. Le pêcheur en fait un repas complet : sashimi, grillé, mijoté, clair en soupe, tempura et vapeur. La pêche de Wakasa, salée légèrement sur place puis portée à Kyoto, donne une chair plus ferme et plus goûteuse : voir [[wakasa-yaki|wakasa-yaki]].
+
+## À savoir
+La chair de l’amadai est molle et s’abîme vite : salez-la tôt et gardez-la au froid. Pour le sashimi, il faut un poisson vendu pour être mangé cru.

@@ -13,12 +13,12 @@ saveur: salé
 familles: légume, fruit à coque
 type: plat
 etiquettes: sansai, noix
-tome: 16
-chapitre: 146, 147, 148
+tome: 16, 43
+chapitre: 146, 147, 148, 394
 pages: 
 episode: 
 image: t16-kogomi-plat.jpg
-planches: t16-kogomi-pousses.jpg | Crosses de fougère kogomi : p.174; t16-kogomi-plat.jpg | Kogomi à la noix : p.174; t16-plats-iwate.jpg | Plats de montagne d’Iwate : p.173; t16-onigurumi.jpg | Noix sauvages japonaises : p.175; t16-onigurumi-casser.jpg | Casser la coque très dure : p.175; t16-onigurumi-coupe.jpg | L’intérieur bien plein : p.175
+planches: t16-kogomi-pousses.jpg | Crosses de fougère kogomi : p.174; t16-kogomi-plat.jpg | Kogomi à la noix : p.174; t16-plats-iwate.jpg | Plats de montagne d’Iwate : p.173; t16-onigurumi.jpg | Noix sauvages japonaises : p.175; t16-onigurumi-casser.jpg | Casser la coque très dure : p.175; t16-onigurumi-coupe.jpg | L’intérieur bien plein : p.175; t43-sansai-kurumi.jpg | Bourgeons d’aralie et crosses de fougère à la noix : p.128
 statut: à vérifier
 resume: Plat de montagne d’Iwate : des crosses de fougère liées à de la noix broyée.
 note_interne: Assaisonnement reconstruit, non testé.
@@ -47,6 +47,9 @@ Ne cueillez pas une fougère au hasard : d'autres espèces sont toxiques. Faute 
 2. Plongez-les 2 minutes dans l’eau bouillante salée, puis refroidissez et séchez.
 3. Broyez les noix au mortier jusqu’à obtenir une pâte.
 4. Ajoutez soja, sucre et dashi, puis mêlez les crosses.
+
+## Avec des bourgeons d’aralie (tome 43)
+Chez Okaboshi, les crosses de fougère et les bourgeons d’aralie (tara no me) sont servis en ohitashi nappés d’une sauce à la noix ; leur amertume plaît beaucoup au convive.
 
 ## Lexique
 - こごみ crosse de fougère (Matteuccia)

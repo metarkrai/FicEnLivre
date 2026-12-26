@@ -7,18 +7,18 @@ francais:
 en_clair: petit allium sauvage à bulbe blanc, cueilli au printemps
 autres_noms: ノビル ; Allium macrostemon
 theme: 
-liens: karashi-su-miso, tsumikusa
+liens: karashi-su-miso, tsumikusa, kawazakana-shioyaki, nanohana-zuke
 pays: Japon
 saveur: salé
 familles: légume
 type: ingrédient
 etiquettes: cueillette, sauvage, printemps
-tome: 32
-chapitre: 290
+tome: 32, 43
+chapitre: 290, 390
 pages: 17-23
 episode: 
 image: t32-nobiru-botte.jpg
-planches: t32-nobiru-botte.jpg | Nobiru fraîchement cueillis, avec bulbes et racines : p.18; t32-nobiru-pousses.jpg | Les pousses fines dans l'herbe : p.20; t32-nobiru-ebouillante.jpg | Bulbes juste ébouillantés, à tremper dans le miso vinaigré : p.20
+planches: t32-nobiru-botte.jpg | Nobiru fraîchement cueillis, avec bulbes et racines : p.18; t32-nobiru-pousses.jpg | Les pousses fines dans l'herbe : p.20; t32-nobiru-ebouillante.jpg | Bulbes juste ébouillantés, à tremper dans le miso vinaigré : p.20; t43-nobiru-sumiso.jpg | Les nobiru au miso vinaigré : p.43
 statut: à vérifier
 resume: Un allium sauvage à croquer avec du miso vinaigré.
 note_interne: Les vertus « fortifiantes » évoquées par le manga ne sont pas reprises.
@@ -46,6 +46,9 @@ Ne jamais cueillir sans certitude : au Japon, le narcisse et le zéphyranthe (ta
 2. Plongez les bulbes une dizaine de secondes dans l'eau bouillante, puis égouttez-les aussitôt.
 3. Mélangez le miso, le vinaigre et le sucre jusqu'à obtenir une sauce lisse.
 4. Servez les bulbes tièdes et trempez-les dans la sauce au moment de les croquer.
+
+## Au miso vinaigré près des champs de colza (tome 43)
+Dans la petite auberge, on sert les nobiru cueillis tout près, en sumiso ; ils vont si bien avec la bière qu’on les appelle en riant des « no-beer ».
 
 ## Lexique
 - 野蒜 (のびる) ail sauvage

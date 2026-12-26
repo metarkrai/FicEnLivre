@@ -2,7 +2,7 @@ nom: Yakitori
 en_clair: grilled chicken skewers, salted or sauced
 resume: Free-range chicken skewers grilled over direct heat.
 litteral: grilled bird
-legendes: Assorted skewers over charcoal: p.7 | Gizzard skewers: p.8 | Liver glazed with sauce: p.10
+legendes: Assorted skewers over charcoal: p.7 | Gizzard skewers: p.8 | Liver glazed with sauce: p.10 | Shamo thigh, gizzard and liver: p.131
 ## The essentials
 The skewers owe their aroma to free-range chicken and to direct grilling over charcoal, the simplest method and the one that best brings out the taste of the meat.
 
@@ -24,6 +24,9 @@ Poultry and giblets must be cooked through (75 °C for 1 minute): Campylobacter 
 3. Boil the sauce 1 to 2 minutes until it coats.
 4. Grill over charcoal or under the grill: salt the gizzards; glaze livers and thigh at the end.
 5. Check that the inside is no longer pink before serving.
+
+## Shamo skewers (volume 43)
+Thigh, gizzard and liver of a free-range shamo cock, grilled: the guest calls them platinum yakitori.
 
 ## Glossary
 - 砂肝 (すなぎも) gizzard

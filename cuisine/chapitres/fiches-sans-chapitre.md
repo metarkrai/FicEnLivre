@@ -2,12 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 66
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 189
-
-## Tome 43 (1)
-
-- Soba (`soba`)
+- Fiches à compléter pour au moins un tome : 65
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 185
 
 ## Tome 44 (2)
 
@@ -228,7 +224,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (189)
+## Sans tome (185)
 
 - Bac plat (`bac-inox`)
 - Cocktail à la banane (`banana-cocktail`)
@@ -277,7 +273,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Galettes de riz au sésame (`goma-meshi-koban`)
 - Grille-pain (`grille-pain`)
 - Brochettes de bœuf frites en trois versions (`gyu-kushiage`)
-- Sandwich au bœuf tsukudani (`gyuniku-tsukudani-sandwich`)
 - Bol creux (`hachi`)
 - Maquereau de Hayama (`hayama-saba`)
 - Sandwich de galette de bœuf et tofu (`hikiniku-tofu-sandwich`)
@@ -369,7 +364,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Filets de poulet marinés au miso (`sasami-miso-zuke`)
 - Pancake de patate douce (`satsuma-pancake`)
 - Sauces et condiments fermentés (`sauces-et-ferments`)
-- Panier-vapeur (`seiro`)
 - Chinchard de Seki (`seki-aji`)
 - Manju au riz rouge (`sekihan-manju`)
 - Sencha (`sencha`)
@@ -393,7 +387,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Tamis à purée (`tamis-fin`)
 - Tamis (`tamis`)
 - Ancêtre des tantanmen (`tantanmen-origine`)
-- Tartine de tarako et de kimchi (`tarako-kimchi-tartine`)
 - Sandwich à la pâte de tarako (`tarako-paste-sandwich`)
 - Brosse végétale (`tawashi`)
 - Marmite en fer (`tetsunabe`)
@@ -406,7 +399,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Pousses de pois sautées au tofu fermenté (`tomyo-itame`)
 - Riz au porc tonpōrō (`tonporo-meshi`)
 - Riz au poulet (`tori-meshi`)
-- Marmite d'abats de poulet (`tori-motsu-nabe`)
 - Riz cuit au poulet et à l'oignon (`tori-tamanegi-takikomi`)
 - Oyakodon aux tsukune (`tsukune-oyakodon`)
 - Éventail (`uchiwa`)

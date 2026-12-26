@@ -1,0 +1,47 @@
+nom: Soupe de pain « nid d’oiseau » au jaune d’œuf
+japonais: 巣ごもり卵風ブレッド・スープ
+litteral: 
+romaji: 
+anglais: Nest-style bread soup with egg yolk
+francais: 
+en_clair: un toast épais creusé, un jaune d’œuf au centre, dans un consommé clair
+autres_noms: 
+theme: 
+liens: soupe-pain-jaune, oeuf-frais
+pays: Japon
+saveur: salé
+familles: céréale, œuf, viande
+type: plat
+etiquettes: soupe, pain, œuf, convalescence
+tome: 43
+chapitre: 391
+pages: 
+episode: 
+image: t43-soupe-nid.jpg
+planches: t43-soupe-nid.jpg | La tasse : pain, jaune d’œuf et consommé : p.66; t43-soupe-marmite.jpg | Le bouillon d’os, de viande maigre et de légumes : p.67
+statut: à vérifier
+resume: La soupe de convalescence qu’une mère faisait à son mari épuisé.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: https://www.anses.fr/fr/content/quest-ce-que-la-salmonellose-et-comment-sen-premunir (risque de l’œuf cru)
+verification: tome 43 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Une tranche de pain épaisse, sans croûte, est légèrement grillée, creusée au centre ; on y dépose un jaune et on repasse au grille-four. La mie dorée reste, le jaune presque cru. On verse un bouillon d’os, de viande maigre de bœuf et de légumes ; on écrase le jaune, on défait le pain et on mélange. La soupe est claire mais riche, et le pain grillé croque. La femme qui la fait tient la recette de la mère de Yamaoka. Voir aussi la [[soupe-pain-jaune|version au petit-déjeuner]].
+
+## À savoir
+Le jaune presque cru peut porter la salmonelle : œuf très frais, coquille intacte ; pour les malades et personnes fragiles, faites prendre le jaune ([[oeuf-frais|œuf]]).
+
+## Recette simple
+### Ingrédients
+- 2 tranches épaisses de pain de mie
+- 2 jaunes d’œuf très frais
+- 600 ml de bouillon de bœuf
+- sel, poivre
+- persil
+
+### Étapes
+1. Retirez les croûtes et grillez légèrement le pain.
+2. Creusez le centre à la cuillère.
+3. Posez un jaune et repassez 2 à 3 minutes au four.
+4. Posez dans des tasses et versez le bouillon bouillant autour.
+5. Écrasez, mélangez et mangez aussitôt.

@@ -2,7 +2,7 @@ nom: Soba
 en_clair: buckwheat noodles, cold or hot
 resume: Buckwheat noodles, cold or hot.
 litteral: buckwheat
-legendes: Year-end soba delivered in boxes: p.162 | Buckwheat seeds | Zaru soba | Buckwheat in flower | New soba, greenish | Sack of Tasmanian buckwheat | Boiling in a big pot | Cold soba on a slatted tray, with the sauce
+legendes: Year-end soba delivered in boxes: p.162 | Buckwheat seeds | Zaru soba | Buckwheat in flower | New soba, greenish | Sack of Tasmanian buckwheat | Boiling in a big pot | Cold soba on a slatted tray, with the sauce | Fresh soba on their slatted box: p.168 | Boiling in plenty of water: p.185
 ## The essentials
 Often mixed with wheat as a binder. Recently harvested and milled buckwheat is the most fragrant.
 
@@ -21,3 +21,6 @@ Buckwheat is harvested in autumn: the most fragrant is new soba (shin-soba), wit
 
 ## The new harvest (volume 32)
 With fresh new-harvest soba (shin-soba), here from Nagano, the manga advises against wasabi and leek: their smell wipes out the aroma and sweetness of the buckwheat. See [[oroshi-soba]] and [[yakumi]].
+
+## Why soba are boiled (volume 43)
+They were first steamed (see [[mushi-soba|mushi soba]]), hence the tray called seiro. Boiling in plenty of water makes them smooth and springy.

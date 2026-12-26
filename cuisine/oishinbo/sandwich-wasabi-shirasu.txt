@@ -1,0 +1,46 @@
+nom: Sandwich au wasabi et aux alevins
+japonais: ワサビとシラスのサンドイッチ
+litteral: 
+romaji: 
+anglais: Wasabi stem and whitebait sandwich
+francais: 
+en_clair: des tiges de wasabi marinées au soja, mêlées à des alevins, sur pain beurré
+autres_noms: 
+theme: 
+liens: sandwichs-professeur
+pays: Japon
+saveur: salé
+familles: poisson, légume, céréale
+type: plat
+etiquettes: sandwich, wasabi, shirasu
+tome: 43
+chapitre: 395
+pages: 
+episode: 
+image: t43-sandwich-wasabi.jpg
+planches: t43-sandwich-wasabi.jpg | Tiges de wasabi et alevins sur pain beurré : p.151
+statut: à vérifier
+resume: Le piquant du riz blanc passé entre deux tranches.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 43 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des tiges de wasabi au soja, coupées fin, mêlées à des shirasu ébouillantés, sur du pain beurré : un accord fait pour le riz chaud, étonnant sur du pain.
+
+## À savoir
+Les shirasu se gardent très peu au froid.
+
+## Recette simple
+### Ingrédients
+- 4 tranches de pain de mie
+- beurre
+- 40 g de tiges de wasabi marinées
+- 60 g de shirasu bouillis
+
+### Étapes
+1. Beurrez le pain.
+2. Égouttez et hachez le wasabi.
+3. Mêlez avec les shirasu.
+4. Garnissez et refermez.
+5. Coupez et servez.

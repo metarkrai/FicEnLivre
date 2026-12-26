@@ -1,0 +1,44 @@
+nom: Boutons de colza salés d’une nuit (nanohana-zuke)
+japonais: 菜の花漬け
+litteral: 
+romaji: 
+anglais: Nanohana-zuke (overnight salted rape buds)
+francais: 
+en_clair: des boutons de colza juste salés et mangés le jour même, doux et un peu amers
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: nanohana, pickles, printemps
+tome: 43
+chapitre: 390
+pages: 
+episode: 
+image: t43-nanohana-bol.jpg
+planches: t43-nanohana-bol.jpg | Les boutons de colza salés pour une nuit : p.44; t43-nanohana-fleurs.jpg | Les boutons qui commencent à jaunir : p.45
+statut: à vérifier
+resume: Un pickle qui ne vit qu’un jour, au bord des champs en fleurs.
+note_interne: Le manga sale seulement ; dosage à 2 % reconstitué.
+sources: https://delishkitchen.tv/recipes/287464539325202842 (version au dashi, autre méthode)
+verification: tome 43 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Dans une petite auberge près des champs de colza, un couple âgé sert des boutons salés une seule nuit : on cueille les boutons verts, à peine teintés de jaune, on les sale sans rien d’autre, et ils ne sont bons que ce jour-là. Ouverts, ils sont trop avancés. Ils sont croquants, tendres, sucrés et un peu amers. Le vieil homme dit que ce n’est « que répéter la même chose depuis cinquante ans ».
+
+## À savoir
+Un légume peu salé et peu fermenté se conserve mal : au réfrigérateur, mangez-le le jour même ou le lendemain. Lavez bien les boutons.
+
+## Recette simple
+### Ingrédients
+- 200 g de boutons de colza (nanohana)
+- 4 g de sel (2 % du poids)
+
+### Étapes
+1. Gardez les boutons fermés et lavez-les.
+2. Épongez-les.
+3. Massez doucement avec le sel.
+4. Mettez en sac, chassez l’air, posez un poids.
+5. Laissez une nuit au frais, essorez et servez.

@@ -1,0 +1,49 @@
+nom: Sandwich à la pâte de foie de turbot
+japonais: ヒラメの肝のサンドイッチ
+litteral: 
+romaji: 
+anglais: Flounder liver paste sandwich
+francais: 
+en_clair: du foie de poisson cuit au gingembre et au soja, écrasé en pâte sur le pain
+autres_noms: 
+theme: 
+liens: sandwichs-professeur
+pays: Japon
+saveur: salé
+familles: poisson, céréale
+type: plat
+etiquettes: sandwich, foie de poisson, sansho
+tome: 43
+chapitre: 395
+pages: 
+episode: 
+image: t43-sandwich-foie.jpg
+planches: t43-sandwich-foie.jpg | La pâte de foie de turbot sur le pain : p.150
+statut: à vérifier
+resume: Une « pâte de foie » qui vient de la mer.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 43 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le foie d’hirame est mijoté dans le soja au gingembre, écrasé, avec une pincée de poivre sanshō : on dirait du pâté de foie, mais c’est autre chose.
+
+## À savoir
+Le foie de poisson doit être très frais et bien cuit ; il concentre les graisses et des contaminants : en petite quantité.
+
+## Recette simple
+### Ingrédients
+- 150 g de foie de turbot ou de flétan
+- 1 cuillère à soupe de saké
+- 1 cuillère à soupe de sauce soja
+- 1 cuillère à café de sucre
+- gingembre
+- poivre sanshō
+- 4 tranches de pain, beurre
+
+### Étapes
+1. Retirez veines et membranes, rincez.
+2. Ébouillantez 1 minute et égouttez.
+3. Mijotez 10 minutes avec saké, soja, sucre et gingembre.
+4. Écrasez, ajoutez le sanshō.
+5. Tartinez sur pain beurré.

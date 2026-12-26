@@ -7,17 +7,17 @@ francais: udon
 en_clair: grosses nouilles de blé, élastiques
 autres_noms: 
 theme: nouilles
-liens: shoyu, dashi, riz-pates-desserts, chanko-udon, houtou, nabeyaki-udon, suiton, sesame
+liens: shoyu, dashi, riz-pates-desserts, chanko-udon, houtou, nabeyaki-udon, suiton, sesame, udonsuki, kitsune-udon
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 4, 10, 25, 29, 39, 53
-chapitre: 32, 83, 235, 265, 355
+tome: 4, 10, 25, 29, 39, 43, 53
+chapitre: 32, 83, 235, 265, 355, 396
 episode: 30
 image: t10-udon-petrissage2.jpg
-planches: t10-udon-petrissage2.jpg | Lutteurs pétrissant la pâte à udon ; t10-udon-baquet.jpg | Udon servis dans un baquet
+planches: t10-udon-petrissage2.jpg | Lutteurs pétrissant la pâte à udon ; t10-udon-baquet.jpg | Udon servis dans un baquet; t43-kamaage.jpg | Le kamaage : udon servi dans l’eau de cuisson : p.170
 statut: à vérifier
 resume: Grosses nouilles de blé dont la qualité se mesure au koshi, leur fermeté élastique.
 note_interne: 
@@ -51,6 +51,9 @@ Une pâte trop dure manque d'eau : la mâche devient excessive, grumeleuse, diff
 
 ## Kama-age, sauce sésame (tome 39)
 Des udon faits main sont servis kama-age : sortis de l'eau de cuisson sans être rincés, puis trempés dans une sauce au [[sesame|sésame]]. Comptez pour la sauce 3 cuillères à soupe de pâte de sésame détendue avec 150 ml de bouillon et 2 cuillères à soupe de sauce soja (proportions reconstituées).
+
+## La manière d’Osaka (tome 43)
+Contre le mépris d’un Tokyoïte, un convive d’Osaka défend les udon : en kamaage, servis dans leur eau sans rien ; froids, dans beaucoup d’eau glacée ; ou le [[kitsune-udon|kitsune]] et la [[nabeyaki-udon|marmite]].
 
 ## Lexique
 - 腰 (こし) fermeté élastique des nouilles

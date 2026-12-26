@@ -1,0 +1,32 @@
+nom: Konowata (intestins de concombre de mer salés)
+japonais: このわた
+litteral: 
+romaji: 
+anglais: Konowata (salted sea cucumber intestines)
+francais: 
+en_clair: une saumure d’entrailles de concombre de mer, très salée et marine
+autres_noms: 
+theme: 
+liens: kuchiko, namako-sunomono
+pays: Japon
+saveur: salé
+familles: mollusque, fermentation
+type: ingrédient
+etiquettes: concombre de mer, shiokara, saké, Noto
+tome: 43
+chapitre: 389
+pages: 
+episode: 
+image: t43-namako-vider.jpg
+planches: t43-namako-vider.jpg | On vide le concombre de mer : p.19; t43-konowata-intestins.jpg | Les intestins nettoyés avant salaison : p.19
+statut: à vérifier
+resume: Une cuillerée sur du riz chaud, ou avec le saké.
+note_interne: 
+sources: 
+verification: tome 43 lu page par page ; fiche d’ingrédient
+
+## L'essentiel
+En saison de reproduction, de novembre à mars environ, le concombre de mer semble plein d’entrailles. On vide les intestins de leur boue, on les hache et on les sale : c’est le konowata, mis en bocaux. Selon le manga, c’est le meilleur des accompagnements du saké, et sur du riz chaud « il fait pleurer » ; il est très cher.
+
+## À savoir
+Très salé : en petite quantité. Ne tentez pas de le préparer vous-même sans savoir-faire : achetez-le tout prêt et gardez-le au froid.

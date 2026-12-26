@@ -1,0 +1,47 @@
+nom: Sandwich à la langouste et à la tomate
+japonais: 伊勢エビのサンドイッチ
+litteral: 
+romaji: 
+anglais: Spiny lobster sandwich
+francais: 
+en_clair: des morceaux de langouste à la mayonnaise sur des tranches de tomate
+autres_noms: 
+theme: 
+liens: sandwichs-professeur
+pays: Japon
+saveur: salé
+familles: crustacé, légume, céréale
+type: plat
+etiquettes: sandwich, langouste, mayonnaise
+tome: 43
+chapitre: 395
+pages: 
+episode: 
+image: t43-sandwich-homard.jpg
+planches: t43-sandwich-homard.jpg | La langouste à la mayonnaise sur tomate : p.155
+statut: à vérifier
+resume: Le sandwich de luxe du « savant pauvre ».
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 43 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La langouste est cuite, coupée en gros morceaux, liée à la mayonnaise et posée sur de fines tranches de tomate.
+
+## À savoir
+Cuisez la langouste à cœur ; allergie aux crustacés.
+
+## Recette simple
+### Ingrédients
+- 1 queue de langouste
+- 2 cuillères à soupe de mayonnaise
+- 1 tomate
+- 4 tranches de pain
+- beurre, sel
+
+### Étapes
+1. Cuisez la queue 8 à 10 minutes à l’eau salée.
+2. Refroidissez et décortiquez.
+3. Coupez et liez à la mayonnaise.
+4. Beurrez le pain, posez la tomate, puis la langouste.
+5. Fermez et coupez.

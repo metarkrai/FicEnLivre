@@ -7,17 +7,17 @@ francais:
 en_clair: ovaires de concombre de mer, séchés ou salés
 autres_noms: クチコ, このこ (konoko)
 theme: 
-liens: karasumi, sake, sanbai-zojo
+liens: karasumi, sake, sanbai-zojo, namako-sunomono, konowata
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: abats, séché, accompagnement du saké, insolite
-tome: 4
-chapitre: 30
+tome: 4, 43
+chapitre: 30, 389
 episode: 
 image: t04-kuchiko-g1.jpg
-planches: t04-kuchiko-g1.jpg | Kuchiko, oursin et karasumi en assiette
+planches: t04-kuchiko-g1.jpg | Kuchiko, oursin et karasumi en assiette; t43-kuchiko-fils.jpg | Les ovaires mis à sécher sur des cordes : p.20; t43-kuchiko-triangles.jpg | Les triangles de kuchiko au soleil d’hiver : p.21; t43-kuchiko-grille.jpg | Le kuchiko passé sur la grille : p.21; t43-kuchiko-frais.jpg | Le kuchiko frais, mangé tel quel : p.23
 statut: à vérifier
 resume: Ovaires de concombre de mer, fins et concentrés, qui accompagnent le saké.
 note_interne: 
@@ -39,6 +39,9 @@ On l'achète déjà séché, en forme de triangle aplati. On le grille quelques 
 1. Chauffez doucement le kuchiko à la flamme d'un gril, 10 secondes par face, pour réveiller son parfum.
 2. Laissez-le tiédir, puis coupez-le en tranches fines avec un couteau bien aiguisé.
 3. Servez-le tel quel dans une petite assiette, avec le saké.
+
+## Le séchage dans le Noto (tome 43)
+Chez Ōne Otomatsu à Nanao, on distingue l’ovaire (kuchiko ou konoko), orange chez la femelle, des testicules, blancs. Les ovaires sont rincés puis tendus en triangles sur des cordes, avec des doigts mouillés d’eau salée pour les glisser, sans aucun autre assaisonnement, et séchés au soleil doux d’hiver, 10 à 20 jours selon le temps, jamais sous la pluie ni en plein soleil. Grillés un instant avant de servir, ils deviennent parfumés et complexes : le manga les range avec la poutargue et l’oursin parmi les trois grands mets rares du Japon. Frais, mangés à cru, ils sont plus doux que le séché, et le vieil homme dit qu’il les préfère au namako au vinaigre.
 
 ## Lexique
 - 海鼠 (なまこ) concombre de mer

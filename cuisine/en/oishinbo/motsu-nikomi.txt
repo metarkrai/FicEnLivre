@@ -1,7 +1,7 @@
 nom: Motsu nikomi
 en_clair: long-simmered offal
 resume: Long-simmered offal.
-legendes: The bowl of simmered offal
+legendes: The bowl of simmered offal | Beef offal pot, to pour over rice: p.133
 ## The essentials
 A dish of the Japanese pub (izakaya), often with a chūhai (shochu topped up with soda).
 ## Technique
@@ -19,6 +19,10 @@ Offal always cooked through; cool quickly and keep cold between two simmerings.
 2. Rinse the pieces, cut into bite size, cover with clean water and bring gently to a simmer.
 3. Simmer several hours, skimming and topping up with water, until very tender.
 4. Season with soy sauce at the end and serve piping hot, sprinkled with sliced spring onion.
+
+## Beef offal over rice (volume 43)
+Offal from the same animal as the liver and sirloin is stewed in a small pot and poured over rice: fatty large intestine that makes marbled beef seem childish.
+
 ## Glossary
 - 煮込み (にこみ) simmered dish
 - 内臓 (ないぞう) offal
