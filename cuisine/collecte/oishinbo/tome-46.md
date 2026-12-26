@@ -4,7 +4,7 @@ Lu page par page le 26/12/2026 (images 0-194, page imprimée = image). Chapitres
 
 ## Fiches
 Créées (14) : suppon-sashimi, suppon-karaage, kaki-saison, hotate-gohan-mizuyama, haze, haze-tempura, haze-yakibitashi, haze-sashimi, haze-teriyaki, haze-wan, haze-shirayaki, tenmaki, tofu-kakushi-yakumi, jagaimo-uni.
-Complétées (7) : suppon-nabe, suppon, tekka-don-zuke, garlic-rice-gyu-don, fabrication-tofu, iwashi-tsumire, yakumi. Et hotate-meshi rattachée au tome 45 (même plat que hotate-teriyaki-gohan).
+Complétées (7) : suppon-nabe, suppon, tekka-don-zuke, garlic-rice-gyu-don, fabrication-tofu, iwashi-tsumire, yakumi. hotate-teriyaki-gohan (tome 45) a été fusionnée dans hotate-meshi, même plat.
 
 ## Non repris
 Intrigue du chapitre 419 (recherche d'un logement), plats seulement nommés (steak, fugu, matsutake, crabe de Shanghai, canard laqué, p.161), émissions de cuisine.

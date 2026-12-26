@@ -3,7 +3,7 @@
 Lu page par page le 26/12/2026 (images 0-206, page imprimée = image). Chapitres 405 à 413 : la réconciliation (405-407), le mariage maudit (408-409), le concours des mauvais plats (410), la tenue de mariage (411), jouer au gourmet (412-413).
 
 ## Fiches
-Créées (13) : champignon-salade-goma, champignon-kani-tempura, champignon-gratin-blanc, terrine-foie-volaille, rognons-porc-celeri, rognons-veau-madere, abats-preparation, pattes-poulet-douchi, hamo-kabayaki, ebi-shinjo-caviar, hotate-teriyaki-gohan, engawa-negi-yaki, bouze-sushi.
+Créées (12) : champignon-salade-goma, champignon-kani-tempura, champignon-gratin-blanc, terrine-foie-volaille, rognons-porc-celeri, rognons-veau-madere, abats-preparation, pattes-poulet-douchi, hamo-kabayaki, ebi-shinjo-caviar, engawa-negi-yaki, bouze-sushi.
 Complétées (6) : champignon-teriyaki, champignons, hamo-kuzutataki, junsai, porc-whisky, kohada.
 
 ## Non repris

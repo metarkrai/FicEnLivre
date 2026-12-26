@@ -1,7 +1,7 @@
 nom: Scallop rice
 en_clair: rice cooked in dashi with scallops grilled at the end
 resume: Rice steamed with a light shoyu dashi, crowned with sake-shoyu glazed scallops.
-legendes:  | Making and straining the dashi |  |  | Steaming the rice, Mixing rice and scallops | Grilling the scallops
+legendes:  | Making and straining the dashi |  |  | Steaming the rice, Mixing rice and scallops | Grilling the scallops | Teriyaki scallop on steamed rice: p.153
 ## The essentials
 Rice drained for an hour cooks in a steamer container with kombu and bonito dashi. The scallops, brushed with sake-shoyu and grilled, are laid on 5 min before the end.
 ## Simple recipe
@@ -21,13 +21,16 @@ Sauce:
 2. Steam the rice with the seasoned dashi.
 3. Brush the scallops with sake-shoyu and grill.
 4. Lay them on the cooked rice and finish with 5 min of steam.
+## Good to know
+The second steaming should finish the scallop; for vulnerable people it must be opaque through.
+
 ## Background
 According to the DS game, the recipe comes from the story "究極の結婚衣裳". A wedding dress designer worries about his son's future path, and Yamaoka takes the boy to Okaboshi's.
 ## Tip
 The key is cooking the scallops: just set the surface. Lay them on the rice just before the end of steaming and give a last burst of steam, by instinct.
 
 ## In the manga (volume 45)
-This dish appears in chapter 411; the version taken from the manga pages is in [[hotate-teriyaki-gohan|steamed rice with teriyaki scallops]].
+In chapter 411, the rice, lightly seasoned with dashi and soy, is first steamed. The scallop is glazed with sake and soy and grilled: browned outside, still raw inside. It goes on the nearly done rice and is steamed again for 3 to 5 minutes, so it stays tender and scents the rice. Serve in bowls with a little kinome or chives. For 300 g of Japanese rice, use 4 large scallops, 1 tablespoon of light soy sauce in the dashi, then 1 tablespoon of sake and 1 of soy sauce for the glaze. See also [[hotate-teriyaki]].
 
 ## Glossary
 - 帆立飯 (ほたてめし) scallop rice

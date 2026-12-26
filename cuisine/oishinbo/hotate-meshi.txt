@@ -7,23 +7,23 @@ francais:
 en_clair: riz cuit au dashi avec saint-jacques grillées en dernier
 autres_noms: 
 theme: 
-liens: dashi, kombu, katsuobushi, riz, shoyu, sake, hotate-teriyaki-gohan
+liens: dashi, kombu, katsuobushi, riz, shoyu, sake, hotate-teriyaki
 pays: Japon
 saveur: salé
-familles: 
+familles: riz-nouille
 type: plat
-etiquettes: jeu DS, riz cuit
+etiquettes: jeu DS, riz cuit, saint-jacques, teriyaki, vapeur
 tome: 45
 tome_jeu_ds: 86
 chapitre: 411
 episode: 
 image: ds-034-sq.jpg
-planches: ds-034-large.jpg |; ds-etape-0546.jpg | Faire le dashi et le passer; ds-etape-0547.jpg | ; ds-etape-0549.jpg | ; ds-etape-0551.jpg | Cuire le riz à la vapeur, Mêler le riz et les Saint-Jacques; ds-etape-0550.jpg | Griller les Saint-Jacques
+planches: ds-034-large.jpg |; ds-etape-0546.jpg | Faire le dashi et le passer; ds-etape-0547.jpg | ; ds-etape-0549.jpg | ; ds-etape-0551.jpg | Cuire le riz à la vapeur, Mêler le riz et les Saint-Jacques; ds-etape-0550.jpg | Griller les Saint-Jacques; t45-hotate-meshi.jpg | Saint-jacques teriyaki sur le riz vapeur : p.153
 statut: à vérifier
 resume: Riz cuit à la vapeur au dashi léger au shoyu, couronné de saint-jacques laquées saké-shoyu.
 note_interne: Fiche tirée du jeu DS (recette n°34) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°34
-verification: 
+verification: tome 45 lu page par page (chapitre 411) ; recette non testée
 saison: automne, hiver
 
 ## L'essentiel
@@ -47,6 +47,9 @@ Sauce :
 3. Badigeonnez les saint-jacques de saké-shoyu, grillez.
 4. Posez-les sur le riz cuit, finissez 5 min de vapeur.
 
+## À savoir
+Le second passage à la vapeur doit finir la cuisson de la noix ; pour les personnes fragiles, qu’elle soit opaque à cœur.
+
 ## Repères
 Selon le jeu DS, la recette vient de l'histoire « 究極の結婚衣裳 ». Un styliste de mariage s'inquiète de l'orientation de son fils, que Yamaoka emmène chez Okaboshi.
 
@@ -54,7 +57,7 @@ Selon le jeu DS, la recette vient de l'histoire « 究極の結婚衣裳 ». Un 
 L'essentiel est la cuisson des Saint-Jacques : seulement figer la surface. Les poser sur le riz juste avant la fin de la vapeur et laisser un dernier coup de vapeur, à l'instinct.
 
 ## Dans le manga (tome 45)
-Ce plat est raconté au chapitre 411 ; la version tirée des pages du manga est dans [[hotate-teriyaki-gohan|le riz vapeur aux saint-jacques teriyaki]].
+Au chapitre 411, le riz, légèrement assaisonné au dashi et au soja, est d’abord cuit à la vapeur. La saint-jacques est laquée de saké et de soja et grillée : dorée dessus, encore crue au centre. On la pose sur le riz presque prêt et on repasse 3 à 5 minutes à la vapeur : elle reste moelleuse et parfume le riz. On sert dans des bols avec un peu de kinome ou de ciboulette. Pour 300 g de riz japonais, comptez 4 grosses noix, 1 cuillère à soupe de sauce de soja claire dans le dashi, puis 1 cuillère à soupe de saké et 1 de sauce de soja pour laquer. Voir aussi [[hotate-teriyaki]].
 
 ## Lexique
 - 帆立飯 (ほたてめし) riz aux saint-jacques

@@ -7,7 +7,7 @@ francais:
 en_clair: les noix sont pochées dans saké et soja, le riz cuit dans ce jus, puis on les remet
 autres_noms: 
 theme: 
-liens: kaki-saison, hotate-meshi, hotate-teriyaki-gohan
+liens: kaki-saison, hotate-meshi
 pays: Japon
 saveur: salé
 familles: riz-nouille
