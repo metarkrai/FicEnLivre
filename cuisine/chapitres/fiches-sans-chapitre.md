@@ -3,7 +3,7 @@
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
 - Fiches à compléter pour au moins un tome : 63
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 183
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 181
 
 ## Tome 47 (2)
 
@@ -215,7 +215,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (183)
+## Sans tome (181)
 
 - Bac plat (`bac-inox`)
 - Cocktail à la banane (`banana-cocktail`)
@@ -256,7 +256,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Four (`four`)
 - Marmite profonde (`fukanabe`)
 - Torchon (`fukin`)
-- Donburi de bœuf sur riz à l'ail (`garlic-rice-gyu-don`)
 - Riz de Rosanjin (kombu gluant) (`gohan-rosanjin`)
 - Huile de sésame tamashime (`goma-abura-tamashime`)
 - Galettes de riz au sésame (`goma-meshi-koban`)
@@ -269,7 +268,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Vraie fécule de kudzu (`hon-kuzu`)
 - Thon rouge (hon-maguro) (`honmaguro`)
 - Plat en terre à griller (`horokunabe`)
-- Riz aux saint-jacques (`hotate-meshi`)
 - Papier houshō (`houshogami`)
 - Huile d'olive extra vierge (`huile-olive`)
 - Calmar frit en forme de koban (`ika-koban-age`)

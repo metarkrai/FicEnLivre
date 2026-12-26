@@ -1,0 +1,45 @@
+nom: Gobie en teriyaki
+japonais: ハゼの照り焼き
+litteral: 
+romaji: 
+anglais: Goby teriyaki
+francais: 
+en_clair: des gobies laqués à la sauce sucrée-salée et grillés, au poivre sansho
+autres_noms: 
+theme: 
+liens: haze, hamo-kabayaki
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: gobie, teriyaki, sansho
+tome: 46
+chapitre: 418
+pages: 
+episode: 
+image: t46-haze-teriyaki.jpg
+planches: t46-haze-teriyaki.jpg | Gobie en teriyaki : p.114
+statut: à vérifier
+resume: Comme une petite anguille, avec du sansho.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 46 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les gros gobies ouverts sont laqués et grillés, puis saupoudrés de sansho au moment de manger. Voir [[haze|le gobie]].
+
+## À savoir
+Surveillez : la sauce sucrée brûle vite.
+
+## Recette simple
+### Ingrédients
+- 6 gros gobies ouverts
+- 2 cuillères à soupe de sauce de soja, 2 de mirin, 1 de saké
+- 1 cuillère à café de sucre
+- Poudre de sansho
+
+### Étapes
+1. Faites réduire soja, mirin, saké et sucre d’un tiers.
+2. Grillez les poissons côté chair puis côté peau, 3 minutes chaque.
+3. Badigeonnez de sauce deux ou trois fois en finissant la cuisson.
+4. Saupoudrez de sansho.

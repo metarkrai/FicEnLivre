@@ -1,7 +1,7 @@
 nom: Making tofu
 en_clair: from soybean to block
 resume: From soybean to block.
-legendes: Ground soybeans cooked with water | Antifoam, grinder and vat: to avoid | Straining the soy milk through a cloth | Pouring the nigari into the hot milk | Stirring with a stick in the vat | Pouring into the moulds | Pressing the curd | Cutting into blocks | Moulds pressed under a weight | The soybean mash (go) | Pressing the go in a cloth | Pouring nigari into the soy milk | The curds separating | Pressing in the moulds | Unmoulding in water | "Cooked" method: the mash is heated before straining | "Raw" method: strain before cooking | Okara coming out of the grinder | Pouring the soy milk | The moulds for silken and firm tofu | Curds forming in the soy milk | Blocks of tofu in water | Soy milk and moulding: p.100
+legendes: Ground soybeans cooked with water | Antifoam, grinder and vat: to avoid | Straining the soy milk through a cloth | Pouring the nigari into the hot milk | Stirring with a stick in the vat | Pouring into the moulds | Pressing the curd | Cutting into blocks | Moulds pressed under a weight | The soybean mash (go) | Pressing the go in a cloth | Pouring nigari into the soy milk | The curds separating | Pressing in the moulds | Unmoulding in water | "Cooked" method: the mash is heated before straining | "Raw" method: strain before cooking | Okara coming out of the grinder | Pouring the soy milk | The moulds for silken and firm tofu | Curds forming in the soy milk | Blocks of tofu in water | Soy milk and moulding: p.100 | Straining the soy milk and curdling: p.174 | A cloth-lined pressing mould: p.174
 ## The essentials
 1. Soak the soybeans then grind them with water.
 2. Cook the slurry and strain: soy milk on one side, [[okara|okara]] on the other.
@@ -49,3 +49,6 @@ Cooked method (nitori): the mash is heated, then strained; a denser taste but mo
 
 ## Coagulants and acidity (volume 39)
 Three common coagulants: [[nigari|nigari]] (magnesium chloride), calcium sulfate and glucono-delta-lactone. According to the figures the manga cites, the tofu has a pH of 6.7 to 6.1 with nigari, 6.4 to 6.0 with calcium sulfate, 6.0 to 5.4 with the lactone. Alkaline soy milk sets badly, acid soy milk sets very fast. See [[onsen-yudofu|hot spring tofu]].
+
+## Haru’s homemade tofu (volume 46)
+Haru makes tofu daily: the soy beans are ground in a home blender, the milk is squeezed from the okara through a cloth, and with a small amount of milk adding nigari is not hard. Without a mould, a sushi press box with holes in the bottom and lined with cloth will do: pour in the curds and the water drains by itself. Ten blocks are no great work.

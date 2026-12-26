@@ -1,0 +1,46 @@
+nom: Tofu nappé au piment caché
+japonais: 豆腐のあんかけ（仕込み薬味）
+litteral: 
+romaji: 
+anglais: Sauced tofu with hidden heat
+francais: 
+en_clair: un tofu maison tiède, dans lequel on a injecté un peu de macération de piment
+autres_noms: 
+theme: 
+liens: fabrication-tofu, yakumi, tofu-ankake, tofu
+pays: Japon
+saveur: salé
+familles: tofu-soja
+type: plat
+etiquettes: tofu, piment, shōchū, yakumi
+tome: 46
+chapitre: 420, 421
+pages: 
+episode: 
+image: t46-tofu-nappe.jpg
+planches: t46-tofu-nappe.jpg | Le tofu nappé, d’apparence banale : p.164; t46-piment-shochu.jpg | Piments macérés dans le shōchū : p.172; t46-tofu-pipette.jpg | Injecter la macération à la pipette : p.173
+statut: à vérifier
+resume: Un tofu d’apparence banale : le goût du soja d’abord, puis le piquant qui le relève.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source couvre la macération de piment.
+sources: https://delishkitchen.tv/recipes/331103989317763513
+verification: tome 46 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La patronne du restaurant Haru trouve que les condiments posés sur le tofu arrivent avant lui et le couvrent. Elle fait macérer des piments frais dans du shōchū neutre ; avec le temps, le liquide devient piquant mais rond. Versé dessus, il passerait encore avant le tofu : elle l’injecte à la pipette en quelques points. En bouche, on sent d’abord le soja, puis en mâchant le piment sort et le fait ressortir. Le tofu, lui, est fait sur place ([[fabrication-tofu]]) et servi nappé. Voir [[yakumi|les condiments]] et [[tofu-ankake|le tofu nappé à la prune]].
+
+## À savoir
+La macération contient de l’alcool : à éviter pour les enfants. Utilisez une pipette ou seringue alimentaire propre. Gardez les piments entièrement couverts d’alcool fort.
+
+## Recette simple
+### Ingrédients
+- 10 piments rouges secs ou frais
+- 100 ml de shōchū neutre ou d’awamori (au moins 25 %)
+- 1 bloc de tofu ferme
+- 150 ml de dashi, 1 cuillère à soupe de sauce de soja, 1 de mirin, 2 cuillères à café de kuzu ou fécule
+
+### Étapes
+1. Mettez les piments lavés et séchés dans un bocal ébouillanté, couvrez d’alcool et attendez environ 1 mois.
+2. Chauffez doucement le tofu dans l’eau jusqu’à ce qu’il soit tiède au cœur.
+3. Préparez la sauce : dashi, soja, mirin, liés au kuzu délayé.
+4. Posez le tofu dans le bol et injectez quelques gouttes de macération en 3 ou 4 points.
+5. Nappez et servez.

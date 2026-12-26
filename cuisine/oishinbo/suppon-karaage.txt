@@ -1,0 +1,48 @@
+nom: Karaage de tortue suppon
+japonais: すっぽんの唐揚げ
+litteral: 
+romaji: 
+anglais: Soft-shelled turtle karaage
+francais: 
+en_clair: des morceaux de tortue d’eau douce assaisonnés puis frits
+autres_noms: 
+theme: 
+liens: suppon, suppon-nabe, suppon-sashimi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: suppon, tortue, karaage, friture
+tome: 46
+chapitre: 415
+pages: 
+episode: 
+image: t46-suppon-karaage.jpg
+planches: t46-suppon-karaage.jpg | Karaage de tortue et agrume : p.46
+statut: à vérifier
+resume: Pattes, cou et autres morceaux frits, à manger tels quels.
+note_interne: Recette reconstituée d’après le manga seul, non testée. Le manga ne donne ni marinade ni durées.
+sources: 
+verification: tome 46 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Après les sashimi, les pattes, le cou et d’autres parties sont coupés en gros morceaux, assaisonnés et frits, servis avec un demi-agrume. Le goût de la chair arrive plus direct qu’en marmite : l’un des convives le place au-dessus du karaage de fugu. Voir [[suppon|la tortue suppon]].
+
+## À savoir
+Achetez la tortue déjà tuée et découpée par un professionnel. Cuisez à cœur : au moins 75 °C pendant 1 minute. Beaucoup de petits os.
+
+## Recette simple
+### Ingrédients
+- 600 g de tortue suppon en morceaux (préparée par le poissonnier)
+- 2 cuillères à soupe de saké
+- 2 cuillères à soupe de sauce de soja
+- 1 cuillère à café de gingembre râpé
+- Fécule, huile de friture
+- Sudachi ou citron
+
+### Étapes
+1. Rincez les morceaux et ôtez les peaux fines qui restent.
+2. Marinez 30 minutes au frais avec saké, soja et gingembre.
+3. Égouttez, épongez et enrobez de fécule.
+4. Faites frire à 170 °C environ 5 minutes, laissez reposer 2 minutes, puis 1 minute à 180 °C.
+5. Vérifiez la cuisson à l’os et servez avec l’agrume.

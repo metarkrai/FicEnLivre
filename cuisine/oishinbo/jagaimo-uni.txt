@@ -1,0 +1,44 @@
+nom: Pomme de terre vapeur à l’oursin salé
+japonais: ジャガイモとウニの塩漬け
+litteral: 
+romaji: 
+anglais: Steamed potato with salted sea urchin
+francais: 
+en_clair: une pomme de terre May Queen, du beurre et de l’oursin salé
+autres_noms: 
+theme: 
+liens: uni, shiokara-miso-jaga
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: pomme de terre, oursin, beurre, vapeur
+tome: 46
+chapitre: 421
+pages: 
+episode: 
+image: t46-jagaimo-uni.jpg
+planches: t46-jagaimo-uni.jpg | Pomme de terre vapeur et oursin salé : p.176
+statut: à vérifier
+resume: L’oursin salé est fort seul ; la pomme de terre l’enveloppe.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/520563512624284071 ; https://www.zwilling.com/jp/magazine/cook-and-create/steamed-potato.html
+verification: tome 46 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La pomme de terre May Queen est cuite à la vapeur, servie avec du beurre et du shio-uni (oursin conservé au sel). Seul, l’oursin a un caractère trop marqué ; avec la chair simple et douce du tubercule, il devient ample et franc. Bon aussi sur du riz chaud, mais cet accord est la trouvaille du repas. Voir [[uni]].
+
+## À savoir
+Retirez germes et parties vertes. L’oursin salé se garde au froid et se consomme vite après ouverture.
+
+## Recette simple
+### Ingrédients
+- 4 pommes de terre à chair ferme
+- 40 g de beurre
+- 2 cuillères à soupe d’oursin salé (ou pâte d’oursin)
+
+### Étapes
+1. Lavez les pommes de terre et incisez-les en croix aux deux tiers.
+2. Cuisez à la vapeur 30 à 35 minutes, jusqu’à ce qu’une pique entre sans résistance.
+3. Ouvrez, posez une noix de beurre.
+4. Servez l’oursin à côté et ajoutez-en peu à chaque bouchée.

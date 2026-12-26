@@ -7,18 +7,18 @@ francais:
 en_clair: thon mariné 2-3 h au shoyu, en deux couches de riz et de nori
 autres_noms: 
 theme: 
-liens: shoyu, wasabi, riz
+liens: shoyu, wasabi, riz, tenmaki
 pays: Japon
 saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, poisson cru
-tome: 18
+tome: 18, 46
 tome_jeu_ds: 45
-chapitre: 163
+chapitre: 163, 419, 420
 episode: 
 image: ds-065-sq.jpg
-planches: ds-065-large.jpg |; ds-etape-0070.jpg | Trancher le thon; ds-etape-0071.jpg | Mariner le thon; ds-etape-0072.jpg | ; ds-etape-0073.jpg | Dresser; ds-etape-0074.jpg | ; ds-etape-0069.jpg |; t18-tekka-tranches.jpg | Les tranches de thon : p.109; t18-tekka-marinade.jpg | Tremper dans la sauce soja : p.110; t18-tekka-bol.jpg | Le bol à deux étages : p.110
+planches: ds-065-large.jpg |; ds-etape-0070.jpg | Trancher le thon; ds-etape-0071.jpg | Mariner le thon; ds-etape-0072.jpg | ; ds-etape-0073.jpg | Dresser; ds-etape-0074.jpg | ; ds-etape-0069.jpg |; t18-tekka-tranches.jpg | Les tranches de thon : p.109; t18-tekka-marinade.jpg | Tremper dans la sauce soja : p.110; t18-tekka-bol.jpg | Le bol à deux étages : p.110; t46-zuke-don.jpg | Le zuke-don du restaurant Haru : p.138
 statut: à vérifier
 resume: Thon en tranches posé dans le shoyu 2-3 h, sur deux couches de riz au nori émietté.
 note_interne: Fiche tirée du jeu DS (recette n°65) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
@@ -53,6 +53,9 @@ Le thon se marine uniquement à la [[shoyu|sauce soja]], sans [[mirin|mirin]] ni
 Le thon trempe seulement quelques minutes dans la sauce soja, pour ne pas durcir. Le bol est monté en deux étages : riz, nori, thon mariné, puis de nouveau riz et thon.
 
 Pour du thon mangé cru, congelez-le d’abord 7 jours à -20 °C ; il est à limiter pendant la grossesse et chez les jeunes enfants.
+
+## Le zuke-don du restaurant Haru (tome 46)
+Haru, qui tient un petit restaurant de plats familiaux, sert un « zuke-don » : sur le riz, non pas le thon rouge nature du tekka-don, mais des tranches mises auparavant à tremper dans la sauce soja, comme on le faisait autrefois pour les sushis de thon. La marinade pénètre et tire le goût du poisson. Congelez 7 jours à -20 °C un thon destiné à être mangé cru.
 
 ## Lexique
 - 鉄火丼 (てっかどん) bol de thon

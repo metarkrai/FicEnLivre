@@ -1,0 +1,47 @@
+nom: Tempura de gobie
+japonais: ハゼの天ぷら
+litteral: 
+romaji: 
+anglais: Goby tempura
+francais: 
+en_clair: des gobies ouverts, enrobés d’une pâte légère et frits
+autres_noms: 
+theme: 
+liens: haze, tempura
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: gobie, tempura, friture
+tome: 46
+chapitre: 417, 418
+pages: 
+episode: 
+image: t46-haze-friture.jpg
+planches: t46-haze-friture.jpg | Frire à bord du bateau : p.92; t46-haze-tempura.jpg | Tempura de gobie : p.93; t46-haze-tempura-plat.jpg | La tempura servie au retour : p.112
+statut: à vérifier
+resume: Avec une bière, la tempura de gobie frite à bord est un bonheur.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/379655266318156245
+verification: tome 46 lu page par page ; recette d’après la source citée, non testée
+
+## L'essentiel
+Frite à bord sitôt pêché, la chair s’émiette sur la langue, sucrée et très légère. Les gobies sont ouverts en gardant la queue. Voir [[haze|le gobie]] et [[tempura|la tempura]].
+
+## À savoir
+Videz les poissons et séchez-les bien pour limiter les projections.
+
+## Recette simple
+### Ingrédients
+- 6 à 8 gobies ouverts
+- 1 cuillère à soupe de farine pour poudrer
+- 50 g de farine à tempura et 80 ml d’eau glacée
+- Huile de friture
+- Sel ou tentsuyu
+
+### Étapes
+1. Épongez les poissons et farinez-les légèrement.
+2. Mélangez à peine la farine à tempura et l’eau glacée.
+3. Chauffez l’huile à 170 °C.
+4. Trempez et faites frire environ 1 minute, retournez, puis 2 minutes.
+5. Égouttez et servez aussitôt.

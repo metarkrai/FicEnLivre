@@ -1,0 +1,44 @@
+nom: Gobies grillés puis trempés (yakibitashi)
+japonais: ハゼの焼きびたし
+litteral: 
+romaji: 
+anglais: Goby yakibitashi
+francais: 
+en_clair: des gobies vidés, grillés puis plongés dans la sauce soja
+autres_noms: 
+theme: 
+liens: haze
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: gobie, grillade, sauce soja
+tome: 46
+chapitre: 417
+pages: 
+episode: 
+image: t46-haze-yakibitashi.jpg
+planches: t46-haze-yakibitashi.jpg | Gobies grillés trempés dans la sauce soja : p.94
+statut: à vérifier
+resume: Le parfum du grillé et la sauce qui pénètre la chair : un goût de nostalgie.
+note_interne: Recette reconstituée d’après le manga seul, non testée. Sauce allongée par rapport au manga, qui dit seulement sauce soja.
+sources: 
+verification: tome 46 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Sans rien d’autre : on retire les viscères, on grille le poisson jusqu’à une belle couleur et on le trempe aussitôt dans la sauce soja. Voir [[haze|le gobie]].
+
+## À savoir
+Cuisez à cœur ; les arêtes des plus gros ne se mangent pas.
+
+## Recette simple
+### Ingrédients
+- 8 petits gobies vidés
+- 4 cuillères à soupe de sauce de soja
+- 2 cuillères à soupe de saké ou de dashi
+
+### Étapes
+1. Faites chauffer le saké pour évaporer l’alcool et mélangez-le au soja.
+2. Épongez les poissons.
+3. Grillez à feu moyen 4 à 5 minutes par face.
+4. Plongez-les brûlants dans la sauce et laissez 10 minutes.

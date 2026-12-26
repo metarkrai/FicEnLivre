@@ -7,17 +7,17 @@ francais: consommé de tortue à carapace molle
 en_clair: bouillon clair et riche de tortue d’eau douce
 autres_noms: 
 theme: 
-liens: consomme, glutamate-ajoute, umami, dashi
+liens: consomme, glutamate-ajoute, umami, dashi, suppon-nabe, suppon-sashimi, suppon-karaage
 pays: Japon
 saveur: salé
 familles: bouillon
 type: plat
 etiquettes: 
-tome: 2, 9
-chapitre: 13, 79
+tome: 2, 9, 46
+chapitre: 13, 79, 414, 415
 episode: 
 image: t02-suppon-1.jpg
-planches: t02-suppon-1.jpg | La tortue en marmite ; t09-suppon-g1.jpg | Trois bols de bouillon clair marqués pour une dégustation à l'aveugle
+planches: t02-suppon-1.jpg | La tortue en marmite ; t09-suppon-g1.jpg | Trois bols de bouillon clair marqués pour une dégustation à l'aveugle; t46-suppon-entier.jpg | Une belle tortue à carapace molle : p.9; t46-suppon-graisse.jpg | La graisse jaune d’une bonne tortue : p.9; t46-suppon-decoupe.jpg | La découpe de la tortue : p.29; t46-suppon-ventre.jpg | Choisir : la couleur du ventre : p.32
 statut: à vérifier
 sources: 
 resume: Bouillon clair et riche de tortue d’eau douce.
@@ -27,6 +27,9 @@ La tortue à carapace molle d'élevage donne un bouillon à la fois riche et él
 
 ## À savoir
 Le bouillon clair de suppon sert de base de dégustation à l'aveugle : à trois bols identiques, on ajoute une dose différente de poudre de glutamate, et l'on compare (voir [[glutamate-ajoute]]).
+
+## Choisir une tortue (tome 46)
+La tortue sauvage vit en eau douce, dans les régions chaudes, et hiberne sous 15 °C : elle est devenue rare, les restaurants servent surtout de l’élevage. En bassin en plein air, avec deux hivernages, il faut au moins deux ans et jusqu’à trois ; en serre chauffée, sans hibernation, un an suffit, mais la tortue de trois ans passe pour meilleure. Contrairement au poisson d’élevage, elle ne devient pas trop grasse. Signes d’une bonne bête : dos jaune doré tirant un peu sur le vert, ni noirâtre ni tacheté ; ventre blanc, mieux un peu jaune, pas bleuté ; carapace bombée et épaisse, bord (enpera) large et charnu ; lourde en main.
 
 ## Lexique
 - 亀 (かめ) tortue

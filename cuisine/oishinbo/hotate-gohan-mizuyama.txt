@@ -1,0 +1,47 @@
+nom: Riz aux saint-jacques de Mizuyama, au bouillon de cuisson
+japonais: 帆立てご飯
+litteral: 
+romaji: 
+anglais: Mizuyama scallop rice cooked in the poaching liquid
+francais: 
+en_clair: les noix sont pochées dans saké et soja, le riz cuit dans ce jus, puis on les remet
+autres_noms: 
+theme: 
+liens: kaki-saison, hotate-meshi, hotate-teriyaki-gohan
+pays: Japon
+saveur: salé
+familles: riz-nouille
+type: plat
+etiquettes: saint-jacques, riz, saké, sauce soja
+tome: 46
+chapitre: 416
+pages: 
+episode: 
+image: t46-hotate-cuve.jpg
+planches: t46-hotate-cuve.jpg | Le riz aux saint-jacques dans sa cuve : p.71; t46-hotate-bouillon.jpg | Pocher puis garder le bouillon : p.72; t46-hotate-uro.jpg | La noix et la glande noire (uro) : p.72
+statut: à vérifier
+resume: La spécialité de la mère de l’ostréiculteur.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. Quantités reconstituées.
+sources: https://allabout.co.jp/gm/gc/469105/ ; https://delishkitchen.tv/recipes/217193007521202672
+verification: tome 46 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On porte à ébullition soja et saké mêlés, on y plonge les saint-jacques à peine 1 minute, on les égoutte et on les réserve. Le riz cuit dans ce jus. Quand il est prêt, on rebouillit le jus resté des noix pour en arroser le riz, puis on mélange les saint-jacques. Ainsi la chair reste tendre et le riz prend tout le goût. Le manga fait cuire aussi la partie noire (uro) et ne la retire qu’au mélange.
+
+## À savoir
+Ici la recette retire la partie noire (la glande digestive, uro) avant cuisson, contrairement au manga : elle concentre les toxines des coquillages, que la cuisson ne détruit pas. Des noix de saint-jacques déjà parées conviennent.
+
+## Recette simple
+### Ingrédients
+- 2 doses (360 ml) de riz japonais
+- 8 noix de saint-jacques parées
+- 2 cuillères à soupe de sauce de soja
+- 3 cuillères à soupe de saké
+- Eau
+
+### Étapes
+1. Rincez le riz et laissez-le tremper 30 minutes, puis égouttez.
+2. Portez à ébullition soja et saké avec 100 ml d’eau, pochez les noix 1 minute et réservez-les à part, au frais.
+3. Versez le jus dans la cuve, complétez d’eau jusqu’au repère, gardez-en 2 cuillères à soupe, et cuisez le riz.
+4. Rebouillez le jus gardé, ajoutez-y les noix jusqu’à ce qu’elles soient chaudes.
+5. Mélangez-les au riz et servez aussitôt.

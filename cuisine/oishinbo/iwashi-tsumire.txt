@@ -13,12 +13,12 @@ saveur: salé
 familles: poisson
 type: plat
 etiquettes: 
-tome: 25
-chapitre: 234
+tome: 25, 46
+chapitre: 234, 421
 pages: p.179-180
 episode: 
 image: t25-tsumire.jpg
-planches: t25-koban.jpg | Les palets de sardine frits : p.177; t25-tsumire.jpg | Le bouillon aux boulettes de sardine : p.178; t25-iwashi-hamburg.jpg | Le steak haché de sardine : p.178
+planches: t25-koban.jpg | Les palets de sardine frits : p.177; t25-tsumire.jpg | Le bouillon aux boulettes de sardine : p.178; t25-iwashi-hamburg.jpg | Le steak haché de sardine : p.178; t46-iwashi-boulettes.jpg | Boulettes de sardine frites et daikon : p.175
 statut: à vérifier
 resume: Une même farce de sardine donne une soupe, des palets frits ou un steak.
 note_interne: 
@@ -45,6 +45,9 @@ Pour les palets, on n'ôte que la tête et les viscères : les arêtes sont broy
 3. Faites bouillir l'eau avec le daikon et les champignons.
 4. Façonnez des boulettes à la cuillère et pochez-les jusqu'à ce qu'elles remontent, puis 2 minutes de plus.
 5. Assaisonnez avec la sauce soja et le sel.
+
+## Boulettes frites au daikon (tome 46)
+Au restaurant Haru, la chair de sardine est hachée le plus fin possible, arêtes comprises, les sardines étant petites, puis longuement travaillée : c’est le secret des boulettes. Frites, elles sont couvertes de beaucoup de daikon râpé et arrosées de jus de sudachi et de sauce soja ; parfums de sardine, de gingembre, d’huile et de sudachi se répondent. Un poisson tenu pour vulgaire montre ainsi sa force.
 
 ## Lexique
 - つみれ boulette de poisson

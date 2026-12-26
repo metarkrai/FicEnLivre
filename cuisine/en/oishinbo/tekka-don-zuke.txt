@@ -1,7 +1,7 @@
 nom: Marinated tekkadon
 en_clair: tuna marinated 2-3 h in shoyu, in two layers of rice and nori
 resume: Sliced tuna laid in shoyu for 2-3 h, on two layers of rice with crumbled nori.
-legendes:  | Slicing the tuna | Marinating the tuna |  | Plating |  |  | The tuna slices: p.109 | Dipping in soy sauce: p.110 | The two-layer bowl: p.110
+legendes: | Slicing the tuna | Marinating the tuna |  | Plating |  |  | The tuna slices: p.109 | Dipping in soy sauce: p.110 | The two-layer bowl: p.110 | Haru’s zuke-don: p.138
 ## The essentials
 The tuna slices (8-10 mm) do not overlap, covered with shoyu just to their height, wrapped, chilled 2-3 h (zuke). The bowl is built with rice to one third, nori, tuna, then a second layer.
 ## Simple recipe
@@ -25,6 +25,10 @@ The tuna is marinated only in [[shoyu|soy sauce]], without [[mirin|mirin]] or [[
 The tuna soaks only a few minutes in soy sauce, so as not to harden. The bowl is built in two layers: rice, nori, marinated tuna, then rice and tuna again.
 
 For tuna eaten raw, freeze it first for 7 days at -20 °C; it should be limited during pregnancy and in young children.
+
+## Haru’s zuke-don (volume 46)
+Haru, who runs a small home-cooking restaurant, serves a “zuke-don”: on the rice, not the plain lean tuna of tekka-don but slices first steeped in soy sauce, as was once done for tuna sushi. The marinade soaks in and draws out the flavour. Freeze tuna meant to be eaten raw for 7 days at -20 °C.
+
 ## Glossary
 - 鉄火丼 (てっかどん) tuna bowl
 - 漬け (づけ) marinated in shoyu

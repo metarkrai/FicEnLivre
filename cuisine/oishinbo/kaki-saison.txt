@@ -1,0 +1,32 @@
+nom: La saison des huîtres : la forêt nourrit la mer
+japonais: 牡蠣の旬
+litteral: 
+romaji: 
+anglais: Oyster season: the forest feeds the sea
+francais: 
+en_clair: pourquoi les huîtres sont grasses à la fin de l’hiver et au printemps
+autres_noms: 
+theme: 
+liens: kaki-cru, kaki-grilles, hotate-gohan-mizuyama
+pays: Japon
+saveur: salé
+familles: poisson
+type: notion
+etiquettes: huître, saison, forêt, mer
+tome: 46
+chapitre: 416
+pages: 
+episode: 
+image: t46-huitres-coquilles.jpg
+planches: t46-huitres-coquilles.jpg | Huîtres ouverte et fermée : p.56; t46-huitres-baie.jpg | Les radeaux dans la baie : p.67; t46-huitres-foret.jpg | Le tapis de feuilles de la forêt : p.68; t46-huitres-cordes.jpg | Les huîtres remontées sur leurs cordes : p.70
+statut: à vérifier
+resume: À Mizuyama, on plante des hêtres en montagne pour avoir de belles huîtres.
+note_interne: Propos du manga, non vérifiés ailleurs.
+sources: 
+verification: tome 46 lu page par page ; non testé
+
+## L'essentiel
+On dit les huîtres bonnes les mois en « r », de septembre à avril. Le manga soutient que le meilleur est au printemps : elles se vident en frayant en août et septembre et sont alors maigres, puis engraissent peu à peu ; à la fonte des neiges, les rivières apportent à la mer des éléments nutritifs, le plancton abonde et l’huître se remplit. L’eau des rivières vient de la montagne : une forêt d’arbres à feuilles caduques (hêtres, chênes) retient la pluie et l’enrichit, alors qu’une montagne nue ou plantée de cèdres le fait mal. Les ostréiculteurs de la baie ont donc planté des milliers d’arbres sur le mont Murone ; un hêtre met 8 ans à dépasser la taille d’un homme.
+
+## À savoir
+La saison du manga ne garantit pas la sécurité : les huîtres crues peuvent porter des virus (norovirus) toute l’année, surtout en hiver. Voir [[kaki-cru|l’huître crue]].

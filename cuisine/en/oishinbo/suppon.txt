@@ -1,10 +1,14 @@
 nom: Suppon consommé
 en_clair: clear, rich broth of freshwater turtle
 resume: Clear, rich broth of freshwater turtle.
-legendes: The turtle in a pot | Three bowls of clear broth marked for a blind tasting
+legendes: The turtle in a pot | Three bowls of clear broth marked for a blind tasting | A fine soft-shelled turtle: p.9 | The yellow fat of a good turtle: p.9 | Cutting up the turtle: p.29 | Choosing: the colour of the belly: p.32
 ## The essentials
 Farmed soft-shelled turtle gives a broth at once rich and elegant, held to be a rare delicacy. Not to be confused with the sea turtle, which is protected.
 ## Good to know
 Clear suppon broth serves as a base for blind tasting: a different dose of glutamate powder is added to three identical bowls, and they are compared (see [[glutamate-ajoute|added glutamate]]).
+
+## Choosing a turtle (volume 46)
+Wild turtles live in fresh water in warm areas and hibernate below 15 °C: they have become rare and restaurants mostly serve farmed ones. In outdoor ponds with two hibernations it takes at least two and up to three years; in heated houses without hibernation one year is enough, but the three-year turtle is thought better. Unlike farmed fish it does not get too fatty. Signs of a good one: golden-yellow back with a touch of green, not blackish or spotted; white belly, better slightly yellow, not bluish; thick domed shell with a broad fleshy rim (enpera); heavy in the hand.
+
 ## Glossary
 - 亀 (かめ) turtle

@@ -1,0 +1,46 @@
+nom: Sashimi et arai de gobie
+japonais: ハゼの刺身と洗い
+litteral: 
+romaji: 
+anglais: Goby sashimi and arai
+francais: 
+en_clair: de fines tranches de gobie cru, ou rafraîchies dans l’eau glacée
+autres_noms: 
+theme: 
+liens: haze, suzuki-arai, anisakis
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: gobie, sashimi, arai, wasabi
+tome: 46
+chapitre: 417, 418
+pages: 
+episode: 
+image: t46-haze-sashimi.jpg
+planches: t46-haze-sashimi.jpg | Sashimi de gobie en rosace : p.95; t46-haze-arai.jpg | Gobie en arai, sur glace : p.113
+statut: à vérifier
+resume: En rosace pour les petits, en « arai » croquant pour les plus gros.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: https://delishkitchen.tv/articles/2089
+verification: tome 46 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Petits filets disposés en rosace, avec un agrume : chair ferme et raffinée. Pour les gros gobies, on taille la chair en biais et on la passe à l’eau glacée (arai) : elle se rétracte et croque. Le manga les sert avec sauce soja au wasabi ou miso à la moutarde. Voir [[haze|le gobie]] et [[suzuki-arai|l’arai de bar]].
+
+## À savoir
+Cru, le gobie peut porter des parasites ; l’eau glacée, le sel et le wasabi ne les tuent pas. Congelez à -20 °C pendant 7 jours avant de le servir cru, et ne le mangez cru que très frais, vidé aussitôt.
+
+## Recette simple
+### Ingrédients
+- 8 gobies très frais
+- Eau glacée
+- Sauce de soja et wasabi, ou miso à la moutarde
+- Sudachi
+
+### Étapes
+1. Écaillez, videz et levez les filets ; ôtez la peau et les arêtes.
+2. Congelez 7 jours à -20 °C puis décongelez au réfrigérateur.
+3. Tranchez en biais.
+4. Pour l’arai, agitez les tranches 30 secondes dans l’eau glacée et épongez.
+5. Dressez et servez très frais.

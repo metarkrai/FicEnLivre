@@ -2,7 +2,7 @@ nom: Yakumi (condiments that bring out a dish)
 en_clair: small aromatic garnish: wasabi, spring onion, grated radish, mustard...
 resume: A condiment does not hide a smell: it opens up the flavour.
 litteral: flavour-medicine
-legendes: Shredded simmered kombu to wrap fatty tuna: p.79 | Japanese mustard thinned with sake and soy sauce: p.81 | Cold tofu, a perfect example of the role of yakumi: p.86 | A bowl of grated daikon: p.87 | Fatty tuna dipped in grated daikon: p.88 | Roasted soybean powder tried on tuna: p.81 | Karasumi on the grill: p.82
+legendes: Shredded simmered kombu to wrap fatty tuna: p.79 | Japanese mustard thinned with sake and soy sauce: p.81 | Cold tofu, a perfect example of the role of yakumi: p.86 | A bowl of grated daikon: p.87 | Fatty tuna dipped in grated daikon: p.88 | Roasted soybean powder tried on tuna: p.81 | Karasumi on the grill: p.82 | A condiment that smothers the tofu: p.171
 ## The essentials
 Yakumi are the small garnishes added at the moment of eating. According to the manga, they do not only mask a smell: they draw out and enlarge the flavour. Example: cold tofu has nothing to hide, yet gains from spring onion and ginger.
 ## Technique
@@ -17,3 +17,6 @@ Tests made on raw fatty tuna, in place of [[wasabi]]:
 The characters conclude that wasabi is still best, with a reservation for [[karami-daikon]].
 ## Good to know
 On new-harvest soba, the manga advises against wasabi and leek: they cover the aroma of fresh buckwheat.
+
+## Condiments that do not come first (volume 46)
+On cold or hot tofu, ginger, scallion, myoga, shiso or shichimi reach the nose and mouth before the tofu and cover its scent, which is quieter than that of meat or fish. According to the owner of Haru’s, a condiment should stay in second place: first the taste of the food, then the sting. See [[tofu-kakushi-yakumi|tofu with hidden heat]].

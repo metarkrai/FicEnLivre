@@ -1,0 +1,46 @@
+nom: Gobies grillés à blanc, séchés, pour le zōni
+japonais: ハゼの白焼き
+litteral: 
+romaji: 
+anglais: Plain-grilled dried goby for zōni
+francais: 
+en_clair: des gobies grillés sans sel puis séchés, qui donnent un bouillon superbe
+autres_noms: 
+theme: 
+liens: haze, zoni, haze-kanroni
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: gobie, séchage, dashi, zōni, Nouvel An
+tome: 46
+chapitre: 418
+pages: 
+episode: 
+image: t46-haze-shirayaki.jpg
+planches: t46-haze-shirayaki.jpg | Gobies grillés à blanc : p.116; t46-haze-zoni.jpg | Zōni au gobie : p.117
+statut: à vérifier
+resume: Le cadeau de fin de partie de pêche : de quoi faire le zōni du Nouvel An.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://tsurihack.com/9475
+verification: tome 46 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les gobies sont grillés à blanc, sans sel. Rentré chez soi, on les laisse sécher un jour à l’ombre au frais, puis on les garde au réfrigérateur ou au congélateur. Au Nouvel An ils servent à faire le bouillon du [[zoni|zōni]] et le garnissent. Voir [[haze|le gobie]].
+
+## À savoir
+Séchez au réfrigérateur, sans couvrir, plutôt qu’à l’air ambiant. Cuisez toujours à ébullition avant de manger.
+
+## Recette simple
+### Ingrédients
+- 8 gobies écaillés et vidés
+- Eau, 1 petit morceau de kombu
+- Sauce de soja claire, sel
+- Mochi, mitsuba
+
+### Étapes
+1. Grillez les poissons sans sel à feu doux 15 à 20 minutes, jusqu’à une couleur ambrée.
+2. Laissez sécher une nuit au réfrigérateur, sans couvrir.
+3. Faites tremper avec le kombu dans 1 litre d’eau quelques heures.
+4. Portez doucement à ébullition, retirez le kombu et laissez frémir 15 minutes.
+5. Assaisonnez, ajoutez le mochi grillé et posez un gobie sur chaque bol.

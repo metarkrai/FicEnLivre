@@ -1,0 +1,32 @@
+nom: Sashimi de tortue suppon : chair, intestin et foie
+japonais: すっぽんの刺身
+litteral: 
+romaji: 
+anglais: Soft-shelled turtle sashimi: meat, intestine and liver
+francais: 
+en_clair: la tortue d’eau douce servie crue, en trois assiettes
+autres_noms: 
+theme: 
+liens: suppon, suppon-karaage, suppon-nabe
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: suppon, tortue, sashimi, foie, ponzu
+tome: 46
+chapitre: 415
+pages: 
+episode: 
+image: t46-suppon-rouge.jpg
+planches: t46-suppon-rouge.jpg | Sashimi de chair et ponzu au daidai : p.42; t46-suppon-intestin.jpg | Intestin, myōga et ciboulette : p.43; t46-suppon-foie.jpg | Le foie, sel et huile de sésame : p.44; t46-suppon-foie-lavage.jpg | Laver le foie au lait : p.45
+statut: à vérifier
+resume: La surprise du cuisinier Michiba : trois sashimi avant le karaage.
+note_interne: Aucune recette donnée volontairement : cru, à laisser à un professionnel.
+sources: https://www.pref.shimane.lg.jp/life/syoku/anzen/chuudoku/salmonella.html
+verification: tome 46 lu page par page ; non testé
+
+## L'essentiel
+Trois préparations crues. La chair rouge, choisie et taillée avec adresse, se trempe dans un ponzu au daidai (orange amère) et à la sauce soja : ni goût de poisson ni goût de viande, et une bouche qui reste nette. L’intestin, coupé en bouchées, est mêlé à du myōga et de la ciboulette asatsuki, avec soja et wasabi : il croque. Le foie, débarrassé avec soin de ses vaisseaux et de son sang puis lavé au lait, reçoit sel, poivre, ail, jus de gingembre et huile de sésame. Voir aussi [[suppon|la tortue suppon]] et [[suppon-karaage|le karaage]].
+
+## À savoir
+Ne le faites pas à la maison. La tortue crue, et surtout ses intestins, son foie et son sang, peut porter des salmonelles et des parasites ; des intoxications liées à la tortue suppon sont signalées. Ni le lait, ni le vinaigre, ni l’alcool ne la rendent sûre.

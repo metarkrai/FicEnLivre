@@ -1,0 +1,32 @@
+nom: Gobie (haze), le poisson d’automne
+japonais: ハゼ
+litteral: 
+romaji: 
+anglais: Goby (haze), the autumn fish
+francais: 
+en_clair: un petit poisson de vase qu’on pêche en baie, fin et blanc
+autres_noms: 
+theme: 
+liens: haze-tempura, haze-yakibitashi, haze-sashimi, haze-teriyaki, haze-wan, haze-shirayaki, haze-kanroni
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: gobie, haze, pêche, baie de Tokyo
+tome: 46
+chapitre: 417, 418
+pages: 
+episode: 
+image: t46-haze-ligne.jpg
+planches: t46-haze-ligne.jpg | Un gobie au bout de la ligne : p.90; t46-haze-seau.jpg | Le seau plein de gobies : p.91; t46-haze-grand.jpg | Un grand gobie de fin de saison : p.97
+statut: à vérifier
+resume: Facile à pêcher, pas beau, et pourtant très fin : bon en tempura, cru, en bouillon et séché.
+note_interne: 
+sources: https://delishkitchen.tv/articles/2089
+verification: tome 46 lu page par page ; non testé
+
+## L'essentiel
+Le gobie mord à tout : même un débutant en prend. On compte la prise par bottes de cent. En début d’automne il reste dans les eaux peu profondes, à quelques mètres ; quand l’eau refroidit il descend, devient plus grand et meilleur, mais plus rare. Voir [[haze-tempura|tempura]], [[haze-yakibitashi|yakibitashi]], [[haze-sashimi|sashimi et arai]], [[haze-teriyaki|teriyaki]], [[haze-wan|bol clair]], [[haze-shirayaki|gobies séchés et zōni]] et [[haze-kanroni|les gobies confits]].
+
+## À savoir
+Il perd vite sa fraîcheur et peut sentir fort : préparez-le le jour même. Il vit dans la vase : frottez-le au sel pour ôter le mucus.

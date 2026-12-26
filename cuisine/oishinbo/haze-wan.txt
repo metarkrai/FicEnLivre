@@ -1,0 +1,47 @@
+nom: Bol clair de gobie au kuzu et yuzu
+japonais: ハゼの椀
+litteral: 
+romaji: 
+anglais: Clear soup of goby with kuzu and yuzu
+francais: 
+en_clair: un filet de gobie poudré de kuzu, dans un bouillon limpide
+autres_noms: 
+theme: 
+liens: haze, hamo-kuzutataki, dashi
+pays: Japon
+saveur: salé
+familles: soupe
+type: plat
+etiquettes: gobie, suimono, kuzu, yuzu
+tome: 46
+chapitre: 418
+pages: 
+episode: 
+image: t46-haze-wan.jpg
+planches: t46-haze-wan.jpg | Bol clair de gobie et yuzu : p.115
+statut: à vérifier
+resume: Une soupe de cuisine kaiseki avec un poisson modeste.
+note_interne: Recette reconstituée d’après le manga seul, non testée. La source citée ne sert que pour la préparation du poisson.
+sources: https://delishkitchen.tv/articles/2089
+verification: tome 46 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On roule un filet, on le poudre de fécule de kuzu au pinceau, on le passe à l’eau bouillante, on le laisse un moment dans du dashi, puis on le pose dans le bol. On verse à part un bouillon de bonite et de kombu assaisonné, et on ajoute un petit morceau de yuzu. Rien d’autre. Les convives pensent à la soupe de hamo, en plus délicat. Voir [[hamo-kuzutataki]] et [[dashi]].
+
+## À savoir
+Retirez toutes les arêtes. Cuisez le filet à cœur.
+
+## Recette simple
+### Ingrédients
+- 4 filets de gros gobies
+- 2 cuillères à soupe de fécule de kuzu ou de pomme de terre
+- 600 ml de dashi (bonite et kombu)
+- Sel, 1 cuillère à café de sauce de soja claire
+- Zeste de yuzu ou de citron
+
+### Étapes
+1. Salez légèrement les filets 10 minutes et épongez.
+2. Roulez-les et poudrez de fécule au pinceau.
+3. Pochez 2 minutes dans l’eau frémissante.
+4. Gardez-les quelques minutes dans un peu de dashi chaud.
+5. Posez dans les bols, versez le reste du dashi assaisonné et ajoutez le zeste.

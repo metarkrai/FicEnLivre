@@ -13,12 +13,12 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi, boeuf
-tome: 
+tome: 46
 tome_jeu_ds: 88
-chapitre: 
+chapitre: 419, 420
 episode: 
 image: ds-073-sq.jpg
-planches: ds-073-large.jpg |; ds-etape-0123.jpg | Couper l'échine; ds-etape-0124.jpg | Griller le gras; ds-etape-0125.jpg | Griller l'échine; ds-etape-0126.jpg | ; ds-etape-0127.jpg | Préparer la sauce; ds-etape-0128.jpg | Faire le riz à l'ail; ds-etape-0129.jpg | ; ds-etape-0101.jpg | Dresser
+planches: ds-073-large.jpg |; ds-etape-0123.jpg | Couper l'échine; ds-etape-0124.jpg | Griller le gras; ds-etape-0125.jpg | Griller l'échine; ds-etape-0126.jpg | ; ds-etape-0127.jpg | Préparer la sauce; ds-etape-0128.jpg | Faire le riz à l'ail; ds-etape-0129.jpg | ; ds-etape-0101.jpg | Dresser; t46-gyu-parer.jpg | Détacher le gras de la longe : p.139; t46-gyu-gras.jpg | Faire croustiller le gras en dés : p.139; t46-gyu-sauce.jpg | Beurre et soja dans le jus : p.139; t46-gyu-bol.jpg | Le bol de bœuf terminé : p.140
 statut: à vérifier
 resume: Gras de faux-filet fondu, viande saisie miyuki, sauce au jus et beurre, riz à l'ail sauté.
 note_interne: Fiche tirée du jeu DS (recette n°73) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
@@ -50,6 +50,9 @@ Selon le jeu DS, la recette vient de l'histoire « 究極の新居 » (première
 
 ## Conseil
 La sauce faite avec la graisse du bœuf et le jus de la viande poêlée concentre l'umami. S'il y a trop de graisse, la sauce est huileuse : en jeter une partie avant de poêler.
+
+## La recette telle que la montre le manga (tome 46)
+Haru détache d’abord le gras de la longe, le coupe petit et le fait dorer jusqu’à croustiller, puis le réserve. Dans la même poêle elle saisit la viande, dorée dehors et crue à cœur. Au gras et au jus restés dans la poêle elle ajoute une noix de beurre et la sauce soja : c’est la sauce, qu’elle met de côté. Elle refait fondre du beurre avec beaucoup d’ail en lamelles, ajoute le gras croustillant et le riz, saute vivement, puis pose dessus la viande en tranches d’environ 1 cm et verse la sauce. Une viande saisie mais crue à cœur convient à une pièce entière bien fraîche, pas à de la viande hachée ; les personnes fragiles la cuiront à cœur.
 
 ## Lexique
 - ガーリックライス riz à l'ail

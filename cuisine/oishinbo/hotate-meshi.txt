@@ -7,15 +7,15 @@ francais:
 en_clair: riz cuit au dashi avec saint-jacques grillées en dernier
 autres_noms: 
 theme: 
-liens: dashi, kombu, katsuobushi, riz, shoyu, sake
+liens: dashi, kombu, katsuobushi, riz, shoyu, sake, hotate-teriyaki-gohan
 pays: Japon
 saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, riz cuit
-tome: 
+tome: 45
 tome_jeu_ds: 86
-chapitre: 
+chapitre: 411
 episode: 
 image: ds-034-sq.jpg
 planches: ds-034-large.jpg |; ds-etape-0546.jpg | Faire le dashi et le passer; ds-etape-0547.jpg | ; ds-etape-0549.jpg | ; ds-etape-0551.jpg | Cuire le riz à la vapeur, Mêler le riz et les Saint-Jacques; ds-etape-0550.jpg | Griller les Saint-Jacques
@@ -52,6 +52,9 @@ Selon le jeu DS, la recette vient de l'histoire « 究極の結婚衣裳 ». Un 
 
 ## Conseil
 L'essentiel est la cuisson des Saint-Jacques : seulement figer la surface. Les poser sur le riz juste avant la fin de la vapeur et laisser un dernier coup de vapeur, à l'instinct.
+
+## Dans le manga (tome 45)
+Ce plat est raconté au chapitre 411 ; la version tirée des pages du manga est dans [[hotate-teriyaki-gohan|le riz vapeur aux saint-jacques teriyaki]].
 
 ## Lexique
 - 帆立飯 (ほたてめし) riz aux saint-jacques

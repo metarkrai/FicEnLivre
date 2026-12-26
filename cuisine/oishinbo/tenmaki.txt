@@ -1,0 +1,48 @@
+nom: Temaki à la tempura toute chaude (tenmaki)
+japonais: 天巻き
+litteral: 
+romaji: 
+anglais: Hot tempura hand roll (tenmaki)
+francais: 
+en_clair: un cornet de nori avec du riz et une crevette en tempura
+autres_noms: 
+theme: 
+liens: tempura
+pays: Japon
+saveur: salé
+familles: riz-nouille
+type: plat
+etiquettes: tempura, temaki, crevette, nori
+tome: 46
+chapitre: 419, 420
+pages: 
+episode: 
+image: t46-tenmaki.jpg
+planches: t46-tenmaki.jpg | Temaki d’une tempura toute chaude : p.138
+statut: à vérifier
+resume: Au restaurant Haru, une petite bouchée qui a un grand goût.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source citée est un onigiri à la tempura (tenmusu).
+sources: https://delishkitchen.tv/recipes/178760726519743569
+verification: tome 46 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Tempura de crevette ou de sillago (kisu) sortant de l’huile, salée, roulée avec le riz dans une feuille de nori. La douceur de la crevette ressort sous le sel, avec l’huile de sésame et le nori. Voir [[tempura]].
+
+## À savoir
+Mangez aussitôt : le nori ramollit vite.
+
+## Recette simple
+### Ingrédients
+- 4 crevettes
+- 50 g de farine à tempura et 80 ml d’eau glacée
+- Huile de friture avec un peu d’huile de sésame
+- 200 g de riz japonais cuit
+- 2 feuilles de nori
+- Sel
+
+### Étapes
+1. Décortiquez les crevettes, ôtez la veine et incisez le ventre pour les redresser.
+2. Trempez dans la pâte et faites frire à 170 °C 2 à 3 minutes.
+3. Égouttez et salez.
+4. Coupez le nori en deux, posez un peu de riz en biais et la crevette.
+5. Roulez en cornet et servez.

@@ -1,7 +1,7 @@
 nom: Beef donburi on garlic rice
 en_clair: pink sirloin on garlic rice with crisp fat
 resume: Rendered sirloin fat, meat seared pink, sauce of juices and butter, sautéed garlic rice.
-legendes:  | Cutting the loin | Grilling the fat | Grilling the loin |  | Making the sauce | Making the garlic rice |  | Plating
+legendes: | Cutting the loin | Grilling the fat | Grilling the loin |  | Making the sauce | Making the garlic rice |  | Plating | Trimming the fat from the loin: p.139 | Crisping the diced fat: p.139 | Butter and soy in the juices: p.139 | The finished beef bowl: p.140
 ## The essentials
 The fat, in 7 mm dice, renders over medium heat until halved; the seared meat stays pink ("miyuki", golden surface). Garlic rice sautéed golden in butter, with the crisp fat.
 ## Simple recipe
@@ -24,6 +24,10 @@ The fat, in 7 mm dice, renders over medium heat until halved; the seared meat st
 According to the DS game, the recipe comes from the story "究極の新居" (part one). A landlord refuses to rent; a meal in a restaurant downstairs reconciles everyone.
 ## Tip
 The sauce made with the beef fat and pan juices concentrates the umami. If there is too much fat, the sauce is greasy: pour some off before frying.
+
+## The recipe as the manga shows it (volume 46)
+Haru first cuts the fat from the loin, dices it and browns it until crisp, then sets it aside. In the same pan she sears the meat, brown outside and raw within. To the fat and juices left in the pan she adds a knob of butter and soy sauce: that is the sauce, set aside. She melts more butter with plenty of sliced garlic, adds the crisp fat and the rice, stir-fries quickly, then lays the meat in 1 cm slices on top and pours the sauce. Seared but raw inside suits a whole fresh cut, not minced meat; vulnerable people should cook it through.
+
 ## Glossary
 - ガーリックライス garlic rice
 - サーロイン sirloin
