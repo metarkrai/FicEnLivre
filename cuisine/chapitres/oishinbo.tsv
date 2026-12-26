@@ -288,24 +288,24 @@ tome	chapitre	japonais	anglais	français	page	arc	themes	episode
 31	287	究極VS至高 鍋対決!!③	The Ultimate VS The Supreme: The Hotpot Showdown!! (Part 3)	Le duel des marmites (3)	135	Le duel des marmites	nabe	
 31	288	究極VS至高 鍋対決!!④	The Ultimate VS The Supreme: The Hotpot Showdown!! (Part 4)	Le duel des marmites (4)	157	Le duel des marmites	nabe	
 31	289	究極VS至高 鍋対決!!⑤	The Ultimate VS The Supreme: The Hotpot Showdown!! (Part 5)	Le duel des marmites (5)	179	Le duel des marmites	nabe, tortue, crabe	
-32	290	お見舞のキメ手	A Secret for The Hospital Visit	La carte maîtresse du malade	3	nobiru	nobiru, cueillette	
-32	291	道具の心	The Spirit of Utensils	L'âme des ustensiles	25	oden	oden, ustensiles	
+32	290	お見舞のキメ手	A Secret for The Hospital Visit	La carte maîtresse du malade	3	La carte maîtresse du malade	nobiru, cueillette	
+32	291	道具の心	The Spirit of Utensils	L'âme des ustensiles	25	L'âme des ustensiles	oden, ustensiles	
 32	292	好みの問題!?	A Matter of Preference	Question de goût	47	Kansai et Kantō	udon, inari, oden	
-32	293	薬味探訪〈前編〉	The Search for Condiments (Part 1)	En quête de condiments (1)	69	condiments	thon, condiments, soba	
-32	294	薬味探訪〈後編〉	The Search for Condiments (Part 2)	En quête de condiments (2)	91	condiments	radis, navet, soba	
-32	295	野菜今昔物語	The Vegetables of Now and Then	Les légumes d'hier et d'aujourd'hui	113	légumes	épinard, céleri	
-32	296	新・豆腐勝負〈前編〉	Revisited: The Tofu Showdown (Part 1)	Nouveau duel du tofu (1)	135	duel du tofu	tofu	
-32	297	新・豆腐勝負〈中編〉	Revisited: The Tofu Showdown (Part 2)	Nouveau duel du tofu (2)	157	duel du tofu	tofu	
-32	298	新・豆腐勝負〈後編〉	Revisited: The Tofu Showdown (Part 3)	Nouveau duel du tofu (3)	179	duel du tofu	tofu	
-33	299	春の息吹	The Breath of Spring	Le souffle du printemps	3	légume	asperge, wasabi	
-33	300	塩梅〈前編〉	Seasoning with Salt (Part 1)	Le juste sel (1re partie)	25	poisson-cru	kohada, sel	
-33	301	塩梅〈後編〉	Seasoning with Salt (Part 2)	Le juste sel (2e partie)	47	poisson-cru	sel	
-33	302	魅惑の大陸〈前編〉	The Captivating Continent (Part 1)	Le continent envoûtant (1re partie)	70	australie	kangourou	
-33	303	魅惑の大陸〈中編〉	The Captivating Continent (Part 2)	Le continent envoûtant (2e partie)	93	australie	cuisine libanaise, fruits de mer	
-33	304	魅惑の大陸〈後編〉	The Captivating Continent (Part 3)	Le continent envoûtant (3e partie)	115	australie	huîtres, agneau, requin, lapin	
-33	305	包丁のない家庭	A Home Without Knives	Un foyer sans couteau	137	légume	chou, découpe	
-33	306	驚きの味〈前編〉	A Flavor to Impress (Part 1)	Une saveur qui surprend (1re partie)	159	riz	ayu, bœuf, poisson vapeur	
-33	307	驚きの味〈後編〉	A Flavor to Impress (Part 2)	Une saveur qui surprend (2e partie)	181	shojin	shojin, potager	
+32	293	薬味探訪〈前編〉	The Search for Condiments (Part 1)	En quête de condiments (1)	69	En quête de condiments	thon, condiments, soba	
+32	294	薬味探訪〈後編〉	The Search for Condiments (Part 2)	En quête de condiments (2)	91	En quête de condiments	radis, navet, soba	
+32	295	野菜今昔物語	The Vegetables of Now and Then	Les légumes d'hier et d'aujourd'hui	113	Les légumes d'hier et d'aujourd'hui	épinard, céleri	
+32	296	新・豆腐勝負〈前編〉	Revisited: The Tofu Showdown (Part 1)	Nouveau duel du tofu (1)	135	Nouveau duel du tofu	tofu	
+32	297	新・豆腐勝負〈中編〉	Revisited: The Tofu Showdown (Part 2)	Nouveau duel du tofu (2)	157	Nouveau duel du tofu	tofu	
+32	298	新・豆腐勝負〈後編〉	Revisited: The Tofu Showdown (Part 3)	Nouveau duel du tofu (3)	179	Nouveau duel du tofu	tofu	
+33	299	春の息吹	The Breath of Spring	Le souffle du printemps	3	Le souffle du printemps	asperge, wasabi	
+33	300	塩梅〈前編〉	Seasoning with Salt (Part 1)	Le juste sel (1re partie)	25	Le juste sel	kohada, sel	
+33	301	塩梅〈後編〉	Seasoning with Salt (Part 2)	Le juste sel (2e partie)	47	Le juste sel	sel	
+33	302	魅惑の大陸〈前編〉	The Captivating Continent (Part 1)	Le continent envoûtant (1re partie)	70	Le continent envoûtant	kangourou	
+33	303	魅惑の大陸〈中編〉	The Captivating Continent (Part 2)	Le continent envoûtant (2e partie)	93	Le continent envoûtant	cuisine libanaise, fruits de mer	
+33	304	魅惑の大陸〈後編〉	The Captivating Continent (Part 3)	Le continent envoûtant (3e partie)	115	Le continent envoûtant	huîtres, agneau, requin, lapin	
+33	305	包丁のない家庭	A Home Without Knives	Un foyer sans couteau	137	Un foyer sans couteau	chou, découpe	
+33	306	驚きの味〈前編〉	A Flavor to Impress (Part 1)	Une saveur qui surprend (1re partie)	159	Une saveur qui surprend	ayu, bœuf, poisson vapeur	
+33	307	驚きの味〈後編〉	A Flavor to Impress (Part 2)	Une saveur qui surprend (2e partie)	181	Une saveur qui surprend	shojin, potager	
 34	308	体のガソリン	Fuel for The Body	Le carburant du corps	3	Le carburant du corps	sucre, confiserie	
 34	309	究極の意味	The Point of The Ultimate	Le sens de l'ultime	25	Le sens de l'ultime	nouilles, poisson	
 34	310	兄のトウモロコシ	Her Brother's Corn	Le maïs du frère	47	Le maïs du frère	maïs	
