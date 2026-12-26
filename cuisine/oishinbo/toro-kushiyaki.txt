@@ -13,12 +13,12 @@ saveur: salé
 familles: poisson
 type: plat
 etiquettes: 
-tome: 17, 37
-chapitre: 157, 342
+tome: 17, 37, 47
+chapitre: 157, 342, 432
 pages: 
 episode: 
 image: t17-thon-entier.jpg
-planches: t17-thon-entier.jpg | Un thon rouge entier : p.172; t17-toro-cubes.jpg | Cubes de ventre gras : p.174; t17-toro-braise.jpg | Brochettes sur la braise : p.174; t37-toro-braise.jpg | Brochettes de thon gras : p.165
+planches: t17-thon-entier.jpg | Un thon rouge entier : p.172; t17-toro-cubes.jpg | Cubes de ventre gras : p.174; t17-toro-braise.jpg | Brochettes sur la braise : p.174; t37-toro-braise.jpg | Brochettes de thon gras : p.165; t47-toro.jpg | Le thon gras saisi au charbon : p.242
 statut: à vérifier
 resume: Du ventre de thon en cubes, saisi vivement : doré dehors, tiède et cru dedans.
 note_interne: Durée de saisie choisie par nous ; non testée.
@@ -46,3 +46,6 @@ La partie la plus grasse du thon (ōtoro), qu’on sert d’ordinaire crue, est 
 
 ## Au tome 37
 Des cubes de thon gras sont passés brièvement sur la braise et servis avec du sel seul.
+
+## Dans le manga (tome 47)
+Parmi les entrées, des cubes d’ôtoro de thon sont saisis sur la braise avec un peu de sel : la graisse parfume et fond sur la langue.

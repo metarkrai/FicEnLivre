@@ -1,7 +1,7 @@
 nom: Cured mackerel sandwich
 en_clair: mackerel salted then vinegared, with horseradish on toast
 resume: Mackerel salted 30 min to 1 h, vinegared, skinned, served on toast with horseradish.
-legendes:  | Salting the mackerel, Desalting the mackerel | Curing the mackerel | Slicing the mackerel, Laying the mackerel on the bread
+legendes: | Salting the mackerel, Desalting the mackerel | Curing the mackerel | Slicing the mackerel, Laying the mackerel on the bread | Marinated mackerel sandwich: p.25
 ## The essentials
 The mackerel is salted on all sides then quickly rinsed in lightly salted water, before curing in sweetened rice vinegar until the surface whitens. Grated horseradish replaces the wasabi.
 ## Simple recipe
@@ -24,6 +24,10 @@ The mackerel is salted on all sides then quickly rinsed in lightly salted water,
 According to the DS game, the recipe comes from the story "花婿の父" (episode 1 of the series). For the wedding banquet, an idea is born from a game of pairing incompatible ingredients.
 ## Tip
 Crisp toast goes surprisingly well with vinegar-cured mackerel. A half-Japanese, half-Western dish that also goes with [[sake|sake]].
+
+## In the manga (volume 47)
+Okaboshi serves a marinated mackerel sandwich on well-buttered toast: Westerners eat pickled herring with bread, so the pairing is not odd.
+
 ## Glossary
 - 鯖 (さば) mackerel
 - 〆る (しめる) to cure in vinegar

@@ -1,0 +1,47 @@
+nom: Soba à la sauce tomate
+japonais: 蕎麦のトマトソース
+litteral: 
+romaji: 
+anglais: Buckwheat noodles with tomato sauce
+francais: 
+en_clair: des nouilles de sarrasin à l’italienne
+autres_noms: 
+theme: 
+liens: soba
+pays: Japon
+saveur: salé
+familles: riz-nouille
+type: plat
+etiquettes: soba, tomate, sarrasin
+tome: 47
+chapitre: 422
+pages: 
+episode: 
+image: t47-soba-tomate.jpg
+planches: t47-soba-tomate.jpg | La soba à la sauce tomate : p.23
+statut: à vérifier
+resume: Des soba complètes, parfumées, avec une sauce tomate.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/370277277067379806
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La farine de sarrasin « hikigurumi » (grain moulu avec son enveloppe) donne des nouilles très parfumées qui, contre toute attente, vont très bien avec la sauce tomate.
+
+## À savoir
+Le sarrasin est un allergène puissant.
+
+## Recette simple
+### Ingrédients
+- 180 g de soba sèches
+- 400 g de tomates mûres
+- 1 gousse d’ail
+- 2 cuillères à soupe d’huile d’olive
+- Sel, poivre, basilic
+
+### Étapes
+1. Ébouillantez les tomates 30 secondes, pelez-les et hachez-les.
+2. Faites blondir l’ail dans l’huile, ajoutez les tomates et réduisez 15 minutes.
+3. Salez et poivrez.
+4. Cuisez les soba selon le paquet, rincez et égouttez.
+5. Nappez de sauce, chaude ou froide.

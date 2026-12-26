@@ -7,18 +7,18 @@ francais: sardine
 en_clair: un petit poisson bleu bon marché, qui se prête à beaucoup de préparations
 autres_noms: 
 theme: 
-liens: iwashi-nanbanzuke, iwashi-tsumire, iwashi-yukke, anisakis, wasabi
+liens: iwashi-nanbanzuke, iwashi-tsumire, iwashi-yukke, anisakis, wasabi, repas-souzai-yuzan
 pays: Japon
 saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: cru
-tome: 25
-chapitre: 234
+tome: 25, 47
+chapitre: 234, 431
 pages: p.157-182
 episode: 
 image: t25-iwashi-sardine.jpg
-planches: t25-iwashi-sardine.jpg | La sardine, longtemps tenue pour un poisson de peu : p.179; t25-iwashi-ouvrir.jpg | Ouvrir la sardine à la main : p.180; t25-iwashi-sashimi.jpg | En sashimi, avec du gingembre : p.176
+planches: t25-iwashi-sardine.jpg | La sardine, longtemps tenue pour un poisson de peu : p.179; t25-iwashi-ouvrir.jpg | Ouvrir la sardine à la main : p.180; t25-iwashi-sashimi.jpg | En sashimi, avec du gingembre : p.176; t47-sardines.jpg | Les sardines pêchées du jour : p.219
 statut: à vérifier
 resume: Longtemps jugée poisson de peu, la sardine fraîche peut tenir la table d'un grand restaurant.
 note_interne: 
@@ -44,6 +44,9 @@ Sardine crue : risque de ver parasite (anisakis). Congelez à −20 °C au moins
 1. Ouvrez les sardines à la main, retirez l'arête et parez les côtés.
 2. Congelez les filets à −20 °C au moins 24 heures, puis décongelez au réfrigérateur.
 3. Ôtez la peau, coupez en lanières et servez avec le gingembre râpé et la sauce soja.
+
+## Dans le manga (tome 47)
+La sardine (maiwashi) de 17 à 18 cm, au plus gras de la saison, est la meilleure : salée légèrement, grillée, sans aucune odeur désagréable.
 
 ## Lexique
 - 鰯 (いわし) sardine

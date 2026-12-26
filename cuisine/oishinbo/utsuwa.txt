@@ -1,0 +1,32 @@
+nom: La vaisselle de la cuisine japonaise
+japonais: 器
+litteral: 
+romaji: 
+anglais: Japanese tableware
+francais: 
+en_clair: des pièces très variées choisies selon le plat
+autres_noms: 
+theme: 
+liens: kaiseki, hashi
+pays: Japon
+saveur: salé
+familles: autre
+type: notion
+etiquettes: vaisselle, laque, céramique, bol
+tome: 47
+chapitre: 434
+pages: 
+episode: 
+image: t47-vaisselle-jp.jpg
+planches: t47-vaisselle-jp.jpg | Pièces de vaisselle japonaise variées : p.279; t47-matieres.jpg | Céramique, porcelaine, verre, métal et laque : p.280
+statut: à vérifier
+resume: La vaisselle fait partie du plat.
+note_interne: 
+sources: 
+verification: tome 47 lu page par page ; non testé
+
+## L'essentiel
+Yamaoka oppose la table occidentale ou chinoise, où dominent les assiettes plates au même décor, à la table japonaise : assiettes, coupes, bols à couvercle de formes et de décors variés, en poterie, porcelaine, verre, métal ou laque, choisis pour le plat et parfois de vraies œuvres. Le bol laqué se tient à la main et se porte aux lèvres, tiède et doux au toucher. Les [[hashi|baguettes]] elles-mêmes vont du cèdre brut à la laque décorée.
+
+## À savoir
+Jugement de goût exprimé par un personnage.

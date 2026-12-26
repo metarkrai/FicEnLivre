@@ -1,0 +1,32 @@
+nom: Le repas « souverain » de Yûzan : une cuisine de tous les jours
+japonais: 至高の総菜料理
+litteral: 
+romaji: 
+anglais: Yûzan’s « supreme » meal: everyday home food
+francais: 
+en_clair: riz, soupe miso, sardine grillée, radis mijoté, tofu et pickles
+autres_noms: 
+theme: 
+liens: iwashi, daikon-torimotsu-ni, tofu-kuzu-an, daikon-ha-ichiyazuke, gohan-kamado, soupe-miso
+pays: Japon
+saveur: salé
+familles: autre
+type: notion
+etiquettes: repas, ichiju-sansai, sardine
+tome: 47
+chapitre: 431
+pages: 
+episode: 
+image: t47-plateau-souzai.jpg
+planches: t47-plateau-souzai.jpg | Le plateau « souverain » : un repas ordinaire : p.208
+statut: à vérifier
+resume: Le plat principal du menu « souverain » est un repas pauvre.
+note_interne: 
+sources: 
+verification: tome 47 lu page par page ; non testé
+
+## L'essentiel
+Après la queue de baleine et la daurade, on attend un festin : Yûzan sert un plateau de tous les jours. Du riz d’un paddy décortiqué la veille, cuit à l’eau de source sur feu de bois ; une soupe au miso maison et au tofu ; une [[iwashi|sardine]] de 17 à 18 cm, grasse à souhait, salée et grillée ; du radis mijoté avec [[daikon-torimotsu-ni|les abats de poulet]] ; un [[tofu-kuzu-an|tofu maison nappé]] ; des [[daikon-ha-ichiyazuke|fanes de radis salées d’une nuit]]. C’est le repas que sa jeune femme lui servit, sans argent, le premier jour de l’an : il y voit le point de départ de sa cuisine et la preuve qu’on peut atteindre le sommet avec des produits ordinaires, bien choisis et traités honnêtement.
+
+## À savoir
+La partie sur la vie de Yûzan appartient au récit.

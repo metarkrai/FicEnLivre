@@ -2,7 +2,7 @@ nom: Kujira (whale): the cuts and their cooking
 en_clair: whale meat, skin and offal, an old Japanese cuisine
 resume: Which part of the whale was eaten, and how, in Japan and Korea. A cultural card, with no recipe.
 autres_noms: 고래고기 (gorae gogi, Korea), isana
-legendes: Butchering on the beach, in the past: p.6 | Factory ship hauling up a catch: p.13 | The belly grooves, which give unesu: p.71 | Right whale, with long baleen: p.97 | Tail as sashimi, intestine and rinsed skin: p.9 | Slice of onomi dipped in sauce: p.10 | Sashimi platter in a rosette: p.31 | Sashimi rolled around chives: p.32 | Tail marinated in white miso: p.105 | Red meat tartare: p.105 | Rinsed skin and blubber (sarashi kujira): p.10 | Kakiage of rinsed skin and ginger: p.105 | Sliced intestine and blubber: p.34 | Baleen mechanism of a bunraku puppet head: p.95
+legendes: Butchering on the beach, in the past: p.6 | Factory ship hauling up a catch: p.13 | The belly grooves, which give unesu: p.71 | Right whale, with long baleen: p.97 | Tail as sashimi, intestine and rinsed skin: p.9 | Slice of onomi dipped in sauce: p.10 | Sashimi platter in a rosette: p.31 | Sashimi rolled around chives: p.32 | Tail marinated in white miso: p.105 | Red meat tartare: p.105 | Rinsed skin and blubber (sarashi kujira): p.10 | Kakiage of rinsed skin and ginger: p.105 | Sliced intestine and blubber: p.34 | Baleen mechanism of a bunraku puppet head: p.95 | Three slices of raw whale tail meat: p.186
 ## The essentials
 In Japan as in south-east Korea, whale was long eaten almost whole: meat, skin, fat, tongue, tail and innards, each part with its name and preparation. **Trade in these products is banned in the European Union**: this card tells the story, it gives no recipe.
 ## Technique
@@ -39,6 +39,10 @@ Thawing matters a great deal: badly thawed sashimi is judged inedible. Cetaceans
 - In Ulsan, it was served to visitors during mourning. Since commercial whaling stopped in 1986, Korean restaurants depend on whales accidentally caught in nets.
 - Japan left the International Whaling Commission in 2019 and hunts again in its own waters; the subject remains hotly debated.
 - Baleen, the flexible plates of the mouth, served to animate the heads of bunraku puppets.
+
+## In the manga (volume 47)
+**Tail sashimi (onomi).** Yûzan serves three small slices of minke whale tail, which he holds to be the finest sashimi: between fish and meat, odourless, melting. It travelled just above 0 °C, which let it age. He adds a speech defending whaling, which is the character’s opinion: whaling is internationally regulated and remains highly contested. Whale meat can contain mercury.
+
 ## Glossary
 - 鯨 (くじら) whale; 고래 (gorae) in Korean
 - 尾の身 (おのみ) top of the tail

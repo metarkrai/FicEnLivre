@@ -13,10 +13,11 @@ saveur:
 familles: boisson
 type: ingrédient
 etiquettes: 
-tome: 
-chapitre: 
+tome: 47
+chapitre: 424
 episode: 
-image: 
+image: t47-sencha.jpg
+planches: t47-sencha.jpg | La boîte à thé, la théière et les bols : p.59
 statut: à vérifier
 sources: 
 resume: Thé vert japonais courant.
@@ -26,3 +27,6 @@ Feuilles étuvées puis roulées et séchées.
 
 ## Technique
 Eau non bouillante (environ 70 à 80 °C), infusion courte.
+
+## Dans le manga (tome 47)
+Au cimetière, Yûko offre à Yûzan un sencha, avec des bols blancs, une théière de terre rouge et une boîte à thé en étain : des ustensiles qui montrent qu’elle a appris cet art de sa grand-mère. Le thé se verse dans les bols jusqu’à la dernière goutte.

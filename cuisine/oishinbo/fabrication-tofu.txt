@@ -7,17 +7,17 @@ francais:
 en_clair: du grain de soja au bloc
 autres_noms: 
 theme: tofu
-liens: tofu, okara, nigari, tofu-momen, tofu-kinugoshi, yuba, kumidashi-dofu, tofu-steak, onsen-yudofu, tofu-kakushi-yakumi
+liens: tofu, okara, nigari, tofu-momen, tofu-kinugoshi, yuba, kumidashi-dofu, tofu-steak, onsen-yudofu, tofu-kakushi-yakumi, tofu-kuzu-an
 pays: Japon
 saveur: salé
 familles: soja
 type: fabrication
 etiquettes: 
-tome: 7, 22, 32, 39, 46
-chapitre: 57, 200, 201, 298, 357, 421
+tome: 7, 22, 32, 39, 46, 47
+chapitre: 57, 200, 201, 298, 357, 421, 431
 episode: 42
 image: t07-tofu-g1.jpg
-planches: t07-tofu-g1.jpg | Soja moulu cuit avec l'eau ; t07-tofu-g2.jpg | Défoamant, broyeur et cuve : à éviter ; t07-tofu-g3.jpg | Filtrer le lait de soja dans une toile ; t07-tofu-g4.jpg | Verser le nigari dans le lait chaud ; t07-tofu-g5.jpg | Remuer au bâton dans la cuve ; t07-tofu-g6.jpg | Verser dans les moules ; t07-tofu-g7.jpg | Presser le caillé ; t07-tofu-g8.jpg | Découper en blocs ; t07-tofu-g9.jpg | Moules pressés sous poids; t22-go.jpg | La bouillie de soja (go) : p.66; t22-toile-presser.jpg | Presser le go dans une toile : p.66; t22-nigari.jpg | Verser le nigari dans le lait de soja : p.67; t22-caille.jpg | Le caillé se sépare : p.67; t22-moule-presse.jpg | Presser dans les moules : p.73; t22-demoulage.jpg | Démouler dans l'eau : p.73; t32-tofu-nitori.jpg | Méthode « cuite » : la bouillie est chauffée avant filtrage : p.198; t32-tofu-namatori.jpg | Méthode « crue » : filtrer avant de cuire : p.198; t32-tofu-okara-cru.jpg | L'okara qui sort du broyeur : p.198; t32-tofu-lait-soja.jpg | Verser le lait de soja : p.194; t32-tofu-moules.jpg | Les moules du tofu soyeux et du tofu ferme : p.195; t32-tofu-caille-cuve.jpg | Le caillé qui se forme dans le lait de soja : p.190; t32-tofu-blocs-eau.jpg | Les blocs de tofu dans l'eau : p.190; t39-tofu-moulage.jpg | Le lait de soja et le moulage : p.100; t46-tofu-lait.jpg | Filtrer le lait de soja et cailler : p.174; t46-tofu-moule.jpg | Le moule à pression garni d’un linge : p.174
+planches: t07-tofu-g1.jpg | Soja moulu cuit avec l'eau ; t07-tofu-g2.jpg | Défoamant, broyeur et cuve : à éviter ; t07-tofu-g3.jpg | Filtrer le lait de soja dans une toile ; t07-tofu-g4.jpg | Verser le nigari dans le lait chaud ; t07-tofu-g5.jpg | Remuer au bâton dans la cuve ; t07-tofu-g6.jpg | Verser dans les moules ; t07-tofu-g7.jpg | Presser le caillé ; t07-tofu-g8.jpg | Découper en blocs ; t07-tofu-g9.jpg | Moules pressés sous poids; t22-go.jpg | La bouillie de soja (go) : p.66; t22-toile-presser.jpg | Presser le go dans une toile : p.66; t22-nigari.jpg | Verser le nigari dans le lait de soja : p.67; t22-caille.jpg | Le caillé se sépare : p.67; t22-moule-presse.jpg | Presser dans les moules : p.73; t22-demoulage.jpg | Démouler dans l'eau : p.73; t32-tofu-nitori.jpg | Méthode « cuite » : la bouillie est chauffée avant filtrage : p.198; t32-tofu-namatori.jpg | Méthode « crue » : filtrer avant de cuire : p.198; t32-tofu-okara-cru.jpg | L'okara qui sort du broyeur : p.198; t32-tofu-lait-soja.jpg | Verser le lait de soja : p.194; t32-tofu-moules.jpg | Les moules du tofu soyeux et du tofu ferme : p.195; t32-tofu-caille-cuve.jpg | Le caillé qui se forme dans le lait de soja : p.190; t32-tofu-blocs-eau.jpg | Les blocs de tofu dans l'eau : p.190; t39-tofu-moulage.jpg | Le lait de soja et le moulage : p.100; t46-tofu-lait.jpg | Filtrer le lait de soja et cailler : p.174; t46-tofu-moule.jpg | Le moule à pression garni d’un linge : p.174; t47-tofu-moule.jpg | Le tofu maison pris au nigari : p.220
 statut: à vérifier
 sources: osaka-c.ed.jp (trempage et broyage) ; city.asahikawa.hokkaido.jp (5 kg de soja, 3 fois d'eau, 15 à 24 h de trempage) ; honda.co.jp/kids/jiyuu-kenkyu/pdf/mg_28.pdf (nigari prend vite, sulfate de calcium plus lentement)
 resume: Du grain de soja au bloc.
@@ -77,3 +77,6 @@ Trois coagulants courants : le [[nigari]] (chlorure de magnésium), le sulfate d
 
 ## Le tofu maison de Haru (tome 46)
 Haru fait son tofu chaque jour : le soja se broie au mixeur de maison, le lait se sépare de l’okara en le pressant dans un linge, et avec une petite quantité de lait, mettre le nigari n’est pas difficile. Faute de moule, une boîte à presser les sushis, percée de trous au fond et garnie d’un linge, convient : on y verse le caillé et l’eau s’écoule d’elle-même. Dix blocs ne sont pas un gros travail.
+
+## Dans le manga (tome 47)
+La femme de Yûzan fait le tofu elle-même : soja trempé la veille, lait de soja le matin, coagulé au nigari naturel dans un moule garni d’une toile.

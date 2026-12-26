@@ -1,0 +1,47 @@
+nom: Moelle de bœuf pochée, sauce au foie gras
+japonais: 牛の骨髄のフォワグラソース
+litteral: 
+romaji: 
+anglais: Poached beef marrow with foie gras sauce
+francais: 
+en_clair: de la moelle mijotée au consommé, nappée de foie gras
+autres_noms: 
+theme: 
+liens: consomme, foie-gras
+pays: France
+saveur: salé
+familles: viande
+type: plat
+etiquettes: moelle, foie gras, consommé
+tome: 47
+chapitre: 423
+pages: 
+episode: 
+image: t47-moelle.jpg
+planches: t47-moelle.jpg | La moelle pochée et sa sauce au foie gras : p.44
+statut: à vérifier
+resume: Riche et fondant, sans lourdeur.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On casse l’os de la cuisse, on en retire la moelle, on la détaille et on la fait frémir doucement dans un consommé. La sauce se fait avec du foie gras cru cuit dans le consommé, passé avec soin au tamis et allongé de ce même bouillon.
+
+## À savoir
+Cuisez la moelle et le foie à cœur. Plat très gras : de petites portions.
+
+## Recette simple
+### Ingrédients
+- 300 g de moelle (os fendus par le boucher)
+- 500 ml de consommé de bœuf
+- 80 g de foie gras cru
+- Sel, poivre
+- Cresson
+
+### Étapes
+1. Faites dégorger les os à l’eau salée au froid.
+2. Sortez la moelle et coupez des rondelles épaisses.
+3. Pochez-les 5 minutes dans le consommé frémissant.
+4. Pochez le foie gras coupé dans un peu de consommé, mixez, passez au tamis et détendez.
+5. Dressez la moelle et nappez.

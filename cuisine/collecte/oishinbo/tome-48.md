@@ -1,6 +1,6 @@
 # Oishinbo, tome 48
 
-Lu page par page le 26/12/2026 (scans japonais, images 0-228, page imprimée = image). Chapitres 435 à 444 (numéros déduits du tome 47, qui n'est pas encore lu : à confirmer).
+Lu page par page le 26/12/2026 (scans japonais, images 0-228, page imprimée = image). Chapitres 435 à 444 (numéros confirmés par le tome 47).
 
 Créées (13) : migaki-nishin-kombu, hijiki-aburaage-ni, yuba-fuki-satoimo, nira-gyu-maki, ninniku-hatsu-kushiyaki, reba-ninniku-itame, ninniku-shoyu-zuke, ninniku-hachimitsu-zuke, nira-mino-zosui, sukiyaki, aigamo-orange, aigamo-rosu-ni, aigamo-kunsei.
 Complétées (16) : aji-himono, soupe-miso, nukazuke, natto, gratin-poisson-blanc, okayu, nikogori, katsudon, fugu, yakitori, bonbochi-yakitori, shojin, goma-dofu, asperge, pigeon-roti, aigamo.

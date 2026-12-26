@@ -2,7 +2,7 @@ nom: Nukazuke
 en_clair: vegetables fermented in rice bran
 resume: Vegetables fermented in rice bran.
 litteral: pickled in bran
-legendes: | Putting the daikon in the bran bed | Grating the daikon with the oni-oroshi | Making the dashi and soy sauce | Plating | Cucumber pulled from the bran | Napa cabbage, daikon and cucumber pickles: p.104 | Vegetables bagged with their bran: p.105 | Bran-pickled daikon and salted napa cabbage: p.112 | Hands in the bran bed: p.170 | Cucumber pickled in rice bran: p.12 | The pickled turnip: p.15
+legendes: | Putting the daikon in the bran bed | Grating the daikon with the oni-oroshi | Making the dashi and soy sauce | Plating | Cucumber pulled from the bran | Napa cabbage, daikon and cucumber pickles: p.104 | Vegetables bagged with their bran: p.105 | Bran-pickled daikon and salted napa cabbage: p.112 | Hands in the bran bed: p.170 | Cucumber pickled in rice bran: p.12 | The pickled turnip: p.15 | The rice-bran pickle tub from her mother: p.151
 ## The essentials
 A living bed of salted rice bran in which cucumber, daikon or yam are buried.
 ## Technique
@@ -36,3 +36,6 @@ At breakfast, bran-pickled daikon and salted napa cabbage freshen the mouth. Yuz
 
 ## In the manga (volume 48)
 At breakfast the rice-bran pickled cucumber and turnip are good: the cucumber is cut in thick pieces. The same meal serves a pickled turnip.
+
+## In the manga (volume 47)
+Yûko’s mother gives her own rice-bran tub: a taste inherited from her mother and grandmother Kurita, to be passed on. The meal’s turnip comes from it.

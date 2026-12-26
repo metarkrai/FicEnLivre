@@ -1,0 +1,48 @@
+nom: Radis blanc mijoté aux abats de poulet et au gingembre
+japonais: 大根と鶏モツの煮物
+litteral: 
+romaji: 
+anglais: Daikon simmered with chicken giblets and ginger
+francais: 
+en_clair: des rondelles de radis mijotées avec foies et gésiers
+autres_noms: 
+theme: 
+liens: repas-souzai-yuzan, buri-daikon
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: daikon, abats, gingembre, mijoté
+tome: 47
+chapitre: 431
+pages: 
+episode: 
+image: t47-motsu.jpg
+planches: t47-motsu.jpg | Les abats de poulet à mijoter : p.219; t47-daikon-motsu.jpg | Le radis et les abats qui mijotent : p.220
+statut: à vérifier
+resume: Le radis prend le goût des abats sans odeur.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source fait un ragoût de foies et de radis à la tomate ; seule la préparation des foies en est reprise.
+sources: https://delishkitchen.tv/recipes/264776048300786899
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La viande de poulet élevé en plein air étant trop chère, la femme de Yûzan achète les foies et les gésiers du même volailler. Elle les mijote avec beaucoup de gingembre et des rondelles de radis de son potager. Des abats bien fermes n’ont aucune odeur et donnent au radis une saveur puissante.
+
+## À savoir
+Cuisez les abats à cœur (75 °C pendant 1 minute).
+
+## Recette simple
+### Ingrédients
+- 500 g de radis blanc
+- 150 g de foies de poulet
+- 150 g de gésiers
+- 30 g de gingembre
+- 400 ml d’eau
+- 3 cuillères à soupe de sauce de soja, 3 de saké, 2 de mirin, 1 de sucre
+
+### Étapes
+1. Parez les abats, ôtez les caillots, trempez 15 minutes puis blanchissez.
+2. Coupez le radis en rondelles de 3 cm et précuisez 15 minutes.
+3. Mettez gésiers, eau, saké et gingembre, mijotez 20 minutes.
+4. Ajoutez radis, foies et assaisonnements, couvrez et cuisez 20 minutes à feu doux.
+5. Laissez reposer avant de servir.

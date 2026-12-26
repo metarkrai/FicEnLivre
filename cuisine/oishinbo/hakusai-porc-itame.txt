@@ -1,0 +1,47 @@
+nom: Chou chinois, porc et shiitake sautés
+japonais: 白菜と豚肉のいため物
+litteral: 
+romaji: 
+anglais: Stir-fried napa cabbage, pork and shiitake
+francais: 
+en_clair: du chou chinois sauté avec porc en filaments et champignons frais
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: hakusai, porc, shiitake
+tome: 47
+chapitre: 428
+pages: 
+episode: 
+image: t47-hakusai.jpg
+planches: t47-hakusai.jpg | Chou chinois, porc et shiitake sautés : p.150
+statut: à vérifier
+resume: Un sauté de tous les jours.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/201546773766865300
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Chou chinois, lanières de porc et shiitake frais sautés ensemble.
+
+## À savoir
+Cuisez le porc à cœur.
+
+## Recette simple
+### Ingrédients
+- 200 g de porc
+- 300 g de chou chinois
+- 2 shiitake
+- Sel, poivre, fécule, huile
+- 1 cuillère à soupe de saké, 1 1/2 de sauce de soja
+
+### Étapes
+1. Salez, farinez le porc de fécule.
+2. Coupez chou et champignons.
+3. Saisissez le porc.
+4. Ajoutez légumes, saké et soja, couvrez 3 minutes.
+5. Découvrez et faites réduire.

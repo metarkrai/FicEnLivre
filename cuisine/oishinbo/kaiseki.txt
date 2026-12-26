@@ -1,0 +1,32 @@
+nom: Le kaiseki : le repas de la cérémonie du thé
+japonais: 懐石料理
+litteral: 
+romaji: 
+anglais: Kaiseki: the meal of the tea ceremony
+francais: 
+en_clair: un petit repas pour le thé, une soupe et trois mets
+autres_noms: 
+theme: 
+liens: sencha, utsuwa
+pays: Japon
+saveur: salé
+familles: autre
+type: notion
+etiquettes: kaiseki, thé, ichiju-sansai
+tome: 47
+chapitre: 433, 434
+pages: 
+episode: 
+image: t47-kaiseki.jpg
+planches: t47-kaiseki.jpg | Le repas kaiseki : p.267; t47-chanoyu.jpg | La bouilloire de la cérémonie du thé : p.272; t47-meshi.jpg | Le riz un peu tendre, servi en petite quantité : p.276
+statut: à vérifier
+resume: Yamaoka en fait l’aboutissement de son menu ultime.
+note_interne: 
+sources: 
+verification: tome 47 lu page par page ; non testé
+
+## L'essentiel
+Le kaiseki est d’abord le repas servi à la cérémonie du thé ; le luxe n’y est ni dans le prix des produits ni dans la complication, mais dans l’attention de l’hôte, que l’invité ressent. La forme « une soupe, trois mets » compte : la soupe, le mukôzuke, le bol mijoté (considéré comme un mets) et le grillé, avec le riz. Yamaoka s’est fait instruire par le chef du Hyôtei de Kyoto, maison de plus de 270 ans, qui commença il y a environ 400 ans comme maison de thé. Voir [[shiromiso-zoni-wan|la soupe]], [[tai-kobujime-mukozuke|le mukôzuke]], [[kamo-gan-wan|le bol mijoté]], [[managatsuo-yuan-yaki|le grillé]] et [[utsuwa|la vaisselle]].
+
+## À savoir
+Les dates et l’histoire du restaurant viennent du manga.

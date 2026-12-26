@@ -2,13 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 62
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 181
-
-## Tome 47 (2)
-
-- Konpeitō (`konpeito`)
-- Tōfuyō (`tofuyo`)
+- Fiches à compléter pour au moins un tome : 61
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 179
 
 ## Tome 49 (1)
 
@@ -211,7 +206,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (181)
+## Sans tome (179)
 
 - Bac plat (`bac-inox`)
 - Cocktail à la banane (`banana-cocktail`)
@@ -349,11 +344,9 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Sauces et condiments fermentés (`sauces-et-ferments`)
 - Chinchard de Seki (`seki-aji`)
 - Manju au riz rouge (`sekihan-manju`)
-- Sencha (`sencha`)
 - Spatule à riz (`shamoji`)
 - Crêpe de Shanghai (`shanghai-crepe`)
 - Réchaud à charbon (`shichirin`)
-- Sandwich de maquereau mariné (`shime-saba-sandwich`)
 - Salaison de calmar au miso et pommes de terre (`shiokara-miso-jaga`)
 - Donburi de shirasu, aburaage et daikon râpé (`shirasu-aburaage-don`)
 - Soboro polyvalent (`soboro-universel`)

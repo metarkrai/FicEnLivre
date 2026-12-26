@@ -1,0 +1,45 @@
+nom: Sashimi de bœuf (kaburi) à la moutarde et à la ciboulette
+japonais: 牛の刺身
+litteral: 
+romaji: 
+anglais: Beef sashimi with mustard soy and chives
+francais: 
+en_clair: de fines tranches de bœuf cru roulées autour de ciboulette
+autres_noms: 
+theme: 
+liens: boeuf-choix, boeuf-morceaux, carpaccio-boeuf
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, sashimi, moutarde
+tome: 47
+chapitre: 432
+pages: 
+episode: 
+image: t47-boeuf-cru.jpg
+planches: t47-boeuf-cru.jpg | La moutarde posée sur les tranches de bœuf : p.243
+statut: à vérifier
+resume: La dernière entrée de Yamaoka, contre le carpaccio de Yûzan.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000087849.pdf
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On prend la partie « kaburi », qui coiffe le dessus de l’entrecôte, tranchée très fin ; on la tartine d’un soja à la moutarde japonaise et on l’enroule autour de ciboulette asatsuki. La recette vient d’un restaurant de Roppongi.
+
+## À savoir
+Le bœuf cru est dangereux (E. coli O157) : au Japon, seul un établissement respectant des normes strictes peut en servir. Chez vous, saisissez d’abord toute la surface de la pièce, puis tranchez : c’est un tataki, qui n’est pas sans risque pour les personnes fragiles, les enfants et les femmes enceintes.
+
+## Recette simple
+### Ingrédients
+- 200 g de bœuf d’un seul morceau
+- 1 cuillère à soupe de sauce de soja
+- 1 cuillère à café de moutarde japonaise
+- 1 botte de ciboulette
+
+### Étapes
+1. Saisissez toutes les faces à feu très vif.
+2. Refroidissez aussitôt au réfrigérateur 1 heure.
+3. Tranchez très fin.
+4. Tartinez de soja moutardé, roulez autour de la ciboulette.

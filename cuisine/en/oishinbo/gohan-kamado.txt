@@ -2,7 +2,7 @@ nom: Kamado rice
 en_clair: rice sorted grain by grain and cooked over a wood fire
 resume: Quality rice sorted grain by grain, washed in spring water and cooked over a wood fire.
 litteral: rice cooked in a wood stove
-legendes: Sorting the rice on a black tray | The rice and soup served
+legendes: Sorting the rice on a black tray | The rice and soup served | The rice pot over a wood fire: p.218
 ## The essentials
 Two rices face off at the Hakone contest: Yamaoka's, a Niigata Koshihikari grown without pesticide, sun-dried, polished just before cooking, washed in spring water and cooked over wood; and Kaibara's, softer, whose difference comes mainly from sorting the grains one by one. Sorting is the decisive point: rice with even grains cooks evenly, whereas uneven cooking can be tasted.
 ## Technique
@@ -23,6 +23,10 @@ The grains are spread on a black tray, where broken, cloudy or odd-sized ones ar
 The cooking times are those of home cooking in a pot and need checking; the kamado calls for a strong then weak fire, managed with wood. Even grains avoid hard or mushy faults.
 ## Background
 The kamado is the traditional wood stove of country inns; the episode takes place in a Hakone inn.
+
+## In the manga (volume 47)
+For the rice she finds a shop that keeps paddy, has it husked the day before, fetches spring water from the hills and cooks in a flanged pot (hagama) over wood.
+
 ## Glossary
 - 竈 (かまど) wood stove
 - 飯 (めし) cooked rice

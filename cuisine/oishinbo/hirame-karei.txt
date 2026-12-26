@@ -13,12 +13,12 @@ saveur: salé
 familles: poisson
 type: ingrédient
 etiquettes: sashimi
-tome: 26
-chapitre: 244
+tome: 26, 47
+chapitre: 244, 427
 pages: p.188-202
 episode: 
 image: t26-tetes.jpg
-planches: t26-hirame.jpg | Sashimi de hirame : p.188; t26-karei.jpg | Une grande plie au sortir de l'eau : p.194; t26-tetes.jpg | Tête à gauche, le hirame, tête à droite, le karei : p.197; t26-plats.jpg | Les deux poissons en fines tranches : p.198; t26-especes.jpg | Quatre espèces de karei : p.202
+planches: t26-hirame.jpg | Sashimi de hirame : p.188; t26-karei.jpg | Une grande plie au sortir de l'eau : p.194; t26-tetes.jpg | Tête à gauche, le hirame, tête à droite, le karei : p.197; t26-plats.jpg | Les deux poissons en fines tranches : p.198; t26-especes.jpg | Quatre espèces de karei : p.202; t47-hirame.jpg | Le cardeau en tranches fines au ponzu : p.120
 statut: à vérifier
 resume: Yeux à gauche, hirame ; yeux à droite, karei. En sashimi, le premier est ferme et riche, le second léger.
 note_interne: Recette de découpe reconstituée. Kudoa : −20 °C 4 h ou 75 °C 5 min (MHLW) ; la règle anisakis (24 h), plus stricte, est retenue.
@@ -48,6 +48,9 @@ Cru, le hirame peut porter un parasite (Kudoa septempunctata) et d'autres poisso
 
 ## Repères
 La nageoire du hirame cache aussi une bande de chair recherchée, l'engawa : voir [[hirame-engawa-saikyo]].
+
+## Dans le manga (tome 47)
+En hiver, un cardeau (hirame) est tranché très fin en rosace et trempé dans le ponzu : si bon qu’on en oublierait presque le fugu.
 
 ## Lexique
 - 鮃 (ひらめ) hirame

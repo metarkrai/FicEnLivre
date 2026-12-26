@@ -13,12 +13,12 @@ saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 25, 43
-chapitre: 235, 396
+tome: 25, 43, 47
+chapitre: 235, 396, 427
 pages: p.183-205
 episode: 
 image: t25-nabeyaki-riche.jpg
-planches: t25-nabeyaki-riche.jpg | Le nabeyaki udon de fête : p.184; t25-nabeyaki-nouilles.jpg | Les udon dans leur marmite : p.185; t25-nabeyaki-bouillon.jpg | Le bouillon de tortue à la cuillère : p.185; t25-nabeyaki-produits.jpg | Poissons et crabe du jour : p.190; t25-nabeyaki-marmite.jpg | La marmite en terre : p.187; t25-nabeyaki-nature.jpg | Sans garniture : des nouilles dans le bouillon : p.200; t43-nabeyaki.jpg | La marmite d’udon aux tempura et kamaboko : p.170
+planches: t25-nabeyaki-riche.jpg | Le nabeyaki udon de fête : p.184; t25-nabeyaki-nouilles.jpg | Les udon dans leur marmite : p.185; t25-nabeyaki-bouillon.jpg | Le bouillon de tortue à la cuillère : p.185; t25-nabeyaki-produits.jpg | Poissons et crabe du jour : p.190; t25-nabeyaki-marmite.jpg | La marmite en terre : p.187; t25-nabeyaki-nature.jpg | Sans garniture : des nouilles dans le bouillon : p.200; t43-nabeyaki.jpg | La marmite d’udon aux tempura et kamaboko : p.170; t47-nabeyaki.jpg | La marmite d’udon d’Okaboshi : p.134
 statut: à vérifier
 resume: La version de fête du manga réunit les meilleurs produits d'hiver dans un bouillon de tortue.
 note_interne: 
@@ -50,6 +50,9 @@ Au réveillon, les Japonais mangent des nouilles longues pour souhaiter une long
 
 ## Tokyo ou Osaka ? (tome 43)
 La marmite d’udon aux tempura, kamaboko et légumes passe pour une spécialité du Kansai, mais un recueil de cris de marchands montre qu’on la vendait à Tokyo.
+
+## Dans le manga (tome 47)
+La marmite d’Okaboshi, dite porte-bonheur : canard, tempura de crevette kuruma, anguille de mer grillée, pattes de crabe matsuba, cardeau et amadai à peine pochés, dans un bouillon de tortue suppon très clair.
 
 ## Lexique
 - 鍋焼き (なべやき) cuit dans la marmite

@@ -13,12 +13,12 @@ saveur: salé
 familles: poisson
 type: plat
 etiquettes: mijoté
-tome: 15
-chapitre: 137
+tome: 15, 47
+chapitre: 137, 428
 pages: 
 episode: 
 image: t15-kinme-nitsuke-plat.jpg
-planches: t15-kinme-nitsuke-plat.jpg | Kinme mijoté, tête comprise : p.120
+planches: t15-kinme-nitsuke-plat.jpg | Kinme mijoté, tête comprise : p.120; t47-kinme.jpg | Le béryx mijoté : p.149
 statut: à vérifier
 resume: Un poisson gras, tête comprise, mijoté peu de temps dans un jus sucré-salé.
 note_interne: 
@@ -48,6 +48,9 @@ Faire bouillir le jus avant d'y mettre le poisson, couvrir d'un disque de papier
 4. Couvrez d’un papier cuisson au contact et d’un couvercle.
 5. Cuisez environ 10 minutes à feu moyen.
 6. Arrosez de jus et servez.
+
+## Dans le manga (tome 47)
+Au repas d’adieu chez les Kurita figure un béryx (kinme) mijoté, l’un des plats habituels de la maison.
 
 ## Lexique
 - 金目鯛 (きんめだい) béryx

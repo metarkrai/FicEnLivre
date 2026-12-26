@@ -1,0 +1,45 @@
+nom: Managatsuo mariné au miso et yuan, grillé
+japonais: マナガツオの味噌幽庵焼き
+litteral: 
+romaji: 
+anglais: Miso yuan-yaki butterfish
+francais: 
+en_clair: un poisson fin mariné puis grillé
+autres_noms: 
+theme: 
+liens: kaiseki, sawara-yuanzuke
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: managatsuo, miso blanc, yuzu, grillé
+tome: 47
+chapitre: 434
+pages: 
+episode: 
+image: t47-managatsuo.jpg
+planches: t47-managatsuo.jpg | Le managatsuo grillé au miso et yuan : p.278
+statut: à vérifier
+resume: Plus doux que le yuan-yaki ordinaire.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source utilise de la sériole.
+sources: https://delishkitchen.tv/recipes/216467589574951195
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+C’est une création du chef du Hyôtei : à la marinade yûan classique (saké, soja, mirin, parfum de yuzu) il ajoute un miso blanc grossier, y fait tremper le managatsuo et le grille. Le miso blanc garde au plat de la finesse.
+
+## À savoir
+Le miso brûle vite : essuyez le surplus et surveillez.
+
+## Recette simple
+### Ingrédients
+- 2 pavés de managatsuo (ou flétan, cabillaud)
+- 2 cuillères à soupe de miso blanc
+- 1 de saké, 1 de mirin, 1 cuillère à café de soja
+- Zeste de yuzu
+
+### Étapes
+1. Mélangez la marinade avec le zeste.
+2. Enrobez le poisson et gardez 30 minutes au réfrigérateur (quelques heures pour plus de goût).
+3. Essuyez.
+4. Grillez à feu doux, 2 minutes côté peau puis 3 minutes de l’autre.

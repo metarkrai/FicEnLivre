@@ -1,0 +1,45 @@
+nom: Caviar sur galette de mochi au sésame
+japonais: 胡麻入りかき餅のキャビア
+litteral: 
+romaji: 
+anglais: Caviar on sesame rice cake
+francais: 
+en_clair: du caviar à l’oignon posé sur des tranches de mochi séché et grillé
+autres_noms: 
+theme: 
+liens: shime-saba-sandwich, soba-sauce-tomate
+pays: Japon
+saveur: salé
+familles: autre
+type: plat
+etiquettes: caviar, mochi, sésame, amuse-bouche
+tome: 47
+chapitre: 422
+pages: 
+episode: 
+image: t47-kakimochi.jpg
+planches: t47-kakimochi.jpg | Galettes de mochi au sésame sur la braise et caviar à l’oignon : p.22
+statut: à vérifier
+resume: Un accord que l’on croirait impossible.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Okaboshi met à l’honneur des accords réputés mauvais. Des galettes de mochi au sésame (kaki-mochi), tranchées fin, sont grillées sur la braise, garnies de caviar mêlé d’oignon haché et arrosées d’un filet de sudachi. Le moelleux et la fermeté du mochi répondent à la force et au fondant du caviar, et l’on n’aurait pensé qu’au pain noir.
+
+## À savoir
+Le caviar et les œufs de poisson salés se gardent au froid et se mangent vite ; prudence pour les femmes enceintes.
+
+## Recette simple
+### Ingrédients
+- 2 mochi au sésame séchés (ou mochi ordinaire)
+- 30 g de caviar ou d’œufs de poisson
+- 1 cuillère à soupe d’oignon très finement haché
+- 1/2 sudachi ou citron vert
+
+### Étapes
+1. Tranchez les mochi fin et laissez-les sécher une nuit.
+2. Grillez-les doucement jusqu’à ce qu’ils soient dorés.
+3. Mélangez caviar et oignon au dernier moment.
+4. Garnissez, arrosez d’agrume et servez aussitôt.

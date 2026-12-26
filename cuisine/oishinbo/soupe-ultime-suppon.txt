@@ -1,0 +1,32 @@
+nom: La soupe « ultime » : un « Bouddha saute le mur » allégé
+japonais: 究極のスープ
+litteral: 
+romaji: 
+anglais: The « ultimate » soup: a lightened Buddha Jumps Over the Wall
+francais: 
+en_clair: un consommé ambré de tortue, bœuf maigre et ormeaux
+autres_noms: 
+theme: 
+liens: fotiaoqiang, suppon, consomme
+pays: Japon
+saveur: salé
+familles: autre
+type: plat
+etiquettes: soupe, suppon, ormeau, consommé
+tome: 47
+chapitre: 433
+pages: 
+episode: 
+image: t47-soupe.jpg
+planches: t47-soupe.jpg | La soupe claire ambrée : p.252; t47-soupe-ingredients.jpg | Tortue, bœuf maigre et ormeaux : p.263
+statut: à vérifier
+resume: Yamaoka part du fotiaoqiang et ôte l’odeur des produits secs.
+note_interne: Description tirée du manga ; les effets prêtés aux ingrédients ne sont pas vérifiés.
+sources: 
+verification: tome 47 lu page par page ; non testé
+
+## L'essentiel
+Le modèle est le [[fotiaoqiang]], mais ses produits secs (ormeau, noix de pétoncle) ont une odeur qui gêne les palais japonais. Yamaoka réduit les noix de pétoncle, les holothuries et les vessies natatoires, et ajoute du bœuf maigre (base du consommé français), de l’ormeau frais, une tortue suppon vivante, du champignon cordyceps et beaucoup de gingembre, indissociable de la tortue. Chaque produit donnerait à lui seul un bon bouillon ; la tortue apporte son glutamate, l’ormeau son acide succinique, et le tout reste clair et net. La soupe doit aussi ouvrir l’appétit : plus on en boit, plus on a faim.
+
+## À savoir
+Plat de restaurant : aucune recette maison donnée ici. Une tortue vivante se prépare chez un professionnel ; le cordyceps est un produit de pharmacopée, à ne pas acheter au hasard.

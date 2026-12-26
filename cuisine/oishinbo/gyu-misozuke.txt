@@ -1,0 +1,46 @@
+nom: Tranches de bœuf marinées au miso et grillées
+japonais: 牛肉の味噌漬け
+litteral: 
+romaji: 
+anglais: Miso-marinated grilled beef
+francais: 
+en_clair: du bœuf fin au miso, grillé
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, miso, grillade
+tome: 47
+chapitre: 428
+pages: 
+episode: 
+image: t47-boeuf-miso.jpg
+planches: t47-boeuf-miso.jpg | Les tranches de bœuf marinées au miso, grillées : p.150
+statut: à vérifier
+resume: Un plat de la table familiale.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source est un sauté au miso, pas un misozuke.
+sources: https://delishkitchen.tv/recipes/207296269016629652
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des tranches fines de bœuf marinées au miso puis grillées.
+
+## À savoir
+Le miso brûle vite : essuyez le surplus et cuisez à feu modéré, jusqu’à cœur.
+
+## Recette simple
+### Ingrédients
+- 200 g de bœuf en tranches fines
+- 1 cuillère à soupe de miso, 1 de mirin, 1 de saké
+- 1 cuillère à café de sucre
+- 1/2 cuillère à café d’ail râpé
+- Huile
+
+### Étapes
+1. Mélangez la marinade.
+2. Enrobez les tranches et laissez 30 minutes au frais.
+3. Essuyez le surplus.
+4. Grillez à feu moyen, environ 1 minute par face.

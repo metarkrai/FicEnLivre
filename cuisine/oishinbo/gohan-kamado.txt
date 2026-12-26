@@ -13,11 +13,11 @@ saveur: doux
 familles: céréale
 type: plat
 etiquettes: riz, kamado, tri des grains
-tome: 5
-chapitre: 43
+tome: 5, 47
+chapitre: 43, 431
 episode: 
 image: t05-tri-du-riz-g1.jpg
-planches: t05-tri-du-riz-g1.jpg | Trier le riz sur un plateau noir ; t05-gohan-misoshiru-g1.jpg | Le riz et la soupe servis
+planches: t05-tri-du-riz-g1.jpg | Trier le riz sur un plateau noir ; t05-gohan-misoshiru-g1.jpg | Le riz et la soupe servis; t47-riz-hagama.jpg | La marmite à riz sur le feu de bois : p.218
 statut: à vérifier
 resume: Riz de qualité trié grain par grain, lavé à l'eau de source et cuit au feu de bois.
 note_interne: 
@@ -48,6 +48,9 @@ Les durées de cuisson sont celles d'une cuisson domestique en marmite et sont �
 
 ## Repères
 Le kamado est le fourneau traditionnel à bois des auberges de campagne ; l'épisode se déroule dans une auberge de Hakone.
+
+## Dans le manga (tome 47)
+Pour le riz, elle cherche une boutique qui garde du paddy, le fait décortiquer la veille, va puiser de l’eau de source dans la montagne et cuit dans une marmite à collerette (hagama) sur un feu de bois.
 
 ## Lexique
 - 竈 (かまど) fourneau à bois

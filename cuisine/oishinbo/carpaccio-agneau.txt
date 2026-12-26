@@ -1,0 +1,46 @@
+nom: Carpaccio d’agneau à la mozzarella et aux câpres
+japonais: 仔羊のカルパッチョ
+litteral: 
+romaji: 
+anglais: Lamb carpaccio with mozzarella and capers
+francais: 
+en_clair: des tranches très fines d’agneau à l’italienne
+autres_noms: 
+theme: 
+liens: carpaccio-boeuf
+pays: Italie
+saveur: salé
+familles: viande
+type: plat
+etiquettes: agneau, carpaccio, câpres
+tome: 47
+chapitre: 423
+pages: 
+episode: 
+image: t47-carpaccio-agneau.jpg
+planches: t47-carpaccio-agneau.jpg | Le carpaccio d’agneau aux copeaux de mozzarella : p.42
+statut: à vérifier
+resume: Agneau d’Australie, huile d’olive, copeaux de mozzarella, câpres.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+De l’agneau de première qualité, venu par avion d’Australie, est tranché très fin, arrosé d’huile d’olive vierge, couvert de fins copeaux de mozzarella et de câpres. La chair douce, au grain fin, n’a ni odeur forte ni côté collant : les convives la trouvent plus fraîche que le bœuf cru.
+
+## À savoir
+La viande d’agneau crue peut porter des bactéries et le parasite de la toxoplasmose. La version ci-dessous saisit l’extérieur : elle réduit le risque de surface mais n’assure pas l’intérieur. À éviter pour les femmes enceintes, les enfants et les personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 200 g de filet d’agneau très frais
+- 2 cuillères à soupe d’huile d’olive vierge
+- 30 g de mozzarella
+- 1 cuillère à soupe de câpres
+- Sel, poivre
+
+### Étapes
+1. Salez et saisissez très vivement toutes les faces.
+2. Refroidissez aussitôt au réfrigérateur, puis 30 minutes au congélateur pour raffermir.
+3. Tranchez très fin et disposez en rosace.
+4. Arrosez d’huile, ajoutez mozzarella effilée et câpres.

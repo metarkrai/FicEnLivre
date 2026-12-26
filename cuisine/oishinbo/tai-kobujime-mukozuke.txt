@@ -1,0 +1,47 @@
+nom: Daurade en filaments, raffermie au kombu, sauce aux agrumes
+japonais: 鯛の細造り
+litteral: 
+romaji: 
+anglais: Thin-cut kombu-cured sea bream with citrus sauce
+francais: 
+en_clair: le mukozuke du kaiseki, sans vinaigre
+autres_noms: 
+theme: 
+liens: kaiseki, tai-sashimi-jukusei
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: daurade, kobujime, sudachi, yuzu
+tome: 47
+chapitre: 434
+pages: 
+episode: 
+image: t47-tai-mukozuke.jpg
+planches: t47-tai-mukozuke.jpg | La daurade en filaments du mukōzuke : p.276
+statut: à vérifier
+resume: Kombu et agrumes remplacent le vinaigre.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/330965809734091794
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La daurade est coupée en filaments puis raffermie un court instant dans le kombu. La sauce, qu’on peut boire jusqu’au bout, réunit premier dashi, soja clair, soja foncé et jus de sudachi, yuzu et citron, sans vinaigre.
+
+## À savoir
+Poisson cru : achetez de la qualité sashimi, gardez au froid, mangez le jour même.
+
+## Recette simple
+### Ingrédients
+- 150 g de daurade pour sashimi
+- 4 carrés de kombu de 10 cm
+- 1/3 cuillère à café de sel
+- 3 cuillères à soupe de dashi, 1 de soja clair, 1 cuillère à café de soja foncé
+- Jus de sudachi, yuzu et citron
+
+### Étapes
+1. Essuyez le kombu et ramollissez-le à l’eau vinaigrée 10 minutes.
+2. Tranchez la daurade, salez à peine et serrez-la entre les feuilles.
+3. Gardez 2 heures au réfrigérateur.
+4. Recoupez en filaments.
+5. Arrosez de la sauce aux agrumes.

@@ -2,7 +2,7 @@ nom: Truffle egg (in the shell, with sauce)
 en_clair: barely set egg topped with a black truffle sauce
 resume: The egg starter of the "Ultimate Menu": first a soft-boiled egg with truffle, then only the warmed yolk under the sauce.
 litteral: truffle sauce for egg
-legendes: The egg and the spoonful of truffle: cover | Fresh truffles in their box: p.32 | Barely set egg, top cut off: p.35 | The black sauce on the side: p.35 | A spoonful of truffle sauce: p.36 | Pouring the sauce into the shell: p.37 | Revised version: served in a small covered pot: p.64 | Only the sauce shows: p.64 | The yolk hidden under the sauce: p.65 | The pot seen from above: p.67
+legendes: The egg and the spoonful of truffle: cover | Fresh truffles in their box: p.32 | Barely set egg, top cut off: p.35 | The black sauce on the side: p.35 | A spoonful of truffle sauce: p.36 | Pouring the sauce into the shell: p.37 | Revised version: served in a small covered pot: p.64 | Only the sauce shows: p.64 | The yolk hidden under the sauce: p.65 | The pot seen from above: p.67 | Truffle sauce spooned into the egg: p.241
 ## The essentials
 The opening duel is about an egg starter. First version: a barely cooked egg, opened at the top, into which a black sauce is poured by small spoonfuls: fresh truffle pressed through a sieve, veal stock and a little cream. Revised version: the yolk alone, warmed without setting, at the bottom of a small pot, hidden under the sauce.
 ## Technique
@@ -28,6 +28,10 @@ The yolk stays raw at the centre: use extra-fresh eggs and serve at once; the el
 Yolk-only version: separate the yolk, put it in a small warm pot (lukewarm water bath), coat with sauce, cover and serve.
 ## Background
 The story says it is inspired by a dish from the Paris restaurant Faugeron, famous for its soft-boiled eggs with truffle purée.
+
+## In the manga (volume 47)
+Yamaoka brings back the egg of the first duel: fresh French truffle sieved, thinned with veal stock and a little cream, spooned into the soft-boiled egg from the top, yolk and white stirred before eating.
+
 ## Glossary
 - 半熟卵 (はんじゅくたまご) soft-boiled egg
 - トリュフ truffle

@@ -3,7 +3,7 @@ en_clair: olive flounder and righteye flounder: telling them apart and tasting t
 resume: Eyes on the left, hirame; eyes on the right, karei. As sashimi, the first is firm and rich, the second light.
 litteral: hirame and karei
 autres_noms: 
-legendes: Hirame sashimi | A large karei fresh from the water | Head to the left, hirame; head to the right, karei | Both fish thinly sliced | Four kinds of karei
+legendes: Hirame sashimi | A large karei fresh from the water | Head to the left, hirame; head to the right, karei | Both fish thinly sliced | Four kinds of karei | Thin-sliced flounder with ponzu: p.120
 
 ## The essentials
 Laid back side up, hirame has its head to the left, karei to the right (with a few exceptions). Sliced very thin (usu-zukuri), hirame has a finer grain, a firm bite and a rich taste; karei is lighter and crisp.
@@ -28,6 +28,9 @@ Raw, hirame can carry a parasite (Kudoa septempunctata) and other fish anisakis.
 
 ## Background
 The hirame fin also hides a prized strip of flesh, the engawa: see [[hirame-engawa-saikyo]].
+
+## In the manga (volume 47)
+In winter a flounder (hirame) is sliced very thin in a rosette and dipped in ponzu: so good one would almost forget fugu.
 
 ## Glossary
 - 鮃 (ひらめ) hirame

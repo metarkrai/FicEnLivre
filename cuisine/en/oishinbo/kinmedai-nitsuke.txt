@@ -1,7 +1,7 @@
 nom: Kinme simmered in soy
 en_clair: fatty red fish poached in a sake, mirin and soy liquid
 resume: A fatty fish, head included, simmered briefly in a sweet-salty liquid.
-legendes: Simmered kinme, head included: p.120
+legendes: Simmered kinme, head included: p.120 | Simmered alfonsino: p.149
 ## The essentials
 Kinme (alfonsino, a red fish with big eyes) is nicely fatty: it suits short simmering. The canteen owner serves it simply.
 ## Technique
@@ -23,6 +23,10 @@ Bring the liquid to the boil before putting in the fish, cover with a paper disc
 4. Cover with baking paper resting on it and a lid.
 5. Cook about 10 minutes on medium heat.
 6. Baste with the liquid and serve.
+
+## In the manga (volume 47)
+The farewell dinner at the Kuritas’ includes simmered alfonsino (kinme), one of the usual dishes of the house.
+
 ## Glossary
 - 金目鯛 (きんめだい) alfonsino
 - 煮付け (につけ) fish simmered in soy

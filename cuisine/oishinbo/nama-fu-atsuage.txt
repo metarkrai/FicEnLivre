@@ -1,0 +1,48 @@
+nom: Nama-fu façon tofu frit, mijoté dans l’oden
+japonais: 生麩の厚揚げ
+litteral: 
+romaji: 
+anglais: Nama-fu made to look like fried tofu, simmered in oden
+francais: 
+en_clair: du gluten frais garni, frit, puis mijoté
+autres_noms: 
+theme: 
+liens: nama-fu, oden
+pays: Japon
+saveur: salé
+familles: legume
+type: plat
+etiquettes: nama-fu, oden, friture
+tome: 47
+chapitre: 426
+pages: 
+episode: 
+image: t47-atsuage.jpg
+planches: t47-atsuage.jpg | Le faux tofu frit, en nama-fu : p.99; t47-oden.jpg | Le nama-fu mijoté dans l’oden : p.99
+statut: à vérifier
+resume: On croit à un tofu frit : c’est du nama-fu.
+note_interne: Recette reconstituée d’après le manga seul, non testée. Partir de nama-fu du commerce est une simplification.
+sources: 
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Dans la pâte de [[nama-fu]], on incorpore du sésame noir, du kombu mijoté (tsukudani) en lanières et des noix de ginkgo. On frit le bloc à l’huile, puis on le laisse mijoter doucement dans la marmite d’oden avec le reste.
+
+## À savoir
+Le gluten est à éviter en cas d’intolérance. Les noix de ginkgo en grand nombre sont toxiques, surtout pour les enfants.
+
+## Recette simple
+### Ingrédients
+- 200 g de nama-fu nature
+- 1 cuillère à soupe de sésame noir
+- 20 g de kombu tsukudani
+- 6 noix de ginkgo cuites
+- Huile de friture
+- 800 ml de bouillon d’oden
+
+### Étapes
+1. Pétrissez dans le nama-fu le sésame, le kombu haché et le ginkgo.
+2. Formez un bloc et faites-le cuire 10 minutes à la vapeur.
+3. Épongez et faites frire à 170 °C jusqu’à dorure.
+4. Ébouillantez pour ôter l’huile.
+5. Mijotez 30 minutes à feu doux dans le bouillon.

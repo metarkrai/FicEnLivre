@@ -1,7 +1,7 @@
 nom: Salted fatty tuna skewers
 en_clair: cubes of tuna belly seared over embers, just salted
 resume: Tuna belly in cubes, seared briskly: golden outside, warm and raw inside.
-legendes: A whole bluefin tuna: p.172 | Cubes of fatty belly: p.174 | Skewers over the embers: p.174 | Fatty tuna skewers
+legendes: A whole bluefin tuna: p.172 | Cubes of fatty belly: p.174 | Skewers over the embers: p.174 | Fatty tuna skewers | Fatty tuna seared over charcoal: p.242
 ## The essentials
 The fattiest part of the tuna (ōtoro), usually served raw, is here seared over charcoal with salt only. The fat half melts. The lesson of the chapter: a good cook does not throw away the rest of the fish.
 ## Simple recipe
@@ -21,3 +21,6 @@ The fattiest part of the tuna (ōtoro), usually served raw, is here seared over 
 
 ## Volume 37
 Cubes of fatty tuna are passed briefly over charcoal and served with salt only.
+
+## In the manga (volume 47)
+Among the appetisers, cubes of fatty tuna are seared over charcoal with a little salt: the fat scents and melts on the tongue.

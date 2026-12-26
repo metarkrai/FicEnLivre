@@ -1,0 +1,44 @@
+nom: Radis et fanes salés d’une nuit
+japonais: 大根の葉の一夜漬け
+litteral: 
+romaji: 
+anglais: Overnight-salted radish and leaves
+francais: 
+en_clair: des fanes hachées et du radis en filaments, un peu de sel
+autres_noms: 
+theme: 
+liens: repas-souzai-yuzan
+pays: Japon
+saveur: salé
+familles: legume
+type: fabrication
+etiquettes: daikon, tsukemono, fanes
+tome: 47
+chapitre: 431
+pages: 
+episode: 
+image: t47-daikon-zuke.jpg
+planches: t47-daikon-zuke.jpg | Les fanes et le radis salés d’une nuit : p.219
+statut: à vérifier
+resume: Le croquant et la vivacité d’un radis juste cueilli.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/387633208587452744
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Avec un radis tout juste arraché au potager : les fanes hachées fin, le radis en filaments, un peu de sel, et une nuit d’attente.
+
+## À savoir
+Lavez très bien les fanes. Gardez au réfrigérateur et mangez vite.
+
+## Recette simple
+### Ingrédients
+- 150 g de radis blanc
+- 200 g de fanes
+- 2 cuillères à café de sel
+
+### Étapes
+1. Taillez le radis en filaments et les fanes en petits morceaux de 5 mm.
+2. Malaxez avec le sel dans un sachet.
+3. Chassez l’air et placez au réfrigérateur une nuit.
+4. Pressez et servez.

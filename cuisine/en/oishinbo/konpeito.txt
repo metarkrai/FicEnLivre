@@ -2,7 +2,12 @@ nom: Konpeito
 en_clair: small sugar candy with points
 resume: Small sugar candy with points.
 litteral: sugar confection, from the Portuguese "confeito"
+legendes: A box of sweets including konpeito: p.60 | Konpeito and their horns: p.61 | Hand-made bags of konpeito: p.69 | The big tilted pan of the workshop: p.80 | The grains rolling in the pan: p.80 | Growth from day 3 to week 2: p.85
+
 ## The essentials
 Introduced by the Portuguese.
 ## Technique
 Seeds tumble in a heated basin, sprinkled with syrup over many days: the points grow.
+
+## In the manga (volume 47)
+**Making it.** The Kyoto workshop visited in the manga turns a big tilted, heated pan. Starting from a core (once a poppy seed, now often a grain of crushed glutinous rice), syrup is added little by little while stirring constantly. It takes about two weeks: the horns appear around day 3 and the grain reaches nearly 1 cm. The sugar keeps very long. The word comes from Portuguese “confeito”, and the sweet came with the Portuguese in the 16th century, according to the manga to Nobunaga’s court. There are ginger, black sugar and cinnamon (nikki) flavours.

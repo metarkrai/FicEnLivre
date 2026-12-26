@@ -1,0 +1,46 @@
+nom: Okara à la carotte et à la hijiki
+japonais: ひじきの卯の花煮
+litteral: 
+romaji: 
+anglais: Okara with carrot and hijiki
+francais: 
+en_clair: la pulpe de soja mijotée avec carotte et algue
+autres_noms: 
+theme: 
+liens: hijiki-aburaage-ni
+pays: Japon
+saveur: salé
+familles: legume
+type: plat
+etiquettes: okara, hijiki, mijoté
+tome: 47
+chapitre: 428
+pages: 
+episode: 
+image: t47-okara.jpg
+planches: t47-okara.jpg | L’okara à la carotte et à la hijiki : p.150
+statut: à vérifier
+resume: Un plat de famille de chez Yûko.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/156574413590888940
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au repas d’adieu chez ses parents, Yûko retrouve les plats de toujours, dont l’okara mêlé de carotte et de hijiki.
+
+## À savoir
+Rincez bien la hijiki sèche et jetez l’eau de trempage (arsenic).
+
+## Recette simple
+### Ingrédients
+- 50 g d’okara frais
+- 10 g de hijiki sèche
+- 30 g de carotte
+- 2 cuillères à café de sucre, 2 de sauce de soja, 1 de mirin, 1 de saké
+- Un peu de dashi, 3 cuillères à soupe d’eau
+
+### Étapes
+1. Trempez, rincez et égouttez la hijiki ; taillez la carotte.
+2. Portez les assaisonnements à ébullition.
+3. Ajoutez hijiki, okara et carotte et mêlez.
+4. Cuisez à feu doux jusqu’à ce que la carotte soit tendre.

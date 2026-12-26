@@ -13,12 +13,12 @@ saveur: salé
 familles: œuf
 type: plat
 etiquettes: truffe, entrée
-tome: 15
-chapitre: 133, 134
+tome: 15, 47
+chapitre: 133, 134, 432
 pages: 
 episode: 
 image: t15-oeuf-coque.jpg
-planches: t15-oeuf-truffe-photo.jpg | L’œuf et la cuillerée de truffe : couverture; t15-truffes.jpg | Truffes fraîches dans leur boîte : p.32; t15-oeuf-coque.jpg | Œuf à peine pris, sommet découpé : p.35; t15-oeuf-sauce-bol.jpg | La sauce noire à part : p.35; t15-oeuf-sauce-cuillere.jpg | Une cuillerée de sauce à la truffe : p.36; t15-oeuf-degustation.jpg | Verser la sauce dans la coquille : p.37; t15-oeuf-terrine.jpg | Version revue : service en petit pot couvert : p.64; t15-oeuf-pot-sauce.jpg | Seule la sauce se voit : p.64; t15-oeuf-jaune-cuillere.jpg | Le jaune caché sous la sauce : p.65; t15-oeuf-pot-dessus.jpg | Le pot vu de dessus : p.67
+planches: t15-oeuf-truffe-photo.jpg | L’œuf et la cuillerée de truffe : couverture; t15-truffes.jpg | Truffes fraîches dans leur boîte : p.32; t15-oeuf-coque.jpg | Œuf à peine pris, sommet découpé : p.35; t15-oeuf-sauce-bol.jpg | La sauce noire à part : p.35; t15-oeuf-sauce-cuillere.jpg | Une cuillerée de sauce à la truffe : p.36; t15-oeuf-degustation.jpg | Verser la sauce dans la coquille : p.37; t15-oeuf-terrine.jpg | Version revue : service en petit pot couvert : p.64; t15-oeuf-pot-sauce.jpg | Seule la sauce se voit : p.64; t15-oeuf-jaune-cuillere.jpg | Le jaune caché sous la sauce : p.65; t15-oeuf-pot-dessus.jpg | Le pot vu de dessus : p.67; t47-oeuf-truffe.jpg | La sauce à la truffe versée dans l’œuf : p.241
 statut: à vérifier
 resume: L’entrée d’œuf de la « Carte Ultime » : d’abord un œuf coque à la truffe, puis le seul jaune tiédi sous la sauce.
 note_interne: Sauce adaptée : quantités réduites, non testée.
@@ -55,6 +55,9 @@ Version au jaune seul : séparez le jaune, posez-le dans un petit pot chaud (bai
 
 ## Repères
 Le récit dit s'inspirer d'un plat du restaurant parisien Faugeron, célèbre pour ses œufs coque à la purée de truffe.
+
+## Dans le manga (tome 47)
+Yamaoka reprend pour son menu l’œuf du premier duel : truffe fraîche de France passée au tamis, détendue de fond de veau et d’un peu de crème, versée dans l’œuf mollet par le haut, à mélanger jaune et blanc avant de manger.
 
 ## Lexique
 - 半熟卵 (はんじゅくたまご) œuf mollet

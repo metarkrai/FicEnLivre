@@ -13,12 +13,12 @@ saveur: salé
 familles: viande
 type: ingrédient
 etiquettes: interdit aujourd’hui, insolite, histoire
-tome: 13
-chapitre: 112, 113, 114, 115, 116
+tome: 13, 47
+chapitre: 112, 113, 114, 115, 116, 430
 pages: 3-106
 episode: 
 image: t13-kujira-sashimi.jpg
-planches: t13-kujira-depecage.jpg | Dépeçage sur la plage, autrefois : p.6; t13-kujira-navire-usine.jpg | Navire-usine remontant une prise : p.13; t13-kujira-sillons.jpg | Les sillons du ventre, qui donnent l'unesu : p.71; t13-kujira-baleine-franche.jpg | Baleine franche, aux longs fanons : p.97; t13-kujira-trois-plats.jpg | Queue en sashimi, intestin et peau rincée : p.9; t13-kujira-onomi.jpg | Tranche d'onomi trempée dans la sauce : p.10; t13-kujira-sashimi.jpg | Plat de sashimi en rosace : p.31; t13-kujira-asatsuki.jpg | Sashimi roulé autour de ciboulette : p.32; t13-kujira-saikyo.jpg | Queue marinée au miso blanc : p.105; t13-kujira-tartare.jpg | Tartare de chair rouge : p.105; t13-kujira-sarashi.jpg | Peau et lard rincés (sarashi kujira) : p.10; t13-kujira-kakiage.jpg | Kakiage de peau rincée et gingembre : p.105; t13-kujira-intestin.jpg | Intestin et lard tranchés : p.34; t13-kujira-fanon.jpg | Mécanisme en fanon d'une tête de bunraku : p.95
+planches: t13-kujira-depecage.jpg | Dépeçage sur la plage, autrefois : p.6; t13-kujira-navire-usine.jpg | Navire-usine remontant une prise : p.13; t13-kujira-sillons.jpg | Les sillons du ventre, qui donnent l'unesu : p.71; t13-kujira-baleine-franche.jpg | Baleine franche, aux longs fanons : p.97; t13-kujira-trois-plats.jpg | Queue en sashimi, intestin et peau rincée : p.9; t13-kujira-onomi.jpg | Tranche d'onomi trempée dans la sauce : p.10; t13-kujira-sashimi.jpg | Plat de sashimi en rosace : p.31; t13-kujira-asatsuki.jpg | Sashimi roulé autour de ciboulette : p.32; t13-kujira-saikyo.jpg | Queue marinée au miso blanc : p.105; t13-kujira-tartare.jpg | Tartare de chair rouge : p.105; t13-kujira-sarashi.jpg | Peau et lard rincés (sarashi kujira) : p.10; t13-kujira-kakiage.jpg | Kakiage de peau rincée et gingembre : p.105; t13-kujira-intestin.jpg | Intestin et lard tranchés : p.34; t13-kujira-fanon.jpg | Mécanisme en fanon d'une tête de bunraku : p.95; t47-onomi.jpg | Trois tranches de queue de baleine crue : p.186
 statut: à vérifier
 resume: Quel morceau de la baleine se mangeait, et comment, au Japon et en Corée. Fiche culturelle, sans recette.
 note_interne: Fiche élargie à la demande (23/12/2026) : morceaux et préparations, Japon et Corée, sans recette. Langue, joue, nageoire caudale, reins et morceaux coréens ne sont pas dessinés dans le tome. Chapitres 激闘鯨合戦 1-5, numéros déduits. Chiffres de population non repris.
@@ -64,6 +64,9 @@ La décongélation compte beaucoup : un sashimi mal décongelé est jugé immang
 - À Ulsan, on en servait aux visiteurs lors des deuils. Depuis l'arrêt de la chasse commerciale en 1986, les restaurants coréens dépendent des baleines prises accidentellement dans les filets.
 - Le Japon a quitté la Commission baleinière internationale en 2019 et chasse de nouveau dans ses eaux ; le sujet reste très débattu.
 - Les fanons, lames souples de la bouche, ont servi à animer les têtes des marionnettes du bunraku.
+
+## Dans le manga (tome 47)
+**Le sashimi de queue (onomi).** Yûzan sert trois petites tranches de queue de petit rorqual, qu’il tient pour le meilleur des sashimis : entre chair de poisson et viande, sans odeur, fondant. La viande a voyagé juste au-dessus de 0 °C, ce qui l’a laissée mûrir. Il y ajoute un discours en faveur de la chasse à la baleine, qui est l’opinion du personnage : la chasse est encadrée au niveau international et reste très contestée. La viande de baleine peut contenir du mercure.
 
 ## Lexique
 - 鯨 (くじら) baleine ; 고래 (gorae) en coréen

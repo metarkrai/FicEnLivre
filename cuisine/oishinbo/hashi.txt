@@ -7,17 +7,17 @@ francais: baguettes
 en_clair: les deux bâtonnets de table et leur usage correct
 autres_noms: お箸 (ohashi)
 theme: 
-liens: kisu-unohana-ae, tai-chazuke, suimono
+liens: kisu-unohana-ae, tai-chazuke, suimono, utsuwa
 pays: Japon
 saveur: 
 familles: ustensile
 type: notion
 etiquettes: baguettes, table, manières, cèdre
-tome: 6
-chapitre: 52
+tome: 6, 47
+chapitre: 52, 434
 episode: 50
-image: 
-planches: 
+image: t47-baguettes.jpg
+planches: t47-baguettes.jpg | Des baguettes laquées : p.281
 statut: à vérifier
 resume: Baguettes de bois, de bambou, laquées ou de cèdre de Yoshino ; seul le bout doit être mouillé.
 note_interne: Chapitre surtout sur les manières de table et l'artisanat des baguettes (Yoshino, Nara), sans recette : fiche courte. « Seul le premier centimètre du bout doit être humide » : consigne du manga.
@@ -29,6 +29,9 @@ Les baguettes japonaises existent en bois (nanten, ébène, santal, cèdre, cypr
 
 ## Technique
 Chez l'artisan, les chutes de poutres de cèdre sont débitées en fines planches dans le sens du fil, puis recoupées en bâtonnets ; chaque baguette est amincie aux deux bouts, laissée plus épaisse au centre, puis les arêtes sont abattues une à une au rabot à la main pour que la surface soit lisse.
+
+## Dans le manga (tome 47)
+Le manga admire les baguettes japonaises : cèdre brut, ébène, laque vive, elles accompagnent chaque style de repas.
 
 ## Lexique
 - 箸 (はし) baguettes

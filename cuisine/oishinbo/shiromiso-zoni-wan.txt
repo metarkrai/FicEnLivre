@@ -1,0 +1,44 @@
+nom: Soupe au miso blanc, mochi rond et azuki
+japonais: 白味噌の汁
+litteral: 
+romaji: 
+anglais: White miso soup with rice cake and azuki
+francais: 
+en_clair: une soupe douce de Kyoto pour les jours de fête
+autres_noms: 
+theme: 
+liens: kaiseki, zoni
+pays: Japon
+saveur: salé
+familles: autre
+type: plat
+etiquettes: miso blanc, mochi, azuki, soupe
+tome: 47
+chapitre: 434
+pages: 
+episode: 
+image: t47-shiromiso.jpg
+planches: t47-shiromiso.jpg | La soupe au miso blanc et au mochi : p.276
+statut: à vérifier
+resume: La soupe du kaiseki de mariage.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/173546055613284844
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Dans un miso blanc de Kyoto de premier ordre, qui n’a presque besoin que d’eau, on met un mochi rond à la façon de Kyoto et quelques azuki pour la joie de la fête. Le dashi est le second (niban), pour ne pas couvrir le miso.
+
+## À savoir
+Le mochi est un risque d’étouffement, surtout pour les personnes âgées et les jeunes enfants : coupez-le petit.
+
+## Recette simple
+### Ingrédients
+- 2 mochi ronds
+- 4 cuillères à soupe de miso blanc de Kyoto
+- 400 ml de second dashi
+- 1 cuillère à soupe d’azuki cuits
+
+### Étapes
+1. Faites frémir le dashi avec les mochi 3 minutes, jusqu’à ce qu’ils soient tendres.
+2. Délayez le miso hors du bouillon.
+3. Versez dans les bols et posez les azuki.

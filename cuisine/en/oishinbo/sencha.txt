@@ -2,7 +2,12 @@ nom: Sencha
 en_clair: everyday Japanese green tea
 resume: Everyday Japanese green tea.
 litteral: infused tea
+legendes: Tea caddy, pot and cups: p.59
+
 ## The essentials
 Leaves steamed then rolled and dried.
 ## Technique
 Water not boiling (about 70 to 80 °C), short infusion.
+
+## In the manga (volume 47)
+At the cemetery Yûko offers Yûzan sencha with white cups, a red clay pot and a tin caddy: utensils showing she learned the art from her grandmother. The tea is poured into the cups to the last drop.

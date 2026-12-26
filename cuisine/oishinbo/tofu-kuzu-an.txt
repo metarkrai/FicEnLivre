@@ -1,0 +1,46 @@
+nom: Tofu maison nappé d’une sauce au kuzu
+japonais: 豆腐の葛あんかけ
+litteral: 
+romaji: 
+anglais: Home-made tofu in kuzu sauce
+francais: 
+en_clair: un tofu frais sous une sauce épaisse au dashi
+autres_noms: 
+theme: 
+liens: fabrication-tofu, repas-souzai-yuzan
+pays: Japon
+saveur: salé
+familles: legume
+type: plat
+etiquettes: tofu, kuzu, dashi
+tome: 47
+chapitre: 431
+pages: 
+episode: 
+image: t47-tofu-kuzu.jpg
+planches: t47-tofu-kuzu.jpg | Le tofu nappé de sauce au kuzu : p.220
+statut: à vérifier
+resume: Le tofu au nigari, sa sauce au bouillon de bonite.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/166862840345395603
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le soja trempé la veille donne le matin du lait de soja, que l’on fait prendre au nigari naturel. Par-dessus, une sauce : un dashi de bonite très corsé, assaisonné de soja et lié au vrai kuzu de Yoshino.
+
+## À savoir
+Le soja est un allergène.
+
+## Recette simple
+### Ingrédients
+- 1 bloc de tofu (300 g)
+- 200 ml de dashi de bonite corsé
+- 1 cuillère à soupe de sauce de soja
+- 1 cuillère à soupe de mirin
+- 1 cuillère à soupe de kuzu (ou fécule)
+
+### Étapes
+1. Réchauffez le tofu dans l’eau frémissante 3 minutes.
+2. Portez le dashi, le soja et le mirin à frémissement.
+3. Liez avec le kuzu délayé dans l’eau froide, 1 minute.
+4. Coupez le tofu et nappez.

@@ -1,0 +1,49 @@
+nom: Boulette de canard au bouillon de kombu et de thon
+japonais: 鴨丸の椀
+litteral: 
+romaji: 
+anglais: Duck dumpling in kombu and tuna broth
+francais: 
+en_clair: une boulette de canard haché avec l’os, liée à l’œuf et au kuzu
+autres_noms: 
+theme: 
+liens: kaiseki, aigamo
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: canard, boulette, kuzu, yuba
+tome: 47
+chapitre: 434
+pages: 
+episode: 
+image: t47-kamo-wan.jpg
+planches: t47-kamo-wan.jpg | Le bol de boulette de canard : p.277
+statut: à vérifier
+resume: Le bol mijoté, sommet du kaiseki.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source fait des boulettes de poulet.
+sources: https://delishkitchen.tv/recipes/418241963188290755
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La chair de canard est hachée avec les os, liée d’œuf et de kuzu de Yoshino puis roulée en boule. Le bouillon est au kombu et au magurobushi (thon séché), pas à la bonite, assaisonné de soja, de mirin, de sel. En accompagnement : yuba frais, une jeune verdure, des rubans noués de carotte et de radis pour le rouge et blanc de fête, et du zeste de yuzu taillé en aiguilles de pin.
+
+## À savoir
+Cuisez la boulette à cœur (75 °C pendant 1 minute). Sans hachoir puissant, prenez la chair seule : l’os mal broyé est dangereux.
+
+## Recette simple
+### Ingrédients
+- 200 g de chair de canard hachée
+- 1/2 œuf
+- 1 cuillère à soupe de kuzu
+- 1 cuillère à soupe de saké
+- 500 ml de bouillon kombu et thon séché
+- Soja clair, mirin, sel
+- Yuba, verdure, carotte, radis, yuzu
+
+### Étapes
+1. Malaxez canard, sel et saké jusqu’à ce que la farce colle, ajoutez œuf et kuzu.
+2. Formez 4 boules.
+3. Pochez-les 6 minutes dans de l’eau frémissante.
+4. Assaisonnez le bouillon.
+5. Dressez avec les garnitures blanchies et le zeste.

@@ -1,0 +1,45 @@
+nom: Sashimi de daurade d’Akashi, laissée mûrir
+japonais: 明石の鯛の刺身
+litteral: 
+romaji: 
+anglais: Aged Akashi sea bream sashimi
+francais: 
+en_clair: une daurade qu’on laisse reposer au froid avant de la trancher
+autres_noms: 
+theme: 
+liens: tai-sauvage-elevage, poisson-decoupe
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: daurade, sashimi, maturation
+tome: 47
+chapitre: 430
+pages: 
+episode: 
+image: t47-tai-akashi.jpg
+planches: t47-tai-akashi.jpg | Le sashimi de daurade d’Akashi : p.193; t47-ikezukuri.jpg | La daurade découpée « vivante » : p.200
+statut: à vérifier
+resume: Yûzan préfère le goût de la maturation à la fraîcheur brute.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On croit que le meilleur poisson cru est le plus frais, jusqu’à la découpe « vivante » (ikezukuri). Yûzan soutient le contraire pour une daurade de plus d’un kilo : la chair donne tout son goût après quelques jours, parce que l’un des composés de l’umami, l’inosinate, monte après la mort du poisson, une fois la raideur passée. Il a mis cinq jours à réunir assez de vraies daurades d’Akashi, devenues rares dans une mer Intérieure polluée et encombrée.
+
+## À savoir
+Ne faites pas mûrir du poisson plusieurs jours chez vous : la maturation de sashimi demande une saignée, un éviscérage et un froid maîtrisés. Achetez du poisson pour sashimi et mangez-le le jour indiqué ; la congélation (-20 °C au moins 24 heures) tue les parasites mais pas les bactéries.
+
+## Recette simple
+### Ingrédients
+- 1 pavé de daurade pour sashimi (200 g)
+- Sauce de soja
+- Wasabi
+- Feuilles de shiso
+
+### Étapes
+1. Gardez le filet au réfrigérateur, enveloppé dans du papier absorbant, jusqu’au soir même.
+2. Ôtez la peau et les arêtes.
+3. Tranchez en biais, couteau bien affûté.
+4. Servez avec shiso, wasabi et soja.

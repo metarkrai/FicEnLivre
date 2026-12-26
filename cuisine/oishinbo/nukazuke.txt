@@ -13,11 +13,11 @@ saveur: salé
 familles: légume
 type: fabrication
 etiquettes: 
-tome: 8, 21, 41, 42, 48, 69
-chapitre: 71, 195, 375, 384, 387, 435
+tome: 8, 21, 41, 42, 47, 48, 69
+chapitre: 71, 195, 375, 384, 387, 428, 435
 episode: 105
 image: t08-nuka-tonneau.jpg
-planches: ds-088-large.jpg |; ds-etape-0225.jpg | Mettre le radis dans le lit de son; ds-etape-0226.jpg | Râper le radis à l'oni-oroshi; ds-etape-0227.jpg | Préparer la sauce de dashi et de sauce soja; ds-etape-0224.jpg | Dresser; t21-nuka-concombre.jpg | Concombre sorti du son : p.171; t41-tsukemono-pot.jpg | Hakusai, daikon et concombre au son : p.104; t41-nuka-sachet.jpg | Les légumes en sachet avec leur son : p.105; t42-nukazuke-matin.jpg | Daikon au son et chou chinois salé : p.112; t42-nuka-mains.jpg | Les mains dans le son : p.170; t48-concombre.jpg | Concombre pressé au son de riz : p.12; t48-navet.jpg | Le navet en saumure : p.15
+planches: ds-088-large.jpg |; ds-etape-0225.jpg | Mettre le radis dans le lit de son; ds-etape-0226.jpg | Râper le radis à l'oni-oroshi; ds-etape-0227.jpg | Préparer la sauce de dashi et de sauce soja; ds-etape-0224.jpg | Dresser; t21-nuka-concombre.jpg | Concombre sorti du son : p.171; t41-tsukemono-pot.jpg | Hakusai, daikon et concombre au son : p.104; t41-nuka-sachet.jpg | Les légumes en sachet avec leur son : p.105; t42-nukazuke-matin.jpg | Daikon au son et chou chinois salé : p.112; t42-nuka-mains.jpg | Les mains dans le son : p.170; t48-concombre.jpg | Concombre pressé au son de riz : p.12; t48-navet.jpg | Le navet en saumure : p.15; t47-nukadoko.jpg | Le tonneau à saumure de son offert par sa mère : p.151
 statut: à vérifier
 sources: 
 resume: Légumes fermentés dans le son de riz.
@@ -61,3 +61,6 @@ Au petit-déjeuner, daikon au son et chou chinois salé rafraîchissent la bouch
 
 ## Dans le manga (tome 48)
 Au petit-déjeuner, le concombre et le navet du saumurage au son sont de qualité : le concombre se coupe en tronçons épais. Le même repas sert une saumure de navet.
+
+## Dans le manga (tome 47)
+La mère de Yûko lui offre son propre tonneau de son fermenté : un goût hérité de sa mère et de la grand-mère Kurita, à transmettre à son tour. Le navet du repas en sort.
