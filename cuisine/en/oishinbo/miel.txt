@@ -1,7 +1,12 @@
 nom: Honey
 en_clair: Japanese honeys
 resume: Japanese honeys.
+legendes: Hives near the leatherwoods: p.58 | A frame full of honey: p.59
+
 ## The essentials
 Loquat, renge (milk vetch) and cherry honeys; the Japanese bee gives mixed flower honeys.
 ## Good to know
 Never give honey to an infant (risk of botulism).
+
+## Leatherwood honey (volume 40)
+In Tasmania, hives are set near leatherwood trees. Freshly collected honey, tasted off the frame, is very fragrant without cloying. No honey before the age of 1 (botulism risk).

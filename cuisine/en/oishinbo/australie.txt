@@ -1,8 +1,13 @@
 nom: Australian cuisine
 en_clair: Australian and Aboriginal produce
 resume: Australian and Aboriginal produce.
+legendes: A goat’s cheese: p.75
+
 ## The essentials
 See [[barramundi|barramundi]], [[marron|marron]], [[witchetty|witchetty grub]], [[kangourou|kangaroo]].
 
 ## Volume 37
 In the north of the country: [[cuisine-aborigene|Aboriginal food]], [[crocodile-en-croute|crocodile pie]], [[barramundi]], [[raie-aborigene|stingray]] and [[fourmis-comestibles|ants]].
+
+## Volume 40: Tasmania and Western Australia
+The theme is the “dream” of a little-polluted country: [[saumon-tasmanie|farmed salmon]], Cape Grim air, [[miel|leatherwood honey]], rainwater ([[eau|water]]), [[emeu-steak-pomme-poire|emu]], [[veau-de-lait-steak|milk-fed veal]], [[marron|marron]], fruit (apples, [[nashi|nashi]]), plum wines and farmhouse goat cheese. Claims about pollution are the manga’s (1993).

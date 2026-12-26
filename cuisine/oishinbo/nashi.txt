@@ -1,0 +1,32 @@
+nom: Nashi (poire japonaise)
+japonais: 梨
+litteral: 
+romaji: 
+anglais: nashi pear
+francais: 
+en_clair: poire ronde, croquante et très juteuse
+autres_noms: 
+theme: 
+liens: emeu-steak-pomme-poire
+pays: Japon
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: poire, fruit
+tome: 40
+chapitre: 365
+pages: 
+episode: 
+image: t40-nashi.jpg
+planches: t40-nashi.jpg | Des poires nashi : p.73
+statut: à vérifier
+resume: La variété Nijisseiki a conquis aussi l’Australie.
+note_interne: 
+sources: 
+verification: tome 40 lu page par page ; origine de la variété à vérifier
+
+## L'essentiel
+Le nashi est rond comme une pomme et croquant. Le manga cite le « Nijisseiki » (vingtième siècle), juteux et au goût léger, cultivé aussi en Australie-Occidentale.
+
+## À savoir
+Le manga le présente comme un croisement de poire japonaise et européenne ; les sources courantes en font une variété japonaise. Point à vérifier.

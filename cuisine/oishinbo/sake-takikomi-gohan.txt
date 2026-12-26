@@ -1,0 +1,45 @@
+nom: Riz au saumon salé et mitsuba
+japonais: 鮭の炊き込みご飯
+litteral: 
+romaji: 
+anglais: salted salmon rice
+francais: 
+en_clair: saumon salé à peau grillée cuit avec le riz, mitsuba au service
+autres_noms: 
+theme: riz
+liens: riz-nature
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: riz, takikomi
+tome: 40
+chapitre: 368
+pages: 
+episode: 
+image: t40-gohan-saumon.jpg
+planches: t40-gohan-saumon.jpg | Le riz au saumon et au mitsuba : p.154
+statut: à vérifier
+resume: Tout le saumon, arêtes comprises, parfume le riz.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/525069034434068903
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Le saumon salé est levé en trois ; la peau seule est grillée pour l’arôme, la chair coupée en dés, et tout cuit avec le riz. Les arêtes donnent un bouillon. Le mitsuba frais retire l’odeur de poisson.
+
+## À savoir
+Vérifiez les arêtes avant de servir. Mangez le riz le jour même ou refroidissez-le vite : le riz cuit laissé tiède favorise une bactérie (Bacillus cereus).
+
+## Recette simple
+### Ingrédients
+- 360 ml de riz japonais (2 go)
+- 2 pavés de saumon salé (160 g)
+- 1 cuillère à soupe de saké, 1 de dashi concentré clair
+- 1 botte de mitsuba (ou cerfeuil)
+
+### Étapes
+1. Passez le côté peau sous le gril 2 minutes.
+2. Mettez riz, saké, dashi et eau jusqu’au repère.
+3. Posez le saumon et cuisez.
+4. Retirez peau et arêtes, émiettez, mélangez, ajoutez le mitsuba.

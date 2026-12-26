@@ -1,0 +1,45 @@
+nom: Riz aux shimeji
+japonais: しめじの炊き込みご飯
+litteral: 
+romaji: 
+anglais: shimeji rice
+francais: 
+en_clair: riz cuit au dashi et au soja avec des shimeji
+autres_noms: 
+theme: riz
+liens: riz-nature, shimeji-saute
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: riz, takikomi
+tome: 40
+chapitre: 368
+pages: 
+episode: 
+image: t40-gohan-shimeji.jpg
+planches: t40-gohan-shimeji.jpg | Le riz aux shimeji : p.152
+statut: à vérifier
+resume: Des champignons et un bouillon soja.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/139805641278488995
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Le manga note que les shimeji du commerce sont souvent d’autres champignons cultivés, mais qu’ils restent bons. L’assaisonnement au soja et au dashi porte le riz.
+
+## À savoir
+Mangez le riz le jour même ou refroidissez-le vite : le riz cuit laissé tiède favorise une bactérie (Bacillus cereus).
+
+## Recette simple
+### Ingrédients
+- 360 ml de riz japonais (2 go)
+- 150 g de shimeji
+- 1 feuille d’aburaage
+- 1 cuillère à soupe de saké, 1 de sauce soja, 2 de mirin, ⅓ de cuillère à café de dashi
+
+### Étapes
+1. Détachez les shimeji, coupez l’aburaage.
+2. Mettez riz et assaisonnement, eau jusqu’au repère.
+3. Disposez champignons et aburaage et cuisez.
+4. Mélangez.

@@ -1,0 +1,44 @@
+nom: Veau de lait grillé au sel
+japonais: ミルキング・ヴィール
+litteral: 
+romaji: 
+anglais: grilled milk-fed veal
+francais: 
+en_clair: steak de veau sous la mère élevé à l’herbe, seulement salé
+autres_noms: 
+theme: 
+liens: australie, boeuf-choix
+pays: Australie
+saveur: salé
+familles: viande
+type: plat
+etiquettes: veau, gril, herbe
+tome: 40
+chapitre: 366
+pages: 
+episode: 
+image: t40-veau-steak.jpg
+planches: t40-veau-steak.jpg | Le steak de veau sous la mère : p.98; t40-veaux-pre.jpg | Des veaux au pré : p.103
+statut: à vérifier
+resume: La viande seule, sans sauce, pour juger de l’élevage.
+note_interne: Temps reconstitués.
+sources: 
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Le « milking veal » de Tasmanie est un veau de 8 à 12 mois qui broute déjà mais tète encore. Mère et petit ne mangent que de l’herbe d’une région peu polluée : le manga le sert en simple steak salé, avec plus de goût qu’un veau pâle habituellement noyé de sauce.
+
+## À savoir
+Cuisez une pièce entière à cœur rosé au minimum et saisissez bien l’extérieur.
+
+## Recette simple
+### Ingrédients
+- 2 côtes ou T-bones de veau de 2,5 cm d’épaisseur
+- sel
+- 1 filet d’huile
+
+### Étapes
+1. Sortez la viande 30 minutes avant.
+2. Salez juste avant cuisson, huilez à peine.
+3. Grillez 4 à 5 minutes par face sur un gril très chaud, en tournant d’un quart pour le quadrillage.
+4. Laissez reposer 5 minutes.

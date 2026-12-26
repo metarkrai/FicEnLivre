@@ -1,0 +1,44 @@
+nom: Riz aux châtaignes
+japonais: 栗ご飯
+litteral: 
+romaji: 
+anglais: chestnut rice
+francais: 
+en_clair: riz cuit avec des châtaignes entières et un peu de sel
+autres_noms: 
+theme: riz
+liens: riz-nature, kuri-gohan-genmai
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: riz, takikomi
+tome: 40
+chapitre: 368
+pages: 
+episode: 
+image: t40-gohan-kuri.jpg
+planches: t40-gohan-kuri.jpg | Le riz aux châtaignes : p.158
+statut: à vérifier
+resume: Le riz de l’automne, offert en remerciement.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/153671135672664467
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Des châtaignes épluchées cuisent sur le riz avec sel et saké. Dans le manga, un personnage le prépare de ses mains pour remercier.
+
+## À savoir
+Mangez le riz le jour même ou refroidissez-le vite : le riz cuit laissé tiède favorise une bactérie (Bacillus cereus).
+
+## Recette simple
+### Ingrédients
+- 360 ml de riz japonais (2 go)
+- 250 g de châtaignes épluchées
+- 2 cuillères à soupe de saké, ½ cuillère à café de sel, ½ de dashi
+- sésame noir
+
+### Étapes
+1. Mettez riz, saké, sel, dashi et eau jusqu’au repère.
+2. Posez les châtaignes et cuisez.
+3. Parsemez de sésame et mêlez sans les écraser.

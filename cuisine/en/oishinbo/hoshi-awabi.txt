@@ -3,7 +3,7 @@ en_clair: abalone sun-dried then rehydrated, far more fragrant than fresh
 resume: Dried then slowly rehydrated, abalone releases a scent and depth it does not have fresh, and is eaten in soup, rice or braised.
 litteral: dried abalone
 autres_noms: 干鮑, 乾鮑, 明鮑
-legendes: Dried abalone | Dried abalone and sea cucumbers | Abalone liver | Braised dried abalone: p.185 | Slice of braised dried abalone: p.186
+legendes: Dried abalone | Dried abalone and sea cucumbers | Abalone liver | Braised dried abalone: p.185 | Slice of braised dried abalone: p.186 | Raw abalone and braised dried abalone: p.195
 ## The essentials
 Dried abalone (hoshi-awabi) is a luxury Chinese and Japanese product: opened, boiled, salted then sun-dried for a long time. Rehydrated, it stays firm but has gained a deep, complex flavour that the fresh flesh, merely crunchy, does not have. The chapter shows it on a platter beside dried abalone and sea cucumbers, typical products of the Gotō islands.
 ## Technique
@@ -14,6 +14,10 @@ Dried abalone (hoshi-awabi) is a luxury Chinese and Japanese product: opened, bo
 The same dried goods (abalone, sea cucumbers) are also made in China; see [[kanbutsu|dried foods]].
 ## Chinese-style braised (volume 13)
 Rehydrated then slowly simmered, served whole on a bed of shredded vegetables: the taste is far more concentrated than that of fresh abalone.
+
+## Raw or dried, with lettuce (volume 40)
+Raw abalone (Australian, out of the Japanese season) is served as sashimi; dried abalone, soaked at length then simmered with sake and soy, is sliced thin over lettuce, whose crunch suits it.
+
 ## Glossary
 - 干し鮑 (ほしあわび) dried abalone
 - 戻す (もどす) to rehydrate

@@ -1,7 +1,7 @@
 nom: Water
 en_clair: water changes the taste of dishes
 resume: Water changes the taste of dishes.
-legendes: Three waters, three tofus
+legendes: Three waters, three tofus | Three glasses of water to compare: p.94 | Rainwater drawn from the tank: p.96
 ## The essentials
 The hardness and taste of water affect [[dashi|dashi]], [[riz|rice]], [[the|tea]] and [[tofu|tofu]].
 
@@ -15,6 +15,10 @@ Three waters to recognise by taste: tap (smell of chlorine), well (a salty hint 
 1. Serve the three glasses at the same temperature, without saying which holds which water.
 2. Taste each water slowly and note the smell, sweetness, any salty or mineral hint.
 3. Then taste the tofus and work out which water goes with each, then reveal the letters.
+
+## Tasmanian rainwater (volume 40)
+Blind, guests prefer soft rainwater to two mineral waters. In the countryside it is collected off the roof through gutters into a tank whose tap sits above the bottom. Do not drink rainwater untreated or untested: roof, gutters and tank can contaminate it, even in clean air.
+
 ## Glossary
 - 水 (みず) water
 - 井戸水 (いどみず) well water

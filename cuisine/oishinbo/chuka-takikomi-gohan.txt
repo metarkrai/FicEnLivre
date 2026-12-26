@@ -1,0 +1,47 @@
+nom: Riz à la chinoise au poulet et à la saucisse
+japonais: 中華風炊き込みご飯
+litteral: 
+romaji: 
+anglais: chinese-style rice with chicken and sausage
+francais: 
+en_clair: riz gluant et riz ordinaire, poulet, saucisse chinoise, fenouil, ginkgo
+autres_noms: 
+theme: riz
+liens: riz-nature
+pays: Japon / Chine
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: riz, takikomi
+tome: 40
+chapitre: 368
+pages: 
+episode: 
+image: t40-gohan-chuka.jpg
+planches: t40-gohan-chuka.jpg | Le riz à la chinoise : p.153
+statut: à vérifier
+resume: Sept parts de riz gluant pour trois de riz ordinaire.
+note_interne: Recette reconstituée d’après un chimaki publié.
+sources: https://delishkitchen.tv/recipes/149765954845278682
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Poulet mijoté relevé de fenouil (ou d’anis) et saucisse chinoise cuisent avec 7 parts de riz gluant et 3 de riz japonais ; le ginkgo s’ajoute. La texture est collante et le goût puissant.
+
+## À savoir
+Peu de ginkgo, surtout pour les enfants (toxiques en quantité). Le poulet doit être cuit à cœur. Mangez le riz le jour même ou refroidissez-le vite : le riz cuit laissé tiède favorise une bactérie (Bacillus cereus).
+
+## Recette simple
+### Ingrédients
+- 250 ml de riz gluant et 110 ml de riz japonais
+- 200 g de cuisse de poulet, 1 saucisse chinoise
+- 8 ginkgo cuits
+- 1 pincée de graines de fenouil
+- 2 cuillères à soupe de sauce soja, 1 de saké, 1 d’huître, 1 d’huile de sésame
+- environ 300 ml d’eau
+
+### Étapes
+1. Trempez le riz gluant 3 heures, égouttez.
+2. Faites revenir poulet et saucisse, ajoutez fenouil et assaisonnement, mijotez 5 minutes.
+3. Mettez les riz dans le cuiseur avec le jus et l’eau jusqu’au repère gluant.
+4. Posez la garniture, cuisez, ajoutez les ginkgo.

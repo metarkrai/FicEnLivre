@@ -1,0 +1,48 @@
+nom: Miso au myōga
+japonais: 茗荷味噌
+litteral: 
+romaji: 
+anglais: myoga miso
+francais: 
+en_clair: myōga haché revenu et lié au miso de soja
+autres_noms: 
+theme: 
+liens: myoga, miso
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: miso, hatcho, condiment
+tome: 40
+chapitre: 362
+pages: 
+episode: 
+image: t40-myoga-miso.jpg
+planches: t40-myoga-miso.jpg | Myōga au miso et concombre : p.18
+statut: à vérifier
+resume: Une pâte corsée à picorer, avec du concombre ou du riz.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/162398602331685356
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Le myōga haché est sauté à l’huile de sésame, puis pétri avec du hatchō-miso délayé au saké. Le manga l’étale sur du concombre : la fraîcheur répond au miso corsé.
+
+## À savoir
+Se garde quelques jours au réfrigérateur dans un pot propre.
+
+## Recette simple
+### Ingrédients
+- 6 myōga
+- 1 cuillère à café d’huile de sésame
+- 2 cuillères à soupe de hatchō-miso (ou miso rouge)
+- 2 cuillères à soupe de saké
+- 1 cuillère à soupe de mirin
+- concombre
+
+### Étapes
+1. Hachez finement les myōga.
+2. Faites-les revenir à l’huile de sésame.
+3. Ajoutez le miso délayé dans le saké et le mirin.
+4. Remuez à feu doux 3 minutes jusqu’à épaississement.
+5. Servez sur des bâtonnets de concombre.

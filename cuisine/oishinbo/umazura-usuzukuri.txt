@@ -1,0 +1,45 @@
+nom: Fines tranches et friture de poisson-bourse
+japonais: ウマヅラの薄造りと空揚げ
+litteral: 
+romaji: 
+anglais: filefish sashimi and karaage
+francais: 
+en_clair: tranches presque transparentes à la sauce au foie, et morceaux frits nature
+autres_noms: 
+theme: 
+liens: umazura-hagi, kawahagi-kimo
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: sashimi, friture, foie
+tome: 40
+chapitre: 369
+pages: 
+episode: 
+image: t40-umazura-plats.jpg
+planches: t40-umazura-plats.jpg | Fines tranches et friture : p.175; t40-umazura-sauce.jpg | La sauce au foie : p.176
+statut: à vérifier
+resume: Deux préparations : la friture au sel et les tranches à la sauce au foie.
+note_interne: Quantités de la sauce reconstituées ; ingrédients du manga p.176.
+sources: 
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Frits sans assaisonnement puis mangés avec sel et poivre, les morceaux sont fondants et fermes. Les tranches, coupées en biais aussi finement que possible, se trempent dans le ponzu ou dans la sauce du chef : foie poché et broyé, soja, mirin, jus de yuzu et piment.
+
+## À savoir
+Le poisson cru peut porter des parasites : ne servez cru qu’un poisson donné pour cet usage ou préalablement congelé ; le foie est bien poché.
+
+## Recette simple
+### Ingrédients
+- 2 poissons-bourses avec leur foie
+- huile de friture, sel, poivre
+- Sauce : les 2 foies, 1 cuillère à soupe de sauce soja, 1 cuillère à café de mirin, 1 cuillère à café de jus de yuzu, piment en poudre
+
+### Étapes
+1. Pelez, levez et retirez la membrane.
+2. Coupez un filet en tranches très fines en biais ; le reste en morceaux.
+3. Séchez les morceaux et faites frire à 170 °C, 3 à 4 minutes ; salez, poivrez.
+4. Pochez les foies 3 minutes, broyez-les avec soja, mirin, yuzu et piment.
+5. Servez avec la sauce.

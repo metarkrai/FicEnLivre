@@ -1,0 +1,32 @@
+nom: Saumon d’élevage de Tasmanie
+japonais: タスマニアの養殖鮭
+litteral: 
+romaji: 
+anglais: Tasmanian farmed salmon
+francais: 
+en_clair: saumon élevé en mer dans une eau peu polluée, sans médicaments selon le manga
+autres_noms: 
+theme: 
+liens: australie
+pays: Australie
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: saumon, élevage, Australie
+tome: 40
+chapitre: 363, 364
+pages: 
+episode: 
+image: t40-saumon-tasmanie.jpg
+planches: t40-saumon-tasmanie.jpg | Des saumons d’élevage : p.42; t40-saumon-cages.jpg | Les cages en mer : p.41
+statut: à vérifier
+resume: L’exemple d’un élevage propre : eau vive, peu de poissons, aliments dosés.
+note_interne: p.39-53 ; affirmations sur l’élevage non vérifiées.
+sources: 
+verification: tome 40 lu page par page ; dires du manga non vérifiés
+
+## L'essentiel
+Les alevins éclosent en eau douce puis sont habitués au sel avant d’entrer en mer, vers 60 g, dans de grandes cages. Deux marées par jour renouvellent l’eau du détroit. Les poissons reçoivent des granulés, distribués au jet tant qu’ils mangent bien, pour limiter les restes au fond.
+
+## À savoir
+C’est le tableau que dresse le manga (publié en 1993), pas un état actuel de la filière. Un parasite des ouïes y est traité par un bain d’eau douce, sans médicament. Le saumon cru doit avoir été congelé contre les parasites, sauf filière qui le garantit.

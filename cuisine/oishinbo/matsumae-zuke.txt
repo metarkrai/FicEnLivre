@@ -1,0 +1,45 @@
+nom: Matsumae-zuke (calmar séché, kombu et carotte)
+japonais: 松前漬け
+litteral: 
+romaji: 
+anglais: matsumaezuke
+francais: 
+en_clair: filaments de calmar séché, kombu et carotte marinés au soja
+autres_noms: 
+theme: 
+liens: kombu, kanbutsu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: calmar séché, kombu, pickles
+tome: 40
+chapitre: 370
+pages: 
+episode: 
+image: t40-matsumae.jpg
+planches: t40-matsumae.jpg | Le matsumae-zuke : p.194; t40-ika-sashimi.jpg | Le sashimi de calmar : p.194
+statut: à vérifier
+resume: Le kombu et le surume tirent le goût l’un de l’autre.
+note_interne: Quantités reconstituées (la page du ministère n’en donne pas).
+sources: https://www.maff.go.jp/hokkaido/suishin/shokuiku/dentoshoku_matumaeduke.html
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Kombu, calmar séché (surume) et carotte en fils marinent dans le soja au saké. La colle du kombu lie le tout. Le manga l’oppose au sashimi du même calmar : deux goûts très différents.
+
+## À savoir
+Très salé. À garder au réfrigérateur et à remuer chaque jour ; prêt en une semaine environ.
+
+## Recette simple
+### Ingrédients
+- 30 g de surume
+- 15 g de kombu
+- ½ carotte
+- 100 ml de sauce soja, 100 ml de saké, 2 cuillères à soupe de mirin
+
+### Étapes
+1. Coupez surume et kombu aux ciseaux en fils de 3 cm, la carotte plus fin.
+2. Portez soja, saké et mirin à ébullition, laissez refroidir.
+3. Mêlez le tout.
+4. Réfrigérez en remuant plusieurs fois par jour, environ 7 jours.

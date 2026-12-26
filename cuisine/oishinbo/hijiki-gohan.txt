@@ -1,0 +1,45 @@
+nom: Riz mêlé à la hijiki
+japonais: ひじきご飯
+litteral: 
+romaji: 
+anglais: hijiki rice
+francais: 
+en_clair: hijiki mijotées avec légumes et tofu frit, mêlées au riz
+autres_noms: 
+theme: riz
+liens: riz-nature
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: riz, takikomi
+tome: 40
+chapitre: 368
+pages: 
+episode: 
+image: t40-gohan-hijiki.jpg
+planches: t40-gohan-hijiki.jpg | Le riz à la hijiki : p.155
+statut: à vérifier
+resume: Le grand classique du riz mêlé.
+note_interne: Proportions du mijoté reconstituées.
+sources: https://delishkitchen.tv/recipes/565490291218317666
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Des hijiki épaisses et longues, mijotées un peu corsées avec carotte, racine de lotus, shiitake et aburaage hachés, puis mêlées au riz chaud.
+
+## À savoir
+La hijiki contient de l’arsenic inorganique : trempez, jetez l’eau et n’en mangez qu’occasionnellement. Mangez le riz le jour même ou refroidissez-le vite : le riz cuit laissé tiède favorise une bactérie (Bacillus cereus).
+
+## Recette simple
+### Ingrédients
+- 360 ml de riz japonais cuit nature (2 go)
+- 10 g de hijiki séchées
+- ½ carotte, 80 g de racine de lotus, 3 shiitake, 1 aburaage
+- 2 cuillères à soupe de sauce soja, 2 de mirin, 1 de saké, 1 de sucre, 100 ml de dashi
+
+### Étapes
+1. Trempez les hijiki 30 minutes dans beaucoup d’eau, rincez, jetez l’eau.
+2. Coupez tout petit, faites revenir.
+3. Ajoutez dashi et assaisonnement, mijotez 15 minutes.
+4. Mêlez au riz chaud.

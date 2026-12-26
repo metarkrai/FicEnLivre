@@ -6,17 +6,17 @@ francais:
 en_clair: l’eau change le goût des plats
 autres_noms: 
 theme: 
-liens: 
+liens: australie
 pays: Japon
 saveur: 
 familles: boisson
 type: thème
 etiquettes: 
-tome: 1, 60
-chapitre: 1
+tome: 1, 40, 60
+chapitre: 1, 366
 episode: 1
 image: t01-eau.jpg
-planches: t01-eau-g1.jpg | Trois eaux, trois tofu
+planches: t01-eau-g1.jpg | Trois eaux, trois tofu; t40-trois-eaux.jpg | Trois verres d’eau à comparer : p.94; t40-citerne.jpg | L’eau de pluie tirée de la citerne : p.96
 statut: à vérifier
 sources: 
 resume: L’eau change le goût des plats.
@@ -35,6 +35,9 @@ Trois eaux à reconnaître au goût : robinet (odeur de chlore), puits (une poin
 1. Servez les trois verres à la même température, sans dire lequel contient quelle eau.
 2. Goûtez lentement chaque eau et notez l’odeur, la douceur, une pointe salée ou minérale.
 3. Goûtez ensuite les tofus et cherchez quelle eau correspond à chacun, puis dévoilez les lettres.
+
+## L’eau de pluie de Tasmanie (tome 40)
+À l’aveugle, des convives préfèrent une eau de pluie, douce, à deux eaux minérales. Dans les campagnes, elle est recueillie du toit par des gouttières vers une cuve dont le robinet est placé au-dessus du fond. Ne buvez pas d’eau de pluie sans traitement ni analyse : toit, gouttières et cuve peuvent la contaminer, même dans un air propre.
 
 ## Lexique
 - 水 (みず) eau

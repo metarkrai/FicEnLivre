@@ -6,16 +6,17 @@ francais: miel
 en_clair: miels japonais
 autres_noms: 
 theme: 
-liens: 
+liens: australie
 pays: Japon
 saveur: sucré
 familles: sucre
 type: ingrédient
 etiquettes: 
-tome: 105
-chapitre: 
+tome: 40, 105
+chapitre: 364
 episode: 
-image: 
+image: t40-ruches.jpg
+planches: t40-ruches.jpg | Les ruches près des leatherwoods : p.58; t40-rayon-miel.jpg | Un cadre chargé de miel : p.59
 statut: à vérifier
 sources: 
 resume: Miels japonais.
@@ -26,3 +27,6 @@ Miels de néflier, de renge (astragale), de cerisier ; l'abeille japonaise donne
 
 ## À savoir
 Ne jamais donner de miel à un nourrisson (risque de botulisme).
+
+## Le miel de leatherwood (tome 40)
+En Tasmanie, des ruches sont posées près des leatherwoods. Le miel tout juste récolté, goûté sur le cadre, est très parfumé sans être écœurant. Pas de miel avant 1 an (risque de botulisme).

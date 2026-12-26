@@ -1,0 +1,44 @@
+nom: Myōga (gingembre japonais)
+japonais: 茗荷
+litteral: 
+romaji: 
+anglais: myoga
+francais: 
+en_clair: boutons floraux croquants au parfum piquant
+autres_noms: 
+theme: 
+liens: myoga-umezuke, myoga-tempura, myoga-miso
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: légume, aromate, été
+tome: 40
+chapitre: 362
+pages: 
+episode: 
+image: t40-myoga-boutons.jpg
+planches: t40-myoga-boutons.jpg | Deux boutons de myōga : p.21; t40-myoga-tranches.jpg | Myōga émincé à la bonite : p.20; t40-myoga-take.jpg | Les pousses de myōga : p.19
+statut: à vérifier
+resume: Le bouton et la pousse d’une plante parfumée, amère et un peu piquante.
+note_interne: p.17-22 ; recette reconstituée d’après le manga seul.
+sources: 
+verification: tome 40 lu page par page ; préparation décrite par le manga, non testée
+
+## L'essentiel
+Le myōga qu’on mange est le bouton floral sorti de la base de la plante. Ses jeunes tiges, cultivées à l’abri de la lumière (myōga-take), sont blanches et tendres. Dans le manga, une créatrice de mode retrouve ainsi un parfum oublié depuis vingt ans.
+
+## À savoir
+Une croyance veut que le myōga fasse perdre la mémoire : le manga la dit sans fondement scientifique.
+
+## Recette simple
+### Ingrédients
+- 4 myōga
+- 1 poignée de copeaux de bonite
+- sauce soja ou sanbaizu (vinaigre, soja, mirin)
+
+### Étapes
+1. Émincez finement les myōga.
+2. Passez-les brièvement à l’eau froide, égouttez bien.
+3. Couvrez de copeaux de bonite et assaisonnez au moment de manger.
+4. Variante avec les pousses : pochez-les quelques secondes et servez avec du miso à la moutarde.

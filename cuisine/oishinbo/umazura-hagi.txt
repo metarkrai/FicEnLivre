@@ -1,0 +1,35 @@
+nom: Umazura-hagi (poisson-bourse à tête de cheval)
+japonais: 馬面剥
+litteral: 
+romaji: 
+anglais: filefish
+francais: 
+en_clair: poisson à peau épaisse, proche du kawahagi, chair fine et foie réputé
+autres_noms: 
+theme: 
+liens: umazura-usuzukuri, kawahagi-kimo, poisson-decoupe
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: poisson, peau, foie
+tome: 40
+chapitre: 369
+pages: 
+episode: 
+image: t40-umazura-glaciere.jpg
+planches: t40-umazura-glaciere.jpg | Une glacière de poissons-bourses : p.170; t40-umazura-poisson.jpg | Le poisson-bourse à tête de cheval : p.173; t40-umazura-peau.jpg | La peau s’arrache d’un trait : p.174; t40-umazura-pele.jpg | Le poisson pelé : p.174
+statut: à vérifier
+resume: Méprisé des pêcheurs, il est excellent ; on le pèle d’un seul geste.
+note_interne: p.170-175.
+sources: 
+verification: tome 40 lu page par page
+
+## L'essentiel
+Cousin du kawahagi et du fugu, il est souvent jeté comme prise sans valeur. Sa peau épaisse s’arrache à la main ; sa chair est fine et ferme, son foie aussi bon que celui du kawahagi.
+
+## Technique
+Coupez la bouche. Entaillez derrière la tête et tirez la peau. Cassez la tête vers l’arrière pour sortir le foie sans le crever. Levez en trois, coupez chaque filet en deux et retirez la fine membrane avant le sashimi.
+
+## À savoir
+Ne le confondez pas avec un fugu (poisson-globe), mortel : achetez-le identifié. Foie et chair crus : risque de parasites et de toxines selon la zone de pêche.

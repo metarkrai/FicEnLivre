@@ -1,0 +1,46 @@
+nom: Myōga au vinaigre de prune
+japonais: 茗荷の梅酢漬け
+litteral: 
+romaji: 
+anglais: myoga pickled in plum vinegar
+francais: 
+en_clair: myōga blanchis puis marinés au vinaigre d’umeboshi
+autres_noms: 
+theme: 
+liens: myoga
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: pickles, umezu, gingembre
+tome: 40
+chapitre: 362
+pages: 
+episode: 
+image: t40-myoga-umezuke.jpg
+planches: t40-myoga-umezuke.jpg | Les myōga au vinaigre de prune : p.16
+statut: à vérifier
+resume: Un petit hors-d’œuvre rose, acidulé et parfumé.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/381558646657515989
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Les myōga sont blanchis, égouttés, refroidis puis plongés dans le vinaigre de prune. Le manga les sert avec quelques gouttes de jus de gingembre.
+
+## À savoir
+Le vinaigre de prune (umezu) est très salé : inutile d’ajouter du sel. À garder au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 6 myōga
+- 6 cuillères à soupe d’umezu
+- 1 cuillère à soupe de sucre
+- quelques gouttes de jus de gingembre
+
+### Étapes
+1. Parez la base des myōga.
+2. Blanchissez-les 30 secondes, égouttez et séchez.
+3. Laissez-les refroidir puis mettez-les avec l’umezu et le sucre dans un sachet, sans air.
+4. Réfrigérez de 30 minutes (manga) à 3 heures.
+5. Servez avec un peu de jus de gingembre.

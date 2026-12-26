@@ -2,14 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 67
+- Fiches à compléter pour au moins un tome : 66
 - Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 192
-
-## Tome 40 (3)
-
-- Cuisine d’Australie (`australie`)
-- Marron (écrevisse) (`marron`)
-- Poisson : abattage, découpe et sashimi (`poisson-decoupe`)
 
 ## Tome 41 (1)
 

@@ -1,7 +1,7 @@
 nom: Fish: killing, cutting and sashimi
 en_clair: from live fish to sashimi: killing, filleting, slicing, marinating
 resume: All the raw fish and cutting techniques, together.
-legendes: Ikejime: The spike to the head | Ikejime: Cut at the tail | Ikejime: Bleeding | Ikezukuri (sashimi from a live fish): Sashimi compared | Ikezukuri (sashimi from a live fish): Filleting | Cutting sashimi (yanagiba): Blade drawn: clean cut | Cutting sashimi (yanagiba): Blade pushed: crushed cut | Matsukawa-zukuri: The tightened skin | Matsukawa-zukuri: The matsukawa-zukuri platter | Bled and unbled sea bass: p.124 | Matsukawa: boiling water over gauze, then iced water | Sea bream skin, tightened | Yanagiba and the thinner fugu knife
+legendes: Ikejime: The spike to the head | Ikejime: Cut at the tail | Ikejime: Bleeding | Ikezukuri (sashimi from a live fish): Sashimi compared | Ikezukuri (sashimi from a live fish): Filleting | Cutting sashimi (yanagiba): Blade drawn: clean cut | Cutting sashimi (yanagiba): Blade pushed: crushed cut | Matsukawa-zukuri: The tightened skin | Matsukawa-zukuri: The matsukawa-zukuri platter | Bled and unbled sea bass: p.124 | Matsukawa: boiling water over gauze, then iced water | Sea bream skin, tightened | Yanagiba and the thinner fugu knife | A live sea bream: p.130 | The spike in one blow: p.131 | The knife slid in through the gill: p.131 | The fish under ice, no fresh water: p.132
 ## The essentials
 This entry gathers the fish skills: killing (ikejime), sashimi from a live fish, three-piece filleting, cutting sashimi, washing in iced water (arai), scalded skin (matsukawa-zukuri), the prawn's vein and soy-marinated tuna.
 ## Technique
@@ -79,6 +79,9 @@ On a sea bass bled when caught, a cut shows behind the head and another at the b
 ## Matsukawa and knives (volume 27)
 Lay the sea bream fillet skin up, cover with gauze, pour boiling water just long enough for the skin to tighten, then plunge at once into iced water and pat dry. The skin becomes tender, the flesh stays raw.
 For very thin slices of firm-fleshed fish (fugu, scorpionfish), a thinner, more supple knife than the yanagiba is used: a thick blade cannot cut finely enough. See also [[kamishio]].
+
+## Ikejime and nojime (volume 40)
+The manga clarifies the words: “nojime” means killing on the spot with no further care, “ikejime” a fish killed and bled; usage varies by region. On sea bream: one spike to the head, a knife slid through the gill to cut the spinal cord and main vessel, a cut at the tail, bleeding in sea water. Then no fresh water on the flesh: wrap the fish and put ice on top. A struggling fish uses up its ATP, from which inosinate, a source of umami, forms during resting; rigor sets in later.
 
 ## Glossary
 - 締める (しめる) to kill, to firm

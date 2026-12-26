@@ -7,17 +7,17 @@ francais: choisir le bœuf
 en_clair: âge, sexe, élevage et maturation qui font le goût de la viande
 autres_noms: 
 theme: 
-liens: cuissons-et-feu, kochi, matsusaka, umami, kurobuta, steak-charbon-maturation, hamburger, boeuf-nicoise-foie-gras, yukke
+liens: cuissons-et-feu, kochi, matsusaka, umami, kurobuta, steak-charbon-maturation, hamburger, boeuf-nicoise-foie-gras, yukke, veau-de-lait-steak
 pays: Japon
 saveur: 
 familles: viande
 type: notion
 etiquettes: bœuf, maturation, élevage, génisse
-tome: 6, 9, 18, 19, 33
-chapitre: 51, 80, 159, 160, 174, 306
+tome: 6, 9, 18, 19, 33, 40
+chapitre: 51, 80, 159, 160, 174, 306, 366
 episode: 49
 image: t18-boeuf-persille.jpg
-planches: t18-boeuf-persille.jpg | Bœuf très persillé en sashimi : p.8; t18-boeuf-persille-gras.jpg | Le réseau de gras du persillé : p.17; t18-gras-thon.jpg | Le gras du thon fond dans la bouche : p.18; t18-gras-boeuf.jpg | Le gras du bœuf fond plus haut : p.18; t18-boeuf-decoupe.jpg | Les morceaux du bœuf : p.39; t19-cinq-viandes.jpg | Cinq viandes crues à reconnaître : p.134; t33-boeuf-cubes.jpg | Cubes de filet au cœur rosé dans un bouillon : p.169
+planches: t18-boeuf-persille.jpg | Bœuf très persillé en sashimi : p.8; t18-boeuf-persille-gras.jpg | Le réseau de gras du persillé : p.17; t18-gras-thon.jpg | Le gras du thon fond dans la bouche : p.18; t18-gras-boeuf.jpg | Le gras du bœuf fond plus haut : p.18; t18-boeuf-decoupe.jpg | Les morceaux du bœuf : p.39; t19-cinq-viandes.jpg | Cinq viandes crues à reconnaître : p.134; t33-boeuf-cubes.jpg | Cubes de filet au cœur rosé dans un bouillon : p.169; t40-boeuf-persille.jpg | Une pièce de bœuf persillée : p.101; t40-boeuf-herbe.jpg | Une pièce de bœuf à l’herbe : p.102
 statut: à vérifier
 resume: Une génisse qui n'a pas vêlé, élevée au moins trois ans, abattue puis maturée dix à quinze jours : tel est le bœuf que le manga juge bon.
 note_interne: Âge d'abattage (36 mois), femelle jamais vêlée, mâle castré moins bon, aliment maison préféré à l'aliment composé : propos du chapitre, non recoupés. Durée de maturation : le manga dit 10 jours à 2 semaines, les sources officielles donnent 5 à 10 jours en usage courant (Ehime) ou 10 à 15 jours sous vide à 2 °C (Toyama).
@@ -57,6 +57,9 @@ Au cours d'une épreuve, les héros distinguent cerf (rouge sombre, grain fin), 
 
 ## Un filet servi en cubes (tome 33)
 Un cuisinier grille longuement un filet de bœuf de Sanda, pare tout l'extérieur et ne garde que le cœur, coupé en cubes. Rosés mais chauds et juteux, ils sont servis dans un bol avec un peu de bouillon, l'un à la sauce soja et moutarde, l'autre à la sauce soja et wasabi.
+
+## Herbe ou grain (tome 40)
+Le manga oppose le bœuf « grass-fed », nourri d’herbe au pâturage, maigre, ferme et au goût marqué, au bœuf persillé obtenu aux céréales avec peu d’exercice. Les Australiens préfèrent le premier.
 
 ## Lexique
 - 牛肉 (ぎゅうにく) bœuf

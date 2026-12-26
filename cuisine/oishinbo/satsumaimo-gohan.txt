@@ -1,0 +1,45 @@
+nom: Riz à la patate douce
+japonais: 薩摩芋の炊き込みご飯
+litteral: 
+romaji: 
+anglais: sweet potato rice
+francais: 
+en_clair: riz cuit avec des dés de patate douce, juste salé
+autres_noms: 
+theme: riz
+liens: riz-nature
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: riz, takikomi
+tome: 40
+chapitre: 368
+pages: 
+episode: 
+image: t40-gohan-satsumaimo.jpg
+planches: t40-gohan-satsumaimo.jpg | Le riz à la patate douce : p.151
+statut: à vérifier
+resume: Le riz nouveau et la patate nouvelle.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/119220113328046502
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Riz nouveau et patate douce nouvelle, assaisonnés d’un peu de sel : la douceur du légume ressort.
+
+## À savoir
+Mangez le riz le jour même ou refroidissez-le vite : le riz cuit laissé tiède favorise une bactérie (Bacillus cereus).
+
+## Recette simple
+### Ingrédients
+- 360 ml de riz japonais (2 go)
+- 120 g de patate douce
+- 1 cuillère à soupe de saké, ½ cuillère à soupe de mirin, 1 cuillère à café de sel
+- sésame noir et sel
+
+### Étapes
+1. Coupez la patate douce en cubes de 1,5 cm, trempez 10 minutes, égouttez.
+2. Mettez le riz trempé et l’assaisonnement, de l’eau jusqu’au repère de 2 go.
+3. Posez la patate dessus et cuisez.
+4. Mélangez délicatement, parsemez de sésame salé.

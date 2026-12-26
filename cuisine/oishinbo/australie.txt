@@ -6,16 +6,17 @@ francais:
 en_clair: produits australiens et aborigènes
 autres_noms: 
 theme: 
-liens: cuisine-aborigene, crocodile-en-croute
+liens: cuisine-aborigene, crocodile-en-croute, saumon-tasmanie, emeu-steak-pomme-poire, veau-de-lait-steak, nashi, miel
 pays: Australie
 saveur: salé
 familles: cuisine
 type: thème
 etiquettes: 
 tome: 33, 37, 40, 44, 59
-chapitre: 302, 303, 304, 336, 337, 338
+chapitre: 302, 303, 304, 336, 337, 338, 363, 364, 365, 366
 episode: 
-image: 
+image: t40-fromage-chevre.jpg
+planches: t40-fromage-chevre.jpg | Un fromage de chèvre : p.75
 statut: à vérifier
 sources: 
 resume: Produits australiens et aborigènes.
@@ -25,3 +26,6 @@ Voir [[barramundi]], [[marron]], [[witchetty]], [[kangourou]].
 
 ## Au tome 37
 Dans le nord du pays : [[cuisine-aborigene|la cuisine aborigène]], [[crocodile-en-croute|le crocodile en croûte]], [[barramundi]], [[raie-aborigene|la raie]] et [[fourmis-comestibles|les fourmis]].
+
+## Au tome 40 : la Tasmanie et l’Australie-Occidentale
+Le thème est le « rêve » d’un pays peu pollué : [[saumon-tasmanie|saumon d’élevage]], air du cap Grim, [[miel|miel de leatherwood]], eau de pluie ([[eau]]), [[emeu-steak-pomme-poire|émeu]], [[veau-de-lait-steak|veau de lait]], [[marron]], fruits (pommes, [[nashi]]), vins de prune et fromage de chèvre fermier. Les affirmations sur la pollution sont celles du manga (1993).

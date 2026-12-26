@@ -3,11 +3,17 @@ en_clair: foods dried in sun or wind, whose flavour concentrates and changes
 resume: Drying does not only preserve: it concentrates and transforms tastes, hence the Chinese cuisine of rehydrated dried goods.
 litteral: dried thing
 autres_noms: 干物 (himono, dried fish)
+legendes: Fresh and dried squid: p.198 | Drying in the sun: p.199
+
 ## The essentials
 Kanbutsu are dried foods: kombu, bonito, shiitake mushrooms, abalone, sea cucumber, daikon, and so on. Drying concentrates flavours, develops aromas the fresh product lacks and allows long keeping. The chapter stresses this point: things are also dried to bring out a taste, not only to preserve them.
 ## Technique
 - Principle: the water leaves, sugars and amino acids concentrate; rehydrating and cooking release them into the soaking water, to be reused.
 - Rehydration: cold and long for hard products (abalone), quicker for vegetables.
+
+## The same food, fresh and dried (volume 40)
+Squid and [[matsumae-zuke|surume]], abalone, sea cucumber, scallop: drying is not only for keeping, the sun concentrates and creates other flavours. Knowing only the fresh one is seeing one side, says the story (about people too).
+
 ## Glossary
 - 乾物 (かんぶつ) dried foods
 - 戻し汁 (もどしじる) soaking water

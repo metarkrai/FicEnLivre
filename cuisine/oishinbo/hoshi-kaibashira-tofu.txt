@@ -1,0 +1,46 @@
+nom: Saint-Jacques séchées mijotées au tofu
+japonais: 干し貝柱と豆腐の煮込み
+litteral: 
+romaji: 
+anglais: dried scallops with tofu
+francais: 
+en_clair: noix séchées réhydratées, leur jus, du tofu, poireau et coriandre
+autres_noms: 
+theme: 
+liens: tofu, kanbutsu
+pays: Japon / Chine
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: saint-jacques, tofu, mijoté
+tome: 40
+chapitre: 370
+pages: 
+episode: 
+image: t40-hotate-tofu.jpg
+planches: t40-hotate-tofu.jpg | Noix de Saint-Jacques séchées et tofu : p.196
+statut: à vérifier
+resume: Le goût concentré de la noix séchée enveloppe le tofu.
+note_interne: Trempage sourcé ; reste reconstitué.
+sources: https://macaro-ni.jp/51585
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Les noix séchées sont réhydratées puis mijotées ; le tofu se réchauffe dans le jus. On finit de poireau en fils et de coriandre. Le manga les oppose aux noix crues : plus simples, mais moins profondes.
+
+## À savoir
+Gardez l’eau de trempage : elle est pleine de goût. Trempez au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 30 g de noix de Saint-Jacques séchées
+- 300 g de tofu
+- 300 ml d’eau de trempage et de bouillon
+- 1 cuillère à soupe de saké, 1 cuillère à café de sauce soja, sel
+- poireau, coriandre
+
+### Étapes
+1. Couvrez les noix d’eau et laissez 12 à 24 heures au froid.
+2. Mijotez-les 20 minutes avec saké et liquide.
+3. Ajoutez le tofu en cubes et chauffez 5 minutes ; assaisonnez.
+4. Parsemez de poireau en fils et de coriandre.

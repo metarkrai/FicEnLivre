@@ -1,0 +1,46 @@
+nom: Steak d’émeu, sauce pomme et nashi
+japonais: エミューのステーキ
+litteral: 
+romaji: 
+anglais: emu steak with apple and pear sauce
+francais: 
+en_clair: viande rouge d’émeu marinée au saké et au soja, sauce aux fruits
+autres_noms: 
+theme: 
+liens: australie, nashi
+pays: Australie
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: émeu, steak, fruit
+tome: 40
+chapitre: 365
+pages: 
+episode: 
+image: t40-emeu-steak.jpg
+planches: t40-emeu-steak.jpg | Le steak d’émeu : p.87; t40-emeu-oiseau.jpg | Un émeu : p.87; t40-pommier.jpg | Une pomme Fuji de Tasmanie : p.90
+statut: à vérifier
+resume: Un gibier d’élevage maigre, adouci d’une sauce aux fruits.
+note_interne: Quantités et temps reconstitués : le manga n’en donne pas.
+sources: 
+verification: tome 40 lu page par page ; recette reconstituée sans référence publiée ; non testée
+
+## L'essentiel
+L’émeu d’élevage donne une viande rouge et maigre, entre l’oiseau et le cerf. Le manga la marine dans le saké et le soja avant de la saisir, puis la sert avec une sauce de pommes Fuji et de poires japonaises, comme on sucre un gibier à plume.
+
+## À savoir
+Le manga la veut rosée et chaude à cœur : trop cuite, elle durcit et sent fort. C’est une cuisson non stérilisante : saisissez bien toutes les faces, prenez une pièce entière (jamais hachée ni piquée) très fraîche, et pour les personnes fragiles cuisez à cœur (70 °C).
+
+## Recette simple
+### Ingrédients
+- 2 pavés d’émeu de 150 g
+- 2 cuillères à soupe de saké, 1 cuillère à soupe de sauce soja
+- 1 petite pomme Fuji, 1 poire nashi
+- 1 cuillère à café de beurre, 1 pincée de sel
+
+### Étapes
+1. Marinez la viande 30 minutes au réfrigérateur.
+2. Râpez la moitié de la pomme et de la poire, coupez le reste en quartiers.
+3. Faites réduire la pulpe 10 minutes à feu doux avec le beurre et le sel ; poêlez les quartiers.
+4. Épongez la viande et saisissez-la à feu vif 2 à 3 minutes par face.
+5. Laissez reposer 5 minutes, tranchez et servez avec la sauce et les fruits.

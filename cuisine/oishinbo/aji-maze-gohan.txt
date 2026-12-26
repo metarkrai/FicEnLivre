@@ -1,0 +1,46 @@
+nom: Riz mêlé au chinchard vinaigré
+japonais: 鯵の混ぜご飯
+litteral: 
+romaji: 
+anglais: marinated horse mackerel mixed rice
+francais: 
+en_clair: riz vinaigré léger mêlé de chinchard au vinaigre, sésame et shiso
+autres_noms: 
+theme: riz
+liens: riz-nature, shime-saba-sandwich
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: riz, takikomi
+tome: 40
+chapitre: 368
+pages: 
+episode: 
+image: t40-gohan-aji.jpg
+planches: t40-gohan-aji.jpg | Le riz mêlé au chinchard mariné : p.152
+statut: à vérifier
+resume: Un riz frais et parfumé, mélangé après cuisson.
+note_interne: Recette publiée au poisson séché, adaptée au poisson vinaigré du manga.
+sources: https://delishkitchen.tv/recipes/148175793602691366
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Le riz est mélangé après cuisson avec du chinchard mariné au vinaigre taillé en filaments, du sésame haché et du shiso émincé comme des fils.
+
+## À savoir
+Le vinaigre ne tue pas les parasites (anisakis) : congelez le filet au moins 24 heures à −20 °C avant de le mariner (7 jours dans un congélateur domestique). Mangez le riz le jour même ou refroidissez-le vite : le riz cuit laissé tiède favorise une bactérie (Bacillus cereus).
+
+## Recette simple
+### Ingrédients
+- 2 bols de riz chaud (400 g)
+- 1 filet de chinchard (ou de maquereau)
+- sel, vinaigre de riz
+- 1 cuillère à soupe de vinaigre assaisonné au sucre et au sel
+- 1 cuillère à soupe de sésame, 6 feuilles de shiso
+
+### Étapes
+1. Salez le filet 30 minutes au froid, rincez, séchez, puis couvrez de vinaigre 20 minutes.
+2. Retirez peau et arêtes, taillez en filaments.
+3. Assaisonnez le riz au vinaigre.
+4. Incorporez poisson, sésame haché et shiso.

@@ -1,0 +1,46 @@
+nom: Tempura de myōga
+japonais: 茗荷の天ぷら
+litteral: 
+romaji: 
+anglais: myoga tempura
+francais: 
+en_clair: myōga coupés en deux et frits en pâte légère
+autres_noms: 
+theme: 
+liens: myoga, tempura
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: friture, tempura
+tome: 40
+chapitre: 362
+pages: 
+episode: 
+image: t40-myoga-tempura.jpg
+planches: t40-myoga-tempura.jpg | Tempura de myōga : p.17
+statut: à vérifier
+resume: L’amertume du myōga s’accorde à l’huile de friture.
+note_interne: Quantités de pâte reconstituées.
+sources: 
+verification: tome 40 lu page par page ; recette non testée
+
+## L'essentiel
+Les myōga sont fendus en deux, enrobés de pâte et frits, puis trempés dans la sauce tentsuyu. La friture fond leur âpreté.
+
+## À savoir
+Séchez bien les myōga avant de les enrober, sinon l’huile projette.
+
+## Recette simple
+### Ingrédients
+- 6 myōga
+- 100 g de farine à tempura
+- environ 160 ml d’eau glacée
+- huile de friture
+- sauce tentsuyu
+
+### Étapes
+1. Coupez les myōga en deux dans la longueur et farinez-les légèrement.
+2. Mélangez farine et eau glacée sans insister.
+3. Faites frire à 170 °C, environ 1 minute à 1 minute 30.
+4. Égouttez et servez avec la sauce.

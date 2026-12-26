@@ -1,0 +1,45 @@
+nom: Concombre de mer séché mijoté au navet
+japonais: 干し海鼠とカブの煮込み
+litteral: 
+romaji: 
+anglais: braised dried sea cucumber with turnip
+francais: 
+en_clair: concombre de mer séché réhydraté, mijoté au bouillon de poulet et au hatchō-miso
+autres_noms: 
+theme: 
+liens: kanbutsu, miso
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: namako, navet, miso
+tome: 40
+chapitre: 370
+pages: 
+episode: 
+image: t40-namako-plats.jpg
+planches: t40-namako-plats.jpg | Concombre de mer au vinaigre et mijoté : p.197; t40-namako-sec.jpg | Concombre de mer frais et séché : p.198
+statut: à vérifier
+resume: Le séché prend une texture moelleuse et boit les saveurs.
+note_interne: Recette reconstituée ; aucune référence chiffrée trouvée.
+sources: 
+verification: tome 40 lu page par page ; recette reconstituée sans référence publiée ; non testée
+
+## L'essentiel
+Le concombre de mer séché est réhydraté, puis mijoté épais dans un bouillon de poulet avec soja et saké, fini au hatchō-miso, avec du navet. Le manga le sert à côté du même animal cru au vinaigre.
+
+## À savoir
+La réhydratation prend plusieurs jours, avec eau changée et récipient très propre sans graisse ; gardez au froid. Achetez-le déjà réhydraté pour simplifier.
+
+## Recette simple
+### Ingrédients
+- 2 concombres de mer réhydratés
+- 4 petits navets
+- 500 ml de bouillon de poulet
+- 2 cuillères à soupe de saké, 1 de sauce soja, 1 de hatchō-miso, 1 cuillère à café de sucre
+
+### Étapes
+1. Nettoyez et coupez les concombres de mer en tronçons.
+2. Mijotez-les 30 minutes dans le bouillon avec saké, soja et sucre.
+3. Ajoutez les navets en quartiers, 15 minutes.
+4. Délayez le miso et laissez épaissir.
