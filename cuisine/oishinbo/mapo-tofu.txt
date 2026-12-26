@@ -7,14 +7,14 @@ francais:
 en_clair: tofu en sauce pimentée du Sichuan
 autres_noms: 
 theme: chine
-liens: tofu
+liens: tofu, bento-bureau
 pays: Chine
 saveur: salé
 familles: soja
 type: plat
 etiquettes: 
-tome: 30, 64
-chapitre: 272
+tome: 30, 49, 64
+chapitre: 272, 454
 episode: 
 image: 
 statut: à vérifier
@@ -26,3 +26,6 @@ Tofu, viande hachée, pâte de fève pimentée (doubanjiang), poivre du Sichuan.
 
 ## Technique
 Pocher le tofu en eau salée avant de le mettre en sauce ; lier à la fécule.
+
+## Dans le manga (tome 49)
+Le mapo tōfu entre dans la boîte d’un couple, à côté de bœuf à la bardane et de pommes de terre au curry.

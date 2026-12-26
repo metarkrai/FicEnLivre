@@ -2,12 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 61
+- Fiches à compléter pour au moins un tome : 60
 - Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 179
-
-## Tome 49 (1)
-
-- Riz (`riz`)
 
 ## Tome 50 (4)
 

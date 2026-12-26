@@ -1,0 +1,45 @@
+nom: Hamaguri grillés
+japonais: 焼きハマグリ
+litteral: 
+romaji: 
+anglais: Grilled hamaguri
+francais: 
+en_clair: des palourdes cuites sur la braise dans leur coquille
+autres_noms: 
+theme: 
+liens: hamaguri
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: hamaguri, grillade
+tome: 49
+chapitre: 449
+pages: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: La recette la plus simple : la coquille, le feu et son jus.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/390846361769083232
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Posez les palourdes sur la grille : dès qu’elles s’ouvrent, la chair est cuite et baigne dans son jus. Trop cuire les durcit. Dans le manga, c’est le plat qui réconcilie une famille.
+
+## À savoir
+Coquillages : très frais, lavés, dessablés ; jetez ceux qui sont cassés ou restent ouverts avant cuisson, et ceux qui ne s’ouvrent pas à la cuisson. Coupez le ligament de la charnière pour limiter les projections.
+
+## Recette simple
+### Ingrédients
+- 6 hamaguri dessablés
+- 3 cuillères à soupe de saké
+- 1/3 cuillère à soupe de sauce de soja
+
+### Étapes
+1. Lavez les coquilles.
+2. Au gril : posez à plat sur la braise.
+3. Dès l’ouverture, arrosez de quelques gouttes de saké et de soja.
+4. Servez aussitôt.
+5. Sans braise : étuvez 3 à 5 minutes au saké à couvert, puis passez 1 à 2 minutes au four-gril.

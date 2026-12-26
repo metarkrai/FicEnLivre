@@ -7,14 +7,14 @@ francais:
 en_clair: soja fermenté filant
 autres_noms: 
 theme: soja-fermente
-liens: natto-wara, riz-nature, paigu-douchi, oyako-dofu, nori-gohan
+liens: natto-wara, riz-nature, paigu-douchi, oyako-dofu, nori-gohan, riz-thai
 pays: Japon
 saveur: salé
 familles: soja
 type: ingrédient
 etiquettes: 
-tome: 8, 22, 27, 48
-chapitre: 66, 199, 245, 435
+tome: 8, 22, 27, 48, 49
+chapitre: 66, 199, 245, 435, 447
 episode: 63
 image: t08-natto-bols.jpg
 planches: ds-055-large.jpg |; ds-etape-0006.jpg | Mélanger le natto; ds-etape-0007.jpg | Mélanger encore le natto; ds-etape-0008.jpg | Verser le thé; t22-natto-fils.jpg | Les fils du nattō haché : p.35; t27-natto-fils.jpg | Les fils du nattō bien mélangé : p.9; t27-shoyu.jpg | La sauce soja vient seulement après : p.9; t48-natto.jpg | Le natto qu’on mélange : p.12
@@ -54,3 +54,6 @@ Battre d'abord le nattō seul, jusqu'à ce que des fils blancs enveloppent tous 
 
 ## Dans le manga (tome 48)
 Le natto du matin est mêlé longuement aux baguettes jusqu’à former des fils. Au cours de la dispute, Yamaoka soutient qu’on n’a pas à y ajouter de jaune d’œuf ni de ciboule.
+
+## Dans le manga (tome 49)
+Sur du riz thaï, le nattō couvre et complète le parfum du grain : l’accord est jugé réussi.

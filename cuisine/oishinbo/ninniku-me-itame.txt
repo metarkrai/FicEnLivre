@@ -7,14 +7,14 @@ francais:
 en_clair: tiges d'ail sautées, sauce de poisson et soja noir fermenté
 autres_noms: 
 theme: chine
-liens: toumyou-itame
+liens: toumyou-itame, bento-bureau
 pays: Japon
 saveur: salé
 familles: légume
 type: plat
 etiquettes: 
-tome: 28
-chapitre: 261
+tome: 28, 49
+chapitre: 261, 454
 pages: 174
 episode: 
 image: t28-ninniku-assiette.jpg
@@ -45,6 +45,9 @@ Elles contiennent des fibres ; en saison chez les maraîchers ou en épicerie as
 1. Couper les tiges en tronçons de 4 cm en ôtant le bouton.
 2. Les saisir dans l'huile chaude pendant trois minutes.
 3. Ajouter le soja noir puis la sauce de poisson et mêler une minute.
+
+## Dans le manga (tome 49)
+La boîte chinoise : porc en filaments sauté avec les pousses d’ail et assaisonné au douchi (haricots noirs fermentés), servi avec du porc rôti et du zha cai.
 
 ## Lexique
 - 芽 (め) pousse

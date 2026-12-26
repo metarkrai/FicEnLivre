@@ -7,14 +7,14 @@ francais:
 en_clair: gros rouleau à plusieurs garnitures
 autres_noms: 
 theme: riz
-liens: hosomaki
+liens: hosomaki, hamaguri
 pays: Japon
 saveur: salé
 familles: riz, algue, œuf
 type: plat
 etiquettes: sushi
-tome: 18
-chapitre: 164
+tome: 18, 49
+chapitre: 164, 449
 pages: 
 episode: 
 image: t18-futomaki-natte.jpg
@@ -48,3 +48,6 @@ La version du tome : des flocons sucrés de dorade faits maison (denbu), une ome
 
 ## Recette détaillée
 Denbu maison : pochez 200 g de filet de poisson blanc, retirez peau et arêtes, émiettez-le, essorez, puis desséchez à feu doux avec 1 cuillère à soupe de sucre et une pincée de sel.
+
+## Dans le manga (tome 49)
+**Aux hamaguri.** La chair est mijotée à la façon des sushis d’Edo (saké, soja, un peu de sucre), refroidie, puis roulée avec du concombre dans le riz et le nori. Cuisez les palourdes à couvert avec le saké, gardez la chair, faites réduire le jus filtré avec le soja et le sucre et remettez-y la chair 5 minutes.

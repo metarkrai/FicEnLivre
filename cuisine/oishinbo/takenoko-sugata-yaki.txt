@@ -1,0 +1,44 @@
+nom: Pousse de bambou rôtie entière dans sa peau
+japonais: タケノコの姿焼き
+litteral: 
+romaji: 
+anglais: Whole bamboo shoot roasted in its skin
+francais: 
+en_clair: la pousse cuite à l’étouffée dans ses gaines
+autres_noms: 
+theme: 
+liens: takenoko-jimen-yaki, takenoko-sashimi
+pays: Japon
+saveur: salé
+familles: legume
+type: plat
+etiquettes: bambou, takenoko, grillade
+tome: 49
+chapitre: 450, 451, 452
+pages: 
+episode: 
+image: t49-gril.jpg
+planches: t49-gril.jpg | La pousse entière dans le gril à couvercle : p.133; t49-sugata-yaki-plat.jpg | La pousse rôtie, tranchée et servie avec du tamari : p.135
+statut: à vérifier
+resume: Ses gaines et du papier épais la font cuire à l’étouffée.
+note_interne: Recette reconstituée d’après le manga seul, non testée. Le four remplace le gril à couvercle du manga.
+sources: 
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Une pousse tout juste sortie de terre n’a pas besoin d’être blanchie. On la rôtit entière, avec sa peau et enveloppée de papier washi épais, dans un gril couvert ; on la tranche et on la sert avec du tamari.
+
+## À savoir
+Seule une pousse cueillie le jour même se mange sans la précuire ; autrement, faites-la d’abord bouillir avec du son de riz (amertume, substances irritantes). Le papier ne doit pas toucher la flamme.
+
+## Recette simple
+### Ingrédients
+- 1 pousse de bambou très fraîche
+- Sauce tamari
+- Sel
+
+### Étapes
+1. Brossez la pousse sans la peler.
+2. Entaillez la peau dans la longueur et coupez le bout de la pointe.
+3. Cuisez au four à 200 °C (tournante 180 °C) 45 à 60 minutes, jusqu’à ce qu’une pique entre facilement.
+4. Pelez, tranchez et servez avec le tamari.

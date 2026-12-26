@@ -1,0 +1,45 @@
+nom: Poulet rôti dans une pousse de bambou évidée
+japonais: 鶏のタケノコ焼き
+litteral: 
+romaji: 
+anglais: Chicken roasted inside a bamboo shoot
+francais: 
+en_clair: du poulet cuit dans la pousse servant de marmite
+autres_noms: 
+theme: 
+liens: takenoko-sugata-yaki
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: bambou, poulet
+tome: 49
+chapitre: 452
+pages: 
+episode: 
+image: t49-evider.jpg
+planches: t49-evider.jpg | La pousse évidée au couteau : p.164; t49-farcir.jpg | On farcit la pousse de poulet : p.165; t49-poulet-plat.jpg | Le poulet cuit dans la pousse : p.173
+statut: à vérifier
+resume: La pousse parfume le poulet et fait office de cocotte.
+note_interne: Recette reconstituée d’après le manga seul, non testée. Le four remplace le feu de paille.
+sources: 
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On perce les cloisons d’une pousse tout juste déterrée, on l’évide, on la remplit de poulet, puis on la couche sur la grille entre deux feux de paille. Le poulet se sert arrosé de soja.
+
+## À savoir
+Cuisez le poulet à cœur (75 °C pendant 1 minute) : le bambou isole et le poulet cuit lentement.
+
+## Recette simple
+### Ingrédients
+- 1 grosse pousse de bambou très fraîche
+- 250 g de cuisse de poulet
+- 2 cuillères à soupe de saké
+- 1 cuillère à soupe de sauce de soja
+
+### Étapes
+1. Coupez la base et évidez l’intérieur.
+2. Marinez le poulet en bouchées au saké et au soja.
+3. Farcissez, refermez avec la base et du papier d’aluminium.
+4. Au four à 200 °C (tournante 180 °C) 60 à 75 minutes, puis vérifiez le cœur du poulet.

@@ -1,0 +1,32 @@
+nom: Pousse de bambou rôtie sur pied, dans la terre
+japonais: 地面焼き
+litteral: 
+romaji: 
+anglais: Bamboo shoot roasted where it grows
+francais: 
+en_clair: on allume un feu de paille sur la pousse encore en terre
+autres_noms: 
+theme: 
+liens: takenoko-sugata-yaki, takenoko-sashimi
+pays: Japon
+saveur: salé
+familles: legume
+type: technique
+etiquettes: bambou, feu de paille
+tome: 49
+chapitre: 452
+pages: 
+episode: 
+image: t49-feu-paille.jpg
+planches: t49-feu-paille.jpg | Le feu de paille autour de la pousse : p.163; t49-brulee.jpg | Noire dehors, blanche dedans : p.168; t49-tranches-sansho.jpg | Les tranches au soja et aux feuilles de sansho : p.169; t49-kinome-miso.jpg | La version au miso de jeunes feuilles de sansho : p.170
+statut: à vérifier
+resume: Le plus frais possible : elle n’est pas même cueillie.
+note_interne: 
+sources: 
+verification: tome 49 lu page par page ; non testé
+
+## L'essentiel
+Au milieu de la bambouseraie, on couvre de paille la pointe qui affleure et on met le feu. Dehors noire, la pousse est blanche dedans : on la déterre, on la tranche, et on l’assaisonne d’un filet de soja et de feuilles de sansho, ou de [[takenoko-sashimi|miso au sansho]].
+
+## À savoir
+Geste de récit, à ne pas reproduire sans autorisation ni maîtrise du feu : les feux en plein air sont souvent interdits et se propagent vite.

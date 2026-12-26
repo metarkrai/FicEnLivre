@@ -2,7 +2,7 @@ nom: Onigiri
 en_clair: hand-shaped rice, plain or filled
 resume: Hand-shaped rice, plain or filled.
 litteral: pressed in the hand
-legendes:  | Shaping the onigiri and frying it | Pouring the dashi and serving | Onigiri on a bamboo leaf | Umeboshi onigiri on a bamboo leaf | Giant onigiri | Shaping the ball with hot rice | Umeboshi in the middle | Onigiri and chilled sake | Three onigiri on a bamboo leaf | Five-ingredient onigiri
+legendes: | Shaping the onigiri and frying it | Pouring the dashi and serving | Onigiri on a bamboo leaf | Umeboshi onigiri on a bamboo leaf | Giant onigiri | Shaping the ball with hot rice | Umeboshi in the middle | Onigiri and chilled sake | Three onigiri on a bamboo leaf | Five-ingredient onigiri | Tororo-kombu onigiri in a lunch box: p.188
 ## The essentials
 With salt, umeboshi, grilled with shoyu or miso.
 
@@ -46,6 +46,9 @@ Hijiki, shiitake, carrot and lotus root are cooked with the rice; wrapped in nor
 - 5 g dried hijiki, 2 dried shiitake, 1/3 carrot, 60 g lotus root
 - 1 tablespoon light shoyu and 1 of mirin, then cook the rice as usual with everything on top
 - shape while warm and wrap in nori
+
+## In the manga (volume 49)
+In a bento, onigiri wrapped in tororo kombu, with simmered chicken and vegetables, omelette and pickles.
 
 ## Glossary
 - お握り (おにぎり) rice ball

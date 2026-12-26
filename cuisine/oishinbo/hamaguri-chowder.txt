@@ -1,0 +1,52 @@
+nom: Chowder de hamaguri
+japonais: ハマグリのチャウダー
+litteral: 
+romaji: 
+anglais: Hamaguri chowder
+francais: 
+en_clair: une soupe crémeuse au lait et au beurre
+autres_noms: 
+theme: 
+liens: hamaguri, shijimi-chowder
+pays: Japon
+saveur: salé
+familles: autre
+type: plat
+etiquettes: hamaguri, soupe, lait
+tome: 49
+chapitre: 449
+pages: 
+episode: 
+image: t49-chowder.jpg
+planches: t49-chowder.jpg | La chowder de hamaguri : p.107
+statut: à vérifier
+resume: La palourde ajoutée à la fin, juste cuite.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source utilise des palourdes en conserve.
+sources: https://delishkitchen.tv/recipes/511699346954125735
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le jus des palourdes parfume une soupe au lait et au beurre ; la chair rejoint la marmite en dernier pour rester moelleuse.
+
+## À savoir
+Coquillages : très frais, lavés, dessablés ; jetez ceux qui sont cassés ou restent ouverts avant cuisson, et ceux qui ne s’ouvrent pas à la cuisson.
+
+## Recette simple
+### Ingrédients
+- 8 hamaguri
+- 2 tranches de bacon
+- 40 g d’oignon
+- 50 g de carotte
+- 200 g de pommes de terre
+- 10 g de beurre
+- 1 cuillère à soupe de farine
+- 150 ml d’eau
+- 200 ml de lait
+- Sel, poivre
+
+### Étapes
+1. Ouvrez les palourdes à couvert avec un peu d’eau, réservez chair et jus filtré.
+2. Faites revenir oignon, carotte, pommes de terre et bacon au beurre.
+3. Ajoutez la farine, puis eau et jus.
+4. Mijotez 6 minutes.
+5. Ajoutez lait et palourdes, chauffez 2 minutes sans bouillir.

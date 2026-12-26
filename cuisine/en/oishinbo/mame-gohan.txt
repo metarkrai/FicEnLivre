@@ -1,0 +1,21 @@
+nom: Mame gohan
+en_clair: lightly salted rice with green peas
+resume: Just a little salt and spring peas.
+legendes: Rice with green peas: p.190
+## The essentials
+Lightly salted rice scattered with green peas.
+
+## Good to know
+Eat the same day.
+
+## Simple recipe
+### Ingredients
+- 360 ml rice
+- 100 g shelled peas
+- 5 cm kombu
+- Salt
+
+### Steps
+1. Cook the rice with 1/2 teaspoon salt and the kombu.
+2. Boil the peas in salted water until tender.
+3. Remove kombu and fold in the peas.

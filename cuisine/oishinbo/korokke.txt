@@ -7,14 +7,14 @@ francais: croquette japonaise
 en_clair: galette de purée à la viande hachée, panée et frite
 autres_noms: 
 theme: 
-liens: cream-korokke, ika-korokke, korokke-surprise
+liens: cream-korokke, ika-korokke, korokke-surprise, bento-bureau
 pays: Japon
 saveur: salé
 familles: légume, viande
 type: plat
 etiquettes: friture, cantine
-tome: 27, 36, 44
-chapitre: 249, 331, 403
+tome: 27, 36, 44, 49
+chapitre: 249, 331, 403, 454
 pages: p.104-114
 episode: 
 image: t27-assiette.jpg
@@ -59,6 +59,9 @@ Yamaoka apporte au vice-Premier ministre des croquettes de boucher : uniquement 
 
 ## Les farces d’Okaboshi (tome 44)
 Une farce de palourdes mijotées ou de daikon au miso sous la purée : voir [[korokke-surprise|les croquettes surprise]].
+
+## Dans le manga (tome 49)
+La seconde croquette de la boîte : du poulet mariné au yaourt et au curry, cuit au four, effiloché et enrobé de purée avant d’être pané.
 
 ## Lexique
 - コロッケ korokke, du français croquette

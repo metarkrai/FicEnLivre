@@ -1,0 +1,49 @@
+nom: Ragoût de langue et de queue de bœuf au vin
+japonais: タンとテールのシチュー
+litteral: 
+romaji: 
+anglais: Tongue and oxtail stew
+francais: 
+en_clair: des morceaux gélatineux mijotés au vin rouge
+autres_noms: 
+theme: 
+liens: bento-bureau, gyutan
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, langue, queue, ragoût
+tome: 49
+chapitre: 454
+pages: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Long mijotage, au vin rouge.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source cuit du bœuf à braiser 1 h 30 ; langue et queue demandent plus.
+sources: https://delishkitchen.tv/recipes/178184590362411430
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Langue et queue de bœuf, longuement mijotées au vin rouge, restent tendres même refroidies en partie dans une boîte.
+
+## À savoir
+Réchauffez à cœur ; refroidissez vite avant de mettre en boîte.
+
+## Recette simple
+### Ingrédients
+- 300 g de langue de bœuf
+- 500 g de queue de bœuf
+- 200 ml de vin rouge
+- 400 ml d’eau
+- 1 carotte, 8 petits oignons
+- 1 boîte de sauce demi-glace (290 g)
+- Sel, poivre, farine, beurre
+
+### Étapes
+1. Blanchissez langue et queue, pelez la langue.
+2. Salez, farinez et saisissez.
+3. Ajoutez eau et vin, écumez, couvrez et mijotez 2 h 30 à 3 heures.
+4. Ajoutez les légumes revenus au beurre et la demi-glace.
+5. Mijotez 20 minutes.

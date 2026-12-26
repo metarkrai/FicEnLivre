@@ -1,7 +1,7 @@
 nom: Miso-marinated grilled beef
 en_clair: thin beef in miso, grilled
 resume: A dish of the family table.
-legendes: Grilled miso-marinated beef slices: p.150
+legendes: Grilled miso-marinated beef slices: p.150 | The miso beef bento: p.217
 ## The essentials
 Thin slices of beef marinated in miso then grilled.
 
@@ -21,3 +21,6 @@ Miso burns fast: wipe off the excess and cook on moderate heat, through.
 2. Coat the slices and leave 30 minutes in the fridge.
 3. Wipe off the excess.
 4. Grill on medium, about 1 minute a side.
+
+## In the manga (volume 49)
+The canteen’s Japanese box: grilled miso beef, squared rice, simmered fried tofu, kinpira and wakame nuta.

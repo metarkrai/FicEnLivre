@@ -1,0 +1,44 @@
+nom: Riz thaï cuit à grande eau, égoutté puis étuvé
+japonais: タイ式の炊き方
+litteral: 
+romaji: 
+anglais: Thai rice boiled, drained and steamed
+francais: 
+en_clair: on cuit le riz comme des pâtes, puis à la vapeur
+autres_noms: 
+theme: 
+liens: riz-thai, riz-nature
+pays: Thaïlande
+saveur: salé
+familles: riz-nouille
+type: technique
+etiquettes: riz thaï, cuisson
+tome: 49
+chapitre: 448
+pages: 
+episode: 
+image: t49-riz-jete-eau.jpg
+planches: t49-riz-jete-eau.jpg | Le riz jeté dans l’eau bouillante : p.78; t49-riz-bout.jpg | On juge la cuisson pendant l’ébullition : p.79; t49-vider-eau.jpg | L’eau de cuisson est jetée : p.80; t49-etuver.jpg | Couvrir et laisser étuver 20 minutes : p.80
+statut: à vérifier
+resume: La méthode traditionnelle : des grains légers et séparés.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source donne 9 à 11 minutes pour le riz jasmin, le manga environ 15.
+sources: https://inquiringchef.com/how-to-cook-thai-jasmine-rice/
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Jetez le riz dans une grande eau bouillante, laissez cuire une quinzaine de minutes en goûtant, videz l’eau, puis couvrez et laissez étuver 20 minutes. L’amidon part avec l’eau : le riz est sec, léger et parfumé.
+
+## À savoir
+Attention à la brûlure en vidant la marmite : utilisez une passoire et des maniques. Ne laissez pas le riz cuit tiédir des heures.
+
+## Recette simple
+### Ingrédients
+- 2 tasses de riz long
+- 2 à 3 litres d’eau
+
+### Étapes
+1. Portez l’eau à gros bouillons.
+2. Versez le riz et remuez une fois.
+3. Cuisez 10 à 15 minutes, en goûtant dès 9 minutes : le grain doit être cuit sans cœur dur.
+4. Égouttez dans une passoire.
+5. Remettez dans la marmite, couvrez et étuvez sur feu très doux ou hors du feu 10 à 20 minutes.

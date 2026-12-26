@@ -7,18 +7,18 @@ francais:
 en_clair: du bœuf fin au miso, grillé
 autres_noms: 
 theme: 
-liens: 
+liens: bento-bureau
 pays: Japon
 saveur: salé
 familles: viande
 type: plat
 etiquettes: bœuf, miso, grillade
-tome: 47
-chapitre: 428
+tome: 47, 49
+chapitre: 428, 454
 pages: 
 episode: 
 image: t47-boeuf-miso.jpg
-planches: t47-boeuf-miso.jpg | Les tranches de bœuf marinées au miso, grillées : p.150
+planches: t47-boeuf-miso.jpg | Les tranches de bœuf marinées au miso, grillées : p.150; t49-bento-misozuke.jpg | Le bentō de bœuf au miso : p.217
 statut: à vérifier
 resume: Un plat de la table familiale.
 note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source est un sauté au miso, pas un misozuke.
@@ -44,3 +44,6 @@ Le miso brûle vite : essuyez le surplus et cuisez à feu modéré, jusqu’à c
 2. Enrobez les tranches et laissez 30 minutes au frais.
 3. Essuyez le surplus.
 4. Grillez à feu moyen, environ 1 minute par face.
+
+## Dans le manga (tome 49)
+La boîte japonaise de la cantine : bœuf au miso grillé, riz en carrés, tofu frit mijoté, kinpira et nuta de wakame.

@@ -1,0 +1,47 @@
+nom: Pousse de bambou et poulet mijotés
+japonais: タケノコと鶏の炊き合わせ
+litteral: 
+romaji: 
+anglais: Simmered bamboo shoot and chicken
+francais: 
+en_clair: bambou et poulet mijotés au soja
+autres_noms: 
+theme: 
+liens: takenoko-sugata-yaki
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: bambou, poulet, mijoté
+tome: 49
+chapitre: 452
+pages: 
+episode: 
+image: t49-marmite.jpg
+planches: t49-marmite.jpg | La marmite de poulet : p.166; t49-takiawase.jpg | Pousse de bambou et poulet mijotés : p.174
+statut: à vérifier
+resume: Chair, peau et abats donnent un bouillon corsé.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/196143115105468838
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On mijote d’abord le poulet (chair, peau et abats) avec saké, soja, mirin et sucre, puis on y fait cuire la pousse de bambou, qui s’imprègne du jus. Le deuxième nœud de la pousse est jugé le meilleur.
+
+## À savoir
+Abats et poulet cuits à cœur.
+
+## Recette simple
+### Ingrédients
+- 1 cuisse de poulet (250 g)
+- 150 g de pousse de bambou cuite
+- 1 cuillère à soupe de saké, 1 de mirin, 1/2 de sucre, 1 1/2 de soja
+- 150 ml d’eau
+- 1/3 cuillère à café de dashi
+
+### Étapes
+1. Coupez le bambou et le poulet.
+2. Saisissez le poulet côté peau.
+3. Ajoutez le bambou et faites sauter.
+4. Versez les assaisonnements, couvrez et mijotez 10 à 15 minutes.
+5. Laissez reposer.

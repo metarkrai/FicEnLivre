@@ -1,0 +1,48 @@
+nom: Poulet frit mariné à l’ail et au soja
+japonais: 鶏の空揚げ
+litteral: 
+romaji: 
+anglais: Garlic-soy chicken karaage
+francais: 
+en_clair: des morceaux de poulet marinés puis frits
+autres_noms: 
+theme: 
+liens: bento-bureau
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: poulet, friture, ail, bento
+tome: 49
+chapitre: 453
+pages: 
+episode: 
+image: t49-karaage-gindara.jpg
+planches: t49-karaage-gindara.jpg | Poulet frit, gindara au miso et légumes : p.189
+statut: à vérifier
+resume: Bon chaud comme froid dans un bentō.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/255037849336808617
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le poulet marine dans un soja à l’ail, est enrobé de fécule et frit.
+
+## À savoir
+Cuisez à cœur (75 °C pendant 1 minute).
+
+## Recette simple
+### Ingrédients
+- 250 g de cuisse de poulet
+- 1 gousse d’ail
+- 1 cuillère à soupe de saké
+- 1 cuillère à soupe de sauce de soja
+- Fécule de pomme de terre
+- Huile de friture
+
+### Étapes
+1. Coupez en 6 morceaux.
+2. Marinez 10 minutes avec ail haché, saké et soja.
+3. Essuyez, enrobez de fécule.
+4. Faites frire à 170 °C 4 à 5 minutes en retournant.
+5. Égouttez.

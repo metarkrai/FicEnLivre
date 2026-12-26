@@ -1,0 +1,44 @@
+nom: Hamaguri à la vapeur de saké et coriandre
+japonais: ハマグリの酒蒸し
+litteral: 
+romaji: 
+anglais: Sake-steamed hamaguri with coriander
+francais: 
+en_clair: des palourdes ouvertes à la vapeur de saké
+autres_noms: 
+theme: 
+liens: hamaguri
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: hamaguri, saké, vapeur
+tome: 49
+chapitre: 449
+pages: 
+episode: 
+image: t49-sakamushi.jpg
+planches: t49-sakamushi.jpg | Palourdes vapeur au saké et à la coriandre : p.108
+statut: à vérifier
+resume: Façon chinoise, avec de la coriandre.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source finit au mitsuba.
+sources: https://delishkitchen.tv/recipes/240358357741864056
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Saké, couvercle et quelques minutes : les palourdes s’ouvrent dans un jus parfumé. On ajoute de la coriandre fraîche.
+
+## À savoir
+Coquillages : très frais, lavés, dessablés ; jetez ceux qui sont cassés ou restent ouverts avant cuisson, et ceux qui ne s’ouvrent pas à la cuisson.
+
+## Recette simple
+### Ingrédients
+- 8 hamaguri (200 g)
+- 50 ml de saké
+- Coriandre fraîche
+
+### Étapes
+1. Lavez les coquilles en les frottant.
+2. Mettez palourdes et saké dans une sauteuse couverte.
+3. Cuisez environ 5 minutes à feu moyen, jusqu’à ouverture.
+4. Parsemez de coriandre.

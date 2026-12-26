@@ -1,0 +1,32 @@
+nom: Le bentō du bureau et la cantine
+japonais: お弁当
+litteral: 
+romaji: 
+anglais: Office bento
+francais: 
+en_clair: la boîte-repas emportée au travail
+autres_noms: 
+theme: 
+liens: gomoku-gohan, mame-gohan, gyu-misozuke, ninniku-me-itame, poisson-blanc-roule-frit, ragout-langue-queue, onigiri, bento-jubako
+pays: Japon
+saveur: salé
+familles: autre
+type: notion
+etiquettes: bento, repas
+tome: 49
+chapitre: 453, 454
+pages: 
+episode: 
+image: t49-sandwichs.jpg
+planches: t49-sandwichs.jpg | Des sandwichs en boîte : p.188; t49-okazu.jpg | Les plats partagés d’un couple : p.190
+statut: à vérifier
+resume: La cantine riposte avec des boîtes de ses propres plats.
+note_interne: 
+sources: 
+verification: tome 49 lu page par page ; non testé
+
+## L'essentiel
+Les employés désertent la cantine pour les bentō du voisinage ou de chez eux : onigiri au tororo kombu, [[gomoku-gohan|riz aux garnitures]], [[mame-gohan|riz aux pois]], sandwichs, poulet frit. La cantine propose alors trois boîtes : japonaise avec [[gyu-misozuke|bœuf au miso]], chinoise avec [[ninniku-me-itame|porc et pousses d’ail]] et porc rôti, occidentale avec [[poisson-blanc-roule-frit|poisson roulé]], [[ragout-langue-queue|ragoût]] et croquettes.
+
+## À savoir
+Un bentō se refroidit avant d’être fermé, se garde au frais et se mange le jour même.

@@ -1,0 +1,48 @@
+nom: Rouleaux de poisson blanc frits au jambon et petits pois
+japonais: 白身魚の巻き揚げ
+litteral: 
+romaji: 
+anglais: Fried white fish rolls with ham and peas
+francais: 
+en_clair: du poisson fin roulé autour d’une farce puis frit
+autres_noms: 
+theme: 
+liens: bento-bureau
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: poisson blanc, friture, bento
+tome: 49
+chapitre: 454
+pages: 
+episode: 
+image: t49-bento-occidental.jpg
+planches: t49-bento-occidental.jpg | Le bentō à l’occidentale : p.219
+statut: à vérifier
+resume: La pièce du bentō occidental.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On roule de fines tranches de poisson autour de jambon haché et de petits pois, on les passe dans une pâte d’œuf et de fécule et on les frit.
+
+## À savoir
+Ôtez les arêtes et cuisez à cœur.
+
+## Recette simple
+### Ingrédients
+- 4 tranches fines de poisson blanc
+- 2 tranches de jambon
+- 40 g de petits pois cuits
+- 1 œuf
+- 3 cuillères à soupe de fécule
+- Huile
+- Sel, poivre
+
+### Étapes
+1. Salez et poivrez le poisson.
+2. Posez jambon haché et pois, roulez, piquez.
+3. Battez l’œuf avec la fécule.
+4. Enrobez et faites frire à 170 °C 3 à 4 minutes.

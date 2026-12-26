@@ -1,0 +1,32 @@
+nom: Le hamaguri, la grande palourde japonaise
+japonais: 蛤
+litteral: 
+romaji: 
+anglais: Hamaguri clam
+francais: 
+en_clair: une grosse palourde au goût fin
+autres_noms: 
+theme: 
+liens: yaki-hamaguri, hamaguri-chowder, hamaguri-sakamushi, hamaguri-tempura, futomaki
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: hamaguri, coquillage, mariage
+tome: 49
+chapitre: 449
+pages: 
+episode: 
+image: t49-yaki-hamaguri.jpg
+planches: t49-yaki-hamaguri.jpg | Les hamaguri grillés sur la braise : p.105; t49-coquille.jpg | La coquille d’un hamaguri : p.106
+statut: à vérifier
+resume: Les deux valves ne s’ajustent qu’entre elles : un symbole du couple.
+note_interne: 
+sources: 
+verification: tome 49 lu page par page ; non testé
+
+## L'essentiel
+Le hamaguri du Japon, à la coquille lisse, est devenu rare avec la disparition des estrans. Comme ses deux valves ne s’emboîtent qu’ensemble, il symbolise le mariage et a donné le jeu ancien du kai-awase. Il se grille, se cuit à la vapeur, en soupe, en chowder, en tempura ou mijoté dans le [[futomaki]].
+
+## À savoir
+Coquillages : très frais, lavés, dessablés ; jetez ceux qui sont cassés ou restent ouverts avant cuisson, et ceux qui ne s’ouvrent pas à la cuisson.

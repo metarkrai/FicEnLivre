@@ -1,0 +1,35 @@
+nom: Le riz long thaï
+japonais: タイ米
+litteral: 
+romaji: 
+anglais: Thai long-grain rice
+francais: 
+en_clair: un riz à grain long, parfumé et peu collant
+autres_noms: 
+theme: 
+liens: riz-thai-bouilli, riz, riz-nature
+pays: Japon
+saveur: salé
+familles: riz-nouille
+type: thème
+etiquettes: riz, riz thaï, Thaïlande
+tome: 49
+chapitre: 445, 446, 447, 448
+pages: 
+episode: 
+image: t49-riz-thai-assiette.jpg
+planches: t49-riz-thai-assiette.jpg | Le riz thaï long, servi à l’assiette : p.72; t49-plats-thai.jpg | Des plats thaïs avec leur riz : p.36; t49-cocotte-minute.jpg | La cocotte-minute, l’une des cuissons essayées : p.61; t49-boeuf-saute.jpg | Un sauté gras, qui va bien au riz long : p.65
+statut: à vérifier
+resume: Ni meilleur ni pire que le riz japonais : différent.
+note_interne: 
+sources: 
+verification: tome 49 lu page par page ; non testé
+
+## L'essentiel
+Une mauvaise récolte oblige le Japon à importer du riz, et le riz thaï est décrié. L’épisode montre qu’il a ses qualités : grain long, parfum, texture légère. Il va bien aux sautés gras, aux plats très assaisonnés (natto, saumon salé, tsukudani) et à la cuisine thaïe ; moins aux sashimi et aux pickles délicats.
+
+## Technique
+Pour le rapprocher du riz japonais, on peut ajouter à la cuisson un peu de poudre de kuzu et quelques gouttes d’huile de riz (liant et lustre), ou le cuire en cocotte-minute en suivant la notice (riz et huile peuvent boucher la soupape : ne pas dépasser le remplissage indiqué). La méthode thaïe est à part : [[riz-thai-bouilli]].
+
+## À savoir
+Le riz cuit ne doit pas rester tiède (Bacillus cereus) : mangez-le vite ou réfrigérez-le.

@@ -1,0 +1,51 @@
+nom: Gomoku gohan : riz aux cinq garnitures
+japonais: 五目飯
+litteral: 
+romaji: 
+anglais: Gomoku gohan
+francais: 
+en_clair: du riz mêlé de légumes et de hijiki mijotés
+autres_noms: 
+theme: 
+liens: bento-bureau, hijiki-gohan
+pays: Japon
+saveur: salé
+familles: riz-nouille
+type: plat
+etiquettes: riz, hijiki, bento
+tome: 49
+chapitre: 453
+pages: 
+episode: 
+image: t49-gomoku.jpg
+planches: t49-gomoku.jpg | Le riz aux cinq garnitures : p.189
+statut: à vérifier
+resume: Sucré-salé, parfait froid dans une boîte.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source cuit la garniture avec le riz, le manga la mijote à part.
+sources: https://delishkitchen.tv/recipes/296797284467737725
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Carotte, shiitake, tofu frit, konnyaku et hijiki sont mijotés en sucré-salé puis mêlés au riz chaud.
+
+## À savoir
+Rincez la hijiki et jetez l’eau de trempage (arsenic). Mangez le jour même.
+
+## Recette simple
+### Ingrédients
+- 2 go de riz (360 ml)
+- 100 g de poulet
+- 50 g de carotte
+- 2 shiitake
+- 40 g de konnyaku
+- 1 aburaage
+- 5 g de hijiki sèche
+- 1 cuillère à soupe de saké, 1 de mirin, 1 de soja
+- 1/2 cuillère à café de sel
+
+### Étapes
+1. Trempez la hijiki, coupez tout en petits dés.
+2. Marinez 5 minutes avec un peu de soja.
+3. Mettez riz, assaisonnements et eau jusqu’au repère dans le cuiseur.
+4. Posez la garniture dessus sans mêler, cuisez.
+5. Mélangez délicatement.

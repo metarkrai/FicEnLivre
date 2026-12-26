@@ -7,14 +7,14 @@ francais:
 en_clair: une omelette en rouleau, moelleuse, parfumée au bouillon japonais
 autres_noms: 
 theme: 
-liens: 
+liens: bento-bureau
 pays: Japon
 saveur: salé
 familles: œuf
 type: plat
 etiquettes: omelette, dashi, petit-déjeuner
-tome: 42
-chapitre: 384
+tome: 42, 49
+chapitre: 384, 453
 pages: 
 episode: 
 image: t42-dashimaki.jpg
@@ -48,3 +48,6 @@ Cuisez l’omelette à cœur pour les personnes fragiles.
 3. Quand c’est baveux, roulez vers vous.
 4. Poussez au fond, huilez, ajoutez le reste en deux fois et roulez.
 5. Serrez dans une natte, tranchez, servez avec le daikon.
+
+## Dans le manga (tome 49)
+L’omelette roulée accompagne les onigiri dans une boîte préparée à la maison.

@@ -7,14 +7,14 @@ francais:
 en_clair: trois variantes riches de la croquette japonaise
 autres_noms: 
 theme: 
-liens: korokke
+liens: korokke, bento-bureau
 pays: Japon
 saveur: salé
 familles: poisson, volaille
 type: plat
 etiquettes: friture, béchamel
-tome: 27
-chapitre: 249
+tome: 27, 49
+chapitre: 249, 454
 pages: p.106-108
 episode: 
 image: t27-trois.jpg
@@ -50,6 +50,9 @@ La sauce doit être très épaisse puis bien refroidie : tiède, elle éclate da
 4. Étalez dans un plat, filmez au contact et réfrigérez au moins 2 heures.
 5. Façonnez 8 cylindres avec les mains farinées, puis passez-les dans la farine, l'œuf et la chapelure.
 6. Faites frire à 180 °C pendant 2 minutes, par petites quantités, jusqu'à ce qu'elles soient dorées.
+
+## Dans le manga (tome 49)
+Dans la boîte occidentale, une croquette à la crème de chou chinois, champignons de Paris et jambon.
 
 ## Lexique
 - 蟹 (かに) crabe

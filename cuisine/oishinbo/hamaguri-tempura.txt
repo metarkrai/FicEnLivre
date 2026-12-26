@@ -1,0 +1,48 @@
+nom: Tempura de hamaguri
+japonais: ハマグリの天ぷら
+litteral: 
+romaji: 
+anglais: Hamaguri tempura
+francais: 
+en_clair: des beignets légers de palourde
+autres_noms: 
+theme: 
+liens: hamaguri, tempura
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: hamaguri, tempura, friture
+tome: 49
+chapitre: 449
+pages: 
+episode: 
+image: t49-tempura.jpg
+planches: t49-tempura.jpg | Les beignets de hamaguri : p.109; t49-pied-incise.jpg | Le pied finement incisé : p.110
+statut: à vérifier
+resume: Inciser le pied, et surtout pas le ventre.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le pied de la grosse palourde durcit à la friture : on l’incise finement avant de l’enrober, sans percer la partie ventrue qui garde le jus.
+
+## À savoir
+Coquillages : très frais, lavés, dessablés ; jetez ceux qui sont cassés ou restent ouverts avant cuisson, et ceux qui ne s’ouvrent pas à la cuisson. La chair crue gicle dans l’huile : épongez-la bien.
+
+## Recette simple
+### Ingrédients
+- 6 hamaguri
+- 1 œuf
+- 100 ml d’eau glacée
+- 60 g de farine
+- Huile de friture
+- Sel
+
+### Étapes
+1. Ouvrez les palourdes et sortez la chair.
+2. Incisez le pied, épongez.
+3. Mélangez œuf, eau et farine sans travailler.
+4. Trempez et faites frire à 170 °C environ 2 minutes.
+5. Servez avec du sel.

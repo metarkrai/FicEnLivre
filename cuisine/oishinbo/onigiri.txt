@@ -7,17 +7,17 @@ francais: boulette de riz
 en_clair: riz façonné à la main, nature ou garni
 autres_noms: 
 theme: riz
-liens: umeboshi, yaki-onigiri, age-onigiri, riz-de-marque
+liens: umeboshi, yaki-onigiri, age-onigiri, riz-de-marque, bento-bureau
 pays: Japon
 saveur: salé
 familles: céréale
 type: plat
 etiquettes: 
-tome: 1, 21, 23, 26, 36, 37, 82
-chapitre: 3, 195, 210, 243, 331, 334, 340
+tome: 1, 21, 23, 26, 36, 37, 49, 82
+chapitre: 3, 195, 210, 243, 331, 334, 340, 453
 episode: 9
 image: t01-onigiri.jpg
-planches: ds-044-large.jpg |; ds-etape-0571.jpg | Mouler l'onigiri et le frire; ds-etape-0572.jpg | Verser le dashi et servir; t21-onigiri.jpg | Onigiri sur feuille de bambou : p.170; t23-onigiri-bambou.jpg | Onigiri à l'umeboshi sur feuille de bambou : p.47; t23-onigiri-geant.jpg | Onigiri géant : p.60; t26-faconner.jpg | Former la boulette avec le riz chaud : p.176; t26-umeboshi.jpg | L'umeboshi au centre : p.176; t26-sake.jpg | Onigiri et saké frais : p.177; t36-onigiri-trois.jpg | Trois onigiri sur une feuille de bambou : p.202; t37-onigiri-gomoku.jpg | Onigiri aux cinq garnitures : p.132
+planches: ds-044-large.jpg |; ds-etape-0571.jpg | Mouler l'onigiri et le frire; ds-etape-0572.jpg | Verser le dashi et servir; t21-onigiri.jpg | Onigiri sur feuille de bambou : p.170; t23-onigiri-bambou.jpg | Onigiri à l'umeboshi sur feuille de bambou : p.47; t23-onigiri-geant.jpg | Onigiri géant : p.60; t26-faconner.jpg | Former la boulette avec le riz chaud : p.176; t26-umeboshi.jpg | L'umeboshi au centre : p.176; t26-sake.jpg | Onigiri et saké frais : p.177; t36-onigiri-trois.jpg | Trois onigiri sur une feuille de bambou : p.202; t37-onigiri-gomoku.jpg | Onigiri aux cinq garnitures : p.132; t49-onigiri-tororo.jpg | Des onigiri au tororo kombu en boîte : p.188
 statut: à vérifier
 sources: 
 resume: Riz façonné à la main, nature ou garni.
@@ -71,6 +71,9 @@ Hijiki, shiitake, carotte et racine de lotus cuisent avec le riz ; les boulettes
 - 5 g de hijiki séché, 2 shiitake séchés, 1/3 de carotte, 60 g de racine de lotus
 - 1 cuillère à soupe de shōyu léger et 1 de mirin, puis le riz est cuit normalement avec le tout posé dessus
 - façonner tiède et entourer de nori
+
+## Dans le manga (tome 49)
+En bentō, des onigiri enveloppés de tororo kombu, avec du poulet et des légumes mijotés, une omelette et des pickles.
 
 ## Lexique
 - お握り (おにぎり) boulette de riz
