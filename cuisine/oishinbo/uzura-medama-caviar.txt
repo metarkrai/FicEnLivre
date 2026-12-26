@@ -1,0 +1,45 @@
+nom: Caviar et œuf de caille au plat
+japonais: うずら卵とキャビア
+litteral: 
+romaji: 
+anglais: Fried quail egg on caviar
+francais: 
+en_clair: de petits œufs au plat posés sur du caviar
+autres_noms: 
+theme: 
+liens: caviar-kakimochi, caviar-service-russe
+pays: Japon
+saveur: salé
+familles: oeuf
+type: plat
+etiquettes: œuf de caille, caviar
+tome: 50
+chapitre: 463
+pages: 
+episode: 
+image: t50-caviar-oeuf.jpg
+planches: t50-caviar-oeuf.jpg | L’œuf de caille sur caviar : p.196
+statut: à vérifier
+resume: Le gras du caviar s’adoucit au contact du jaune.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 50 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+De petits disques de pain grillé portent du caviar, couronnés d’un œuf de caille au plat à peine pris, servis chauds. Le jaune coulant arrondit le goût de poisson.
+
+## À savoir
+Œuf peu cuit et caviar : très frais, et prudence pour les personnes fragiles et les femmes enceintes.
+
+## Recette simple
+### Ingrédients
+- 8 œufs de caille
+- 8 petits ronds de pain
+- 40 g de caviar
+- Beurre
+
+### Étapes
+1. Grillez les ronds au beurre.
+2. Cuisez les œufs au plat à feu doux, 1 à 2 minutes.
+3. Découpez-les à l’emporte-pièce.
+4. Posez le caviar sur le pain, l’œuf dessus, servez aussitôt.

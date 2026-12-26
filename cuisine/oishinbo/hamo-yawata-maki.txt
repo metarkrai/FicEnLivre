@@ -1,0 +1,46 @@
+nom: Yawata-maki de hamo au fuki
+japonais: ハモの八幡巻き
+litteral: 
+romaji: 
+anglais: Pike conger yawata-maki
+francais: 
+en_clair: du poisson enroulé autour d’une tige et grillé
+autres_noms: 
+theme: 
+liens: hamo-kabayaki
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: hamo, yawata-maki, fuki
+tome: 50
+chapitre: 458
+pages: 
+episode: 
+image: t50-yawata.jpg
+planches: t50-yawata.jpg | Le yawata-maki de hamo au fuki : p.81
+statut: à vérifier
+resume: Le pétasite remplace la bardane.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source utilise de l’anago et de la bardane.
+sources: https://delishkitchen.tv/recipes/159504045461996012
+verification: tome 50 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le yawata-maki enroule d’ordinaire un poisson long autour de bardane ; ici le cuisinier choisit le fuki (pétasite), dont le parfum sauvage répond à celui du hamo.
+
+## À savoir
+Retirez les arêtes (ou prenez de l’anguille de mer déjà ouverte), cuisez à cœur et ôtez les piques avant de servir. Le fuki se prépare : salé, blanchi, pelé.
+
+## Recette simple
+### Ingrédients
+- 2 filets ouverts de congre
+- 2 tiges de fuki préparées (ou 1/2 bardane)
+- 2 cuillères à soupe de fécule, huile
+- 1 cuillère à soupe de sucre, 2 de sauce de soja, 2 de mirin, 3 de saké
+
+### Étapes
+1. Coupez les filets en lanières et arrosez de saké.
+2. Enroulez-les autour du fuki, fixez avec des piques, farinez de fécule.
+3. Dorez à la poêle en roulant.
+4. Ajoutez l’assaisonnement, couvrez 3 minutes.
+5. Réduisez en enrobant, puis tronçonnez.

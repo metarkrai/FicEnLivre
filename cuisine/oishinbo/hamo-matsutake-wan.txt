@@ -1,0 +1,46 @@
+nom: Bol de hamo et matsutake
+japonais: ハモと松茸の椀
+litteral: 
+romaji: 
+anglais: Pike conger and matsutake soup
+francais: 
+en_clair: un bouillon clair avec poisson et champignon
+autres_noms: 
+theme: 
+liens: hamo-kuzutataki, matsutake
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: hamo, matsutake, suimono
+tome: 50
+chapitre: 458
+pages: 
+episode: 
+image: t50-wan-matsutake.jpg
+planches: t50-wan-matsutake.jpg | Le bol de hamo et matsutake : p.81
+statut: à vérifier
+resume: L’accord de saison le plus célébré du Japon.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 50 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le hamo, blanc mais gras et plein de goût, et le matsutake précoce, le plus parfumé des champignons, forment un monde dans un bol.
+
+## À savoir
+Cuisez le poisson à cœur ; hamo à arêtes déjà ciselées.
+
+## Recette simple
+### Ingrédients
+- 4 morceaux de hamo ciselé
+- 2 matsutake
+- 800 ml de dashi
+- 1 cuillère à café de soja clair, sel
+- Sudachi
+
+### Étapes
+1. Essuyez et tranchez les matsutake.
+2. Saupoudrez le hamo de fécule et ébouillantez-le 1 minute.
+3. Chauffez le dashi, assaisonnez, pochez les champignons 2 minutes.
+4. Dressez et servez avec le sudachi.

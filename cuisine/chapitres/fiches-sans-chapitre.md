@@ -2,15 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 60
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 179
-
-## Tome 50 (4)
-
-- Cuisine coréenne (`coree`)
-- Goma-dōfu (`goma-dofu`)
-- Kimchi (`kimchi`)
-- Samgyetang (`samgyetang`)
+- Fiches à compléter pour au moins un tome : 56
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 178
 
 ## Tome 52 (1)
 
@@ -202,12 +195,11 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (179)
+## Sans tome (178)
 
 - Bac plat (`bac-inox`)
 - Cocktail à la banane (`banana-cocktail`)
 - Batteur électrique (`batteur`)
-- Beignets italiens au fromage (`beignets-fromage-italiens`)
 - Bloody Mary à la tomate fraîche (`bloody-mary-frais`)
 - Bœuf : les morceaux (`boeuf-morceaux`)
 - Boîte hermétique en plastique (`boite-plastique`)

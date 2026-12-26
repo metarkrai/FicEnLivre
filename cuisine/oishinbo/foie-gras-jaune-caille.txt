@@ -1,0 +1,46 @@
+nom: Foie gras poêlé au jaune de caille et soja
+japonais: フォアグラのうずら黄身焼き
+litteral: 
+romaji: 
+anglais: Seared foie gras with quail yolk and soy
+francais: 
+en_clair: du foie gras frais badigeonné de jaune d’œuf de caille
+autres_noms: 
+theme: 
+liens: foie-gras
+pays: France
+saveur: salé
+familles: viande
+type: plat
+etiquettes: foie gras, œuf de caille, soja
+tome: 50
+chapitre: 463
+pages: 
+episode: 
+image: t50-foie-gras.jpg
+planches: t50-foie-gras.jpg | Le foie gras au jaune de caille : p.198; t50-oeufs.jpg | Œuf de poule et œuf de caille : p.200
+statut: à vérifier
+resume: Jaune et soja coupent le gras.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 50 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des tranches de foie gras frais sont saisies, puis badigeonnées d’un mélange de jaune de caille et de soja. Le jaune adoucit le gras et laisse un goût net. Le manga compare aussi l’œuf de caille à celui de poule, plus riche en fer et en vitamines A, B1 et B2 à poids égal selon la table japonaise qu’il cite.
+
+## À savoir
+Cuisez à cœur la couche d’œuf ; plat très gras. Les valeurs nutritionnelles citées datent des années 1990.
+
+## Recette simple
+### Ingrédients
+- 4 tranches de foie gras cru de 60 g
+- 3 jaunes d’œuf de caille
+- 1 cuillère à café de sauce de soja
+- Sel, poivre
+
+### Étapes
+1. Mêlez jaunes et soja.
+2. Saisissez le foie à sec, 1 minute par face.
+3. Badigeonnez le dessus.
+4. Repassez 30 secondes sous le gril.
+5. Servez aussitôt.

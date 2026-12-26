@@ -13,12 +13,12 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture
-tome: 
+tome: 50
 tome_jeu_ds: 66
-chapitre: 
+chapitre: 459
 episode: 
 image: ds-017-sq.jpg
-planches: ds-017-large.jpg |; ds-etape-0502.jpg | Préparer la farce; ds-etape-0503.jpg | Préparer la pâte; ds-etape-0504.jpg | ; ds-etape-0505.jpg | Envelopper la farce et frire; ds-etape-0506.jpg | 
+planches: ds-017-large.jpg |; ds-etape-0502.jpg | Préparer la farce; ds-etape-0503.jpg | Préparer la pâte; ds-etape-0504.jpg | ; ds-etape-0505.jpg | Envelopper la farce et frire; ds-etape-0506.jpg |; t50-donuts.jpg | Les beignets italiens au fromage : p.110; t50-farce.jpg | La farce aux deux fromages : p.111; t50-garnir.jpg | La farce prise entre deux disques : p.112; t50-frire.jpg | La friture des beignets : p.112
 statut: à vérifier
 resume: Disques de pâte levée à la levure chimique, collés par paires avec une farce de fromage, frits à 170 °C.
 note_interne: Fiche tirée du jeu DS (recette n°17) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
@@ -57,6 +57,9 @@ Selon le jeu DS, la recette vient de l'histoire « 黒いマスコミ王 » (ép
 
 ## Conseil
 Deux fromages : le parmesan donne le goût, donc le prendre en bloc et le râper soi-même. Bien enfermer le fromage dans la pâte, frire moelleux et doré.
+
+## Dans le manga (tome 50)
+Okaboshi les sert bouillants pour remonter le moral : mozzarella et parmesan en dés, persil haché, sel, poivre, œuf (deux parts de jaune pour une de blanc) ; la pâte de farine, beurre, œuf et lait est abaissée à 3 mm et découpée en disques de 5 à 6 cm ; la farce est enfermée entre deux disques et frite.
 
 ## Lexique
 - チーズ fromage

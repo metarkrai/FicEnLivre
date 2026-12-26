@@ -7,18 +7,18 @@ francais:
 en_clair: du congre-brochet laqué à la sauce soja sucrée et grillé, avec du poivre sansho
 autres_noms: 
 theme: 
-liens: hamo-kuzutataki, hamo-nabe
+liens: hamo-kuzutataki, hamo-nabe, hamo-yawata-maki
 pays: Japon
 saveur: salé
 familles: poisson
 type: plat
 etiquettes: hamo, kabayaki, sansho, sudachi
-tome: 45
-chapitre: 408
+tome: 45, 50
+chapitre: 408, 458
 pages: 
 episode: 
 image: t45-hamo-kabayaki.jpg
-planches: t45-hamo-kabayaki.jpg | Kabayaki de hamo et sudachi : p.86
+planches: t45-hamo-kabayaki.jpg | Kabayaki de hamo et sudachi : p.86; t50-teriyaki.jpg | Le hamo grillé et laqué : p.78
 statut: à vérifier
 resume: Grillé et laqué comme l’anguille, relevé de sansho et de sudachi.
 note_interne: Recette d’après la source citée (à la poêle), non testée.
@@ -44,3 +44,6 @@ Sans honekiri serré, les arêtes piquent : achetez le filet déjà incisé.
 2. Saisissez à la poêle huilée, retournez quand c’est doré.
 3. Ajoutez saké, mirin, sucre et soja et nappez jusqu’à ce que la sauce brille.
 4. Vérifiez que la chair est opaque à cœur, saupoudrez de sansho et servez avec l’agrume.
+
+## Dans le manga (tome 50)
+En « teriyaki » : la chair ciselée, embrochée, grillée sur charbon et nappée de sauce.

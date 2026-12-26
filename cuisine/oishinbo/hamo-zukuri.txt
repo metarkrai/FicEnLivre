@@ -1,0 +1,32 @@
+nom: Hamo en sashimi
+japonais: ハモ造り
+litteral: 
+romaji: 
+anglais: Pike conger sashimi
+francais: 
+en_clair: du congre hamo cru taillé très fin
+autres_noms: 
+theme: 
+liens: hamo-kuzutataki, hamo-shinjo
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: hamo, sashimi
+tome: 50
+chapitre: 458
+pages: 
+episode: 
+image: t50-tsukuri.jpg
+planches: t50-tsukuri.jpg | Le hamo en sashimi : p.78
+statut: à vérifier
+resume: Les arêtes imposent un ciselage et une coupe extrêmement fine.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 50 lu page par page ; non testé
+
+## L'essentiel
+Le hamo est plein de fines arêtes : pour le manger cru, il faut les trancher (hone-kiri) et couper la chair très finement. Un travail long, récompensé par le goût.
+
+## À savoir
+Poisson cru : il faut un produit prévu pour cet usage, préparé par un professionnel (hone-kiri, parasites). Chez soi, préférez le hamo ébouillanté ou grillé, cuit à cœur.

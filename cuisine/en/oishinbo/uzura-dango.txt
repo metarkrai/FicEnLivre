@@ -3,7 +3,7 @@ en_clair: minced quail dumplings served in a clear broth
 resume: Quail is chopped at length with its small bones, shaped into dumplings and poached.
 litteral: quail mince bowl
 autres_noms: 
-legendes: Quail dumplings in clear broth
+legendes: Quail dumplings in clear broth | Quail dumpling in broth: p.176 | Frying in sesame oil: p.177
 
 ## The essentials
 The quail's flesh and soft bones are beaten with a knife into a paste; the broth stays clear and the dumplings have a slight crunch.
@@ -28,6 +28,9 @@ Chopping bones takes a heavy knife and a very fine mince; splinters are dangerou
 3. Poach dumplings in simmering water for 8 minutes, until the centre is no longer pink.
 4. Bring the dashi to a simmer and season it with the salt and light shoyu.
 5. Place two dumplings per bowl, pour in the broth and add the green sprigs.
+
+## In the manga (volume 50)
+At Okaboshi’s, quail chopped with its bones gets a little miso and true kuzu, is rolled, deep-fried in sesame oil and served in clear broth with hair-thin leek and a sliver of yuzu zest.
 
 ## Glossary
 - 叩き (たたき) chopped with a knife

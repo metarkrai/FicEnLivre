@@ -1,0 +1,49 @@
+nom: Les crevettes ivres
+japonais: 酔っぱらい海老
+litteral: 
+romaji: 
+anglais: Drunken prawns
+francais: 
+en_clair: des crevettes au vin de Shaoxing
+autres_noms: 
+theme: 
+liens: kurumaebi-shioyaki
+pays: Chine
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: crevette, shaoxing, cuisine chinoise
+tome: 50
+chapitre: 461
+pages: 
+episode: 
+image: t50-ebi-pot.jpg
+planches: t50-ebi-pot.jpg | Les crevettes vivantes sous le couvercle : p.151; t50-shaoxing.jpg | Le vin de Shaoxing versé sur les crevettes : p.152; t50-ebi-cuites.jpg | Les crevettes cuites : p.155
+statut: à vérifier
+resume: Le vin les engourdit, puis elles sont cuites à table.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. Le manga cuit les crevettes à table après les avoir arrosées.
+sources: https://delishkitchen.tv/recipes/454368118727246928
+verification: tome 50 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des crevettes kuruma vivantes sont arrosées de vin de Shaoxing sous un couvercle, puis cuites dans une marmite spéciale. On les trempe dans un soja chinois relevé de poireau en filaments, coriandre, sésame et piment. L’alcool s’évapore à la cuisson.
+
+## À savoir
+Des versions crues existent : à ne pas faire (parasites, bactéries). Cuisez bien les crevettes, jusqu’à chair opaque ; la version ci-dessous les cuit avant la marinade.
+
+## Recette simple
+### Ingrédients
+- 8 crevettes avec tête
+- 50 ml de vin de Shaoxing
+- 50 ml d’eau
+- 3 cuillères à soupe de sauce de soja
+- 1 cuillère à soupe de sucre
+- 2 tranches de gingembre
+- Coriandre
+
+### Étapes
+1. Ôtez la veine, frottez au sel et rincez.
+2. Faites bouillir la marinade 1 minute et refroidissez.
+3. Cuisez les crevettes à l’eau bouillante jusqu’à chair opaque.
+4. Plongez-les dans l’eau glacée, essuyez.
+5. Marinez au frais une nuit et servez avec la coriandre.

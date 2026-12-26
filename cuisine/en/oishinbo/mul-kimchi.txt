@@ -1,7 +1,7 @@
 nom: Mul-kimchi
 en_clair: water kimchi, mild and tangy, with daikon and cabbage slices
 resume: Vegetables salted overnight, then left to ripen in their salted water with pear.
-legendes:  | Cutting the ingredients, Resting overnight and finishing | The thinned flour paste | Daikon leaves, spring onion, chilli and garlic | Adding chilli, vegetables and salt | The mul-kimchi served
+legendes: | Cutting the ingredients, Resting overnight and finishing | The thinned flour paste | Daikon leaves, spring onion, chilli and garlic | Adding chilli, vegetables and salt | The mul-kimchi served | The mul-kimchi broth: p.22 | The vegetables in their brine: p.23
 ## The essentials
 Salt (3% of the vegetables' weight) draws out water, which serves as brine; strips of pear bring the sugar for fermentation. Recent Japanese recipes count 2-3% salt and a few days of ripening at room temperature before the cold.
 ## Simple recipe
@@ -23,6 +23,10 @@ Stir a little flour into water, cook into a thin paste, then dilute with boiled,
 According to the DS game, the recipe comes from the story "黒いマスコミ王" (episode 1 of the series). Two hangover soups set Yamaoka right before a face-off with his paper's opponent.
 ## Tip
 The authentic Korean recipe adds chilli; without it, the fermentation of the vegetables is better tasted (tangy, mild, clean). In the cold it keeps ripening slowly.
+
+## In the manga (volume 50)
+Served cold as a hangover cure: daikon and napa cabbage in sticks, wakegi, salt; the vegetables give up their water. Shredded pear, water and salt are added and it ferments until sour-sweet. The cook leaves out chilli to better taste the fermentation. He says he discovered it during a hospital stay in Korea.
+
 ## Glossary
 - 水 (みず) water
 - 梨 (なし) pear

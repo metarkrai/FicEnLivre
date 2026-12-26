@@ -1,9 +1,14 @@
 nom: Cheeses
 en_clair: families and pairings seen from Japan
 resume: Families and pairings seen from Japan.
+legendes: Cheese canapés: p.124 | Goat cheeses: p.126 | The three great blues: p.127 | Camembert and brie: p.128
+
 ## The essentials
 Fresh cheeses, stretched (mozzarella), bloomy rind (camembert, brie), washed rind (livarot), blue (roquefort), pressed (cheddar, mimolette) and cooked (parmigiano). Natural cheese: alive; processed cheese: remelted and stabilised.
 ## Good to know
 Raw milk: to be avoided during pregnancy and in young children.
 ## Details from the DS game
 According to the game, Japan long believed cheese = processed cheese. Around the world: mozzarella, gorgonzola, camembert, roquefort, mimolette, emmental… each has its character.
+
+## In the manga (volume 50)
+**The cheese lesson.** Canapés and boards at the shareholders’ meeting. Goat cheeses, soft and mild, are very popular in France. The three great blues: Roquefort (ewe’s milk), Stilton and Gorgonzola (cow’s milk). Camembert and Brie, bloomy-rind, are made from cow’s milk seeded with white mould; take them out of the fridge a while before eating. AOC Camembert must come from Normandy and follow the traditional method.

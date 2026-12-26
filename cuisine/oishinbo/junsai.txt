@@ -7,17 +7,17 @@ francais: brasénie
 en_clair: jeunes pousses d’une plante d’eau, enrobées d’un gel
 autres_noms: 
 theme: 
-liens: hiryozu
+liens: hiryozu, goma-dofu
 pays: Japon
 saveur: salé
 familles: légume
 type: ingrédient
 etiquettes: 
-tome: 1, 45
-chapitre: 4, 408, 409
+tome: 1, 45, 50
+chapitre: 4, 408, 409, 456
 episode: 2
 image: t01-junsai.jpg
-planches: t45-junsai-etang.jpg | L’étang à junsai : p.108; t45-junsai-bourgeon.jpg | La pousse dans son gel : p.109; t45-junsai-bol.jpg | Junsai au sudachi et wasabi : p.112
+planches: t45-junsai-etang.jpg | L’étang à junsai : p.108; t45-junsai-bourgeon.jpg | La pousse dans son gel : p.109; t45-junsai-bol.jpg | Junsai au sudachi et wasabi : p.112; t50-junsai-champ.jpg | La culture du junsai dans une rizière en jachère : p.38; t50-junsai-deux.jpg | Deux qualités de junsai côte à côte : p.39
 statut: à vérifier
 sources: https://delishkitchen.tv/recipes/154683032987500947
 resume: Jeunes pousses d’une plante d’eau, enrobées d’un gel.
@@ -43,6 +43,9 @@ Le junsai est une plante aquatique vivace (la brasénie) ; on la confond avec le
 1. Chauffez le mirin quelques secondes pour évaporer l’alcool, laissez refroidir, ajoutez le soja et mettez au froid.
 2. Rincez vite le junsai à l’eau froide et égouttez.
 3. Mélangez avec l’agrume et la sauce, servez très frais avec un peu de wasabi.
+
+## Dans le manga (tome 50)
+Le plat révèle un mélange : un junsai de premier choix (vert vif, gelée abondante, croquant) et un junsai cultivé sur une jachère du Tōhoku, plus terne, plus gros, pauvre en parfum. Mêlés, ils passent inaperçus ; goûtés séparément, la différence est nette. La morale de l’épisode : on ne mélange pas des qualités différentes pour faire du volume.
 
 ## Lexique
 - 蓴菜 (じゅんさい) jeune pousse aquatique

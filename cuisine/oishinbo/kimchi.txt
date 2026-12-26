@@ -14,7 +14,7 @@ familles: légume
 type: fabrication
 etiquettes: 
 tome: 10, 50
-chapitre: 84
+chapitre: 84, 455
 episode: 60
 image: t10-kimchi-bacs.jpg
 statut: à vérifier
@@ -32,3 +32,5 @@ Le chapitre compare le kimchi d'une boutique et celui d'un hôtel. Celui du maga
 ## Précisions du jeu DS
 Selon le jeu : l'arôme vient de l'union des légumes lactofermentés et des acides aminés des produits de la mer ; certains kimchis du commerce remplacent ceux-ci par un exhausteur chimique. Le vrai n'est jamais trop pimenté : le piment coréen est plus rond.
 
+## Dans le manga (tome 50)
+Le mul-kimchi, kimchi à l’eau, se boit comme une soupe froide : voir [[mul-kimchi]].

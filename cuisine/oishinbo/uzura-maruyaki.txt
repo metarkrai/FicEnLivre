@@ -1,0 +1,48 @@
+nom: Cailles rôties marinées aux épices chinoises
+japonais: うずらの丸焼き
+litteral: 
+romaji: 
+anglais: Chinese-spiced roast quail
+francais: 
+en_clair: des cailles entières laquées au four
+autres_noms: 
+theme: 
+liens: uzura-dango
+pays: Chine
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: caille, rôti, cinq-épices
+tome: 50
+chapitre: 462, 463
+pages: 
+episode: 
+image: t50-uzura-roti.jpg
+planches: t50-uzura-roti.jpg | La caille rôtie entière : p.178; t50-uzura-four.jpg | Les cailles au four : p.178; t50-uzura-oiseau.jpg | La caille : p.181
+statut: à vérifier
+resume: Peau croustillante, chair imprégnée.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source frit les cailles ; la cuisson au four est reconstituée.
+sources: https://www.sbs.com.au/food/recipe/five-spice-quail/ku6fa2jz7
+verification: tome 50 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les cailles marinent longuement avec des épices chinoises puis rôtissent au four jusqu’à ce que la peau craque.
+
+## À savoir
+Cuisez à cœur (75 °C pendant 1 minute).
+
+## Recette simple
+### Ingrédients
+- 4 cailles
+- 2 cuillères à soupe de sauce de soja
+- 1 cuillère à soupe de saké chinois
+- 1 cuillère à café de cinq-épices
+- 1 cuillère à café de miel
+- Sel, poivre
+
+### Étapes
+1. Essuyez les cailles.
+2. Mêlez la marinade et enrobez-les.
+3. Laissez 3 heures au réfrigérateur.
+4. Rôtissez à 220 °C (tournante 200 °C) 18 à 22 minutes, en arrosant.
+5. Laissez reposer 5 minutes.

@@ -6,16 +6,17 @@ francais: fromage
 en_clair: familles et accords vus du Japon
 autres_noms: 
 theme: 
-liens: 
+liens: beignets-fromage-italiens
 pays: Japon, France, Italie
 saveur: salé
 familles: laitage
 type: thème
 etiquettes: 
-tome: 73
-chapitre: 
+tome: 50, 73
+chapitre: 460
 episode: 
-image: 
+image: t50-canapes.jpg
+planches: t50-canapes.jpg | Des canapés au fromage : p.124; t50-chevre.jpg | Des fromages de chèvre : p.126; t50-bleus.jpg | Les trois grands bleus : p.127; t50-croute-fleurie.jpg | Camembert et brie : p.128
 statut: à vérifier
 sources: 
 resume: Familles et accords vus du Japon.
@@ -29,3 +30,5 @@ Lait cru : à éviter pendant la grossesse et chez le jeune enfant.
 ## Précisions du jeu DS
 Selon le jeu, le Japon a longtemps cru que fromage = fromage fondu. Dans le monde : mozzarella, gorgonzola, camembert, roquefort, mimolette, emmental… chacun a son caractère.
 
+## Dans le manga (tome 50)
+**La leçon de fromage.** Canapés et plateaux à l’assemblée des actionnaires. Les chèvres, souples et sans excès de goût, sont très aimés en France. Les trois grands bleus : roquefort (lait de brebis), stilton et gorgonzola (lait de vache). Camembert et brie, à croûte fleurie, se font au lait de vache, ensemencés de moisissure blanche ; on les sort du réfrigérateur un moment avant de les manger. Le camembert AOC doit venir de Normandie et suivre la méthode traditionnelle.

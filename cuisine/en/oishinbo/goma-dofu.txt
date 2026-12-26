@@ -2,7 +2,7 @@ nom: Goma-dōfu
 en_clair: sesame custard, without soy
 resume: Sesame custard, without soy.
 litteral: sesame tofu
-legendes: Toasting white sesame without burning it | Pounding until the oil beads | Kneading the sesame in water, wrapped in cloth | Cooking with kuzu, stirring constantly | Pouring into the mould and chilling | Pouring kombu stock over | Goma-dofu topped with white miso: p.60 | The temple’s sesame tofu: p.128
+legendes: Toasting white sesame without burning it | Pounding until the oil beads | Kneading the sesame in water, wrapped in cloth | Cooking with kuzu, stirring constantly | Pouring into the mould and chilling | Pouring kombu stock over | Goma-dofu topped with white miso: p.60 | The temple’s sesame tofu: p.128 | Junsai with sesame tofu: p.29
 
 ## The essentials
 Despite its name, no soy milk: sesame paste and kuzu starch.
@@ -30,6 +30,9 @@ It opens the meal with the [[goma-yogoshi|spinach with sesame]], topped with whi
 
 ## In the manga (volume 48)
 The sesame tofu is served at the temple meal, whole in a bowl.
+
+## In the manga (volume 50)
+At Okaboshi, goma-dofu is served in a cut-glass bowl with fresh [[junsai]]: pale gold and green, chewy and slippery, a summer dish.
 
 ## Glossary
 - 胡麻豆腐 (ごまどうふ) sesame tofu

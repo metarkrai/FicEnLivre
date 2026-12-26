@@ -1,0 +1,48 @@
+nom: Shinjo de hamo, sauce à la prune salée
+japonais: ハモの真蒸
+litteral: 
+romaji: 
+anglais: Pike conger shinjo
+francais: 
+en_clair: un flan de chair de poisson cuit à la vapeur
+autres_noms: 
+theme: 
+liens: hamo-kuzutataki, hamo-matsutake-wan
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: hamo, shinjo, vapeur
+tome: 50
+chapitre: 458
+pages: 
+episode: 
+image: t50-shinjo.jpg
+planches: t50-shinjo.jpg | Le shinjo de hamo : p.81
+statut: à vérifier
+resume: Une chair mousseuse avec des morceaux de hamo dedans.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source fait des boulettes de crevettes au hanpen.
+sources: https://delishkitchen.tv/recipes/206470413763478551
+verification: tome 50 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La chair est réduite en pâte, détendue au dashi, mêlée de dés de hamo d’environ 1 cm, assaisonnée, moulée et cuite à la vapeur. On la coupe en blocs et on la nappe d’une umeboshi passée au tamis puis délayée au dashi.
+
+## À savoir
+Cuisez à cœur et gardez au froid.
+
+## Recette simple
+### Ingrédients
+- 200 g de chair de poisson blanc (ou de hamo sans arêtes)
+- 100 g de dés de hamo
+- 100 ml de dashi
+- 1 blanc d’œuf
+- 1 cuillère à soupe de fécule, 1 de saké, sel
+- 1 umeboshi
+
+### Étapes
+1. Mixez la chair avec sel et blanc d’œuf.
+2. Détendez peu à peu avec le dashi, ajoutez saké et fécule.
+3. Mêlez les dés.
+4. Moulez et cuisez 15 à 20 minutes à la vapeur.
+5. Coupez et nappez d’umeboshi délayée.

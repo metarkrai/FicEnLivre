@@ -13,7 +13,7 @@ familles: cuisine
 type: thème
 etiquettes: 
 tome: 10, 22, 50
-chapitre: 84, 202, 203
+chapitre: 84, 202, 203, 455
 episode: 
 image: t22-jjim-crabe.jpg
 planches: t22-jjim-crabe.jpg | Autre chim : au crabe : p.130

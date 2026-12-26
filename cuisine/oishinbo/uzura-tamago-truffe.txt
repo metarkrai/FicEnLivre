@@ -1,0 +1,45 @@
+nom: Œuf de caille mollet, sauce à la truffe
+japonais: うずら卵のトリュフソース
+litteral: 
+romaji: 
+anglais: Soft quail egg with truffle sauce
+francais: 
+en_clair: un œuf de caille juste pris sous une sauce à la truffe
+autres_noms: 
+theme: 
+liens: oeuf-truffe, consomme
+pays: France
+saveur: salé
+familles: oeuf
+type: plat
+etiquettes: œuf de caille, truffe
+tome: 50
+chapitre: 463
+pages: 
+episode: 
+image: t50-oeuf-verre.jpg
+planches: t50-oeuf-verre.jpg | L’œuf de caille en verre, sauce à la truffe : p.193; t50-truffe.jpg | On écrase la truffe : p.194
+statut: à vérifier
+resume: La modeste caille rencontre la truffe.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/302431194681704741
+verification: tome 50 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La truffe est écrasée, délayée au consommé et assaisonnée ; on la verse sur des œufs de caille au jaune encore coulant, servis dans un verre.
+
+## À savoir
+Œufs peu cuits : très frais, et à éviter pour les personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 12 œufs de caille
+- 20 g de truffe (ou un peu de pâte de truffe)
+- 150 ml de consommé
+- Sel
+
+### Étapes
+1. Plongez les œufs 2 minutes à 2 minutes 30 dans l’eau bouillante.
+2. Refroidissez à l’eau froide et écalez.
+3. Écrasez la truffe, ajoutez le consommé chaud, salez.
+4. Dressez les œufs et nappez.
