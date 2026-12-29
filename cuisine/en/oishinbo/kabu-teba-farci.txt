@@ -1,0 +1,31 @@
+nom: Whole turnip stuffed with chicken wing
+en_clair: A hollowed turnip filled with fried, simmered and boned chicken wings, cooked whole in kombu and shiitake stock.
+resume: Turnip and wing lend each other their qualities, for about 80 yen a portion.
+legendes: A whole turnip with its top as a lid: p.113 | The turnip filled with chicken wing: p.118 | Wings fried in peanut oil: p.119 | Stuffing then simmering the turnips: p.119
+## The essentials
+Chicken wing (手羽, teba) is cheap but thought greasy and inelegant. It is first fried in peanut oil, which lifts its aroma and the skin’s texture, then simmered long with sake, ginger and soy sauce so the excess fat leaves. Boned and cut up, it fills a [[kabu-mushi|turnip]] whose top is the lid. Cooking in [[kombu|kombu]] and [[shiitake|shiitake]] stock sends the meat’s flavour into the turnip and the turnip’s freshness into the meat.
+{{t62-kabu-entier}} {{t62-kabu-teba}} {{t62-teba-friture}} {{t62-kabu-cuisson}}
+
+## Good to know
+Cook the wings through (75 °C) and remove every small bone before stuffing. Peanut is an allergen.
+
+## Simple recipe
+### Ingredients
+- 4 large round turnips with some tops
+- 8 chicken wings
+- 50 ml sake, 2 tablespoons soy sauce, ginger
+- 600 ml kombu and shiitake stock
+- peanut oil
+
+### Steps
+1. Fry the wings at 170 °C until golden.
+2. Simmer 30 minutes with sake, ginger, soy and a little water.
+3. Bone and chop meat and skin.
+4. Cut off the turnip tops, hollow and fill.
+5. Replace the lids and simmer covered in stock 20 to 30 minutes until tender.
+
+## Glossary
+- 蕪 / カブ (かぶ) Japanese turnip
+- 手羽 (てば) chicken wing
+- 空揚げ (からあげ) deep-frying
+- 落花生油 (らっかせいゆ) peanut oil

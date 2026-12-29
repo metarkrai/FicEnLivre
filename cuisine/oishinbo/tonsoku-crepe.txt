@@ -1,0 +1,50 @@
+nom: Crêpe au pied de porc mijoté au vin rouge
+japonais: 豚足のクレープ
+litteral: 
+romaji: 
+anglais: Crêpe filled with red-wine-braised pig’s trotter
+francais: 
+en_clair: Du pied de porc cuit à la vapeur puis mijoté au vin rouge, haché et roulé dans une crêpe croustillante.
+autres_noms: 
+theme: 
+liens: tonsoku, daicho-age, souvlaki-mouton
+pays: Japon
+saveur: salé
+familles: viande, abats
+type: plat
+etiquettes: porc, pied, crêpe, vin rouge, petit budget
+tome: 62
+chapitre: 568
+pages: 
+episode: 
+image: t62-horoku.jpg
+planches: t62-horoku.jpg | Crêpe, gros intestin et mouton sur le plat en terre : p.125; t62-pieds-vapeur.jpg | Les pieds de porc cuits à la vapeur : p.126; t62-crepe.jpg | La crêpe roulée autour du pied haché : p.126
+statut: à vérifier
+resume: Le gélatineux du pied dans une enveloppe qui craque.
+note_interne: Temps repris de la fiche pied de porc ; crêpe reconstituée.
+sources: 
+verification: tome 62 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le [[tonsoku|pied de porc]] est d’abord cuit à la vapeur, désossé, puis mijoté doucement au vin rouge avec ail et laurier. Une fois fondant, il est haché, posé sur une crêpe de farine et d’eau en train de cuire et roulé. La crêpe devient croustillante, la peau reste collante et moelleuse. Dans le manga, on la sert sur un plat en terre chauffé, à la manière d’un horoku-yaki (grillade à l’étouffée), avec du [[daicho-age|gros intestin frit]] et des [[souvlaki-mouton|galettes de mouton]], pour environ 200 yens les trois.
+{{t62-horoku}} {{t62-pieds-vapeur}} {{t62-crepe}}
+
+## À savoir
+Cuisez les pieds à cœur et retirez tous les petits os. L’alcool ne disparaît pas totalement à la cuisson.
+
+## Recette simple
+### Ingrédients
+- 2 pieds de porc fendus
+- 300 ml de vin rouge, 2 gousses d’ail, 2 feuilles de laurier, sel
+- 100 g de farine, 200 ml d’eau, 1 pincée de sel
+
+### Étapes
+1. Cuisez les pieds à la vapeur 1 heure, puis désossez.
+2. Mijotez-les 1 à 2 heures avec le vin, l’ail et le laurier, en ajoutant de l’eau si besoin ; salez et hachez.
+3. Délayez farine, eau et sel.
+4. Versez une fine couche dans une poêle huilée, posez la farce et roulez dès que la crêpe prend, puis dorez.
+
+## Lexique
+- 豚足 (とんそく) pied de porc
+- ほうろく焼き (ほうろくやき) cuisson sur plat en terre
+- 月桂樹 (げっけいじゅ) laurier

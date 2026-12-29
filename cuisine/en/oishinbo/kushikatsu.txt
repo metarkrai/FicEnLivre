@@ -1,10 +1,13 @@
 nom: Kushikatsu (breaded skewers)
 en_clair: Breaded deep-fried skewers dipped in a shared sauce.
 resume: Dip only once: a bitten skewer never goes back into the sauce.
-legendes: Green pepper skewers: p.77 | Dip once in the sauce: p.77 | Breaded scallop skewers: p.80 | Kushikatsu fresh from the fryer: p.88 | Beef and Japanese leek: p.90 | Pork and onion: p.90
+legendes: Green pepper skewers: p.77 | Dip once in the sauce: p.77 | Breaded scallop skewers: p.80 | Kushikatsu fresh from the fryer: p.88 | Beef and Japanese leek: p.90 | Pork and onion: p.90 | Skewered bites around the oil pot: p.21 | The guest fries the skewer: p.23
 ## The essentials
-Kushikatsu (or kushiage) comes from Kansai: skewers coated in breadcrumbs, fried and dipped in a sauce tray shared by customers. The rule: a single dip, before the first bite. The cook strains the sauce every night and tops it up. The manga parades green peppers, scallops and mushrooms, then starts a quarrel: in Kansai kushikatsu is beef with Japanese leek (negi), elsewhere pork with onion. Each side thinks it alone is right.
+Kushikatsu (or kushiage) comes from Kansai: skewers coated in breadcrumbs, fried and dipped in a sauce tray shared by customers. The rule: a single dip, before the first bite. The cook strains the sauce every night and tops it up. The manga parades green peppers, scallops and mushrooms, then starts a quarrel: in Kansai kushikatsu is beef with Japanese leek ([[negi]]), elsewhere pork with onion. Each side thinks it alone is right.
 
+## Frying at the table
+A pot of oil can also sit in the middle of the table (“agari-nabe”): each guest picks, crumbs and fries their own bites. Quail, soft-shelled suppon turtle, small breaded cutlets, shrimp paste, menchi, abalone, cheddar, potatoes, sweet potato, asparagus or vegetable gyoza, with several sauces including nam pla.
+{{t62-agari-nabe}} {{t62-friture-table}}
 ## Good to know
 At home, give each person their own bowl of sauce. Cook pork through and watch the oil; never leave it unattended.
 
@@ -26,3 +29,7 @@ At home, give each person their own bowl of sauce. Cook pork through and watch t
 4. Dip the skewers in the batter and roll in breadcrumbs.
 5. Fry at 180 °C for 2 to 4 minutes and drain.
 6. Serve with the sauce and raw cabbage.
+
+## Glossary
+- 上がり鍋 (あがりなべ) table frying pot
+- ナンプラー (nanpurā) Thai fish sauce

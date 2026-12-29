@@ -14,7 +14,7 @@ familles: soja
 type: plat
 etiquettes: 
 tome: 30, 49, 64
-chapitre: 272, 454
+chapitre: 272, 453, 454
 episode: 
 image: t49-mapo-boite.jpg
 planches: t49-mapo-boite.jpg | Le mapo tōfu dans la boîte : p.190

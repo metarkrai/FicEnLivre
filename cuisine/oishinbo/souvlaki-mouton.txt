@@ -1,0 +1,52 @@
+nom: Galettes de mouton épicées au charbon (le souvlaki du manga)
+japonais: マトンのスブラキ
+litteral: 
+romaji: 
+anglais: Charcoal-grilled spiced mutton patties (the manga’s souvlaki)
+francais: 
+en_clair: Du mouton dégraissé, haché avec beaucoup d’épices et d’oignon, façonné en galettes et grillé sur la braise.
+autres_noms: 
+theme: 
+liens: kebab-agneau
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: mouton, épices, grill, petit budget
+tome: 62
+chapitre: 568
+pages: 
+episode: 
+image: t62-souvlaki.jpg
+planches: t62-souvlaki.jpg | Les galettes de mouton sur la braise : p.128
+statut: à vérifier
+resume: Sans son gras, le mouton ne sent plus fort.
+note_interne: 
+sources: https://www.recipetineats.com/lamb-koftas/
+verification: tome 62 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+L’odeur forte du mouton vient de sa graisse : on l’enlève avec soin avant de hacher la viande. On ajoute coriandre, curcuma, cumin, paprika, muscade, girofle, piment rouge et oignon haché, puis on pétrit longuement. Au Moyen-Orient, la pâte est enroulée en manchon autour d’une broche de fer (ce qu’on appelle plutôt [[kebab-agneau|kofta]] ; en Grèce, le souvlaki désigne des cubes de viande en brochette) ; ici on en fait des galettes grillées au charbon.
+{{t62-souvlaki}}
+
+## À savoir
+Viande hachée : cuisez à cœur (70 °C, plus de rose au centre) et préparez le jour même. Jamais de barbecue au charbon en intérieur (monoxyde de carbone).
+
+## Recette simple
+### Ingrédients
+- 500 g de mouton ou d’agneau maigre haché
+- 1 petit oignon
+- 2 cuillerées à café de cumin, 2 de coriandre, 2 de paprika
+- 1/2 cuillerée à café de curcuma, 1 pincée de muscade et de girofle, piment
+- 1 cuillerée à café de sel
+
+### Étapes
+1. Hachez fin l’oignon.
+2. Pétrissez longuement la viande avec l’oignon, les épices et le sel.
+3. Formez 8 galettes et mettez-les 30 minutes au froid.
+4. Grillez à feu assez vif 4 à 5 minutes par face, jusqu’à cuisson à cœur.
+
+## Lexique
+- マトン (maton) viande de mouton
+- スブラキ (suburaki) souvlaki, brochette grecque
+- 丁字 (ちょうじ) clou de girofle

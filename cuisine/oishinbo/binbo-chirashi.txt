@@ -1,0 +1,53 @@
+nom: Chirashi du pauvre (thon, bulots, intestins de daurade)
+japonais: 貧乏ちらし
+litteral: 
+romaji: 
+anglais: “Poor man’s” chirashi
+francais: 
+en_clair: Un bol de riz couvert de trois garnitures tirées de morceaux qu’on jette : chair raclée sur la peau du thon, petits bulots mijotés et boyaux de daurade grillés.
+autres_noms: 
+theme: 
+liens: sudachi, konowata
+pays: Japon
+saveur: salé
+familles: poisson, riz
+type: plat
+etiquettes: riz, chirashi, anti-gaspillage, petit budget
+tome: 62
+chapitre: 568
+pages: 
+episode: 
+image: t62-chirashi.jpg
+planches: t62-chirashi.jpg | Le chirashi aux trois garnitures : p.130; t62-peau-thon.jpg | Racler la chair sous la peau du thon : p.131; t62-boyaux-gril.jpg | Les boyaux de daurade grillés : p.132
+statut: à vérifier
+resume: Environ 100 yens la part, et beaucoup de soin.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/287509474648785213 ; https://www.city.chiba.jp/hokenfukushi/iryoeisei/seikatsueisei/shellfishpoison.html
+verification: tome 62 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Sur le riz : le « kawa-toro », la chair grasse qui reste au dos de la peau du thon rouge une fois le poisson découpé, raclée à la cuillère ; des petits coquillages baigai (Babylonia) tirés de leur coquille et mijotés au saké et à la sauce soja ; des intestins de daurade vidés un à un, lavés, salés, grillés au charbon et arrosés de [[sudachi|sudachi]]. Le manga cite aussi le [[konowata|konowata]] pour rappeler que des boyaux peuvent être un mets recherché. Le mot « pauvre » est ironique : chaque garniture demande un long travail, qui est la vraie richesse du plat. La daurade est un sparidé, le thon un scombridé.
+{{t62-chirashi}} {{t62-peau-thon}} {{t62-boyaux-gril}}
+
+## À savoir
+Le thon cru servi à la maison doit avoir été congelé (-20 °C, 24 heures). Certains bulots portent dans leurs glandes salivaires une toxine (tétramine) que la cuisson ne détruit pas : retirez-les. Les intestins de poisson se préparent ultra-frais, vidés et grillés à cœur ; à défaut, ne les servez pas.
+
+## Recette simple
+### Ingrédients
+- riz chaud pour 4
+- 150 g de chair de thon (ou parures)
+- 12 bulots
+- 50 ml de saké, 2 cuillerées à soupe de sauce soja, 2 de mirin, 100 ml d’eau, gingembre
+- sudachi ou citron vert
+
+### Étapes
+1. Ébouillantez les bulots, sortez la chair et retirez les glandes salivaires.
+2. Mijotez-les 5 minutes avec saké, soja, mirin, eau et gingembre.
+3. Hachez la chair de thon et assaisonnez d’un peu de soja.
+4. Répartissez les garnitures sur le riz et ajoutez un filet de sudachi.
+
+## Lexique
+- 貧乏ちらし (びんぼうちらし) chirashi « du pauvre »
+- 皮トロ (かわとろ) chair grasse sous la peau du thon
+- バイ貝 (ばいがい) ivoire du Japon, sorte de bulot
+- 腸 (わた) boyaux

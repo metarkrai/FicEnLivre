@@ -1,0 +1,54 @@
+nom: Navet entier farci aux ailes de poulet
+japonais: カブの手羽詰め煮
+litteral: 
+romaji: 
+anglais: Whole turnip stuffed with chicken wing
+francais: 
+en_clair: Un navet évidé, rempli d’ailes de poulet frites puis mijotées et désossées, cuit entier dans un bouillon de kombu et de shiitake.
+autres_noms: 
+theme: 
+liens: kabu-mushi, kombu, shiitake
+pays: Japon
+saveur: salé
+familles: légume, volaille
+type: plat
+etiquettes: navet, poulet, farci, mijoté, petit budget
+tome: 62
+chapitre: 567, 568
+pages: 
+episode: 
+image: t62-kabu-entier.jpg
+planches: t62-kabu-entier.jpg | Le navet entier, son sommet pour couvercle : p.113; t62-kabu-teba.jpg | Le navet farci d'ailes de poulet : p.118; t62-teba-friture.jpg | Les ailes frites à l'huile d'arachide : p.119; t62-kabu-cuisson.jpg | Farcir puis mijoter les navets : p.119
+statut: à vérifier
+resume: Le navet et l’aile se prêtent leurs qualités, pour environ 80 yens la part.
+note_interne: La source donne un navet farci à la viande hachée ; temps et bouillon adaptés au manga.
+sources: https://delishkitchen.tv/recipes/173558201663357331
+verification: tome 62 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+L’aile de poulet (手羽, teba) est bon marché, mais jugée trop grasse et peu élégante. On la frit d’abord à l’huile d’arachide, ce qui relève son parfum et la texture de la peau, puis on la mijote longuement avec saké, gingembre et sauce soja : l’excès de gras part. Une fois désossée et taillée, elle farcit un [[kabu-mushi|navet]] dont le haut sert de couvercle. La cuisson dans un bouillon de [[kombu|kombu]] et de [[shiitake|shiitake]] fait passer le goût de la viande dans le navet, et la fraîcheur du navet dans la viande.
+{{t62-kabu-entier}} {{t62-kabu-teba}} {{t62-teba-friture}} {{t62-kabu-cuisson}}
+
+## À savoir
+Cuisez les ailes à cœur (75 °C) et ôtez tous les petits os avant de farcir. Arachide : allergène.
+
+## Recette simple
+### Ingrédients
+- 4 gros navets ronds avec un peu de fanes
+- 8 ailes de poulet
+- 50 ml de saké, 2 cuillerées à soupe de sauce soja, gingembre
+- 600 ml de bouillon de kombu et shiitake
+- huile d’arachide
+
+### Étapes
+1. Faites frire les ailes à 170 °C jusqu’à dorure.
+2. Mijotez-les 30 minutes avec saké, gingembre, soja et un peu d’eau.
+3. Désossez et taillez la chair et la peau.
+4. Coupez le haut des navets, évidez-les et farcissez.
+5. Remettez le couvercle et cuisez à couvert dans le bouillon 20 à 30 minutes, jusqu’à tendreté.
+
+## Lexique
+- 蕪 / カブ (かぶ) navet japonais
+- 手羽 (てば) aile de poulet
+- 空揚げ (からあげ) friture
+- 落花生油 (らっかせいゆ) huile d’arachide

@@ -14,7 +14,7 @@ familles: viande
 type: plat
 etiquettes: bouillon, clarification, bœuf
 tome: 6, 52
-chapitre: 50, 479
+chapitre: 50, 478, 479
 episode: 
 image: t06-consomme-g0.jpg
 planches: ds-091-large.jpg | ; t06-consomme-g0.jpg | Consommé clair dans une tasse ; ds-etape-0244.jpg | Mettre la marmite sur le feu ; ds-etape-0245.jpg | ; ds-etape-0246.jpg | Mijoter doucement à feu doux ; ds-etape-0247.jpg | Finir la soupe ; ds-etape-0248.jpg | ; ds-etape-0243.jpg | Dresser ; t52-soupe.jpg | La soupe limpide dans sa tasse : p.133 ; t52-marmite.jpg | Le consommé dans sa marmite : p.137

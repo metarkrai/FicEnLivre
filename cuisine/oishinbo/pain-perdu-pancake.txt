@@ -13,12 +13,12 @@ saveur: sucré
 familles: 
 type: plat
 etiquettes: jeu DS, petit-déjeuner
-tome: 
+tome: 62
 tome_jeu_ds: 12
-chapitre: 
+chapitre: 571
 episode: 
 image: ds-050-sq.jpg
-planches: ds-050-large.jpg |; ds-etape-0594.jpg | Imbiber de sirop; ds-etape-0595.jpg | Préparer l'appareil à l'œuf, Enrober d'appareil et cuire; ds-etape-0596.jpg | 
+planches: ds-050-large.jpg |; ds-etape-0594.jpg | Imbiber de sirop; ds-etape-0595.jpg | Préparer l'appareil à l'œuf, Enrober d'appareil et cuire; ds-etape-0596.jpg |; t62-hotcake-oeuf.jpg | La grande galette dorée : p.193; t62-hotcake-the.jpg | Servi avec le thé : p.196; t62-sirop.jpg | Le sirop d'érable versé sur la galette froide : p.198; t62-oeuf-bain.jpg | Le bain d'œuf sucré : p.198; t62-beurre-poele.jpg | La cuisson au beurre : p.198
 statut: à vérifier
 resume: Pancake arrosé de sirop d'érable, trempé dans œuf, lait et sucre, doré au beurre.
 note_interne: Fiche tirée du jeu DS (recette n°50) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
@@ -28,9 +28,11 @@ verification:
 ## L'essentiel
 Un pancake refroidi traité comme du pain perdu : sirop d'érable, bain d'œuf au lait sucré, dorure au beurre des deux côtés.
 {{ds-050-large}} {{ds-etape-0594}} {{ds-etape-0595}}
+La recette est une trouvaille de grand-mère, servie au Japon sous le nom de « hotcake à la française » : on ne la connaît pas en France. On l’apporte avec du thé.
+{{t62-hotcake-oeuf}} {{t62-hotcake-the}}
 ## Technique
 Beaucoup de sirop, qu'il ressorte à la bouchée : plus luxueux. Le pancake est meilleur froid que sorti de la poêle pour cet usage.
-{{ds-etape-0596}}
+{{ds-etape-0596}} {{t62-sirop}} {{t62-oeuf-bain}} {{t62-beurre-poele}}
 
 ## Recette simple
 ### Ingrédients (quantités du jeu, pour 1 personne)

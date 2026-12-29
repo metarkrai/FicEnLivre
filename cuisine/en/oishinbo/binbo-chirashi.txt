@@ -1,0 +1,30 @@
+nom: “Poor man’s” chirashi
+en_clair: A rice bowl with three toppings from discarded pieces: flesh scraped from tuna skin, simmered small whelks and grilled sea bream intestines.
+resume: About 100 yen a portion, and a lot of care.
+legendes: Chirashi with three toppings: p.130 | Scraping the flesh from tuna skin: p.131 | Sea bream intestines grilling: p.132
+## The essentials
+On the rice: “kawa-toro”, the fatty flesh left inside bluefin tuna skin after filleting, scraped with a spoon; small baigai shellfish (Babylonia) taken out of their shells and simmered in sake and soy sauce; sea bream intestines emptied one by one, washed, salted, grilled over charcoal and sprinkled with [[sudachi|sudachi]]. The manga also mentions [[konowata|konowata]] to show that innards can be a delicacy. “Poor” is ironic: each topping takes long work, which is the real wealth of the dish. Sea bream is a Sparidae, tuna a Scombridae.
+{{t62-chirashi}} {{t62-peau-thon}} {{t62-boyaux-gril}}
+
+## Good to know
+Raw tuna served at home must have been frozen (-20 °C, 24 hours). Some whelks carry a toxin (tetramine) in their salivary glands that cooking does not destroy: remove them. Fish intestines must be extremely fresh, emptied and grilled through; otherwise leave them out.
+
+## Simple recipe
+### Ingredients
+- hot rice for 4
+- 150 g tuna flesh (or trimmings)
+- 12 whelks
+- 50 ml sake, 2 tablespoons soy, 2 mirin, 100 ml water, ginger
+- sudachi or lime
+
+### Steps
+1. Blanch the whelks, remove meat and salivary glands.
+2. Simmer 5 minutes with sake, soy, mirin, water and ginger.
+3. Chop the tuna and season with a little soy.
+4. Arrange on rice with a squeeze of sudachi.
+
+## Glossary
+- 貧乏ちらし (びんぼうちらし) “poor man’s” chirashi
+- 皮トロ (かわとろ) fatty flesh under tuna skin
+- バイ貝 (ばいがい) Japanese ivory whelk
+- 腸 (わた) innards

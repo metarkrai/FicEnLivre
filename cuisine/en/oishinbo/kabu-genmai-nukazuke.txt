@@ -1,0 +1,30 @@
+nom: Bran-pickled turnip filled with brown rice porridge
+en_clair: A turnip fermented in rice bran, hollowed and filled with a thick cold brown rice porridge cooked in stock.
+resume: Very plain ingredients, much work, a striking taste.
+legendes: Bran-pickled turnip filled with brown rice: p.121 | The turnip buried in rice bran: p.123
+## The essentials
+The turnip goes into a mature bran bed ([[nukazuke|nukazuke]]) a little longer than a quick pickle, to gain a touch of acidity. Brown rice is pressure-cooked in a strong kombu and shiitake stock, then simmered in a stock of beef shin, bones, chicken carcass and vegetables into a very firm porridge. Chilled, it fills the hollowed turnip, eaten whole. The cost is about 80 yen: the value lies in the time, not the ingredients. See also [[imo-genmai-gayu|brown rice porridge]].
+{{t62-kabu-genmai}} {{t62-nukadoko}}
+
+## Good to know
+Cooked rice: cool it quickly and keep it chilled (Bacillus cereus). Fill only just before serving.
+
+## Simple recipe
+### Ingredients
+- 4 round turnips
+- a nukazuke bran bed
+- 150 g brown rice
+- 500 ml kombu and shiitake stock
+- 500 ml beef and chicken stock
+
+### Steps
+1. Bury the washed turnips a day or a bit more in the bran, chilled.
+2. Soak the rice 1 hour and pressure-cook 20 minutes with the first stock; rest 15 minutes.
+3. Simmer in the second stock until firm and chill.
+4. Wipe the turnips, cut the tops, hollow and fill.
+
+## Glossary
+- 糠漬け (ぬかづけ) rice bran pickles
+- 糠床 (ぬかどこ) fermented bran bed
+- 玄米 (げんまい) brown rice
+- かゆ (粥) rice porridge

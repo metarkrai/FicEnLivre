@@ -2,13 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 45
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 183
-
-## Tome 62 (2)
-
-- Fugu (`fugu`)
-- Poisson : abattage, découpe et sashimi (`poisson-decoupe`)
+- Fiches à compléter pour au moins un tome : 43
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 180
 
 ## Tome 63 (2)
 
@@ -150,7 +145,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (183)
+## Sans tome (180)
 
 - Ankake (sauce liée) (`ankake`)
 - Bac plat (`bac-inox`)
@@ -209,7 +204,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Meule de pierre (`ishiusu`)
 - Itoko-ni (`itoko-ni`)
 - Pommes de terre mijotées au beurre (`jagaimo-butter-ni`)
-- Jarret de bœuf mijoté au vin rouge (`jarret-boeuf-vin-rouge`)
 - Kabayaki (`kabayaki`)
 - Huîtres frites sur riz au kimchi (`kaki-karaage-kimchi-don`)
 - Huîtres frites enveloppées de kimchi (`kaki-kimchi-tsutsumi`)
@@ -251,8 +245,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Louche (`otama`)
 - Couvercle flottant (`otoshibuta`)
 - Poêle à oyakodon (`oyakonabe`)
-- Pancakes à la française (`pain-perdu-pancake`)
-- Pajeon de Busan (`pajeon-busan`)
 - Papier absorbant (`papier-absorbant`)
 - Papier sulfurisé (`papier-cuisson`)
 - Parmigiano Reggiano (`parmesan`)

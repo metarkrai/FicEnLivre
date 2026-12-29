@@ -1,0 +1,54 @@
+nom: Tourte à la viande de chutes de Matsusaka
+japonais: ミート・パイ
+litteral: 
+romaji: 
+anglais: Meat pie with Matsusaka beef trimmings
+francais: 
+en_clair: Une petite tourte individuelle garnie d’un ragoût fondant fait avec les chutes d’un très bon bœuf, qu’on achète pour presque rien.
+autres_noms: 
+theme: 
+liens: matsusaka
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, tourte, chutes, petit budget
+tome: 62
+chapitre: 567
+pages: 
+episode: 
+image: t62-meat-pie.jpg
+planches: t62-meat-pie.jpg | La tourte à la viande individuelle : p.103; t62-meat-pie-coupe.jpg | La garniture mijotée à l'intérieur : p.103; t62-otoshi.jpg | Les chutes de steak dégraissées : p.105; t62-otoshi-poele.jpg | Viande hachée, oignon et champignons à la poêle : p.105
+statut: à vérifier
+resume: Tirer un plat de fête de morceaux qu’on jette.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/166734326686286227
+verification: tome 62 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Quand un grossiste taille des steaks, il retire des parties grasses et nerveuses, les « otoshi » : en les nettoyant avec soin, on récupère de la viande d’excellente qualité. Ici les chutes de steaks de [[matsusaka|Matsusaka]], payées 50 yens les 100 g, sont hachées et mijotées avec oignon, champignons de Paris et assaisonnements, puis enfermées dans une pâte à tourte. Une part ne demande que 50 g de viande, pour 50 yens tout compris. La pâte croustillante et le ragoût qui coule donnent un plat riche à bas prix. Demandez à votre boucher ses parures de filet ou d’entrecôte.
+{{t62-meat-pie}} {{t62-meat-pie-coupe}} {{t62-otoshi}} {{t62-otoshi-poele}}
+
+## À savoir
+Les parures hachées se gâtent vite : cuisinez-les le jour de l’achat et cuisez à cœur. Refroidissez la garniture avant de poser la pâte.
+
+## Recette simple
+### Ingrédients
+- 300 g de parures de bœuf dégraissées
+- 1 oignon, 100 g de champignons de Paris
+- 200 ml d’eau, 3 cuillerées à soupe de vin rouge ou de saké
+- 200 g de sauce demi-glace
+- 1 rouleau de pâte feuilletée, 1 jaune d’œuf
+- sel, poivre
+
+### Étapes
+1. Dégraissez et hachez les parures.
+2. Faites revenir la viande, l’oignon et les champignons.
+3. Mouillez, ajoutez la demi-glace et mijotez 30 à 40 minutes ; laissez bien refroidir.
+4. Garnissez 4 ramequins, couvrez de pâte et dorez au jaune.
+5. Cuisez au four à 220 °C en chaleur statique (200 °C en chaleur tournante) 15 à 18 minutes.
+
+## Lexique
+- 落とし (おとし) parures, chutes de viande
+- ミート・パイ (miito pai) tourte à la viande
+- 松阪牛 (まつさかうし) bœuf de Matsusaka

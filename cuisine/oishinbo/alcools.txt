@@ -14,7 +14,7 @@ familles: boisson
 type: thème
 etiquettes: 
 tome: 54, 70
-chapitre: 493
+chapitre: 493, 497
 episode: 
 image: t54-bouteilles-bar.jpg
 planches: t54-bouteilles-bar.jpg | Trois sakés de caractères différents : p.147

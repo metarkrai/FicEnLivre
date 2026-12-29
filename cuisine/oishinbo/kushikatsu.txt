@@ -7,18 +7,18 @@ francais:
 en_clair: Brochettes panées et frites, trempées dans une sauce commune.
 autres_noms: 
 theme: 
-liens: gyu-kushiage, takegushi, tonkatsu, shoyu
+liens: gyu-kushiage, takegushi, tonkatsu, shoyu, negi
 pays: Japon
 saveur: salé
 familles: viande, légume
 type: plat
 etiquettes: friture, brochette, Kansai, sauce
-tome: 58
-chapitre: 530
+tome: 58, 62
+chapitre: 530, 563
 pages: 
 episode: 
 image: t58-kushi-aoto.jpg
-planches: t58-kushi-aoto.jpg | Brochettes de piments verts : p.77; t58-kushi-sauce.jpg | Tremper une seule fois dans la sauce : p.77; t58-kushi-hotate.jpg | Brochettes de saint-jacques panées : p.80; t58-kushi-katsu.jpg | Les kushikatsu sortis de la friture : p.88; t58-kushi-boeuf-poireau.jpg | Bœuf et poireau japonais : p.90; t58-kushi-porc-oignon.jpg | Porc et oignon : p.90
+planches: t58-kushi-aoto.jpg | Brochettes de piments verts : p.77; t58-kushi-sauce.jpg | Tremper une seule fois dans la sauce : p.77; t58-kushi-hotate.jpg | Brochettes de saint-jacques panées : p.80; t58-kushi-katsu.jpg | Les kushikatsu sortis de la friture : p.88; t58-kushi-boeuf-poireau.jpg | Bœuf et poireau japonais : p.90; t58-kushi-porc-oignon.jpg | Porc et oignon : p.90; t62-agari-nabe.jpg | Les bouchées piquées autour de l'huile : p.21; t62-friture-table.jpg | La brochette frite par le convive : p.23
 statut: à vérifier
 resume: On ne trempe qu’une fois : la brochette entamée ne retourne pas dans la sauce.
 note_interne: 
@@ -26,8 +26,11 @@ sources: https://delishkitchen.tv/recipes/182264636337291622
 verification: tome 58 lu page par page ; recette reconstituée, non testée
 
 ## L'essentiel
-Le kushikatsu (ou kushiage) vient du Kansai : des brochettes panées à la chapelure, frites et trempées dans un bac de sauce partagé par les clients. La règle : un seul trempage, avant la première bouchée. Le restaurateur filtre la sauce chaque soir et la complète. Le manga défile piments verts, saint-jacques et champignons, puis lance une querelle : au Kansai on fait le kushikatsu au bœuf et au poireau japonais (negi), ailleurs au porc et à l’oignon. Chacun se croit seul dans le vrai.
+Le kushikatsu (ou kushiage) vient du Kansai : des brochettes panées à la chapelure, frites et trempées dans un bac de sauce partagé par les clients. La règle : un seul trempage, avant la première bouchée. Le restaurateur filtre la sauce chaque soir et la complète. Le manga défile piments verts, saint-jacques et champignons, puis lance une querelle : au Kansai on fait le kushikatsu au bœuf et au poireau japonais ([[negi]]), ailleurs au porc et à l’oignon. Chacun se croit seul dans le vrai.
 
+## Frire soi-même à table
+On peut aussi poser au milieu de la table une marmite d’huile (« agari-nabe ») : chaque convive choisit, pane et frit ses bouchées. Cailles, soft-shell suppon (tortue à carapace molle), petites escalopes panées, pâte de crevette, menchi, ormeau, cheddar, pommes de terre, patate douce, asperges ou gyoza végétariens, avec plusieurs sauces, dont le nam pla.
+{{t62-agari-nabe}} {{t62-friture-table}}
 ## À savoir
 À la maison, donnez à chacun son bol de sauce. Cuisez le porc à cœur et surveillez l’huile ; ne la laissez jamais sans surveillance.
 
@@ -49,3 +52,7 @@ Le kushikatsu (ou kushiage) vient du Kansai : des brochettes panées à la chape
 4. Trempez les brochettes dans la pâte puis roulez-les dans la chapelure.
 5. Faites frire à 180 °C 2 à 4 minutes et égouttez.
 6. Servez avec la sauce et du chou cru.
+
+## Lexique
+- 上がり鍋 (あがりなべ) marmite de friture à table
+- ナンプラー (nanpurā) sauce de poisson thaïe

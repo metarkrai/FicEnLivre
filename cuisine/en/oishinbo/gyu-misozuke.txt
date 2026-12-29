@@ -1,11 +1,11 @@
 nom: Miso-marinated grilled beef
 en_clair: Thin beef in miso, grilled.
 resume: A dish of the family table.
-legendes: Grilled miso-marinated beef slices: p.150 | The miso beef bento: p.217 | Beef belly cured in miso, grilled: p.43
+legendes: Grilled miso-marinated beef slices: p.150 | The miso beef bento: p.217 | Beef belly cured in miso, grilled: p.43 | Miso beef grilled on the rack: p.28
 
 ## The essentials
-Beef marinated in miso then grilled: in thin slices, or brisket for a day in a blend of hatchō miso and Sendai red miso loosened with sake, grilled over charcoal. It fills a Japanese lunch box with square rice, simmered fried tofu, kinpira and wakame nuta.
-{{t47-boeuf-miso}} {{t61-miso-zuke}} {{t49-bento-misozuke}}
+Beef marinated in miso then grilled: in thin slices, or brisket for a day in a blend of hatchō miso and Sendai red miso loosened with sake, grilled over charcoal or simply on a wire rack. It fills a Japanese lunch box with square rice, simmered fried tofu, kinpira and wakame nuta.
+{{t47-boeuf-miso}} {{t61-miso-zuke}} {{t49-bento-misozuke}} {{t62-miso-gril}}
 ## Good to know
 Miso burns fast: wipe off the excess and cook over moderate heat, through.
 

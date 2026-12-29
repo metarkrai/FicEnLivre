@@ -1,0 +1,50 @@
+nom: Brochettes de tétine de vache
+japonais: 牛の乳房の串焼き
+litteral: 
+romaji: 
+anglais: Grilled cow’s udder skewers
+francais: 
+en_clair: De petits cubes de tétine de vache, blancs et très gras, grillés au charbon en brochettes.
+autres_noms: 
+theme: 
+liens: motsu-nikomi
+pays: Japon
+saveur: salé
+familles: viande, abats
+type: plat
+etiquettes: abats, brochette, bœuf, grill
+tome: 62
+chapitre: 566
+pages: 
+episode: 
+image: t62-motsuyaki.jpg
+planches: t62-motsuyaki.jpg | Les brochettes d'abats sur la braise : p.85; t62-chibusa.jpg | La brochette de tétine, blanche et grasse : p.89; t62-tetine.jpg | La tétine de vache : p.90
+statut: à vérifier
+resume: Un abat rare, au gras sucré et sans lourdeur.
+note_interne: La source donne une tétine panée à la poêle ; la cuisson en brochette est adaptée.
+sources: https://www.iterroir.fr/pdf/tetine-panee-i-terroir.pdf
+verification: tome 62 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La tétine est un morceau presque translucide, qui ressemble à du gras mais n’en a pas le goût : la graisse est sucrée, parfumée et sans rien d’écœurant. Dans une échoppe de brochettes d’abats ([[motsu-nikomi|motsu]]yaki), surtout de porc, c’est un produit commandé exprès chez le grossiste et limité à une brochette de deux morceaux par personne tant il est riche. En France, la triperie la vend le plus souvent déjà cuite, sous le nom de tétine : il reste à la couper, la saler et la faire dorer.
+{{t62-motsuyaki}} {{t62-chibusa}} {{t62-tetine}}
+
+## À savoir
+Un abat se mange le jour même et bien cuit à cœur ; ne la grillez crue sous aucun prétexte. Très grasse : petite portion.
+
+## Recette simple
+### Ingrédients
+- 300 g de tétine de vache cuite (triperie)
+- sel, poivre
+- piques à brochette trempées 30 minutes
+
+### Étapes
+1. Coupez la tétine en cubes de 2 cm et épongez-les.
+2. Piquez deux ou trois morceaux par brochette et salez.
+3. Grillez à feu moyen 3 à 4 minutes par face, jusqu’à coloration et chaleur à cœur.
+4. Servez aussitôt.
+
+## Lexique
+- 乳房 (ちぶさ) tétine, mamelle
+- モツ焼き (もつやき) brochettes d’abats
+- 串焼き (くしやき) grillade en brochette

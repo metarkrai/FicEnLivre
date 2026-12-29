@@ -1,11 +1,11 @@
 nom: Beef shank braised in red wine
 en_clair: Shank marinated two days in wine then simmered four hours.
 resume: A whole shank marinated two days in wine, then simmered 4 hours on low heat with its vegetables.
-legendes:  | Preparing, Mixing the ingredients and resting | Simmering the beef
+legendes:  | Preparing, Mixing the ingredients and resting | Simmering the beef | Shin, vegetables and wine: p.62 | The whole piece covered in wine: p.63 | The melting shin, served: p.65
 
 ## The essentials
-No flour, no browning: the whole shin soaks in red wine with the vegetables, then cooks gently until melting; skim at the boil to keep the juice clear. Only salt and pepper: the wine's acidity and the vegetables' sweetness soak into the meat, for a simple, frank taste.
-{{ds-007-large}} {{ds-etape-0458}} {{ds-etape-0459}}
+No flour, no browning: the whole shin soaks in red wine with the vegetables, then cooks gently until melting; skim at the boil to keep the juice clear. A cheap shin (about 120 yen per 100 g in Japan) is enough, with onion quarters, carrot chunks, whole garlic, celery and bay; allow three to four hours of gentle simmering, about 500 yen per person. Only salt and pepper: the wine's acidity and the vegetables' sweetness soak into the meat, for a simple, frank taste.
+{{ds-007-large}} {{ds-etape-0458}} {{ds-etape-0459}} {{t62-vin-jarret}} {{t62-marinade}} {{t62-jarret-servi}}
 
 ## Simple recipe
 ### Ingredients (game quantities, serves 2)

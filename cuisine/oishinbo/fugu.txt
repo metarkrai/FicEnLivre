@@ -14,12 +14,12 @@ familles: poisson
 type: ingrédient
 etiquettes: 
 tome: 11, 15, 16, 31, 37, 47, 48, 62
-chapitre: 93, 94, 138, 146, 285, 289, 339, 432, 436
+chapitre: 93, 94, 138, 146, 285, 289, 339, 432, 436, 569, 570
 episode: 
 image: t15-fugu-karaage-plat.jpg
 statut: à vérifier
 sources: 
-planches: t15-fugu-karaage-plat.jpg | Morceaux de fugu frits : p.157; t15-fugu-tete.jpg | Tête de fugu fendue : p.158; t15-fugu-os.jpg | Ce qu’il reste : les os : p.159; t16-chou-farci.jpg | Chou farci sur sa sauce : p.133; t16-chou-farci-coupe.jpg | La laitance à l’intérieur : p.133; t31-fuguchiri-table.jpg | Le fugu-chiri, marmite de fugu : p.93; t31-fugu-shirako.jpg | La laitance de fugu : p.94; t31-fuguchiri-plat.jpg | Fugu découpé, sudachi et condiments : p.182; t31-fugu-ponzu.jpg | Ponzu pressé à la minute : p.182; t31-fugu-shabu.jpg | Tranches épaisses passées dans le bouillon : p.183; t37-fugusashi.jpg | Le fugu en tranches fines : p.100; t37-yakifugu-plat.jpg | Fugu à griller, sous son radis pimenté : p.101; t37-yakifugu-gril.jpg | Sur la grille, d'un seul côté : p.102; t37-fugu-os.jpg | Les os grillés : p.103; t48-shabu-nabe.jpg | La marmite à shabu-shabu en cuivre : p.31; t48-fugu-filet.jpg | Le filet de fugu paré : p.41; t48-fugu-tranches.jpg | Les tranches de fugu et la marmite : p.42; t48-fugu-tremper.jpg | Un aller-retour dans le bouillon : p.44; t47-plateau-zensai.jpg | Le plateau des entrées : œuf, fugu, thon, tōfuyō, bœuf : p.240; t47-fugu-karaage.jpg | La tête de fugu frite : p.242
+planches: t15-fugu-karaage-plat.jpg | Morceaux de fugu frits : p.157; t15-fugu-tete.jpg | Tête de fugu fendue : p.158; t15-fugu-os.jpg | Ce qu’il reste : les os : p.159; t16-chou-farci.jpg | Chou farci sur sa sauce : p.133; t16-chou-farci-coupe.jpg | La laitance à l’intérieur : p.133; t31-fuguchiri-table.jpg | Le fugu-chiri, marmite de fugu : p.93; t31-fugu-shirako.jpg | La laitance de fugu : p.94; t31-fuguchiri-plat.jpg | Fugu découpé, sudachi et condiments : p.182; t31-fugu-ponzu.jpg | Ponzu pressé à la minute : p.182; t31-fugu-shabu.jpg | Tranches épaisses passées dans le bouillon : p.183; t37-fugusashi.jpg | Le fugu en tranches fines : p.100; t37-yakifugu-plat.jpg | Fugu à griller, sous son radis pimenté : p.101; t37-yakifugu-gril.jpg | Sur la grille, d'un seul côté : p.102; t37-fugu-os.jpg | Les os grillés : p.103; t48-shabu-nabe.jpg | La marmite à shabu-shabu en cuivre : p.31; t48-fugu-filet.jpg | Le filet de fugu paré : p.41; t48-fugu-tranches.jpg | Les tranches de fugu et la marmite : p.42; t48-fugu-tremper.jpg | Un aller-retour dans le bouillon : p.44; t47-plateau-zensai.jpg | Le plateau des entrées : œuf, fugu, thon, tōfuyō, bœuf : p.240; t47-fugu-karaage.jpg | La tête de fugu frite : p.242; t62-tecchiri.jpg | La marmite de fugu : p.146; t62-tessa.jpg | Le sashimi de fugu en chrysanthème : p.148; t62-fugu-filet.jpg | Lever et parer le filet : p.159; t62-fuguhiki.jpg | Le couteau à fugu, long et fin : p.164; t62-hiki.jpg | La tranche tirée d'un seul geste : p.174; t62-nimai.jpg | La tranche ouverte en deux, plus large : p.175
 resume: Poisson toxique réservé aux préparateurs qualifiés.
 photos: mw-016-fugu.jpg | La partie « shiro » du tora-fugu ; mw-020-fugusashi.jpg | Sashimi de fugu ; mw-020-fuguchiri.jpg | Fuguchiri
 notes_mw: oui
@@ -42,8 +42,16 @@ La tétrodotoxine, sans antidote, agit vite sur les nerfs et les muscles ; elle 
 {{t15-fugu-tete}} {{t15-fugu-karaage-plat}} {{t15-fugu-os}} {{t47-fugu-karaage}} {{t47-plateau-zensai}}
 {{t16-chou-farci}} {{t16-chou-farci-coupe}}
 
+## Trancher : tirer la lame
+La chair du fugu est si élastique qu’on ne la coupe pas en poussant : on la « tire » avec un long couteau fin, le fugu-hiki, d’un seul geste. L’ichimai-biki donne de fins triangles moelleux et aériens ; le nimai-biki ouvre la tranche en deux, en un carré plus large et plus ferme sous la dent. L’épaisseur s’ajuste à la fermeté de chaque poisson, en goûtant tranche après tranche. Le sashimi en chrysanthème (tessa) et la marmite (tecchiri) se mangent avec ponzu, momiji-oroshi (radis au piment) et ciboulette asatsuki. Un bon couteau doit beaucoup à la main qui l’aiguise.
+{{t62-tecchiri}} {{t62-tessa}} {{t62-fugu-filet}} {{t62-fuguhiki}} {{t62-hiki}} {{t62-nimai}}
+
 ## Lexique
 - フグ (fugu) poisson-globe
 - ちり鍋 (chirinabe) marmite de poisson à l'eau
 - トラフグ (torafugu) fugu tigre
 - シロ (shiro) partie prisée du fugu
+- てっちり (tecchiri) marmite de fugu
+- てっさ (tessa) sashimi de fugu
+- フグ引き (ふぐひき) couteau à fugu
+- もみじおろし (momiji-oroshi) radis râpé au piment

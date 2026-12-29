@@ -1,0 +1,53 @@
+nom: Navet au son rempli de bouillie de riz complet
+japonais: カブの糠漬けと玄米がゆ
+litteral: 
+romaji: 
+anglais: Bran-pickled turnip filled with brown rice porridge
+francais: 
+en_clair: Un navet fermenté dans le son de riz, évidé puis rempli d’une bouillie épaisse et froide de riz complet au bouillon.
+autres_noms: 
+theme: 
+liens: nukazuke, imo-genmai-gayu
+pays: Japon
+saveur: salé
+familles: légume, riz
+type: plat
+etiquettes: navet, nukazuke, riz complet, fermentation, petit budget
+tome: 62
+chapitre: 568
+pages: 
+episode: 
+image: t62-kabu-genmai.jpg
+planches: t62-kabu-genmai.jpg | Le navet au son rempli de riz complet : p.121; t62-nukadoko.jpg | Le navet enfoui dans le son : p.123
+statut: à vérifier
+resume: Des produits très simples, beaucoup de travail, un goût saisissant.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/380095727830828112 ; https://macaro-ni.jp/137629
+verification: tome 62 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le navet passe dans un lit de son bien fait ([[nukazuke|nukazuke]]), un peu plus longtemps qu’un pickle léger, pour prendre une pointe d’acidité. Le riz complet cuit à l’autocuiseur dans un bouillon concentré de kombu et de shiitake, puis mijote dans un bouillon de jarret, d’os de bœuf, de carcasse et de légumes, jusqu’à une bouillie très ferme. Refroidie, elle remplit le navet évidé, qu’on mange entier à pleines dents. Le prix tourne autour de 80 yens : la valeur est dans le temps passé, pas dans les produits. Voir aussi [[imo-genmai-gayu|la bouillie de riz complet]].
+{{t62-kabu-genmai}} {{t62-nukadoko}}
+
+## À savoir
+Riz cuit : refroidissez-le vite et gardez-le au froid (Bacillus cereus). Ne remplissez qu’au moment de servir.
+
+## Recette simple
+### Ingrédients
+- 4 navets ronds
+- un lit de son pour nukazuke
+- 1 gō de riz complet (150 g)
+- 500 ml de bouillon de kombu et shiitake
+- 500 ml de bouillon de bœuf et de volaille
+
+### Étapes
+1. Enfouissez les navets lavés 1 jour ou un peu plus dans le son, au froid.
+2. Trempez le riz 1 heure et cuisez-le à l’autocuiseur 20 minutes après la montée en pression avec le premier bouillon ; laissez reposer 15 minutes.
+3. Mijotez-le dans le second bouillon jusqu’à consistance ferme et refroidissez.
+4. Essuyez les navets, coupez le haut, évidez et remplissez.
+
+## Lexique
+- 糠漬け (ぬかづけ) pickles au son de riz
+- 糠床 (ぬかどこ) lit de son fermenté
+- 玄米 (げんまい) riz complet
+- かゆ (粥) bouillie de riz

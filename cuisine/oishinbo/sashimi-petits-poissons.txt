@@ -1,0 +1,38 @@
+nom: Sashimi de petits poissons hors calibre
+japonais: 磯の小魚の刺身
+litteral: 
+romaji: 
+anglais: Sashimi of small undersized fish
+francais: 
+en_clair: Un assortiment de sashimi fait avec les petits poissons de côte trop petits pour être vendus, achetés en vrac le matin même.
+autres_noms: 
+theme: 
+liens: hirame-karei
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+etiquettes: sashimi, petits poissons, anti-gaspillage, petit budget
+tome: 62
+chapitre: 567
+pages: 
+episode: 
+image: t62-sashimi-boite.jpg
+planches: t62-sashimi-boite.jpg | L'assortiment de sashimi de petits poissons : p.108; t62-caisse.jpg | La caisse de poissons vendus au rabais : p.111
+statut: à vérifier
+resume: Une caisse bradée devient un plat de fête.
+note_interne: 
+sources: 
+verification: tome 62 lu page par page ; fiche de repères
+
+## L'essentiel
+Les poissons trop petits (petite [[hirame-karei|turbot japonais, hirame]], kochi, poissons de roche) se vendent au rabais : plus de 5 kg pour 3000 yens sur la criée de la presqu’île de Miura, soit moins de 50 yens de poisson par convive. Il faut beaucoup de travail pour les lever, et chaque convive peut recevoir des espèces différentes. La chair, très fraîche, est ferme, douce et parfumée. On dresse sur un lit de glace : bien froid, le parfum fort de certains poissons de roche reste discret. L’avis tiré de l’histoire : on ne devrait pas pêcher si petit, mais ce qui est pêché ne doit pas être jeté. En France, les poissons de roche de la soupe (girelles, petits rougets, vives) jouent ce rôle, cuits plutôt que crus.
+{{t62-sashimi-boite}} {{t62-caisse}}
+
+## À savoir
+Le poisson cru peut porter des anisakis : congelez les filets à -20 °C au moins 24 heures avant de les servir crus, ou cuisez-les. Certains poissons de roche ont des épines venimeuses (vive, rascasse).
+
+## Lexique
+- 磯の小魚 (いそのこざかな) petits poissons de rocher
+- 捨て値 (すてね) prix sacrifié
+- コチ (kochi) platycéphale

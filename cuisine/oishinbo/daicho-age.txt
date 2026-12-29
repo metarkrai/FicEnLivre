@@ -1,0 +1,51 @@
+nom: Gros intestin de bœuf mijoté puis frit
+japonais: 牛の大腸の揚げ物
+litteral: 
+romaji: 
+anglais: Simmered then fried beef large intestine
+francais: 
+en_clair: Du gros intestin de bœuf lavé, bouilli deux fois, mijoté au soja puis frit : croustillant dehors, gras fondant et gélatine dessous.
+autres_noms: 
+theme: 
+liens: abats-preparation
+pays: Japon
+saveur: salé
+familles: viande, abats
+type: plat
+etiquettes: abats, bœuf, friture, petit budget
+tome: 62
+chapitre: 568
+pages: 
+episode: 
+image: t62-daicho-lavage.jpg
+planches: t62-daicho-lavage.jpg | Le gros intestin fendu et lavé : p.127; t62-daicho-friture.jpg | Les morceaux frits : p.127
+statut: à vérifier
+resume: Bien préparé, il n’a plus aucune odeur.
+note_interne: La source donne le double ébouillantage pour le tendon de bœuf ; transposé à l’intestin.
+sources: https://delishkitchen.tv/recipes/236903854006862303
+verification: tome 62 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Comme pour tout [[abats-preparation|abat]], la préparation compte. On fend le gros intestin dans la longueur, on lave l’intérieur à l’eau courante, on le fait bouillir, on jette toute l’eau et on recommence. Coupé en tronçons de 3 cm, il mijote avec sauce soja, saké et gingembre, puis repose au moins une demi-journée dans son jus pour se charger de goût. Il est enfin frit. C’est la patience des lavages et des deux ébouillantages qui enlève l’odeur.
+{{t62-daicho-lavage}} {{t62-daicho-friture}}
+
+## À savoir
+Abat très fragile : achetez-le déjà nettoyé chez un tripier, cuisez le jour même et longuement, lavez mains et planche. Les morceaux humides éclaboussent à la friture : épongez-les bien.
+
+## Recette simple
+### Ingrédients
+- 500 g de gros intestin de bœuf nettoyé
+- 3 tranches de gingembre, vert de poireau
+- 3 cuillerées à soupe de sauce soja, 50 ml de saké, 1 cuillerée à soupe de sucre
+- huile à friture
+
+### Étapes
+1. Fendez, lavez et faites bouillir 10 minutes ; jetez l’eau et rincez.
+2. Recommencez avec de l’eau neuve, gingembre et poireau, 1 heure.
+3. Coupez en 3 cm et mijotez 30 minutes avec soja, saké et sucre ; laissez reposer une demi-journée au froid.
+4. Épongez et faites frire à 180 °C jusqu’à ce que la surface soit croustillante.
+
+## Lexique
+- 大腸 (だいちょう) gros intestin
+- 下ゆで (したゆで) premier ébouillantage
+- 油で揚げる (あぶらであげる) frire

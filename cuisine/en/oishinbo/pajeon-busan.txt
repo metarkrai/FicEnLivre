@@ -1,7 +1,7 @@
 nom: Busan pajeon
 en_clair: Chive pancake with prawns and oysters, in a rice flour batter.
 resume: Batter of wheat and rice flour (9:1), chives, prawns, oysters, egg poured last.
-legendes:  | Making the batter, Preparing the prawns | Washing the oysters | Cooking the batter |  |  | Cooking | Finishing
+legendes:  | Making the batter, Preparing the prawns | Washing the oysters | Cooking the batter |  |  | Cooking | Finishing | Chopped scallion on the batter: p.41 | The scallion pancake browned on both sides: p.41 | Scallions cut to 20 cm: p.44 | Oysters and shrimp on the scallions: p.44 | The finished Busan pancake: p.46
 
 ## The essentials
 Busan's Korean chive pancake, with plump oysters and firm shrimp, served with a gochujang sauce.
@@ -9,6 +9,12 @@ Busan's Korean chive pancake, with plump oysters and firm shrimp, served with a 
 ## Technique
 Chives lined up on an oiled plate, seafood on top, batter poured, cooked covered (steaming keeps them tender); when the top dries, pour salted egg and flip.
 {{ds-etape-0151}} {{ds-etape-0152}} {{ds-etape-0153}} {{ds-etape-0154}} {{ds-etape-0157}}
+## Another way: short-cut spring onion pancake
+Two thirds of an okonomiyaki batter are poured, covered with short-cut spring onion ([[negi]]), then with the rest; flip and break half an egg over each side. The sauce mixes chilli bean paste (tobanjan) and soy sauce.
+{{t62-negi-pate}} {{t62-negiyaki-coreen}}
+## Busan style
+Spring onion stalks, in 20 cm lengths, are lined up, topped with shrimp and oysters then batter; a cloche steams them, egg is added and the pancake flipped. The sauce (tare) brings together gochujang, salted small shrimp, soy sauce, sesame oil and beopju rice wine.
+{{t62-negi-longs}} {{t62-huitres-crevettes}} {{t62-busan-fini}}
 ## Good to know
 Cook oysters and shrimp through.
 
@@ -45,3 +51,5 @@ Sauce:
 - ネギ焼き (ねぎやき) spring onion pancake
 - 釜山 (プサン) Busan
 - コチュジャン gochujang
+- 豆板醤 (とうばんじゃん) chilli bean paste
+- 法酒 (ほうしゅ) beopju rice wine

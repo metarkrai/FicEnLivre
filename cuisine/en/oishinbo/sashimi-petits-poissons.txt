@@ -1,0 +1,15 @@
+nom: Sashimi of small undersized fish
+en_clair: An assortment of sashimi from coastal fish too small to sell, bought in bulk that very morning.
+resume: A crate sold off cheap becomes a feast.
+legendes: Assorted sashimi of small fish: p.108 | A crate of fish sold cheap: p.111
+## The essentials
+Undersized fish (small [[hirame-karei|olive flounder, hirame]], flathead, rockfish) are sold off: over 5 kg for 3000 yen at a Miura Peninsula market, under 50 yen of fish per guest. Filleting them is a lot of work and each guest may get different species. The very fresh flesh is firm, sweet and fragrant. It is served on ice: well chilled, the strong smell of some rockfish stays discreet. The point of the story: such small fish should not be caught, but what is caught should not be wasted. In France, soup rockfish (rainbow wrasse, small red mullet, weevers) play this role, cooked rather than raw.
+{{t62-sashimi-boite}} {{t62-caisse}}
+
+## Good to know
+Raw fish can carry anisakis: freeze fillets at -20 °C for at least 24 hours before serving raw, or cook them. Some rockfish have venomous spines (weever, scorpionfish).
+
+## Glossary
+- 磯の小魚 (いそのこざかな) small rock-shore fish
+- 捨て値 (すてね) throwaway price
+- コチ (kochi) flathead

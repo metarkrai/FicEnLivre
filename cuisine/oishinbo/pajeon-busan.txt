@@ -7,21 +7,21 @@ francais:
 en_clair: Galette de ciboulette aux crevettes et huîtres, avec pâte à la farine de riz.
 autres_noms: 
 theme: 
-liens: kimchi, coree, kaki-cru
+liens: kimchi, coree, kaki-cru, negi
 pays: Corée
 saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, galette
-tome: 
+tome: 62
 tome_jeu_ds: 83
-chapitre: 
+chapitre: 564
 episode: 
 image: ds-077-sq.jpg
-planches: ds-077-large.jpg |; ds-etape-0150.jpg | Préparer la pâte, Préparer les crevettes; ds-etape-0110.jpg | Laver les huîtres; ds-etape-0151.jpg | Cuire la pâte; ds-etape-0152.jpg | ; ds-etape-0153.jpg | ; ds-etape-0154.jpg | Cuire; ds-etape-0157.jpg | Finition
+planches: ds-077-large.jpg |; ds-etape-0150.jpg | Préparer la pâte, Préparer les crevettes; ds-etape-0110.jpg | Laver les huîtres; ds-etape-0151.jpg | Cuire la pâte; ds-etape-0152.jpg | ; ds-etape-0153.jpg | ; ds-etape-0154.jpg | Cuire; ds-etape-0157.jpg | Finition; t62-negi-pate.jpg | Ciboule courte sur la pâte : p.41; t62-negiyaki-coreen.jpg | La galette à la ciboule cuite des deux côtés : p.41; t62-negi-longs.jpg | La ciboule en tronçons de 20 cm : p.44; t62-huitres-crevettes.jpg | Huîtres et crevettes sur la ciboule : p.44; t62-busan-fini.jpg | La galette de Busan terminée : p.46
 statut: à vérifier
 resume: Pâte de farine et de farine de riz (9:1), ciboulette, crevettes, huîtres, œuf versé en dernier.
-note_interne: Fiche tirée du jeu DS (recette n°77) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+note_interne: Fiche tirée du jeu DS (recette n°77) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. Tome 62 : negiyaki coréen et version de Busan (ciboule de 20 cm).
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°77
 verification: 
 
@@ -31,6 +31,12 @@ La galette coréenne de Busan à la ciboulette, garnie d'huîtres gonflées et d
 ## Technique
 Ciboulette alignée sur une plaque huilée, fruits de mer dessus, pâte versée, cuisson à couvert (à l'étuvée, ils restent moelleux) ; quand la surface sèche, verser l'œuf salé puis retourner.
 {{ds-etape-0151}} {{ds-etape-0152}} {{ds-etape-0153}} {{ds-etape-0154}} {{ds-etape-0157}}
+## Autre façon : la galette à la ciboule courte
+On verse les deux tiers d’une pâte à okonomiyaki, on couvre de ciboule ([[negi]]) coupée court, puis du reste de pâte ; on retourne et on casse un demi-œuf sur chaque face. La sauce mêle pâte de fèves pimentée (tobanjan) et sauce soja.
+{{t62-negi-pate}} {{t62-negiyaki-coreen}}
+## À la manière de Busan
+Les tiges de ciboule, en tronçons de 20 cm, sont alignées côte à côte, couvertes de crevettes et d’huîtres puis de pâte ; on coiffe d’une cloche pour cuire à l’étuvée, on ajoute l’œuf et on retourne. La sauce (tare) réunit gochujang, saumure de petites crevettes, sauce soja, huile de sésame et alcool de riz beopju.
+{{t62-negi-longs}} {{t62-huitres-crevettes}} {{t62-busan-fini}}
 ## À savoir
 Cuire huîtres et crevettes à cœur.
 
@@ -67,3 +73,5 @@ Sauce :
 - ネギ焼き (ねぎやき) galette de ciboule
 - 釜山 (プサン) Busan
 - コチュジャン gochujang
+- 豆板醤 (とうばんじゃん) pâte de fèves pimentée
+- 法酒 (ほうしゅ) beopju, alcool de riz coréen
