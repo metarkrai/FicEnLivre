@@ -1,0 +1,58 @@
+nom: Sandwich de maquereau mariné
+japonais: しめサバのサンドイッチ
+litteral: 
+romaji: shime-saba sandoitchi
+anglais: 
+francais: 
+en_clair: Maquereau salé puis vinaigré, avec raifort sur pain grillé.
+autres_noms: 
+theme: 
+liens: saba, su, caviar-kakimochi, soba-sauce-tomate
+pays: Japon / France
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, sandwich, poisson cru mariné
+tome: 47
+tome_jeu_ds: 71
+chapitre: 422
+episode: 
+image: ds-037-sq.jpg
+planches: ds-037-large.jpg |; ds-etape-0559.jpg | Saler le maquereau, Dessaler le maquereau; ds-etape-0560.jpg | Mariner le maquereau; ds-etape-0561.jpg | Trancher le maquereau, Garnir le pain de maquereau; t47-sandwich-saba-2.jpg | Le sandwich au maquereau mariné : p.25
+statut: à vérifier
+resume: Maquereau salé 30 min à 1 h, vinaigré, pelé, servi sur pain grillé avec raifort.
+note_interne: Fiche tirée du jeu DS (recette n°37) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°37
+verification: 
+saison: été, automne
+
+## L'essentiel
+Un sandwich de maquereau mariné au vinaigre sur pain grillé bien beurré, mi-japonais mi-occidental : un Occidental mange bien du hareng mariné avec du pain. Il accompagne aussi le [[sake|saké]].
+{{t47-sandwich-saba-2}} {{ds-037-large}}
+## Préparation
+Saler le maquereau de tous côtés, le rincer vite à l'eau légèrement salée, puis le mariner dans du vinaigre de riz sucré jusqu'à ce que la surface blanchisse. Le raifort râpé remplace le wasabi ; le pain grillé croustillant s'accorde étonnamment bien.
+{{ds-etape-0559}} {{ds-etape-0560}} {{ds-etape-0561}}
+## À savoir
+Le vinaigre ne tue pas l'[[anisakis]] : maquereau congelé au préalable à −20 °C au moins 24 heures.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- maquereau : demi-filet
+- pain de mie : 6 tranche(s)
+- sel : selon le goût
+- beurre : selon le goût
+- vinaigre de riz : 30 ml
+- sucre : 30 g
+- sudachi : 1 pièce(s)
+- raifort : selon le goût
+
+### Étapes
+1. Couvrez les filets de sel, 30 min à 1 h ; rincez vite à l'eau légèrement salée.
+2. Marinez dans le vinaigre sucré jusqu'à ce que la surface blanchisse.
+3. Retirez la peau mince, tranchez.
+4. Posez sur le pain beurré avec le raifort.
+
+## Lexique
+- 鯖 (さば) maquereau
+- 〆る (しめる) mariner au vinaigre
+- 辣根 (わさびだいこん) raifort

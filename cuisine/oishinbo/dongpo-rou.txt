@@ -1,0 +1,68 @@
+nom: Porc Dongpo
+japonais: 東坡肉
+litteral: «viande de (Su) Dongpo», poète chinois
+romaji: tonpōrō
+anglais: Dongpo pork
+francais: porc Dongpo
+en_clair: Poitrine de porc avec couenne, confite à la vapeur.
+autres_noms: 
+theme: 
+liens: chine
+pays: Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 10
+episode: 13
+image: t02-dongpo-rou-9.jpg
+planches: t02-dongpo-rou-1.jpg | Poitrine avec couenne ; t02-dongpo-rou-2.jpg | Raser la couenne ; t02-dongpo-rou-3.jpg | Flamber ; t02-dongpo-rou-4.jpg | Pocher ; t02-dongpo-rou-5.jpg | Frire la surface ; t02-dongpo-rou-6.jpg | Couenne en bas dans le plat ; t02-dongpo-rou-7.jpg | Soja, saké, gingembre, bouillon ; t02-dongpo-rou-8.jpg | Anis étoilé ; t02-dongpo-rou-9.jpg | Résultat
+statut: à vérifier
+sources: https://www.city.machida.tokyo.jp/iryo/hokenjo/syokuhin/oshirase/tabemonomimiyori01.files/mimiyori56.pdf
+resume: Poitrine de porc avec couenne, confite à la vapeur.
+photos: mw-010-dongpo.jpg | Porc Dongpo ; mw-010-ormeau.jpg | Ormeau braisé au sésame ; mw-010-crevettes.jpg | Gambas sauce pimentée ; mw-010-boeuf-ail.jpg | Bœuf aux tiges d'ail ; mw-010-chopsuey.jpg | Chop suey men ; mw-010-gomoku.jpg | Gomoku soba ; mw-010-wantan.jpg | Wan tan mee ; mw-010-rouleaux.jpg | Rouleaux de printemps ; mw-010-aileron.jpg | Soupe d'aileron de requin ; mw-010-huitre.jpg | Bœuf et légumes sauce d'huître ; mw-027-dongpo.jpg | Porc dongpo
+notes_mw: oui
+
+## L'essentiel
+Le porc Dongpo (東坡肉) est une poitrine **avec la couenne**, braisée. Il porte le nom du poète chinois Su Dongpo, qui en écrivit la recette et un poème sur les délices du porc, et il a sans doute inspiré le kakuni. Réussi, il donne trois textures : couenne gélatineuse, gras fondant, maigre qui s'effiloche. On le mange avec du riz ou dans un petit pain bao.
+{{t02-dongpo-rou-9}} {{mw-010-dongpo}} {{mw-027-dongpo}}
+## Les étapes
+Raser la couenne et la flamber, pocher, frire la surface, puis ranger couenne en bas avec soja, saké, gingembre, anis étoilé et bouillon. Le secret est le temps : une cuisson trop courte laisse la viande dure.
+{{t02-dongpo-rou-1}} {{t02-dongpo-rou-2}} {{t02-dongpo-rou-3}} {{t02-dongpo-rou-4}}
+{{t02-dongpo-rou-5}} {{t02-dongpo-rou-6}} {{t02-dongpo-rou-7}} {{t02-dongpo-rou-8}}
+## À savoir
+Viande cuite à cœur : repère officiel japonais 75 °C pendant 1 minute au moins, ou 63 °C pendant 30 minutes.
+## Au même repas chinois
+- Ormeau braisé à la sauce au sésame, gambas à la sauce pimentée.
+- Bœuf sauté aux tiges d'ail ; bœuf et légumes à la sauce d'huître.
+- Chop suey men (nouilles aux légumes), gomoku soba (nouilles sans bouillon nappées de légumes en sauce), wan tan mee (soupe aux nouilles et wontons).
+- Rouleaux de printemps, au Japon surtout farcis de porc et de vermicelles de riz.
+- Soupe d'aileron de requin : pour des raisons éthiques, on emploie surtout aujourd'hui de l'aileron d'imitation.
+{{mw-010-ormeau}} {{mw-010-crevettes}} {{mw-010-boeuf-ail}} {{mw-010-huitre}} {{mw-010-chopsuey}} {{mw-010-gomoku}} {{mw-010-wantan}} {{mw-010-rouleaux}} {{mw-010-aileron}}
+
+## Recette simple
+### Ingrédients
+- 1 kg de poitrine de porc en un seul bloc, avec sa couenne et des couches de gras régulières
+- 8 cl de sauce soja et 15 cl de saké ou de vin de riz de Shaoxing
+- 30 cl de bouillon de volaille, quelques tranches de gingembre frais et 2 étoiles d'anis étoilé
+- De l'huile neutre pour frire la surface
+
+### Étapes
+1. Rasez les poils restés sur la couenne, passez-la rapidement à la flamme, puis grattez et rincez la pièce.
+2. Plongez le bloc quelques minutes dans l'eau bouillante pour le raffermir et le débarrasser des impuretés.
+3. Séchez-le, enrobez-le de soja et de saké, puis faites-le frire pour colorer et parfumer la surface.
+4. Posez la viande dans un plat creux, la couenne tournée vers le bas pour qu'elle baigne dans le jus.
+5. Ajoutez la sauce soja, le saké, le bouillon, le gingembre et l'anis étoilé autour de la pièce.
+6. Cuisez le plat à la vapeur un peu plus de 2 heures, en remettant de l'eau chaude dans le cuiseur.
+7. Retournez la viande sur un plat de service, couenne au-dessus, coupez-la en gros morceaux et nappez de jus.
+
+## Recette détaillée
+Sécher soigneusement la viande avant la friture : l’huile projette. Surveiller le niveau d’eau du cuit-vapeur.
+
+## Lexique
+- 東坡肉 (トンポーロー) porc Dongpo
+- 皮 (かわ) peau, couenne
+- 豚 (ぶた) porc
+- 蒸す (むす) cuire à la vapeur
+- 八角 (はっかく) anis étoilé

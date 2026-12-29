@@ -1,0 +1,30 @@
+nom: Stir-fried kishimen
+en_clair: Flat noodles stir-fried in peanut oil, garlic-ginger-shoyu sauce.
+resume: Kishimen cooked, rinsed by rubbing, stir-fried on high heat in peanut oil with a shoyu-garlic-ginger sauce.
+legendes:  | Preparing the sauce | Cooking the kishimen |  | Stir-frying the kishimen |  | 
+
+## The essentials
+Flat noodles stir-fried in a wok, with a sauce caramelised on the side.
+{{ds-057-large}} {{ds-etape-0018}}
+## Technique
+Rub the noodles under running water to remove stickiness; pour the sauce down the wok side; sear until small dark brown spots, pausing to hear them crackle. How cooked is a matter of taste.
+{{ds-etape-0019}} {{ds-etape-0020}} {{ds-etape-0021}} {{ds-etape-0022}} {{ds-etape-0023}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- kishimen: 200 g
+- garlic: 1 clove
+- ginger: 1 piece
+- shoyu: 2 tablespoons
+- peanut oil: 2 tablespoons
+
+### Steps
+1. Cook the kishimen, rinse by rubbing, drain well.
+2. Stir-fry on high heat in the peanut oil.
+3. Pour the sauce down the side, mix quickly.
+4. Let them catch now and then to brown.
+
+## Glossary
+- 焼き (やき) grilled, stir-fried
+- きしめん kishimen
+- 生姜 (しょうが) ginger

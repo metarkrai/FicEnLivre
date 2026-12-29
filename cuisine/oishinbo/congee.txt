@@ -1,0 +1,32 @@
+nom: Congee
+japonais: 粥
+romaji: zhōu
+anglais: congee
+francais: congee
+en_clair: Bouillie de riz chinoise.
+autres_noms: 
+theme: chine
+liens: okayu, yum-cha
+pays: Chine
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 8, 21
+chapitre: 62, 63, 189
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Bouillie de riz chinoise.
+photos: mw-063-congee.jpg | congee au poisson ; mw-063-youtiao.jpg | youtiao, beignets allongés ; mw-063-croaker.jpg | le tambour jaune
+notes_mw: oui
+
+## L'essentiel
+Le congee est un riz longuement cuit en bouillie, souvent dans un bouillon, avec des garnitures. Au yum cha (voir [[yum-cha]]), on le sert au poisson (魚片粥, yú piàn zhōu) : de fines tranches de poisson, souvent du tambour jaune (黃魚), posées dans la bouillie chaude, avec de la coriandre (香菜) et des youtiao (油条), beignets allongés salés.
+{{mw-063-congee}} {{mw-063-youtiao}} {{mw-063-croaker}}
+
+## Lexique
+- 黃魚 (wong yu, cantonais) tambour jaune
+- 香菜 (xiāng cài, chinois) coriandre
+- 油条 (youtiao, chinois) long beignet frit

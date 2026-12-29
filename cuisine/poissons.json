@@ -1,0 +1,450 @@
+[
+ {
+  "ids": [
+   "aji-fry",
+   "aji-himono",
+   "aji-mizunamasu",
+   "aji-oshizushi",
+   "koaji-nanban",
+   "seki-aji",
+   "himono-hone"
+  ],
+  "fr": "Famille : carangidés (chinchards, sérioles). En France : le chinchard commun, très proche, en Atlantique et en Méditerranée.",
+  "en": "Family: Carangidae (jacks). In France: the Atlantic horse mackerel, a very close relative."
+ },
+ {
+  "ids": [
+   "shima-aji"
+  ],
+  "fr": "Famille : carangidés (chinchards, sérioles). En France : la liche ou la sériole de Méditerranée, cousines à chair ferme.",
+  "en": "Family: Carangidae (jacks). In France: leerfish or Mediterranean amberjack, firm-fleshed cousins."
+ },
+ {
+  "ids": [
+   "buri-daikon",
+   "zoni-buri-ago"
+  ],
+  "fr": "Famille : carangidés (sérioles). En France : la sériole couronnée de Méditerranée.",
+  "en": "Family: Carangidae (amberjacks). In France: the greater amberjack of the Mediterranean."
+ },
+ {
+  "ids": [
+   "ago-dashi",
+   "tobiuo"
+  ],
+  "fr": "Famille : exocétidés (poissons volants). En France : l’orphie, cousine allongée des côtes françaises.",
+  "en": "Family: Exocoetidae (flying fish). In France: the garfish, a slender relative."
+ },
+ {
+  "ids": [
+   "amadai",
+   "amadai-takenokawa",
+   "wakasa-yaki"
+  ],
+  "fr": "Famille : malacanthidés (poissons-tuiles). En France : pas de proche parent courant ; pour une chair blanche délicate, essayer le lieu jaune ou le merlan.",
+  "en": "Family: Malacanthidae (tilefish). In France: no common close relative; try pollack or whiting."
+ },
+ {
+  "ids": [
+   "ayu",
+   "ayu-papillote",
+   "ayu-sugatazushi",
+   "ayu-tempura",
+   "chiayu-abura-ni",
+   "kabu-ayu",
+   "uruka"
+  ],
+  "fr": "Famille : plécoglossidés (proches des éperlans). En France : l’éperlan des estuaires, cousin au parfum frais ; en rivière, la petite truite.",
+  "en": "Family: Plecoglossidae (close to smelts). In France: the European smelt, or a small river trout."
+ },
+ {
+  "ids": [
+   "barramundi",
+   "barramundi-paperbark"
+  ],
+  "fr": "Famille : latidés. En France : le bar (loup).",
+  "en": "Family: Latidae. In France: European sea bass."
+ },
+ {
+  "ids": [
+   "budai"
+  ],
+  "fr": "Famille : scaridés (poissons-perroquets). En France : la vieille, poisson de roche de la famille voisine des labres.",
+  "en": "Family: Scaridae (parrotfish). In France: the ballan wrasse, from a neighbouring family."
+ },
+ {
+  "ids": [
+   "dojo",
+   "yanagawa-nabe"
+  ],
+  "fr": "Famille : cobitidés (loches). En France : le goujon en friture (la loche d’étang de France est protégée).",
+  "en": "Family: Cobitidae (loaches). In France: gudgeon (the European weatherfish is protected)."
+ },
+ {
+  "ids": [
+   "fugu",
+   "zoni-fugu"
+  ],
+  "fr": "Famille : tétraodontidés (poissons-globes), mortels s’ils sont mal préparés. En France : aucun équivalent à cuisiner ; la lotte pour la chair ferme.",
+  "en": "Family: Tetraodontidae (puffers), deadly if wrongly prepared. In France: no equivalent to cook; monkfish for firm flesh."
+ },
+ {
+  "ids": [
+   "fukahire",
+   "same",
+   "same-orange"
+  ],
+  "fr": "Famille : sélaciens (requins). En France : la petite roussette, vendue comme « saumonette ».",
+  "en": "Family: sharks. In France: the lesser spotted dogfish."
+ },
+ {
+  "ids": [
+   "koi-arai",
+   "koikoku"
+  ],
+  "fr": "Famille : cyprinidés. En France : la carpe commune, la même espèce.",
+  "en": "Family: Cyprinidae. In France: common carp, the same species."
+ },
+ {
+  "ids": [
+   "gori",
+   "gori-shiromiso-wan",
+   "kawazakana-shioyaki"
+  ],
+  "fr": "Famille : petits poissons de rivière (chabots ou gobies). En France : le goujon (le chabot est protégé).",
+  "en": "Family: small river fish (sculpins or gobies). In France: gudgeon (the bullhead is protected)."
+ },
+ {
+  "ids": [
+   "hamaguri",
+   "hamaguri-sakamushi",
+   "hamaguri-tempura",
+   "yaki-hamaguri",
+   "hama-nabe",
+   "hamaguri-shinjo-wan"
+  ],
+  "fr": "Famille : vénéridés (ce sont des coquillages). En France : la praire ou la palourde.",
+  "en": "Family: Veneridae (shellfish). In France: warty venus or carpet shell clam."
+ },
+ {
+  "ids": [
+   "hamo-kabayaki",
+   "hamo-kuzutataki",
+   "hamo-matsutake-wan",
+   "hamo-nabe",
+   "hamo-shinjo",
+   "hamo-yawata-maki",
+   "hamo-zukuri"
+  ],
+  "fr": "Famille : muraenésocidés (murénésoces). En France : le congre, long et plein d’arêtes lui aussi.",
+  "en": "Family: Muraenesocidae (pike congers). In France: the conger eel."
+ },
+ {
+  "ids": [
+   "haze",
+   "haze-kanroni",
+   "haze-sashimi",
+   "haze-shirayaki",
+   "haze-tempura",
+   "haze-teriyaki",
+   "haze-yakibitashi"
+  ],
+  "fr": "Famille : gobiidés (gobies). En France : le gobie noir des lagunes et des ports, ou le goujon.",
+  "en": "Family: Gobiidae (gobies). In France: the black goby, or gudgeon."
+ },
+ {
+  "ids": [
+   "hirame-karei"
+  ],
+  "fr": "Famille : paralichthyidés (hirame) et pleuronectidés (karei). En France : le turbot pour le hirame, la plie pour le karei.",
+  "en": "Family: Paralichthyidae (hirame) and Pleuronectidae (karei). In France: turbot for hirame, plaice for karei."
+ },
+ {
+  "ids": [
+   "hirame-engawa-saikyo",
+   "engawa-negi-yaki",
+   "sandwich-kimo-hirame"
+  ],
+  "fr": "Famille : poissons plats (paralichthyidés). En France : le turbot.",
+  "en": "Family: flatfish (Paralichthyidae). In France: turbot."
+ },
+ {
+  "ids": [
+   "honmaguro",
+   "toro",
+   "toro-kushiyaki",
+   "maguro-shoga-ni",
+   "negima-nabe",
+   "sushi-thon-akami",
+   "nigana-thon",
+   "otoro-sumibiyaki",
+   "maguro-daikon-ni",
+   "maguro-nakaochi"
+  ],
+  "fr": "Famille : scombridés (thons, maquereaux). En France : le thon rouge de Méditerranée, de pêche réglementée, ou le thon germon.",
+  "en": "Family: Scombridae (tunas and mackerels). In France: Atlantic bluefin (quota-regulated) or albacore."
+ },
+ {
+  "ids": [
+   "kajiki"
+  ],
+  "fr": "Famille : istiophoridés (marlins). En France : l’espadon, d’une famille voisine.",
+  "en": "Family: Istiophoridae (marlins). In France: swordfish, from a neighbouring family."
+ },
+ {
+  "ids": [
+   "katsuobushi",
+   "katsuo-mayonnaise",
+   "katsuo-nakaochi-shoga",
+   "katsuo-shiokara",
+   "katsuo-tataki"
+  ],
+  "fr": "Famille : scombridés (bonite à ventre rayé). En France : la bonite à dos rayé, ou pélamide.",
+  "en": "Family: Scombridae (skipjack). In France: Atlantic bonito."
+ },
+ {
+  "ids": [
+   "sawara-yuanzuke",
+   "sawara-misozuke"
+  ],
+  "fr": "Famille : scombridés (thazards). En France : la bonite à dos rayé, à chair voisine.",
+  "en": "Family: Scombridae (Spanish mackerels). In France: Atlantic bonito."
+ },
+ {
+  "ids": [
+   "saba",
+   "hayama-saba",
+   "sabazushi"
+  ],
+  "fr": "Famille : scombridés (maquereaux). En France : le maquereau commun.",
+  "en": "Family: Scombridae (mackerels). In France: Atlantic mackerel."
+ },
+ {
+  "ids": [
+   "iwashi",
+   "iwashi-maruboshi",
+   "iwashi-nanbanzuke",
+   "iwashi-nigiri",
+   "iwashi-nukamiso-ni",
+   "iwashi-tsumire",
+   "iwashi-yukke",
+   "niboshi",
+   "kuro-hanpen",
+   "shirasu-gohan"
+  ],
+  "fr": "Famille : clupéidés (sardines, harengs). En France : la sardine d’Atlantique ou de Méditerranée.",
+  "en": "Family: Clupeidae (sardines and herrings). In France: the European pilchard."
+ },
+ {
+  "ids": [
+   "kohada"
+  ],
+  "fr": "Famille : clupéidés (aloses). En France : la sardine, ou l’alose.",
+  "en": "Family: Clupeidae (shads). In France: sardine or shad."
+ },
+ {
+  "ids": [
+   "migaki-nishin-kombu"
+  ],
+  "fr": "Famille : clupéidés (hareng). En France : le hareng de l’Atlantique.",
+  "en": "Family: Clupeidae (herring). In France: Atlantic herring."
+ },
+ {
+  "ids": [
+   "sanma-shioyaki"
+  ],
+  "fr": "Famille : scombérésocidés (balaous). En France : l’orphie.",
+  "en": "Family: Scomberesocidae (sauries). In France: garfish."
+ },
+ {
+  "ids": [
+   "aramaki-jake",
+   "saumon-tasmanie",
+   "saumon-chrysantheme",
+   "saumon-peau-ventre",
+   "sake-chahan",
+   "sake-kan-mayo",
+   "sake-kasujiru",
+   "sake-ruibe",
+   "sake-soboro-daikon",
+   "sakeji"
+  ],
+  "fr": "Famille : salmonidés. En France : le saumon atlantique ou la truite de mer.",
+  "en": "Family: Salmonidae. In France: Atlantic salmon or sea trout."
+ },
+ {
+  "ids": [
+   "shirako-tara"
+  ],
+  "fr": "Famille : gadidés (morues). En France : le cabillaud.",
+  "en": "Family: Gadidae (cods). In France: Atlantic cod."
+ },
+ {
+  "ids": [
+   "tai-himono",
+   "tai-joues",
+   "tai-kama-shioyaki",
+   "tai-kawa-zushi",
+   "tai-kobujime-mukozuke",
+   "tai-nakabone-suimono",
+   "tai-qingzheng",
+   "tai-sashimi-jukusei",
+   "tai-sauvage-elevage",
+   "tai-somen",
+   "tai-tomokawa",
+   "tai-unohana",
+   "zoni-tai",
+   "tai-shabu-nabe"
+  ],
+  "fr": "Famille : sparidés (daurades). En France : la daurade royale ou le pagre.",
+  "en": "Family: Sparidae (sea breams). In France: gilthead bream or red porgy."
+ },
+ {
+  "ids": [
+   "kinmedai-nitsuke"
+  ],
+  "fr": "Famille : bérycidés. En France : le béryx, présent aussi en Atlantique.",
+  "en": "Family: Berycidae. In France: the alfonsino, also found in the Atlantic."
+ },
+ {
+  "ids": [
+   "kisu-unohana-ae"
+  ],
+  "fr": "Famille : sillaginidés. En France : le merlan ou l’éperlan.",
+  "en": "Family: Sillaginidae (whitings). In France: whiting or smelt."
+ },
+ {
+  "ids": [
+   "megochi-tempura"
+  ],
+  "fr": "Famille : callionymidés (megochi) et sillaginidés. En France : le callionyme lyre pour le megochi, le merlan pour le sillago.",
+  "en": "Family: Callionymidae (dragonets) and Sillaginidae. In France: dragonet for megochi, whiting for sillago."
+ },
+ {
+  "ids": [
+   "shabu-shabu-kochi"
+  ],
+  "fr": "Famille : platycéphalidés (poissons à tête plate). En France : le grondin, d’allure voisine.",
+  "en": "Family: Platycephalidae (flatheads). In France: gurnard, similar in shape."
+ },
+ {
+  "ids": [
+   "suzuki-arai",
+   "suzuki-hoyaki",
+   "suzuki-nakaochi-yaki",
+   "suzuki-ushio-jiru",
+   "aodake-yaki"
+  ],
+  "fr": "Famille : latéolabracidés (bars du Japon). En France : le bar (loup).",
+  "en": "Family: Lateolabracidae (Japanese sea bass). In France: European sea bass."
+ },
+ {
+  "ids": [
+   "lotte",
+   "ankimo"
+  ],
+  "fr": "Famille : lophiidés (baudroies). En France : la lotte, ou baudroie, d’Atlantique.",
+  "en": "Family: Lophiidae (anglerfish). In France: European monkfish."
+ },
+ {
+  "ids": [
+   "unagi-kabayaki"
+  ],
+  "fr": "Famille : anguillidés. En France : le congre (l’anguille d’Europe est en danger critique).",
+  "en": "Family: Anguillidae (freshwater eels). In France: conger (the European eel is critically endangered)."
+ },
+ {
+  "ids": [
+   "ei-nikogori",
+   "raie-aborigene",
+   "raie-beurre-noisette",
+   "raie-tiede-xeres"
+  ],
+  "fr": "Famille : rajidés (raies). En France : la raie bouclée, en vérifiant que l’espèce est autorisée.",
+  "en": "Family: Rajidae (skates). In France: thornback ray, checking the species is legal."
+ },
+ {
+  "ids": [
+   "kawahagi-kimo",
+   "umazura-hagi",
+   "umazura-usuzukuri"
+  ],
+  "fr": "Famille : monacanthidés (poissons-limes). En France : le baliste, de la famille voisine.",
+  "en": "Family: Monacanthidae (filefish). In France: grey triggerfish, from a neighbouring family."
+ },
+ {
+  "ids": [
+   "ara-nabe"
+  ],
+  "fr": "Famille : serranidés (mérous). En France : le cernier (le mérou brun est protégé sur les côtes françaises).",
+  "en": "Family: groupers (Serranidae). In France: wreckfish (the dusky grouper is protected)."
+ },
+ {
+  "ids": [
+   "truite-corail"
+  ],
+  "fr": "Famille : serranidés (mérous), malgré son nom de truite. En France : le serran ou le bar.",
+  "en": "Family: groupers (Serranidae), despite the name trout. In France: comber or sea bass."
+ },
+ {
+  "ids": [
+   "kurosoi"
+  ],
+  "fr": "Famille : sébastidés (sébastes). En France : la rascasse ou le sébaste.",
+  "en": "Family: Sebastidae (rockfish). In France: scorpionfish or redfish."
+ },
+ {
+  "ids": [
+   "okoze"
+  ],
+  "fr": "Famille : synancéiidés (poissons-pierres), aux épines venimeuses. En France : la rascasse rouge.",
+  "en": "Family: Synanceiidae (stonefish), with venomous spines. In France: red scorpionfish."
+ },
+ {
+  "ids": [
+   "managatsuo-yuan-yaki"
+  ],
+  "fr": "Famille : stromatéidés (stromatées). En France : le saint-pierre, pour sa forme plate et sa chair fine.",
+  "en": "Family: Stromateidae (pomfrets). In France: John Dory, for its flat shape and fine flesh."
+ },
+ {
+  "ids": [
+   "bouze-sushi"
+  ],
+  "fr": "Famille : centrolophidés. En France : pas de proche parent courant ; essayer une petite daurade.",
+  "en": "Family: Centrolophidae (medusafish). In France: no common relative; try a small bream."
+ },
+ {
+  "ids": [
+   "tako",
+   "takoyaki",
+   "poulpe-huile-olive"
+  ],
+  "fr": "Famille : octopodidés (ce sont des céphalopodes). En France : le poulpe commun.",
+  "en": "Family: Octopodidae (cephalopods). In France: common octopus."
+ },
+ {
+  "ids": [
+   "ika-frais",
+   "ika-sumi-jiru",
+   "ika-dango-ankake",
+   "matsumae-zuke"
+  ],
+  "fr": "Famille : céphalopodes (calmars, seiches). En France : l’encornet ou la seiche.",
+  "en": "Family: cephalopods (squid, cuttlefish). In France: European squid or cuttlefish."
+ },
+ {
+  "ids": [
+   "yagara"
+  ],
+  "fr": "Famille : fistulariidés (poissons-flûtes). En France : pas de proche parent courant ; l’orphie pour la forme, le bar pour la chair blanche.",
+  "en": "Family: Fistulariidae (cornetfishes). In France: no close common relative; garfish for the shape, sea bass for the white flesh."
+ },
+ {
+  "ids": [
+   "tachiuo"
+  ],
+  "fr": "Famille : trichiuridés (poissons-sabres). En France : le sabre argenté ou le sabre noir.",
+  "en": "Family: Trichiuridae (cutlassfishes). In France: the silver or black scabbardfish."
+ }
+]

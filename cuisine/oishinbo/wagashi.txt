@@ -1,0 +1,41 @@
+nom: Wagashi
+image: t03-wagashi-1.jpg
+planches: t03-wagashi-1.jpg | Assortiment de saison; t56-wagashi-choix.jpg | Des pâtisseries japonaises variées : p.44
+japonais: 和菓子
+litteral: douceur japonaise
+romaji: wagashi
+anglais: Japanese sweets
+francais: 
+en_clair: Pâtisseries japonaises.
+autres_noms: 
+theme: 
+liens: dagashi, kaki-yokan, joyo-manju, kinton-wagashi, kintsuba, anko
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: thème
+etiquettes: 
+tome: 26, 56
+chapitre: 239, 240, 510, 511
+episode: 
+statut: à vérifier
+sources: 
+resume: Pâtisseries japonaises.
+photos: mw-019-higashi.jpg | Higashi en fleurs de cerisier
+notes_mw: oui
+
+## L'essentiel
+Okashi (お菓子) désigne les friandises en général ; wagashi (和菓子) la confiserie japonaise traditionnelle, faite surtout d'ingrédients végétaux ([[anko]], riz, agar, sucres fins) et façonnée en formes délicates, comme de petits poèmes. Voir [[yokan]], [[monaka]], [[wasanbon]], [[kanten]], [[konpeito]].
+{{t03-wagashi-1}} {{t56-wagashi-choix}}
+## Sec ou frais
+Le higashi (干菓子) est un wagashi sec, à moins de 10 % d'eau.
+{{mw-019-higashi}}
+## La qualité d'abord
+Qui dit détester les wagashi en a souvent goûté de bâclés. Des pièces bien faites changent tout : [[joyo-manju]], [[kinton-wagashi|kinton]], [[kintsuba]], un [[anko]] soigné.
+## Les meilleures douceurs
+Parmi les candidates d'un duel : [[monaka]] au muscat, [[dagashi|friandises populaires]], et deux préparations de kaki, la [[kaki-yokan|gelée]] et le [[jiro-hoshigaki|fruit mi-séché]].
+
+## Lexique
+- お菓子 (okashi) friandises
+- 和菓子 (wagashi) confiserie japonaise
+- 干菓子 (higashi) wagashi sec

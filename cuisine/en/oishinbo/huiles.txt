@@ -1,0 +1,25 @@
+nom: Cooking oils and fats
+en_clair: Sesame, olive, soybean, cottonseed, peanut, rapeseed oil, rayu.
+resume: Sesame, olive, soybean, cottonseed, peanut, rapeseed oil, rayu.
+legendes: Table oils from three brands | Single-plant oils: rapeseed, cottonseed, corn
+legendes_photos: canola oil | a tamajime press
+
+## The essentials
+In Japan people long distinguished "tempura oil" (for frying) from "salad oil" (more refined) without asking which plants they came from. "Salad oil" is most often a blend of highly refined oils (soybean, maize, cottonseed, rapeseed, sunflower, safflower…). Better to choose a single-plant oil whose name is stated and match it to the vegetables: sesame, olive, walnut, almond…
+{{t34-huiles-salade}} {{t34-huiles-pures}}
+## The main oils
+- [[huile-olive|Olive]]: rich in oleic acid, associated with lower bad cholesterol.
+- Sesame: the seed holds about 50%; the best is the first tamajime pressing. Rich in oleic and linoleic acids, it ages slowly.
+- Rapeseed (canola): rich in monounsaturated fat, low in saturated, sometimes with a little trans fat; some keep the name "canola" for oil extracted at high temperature and chemically filtered.
+- Soybean: long made in Japan, light and neutral, one of the most produced cooking oils in the world.
+- Cottonseed: round, light taste, heat-stable, rich in vitamin E, slow to oxidise; frying, sautéing, dressing, and hand-stretching sōmen.
+- Peanut: light and clean despite the oily image of peanuts, it stands heat well.
+- Rā-yu: sesame or vegetable oil heated with chilli. In China it is not put on gyōza; that habit arose in Japan after the war.
+- Lard and beef fat: animal fats alongside the oils.
+{{mw-067-pressoir}} {{mw-042-colza}}
+
+## Glossary
+- 油 (あぶら) oil
+- 胡麻油 (ごまあぶら) sesame oil
+- 落花生油 (らっかせいゆ) peanut oil
+- ラー油 rayu

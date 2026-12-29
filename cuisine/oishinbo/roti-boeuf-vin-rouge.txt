@@ -1,0 +1,50 @@
+nom: Rôti de bœuf mariné au vin rouge
+japonais: はるさん流ローストビーフ
+litteral: 
+romaji: 
+anglais: Red wine marinated roast beef
+francais: 
+en_clair: Un rôti ficelé, piqué d’ail, mariné un jour puis cuit au four.
+autres_noms: 
+theme: 
+liens: gyu-tataki, roti-boeuf-soja
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, rôti, vin rouge, ail
+tome: 51
+chapitre: 464
+pages: 
+episode: 
+image: t51-roti-plat.jpg
+planches: t51-roti-plat.jpg | Le rôti ficelé à la sortie du four : p.16; t51-roti-tranche.jpg | Le rôti de bœuf tranché et sa sauce : p.21
+statut: à vérifier
+resume: La sauce est faite du vin de la marinade, du jus et de soja.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source rôtit à 200 °C sans marinade au vin.
+sources: https://delishkitchen.tv/recipes/235905592424662116
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La viande est ficelée, piquée de morceaux d’ail, mise à mariner un jour dans le vin rouge avec céleri et carotte hachés en la retournant, puis rôtie au four avec sa marinade. Sauce : jus de cuisson et vin filtrés, avec du soja. Servie avec du wasabi râpé.
+
+## À savoir
+Faites bouillir la marinade avant de la servir. Femmes enceintes, jeunes enfants et personnes fragiles : cuisez à cœur.
+
+## Recette simple
+### Ingrédients
+- 800 g de bœuf à rôtir ficelé
+- 3 gousses d’ail
+- 400 ml de vin rouge
+- 1 branche de céleri
+- 1 carotte
+- 3 cuillères à soupe de sauce de soja
+- Huile, sel, wasabi
+
+### Étapes
+1. Piquez la viande d’éclats d’ail.
+2. Marinez 24 heures au frais avec vin, céleri et carotte, en retournant.
+3. Épongez, salez et saisissez sur toutes les faces.
+4. Rôtissez avec un peu de marinade à 200 °C (tournante 180 °C) environ 30 minutes, puis laissez reposer 20 minutes.
+5. Filtrez jus et marinade, faites bouillir, ajoutez le soja.
+6. Tranchez et servez avec le wasabi.

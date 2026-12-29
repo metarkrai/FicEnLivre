@@ -1,0 +1,30 @@
+nom: Iwashi: sardine in Japan
+en_clair: A cheap little oily fish that lends itself to many preparations.
+resume: Long thought a lowly fish, fresh sardine can hold its own in a fine restaurant.
+litteral: weak fish
+autres_noms: 
+legendes: The sardine, long regarded as a lowly fish | Opening a sardine by hand | As sashimi, with ginger | The day’s sardines: p.219 | Sardine sashimi with ginger soy sauce: p.31
+
+## The essentials
+The sardine, long held a lowly fish, can make a whole meal: sashimi, marinade, fried cakes, fish-ball soup, patty, tartare. Freshness decides everything, as its oily flesh spoils fast. The 17 to 18 cm maiwashi at its fattest in season is best: lightly salted and grilled, with no unpleasant smell. Of the herring family, it is nearly the same species as ours.
+{{t25-iwashi-sardine}} {{t47-sardines}}
+## Technique
+It is opened **by hand**: remove head and guts, slide the thumb along the backbone to lift the flesh. As sashimi, grated ginger rather than [[wasabi]], with soy sauce.
+{{t25-iwashi-ouvrir}} {{t25-iwashi-sashimi}} {{t61-iwashi-sashimi}}
+## Good to know
+Raw: risk of [[anisakis]]. Freeze at −20 °C for at least 24 hours first, or cook (60 °C for 1 minute).
+
+## Simple recipe
+### Ingredients (serves 2)
+- 6 very fresh sardines
+- 1 piece of ginger
+- soy sauce
+
+### Steps
+1. Open the sardines by hand, remove the backbone and trim the sides.
+2. Freeze the fillets at −20 °C for at least 24 hours, then thaw in the fridge.
+3. Skin them, cut into strips and serve with grated ginger and soy sauce.
+
+## Glossary
+- 鰯 (iwashi) sardine
+- 手開き (tebiraki) opening by hand

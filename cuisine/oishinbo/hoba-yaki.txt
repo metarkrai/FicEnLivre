@@ -1,0 +1,63 @@
+nom: Hōba-yaki
+japonais: 朴葉焼き
+litteral: grillé sur feuille de magnolia
+romaji: hōba-yaki
+anglais: miso grilled on a magnolia leaf
+francais: miso grillé sur feuille de magnolia
+en_clair: Miso aromatisé grillé sur une grande feuille de magnolia posée sur un réchaud.
+autres_noms: 朴葉味噌 (hōba-miso)
+theme: miso
+liens: miso, cuissons-et-feu, fukinoto, riz, hida-tsukemono
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: miso, feuille, grillade, Hida
+tome: 6, 21
+chapitre: 47, 192
+episode: 
+image: t06-hoba-yaki-g1.jpg
+planches: t06-hoba-yaki-g1.jpg | Miso et ginkgo sur la feuille au-dessus du réchaud ; t06-hoba-yaki-g0.jpg | Salle de l'auberge où l'on sert le hōba-yaki; t21-hoba-gril.jpg | Le miso sur la feuille, au charbon : p.103; t21-hoba-feuilles.jpg | Feuilles de magnolia séchées : p.101; t21-hoba-riz.jpg | Le miso sur le riz : p.103
+statut: à vérifier
+resume: Miso et noix de ginkgo grillés sur une feuille de magnolia posée au-dessus d'un petit réchaud.
+note_interne: Le manga montre du miso de la maison et des ginnan ; la recette classique de Hida ajoute ciboule et shiitake, non montrés ici. Teneur en ginkgo : ne pas dépasser quelques noix.
+sources: mlit.go.jp/tagengo-db/common/001556823.pdf (miso, shiitake, ciboule, charbon) ; hugkum.sho.jp/516471 ; bepal.net/archives/602581 (feuille séchée à tremper) ; macaro-ni.jp/33180
+verification: Principe recoupé avec quatre sources ; ginnan du manga propre à cette scène.
+photos: mw-040-hoba.jpg | le hōba-yaki ; mw-047-ginnan.jpg | ginkgos en hōba-yaki
+notes_mw: oui
+
+## L'essentiel
+Le hōba-yaki (朴葉焼き) est une grillade sur une grande feuille de magnolia (hōba) posée sur un petit réchaud : la feuille sert de plaque et d'assiette, résiste au feu et laisse un parfum de forêt. Spécialité du pays de Hida (Gifu), où le magnolia abonde : les forestiers s'en servaient de plat, et on y réchauffait en hiver du miso et des pickles gelés.
+{{t21-hoba-feuilles}} {{t06-hoba-yaki-g0}} {{mw-040-hoba}}
+## Technique
+Tremper la feuille sèche une dizaine de minutes dans l'eau, pure ou salée, pour l'assouplir. Sur un réchaud ou un brasero à charbon, étaler le miso, ajouter les garnitures et chauffer doucement jusqu'à ce qu'il bouillonne et caramélise légèrement. On mange avec du riz chaud.
+{{t06-hoba-yaki-g1}} {{t21-hoba-gril}}
+## Variantes
+- Miso et noix de ginkgo (ginnan no hōba-yaki, ギンナンのホウ葉焼き), ou avec ciboule et champignons.
+- Miso grillé mêlé de chou chinois salé haché, sur le riz (voir [[hida-tsukemono]]).
+- En assortiment grillé à un banquet, à côté des matsutake.
+{{mw-047-ginnan}} {{t21-hoba-riz}}
+
+## Recette simple
+### Ingrédients
+- 1 feuille de magnolia séchée (ou à défaut un petit carré de papier cuisson épais)
+- 3 cuillères à soupe de [[miso]], 1 cuillère à soupe de [[mirin]] et 1 cuillère à soupe de [[sake]]
+- 1 tige de ciboule émincée et 2 shiitake frais en dés
+- 6 noix de ginkgo décortiquées, ou des noix, pour la version du manga
+
+### Étapes
+1. Faites tremper la feuille 10 minutes dans l'eau, puis épongez-la et posez-la sur une petite grille au-dessus d'un réchaud.
+2. Mélangez le miso avec le mirin et le sake, puis ajoutez la ciboule et les shiitake.
+3. Étalez ce mélange en tas épais au centre de la feuille et disposez les noix tout autour.
+4. Chauffez doucement 4 à 5 minutes, jusqu'à ce que le miso bouillonne, prenne une teinte plus foncée et dégage un parfum de grillé.
+5. Servez sur la feuille, avec du riz chaud, en prélevant le miso aux baguettes.
+
+## Recette détaillée
+À défaut de réchaud, une poêle à feu moyen, avec la feuille posée dessus, donne un résultat proche ; un four à 200 °C pendant 5 à 6 minutes convient aussi. Les noix de ginkgo se consomment en petite quantité seulement.
+
+## Lexique
+- 朴葉 (ほおば) feuille de magnolia
+- 銀杏 (ぎんなん) noix de ginkgo
+- 味噌 (みそ) miso
+- ギンナンのホウ葉焼き (ginnan no hōba-yaki) ginkgos grillés sur feuille de magnolia
+- 朴葉焼き (hōba-yaki) grillade sur feuille de magnolia

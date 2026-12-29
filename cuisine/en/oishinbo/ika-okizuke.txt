@@ -1,0 +1,29 @@
+nom: Soy-marinated squid (oki-zuke)
+en_clair: Whole squid marinated in soy sauce, eaten with its innards on rice.
+resume: At sea, fishermen drop live squid into shoyu; at home, start from frozen squid.
+litteral: marinated offshore
+autres_noms: 
+legendes: The squid dropped into shoyu | Two days later | On hot rice | A whole marinated squid | Squid oki-zuke and its strips: p.43
+
+## The essentials
+Aboard, the just-caught squid is thrown alive into a tub of soy sauce, which it absorbs into its innards. Two days later it is served sliced on hot rice.
+{{t23-ika-tonneau}} {{t23-ika-marine}} {{t23-ika-boite}} {{t23-ika-don}} {{t61-okizuke}}
+## Good to know
+Marinating does not remove [[anisakis]]: neither shōyu nor salt kills it, and the worm moves from the innards into the flesh. Freeze at −20 °C at the core for at least 24 hours before eating raw. Raw innards are the most exposed part: at home, better remove them.
+
+## Simple recipe
+### Ingredients (serves 3)
+- 200 g sashimi-grade squid, cleaned and previously frozen
+- 1 tablespoon sake
+- 2 tablespoons mirin
+- 1 tablespoon soy sauce
+
+### Steps
+1. Heat the sake and mirin to drive off the alcohol, add the soy sauce and let cool completely.
+2. Thaw the squid in the refrigerator and cut into strips.
+3. Mix with the marinade, cover and leave half a day in the refrigerator.
+4. Serve on hot rice and eat the same day.
+
+## Glossary
+- 沖 (oki) offshore
+- 漬け (zuke) marinade

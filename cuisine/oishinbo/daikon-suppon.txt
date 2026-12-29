@@ -1,0 +1,47 @@
+nom: Daikon mijoté au bouillon de tortue
+japonais: 大根のスッポン煮
+litteral: 
+romaji: 
+anglais: Daikon simmered in soft-shell turtle broth
+francais: 
+en_clair: Le cœur du daikon mijoté jusqu’à fondre dans un bouillon de suppon.
+autres_noms: 
+theme: 
+liens: suppon, soupe-ultime-suppon, buri-daikon
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: daikon, suppon, mijoté
+tome: 51
+chapitre: 467
+pages: 
+episode: 
+image: t51-daikon-plat.jpg
+planches: t51-daikon-plat.jpg | Le daikon sur le plat de Kenzan et Kōrin : p.85; t51-daikon-coupe.jpg | Le daikon fondant, percé de baguettes : p.86
+statut: à vérifier
+resume: Le plat unique du menu « suprême » d’Yuzan.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Seul le cœur du daikon, aux fibres très fines, est mijoté longuement dans un bouillon de tortue molle. Trop peu cuit, il reste dur et le bouillon ne pénètre pas ; trop, il s’effondre et perd son mordant. Il est servi seul, sur un plat peint de Kōrin et Kenzan, puis vient le thé.
+
+## À savoir
+La tortue molle est un produit de spécialiste ; un bon dashi peut la remplacer.
+
+## Recette simple
+### Ingrédients
+- 1/2 daikon (partie centrale)
+- 1 litre de bouillon de tortue ou de dashi
+- 2 cuillères à soupe de saké
+- 1 cuillère à soupe de soja clair
+- Sel
+
+### Étapes
+1. Coupez en tronçons de 5 cm et pelez épais pour garder le cœur.
+2. Précuisez 30 minutes à l’eau de riz.
+3. Rincez.
+4. Mijotez 1 heure à petit feu dans le bouillon assaisonné.
+5. Laissez reposer dans le bouillon avant de réchauffer.

@@ -1,0 +1,32 @@
+nom: Théière japonaise
+japonais: 急須
+litteral: 
+romaji: kyūsu
+anglais: 
+francais: théière
+en_clair: Petite théière à anse latérale.
+autres_noms: 
+theme: 
+liens: the, sencha
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, thé
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Petite théière à anse latérale.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°42
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Inventée en Chine, la petite théière s'emploie dans toute l'Asie où l'on boit du thé.
+
+## Lexique
+- 急須 (きゅうす) théière
+- 茶 (ちゃ) thé

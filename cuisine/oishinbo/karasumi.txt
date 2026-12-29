@@ -1,0 +1,44 @@
+nom: Karasumi
+japonais: 唐墨
+litteral: encre de Chine (d’après sa forme)
+romaji: karasumi
+anglais: dried mullet roe
+francais: poutargue
+en_clair: Œufs de mulet salés et séchés.
+autres_noms: 
+theme: nagasaki
+liens: daikon-frais, oeufs-de-poisson, ika-kimo-shiokara, kuchiko, yakumi, daikon-karasumi
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: insolite
+tome: 6, 20, 30, 32, 35, 44, 98
+chapitre: 48, 186, 275, 293, 325, 398
+episode: 
+image: t30-karasumi-tranches.jpg
+statut: à vérifier
+sources: 
+resume: Œufs de mulet salés et séchés.
+conservation: se garde longtemps
+
+planches: t30-karasumi-tranches.jpg | La poutargue en tranches : p.82; t30-karasumi-pres.jpg | Les tranches de près : p.82; t44-karasumi.jpg | La poutargue qui sèche en Australie : p.40
+photos: mw-030-karasumi.jpg | Karasumi sur daikon ; mw-048-karasumi.jpg | karasumi au séchage ; mw-048-encre.jpg | un bâton d'encre et sa pierre
+notes_mw: oui
+
+## L'essentiel
+Le karasumi (カラスミ) est la poche d'œufs de mulet salée et séchée, proche de la poutargue méditerranéenne. « Sumi » (墨) désigne le bâton d'encre de calligraphie, qu'on frotte sur une pierre avec un peu d'eau et auquel le bloc ressemble ; « kara » (唐) est un ancien nom de la Chine. C'est l'accompagnement digne d'un grand saké.
+{{mw-048-karasumi}} {{mw-048-encre}} {{t30-karasumi-tranches}}
+## La qualité
+Elle dépend de la date de pêche : les œufs des mulets pris en octobre-novembre (Nagasaki) ou novembre-décembre (Taïwan) sont fins, ceux d'un mulet trop mûr plus gros et grossiers. L'Australie, où le mulet abonde, en produit pour le Japon, d'une couleur et d'un parfum excellents. Substitut peu coûteux : [[ika-kimo-shiokara]], le foie de calmar salé. Voir aussi [[oeufs-de-poisson]].
+{{t30-karasumi-pres}} {{t44-karasumi}}
+## En cuisine
+- En tranches fines, avec du daikon ; ou légèrement grillée, émiettée sur de fines tranches de radis salées ([[daikon-karasumi]]).
+- Grillée puis pilée, en chapelure salée autour d'une huître à la sauce au sanshō ([[kaki-grilles]]).
+- Grillée, râpée et hachée avec du shiso, en enrobage de tranches de thon (la poudre reste un peu sèche).
+{{mw-030-karasumi}}
+
+## Lexique
+- カラスミ (karasumi) poutargue de mulet
+- 墨 (sumi) bâton d'encre
+- 唐 (kara) ancien nom de la Chine

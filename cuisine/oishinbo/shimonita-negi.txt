@@ -1,0 +1,32 @@
+nom: Negi de Shimonita
+japonais: 下仁田ねぎ
+litteral: 
+romaji: 
+anglais: Shimonita negi
+francais: 
+en_clair: Une grosse ciboule courte de la ville de Shimonita, dans la préfecture de Gunma, très douce une fois cuite.
+autres_noms: 
+theme: 
+liens: negi
+pays: Japon
+saveur: salé
+familles: légume, amaryllidacées
+type: ingrédient
+etiquettes: negi, Gunma, hiver, terroir
+tome: 61
+chapitre: 557
+pages: 
+episode: 
+image: t61-shimonita-bol.jpg
+planches: t61-shimonita-bol.jpg | Le shimonita negi fondant dans le bol : p.89; t61-shimonita-marmite.jpg | Gros tronçons de shimonita dans la marmite : p.87
+statut: à vérifier
+resume: Le « negi des seigneurs », autrefois offert aux shōguns.
+note_interne: 
+sources: https://alic.go.jp/content/001262152.pdf
+verification: tome 61 lu page par page ; fiche de repères
+
+## L'essentiel
+C’est une variété à blanc épais (plus de 4 cm), à planter en terre buttée comme les autres negi blancs du Kantō. Crue, elle pique fort ; cuite, elle devient sucrée et fondante, idéale en marmite. Le manga rapporte qu’à l’époque d’Edo on l’offrait aux shōguns Tokugawa, d’où son surnom de tonosama negi. Voir aussi [[negi|les negi]]. En France, le poireau d’hiver jeune et bien blanc est le plus proche.
+
+## À savoir
+Meilleure en hiver. Ne la mangez pas crue en quantité.

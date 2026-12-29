@@ -1,0 +1,50 @@
+nom: Faux gras de porc en kuzu, sauté au céleri
+japonais: 豚の脂肉もどきの炒め煮
+litteral: 
+romaji: 
+anglais: Mock pork fat made of kuzu
+francais: 
+en_clair: Des bandelettes d’amidon de kuzu frites qui imitent le gras de porc, sautées avec du céleri et du chou chinois.
+autres_noms: 
+theme: shojin
+liens: shojin, hon-kuzu
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: kuzu, friture, trompe-l’œil, shōjin
+tome: 55
+chapitre: 506
+pages: 
+episode: 
+image: t55-kuzu-saute.jpg
+planches: t55-kuzu-saute.jpg | Le « gras de porc » sauté au céleri : p.149; t55-kuzu-bac.jpg | Le kuzu pris dans un bac au bain-marie : p.150; t55-kuzu-bandes.jpg | La nappe découpée en bandes : p.151; t55-kuzu-friture.jpg | Les bandes passées à la friture : p.151
+statut: à vérifier
+resume: La surprise du dîner : on croit voir du porc, tout est végétal.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/293743856439001356
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On délaie du vrai [[hon-kuzu|kuzu]] à l’eau et on le coule en couche de 4 à 5 mm dans un bac posé sur une casserole d’eau bouillante. Quand la nappe devient transparente, on la sort, on la taille en bandes courtes et on la frit : dorée dehors, moelleuse dedans, elle a l’apparence et la mâche du gras de porc. On la fait ensuite sauter et mijoter avec du céleri en julienne et du chou chinois. La sensation est si ressemblante qu’un convive, inquiet, croit avoir mangé du porc.
+
+## À savoir
+Servez-le en précisant bien que c’est du kuzu : la ressemblance peut inquiéter les convives. Friture : attention aux éclaboussures. Contient du soja.
+
+## Recette simple
+### Ingrédients
+- 50 g de poudre de kuzu
+- 200 ml d’eau
+- huile de friture
+- 2 branches de céleri
+- 200 g de chou chinois
+- 1 cuillère à soupe de sauce soja
+- 1 cuillère à soupe de saké
+- 1 cuillère à café d’huile de sésame
+
+### Étapes
+1. Délayez le kuzu dans l’eau et versez 5 mm dans un moule métallique huilé.
+2. Posez le moule sur de l’eau bouillante et couvrez, jusqu’à ce que la nappe soit transparente.
+3. Plongez le moule dans l’eau froide, démoulez et coupez en bandes, puis épongez.
+4. Faites frire à 170 °C jusqu’à ce que les bandes soient dorées.
+5. Sautez céleri et chou à l’huile de sésame, ajoutez saké, sauce soja et les bandes, et laissez mijoter 3 minutes.

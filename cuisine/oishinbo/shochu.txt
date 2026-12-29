@@ -1,0 +1,48 @@
+nom: Shōchū
+japonais: 焼酎
+litteral: alcool brûlé (distillé)
+romaji: shōchū
+anglais: shochu
+francais: 
+en_clair: Eau-de-vie japonaise.
+autres_noms: 
+theme: alcools
+liens: koji, awamori
+pays: Japon
+saveur: 
+familles: boisson
+type: fabrication
+etiquettes: 
+tome: 10, 95
+chapitre: 85
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Eau-de-vie japonaise.
+conservation: se garde longtemps
+photos: mw-085-lemon.jpg | chūhai au citron ; mw-085-milk.jpg | chūhai au lait ; mw-085-passion.jpg | chūhai au fruit de la passion ; mw-085-bouteille.jpg | une bouteille de shōchū
+notes_mw: oui
+
+## L'essentiel
+Le shōchū (焼酎) est l'eau-de-vie japonaise : comme le vin distillé donne l'eau-de-vie, on distille un alcool fermenté de riz, d'orge, de patate douce, de sucre brun ou de sarrasin, pour titrer d'ordinaire 25 à 35 %. Celui de Kumamoto, au riz local et à l'eau des montagnes, porte l'appellation protégée Kuma shōchū (球磨焼酎), comme un champagne. Voir [[awamori]].
+{{mw-085-bouteille}}
+## Deux distillations
+- Multiple (ancienne classe A, 甲類, kōrui) : en colonne continue, à partir par exemple de sucre ou de mélasse puis dilué, goût atténué.
+- Unique (ancienne classe B, 乙類, otsurui), le honkaku : garde le caractère de sa matière.
+Les noms « A » et « B », qui suggéraient à tort une hiérarchie, ont été abandonnés en 2006.
+## Boire
+Sec, sur glace, allongé d'eau froide ou chaude. En chūhai (チューハイ), highball au shōchū, parfois appelé sour (サワー) avec eau gazeuse et agrume : au citron, au lait ou au fruit de la passion.
+{{mw-085-lemon}} {{mw-085-milk}} {{mw-085-passion}}
+## Parmi les autres alcools
+Vodka (grains, parfois pommes de terre, 40 %), cognac (raisins blancs, 40 %), whisky (grains, 40 à 68 %), bourbon (majorité de maïs, 40 %).
+## À savoir
+L'alcool est dangereux pour la santé : avec modération.
+
+## Lexique
+- 焼酎 (shōchū) eau-de-vie japonaise
+- 球磨焼酎 (Kuma shōchū) shōchū de riz de Kuma
+- 甲類 (kōrui) distillation multiple
+- 乙類 (otsurui) distillation unique
+- チューハイ (chūhai) highball au shōchū
+- サワー (sawā) highball à l'agrume

@@ -1,0 +1,55 @@
+nom: Home-made hiyashi chuka
+en_clair: Cold wheat noodles with a vinegared chicken broth and shredded toppings.
+resume: Cold egg noodles, whole chicken broth, soy and vinegar sauce, simple toppings: all made with good produce.
+litteral: chilled Chinese noodles
+autres_noms: 冷麺, 五色涼拌麺, 涼拌麺 (liángbàn miàn)
+legendes: Four shop-bought noodles | Pot of boiling water | Noodles rinsed in cold water | Clear broth | Good soy sauce, sake and mirin | Chinese red vinegar | Broth poured over the noodles | Noodles fanned out on the platter
+legendes_photos: hiyashi chuka | Korean naengmyeon | Mitsuboshi soy sauce | rose red vinegar | Pagoda Shaoxing wine
+
+## The essentials
+Hiyashi chūka (冷やし中華), "cold Chinese" (from chūka soba, another name for ramen), is a Japanese invention of the 1930s, created to sell noodles in summer: Ryūtei in Sendai claims 1937, Yōsukō Saikan in Tokyo 1933, with a mountain-shaped presentation. In Kansai it is called reimen (冷麺). Cold noodles, vinegared broth and toppings: cucumber, strips of omelette, roast pork or ham, tomato. It recalls Korean naengmyeon (냉면): buckwheat or potato-starch noodles, iced broth, boiled egg, cucumber, pear and beef.
+{{mw-068-chuka}} {{t08-hc-plat}} {{mw-068-naengmyeon}}
+## Everything from scratch
+Shop noodles are often hard without being springy, with no smell of egg or wheat; tasting them alone in a plain katsuobushi broth exposes them.
+{{t08-hc-paquets}}
+- Noodles: untreated domestic flour and eggs, no alkaline water, kneaded with bamboo ([[zhusheng-mian]]), rested then cut.
+- Cooking: at a rolling boil, then wash and rub in cold water and squeeze.
+- Broth: two whole two-year-old hens, cooked long, strained.
+{{t08-hc-eau}} {{t08-hc-rincage}} {{t08-hc-soupe}}
+## Seasoning
+Whole-bean and wheat soy sauce, sake and mirin, briefly heated to tame the raw soy smell, and a little Chinese red vinegar. Brands for reference: Mitsuboshi soy sauce (三ツ星醤油), Sumiyoshi sake (住吉), Mikawa mirin (三河みりん), a bright red vinegar from Zhejiang (浙江), a province known for its natural vinegars: probably a red vinegar (大红浙醋) or a rose vinegar (玫瑰醋, rosebuds steeped in vinegar, which you can imitate with red vinegar); the bottle's brand, Gold Plum, is best known for Chinkiang black vinegar (镇江). A Chinese variant uses Narcissus superior soy sauce (超級醤油) and Pagoda Shaoxing wine (塔牌绍兴酒) instead of sake and mirin. This rice wine is supposed to come from Shaoxing, in Zhejiang, but many Chinese cooking wines carry the name whatever their origin.
+{{t08-hc-assaisonnement}} {{mw-070-shoyu}} {{t08-hc-vinaigre}} {{mw-070-vinaigres}} {{mw-070-shaoxing}}
+## Assembly
+Roast black pork, very thin omelette and salted cucumber; noodles radiating on a large plate, mounded like a mountain, cold broth poured around.
+{{t08-hc-verser}}
+
+## Simple recipe
+### Ingredients
+- 4 handfuls of thin egg noodles (about 400 g)
+- 800 ml strained, cooled chicken stock, 4 tablespoons [[shoyu|shoyu]], 1 tablespoon [[sake|sake]], 1 tablespoon [[mirin|mirin]], 4 tablespoons vinegar, 1 teaspoon sugar
+- 100 g roast pork ([[kurobuta|black pork]]), 2 eggs, 1 cucumber, salt
+
+### Steps
+1. Boil the stock with the soy sauce, sake and mirin 1 minute, let cool, then add the vinegar and sugar.
+2. Beat the eggs with a pinch of salt and cook thin crêpes in an oiled pan; cut into strips.
+3. Salt the cucumber, leave 10 minutes to sweat, squeeze, then cut into sticks.
+4. Cook the noodles in plenty of water as the packet says, rinse in cold water, rubbing gently, then drain well.
+5. Arrange the noodles on a large platter, lay the pork, omelette and cucumber in rays, and pour over the cold broth.
+
+## Glossary
+- 冷やし (ひやし) chilled
+- 中華麺 (ちゅうかめん) Chinese noodles
+- 錦糸卵 (きんしたまご) thread omelette
+- 焼豚 (やきぶた) roast pork
+- 冷やし中華 (hiyashi chūka) cold "Chinese" noodles
+- 冷麺 (reimen) Kansai name
+- 냉면 (naengmyeon, coréen) Korean cold noodles
+- 三ツ星醤油 (Mitsuboshi shōyu) soy sauce brand
+- 住吉 (Sumiyoshi) sake brand
+- 三河みりん (Mikawa mirin) Mikawa mirin
+- 浙江 (Zhèjiāng, chinois) Zhejiang province
+- 玫瑰醋 (méiguī cù, chinois) rose vinegar
+- 大红浙醋 (dàhóng zhècù, Chinese) Zhejiang red vinegar
+- 镇江 (Zhènjiāng, chinois) Chinkiang, home of black vinegar
+- 超級醤油 (chinois) superior soy sauce
+- 塔牌绍兴酒 (Tǎpái Shàoxīng jiǔ, chinois) Pagoda Shaoxing wine

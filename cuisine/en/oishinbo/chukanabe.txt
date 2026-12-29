@@ -1,0 +1,9 @@
+nom: Wok
+en_clair: Round iron wok for stir-frying, deep-frying and simmering.
+resume: Round iron wok for stir-frying, deep-frying and simmering.
+## The essentials
+Round-bottomed iron, usable for stir-frying, deep-frying and simmering. Two models: the Beijing one, deep, with one handle; the Cantonese one, flatter, with two handles.
+## Glossary
+- 中華鍋 (ちゅうかなべ) wok
+- 北京鍋 (ぺきんなべ) Beijing wok
+- 広東鍋 (かんとんなべ) Cantonese wok

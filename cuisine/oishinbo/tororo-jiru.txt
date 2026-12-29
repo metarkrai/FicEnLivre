@@ -1,0 +1,69 @@
+nom: Tororo-jiru (igname râpée sur le riz)
+japonais: とろろ汁
+litteral: soupe de tororo
+romaji: tororo-jiru
+anglais: grated yam soup on rice
+francais: igname râpée au bouillon
+en_clair: Igname collante râpée au mortier, délayée de bouillon et versée sur du riz.
+autres_noms: とろろ飯, 麦とろ
+theme: 
+liens: jinenjo, dashi, miso, riz, katsuobushi
+pays: Japon
+saveur: salé, umami
+familles: légume
+type: plat
+etiquettes: igname, mortier, riz, collant, bouillon
+tome: 10
+chapitre: 87
+episode: 80
+image: t10-tororo-bol.jpg
+planches: ds-072-large.jpg |; t10-tororo-bol.jpg | Bol de tororo servi sur du riz; t10-tororo-suribachi.jpg | Igname râpée dans le mortier; ds-etape-0119.jpg | Faire le dashi, Assaisonner le dashi; ds-etape-0120.jpg | Cuire les hiyamugi; ds-etape-0121.jpg | Porter les hiyamugi à ébullition; ds-etape-0122.jpg | Dresser; ds-etape-0117.jpg | 
+statut: à vérifier
+resume: La chair de l'igname se râpe lentement au mortier pour garder son parfum et sa consistance, puis se délaie au bouillon et se verse sur le riz chaud.
+note_interne: Le chapitre montre le geste (mortier, patience) et conclut qu'avec un jinenjo frais il ne faut pas raccourcir la préparation. Les proportions de bouillon et de miso viennent de recettes japonaises.
+sources: chapitre ; macaro-ni.jp/32750 (mortier préserve les fibres, texture lisse) ; macaro-ni.jp/68755 (bien mêler, riz chaud) ; delishkitchen.tv/articles/394 (différence nagaimo/jinenjo)
+verification: Procédé relu dans le chapitre ; proportions recoupées.
+saison: automne
+conservation: à consommer tout de suite
+photos: mw-087-tororojiru.jpg | le tororo-jiru ; mw-087-riz.jpg | tororo sur riz
+notes_mw: oui
+
+## L'essentiel
+Le tororo (トロロ) est de l'igname de montagne râpée puis broyée, épaisse, soyeuse et collante ; délayée dans un bouillon, elle devient le tororo-jiru (トロロ汁), versé sur du riz chaud. Préparé avec soin au mortier avec un jinenjo frais, il est dense, plein et corsé, avec une sensation piquante sur la langue et les lèvres ; à la râpe, il est moins parfumé.
+{{ds-072-large}} {{t10-tororo-bol}} {{mw-087-tororojiru}} {{mw-087-riz}}
+## Technique
+- Au mortier à crêtes (suribachi), la chair se déchire en fibres douces : texture lisse ; à la râpe fine, résultat plus grossier.
+- Verser le bouillon peu à peu en remuant, jusqu'à ce que la pâte coule en ruban lourd.
+- Bouillon au miso ou au shoyu, en gardant le goût de l'igname ; nori émietté ou ciboule au service.
+- L'igname ne se cuit pas : trop de chaleur la fait cailler et son parfum s'évente vite ; servir juste après le râpage.
+{{t10-tororo-suribachi}}
+## En soupe chaude de hiyamugi
+Une variante de repas de nuit : dashi de kombu, shirasu et shoyu, hiyamugi (entre udon et somen) cuits un peu fermes et rincés en frottant, car le bouillon les ramollit, puis beaucoup de nagaimo râpé et de ciboulette. Cuire les shirasu rapidement : trop cuits, ils perdent leur goût.
+{{ds-etape-0117}} {{ds-etape-0119}} {{ds-etape-0120}} {{ds-etape-0121}} {{ds-etape-0122}}
+Quantités pour 2 personnes :
+- hiyamugi : 200 g
+- shirasu séchés : 80 g
+- nagaimo râpé : 1 tasse de 200 ml
+- ciboulette japonaise (wakegi) : selon le goût
+- kombu : 20 g
+- eau : 800 ml
+- shoyu : 2–3 c. à soupe
+
+## Recette simple
+### Ingrédients
+- 200 g de chair de jinenjo ou de yamatoimo, pelée
+- 150 ml de [[dashi]] froid et 1 cuillère à soupe de [[miso]] (ou 1 cuillère à soupe de shoyu)
+- 2 bols de [[riz]] chaud, un peu de nori émietté
+
+### Étapes
+1. Pelez l'igname en gardant une partie de peau pour la tenir et rincez-la pour ôter les poils.
+2. Râpez-la au mortier à crêtes en cercles réguliers, jusqu'à obtenir une pâte lisse et blanche.
+3. Ajoutez le bouillon assaisonné petit à petit en remuant sans interruption.
+4. Versez sur le riz chaud et servez aussitôt.
+
+## Lexique
+- とろろ (とろろ) igname râpée
+- すり鉢 (すりばち) mortier à crêtes
+- 麦飯 (むぎめし) riz mêlé d'orge
+- トロロ (tororo) igname râpée
+- トロロ汁 (tororo-jiru) soupe d'igname râpée

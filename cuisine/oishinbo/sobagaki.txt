@@ -1,0 +1,56 @@
+nom: Sobagaki (pâte de sarrasin)
+japonais: そばがき
+litteral: sarrasin remué
+romaji: sobagaki
+anglais: buckwheat dumpling paste
+francais: pâte de sarrasin
+en_clair: Farine de sarrasin travaillée à l’eau bouillante, mangée avec du shoyu.
+autres_noms: 
+theme: nouilles
+liens: soba
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: sarrasin, simple, express
+tome: 21
+chapitre: 197
+pages: p.212-215
+episode: 
+image: t21-sobagaki-battre.jpg
+planches: t21-sobagaki-battre.jpg | Battre la farine et l’eau : p.212; t21-sobagaki-boulettes.jpg | Les sobagaki façonnés : p.212; t21-sobagaki-bol.jpg | Servis : p.215
+statut: à vérifier
+resume: La façon la plus simple de manger le sarrasin : farine et eau bouillante, battues dans un bol.
+note_interne: 
+sources: manga ; https://macaro-ni.jp/44781 ; https://delishkitchen.tv/recipes/299673846363980894 ; https://www.pref.iwate.jp/_res/projects/default_project/_page_/001/058/417/sobagaki.pdf
+verification: tome 21 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recette non testée
+photos: mw-012-graines.jpg | Graines de sarrasin ; mw-012-farines.jpg | Les couches de la graine et leurs farines
+notes_mw: oui
+
+## L'essentiel
+De l'eau bouillante sur de la farine de sarrasin, battue vite et fort : on obtient une pâte souple et parfumée, façonnée en petites boulettes allongées, mangées avec un peu de shōyu. Sa simplicité plaît d'autant plus après un repas riche, et elle garderait plus de protéines que les nouilles, qui en laissent dans l'eau de cuisson.
+{{t21-sobagaki-battre}} {{t21-sobagaki-boulettes}} {{t21-sobagaki-bol}}
+## Technique
+Au bol (wan-gaki), avec de l'eau bouillante ; ou à la casserole (nabe-gaki), farine et eau mêlées puis remuées sur le feu, qui cuit mieux et convient aux débutants.
+## Les farines de sarrasin
+Malgré son nom anglais (buckwheat), le sarrasin n'est pas une céréale mais une plante à fleurs ; on décortique en général ses graines avant de les moudre. Le cœur, tendre et riche en amidon, donne la première farine ; les couches suivantes sont plus parfumées et plus granuleuses. Le hikigurumi (挽きぐるみ) moud la graine entière, enveloppe comprise : c'est le plus difficile à travailler.
+{{mw-012-graines}} {{mw-012-farines}}
+## À savoir
+L'allergie au sarrasin peut être grave.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 100 g de farine de sarrasin pure
+- 200 ml d'eau
+- shoyu et wasabi
+
+### Étapes
+1. Délayez la farine dans l'eau froide dans une petite casserole, sans grumeaux.
+2. Chauffez à feu moyen en remuant sans arrêt avec une spatule.
+3. Quand la pâte épaissit, baissez le feu et travaillez-la 2 à 3 minutes, jusqu'à ce qu'elle soit lisse et brillante.
+4. Façonnez avec deux cuillères mouillées et servez aussitôt avec shoyu et wasabi.
+
+## Lexique
+- 蕎麦掻き (そばがき) sarrasin remué
+- そば粉 (そばこ) farine de sarrasin
+- 挽きぐるみ (hikigurumi) farine de sarrasin complète

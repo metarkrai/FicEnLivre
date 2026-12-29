@@ -1,0 +1,42 @@
+nom: Fried tofu donburi
+en_clair: Pressed, fried tofu simmered in a don sauce with egg, on rice.
+resume: Tofu pressed for 2 hours, fried hot, simmered in a sweet-salty dashi with egg and mitsuba.
+legendes:  | Draining the tofu | Frying the tofu | Making the donburi broth |  | Finishing |  | Pressing the tofu under a weight | Slicing thinly | Frying in peanut oil | Pouring beaten egg over the tofu in dashi | The donburi covered with nori
+
+## The essentials
+A donburi of fried tofu bound with egg: tofu pressed under a weight to stay soft, fried in peanut oil until it floats and turns golden, then simmered in a sauce of dashi, shoyu, mirin and sake.
+{{ds-070-large}} {{t22-don-bol}}
+## Technique
+- [[tofu|Tofu]] is full of water: drain it well, so the oil does not spit and the texture stays soft.
+- Halve it through or slice thinly, fry in peanut oil.
+- Do not simmer the golden tofu too long.
+- At the boil, pour beaten egg in a circle, add mitsuba, leave it half set, slide onto rice and scatter nori threads. Serve at once.
+{{ds-etape-0102}} {{ds-etape-0103}} {{t22-don-presser}} {{t22-don-trancher}} {{ds-etape-0104}} {{t22-don-frire}} {{ds-etape-0106}} {{ds-etape-0107}} {{t22-don-oeuf}} {{ds-etape-0108}}
+## Good to know
+For fragile people, cook the egg through.
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- silken tofu (kinugoshi): 1 block
+- eggs: 4
+- mitsuba: to taste
+- peanut oil: as needed
+- nori: to taste
+- cooked rice: 500 g
+
+Don sauce:
+- kombu and bonito dashi: 160 ml
+- shoyu: 2 tablespoons
+- mirin: 8 tablespoons
+- sake: 4 tablespoons
+
+### Steps
+1. Halve the tofu through its thickness and fry it hot until it floats and turns golden.
+2. Bring the don sauce to a simmer and put the tofu in over medium-high heat.
+3. Pour in the beaten egg, and add the mitsuba halfway through.
+4. Serve on the rice with shredded nori.
+
+## Glossary
+- 揚げ豆腐 (あげどうふ) fried tofu
+- 三つ葉 (みつば) mitsuba
+- 丼 donburi

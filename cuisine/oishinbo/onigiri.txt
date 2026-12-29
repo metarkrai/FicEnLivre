@@ -1,0 +1,54 @@
+nom: Onigiri
+japonais: おにぎり
+litteral: serré à la main
+romaji: onigiri
+anglais: rice ball
+francais: boulette de riz
+en_clair: Riz façonné à la main, nature ou garni.
+autres_noms: 
+theme: riz
+liens: umeboshi, yaki-onigiri, age-onigiri, riz-de-marque, bento-bureau
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 1, 21, 23, 26, 36, 37, 49, 59, 82
+chapitre: 3, 195, 210, 243, 331, 334, 340, 453, 536, 542
+episode: 9
+image: t01-onigiri.jpg
+planches: ds-044-large.jpg |; ds-etape-0571.jpg | Mouler l'onigiri et le frire; ds-etape-0572.jpg | Verser le dashi et servir; t21-onigiri.jpg | Onigiri sur feuille de bambou : p.170; t23-onigiri-bambou.jpg | Onigiri à l'umeboshi sur feuille de bambou : p.47; t23-onigiri-geant.jpg | Onigiri géant : p.60; t26-faconner.jpg | Former la boulette avec le riz chaud : p.176; t26-umeboshi.jpg | L'umeboshi au centre : p.176; t26-sake.jpg | Onigiri et saké frais : p.177; t36-onigiri-trois.jpg | Trois onigiri sur une feuille de bambou : p.202; t37-onigiri-gomoku.jpg | Onigiri aux cinq garnitures : p.132; t49-onigiri-tororo.jpg | Des onigiri au tororo kombu en boîte : p.188; t59-onigiri-kurita.jpg | Les boules de riz de Kurita : riz du matin, sel marin et vieux umeboshi : p.20; t59-sel-marin.jpg | Le sel tiré de l'eau de mer : p.22; t59-onigiri-australie.jpg | Des boules de riz au riz d'Australie : p.151
+statut: à vérifier
+sources: 
+resume: Riz façonné à la main, nature ou garni.
+photos: mw-003-onigiri.jpg | Onigiri
+notes_mw: oui
+
+## L'essentiel
+La boulette de riz, appelée onigiri (お握り, de « saisir ») ou omusubi (お結び, de « lier ») selon les régions, se juge aussi sévèrement qu'un sushi : riz, sel et pression comptent. Au sel, à l'[[umeboshi]], grillée au shōyu ou au miso, c'est le plat le plus simple, et il peut l'emporter après un long dîner français. Refroidi, il s'accorde très bien avec le [[nukazuke]] et une eau de source.
+{{mw-003-onigiri}} {{t21-onigiri}} {{t23-onigiri-bambou}} {{t36-onigiri-trois}}
+## Le riz fait tout
+Un riz conservé en grain non décortiqué (du Shōnai par exemple) et poli le matin même, du sel tiré de la mer, de vieux umeboshi (d'Odawara) : la différence avec du vieux riz mal cuit saute aux yeux. Le riz japonais cultivé avec soin, même en Australie ou en Californie, se juge ainsi.
+{{t59-onigiri-kurita}} {{t59-sel-marin}} {{t59-onigiri-australie}}
+## Façonner
+Mains mouillées et salées, riz chaud, presser peu ; umeboshi au centre, bande de nori ou feuille de bambou. L'onigiri géant existe aussi.
+{{t26-faconner}} {{t26-umeboshi}} {{t23-onigiri-geant}}
+## Versions
+- Avec saké frais et boulettes à l'umeboshi, puis [[yaki-onigiri|grillées au miso]] et [[age-onigiri|frites au bouillon]].
+- Farci de tsukudani de kombu et enveloppé de tororo kombu juste avant de manger ; en bentō avec poulet, légumes mijotés, omelette et pickles.
+- Riz au chirimen-jako et baies de sanshō, enveloppé de takana salé.
+- Sésame noir broyé, noix concassées et miel, saupoudré de kinako.
+- Au tsukudani de nori, ou au poulet frit (cuisse marinée 15 minutes au shōyu, ail et gingembre), saupoudré de yukari.
+{{t26-sake}} {{t49-onigiri-tororo}}
+## Aux cinq garnitures
+Pour 8 onigiri (non testé) : 300 g de riz japonais, 36 cl d'eau, 5 g de hijiki séché, 2 shiitake séchés, 1/3 de carotte, 60 g de racine de lotus, 1 c. à soupe de shōyu léger et 1 de mirin. Tout cuit posé sur le riz ; façonner tiède et entourer de nori.
+{{t37-onigiri-gomoku}}
+## Frit au bouillon
+Pour 1 personne : 200 g de riz cuit, 1 umeboshi, 200 ml de dashi de bonite, 1/2 c. à soupe de shōyu clair, 2 c. à café de saké, huile, mitsuba. Façonner, frire à 180 °C, verser le dashi ; un dashi riche en bonite donne du corps. Écraser les grains imbibés avant de manger.
+{{ds-etape-0571}} {{ds-etape-0572}} {{ds-044-large}}
+## À savoir
+Préparer proprement (film ou gants) et ne pas laisser longtemps à température ambiante.
+
+## Lexique
+- お握り (おにぎり) boulette de riz
+- お結び (omusubi) boulette de riz

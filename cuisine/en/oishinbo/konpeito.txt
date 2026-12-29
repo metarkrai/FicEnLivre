@@ -1,0 +1,12 @@
+nom: Konpeito
+en_clair: Small sugar candy with points.
+resume: Small sugar candy with points.
+litteral: sugar confection, from the Portuguese "confeito"
+legendes: A box of sweets including konpeito: p.60 | Konpeito and their horns: p.61 | Hand-made bags of konpeito: p.69 | The big tilted pan of the workshop: p.80 | The grains rolling in the pan: p.80 | Growth from day 3 to week 2: p.85
+
+## The essentials
+The small horned sweet, brought by the Portuguese in the 16th century (the word comes from "confeito") and passing through Nobunaga's court. The sugar keeps very long. Flavours: ginger, brown sugar or cinnamon (nikki).
+{{t47-sucreries}} {{t47-konpeito-grains}} {{t47-konpeito-sachets}}
+## How it is made
+A large tilted, heated pan turns; starting from a core (once a poppy seed, now often a crushed glutinous rice grain), syrup is added little by little with constant stirring. It takes about two weeks: horns appear around day 3 and the grain reaches nearly 1 cm.
+{{t47-atelier}} {{t47-grains}} {{t47-croissance}}

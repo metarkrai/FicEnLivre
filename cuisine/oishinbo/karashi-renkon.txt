@@ -1,0 +1,57 @@
+nom: Karashi renkon et hitomoji guruguru
+japonais: 辛子蓮根・一文字ぐるぐる
+litteral: 
+romaji: karashi renkon, hitomoji guruguru
+anglais: mustard-stuffed lotus root; wrapped scallions
+francais: racine de lotus à la moutarde
+en_clair: Spécialités piquantes de Kumamoto.
+autres_noms: 
+theme: 
+liens: regions, shochu
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: 
+tome: 3
+chapitre: 26
+episode: 
+image: t03-karashi-renkon-1.jpg
+planches: t03-karashi-renkon-1.jpg | La boîte-repas de Kumamoto ; t03-karashi-renkon-2.jpg | Une rondelle croquante ; t03-karashi-renkon-3.jpg | Hitomoji guruguru
+statut: à vérifier
+sources: https://www.mhlw.go.jp/shingi/2007/06/dl/s0626-8j.pdf
+resume: 
+photos: mw-026-renkon.jpg | Karashi renkon ; mw-026-hitomoji.jpg | Hitomoji guruguru ; mw-026-ikameshi.jpg | Ikameshi ; mw-026-kakuni.jpg | Kakuni de porc
+notes_mw: oui
+
+## L'essentiel
+Le karashi renkon (辛子蓮根), spécialité de Kumamoto, est une racine de lotus aux trous farcis de moutarde karashi au miso, enrobée d'une pâte à l'œuf et à la fécule puis frite bien croustillante ; la moutarde pique comme du wasabi. Accord local : le shōchū de riz de Kuma.
+{{mw-026-renkon}} {{t03-karashi-renkon-2}} {{t03-karashi-renkon-1}}
+## Dans la même boîte, et ailleurs
+- Hitomoji guruguru (一文字グルグル) : jeunes oignons verts blanchis, enroulés sur eux-mêmes et noués, avec miso vinaigré ou moutarde.
+- Ikameshi (イカめし) : calmar farci au riz, spécialité de Hakodate.
+- Kakuni de porc (豚の角煮) : poitrine braisée, à la mode d'Okinawa.
+{{mw-026-hitomoji}} {{t03-karashi-renkon-3}} {{mw-026-ikameshi}} {{mw-026-kakuni}}
+## À savoir
+Produit fragile : en 1984, un karashi renkon industriel emballé a causé un grave botulisme. Le garder au froid, ne pas le mettre sous vide à la maison et le manger vite.
+
+## Recette simple
+### Ingrédients
+- 10 ciboules ou cébettes longues
+- 50 g de miso blanc, 1 cuillère à soupe de vinaigre de riz et 1 cuillère à café de sucre
+- Un peu de moutarde forte
+
+### Étapes
+1. Plongez les ciboules dans l’eau bouillante salée, le blanc d’abord, jusqu’à ce qu’elles s’assouplissent.
+2. Égouttez-les, laissez-les refroidir et pressez-les doucement pour chasser l’eau des feuilles.
+3. Pliez le blanc, puis enroulez la partie verte autour de lui en serrant pour former un petit rouleau.
+4. Mélangez le miso, le vinaigre, le sucre et la moutarde, et servez cette sauce à côté.
+
+## Lexique
+- 辛子 (からし) moutarde
+- 蓮根 (れんこん) racine de lotus
+- 一文字 (ひともじ) ciboule (mot ancien)
+- 辛子蓮根 (karashi renkon) lotus farci à la moutarde
+- 一文字グルグル (hitomoji guruguru) ciboules enroulées
+- イカめし (ikameshi) calmar farci au riz
+- 豚の角煮 (buta no kakuni) porc braisé en cubes

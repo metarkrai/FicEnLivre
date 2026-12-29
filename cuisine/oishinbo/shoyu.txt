@@ -1,0 +1,39 @@
+nom: Sauce soja (shōyu)
+japonais: 醤油
+litteral: huile (jus) de sauce fermentée
+romaji: shōyu
+anglais: soy sauce
+francais: sauce soja
+en_clair: Assaisonnement liquide de soja et de blé fermentés.
+autres_noms: 
+theme: soja-fermente
+liens: koji, ramen, umami
+pays: Japon
+saveur: salé
+familles: soja
+type: fabrication
+etiquettes: 
+tome: 38
+planches: t38-bouteille-shoyu.jpg | La bouteille de sauce soja : p.199; t38-shoyu-bol.jpg | La sauce soja de longue maturation : p.200
+chapitre: 352
+episode: 
+image: t38-bouteille-shoyu.jpg
+statut: à vérifier
+sources: 
+resume: Assaisonnement liquide de soja et de blé fermentés.
+conservation: se garde longtemps
+photos: mw-070-shoyu.jpg | la sauce soja Mitsuboshi
+
+## L'essentiel
+Soja, blé, sel et [[koji]] : fermentation en saumure puis pressage. Deux familles : le honjōzō (brassage traditionnel) et les mélanges avec résidus de soja ou additifs. La plus vraie est de fermentation naturelle, mûrie deux étés avec brassage quotidien du moromi, au soja japonais et sans additif.
+{{t38-bouteille-shoyu}} {{mw-070-shoyu}}
+## Les types
+- Koikuchi : courante, foncée.
+- Usukuchi : claire mais plus salée.
+- Tamari : presque sans blé.
+{{t38-shoyu-bol}}
+
+## En cuisine
+Une sauce naturelle de longue maturation (soja entier, deux étés de fermentation puis un de plus) apporte beaucoup de glutamate, avec un goût rond et sans odeur marine : de quoi rivaliser avec le nam pla dans un bouillon.
+## À savoir
+Les versions rapides ajoutent protéines hydrolysées, sucre ou arômes : lire la liste des ingrédients.

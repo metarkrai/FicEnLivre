@@ -1,0 +1,47 @@
+nom: Yakumi (condiments qui révèlent un plat)
+japonais: 薬味
+litteral: saveur-remède
+romaji: yakumi
+anglais: Japanese condiments
+francais: 
+en_clair: Petite garniture aromatique : wasabi, ciboule, radis râpé, moutarde...
+autres_noms: 
+theme: 
+liens: wasabi, karashi, daikon-frais, karami-daikon, kuretsubo-kabu, karasumi, kombu, herbes-aromates, soba, tofu-kakushi-yakumi
+pays: Japon
+saveur: 
+familles: condiment
+type: notion
+etiquettes: condiment, thon, sashimi
+tome: 32, 46
+chapitre: 293, 294, 421
+pages: 69-112
+episode: 
+image: t32-kombu-tsukudani.jpg
+planches: t32-kombu-tsukudani.jpg | Kombu émincé et mijoté, pour enrober le thon gras : p.79; t32-karashi-sake.jpg | Moutarde japonaise délayée au saké et à la sauce soja : p.81; t32-hiyayakko-yakumi.jpg | Le tofu froid, exemple même du rôle du yakumi : p.86; t32-daikon-oroshi-bol.jpg | Un bol de daikon râpé : p.87; t32-toro-oroshi.jpg | Le thon gras trempé dans le daikon râpé : p.88; t32-kinako-thon.jpg | La poudre de soja grillé essayée sur le thon : p.81; t32-karasumi-grille.jpg | Poutargue karasumi passée au gril : p.82; t46-tofu-negi.jpg | Le condiment qui couvre le tofu : p.171
+statut: à vérifier
+resume: Le condiment ne cache pas une odeur : il déploie le goût.
+note_interne: 
+sources: Idées et essais tirés du manga (p.69-92) ; usage courant du hiyayakko et du daikon râpé.
+verification: Associations du manga, non testées.
+
+## L'essentiel
+Les yakumi sont les petites garnitures ajoutées au moment de manger. Ils ne servent pas qu'à masquer une odeur : ils font ressortir et grandir le goût, comme sur le tofu froid, qui n'a rien à cacher mais gagne avec ciboule et gingembre.
+{{t32-hiyayakko-yakumi}}
+## Essais sur le thon gras, à la place du wasabi
+- thon roulé dans du kombu très fin mijoté (shio-konbu au sanshō) ;
+- moutarde [[karashi]] délayée dans du saké bouilli et de la sauce soja ;
+- [[karasumi]] grillé et râpé avec du shiso : bon, mais poudre un peu sèche ;
+- daikon râpé et soja : très piquant seul, adouci par le gras, mais trop aqueux ;
+- kinako : mauvais, il absorbe le goût du poisson.
+Le [[wasabi]] reste le meilleur, avec une réserve pour le [[karami-daikon]].
+{{t32-kombu-tsukudani}} {{t32-karashi-sake}} {{t32-karasumi-grille}} {{t32-daikon-oroshi-bol}} {{t32-toro-oroshi}} {{t32-kinako-thon}}
+## Ne pas passer devant
+Sur un tofu froid ou chaud, gingembre, ciboule, myōga, shiso ou shichimi arrivent au nez et en bouche avant le tofu et en couvrent le parfum, plus discret que celui de la viande ou du poisson. Un condiment reste au second rang : d'abord le goût de l'aliment, puis le piquant. Voir [[tofu-kakushi-yakumi|le tofu au piment caché]].
+{{t46-tofu-negi}}
+## À savoir
+Sur des soba de la nouvelle récolte, éviter wasabi et poireau, qui couvrent le parfum du sarrasin frais.
+
+## Lexique
+- 薬味 (やくみ) condiment
+- 塩昆布 (しおこんぶ) kombu salé mijoté

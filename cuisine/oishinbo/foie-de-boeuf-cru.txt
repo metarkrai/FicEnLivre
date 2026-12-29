@@ -1,0 +1,30 @@
+nom: Reba-sashi (foie de bœuf cru)
+japonais: レバ刺し
+litteral: 
+romaji: reba-sashi
+anglais: raw beef liver sashimi
+francais: 
+en_clair: Foie de bœuf mangé cru.
+autres_noms: レバーの刺身
+liens: 
+pays: Japon
+saveur: salé
+familles: viande
+type: histoire
+etiquettes: interdit aujourd'hui, abats, tradition
+tome: 18, 43
+chapitre: 161, 394
+episode: 
+image: t18-reba-plat.jpg
+statut: 
+planches: t18-reba-plat.jpg | Le reba-sashi d’autrefois : p.67; t43-reba.jpg | Le foie de bœuf servi cru dans le manga : p.131
+resume: Interdit aujourd'hui. Foie de bœuf mangé cru, à la façon d'un sashimi.
+conservation: à consommer tout de suite
+
+## Un plat d'autrefois
+Le reba-sashi, foie de bœuf parfaitement saigné servi cru, ne peut plus se vendre ni se servir au Japon depuis le 1er juillet 2012.
+{{t18-reba-plat}} {{t43-reba}}
+## Pourquoi
+Des bactéries (E. coli entérohémorragiques) peuvent se trouver à l'intérieur même du foie ; aucun moyen sûr de le manger cru n'était connu lors de l'interdiction.
+## À savoir
+Ne pas le manger cru : cuire à cœur, au moins 75 °C pendant 1 minute, ou 63 °C pendant 30 minutes (ministère japonais de la Santé).

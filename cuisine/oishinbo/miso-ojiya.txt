@@ -1,0 +1,46 @@
+nom: Ojiya au reste de soupe miso
+japonais: 味噌汁のおじや
+litteral: 
+romaji: 
+anglais: Ojiya made with leftover miso soup
+francais: 
+en_clair: La soupe miso de la veille réchauffée avec du riz et des légumes en julienne, liée d’un œuf battu.
+autres_noms: 
+theme: 
+liens: soupe-miso, oeuf-frais, tsukudani
+pays: Japon
+saveur: salé
+familles: riz, œuf
+type: plat
+etiquettes: ojiya, restes, miso, petit-déjeuner
+tome: 61
+chapitre: 559
+pages: 
+episode: 
+image: t61-ojiya-marmite.jpg
+planches: t61-ojiya-marmite.jpg | La soupe miso de la veille et le riz mijotent : p.133; t61-ojiya-bol.jpg | L'ojiya coiffé de tsukudani de kombu : p.133
+statut: à vérifier
+resume: Le petit déjeuner de réconfort qui repose l’estomac.
+note_interne: 
+sources: https://macaro-ni.jp/179327
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On reprend la [[soupe-miso|soupe miso]] de la veille, on y ajoute du daikon et de la carotte en fins bâtonnets, puis le riz défait. On laisse gonfler à feu doux, on verse un [[oeuf-frais|œuf]] battu et on coiffe le bol de [[tsukudani|tsukudani]] de kombu émincé. L’ojiya se distingue du zōsui par le riz qui n’est pas rincé : la bouillie est plus épaisse.
+
+## À savoir
+Ne réutilisez une soupe que conservée au froid, et faites-la bouillir avant d’y ajouter le riz.
+
+## Recette simple
+### Ingrédients
+- 400 ml de soupe miso de la veille
+- 1 bol de riz cuit
+- 1 petit morceau de daikon et de carotte
+- 1 œuf
+- tsukudani de kombu
+
+### Étapes
+1. Portez la soupe à ébullition avec les bâtonnets de légumes.
+2. Ajoutez le riz et cuisez 5 minutes à feu doux.
+3. Versez l’œuf en filet, couvrez 1 minute, feu coupé.
+4. Servez avec le kombu.

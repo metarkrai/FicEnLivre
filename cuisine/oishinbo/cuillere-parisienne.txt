@@ -1,0 +1,31 @@
+nom: Cuillère à melon
+japonais: フルーツくり抜き器
+litteral: 
+romaji: furūtsu kurinukiki
+anglais: 
+francais: 
+en_clair: Pour tailler des billes dans un fruit.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Pour tailler des billes dans un fruit.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°51
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Taille des boules dans les fruits : pour macédoines ou décors de gâteaux.
+
+## Lexique
+- くり抜き器 (くりぬきき) cuillère à billes

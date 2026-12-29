@@ -1,0 +1,32 @@
+nom: Nigari
+japonais: にがり
+romaji: nigari
+anglais: nigari (bittern)
+francais: nigari
+en_clair: Coagulant tiré de l’eau de mer.
+autres_noms: 
+theme: tofu
+liens: fabrication-tofu
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 7
+chapitre: 57
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Coagulant tiré de l’eau de mer.
+photos: mw-038-saline.jpg | une saline irihama
+notes_mw: oui
+
+## L'essentiel
+Le nigari (にがり) est le liquide amer, riche en chlorure de magnésium et en minéraux, qui reste au fond des cuves une fois le sel tiré de l'eau de mer. Il fait cailler le lait de soja en tofu (voir [[fabrication-tofu]]).
+{{mw-038-saline}}
+## Les autres coagulants
+Le nigari naturel est devenu rare. L'industrie emploie le chlorure de magnésium extrait du sel de mer, le sulfate de calcium (plus doux, plus facile à doser, lent, avec un meilleur rendement en blocs) ou la glucono-delta-lactone (GDL). Ils servent surtout à obtenir des fermetés différentes : la GDL donne le tofu le plus aqueux, en général soyeux ; le sulfate de calcium est intermédiaire.
+
+## Lexique
+- にがり (nigari) coagulant du tofu

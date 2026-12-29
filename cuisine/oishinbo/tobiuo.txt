@@ -1,0 +1,46 @@
+nom: Tobiuo
+japonais: 飛魚
+litteral: poisson volant
+romaji: tobiuo
+anglais: flying fish
+francais: exocet
+en_clair: Poisson volant, à la chair maigre et fine.
+autres_noms: トビウオ, あご (ago)
+theme: 
+liens: poisson-decoupe, karashi-su-miso, ago-dashi
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: poisson, sashimi
+tome: 4
+chapitre: 33
+episode: 22
+image: 
+planches: 
+statut: à vérifier
+resume: Poisson volant à chair blanche et ferme, mangé en sashimi ou séché pour le bouillon.
+note_interne: 
+sources: 
+verification: 
+photos: mw-033-bainiku.jpg | Assaisonnement au bainiku (ici sur des saint-jacques) ; mw-033-anago.jpg | Sashimi d'anago ; mw-033-tobiuo.jpg | Sashimi de poisson volant ; mw-033-hamo.jpg | Hamo crus ; mw-033-arai.jpg | Arai de bar
+notes_mw: oui
+
+## L'essentiel
+Le tobiuo (飛魚), poisson volant, est un poisson de surface aux grandes nageoires pectorales. Sa chair blanche est maigre, ferme et légèrement sucrée. Il se mange en sashimi, grillé, en kamaboko, ou séché pour faire l'[[ago-dashi]], parfumé et très clair.
+{{mw-033-tobiuo}}
+## Technique
+L'écailler, le vider, lever les filets et retirer la peau. En sashimi, tranches fines, parfois lavées à l'eau froide comme pour un arai (voir [[poisson-decoupe]]), avec du [[karashi-su-miso]] (moutarde, miso, vinaigre) qui masque son léger goût d'iode.
+## Parmi les autres sashimi d'été
+Le sashimi se dit aussi otsukuri. On le sert avec l'ayu au bainiku (鮎の梅肉あえ, pâte d'umeboshi), l'arai de bar, si délicat que la moindre impureté en gâte le goût, le hamo (鱧) ou le congre anago (あなご).
+{{mw-033-bainiku}} {{mw-033-arai}} {{mw-033-hamo}} {{mw-033-anago}}
+## À savoir
+Poisson cru : qualité destinée à cet usage, gardée au froid. Le sang des anguilles et congres est toxique : l'anago cru demande une chair parfaitement nettoyée, mieux vaut le manger cuit.
+
+## Lexique
+- 飛 (と) voler
+- 魚 (うお) poisson
+- 鮎の梅肉あえ (ayu no bainiku-ae) ayu à la prune
+- あなご (anago) congre
+- 飛魚 (tobiuo) poisson volant
+- 鱧 (hamo) murénésoce

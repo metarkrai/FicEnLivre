@@ -1,0 +1,33 @@
+nom: Kusaya
+en_clair: Fish dried in a fermented brine, with a very strong smell.
+resume: Fish dried in a fermented brine, grilled before eating.
+litteral: "stinking" (fish)
+legendes: Kusaya on the plate | Kusaya: p.112 | Kusaya, a smell for initiates: p.125
+legendes_photos: kusaya
+
+## The essentials
+Kusaya (クサヤ), a specialty of the Izu islands, is fish split and dried after a bath in a brine that is never replaced: the same one serves for years, decades, even centuries, handed down the generations. Hence a very strong smell and a deep salty taste said to be understood only by Japanese. The fish used is mostly mackerel scad (クサヤモロ, kusayamoro).
+{{mw-040-kusaya}} {{t05-kusaya-g1}} {{t61-kusaya}}
+## Preparing and serving
+The fish soaks overnight in the brine (kusaya-jiru), then dries in the sun. Grilled gently over embers and shredded by hand, it is eaten with sake, or among the dried fish of a Japanese breakfast.
+{{t42-kusaya}}
+
+## Simple recipe
+### Ingredients
+- 2 kusaya (dried fish from the Izu islands)
+- 1 tablespoon sake for moistening, lime or sudachi to serve
+
+### Steps
+1. Moisten the fish lightly with sake, without washing it.
+2. Grill on low heat, 3 minutes each side, until the flesh is dry and lightly golden, airing the kitchen.
+3. Pull the flesh into shreds by hand, remove skin and bones.
+4. Serve on a plate, with a squeeze of lime, with sake or hot rice.
+
+## Detailed recipe
+The smell is very strong: grill outdoors or under a powerful hood. The manga compares the strength of this fish to that of [[livarot|Livarot]], with no preference.
+
+## Glossary
+- 臭い (くさい) strong-smelling
+- 干物 (ひもの) dried fish
+- クサヤ (kusaya) fish dried in an old brine
+- クサヤモロ (kusayamoro) mackerel scad

@@ -1,0 +1,48 @@
+nom: Potage de pommes de terre
+japonais: じゃがいものポタージュ
+litteral: 
+romaji: 
+anglais: Potato potage
+francais: 
+en_clair: Une soupe douce de pommes de terre au lait et au beurre.
+autres_noms: 
+theme: 
+liens: cuisine-nausees
+pays: France
+saveur: salé
+familles: légume
+type: plat
+etiquettes: pomme de terre, potage, soupe
+tome: 51
+chapitre: 466
+pages: 
+episode: 
+image: t51-potage.jpg
+planches: t51-potage.jpg | Le potage de pommes de terre : p.63; t51-soupe-des.jpg | La soupe de légumes en dés : p.63
+statut: à vérifier
+resume: Doux et facile à avaler ; sans lait, une soupe en dés.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source utilise du lait de soja.
+sources: https://delishkitchen.tv/recipes/224558804207928536
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La pomme de terre apporte de la vitamine C et se digère bien. Au lait et au beurre, le potage est lisse. Si le goût du lait gêne, on fait une soupe de pommes de terre, carotte et poireau en petits dés, avec un peu de viande selon l’état.
+
+## À savoir
+Mixez hors du feu avec prudence ; refroidissez vite les restes.
+
+## Recette simple
+### Ingrédients
+- 3 pommes de terre
+- 1/2 oignon ou 1 blanc de poireau
+- 30 g de beurre
+- 150 ml d’eau
+- 300 ml de lait
+- Sel, poivre
+
+### Étapes
+1. Émincez les pommes de terre et faites-les tremper 5 minutes.
+2. Faites fondre l’oignon au beurre.
+3. Ajoutez les pommes de terre et l’eau, couvrez 15 minutes.
+4. Écrasez, ajoutez le lait et mixez.
+5. Salez et réchauffez sans bouillir.

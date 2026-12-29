@@ -1,0 +1,50 @@
+nom: Pastèque (suika)
+japonais: 西瓜
+litteral: 
+romaji: suika
+anglais: watermelon
+francais: pastèque
+en_clair: Gros fruit d’été, rouge ou jaune, de formes variées.
+autres_noms: 
+theme: 
+liens: nukazuke
+pays: Japon
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: fruit, été, découpe
+tome: 39, 60
+chapitre: 361, 545
+pages: 
+episode: 
+image: t39-pasteque-tranches.jpg
+planches: t39-pasteque-tranches.jpg | Des tranches en quartiers : p.194; t39-pasteque-longue.jpg | La variété allongée : p.197; t39-pasteque-couper.jpg | Couper d'un seul geste : p.198; t39-pasteque-kodama.jpg | La petite pastèque kodama : p.198; t39-pasteque-jaune.jpg | La pastèque à chair jaune : p.198; t39-pasteque-kurobe.jpg | La géante de Kurobe : p.199; t60-nuka-pasteque.jpg | Le blanc de l'écorce mariné au son : p.15
+statut: à vérifier
+resume: De nombreuses variétés ; la couper d’un seul geste.
+note_interne: p.194-201.
+sources: 
+verification: tome 39 lu page par page ; variétés non recoupées
+
+## L'essentiel
+Variétés : la ronde classique, une longue (dite « rabbit », venue des États-Unis), la petite kodama, la jaune dite « crème », la sans pépins et la géante de Kurobe, qui peut dépasser 20 kg. Une famille, comme un champ de pastèques, gagne à mêler des variétés différentes.
+{{t39-pasteque-tranches}} {{t39-pasteque-longue}} {{t39-pasteque-kodama}} {{t39-pasteque-jaune}} {{t39-pasteque-kurobe}}
+## Découpe
+Couper d'un seul geste, sans aller-retour : la tranche reste nette ; présenter de belles faces, servir bien fraîche.
+{{t39-pasteque-couper}}
+## L'écorce au son
+La partie rouge mangée, on met le reste des petites pastèques dans le son de riz ([[nukazuke]]), puis on pèle la peau verte et on sert le blanc, frais et parfumé (retirer la peau dure et bien laver avant de mariner).
+{{t60-nuka-pasteque}}
+## À savoir
+Laver l'écorce avant de couper, garder les tranches au réfrigérateur et manger vite.
+
+## Recette simple
+### Ingrédients
+- 1 pastèque
+
+### Étapes
+1. Rincez et essuyez l'écorce ; rafraîchissez le fruit 2 à 3 heures.
+2. Posez-le stable, calé sur un torchon, et fendez-le en deux d'un seul geste.
+3. Taillez des quartiers en partant du centre.
+
+## Lexique
+- 西瓜 (すいか) pastèque

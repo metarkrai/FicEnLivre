@@ -1,0 +1,22 @@
+nom: Bonito tataki
+en_clair: Bonito seared on the surface, raw in the centre.
+resume: Bonito seared on the surface, raw in the centre.
+litteral: "pounded" bonito
+legendes:  | Searing the bonito over flame, Salting by sprinkling, Plating | Pole fishing in Tosa Bay | The bonito on the line | Bonito at the auction | Fillets seared skin side | Cutting into sticks | Sticks on ice | Dip of shoyu, sake and umeboshi | Condiments to choose | The usual tataki
+
+## The essentials
+A Kōchi speciality: bonito seared over a fierce straw flame, cooled and sliced. The best is pole-caught (net-caught flesh softens) and bled at once, to avoid a taste of blood.
+{{ds-023-large}} {{t23-katsuo-bateau}} {{t23-katsuo-prise}} {{t23-katsuo-marche}}
+## Technique
+- Sear skin side, a few millimetres deep: crisp skin, raw inside.
+- Cut 7 to 8 mm slices then 1 cm sticks, chill on ice.
+- Dip: raw shōyu and sake heated with an umeboshi (the alcohol evaporates), or ponzu.
+- Condiments: grated ginger, myoga, spring onion, green shiso, sliced garlic, sudachi.
+The common version, doused in vinegar and soy and marinated, softens the flesh.
+{{t23-katsuo-grillee}} {{t23-katsuo-coupe}} {{t23-katsuo-glace}} {{t23-katsuo-sauce}} {{t23-katsuo-yakumi}} {{t23-katsuo-courant}}
+## With salt
+A skewered block, seared hard, sliced thick while hot, salted then slapped by hand to work the salt in, dressed with ginger juice; eat warm, freshly made.
+For 1: 1 bonito block, 1/2 tsp salt, 1 piece ginger.
+{{ds-etape-0516}}
+## Good to know
+Surface searing does not destroy [[anisakis]] inside.

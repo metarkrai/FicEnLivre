@@ -1,0 +1,33 @@
+nom: Citrus, fruit and nuts
+en_clair: Kabosu, sudachi, yuzu, lemon, pear, apple, chestnut, walnut, blueberry, prune, jujube, banana.
+resume: Kabosu, sudachi, yuzu, lemon, pear, apple, chestnut, walnut, blueberry, prune, jujube, banana.
+legendes: A crate of sudachi: p.128 | Imported lemons: p.164 | Oranges treated after harvest: p.164 | Squeezing a lemon: p.163 | The opened mandarin, without pips | A red wine kumquat in its glass
+
+## Citrus
+- **Kabosu**: a citrus of Ōita, grown for over 300 years; very sour juice with its own aroma, for sashimi, grilled fish, ponzu, vinegared dishes; very rich in citric acid.
+- **Sudachi**: very sour, from Tokushima, a relative of yuzu; not for eating as is; essential with matsutake (dobin-mushi), zest for hotpots, juice on grilled fish.
+- **Yuzu**: fresh aroma, very sour juice; flesh, juice and zest as seasoning, vinegar, miso, tea; hollowed, filled with miso, sesame, rice flour and sanshō then cooked: yubeshi.
+- **Lemon**: native to the Himalayas, an evergreen shrub.
+- **Mandarins**: the [[unshu-mikan|unshū mandarin]] and the old Kishū mandarin; [[kinkan-aka-wain|kumquats in red wine]].
+{{t14-sudachi}} {{t14-citron-presse}} {{t57-mikan-quartiers}} {{t57-kinkan-coupe}}
+## Post-harvest treatment
+To travel without moulding, imported citrus often get a fungicide on the skin (imazalil, thiabendazole, etc.), which caused alarm in Japan over lemon slices in tea. These are now allowed within regulated limits and treatments must be declared. For zest or a slice, use untreated or organic fruit; otherwise scrub under warm water.
+{{t14-citrons-importes}} {{t14-oranges-importees}}
+## Other fruit
+- **Pear**: known since the Nihon Shoki; it breaks down protein and tenderises meat (yakiniku sauce). Firm varieties (Nijisseiki) give way to tender ones (Kōsui, Hōsui).
+- **Apple**: see [[kogyoku|Kōgyoku]].
+- **Chestnut**: New Year kinton, chestnut rice, roast chestnuts, pastry; peel and cook at once. "Marron" originally meant the fruit of the horse chestnut.
+- **Walnut** (kurumi): the oldest cultivated nut, good fats and protein.
+- **Blueberry**: from America, aroma and gentle acidity, for jam or juice.
+- **Prune**: rich in fibre and iron, good fresh, remarkable as jam.
+- **Dried jujube** (natsume): pastry; in China one of the five basic fruits with peach and chestnut; sweet-sour.
+- **Banana**: eating or cooking; the small "señorita" banana of South-East Asia, about 8 cm, thin-skinned and sweet, is good for dessert.
+
+## Glossary
+- 柚子 (ゆず) yuzu
+- 酢橘 (すだち) sudachi
+- 栗 (くり) chestnut
+- 胡桃 (くるみ) walnut
+- 梨 (なし) pear
+- 棗 (なつめ) jujube
+- カボス kabosu

@@ -1,0 +1,51 @@
+nom: Chāhan
+en_clair: Wok-fried rice with separate grains.
+resume: Fried rice where each grain stays separate, lightly golden and coated in oil.
+autres_noms: 炒飯 (chǎofàn)
+legendes:  | Rice tossed in the air in the wok | The rice passes through the flame | Frying the bonito shiokara | Stir-frying with the rice |  |  | Stir-frying in the wok: p.172 | Fried rice with bonito shiokara: p.172
+legendes_photos: Yangzhou fried rice | Wok meeting the flames | Taijitu soup
+
+## The essentials
+Chahan is fried rice, perhaps the most widespread Chinese dish; the best known version is Yangzhou (扬州炒饭), with ham (or char siu, Cantonese style), vegetables, often egg and prawns. Done well it does not clump: each grain is separate, glossed with a film of oil. Clumped rice becomes almost a pilaf. It all depends on the rice, the heat and speed.
+{{mw-027-riz}}
+## Technique
+- Day-old rice, cold and separated by hand: it has lost its surface moisture.
+- Wok heated until lightly smoking, oil over the whole side, then small batches: the bigger the mass, the more the temperature drops and the more the rice sticks.
+- Egg coating the rice helps separate the grains; it can be added beaten to the bottom of the wok and mixed in halfway.
+- Toss the rice to aerate it (see [[cuissons-et-feu|Wok stir-frying]]).
+{{t04-chahan-g1}} {{t20-chahan-wok}}
+## Wok hei
+"Wok hei" (镬气), the wok's breath, is the smoky flavour food takes from direct contact with flames. It needs a blazing wok and food always moving; many chefs tilt the wok to let the flame in. A well-used wok's patina helps.
+{{t04-chahan-g2}} {{mw-027-wok}}
+## With bonito shiokara
+A variation deepens the umami: bonito shiokara (salted fermented innards, see [[ika-kimo-shiokara|shiokara]]) is first seared with spring onion in very hot oil until it gives off a toasted aroma that removes the strong smell, then the rice goes in. Go easy to avoid oversalting. With lard and browned leek, it needs no other topping.
+For 1 generous serving: 600 g cooked rice, 3 tbsp shiokara, 1 spring onion, 3 eggs, 3 tbsp oil.
+{{ds-etape-0045}} {{ds-etape-0046}} {{ds-etape-0047}} {{ds-etape-0049}} {{t20-chahan-shiokara}} {{ds-061-large}}
+## On the table with
+Fried rice goes for instance with dongpo pork and a taijitu (yin and yang) soup, half white with egg or chicken, half green with Chinese chives.
+{{mw-027-taijitu}}
+
+## Simple recipe
+### Ingredients
+- 2 bowls of Japanese [[riz|rice]] cooked the day before and cooled (about 300 g), crumbled by hand to separate the grains
+- 2 eggs beaten with a pinch of salt
+- 2 tablespoons neutral oil, or untoasted sesame oil
+- 1 finely chopped spring onion and 80 g ham or pork belly in small dice
+- 1 pinch of salt, a little pepper and 1 teaspoon [[shoyu|shōyu]] poured down the side of the wok
+
+### Steps
+1. Heat the pan or wok over high heat until very hot, then pour in the oil and swirl it over all the sides.
+2. Pour in the eggs and, as soon as they begin to set, add the rice at once before they turn into an omelette.
+3. Press the rice against the bottom with the back of the spatula, then turn it constantly until the grains separate and jump on their own.
+4. Add the pork or ham, spring onion, salt and pepper, and carry on 1 to 2 minutes to brown lightly.
+5. Pour the soy sauce on the side of the wok so it caramelises and perfumes, mix and serve at once in a hot bowl.
+
+## Detailed recipe
+For two plates, cook in two batches rather than one: on a home hob, a large amount of rice cools the wok and steams. If the rice has just been cooked, spread it on a tray and let it air-dry half an hour before frying. Rice that is too moist gives a soft dish however skilled the hand.
+
+## Glossary
+- 炒 (いた) to stir-fry over high heat
+- 飯 (めし) cooked rice, meal
+- 火 (ひ) fire, flame
+- 扬州炒饭 (Yángzhōu chǎofàn, chinois) Yangzhou fried rice
+- 镬气 (wok hei, cantonais) breath of the wok

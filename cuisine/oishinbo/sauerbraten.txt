@@ -1,0 +1,34 @@
+nom: Sauerbraten
+japonais: 牛肉のワイン漬け煮込み
+litteral: 
+romaji: gyūniku no wainzuke nikomi
+anglais: sauerbraten
+francais: 
+en_clair: Bœuf à l’allemande mariné au vin puis braisé.
+autres_noms: 
+theme: 
+liens: 
+pays: Allemagne
+saveur: salé
+familles: viande
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 15
+episode: 107
+image: 
+statut: à vérifier
+sources: 
+resume: Bœuf à l’allemande, mariné deux à trois jours puis braisé.
+photos: mw-015-sauerbraten.jpg | Sauerbraten
+notes_mw: oui
+
+## L'essentiel
+Le sauerbraten est une viande marinée 2 à 3 jours dans le vin ou le vinaigre avant de mijoter. On le sert dans une cuisine allemande qui compte aussi la viande salée pochée et les fumaisons avec choucroute.
+{{mw-015-sauerbraten}}
+## À savoir
+Mariner au réfrigérateur.
+
+## Lexique
+- 漬ける (つける) mariner
+- 煮込み (にこみ) mijoté

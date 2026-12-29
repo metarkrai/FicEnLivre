@@ -1,0 +1,33 @@
+nom: Râpe oni en bambou
+japonais: 鬼おろし
+litteral: 
+romaji: oni-oroshi
+anglais: 
+francais: 
+en_clair: Râpe de bambou à dents de scie, donnant un radis grossier et aéré.
+autres_noms: 
+theme: 
+liens: daikon-frais, nuka-oroshi-meshi
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, râpe
+tome: 35
+chapitre: 325
+episode: 
+image: t35-onioroshi.jpg
+planches: t35-onioroshi.jpg | La râpe à grosses dents : p.195
+statut: à vérifier
+resume: Râpe de bambou à dents de scie, donnant un radis grossier et aéré.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°27
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Une râpe à dents triangulaires d'environ 1 cm. Une râpe ordinaire broie trop les fibres du radis blanc, qui se séparent du jus et coulent au fond ; l'oni-oroshi donne de gros grains mêlés de jus, d'où le nom mizore-oroshi (neige fondue) : fibres fines et grosses flottent dans la marmite, pour une texture moelleuse, pas aqueuse. Employée aussi sur un radis mariné au son : voir [[nuka-oroshi-meshi]].
+{{t35-onioroshi}}
+
+## Lexique
+- 鬼おろし (おにおろし) râpe démon
+- 大根おろし (だいこんおろし) radis blanc râpé

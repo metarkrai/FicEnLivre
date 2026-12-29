@@ -1,0 +1,56 @@
+nom: Porc, jambon, lard
+japonais: 豚肉・ハム・ベーコン
+litteral: 
+romaji: butaniku
+anglais: 
+francais: 
+en_clair: Les morceaux du porc, jambon, bacon, saindoux.
+autres_noms: 
+theme: 
+liens: tonkatsu, jambon-cru, prosciutto-parme, dongpo-rou
+pays: Japon
+saveur: 
+familles: viande
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, porc
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Les morceaux du porc, jambon, bacon, saindoux.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Le porc a peu de différences entre ses parties : le dos entier s'appelle rōsu. Le ventre est gras, le jambon maigre, le haché plutôt gras : pour la cuisine chinoise.
+
+## Détail
+### Poitrine (sanmai-niku)
+Gras bien réparti en couches : choisir de belles strates. Goût riche, la viande près de l'os est la plus savoureuse (travers, « sōki » à Okinawa). Pour kakuni, tonpōrō, ragoûts, sautés. Pour réduire la graisse, mijoter ou cuire à la vapeur.
+
+### Longe (rōsu)
+À grain fin, tendre, parfumée, vendue en côtes : sauté, tonkatsu. Le mot « rōsu » vient de « roast » (rôti), c'est un mot fabriqué au Japon.
+
+### Cuisse
+Tendre, quasi sans gras, riche en protéines et en vitamine B1 (juste après le filet). S'accorde avec tout : rôti, grillades.
+
+### Haché
+Gras, donc tendre ; avec boulettes, mapo tofu, gyōza. Mélangé avec du bœuf haché : environ 6 de porc pour 4 de bœuf.
+
+### Jambon et jambon cru
+Le jambon courant est une cuisse salée, fumée puis bouillie. Le jambon cru n'est pas cuit : le Lachsschinken allemand est salé et fumé, le prosciutto de Parme n'est même pas fumé. Longtemps salés, ils mûrissent.
+
+### Bacon
+Porc salé et fumé ; à l'origine, le ventre. Possible chez soi : frotter d'épices, reposer au frigo quelques jours, dessaler, fumer avec des copeaux de cerisier ou de chêne.
+
+### Saindoux (rādo)
+Graisse de porc, blanc crème, semi-solide à température ambiante, point de fusion bas. Très bon en friture : on obtient un résultat croustillant.
+
+## Lexique
+- 豚バラ (ぶたバラ) poitrine de porc
+- 三枚肉 (さんまいにく) poitrine
+- ラード saindoux
+- 生ハム (なまハム) jambon cru

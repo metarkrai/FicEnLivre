@@ -1,0 +1,31 @@
+nom: Kinmedai hotpot
+en_clair: Deep-sea fish scalded (yubiki) then cooked in a kombu dashi.
+resume: Kinmedai in pieces, scalded to remove the smell, cooked in kombu dashi, yuzu sauce.
+legendes: | Preparing | Making the kombu dashi, Finishing | Two alfonsinos caught off Enoshima: p.18 | The alfonsino cut up on its tray: p.23 | The pieces in the simmering broth: p.24
+
+## The essentials
+A kinmedai (alfonsino) hotpot: the fish, first scalded (yu-biki, skin up on a strainer under boiling water), swims a little at a time in [[kombu|kombu]] [[dashi|dashi]] (kombu removed just before boiling), then eaten with yuzu and [[shoyu]]. The flesh turns light and its peculiar taste vanishes. Sea bream (tai) is the festive fish; kinmedai does not suit [[osechi]], but makes a splendid hotpot for an improvised New Year meal.
+{{ds-031-large}} {{t57-kinmedai-peche}} {{t57-kinmedai-marmite}}
+## Technique
+Do not overcook.
+{{ds-etape-0539}} {{t57-kinmedai-pieces}} {{ds-etape-0540}}
+## The fish
+Family Berycidae, caught below 150 m (here off Enoshima); the Atlantic splendid and common alfonsinos found in France are very close.
+
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+- kinmedai (splendid alfonsino): 1
+- kombu: 60 g
+- yuzu juice: 60 ml
+- shoyu: 100 ml
+
+### Steps
+1. Scale, cut into three fillets, then into bite-size pieces.
+2. Put on a colander skin up and pour boiling water over.
+3. Heat the kombu in cold water, remove before boiling.
+4. Cook the fish on medium heat in the dashi, serve with shoyu and yuzu.
+
+## Glossary
+- 金目鯛 (きんめだい) kinmedai
+- 湯引き (ゆびき) to scald
+- 柚子 (ゆず) yuzu

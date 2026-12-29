@@ -1,0 +1,189 @@
+const d=document.body.dataset,k='fic:'+d.fic;
+function lire(c,def){try{return JSON.parse(localStorage.getItem(c))??def}catch(x){return def}}
+function noter(c,v){try{localStorage.setItem(c,JSON.stringify(v))}catch(x){}}
+function etat(){return {lus:[],pos:{},marques:[],...lire(k,{})}}
+function el(t,x,c){const n=document.createElement(t);if(x)n.textContent=x;if(c)n.className=c;return n}
+// retour vers la fiction d'où l'on vient (liens entre chapitres, fiches/liens-chapitres.csv)
+try{const r=JSON.parse(sessionStorage.getItem('retour')||'null');if(r&&r.s===d.fic)sessionStorage.removeItem('retour');
+ else if(r){const b=el('div','','retour'),a=el('a','← Retour : '+r.t);a.href='../'+r.s+'/'+r.n+'.html#reprise';
+  a.onclick=()=>sessionStorage.removeItem('retour');b.append(a,bouton('✕',()=>{sessionStorage.removeItem('retour');b.remove()}));document.body.append(b)}}catch(x){}
+function liensCh(a){const L=(typeof LIENSCH==='undefined'?{}:LIENSCH)[d.fic],l=L&&L[a.dataset.n];if(!l||a.querySelector('.liens-ch'))return;
+ const z=el('aside','','liens-ch'),f0=CATALOGUE.find(y=>y.slug===d.fic)||{},nom=a.querySelector('header h2')?.textContent||'';z.append(el('b','À lire aussi :'));
+ l.forEach(x=>{if(!CATALOGUE.find(y=>y.slug===x.s))return;const b=el('a',x.t);b.href='../'+x.s+'/'+(x.n?x.n+'.html':'index.html');
+  b.onclick=()=>{try{sessionStorage.setItem('retour',JSON.stringify({s:d.fic,n:+a.dataset.n,t:((f0.titre||'').split(' – ')[1]||f0.titre||'')+' · '+nom}))}catch(e){}};z.append(b)});
+ if(z.childElementCount>1)a.querySelector('header').after(z)}
+// tomes extras (fiches/paves/<tome extra>.csv) : « ＋N extras » au titre du chapitre ; dans un extra, retour au chapitre
+const PV=typeof PAVES==='undefined'?{extras:{},chap:{}}:PAVES;
+const tomeDe=s=>{const f=CATALOGUE.find(y=>y.slug===s);return f&&f.titre.includes(' – ')?f.titre.split(' – ')[1]:''};
+function paves(a){const n=+a.dataset.n,h=a.querySelector('header');if(!h||a.dataset.paves)return;a.dataset.paves=1;
+ const L=(PV.chap[d.fic]||{})[n],X=PV.extras[d.fic],q=X&&X.p[n];
+ if(L){const b=el('button','＋'+L.length+(L.length>1?' extras':' extra'),'plus-paves'),z=el('aside','','paves');
+  b.type='button';b.title='Extras à lire avec ce chapitre';b.setAttribute('aria-expanded','false');z.hidden=true;
+  z.append(el('b','À lire avec ce chapitre :'));
+  L.forEach(x=>{const l=el('a',x[2]);l.href='../'+x[0]+'/'+x[1]+'.html';z.append(l)});
+  b.onclick=()=>{z.hidden=!z.hidden;b.setAttribute('aria-expanded',!z.hidden)};h.append(b);h.after(z)}
+ if(q){const f=tomeDe(q[0]),nom=q[2]+(f&&X.de.length>1?' ('+f+')':''),mm=(PV.chap[q[0]]||{})[q[1]]||[],i=mm.findIndex(x=>x[0]===d.fic&&x[1]===n),
+  haut=el('div','','retour-chap'),bas=el('div','','retour-chap bas'),r=()=>{const l=el('a','← Retour au '+nom.charAt(0).toLowerCase()+nom.slice(1));l.href='../'+q[0]+'/'+q[1]+'.html#reprise';return l};
+  haut.append(r());if(mm.length>1)haut.append(el('span',(i+1)+' / '+mm.length+' pour ce chapitre'));
+  bas.append(r());if(i>=0&&i<mm.length-1){const s=el('a','Extra suivant de ce chapitre : '+mm[i+1][2]+' →','suiv');s.href=mm[i+1][1]+'.html';bas.append(s)}
+  h.after(haut);a.append(bas)}}
+function bouton(t,f,c){const b=el('button',t,c);b.type='button';b.onclick=()=>f(b);return b}
+let taille=lire('taille',100),sansFond=lire('sansfond',false);
+function regler(p){taille=Math.min(180,Math.max(70,taille+p));document.documentElement.style.setProperty('--z',taille/100);noter('taille',taille)}
+// stickers : version à fond transparent, préparée par le script
+// mosaïques réduites à la largeur de l'écran ; captures d'écran qui se suivent collées entre elles
+const em=i=>parseFloat(i.style.width)||0;
+function lignes(p){const l=[[]];[...p.childNodes].forEach(n=>{if(n.nodeName==='BR')l.push([]);else l[l.length-1].push(n)});return l}
+const seules=l=>l.every(n=>n.nodeName==='IMG'||(n.nodeType===3&&!n.textContent.trim()));
+function composer(zone){zone.querySelectorAll('main:not([data-mis])').forEach(m=>{m.dataset.mis=1;let avant=null,vides=[];
+ [...m.children].forEach(x=>{
+  const vide=x.matches('.saut')||(x.tagName==='P'&&!x.textContent.trim()&&!x.querySelector('img'));
+  if(vide){vides.push(x);return}
+  let genre=null;
+  if(x.tagName==='P'){const L=lignes(x),I=[...x.querySelectorAll('img')];
+   if(I.length&&!x.textContent.trim()&&I.every(i=>em(i)>=18)&&L.every(seules)){genre='capture';x.replaceChildren(...I);x.classList.add('capture')}
+   else{let rangs=0;const neuf=[];
+    L.forEach((l,k)=>{const i=l.filter(n=>n.nodeName==='IMG'),w=i.reduce((t,n)=>t+em(n),0);
+     if(i.length>1&&seules(l)&&i.every(em)&&w<=46){const r=document.createElement('span');r.className='rang';r.style.maxWidth=w+'em';
+      i.forEach(n=>{n.style.flex=em(n)+' 1 0';r.append(n)});neuf.push({r:1,n:[r]});rangs++}else neuf.push({r:0,n:l})});
+    if(rangs){x.replaceChildren();neuf.forEach((l,k)=>{if(k&&!l.r&&!neuf[k-1].r)x.append(document.createElement('br'));x.append(...l.n)});
+     if(rangs===neuf.length){genre='mosaique';x.classList.add('mosaique')}}}}
+  if(genre&&avant&&avant.genre===genre){vides.forEach(v=>v.hidden=true);avant.x.classList.add('colle')}
+  avant={genre,x};vides=[]})})}
+// images « à agrandir » (data-grand) : petites avec un +, en grand au clic
+function agrandissables(zone){zone.querySelectorAll('img[data-grand]').forEach(i=>{if(i.parentNode.classList.contains('zoom'))return;
+ const z=document.createElement('span'),petit=i.style.width;z.className='zoom';z.tabIndex=0;z.setAttribute('role','button');z.setAttribute('aria-label','Agrandir l’image');
+ i.replaceWith(z);z.append(i);const basculer=v=>{v.preventDefault();v.stopPropagation();const g=z.classList.toggle('grand');i.style.width=g?(i.dataset.grand||'24em'):petit;z.setAttribute('aria-label',g?'Réduire l’image':'Agrandir l’image')};
+ z.addEventListener('click',basculer);z.addEventListener('keydown',v=>{if(v.key==='Enter'||v.key===' ')basculer(v)})})}
+function stickers(zone){agrandissables(zone);composer(zone);decorer(zone);zone.querySelectorAll('img[data-sf]').forEach(i=>{i.dataset.o=i.dataset.o||i.getAttribute('src');
+ const s=sansFond?i.dataset.sf:i.dataset.o;if(i.getAttribute('src')!==s)i.setAttribute('src',s);i.classList.toggle('sf',sansFond)})}
+const nomFond=()=>sansFond?'◧ Stickers sans fond':'◨ Stickers avec fond';
+function boutonFond(c){return bouton(nomFond(),b=>{sansFond=!sansFond;noter('sansfond',sansFond);stickers(document);b.textContent=nomFond()},c)}
+function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren();if(!l.length)return false;
+ const u=el('ul');l.forEach(q=>{const li=el('li'),a=el('a',q.titre+(q.t?' : « '+q.t+'… »':''));a.href=q.c+'.html#m'+q.d;
+  if(ouvrir)a.onclick=v=>{v.preventDefault();ouvrir(q)};
+  li.append(a,bouton('✕',()=>{const s=etat();s.marques=s.marques.filter(y=>y.d!==q.d);noter(k,s);listeMarques(zone,ouvrir)}));u.append(li)});
+ zone.append(el('h3','Marque-pages'),u);return true}
+// titres et états des vidéos, relevés par le script (assets/videos.js)
+function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.querySelectorAll('.musique button:not([data-vu])').forEach(b=>{b.dataset.vu=1;
+ const i=b.dataset.v,v=V[i];if(!v)return;if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent='▶ Musique d\'ambiance (autre version)';return}
+ const nom=v.t||'titre inconnu';b.dataset.nom=v.t;
+ if(v.e==='ok'){if(v.t)b.textContent='▶ '+v.t;return}
+ const s=el('span','','morte'),a=el('a',v.e==='restreinte'?'Ouvrir sur YouTube':'Chercher une autre version');a.target='_blank';a.rel='noopener';
+ a.href=v.e==='restreinte'||!v.t?'https://www.youtube.com/watch?v='+i:'https://www.youtube.com/results?search_query='+encodeURIComponent(v.t);
+ if(v.e!=='restreinte'&&!v.t)a.textContent='Voir le lien';
+ s.append((v.e==='restreinte'?'♪ Lecture impossible ici : ':'✖ Vidéo indisponible : ')+nom+' · ',a);b.replaceWith(s)})}
+// un seul petit lecteur, fixe : la musique continue pendant le défilement
+function arreter(){document.getElementById('lecteur')?.remove()}
+document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b)return;arreter();
+ const z=el('div'),t=el('div'),f=document.createElement('iframe');z.id='lecteur';
+ t.append(el('span','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕',arreter));
+ f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
+ f.allow='autoplay; encrypted-media';f.referrerPolicy='strict-origin-when-cross-origin';f.title='Lecteur YouTube';
+ z.append(t,f);document.body.append(z)});
+
+if(d.chap){
+ const total=(CATALOGUE.find(f=>f.slug===d.fic)||{}).n||+d.chap,page=document.getElementById('page'),pied=page.querySelector('nav.pied');
+ const flux=el('div'),haut=el('div','','haut'),bas=el('div','','bas'),premier=page.querySelector('article.lecture');
+ premier.dataset.n=d.chap;premier.before(haut,flux,bas);flux.append(premier);stickers(premier);liensCh(premier);paves(premier);
+ let courant=+d.chap,occupe=false,continu=true,pret=false,minuteur;
+ const barre=el('div','','outils'),ou=el('span','','ou'),jauge=el('div','','jauge'),trait=el('i');jauge.append(trait);
+ const art=n=>flux.querySelector('article[data-n="'+n+'"]');
+ const nomDe=a=>[...a.querySelectorAll('header>*')].map(x=>x.textContent).join(' · ');
+ const paras=()=>[...art(courant).querySelectorAll('main>p')];
+ const hb=()=>barre.offsetHeight;
+ // premier paragraphe visible sous la barre, et part déjà lue de ce paragraphe
+ const ici=()=>{const h=hb(),ps=paras(),i=Math.max(0,ps.findIndex(p=>p.getBoundingClientRect().bottom>h+1));
+  const r=ps[i]?.getBoundingClientRect();return {i,f:r&&r.height?Math.max(0,(h-r.top)/r.height):0,t:(ps[i]?.textContent||'').trim().slice(0,80)}};
+ const aller=q=>{const ps=paras();let p=ps[q.i];if(q.t&&!p?.textContent.trim().startsWith(q.t))p=ps.find(x=>x.textContent.trim().startsWith(q.t))||p;
+  if(p){const r=p.getBoundingClientRect();scrollTo(0,scrollY+r.top+q.f*r.height-hb())}};
+ const garder=()=>{const e=etat();e.dernier=courant;e.pos[courant]=ici();if(!e.lus.includes(courant))e.lus.push(courant);noter(k,e)};
+ function suivre(){const h=hb(),l=[...flux.children],a=l.find(x=>x.getBoundingClientRect().bottom>h+40)||l[l.length-1],n=+a.dataset.n;
+  if(n!==courant){courant=n;try{history.replaceState(null,'',n+'.html')}catch(x){}}
+  const nom=nomDe(a),r=a.getBoundingClientRect(),f=Math.min(1,Math.max(0,(innerHeight-r.top)/(r.height||1)));
+  ou.textContent=nom;document.title=nom;trait.style.width=100*(n-1+f)/total+'%'}
+ async function chercher(n){const r=await fetch(n+'.html');if(!r.ok)throw new Error(r.status);
+  const doc=new DOMParser().parseFromString(await r.text(),'text/html'),a=document.importNode(doc.querySelector('article.lecture'),true);
+  a.dataset.n=n;stickers(a);liensCh(a);paves(a);return a}
+ function bords(){const a=+flux.firstElementChild.dataset.n,b=+flux.lastElementChild.dataset.n;
+  haut.replaceChildren();if(continu&&a>1)haut.append(bouton('↑ Chapitre précédent',avant,'btn'));
+  if(!continu)return;pied.hidden=true;bas.replaceChildren();
+  if(b>=total){const s=el('a','☰ Sommaire','btn plein');s.href='index.html';s.onclick=v=>{v.preventDefault();sommaire()};bas.append(el('h3','Fin'),s)}
+  else bas.append(el('p','Chargement de la suite…'))}
+ // les chapitres suivants s'ajoutent avant qu'on arrive en bas
+ async function remplir(){if(occupe||!continu)return;occupe=true;
+  try{let b;while((b=+flux.lastElementChild.dataset.n)<total&&bas.getBoundingClientRect().top<innerHeight+2500){
+    const a=await chercher(b+1);if(+flux.lastElementChild.dataset.n!==b)continue;flux.append(a);bords()}}
+  catch(x){continu=false;pied.hidden=false;bas.replaceChildren();haut.replaceChildren()}
+  occupe=false}
+ async function avant(){const x=flux.firstElementChild,y=x.getBoundingClientRect().top,a=await chercher(+x.dataset.n-1);
+  flux.prepend(a);bords();scrollBy(0,x.getBoundingClientRect().top-y);suivre()}
+ async function ouvrir(n,q){fermer();
+  try{if(!art(n)){const a=await chercher(n);pret=false;flux.replaceChildren(a)}}catch(x){location.href=n+'.html'+(q?'#m'+q.d:'');return}
+  courant=n;bords();try{history.replaceState(null,'',n+'.html')}catch(x){}
+  if(q){aller(q);await remplir();aller(q)}else scrollTo(0,scrollY+art(n).getBoundingClientRect().top-hb()-8);
+  pret=true;suivre();garder();remplir()}
+ // sommaire par-dessus la page
+ let masque;
+ function fermer(){if(masque){masque.remove();masque=null;document.body.classList.remove('bloque')}}
+ async function sommaire(){let doc;
+  try{const r=await fetch('index.html');if(!r.ok)throw 0;doc=new DOMParser().parseFromString(await r.text(),'text/html')}catch(x){location.href='index.html';return}
+  fermer();masque=el('div','','masque');const f=el('div','','tiroir ltoc'),t=el('div','','entete'),m=el('div','','mq'),fiche=el('a','Fiche','btn');
+  fiche.href='index.html';t.append(el('b','Sommaire'),fiche,bouton('✕ Fermer',fermer,'btn'));
+  const s=document.importNode(doc.querySelector('.ltoc'),true);s.querySelector('h2')?.remove();
+  const lus=etat().lus;s.querySelectorAll('li').forEach(li=>{const n=+li.id.slice(1);li.removeAttribute('id');if(lus.includes(n))li.classList.add('lu');
+   if(n===courant)li.classList.add('ici');li.querySelector('a').onclick=v=>{v.preventDefault();ouvrir(n)};
+   const L=(PV.chap[d.fic]||{})[n];if(L){const a=el('a','＋'+L.length,'plus-li');a.href='../'+L[0][0]+'/'+L[0][1]+'.html';
+    a.title=L.length+(L.length>1?' extras':' extra')+' avec ce chapitre : '+L[0][2];li.classList.add('avec-extras');li.append(a)}});
+  listeMarques(m,q=>ouvrir(q.c,q));f.append(t,m,...s.childNodes);masque.append(f);masque.onclick=v=>{if(v.target===masque)fermer()};
+  document.body.append(masque);document.body.classList.add('bloque');f.querySelector('.ici')?.scrollIntoView({block:'center'})}
+ addEventListener('keydown',v=>{if(v.key==='Escape')fermer()});
+ const changer=p=>{const q=ici();regler(p);aller(q);garder()};
+ const so=bouton('☰ Sommaire',sommaire,'btn');
+ barre.append(ou,so,bouton('A−',()=>changer(-10)),bouton('A+',()=>changer(10)),
+  bouton('🔖 Marquer',b=>{const e=etat();e.marques=[{c:courant,...ici(),titre:nomDe(art(courant)),d:Date.now()},...e.marques].slice(0,60);
+   noter(k,e);b.textContent='🔖 Ajouté';setTimeout(()=>b.textContent='🔖 Marquer',1500)}));
+ if(CATALOGUE.find(f=>f.slug===d.fic))barre.append(boutonFond());
+ barre.append(jauge);page.prepend(barre);regler(0);ou.textContent=nomDe(premier);
+ history.scrollRestoration='manual';
+ addEventListener('load',async()=>{const h=location.hash,e=etat(),ps=paras();let q=null;
+  if(h==='#reprise')q=e.pos[courant];else if(h.startsWith('#m'))q=e.marques.find(x=>x.d===+h.slice(2));
+  else if(h.startsWith('#q=')){const plat=t=>t.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/’/g,"'"),m=plat(decodeURIComponent(h.slice(3))),i=ps.findIndex(p=>plat(p.textContent).includes(m));if(i>=0){ps[i].classList.add('hit');q={i,f:0}}}
+  else if(performance.getEntriesByType('navigation')[0]?.type!=='navigate')q=e.pos[courant];
+  bords();if(q){aller(q);await remplir();aller(q)}
+  setTimeout(()=>{pret=true;suivre();const e=etat();e.dernier=courant;if(!e.lus.includes(courant))e.lus.push(courant);noter(k,e);remplir()},100)});
+ addEventListener('scroll',()=>{if(!pret)return;suivre();remplir();clearTimeout(minuteur);minuteur=setTimeout(garder,250)},{passive:true});
+ addEventListener('pagehide',()=>{if(pret)garder()});
+}else{regler(0);stickers(document);
+ {const f0=CATALOGUE.find(x=>x.slug===d.fic),S=f0&&f0.titre.split(' – ')[0],fr=f0?CATALOGUE.filter(x=>!x.cache&&x.slug!==d.fic&&x.titre.split(' – ')[0]===S):[],
+  rg=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\d+/)||[0])[0];return (/extra/i.test(s)?3000:s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
+  if(fr.length){const z=el('div','','autres');z.append(el('b','Autres tomes :'));fr.sort((a,b)=>rg(a)-rg(b)).forEach(f=>{const a=el('a',f.titre.split(' – ')[1]||f.titre,'btn');a.href='../'+f.slug+'/index.html';z.append(a)});
+   {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-impr,.liens-fic');if(t)l?t.insertBefore(z,l):t.append(z)}}}
+// tomes extras : bouton vers le tome extra et pastilles « ＋N » dans le sommaire ; dans un tome extra, d'où il vient
+ {const t=document.querySelector('.fiche .texte'),l=t&&t.querySelector('.liens-impr,.liens-fic'),mettre=z=>l?t.insertBefore(z,l):t.append(z),
+  E=Object.entries(PV.extras).filter(([s,x])=>x.de.includes(d.fic)&&CATALOGUE.find(y=>y.slug===s)?.cache),Y=PV.extras[d.fic];
+  if(t&&E.length){let z=t.querySelector('.autres');const neuf=!z;if(neuf){z=el('div','','autres');z.append(el('b','Autres tomes :'))}
+   E.forEach(([s])=>{const a=el('a','Tome extra','btn');a.href='../'+s+'/index.html';z.append(a)});if(neuf)mettre(z)}
+  if(t&&Y){const z=el('div','','autres');z.append(el('b','À lire en parallèle de :'));Y.de.forEach(s=>{const f=CATALOGUE.find(y=>y.slug===s);if(!f)return;const a=el('a',f.titre,'btn');a.href='../'+s+'/index.html';z.append(a)});mettre(z)}
+  const C=PV.chap[d.fic]||{};
+  document.addEventListener('click',e=>{if(!e.target.closest('.avec-extras'))document.querySelectorAll('.paves-pop').forEach(x=>x.hidden=true)});
+  for(const n in C){const li=document.getElementById('c'+n);if(!li)continue;const b=el('button','＋'+C[n].length,'plus-li'),p=el('div','','paves-pop');b.type='button';
+   b.title=C[n].length+(C[n].length>1?' extras':' extra')+' avec ce chapitre';b.setAttribute('aria-expanded','false');p.hidden=true;
+   C[n].forEach(x=>{const a=el('a',x[2]);a.href='../'+x[0]+'/'+x[1]+'.html';p.append(a)});
+   b.onclick=e=>{e.preventDefault();const o=p.hidden;document.querySelectorAll('.paves-pop').forEach(y=>y.hidden=true);p.hidden=!o;b.setAttribute('aria-expanded',String(o))};
+   li.classList.add('avec-extras');li.append(b,p)}
+  if(Y)document.querySelectorAll('.ltoc h3,.ltoc h4').forEach(h=>{let u=h.nextElementSibling;while(u&&u.tagName!=='UL')u=u.nextElementSibling;const li=u&&u.querySelector('li'),q=li&&Y.p[+li.id.slice(1)];
+   if(q){const a=el('a','↩ chapitre','vers-chap');a.href='../'+q[0]+'/'+q[1]+'.html';h.append(' ',a)}})}
+const e=etat(),b=document.querySelector('progress');b.value=e.lus.filter(n=>n<=b.max).length;
+ e.lus.forEach(n=>document.getElementById('c'+n)?.classList.add('lu'));
+ if(e.dernier&&e.dernier<=b.max){const a=document.getElementById('reprendre');a.href=e.dernier+'.html#reprise';a.hidden=false;document.getElementById('debut').classList.remove('plein')}
+ // nom de l'auteur : sa fiche par-dessus la page
+ {const f0=CATALOGUE.find(x=>x.slug===d.fic),p=document.querySelector('.fiche .auteur'),noms=f0?(f0.auteurs||[f0.auteur]).filter(a=>a!=='XXX'):[];
+  let masque;const fermer=()=>{if(masque){masque.remove();masque=null;document.body.classList.remove('bloque')}};
+  const ouvrir=n=>{fermer();masque=el('div','','masque');const f=el('div','','tiroir'),t=el('div','','entete');
+   t.append(el('b','Auteur'),bouton('✕ Fermer',fermer,'btn'));
+   f.append(t,carteAuteur(n,VISIBLES.filter(x=>(x.auteurs||[x.auteur]).includes(n)),'../../'));
+   masque.append(f);masque.onclick=v=>{if(v.target===masque)fermer()};document.body.append(masque);document.body.classList.add('bloque')};
+  if(p&&noms.length){p.textContent='par ';noms.forEach((n,i)=>{if(i)p.append(i===noms.length-1?' et ':', ');p.append(bouton(n,()=>ouvrir(n),'nom-auteur'))})}
+  addEventListener('keydown',v=>{if(v.key==='Escape')fermer()})}
+ listeMarques(document.getElementById('marques'));addEventListener('pageshow',v=>{if(v.persisted)location.reload()})}

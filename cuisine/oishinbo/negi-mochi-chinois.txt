@@ -1,0 +1,50 @@
+nom: Galette chinoise au poireau (negi mochi)
+japonais: 中華風ネギ餅
+litteral: 
+romaji: 
+anglais: Chinese-style leek pancake (negi mochi)
+francais: 
+en_clair: Une pâte de blé farcie de poireau, dorée dans l’huile de sésame.
+autres_noms: 
+theme: 
+liens: chijimi, laobing
+pays: Chine / Japon
+saveur: salé
+familles: pâte
+type: plat
+etiquettes: izakaya, chinois
+tome: 60
+chapitre: 546, 547
+pages: 
+episode: 
+image: t60-negimochi.jpg
+planches: t60-negimochi.jpg | La galette au poireau à la chinoise : p.47; t60-negimochi-pate.jpg | La pâte pétrie puis reposée : p.52; t60-negimochi-farce.jpg | Le poireau haché à l'huile de sésame : p.52; t60-negimochi-pliage.jpg | La pâte refermée sur la farce : p.52; t60-negimochi-friture.jpg | La cuisson dans beaucoup d'huile de sésame : p.52
+statut: à vérifier
+resume: Croustillante dehors, moelleuse dedans : la pâte se garde quelques heures au frais.
+note_interne: Pâte reprise d’une recette publiée, geste du manga (boule farcie).
+sources: https://delishkitchen.tv/recipes/171097998963507603
+verification: tome 60 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La pâte de farine est pétrie puis reposée environ 1 heure. Le long poireau japonais (naganegi) est haché, enrobé d’huile de sésame et salé, puis enfermé dans la pâte comme une farce. Les galettes cuisent dans beaucoup d’huile de sésame. La pâte se garde 4 à 5 heures au réfrigérateur, ce qui convient à un izakaya.
+
+## À savoir
+Contient du gluten et du sésame.
+
+## Recette simple
+### Ingrédients
+- 80 g de farine à pain
+- 80 g de farine ordinaire
+- 1 cuillère à café de sucre
+- 70 ml d’eau tiède
+- 1 cuillère à café d’huile de sésame dans la pâte
+- 1 long poireau (ou 3 oignons nouveaux)
+- 2 cuillères à soupe d’huile de sésame
+- Sel
+- Huile pour la poêle
+
+### Étapes
+1. Pétrissez les farines, le sucre, l’eau et l’huile ; laissez reposer au moins 20 minutes (1 heure dans le manga).
+2. Hachez le poireau, enrobez-le d’huile de sésame et salez.
+3. Étalez la pâte, garnissez et refermez en boule, puis aplatissez à 12 cm.
+4. Cuisez à feu doux dans une poêle bien huilée, environ 4 à 5 minutes par face, jusqu’à ce que ce soit doré et cuit.

@@ -1,0 +1,13 @@
+nom: Kinako
+japonais: きな粉
+en_clair: Farine de soja grillé au goût de noisette.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+On en saupoudre les mochi et les desserts, souvent avec du sucre.

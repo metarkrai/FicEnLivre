@@ -1,0 +1,15 @@
+nom: Organic carrot
+en_clair: An organic carrot is sweet and fragrant, according to the game.
+resume: An organic carrot is sweet and fragrant, according to the game.
+legendes: Raw carrot sticks: p.128 | Free-range hens: p.133
+
+## The essentials
+Grown without pesticides, the carrot is sweet, fragrant, juicy, close to a fruit; raw in sticks is how to judge it. An ordinary carrot smells green, stings and stays bitter, which might explain why children reject it: too many pesticides would spoil the taste before any safety question.
+{{t51-ninjin-batons}}
+## In the garden
+Omachi carrots, a pesticide-free plot and free-range hens. The story links this quality to an allergic child's health: it is not medical evidence.
+{{t51-poules}}
+
+## Glossary
+- 有機栽培 (ゆうきさいばい) organic farming
+- 人参 (にんじん) carrot

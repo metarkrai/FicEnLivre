@@ -1,0 +1,22 @@
+nom: Canard à la presse
+japonais: 鴨のプレス
+romaji: kamo no puresu
+anglais: pressed duck
+francais: canard à la presse
+en_clair: Canard servi avec une sauce tirée de sa carcasse pressée.
+liens: 
+pays: France
+saveur: salé
+familles: viande
+type: plat
+tome: 3
+chapitre: 21
+statut: à vérifier
+resume: Grand classique où la carcasse pressée donne le jus de la sauce.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-021-canard.jpg | Découpe du canard et presse ; mw-083-canard.jpg | canard à l'orange
+notes_mw: oui
+
+## L'essentiel
+Dans le canard à la presse, les os sont écrasés dans une presse pour en extraire le sang, la moelle et les sucs, qui vont dans la sauce. Le canard se prête aussi à la sauce à l'orange.
+{{mw-021-canard}} {{mw-083-canard}}

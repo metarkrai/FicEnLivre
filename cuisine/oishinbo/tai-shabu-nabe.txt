@@ -1,0 +1,53 @@
+nom: Daurade en shabu-shabu (tai-nabe)
+japonais: 鯛しゃぶ
+litteral: 
+romaji: 
+anglais: Sea bream shabu-shabu
+francais: 
+en_clair: Des tranches de daurade trempées quelques secondes dans un bouillon au kombu.
+autres_noms: 
+theme: 
+liens: tai-sashimi-jukusei, tai-nakabone-suimono, kombu, tempura, ponzu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: daurade, nabe, shabu-shabu, kombu
+tome: 56
+chapitre: 515
+pages: 
+episode: 
+image: t56-tai-ecaillage.jpg
+planches: t56-tai-ecaillage.jpg | La daurade écaillée : p.147; t56-tai-nabe.jpg | Le plat de daurade et de légumes : p.152; t56-tai-donabe.jpg | Le kombu dans la marmite de terre : p.153; t56-tai-sashimi.jpg | La daurade en sashimi : p.149
+statut: à vérifier
+resume: La solution de secours quand le sashimi est gâché.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/351682263521428543
+verification: tome 56 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Un invité fait tomber un chausson des toilettes sur le plat de [[tai-sashimi-jukusei|sashimi]] de daurade. Au lieu de s’affoler, on propose de rincer les tranches et de les passer en marmite : la chaleur rassure sur l’hygiène. La daurade est servie avec du shungiku, du tofu, des shiitake et des vermicelles, dans une marmite en terre au [[kombu]]. Quand la marmite se brise, on termine en [[tempura]].
+
+## À savoir
+Trempez le poisson assez pour qu’il blanchisse à cœur (au moins 63 °C) si vous n’êtes pas sûr de sa fraîcheur ; la scène du chausson est à ne pas reproduire. Contient poisson et soja.
+
+## Recette simple
+### Ingrédients
+- 300 g de filet de daurade
+- 1 morceau de kombu de 10 cm
+- 800 ml d’eau
+- 2 cuillères à soupe de saké
+- 1/2 cuillère à café de sel
+- 1/2 poireau
+- 100 g de shungiku
+- 4 shiitake
+- 1 bloc de tofu
+- 50 g de vermicelles
+- sauce ponzu
+
+### Étapes
+1. Laissez tremper le kombu dans l’eau 1 heure.
+2. Coupez le poisson en tranches fines, les légumes et le tofu en morceaux.
+3. Chauffez l’eau, retirez le kombu juste avant l’ébullition, ajoutez saké, sel et poireau 5 minutes.
+4. Cuisez les légumes et le tofu dans la marmite.
+5. Trempez le poisson tranche par tranche et mangez avec le ponzu.

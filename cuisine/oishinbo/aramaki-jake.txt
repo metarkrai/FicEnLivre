@@ -1,0 +1,45 @@
+nom: Saumon salé aramaki
+japonais: 新巻鮭
+litteral: 
+romaji: 
+anglais: Aramaki salted salmon
+francais: 
+en_clair: Un saumon entier salé, cadeau de fin d’année.
+autres_noms: 
+theme: 
+liens: saumon-tasmanie, saumon-peau-ventre, anisakis
+pays: Japon
+saveur: salé
+familles: poisson
+type: fabrication
+etiquettes: saumon, salaison, aramaki
+tome: 52
+chapitre: 473, 474
+pages: 
+episode: 
+image: t52-aramaki.jpg
+planches: t52-aramaki.jpg | Le saumon salé aramaki sur des feuilles de bambou : p.14; t52-fume.jpg | Le saumon fumé venu d’Europe : p.16; t52-ouies.jpg | On retire les ouïes du saumon : p.27; t52-nama-sake.jpg | Deux tranches de saumon frais : p.34; t52-buna-ginke.jpg | Saumon argenté et saumon en livrée de frai : p.36
+statut: à vérifier
+resume: Salé léger aujourd’hui, loin des salaisons d’autrefois.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://www2.suigi.pref.iwate.jp/wp-content/uploads/2017/03/20131112recipe_aramaki.pdf
+verification: tome 52 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le saumon blanc (shirozake) devient aramaki quand il est vidé et salé. Le manga distingue le « ginke », argenté, pris au large avant la livrée de frai, plus rare et plus cher, du « buna », tacheté comme l’écorce de hêtre, pris près des rivières. Le buna capturé à l’embouchure reste très bon et a longtemps fait l’aramaki apprécié ; épuisé après la remontée, il maigrit. Il existe aujourd’hui de l’aramaki peu salé (amajio) : juger le sel sur la journée entière, pas sur ce seul plat. Yamaoka oppose ce produit au saumon importé, plus gras et rouge, parfois coloré par l’alimentation d’élevage.
+
+## À savoir
+Poisson salé cru : cuisez à cœur. Le saumon sauvage peut porter des parasites (anisakis) : ne le mangez pas cru sans congélation adaptée. Hypertension : surveillez le sel.
+
+## Recette simple
+### Ingrédients
+- 1 saumon entier de 2,5 kg
+- gros sel, environ 15 % du poids pour une salaison classique (moins pour du peu salé, à consommer vite)
+- eau pour dessaler
+
+### Étapes
+1. Retirez les ouïes et videz le poisson.
+2. Frottez de sel de la queue à la tête, farcissez le ventre et la tête.
+3. Laissez 2 à 3 jours au froid, puis pressez 2 à 4 jours.
+4. Trempez une nuit (30 minutes si vous l’aimez salé) et frottez.
+5. Suspendez dans un endroit frais et ventilé, tranchez, congelez.

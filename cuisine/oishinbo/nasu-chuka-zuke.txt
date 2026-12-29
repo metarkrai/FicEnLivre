@@ -1,0 +1,49 @@
+nom: Aubergines vapeur marinées à la chinoise
+japonais: 茄子の中華風
+litteral: 
+romaji: 
+anglais: Chinese-style marinated steamed aubergines
+francais: 
+en_clair: Des aubergines vapeur trempées dans une sauce au sésame relevée.
+autres_noms: 
+theme: 
+liens: nasu-mushi, yaki-nasu
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: aubergine, vapeur, sésame
+tome: 51
+chapitre: 464
+pages: 
+episode: 
+image: t51-nasu-chinois.jpg
+planches: t51-nasu-chinois.jpg | Les aubergines vapeur à la chinoise : p.18
+statut: à vérifier
+resume: Servies froides, la peau reste ferme et brillante.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source cuit au micro-ondes avec ponzu et sésame.
+sources: https://delishkitchen.tv/recipes/306471660519686557
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les aubergines, fendues en deux, sont cuites à la vapeur à feu vif puis mises à mariner dans soja, huile de sésame, vinaigre, piment sec, gingembre râpé et herbes. Servies froides : peau qui claque, chair moelleuse.
+
+## À savoir
+Gardez au froid et consommez le jour même ou le lendemain.
+
+## Recette simple
+### Ingrédients
+- 4 petites aubergines
+- 3 cuillères à soupe de sauce de soja
+- 1 cuillère à soupe d’huile de sésame
+- 1 cuillère à soupe de vinaigre
+- 1 piment sec
+- 1 cuillère à café de gingembre râpé
+- Coriandre ou ciboule
+
+### Étapes
+1. Fendez les aubergines en deux et rayez la peau.
+2. Cuisez à la vapeur à feu vif environ 8 minutes.
+3. Mélangez la sauce.
+4. Trempez les aubergines chaudes.
+5. Laissez refroidir et mettez 1 heure au frais.

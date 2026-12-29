@@ -1,0 +1,63 @@
+nom: Boulettes de daurade frites, kantō-ni
+japonais: 鯛の揚げ団子のかんと煮
+litteral: 
+romaji: tai no age-dango no kantō-ni
+anglais: 
+francais: 
+en_clair: Oden de boulettes de daurade, daikon, poulpe, chikuwa et tofu grillé.
+autres_noms: 
+theme: 
+liens: tai-sauvage-elevage, oden, dashi, tako, tai-qingzheng, suribachi
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, oden, daurade
+tome: 16
+chapitre: 144
+episode: 
+image: ds-089-sq.jpg
+planches: ds-089-large.jpg |; ds-etape-0229.jpg | Hacher et broyer la daurade; ds-etape-0230.jpg | Assaisonner et préparer la farce; ds-etape-0231.jpg | ; ds-etape-0232.jpg | Frire la farce; ds-etape-0233.jpg | Ajuster le dashi, Réduire les ingrédients; ds-etape-0228.jpg |; t16-daurade-filet.jpg | Lever les filets : p.86; t16-daurade-hacher.jpg | Hacher la chair au couteau : p.87; t16-daurade-suribachi.jpg | Broyer au suribachi : p.87; t16-daurade-friture.jpg | Frire les boulettes : p.87; t16-oden-donabe.jpg | Les boulettes dans la marmite : p.88
+statut: à vérifier
+resume: Boulettes de daurade frites mijotées longuement dans un dashi clair avec daikon, poulpe et chikuwa.
+note_interne: Fiche tirée du jeu DS (recette n°89) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées.  Le jeu situait l'histoire au tome 35 : elle est au tome 16, ch. 144 (corrigé le 25/12/2026).
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°89
+verification: 
+
+## L'essentiel
+Des boulettes de daurade dans un oden : la chair hachée au couteau puis broyée au [[suribachi|suribachi]] jusqu'à devenir collante, avec sel, jus de gingembre, œuf et ciboule ; boulettes de 4-5 cm frites à 170 °C, glissées dans un dashi de kombu et de bonite au shoyu clair, mirin, saké et sel, avec le poulpe. Un plat se juge au plaisir de l'invité.
+{{t16-oden-donabe}} {{ds-089-large}}
+## Technique
+La chair ferme de la daurade est longue à broyer : la hacher d'abord au couteau ; plus on prend de temps, plus la texture est agréable.
+{{t16-daurade-filet}} {{t16-daurade-hacher}} {{t16-daurade-suribachi}} {{t16-daurade-friture}} {{ds-etape-0228}} {{ds-etape-0229}} {{ds-etape-0230}} {{ds-etape-0231}} {{ds-etape-0232}} {{ds-etape-0233}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- daurade : 600 g
+- ciboulette (asatsuki) : 1/2 botte(s)
+- gingembre : 1 pièce(s)
+- sel : 2 c. à café
+- huile : selon le goût
+- daikon : selon le goût
+- poulpe : selon le goût
+- chikuwa : selon le goût
+- tofu grillé : selon le goût
+
+Dashi :
+- bonite séchée (katsuobushi) : 32 g
+- kombu : 16 cm de côté1 feuille(s)
+- shoyu clair : 2 c. à soupe
+- mirin : 3 c. à soupe
+- sel : 1 c. à café
+- saké : 1 c. à soupe
+
+### Étapes
+1. Hachez la chair, broyez au suribachi, ajoutez gingembre, sel, ciboulette.
+2. Formez des boulettes de 4-5 cm, faites frire à 170 °C.
+3. Mijotez daikon, poulpe, chikuwa, tofu grillé dans le dashi assaisonné.
+4. Ajoutez les boulettes, mijotez longuement.
+
+## Lexique
+- 関東煮 (かんとうに) oden
+- 団子 boulette
+- 竹輪 (ちくわ) chikuwa

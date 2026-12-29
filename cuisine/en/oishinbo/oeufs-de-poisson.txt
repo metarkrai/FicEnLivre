@@ -1,0 +1,33 @@
+nom: Fish roe
+en_clair: Herring, salmon, pollock and mullet roe seen in a seasonal quiz.
+resume: Kazunoko (herring), ikura (salmon), tarako (pollock) and karasumi (mullet): what sets them apart and what makes their quality.
+litteral: fish eggs
+autres_noms: 数の子 (kazunoko, herring) ; いくら (ikura, salmon) ; たらこ (tarako, pollock) ; このこ (konoko, sea cucumber)
+legendes: Fish and roe sac | The pollock and its roe | Grilled tarako
+legendes_photos: kazunoko (herring roe) | ikura (salmon roe) | konoko (sea cucumber ovaries) | madarako (Pacific cod roe) | umi somen, sea hare eggs | a sea hare
+
+## The essentials
+- Kazunoko (数の子): herring roe, sold salted.
+- Ikura (いくら): salmon roe, large, translucent and orange; roe from salmon caught at sea is said to be finer than from those gone upriver, with thicker skins and coarse grain.
+- Tarako (たらこ): Alaska pollock roe (すけそうだら, suketōdara or sukesōdara); madarako (まだらこ): Pacific cod roe (真だら, madara), larger.
+- Konoko (このこ): sea cucumber ovaries ([[kuchiko]]).
+- [[karasumi]]: salted, dried mullet roe.
+- Beluga caviar: sturgeon roe.
+- Umi-sōmen (海そうめん): eggs of the sea hare (アメフラシ, amefurashi), which releases a purple ink cloud in defence.
+{{mw-048-kazunoko}} {{mw-048-ikura}} {{mw-048-madarako}} {{mw-048-konoko}} {{mw-048-umisomen}} {{mw-048-lievre}} {{t06-tarako-g1}} {{t21-lieu-oeufs}}
+## Choosing
+The product matters more than the recipe. Mullet caught in October-November (Nagasaki) or November-December (Taiwan) give fine karasumi; after mid-January, roe too large, rough and not creamy. Stand-in: [[ika-kimo-shiokara]]. For grilled tarako, large ripe sacs stay pleasant and crumbly; small ones turn dense and pasty. See [[karashi-mentaiko]].
+{{t21-tarako-grille}}
+Raw sacs are pale; prepared tarako is a brighter red.
+
+## Glossary
+- 数の子 (かずのこ) herring roe
+- いくら (いくら) salmon roe
+- たらこ (たらこ) pollock roe
+- 海そうめん (うみそうめん) strings of sea hare eggs
+- イクラ (ikura) salmon roe
+- このこ (konoko) sea cucumber ovaries
+- すけそうだら (sukesōdara) Alaska pollock
+- まだらこ (madarako) cod roe
+- 真だら (madara) Pacific cod
+- アメフラシ (amefurashi) sea hare

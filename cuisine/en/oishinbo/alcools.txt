@@ -1,0 +1,8 @@
+nom: Alcoholic drinks
+en_clair: Sake, awamori, whisky.
+resume: Sake, awamori, whisky.
+legendes: Three sakes of different character
+
+## The essentials
+In Japanese, "sake" means any alcohol. See [[sake]], [[awamori]], [[whisky]].
+{{t54-bouteilles-bar}}

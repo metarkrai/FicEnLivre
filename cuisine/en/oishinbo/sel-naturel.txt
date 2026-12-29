@@ -1,0 +1,22 @@
+nom: Natural salt
+en_clair: Sea salt that keeps its minerals.
+resume: Sea salt that keeps its minerals.
+legendes: The tower of blocks down which sea water runs | The old salt field: watering the sand | Racks of bamboo branches | The greenhouse where the salt crystallises | Crystals in the tray | The finished salt, coarse-grained | Two salts to compare: p.158
+legendes_photos: irihama salt field
+
+## The essentials
+Salt made with electric membranes is almost pure sodium chloride (99.9%): it stings without flavour. Natural sea salt, with traces of other minerals (about 80% sodium chloride for a sun salt), gives, beyond saltiness, a roundness and hint of sweetness that no other seasoning replaces.
+{{t41-sel-deux}} {{t33-sel-blanc}}
+## The old salt fields
+First seaweed was burned. Then came "irihama" salt fields (入浜塩田): the rainy climate ruling out evaporation alone, seawater was led repeatedly onto raked sand; the salt-laden sand was gathered, washed with seawater, and the brine boiled in pans. Later, water trickled over bamboo racks.
+{{mw-038-saline}} {{t33-sel-plage}} {{t33-sel-claies}}
+## By the sun alone
+In Kōchi prefecture pumped seawater is poured repeatedly over a tower of openwork blocks to concentrate it, filtered, then set in trays under glass: slow crystallisation gives large grains, which are drained. The remaining liquid is [[nigari]], which curdles tofu.
+{{t33-sel-tour}} {{t33-sel-serre}} {{t33-sel-cristaux}}
+## Choosing
+From 1972 Japan switched to membranes, under a state monopoly until 1997. Some "natural" salts are imported refined salt with minerals added: read the label.
+
+## Glossary
+- 塩 (しお) salt
+- 天然 (てんねん) natural
+- 入浜塩田 (irihama enden) tidal salt field

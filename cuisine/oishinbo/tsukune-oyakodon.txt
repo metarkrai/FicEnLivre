@@ -1,0 +1,62 @@
+nom: Oyakodon aux tsukune
+japonais: つくね親子丼
+litteral: 
+romaji: tsukune oyakodon
+anglais: 
+francais: 
+en_clair: Boulettes de blanc de poulet moelleuses au yamaimo, œuf versé.
+autres_noms: 
+theme: 
+liens: dashi, mirin, sake, shoyu, riz, tororo-jiru
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, donburi
+tome: 
+tome_jeu_ds: 63
+chapitre: 
+episode: 
+image: ds-085-sq.jpg
+planches: ds-085-large.jpg |; ds-etape-0201.jpg | Hacher le blanc de poulet; ds-etape-0202.jpg | Préparer la farce du tsukune; ds-etape-0203.jpg | ; ds-etape-0204.jpg | Cuire la farce dans le bouillon du donburi; ds-etape-0205.jpg | ; ds-etape-0206.jpg | Ajouter l'œuf et dresser
+statut: à vérifier
+resume: Boulettes moelleuses de poulet, yamaimo et œuf mijotées dans la sauce don, sur riz.
+note_interne: Fiche tirée du jeu DS (recette n°85) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°85
+verification: 
+
+## L'essentiel
+Un oyakodon aux boulettes de poulet moelleuses, formées directement dans la sauce frémissante.
+{{ds-085-large}} {{ds-etape-0201}}
+## La farce
+Blanc de poulet haché malaxé au sel jusqu'au collant, puis lié à l'igname (yamaimo) râpée et à l'œuf : texture collante et onctueuse, moelleux garanti.
+{{ds-etape-0202}} {{ds-etape-0203}}
+## Cuisson
+Ne pas trop cuire à la fin pour garder le moelleux, mais cuire les boulettes à cœur.
+{{ds-etape-0204}} {{ds-etape-0205}} {{ds-etape-0206}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- blanc de poulet : 170 g
+- yamaimo : 40 g
+- jaunes d'œuf : 1 pièce(s)
+- œufs : 2 pièce(s)
+- sel : un peu
+- riz cuit : 500 g
+- mitsuba : selon le goût
+- dashi de kombu et de bonite : 160 ml
+- mirin : 8 c. à soupe
+- saké : 4 c. à soupe
+- shoyu : 2 c. à soupe
+- jaunes d'œuf : 2 pièce(s)
+
+### Étapes
+1. Malaxez le poulet au sel jusqu'au collant, ajoutez yamaimo et œuf.
+2. Portez la sauce à frémissement, formez les boulettes directement dedans.
+3. À mi-cuisson, versez l'œuf battu.
+4. Servez sur le riz avec le mitsuba, jaune cru au centre si désiré.
+
+## Lexique
+- 親子丼 (おやこどん) oyakodon
+- つくね tsukune
+- 山芋 (やまいも) yamaimo

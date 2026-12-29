@@ -1,0 +1,22 @@
+nom: Ris de veau en croûte
+japonais: リ・ド・ヴォー
+romaji: ri do vō
+anglais: pie-crusted ris de veau (sweetbread)
+francais: ris de veau en croûte
+en_clair: Thymus de veau cuit sous une croûte.
+liens: 
+pays: France
+saveur: salé
+familles: viande
+type: plat
+tome: 1
+chapitre: 2
+statut: à vérifier
+resume: Ris de veau, le thymus d'un jeune veau, servi en croûte.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-002-ris.jpg | Ris de veau en croûte ; mw-028-ris.jpg | Ris de veau
+notes_mw: oui
+
+## L'essentiel
+Le ris de veau, en anglais « sweetbread » (sans rapport avec le pain), est le thymus du jeune veau, un organe du système immunitaire situé près de la gorge. On appelle aussi « ris » le pancréas, dans le ventre ; c'est parfois lui qui est servi. Il peut se cuire en croûte.
+{{mw-002-ris}} {{mw-028-ris}}

@@ -1,0 +1,10 @@
+nom: Tea
+en_clair: From Japanese green tea to black tea.
+resume: From Japanese green tea to black tea.
+legendes: The earthenware tea pot sold at stations: p.61: p.61
+
+## The essentials
+All teas come from the same bush; the difference is oxidation. See [[sencha]], [[gyokuro]], [[matcha]], [[the-noir]].
+{{t19-dobin-the}}
+## Station tea
+Train lunch-box tea was once sold in a small earthenware pot; a plastic one filled with boiling water can give an unpleasant smell: prefer ceramic, glass or steel.

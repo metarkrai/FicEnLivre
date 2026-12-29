@@ -1,0 +1,32 @@
+nom: Nagoya Cochin
+japonais: 名古屋コーチン
+litteral: 
+romaji: Nagoya kōchin
+anglais: 
+francais: poulet de Nagoya
+en_clair: Poule de race locale à chair rouge et ferme, œufs à coquille rose.
+autres_noms: 名古屋コーチン
+theme: 
+liens: jidori
+pays: Japon
+saveur: 
+familles: volaille
+type: ingrédient
+etiquettes: jeu DS, volaille, Aichi
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Poule de race locale à chair rouge et ferme, œufs à coquille rose.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Obtenue à l'ère Meiji en croisant une race locale de Nagoya et la Cochin arrivée vers 1854-1860. Chair tendre et élastique, rougeâtre, sans odeur ; la graisse est parfumée. Ses œufs ont une coquille rose pâle, un jaune foncé, un goût riche et lisse ; chers, mais valent leur prix.
+
+## Lexique
+- 名古屋 Nagoya
+- 地鶏 (じどり) poulet de race locale

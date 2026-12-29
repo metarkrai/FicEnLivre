@@ -1,0 +1,52 @@
+nom: Making tofu
+en_clair: From soybean to block.
+resume: From soybean to block.
+legendes: Ground soybeans cooked with water | Antifoam, grinder and vat: to avoid | Straining the soy milk through a cloth | Pouring the nigari into the hot milk | Stirring with a stick in the vat | Pouring into the moulds | Pressing the curd | Cutting into blocks | Moulds pressed under a weight | The soybean mash (go) | Pressing the go in a cloth | Pouring nigari into the soy milk | The curds separating | Pressing in the moulds | Unmoulding in water | "Cooked" method: the mash is heated before straining | "Raw" method: strain before cooking | Okara coming out of the grinder | Pouring the soy milk | The moulds for silken and firm tofu | Curds forming in the soy milk | Blocks of tofu in water | Soy milk and moulding: p.100 | Straining the soy milk and curdling: p.174 | A cloth-lined pressing mould: p.174 | Home-made tofu set with nigari: p.220
+
+## The essentials
+1. Soak the soybeans then grind with water: this is the mash (go).
+2. Cook and strain through cloth: soy milk one side, [[okara]] the other.
+3. Add coagulant to the hot milk.
+4. Mould, press or not, unmould into water.
+Before moulding, the curd can be eaten as is: [[kumidashi-dofu]].
+{{t22-go}} {{t07-tofu-g3}} {{t22-toile-presser}} {{t22-nigari}} {{t22-caille}} {{t22-moule-presse}} {{t22-demoulage}}
+## Beans and water
+Whole beans, grown without pesticide, sun-dried (machine-dried beans split when soaked); water from a deep well.
+{{t39-tofu-moulage}}
+## The artisan way
+- Watch the cooking against boiling over; many add a defoamer to the mash, which a good shop avoids.
+- [[nigari]] poured into the hot milk while gently stirring with a stick sets fast: it needs a rich milk and a deft hand, or the curd keeps holes.
+- The curd goes into cloth-lined moulds, covered, weighted until water stops running, unmoulded into water and cut with a knife.
+- Still warm, with no sauce or condiment, it is cream-coloured with a marked soy taste.
+{{t07-tofu-g1}} {{t07-tofu-g2}} {{t07-tofu-g4}} {{t07-tofu-g5}} {{t07-tofu-g6}} {{t07-tofu-g7}} {{t07-tofu-g8}} {{t07-tofu-g9}} {{t46-tofu-lait}}
+## "Raw" or "cooked" milk
+Cooked method (nitori): heat the mash then strain; dense taste, more astringent, the skins cooking with it. Raw method (namatori): strain raw, then cook the milk alone; lighter, cleaner taste.
+{{t32-tofu-nitori}} {{t32-tofu-namatori}} {{t32-tofu-okara-cru}} {{t32-tofu-lait-soja}}
+## Coagulants
+Traditional [[nigari]] is magnesium chloride; calcium sulphate and glucono-delta-lactone give several times more tofu from the same beans, but waterier and poorer. The resulting pH runs from 6.7 to 6.1 with nigari, 6.4 to 6.0 with sulphate, 6.0 to 5.4 with lactone. Alkaline milk sets badly, acid milk very fast. See [[onsen-yudofu]].
+## A tofu for each dish
+Water spread evenly through the curd gives a smooth texture; pressing ordinary tofu afterwards drives it out unevenly and makes it grainy: for firm tofu, make it firm.
+- For grilling: protein-rich Tanba beans, milk 2 to 3 °C above the usual 70-75 °C, coagulant close to natural nigari, long gradual pressing.
+- For hotpot: fatty Hokkaidō beans, milk as thick as for momen, coagulation as low as possible (68 °C) with very little coagulant, light pressing.
+- For saucing: sweet Akita beans, thicker milk, calcium sulphate, set without pressing like [[tofu-kinugoshi]].
+{{t32-tofu-moules}} {{t32-tofu-caille-cuve}} {{t32-tofu-blocs-eau}}
+## At home
+Grind in a blender, squeeze in cloth; with a little milk, adding nigari is easy. With no mould, a sushi press with holes in the bottom, lined with cloth, lets the water drain. Ten blocks are no great work. Beans soaked the night before, milk in the morning.
+{{t46-tofu-moule}} {{t47-tofu-moule}}
+## Good to know
+Soybeans and soy milk are not eaten raw: cook them well.
+
+## Simple recipe
+### Ingredients
+- 300 g dry yellow soybeans, soaked 15 to 24 hours in 3 times their volume of water
+- 1.5 litres water for grinding and 1 litre for cooking
+- 1 level teaspoon nigari (magnesium chloride) dissolved in 50 ml lukewarm water
+- 1 small perforated mould lined with cloth, 1 large fine cloth
+
+### Steps
+1. Drain the soybeans, then blend with 1.5 litres water in three batches into a fine slurry (nama-go).
+2. Pour into a 3 litre pan with 1 litre water, bring to the boil while stirring, and simmer 5 minutes, watching for boiling over.
+3. Strain the slurry through the cloth over another pan, then press firmly to collect the soy milk; keep the okara.
+4. Heat the milk to about 75 °C, take off the heat, then pour in the nigari in a trickle, stirring slowly 3 turns, no more.
+5. Cover 10 minutes, until flakes form, then pour the curd into the lined mould.
+6. Fold the cloth over, set a 1 kg weight on it for 15 minutes, then turn the block out into cold water.

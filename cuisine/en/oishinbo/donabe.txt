@@ -1,0 +1,9 @@
+nom: Earthenware pot
+en_clair: Fired clay pot for hot pots, rice and gentle simmering.
+resume: Fired clay pot for hot pots, rice and gentle simmering.
+## The essentials
+Fired clay that holds water within: its heat is gentle and the temperature lasts. It suits dishes simmered on low heat (nabe, rice, porridge, oden). It fears thermal shock: never put it on the fire with drops of water underneath, or it may crack. The game adds that it "matures" over the years.
+## Glossary
+- 土鍋 (どなべ) earthenware pot
+- お粥 (おかゆ) rice porridge
+- おでん oden

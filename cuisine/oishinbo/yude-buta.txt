@@ -1,0 +1,48 @@
+nom: Porc poché tranché, sauce sésame-ail
+japonais: ゆで豚
+litteral: 
+romaji: 
+anglais: Sliced poached pork with sesame sauce
+francais: 
+en_clair: Une poitrine de porc pochée en bloc et tranchée chaude.
+autres_noms: 
+theme: 
+liens: nibuta, yakibuta
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: porc, poché, sésame, ail
+tome: 51
+chapitre: 468
+pages: 
+episode: 
+image: t51-buta-pot.jpg
+planches: t51-buta-pot.jpg | La poitrine de porc pochée en bloc : p.108; t51-buta-tranche.jpg | Le porc tranché chaud : p.108
+statut: à vérifier
+resume: Le gras reste léger ; la sauce ouvre l’appétit.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source poche un morceau moins épais, sans quantités de sauce.
+sources: https://delishkitchen.tv/recipes/181960210145870880
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La poitrine est pochée entière, tranchée fin tant qu’elle est chaude. Sauce : soja, saké, sésame pilé, gingembre et ail râpés.
+
+## À savoir
+Cuisez à cœur (75 °C pendant 1 minute).
+
+## Recette simple
+### Ingrédients
+- 600 g de poitrine de porc en bloc
+- 2 tranches de gingembre, vert de poireau
+- 3 cuillères à soupe de soja
+- 2 cuillères à soupe de saké
+- 2 cuillères à soupe de sésame pilé
+- 1 cuillère à café de gingembre et d’ail râpés
+
+### Étapes
+1. Couvrez le porc d’eau avec gingembre et poireau, portez à ébullition et écumez.
+2. Laissez frémir 45 à 60 minutes à couvert.
+3. Vérifiez le cœur.
+4. Faites bouillir le saké et mêlez la sauce.
+5. Tranchez chaud et nappez.

@@ -1,0 +1,13 @@
+nom: German-style mushroom soup
+en_clair: With button mushrooms.
+resume: Button mushroom soup, a dish of memories.
+legendes: The soup served
+legendes_photos: Clear mushroom soup
+
+## The essentials
+A clear, not creamy, mushroom soup ("klare Pilzsuppe") with large meaty pieces such as porcini, or croutons. With [[kartoffelpuffer]] it shows German cooking to be more delicate than one thinks.
+{{t02-soupe-champignons-1}} {{mw-015-pilzsuppe}}
+
+## Glossary
+- 料理 (りょうり) cooking, dish
+- 思い出 (おもいで) memory

@@ -1,0 +1,32 @@
+nom: Réchaud à charbon
+japonais: 七輪
+litteral: 
+romaji: shichirin
+anglais: 
+francais: 
+en_clair: Petit fourneau en terre à charbon de bois, pour les grillades.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, cuisson, grill
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Petit fourneau en terre à charbon de bois, pour les grillades.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°56
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Modèle presque actuel apparu à l'époque d'Edo ; appelé kantekai dans le Kansai. Réfractaire, isolant, grand émetteur d'infrarouges : rendement élevé, économe en combustible, parfait pour griller.
+
+## Lexique
+- 七輪 (しちりん) réchaud à charbon
+- 炭 (すみ) charbon

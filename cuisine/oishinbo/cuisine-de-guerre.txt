@@ -1,0 +1,32 @@
+nom: Manger en temps de guerre
+japonais: 戦時中の食事
+litteral: 
+romaji: 
+anglais: Wartime food
+francais: 
+en_clair: Boulettes de son, soja épuisé, herbes et maïs.
+autres_noms: 
+theme: 
+liens: ei-nikogori
+pays: Japon
+saveur: salé
+familles: céréale
+type: thème
+etiquettes: guerre, rationnement, son, zosui
+tome: 52
+chapitre: 475
+pages: 
+episode: 
+image: t52-fusuma.jpg
+planches: t52-fusuma.jpg | Les boulettes de son : p.64; t52-zosui.jpg | La bouillie de céréales et d’herbes sauvages : p.66; t52-pain-mais.jpg | Le pain de maïs : p.67
+statut: à vérifier
+resume: Un père sert à la famille le repas de son enfance.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 52 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Pour faire comprendre la guerre, le père sert : des boulettes de son de riz liées d’un peu de farine et cuites à la vapeur, salées ; du tourteau de soja bouilli, au sel seul ; une bouillie (zosui) d’orge aplati, de millet et de maïs concassé avec des herbes du bord de route ; un pain de farine de maïs ; et de la raie mijotée, qui prend en gelée ([[ei-nikogori]]). Il dit que les repas réels étaient souvent pires.
+
+## À savoir
+Ne cueillez aucune plante sauvage sans savoir l’identifier : certaines sont toxiques. Ces plats sont un témoignage, pas une recommandation.

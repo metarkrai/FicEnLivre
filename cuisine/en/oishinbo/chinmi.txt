@@ -1,0 +1,35 @@
+nom: Chinmi, rare delicacies for sake
+en_clair: Small regional specialities to nibble.
+legendes: Kuchiko from Ishikawa | Debira, small dried flounder | Hyakuhiro from Hakata | Salted sea urchin
+legendes_photos: Kuchiko drying | Abalone kasuzuke | Debera | Hyakuhiro | Salt-brined sea urchin | Wild greens okowa | Wanko soba | Ikameshi | Cantonese roast duck | Monaka
+
+## The essentials
+Chinmi are rare delicacies to savour in small touches:
+- **Kuchiko** (クチコ, Ishikawa): sea cucumber gonads dried into a fan.
+- **Abalone in kasu** (あわびの粕漬, Iwate): marinated in sake lees.
+- **Debera** or debira (でべら, Hiroshima): small dried flatfish, very fragrant once grilled.
+- **Hyakuhiro** (百尋, Hakata): boiled whale intestine, sliced.
+- **Salted sea urchin** (ウニの塩漬け): preferred to the alcohol-preserved kind, which masks its aroma.
+{{t03-chinmi-1}} {{mw-023-kuchiko}} {{mw-023-kasuzuke}} {{t03-chinmi-2}} {{mw-023-debera}} {{t03-chinmi-3}} {{mw-023-hyakuhiro}} {{t03-chinmi-4}} {{mw-023-uni}}
+## A tasting meal
+It follows an order: aperitif (a dry white from Yamanashi), appetisers, dishes, rice (for instance okowa with wild plants, steamed glutinous rice), dessert (ice cream), then calvados.
+{{mw-023-okowa}}
+## Other regional specialties
+- Wanko soba (わんこそば), Iwate: small successive servings of soba with varied toppings.
+- Ikameshi (いか飯), Oshima (Hokkaido): squid stuffed with rice.
+- Roast duck, Canton.
+- Monaka (最中): red bean paste between two mochi wafers.
+{{mw-023-wanko}} {{mw-023-ikameshi}} {{mw-023-canard}} {{mw-023-monaka}}
+
+## Glossary
+- 珍味 (ちんみ) rare delicacy
+- 塩漬け (しおづけ) salting
+- クチコ (kuchiko) dried sea cucumber ovaries
+- あわびの粕漬 (awabi no kasuzuke) abalone in sake lees
+- でべら (debera) small dried flounder
+- 百尋 (hyakuhiro) boiled whale intestine
+- ウニの塩漬け (uni no shiozuke) salted sea urchin
+- 山菜おこわ (sansai okowa) glutinous rice with wild greens
+- わんこそば (wanko soba) soba in small repeated servings
+- いか飯 (ikameshi) rice-stuffed squid
+- 最中 (monaka) bean-filled wafers

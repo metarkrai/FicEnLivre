@@ -1,0 +1,66 @@
+nom: Porc sauté au whisky
+japonais: 豚肉のウイスキー炒め
+litteral: porc sauté au whisky
+romaji: butaniku no uisukī itame
+anglais: pork stir-fried with whisky
+francais: porc sauté au whisky
+en_clair: Porc sauté au sauce soja et au whisky, avec oignon, tomate et champignons.
+autres_noms: 
+theme: 
+liens: whisky, shoyu, omelette-nature
+pays: Japon
+saveur: salé
+familles: porc
+type: plat
+etiquettes: porc, whisky, sauté
+tome: 6, 45
+chapitre: 46, 410
+episode: 68
+image: t06-porc-whisky-g1.jpg
+planches: ds-067-large.jpg |; t06-porc-whisky-g1.jpg | Porc sauté dans deux poêles; ds-etape-0081.jpg | Préparer la viande, Couper les ingrédients; ds-etape-0082.jpg | Faire le porc sauté; ds-etape-0085.jpg | Préparer la garniture à napper; ds-etape-0080.jpg | Dresser; t45-porc-chop.jpg | Côte de porc aux oignons et shiitaké : p.133
+statut: à vérifier
+resume: Porc sauté avec de la sauce soja et du whisky, accompagné d'oignon, de tomate et de shiitake.
+note_interne: Plat de l'apprenti du chapitre ; quantités et durée absentes du manga, proportions de départ à confirmer. Sert surtout d'exemple d'odeurs qui contaminent la poêle à œufs.
+sources: https://delishkitchen.tv/recipes/239522278990152018
+verification: Non recoupé en ligne : recette courte du manga, proportions de départ.
+
+## L'essentiel
+Du porc sauté vivement avec oignon, tomate et shiitake, sauce soja et [[whisky]] : l'alcool parfume la viande et lie la sauce. Son odeur forte d'oignon et de tomate explique que la poêle ne doit jamais servir aux œufs (voir [[oeuf-frais]]). Version côte : une épaisse côte de porc à la japonaise.
+{{ds-067-large}} {{t45-porc-chop}} {{t06-porc-whisky-g1}}
+## Technique
+- En tranches : inciser le gras blanc pour que la viande ne se rétracte pas, saler, poivrer, saisir aux 80 %, retourner et flamber avec un peu de whisky. Cuire à part oignon, shiitake et tomate pelée en dés de 2 cm, flambés d'un trait de whisky, relevés de shoyu.
+- [[cuissons-et-feu|Flambage]] : un tour de bouteille suffit, la flamme chasse l'alcool et donne parfum. Attention aux flammes.
+{{ds-etape-0081}} {{ds-etape-0082}} {{ds-etape-0085}} {{ds-etape-0080}}
+## Quantités (porc sauté, 2 personnes)
+- longe de porc : 2 tranches
+- oignon : 1/4 ; tomate : 1 ; shiitake : 2
+- whisky : 1/2 c. à soupe (viande) et 1 c. à soupe (garniture)
+- shoyu : 2/3 c. à soupe
+- huile : 1/2 c. à soupe et 1 c. à soupe
+- sel, poivre
+## Côtes de porc à la japonaise
+2 côtes épaisses, 1/2 oignon, 4 shiitake, 2 c. à soupe de whisky, 1 de sauce soja, 1 c. à café de sucre, 10 g de beurre, huile, sel, poivre, farine.
+1. Entailler le gras, saler, poivrer, fariner.
+2. Dorer à l'huile à feu moyen des deux côtés ; éponger le gras, ajouter oignon et shiitake et couvrir jusqu'à cuisson à cœur.
+3. Feu baissé, hotte éteinte, verser le whisky, flamber ou non, laisser bouillir.
+4. Ajouter soja, sucre et beurre, réduire 30 secondes, napper.
+
+Anecdote : pour un concours de plats ratés, une cuisinière prend pour du whisky le thé d'orge gardé au frais dans une bouteille vide, et en noie la viande.
+
+## Recette simple
+### Ingrédients
+- 250 g de porc en tranches fines (échine ou longe)
+- 1 oignon émincé, 1 tomate en quartiers et 4 shiitake frais émincés
+- 1 cuillère à soupe de [[shoyu]] et 2 cuillères à soupe de [[whisky]]
+- 1 cuillère à soupe d'huile neutre
+
+### Étapes
+1. Chauffez l'huile à feu vif dans une grande poêle et saisissez le porc 2 minutes en le séparant avec des baguettes.
+2. Ajoutez l'oignon et les shiitake et faites-les sauter encore 2 minutes, jusqu'à ce que l'oignon devienne translucide.
+3. Versez le whisky, laissez-le s'évaporer en grattant le fond, puis ajoutez la sauce soja.
+4. Mettez la tomate en dernier, remuez 1 minute seulement pour qu'elle reste en morceaux, et servez aussitôt.
+
+## Lexique
+- 豚肉 (ぶたにく) porc
+- 炒める (いためる) sauter
+- 玉ねぎ (たまねぎ) oignon

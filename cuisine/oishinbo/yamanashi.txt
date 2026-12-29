@@ -1,0 +1,28 @@
+nom: Cuisine de Yamanashi
+japonais: 山梨の郷土料理
+romaji: Yamanashi
+anglais: Yamanashi cuisine
+francais: 
+en_clair: Montagne, vignes et nouilles.
+autres_noms: 
+theme: regions
+liens: nouilles, miso, houtou
+pays: Japon
+saveur: salé
+familles: 
+type: région
+etiquettes: 
+tome: 10, 80
+chapitre: 83
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Montagne, vignes et nouilles.
+photos: mw-083-hoto.jpg | le hōtō
+
+## L'essentiel
+Hōtō (larges nouilles mijotées au miso avec courge), vins de Kōshū, korogaki (kakis séchés).
+
+## Repères
+Le [[houtou]] est la spécialité majeure : nouilles plates cuites crues dans un bouillon au miso avec courge, taro et légumes.

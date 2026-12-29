@@ -1,0 +1,52 @@
+nom: Yakitori
+japonais: 焼き鳥
+litteral: volaille grillée
+romaji: yakitori
+anglais: yakitori
+francais: 
+en_clair: Brochettes de poulet grillées, au sel ou à la sauce.
+autres_noms: 
+theme: 
+liens: bonbochi-yakitori, volaille-morceaux, jidori, tsukune-oyakodon, shamo
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: brochette, gril, charbon, abats
+tome: 39, 43, 48, 58
+chapitre: 353, 394, 437, 527
+pages: 
+episode: 
+image: t39-brochettes-gril.jpg
+planches: t39-brochettes-gril.jpg | Des brochettes variées sur le charbon : p.7; t39-gesiers.jpg | Brochettes de gésiers : p.8; t39-foie-tare.jpg | Le foie nappé de sauce : p.10; t43-shamo-broches.jpg | Cuisse, gésier et foie de coq shamo : p.131; t48-gril.jpg | Les brochettes sur la braise : p.49; t48-tsukune.jpg | Les tsukune, au tare et au sel : p.55; t48-poulet-tendre.jpg | Les brochettes tendres au poulet étuvé : p.66; t48-foie.jpg | Foie au sel et boulettes : p.67; t58-shamo-brochettes.jpg | Brochettes et ailes de shamo : p.22
+statut: à vérifier
+resume: Brochettes de poulet élevé en liberté, grillées à feu direct.
+note_interne: Sauce et gestes reconstitués d’après deux recettes à la poêle ; le manga ne donne pas de quantités.
+sources: https://delishkitchen.tv/recipes/201100468313653606 ; https://delishkitchen.tv/recipes/236761925420057720 ; https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000087849.pdf
+verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+
+## L'essentiel
+La brochette doit son parfum à un poulet élevé en liberté et à la cuisson directe sur la braise, la méthode la plus simple et celle qui met le mieux en valeur la viande. Avec du [[shamo]] (ailes, foie, peau, chair), une viande ni molle ni dure, très juteuse, au foie sans odeur forte : un « yakitori de platine ».
+{{t39-brochettes-gril}} {{t48-gril}} {{t43-shamo-broches}} {{t58-shamo-brochettes}}
+## Technique
+Gésiers (sunagimo) au sel ; foie nappé de la sauce de la maison ; morceaux de même taille pour cuire au même rythme. Tsukune servies l'une au tare, l'autre au sel. Le poulet tendre est d'abord passé à la vapeur puis grillé vivement, pour rester moelleux.
+{{t39-gesiers}} {{t39-foie-tare}} {{t48-tsukune}} {{t48-poulet-tendre}} {{t48-foie}}
+## À savoir
+Volaille et abats cuits à cœur (75 °C pendant 1 minute) : la bactérie Campylobacter est fréquente sur le poulet cru ou rosé. La sauce qui a touché la viande crue doit bouillir avant de revenir sur la viande cuite.
+
+## Recette simple
+### Ingrédients
+- 300 g de cuisse de poulet, 200 g de gésiers, 200 g de foies
+- 2 cuillères à soupe de mirin, 1 cuillère à soupe de sucre, 2 cuillères à soupe de sauce soja (sauce)
+- sel, brochettes en bambou trempées dans l'eau
+
+### Étapes
+1. Coupez la cuisse en 15 morceaux, les gésiers en deux (retirez les parties blanches), les foies en bouchées (retirez caillots et graisse).
+2. Piquez chaque sorte séparément sur les brochettes, sans laisser de vide.
+3. Faites bouillir la sauce 1 à 2 minutes jusqu'à ce qu'elle nappe.
+4. Grillez sur braise ou sous le gril : salez les gésiers ; nappez foies et cuisse de sauce en fin de cuisson.
+5. Vérifiez que l'intérieur n'est plus rose avant de servir.
+
+## Lexique
+- 砂肝 (すなぎも) gésier
+- 直火 (じかび) feu direct

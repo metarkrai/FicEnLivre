@@ -1,0 +1,13 @@
+nom: Congee
+en_clair: Chinese rice porridge.
+resume: Chinese rice porridge.
+legendes_photos: fish congee | youtiao, fried dough sticks | yellow croaker
+
+## The essentials
+Congee is rice cooked long into a porridge, often in broth, with toppings. At yum cha (see [[yum-cha]]) it is served with fish (魚片粥, yú piàn zhōu): thin slices of fish, often yellow croaker (黃魚), laid in the hot porridge, with coriander (香菜) and youtiao (油条), savoury fried dough sticks.
+{{mw-063-congee}} {{mw-063-youtiao}} {{mw-063-croaker}}
+
+## Glossary
+- 黃魚 (wong yu, cantonais) yellow croaker
+- 香菜 (xiāng cài, chinois) coriander
+- 油条 (youtiao, chinois) fried dough stick

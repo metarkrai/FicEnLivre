@@ -1,0 +1,29 @@
+nom: Donburi of shirasu, aburaage and grated daikon
+en_clair: Warm shirasu and grilled aburaage on piping rice, daikon and shoyu.
+resume: Warm shirasu (fry) mixed with grilled aburaage, on hot rice, under a cloud of grated daikon.
+legendes: | Grilling and cutting the aburaage, Steaming the shirasu, Plating | Aburaage toasted on the grill: p.105 | Rice with shirasu, aburaage and daikon: p.105
+
+## The essentials
+A rice bowl with shirasu and crisp [[aburaage|aburaage]], with grated daikon and soy, whose freshness balances the sweetness of both.
+{{t61-shirasu-don}} {{ds-021-large}}
+## Technique
+Dry-grill the aburaage until coloured and cut into 5 mm strips; the [[shirasu-gohan|shirasu]], already cooked, are just scalded or warmed by steam on a strainer, to stay soft.
+{{t61-aburaage-gril}} {{ds-etape-0512}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- shirasu: 25 g
+- aburaage: 1/2 sheet
+- daikon: to taste
+- shoyu: 1 teaspoon
+- cooked rice: 200–250 g
+
+### Steps
+1. Grill the aburaage until lightly coloured, cut into 5 mm strips.
+2. Warm the shirasu in a sieve over steam, mix with the aburaage.
+3. Top the rice, cover with grated daikon, sprinkle with shoyu.
+
+## Glossary
+- 釜揚げ (かまあげ) boiled in salted water
+- しらす fry
+- 大根おろし grated daikon

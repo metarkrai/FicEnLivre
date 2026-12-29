@@ -1,0 +1,45 @@
+nom: Consommé de suppon
+japonais: すっぽん
+litteral: 
+romaji: suppon
+anglais: soft-shelled turtle consommé
+francais: consommé de tortue à carapace molle
+en_clair: Bouillon clair et riche de tortue d’eau douce.
+autres_noms: 
+theme: 
+liens: consomme, glutamate-ajoute, umami, dashi, suppon-nabe, suppon-sashimi, suppon-karaage, daikon-suppon
+pays: Japon
+saveur: salé
+familles: bouillon
+type: plat
+etiquettes: 
+tome: 2, 9, 46, 51
+chapitre: 13, 79, 414, 415, 467
+episode: 
+image: t02-suppon-1.jpg
+planches: t02-suppon-1.jpg | La tortue en marmite ; t09-suppon-g1.jpg | Trois bols de bouillon clair marqués pour une dégustation à l'aveugle ; t46-suppon-entier.jpg | Une belle tortue à carapace molle : p.9 ; t46-suppon-graisse.jpg | La graisse jaune d’une bonne tortue : p.9 ; t46-suppon-decoupe.jpg | La découpe de la tortue : p.29 ; t46-suppon-ventre.jpg | Choisir : la couleur du ventre : p.32 ; t51-daikon-coupe.jpg | Le daikon fondant, percé de baguettes : p.86
+statut: à vérifier
+sources: 
+resume: Bouillon clair et riche de tortue d’eau douce.
+photos: mw-013-suppon.jpg | Tortue suppon ; mw-013-consomme.jpg | Consommé ; mw-075-tortue.jpg | tortue à carapace molle en hong shao
+notes_mw: oui
+
+## L'essentiel
+Le suppon (スッポン), tortue à carapace molle, se mange au Japon comme un aliment fortifiant, riche en collagène, le plus souvent en fondue ([[suppon-nabe]]). Son bouillon, à la fois riche et élégant, est tenu pour un mets rare. À ne pas confondre avec la tortue marine, protégée.
+{{t02-suppon-1}} {{t46-suppon-graisse}} {{mw-013-suppon}}
+## Choisir une tortue
+La sauvage vit en eau douce, dans les régions chaudes, et hiberne sous 15 °C : devenue rare, elle laisse la place à l'élevage. En bassin en plein air, avec deux hivernages, il faut deux à trois ans ; en serre chauffée, un an suffit, mais la tortue de trois ans passe pour meilleure. Contrairement au poisson d'élevage, elle ne devient pas trop grasse. Une bonne bête a le dos jaune doré tirant un peu sur le vert, ni noirâtre ni tacheté ; le ventre blanc, mieux un peu jaune, pas bleuté ; la carapace bombée et épaisse, le bord (enpera) large et charnu ; elle est lourde en main.
+{{t46-suppon-entier}} {{t46-suppon-ventre}} {{t46-suppon-decoupe}}
+## En cuisine
+- Consommé à la française : la chair cuit dans un bouillon avec tomates et blancs d'œufs, qui captent graisses et particules ; on filtre pour un liquide limpide.
+- En Chine, braisée en hong shao (红烧), sauce rouge brillant plus souvent employée pour le porc.
+- Son bouillon mijote le cœur d'un radis : voir [[daikon-suppon]].
+- En bouillon clair, il sert de base à une dégustation à l'aveugle : à trois bols identiques on ajoute des doses différentes de glutamate et l'on compare (voir [[glutamate-ajoute]]).
+{{mw-013-consomme}} {{mw-075-tortue}} {{t51-daikon-coupe}} {{t09-suppon-g1}}
+## À savoir
+N'acheter que de la tortue d'élevage alimentaire autorisée, préparée par un professionnel.
+
+## Lexique
+- 亀 (かめ) tortue
+- スッポン (suppon) tortue à carapace molle
+- 红烧 (hóng shāo, chinois) braisage au soja

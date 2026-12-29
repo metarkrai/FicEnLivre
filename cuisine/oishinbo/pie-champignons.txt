@@ -1,0 +1,49 @@
+nom: Tourte aux champignons
+japonais: マッシュルーム・パイ
+litteral: 
+romaji: 
+anglais: Mushroom pie
+francais: 
+en_clair: Une croûte feuilletée garnie de champignons à la tomate, gratinée au fromage.
+autres_noms: 
+theme: 
+liens: champignons
+pays: Japon / France
+saveur: salé
+familles: légume
+type: plat
+etiquettes: izakaya
+tome: 60
+chapitre: 546, 547
+pages: 
+episode: 
+image: t60-pie.jpg
+planches: t60-pie.jpg | La tourte aux champignons : p.46; t60-pie-saute.jpg | Champignons, oignon et bacon sautés puis mijotés à la tomate : p.51; t60-pie-garnie.jpg | La garniture dans la croûte, avant le fromage : p.51
+statut: à vérifier
+resume: Un plat d’izakaya préparé d’avance, qu’un employé débutant termine au four.
+note_interne: Le manga donne les ingrédients et le geste, sans quantités.
+sources: 
+verification: tome 60 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Yamaoka et Kurita la proposent à une chaîne d’izakaya : champignons de Paris, oignon et bacon sautés au beurre puis mijotés dans une sauce tomate, versés dans un contenant de pâte feuilletée, couverts de fromage et passés au four. La garniture et les croûtes se font d’avance. Elle ressemble à une pizza, en plus généreuse. Voir aussi [[champignons]].
+
+## À savoir
+La garniture cuite se garde au réfrigérateur 1 à 2 jours ; la réchauffer jusqu’à ce qu’elle soit bien chaude à cœur.
+
+## Recette simple
+### Ingrédients
+- 4 croûtes à vol-au-vent
+- 250 g de champignons de Paris
+- 1 oignon
+- 80 g de bacon
+- 20 g de beurre
+- 200 g de coulis de tomate
+- 60 g de fromage râpé
+- Sel, poivre
+
+### Étapes
+1. Faites sauter au beurre l’oignon et le bacon, puis les champignons émincés.
+2. Ajoutez la tomate et laissez mijoter 10 à 15 minutes jusqu’à une garniture épaisse ; assaisonnez.
+3. Remplissez les croûtes et couvrez de fromage.
+4. Passez au four à 200 °C en chaleur statique (ou 180 °C en chaleur tournante) 10 à 15 minutes.

@@ -1,0 +1,50 @@
+nom: Nukazuke
+japonais: 糠漬け
+litteral: mariné dans le son
+romaji: nukazuke
+anglais: rice bran pickles
+francais: 
+en_clair: Légumes fermentés dans le son de riz.
+autres_noms: 
+theme: tsukemono
+liens: nukadoko, tsukemono, tempura, tsukemono-zushi, yamaimo-nukazuke, petit-dejeuner-japonais, pasteque
+pays: Japon
+saveur: salé
+familles: légume
+type: fabrication
+etiquettes: 
+tome: 8, 21, 41, 42, 47, 48, 60, 69
+chapitre: 71, 195, 375, 384, 387, 428, 435, 545
+episode: 105
+image: t08-nuka-tonneau.jpg
+planches: ds-088-large.jpg |; ds-etape-0225.jpg | Mettre le radis dans le lit de son; ds-etape-0226.jpg | Râper le radis à l'oni-oroshi; ds-etape-0227.jpg | Préparer la sauce de dashi et de sauce soja; ds-etape-0224.jpg | Dresser; t21-nuka-concombre.jpg | Concombre sorti du son : p.171; t41-tsukemono-pot.jpg | Hakusai, daikon et concombre au son : p.104; t41-nuka-sachet.jpg | Les légumes en sachet avec leur son : p.105; t42-nukazuke-matin.jpg | Daikon au son et chou chinois salé : p.112; t42-nuka-mains.jpg | Les mains dans le son : p.170; t48-concombre.jpg | Concombre pressé au son de riz : p.12; t48-navet.jpg | Le navet en saumure : p.15; t47-nukadoko.jpg | Le tonneau à saumure de son offert par sa mère : p.151; t60-nuka-aubergine-concombre.jpg | Aubergine et concombre au son, longs et courts : p.10; t60-nuka-baquet.jpg | La main dans le baquet de son : p.11; t60-nuka-chou.jpg | Un bol de pickles maison, chou compris : p.15
+statut: à vérifier
+sources: 
+resume: Légumes fermentés dans le son de riz.
+conservation: se garde longtemps
+photos: mw-071-nukazuke.jpg | aubergine et concombre en nukazuke
+notes_mw: oui
+
+## L'essentiel
+Le nukazuke (ヌカヅケ) est un légume mariné dans un lit de son de riz salé et vivant ([[nukadoko]]) : concombre, aubergine, daikon, navet, igname, chou, et même le blanc d'écorce de petite [[pasteque|pastèque]] (on mange la chair rouge, on marine le reste, on pèle avant de servir). Son goût rafraîchit le palais, entre deux fritures de [[tempura]] ou au petit-déjeuner ; issu d'un bon lit, il a une douceur et une odeur de noisette. Un tonneau de son se transmet de mère en fille avec son goût.
+{{mw-071-nukazuke}} {{t41-tsukemono-pot}} {{t42-nukazuke-matin}} {{t47-nukadoko}} {{t60-nuka-baquet}}
+## Court ou long
+- Asazuke (peu mariné) : croquant et vif.
+- Furuzuke (2 à 3 jours) : tout l'umami du son, mais mou et terne.
+{{t60-nuka-aubergine-concombre}} {{t60-nuka-chou}} {{t48-navet}}
+## Servir
+Rincé et essuyé, le concombre se mange entier à la main, avec un [[onigiri]] dans l'autre, ou en tronçons épais.
+{{t21-nuka-concombre}} {{t48-concombre}}
+L'aubergine garde son violet grâce aux clous de fer : sa couleur vient d'une anthocyane, la nasunine, que l'acidité lactique fait virer et que le fer stabilise.
+## Daikon râpé sur le riz
+Le daikon passe une nuit dans le son, est rincé, puis râpé gros à l'[[oni-oroshi|oni-oroshi]], râpe de bambou qui ne brise pas les fibres : il rend moins d'eau et garde goût et croquant. On arrose le riz d'une sauce de dashi concentré et de shōyu. Pour 3 personnes : 1 daikon, du son au besoin, 3 à 4 c. à soupe de dashi de kombu et bonite, 1 c. à soupe de shōyu, 200 g de riz cuit.
+{{ds-etape-0225}} {{ds-etape-0226}} {{ds-etape-0227}} {{ds-etape-0224}} {{ds-088-large}}
+## En voyage
+Sorti du son après 4 heures, mis en sachet sans l'essuyer et mangé 20 heures plus tard, il arrive à point, sans les additifs des pickles sous vide. Les douanes (États-Unis notamment) limitent l'importation de végétaux frais ; garder au froid.
+{{t41-nuka-sachet}}
+## À savoir
+Choisir un son aussi propre que les légumes (résidus) ; les feuilles de daikon, riches et bonnes, seulement sans pesticides. Brasser très régulièrement ; odeur putride ou moisissures colorées : jeter.
+{{t42-nuka-mains}}
+
+## Lexique
+- ヌカヅケ (nukazuke) légumes au son de riz

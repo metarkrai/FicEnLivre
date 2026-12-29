@@ -1,0 +1,30 @@
+nom: Jjigae
+en_clair: Spicy Korean hotpot.
+resume: Spicy Korean hotpot.
+litteral: stew
+legendes:  | Cooking the white fish, Cutting the chilli and carrot | Turning the garlic into paste | Putting the radish and fish in the pot |  | Adding the ingredients and seasoning |  | Finishing |  | Crushing garlic in a mortar | The white fish in chunks | Daikon first, in cold water | Dissolving gochujang through a sieve | The pot of fish and shellfish
+
+## The essentials
+Jjigae (chigae) is the Korean name for pot stews, based on soybean paste (doenjang), chilli paste (gochujang) or kimchi, served bubbling with rice. Presented as a day-after-the-party dish: a custom, not a remedy.
+{{t22-jjigae-marmite}} {{ds-082-large}}
+## The fish stew
+Often made with Alaska pollock, here replaced by another white fish (ainame).
+1. Crush the garlic in a mortar with the chilli.
+2. Daikon in 5 mm slices first, in cold water.
+3. At the boil the fish, then clams, mussels, oysters, red and green chillies, carrot, chilli powder and plenty of garlic.
+4. Dissolve the gochujang through a strainer and cover.
+5. Oysters at the end to keep their taste, shungiku last with the heat off; you can finish with Chinese noodles.
+{{t22-ail-mortier}} {{t22-daikon-dabord}} {{t22-poisson-troncons}} {{t22-gochujang-passoire}} {{ds-etape-1404}} {{ds-etape-0177}} {{ds-etape-0178}} {{ds-etape-0179}} {{ds-etape-0180}} {{ds-etape-0181}} {{ds-etape-0183}} {{ds-etape-0184}}
+## Quantities (serves 2)
+- white fish: 1
+- clams: 25
+- oysters: 15
+- daikon: 1/4
+- carrot: 1/2
+- shungiku: 1 bunch
+- red and green chillies: 5 each
+- garlic: 3 cloves
+- gochujang: 6 to 8 tbsp
+- chilli powder (ichimi): 1 tsp
+## Good to know
+Cook fish and shellfish well, which also flavours the broth.

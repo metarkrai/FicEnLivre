@@ -1,0 +1,38 @@
+nom: Beef donburi on garlic rice
+en_clair: Pink sirloin on garlic rice with crisp fat.
+resume: Rendered sirloin fat, meat seared pink, sauce of juices and butter, sautéed garlic rice.
+legendes: | Cutting the loin | Grilling the fat | Grilling the loin |  | Making the sauce | Making the garlic rice |  | Plating | Trimming the fat from the loin: p.139 | Crisping the diced fat: p.139 | Butter and soy in the juices: p.139 | The finished beef bowl: p.140 | Garlic rice on the griddle: p.135
+
+## The essentials
+A beef rice bowl on garlic rice: separate the fat from the sirloin, cut it into 7 mm dice and render over medium heat until halved and crisp, then set aside. In the same pan sear the meat, browned outside ("miyuki") and pink inside. Butter and soy sauce added to the fat and juices make the sauce. Melt more butter with plenty of sliced garlic, add the crisp fat and rice, toss briskly, lay on the meat in slices about 1 cm thick and pour over the sauce.
+{{t46-gyu-bol}} {{ds-073-large}} {{t46-gyu-parer}} {{t46-gyu-gras}} {{t46-gyu-sauce}}
+## On the teppan
+At a [[teppanyaki-steak|teppan]] restaurant the meal ends with garlic rice: a little chopped beef fat, garlic fried in it, then the rice.
+{{t58-teppan-riz-ail}}
+## Technique
+Sauce made with the fat and meat juices concentrates umami; with too much fat it is greasy: pour some off before frying.
+{{ds-etape-0123}} {{ds-etape-0124}} {{ds-etape-0125}} {{ds-etape-0126}} {{ds-etape-0127}} {{ds-etape-0128}} {{ds-etape-0129}} {{ds-etape-0101}}
+## Good to know
+Seared but raw inside: only for a very fresh whole cut, never minced; fragile people should cook it through.
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- beef sirloin: 250 g
+- garlic: 3 cloves
+- butter: 20–30 g
+- shoyu: 1 tablespoon
+- salt: a little
+- pepper: a little
+- cooked rice: 400 g
+
+### Steps
+1. Cut the fat into 7 mm dice, render over medium heat until halved and golden; remove, keep the grease.
+2. Sear the salted, peppered meat: golden surface, pink centre.
+3. Sauce: remaining juices, butter, shoyu.
+4. Garlic rice: sliced garlic in butter on low heat; return the crisp fat, rice on high heat, season.
+5. Top with the meat in 1 cm slices and pour over the sauce.
+
+## Glossary
+- ガーリックライス garlic rice
+- サーロイン sirloin
+- ステーキ steak

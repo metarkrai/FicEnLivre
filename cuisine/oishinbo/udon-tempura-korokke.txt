@@ -1,0 +1,47 @@
+nom: Udon à la croquette et au tempura
+japonais: 天ぷらコロッケうどん
+litteral: 
+romaji: 
+anglais: Udon with tempura and croquette
+francais: 
+en_clair: Le bol du comptoir : udon, tempura et croquette.
+autres_noms: 
+theme: 
+liens: udon, korokke, tempura, soba
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: udon, korokke, tempura, comptoir
+tome: 51
+chapitre: 471, 472
+pages: 
+episode: 
+image: t51-udon-korokke.jpg
+planches: t51-udon-korokke.jpg | L’udon à la croquette et au tempura : p.180; t51-udon-baguettes.jpg | L’udon soulevé aux baguettes : p.182
+statut: à vérifier
+resume: La croquette se défait dans le bouillon et l’épaissit.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/370124022081388862
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au comptoir debout, Yamaoka commande des udon avec tempura et croquette : bonne pâte ferme, bouillon sérieux, tempura correct, et la croquette chaude qui se défait et donne du corps. C’est sa réponse à la « cuisine ultime » : des produits honnêtes, à prix accessible, pour le plus grand nombre.
+
+## À savoir
+Plat gras et salé.
+
+## Recette simple
+### Ingrédients
+- 1 portion d’udon
+- 1 croquette
+- 1 crevette en tempura
+- 300 ml de dashi
+- 1 cuillère à soupe de soja et de mirin
+- Ciboule
+
+### Étapes
+1. Chauffez le dashi avec soja et mirin.
+2. Cuisez les udon et égouttez.
+3. Réchauffez croquette et tempura au four pour les garder croustillants.
+4. Dressez udon et bouillon, posez la garniture, ajoutez la ciboule.

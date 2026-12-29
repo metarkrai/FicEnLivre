@@ -1,0 +1,35 @@
+nom: Aburaage
+japonais: 油揚げ
+litteral: frit à l’huile
+romaji: aburaage
+anglais: fried tofu pouch
+francais: 
+en_clair: Tranche fine de tofu frite.
+autres_noms: 
+theme: tofu
+liens: 
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 61, 64
+chapitre: 558
+episode: 
+image: ds-014-sq.jpg
+planches: ds-014-large.jpg |; ds-etape-0490.jpg | Préparer le tofu pour l'aburaage, Préparer le tofu pour le nama-age; ds-etape-0491.jpg | Frire le tofu; ds-etape-0492.jpg | Frire à nouveau le tofu, Frire le tofu; ds-etape-0493.jpg | 
+statut: à vérifier
+sources: 
+resume: Tranche fine de tofu frite.
+
+## L'essentiel
+Tofu mince frit deux fois, qui s'ouvre en poche ; il sert aux inari-zushi. Le nama-age est sa version épaisse.
+{{ds-014-large}}
+## Technique
+Presser le [[tofu|tofu]] plus d'une demi-journée, jusqu'à la moitié de son épaisseur, idéalement dès la veille, après l'avoir coupé dans l'épaisseur. Première friture à 100-110 °C : le sortir dès qu'il remonte, surface raffermie mais encore crème (ne pas rater le moment). Seconde friture à 180 °C : il gonfle et dore.
+{{ds-etape-0490}} {{ds-etape-0491}} {{ds-etape-0492}} {{ds-etape-0493}}
+## Utiliser
+Ébouillanter pour ôter l'excès d'huile, puis mijoter. Ou le griller jusqu'à coloration, le couper à 5 mm et le mêler à des shirasu pour un [[shirasu-aburaage-don|bol de riz]].
+## Quantités (pour 2 personnes)
+- tofu ferme (momen) : 3 blocs
+- huile : selon le besoin

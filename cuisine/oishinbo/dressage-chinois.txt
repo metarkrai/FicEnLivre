@@ -1,0 +1,29 @@
+nom: Dressage chinois de haute cuisine
+japonais: 花式拼盘
+romaji: huashi pinpan
+anglais: Chinese sculptural plating
+francais: dressage chinois de haute cuisine
+en_clair: Entrées disposées en coq ou en dragon.
+liens: 
+pays: Chine
+saveur: neutre
+familles: 
+type: notion
+tome: 4
+chapitre: 27
+statut: à vérifier
+resume: Art chinois de composer des hors-d'œuvre en figures.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-027-dragon.jpg | Dressage en coq ou dragon (compte « Chinese Plating », Dieter Mackenbach) ; mw-027-grenouille.jpg | Grenouilles sautées ; mw-027-bokchoy.jpg | Bok choy sauté
+notes_mw: oui
+
+## L'essentiel
+Des hors-d'œuvre disposés pour former des animaux, comme un coq ou un dragon. Ces compositions de fruits, de légumes et parfois de viandes relèvent de la haute cuisine chinoise plus que de la cuisine traditionnelle, et tout n'est pas forcément comestible. Jugées gaspilleuses, elles sont devenues rares, en Chine comme ailleurs. Le compte Instagram « Chinese Plating » de Dieter Mackenbach en rassemble de nombreux exemples.
+{{mw-027-dragon}}
+## Dans une gargote
+À l'opposé, la table d'une petite gargote cantonaise : sans doute de la grenouille sautée, le « poulet des champs » (田鸡, tián jī), nommée ainsi pour son goût, et du bok choy sauté (白菜), à ne pas confondre avec le pé-tsaï, qui s'écrit de même.
+{{mw-027-grenouille}} {{mw-027-bokchoy}}
+
+## Lexique
+- 田鸡 (tián jī, chinois) grenouille, « poulet des champs »
+- 白菜 (bái cài, chinois) bok choy ou pé-tsaï

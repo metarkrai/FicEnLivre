@@ -1,0 +1,41 @@
+nom: Matsutake
+japonais: 松茸
+litteral: champignon du pin
+romaji: matsutake
+anglais: matsutake mushroom
+francais: matsutake
+en_clair: Champignon des pinèdes.
+autres_noms: 
+theme: 
+liens: dashi, matsutake-gohan, dobin-mushi, hamo-kuzutataki
+pays: Japon
+saveur: salé
+familles: champignon
+type: ingrédient
+etiquettes: 
+tome: 17, 20, 23, 61, 105
+chapitre: 158, 180, 215, 559
+episode: 
+image: t17-matsutake-panier.jpg
+statut: à vérifier
+sources: 
+planches: t17-matsutake-panier.jpg | Matsutake en panier : p.182; t17-matsutake-grille.jpg | Matsutake grillés : p.188; t20-matsutake-cagette.jpg | Matsutake sur fougères : p.56; t20-matsutake-gril.jpg | Grillés sur la braise : p.67; t20-matsutake-dobin.jpg | Dobin-mushi : p.68; t20-matsutake-wan.jpg | Matsutake enveloppé d'amadai, en bouillon : p.68; t23-matsutake-shichirin.jpg | Matsutake sur braise : p.170; t23-matsutake-sudachi.jpg | Un trait de sudachi : p.171; t23-matsutake-offert.jpg | Panier de matsutake : p.177; t61-matsutake-trio.jpg | Matsutake grillés, en riz et en bouillon : p.132
+resume: Champignon des pinèdes.
+photos: mw-040-matsutake.jpg | matsutake grillés
+notes_mw: oui
+
+## L'essentiel
+Le matsutake (マツタケ) est recherché pour son parfum, très fort quand il est frais cueilli ; le parfum des matsutake bon marché viendrait souvent d'un arôme ajouté, et beaucoup sont importés. Il vit en association avec les racines du pin rouge et forme dans le sol un anneau blanc de mycélium (shiro) ; la forêt doit être entretenue, sans litière épaisse, et des stations forestières, comme à Hiroshima, tentent de le faire pousser. Ceux de Tanba sont réputés.
+{{t17-matsutake-panier}} {{t20-matsutake-cagette}} {{t23-matsutake-offert}} {{mw-040-matsutake}}
+## Griller
+Essuyer sans laver. Entier sur une grille au-dessus de la braise ou d'un petit fourneau à charbon, avec un trait de sudachi (petit agrume vert). En banquet, il accompagne par exemple des légumes sur feuille de magnolia (hōba-yaki).
+{{t17-matsutake-grille}} {{t20-matsutake-gril}} {{t23-matsutake-shichirin}} {{t23-matsutake-sudachi}}
+## Autres plats
+- [[dobin-mushi]], bouillon en petite théière, avec du hamo : les deux vedettes de la saison se mettent mutuellement en valeur.
+- Enveloppé d'amadai dans un bol de bouillon clair.
+- Avec le riz ([[matsutake-gohan]]).
+- Cuit dans un plat en terre ([[horokunabe|hōroku]]).
+{{t20-matsutake-dobin}} {{t20-matsutake-wan}} {{t61-matsutake-trio}}
+
+## Lexique
+- マツタケ (matsutake) champignon du pin

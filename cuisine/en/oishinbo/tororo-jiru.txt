@@ -1,0 +1,47 @@
+nom: Tororo-jiru (grated yam on rice)
+en_clair: Sticky yam grated in a mortar, thinned with stock and poured over rice.
+resume: The yam flesh is grated slowly in the mortar to keep its fragrance and texture, then thinned with stock and poured over hot rice.
+litteral: tororo soup
+autres_noms: とろろ飯, 麦とろ
+legendes:  | Bowl of tororo served on rice | Yam grated in the mortar | Making the dashi, Seasoning the dashi | Cooking the hiyamugi | Bringing the hiyamugi to the boil | Plating | 
+legendes_photos: tororo-jiru | tororo on rice
+
+## The essentials
+Tororo (トロロ) is mountain yam grated then ground, thick, silky and sticky; let down with broth it becomes tororo-jiru (トロロ汁), poured over hot rice. Carefully made in a mortar with fresh jinenjo, it is dense, full and robust, with a tingle on tongue and lips; on a grater it is less fragrant.
+{{ds-072-large}} {{t10-tororo-bol}} {{mw-087-tororojiru}} {{mw-087-riz}}
+## Technique
+- In a ridged mortar (suribachi) the flesh tears into soft fibres for a smooth texture; a fine grater gives a coarser result.
+- Add broth little by little, stirring, until it falls in a heavy ribbon.
+- Broth with miso or shoyu, keeping the yam's taste; crumbled nori or spring onion to serve.
+- The yam is not cooked: too much heat curdles it and its aroma fades fast; serve straight after grating.
+{{t10-tororo-suribachi}}
+## In a hot hiyamugi soup
+A late-night variation: kombu dashi, shirasu and shoyu, hiyamugi (between udon and somen) cooked rather firm and rinsed by rubbing, since the broth softens them, then plenty of grated nagaimo and chives. Cook the shirasu briefly: overcooked, they lose their taste.
+{{ds-etape-0117}} {{ds-etape-0119}} {{ds-etape-0120}} {{ds-etape-0121}} {{ds-etape-0122}}
+Quantities for 2:
+- hiyamugi: 200 g
+- dried shirasu: 80 g
+- grated nagaimo: 1 cup of 200 ml
+- Japanese chives (wakegi): to taste
+- kombu: 20 g
+- water: 800 ml
+- shoyu: 2–3 tbsp
+
+## Simple recipe
+### Ingredients
+- 200 g peeled jinenjo or yamatoimo flesh
+- 150 ml cold [[dashi|dashi]] and 1 tablespoon [[miso|miso]] (or 1 tablespoon shoyu)
+- 2 bowls hot [[riz|rice]], a little crumbled nori
+
+### Steps
+1. Peel the yam, leaving some skin to hold it, and rinse it to remove the hairs.
+2. Grate it in the ridged mortar in regular circles, until you have a smooth white paste.
+3. Add the seasoned stock little by little, stirring without stopping.
+4. Pour over the hot rice and serve at once.
+
+## Glossary
+- とろろ (とろろ) grated yam
+- すり鉢 (すりばち) ridged mortar
+- 麦飯 (むぎめし) rice mixed with barley
+- トロロ (tororo) grated yam
+- トロロ汁 (tororo-jiru) grated yam soup

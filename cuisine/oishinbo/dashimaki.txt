@@ -1,0 +1,53 @@
+nom: Omelette roulée au dashi (dashimaki tamago)
+japonais: だし巻き卵
+litteral: 
+romaji: 
+anglais: Dashimaki (dashi rolled omelette)
+francais: 
+en_clair: Une omelette en rouleau, moelleuse, parfumée au bouillon japonais.
+autres_noms: 
+theme: 
+liens: bento-bureau
+pays: Japon
+saveur: salé
+familles: œuf
+type: plat
+etiquettes: omelette, dashi, petit-déjeuner
+tome: 42, 49
+chapitre: 384, 453
+pages: 
+episode: 
+image: t42-dashimaki.jpg
+planches: t42-dashimaki.jpg | L’omelette au dashi et la soupe miso : p.112 ; t49-bento-dashimaki.jpg | La boîte aux onigiri et à l'omelette roulée : p.188
+statut: à vérifier
+resume: L’omelette juteuse du plateau du matin.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/228928130121729273
+verification: tome 42 lu page par page ; recette non testée
+photos: mw-089-dashimaki.jpg | dashimaki, omelette roulée au dashi
+
+## L'essentiel
+Omelette roulée au [[dashi]], cuite en couches fines roulées l'une après l'autre : c'est là que tient la réussite. Elle accompagne la soupe miso du petit-déjeuner, « change l'humeur » après le poisson, et se glisse aussi avec des onigiri dans une boîte préparée à la maison.
+{{t42-dashimaki}} {{mw-089-dashimaki}}
+{{t49-bento-dashimaki}}
+
+## À savoir
+Cuire l'omelette à cœur pour les personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 3 œufs
+- 3 cuillères à soupe de dashi
+- 1 cuillère à café de saké
+- 1 cuillère à café de sucre
+- 1/2 cuillère à café de sauce soja
+- 1 pincée de sel
+- huile
+- daikon râpé
+
+### Étapes
+1. Mélangez sans faire mousser.
+2. Huilez une poêle carrée à feu moyen, versez la moitié.
+3. Quand c’est baveux, roulez vers vous.
+4. Poussez au fond, huilez, ajoutez le reste en deux fois et roulez.
+5. Serrez dans une natte, tranchez, servez avec le daikon.

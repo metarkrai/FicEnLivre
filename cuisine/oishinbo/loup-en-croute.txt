@@ -1,0 +1,22 @@
+nom: Loup en croûte
+japonais: スズキのパイ包み焼き
+romaji: suzuki no pai tsutsumiyaki
+anglais: sea bass in puff pastry
+francais: loup en croûte
+en_clair: Bar cuit entier sous une pâte feuilletée.
+liens: 
+pays: France
+saveur: salé
+familles: poisson
+type: plat
+tome: 2
+chapitre: 13
+statut: à vérifier
+resume: Bar en croûte de pâte feuilletée, façonnée en forme de poisson.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-013-loup.jpg | Loup en croûte ; mw-037-croute.jpg | le loup en croûte
+notes_mw: oui
+
+## L'essentiel
+Le loup en croûte est un bar cuit entier dans une pâte feuilletée, un plat plein de fantaisie créé par le chef Paul Bocuse.
+{{mw-013-loup}} {{mw-037-croute}}

@@ -1,0 +1,46 @@
+nom: Marmite d’abats de bœuf à l’armoise, façon d’Okinawa
+japonais: よもぎ入り牛もつ鍋
+litteral: 
+romaji: 
+anglais: Okinawan beef offal hot pot with mugwort
+francais: 
+en_clair: Abats de bœuf longuement mijotés au dashi, relevés d’armoise.
+autres_noms: 
+theme: nabe
+liens: motsu-nikomi, tsumikusa, kombu, katsuobushi, shoyu, miso
+pays: Japon
+saveur: salé
+familles: abats
+type: plat
+etiquettes: nabe, abats, armoise, Okinawa
+tome: 58
+chapitre: 533
+pages: 
+episode: 
+image: t58-motsu-marmite.jpg
+planches: t58-motsu-marmite.jpg | La marmite d’abats à la mode d’Okinawa : p.153; t58-motsu-lavage.jpg | Laver les abats après blanchiment : p.154; t58-motsu-mijoter.jpg | Des heures de cuisson dans le dashi : p.154; t58-motsu-yomogi.jpg | L’armoise ajoutée à la marmite : p.155
+statut: à vérifier
+resume: L’armoise efface l’odeur forte et rend le plat frais.
+note_interne: Temps et ordre du manga ; quantités reconstituées, non testées.
+sources: 
+verification: tome 58 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Après une cueillette d’armoise au bord de la rivière, on prépare un motsu nabe à la mode d’Okinawa avec estomac, gros intestin et cœur de bœuf. Les abats sont bien lavés, blanchis et l’eau jetée. On les cuit 3 à 4 heures dans un dashi de [[katsuobushi]] et de [[kombu]] en écumant, on ajoute [[shoyu]] et un peu de [[miso]], puis une brassée d’armoise pour 30 à 40 minutes. Le repas réconcilie deux anciens fiancés.
+
+## À savoir
+Abats crus : lavez-vous les mains et le matériel, cuisez à cœur. En France on peut remplacer l’armoise fraîche par celle du commerce ; ne cueillez que si vous êtes sûr de la plante.
+
+## Recette simple
+### Ingrédients
+- 800 g d’abats de bœuf préparés (tripes, gros intestin, cœur)
+- 2 litres de dashi (katsuobushi et kombu)
+- 4 cuillères à soupe de sauce soja
+- 1 cuillère à soupe de miso
+- 60 g de feuilles d’armoise tendres
+
+### Étapes
+1. Lavez les abats, couvrez d’eau, portez à ébullition 5 minutes puis égouttez et rincez.
+2. Couvrez de dashi et laissez frémir 3 heures en écumant.
+3. Assaisonnez de sauce soja et de miso et poursuivez 10 minutes.
+4. Ajoutez l’armoise et cuisez 30 à 40 minutes.

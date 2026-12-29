@@ -1,0 +1,7 @@
+nom: Grilling grid
+en_clair: Grid for grilling fish and meat.
+resume: Grid for grilling fish and meat.
+## The essentials
+In stainless steel, iron, zinc or plated wire. Copper, a very good conductor, is too soft to make a grid.
+## Glossary
+- 焼網 (やきあみ) grid

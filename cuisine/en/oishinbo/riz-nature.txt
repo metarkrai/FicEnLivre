@@ -1,0 +1,30 @@
+nom: Plain white rice
+en_clair: Rice cooked in water, unseasoned.
+resume: A bowl of perfectly cooked rice.
+autres_noms: 白飯
+legendes: The tray: rice, miso, dried sardine
+
+## The essentials
+Rice at its best: Sasanishiki from Shōnai (Amarume, Yamagata), sun-dried. A rather rare variety, mostly grown in Miyagi, with a gentle taste and glossy grain; the more common Koshihikari is sweeter and keeps far longer.
+{{t01-riz-nature-g1}}
+## Technique
+Polish just before washing; wash off bran without washing away flavour; cook on a wood stove (kamado), with a handful of straw before the covered rest.
+
+## Simple recipe
+### Ingredients
+- 300 g Japanese round rice, as recent as possible
+- About 360 ml water
+
+### Steps
+1. Rinse the rice in several waters, stirring with your fingertips, until the water is almost clear.
+2. Let it soak 30 minutes in the cooking water so the grains hydrate to the centre.
+3. Cover, bring to the boil, then lower to a gentle heat and cook 12 minutes without lifting the lid.
+4. Let rest 10 minutes off the heat, then fluff gently with a spatula without crushing the grains.
+
+## Detailed recipe
+Choose recent rice. Do not lift the lid during cooking or resting.
+
+## Glossary
+- 米 (こめ) raw rice
+- 炊く (たく) to cook rice
+- 飯 (めし) cooked rice, meal

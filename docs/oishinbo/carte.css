@@ -1,0 +1,44 @@
+/* page « carte des produits » */
+:root{--terre:#5f7f2a;--animal:#b4443a;--eau:#1d6fa5;--fond-mer:#dcebf2;--sol:#f7f4ea}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--terre:#a9cc6b;--animal:#f0857a;--eau:#74bde8;--fond-mer:#10242e;--sol:#22353a}}
+:root[data-theme="dark"]{--terre:#a9cc6b;--animal:#f0857a;--eau:#74bde8;--fond-mer:#10242e;--sol:#22353a}
+.filtres-carte{margin-bottom:12px;display:flex;flex-direction:column;gap:8px}
+.filtres-carte .cat[aria-pressed=false]{opacity:.45;text-decoration:line-through}
+.filtres-carte .zoom.on{background:var(--sea);border-color:var(--sea);color:var(--surface)}
+.scene{display:grid;grid-template-columns:minmax(0,3fr) minmax(260px,2fr);gap:12px;align-items:start;scroll-margin-top:70px}
+@media(max-width:900px){.scene{grid-template-columns:minmax(0,1fr)}}
+.cadre{position:relative;background:var(--fond-mer);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.cadre svg{display:block;width:100%;height:min(78vh,820px);touch-action:pan-y;user-select:none;-webkit-user-select:none}
+/* une fois zoomée, la carte se déplace au doigt dans tous les sens */
+.cadre svg.zoome{touch-action:none}
+@media(max-width:600px){.cadre svg{height:auto;max-height:70vh;aspect-ratio:9/10}}
+.cadre [tabindex]{cursor:pointer;outline:none}.cadre [tabindex]:focus-visible{stroke:var(--marker);stroke-width:2}
+.encart{fill:none;stroke:var(--muted);stroke-dasharray:6 6;vector-effect:non-scaling-stroke}
+.pref{fill:var(--sol);stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke}
+.pref.plein{fill:var(--sand)}.pref:hover{fill:var(--sea-soft)}.pref.choisi{fill:var(--sea-soft);stroke:var(--sea);stroke-width:2}
+.lac{fill:var(--fond-mer);stroke:var(--eau);vector-effect:non-scaling-stroke}
+.riv{fill:none;stroke:var(--eau);stroke-width:1.3;opacity:.75;vector-effect:non-scaling-stroke;stroke-linejoin:round;pointer-events:none}
+.riv.choisi{stroke-width:4;opacity:1}.riv-cible{fill:none;stroke:transparent;stroke-width:12;vector-effect:non-scaling-stroke}
+.mer{fill:var(--eau);font-style:italic;text-anchor:middle;opacity:.8}.mer.choisi{font-weight:700;opacity:1}
+.lieu path{stroke:var(--surface);stroke-width:1.5}.lieu .cible{fill:transparent}
+.lieu.t path{fill:var(--terre)}.lieu.a path{fill:var(--animal)}.lieu.m path{fill:var(--eau)}.lieu.x path{fill:var(--ink)}
+.lieu.choisi path{stroke:var(--marker);stroke-width:3}.lieu.vide path{fill:var(--muted)}
+.nom{fill:var(--ink);stroke:var(--surface);paint-order:stroke;pointer-events:none;font-weight:700}.nom.g{text-anchor:end}
+.bulle{display:none;position:absolute;max-width:260px;padding:8px 10px;border-radius:8px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);font-size:.85rem;white-space:pre-line;pointer-events:none;z-index:5}
+.zone{max-height:min(78vh,820px);overflow:auto}@media(max-width:900px){.zone{max-height:none}}
+.zone h2{margin:0 0 4px}.zone h3{margin:12px 0 2px;font-size:1rem}.zone p{margin:4px 0 8px}
+.zone .climat{font-size:.92rem;color:var(--muted)}.fermer{float:right}
+.prod{border-left:4px solid var(--line);padding:2px 0 2px 10px;margin:14px 0}.prod.t{border-color:var(--terre)}.prod.a{border-color:var(--animal)}.prod.m{border-color:var(--eau)}
+.prod h4{margin:0}.nomp{display:inline-block;color:inherit;font:700 1.02rem var(--body);padding:4px 0}a.nomp{text-decoration:underline;text-decoration-color:var(--sea);text-underline-offset:3px}
+.mois{display:flex;gap:2px;margin:4px 0}.mois span:not(.surnom){flex:1;max-width:22px;text-align:center;font-size:.72rem;padding:3px 0;border-radius:4px;background:var(--surface2);color:var(--muted)}
+.mois span.on{background:var(--sea);color:var(--surface);font-weight:700}.mois span.ici{outline:2px solid var(--marker)}
+.btn.mini{min-height:36px;padding:4px 12px;font-size:.88rem;margin:2px 4px 2px 0}
+.legende{margin-top:12px}.legende h3{margin:12px 0 6px;font-size:1rem}.legende .row{gap:4px}
+.legende .btn.t{border-left:4px solid var(--terre)}.legende .btn.a{border-left:4px solid var(--animal)}.legende .btn.m{border-left:4px solid var(--eau)}
+.legende .btn.hors{opacity:.4}.legende .btn.on{background:var(--sea);color:var(--surface)}
+.formes{display:flex;flex-wrap:wrap;gap:4px}
+.zone details,.cat-leg{margin:8px 0;padding:6px 10px}.zone h3.compte-zone{margin-top:14px;color:var(--sea)}
+.legende input{width:100%;max-width:320px;min-height:40px}.renvois b{margin-right:6px}
+.zone .fermer+*{margin-top:0}
+.outils-zoom{position:absolute;right:8px;bottom:8px;display:flex;flex-direction:column;gap:6px}.outils-zoom .btn{width:44px;height:44px;padding:0;font-size:24px;display:flex;align-items:center;justify-content:center}
+.filtre-zone{display:flex;flex-wrap:wrap;align-items:center;gap:8px}

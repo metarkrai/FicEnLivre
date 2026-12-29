@@ -1,0 +1,58 @@
+nom: Karashi su-miso
+japonais: 辛子酢味噌
+litteral: miso vinaigré à la moutarde
+romaji: karashi-su-miso
+anglais: mustard vinegar miso sauce
+francais: sauce miso vinaigrée à la moutarde
+en_clair: Sauce de miso, de vinaigre et de moutarde japonaise.
+autres_noms: 
+theme: 
+liens: miso, su, tobiuo
+pays: Japon
+saveur: piquant
+familles: condiment
+type: ingrédient
+etiquettes: sauce, miso, moutarde
+tome: 4
+chapitre: 33
+episode: 22
+image: 
+planches: 
+statut: à vérifier
+resume: Sauce piquante de miso, de vinaigre et de moutarde japonaise qui accompagne le poisson cru.
+note_interne: 
+sources: 
+verification: 
+photos: mw-033-suppon.jpg | Intestins de suppon au gingembre ; mw-033-kanten.jpg | Nagaimo kanten ; mw-033-harusame.jpg | Nouilles harusame ; mw-033-mures.jpg | Mûres ; mw-033-macerat.jpg | Mûres macérées dans l'alcool
+notes_mw: oui
+
+## L'essentiel
+Sauce épaisse de [[miso]] (blanc ou rouge clair), de [[su]] (vinaigre de riz), de sucre et de moutarde japonaise (karashi). Piquante, acide et sucrée, elle accompagne les poissons crus au goût marqué, les coquillages et les légumes blanchis comme les oignons nouveaux.
+## Technique
+Lisser le miso avec sucre et vinaigre, et n'ajouter la pâte de moutarde qu'au dernier moment, car son piquant s'évapore. Plus piquante, la sauce cache les odeurs de poisson ; trop forte, elle écrase son goût.
+## Autres mets rares de la même table
+- Intestins de suppon au gingembre et à la sauce soja.
+- Igname râpée (とろろ芋) prise au kanten, sans doute un nagaimo kanten (長芋寒天) ; le kanten, tiré d'algues, s'emploie comme l'agar.
+- Surprise aux mûres, plat inventé mais faisable : nouilles harusame (春雨) plates, élastiques et transparentes (fécule de haricot mungo), dans un tsuyu de dashi, vinaigre et alcool où ont macéré des mûres (桑の実), comme les prunes de l'umeshu.
+{{mw-033-suppon}} {{mw-033-kanten}} {{mw-033-mures}} {{mw-033-macerat}} {{mw-033-harusame}}
+
+## Recette simple
+### Ingrédients
+- 3 cuillères à soupe de miso blanc
+- 1 cuillère à soupe de sucre, 2 cuillères à soupe de vinaigre de riz
+- 1 cuillère à café de pâte de moutarde japonaise
+
+### Étapes
+1. Mélangez le miso et le sucre dans un bol jusqu'à obtenir une crème lisse.
+2. Ajoutez le vinaigre en filet, en fouettant pour éviter les grumeaux.
+3. Incorporez la moutarde et goûtez ; ajoutez-en si le piquant ne suffit pas.
+4. Servez à côté de tranches de poisson ou de légumes blanchis.
+
+## Lexique
+- 辛子 (からし) moutarde
+- 酢 (す) vinaigre
+- 味噌 (みそ) miso
+- とろろ芋 (tororo imo) igname râpée
+- 長芋寒天 (nagaimo kanten) gelée d'igname
+- 春雨 (harusame) vermicelles de fécule
+- 桑の実 (kuwa no mi) mûres

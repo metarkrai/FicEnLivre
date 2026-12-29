@@ -1,0 +1,39 @@
+nom: Saké allongé (sanbai-zōjō)
+japonais: 三倍増醸清酒
+litteral: saké à vinification triplée
+romaji: sanbai-zōjō seishu
+anglais: tripled sake
+francais: 
+en_clair: Saké bon marché dilué avec de l'alcool et des additifs.
+autres_noms: 三増酒 (sanzōshu)
+theme: sake
+liens: sake, koji, riz, kuchiko, karasumi, junmai-shu, honjozo-shu
+pays: Japon
+saveur: sucré
+familles: boisson
+type: notion
+etiquettes: saké, alcool, additifs, histoire
+tome: 4, 54
+chapitre: 30, 494
+episode: 
+image: t54-guerre.jpg
+planches: t54-guerre.jpg | L’alcool ajouté pendant la guerre : p.87
+statut: à vérifier
+resume: Saké dont le moût est allongé jusqu'à trois fois avec de l'alcool et du sucre, inventé à la pénurie de riz de l'après-guerre.
+note_interne: Le manga cite un mélange d'alcool industriel, de sirop d'amidon, de glucose et de glutamate. Depuis la révision de la loi sur les alcools en 2006, le volume ne peut plus être triplé. À relire sur les planches : les pages détaillées de ce chapitre n'ont pas encore été revues.
+sources: 
+verification: 
+notes_mw: oui
+
+## L'essentiel
+Le sanbai-zōjō (三倍増醸), « triple brassage », est né de la pénurie de riz de la guerre et de l'après-guerre : on allonge le moût de saké avec de l'alcool de brasserie, de l'eau et des sucres (glucose) ou des acides, pour tirer trois fois plus de saké du même riz. Les grands fabricants l'ont pratiqué pendant cinquante ans. Plus sucré, moins nuancé, il s'oppose au [[sake]] junmai, fait seulement de riz, de [[koji]] et d'eau, plus plein, net et parfumé.
+{{t54-guerre}}
+## Technique
+Les additifs (sucres, acides, glutamate) arrondissent et masquent le manque de corps. Depuis la révision de la loi en 2006, on ne peut plus tripler le volume. Le honjōzō n'ajoute qu'un peu d'alcool (au plus 10 % du poids du riz) et aucun sucre, et la plupart des daiginjō le limitent aussi. Sont également critiqués le charbon actif, le « sucre de son » et l'alcool de mélasse.
+## Choisir et comparer
+La mention « junmai » garantit qu'aucun alcool n'a été ajouté. Pour comparer sans être influencé, cacher les étiquettes sous du papier (qui protège aussi de la lumière) et recracher chaque gorgée. Les junmai accompagnent bien les mets iodés ([[kuchiko]], oursin, [[karasumi]]), qui s'entendent mal avec un vin blanc.
+
+## Lexique
+- 純米 (じゅんまい) pur riz
+- 増醸 (ぞうじょう) allonger la fabrication
+- 三倍増醸 (sanbai zōjō) triple brassage

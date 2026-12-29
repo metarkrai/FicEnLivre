@@ -1,0 +1,44 @@
+nom: Okaki de kagami mochi
+japonais: 鏡餅のおかき
+litteral: 
+romaji: 
+anglais: Okaki from kagami mochi
+francais: 
+en_clair: Le mochi du Nouvel An, séché et fendu, cassé puis frit.
+autres_noms: 
+theme: 
+liens: mochi, zoni
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: mochi, friture, Nouvel An
+tome: 53
+chapitre: 486
+pages: 
+episode: 
+image: t53-mochi-fendu.jpg
+planches: t53-mochi-fendu.jpg | Le kagami mochi sec et craquelé : p.112; t53-mochi-friture.jpg | Les morceaux de mochi frits : p.112; t53-okaki.jpg | Les morceaux de mochi frits et salés : p.113
+statut: à vérifier
+resume: Les galettes de Nouvel An devenues dures finissent en bouchées croustillantes.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/176146833649697919
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le [[mochi]] offert au Nouvel An (kagami mochi) sèche et se fendille. On le brise au maillet, sans le réduire en trop petits morceaux, puis on le plonge dans l’huile d’arachide jusqu’à ce qu’il dore : croustillant dehors, tendre dedans. Un peu de sel donne des okaki ou des arare.
+
+## À savoir
+Ne mangez pas de mochi moisi. Les morceaux éclatent à la friture : remplissez l’huile au tiers et restez prudent. Le mochi est collant : risque d’étouffement, surtout chez les enfants et les personnes âgées. Allergène : arachide (huile).
+
+## Recette simple
+### Ingrédients
+- 200 g de mochi sec
+- huile d’arachide pour la friture
+- sel fin
+
+### Étapes
+1. Brisez le mochi au maillet en morceaux d’environ 2 cm.
+2. Vérifiez qu’il est bien sec (sinon laissez sécher 3 à 4 jours).
+3. Chauffez l’huile à 160 °C, baissez le feu et faites frire en plusieurs fois, environ 10 minutes, en retournant.
+4. Égouttez quand les morceaux sont dorés et salez aussitôt.

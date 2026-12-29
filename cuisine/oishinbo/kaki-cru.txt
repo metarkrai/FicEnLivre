@@ -1,0 +1,70 @@
+nom: Huître crue
+japonais: 生牡蠣
+litteral: huître crue
+romaji: nama-gaki
+anglais: raw oyster
+francais: huître crue
+en_clair: Huître mangée vivante, juste ouverte.
+autres_noms: 
+theme: poisson-cru
+liens: poisson-decoupe, poisson-cru, kaki-fry, sake
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: huître, fraîcheur, citron
+tome: 5, 16, 20
+chapitre: 44, 143, 184, 186
+episode: 18
+image: t05-kaki-nama-g1.jpg
+planches: t05-kaki-nama-g1.jpg | Huîtres crues et citron; t16-huitres-plateau.jpg | Huîtres crues sur leur coquille : p.59; t16-sake-verre-huitre.jpg | Le saké versé dans un verre à vin : p.59; t16-huitre-main.jpg | L’huître à la main : p.62; t16-chablis.jpg | La bouteille de chablis : p.62; t16-sake-bouteille.jpg | Saké yamahai junmai ginjō non pasteurisé : p.66; t20-huitre-crue-citron.jpg | Huîtres crues au citron : p.147; t20-huitre-coupe-tomate.jpg | Huître crue, sauce tomate à l'estragon : p.190
+statut: à vérifier
+resume: Huître ouverte au dernier moment, fraîcheur décisive : parfum de mer, sans odeur de poisson.
+note_interne: 
+sources: 
+verification: 
+saison: automne, hiver, printemps
+conservation: à consommer tout de suite
+photos: mw-044-huitres.jpg | des huîtres ; mw-044-carte.jpg | le trajet de Yamaoka entre Tokyo et Shima
+notes_mw: oui
+
+## L'essentiel
+L'huître (カキ, kaki) se mange à la vapeur, poêlée, frite, ou crue très peu de temps après la récolte : celles de la péninsule de Shima, mangées moins de cinq heures après leur sortie de l'eau, ont un parfum de mer frais et une douceur sans odeur de poisson, loin des huîtres de la veille. La fraîcheur est décisive.
+{{t05-kaki-nama-g1}} {{t16-huitres-plateau}} {{mw-044-huitres}}
+Les rapporter vite de Shima à Tokyo, c'est un long trajet : autoroutes Tōmei (東名高速, environ 350 km), Higashi-Meihan (東名阪自動車道, environ 70 km) et d'Ise (伊勢自動車道, environ 100 km).
+{{mw-044-carte}}
+## La saison
+Selon le proverbe, les mois en R, de septembre à avril. Le meilleur moment serait le printemps : amaigrie après la ponte de fin d'été, l'huître reprend de la chair et profite du plancton de la fonte des neiges.
+## Servir
+Bien fermée, gardée à moins de 10 °C, creux vers le bas, et ouverte au dernier moment ; sur glace, avec un peu de citron.
+{{t20-huitre-crue-citron}} {{t16-huitre-main}}
+Pour qui la trouve trop iodée : une sauce de tomate crue écrasée et passée, un peu d'oignon haché, vin blanc, jus de citron vert, une pincée de piment et estragon, l'huître servie en coupe.
+{{t20-huitre-coupe-tomate}}
+## Saké ou vin blanc
+Un avis de gastronome : un saké très pur (junmai ginjō yamahai non pasteurisé, par exemple) vaut mieux qu'un grand chablis, accusé de faire ressortir l'odeur de mer ; de même pour le caviar, les œufs de poisson et le sashimi. À goûter.
+{{t16-sake-bouteille}} {{t16-sake-verre-huitre}} {{t16-chablis}}
+## À savoir
+Les huîtres crues peuvent provoquer des intoxications. Au Japon, seules celles étiquetées 生食用 (« à consommer crues ») se mangent crues, les autres doivent être cuites ; en France, s'en tenir aux huîtres fraîches de provenance contrôlée, à la date indiquée. Enfants, femmes enceintes, personnes âgées ou immunodéprimées évitent les coquillages crus.
+
+## Recette simple
+### Ingrédients
+- 6 huîtres très fraîches, fermées, vendues pour consommation crue
+- 1 citron, de la glace pilée
+- Du vinaigre de riz et un peu d'échalote hachée (facultatif)
+
+### Étapes
+1. Brossez les coquilles sous l'eau froide, puis essuyez-les.
+2. Ouvrez chaque huître avec un couteau à huîtres, en glissant la lame près de la charnière et en coupant le muscle sans abîmer la chair.
+3. Posez-les sur un lit de glace pilée et servez avec des quartiers de citron.
+4. Mangez-les dans les 10 minutes qui suivent l'ouverture.
+
+## Recette détaillée
+Pour comparer la fraîcheur, goûtez deux huîtres de lots différents : celle qui sent la mer et non le poisson est la plus fraîche. Une huître qui reste ouverte ou dont la chair est sèche est à jeter.
+
+## Lexique
+- 牡蠣 (かき) huître
+- 生食用 (なましょくよう) pour consommation crue
+- カキ (kaki) huître
+- 東名高速 (Tōmei kōsoku) autoroute Tōmei
+- 東名阪自動車道 (Higashi-Meihan jidōshadō) autoroute Higashi-Meihan
+- 伊勢自動車道 (Ise jidōshadō) autoroute d'Ise

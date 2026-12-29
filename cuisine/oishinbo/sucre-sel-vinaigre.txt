@@ -1,0 +1,44 @@
+nom: Sucres, sel, vinaigres, miel
+japonais: 砂糖・塩・酢
+litteral: 
+romaji: satō, shio, su
+anglais: 
+francais: 
+en_clair: Sucre, wasanbon, candi, zarame, sel gemme, vinaigres, balsamique, sirops.
+autres_noms: 
+theme: 
+liens: wasanbon, sel-naturel, su, miel, umeshu
+pays: Japon
+saveur: 
+familles: condiment
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, assaisonnement
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Sucre, wasanbon, candi, zarame, sel gemme, vinaigres, balsamique, sirops.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Repères sur les assaisonnements de base.
+## Sucres
+Le sucre arrive à l'époque de Nara avec Ganjin en très petite quantité, se fabrique au Japon dès le début du XVIIe siècle et se répand à Meiji ; le wasanbon, le meilleur, était réservé aux shoguns et seigneurs. Le sucre candi (kōri-zatō), redissous et recristallisé lentement, a une saveur nette qui ne couvre pas le fruit, fond lentement sans coller au bocal : idéal pour les liqueurs de fruits (umeshu). Le zarame, gros cristaux incolores très purs, sert en pâtisserie et liqueurs, avec la composition du sucre cristallisé mais plus de finesse.
+## Sel
+« Anbai » (bon équilibre) vient de « sel-prune ». Monopole supprimé en 1997 ; voir la fiche sur le sel naturel. Le sel gemme est une eau de mer ancienne cristallisée sous terre, presque pur chlorure de sodium (Mongolie, Himalaya, parfois rose).
+## Vinaigres
+Alcool de céréales ou de fruits fermenté en acide acétique (ou vinaigres de synthèse), antibactérien. Le vinaigre de riz a une acidité douce et un parfum léger (« pur riz » s'il n'y a que du riz) et va aux produits de la mer, là où le vinaigre de vin ou de pomme donne un goût de poisson mais convient à la salade. Le balsamique italien, moût de raisin blanc cuit vieilli en fût, brun, sirupeux et doux, parfume sauces de viande et de poisson.
+## Douceurs liquides
+Miel : nectar stocké par les abeilles. Sirop d'érable : sève concentrée, surtout du Québec. Kuromitsu : sirop de sucre noir. Mizuame : riz gluant à la vapeur mêlé à de la poudre de malt, dont l'amidon devient sirop.
+
+## Lexique
+- 砂糖 (さとう) sucre
+- 塩 (しお) sel
+- 酢 (す) vinaigre
+- 氷砂糖 (こおりざとう) sucre candi
+- 黒蜜 (くろみつ) sirop noir
+- 水飴 (みずあめ) sirop de malt

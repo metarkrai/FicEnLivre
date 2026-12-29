@@ -1,0 +1,52 @@
+nom: Kisu à l'unohana
+japonais: キスの卯の花和え
+litteral: kisu mêlé d'unohana
+romaji: kisu no unohana-ae
+anglais: sillago with okara
+francais: sillago à l'okara
+en_clair: Poisson blanc délicat mêlé à de l'okara assaisonné.
+autres_noms: 白身の卯の花和え
+theme: okara
+liens: tai-unohana, okara, kombu, poisson-decoupe, hashi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: poisson blanc, okara, vinaigre, kaiseki
+tome: 6
+chapitre: 52
+episode: 50
+image: t06-kisu-unohana-g1.jpg
+planches: t06-kisu-unohana-g1.jpg | Bols de poisson et d'unohana ; t06-shiromi-unohana-g1.jpg | Sashimi mêlé d'unohana dans un bol de céramique
+statut: à vérifier
+resume: Sashimi de poisson blanc mêlé à de l'okara assaisonné de vinaigre : léger mais plein de goût.
+note_interne: Le chapitre montre le plat servi dans un bol de céramique Kiseto (黄瀬戸) ; la préparation écrite n'est pas détaillée, la recette ci-dessous suit les recettes courantes de l'unohana-ae.
+sources: pref.chiba.lg.jp/suisan/sakana/sakana-variety/katuo-unohana.html (okara poêlé avec œuf, vinaigre, sucre, sel, mêlé au poisson)
+verification: Technique de l'okara recoupée avec une préfecture ; poisson du manga non précisé.
+photos: mw-052-kisu.jpg | kisu à l'unohana
+notes_mw: oui
+
+## L'essentiel
+Du poisson blanc très frais, ici le kisu (sillago), tranché mince et mêlé à l'unohana assaisonné de vinaigre (キスの卯の花和え). L'unohana, ou [[okara]], est la pulpe qui reste après le lait de soja et le tofu ; il apporte douceur et moelleux, pour un plat léger mais riche en goût, servi en petite portion dans un bol de céramique Kiseto, avec des baguettes (voir [[hashi]]).
+{{mw-052-kisu}} {{t06-kisu-unohana-g1}} {{t06-shiromi-unohana-g1}}
+## Technique
+Chauffer l'okara à sec pour évaporer l'eau, puis le lier à l'œuf, au vinaigre, au sucre et au sel, sans qu'il soit pâteux ni humide. Le poisson peut d'abord être raffermi au kombu (voir [[tai-unohana]]) ; mêler juste avant de servir.
+
+## Recette simple
+### Ingrédients
+- 150 g de filets de kisu (ou de daurade) très frais, sans peau
+- 80 g d'[[okara]] frais
+- 1 œuf, 2 cuillères à soupe de vinaigre de riz, 1 cuillère à soupe de sucre et 1 pincée de sel
+
+### Étapes
+1. Taillez les filets de poisson en tranches fines et gardez-les au froid.
+2. Faites chauffer l'okara 3 à 4 minutes dans une poêle sèche, en remuant, jusqu'à ce qu'il soit émietté et sec.
+3. Ajoutez l'œuf battu, le sel, le sucre et le vinaigre et remuez jusqu'à ce que l'œuf soit pris, puis laissez refroidir.
+4. Mêlez doucement le poisson à l'okara refroidi et servez frais dans de petits bols.
+
+## Lexique
+- 卯の花 (うのはな) okara
+- 和える (あえる) mêler, assaisonner
+- 白身 (しろみ) poisson à chair blanche
+- 黄瀬戸 (きせと) céramique à glaçure jaune
+- キスの卯の花和え (kisu no unohana-ae) sillago à la pulpe de soja

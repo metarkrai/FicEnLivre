@@ -1,0 +1,31 @@
+nom: Grille-pain
+japonais: トースター
+litteral: 
+romaji: tōsutā
+anglais: 
+francais: 
+en_clair: Appareil à griller le pain.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, appareil électrique
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Appareil à griller le pain.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°57
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Du modèle à deux fentes jusqu'au four-grille-pain pour gratins et gros poulets.
+
+## Lexique
+- トースター grille-pain

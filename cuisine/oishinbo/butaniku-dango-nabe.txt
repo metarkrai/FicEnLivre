@@ -1,0 +1,56 @@
+nom: Marmite de boulettes de porc
+japonais: 豚肉団子鍋
+litteral: 
+romaji: butaniku dango-nabe
+anglais: 
+francais: 
+en_clair: Marmite de boulettes de porc frites au shiitake, mijotées avec chou et aburaage.
+autres_noms: 
+theme: 
+liens: dashi, kombu, katsuobushi, aburaage, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe
+tome: 
+tome_jeu_ds: 50
+chapitre: 
+episode: 
+image: ds-026-sq.jpg
+planches: ds-026-large.jpg |; ds-etape-0518.jpg | Faire les boulettes de viande; ds-etape-0520.jpg | Couper les ingrédients, Cuire dans la marmite de dashi
+statut: à vérifier
+resume: Boulettes de porc frites puis mijotées au dashi avec chou, shiitake et aburaage.
+note_interne: Fiche tirée du jeu DS (recette n°26) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°26
+verification: 
+
+## L'essentiel
+Une marmite de boulettes : porc haché, shiitake séchés, ciboule, jus de gingembre et œuf, frites à 170 °C avant d'aller dans le [[dashi|dashi]] de [[kombu|kombu]] et [[katsuobushi|katsuobushi]], assaisonné seulement de [[shoyu|sauce soja]] et de [[sake|saké]]. Tout dépend du soin mis au dashi. L'[[aburaage|aburaage]] qui s'en imbibe est étonnamment bon.
+{{ds-026-large}} {{ds-etape-0518}} {{ds-etape-0520}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- porc haché : 400 g
+- chou chinois : 1/4 pied(s)
+- ciboule (négi) : 1 pièce(s)
+- shiitake frais : 8 feuille(s)
+- shiitake séchés : 2 pièce(s)
+- aburaage : 2 feuille(s)
+- gingembre : 2 morceau(x)
+- œufs : 2 pièce(s)
+- dashi de kombu et de bonite : 2 l
+- shoyu : 100–120 ml
+- saké : 80 ml
+- sel : 1 c. à café
+
+### Étapes
+1. Pétrissez le porc avec shiitake, ciboule, gingembre, sel, saké, puis liez à l'œuf.
+2. Façonnez des boulettes, faites frire à 170 °C.
+3. Assaisonnez le dashi de saké et de shoyu, mijotez chou, shiitake et aburaage.
+4. Ajoutez les boulettes, mijotez à frémissement.
+
+## Lexique
+- 団子 (だんご) boulette
+- 鍋 (なべ) marmite
+- 椎茸 (しいたけ) shiitake

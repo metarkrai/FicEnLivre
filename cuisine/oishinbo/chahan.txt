@@ -1,0 +1,72 @@
+nom: Chāhan
+japonais: チャーハン
+litteral: 
+romaji: chāhan
+anglais: Chinese-style fried rice
+francais: riz sauté à la chinoise
+en_clair: Riz sauté au wok, grains détachés.
+autres_noms: 炒飯 (chǎofàn)
+theme: riz
+liens: cuissons-et-feu, riz, shoyu
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: wok, feu vif, riz de la veille
+tome: 4, 20
+chapitre: 27, 185
+episode: 16
+image: t04-chahan-g1.jpg
+planches: ds-061-large.jpg |; t04-chahan-g1.jpg | Le riz lancé en l'air dans le wok; t04-chahan-g2.jpg | Le riz traverse la flamme; ds-etape-0045.jpg | Faire revenir la shiokara de bonite; ds-etape-0046.jpg | Sauter avec le riz; ds-etape-0047.jpg | ; ds-etape-0049.jpg |; t20-chahan-wok.jpg | Sauter au wok : p.172; t20-chahan-shiokara.jpg | Riz sauté au shiokara de bonite : p.172
+statut: à vérifier
+resume: Riz sauté où chaque grain reste séparé, légèrement doré et enrobé d'huile.
+note_interne: Le geste de lancer le riz dans la flamme est spectaculaire en cuisine pro mais dangereux à la maison : on ne le reprend pas dans la recette.
+sources: 
+verification: 
+photos: mw-027-riz.jpg | Riz sauté de Yangzhou ; mw-027-wok.jpg | Le wok au contact des flammes ; mw-027-taijitu.jpg | Soupe en taijitu
+notes_mw: oui
+
+## L'essentiel
+Le chāhan est le riz sauté, peut-être le plus répandu des plats chinois ; la variante la plus connue est celle de Yangzhou (扬州炒饭), au jambon (ou au char siu, à la cantonaise), aux légumes, souvent à l'œuf et aux crevettes. Réussi, il ne colle pas : chaque grain est détaché, brillant d'un voile d'huile. Un riz qui s'agglutine devient presque un pilaf. Tout se joue sur le riz, la chaleur et la rapidité.
+{{mw-027-riz}}
+## Technique
+- Riz de la veille, froid et séparé à la main : il a perdu son humidité de surface.
+- Wok chauffé jusqu'à fumer légèrement, huile sur toute la paroi, puis petites quantités : plus la masse est grande, plus la température chute et plus le riz colle.
+- L'œuf, enrobé autour du riz, aide à séparer les grains ; on peut l'ajouter battu au fond du wok et le mêler à mi-cuisson.
+- Lancer le riz pour l'aérer (voir [[cuissons-et-feu|Sauté au wok]]).
+{{t04-chahan-g1}} {{t20-chahan-wok}}
+## Le wok hei
+Le « wok hei » (镬气), ou souffle du wok, est ce goût fumé que prennent les aliments au contact direct des flammes. Il faut un wok brûlant et des aliments toujours en mouvement ; beaucoup de chefs inclinent le wok pour faire entrer la flamme. La patine d'un wok bien utilisé y contribue.
+{{t04-chahan-g2}} {{mw-027-wok}}
+## Au shiokara de bonite
+Une variante élargit l'umami : le shiokara de bonite (entrailles salées et fermentées, voir [[ika-kimo-shiokara|shiokara]]) est d'abord saisi avec la ciboule dans l'huile très chaude, jusqu'à dégager un parfum grillé qui efface l'odeur forte, puis vient le riz. Dosez-le pour ne pas trop saler. Au saindoux, avec du poireau bruni, il se passe de toute autre garniture.
+Quantités pour 1 personne généreuse : 600 g de riz cuit, 3 c. à soupe de shiokara, 1 ciboule, 3 œufs, 3 c. à soupe d'huile.
+{{ds-etape-0045}} {{ds-etape-0046}} {{ds-etape-0047}} {{ds-etape-0049}} {{t20-chahan-shiokara}} {{ds-061-large}}
+## À table avec
+Le riz sauté accompagne par exemple un porc dongpo et une soupe en taijitu (yin et yang), moitié blanche à l'œuf ou au poulet, moitié verte à la ciboule chinoise.
+{{mw-027-taijitu}}
+
+## Recette simple
+### Ingrédients
+- 2 bols de [[riz]] japonais cuit la veille et refroidi (environ 300 g), émietté à la main pour séparer les grains
+- 2 œufs battus avec une pincée de sel
+- 2 cuillères à soupe d'huile neutre, ou d'huile de sésame non grillée
+- 1 tige de ciboule hachée finement et 80 g de jambon ou de poitrine de porc en petits dés
+- 1 pincée de sel, un peu de poivre et 1 cuillère à café de [[shoyu]] versée sur le bord du wok
+
+### Étapes
+1. Chauffez la poêle ou le wok à feu vif jusqu'à ce qu'il soit très chaud, puis versez l'huile et faites-la glisser sur toute la paroi.
+2. Versez les œufs et, dès qu'ils commencent à prendre, ajoutez tout de suite le riz avant qu'ils ne se figent en omelette.
+3. Écrasez le riz contre le fond avec le dos de la spatule, puis retournez-le sans cesse jusqu'à ce que les grains se détachent et sautent seuls.
+4. Ajoutez le porc ou le jambon, la ciboule, le sel et le poivre, et poursuivez 1 à 2 minutes pour dorer légèrement.
+5. Versez la sauce soja sur le bord du wok pour qu'elle caramélise et parfume, mélangez et servez aussitôt dans un bol chaud.
+
+## Recette détaillée
+Pour deux assiettes, cuire en deux fournées plutôt qu'en une : sur un feu domestique, une grande quantité de riz refroidit le wok et vapeur. Si le riz est tout juste cuit, étalez-le sur un plateau et laissez-le sécher une demi-heure à l'air avant de le sauter. Un riz trop humide donne un plat mou quelle que soit l'habileté du geste.
+
+## Lexique
+- 炒 (いた) sauter à feu vif
+- 飯 (めし) riz cuit, repas
+- 火 (ひ) feu, flamme
+- 扬州炒饭 (Yángzhōu chǎofàn, chinois) riz sauté de Yangzhou
+- 镬气 (wok hei, cantonais) souffle du wok

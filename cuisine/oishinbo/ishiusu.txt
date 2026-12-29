@@ -1,0 +1,32 @@
+nom: Meule de pierre
+japonais: 石臼
+litteral: 
+romaji: ishiusu
+anglais: 
+francais: 
+en_clair: Moulin de pierre pour moudre les céréales.
+autres_noms: 
+theme: 
+liens: soba
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, moulin
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Moulin de pierre pour moudre les céréales.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°52
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Deux grandes meules superposées, ou un petit pilon à frapper. Le soba moulu à la meule chauffe peu : la farine reste fraîche et garde sa saveur.
+
+## Lexique
+- 石臼 (いしうす) meule de pierre
+- そば粉 farine de sarrasin

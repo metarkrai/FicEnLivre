@@ -1,0 +1,49 @@
+nom: Faux canard de yuba
+japonais: 素鴨（湯葉）
+litteral: 
+romaji: 
+anglais: Mock duck of yuba
+francais: 
+en_clair: Des feuilles de soja épaisses, frites puis braisées, qui imitent le canard.
+autres_noms: 
+theme: tofu
+liens: yuba, nama-fu, shojin
+pays: Chine
+saveur: salé
+familles: légume
+type: plat
+etiquettes: yuba, végétarien, imitation
+tome: 53
+chapitre: 484
+pages: 
+episode: 
+image: t53-faux-canard.jpg
+planches: t53-faux-canard.jpg | Le faux canard de yuba : p.64; t53-yuba-braise.jpg | Le yuba frit puis braisé : p.67
+statut: à vérifier
+resume: Le « canard » végétarien de la cuisine chinoise des temples.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://thewoksoflife.com/chinese-vegetarian-duck/
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La cuisine végétarienne chinoise imite la viande avec le soja et le gluten. Ici, le « canard » est du [[yuba]] épais, frit puis braisé avec du fenouil (anis), du gingembre et des assaisonnements : la peau croustille d’abord, puis boit la sauce. Le même menu sert un « poisson blanc » et un « poulet » de gluten frais ([[nama-fu]]).
+
+## À savoir
+Contient soja et blé (sauce soja). Ne braisez pas trop longtemps : le rouleau se défait.
+
+## Recette simple
+### Ingrédients
+- 4 grandes feuilles de yuba fraîches (ou sèches réhydratées)
+- 2 cuillères à soupe de sauce soja
+- 1 cuillère à soupe de saké ou vin de Shaoxing
+- 1 cuillère à café de sucre
+- 2 lamelles de gingembre, ½ anis étoilé ou des graines de fenouil
+- 15 cl de bouillon de champignons
+- 3 cuillères à soupe d’huile
+
+### Étapes
+1. Badigeonnez les feuilles d’un peu de soja dilué, superposez-les et roulez serré.
+2. Cuisez le rouleau à la vapeur 12 minutes, puis laissez tiédir.
+3. Faites-le dorer à l’huile, 1 à 2 minutes par face.
+4. Ajoutez bouillon, soja, saké, sucre, gingembre et anis ; braisez 8 à 10 minutes à feu moyen.
+5. Laissez refroidir complètement et tranchez.

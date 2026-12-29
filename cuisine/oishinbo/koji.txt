@@ -1,0 +1,31 @@
+nom: Kōji
+japonais: 麹
+litteral: moisissure du grain
+romaji: kōji
+anglais: koji
+francais: 
+en_clair: Riz, orge ou soja ensemencé d’un moule.
+autres_noms: 
+theme: soja-fermente
+liens: 
+pays: Japon
+saveur: salé
+familles: fermentation
+type: ingrédient
+etiquettes: 
+tome: 
+chapitre: 
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Riz, orge ou soja ensemencé d’un moule.
+photos: mw-022-moromi.jpg | Préparation du moromi
+notes_mw: oui
+
+## L'essentiel
+Le kōji (麹) est à la fois la moisissure Aspergillus oryzae (parfois appelée à tort levure) et le riz ou les céréales sur lesquels elle pousse. Elle transforme amidon et protéines en sucres et acides aminés : c'est la base du miso, du shōyu, du saké, du shōchū et même du vinaigre de riz. Décrit en Chine dès 300 av. J.-C., il a été reconnu « champignon national » du Japon.
+{{mw-022-moromi}}
+
+## Lexique
+- 麹 (kōji) moisissure de fermentation

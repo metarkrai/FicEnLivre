@@ -1,0 +1,71 @@
+nom: Fabriquer le tofu
+japonais: 豆腐作り
+litteral: 
+romaji: tōfu-zukuri
+anglais: tofu making
+francais: 
+en_clair: Du grain de soja au bloc.
+autres_noms: 
+theme: tofu
+liens: tofu, okara, nigari, tofu-momen, tofu-kinugoshi, yuba, kumidashi-dofu, tofu-steak, onsen-yudofu, tofu-kakushi-yakumi, tofu-kuzu-an
+pays: Japon
+saveur: salé
+familles: soja
+type: fabrication
+etiquettes: 
+tome: 7, 22, 32, 39, 46, 47
+chapitre: 57, 200, 201, 298, 357, 421, 431
+episode: 42
+image: t07-tofu-g1.jpg
+planches: t07-tofu-g1.jpg | Soja moulu cuit avec l'eau ; t07-tofu-g2.jpg | Défoamant, broyeur et cuve : à éviter ; t07-tofu-g3.jpg | Filtrer le lait de soja dans une toile ; t07-tofu-g4.jpg | Verser le nigari dans le lait chaud ; t07-tofu-g5.jpg | Remuer au bâton dans la cuve ; t07-tofu-g6.jpg | Verser dans les moules ; t07-tofu-g7.jpg | Presser le caillé ; t07-tofu-g8.jpg | Découper en blocs ; t07-tofu-g9.jpg | Moules pressés sous poids; t22-go.jpg | La bouillie de soja (go) : p.66; t22-toile-presser.jpg | Presser le go dans une toile : p.66; t22-nigari.jpg | Verser le nigari dans le lait de soja : p.67; t22-caille.jpg | Le caillé se sépare : p.67; t22-moule-presse.jpg | Presser dans les moules : p.73; t22-demoulage.jpg | Démouler dans l'eau : p.73; t32-tofu-nitori.jpg | Méthode « cuite » : la bouillie est chauffée avant filtrage : p.198; t32-tofu-namatori.jpg | Méthode « crue » : filtrer avant de cuire : p.198; t32-tofu-okara-cru.jpg | L'okara qui sort du broyeur : p.198; t32-tofu-lait-soja.jpg | Verser le lait de soja : p.194; t32-tofu-moules.jpg | Les moules du tofu soyeux et du tofu ferme : p.195; t32-tofu-caille-cuve.jpg | Le caillé qui se forme dans le lait de soja : p.190; t32-tofu-blocs-eau.jpg | Les blocs de tofu dans l'eau : p.190; t39-tofu-moulage.jpg | Le lait de soja et le moulage : p.100; t46-tofu-lait.jpg | Filtrer le lait de soja et cailler : p.174; t46-tofu-moule.jpg | Le moule à pression garni d’un linge : p.174; t47-tofu-moule.jpg | Le tofu maison pris au nigari : p.220
+statut: à vérifier
+sources: osaka-c.ed.jp (trempage et broyage) ; city.asahikawa.hokkaido.jp (5 kg de soja, 3 fois d'eau, 15 à 24 h de trempage) ; honda.co.jp/kids/jiyuu-kenkyu/pdf/mg_28.pdf (nigari prend vite, sulfate de calcium plus lentement)
+resume: Du grain de soja au bloc.
+
+## L'essentiel
+1. Tremper le soja puis le broyer avec de l'eau : c'est la bouillie (go).
+2. Cuire et filtrer dans une toile : lait de soja d'un côté, [[okara]] de l'autre.
+3. Ajouter le coagulant au lait chaud.
+4. Mouler, presser ou non, démouler dans l'eau.
+Avant le moulage, le caillé se mange tel quel : [[kumidashi-dofu]].
+{{t22-go}} {{t07-tofu-g3}} {{t22-toile-presser}} {{t22-nigari}} {{t22-caille}} {{t22-moule-presse}} {{t22-demoulage}}
+## Le soja et l'eau
+Grain entier, de culture sans pesticide, séché au soleil (un soja séché à la machine se fend au trempage) ; une eau de puits profond.
+{{t39-tofu-moulage}}
+## La fabrication artisanale
+- Cuisson à surveiller contre le débordement ; beaucoup ajoutent un défoamant au broyat, qu'une bonne boutique évite.
+- Le [[nigari]] versé dans le lait chaud en remuant doucement au bâton coagule vite : il faut un lait bien concentré et du doigté, sinon le caillé garde des trous.
+- Le caillé va dans des moules tapissés de toile, couvert, pressé sous poids jusqu'à ce que l'eau cesse de couler, démoulé dans l'eau et coupé au couteau.
+- Encore tiède, sans sauce ni condiment, il a une couleur crème et un goût de soja marqué.
+{{t07-tofu-g1}} {{t07-tofu-g2}} {{t07-tofu-g4}} {{t07-tofu-g5}} {{t07-tofu-g6}} {{t07-tofu-g7}} {{t07-tofu-g8}} {{t07-tofu-g9}} {{t46-tofu-lait}}
+## Lait « cru » ou « cuit »
+Méthode cuite (nitori) : chauffer la bouillie puis filtrer ; goût dense, plus d'âpreté, les peaux cuisant avec. Méthode crue (namatori) : filtrer à cru, puis cuire le lait seul ; goût plus léger et net.
+{{t32-tofu-nitori}} {{t32-tofu-namatori}} {{t32-tofu-okara-cru}} {{t32-tofu-lait-soja}}
+## Coagulants
+Le [[nigari]] traditionnel est du chlorure de magnésium ; le sulfate de calcium et le glucono-delta-lactone donnent plusieurs fois plus de tofu avec le même soja, mais plus aqueux et plus pauvre. Le pH obtenu va de 6,7 à 6,1 avec le nigari, de 6,4 à 6,0 avec le sulfate, de 6,0 à 5,4 avec le lactone. Un lait alcalin prend mal, un lait acide très vite. Voir [[onsen-yudofu]].
+## Un tofu pour chaque plat
+Une eau bien répartie dans le caillé donne une texture lisse ; presser après coup un tofu ordinaire la chasse de façon inégale et le rend grumeleux : pour un tofu ferme, mieux vaut le fabriquer ferme.
+- À griller : soja de Tanba riche en protéines, lait 2 à 3 °C au-dessus des 70-75 °C habituels, coagulant proche du nigari naturel, pressage long et progressif.
+- De marmite : soja gras de Hokkaidō, lait aussi épais que pour le momen, coagulation au plus bas (68 °C) avec très peu de coagulant, pressage léger.
+- À napper : soja sucré d'Akita, lait plus épais, sulfate de calcium, pris sans pressage comme un [[tofu-kinugoshi]].
+{{t32-tofu-moules}} {{t32-tofu-caille-cuve}} {{t32-tofu-blocs-eau}}
+## Chez soi
+Broyer au mixeur, presser dans un linge ; avec peu de lait, ajouter le nigari n'est pas difficile. Faute de moule, une boîte à presser les sushis, percée au fond et garnie d'un linge, laisse l'eau s'écouler. Dix blocs ne sont pas un gros travail. Soja trempé la veille, lait le matin.
+{{t46-tofu-moule}} {{t47-tofu-moule}}
+## À savoir
+Le soja et son lait ne se consomment pas crus : bien les cuire.
+
+## Recette simple
+### Ingrédients
+- 300 g de soja jaune sec, trempé 15 à 24 heures dans 3 fois son volume d'eau
+- 1,5 litre d'eau pour le broyage et 1 litre pour la cuisson
+- 1 cuillère à café rase de nigari (chlorure de magnésium) diluée dans 50 ml d'eau tiède
+- 1 petit moule percé garni d'une toile, 1 grande toile fine
+
+### Étapes
+1. Égouttez le soja, puis mixez-le avec 1,5 litre d'eau en trois fois, pour obtenir une bouillie fine (nama-go).
+2. Versez-la dans une casserole de 3 litres avec 1 litre d'eau, portez à ébullition en remuant, et laissez frémir 5 minutes en surveillant le débordement.
+3. Filtrez la bouillie sur la toile au-dessus d'une autre casserole, puis pressez fermement pour recueillir le lait de soja ; gardez l'okara.
+4. Chauffez le lait à 75 °C environ, hors du feu, puis versez le nigari en filet, en remuant lentement 3 tours, sans plus.
+5. Couvrez 10 minutes, jusqu'à ce que des flocons se forment, puis versez le caillé dans le moule garni de toile.
+6. Rabattez la toile, posez un poids de 1 kg pendant 15 minutes, puis démoulez le bloc dans l'eau froide.

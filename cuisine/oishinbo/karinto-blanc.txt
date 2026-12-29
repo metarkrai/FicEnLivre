@@ -1,0 +1,52 @@
+nom: Karintō blanc
+japonais: 白いかりんとう
+litteral: 
+romaji: shiroi karintō
+anglais: 
+francais: 
+en_clair: Bâtonnets de pâte frits à 160 °C, roulés dans le sucre.
+autres_noms: 
+theme: wagashi
+liens: 
+pays: Japon
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, friture, confiserie
+tome: 
+tome_jeu_ds: 58
+chapitre: 
+episode: 
+image: ds-053-sq.jpg
+planches: ds-053-large.jpg |; ds-etape-0599.jpg | Préparer la pâte, Découper la pâte, Frire et enrober de sucre
+statut: à vérifier
+resume: Bâtonnets de pâte à la farine et au sirop de malt, frits à 160 °C puis roulés dans le sucre blanc.
+note_interne: Fiche tirée du jeu DS (recette n°53) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°53
+verification: 
+conservation: se garde longtemps
+
+## L'essentiel
+Un goûter fait maison : pâte de farine, levure, 100 ml d'eau et sirop de malt, coupée en bâtonnets de 6 cm, frite à 160 °C jusqu'à gonflement et roulée dans le sucre encore chaude.
+{{ds-053-large}} {{ds-etape-0599}}
+## Technique
+Ne pas pétrir comme des udon : garder la pâte à la dureté d'un lobe d'oreille, pour des karinto tendres.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- farine de blé : 2 tasse(s) de 200 ml
+- levure chimique : 2 c. à café
+- sirop de malt : 1 c. à soupe
+- sucre blanc : selon le goût
+- huile : selon le goût
+
+### Étapes
+1. Tamisez farine et levure, ajoutez eau et sirop de malt : pâte.
+2. Façonnez des bâtonnets de 6 cm.
+3. Faites frire à 160 °C jusqu'à gonflement.
+4. Égouttez et roulez dans le sucre encore chauds.
+
+## Lexique
+- かりんとう karintō
+- 麦芽 (ばくが) malt
+- 砂糖 (さとう) sucre

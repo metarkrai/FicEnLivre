@@ -1,0 +1,37 @@
+nom: Faux ikura
+japonais: 人造イクラ
+litteral: 
+romaji: jinzō ikura
+anglais: 
+francais: 
+en_clair: Billes de gélatine imitant les œufs de saumon.
+autres_noms: 
+theme: 
+liens: oeufs-de-poisson, kamaboko-maison, caviar-service-russe
+pays: Japon
+saveur: 
+familles: poisson, faux
+type: ingrédient
+etiquettes: jeu DS, œufs de poisson, test
+tome: 57
+chapitre: 523
+episode: 
+image: t57-ikura-billes.jpg
+planches: t57-ikura-billes.jpg | Des œufs « de saumon » artificiels : p.129
+statut: à vérifier
+resume: Billes de gélatine imitant les œufs de saumon.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+De faux œufs de saumon : des capsules de gélatine remplies d'huile de foie de poisson assaisonnée. Le vrai ikura, tendre et éclatant sous la langue, est tout autre chose ; avec de l'eau chaude, le vrai blanchit, le faux ne change pas.
+{{t57-ikura-billes}}
+## Un repas d'imitations
+Un gastronome peut s'en servir pour rompre avec des convives qui se disputent : « œufs de saumon », faux [[caviar-service-russe|caviar]] d'œufs de poissons de la famille de la carpe, « pattes de crabe » en [[kamaboko-maison|kamaboko]] dans une sauce crémeuse au chou chinois, et « steak » de chutes de viande recollées.
+## À savoir
+La viande recollée doit être cuite à cœur : les bactéries de surface se retrouvent à l'intérieur.
+
+## Lexique
+- イクラ œufs de saumon
+- 人造 (じんぞう) artificiel

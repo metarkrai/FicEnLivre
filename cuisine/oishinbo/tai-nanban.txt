@@ -1,0 +1,61 @@
+nom: Tête de daurade façon nanban
+japonais: 鯛の南蛮仕立て
+litteral: 
+romaji: tai no nanban jitate
+anglais: 
+francais: 
+en_clair: Tête de daurade salée, ébouillantée, poêlée sous ciboule, nappée de dashi.
+autres_noms: 
+theme: 
+liens: tai-sauvage-elevage, dashi, katsuobushi, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, daurade, tête, insolite
+tome: 
+chapitre: 
+episode: 
+image: ds-001-sq.jpg
+planches: ds-001-large.jpg |; ds-etape-0426.jpg | Saler; ds-etape-0427.jpg | Ébouillanter, Écailler; ds-etape-0428.jpg | Poivrer et fariner; ds-etape-0429.jpg | Cuire à l'étuvée, Dorer, Griller le poireau; ds-etape-0601.jpg | Dresser dans un bol
+statut: à vérifier
+resume: Tête de daurade salée, ébouillantée, cuite à l'étouffée sous du vert de ciboule puis redorée, nappée de dashi au shoyu.
+note_interne: Fiche tirée du jeu DS (recette n°1) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°1
+verification: 
+saison: printemps
+
+## L'essentiel
+Une tête de daurade à la mode d'une maison réputée de Hakata : tout est dans le nettoyage, long, mais qui révèle son goût.
+{{ds-001-large}} {{ds-etape-0601}}
+## Le parage
+Saler 10 minutes, ébouillanter sur grille (shimofuri), racler les écailles au dos du couteau.
+{{ds-etape-0426}} {{ds-etape-0427}} {{ds-etape-0428}}
+## La cuisson
+Cuire d'abord à l'étuvée 8 minutes avec de la ciboule verte (ou du poireau) qui protège et parfume, jusqu'à belle dorure, puis jeter la ciboule avec l'huile.
+{{ds-etape-0429}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- tête de daurade : 1 poisson(s)
+- ciboule (négi) : 4 pièce(s)
+- farine faible : 2 c. à soupe
+- sel : un peu moins de 1 c. à café
+- poivre noir : un peu
+- dashi de bonite : 2 tasse(s) de 200 ml
+- shoyu clair : 2/3 c. à soupe
+- saké : 1 c. à soupe
+- huile : 4 c. à soupe
+
+### Étapes
+1. Salez la tête, laissez reposer 10 min.
+2. Posez sur une grille, versez de l'eau bouillante sur les deux faces, raclez les écailles, lavez, épongez.
+3. Poivrez, farinez très légèrement.
+4. Poêle huilée garnie du vert de ciboule, posez la tête, couvrez de vert ; cuisez à couvert à feu moyen environ 8 min.
+5. Retirez la tête, jetez ciboule et huile ; huile neuve, redorez les deux faces ; dorez le blanc de ciboule au four.
+6. Napper de dashi assaisonné, ajoutez du blanc de ciboule en fils.
+
+## Lexique
+- 鯛 (たい) daurade
+- 南蛮 (なんばん) à la manière « barbares du Sud »
+- 霜降り (しもふり) ébouillanter

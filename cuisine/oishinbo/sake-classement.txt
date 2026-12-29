@@ -1,0 +1,32 @@
+nom: Grades et étiquettes du saké
+japonais: 清酒の級別とラベル
+litteral: 
+romaji: 
+anglais: Sake grades and labels
+francais: 
+en_clair: Anciens grades fiscaux, noms maison et ventes par catégorie.
+autres_noms: 
+theme: 
+liens: sake, junmai-shu, ginjo-shu, honjozo-shu
+pays: Japon
+saveur: salé
+familles: boisson
+type: thème
+etiquettes: saké, étiquette, conservation
+tome: 54
+chapitre: 496
+pages: 
+episode: 
+image: t54-frigo.jpg
+planches: t54-frigo.jpg | Le saké fragile gardé au froid : p.122; t54-etiquettes.jpg | Les noms de qualité maison : p.125; t54-anciens-grades.jpg | Les anciens grades sur l’étiquette : p.126
+statut: à vérifier
+resume: Ce que disent, ou ne disent pas, les mots sur la bouteille.
+note_interne: Abolition des grades en 1992 recoupée ; le reste vient du récit.
+sources: https://gendai.media/articles/-/158121
+verification: tome 54 lu page par page ; fiche de repères
+
+## L'essentiel
+Avant, le saké était classé en tokkyū, ikkyū, nikyū (spécial, premier, second), surtout pour fixer la taxe : un bon saké non soumis à l’examen restait « second ». Le système a disparu (le grade spécial en 1989, le reste en 1992, selon le récit), remplacé par des noms maison (tokusen, jōsen, kasen…), sans critère commun. Selon le récit, en 1994, les ginjō faisaient 3,9 % des ventes, les junmai 4,1 %, le honjōzō 15,2 % et le saké ordinaire 76,7 %. Les ginjō demandent le froid et l’ombre : le manga reproche à un grand magasin de les laisser sous les lampes, alors que les vins sont en cave climatisée.
+
+## À savoir
+Statistiques de 1994 données par le récit, non revérifiées. L’alcool est à consommer avec modération ; il est à éviter pendant la grossesse.

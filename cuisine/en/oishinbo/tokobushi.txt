@@ -1,0 +1,14 @@
+nom: Sake-steamed tokobushi
+en_clair: Small shellfish, a cousin of abalone, with sake.
+resume: Small shellfish, a cousin of abalone, with sake.
+legendes: Tokobushi in a basket: p.203
+legendes_photos: Tokobushi
+
+## The essentials
+A small shellfish related to abalone. Steaming with sake gives it a deep flavour. Simmered in sake and soy sauce, shelled and without its liver, it also flavours rice ([[tokobushi-gohan]]).
+{{mw-029-tokobushi}}
+{{t17-tokobushi-panier}}
+
+## Glossary
+- 常節 (とこぶし) small abalone
+- 酒蒸し (さかむし) steaming with sake

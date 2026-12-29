@@ -1,0 +1,47 @@
+nom: Pigeonneau frit à la chinoise, peau craquante
+japonais: 小鳩の中華風空揚げ
+litteral: 
+romaji: 
+anglais: Chinese-style crispy fried squab
+francais: 
+en_clair: Un pigeonneau mariné aux aromates chinois puis frit et arrosé d’huile brûlante pour obtenir une peau qui craque.
+autres_noms: 
+theme: chine
+liens: poulet-croustillant, uzura-maruyaki
+pays: Chine
+saveur: salé
+familles: volaille, columbidés
+type: plat
+etiquettes: pigeonneau, friture, chine, peau croustillante
+tome: 61
+chapitre: 561, 562
+pages: 
+episode: 
+image: t61-marinade.jpg
+planches: t61-marinade.jpg | Le pigeonneau dans sa marinade chinoise : p.175; t61-huile-chaude.jpg | L'huile brûlante versée sur la peau : p.175; t61-pigeonneau.jpg | Le pigeonneau frit, peau craquante : p.175
+statut: à vérifier
+resume: Il se mange avec les doigts, plus parfumé que le poulet.
+note_interne: 
+sources: https://www.stheadline.com/food/3362864/
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le pigeonneau (kobato) marine avec de la ciboule, du gingembre et des épices, sèche, puis frit ; on verse de l’huile très chaude sur la peau pour la rendre craquante, comme pour le [[poulet-croustillant|poulet croustillant]]. Sa chair est dense, plus forte que celle du poulet, avec un léger goût de sang près de la poitrine. La même recette vaut pour la caille, plus légère (voir [[uzura-maruyaki|les cailles rôties]]). Dans le manga, ce « point aveugle » est un aliment que les Japonais voient dans les parcs mais ne pensent pas à manger.
+
+## À savoir
+N’utilisez que des pigeonneaux d’élevage (jamais de pigeons de ville). Huile à 160 °C dans une grande marmite, volaille parfaitement sèche ; cuisez à cœur selon les recommandations pour la volaille.
+
+## Recette simple
+### Ingrédients
+- 1 pigeonneau d’élevage
+- 2 tiges de ciboule, gingembre
+- 2 cuillerées à soupe de sauce soja, 1 de saké, 1 pincée de cinq-épices
+- 1 cuillerée à soupe de maltose ou miel, 2 cuillerées à soupe de vinaigre de riz
+- huile de friture
+
+### Étapes
+1. Marinez le pigeonneau 4 heures au froid.
+2. Ébouillantez la peau, enduisez de maltose au vinaigre.
+3. Faites sécher 4 heures à l’air au réfrigérateur.
+4. Frire environ 7 minutes à 160 °C en arrosant la peau.
+5. Laissez reposer 5 minutes et découpez.

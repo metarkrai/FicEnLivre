@@ -1,0 +1,31 @@
+nom: Fouet
+japonais: 泡立て器
+litteral: 
+romaji: awadateki
+anglais: 
+francais: 
+en_clair: Fouet manuel ou batteur électrique.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Fouet manuel ou batteur électrique.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°24
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Pour monter, mélanger. Un fouet en inox d'une longueur proche du diamètre du bol est le plus pratique.
+
+## Lexique
+- 泡立て器 (あわだてき) fouet

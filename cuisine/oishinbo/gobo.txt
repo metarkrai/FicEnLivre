@@ -1,0 +1,13 @@
+nom: Gobō (bardane)
+japonais: 牛蒡
+en_clair: Longue racine de bardane au goût de terre et de noisette.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+On la brosse, on la coupe en copeaux et on la fait mijoter ou frire. Elle reste ferme sous la dent.

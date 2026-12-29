@@ -1,0 +1,42 @@
+nom: Kurobuta de Kagoshima
+japonais: 黒豚
+litteral: porc noir
+romaji: kurobuta
+anglais: Kagoshima Berkshire pork
+francais: porc noir de Kagoshima
+en_clair: Porc de race Berkshire élevé à Kagoshima.
+autres_noms: 薩摩黒豚 (Satsuma kurobuta)
+theme: 
+liens: tonkatsu, katsudon
+pays: Japon
+saveur: 
+familles: viande
+type: ingrédient
+etiquettes: porc, Kagoshima, Berkshire
+tome: 4
+chapitre: 31
+episode: 20
+image: t04-kurobuta-g1.jpg
+planches: t04-kurobuta-g1.jpg | La longe de porc
+statut: à vérifier
+resume: Porc noir de race Berkshire élevé à Kagoshima, à la chair fine et à la graisse douce.
+note_interne: Histoire (note seulement) : porcs venus de Ryūkyū vers 1609, croisés plus tard avec le Berkshire. Le manga place l'arrivée de la race à l'époque d'Edo ; les sources actuelles parlent de porcs venus de Ryūkyū vers 1609 et de croisements avec des Berkshire plus tard. À simplifier sans citer de date unique.
+sources: 
+verification: 
+photos: mw-031-kurobuta.jpg | Porcs kurobuta
+notes_mw: oui
+
+## L'essentiel
+Le kurobuta (黒豚, « cochon noir ») vient du Berkshire anglais, mais la souche japonaise est reconnue à part ; celui de Kagoshima, au sud de Kyūshū, est réputé. Plus persillé que le porc ordinaire, il a une fibre fine, un goût marqué et une graisse blanche, douce et peu odorante. Il se vend plus cher.
+{{mw-031-kurobuta}} {{t04-kurobuta-g1}}
+## L'élevage
+L'association des éleveurs de kurobuta de Kagoshima (鹿児島県黒豚生産者協議会) impose des règles strictes : croissance lente (environ 230 à 270 jours), élevage avec de l'espace, et 10 à 20 % de patate douce dans l'alimentation pendant au moins 60 jours en fin de croissance. Rien à voir avec des porcs serrés, engraissés en quatre mois avec des antibiotiques et parfois vendus sous la même étiquette.
+## En cuisine
+Là où la viande se montre : [[tonkatsu]], tranches fines en shabu-shabu, poitrine braisée.
+
+## Lexique
+- 黒 (くろ) noir
+- 豚 (ぶた) porc
+- 鹿児島 (かごしま) Kagoshima
+- 黒豚 (kurobuta) porc noir
+- 鹿児島県黒豚生産者協議会 (Kagoshima-ken kurobuta seisansha kyōgikai) association des éleveurs de kurobuta de Kagoshima

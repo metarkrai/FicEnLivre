@@ -1,0 +1,61 @@
+nom: Huîtres grillées et leurs sauces
+japonais: 焼き牡蠣
+litteral: huîtres grillées
+romaji: yaki-gaki
+anglais: grilled oysters
+francais: huîtres grillées
+en_clair: Huîtres cuites sur la grille ou au four, avec soja-sudachi, miso ou sanshō.
+autres_noms: 
+theme: 
+liens: kaki-cru,kaki-champagne,kaki-chinois,karasumi
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: huître,grill,barbecue,miso,hiver
+tome: 20, 33
+chapitre: 184, 185, 186, 304
+pages: 156-163, 192
+episode: 
+image: t20-huitre-grille-pose.jpg
+planches: t20-huitre-grille-pose.jpg | Huîtres prêtes à griller : p.155; t20-huitre-grille.jpg | Les huîtres sur la grille : p.156; t20-huitre-miso.jpg | Grillées, sauce au miso : p.163; t20-huitre-sansho.jpg | Au sanshō et à la karasumi : p.192; t33-huitres-safran.jpg | Huîtres tièdes au safran et à la citronnelle : p.119
+statut: à vérifier
+resume: Trois sauces pour l'huître grillée : soja et agrume, miso, feuilles de sanshō et poutargue.
+note_interne: Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026). Huîtres mi-crues (tome 20), à peine tièdes (tome 33).
+sources: https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/norovirus.html ; https://getfish.com.au/ja/blogs/recipes/miso-glazed-baked-oysters-recipe
+verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
+saison: automne,hiver
+conservation: 
+
+## L'essentiel
+L'huître grillée s'arrose de son propre jus, et se mange à peine cuite, encore moelleuse.
+{{t20-huitre-grille-pose}} {{t20-huitre-grille}}
+## Accompagnements
+- Sauce soja, saké, jus de sudachi (petit agrume vert), sésame et ciboule.
+- Miso rouge de Sendai détendu au mirin et au sudachi.
+- Réduction du jus aux feuilles de sanshō râpées, sous de la poutargue en poudre.
+{{t20-huitre-miso}} {{t20-huitre-sansho}}
+## Au safran et à la citronnelle
+Dans la cuisine franco-chinoise, des huîtres de roche parfumées d'une liqueur, d'un peu de sauce soja, de safran et de citronnelle passent au four et se servent à peine tièdes, avec le moelleux et le parfum de l'huître crue.
+{{t33-huitres-safran}}
+## À savoir
+À peine cuite, l'huître reste crue pour les microbes (norovirus) : prendre des huîtres vendues pour être mangées crues. Pour les personnes fragiles, chauffer à 85-90 °C à cœur pendant 90 secondes.
+
+## Recette simple
+### Ingrédients (12 huîtres)
+- 12 huîtres creuses
+- **Sauce agrume** : 1 cuillère à soupe de soja, 1 de saké, 1 de jus de sudachi ou de citron vert, quelques gouttes d'huile de sésame, ciboule hachée
+- **Sauce miso** : 2 cuillères à soupe de miso, 1 de mirin, 1 cuillère à café de jus de citron vert
+
+### Étapes
+1. Ouvrez les huîtres ou posez-les fermées sur la grille, partie creuse en bas.
+2. Chauffez à feu vif jusqu'à ce que le jus frémisse sur les bords, en gardant le centre de la chair à peine pris.
+3. Ajoutez la sauce choisie et laissez-la chauffer un instant dans la coquille.
+4. Servez aussitôt, avec la pince : les coquilles brûlent.
+
+## Recette détaillée
+Version au sanshō : badigeonnez de saké et de soja, passez au four, retirez la chair, réduisez le jus avec des feuilles de sanshō râpées, roulez l'huître dans de la [[karasumi]] grillée et pilée, puis nappez.
+
+## Lexique
+- 酢橘 (すだち) sudachi
+- 山椒 (さんしょう) poivre japonais

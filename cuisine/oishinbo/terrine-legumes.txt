@@ -1,0 +1,49 @@
+nom: Terrine de légumes
+japonais: 野菜のテリーヌ
+litteral: 
+romaji: 
+anglais: Vegetable terrine
+francais: 
+en_clair: Des légumes pris en couches dans un appareil aux œufs, servis froids en tranches.
+autres_noms: 
+theme: australie
+liens: bento-jubako, australie
+pays: France / Australie
+saveur: salé
+familles: légume
+type: plat
+etiquettes: australie, bento
+tome: 59
+chapitre: 544
+pages: 
+episode: 
+image: t59-terrine-part.jpg
+planches: t59-terrine-part.jpg | La terrine de légumes dans le bentō : p.194; t59-legumes-australie.jpg | Des légumes colorés et parfumés : p.193
+statut: à vérifier
+resume: La terrine d’un chef de Sydney, glissée dans le bentō du dernier duel.
+note_interne: Recette non donnée par le manga : terrine publiée, reformulée.
+sources: https://www.doitinparis.com/fr/terrine-de-legumes-trois-couleurs-17622
+verification: tome 59 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Dans le [[bento-jubako|bentō]] du duel final, la terrine vient d’un restaurant de Sydney, le Cicada, du chef Peter Doyle. Elle met en avant des légumes australiens, jugés bien plus parfumés et colorés que ceux des supermarchés japonais. Le manga ne donne pas la recette : celle ci-dessous est une terrine à la française.
+
+## À savoir
+Préparation aux œufs et à la crème : garder au frais et manger dans les 2 à 3 jours.
+
+## Recette simple
+### Ingrédients
+- 500 g de carottes
+- 500 g de courgettes
+- 500 g d’épinards
+- 3 œufs
+- 3 cuillères à soupe de fécule de maïs
+- 3 cuillères à soupe de crème épaisse
+- Sel, poivre, muscade, beurre pour le moule
+
+### Étapes
+1. Cuisez chaque légume à part et égouttez-les très bien.
+2. Mixez chacun séparément avec un œuf, 1 cuillère de fécule, 1 cuillère de crème et l’assaisonnement.
+3. Versez en trois couches dans un moule à terrine beurré d’environ 1 kg.
+4. Cuisez au bain-marie à 140 °C en chaleur statique (ou 120 °C en chaleur tournante) pendant 1 heure 15.
+5. Laissez refroidir puis gardez au frais une nuit avant de trancher.

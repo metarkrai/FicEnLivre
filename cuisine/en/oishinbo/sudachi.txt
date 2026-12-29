@@ -1,0 +1,11 @@
+nom: Sudachi
+en_clair: Small, very tart green Japanese citrus.
+resume: A fresh, sour green Japanese citrus, a specialty of Tokushima.
+legendes_photos: Sudachi
+
+## The essentials
+Sudachi (スダチ) is a small green Japanese citrus, about as fresh and light as yuzu, with the sourness of limes. It is squeezed over fish and dishes. It is the speciality of Tokushima.
+{{mw-013-sudachi}}
+
+## Glossary
+- スダチ (sudachi) small green citrus

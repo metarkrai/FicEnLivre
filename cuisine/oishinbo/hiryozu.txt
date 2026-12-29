@@ -1,0 +1,38 @@
+nom: Hiryōzu
+japonais: 飛竜頭
+litteral: «tête de dragon volant»
+romaji: hiryōzu
+anglais: fried tofu dumpling
+francais: 
+en_clair: Boulette de tofu frite, garnie.
+autres_noms: 
+theme: tofu
+liens: junsai, tofu, koya-dofu
+pays: Japon
+saveur: salé
+familles: soja
+type: plat
+etiquettes: 
+tome: 1, 51
+chapitre: 4, 464
+episode: 2
+image: t51-ganmo.jpg
+planches: t51-ganmo.jpg | Les ganmodoki mijotés aux légumes : p.20
+statut: à vérifier
+sources: 
+resume: Boulette de tofu frite, garnie.
+photos: mw-004-ganmo.jpg | Hiryōzu (ganmodoki)
+notes_mw: oui
+
+## L'essentiel
+Le hiryōzu (飛龍頭) est un beignet de [[tofu]] pressé, lié et garni de petits morceaux, puis frit. Son nom courant est ganmodoki (がんもどき) ; « hiryōzu » s'emploie surtout dans le Kansai.
+{{mw-004-ganmo}}
+## Versions
+- Mijoté avec carotte, shiitake, haricots verts et lotus, au soja, sucre et mirin : chaque ingrédient cède son goût au jus, que le ganmodoki absorbe puis rend à la bouchée.
+- De luxe, à la langouste d'Ise (ise-ebi), dans un bouillon clair au [[junsai]].
+{{t51-ganmo}}
+
+## Lexique
+- 飛竜頭 (ひりょうず) boulette de tofu frite
+- 飛龍頭 (hiryōzu) beignet de tofu
+- がんもどき (ganmodoki) autre nom du hiryōzu

@@ -1,0 +1,44 @@
+nom: Saké tiédi (kan)
+japonais: 燗酒
+litteral: 
+romaji: 
+anglais: Warmed sake
+francais: 
+en_clair: Du saké réchauffé au bain-marie, souvent autour de 40 °C.
+autres_noms: 
+theme: 
+liens: sake, ginjo-shu
+pays: Japon
+saveur: salé
+familles: boisson
+type: plat
+etiquettes: saké, nurukan, température
+tome: 54
+chapitre: 497
+pages: 
+episode: 
+image: t54-nurukan.jpg
+planches: t54-nurukan.jpg | Le saké tiédi versé : p.140; t54-shimeharitsuru.jpg | Un junmai ginjo servi tiède : p.140
+statut: à vérifier
+resume: Tiédir un junmai ginjō n’est pas un crime.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/articles/1804
+verification: tome 54 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au bar, on sert un junmai ginjō Shimeharitsuru en nurukan, tiède. Le patron soutient que la chaleur réveille le goût et le parfum de certains sakés, et qu’il ne faut pas croire qu’un ginjō ne se chauffe jamais. On distingue hitohada-kan (35 °C), nurukan (40 °C) et atsukan (50 °C).
+
+## À savoir
+L’alcool s’évapore vers 78 °C : ne faites pas bouillir. L’alcool est à consommer avec modération ; il est à éviter pendant la grossesse.
+
+## Recette simple
+### Ingrédients
+- 1 carafe (tokkuri)
+- du saké
+- une casserole d’eau
+
+### Étapes
+1. Chauffez l’eau à environ 80 °C et coupez le feu.
+2. Remplissez la carafe et plongez-la jusqu’au col.
+3. Couvrez l’ouverture pour garder le parfum.
+4. Retirez après environ 2 minutes, à 40-50 °C.

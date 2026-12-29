@@ -1,0 +1,47 @@
+nom: Charcoal-grilled aged steak
+en_clair: Beef left to mature about ten days, grilled over embers and salted only afterwards.
+resume: A very good beef only gives its full taste after about ten days' ageing; over embers, it is salted after cooking.
+litteral: aged steak grilled over charcoal
+autres_noms: サーロインステーキ
+legendes: Steak on its cast iron plate with lemon | Slices of meat on the grill | Cross-section of an aged meat
+legendes_photos: beef hanging to age
+
+## The essentials
+A very well reared beef, over three years old, does not yet have its full taste at slaughter: about ten days of cold ageing turns proteins into amino acids and inosinate (see [[boeuf-choix]]). Grilled over charcoal, strong dry heat, the steak takes on an ember aroma. Ageing in controlled air is dry-ageing; wet ageing under vacuum is the common supermarket kind.
+{{t09-steak-g3}} {{mw-080-carcasses}} {{t09-steak-g4}}
+## Ageing
+Under vacuum or in a cold room at about 2 °C: 5 to 10 days commonly, 10 to 15 for more character. Long dry-ageing (one to two months, controlled humidity) adds mould, dry crust and a stronger taste.
+## Grilling
+Embers covered in white ash, hot grate, meat out of the fridge half an hour ahead; 2 to 3 minutes a side for a criss-cross crust, turned once without pressing; rest 3 to 5 minutes; serve on hot cast iron with a lemon wedge.
+{{t09-steak-g2}}
+## When to salt?
+Here after cooking, since salt draws juice. From J. Kenji López-Alt's tests (simplified):
+- 0 to 3 minutes before: salt goes in before water comes out;
+- 3 to 40 minutes before: surface water hinders browning;
+- over 40 minutes before: the water is reabsorbed and salt penetrates;
+- after: only the surface is seasoned.
+When to pepper is a matter of taste, since cooking changes its flavour.
+## Good to know
+Home ageing without control of temperature and hygiene is a health risk.
+
+## Simple recipe
+### Ingredients
+- 1 beef sirloin aged 10 days, 2.5 cm thick (about 250 g)
+- Fine salt and freshly milled pepper
+- 1 lemon wedge and a little watercress
+
+### Steps
+1. Take the meat out of the cold 30 minutes before cooking and dry it with kitchen paper without salting.
+2. Prepare a charcoal grill: wait for red embers covered in white ash and oil the rack.
+3. Lay on the meat and sear 3 minutes without moving it, until golden bar marks.
+4. Turn, cook 2 to 3 minutes on the other side and rest 4 minutes on a rack.
+5. Salt and pepper, set on a hot plate with the lemon and watercress, and serve.
+
+## Detailed recipe
+In a pan, searing meat salted at the last moment also gives a good crust; whether to salt before or after is judged by trying (see [[cuissons-et-feu|seared, rested then covered steak]]). A marbled piece of wagyu cooks faster and drops more fat on the embers: lower the heat. A thinner steak, minced if need be, cooks like [[hamburger|hamburger]].
+
+## Glossary
+- 熟成 (じゅくせい) ageing
+- サーロイン sirloin
+- 炭火焼き (すみびやき) charcoal grilled
+- イノシン酸 (イノシンさん) inosinic acid

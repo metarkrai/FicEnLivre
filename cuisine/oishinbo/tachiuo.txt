@@ -1,0 +1,48 @@
+nom: Sabre (tachiuo) cru à la coréenne
+japonais: 太刀魚の刺身
+litteral: 
+romaji: 
+anglais: Korean-style cutlassfish sashimi
+francais: 
+en_clair: Du sabre cru enveloppé dans une feuille avec piment et ail.
+autres_noms: 
+theme: coree
+liens: coree, sauces-et-ferments, wasabi
+pays: Corée
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: tachiuo, sabre, ssam, gochujang
+tome: 55
+chapitre: 501
+pages: 
+episode: 
+image: t55-sabre-sashimi.jpg
+planches: t55-sabre-sashimi.jpg | Le sashimi de sabre à la coréenne : p.30; t55-sabre-ssam.jpg | Le poisson enveloppé dans une feuille : p.31
+statut: à vérifier
+resume: Le même poisson cru, mangé tout autrement qu’au Japon.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/anisakis.html
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On pose une tranche de sabre cru sur une feuille (idéalement de périlla, à défaut de laitue), on ajoute du [[sauces-et-ferments|gochujang]] et des morceaux d’ail cru, on referme et on mange d’une bouchée. Le piquant de l’ail, celui du piment et le parfum de la feuille s’ajoutent au poisson sans l’écraser. Les Coréens du récit aiment peu le [[wasabi]], qui monte au nez ; le piment reste plus longtemps.
+
+## À savoir
+Famille des trichiuridés (poissons-sabres). En France : le sabre argenté, ou le sabre noir, d’une famille identique. Poisson cru : risque de parasites (anisakis). Congelez-le d’abord au moins 24 heures à −20 °C ; vinaigre, sel et wasabi ne suffisent pas. À éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 300 g de filet de sabre très frais, préalablement congelé
+- 16 feuilles de laitue ou de shiso
+- 4 cuillères à soupe de gochujang
+- 1 cuillère à café d’huile de sésame
+- 1 cuillère à café de vinaigre de riz
+- 3 gousses d’ail en lamelles
+
+### Étapes
+1. Décongelez le poisson au réfrigérateur et essuyez-le.
+2. Mélangez le gochujang, l’huile et le vinaigre.
+3. Coupez le poisson en fines tranches en biais.
+4. Posez sur chaque feuille une tranche, un peu de sauce et une lamelle d’ail.
+5. Refermez et mangez en une bouchée.

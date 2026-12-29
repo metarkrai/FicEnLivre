@@ -1,0 +1,49 @@
+nom: Hiyayakko à la sauce yakiniku
+japonais: 焼肉ダレの冷奴
+litteral: 
+romaji: 
+anglais: Hiyayakko with yakiniku sauce
+francais: 
+en_clair: Du tofu froid nappé d’une sauce à l’ail et au sésame.
+autres_noms: 
+theme: tofu
+liens: tofu, negi, mirin, shoyu
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: tofu, ail, sésame
+tome: 53
+chapitre: 488
+pages: 
+episode: 
+image: t53-sauce.jpg
+planches: t53-sauce.jpg | La sauce façon yakiniku : p.153; t53-hiyayakko.jpg | Le tofu froid nappé de sauce : p.156
+statut: à vérifier
+resume: Une entorse aux règles : la sauce de la viande sur le tofu.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/577661278256890210
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au lieu du gingembre et de la sauce soja habituels, le [[tofu]] froid reçoit une sauce de viande grillée : ail haché, gingembre râpé, [[negi]] émincé, sésame moulu, huile de sésame, sauce soja et [[mirin]]. La recette plaît justement parce qu’elle ne respecte pas l’usage.
+
+## À savoir
+L’ail cru est fort. Contient soja, sésame et blé. Préparez la sauce juste avant et gardez le tofu au froid.
+
+## Recette simple
+### Ingrédients
+- 300 g de tofu soyeux ou ferme
+- ½ gousse d’ail
+- 1 morceau de gingembre
+- 2 cuillères à soupe de negi haché
+- 1 cuillère à soupe de sésame moulu
+- 1 cuillère à soupe d’huile de sésame
+- 1 cuillère à soupe de sauce soja
+- 1 cuillère à café de mirin
+
+### Étapes
+1. Égouttez et refroidissez le tofu.
+2. Hachez l’ail, râpez le gingembre, émincez le negi.
+3. Mélangez avec le sésame, l’huile, la sauce soja et le mirin.
+4. Nappez le tofu juste avant de servir.

@@ -1,0 +1,14 @@
+nom: Wakame
+japonais: 若布
+en_clair: Algue verte et tendre des soupes et salades.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+photos: mw-042-wakame.jpg | wakame vinaigré
+
+## L'essentiel
+Vendue séchée ou salée. Réhydratée quelques minutes, elle entre dans la soupe miso et les salades vinaigrées.

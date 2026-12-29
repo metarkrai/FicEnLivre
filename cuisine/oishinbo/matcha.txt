@@ -1,0 +1,47 @@
+nom: Matcha
+japonais: 抹茶
+litteral: thé broyé
+romaji: matcha
+anglais: matcha
+francais: matcha
+en_clair: Thé vert d’ombre moulu en poudre.
+autres_noms: 
+theme: the
+liens: tedorigama, okayu
+pays: Japon
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: 
+tome: 31
+chapitre: 286
+episode: 
+image: t31-matcha-feu.jpg
+statut: à vérifier
+sources: 
+resume: Thé vert d’ombre moulu en poudre.
+
+planches: t31-matcha-feu.jpg | L'eau chauffée sur un brasero de fortune : p.120; t31-matcha-fouet.jpg | Fouetter le matcha : p.120
+photos: mw-055-ceremonie.jpg | les ustensiles de la cérémonie du thé ; mw-055-shino.jpg | un bol de style Shino ; mw-055-rikyu.jpg | Sen no Rikyū
+notes_mw: oui
+
+## L'essentiel
+Le matcha est fait de feuilles de thé ombragées, débarrassées de leurs nervures et moulues en poudre. La cérémonie du thé (茶道, chadō ou sadō) est un art fondé sur la sincérité et l'humilité ; Sen no Rikyū (千利休), maître de thé d'Oda Nobunaga et de Toyotomi Hideyoshi, est souvent tenu pour le fondateur de sa forme actuelle. Son goût de la sincérité et son refus de l'excès sont restés célèbres.
+{{mw-055-rikyu}} {{mw-055-ceremonie}}
+## Le préparer
+Tamiser, ajouter un peu d'eau chaude et fouetter au chasen (茶筅) dans un bol (茶碗, chawan).
+{{t31-matcha-fouet}}
+## En cérémonie
+L'hôte, par exemple une maiko (舞妓), fouette le thé ; une douceur est servie en attendant, ici un manjū ; le premier à boire essuie le bol avec un linge (茶巾, chakin). Les gestes restent élégants et retenus. On admire aussi les bols, comme ceux de style Shino, ancien, à couverte blanche et petits trous.
+{{mw-055-shino}}
+## Sans cérémonie
+On peut aussi chauffer l'eau sur un brasero sous un pont et offrir un thé fouetté à des sans-abri, sans salon ni règles : ce qui compte est le cœur de celui qui reçoit.
+{{t31-matcha-feu}}
+
+## Lexique
+- 茶道 (chadō, sadō) voie du thé
+- 舞妓 (maiko) apprentie geisha
+- 茶碗 (chawan) bol à thé
+- 茶筅 (chasen) fouet à thé
+- 茶巾 (chakin) linge à thé
+- 千利休 (Sen no Rikyū) maître de thé

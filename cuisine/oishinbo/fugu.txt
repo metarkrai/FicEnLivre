@@ -1,0 +1,49 @@
+nom: Fugu
+japonais: 河豚
+litteral: cochon de rivière
+romaji: fugu
+anglais: pufferfish
+francais: poisson-globe
+en_clair: Poisson toxique réservé aux préparateurs qualifiés.
+autres_noms: 
+theme: poisson-cru
+liens: shirako-tara, grenouille-karaage, chou-coeur-tomate, sashimi-sur-kombu, fugu
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 11, 15, 16, 31, 37, 47, 48, 62
+chapitre: 93, 94, 138, 146, 285, 289, 339, 432, 436
+episode: 
+image: t15-fugu-karaage-plat.jpg
+statut: à vérifier
+sources: 
+planches: t15-fugu-karaage-plat.jpg | Morceaux de fugu frits : p.157; t15-fugu-tete.jpg | Tête de fugu fendue : p.158; t15-fugu-os.jpg | Ce qu’il reste : les os : p.159; t16-chou-farci.jpg | Chou farci sur sa sauce : p.133; t16-chou-farci-coupe.jpg | La laitance à l’intérieur : p.133; t31-fuguchiri-table.jpg | Le fugu-chiri, marmite de fugu : p.93; t31-fugu-shirako.jpg | La laitance de fugu : p.94; t31-fuguchiri-plat.jpg | Fugu découpé, sudachi et condiments : p.182; t31-fugu-ponzu.jpg | Ponzu pressé à la minute : p.182; t31-fugu-shabu.jpg | Tranches épaisses passées dans le bouillon : p.183; t37-fugusashi.jpg | Le fugu en tranches fines : p.100; t37-yakifugu-plat.jpg | Fugu à griller, sous son radis pimenté : p.101; t37-yakifugu-gril.jpg | Sur la grille, d'un seul côté : p.102; t37-fugu-os.jpg | Les os grillés : p.103; t48-shabu-nabe.jpg | La marmite à shabu-shabu en cuivre : p.31; t48-fugu-filet.jpg | Le filet de fugu paré : p.41; t48-fugu-tranches.jpg | Les tranches de fugu et la marmite : p.42; t48-fugu-tremper.jpg | Un aller-retour dans le bouillon : p.44; t47-plateau-zensai.jpg | Le plateau des entrées : œuf, fugu, thon, tōfuyō, bœuf : p.240; t47-fugu-karaage.jpg | La tête de fugu frite : p.242
+resume: Poisson toxique réservé aux préparateurs qualifiés.
+photos: mw-016-fugu.jpg | La partie « shiro » du tora-fugu ; mw-020-fugusashi.jpg | Sashimi de fugu ; mw-020-fuguchiri.jpg | Fuguchiri
+notes_mw: oui
+
+## L'essentiel
+Le fugu (フグ), à la chair très ferme et délicate, se mange en tranches translucides, en marmite ou frit. Le tora-fugu (トラフグ, fugu tigre) est le plus recherché, notamment sa partie « shiro » ; il figure parmi les grands sashimis avec le thon, la daurade ou l'ayu.
+{{mw-016-fugu}} {{t37-fugusashi}} {{mw-020-fugusashi}}
+## À savoir : un poison mortel
+La tétrodotoxine, sans antidote, agit vite sur les nerfs et les muscles ; elle se concentre surtout dans le foie et d'autres organes, et résiste à la cuisson. **Le fugu ne se prépare jamais à la maison** : au Japon, seuls des cuisiniers certifiés le découpent. Sa vente est interdite dans l'Union européenne. Aucune recette n'est donnée ici.
+## Au restaurant
+- **Sashimi** (fugusashi) : tranches très fines dressées en rosace ; on peut aussi les poser quelques minutes sur du kombu (voir [[sashimi-sur-kombu]]).
+- **Fugu-chiri** (ちり鍋) : morceaux pochés avec légumes et tofu dans une eau sans bouillon, avec ponzu pressé à la minute et piment doux.
+- **Shabu-shabu** : chaque tranche passe à peine dans une marmite de cuivre à cheminée ; la surface blanchit, le centre reste cru. Trop cuire la gâte. Ponzu, ciboule, radis pimenté.
+- **Grillé** : grosses tranches sous du radis râpé pimenté et de la ciboule, grillées d'un seul côté puis trempées dans le ponzu ; les os, grillés des deux côtés, se rongent comme un harmonica.
+- **Frit** : la tête, fendue et coupée en quartiers avec la peau, en karaage salé et poivré, est jugée le meilleur de tous.
+- **Laitance** (shirako) : en marmite, ou en feuille de chou cuite à la vapeur sur un bouillon lié au kuzu, au risque que sa richesse efface le chou.
+{{t31-fuguchiri-table}} {{mw-020-fuguchiri}} {{t31-fuguchiri-plat}} {{t31-fugu-ponzu}} {{t31-fugu-shabu}} {{t31-fugu-shirako}}
+{{t48-shabu-nabe}} {{t48-fugu-filet}} {{t48-fugu-tranches}} {{t48-fugu-tremper}}
+{{t37-yakifugu-plat}} {{t37-yakifugu-gril}} {{t37-fugu-os}}
+{{t15-fugu-tete}} {{t15-fugu-karaage-plat}} {{t15-fugu-os}} {{t47-fugu-karaage}} {{t47-plateau-zensai}}
+{{t16-chou-farci}} {{t16-chou-farci-coupe}}
+
+## Lexique
+- フグ (fugu) poisson-globe
+- ちり鍋 (chirinabe) marmite de poisson à l'eau
+- トラフグ (torafugu) fugu tigre
+- シロ (shiro) partie prisée du fugu

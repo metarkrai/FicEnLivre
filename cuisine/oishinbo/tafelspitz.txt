@@ -1,0 +1,22 @@
+nom: Tafelspitz
+japonais: ターフェルシュピッツ
+romaji: tāferushupittsu
+anglais: Tafelspitz
+francais: tafelspitz
+en_clair: Bœuf poché dans un bouillon.
+liens: sauerbraten
+pays: Autres
+saveur: salé
+familles: viande
+type: plat
+tome: 2
+chapitre: 15
+statut: à vérifier
+resume: Bœuf salé puis poché avec des légumes, servi en tranches.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-015-tafelspitz.jpg | Tafelspitz
+notes_mw: oui
+
+## L'essentiel
+Le tafelspitz est un bœuf cuit doucement dans l'eau ou le bouillon, avec des légumes et des aromates. Il peut être salé avant d'être poché.
+{{mw-015-tafelspitz}}

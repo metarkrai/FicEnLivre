@@ -1,0 +1,56 @@
+nom: Shabu-shabu de mirugai
+japonais: ミル貝のシャブシャブ
+litteral: 
+romaji: 
+anglais: geoduck-style shabu-shabu
+francais: 
+en_clair: De fines tranches de mirugai à peine pochées, sauce au soja et au sésame.
+autres_noms: 
+theme: 
+liens: awabi-shabu-shabu
+pays: Japon
+saveur: salé
+familles: mollusque
+type: plat
+etiquettes: shabu-shabu, coquillage, nabe
+tome: 41
+chapitre: 374
+pages: 
+episode: 
+image: t41-mirugai-prepa.jpg
+planches: t41-mirugai-prepa.jpg | Le nettoyage et la découpe du coquillage : p.84; t41-mirugai-plat.jpg | Les tranches prêtes à pocher : p.86; t41-mirugai-sauce.jpg | La sauce au soja, ciboule et gingembre : p.87
+statut: à vérifier
+resume: Un goût net, à la fin tranchante, qui réconcilie un sculpteur avec les autres.
+note_interne: 
+sources: macaro-ni.jp/51085 (nettoyage et blanchiment du mirugai)
+verification: tome 41 lu page par page ; durées reconstituées, non testées
+photos: mw-090-mirugai.jpg | les deux « mirugai » : palourde-cheval (en haut) et panope
+notes_mw: oui
+
+## L'essentiel
+Au Japon, « mirugai » (ミル貝) désigne deux coquillages : la palourde-cheval, plus rare et plus recherchée, et la panope (geoduck). En shabu-shabu, la chaleur lui donne de la douceur et atténue son odeur marine.
+{{mw-090-mirugai}}
+## Technique
+Parer, ébouillanter en un éclair pour ôter la peau du siphon, trancher finement.
+{{t41-mirugai-prepa}} {{t41-mirugai-plat}}
+Chacun passe une tranche dans le bouillon sans la laisser durcir, puis la trempe dans du soja à l'huile de sésame avec ciboule et gingembre (piment au goût). On n'en ressert pas, pour garder l'arrière-goût.
+{{t41-mirugai-sauce}}
+## À savoir
+Coquillages très frais ; en Europe, vérifier leur origine et jeter ceux qui sont ouverts ou sentent mauvais. Variante à l'ormeau : [[awabi-shabu-shabu]].
+
+## Recette simple
+### Ingrédients
+- 2 mirugai (ou siphons de panope)
+- 1 l d’eau, 1 morceau de kombu
+- sauce soja, quelques gouttes d’huile de sésame
+- blanc de ciboule et gingembre en filaments, piment
+
+### Étapes
+1. Ouvrez la coquille et séparez le siphon.
+2. Plongez-le 10 secondes dans l’eau frémissante, puis dans l’eau glacée, et pelez.
+3. Fendez, rincez et tranchez en biais.
+4. Portez l’eau au kombu à frémissement.
+5. Passez chaque tranche 3 à 5 secondes et trempez.
+
+## Lexique
+- ミル貝 (mirugai) coquillage à long siphon

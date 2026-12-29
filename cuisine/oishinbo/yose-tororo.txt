@@ -1,0 +1,52 @@
+nom: Yose-tororo (igname prise à l’agar en bouillon clair)
+japonais: 寄せとろろ
+litteral: 
+romaji: 
+anglais: Set grated yam in clear soup
+francais: 
+en_clair: Un carré d’igname râpée pris au kanten, servi dans un bouillon sans aucun produit animal.
+autres_noms: 
+theme: shojin
+liens: shojin, kanten, kombu, shiitake, yamaimo, dashi
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: nagaimo, kanten, suimono, shōjin
+tome: 55
+chapitre: 506
+pages: 
+episode: 
+image: t55-yose-wan.jpg
+planches: t55-yose-wan.jpg | Le carré d’igname dans le bouillon : p.144; t55-dashi-kombu.jpg | Kombu et shiitake séchés pour le bouillon : p.145; t55-yose-moule.jpg | L’igname râpée dans le kanten, puis le moule : p.146
+statut: à vérifier
+resume: Un bol clair de temple, très léger.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/305754688123307102
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On fait fondre à l’ébullition du [[kanten]] (un gélifiant tiré d’algues), on y mêle de l’[[yamaimo|igname longue]] (nagaimo) râpée, on coule dans un moule et on laisse prendre. Le carré est servi dans un bouillon de [[kombu]] et de [[shiitake]] séchés, assaisonné à la sauce soja claire : pas de katsuobushi, pour rester dans la règle végétale. Les convives jugent ce bol plus léger et plus élégant qu’un consommé.
+
+## À savoir
+Le nagaimo cru peut piquer les mains : mettez des gants. Contient du soja (sauce).
+
+## Recette simple
+### Ingrédients
+- 200 g de nagaimo
+- 2 g d’agar-agar en poudre
+- 200 ml d’eau
+- 1 pincée de sel
+- 600 ml d’eau
+- 10 g de kombu
+- 3 shiitake séchés
+- 1 cuillère à soupe de sauce soja claire
+- 1 cuillère à soupe de saké
+- 1/2 cuillère à café de sel
+
+### Étapes
+1. Trempez kombu et shiitake dans les 600 ml d’eau une nuit au réfrigérateur, puis filtrez.
+2. Râpez le nagaimo.
+3. Portez l’agar et les 200 ml d’eau à ébullition 2 minutes avec le sel.
+4. Hors du feu, mêlez l’igname, coulez dans un petit moule et laissez prendre au froid 1 heure.
+5. Chauffez le bouillon avec saké, sauce soja et sel ; posez un carré dans chaque bol et versez.

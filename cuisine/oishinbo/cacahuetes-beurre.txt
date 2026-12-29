@@ -1,0 +1,75 @@
+nom: Cacahuètes au beurre salé
+japonais: バターピーナッツ
+litteral: cacahuètes beurre
+romaji: batā pīnattsu
+anglais: butter-fried salted peanuts
+francais: cacahuètes grillées au beurre salé
+en_clair: Cacahuètes sautées au wok avec très peu de beurre, salées en fin de cuisson.
+autres_noms: ソルトピーナッツ, salt peanuts
+theme: 
+liens: yum-cha
+pays: États-Unis
+saveur: salé
+familles: oléagineux
+type: plat
+etiquettes: cacahuète, beurre, sel, wok, apéritif
+tome: 8
+chapitre: 64, 65
+episode: 
+image: t08-cac-saute.jpg
+planches: ds-022-large.jpg |; t08-cac-saute.jpg | Sauter les cacahuètes avec le beurre; t08-cac-beurre.jpg | Wok chaud et beurre; t08-cac-papier.jpg | Étalées sur papier pour refroidir; ds-etape-0513.jpg | Préparer les cacahuètes; ds-etape-0514.jpg | Griller les cacahuètes, Saler et mélanger, Égoutter l'huile et laisser refroidir
+statut: à vérifier
+resume: Des cacahuètes sans additifs, triées, sautées vite avec un peu de beurre et du sel : on les mange à froid, croquantes, le jour même.
+note_interne: Le patron cite une mise en garde de la FDA américaine contre les cacahuètes salées vieillies ; aucune source recoupée, voir a-verifier. L'histoire du bar de jazz (« straight, no chaser ») n'a pas de rapport avec la cuisine.
+sources: chapitre ; delishkitchen.tv/recipes/300819076291232079 (落花生 + 10 g de beurre salé au poêle) ; macaro-ni.jp/61131 (cacahuètes sautées au beurre et au sel)
+verification: Geste relu dans le chapitre ; quantités indicatives.
+saison: automne
+photos: mw-064-powell1.jpg | The Amazing Bud Powell, vol. 1 ; mw-064-powell2.jpg | The Amazing Bud Powell, vol. 2 ; mw-064-massey.jpg | Jazz at Massey Hall ; mw-064-kind.jpg | Kind of Blue, de Miles Davis ; mw-065-cacahuetes.jpg | des cacahuètes grillées ; mw-065-pignons.jpg | pignons ; mw-065-sardines.jpg | petites sardines séchées ; mw-065-sesame.jpg | graines de sésame ; mw-065-noix.jpg | noix ; mw-065-seiche.jpg | lanières de calmar séché ; mw-065-soja.jpg | soja grillé ; mw-065-kombu.jpg | kombu en lanières
+notes_mw: oui
+
+## L'essentiel
+Au Japon, les cacahuètes au beurre (バターピーナッツ) sont les « salt peanuts » des bars. Leur réussite tient à trois choix : des cacahuètes non traitées et de bonne qualité, un tri soigné (on écarte les grains abîmés ou rances) et très peu de beurre.
+{{mw-065-cacahuetes}}
+## Technique
+- Faire fondre une petite noix de beurre dans un wok chaud, ajouter les cacahuètes avant qu'il soit complètement fondu.
+- Sauter à feu fort, spatule toujours en mouvement, jusqu'à ce que le gras les enrobe, qu'elles ramollissent légèrement et prennent couleur.
+- Saler en mélangeant, puis étaler sur du papier absorbant : elles croustillent en refroidissant.
+- À faire le jour même, seulement ce qu'on mange.
+{{t08-cac-beurre}} {{t08-cac-saute}} {{t08-cac-papier}} {{ds-etape-0513}} {{ds-etape-0514}}
+Quantités pour 1 personne : 100 g de cacahuètes, 20 g de beurre, un peu de sel. Décortiquées et grillées soi-même, elles donnent aussi un beurre de cacahuète très parfumé et léger.
+{{ds-022-large}}
+## À savoir
+Des cacahuètes ou des céréales mal conservées peuvent moisir et porter des aflatoxines, qui rendent très malade : jetez ce qui est moisi ou rance.
+## Autour d'un verre
+Elles font partie d'un grignotage « tout naturel » avec pignons (松の実), petites sardines séchées (干した子イワシ), sésame (ゴマ), noix (クルミ), lanières de calmar séché (スルメの細切り), soja grillé (煎った大豆), kombu en lanières et pois grillés (煎った青豆).
+{{mw-065-pignons}} {{mw-065-sardines}} {{mw-065-sesame}} {{mw-065-noix}} {{mw-065-seiche}} {{mw-065-soja}} {{mw-065-kombu}}
+## Côté jazz
+L'histoire se déroule dans un café jazz. On y croise The Amazing Bud Powell, vol. 1 (Blue Note, 1952) et vol. 2 (1954) ; Strictly Bebop (Capitol Jazz Classics vol. 13, 1972), avec Dizzy Gillespie en couverture et John Coltrane à l'alto sur cinq titres ; Historic Performances, disques pirates suédois (1970-1972) de Coltrane à Stockholm ; Jazz at Massey Hall (Debut, 1953), avec Charlie Parker (crédité « Charlie Chan » pour raisons de contrat), Gillespie, Powell, Max Roach et Charles Mingus ; et Miles Davis, image de Kind of Blue (Columbia, 1959). Les dialogues glissent des titres : Straight, No Chaser, Left Alone, I Should Care, Somethin' Else, Softly, as in a Morning Sunrise, Cleopatra's Dream, Smoke Gets in Your Eyes.
+{{mw-064-powell1}} {{mw-064-powell2}} {{mw-064-massey}} {{mw-064-kind}}
+
+## Recette simple
+### Ingrédients
+- 150 g de cacahuètes crues décortiquées, pelées ou non
+- 10 g de beurre salé (ou doux avec 1 pincée de sel)
+- 1 pincée de sel fin
+
+### Étapes
+1. Triez les cacahuètes et jetez celles qui sont tachées, ratatinées ou amères.
+2. Chauffez un wok ou une poêle large à feu fort, puis ajoutez le beurre et les cacahuètes.
+3. Remuez sans cesse 5 à 7 minutes, jusqu'à ce que les grains soient dorés et que le beurre les enrobe.
+4. Salez, mélangez 30 secondes et versez sur du papier absorbant.
+5. Laissez refroidir 10 minutes avant de servir : elles durcissent et deviennent croquantes en refroidissant.
+
+## Lexique
+- 落花生 (らっかせい) cacahuète
+- 無添加 (むてんか) sans additifs
+- 強火 (つよび) feu fort
+- 作り置き (つくりおき) préparé à l'avance
+- バターピーナッツ (batā pīnattsu) cacahuètes au beurre
+- 松の実 (matsu no mi) pignons
+- 干した子イワシ (hoshita ko-iwashi) petites sardines séchées
+- ゴマ (goma) sésame
+- クルミ (kurumi) noix
+- スルメの細切り (surume no hosogiri) lanières de calmar séché
+- 煎った大豆 (itta daizu) soja grillé
+- 煎った青豆 (itta aomame) pois verts grillés

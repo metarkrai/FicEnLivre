@@ -1,0 +1,49 @@
+nom: Yagara (poisson-flûte rouge)
+japonais: 赤ヤガラ
+litteral: 
+romaji: 
+anglais: Red cornetfish
+francais: 
+en_clair: Un très long poisson rouge à museau en tube, à la chair blanche et fine.
+autres_noms: 
+theme: 
+liens: kombu, sashimi-sur-kombu
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: yagara, poisson-flûte, sashimi, bouillon clair
+tome: 55
+chapitre: 500
+pages: 
+episode: 
+image: t55-yagara-grille.jpg
+planches: t55-yagara-grille.jpg | Le poisson-flûte grillé : p.16; t55-yagara-prise.jpg | Un poisson-flûte rouge au bout de la ligne : p.20; t55-yagara-wan.jpg | Le yagara en bouillon clair : p.22; t55-yagara-entier.jpg | Le poisson entier et son long museau : p.24
+statut: à vérifier
+resume: Un poisson rare et cher, au goût discret mais profond.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://tsurihack.com/1166 ; https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/anisakis.html
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le yagara est pêché au large d’Ōiso, dans la baie de Sagami, avec de petits chinchards vivants pour appât. Sa chair est très blanche, serrée, sans odeur : le manga la dit légère mais pleine de goût. Elle est servie en [[sashimi-sur-kombu|sashimi]], grillée et dans un bouillon clair, où la chair se défait doucement et libère une saveur sucrée. Il est rare dans cette baie et n’y arrive qu’à partir de l’automne.
+
+## À savoir
+Famille des fistulaires (Fistulariidae). Le rendement en chair est faible. Il est rare en France ; l’orphie a la même silhouette allongée, et le bar ou la daurade donnent une chair blanche comparable.
+
+## Recette simple
+### Ingrédients
+- 300 g de filet de poisson blanc très frais (yagara, bar ou daurade)
+- 600 ml d’eau
+- 1 morceau de kombu de 10 cm
+- 1 cuillère à café de sel fin pour le poisson
+- 1/2 cuillère à café de sel et 1 cuillère à café de sauce soja claire pour le bouillon
+- 1 cuillère à soupe de saké
+- quelques tiges de mitsuba ou de ciboulette
+
+### Étapes
+1. Salez le poisson, attendez 15 minutes puis essuyez-le.
+2. Laissez le [[kombu]] tremper 30 minutes dans l’eau, chauffez doucement et retirez-le avant l’ébullition.
+3. Ébouillantez les morceaux de poisson quelques secondes, puis pochez-les 3 à 4 minutes dans le bouillon frémissant avec le saké.
+4. Assaisonnez avec le sel et la sauce soja.
+5. Servez le poisson dans un bol, couvrez de bouillon et ajoutez les herbes.

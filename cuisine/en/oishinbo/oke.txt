@@ -1,0 +1,8 @@
+nom: Wooden tub
+en_clair: Container of wooden staves for liquids.
+resume: Container of wooden staves for liquids.
+## The essentials
+Made of straight-grained wood (joined staves) so that it is watertight. According to one theory, with a lid it is a barrel (taru), without a lid an oke. A large bowl can replace it.
+## Glossary
+- 桶 (おけ) tub
+- 樽 (たる) barrel

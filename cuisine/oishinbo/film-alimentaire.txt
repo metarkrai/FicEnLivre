@@ -1,0 +1,31 @@
+nom: Film alimentaire
+japonais: ラップ
+litteral: 
+romaji: rappu
+anglais: 
+francais: 
+en_clair: Film de protection, utile au froid et au micro-ondes.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, conservation
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Film de protection, utile au froid et au micro-ondes.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°58
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Protège les aliments, retient odeurs et humidité ; au frigo comme au micro-ondes. Le jeu note qu'on se détourne du film à base de PVC, accusé de produire des dioxines (à recouper). Nom officiel : « wrap film ».
+
+## Lexique
+- ラップ film

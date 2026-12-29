@@ -1,0 +1,22 @@
+nom: Yakumi (condiments that bring out a dish)
+en_clair: Small aromatic garnish: wasabi, spring onion, grated radish, mustard...
+resume: A condiment does not hide a smell: it opens up the flavour.
+litteral: flavour-medicine
+legendes: Shredded simmered kombu to wrap fatty tuna: p.79 | Japanese mustard thinned with sake and soy sauce: p.81 | Cold tofu, a perfect example of the role of yakumi: p.86 | A bowl of grated daikon: p.87 | Fatty tuna dipped in grated daikon: p.88 | Roasted soybean powder tried on tuna: p.81 | Karasumi on the grill: p.82 | A condiment that smothers the tofu: p.171
+
+## The essentials
+Yakumi are the little garnishes added when eating. They don't only mask a smell: they bring out and enlarge taste, as on cold tofu, which hides nothing but gains from spring onion and ginger.
+{{t32-hiyayakko-yakumi}}
+## Trials on fatty tuna, instead of wasabi
+- tuna rolled in very fine simmered kombu (sanshō shio-konbu);
+- [[karashi]] mustard thinned with boiled sake and soy;
+- grilled grated [[karasumi]] with shiso: good, but a bit dry;
+- grated daikon and soy: very sharp alone, softened by the fat, but too watery;
+- kinako: bad, it soaks up the fish's taste.
+[[wasabi|Wasabi]] stays best, with a nod to [[karami-daikon]].
+{{t32-kombu-tsukudani}} {{t32-karashi-sake}} {{t32-karasumi-grille}} {{t32-daikon-oroshi-bol}} {{t32-toro-oroshi}} {{t32-kinako-thon}}
+## Don't get in front
+On cold or hot tofu, ginger, spring onion, myōga, shiso or shichimi reach nose and mouth before the tofu and cover its aroma, quieter than meat or fish. A condiment stays second: first the food's taste, then the bite. See [[tofu-kakushi-yakumi|tofu with hidden chilli]].
+{{t46-tofu-negi}}
+## Good to know
+On new-harvest soba, avoid wasabi and leek, which cover the fresh buckwheat aroma.

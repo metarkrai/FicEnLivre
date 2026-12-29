@@ -1,0 +1,50 @@
+nom: Mentaiko épicé
+japonais: 辛し明太子
+litteral: 
+romaji: karashi mentaiko
+anglais: 
+francais: 
+en_clair: Tarako entre deux kombu 2-3 jours, roulé dans le piment coréen.
+autres_noms: 
+theme: 
+liens: kombu, oeufs-de-poisson, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, œufs de poisson
+tome: 21
+tome_jeu_ds: 92
+chapitre: 196
+episode: 
+image: ds-114-sq.jpg
+planches: ds-114-large.jpg |; ds-etape-0399.jpg | Arroser le kombu de saké; ds-etape-0400.jpg | Envelopper le tarako et laisser reposer; ds-etape-0401.jpg | ; ds-etape-0402.jpg | Finir en karashi-mentaiko; ds-etape-0398.jpg |; t21-mentaiko-kombu.jpg | Les œufs entre deux kombu : p.194; t21-mentaiko-piment.jpg | Rouler dans le piment : p.194; t21-piment-coreen.jpg | Piments de Corée : p.194; t21-mentaiko.jpg | Un mentaiko épais : p.190
+statut: à vérifier
+resume: Tarako entre deux kombu humectés de saké, 2-3 jours au frais, roulé dans le piment coréen.
+note_interne: Fiche tirée du jeu DS (recette n°114) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°114
+verification: 
+
+## L'essentiel
+Le mentaiko épicé : des œufs de lieu entre deux bons kombu mouillés de saké, sous un couvercle léger, 2 à 3 jours au réfrigérateur, puis roulés dans du piment coréen dont on secoue l'excès. Le piment de Corée, à l'odeur douce, pique sans agresser : parfum doux, piquant modéré, moelleux rond, sans dénaturer le goût du [[tarako-paste-sandwich|tarako]]. Les produits du commerce, trempés dans un assaisonnement, sont mous et humides ; une langue qui picote viendrait d'un excès d'exhausteur plutôt que du piment.
+{{t21-mentaiko}} {{ds-114-large}} {{t21-piment-coreen}}
+## Gestes
+{{t21-mentaiko-kombu}} {{ds-etape-0398}} {{ds-etape-0399}} {{ds-etape-0400}} {{ds-etape-0401}} {{t21-mentaiko-piment}} {{ds-etape-0402}}
+## À savoir
+Les œufs restent crus : n'employer que des œufs de lieu vendus prêts à consommer (déjà salés ou congelés), tout garder au froid et consommer vite.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- tarako : 2 paire(s) de poches
+- piment coréen en poudre : selon le goût
+- kombu : 2 feuille(s)
+- saké : 50 ml
+
+### Étapes
+1. Humectez le kombu de saké 30 min.
+2. Posez le tarako entre deux kombu, 2-3 jours au frais.
+3. Roulez dans le piment, secouez l'excédent.
+
+## Lexique
+- 辛子明太子 mentaiko
+- 唐辛子 piment

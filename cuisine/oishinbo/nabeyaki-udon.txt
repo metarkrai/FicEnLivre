@@ -1,0 +1,54 @@
+nom: Nabeyaki udon : udon en marmite de terre
+japonais: 鍋焼きうどん
+litteral: udon cuits à la marmite
+romaji: nabeyaki udon
+anglais: nabeyaki udon
+francais: udon en marmite
+en_clair: Des udon mijotés et servis bouillants dans une petite marmite individuelle.
+autres_noms: 
+theme: nouilles
+liens: udon, suppon, suppon-nabe, dashi, donabe, soba, udonsuki
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 25, 43, 47
+chapitre: 235, 396, 427
+pages: p.183-205
+episode: 
+image: t25-nabeyaki-riche.jpg
+planches: t25-nabeyaki-riche.jpg | Le nabeyaki udon de fête : p.184; t25-nabeyaki-nouilles.jpg | Les udon dans leur marmite : p.185; t25-nabeyaki-bouillon.jpg | Le bouillon de tortue à la cuillère : p.185; t25-nabeyaki-produits.jpg | Poissons et crabe du jour : p.190; t25-nabeyaki-marmite.jpg | La marmite en terre : p.187; t25-nabeyaki-nature.jpg | Sans garniture : des nouilles dans le bouillon : p.200; t43-nabeyaki.jpg | La marmite d’udon aux tempura et kamaboko : p.170; t47-nabeyaki.jpg | La marmite d’udon d’Okaboshi : p.134
+statut: à vérifier
+resume: La version de fête du manga réunit les meilleurs produits d'hiver dans un bouillon de tortue.
+note_interne: 
+sources: https://www.ajinomoto.co.jp/event/otodemirurecipe/recipe/123; https://www.mhlw.go.jp/content/000991923.pdf
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Des [[udon]] cuits et servis dans la même petite marmite en terre, très chaude : repas de cantine ou plat de luxe. La marmite porte-bonheur d'Okaboshi réunit canard, tempura de crevette kuruma, anguille de mer grillée, pattes de crabe matsuba, cardeau et amadai à peine pochés, dans un bouillon de [[suppon|tortue à carapace molle]] très clair.
+{{t25-nabeyaki-riche}} {{t47-nabeyaki}} {{t25-nabeyaki-produits}}
+## Technique
+Le bouillon reste léger et discret pour que tant d'ingrédients ne troublent pas le goût ; les produits fragiles entrent en dernier. Sans garniture, il ne reste que nouilles et bouillon : c'est là qu'on juge le cuisinier.
+{{t25-nabeyaki-marmite}} {{t25-nabeyaki-nouilles}} {{t25-nabeyaki-bouillon}} {{t25-nabeyaki-nature}}
+## Fêtes et régions
+Au réveillon, on mange des nouilles longues pour souhaiter longue vie : d'ordinaire des soba (toshikoshi soba), ici des udon en marmite. La version aux tempura, kamaboko et légumes passe pour une spécialité du Kansai, mais un recueil de cris de marchands montre qu'on la vendait à Tokyo. Voir [[suppon-nabe]].
+{{t43-nabeyaki}}
+
+## Recette simple
+### Ingrédients (pour 1 personne)
+- 1 portion d'udon cuits (200 g)
+- 350 ml de dashi
+- 1 cuillère à soupe de sauce soja, 2 cuillères à café de mirin
+- 1 crevette en tempura, 1 shiitake, 3 tranches de poisson ou de poulet
+- 1 œuf, ciboule, mitsuba
+
+### Étapes
+1. Versez dashi, sauce soja et mirin dans la marmite et portez à frémissement.
+2. Ajoutez les udon, le shiitake et la viande, puis cuisez 4 minutes.
+3. Cassez l'œuf, couvrez 2 minutes.
+4. Posez la tempura et les herbes juste avant d'apporter la marmite à table.
+
+## Lexique
+- 鍋焼き (なべやき) cuit dans la marmite
+- 年越し (としこし) passage d'une année à l'autre

@@ -1,0 +1,36 @@
+nom: Bol de riz à l’œuf au plat
+japonais: 目玉焼き丼
+litteral: bol à l’œuf globe oculaire grillé
+romaji: medamayaki-don
+anglais: 
+francais: 
+en_clair: Œuf au plat coulant sur du riz.
+autres_noms: 
+theme: riz
+liens: oyakodon
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: 
+tome: 18
+chapitre: 164
+episode: 
+image: ds-018-sq.jpg
+planches: ds-018-large.jpg |; ds-etape-0508.jpg | Faire l'œuf au plat; ds-etape-0509.jpg | Servir dans le bol; t18-medama-poele.jpg | L’œuf à feu doux : p.117; t18-medama-bol.jpg | L’œuf posé sur le riz : p.117; t18-medama-jaune.jpg | Crever le jaune : p.118; t18-medama-shoyu.jpg | Un filet de sauce soja : p.118
+statut: à vérifier
+sources: https://animatetimes.com/news/details.php?id=1796284328
+resume: Œuf au plat coulant sur du riz.
+
+## L'essentiel
+Un bol réchauffé à l'eau chaude, du riz juste cuit, un œuf au plat à feu doux (blanc pris, jaune mollet), un filet de [[shoyu|sauce soja]] sur le blanc. On crève le jaune et on l'étale en mangeant : l'umami envahit la bouche. Ni viande ni ciboule à ajouter.
+{{t18-medama-bol}} {{ds-018-large}}
+## Gestes
+{{t18-medama-poele}} {{ds-etape-0508}} {{ds-etape-0509}} {{t18-medama-shoyu}} {{t18-medama-jaune}}
+## Quantités (pour 1 personne)
+- œuf : 1
+- shoyu : 1 c. à café
+- huile : 2/3 c. à café
+- riz cuit : 200 g
+## À savoir
+Pour les personnes fragiles, cuire le jaune à cœur.

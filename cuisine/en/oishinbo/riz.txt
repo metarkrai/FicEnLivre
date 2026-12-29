@@ -1,0 +1,11 @@
+nom: Rice
+en_clair: The central grain of the Japanese table.
+resume: The central grain of the Japanese table.
+legendes: The rice grain and its layers | Thai rice on the plate
+
+## The essentials
+Short-grain sticky Japanese rice: plain ([[riz-nature]]), porridge ([[okayu]]), pounded ([[mochi]]) or fermented ([[sake]], [[su]]). Brown rice keeps its bran and germ; polishing removes them, and the bran is used for pickles.
+{{t36-riz-grain}}
+## Technique
+Rinse, soak, cook covered, let steam. Long Thai rice is cooked differently: in plenty of water, drained, then steamed. A bad harvest brought a debate on importing [[riz-thai|Thai rice]]: first rejected, then rehabilitated.
+{{t49-riz-thai-assiette}}

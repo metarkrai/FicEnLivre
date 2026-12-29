@@ -1,0 +1,37 @@
+nom: Kansui
+japonais: かん水
+litteral: eau alcaline
+romaji: kansui
+anglais: alkaline water (kansui)
+francais: 
+en_clair: Sels alcalins des nouilles ramen.
+autres_noms: 
+theme: nouilles
+liens: ramen, fabrication-chukamen
+pays: Japon
+saveur: salé
+familles: additif
+type: ingrédient
+etiquettes: 
+tome: 2, 38
+planches: t38-trois-bols.jpg | Trois nouilles, trois eaux alcalines : p.91; t38-trois-bouteilles.jpg | Les trois préparations de kansui : p.103; t38-cuisson-essai.jpg | Cuire et comparer les trois essais : p.107
+chapitre: 17, 347, 348
+episode: 24
+image: t38-trois-bols.jpg
+statut: à vérifier
+sources: 
+resume: Sels alcalins des nouilles ramen.
+
+## L'essentiel
+Le kansui est un mélange alimentaire de carbonates de sodium et de potassium, parfois de polyphosphates ; son nom viendrait des eaux alcalines des lacs salés du nord-ouest de la Chine. Il favorise le gluten et donne couleur jaune, élasticité et parfum : l'alcali fait jaunir les pigments (flavonoïdes) de la farine, la couleur ne vient donc pas forcément de l'œuf. Trop dosé : nouilles trop jaunes, odeur de bicarbonate, tenue perdue.
+{{t38-trois-bouteilles}}
+## Trois pâtes comparées
+- Mélange complet : la nouille ordinaire.
+- Polyphosphates seuls : nouille souple et élastique, sans odeur.
+- Carbonates seuls : pâte dure et cassante, impossible à étirer.
+Une bonne farine se contente de sel ; le kansui servait surtout à donner du corps aux farines mal raffinées.
+{{t38-trois-bols}} {{t38-cuisson-essai}}
+## Technique
+Doser avec précision ; produit alimentaire uniquement.
+## À savoir
+Certains accusent les polyphosphates de nuire aux os et aux dents : c'est une opinion ; les phosphates sont des additifs autorisés, avec une dose journalière à ne pas dépasser. Jamais de soude ménagère à la place.

@@ -1,0 +1,52 @@
+nom: Donburi de shirasu, aburaage et daikon râpé
+japonais: 釜揚げシラスと油揚げ、大根おろし丼
+litteral: 
+romaji: kamaage shirasu to aburaage, daikon-oroshi-don
+anglais: 
+francais: 
+en_clair: Shirasu tièdes et aburaage grillé sur riz brûlant, daikon et shoyu.
+autres_noms: 
+theme: 
+liens: aburaage, daikon-frais, shoyu, riz
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, donburi, alevins
+tome: 61
+tome_jeu_ds: 68
+chapitre: 558
+episode: 
+image: ds-021-sq.jpg
+planches: ds-021-large.jpg |; ds-etape-0512.jpg | Griller et couper l'aburaage, Cuire les shirasu à la vapeur, Dresser; t61-aburaage-gril.jpg | L'aburaage grillé sur la grille : p.105; t61-shirasu-don.jpg | Le riz aux shirasu, aburaage et daikon : p.105
+statut: à vérifier
+resume: Shirasu (alevins) tièdes mêlés à l'aburaage grillé, sur riz chaud, sous un nuage de daikon râpé.
+note_interne: Fiche tirée du jeu DS (recette n°21) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°21
+verification: 
+saison: printemps, été
+
+## L'essentiel
+Un bol de riz aux shirasu et à l'[[aburaage|aburaage]] croustillant, avec du daikon râpé arrosé de sauce soja, dont la fraîcheur équilibre la douceur des deux.
+{{t61-shirasu-don}} {{ds-021-large}}
+## Technique
+Griller l'aburaage à sec jusqu'à coloration, le couper en lanières de 5 mm ; les [[shirasu-gohan|shirasu]], déjà cuits, sont seulement ébouillantés ou réchauffés à la vapeur sur une passoire, pour rester moelleux.
+{{t61-aburaage-gril}} {{ds-etape-0512}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- shirasu : 25 g
+- aburaage : 1/2 feuille(s)
+- daikon : selon le goût
+- shoyu : 1 c. à café
+- riz cuit : 200–250 g
+
+### Étapes
+1. Grillez l'aburaage jusqu'à légère coloration, coupez en bandes de 5 mm.
+2. Réchauffez le shirasu sur une passoire au-dessus de la vapeur, mêlez à l'aburaage.
+3. Garnissez le riz, couvrez de daikon râpé, arrosez de shoyu.
+
+## Lexique
+- 釜揚げ (かまあげ) cuit à l'eau salée
+- しらす alevins
+- 大根おろし daikon râpé

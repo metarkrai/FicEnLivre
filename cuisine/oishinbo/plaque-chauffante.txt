@@ -1,0 +1,32 @@
+nom: Plaque chauffante de table
+japonais: ホットプレート
+litteral: 
+romaji: hotto purēto
+anglais: 
+francais: 
+en_clair: Plaque électrique de table.
+autres_noms: 
+theme: 
+liens: takoyaki
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, cuisson électrique
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Plaque électrique de table.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°32
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+En changeant de plaque, on cuit teppanyaki, takoyaki et autres. Indispensable pour griller à table en famille.
+
+## Lexique
+- ホットプレート plaque chauffante
+- 鉄板焼き teppanyaki

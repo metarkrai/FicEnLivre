@@ -1,0 +1,42 @@
+nom: Rosée dans les roses (eau parfumée à la rose)
+japonais: 薔薇の花の露
+litteral: 
+romaji: 
+anglais: Rose dew (rose-scented water)
+francais: 
+en_clair: De l’eau pure qui prend le parfum d’une rose en une nuit.
+autres_noms: 
+theme: 
+liens: eau
+pays: Australie / Japon
+saveur: nature
+familles: boisson
+type: plat
+etiquettes: duel, eau, insolite
+tome: 60
+chapitre: 553
+pages: 
+episode: 
+image: t60-rose-flacon.jpg
+planches: t60-rose-flacon.jpg | Des roses et leur eau : p.194; t60-rose-rosee.jpg | La rosée au cœur des roses : p.197; t60-rose-boire.jpg | Boire à même la fleur : p.197; t60-roseraie.jpg | La roseraie de Sydney : p.198
+statut: à vérifier
+resume: La réponse de Yūzan au duel sur l’eau : on boit à même la fleur.
+note_interne: Version maison modifiée par sécurité (pétales alimentaires).
+sources: https://www.quechoisir.org/action-ufc-que-choisir-saint-valentin-empoisonnee-100-des-fleurs-testees-sont-contaminees-n149160/
+verification: tome 60 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+En Australie, des enfants font goûter à Yūzan la rosée amassée pendant la nuit au cœur des roses du jardin : l’air y est assez pur pour qu’on la boive. Au Japon, il verse dans des roses de l’eau puisée au mont Tateyama et la laisse une nuit. Les juges y trouvent un parfum de rose et une [[eau]] froide et douce ; le duel est déclaré nul.
+
+## À savoir
+Ne jamais faire cela avec des roses de fleuriste : des tests y ont trouvé de nombreux résidus de pesticides. La rosée d’un jardin peut aussi porter des bactéries. Version sans risque : des pétales de rose vendus comme alimentaires dans de l’eau potable, quelques heures au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 1 poignée de pétales de rose alimentaires, non traités
+- 500 ml d’eau minérale
+
+### Étapes
+1. Rincez délicatement les pétales.
+2. Mettez-les dans l’eau, couvrez et gardez 4 à 8 heures au réfrigérateur.
+3. Filtrez et buvez dans la journée.

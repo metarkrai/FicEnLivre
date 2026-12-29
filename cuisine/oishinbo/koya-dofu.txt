@@ -1,0 +1,30 @@
+nom: Kōya-dōfu
+japonais: 高野豆腐
+litteral: tofu du mont Kōya
+romaji: kōya-dōfu
+anglais: freeze-dried tofu
+francais: 
+en_clair: Tofu congelé puis séché.
+autres_noms: 
+theme: tofu
+liens: dashi, hiryozu, cuisine-nausees
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 51
+chapitre: 464, 466
+episode: 
+image: t51-koya.jpg
+planches: t51-koya.jpg | Le kōya-dōfu mijoté : p.20
+statut: à vérifier
+sources: 
+resume: Tofu congelé puis séché.
+conservation: se garde longtemps
+
+## L'essentiel
+Du tofu lyophilisé qui se conserve longtemps et a une texture d'éponge : réhydraté, il boit le bouillon, et le jus jaillit à la bouchée. Plus sobre que le ganmodoki, bienvenu les jours de nausées.
+{{t51-koya}}
+## Technique
+Réhydrater, puis mijoter dans beaucoup de dashi de bonite avec soja clair et mirin ; couper en bouchées et garnir de feuille de sanshō.

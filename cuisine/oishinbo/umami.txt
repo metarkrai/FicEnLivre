@@ -1,0 +1,38 @@
+nom: Umami
+japonais: うま味
+litteral: goût délicieux
+romaji: umami
+anglais: umami
+francais: umami
+en_clair: La saveur savoureuse, avec sucré, salé, acide, amer.
+autres_noms: 
+theme: dashi
+liens: ramen, bouillon-ramen, shoyu, nuoc-mam
+pays: Japon
+saveur: salé
+familles: bouillon
+type: notion
+etiquettes: 
+tome: 38
+planches: t38-cinq-flacons.jpg | Cinq flacons : trois bouillons et deux sauces : p.180
+chapitre: 352
+episode: 
+image: t38-cinq-flacons.jpg
+statut: à vérifier
+sources: 
+resume: La saveur savoureuse, avec sucré, salé, acide, amer.
+notes_mw: oui
+
+## L'essentiel
+En japonais courant, umami (旨味) veut dire « bon goût, saveur ». Le mot est entré dans la science en 1908 avec le professeur Kikunae Ikeda, pour la saveur du dashi de kombu puis de katsuobushi ; c'est aujourd'hui la cinquième saveur de base. Ikeda a aussi isolé et synthétisé le glutamate monosodique.
+## Les trois porteurs
+- Glutamate : [[kombu]], sauce soja, sauce de poisson, légumes.
+- Inosinate : [[katsuobushi]], poisson séché, viande, volaille.
+- Guanylate : shiitake séché.
+## L'association
+Glutamate et inosinate ensemble renforcent nettement la saveur : principe du dashi mixte et clé d'un bouillon de ramen. Cinq flacons le montrent : dashi japonais, bouillon chinois au jambon, fond de veau, sauce soja crue et nam pla.
+{{t38-cinq-flacons}}
+L'inosinate disodique (E631), additif présent naturellement dans le poisson et la viande, n'aurait pas de goût umami par lui-même mais abaisserait le seuil de perception et renforcerait l'umami présent ; on l'associe souvent au glutamate.
+
+## Lexique
+- 旨味 (umami) goût savoureux

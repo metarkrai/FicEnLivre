@@ -1,0 +1,47 @@
+nom: Yomogi dango (boulettes à l’armoise)
+japonais: よもぎ団子
+litteral: 
+romaji: 
+anglais: Mugwort dumplings
+francais: 
+en_clair: Boulettes de farine de riz à l’armoise, avec de la pâte de haricots rouges.
+autres_noms: 
+theme: wagashi
+liens: anko, tsumikusa, wagashi
+pays: Japon
+saveur: sucré
+familles: riz
+type: plat
+etiquettes: wagashi, armoise, printemps
+tome: 58
+chapitre: 533
+pages: 
+episode: 
+image: t58-dango-yomogi.jpg
+planches: t58-dango-yomogi.jpg | Brochettes de boulettes à l’armoise : p.156
+statut: à vérifier
+resume: Vertes et parfumées, le goût du printemps.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/195850637244629396
+verification: tome 58 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Après la marmite, on sert des brochettes de dango à l’armoise nappées d’[[anko]]. C’est la friandise qu’évoque d’abord le nom de l’armoise : elle rappelle le soleil, la rivière et la prairie de la cueillette.
+
+## À savoir
+Les dango sont collants et élastiques : petites bouchées pour les enfants et les personnes âgées, qui peuvent s’étouffer.
+
+## Recette simple
+### Ingrédients
+- 200 g de farine de riz (jōshinko)
+- 30 g de sucre
+- 150 ml d’eau chaude
+- 100 g de jeunes feuilles d’armoise
+- 180 g d’anko
+
+### Étapes
+1. Blanchissez l’armoise 2 minutes, rafraîchissez, essorez et pilez.
+2. Mélangez farine, sucre et eau chaude.
+3. Cuisez la pâte à la vapeur 20 minutes sur un linge.
+4. Pétrissez avec l’armoise jusqu’à un vert uniforme.
+5. Façonnez de petites boules, enfilez-les et nappez d’anko.

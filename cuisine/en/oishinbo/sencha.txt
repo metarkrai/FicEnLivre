@@ -1,0 +1,11 @@
+nom: Sencha
+en_clair: Everyday Japanese green tea.
+resume: Everyday Japanese green tea.
+litteral: infused tea
+legendes: Tea caddy, pot and cups: p.59
+
+## The essentials
+Green tea of steamed, rolled and dried leaves. A red clay pot, white bowls and a tin caddy: the tools of an art learned from a grandmother; tea is poured to the last drop.
+{{t47-sencha}}
+## Technique
+Water below boiling (about 70 to 80 °C), short infusion.

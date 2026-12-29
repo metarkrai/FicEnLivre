@@ -1,0 +1,17 @@
+nom: Aburaage
+en_clair: Thin slice of fried tofu.
+resume: Thin slice of fried tofu.
+litteral: fried in oil
+legendes:  | Preparing tofu for aburaage, preparing tofu for nama-age | Frying the tofu | Frying the tofu a second time, frying the tofu | 
+
+## The essentials
+Thin tofu fried twice, which opens into a pouch; used for inari-zushi. Nama-age is its thick version.
+{{ds-014-large}}
+## Technique
+Press the [[tofu|tofu]] for over half a day to half its thickness, ideally from the day before, after slicing it through. First fry at 100-110 °C: lift it as soon as it rises, surface firmed but still cream-coloured (don't miss the moment). Second fry at 180 °C: it puffs and browns.
+{{ds-etape-0490}} {{ds-etape-0491}} {{ds-etape-0492}} {{ds-etape-0493}}
+## Using it
+Scald to remove excess oil, then simmer. Or grill until coloured, cut into 5 mm strips and mix with shirasu for a [[shirasu-aburaage-don|rice bowl]].
+## Quantities (serves 2)
+- firm tofu (momen): 3 blocks
+- oil: as needed

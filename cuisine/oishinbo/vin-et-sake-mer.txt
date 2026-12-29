@@ -1,0 +1,39 @@
+nom: Saké ou vin avec les produits de la mer
+japonais: 酒と魚介の相性
+litteral: 
+romaji: 
+anglais: Sake or wine with seafood
+francais: 
+en_clair: Pourquoi le manga préfère le saké au vin avec le poisson et le caviar.
+autres_noms: 
+theme: 
+liens: sake, junmai-shu, hamaguri-shinjo-wan, akagai-sunomono
+pays: Japon
+saveur: salé
+familles: boisson
+type: thème
+etiquettes: saké, vin, accords, caviar
+tome: 54
+chapitre: 493
+pages: 
+episode: 
+image: t54-kobujime.jpg
+planches: t54-kobujime.jpg | La sole au kombu servie avec du chablis : p.51; t54-akagai.jpg | L’arche rouge au vinaigre et à la pomme : p.53; t54-caviar.jpg | Le caviar que le vin trahit : p.62
+statut: à vérifier
+resume: Accords contestés : sels organiques du vin contre sucres du riz.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 54 lu page par page ; fiche de repères
+photos: mw-030-chablis.jpg | Chablis Grand Cru Les Vaudésirs ; mw-030-uni.jpg | Oursin ; mw-030-karasumi.jpg | Karasumi sur daikon ; mw-030-kuchiko.jpg | Kuchiko
+notes_mw: oui
+
+## L'essentiel
+Au repas, un chablis accompagne bien la sole au kombu, mais un grand bourgogne blanc peut jurer avec l'arche rouge au vinaigre, un grand bordeaux avec la quenelle de palourde, un corton avec le caviar, qui semble alors « sentir le poisson ». Le même caviar, avec le saké Edo Ichiban, retrouve son goût.
+{{t54-kobujime}} {{t54-akagai}} {{t54-caviar}} {{mw-030-chablis}}
+## L'explication proposée
+Des acides propres au raisin, sans doute tartrique et malique, absents du saké, renforceraient l'odeur des produits marins, tandis que le saké garde des sucres de riz qui portent la saveur. À l'épreuve : oursin, karasumi sur daikon, kuchiko et escargots au beurre d'ail et aux herbes.
+{{mw-030-uni}} {{mw-030-karasumi}} {{mw-030-kuchiko}}
+## Les vins cités
+Tous blancs : faits du seul jus, sans peaux ni pépins, ils sont plus fruités, floraux et acides. Chablis Grand Cru Les Vaudésir 1979 (Chablis, région de Bourgogne ; « grand cru », les vignobles les mieux classés ; Vaudésir, l'un des sept climats de Chablis grand cru, comme Les Clos ; 1979, le millésime), Meursault Genevrières (premier cru, un rang sous le grand cru), Corton-Charlemagne (grand cru de Bourgogne).
+## À savoir
+C'est la thèse du récit, pas une règle : des vins blancs secs accompagnent très bien poissons et fruits de mer. L'alcool se consomme avec modération ; il est à éviter pendant la grossesse.

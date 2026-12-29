@@ -1,0 +1,35 @@
+nom: Shumai with three fillings
+en_clair: Little steamed meat balls in a thin skin, here with three different toppings.
+resume: Minced pork filling lifted with mushroom and prawn, scented with ginger, steamed in a thin skin.
+litteral: three-star stuffed shumai
+autres_noms: 焼売, シュウマイ, siu mai
+legendes: Three shumai with different toppings
+legendes_photos: siew mai
+
+## The essentials
+Yum cha siu mai (shumai in Japanese) is a morsel of minced pork half wrapped in a thin yellow skin, steamed on paper. Sam sing siu mai (三星釀燒賣), "three kinds", lines up three told apart by their topping: roast pork, whole shiitake, poultry, each giving its own aroma to the same filling. The Japanese version often has more onion, the Cantonese is meatier, with shrimp and fattier pork.
+{{t08-yum-shumai}} {{mw-063-shumai}}
+## Technique
+- Filling: fairly fatty pork worked with salt until sticky, then finely chopped onion (tossed in starch so it does not release water), spring onion, ginger, soy sauce; rehydrated dried shiitake adds flavour.
+- Shaping: a spoon of filling on the skin held in a ringed hand, squeeze into an open cylinder, smooth the top.
+- Steam hard, about 10 minutes for a medium size.
+
+## Simple recipe
+### Ingredients
+- 250 g fatty minced pork, 1/2 finely chopped onion, 1 chopped spring onion, 3 dried shiitake, rehydrated and chopped
+- 1 tablespoon potato starch, 1 tablespoon soy sauce ([[shoyu|shoyu]]), 1 teaspoon sugar, 1 teaspoon sesame oil, 1 pinch salt
+- 20 shumai skins, 20 peas or 20 peeled prawns for topping
+
+### Steps
+1. Knead the pork with salt, sugar, soy sauce and sesame oil, until sticky.
+2. Mix the onion with the starch, add with the shiitake and spring onion, then stir the filling.
+3. Take a skin in your palm, put a spoonful of filling in the middle, squeeze the skin around into a cylinder and smooth the top.
+4. Set a pea or prawn on each shumai, and arrange on baking paper in a steamer basket.
+5. Steam on high 10 minutes, then serve hot with mustard and soy sauce.
+
+## Glossary
+- 焼売 (シュウマイ) shumai
+- 干し椎茸 (ほししいたけ) dried shiitake
+- 片栗粉 (かたくりこ) potato starch
+- 蒸す (むす) to steam
+- 三星釀燒賣 (sam sing siu mai, cantonais) three kinds of siu mai

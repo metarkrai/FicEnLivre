@@ -1,0 +1,54 @@
+nom: Kimchi
+japonais: 김치
+litteral: légumes trempés (étymologie probable)
+romaji: gimchi
+anglais: kimchi
+francais: kimchi
+en_clair: Légumes fermentés coréens.
+autres_noms: 
+theme: coree
+liens: coree
+pays: Corée
+saveur: salé
+familles: légume
+type: fabrication
+etiquettes: 
+tome: 10, 50
+chapitre: 84, 455
+episode: 60
+image: t10-kimchi-bacs.jpg
+statut: à vérifier
+sources: 
+resume: Légumes fermentés coréens.
+planches: t10-kimchi-bacs.jpg | Bacs de salage du chou ; t10-kimchi-saumures.jpg | Saumures de poisson et crustacés ; t10-kimchi-piments.jpg | Piments coréens séchés ; t10-kimchi-nira.jpg | Ciboule chinoise ciselée ; t10-kimchi-bols.jpg | Kimchi servi en petits bols ; t50-mul-legumes.jpg | Les légumes dans leur eau salée : p.23 ; t50-mul-bouillon.jpg | Le bouillon de mul-kimchi : p.22
+conservation: se garde longtemps
+photos: mw-084-baechu.jpg | baechu-kimchi ; mw-084-kkakdugi.jpg | kkakdugi ; mw-084-oisobagi.jpg | oi sobagi (concombre farci) ; mw-084-dongchimi.jpg | dongchimi ; mw-084-saeujeot.jpg | saeu-jeot (crevettes salées) ; mw-084-myeolchijeot.jpg | myeolchi-jeot (anchois salés) ; mw-084-gejang.jpg | gejang (crabes salés) ; mw-084-geutjeot.jpg | geutjeot, viscères d'ormeau fermentés
+notes_mw: oui
+
+## L'essentiel
+Le kimchi (김치), l'aliment coréen le plus célèbre, ce sont des légumes lactofermentés, salés puis assaisonnés de piment, d'ail, de gingembre et souvent de produits de la mer salés, les jeotgal (젓갈). Son arôme vient de l'union des légumes fermentés et des acides aminés marins ; certains produits industriels les remplacent par un exhausteur chimique. Le bon kimchi n'est jamais trop pimenté : le piment coréen est rond.
+{{mw-084-baechu}} {{t10-kimchi-bacs}} {{t10-kimchi-piments}} {{t10-kimchi-nira}}
+## Les variétés
+Le plus connu est le baechu-kimchi (배추김치), au chou chinois. Aussi : kkakdugi (깍두기, radis en cubes), oi sobagi (오이소박이, concombre farci) et dongchimi (동치미, radis en saumure). Ce sont des banchan (반찬), petits plats servis avec le repas.
+{{mw-084-kkakdugi}} {{mw-084-oisobagi}} {{mw-084-dongchimi}} {{t10-kimchi-bols}}
+## Le kimchi à l'eau
+Le [[mul-kimchi]], en saumure claire et sans pâte pimentée épaisse, se boit comme une soupe froide.
+{{t50-mul-legumes}} {{t50-mul-bouillon}}
+## Les jeotgal
+Saeu-jeot (새우젓, crevettes), myeolchi-jeot (멸치젓, anchois) et gejang (게장, crabe), entre autres.
+{{t10-kimchi-saumures}} {{mw-084-saeujeot}} {{mw-084-myeolchijeot}} {{mw-084-gejang}} {{mw-084-geutjeot}}
+
+## Recette détaillée
+Le chapitre compare le kimchi d'une boutique et celui d'un hôtel. Celui du magasin est plus riche : huître crue, ormeau, poire, ciboule chinoise finement coupée et kombu, avec des fruits de mer salés (petites crevettes, petits poissons salés, pignons, crabe). Son goût vient de la fermentation lactique, de l'umami des légumes et des acides aminés du poisson. Le kimchi de l'hôtel ne contient qu'ail, sel et piment avec un assaisonnement chimique. Le piment doit venir de Corée : sa chaleur est ronde, alors que les mêmes graines semées au Japon donnent une chaleur piquante.
+
+## Lexique
+- 김치 (kimchi, coréen) légumes fermentés
+- 배추김치 (baechu-kimchi) kimchi de chou
+- 깍두기 (kkakdugi) radis en cubes
+- 오이소박이 (oi sobagi) concombre farci
+- 동치미 (dongchimi) radis en saumure
+- 반찬 (banchan) petits plats d'accompagnement
+- 젓갈 (jeotgal) salaisons marines
+- 새우젓 (saeu-jeot) crevettes salées
+- 멸치젓 (myeolchi-jeot) anchois salés
+- 게장 (gejang) crabe mariné

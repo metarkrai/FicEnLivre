@@ -1,0 +1,14 @@
+nom: Tarako (œufs de colin)
+japonais: たらこ
+en_clair: Poches d’œufs de colin d’Alaska salées.
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+photos: mw-048-tarako.jpg | poches d'œufs de lieu d'Alaska ; mw-048-lieu.jpg | le lieu d'Alaska
+
+## L'essentiel
+Elles se mangent crues ou grillées, avec du riz. La version pimentée s’appelle mentaiko. Certaines sont colorées en rouge.

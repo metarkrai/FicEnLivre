@@ -1,0 +1,54 @@
+nom: Agrumes, fruits et fruits secs
+japonais: 果物・柑橘
+litteral: 
+romaji: kudamono, kankitsu
+anglais: 
+francais: 
+en_clair: Kabosu, sudachi, yuzu, citron, poire, pomme, châtaigne, noix, myrtille, pruneau, jujube, banane.
+autres_noms: 
+theme: 
+liens: kogyoku, banana-cocktail, prune-jam, kuromame, unshu-mikan, kinkan-aka-wain
+pays: Japon
+saveur: 
+familles: fruit
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, fruit
+tome: 14, 57
+chapitre: 128, 129, 519, 524
+episode: 
+image: t14-sudachi.jpg
+planches: t14-sudachi.jpg | Une caisse de sudachi : p.128 ; t14-citrons-importes.jpg | Des citrons importés : p.164 ; t14-oranges-importees.jpg | Des oranges traitées après récolte : p.164 ; t14-citron-presse.jpg | Presser un citron : p.163 ; t57-mikan-quartiers.jpg | La mandarine ouverte, sans pépins : p.46 ; t57-kinkan-coupe.jpg | Un kumquat au vin rouge dans sa coupe : p.146
+statut: à vérifier
+resume: Kabosu, sudachi, yuzu, citron, poire, pomme, châtaigne, noix, myrtille, pruneau, jujube, banane.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## Les agrumes
+- **Kabosu** : agrume d'Ōita, cultivé depuis plus de 300 ans ; jus très acide au parfum particulier, pour sashimi, poissons grillés, ponzu, plats au vinaigre ; très riche en acide citrique.
+- **Sudachi** : très acide, de Tokushima, parent du yuzu ; pas pour le manger tel quel ; indispensable avec le matsutake (dobin-mushi), zeste pour les nabe, jus sur le poisson grillé.
+- **Yuzu** : parfum frais, jus très acide ; chair, jus et zeste en condiment, vinaigre, miso, thé ; évidé, rempli de miso, sésame, farine de riz et sanshō puis cuit : yubeshi.
+- **Citron** : originaire de l'Himalaya, arbuste persistant.
+- **Mandarines** : la [[unshu-mikan|mandarine unshū]] et l'ancienne mandarine de Kishū ; les [[kinkan-aka-wain|kumquats au vin rouge]].
+{{t14-sudachi}} {{t14-citron-presse}} {{t57-mikan-quartiers}} {{t57-kinkan-coupe}}
+## Traitements après récolte
+Pour voyager sans moisir, les agrumes importés reçoivent souvent un fongicide sur la peau (imazalil, thiabendazole, etc.), ce dont on s'alarmait au Japon pour les tranches de citron dans le thé. Ces produits sont aujourd'hui autorisés dans des limites réglementées et les traitements doivent être signalés. Pour un zeste ou une rondelle, prendre des fruits non traités ou bio ; sinon, les brosser sous l'eau tiède.
+{{t14-citrons-importes}} {{t14-oranges-importees}}
+## Les autres fruits
+- **Poire** : connue dès le Nihon Shoki ; elle décompose les protéines et attendrit la viande (sauce du yakiniku). Les variétés dures (Nijisseiki) cèdent la place aux tendres (Kōsui, Hōsui).
+- **Pomme** : voir la [[kogyoku|Kōgyoku]].
+- **Châtaigne** : kinton du Nouvel An, riz aux marrons, marrons grillés, pâtisserie ; éplucher puis cuire aussitôt. « Marron » désignait à l'origine le fruit du marronnier.
+- **Noix** (kurumi) : plus ancien fruit à coque cultivé, lipides et protéines de qualité.
+- **Myrtille** : d'Amérique, parfum et acidité douce, en confiture ou en jus.
+- **Pruneau** : riche en fibres et en fer, bon frais, confiture remarquable.
+- **Jujube séchée** (natsume) : pâtisserie ; en Chine l'un des cinq fruits de base avec la pêche et la châtaigne ; doux, aigre-doux.
+- **Banane** : fraîche ou à cuire ; la petite banane « señorita » d'Asie du Sud-Est, environ 8 cm, à peau fine et chair douce, est bonne en dessert.
+
+## Lexique
+- 柚子 (ゆず) yuzu
+- 酢橘 (すだち) sudachi
+- 栗 (くり) châtaigne
+- 胡桃 (くるみ) noix
+- 梨 (なし) poire
+- 棗 (なつめ) jujube
+- カボス kabosu

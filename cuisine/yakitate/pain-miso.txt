@@ -1,0 +1,27 @@
+nom: Pain au miso
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: Miso, farine de riz et armoise.
+autres_noms: 
+theme: farines
+liens: farine-de-riz
+pays: Japon
+saveur: 
+familles: pain
+type: plat
+etiquettes: 
+tome: 23
+chapitre: 
+episode: 
+image: y23-miso-bol.jpg
+planches: y23-miso-bol.jpg | Une portion de miso : p.190
+statut: à vérifier
+resume: Miso, farine de riz et armoise.
+
+## L'essentiel
+Miso de Nō (Niigata), farine de riz et jeunes feuilles d'armoise.
+
+## Repères
+Autrefois, les familles japonaises préparaient souvent leur miso elles-mêmes et en étaient fières. L’expression « temae miso », mot à mot « mon propre miso », désigne le fait de vanter son travail.

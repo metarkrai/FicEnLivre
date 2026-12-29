@@ -1,0 +1,30 @@
+nom: Narezushi
+japonais: なれ寿司
+litteral: sushi mûri
+romaji: narezushi
+anglais: fermented sushi
+francais: 
+en_clair: Ancêtre fermenté du sushi.
+autres_noms: 
+theme: poisson-cru
+liens: nigirizushi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: insolite
+tome: 36, 60, 103
+chapitre: 333, 548
+episode: 
+image: t60-funazushi.jpg
+planches: t60-funazushi.jpg | Le funazushi, sushi fermenté de carassin : p.83 ; t60-funa-tonneau.jpg | Les carassins préparés dans le baquet : p.85
+statut: à vérifier
+sources: 
+resume: Ancêtre fermenté du sushi.
+conservation: se garde longtemps
+
+## L'essentiel
+Poisson salé conservé dans du riz qui fermente. Le funazushi du lac Biwa en est un exemple célèbre.
+
+## À savoir
+Fermentation maison risquée (botulisme) : acheter à un producteur.

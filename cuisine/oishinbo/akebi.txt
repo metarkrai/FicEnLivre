@@ -1,0 +1,32 @@
+nom: Akebi (fruit d’automne des montagnes)
+japonais: アケビ
+litteral: 
+romaji: 
+anglais: Akebi (chocolate vine fruit)
+francais: 
+en_clair: Un fruit violet de liane sauvage, à pulpe blanche sucrée et peau amère.
+autres_noms: 
+theme: 
+liens: akebi-miso-age, hon-kuzu
+pays: Japon
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: akebi, fruit sauvage, automne, montagne
+tome: 55
+chapitre: 503
+pages: 
+episode: 
+image: t55-akebi-panier.jpg
+planches: t55-akebi-panier.jpg | Un panier d’akebi mûrs : p.78; t55-akebi-ouvert.jpg | L’akebi ouvert dans la main : p.79; t55-akebi-cuillere.jpg | La pulpe mangée à la cuillère : p.86
+statut: à vérifier
+resume: La pulpe se mange à la cuillère, la peau se cuisine.
+note_interne: 
+sources: https://soranews24.com/2024/10/22/whats-the-deal-with-akebi-the-perfectly-purple-alien-like-fruit-thats-in-season-now-in-japan/
+verification: tome 55 lu page par page ; fiche de repères
+
+## L'essentiel
+L’akebi pousse sur une liane des montagnes japonaises et s’ouvre de lui-même à maturité. La pulpe blanche, gélatineuse et pleine de pépins, a une douceur discrète et un parfum frais : le manga la compare à la texture d’un mochi au vrai [[hon-kuzu|kuzu]]. La peau, épaisse et un peu amère, se farcit et se frit (voir [[akebi-miso-age]]). Au Japon, la saison est courte, en octobre et novembre.
+
+## À savoir
+On ne mange pas les pépins en général. La peau est amère : faites-la tremper ou blanchissez-la si elle vous gêne. L’akebi est rare en France ; il pousse parfois au jardin comme plante d’ornement. Ne cueillez que ce que vous savez identifier avec certitude.

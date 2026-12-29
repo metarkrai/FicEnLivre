@@ -1,0 +1,28 @@
+nom: Freshly baked bread
+en_clair: A yeast bread baked that very morning, eaten with butter and marmalade.
+resume: A simple loaf of unbleached flour and yeast.
+legendes: Bread, butter and marmalade: p.152 | Bread just out of the oven: p.177
+legendes_photos: dough in an industrial bakery
+
+## The essentials
+Freshness is everything: unbleached Japanese flour, baker's yeast with no baking powder, and bread out of the oven just before the meal, crisp crust and soft crumb, whose aroma "wakes you better than a hundred coffees". With butter and marmalade.
+{{t42-pain-corbeille}} {{t42-pain-beurre}}
+## Factory bread
+The shapeless mass coming out of the machine is dough, to be divided and baked in large ovens into the uniform loaves of supermarkets.
+{{mw-073-petrin}}
+## Good to know
+Oven steam can burn: open the door carefully. The recipe below is for a simple white loaf.
+
+## Simple recipe
+### Ingredients
+- 500 g unbleached wheat flour
+- 300 ml lukewarm water
+- 20 g fresh yeast
+- 8 g salt
+
+### Steps
+1. Knead 10 minutes.
+2. Let rise about 1 hour.
+3. Shape and let rise 45 minutes.
+4. Preheat to 220 °C (fan 200 °C), with a dish of water for steam.
+5. Bake 35 to 45 minutes, cool a little on a rack.

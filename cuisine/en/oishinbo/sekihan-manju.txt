@@ -1,0 +1,31 @@
+nom: Red rice manju
+en_clair: Raised steamed dough wrapped round glutinous rice with jujubes.
+resume: Glutinous rice steamed with jujubes and rock sugar, wrapped in a raised dough, steamed 10 min.
+legendes: | Soaking the glutinous rice, Steaming the glutinous rice, Making the wrapper dough, Wrapping the rice and steaming | The big steamed bun: p.48 | The red rice inside: p.51 | Glutinous rice, jujubes and rock sugar: p.55 | Wrapping the rice in the dough: p.55 | The cooked buns: p.55 | The red rice manju from the bento: p.195
+
+## The essentials
+A large steamed bun filled with red rice without azuki beans: glutinous rice soaked with more water than for sekihan, dried jujubes and rock sugar on top. Red rice, served on happy days, reminds a bullied schoolboy of former joy. As the last dish of an Australian bentō it joins Australian wheat and Japanese rice (see [[mame-gohan]]).
+{{ds-052-large}} {{t58-manju-geant}} {{t58-manju-coupe}} {{t59-sekihan-manju-coupe}}
+## Technique
+Rice soaked overnight, steamed on a cloth with jujubes and rock sugar (kōri-zatō, for a gentle sweetness); the dough (flour, yeast, sugar in 30 ml hot water), flattened round the rice, is steamed again.
+{{t58-manju-jujube}} {{ds-etape-0600}} {{t58-manju-envelopper}} {{t58-manju-trois}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- glutinous rice: 2 go (180 ml of rice)
+- rock sugar: 120 g
+- dried jujubes: 10
+- baking powder: 1 g
+- sugar: 75 g
+- wheat flour: 150 g
+
+### Steps
+1. Steam the rice on a cloth with jujubes and rock sugar.
+2. Dissolve the sugar in 30 ml hot water, knead with flour and baking powder.
+3. Flatten discs, wrap the rice.
+4. Steam 10 min.
+
+## Glossary
+- 赤飯 (せきはん) red rice
+- 饅頭 (まんじゅう) steamed bun
+- 蒸す (むす) to steam

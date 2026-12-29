@@ -1,0 +1,27 @@
+nom: Carrot, ginger and honey juice
+en_clair: Fresh juice pressed in a sieve, honey.
+resume: Grated carrot and ginger, pressed through paper in a sieve, honey.
+legendes: | Grating the ingredients | Pressing the juice | Finishing the juice | Carrot juice with honey: p.128
+
+## The essentials
+A carrot and ginger juice, drunk fresh, a popular cold remedy. A version without ginger sweetens carrot juice with a little honey.
+{{ds-105-large}} {{t51-ninjin-jus}}
+## Technique
+[[decoupes-et-outils|Ginger]] grated upright keeps its fibres; grated lying down, the fibres are cut finer, more active compounds come out and, without tough fibres, it suits juices.
+{{ds-etape-0366}} {{ds-etape-0367}} {{ds-etape-0364}}
+## Good to know
+No honey before age 1.
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- carrot: 1
+- ginger: 1 piece
+- honey: 1/2 tablespoon
+
+### Steps
+1. Press the carrot and ginger through a paper in a sieve.
+2. Mix in the honey and drink cold.
+
+## Glossary
+- 人参 (にんじん) carrot
+- 蜂蜜 (はちみつ) honey

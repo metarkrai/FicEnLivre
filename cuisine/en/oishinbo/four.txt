@@ -1,0 +1,8 @@
+nom: Oven
+en_clair: Closed chamber that cooks with heat from top and bottom and with steam.
+resume: Closed chamber that cooks with heat from top and bottom and with steam.
+## The essentials
+A closed box where the tray sits on a rack: heat from above and below, steam held inside. For gratins, roasts, pastries, bread and cakes.
+## Glossary
+- オーブン oven
+- 天板 (てんばん) oven tray

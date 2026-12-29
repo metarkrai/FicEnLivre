@@ -1,0 +1,58 @@
+nom: Udon express au katsuobushi
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: Udon, bonite, prune salée et eau chaude.
+autres_noms: 
+theme: nouilles
+liens: katsuobushi, umeboshi, cuisine-kansai-kanto
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: 
+tome: 29
+chapitre: 265
+episode: 
+image: ds-045-sq.jpg
+planches: ds-045-large.jpg |; ds-etape-0576.jpg | Disposer la garniture dans le bol, Cuire les nouilles et terminer; ds-etape-0577.jpg |; t29-udon-inaniwa.jpg | Des udon secs d’Inaniwa : p.63; t29-udon-rincer.jpg | Rincer les udon cuits : p.64; t29-udon-bol.jpg | Les nouilles égouttées dans le bol : p.64; t29-udon-bonite.jpg | Beaucoup de bonite râpée : p.64; t29-udon-eau.jpg | Ajouter l’eau bouillante : p.64; t29-udon-fini.jpg | L’udon prêt à mélanger : p.65
+statut: à vérifier
+sources: https://animatetimes.com/news/details.php?id=1796284328
+resume: Udon, bonite, prune salée et eau chaude.
+
+## L'essentiel
+Un udon de nuit, pour paresseux ou pour qui vit seul, sans bouillon à préparer : nouilles, [[katsuobushi]] fraîchement râpé, [[umeboshi]], ciboule, shoyu et eau bouillante.
+{{t29-udon-fini}} {{ds-045-large}}
+## Les nouilles
+Des nouilles fermes mais fines et un peu larges, pour un goût léger et des condiments bien enrobés : udon secs d'Inaniwa (Akita), ou mieux encore des fraîches. Les rincer à l'eau courante pour les raffermir.
+{{t29-udon-inaniwa}} {{t29-udon-rincer}}
+## Montage
+Dans le bol : ciboule hachée, umeboshi écrasée, nori grillé, bonite, gingembre en fils, tsukudani de kombu, sésame broyé ; les udon, beaucoup de garniture, de l'eau chaude juste pour couvrir, shoyu, bien mélanger.
+{{t29-udon-bol}} {{t29-udon-bonite}} {{t29-udon-eau}} {{ds-etape-0576}} {{ds-etape-0577}}
+## Quantités (pour 1 personne)
+- udon : 80 g
+- umeboshi : 1
+- tsukudani de kombu : 1,5 à 2 c. à soupe
+- ciboule (négi) : 1 c. à soupe
+- gingembre : 1 morceau
+- nori : 1 pincée
+- bonite séchée : 2 c. à soupe
+- sésame moulu : 2 c. à soupe
+- shoyu : 2 c. à café
+
+## Recette simple
+### Ingrédients (pour 1 personne)
+- 100 g d'udon secs
+- une grosse poignée de katsuobushi (copeaux de bonite)
+- 1 umeboshi (prune salée)
+- 1 ciboule ou un peu de poireau
+- 1 trait de shoyu
+- eau bouillante
+
+### Étapes
+1. Cuire les nouilles selon le paquet, dans beaucoup d'eau bouillante.
+2. Les rincer sous l'eau pour ôter l'odeur de sec, puis bien les égoutter et les mettre dans un bol.
+3. Ajouter beaucoup de bonite, la prune déchirée en morceaux et la ciboule hachée.
+4. Verser un trait de shoyu, puis juste assez d'eau bouillante pour détacher les nouilles.
+5. Bien mélanger et manger aussitôt.

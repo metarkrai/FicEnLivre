@@ -1,0 +1,39 @@
+nom: Calmar fraîchement pêché
+japonais: イカ
+litteral: 
+romaji: ika
+anglais: 
+francais: calmar
+en_clair: Un calmar très frais est ferme, net, sans odeur.
+autres_noms: 
+theme: 
+liens: ika-kimo-shiokara, anisakis, ika-somen, ika-okizuke, ika-namaboshi
+pays: Japon
+saveur: 
+familles: poisson, céphalopode
+type: ingrédient
+etiquettes: jeu DS, calmar
+tome: 23
+chapitre: 213
+episode: 
+image: t23-ika-bateau.jpg
+planches: t23-ika-bateau.jpg | Bateau à lampes : p.126; t23-ika-turluttes.jpg | La ligne à turluttes : p.126; t23-ika-nuit.jpg | Pêche de nuit aux lampes : p.127; t23-ika-translucide.jpg | Vivant, le calmar est translucide : p.128; t23-ika-peau.jpg | On retire la peau : p.128
+statut: à vérifier
+resume: Un calmar très frais est ferme, net, sans odeur.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+conservation: à consommer tout de suite
+
+## L'essentiel
+Tout juste pêché, le calmar n'a aucune odeur et presque aucun goût fort ; sa texture est ferme et lisse, sans coller à la langue. Vivant, il est presque transparent ; il devient opaque et se colore après la mort, un bon repère de fraîcheur. Le meilleur sort : le plonger dès la pêche dans un tonneau de shōyu à bord ([[ika-okizuke|oki-zuke]]).
+{{t23-ika-translucide}} {{t23-ika-peau}}
+## La pêche de nuit
+Les bateaux éclairent la mer avec des rangées de lampes et descendent de longues lignes garnies de turluttes (leurres à couronne de crochets), sans appât.
+{{t23-ika-bateau}} {{t23-ika-turluttes}} {{t23-ika-nuit}}
+## À savoir
+Cru, même très frais, le calmar peut porter l'[[anisakis]] : le congeler d'abord à −20 °C à cœur au moins 24 heures.
+
+## Lexique
+- イカ calmar
+- 沖漬け (おきづけ) mariné en mer

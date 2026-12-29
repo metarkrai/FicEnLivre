@@ -1,0 +1,51 @@
+nom: Spaghettis à l’encre de seiche
+japonais: イカスミのスパゲティ
+litteral: 
+romaji: 
+anglais: Squid ink spaghetti
+francais: 
+en_clair: Pâtes noires à l’encre et aux morceaux de seiche.
+autres_noms: 
+theme: 
+liens: ika-sumi-jiru, shiokara
+pays: Italie
+saveur: salé
+familles: mollusque, céphalopode
+type: plat
+etiquettes: pâtes, encre de seiche, Italie
+tome: 57
+chapitre: 520
+pages: 
+episode: 
+image: t57-sumi-spaghetti.jpg
+planches: t57-sumi-spaghetti.jpg | Les spaghettis à l’encre de seiche : p.63
+statut: à vérifier
+resume: L’encre apporte de la profondeur et de l’umami.
+note_interne: 
+sources: https://dumplingsandmore.fr/en/post/squid-ink-spaghetti-the-simple-and-intense-venetian-recipe/
+verification: tome 57 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Dans le récit, une prestidigitatrice d’Okinawa adore ce plat italien. Le manga explique que l’encre contient de l’acide glutamique et d’autres acides aminés, qui relèvent la chair, d’où le plaisir de les servir ensemble ; c’est aussi pourquoi on trouve du [[shiokara]] de calmar à l’encre. Il lui attribue un effet de conservation grâce au lysozyme. La [[ika-sumi-jiru|soupe à l’encre]] d’Okinawa lui répond.
+
+## À savoir
+Seiche et calmar sont des céphalopodes ; en France, on pêche la seiche commune en Manche et en Méditerranée. L’encre en sachet s’achète chez le poissonnier. Elle tache les dents et le linge.
+
+## Recette simple
+### Ingrédients
+- 400 g de spaghettis
+- 450 g de seiche nettoyée
+- 16 g d’encre de seiche
+- 1 oignon
+- 2 gousses d’ail
+- 10 cl de vin blanc sec
+- 3 cuillères à soupe d’huile d’olive
+- Persil, sel, poivre
+
+### Étapes
+1. Faites suer l’oignon puis l’ail dans l’huile.
+2. Ajoutez la seiche en lanières 2 à 3 minutes, puis le vin, et laissez réduire.
+3. Ajoutez un peu d’eau, couvrez et mijotez 10 à 15 minutes.
+4. Cuisez les pâtes et gardez une louche d’eau.
+5. Délayez l’encre avec un peu de cette eau, versez-la dans la poêle.
+6. Mêlez les pâtes 1 minute et parsemez de persil.

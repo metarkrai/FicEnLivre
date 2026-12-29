@@ -1,0 +1,20 @@
+nom: Shima-aji
+en_clair: A jack highly prized as sashimi.
+resume: A jack highly prized as sashimi.
+litteral: "striped horse mackerel"
+legendes: Shima-aji in a tank | On ice | Vinegar-cured shima-aji: p.194
+legendes_photos: Striped-jack sashimi
+
+## The essentials
+Shima-aji (シマアジ, striped jack), of the jack family, is a lean fish with a very refreshing sweetness, high in quality, prized as sashimi (Ōshima island). Very dear in Japan, it sells at ordinary prices in Australia. In France horse mackerel is closest; the fattier leerfish and amberjack also work.
+{{t02-shima-aji-1}} {{t02-shima-aji-2}} {{mw-011-shimaaji}}
+## Marinated
+It is treated as shime, like mackerel (see [[mame-gohan]]): salt the fillets 30 minutes, rinse, soak 10 to 15 minutes in rice vinegar.
+{{t59-shimaaji-shime}}
+## Good to know
+Raw, ice-scalded or marinated, there is a risk of [[anisakis]]: ice, vinegar and salt do not kill it. Use fish frozen at −20 °C for at least 24 hours (7 days in a home freezer).
+
+## Glossary
+- 縞 (しま) stripe
+- 鯵 (あじ) horse mackerel
+- シマアジ (shima-aji) striped jack

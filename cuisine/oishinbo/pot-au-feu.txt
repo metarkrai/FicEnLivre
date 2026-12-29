@@ -1,0 +1,50 @@
+nom: Pot-au-feu
+japonais: ポトフ
+litteral: 
+romaji: 
+anglais: Pot-au-feu
+francais: 
+en_clair: Un grand bouillon de bœuf et de légumes, la cuisine familiale française.
+autres_noms: 
+theme: 
+liens: moutarde-dijon, bouillons-et-fonds
+pays: France
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, bouillon, légumes
+tome: 53
+chapitre: 482
+pages: 
+episode: 
+image: t53-potaufeu.jpg
+planches: t53-potaufeu.jpg | Le pot-au-feu servi dans sa marmite : p.19; t53-potaufeu-celeri.jpg | L’os à moelle, la viande et le céleri : p.20; t53-carotte.jpg | La carotte cuite, pleine de goût : p.21; t53-poireau.jpg | Le poireau resté entier après des heures : p.21
+statut: à vérifier
+resume: Des légumes de vraie qualité et une cuisson longue mais juste.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://meilleurduchef.com/fr/recette/pot-au-feu.html
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Un homme ruiné sert ce plat simple à un investisseur. La viande est bon marché (jarret, gîte), avec de l’os à moelle ; carotte, poireau, céleri, chou et navet font le reste. Tout tient à la qualité des légumes et à la cuisson : longue, à petits frémissements, mais sans aller au-delà du moment où le légume se défait. Il se sert avec de la moutarde de Dijon ([[moutarde-dijon]]).
+
+## À savoir
+Écumez au début. La moelle est très grasse : servez-la en petite quantité. Refroidissez vite les restes et gardez-les au froid.
+
+## Recette simple
+### Ingrédients
+- 800 g de jarret ou de gîte
+- 2 os à moelle
+- 3 carottes
+- 3 poireaux
+- 2 branches de céleri
+- 3 navets
+- ¼ de chou
+- 1 bouquet garni, 1 oignon piqué de 2 clous de girofle, gros sel, poivre
+
+### Étapes
+1. Couvrez la viande d’eau froide, portez à frémissement et écumez.
+2. Ajoutez oignon, bouquet garni et sel ; laissez frémir 2 h 30.
+3. Ajoutez carottes, poireaux, céleri et navets, puis le chou ; cuisez encore 1 heure.
+4. Ajoutez les os à moelle pour les 30 dernières minutes.
+5. Servez le bouillon, puis la viande et les légumes avec la moutarde.

@@ -1,0 +1,61 @@
+nom: Wild or farmed sea bream
+en_clair: How to tell a wild sea bream from a farmed one, and why they taste different.
+resume: A farmed sea bream is darker and fattier; the wild one has a pink body, firmer flesh and a white-fish taste.
+litteral: natural sea bream and farmed sea bream
+autres_noms: 真鯛 (madai)
+legendes: Dark-coated farmed sea bream and pink wild sea bream | Swim bladder swollen by the ascent | Floating farm cages | Sea bream sliced alive in its dish
+legendes_photos: snell knots | trolling | seabream ikezukuri | taiyaki | wild (top) and farmed (bottom) seabream | a fish with barotrauma
+
+## The essentials
+Wild and farmed sea bream are the same species. The wild one lives in deep water and eats shrimp and white flesh: a pink "cherry blossom" colour, firm flesh, a clean white-fish taste. The farmed one lives in cages near the surface; fed concentrated feed, it grows fast and fattens, to the point of recalling farmed yellowtail. Wild bream from Akashi, where food abounds and the flesh firms in the strait, have long been renowned, but pollution makes wild fish harder to find.
+{{t07-tai-g1}} {{t07-tai-g3}} {{mw-058-comparaison}}
+## Telling them apart
+- Colour: light pink for wild, darker and brownish for farmed.
+- Fins and tail: pointed and sharp on the wild; rounder and damaged by the cage on the farmed, according to an online source.
+- Fat: about 6 g per 100 g for wild, 9 g for farmed.
+## Sunburn
+It is largely true: farmed fish, like ornamental fish in shallow ponds, can suffer from strong sun. UV darkens the scales through melanin; severe cases bring tumours or lesions.
+## Barotrauma
+A fish hauled up fast from the depths suffers a sudden pressure drop: the swim bladder expands, the stomach may come out of the mouth, the eyes bulge. Even released, it often survives poorly. A farmed fish undergoes no such ascent.
+{{t07-tai-g2}} {{mw-058-barotrauma}}
+## Fishing
+- "Snell" knot: the line is wound along the hook shank for strength; used for instance for hata grouper (ハタ).
+- Trolling: the boat moves slowly and the lure imitates prey; large fast fish such as barracuda (バラクーダ) are caught this way.
+- Other catches: hiramasa amberjack (ヒラマサ), kawahagi (カワハギ).
+{{mw-058-noeud}} {{mw-058-traine}}
+## At table and beyond
+Bream is also served ikezukuri (鯛の活造り), live sashimi. Taiyaki (タイ焼き) is a fish-shaped cake, often filled with anko.
+{{t07-tai-g4}} {{mw-058-ikezukuri}} {{mw-058-taiyaki}}
+## A mahjong metaphor
+The "limit" mentioned about luck is mangan (満貫), reached with 5 han, earned through yaku (役, combinations) or through dora and uradora tiles drawn at random. A mangan made of dora alone owes everything to luck.
+## Good to know
+Raw fish: use fish meant for it, kept cold.
+
+## Simple recipe
+### Ingredients
+- 1 whole sea bream of about 800 g, gutted and scaled
+- 1 tablespoon fine salt and 1 lemon
+- 2 lemon slices to serve
+
+### Steps
+1. Salt the bream on both sides and inside, then rest 20 minutes in the cold.
+2. Pat off the moisture, then score the skin in two or three places on each side.
+3. Grill the fish 8 minutes a side under a hot grill, 5 cm from the heat, until the skin is golden and the flesh opaque.
+4. Serve with the lemon slices: the white-fish taste is best appreciated in simple cooking, without a heavy sauce.
+
+## Detailed recipe
+For sashimi, sea bream is cut in thin slices and served cold; for cooking, see the entries [[tai-tomokawa|sea bream tomokawa]] and [[tai-chazuke|sea bream chazuke]]. The chapter also shows a sea bream served alive, sliced as sashimi on a plate, with head and tail raised: it is then finished as soup.
+
+## Glossary
+- 鯛 (たい) sea bream
+- 天然 (てんねん) wild, natural
+- 養殖 (ようしょく) farming
+- 浮袋 (うきぶくろ) swim bladder
+- ヒラマサ (hiramasa) yellowtail amberjack
+- ハタ (hata) grouper
+- カワハギ (kawahagi) filefish
+- バラクーダ (barakūda) barracuda
+- 鯛の活造り (tai no ikezukuri) live sea bream sashimi
+- タイ焼き (taiyaki) fish-shaped cake
+- 満貫 (mangan) mahjong limit hand
+- 役 (yaku) mahjong scoring combinations

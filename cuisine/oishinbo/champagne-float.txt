@@ -1,0 +1,48 @@
+nom: Flotteur au champagne
+japonais: シャンパン・フロート
+litteral: 
+romaji: 
+anglais: Champagne float
+francais: 
+en_clair: Une boule de sorbet au champagne posée sur une coupe de champagne.
+autres_noms: 
+theme: 
+liens: champagne
+pays: France
+saveur: sucré
+familles: boisson, dessert
+type: plat
+etiquettes: champagne, sorbet, fête
+tome: 57
+chapitre: 522
+pages: 
+episode: 
+image: t57-champagne-verre.jpg
+planches: t57-champagne-verre.jpg | Le champagne et son sorbet : p.102; t57-champagne-dessus.jpg | La boule de sorbet qui flotte : p.103
+statut: à vérifier
+resume: Un dessert de fête à manger vite, avant que le sorbet ne fonde.
+note_interne: 
+sources: https://www.meilleurduchef.com/en/recipe/champagne-sorbet.html
+verification: tome 57 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le chef d’un restaurant français prépare pour un dîner officiel un « champagne float » : un sorbet de champagne posé sur du champagne. Il sert à la fois de dessert et de verre pour porter un toast. Le personnage s’étonne que le sorbet ne coule pas, puis un discours trop long le fait fondre et il ne reste qu’un vin sucré : la dispute part de là.
+
+## À savoir
+Contient de l’alcool : à réserver aux adultes. Servez dès que le sorbet est posé.
+
+## Recette simple
+### Ingrédients
+- 140 g de sucre
+- 60 g de sirop de glucose
+- 335 g d’eau
+- 480 g de champagne ou de vin effervescent
+- 10 g de jus de citron
+- 1 bouteille de champagne très frais pour servir
+
+### Étapes
+1. Portez à ébullition l’eau, le sucre et le glucose jusqu’à dissolution.
+2. Hors du feu, ajoutez le champagne et le citron, puis refroidissez complètement.
+3. Turbinez 30 à 40 minutes et raffermissez au congélateur.
+4. Remplissez les flûtes aux deux tiers de champagne glacé.
+5. Posez une petite boule de sorbet et servez aussitôt avec une cuillère.

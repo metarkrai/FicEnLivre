@@ -1,0 +1,39 @@
+nom: Shōjin ryōri
+japonais: 精進料理
+litteral: cuisine de la pratique assidue
+romaji: shōjin ryōri
+anglais: Buddhist temple cuisine
+francais: cuisine bouddhique végétale
+en_clair: Cuisine des temples, sans chair animale.
+autres_noms: 
+theme: 
+liens: kombu, goma-dofu, ohitashi-horenso, koimo-amiyaki, daikon-fumiyaki, hijiki-aburaage-ni, yuba-fuki-satoimo, coco-sashimi, yose-tororo, awafu-tareyaki, kuzu-buta
+pays: Japon
+saveur: salé
+familles: légume
+type: thème
+etiquettes: 
+tome: 33, 48, 55, 106
+chapitre: 307, 440, 506
+episode: 
+image: t33-shojin-plats.jpg
+statut: à vérifier
+sources: 
+resume: Cuisine des temples, sans chair animale.
+planches: t33-shojin-plats.jpg | Des petits plats de légumes : p.196; t48-plateau-temple.jpg | Le plateau de cuisine du temple : p.127; t55-shojin-plateau.jpg | Un plateau de cuisine des temples : p.142
+notes_mw: oui
+
+## L'essentiel
+La cuisine shōjin (精進料理, shōjin ryōri) est le végétarisme des temples bouddhiques : légumes, [[tofu]], algues, graines, dashi de kombu et shiitake ; ni viande, ni alliacées (ail, oignon, poireau), ni alcool, ni luxe. Elle est devenue un choix courant pour qui surveille sa santé, et convient à des convives aux interdits très différents. La contrainte pousse à inventer, sans que les plats paraissent des substituts.
+{{t33-shojin-plats}} {{t55-shojin-plateau}}
+## « Manger la terre »
+Le romancier Mizukami Tsutomu, qui a vécu enfant dans un temple zen, a raconté une année de cette cuisine dans « 土を喰ふ日々 » (les jours où l'on mange la terre). On « consulte le potager » avant de choisir le menu, on ne méprise ni racines ni épluchures, on ne change pas d'attitude selon le prix. L'effort (shōjin) est de tirer le meilleur de chaque ingrédient, pas seulement d'écarter la viande.
+## Au temple
+Riz, soupe miso au tofu, tofu de sésame, hijiki au tofu frit, yuba, fuki et taro mijotés, radis mariné, miso et takuan faits sur place : un repas nourrissant, propre à apaiser l'esprit. Certains répondent que, pour s'éveiller, mieux vaut maîtriser ses désirs en mangeant de tout que fuir viandes et herbes fortes.
+{{t48-plateau-temple}}
+## Quelques plats
+[[ohitashi-horenso|Épinards avec leurs racines]], [[koimo-amiyaki|petits taros grillés]], [[daikon-fumiyaki|radis laqué]], [[coco-sashimi]], [[yose-tororo]], [[awafu-tareyaki]], [[kuzu-buta]]. La friture shōjin-age (精進揚げ) se fait sans œuf dans la pâte.
+
+## Lexique
+- 精進料理 (shōjin ryōri) cuisine végétale des temples
+- 精進揚げ (shōjin-age) friture de légumes sans œuf

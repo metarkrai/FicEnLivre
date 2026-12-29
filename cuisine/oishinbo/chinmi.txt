@@ -1,0 +1,56 @@
+nom: Chinmi, les mets rares à saké
+japonais: 珍味
+litteral: 
+romaji: chinmi
+anglais: regional delicacies
+francais: 
+en_clair: Petites spécialités régionales à grignoter.
+autres_noms: 
+theme: 
+liens: sake
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 3
+chapitre: 23
+episode: 
+image: t03-chinmi-1.jpg
+planches: t03-chinmi-1.jpg | Kuchiko d’Ishikawa ; t03-chinmi-2.jpg | Debira, petit flet séché ; t03-chinmi-3.jpg | Hyakuhiro de Hakata ; t03-chinmi-4.jpg | Oursin au sel
+statut: à vérifier
+sources: 
+resume: 
+photos: mw-023-kuchiko.jpg | Kuchiko au séchage ; mw-023-kasuzuke.jpg | Ormeau kasuzuke ; mw-023-debera.jpg | Debera ; mw-023-hyakuhiro.jpg | Hyakuhiro ; mw-023-uni.jpg | Oursin au sel ; mw-023-okowa.jpg | Okowa aux plantes sauvages ; mw-023-wanko.jpg | Wanko soba ; mw-023-ikameshi.jpg | Ikameshi ; mw-023-canard.jpg | Canard rôti cantonais ; mw-023-monaka.jpg | Monaka
+notes_mw: oui
+
+## L'essentiel
+Les chinmi sont des mets rares à déguster par petites touches :
+- **Kuchiko** (クチコ, Ishikawa) : gonades de concombre de mer séchées en éventail.
+- **Ormeau au kasu** (あわびの粕漬, Iwate) : mariné dans la lie de saké.
+- **Debera** ou debira (でべら, Hiroshima) : petit poisson plat séché, très parfumé une fois grillé.
+- **Hyakuhiro** (百尋, Hakata) : intestin de baleine bouilli, tranché.
+- **Oursin au sel** (ウニの塩漬け) : préféré à celui conservé à l'alcool, qui couvre son parfum.
+{{t03-chinmi-1}} {{mw-023-kuchiko}} {{mw-023-kasuzuke}} {{t03-chinmi-2}} {{mw-023-debera}} {{t03-chinmi-3}} {{mw-023-hyakuhiro}} {{t03-chinmi-4}} {{mw-023-uni}}
+## Un repas de dégustation
+Il suit un ordre : apéritif (un blanc sec de Yamanashi), amuse-bouches, plats, riz (par exemple un okowa aux plantes sauvages, riz gluant à la vapeur), dessert (une glace), puis un calvados.
+{{mw-023-okowa}}
+## D'autres spécialités régionales
+- Wanko soba (わんこそば), Iwate : petites portions successives de soba aux garnitures variées.
+- Ikameshi (いか飯), Ōshima (Hokkaidō) : calmar farci de riz.
+- Canard rôti, Canton.
+- Monaka (最中) : pâte de haricot rouge entre deux gaufrettes de mochi.
+{{mw-023-wanko}} {{mw-023-ikameshi}} {{mw-023-canard}} {{mw-023-monaka}}
+
+## Lexique
+- 珍味 (ちんみ) mets rare
+- 塩漬け (しおづけ) salaison
+- クチコ (kuchiko) ovaires de concombre de mer séchés
+- あわびの粕漬 (awabi no kasuzuke) ormeau mariné dans la lie de saké
+- でべら (debera) petite limande séchée
+- 百尋 (hyakuhiro) intestin de baleine bouilli
+- ウニの塩漬け (uni no shiozuke) oursin au sel
+- 山菜おこわ (sansai okowa) riz gluant aux plantes sauvages
+- わんこそば (wanko soba) soba en petites portions répétées
+- いか飯 (ikameshi) calmar farci au riz
+- 最中 (monaka) gaufrettes fourrées de haricot rouge

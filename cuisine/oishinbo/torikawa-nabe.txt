@@ -1,0 +1,46 @@
+nom: Marmite de peau et d’abats de poulet (torikawa nabe)
+japonais: 鶏皮鍋
+litteral: 
+romaji: 
+anglais: Chicken skin and giblet hotpot (torikawa nabe)
+francais: 
+en_clair: La peau de poulet rend sa graisse, les abats y cuisent, sans bouillon.
+autres_noms: 
+theme: 
+liens: tori-motsu-nabe
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: izakaya, nabe
+tome: 60
+chapitre: 546, 547
+pages: 
+episode: 
+image: t60-torikawa.jpg
+planches: t60-torikawa.jpg | La marmite de peau de poulet : p.47; t60-torikawa-peau.jpg | La peau rend sa graisse à feu doux : p.53; t60-torikawa-abats.jpg | Les abats ajoutés dans la graisse : p.53; t60-torikawa-poireau.jpg | Le poireau en tronçons : p.53
+statut: à vérifier
+resume: Un nabe rapide et très parfumé, au goût de poulet concentré.
+note_interne: Parage des abats recoupé avec une recette japonaise publiée ; quantités reconstituées.
+sources: https://delishkitchen.tv/recipes/347320996761436573
+verification: tome 60 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Selon Yamaoka, la peau et les abats sont ce que le poulet a de meilleur. On chauffe la marmite, on fait fondre lentement la graisse de la peau, on ajoute les abats, puis des tronçons de poireau de 5 cm, et enfin saké et sauce soja. Le jus n’est pas allongé de bouillon ni de dashi : le goût reste dense. Voir aussi [[tori-motsu-nabe]].
+
+## À savoir
+Volaille et abats crus portent souvent des bactéries (Campylobacter) : cuire à cœur (au moins 75 °C), se laver les mains et ne pas réutiliser les ustensiles du cru.
+
+## Recette simple
+### Ingrédients
+- 250 g de peau de poulet
+- 300 g de cœurs, gésiers et foies de poulet
+- 2 longs poireaux ou 4 oignons nouveaux
+- 3 cuillères à soupe de saké
+- 2 cuillères à soupe de sauce soja
+
+### Étapes
+1. Parez les abats (graisse, vaisseaux, parties vertes du foie), rincez et séchez ; coupez fin les gésiers.
+2. Faites fondre la peau coupée à feu doux dans la marmite 10 minutes.
+3. Ajoutez gésiers et cœurs, puis les foies 5 minutes après.
+4. Ajoutez le poireau, le saké et la sauce soja, couvrez et cuisez jusqu’à ce que tout soit cuit à cœur.

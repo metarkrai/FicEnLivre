@@ -1,0 +1,51 @@
+nom: Wasabi
+en_clair: Very pungent green rhizome, freshly grated for sashimi and sushi.
+resume: Rhizome grown in clear water, grated very fine at the last minute; its pungency evaporates fast, especially in soy sauce.
+litteral: mountain mallow
+autres_noms: 本わさび (hon-wasabi) ; 沢わさび ; 水わさび
+legendes: Wasabi fields on stone terraces | Wasabi plant and its leaves | Pulling up wasabi in the water | Clear water over a bed of fine gravel | Grating wasabi on a toothed grater | Whole wasabi with leaves and roots | A slice set on the wasabi, dipped fish side down | What to avoid: stirring wasabi into the soy sauce | A whole wasabi rhizome | The wasabi field: p.169 | A wasabi rhizome from Amagi: p.172 | A coarse grater for wasabi: p.104
+legendes_photos: Sharkskin grater | wasabi roots | a wasabi farm in Izu
+
+## The essentials
+Wasabi (ワサビ, Eutrema japonicum) is a mountain-stream plant whose green rhizome is grated. Hard to grow, it is often replaced in commercial pastes by green-dyed horseradish or mustard.
+{{t06-wasabi-g3}} {{mw-049-racine}} {{t32-wasabi-rhizome}}
+## The heat
+It is not there in the whole root: it forms when cells are broken, the pungent compound (allyl isothiocyanate) being released by grating, with no need for oxygen, contrary to an old theory probably born of confusing the characters for "enzyme" (酵素, kōso) and "oxygen" (酸素, sanso). It is volatile: it fades if the wasabi waits or soaks in soy sauce.
+## Grating and eating
+- Grate finely, at the last moment. Sharkskin (samegawa oroshi, サメ皮おろし), abrasive like sandpaper, gives a far finer paste than a metal grater; too coarse a grater leaves cells whole, with no aroma or heat.
+- Set it on the fish without mixing it into [[shoyu]], and dip fish side down.
+- To bring out the taste of tuna nothing matches it, against simmered kombu, mustard, bottarga or grated radish (see [[yakumi]]).
+{{t06-wasabi-g1}} {{mw-028-rape}} {{t58-wasabi-rape}} {{t06-wasabi-sashimi-g1}} {{t06-wasabi-soja-g1}}
+## Growing
+Water wasabi (sawa-wasabi, mizu-wasabi) grows in clear water at 10-15 °C running continuously over gravel and sand without mud: it does not cloud when you put your hand in. In Izu the stone terraces (tatami-ishi) form stairways; they date from the late 19th century, and Shizuoka's water wasabi is listed by the FAO as world agricultural heritage. It is harvested by hand, the whole plant pulled from the water. A seven-year Izu Amagi rhizome is set against Nagano ones.
+{{t06-wasabi-terrasses-g1}} {{mw-049-ferme}} {{t52-wasabi-champ}} {{t06-wasabi-eau-g1}} {{t06-wasabi-plante-g1}} {{t06-wasabi-recolte-g1}} {{t52-wasabi}}
+## The leaves too
+Leaves and stems, chopped, kept 3 to 4 days in soy sauce and sake then mixed with grated rhizome, season [[asperge|grilled asparagus]].
+## Good to know
+Not to be confused with horseradish (seiyō-wasabi), another crucifer.
+
+## Simple recipe
+### Ingredients
+- 1 fresh wasabi rhizome, about 10 cm
+- 1 very fine grater (sharkskin or ceramic), see [[decoupes-et-outils|sharkskin grater]]
+- Fresh raw fish, sliced (see [[poisson-decoupe|sashimi]])
+
+### Steps
+1. Rinse the rhizome under cold water and cut off the top of the stalks, keeping the rhizome intact.
+2. Peel only the base, just enough to have a clean surface.
+3. Hold the rhizome almost upright against the grater and trace small slow, even circles for 1 to 2 minutes.
+4. Gather the paste into a small mound with a knife and use it within minutes.
+5. Put a pinch of wasabi on the slice of fish, dip the slice in soy sauce on the fish side, then eat: you first taste the sweetness of the fish, then the heat rises to the nose.
+
+## Detailed recipe
+Grated wasabi loses its fragrance in a few minutes: grate a little at a time, and wrap the rhizome in a damp cloth in the fridge between uses. A finer, creamier paste (sharkskin or ceramic) is hotter and more fragrant than a coarse purée: fineness crushes more cells. For a piece of [[nigirizushi|nigirizushi]], a small amount is enough.
+
+## Glossary
+- 山葵 (わさび) wasabi
+- 辛味 (からみ) pungency
+- 鮫皮 (さめがわ) sharkskin
+- 刺身 (さしみ) sliced raw fish
+- ワサビ (wasabi) Japanese horseradish
+- 酵素 (kōso) enzyme
+- 酸素 (sanso) oxygen
+- サメ皮おろし (samegawa oroshi) sharkskin grater

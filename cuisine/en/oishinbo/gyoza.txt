@@ -1,0 +1,32 @@
+nom: Gyoza
+en_clair: Dumplings of Chinese origin.
+resume: Dumplings of Chinese origin.
+litteral: dumplings (Chinese reading "jiaozi")
+legendes: | Slicing the horse mackerel |  |  | Chopping the horse mackerel | Wrapping in the gyoza skin | Frying the gyoza | Dipping into the sauce to eat | Grilled gyoza: p.3 | Gyoza from a restaurant chain: p.8 | The skin and the filling: p.22 | Pork, Chinese cabbage, garlic and ginger: p.23 | Inside a gyoza: p.25 | Different fillings: p.31 | Salmon filling: p.32 | Red miso filling: p.33 | Garlic filling: p.34 | Pan-fried gyoza: p.61 | With sweet black vinegar: p.58 | Dumplings and tofu in the clay pot: p.197
+
+## The essentials
+A thin wheat skin around a filling of pork, cabbage, Chinese chive and garlic. Classic Japanese gyōza are seared on one side in a pan, splashed with water, covered to steam, then uncovered to crisp again.
+{{t17-gyoza-assiette}} {{ds-068-large}} {{t17-gyoza-pate-farce}} {{t17-gyoza-coupe}} {{t17-gyoza-poele}}
+## Fillings
+The simplest, a small chain's: minced pork, Chinese cabbage, garlic and ginger, in a bought skin. There are a hundred: Chinese chive (nira); flaked cooked salmon, Chinese cabbage, ginger and garlic; chopped roast pork (chāshū), Chinese cabbage and garlic; bean sprouts, cabbage and pork bound with red miso and much garlic; chopped garlic alone.
+{{t17-gyoza-chaine}} {{t17-gyoza-ingredients}} {{t17-gyoza-variete}} {{t17-gyoza-saumon}} {{t17-gyoza-miso}} {{t17-gyoza-ail}}
+## Three ways at a specialist's
+[[gyoza-vapeur-riz|Steamed with pea shoots]], [[ha-kau]], [[gyoza-bouillon|fried and filled with broth]], then as "yu-dōfu gyōza": in an earthen pot the dumplings poach first, the heat is lowered and tofu added, which drinks their flavour; sauce of [[shoyu]], vinegar and Kyūshū yuzu-koshō. Sweet black vinegar also goes with them.
+{{t57-gyoza-yudofu}} {{t17-gyoza-vinaigre-noir}}
+## With hot tofu
+Filling of pork, pressed blanched cabbage, Chinese chive and spring onion; poached in simmering water, then tofu cubes added; shoyu, vinegar, yuzu-koshō sauce.
+## With horse mackerel
+Chop the horse mackerel with a knife into pieces about 5 mm (no finer, to keep a tataki texture), tap, wrap, fry quickly over high heat in plenty of oil; serve with mustard and ginger shoyu. Very good half raw, with sashimi-grade fish.
+{{ds-etape-0086}} {{ds-etape-0087}} {{ds-etape-0088}} {{ds-etape-0090}} {{ds-etape-0091}} {{ds-etape-0092}} {{ds-etape-0093}}
+Quantities for 2:
+- horse mackerel: 3 fish
+- gyōza skins: 24
+- oil, shoyu, Japanese mustard (karashi), ginger: to taste
+## Good to know
+Cook pork through. Fish eaten half raw must be meant for raw consumption.
+
+## Detailed recipe: homemade pan-fried gyoza, about 40 pieces
+**Skin**: 250 g strong flour, 50 g plain flour, 6 g salt, 150 g boiling water. Knead, wrap, rest 1 hour. Divide into 40, roll into 8 cm rounds.
+**Filling**: 250 g minced pork, 500 g chopped Chinese cabbage, salted then well squeezed, 50 g garlic chives, 1 garlic clove, 3 g ginger, 1 tablespoon sake, 1 teaspoon soy sauce, 1 tablespoon sesame oil.
+Close the gyoza, pleating one edge. Brown in an oiled pan 2 minutes, pour in water to a third of their height, cover about 6 minutes, then uncover to crisp.
+The filling contains pork: cook to 71 °C at the centre.

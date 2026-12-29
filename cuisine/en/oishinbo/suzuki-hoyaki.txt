@@ -1,0 +1,40 @@
+nom: Sea bass in hosho paper (hosho-yaki)
+en_clair: Sea bass steamed in wet Japanese paper.
+resume: Sea bass wrapped in wet hosho paper and cooked without losing its aromas, served with ponzu.
+litteral: sea bass grilled in hosho paper
+legendes: The sea bass wrapped in the paper | Opening the parcel at the table | The fish tied in its parcel: p.87
+legendes_photos: hoshoyaki sea bass
+
+## The essentials
+In hōsho-yaki (奉書焼き), sea bass (スズキ, suzuki) is wrapped in several wet sheets of hōsho paper (奉書紙) and cooked gently: the paper holds steam and aromas, and the fish steams in its own juice. The paper is opened at table and served with ponzu.
+{{t05-suzuki-hosho-g1}} {{t05-suzuki-hosho-g2}} {{mw-037-hoshoyaki}}
+## A Matsue speciality
+Hōshogami is paper made from the bark of the kōzo mulberry, once used for official decrees (hōsho). Bass prepared this way is a speciality of Matsue (Shimane prefecture), where it is said that fishermen, not wanting to serve Lord Matsudaira Fumai a fish covered in ash, brought it to him in paper.
+{{t44-hosho}}
+## Technique
+Wet paper does not burn while it stays moist, so one can grill or bake without drying anything. Kantō summer bass is good, but the fattier winter bass of Matsue is preferred.
+Only the paper gives this flavour; paperbark offers a different scent: see [[barramundi-paperbark|barramundi in bark]].
+
+## Simple recipe
+### Ingredients
+- 2 very fresh sea bass fillets of 150 g, skin on, or a white fish of the same texture
+- 1 tablespoon sake and 1 pinch salt
+- 4 sheets of baking paper, or hosho paper if you can find it, plus water to wet them
+- To serve: ponzu (soy and citrus), grated daikon
+
+### Steps
+1. Salt the fillets lightly on both sides, then sprinkle with sake and rest 10 minutes.
+2. Wet the sheets of paper, wring them out a little and lay a fillet in the middle of two stacked sheets.
+3. Fold the edges over tightly to make a sealed parcel, folded side down.
+4. Cook the parcel in a 200 °C oven or under a medium grill for 12 to 15 minutes, without letting the paper dry.
+5. Open at the table and serve the fish with ponzu and grated daikon.
+
+## Detailed recipe
+The wetter the paper, the gentler the cooking; if the paper begins to scorch, sprinkle a little water on it. Lagoon sea bass sometimes keeps a muddy smell: choose it very fresh, and gut it without delay.
+
+## Glossary
+- 奉書 (ほうしょ) thick Japanese paper
+- 蒸し焼き (むしやき) cooked in its own steam
+- スズキ (suzuki) sea bass
+- 奉書紙 (hōshogami) thick Japanese paper
+- 奉書焼き (hōsho-yaki) baked in paper

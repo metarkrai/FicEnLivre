@@ -1,0 +1,44 @@
+nom: Katsudon
+en_clair: Rice bowl topped with breaded pork and egg.
+resume: Tonkatsu simmered in a sweet-salty broth, bound with egg and laid on rice.
+litteral: cutlet bowl
+autres_noms: かつ丼
+legendes: Sliding it all onto the rice | A bowl of katsudon beside a curry nanban | The breaded pork set in egg and dashi | Long-handled donburi pans: p.31
+legendes_photos: Beigoma | Beigoma arena | Marbles | Menko cards | Kobai caramel box | Katsudon
+
+## The essentials
+Katsudon (カツ丼) is sliced [[tonkatsu]] simmered with onion in a sweet-salty broth, bound with half-set egg and laid over white rice in a large bowl (donburi). A stroke of genius: a cutlet from Western cooking, deep-fried like tempura, married with soy broth. The crumb soaks up the juice, the meat stays tender and the rice takes it all in: true comfort food. Kurobuta pork is one choice.
+{{t34-katsudon-nanban}} {{mw-031-katsudon}}
+## Technique
+Start from freshly fried tonkatsu (reheated, its crumb goes soft). In a handled pan, with a straight or upright handle (the latter slides everything onto the bowl in one move), soften sliced onion in a tsuyu of [[dashi]], [[mirin]] and [[shoyu]], add the sliced pork, pour beaten egg in two goes: the first sets, the second, once bubbling, stays creamy. Cover 30 seconds, slide onto the rice, add a few mitsuba leaves. See also [[curry-nanban]].
+{{t48-oyako-nabe}} {{t34-katsudon-oeuf}} {{t04-katsudon-g2}}
+## Around the story: old toys
+- Beigoma (ベーゴマ): small metal tops spun on a cloth stretched over a bucket; the first to fly out or stop loses. Beyblade descends from them.
+- Marbles (ビー玉, biidama): knock the opponent's marbles out of a circle.
+- Menko (メンコ): cardboard cards slapped down hard to flip the opponent's.
+- Baseball cards from Kobai caramels (紅梅キャラメル), which printed only Yomiuri Giants players.
+{{mw-031-beigoma}} {{mw-031-arene}} {{mw-031-billes}} {{mw-031-menko}} {{mw-031-kobai}}
+
+## Simple recipe
+### Ingredients
+- 1 ready tonkatsu (see [[tonkatsu|tonkatsu]]), sliced into 2 cm strips
+- 1/2 onion, finely sliced
+- 120 ml dashi, 1 tablespoon mirin, 1 tablespoon soy sauce, 1 teaspoon sugar
+- 2 beaten eggs
+- 1 bowl of hot [[riz|rice]]; a few leaves of mitsuba or flat parsley
+
+### Steps
+1. Bring the dashi, mirin, soy sauce and sugar to a simmer in a small shallow pan.
+2. Add the onion and cook 2 minutes, until translucent.
+3. Lay the sliced tonkatsu on the onion without turning it, then pour about two thirds of the beaten egg in a circle.
+4. When the edge sets, pour in the rest of the egg, cover 30 seconds on low heat, then turn off: the centre should stay runny.
+5. Slide it all onto the hot rice, add the mitsuba and serve at once.
+
+## Glossary
+- 丼 (どん) topped rice bowl
+- 卵 (たまご) egg
+- カツ丼 (katsudon) cutlet rice bowl
+- ベーゴマ (beigoma) small metal tops
+- ビー玉 (biidama) marbles
+- メンコ (menko) slapping cards
+- 紅梅キャラメル (Kōbai kyarameru) Kobai caramels

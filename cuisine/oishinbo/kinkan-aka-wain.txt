@@ -1,0 +1,49 @@
+nom: Kumquats confits au vin rouge
+japonais: 金柑の赤ワイン漬け
+litteral: 
+romaji: 
+anglais: Kumquats in red wine
+francais: 
+en_clair: Kumquats cuits au sucre puis laissés dans du vin rouge sucré à la cannelle.
+autres_noms: 
+theme: 
+liens: fruits-agrumes
+pays: Japon
+saveur: sucré
+familles: fruit
+type: plat
+etiquettes: kumquat, vin rouge, amuse-bouche, hiver
+tome: 57
+chapitre: 524
+pages: 
+episode: 
+image: t57-kinkan-coupe.jpg
+planches: t57-kinkan-coupe.jpg | Un kumquat au vin rouge dans sa coupe : p.146; t57-kinkan-cuisson.jpg | Les kumquats cuits au sucre puis macérés : p.147
+statut: à vérifier
+resume: Servis frais avant le repas, amers, acides et doux à la fois.
+note_interne: Cuisson au sucre tirée de la recette citée ; la macération au vin vient du manga, proportions reconstituées.
+sources: https://delishkitchen.tv/recipes/172546134361768339
+verification: tome 57 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Dans le récit, le cuisinier Okaboshi apporte aux convives fâchés, avant tout autre plat, un seul kumquat (kinkan) dans une coupe. L’amertume de la peau, l’acidité, le sucre et le parfum du vin ouvrent l’appétit et apaisent l’humeur.
+
+## À savoir
+Le vin n’est pas cuit : ce plat contient de l’alcool. Pour les enfants, remplacez-le par du jus de raisin chauffé avec la cannelle.
+
+## Recette simple
+### Ingrédients
+- 250 g de kumquats
+- 120 g de sucre
+- 300 ml d’eau
+- 200 ml de vin rouge
+- 30 g de sucre pour le vin
+- 1 petit bâton de cannelle
+
+### Étapes
+1. Lavez les kumquats, ôtez le pédoncule et piquez-les avec un cure-dent.
+2. Plongez-les 5 minutes dans l’eau bouillante et égouttez-les.
+3. Cuisez-les avec l’eau et 120 g de sucre, à couvert et à feu doux, 20 minutes.
+4. Faites fondre 30 g de sucre dans le vin avec la cannelle.
+5. Versez le tout avec les fruits égouttés dans un bocal propre.
+6. Gardez au réfrigérateur au moins une nuit, mangez dans la semaine.

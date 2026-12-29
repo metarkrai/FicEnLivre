@@ -1,0 +1,48 @@
+nom: Fukucha
+japonais: 福茶
+litteral: 
+romaji: fuku-cha
+anglais: 
+francais: 
+en_clair: Thé de bon augure : haricot noir grillé et nœud de kombu.
+autres_noms: 
+theme: the
+liens: kuromame, kombu, the, osechi
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, thé, Nouvel An
+tome: 27
+tome_jeu_ds: 14
+chapitre: 246
+episode: 
+image: ds-104-sq.jpg
+planches: ds-104-large.jpg |; ds-etape-0362.jpg | Torréfier à sec les haricots noirs, Griller le kombu; ds-etape-0363.jpg | Préparer le fukucha; ds-etape-0359.jpg |; t27-bol.jpg | Le bol de thé avec haricot et kombu : p.42; t27-haricot-kombu.jpg | Haricots noirs grillés et kombu passé à la flamme : p.43
+statut: à vérifier
+resume: Thé de Nouvel An : haricot noir grillé à sec et nœud de kombu dans la tasse.
+note_interne: Fiche tirée du jeu DS (recette n°104) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°104
+verification:
+
+## L'essentiel
+Le fukucha, thé porte-bonheur, se boit au Nouvel An, à Setsubun et lors des événements heureux : des haricots noirs grillés à sec jusqu'à ce que la peau craque et du [[kombu|kombu]] (bandes de 2 cm nouées), sur lesquels on verse l'eau chaude. On y met parfois des prunes salées ou du sanshō.
+{{ds-104-large}} {{t27-bol}}
+## Technique
+Passer le kombu à la flamme ôte l'excès de goût marin ; le haricot grillé ajoute son parfum. Thé et kombu contiennent tous deux de l'acide glutamique, d'où leur accord. Ainsi fait, c'est une vraie boisson et pas seulement un porte-bonheur.
+{{t27-haricot-kombu}} {{ds-etape-0359}} {{ds-etape-0362}} {{ds-etape-0363}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- haricots noirs : 50 g
+- kombu : 2 cm de côté×4 feuille(s)
+
+### Étapes
+1. Grillez les haricots à sec jusqu'à ce que la peau craque.
+2. Grillez le kombu.
+3. Versez l'eau chaude sur le thé, un haricot et un nœud de kombu par tasse.
+
+## Lexique
+- 福茶 (ふくちゃ) thé du bonheur
+- 黒豆 (くろまめ) haricot noir
+- 昆布 kombu

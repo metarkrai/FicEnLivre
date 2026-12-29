@@ -1,0 +1,394 @@
+chapitre	fichier	fiche	legende	dossier
+129	t14-citron.jpg	fruits-agrumes	Citrons	pesticides
+129	t14-citron-zeste.jpg	fruits-agrumes	Citron pressé avec sa peau	pesticides
+129	t14-citron-cargo.jpg	fruits-agrumes	Citrons importés par bateau	pesticides
+135	t15-table-familiale.jpg	foie-gras	La table familiale	cuisine-maison
+135	t15-table-servie.jpg	foie-gras	Le dîner servi	cuisine-maison
+135	t15-table-chou-foie-gras.jpg	foie-gras	Foie gras en feuille de chou	
+168	t18-hojicha-feuilles.jpg	hojicha	Feuilles de thé à griller	
+168	t18-hojicha-rotir.jpg	hojicha	Griller au-dessus de la braise	
+168	t18-hojicha-brasero.jpg	hojicha	Griller sur une feuille de papier	
+168	t18-hojicha-tasses.jpg	hojicha	Le thé grillé servi	
+188	t21-hyotei-verser.jpg	asagayu-hyotei	La sauce versée sur la bouillie	
+189	t21-kyudai-bol.jpg	kyudai-gayu	Le congee servi	
+190	t21-botan-plat.jpg	botan-nabe	Sanglier, légumes et marmite	
+192	t21-hoba-gril.jpg	hoba-yaki	Le miso sur la feuille, au charbon	
+193	t21-kajiki-sashimi.jpg	kajiki	Sashimi de marlin rayé	
+194	t21-kasujiru-marmite.jpg	sake-kasujiru	La marmite de saumon	
+195	t21-onigiri.jpg	onigiri	Onigiri sur feuille de bambou	
+196	t21-mentaiko-kombu.jpg	karashi-mentaiko	Les œufs entre deux kombu	
+197	t21-sobagaki-boulettes.jpg	sobagaki	Les sobagaki façonnés	
+198	t22-yamnua-plat.jpg	yam-nua	La salade de bœuf à la thaïe	
+199	t22-don-bol.jpg	age-tofu-don	Le donburi de tofu frit	
+200	t22-akogi-brochettes.jpg	akogi-dengaku	Les brochettes au miso	
+201	t22-zaru-bloc.jpg	zaru-dofu	Le tofu égoutté au panier	
+202	t22-jjigae-marmite.jpg	jjigae	La marmite de poisson	
+203	t22-yaksik-boite.jpg	yaksik	Le yaksik servi	
+204	t22-piment-entier.jpg	piment-coreen	Les piments du marché	
+205	t22-galbi-gril.jpg	galbi	Le galbi sur la grille	
+206	t22-shinjaga-panier.jpg	shin-jaga	Les pommes de terre nouvelles	
+207	t22-tokoroten-mitsumame.jpg	tokoroten	Tokoroten et mitsumame	
+208	t23-chawan-geant.jpg	chawanmushi	Le chawanmushi géant	
+209	t23-jambon-plat.jpg	jambon-chinois-miel	Le jambon au miel	
+210	t23-onigiri-bambou.jpg	onigiri	L'onigiri à l'umeboshi	
+211	t23-katsuo-glace.jpg	katsuo-tataki	La bonite sur glace	
+212	t23-jingisukan-gril.jpg	jingisukan	Le gril à agneau	
+213	t23-ika-tonneau.jpg	ika-okizuke	Le calmar dans le shōyu	
+214	t23-soba-nouveau.jpg	soba	Le soba nouveau	
+215	t23-dobin-theiere.jpg	dobin-mushi	Le dobin-mushi	
+216	t23-moyashi-panier.jpg	moyashi	Les germes	
+217	t23-shiromi-usuzukuri.jpg	poisson-blanc	Les tranches transparentes	
+218	t24-jap-boites.jpg	curry-japonais	Les roux de curry	
+219	t24-aub-plat.jpg	curry-aubergine	Curry d'aubergine	
+220	t24-pim-marche.jpg	piments-indiens	Les piments de Colombo	
+221	t24-ass-assiette.jpg	assiette-sri-lankaise	Riz et currys	
+222	t24-raj-thali.jpg	thali-rajasthan	Le thali	
+223	t24-murgh-plat.jpg	murgh-curry	Le curry de poulet	
+224	t24-chat-amchur.jpg	chaat-masala	L'amchur	
+225	t24-crabe-mud.jpg	curry-crabe	Le crabe de vase	
+226	t24-porc-plat.jpg	curry-porc-chaat	Le curry de porc	
+227	t25-carbo-ratee.jpg	spaghetti-carbonara	La carbonara ratée	
+228	t25-carbo-reussie.jpg	spaghetti-carbonara	La carbonara réussie	
+229	t25-uni-assiette.jpg	spaghetti-uni-ikura	Pâtes à l'oursin	
+230	t25-aigamo-rosace.jpg	aigamo	Le canard en rosace	
+231	t25-suiton-marmite.jpg	suiton	Le suiton d'après-guerre	
+232	t25-dao-raboter.jpg	daoxiaomian	La pâte rabotée	
+233	t25-buri-daikon-bol.jpg	buri-daikon	Le daikon à la sériole	
+234	t25-iwashi-sardine.jpg	iwashi	La sardine	
+235	t25-nabeyaki-riche.jpg	nabeyaki-udon	Le nabeyaki udon	
+236	t26-boite.jpg	tai-joues	Les joues de daurade	
+237	t26-sugatani.jpg	fukahire	L'aileron braisé	
+238	t26-griller.jpg	goma-dofu	Griller le sésame	
+239	t26-muscat.jpg	monaka	Le monaka au muscat	
+240	t26-hoshi.jpg	jiro-hoshigaki	Le kaki mi-séché	
+241	t26-marmite.jpg	negima-nabe	La marmite negima	
+242	t26-entier.jpg	canard-laque	Le canard laqué	
+243	t26-bol.jpg	age-onigiri	La boulette au bouillon	
+244	t26-hirame.jpg	hirame-karei	Le sashimi de hirame	
+245	t27-braise.jpg	gochiso	Le peintre cuisine pour ses invités	
+246	t27-bol.jpg	fukucha	Le thé fukucha	
+247	t27-bol-punch.jpg	punch-sakura	Le punch aux fleurs de cerisier	
+248	t27-boites.jpg	sozai-kekkon	Les deux boîtes de noces	
+249	t27-assiette.jpg	korokke	La croquette et son chou	
+250	t27-tempura.jpg	megochi-tempura	Le megochi frit	
+251	t27-coupe.jpg	pizza-chicago	La pizza de Chicago	
+252	t27-gratin.jpg	yuba-gratin	Le gratin de yuba	
+253	t27-tsukuri.jpg	kamishio	La daurade salée au papier	
+254	t28-bacon-grille.jpg	bacon-charbon-sandwich	Le bacon grillé sur la braise	
+255	t28-bacon-fini.jpg	bacon-maison	Le bacon fumé maison	
+256	t28-tofuyo-bol.jpg	tofuyo	Le tōfuyō	
+257	t28-tebichi-bol.jpg	ashi-tebichi	Le pied de porc mijoté	
+258	t28-irabu-fume.jpg	irabu-jiru	L'irabu fumé et le kombu	
+259	t28-soki-bol.jpg	soki-soba	Le sōki soba	
+260	t28-tsunoman-plat.jpg	tsunoman-sashimi	Le sashimi de tsunoman	
+261	t28-ukokkei-bol.jpg	ukokkei-soupe	Le bouillon de poule soie	
+262	t28-champuru-plat.jpg	goya-champuru	Le gōyā chanpurū du duel	
+263	t29-ramen-riz-bol.jpg	ramen-riz	Le ramen et le bol de riz	
+264	t29-aji-sechage.jpg	aji-himono	Le chinchard qui sèche	
+265	t29-udon-fini.jpg	udon-katsuobushi-umeboshi	L'udon express	
+266	t29-awabi-table.jpg	awabi-shabu-shabu	Le shabu-shabu d'ormeau	
+267	t29-oyako-final.jpg	oyakodon	L'oyakodon	
+268	t29-gyokuro-eau-froide.jpg	gyokuro	Le gyokuro à l'eau froide	
+271	t29-bonbochi-brasero.jpg	bonbochi-yakitori	Les brochettes de croupion	
+272	t30-hamo-marmite.jpg	hamo-nabe	La marmite de hamo	
+273	t30-caviar-plateau.jpg	caviar-service-russe	Le caviar et ses garnitures	
+274	t30-caviar-chazuke.jpg	caviar-chazuke	Le caviar en ochazuke	
+275	t30-mukago-bol.jpg	mukago	Les mukago	
+276	t30-ikameshi-boite.jpg	ikameshi	Les calmars farcis	
+277	t30-saumon-kikka.jpg	saumon-chrysantheme	Le saumon aux chrysanthèmes	
+278	t30-saumon-roules.jpg	saumon-peau-ventre	Peau et ventre en rouleaux	
+279	t30-anisakis-cycle.jpg	anisakis	Le cycle de l'anisakis	
+280	t30-sorice-assiette.jpg	sauce-rice	Le sauce rice	
+281	t31-hoya-plat.jpg	hoya	Hoya et concombre au vinaigre	
+282	t31-nasu-sautee.jpg	nasu-choisir	Aubergines sautées au shōyu	
+283	t31-mochi-mortier.jpg	mochi	Le pilage du mochi	
+284	t31-osechi-table.jpg	osechi	Un repas d'osechi	
+285	t31-blanche-bol.jpg	nabe-sauce-blanche	La marmite à la sauce blanche	
+286	t31-tedori-gama.jpg	tedorigama	La bouilloire-marmite en fonte	
+287	t31-nabe-yami.jpg	nabe	La marmite au-dessus de l'âtre	
+288	t31-man-table.jpg	man-nabe	La marmite à tout	
+289	t31-kani-fleur.jpg	kani-nabe	La patte de crabe qui s'ouvre	
+308	t34-kintaro-tranches.jpg	kintaro-ame	Des bonbons au même visage	
+309	t34-soba-tanuki.jpg	tanuki-soba	Le soba aux miettes de friture	
+310	t34-mais-epis.jpg	yaki-tomorokoshi	Deux épis de maïs	
+311	t34-katsudon-nanban.jpg	curry-nanban	Katsudon et curry nanban	
+312	t34-salade-bacon.jpg	salade-laitue-bacon	La laitue au bacon	
+313	t34-mayo-emulsion.jpg	mayonnaise-maison	La mayonnaise qui prend	
+314	t34-vinaigres-bouteilles.jpg	su	Quatre vinaigres	
+315	t34-sauces-bols.jpg	sauces-mayonnaise	La série de sauces	
+316	t34-salade-verte.jpg	salade-trempee	La salade verte trempée	
+317	t35-ume-macere.jpg	umeboshi	Les ume au sel	
+318	t35-faisan-tourte.jpg	faisan-en-croute	Le faisan en croûte	
+319	t35-larve-grillee.jpg	tempura	Les larves grillées	
+320	t35-kangourou-roti.jpg	kangourou	Le rôti de kangourou	
+321	t35-marron-fini.jpg	marron-glace	Les marrons glacés	
+322	t35-akagai-plat.jpg	akagai-kiwi	L'arche à la sauce kiwi	
+323	t35-riz-bols.jpg	riz-parfume	Deux bols de riz	
+324	t35-daikon-sakurajima.jpg	daikon-varietes	Le daikon géant	
+325	t35-steak-plat.jpg	daikon-steak	Le steak de daikon	
+326	t36-nameko-souche.jpg	hiratake	Des nameko sur une souche	
+327	t36-yubeshi-tranches.jpg	yubeshi	Le yubeshi tranché	
+328	t36-aji-sushi.jpg	aji-oshizushi	Le sushi pressé de chinchard	
+329	t36-kamo-nanban-bol.jpg	kamo-nanban	Le kamo nanban	
+330	t36-riz-cuit.jpg	riz-de-marque	Un bol de riz	
+331	t36-korokke-trois.jpg	korokke	Les croquettes	
+332	t36-cargo.jpg	pesticides-apres-recolte	Les grains en cargo	
+333	t36-funazushi-assiette.jpg	funazushi	Le funazushi	
+334	t36-riziere.jpg	riz-de-marque	La rizière	
+335	t37-petrir.jpg	wasanbon	Le sucre pétri à la main	
+336	t37-oie-cuite.jpg	oie-pie	Les oies sur les braises	
+337	t37-tortue-cuite.jpg	cuisine-aborigene	La tortue cuite dans sa carapace	
+338	t37-barramundi-plat.jpg	barramundi	Le barramundi à la coriandre	
+339	t37-fugusashi.jpg	fugu	Le fugu en tranches fines	
+340	t37-onigiri-gomoku.jpg	onigiri	Onigiri aux cinq garnitures	
+341	t37-daikon-pendus.jpg	iburigakko	Les daikon pendus au-dessus du foyer	
+342	t37-hotaruika-sac.jpg	hotaru-ika	Les calmars lucioles	
+343	t37-repas-complet.jpg	aliments-alcalins	Un repas varié	
+180	t20-matsutake-cagette.jpg	matsutake	Matsutake sur fougères	
+180	t20-matsutake-gril.jpg	matsutake	Grillés sur la braise	
+180	t20-matsutake-dobin.jpg	matsutake	Dobin-mushi	
+191	t21-grive.jpg		La grive, oiseau protégé	
+191	t21-filets.jpg		Les filets à oiseaux des braconniers	
+191	t21-plateau.jpg	bento-jubako	Le plateau du dîner chez Kaibara	
+269	t29-banquet-table.jpg		La table du menu de l'Ultime	
+269	t29-banquet-cotelettes.jpg		Côtelettes d'agneau, nouilles et petits plats	
+270	t29-diner-assiette.jpg		Une assiette au dîner	
+270	t29-cloche.jpg		Le plat sous sa cloche	
+92	t11-glace-pilee.jpg	eau	Une montagne de glace pilée	eau
+92	t11-glace-coupelles.jpg	eau	Des dômes de glace pilée en coupelle	eau
+92	t11-glace-antarctique.jpg	eau	Un bloc de glace de cent mille ans	eau
+92	t11-glace-claire-verre.jpg	whisky	Un seul bloc de glace claire dans le verre	eau
+98	t11-gateaux-fraises.jpg	glutamate-ajoute	Gâteaux aux fraises en vitrine	glutamate
+98	t11-gateau-ruban.jpg	glutamate-ajoute	Gâteau décoré d'un ruban	glutamate
+98	t11-gateaux-vitrine.jpg	glutamate-ajoute	Vitrine de gâteaux simples	glutamate
+98	t11-part-chocolat.jpg	glutamate-ajoute	Une part de gâteau au chocolat	glutamate
+105	t12-riz-complet-bol.jpg	riz	Le riz complet, noir et sec	riz
+105	t12-riz-blanc-marmite.jpg	riz	Le riz blanc fumant	riz
+106	t12-grain-riz-complet.jpg	riz	Un grain de riz complet	riz
+106	t12-champ-legumes.jpg	riz	Un champ de légumes	riz
+106	t12-porcs-plein-air.jpg	riz	Des porcs élevés en plein air	riz
+344	t38-camion-ryusei.jpg	ramen	La camionnette-échoppe de ramen	
+345	t38-egoutter.jpg	ramen	Égoutter les nouilles	
+346	t38-louche-bouillon.jpg	bouillon-ramen	Remplir les bols de bouillon	
+347	t38-poulet-entier.jpg	bouillon-ramen	La poule entière du bouillon	
+348	t38-trois-bouteilles.jpg	kansui	Les trois préparations de kansui	
+349	t38-bambou.jpg	fabrication-chukamen	La perche de bambou	
+350	t38-bol-kingin-fini.jpg	shoyu-ramen	Le bol terminé	
+351	t38-clients.jpg	ramen	Les clients reviennent	
+352	t38-cinq-flacons.jpg	umami	Cinq flacons pour une réponse	
+28	t04-marche-tsukiji.jpg	nigirizushi	Le marché aux poissons de Tsukiji	
+28	t04-comptoir-sushi.jpg	nigirizushi	Le comptoir d’un restaurant de sushi	
+28	t04-nigiri-main.jpg	nigirizushi	Un nigiri tenu du bout des doigts	
+33	t04-plats-sushiya.jpg	tabac-et-gout	Les plats servis chez le cuisinier	
+33	t04-tobiuo-couteau.jpg	tobiuo	Un poisson volant sur la planche	
+33	t04-tobiuo-arai.jpg	tobiuo	Le poisson lavé en tranches fines	
+33	t04-fenpi-bol.jpg	fenpi	Une galette de fécule en feuilles minces	
+53	t07-tomate-g1.jpg	tomate-mure	Une tomate mûrie sur pied, coupée	
+54	t07-glace-g1.jpg	riz-pates-desserts	Coupe d’une glace légère et d’une glace dense	
+54	t07-glace-g2.jpg	riz-pates-desserts	Une glace sans air, lourde en bouche	
+55	t07-fraise-g1.jpg	riz-pates-desserts	Une fraise mûre à point	
+56	t07-nigiri-g1.jpg	nigirizushi	Prendre le riz et le poisson	
+56	t07-nigiri-g5.jpg	nigirizushi	Les gestes du sushiya de près	
+88	t10-lait-briques.jpg	riz-pates-desserts	Des cartons de lait	
+353	t39-brochettes-gril.jpg	yakitori	Brochettes de poulet sur le gril	
+354	t39-biwa-panier.jpg	biwa	Un panier de biwa	
+355	t39-sesame-graines.jpg	sesame	Des graines de sésame	
+356	t39-champagne-flute.jpg	champagne	La flûte à champagne	
+357	t39-yudofu-marmite.jpg	onsen-yudofu	La marmite de tofu	
+358	t39-ayu-poisson.jpg	ayu	L’ayu de la Nagara	
+359	t39-shijimi-panier.jpg	shijimi	Un panier de shijimi	
+360	t39-ayu-grilles.jpg	ayu	Les ayu grillés	
+361	t39-pasteque-tranches.jpg	pasteque	Des tranches de pastèque	
+362	t40-myoga-tranches.jpg	myoga	Le myōga émincé	
+363	t40-saumon-tasmanie.jpg	saumon-tasmanie	Les saumons de Tasmanie	
+364	t40-rayon-miel.jpg	miel	Le miel de leatherwood	
+365	t40-emeu-steak.jpg	emeu-steak-pomme-poire	L’émeu aux fruits	
+366	t40-veau-steak.jpg	veau-de-lait-steak	Le veau de lait grillé	
+367	t40-ikejime-crochet.jpg	poisson-decoupe	La pointe de l’ikejime	
+368	t40-gohan-satsumaimo.jpg	satsumaimo-gohan	Le riz à la patate douce	
+369	t40-umazura-plats.jpg	umazura-usuzukuri	Le poisson-bourse en deux façons	
+370	t40-ika-surume.jpg	kanbutsu	Frais et séché	
+371	t41-homard-negi.jpg	homard-negi-gingembre	Le homard à la ciboule	
+372	t41-fladle-soupe.jpg	flaedlesuppe	La soupe aux lanières de crêpe	
+373	t41-soupe-pain.jpg	soupe-pain-jaune	Le consommé au pain	
+374	t41-mirugai-plat.jpg	mirugai-shabu-shabu	Le mirugai à pocher	
+375	t41-yamaimo-nuka.jpg	yamaimo-nukazuke	L’igname au son	
+376	t41-yaki-udon.jpg	yaki-udon	Les udon sautés d’Ochiyo	
+377	t41-datemaki-roule.jpg	datemaki	Le datemaki	
+378	t41-osechi-regions.jpg	osechi	Les spécialités régionales	
+379	t41-zoni-ise-ebi.jpg	zoni-ise-ebi	Le zōni à la langouste	
+380	t42-chahan-saumon.jpg	sake-chahan	Le riz sauté au saumon	
+381	t42-ruibe.jpg	sake-ruibe	Le saumon congelé tranché, en ruibe	
+382	t42-shiruko-mochi.jpg	inaka-shiruko	Le shiruko au mochi grillé	
+383	t42-tapioca-bol.jpg	tapioca-shiruko	Le shiruko aux perles de tapioca	
+384	t42-asagayu.jpg	asagayu-hyotei	Le plateau du gruau du matin	
+385	t42-tonyu-bol.jpg	tonyu-dashi-an	Le bol garni de tranches de youtiao	
+386	t42-pain-beurre.jpg	pain-frais	Pain, beurre et marmelade	
+387	t42-dejeuner-supreme.jpg	petit-dejeuner-japonais	Le petit-déjeuner japonais de Yūzan	
+388	t42-hotate-gratin.jpg	hotate-gratin	Le gratin en coquille	
+389	t43-namako-bol.jpg	namako-sunomono	Une grande jatte de concombre de mer au vinaigre	
+390	t43-nanohana-bol.jpg	nanohana-zuke	Les boutons de colza salés pour une nuit	
+391	t43-soupe-nid.jpg	sugomori-pain-soupe	La tasse : pain, jaune d’œuf et consommé	
+392	t43-amadai-tas.jpg	amadai	La pêche d’amadai blancs	
+393	t43-wakasa-servi.jpg	wakasa-yaki	L’amadai rouge grillé à la mode de Wakasa	
+394	t43-sirloin.jpg	boeuf-choix	Un faux-filet de Sanda grillé au charbon, au sel seul	
+395	t43-sandwichs-plateau.jpg	sandwichs-professeur	Les sandwichs portés au bureau	
+396	t43-udonsuki-plat.jpg	udonsuki	Les garnitures de l’udonsuki	
+397	t44-litchi-branche.jpg	litchi	Les litchis d’un rouge vif sur la branche	
+398	t44-crabe-spanner.jpg	crabe-spanner	Le spanner crab, à la carapace en éventail	
+399	t44-autruche-poivre.jpg	autruche-steak-poivre-vert	Le steak d’autruche au poivre vert	
+400	t44-barramundi-ouvert.jpg	barramundi-paperbark	Le barramundi découvert dans son écorce	
+401	t44-gateau-choco.jpg	sachertorte	Le gâteau au chocolat du salon de thé	
+402	t44-sacher-part.jpg	sachertorte	La part de Sachertorte	
+403	t44-ushio.jpg	suzuki-ushio-jiru	La soupe claire de bar au sel	
+404	t44-chou-bol.jpg	chou-bouillon-rosanjin	Le chou seul dans son bouillon	
+405	t45-champ-ouvert-ferme.jpg	champignons	Chapeau ouvert et chapeau fermé	
+406	t45-terrine.jpg	terrine-foie-volaille	Terrine de foies de volaille	
+407	t45-pattes-douchi.jpg	pattes-poulet-douchi	Pattes de poulet à la cantonaise	
+408	t45-hamo-honekiri.jpg	hamo-kuzutataki	Les incisions serrées du honekiri	
+409	t45-junsai-bol.jpg	junsai	Junsai au sudachi et wasabi	
+410	t45-porc-chop.jpg	porc-whisky	Côte de porc aux oignons et shiitaké	
+411	t45-shinjo-caviar.jpg	ebi-shinjo-caviar	La surprise : du caviar au cœur	
+412	t45-shinko-nigiri.jpg	kohada	Nigiri de shinko	
+413	t45-bouze-nigiri.jpg	bouze-sushi	Nigiri de bōze et sudachi	
+414	t46-suppon-marunabe.jpg	suppon-nabe	La marmite ronde sur feu de coke	
+415	t46-suppon-karaage.jpg	suppon-karaage	Karaage de tortue et agrume	
+416	t46-huitres-coquilles.jpg	kaki-saison	Huîtres ouverte et fermée	
+417	t46-haze-tempura.jpg	haze-tempura	Tempura de gobie	
+418	t46-haze-wan.jpg	haze-wan	Bol clair de gobie et yuzu	
+419	t46-gyu-bol.jpg	garlic-rice-gyu-don	Le bol de bœuf terminé	
+420	t46-tofu-nappe.jpg	tofu-kakushi-yakumi	Le tofu nappé, d’apparence banale	
+421	t46-tofu-pipette.jpg	tofu-kakushi-yakumi	Injecter la macération à la pipette	
+435	t48-petit-dejeuner.jpg	aji-himono	Le petit-déjeuner japonais de Yûko	
+436	t48-fugu-tranches.jpg	fugu	Les tranches de fugu et la marmite	
+437	t48-gril.jpg	yakitori	Les brochettes sur la braise	
+440	t48-plateau-temple.jpg	shojin	Le plateau de cuisine du temple	
+441	t48-sukiyaki-titre.jpg	sukiyaki	Le sukiyaki dans sa marmite de fonte	
+442	t48-pigeon-salade.jpg	pigeon-roti	La salade de poitrine de pigeon	
+443	t48-canard-orange.jpg	aigamo-orange	Le canard rôti à l’orange	
+444	t48-fume.jpg	aigamo-kunsei	Le canard fumé	
+422	t47-sandwich-saba-2.jpg	shime-saba-sandwich	Le sandwich au maquereau mariné	
+423	t47-carpaccio-agneau.jpg	carpaccio-agneau	Le carpaccio d’agneau aux copeaux de mozzarella	
+424	t47-sencha.jpg	sencha	La boîte à thé, la théière et les bols	
+425	t47-grains.jpg	konpeito	Les grains qui roulent dans la bassine	
+426	t47-atsuage.jpg	nama-fu-atsuage	Le faux tofu frit, en nama-fu	
+427	t47-hirame.jpg	hirame-karei	Le cardeau en tranches fines au ponzu	
+428	t47-okara.jpg	okara-hijiki	L’okara à la carotte et à la hijiki	
+430	t47-onomi.jpg	kujira	Trois tranches de queue de baleine crue	
+431	t47-plateau-souzai.jpg	repas-souzai-yuzan	Le plateau « souverain » : un repas ordinaire	
+432	t47-oeuf-truffe.jpg	oeuf-truffe	La sauce à la truffe versée dans l’œuf	
+433	t47-soupe.jpg	soupe-ultime-suppon	La soupe claire ambrée	
+434	t47-kaiseki.jpg	kaiseki	Le repas kaiseki	
+445	t49-riz-thai-assiette.jpg	riz-thai	Le riz thaï long, servi à l’assiette	
+446	t49-cocotte-minute.jpg	riz-thai	La cocotte-minute, l’une des cuissons essayées	
+447	t49-boeuf-saute.jpg	riz-thai	Un sauté gras, qui va bien au riz long	
+448	t49-riz-jete-eau.jpg	riz-thai-bouilli	Le riz jeté dans l’eau bouillante	
+449	t49-yaki-hamaguri.jpg	hamaguri	Les hamaguri grillés sur la braise	
+450	t49-gril.jpg	takenoko-sugata-yaki	La pousse entière dans le gril à couvercle	
+451	t49-sugata-yaki-plat.jpg	takenoko-sugata-yaki	La pousse rôtie, tranchée et servie avec du tamari	
+452	t49-farcir.jpg	takenoko-poulet-farci	On farcit la pousse de poulet	
+453	t49-gomoku.jpg	gomoku-gohan	Le riz aux cinq garnitures	
+454	t49-bento-misozuke.jpg	gyu-misozuke	Le bentō de bœuf au miso	
+455	t50-mul-bouillon.jpg	mul-kimchi	Le bouillon de mul-kimchi	
+456	t50-junsai-goma.jpg	goma-dofu	Junsai et goma-dōfu	
+458	t50-otoshi.jpg	hamo-kuzutataki	Le hamo ébouillanté (otoshi)	
+459	t50-donuts.jpg	beignets-fromage-italiens	Les beignets italiens au fromage	
+460	t50-croute-fleurie.jpg	fromages	Camembert et brie	
+461	t50-ebi-pot.jpg	yoppara-ebi	Les crevettes vivantes sous le couvercle	
+462	t50-uzura-wan.jpg	uzura-dango	La boulette de caille en bouillon	
+463	t50-caviar-oeuf.jpg	uzura-medama-caviar	L’œuf de caille sur caviar	
+464	t51-roti-tranche.jpg	roti-boeuf-vin-rouge	Le rôti de bœuf tranché et sa sauce	
+466	t51-potage.jpg	jagaimo-potage	Le potage de pommes de terre	
+467	t51-daikon-plat.jpg	daikon-suppon	Le daikon sur le plat de Kenzan et Kōrin	
+468	t51-ika-plat.jpg	ika-dango-ankake	Les boulettes de calmar en sauce liée	
+469	t51-torinabe.jpg	mizutaki	La marmite de poulet	
+471	t51-udon-korokke.jpg	udon-tempura-korokke	L’udon à la croquette et au tempura	
+472	t51-soba-tempura.jpg	soba	Le tempura soba du comptoir	
+473	t52-aramaki.jpg	aramaki-jake	Le saumon salé aramaki sur des feuilles de bambou	
+474	t52-buna-ginke.jpg	aramaki-jake	Saumon argenté et saumon en livrée de frai	
+475	t52-fusuma.jpg	cuisine-de-guerre	Les boulettes de son	
+476	t52-teishoku.jpg	gyu-teriyaki-herbes	Le menu de bœuf teriyaki	
+477	t52-herbes-boeuf.jpg	gyu-teriyaki-herbes	La menthe et la coriandre sur le bœuf	
+479	t52-marmite.jpg	consomme-tomate-the	Le consommé dans sa marmite	
+480	t52-sushi.jpg	sushi-thon-akami	Cinq sushi de thon maigre	
+481	t52-nori-riz.jpg	nori-nita-ankake	Le riz au nori juste mijoté	
+482	t53-potaufeu.jpg	pot-au-feu	Le pot-au-feu servi dans sa marmite	
+483	t53-sautes.jpg	niku-yasai-itame	Le sauté de porc et chou chinois	
+484	t53-faux-canard.jpg	suya-yuba	Le faux canard de yuba	
+485	t53-udon-tamis.jpg	udon	Les udon lisses égouttés sur un tamis	
+486	t53-okaki.jpg	kagami-mochi-okaki	Les morceaux de mochi frits et salés	
+487	t53-jibuni-bol.jpg	jibuni	Le dressage dans un bol peu profond	
+488	t53-tranches.jpg	otoro-sumibiyaki	L’ōtoro grillé, tranché comme un sashimi	
+489	t53-hanbe.jpg	kuro-hanpen	Les kuro hanpen de Yaizu	
+490	t53-nabe.jpg	gomoku-shabu-shabu	La marmite de shabu-shabu	
+491	t54-dripper.jpg	cafe-eau-froide	Le goutte-à-goutte d’eau froide	
+492	t54-miso-bac.jpg	sawara-misozuke	Le poisson enveloppé dans le miso	
+493	t54-shinjo.jpg	hamaguri-shinjo-wan	La quenelle de palourde en bol	
+494	t54-guerre.jpg	sanbai-zojo	L’alcool ajouté pendant la guerre	
+495	t54-koshiki.jpg	ginjo-shu	La cuisson du riz à la vapeur au koshiki	
+496	t54-frigo.jpg	sake-classement	Le saké fragile gardé au froid	
+497	t54-nigori.jpg	nigori-zake	Le saké trouble versé	
+498	t54-quatre-junmai.jpg	junmai-shu	Des junmai de petites brasseries	
+499	t54-jambon.jpg	jambon-sandwich-americain	Le sandwich au jambon en nombreuses tranches	
+500	t55-yagara-wan.jpg	yagara	Le yagara en bouillon clair	
+501	t55-sabre-ssam.jpg	tachiuo	Le poisson enveloppé dans une feuille	
+502	t55-gopchang-bol.jpg	gopchang-guk	La soupe d’abats rouge de piment	
+503	t55-akebi-plat.jpg	akebi-miso-age	Les akebi farcis servis	
+504	t55-doner-broche.jpg	doner-kebab	La broche verticale de viande	
+505	t55-coco-plat.jpg	coco-sashimi	Le « sashimi » blanc sur feuille de shiso	
+506	t55-yose-wan.jpg	yose-tororo	Le carré d’igname dans le bouillon	
+507	t55-thon-tataki.jpg	maguro-nakaochi	Le thon haché servi au shiso	
+508	t55-tako-petri.jpg	tako	Le poulpe massé à la main	
+509	t56-ayu-zushi.jpg	ayu-sugatazushi	Le sushi d’ayu coupé en bouchées	
+510	t56-wagashi-choix.jpg	wagashi	Des pâtisseries japonaises variées	
+511	t56-an-cuisson.jpg	anko	La cuisson des haricots au grand chaudron	
+512	t56-niboto-marmite.jpg	niboto	La marmite de nibōtō au miso	
+513	t56-kiritanpo-gril.jpg	kiritanpo	Les broches de riz devant la braise	
+514	t56-nabe-akita.jpg	kiritanpo-nabe	La marmite sur la braise à Ōdate	
+515	t56-tai-nabe.jpg	tai-shabu-nabe	Le plat de daurade et de légumes	
+517	t56-agneau-cotes.jpg	agneau-mouton	Les côtes d’agneau grillées	
+518	t57-kinmedai-marmite.jpg	kinmedai-nabe	Les morceaux passés dans le bouillon frémissant	
+519	t57-mikan-paniers.jpg	unshu-mikan	Deux sortes de mandarines en paniers	
+520	t57-sumi-bol57.jpg	ika-sumi-jiru	Le bol de soupe noire	
+521	t57-konjac-sashimi.jpg	konnyaku	L’assiette de sashimi de konjac	
+522	t57-champagne-verre.jpg	champagne-float	Le champagne et son sorbet	
+523	t57-faux-caviar.jpg	caviar-service-russe	Un faux caviar et ses garnitures	
+524	t57-kinkan-coupe.jpg	kinkan-aka-wain	Un kumquat au vin rouge dans sa coupe	
+525	t57-somen-coupe.jpg	chocolat-somen	La coupe de sōmen au chocolat	
+526	t57-hakau-panier.jpg	ha-kau	Les ha-kau dans leur panier	
+527	t58-shamo-coq.jpg	shamo	Un coq shamo	
+528	t58-shamo-combat.jpg	shamo	Deux coqs qui se battent	
+529	t58-manju-coupe.jpg	sekihan-manju	Le riz rouge à l’intérieur	
+530	t58-kushi-katsu.jpg	kushikatsu	Les kushikatsu sortis de la friture	
+531	t58-wasabi-rape.jpg	wasabi	Une râpe à gros grain pour le wasabi	
+532	t58-teppan-steak.jpg	teppanyaki-steak	Le steak sur la plaque	
+533	t58-motsu-marmite.jpg	motsu-nabe-yomogi	La marmite d’abats à la mode d’Okinawa	
+534	t58-pudding-lait.jpg	milk-pudding	Le pudding au lait démoulé	
+535	t58-kinton-kabocha.jpg	kabocha-kinton	Le kinton de potiron et le flan	
+536	t59-onigiri-kurita.jpg	onigiri	Les boules de riz de Kurita : riz du matin, sel marin et vieux umeboshi	
+537	t59-migas-plat.jpg	migas-oeufs-frits	Les œufs posés sur le pain	
+538	t59-salade-champignons.jpg	champignons	Salade de champignons de Paris crus	
+539	t59-champignons-gratines.jpg	champignons-farcis-gratin	Les deux champignons sortis du four	
+540	t59-soba-zaru.jpg	soba	Le soba froid sur son tamis et sa sauce	
+541	t59-soba-champ.jpg	soba	Le sarrasin cultivé en Tasmanie	
+542	t59-truite-assiette.jpg	truite-de-mer-confite	La truite de mer sous sa couche de kombu	
+543	t59-wallaby-assiette.jpg	wallaby-steak	Steak de wallaby, igname et épinards	
+544	t59-crabe-geant.jpg	crabe-geant-tasmanie	Le crabe géant de Tasmanie sur son plat de fête	
+545	t60-carte-tsukemono.jpg	tsukemono	Les tsukemono des régions du Japon	
+546	t60-pie.jpg	pie-champignons	La tourte aux champignons	
+547	t60-negimochi.jpg	negi-mochi-chinois	La galette au poireau à la chinoise	
+548	t60-funazushi-plat.jpg	funazushi	Le funazushi tranché sur son plat	
+549	t60-soba-zaru.jpg	soba	Le soba nouveau sur son tamis	
+550	t60-station.jpg	eau	Les bassins d'une station de traitement	
+551	t60-mizumeshi-verse.jpg	mizumeshi	L'eau versée sur le riz froid	
+552	t60-arai-filet.jpg	suzuki-arai	Lever les filets de bar	
+553	t60-arai-plateau.jpg	suzuki-arai	L'arai préparé à table	
+554	t61-nanban-age.jpg	gyu-nanban-age	Le bœuf frit sur la demi-glace qui bout	
+555	t61-unagi-tsukudani.jpg	unagi-tsukudani	Le tsukudani d'anguille au sanshō	
+556	t61-tamago-dofu.jpg	tamago-dofu	Le tamago-dofu lisse servi frais	
+557	t61-trois-negi.jpg	negi-tori-nabe	Les negi, vedettes de la marmite	
+558	t61-shirasu-don.jpg	shirasu-aburaage-don	Le riz aux shirasu, aburaage et daikon	
+559	t61-gamelle-riz.jpg	hango-gohan	Le riz dressé dans le couvercle intérieur	
+560	t61-tanago-plat.jpg	umitanago	Les umitanago mijotés	
+561	t61-pigeonneau.jpg	kobato-karaage	Le pigeonneau frit, peau craquante	
+562	t61-poulet-frit.jpg	poulet-croustillant	Le poulet frit découpé	

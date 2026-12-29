@@ -1,0 +1,50 @@
+nom: Écrevisses sautées au beurre et à l’ail
+japonais: ザリガニのニンニク風味のバター焼き
+litteral: 
+romaji: 
+anglais: Crayfish in garlic butter
+francais: 
+en_clair: Des écrevisses d’Australie cuites puis dorées dans un beurre à l’ail.
+autres_noms: 
+theme: australie
+liens: marron, bento-jubako, australie
+pays: Australie
+saveur: salé
+familles: crustacé
+type: plat
+etiquettes: australie, bento
+tome: 59
+chapitre: 544
+pages: 
+episode: 
+image: t59-yabby.jpg
+planches: t59-yabby.jpg | Écrevisse sautée au beurre et à l'ail : p.192
+statut: à vérifier
+resume: Un des plats du bentō australien, au goût profond.
+note_interne: Cuisson à l’eau recoupée ; beurre à l’ail reconstitué.
+sources: https://bellyrumbles.com/yabbie-dabbie-doo/
+verification: tome 59 lu page par page ; recette reconstituée, non testée
+photos: mw-013-ecrevisses.jpg | Écrevisses américaines
+notes_mw: oui
+
+## L'essentiel
+De grosses écrevisses grillées au beurre à l'ail, où l'on trouve le goût même de la terre qui les a portées. En Australie, on connaît le yabby et le [[marron]]. L'écrevisse américaine, la plus répandue, a été introduite dans la nature et est devenue envahissante dans de nombreux pays, dont le Japon. En France, l'écrevisse à pattes rouges, tenue pour la meilleure, décline à cause d'elle ; seules certaines espèces s'achètent vivantes chez un poissonnier. Le mot anglais crayfish vient du français « écrevisse ».
+{{t59-yabby}} {{mw-013-ecrevisses}}
+Un bentō de fête ([[bento-jubako]]) en accueille parfois une grosse.
+
+## À savoir
+Endormir les écrevisses au froid avant de les tuer. Ne jamais les manger crues ou peu cuites (parasites). Ne jamais relâcher une espèce vivante dans la nature.
+
+## Recette simple
+### Ingrédients
+- 8 écrevisses vivantes
+- 40 g de beurre
+- 2 gousses d’ail
+- Persil
+- Sel, poivre, citron
+
+### Étapes
+1. Endormez les écrevisses 35 minutes au congélateur.
+2. Plongez-les dans une grande eau salée bouillante et comptez environ 3 minutes après la reprise de l’ébullition, puis refroidissez-les à l’eau glacée.
+3. Fendez-les en deux et retirez l’intestin.
+4. Faites-les dorer 2 minutes dans le beurre avec l’ail haché ; ajoutez persil et citron.

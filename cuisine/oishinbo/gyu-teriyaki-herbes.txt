@@ -1,0 +1,46 @@
+nom: Bœuf teriyaki à la menthe et à la coriandre
+japonais: 牛の照り焼き 香菜とミント
+litteral: 
+romaji: 
+anglais: Beef teriyaki with mint and coriander
+francais: 
+en_clair: Du bœuf laqué avec des herbes fraîches qui ouvrent l’appétit.
+autres_noms: 
+theme: 
+liens: aojiso-gohan
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, teriyaki, coriandre, menthe
+tome: 52
+chapitre: 476, 477
+pages: 
+episode: 
+image: t52-teishoku.jpg
+planches: t52-teishoku.jpg | Le menu de bœuf teriyaki : p.90; t52-herbes-boeuf.jpg | La menthe et la coriandre sur le bœuf : p.91; t52-plantes.jpg | La menthe et la coriandre : p.95
+statut: à vérifier
+resume: Une femme enceinte retrouve l’appétit grâce aux herbes.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source est un bœuf mijoté au gingembre.
+sources: https://delishkitchen.tv/recipes/486340262646251874
+verification: tome 52 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Sur le plateau du menu de bœuf teriyaki, Futaki ajoute menthe et coriandre ; le riz, dont l’odeur la gênait, passe avec du shiso vert. La coriandre et la menthe sont courantes dans les cuisines thaïe et vietnamienne, mais le Japon d’alors y est peu habitué.
+
+## À savoir
+Cuisez à cœur pendant la grossesse ; lavez bien les herbes.
+
+## Recette simple
+### Ingrédients
+- 300 g de bœuf en tranches
+- 2 cuillères à soupe de sauce de soja, 2 de saké, 2 de mirin
+- 1 cuillère à soupe de sucre
+- Huile
+- Un bouquet de menthe et de coriandre
+
+### Étapes
+1. Mélangez soja, saké, mirin et sucre.
+2. Saisissez le bœuf à feu vif.
+3. Versez la sauce et laquez 1 à 2 minutes.
+4. Dressez et couvrez d’herbes fraîches.

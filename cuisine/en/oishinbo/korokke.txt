@@ -1,0 +1,43 @@
+nom: Potato korokke
+en_clair: A patty of mashed potato and minced meat, breaded and fried.
+resume: A canteen croquette wins against luxury ones thanks to chosen ingredients and careful work.
+litteral: potato croquette
+autres_noms: 
+legendes: Several kinds of croquettes | Potato croquette with cabbage | Potatoes boiled in their skins | Mash quickly so it does not turn gluey | Minced meat and onion in the pan | Fresh breadcrumbs of the day | Frying in lard | Plain potato croquettes | The croquettes served | The croquette cut open | The croquettes in the lunch box
+
+## The essentials
+"Korokke" comes from the French croquette, but the dish has become Japanese. The simplest can win: potatoes, minced meat, onion; a butcher's croquette is potato only, eaten straight from the fryer.
+{{t27-assiette}} {{t27-assiettes}} {{t36-korokke-trois}} {{t44-korokke-plat}} {{t44-korokke-coupe}}
+## Technique
+- A floury potato (the Japanese Danshaku; in France a Bintje), scraped and boiled whole in its skin.
+- Mash quickly without working it, or it turns gluey.
+- Coat with fresh crumbs and fry in fragrant lard from good pork.
+{{t27-marmite}} {{t27-ecraser}} {{t27-hachis}} {{t27-paner}} {{t27-friture}}
+## Variations
+- A filling of simmered clams or daikon with miso under the mash: see [[korokke-surprise|surprise croquettes]].
+- Chicken marinated in yogurt and curry, baked, shredded and wrapped in mash before breading.
+{{t49-korokke-boite}}
+## Good to know
+Remove sprouts and green parts from potatoes. Cook the mince through before mixing.
+
+## Simple recipe
+### Ingredients (serves 4, 8 croquettes)
+- 500 g floury potatoes
+- 150 g minced meat (pork, or pork and beef)
+- 1 onion
+- flour, 1 beaten egg and panko (Japanese flaked breadcrumbs)
+- salt and pepper
+- frying oil or lard
+
+### Steps
+1. Boil the potatoes whole in water for about 30 minutes, until a skewer goes through.
+2. Fry the chopped onion, then the meat until no longer pink; season.
+3. Peel the potatoes while very hot, mash them quickly and mix with the meat.
+4. Let cool, then shape 8 patties about 1.5 cm thick.
+5. Dip in flour, egg, then breadcrumbs, pressing lightly.
+6. Fry at 180 °C for 3 minutes, turning halfway, until golden.
+
+## Glossary
+- コロッケ korokke, from French croquette
+- ラード lard
+- パン粉 (ぱんこ) breadcrumbs

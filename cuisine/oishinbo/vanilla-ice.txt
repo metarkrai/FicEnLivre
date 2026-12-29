@@ -1,0 +1,57 @@
+nom: Glace à la vanille
+japonais: バニラアイスクリーム
+litteral: 
+romaji: banira aisukurīmu
+anglais: 
+francais: 
+en_clair: Glace maison turbinée à la main dans un bain de glace pilée et de sel.
+autres_noms: 
+theme: 
+liens: riz-pates-desserts
+pays: Occident
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, glace
+tome: 
+tome_jeu_ds: 20
+chapitre: 
+episode: 
+image: ds-098-sq.jpg
+planches: ds-098-large.jpg |; ds-etape-0335.jpg | Mélanger les ingrédients, Ajouter la vanille; ds-etape-0336.jpg | Ajouter la crème, Mélanger et refroidir dans le seau; ds-etape-0337.jpg | Mettre dans le cylindre et tourner dans la glace; ds-etape-0338.jpg | Servir la glace; ds-etape-0339.jpg | 
+statut: à vérifier
+resume: Crème anglaise à la vanille refroidie sur glace, glacée en moule rouleau dans un bain de glace salée à -10 °C.
+note_interne: Fiche tirée du jeu DS (recette n°98) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°98
+verification: 
+
+## L'essentiel
+Une glace à la vanille faite à l'ancienne, à la boîte roulée dans la glace.
+{{ds-098-large}} {{ds-etape-0335}}
+## Préparation
+Jaunes et sucre fouettés au bain-marie, lait chaud, vanille, refroidissement sur glace, puis crème fouettée.
+{{ds-etape-0336}}
+## Turbinage à la main
+Moule métallique rempli au huitième et roulé dans la glace pilée et le sel. Debout, le mélange reste au fond et gèle mal ; couché, il touche plus de paroi froide, gèle bien et s'aère.
+{{ds-etape-0337}} {{ds-etape-0338}} {{ds-etape-0339}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- lait : 100 ml
+- crème fraîche : 100 ml
+- jaunes d'œuf : 3 pièce(s)
+- sucre : 60 g
+- gousse de vanille : 1/2 pièce(s)
+- sel : 200 g
+- glace : 2 kg
+
+### Étapes
+1. Fouettez jaunes et sucre au bain-marie.
+2. Ajoutez le lait chaud, puis la vanille (graines).
+3. Refroidissez sur eau glacée en mêlant, incorporez la crème fouettée.
+4. Remplissez au huitième un moule cylindrique en métal, roulez dans la glace pilée salée.
+
+## Lexique
+- バニラ vanille
+- アイスクリーム glace
+- 氷 (こおり) glace

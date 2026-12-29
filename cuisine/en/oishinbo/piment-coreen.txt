@@ -1,0 +1,28 @@
+nom: Korean chilli: whole, threads, powder
+en_clair: The different forms of chilli at the market.
+resume: At the Seoul market: whole chillies, very fine threads, coarse powder and fine powder.
+litteral: Chinese mustard (hot pepper)
+autres_noms: gochugaru, silgochu
+legendes: Whole | In threads | Coarse and fine powder | Chillies at market and on the plant: p.67
+legendes_photos: Korean Red chilies | takanotsume (hawk claw) chilies
+
+## The essentials
+In Korea red chilli is sold whole, in hair-thin threads, or ground coarse or fine (gochugaru). It is milder and fruitier than many shop powders: often only the skin is used, without seeds. It reached Korea by way of Japan and, in a cold climate, gives very fragrant fruit, less hot than in Thailand or Mexico.
+{{t22-piment-entier}} {{t22-piment-fils}} {{t22-piment-poudres}} {{t55-piments-secs}}
+## Korean or Japanese
+Two cultivars of the same species, Capsicum annuum, but very different: the Korean Red of gochugaru is about 1,500 Scoville units; the Japanese takanotsume, "hawk's claw", about 10,000.
+{{mw-084-coreen}} {{mw-084-takanotsume}}
+## In the kitchen
+Coarse powder for [[kimchi]], fine to colour soups and sauces, threads as garnish. Keep away from light, somewhere cool.
+
+## Simple recipe
+### Ingredients
+- gochugaru (Korean chilli flakes), from a Korean grocer
+
+### Steps
+1. Choose a bright red powder with a mild smell.
+2. Start with a small amount and adjust to taste.
+
+## Glossary
+- 唐辛子 (とうがらし) chilli
+- 糸唐辛子 (いととうがらし) chilli threads

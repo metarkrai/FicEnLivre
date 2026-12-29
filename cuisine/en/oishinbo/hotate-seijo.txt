@@ -1,0 +1,30 @@
+nom: Chinese-style steamed scallops
+en_clair: Steamed scallops doused with smoking oil.
+resume: Scallops on the shell with ginger and spring onion, steamed 3 minutes, doused with very hot oil.
+legendes: | Preparing the scallops | Steaming the scallops | Finishing | Steamed scallop with spring onion and ginger: p.197 | Scallops in the steamer: p.110
+
+## The essentials
+Chinese-style scallops: seasoned with soy sauce, aged rice wine (laojiu) and peanut oil, covered with spring onion and ginger, three minutes' steaming, then doused with smoking oil, which releases the aromas and concentrates umami; coriander at the end. No other seasoning is needed, and no drop of the juice should be left.
+{{ds-011-large}} {{t42-hotate-vapeur}} {{t51-hotate}}
+## Technique
+Exact timing brings out all the flavour.
+{{ds-etape-0479}} {{ds-etape-0480}} {{ds-etape-0481}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+- scallops: 3
+- Japanese leek (negi): 1/4
+- coriander: to taste
+- ginger: 1 piece
+- oil: 30 ml
+
+### Steps
+1. Detach the scallops, remove the dark parts, put them back in the shell.
+2. Spread leek and ginger on top.
+3. Steam 3 min.
+4. Heat the oil until smoking, pour over, add the coriander.
+
+## Glossary
+- 帆立 (ほたて) scallop
+- 清蒸 (チンジョン) clear steaming
+- 香菜 (シャンツァイ) coriander

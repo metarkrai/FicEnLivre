@@ -1,0 +1,81 @@
+nom: Daurade sauvage ou d'élevage
+japonais: 天然鯛と養殖鯛
+litteral: daurade naturelle et daurade d'élevage
+romaji: tennen dai to yōshoku dai
+anglais: wild versus farmed sea bream
+francais: daurade royale sauvage ou d'élevage
+en_clair: Comment reconnaître une daurade sauvage d'une daurade d'élevage, et pourquoi leur goût diffère.
+autres_noms: 真鯛 (madai)
+theme: 
+liens: poisson-decoupe, tai-tomokawa, tai-chazuke, tai-unohana
+pays: Japon
+saveur: 
+familles: poisson
+type: notion
+etiquettes: daurade, sauvage, élevage, choix du poisson
+tome: 7
+chapitre: 58
+episode: 
+image: t07-tai-g1.jpg
+planches: t07-tai-g1.jpg | Daurade d'élevage à la robe sombre et daurade sauvage rose ; t07-tai-g2.jpg | Vessie natatoire gonflée par la remontée ; t07-tai-g3.jpg | Cages d'élevage flottantes ; t07-tai-g4.jpg | Daurade tranchée vivante dans son plat
+statut: à vérifier
+resume: Une daurade d'élevage est plus sombre et plus grasse ; la sauvage a un corps rose, une chair plus ferme et un goût de poisson blanc.
+note_interne: Épisode de l'anime non indiqué dans le tableau. Le tai du manga est le madai (Pagrus major). Critères du manga : couleur plus sombre, goût influencé par l'aliment (proche de la sériole d'élevage), gras apporté par un engraissement dense. Les sources donnent aussi la forme des nageoires et le nombre de narines (voir a-verifier.md).
+sources: osakana.suisankai.or.jp/wp/wp-content/uploads/2025/08/madai.pdf (nageoires pointues pour la sauvage et rondes pour l'élevage, couleur, yeux, narines) ; delishkitchen.tv/articles/1732 (gras 5,8 g contre 9,4 g aux 100 g) ; jetro.go.jp/agriportal/pickup/madai.html (élevage en cages dans les eaux peu profondes)
+verification: Critères du manga recoupés avec trois sources ; le manga dit « goût de sériole », non vérifié.
+photos: mw-058-noeud.jpg | un montage à nœud snell ; mw-058-traine.jpg | la pêche à la traîne ; mw-058-ikezukuri.jpg | daurade en ikezukuri ; mw-058-taiyaki.jpg | des taiyaki ; mw-058-comparaison.jpg | daurade sauvage (en haut) et d'élevage (en bas) ; mw-058-barotrauma.jpg | un poisson victime de barotraumatisme
+notes_mw: oui
+
+## L'essentiel
+La daurade sauvage et celle d'élevage sont de la même espèce. La sauvage vit en eau profonde et mange crevettes et chair blanche : robe rose « couleur cerisier », chair ferme, goût net de poisson blanc. L'élevage vit en cage près de la surface ; nourri d'aliment concentré, il grossit vite et prend du gras, au point de rappeler la sériole d'élevage. Les sauvages d'Akashi, où la nourriture abonde et où la chair se raffermit dans le détroit, sont réputées de longue date, mais la pollution rend le sauvage plus difficile à trouver.
+{{t07-tai-g1}} {{t07-tai-g3}} {{mw-058-comparaison}}
+## La reconnaître
+- Couleur : rose clair pour la sauvage, plus sombre et brunâtre pour l'élevage.
+- Nageoires et queue : pointues et nettes pour la sauvage ; plus arrondies et abîmées par la cage pour l'élevage, d'après une source en ligne.
+- Gras : environ 6 g aux 100 g pour la sauvage, 9 g pour l'élevage.
+## Coups de soleil
+C'est en grande partie vrai : les poissons d'élevage, comme ceux d'ornement en bassin peu profond, peuvent souffrir d'un soleil fort. Les UV noircissent les écailles par la mélanine ; les cas graves donnent des tumeurs ou des lésions.
+## Barotraumatisme
+Un poisson remonté d'un coup des profondeurs subit une chute de pression brutale : la vessie natatoire se dilate, l'estomac peut sortir par la bouche, les yeux saillir. Même relâché, il survit souvent mal. Un poisson d'élevage ne subit aucune remontée.
+{{t07-tai-g2}} {{mw-058-barotrauma}}
+## La pêche
+- Nœud « snell » : le fil est enroulé le long de la tige de l'hameçon, pour la solidité ; il sert par exemple au mérou hata (ハタ).
+- Traîne : le bateau avance lentement, le leurre imite une proie ; on prend ainsi de grands poissons rapides comme le barracuda (バラクーダ).
+- Autres prises : sériole hiramasa (ヒラマサ), kawahagi (カワハギ).
+{{mw-058-noeud}} {{mw-058-traine}}
+## À table et au-delà
+La daurade se sert aussi en ikezukuri (鯛の活造り), sashimi vivant. Le taiyaki (タイ焼き) est un gâteau en forme de poisson, souvent fourré d'anko.
+{{t07-tai-g4}} {{mw-058-ikezukuri}} {{mw-058-taiyaki}}
+## Une métaphore de mahjong
+Le « plafond » évoqué à propos de la chance est le mangan (満貫), atteint avec 5 han, obtenus par les yaku (役, combinaisons) ou par les tuiles dora et uradora, tirées au hasard. Un mangan fait des seules dora ne doit rien qu'à la chance.
+## À savoir
+Poisson cru : qualité destinée à cet usage, gardé au froid.
+
+## Recette simple
+### Ingrédients
+- 1 daurade entière vidée et écaillée de 800 g environ
+- 1 cuillère à soupe de sel fin et 1 citron
+- 2 tranches de citron pour servir
+
+### Étapes
+1. Salez la daurade de chaque côté et à l'intérieur, puis laissez-la reposer 20 minutes au froid.
+2. Essuyez l'humidité, puis incisez la peau en deux ou trois endroits sur chaque face.
+3. Faites griller le poisson 8 minutes par face sous un gril chaud, à 5 cm de la source de chaleur, jusqu'à ce que la peau soit dorée et la chair opaque.
+4. Servez avec les tranches de citron : le goût de chair blanche s'apprécie dans une cuisson simple, sans sauce lourde.
+
+## Recette détaillée
+Pour un sashimi, la daurade se tranche en lamelles fines et se sert froide ; pour une cuisson, voir les fiches [[tai-tomokawa]] et [[tai-chazuke]]. Le chapitre montre aussi une daurade servie vivante, tranchée en sashimi sur un plat, avec la tête et la queue dressées : elle sera ensuite finie en soupe.
+
+## Lexique
+- 鯛 (たい) daurade
+- 天然 (てんねん) sauvage, naturel
+- 養殖 (ようしょく) élevage
+- 浮袋 (うきぶくろ) vessie natatoire
+- ヒラマサ (hiramasa) sériole hiramasa
+- ハタ (hata) mérou
+- カワハギ (kawahagi) poisson-lime
+- バラクーダ (barakūda) barracuda
+- 鯛の活造り (tai no ikezukuri) sashimi de daurade vivante
+- タイ焼き (taiyaki) gâteau en forme de poisson
+- 満貫 (mangan) main plafonnée au mah-jong
+- 役 (yaku) combinaisons au mah-jong

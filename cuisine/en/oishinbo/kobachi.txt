@@ -1,0 +1,9 @@
+nom: Small bowl
+en_clair: Small bowl for side dishes.
+resume: Small bowl for side dishes.
+## The essentials
+Much used at home for blanched vegetables (ohitashi) and vinegared dishes; in restaurants, it serves for the appetiser (tsukidashi). The same dish looks different depending on the vessel.
+## Glossary
+- 小鉢 (こばち) small bowl
+- おひたし seasoned blanched vegetables
+- 酢の物 (すのもの) vinegared dish

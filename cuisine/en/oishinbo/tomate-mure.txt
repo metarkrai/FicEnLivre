@@ -1,0 +1,25 @@
+nom: Vine-ripened tomato
+en_clair: Tomato picked red, very fragrant.
+resume: Tomato picked red, very fragrant.
+legendes: Ripe tomato cut open: sweet flesh, fruity scent | The tomato served on the vine, in a pot | Everyone picks a tomato at the table
+legendes_photos: tomatoes
+
+## The essentials
+Picked green, a tomato reddens in transit without regaining aroma or taste. Ripened on the plant and eaten at once, it smells strong: sweet flesh, a fruity scent.
+{{t07-tomate-g1}} {{mw-053-tomates}}
+## Tomato on the plant as salad
+Bring potted plants laden with ripe tomatoes to the table: each picks their own and bites in, with or without salt. A salad is there to whet the appetite and brighten the table with the season's vegetable, with no need for leaves or dressing.
+{{t34-tomate-pot}} {{t34-tomate-cueillie}}
+## Water-rationed growing
+The Ryokuken method (緑健農法), or Nagata method (永田農法), of farmer Nagata Terukichi (永田照喜治): in a greenhouse, water just enough to stop wilting, on poor stony mountain soil, with very dilute fertiliser in the water; roots spread far and leaves grow fine hairs. It is credited with deep red tomatoes smelling of apple, thirty times the vitamin C and a bigger crop (unverified figures). The crops do differ in taste and nutrients, but many call the method inconsistent, with a high risk of failure. The explanation offered is weak: the hairs (trichomes) do not absorb water from the air, they limit transpiration in a stressed plant.
+## Kakiemon
+The potter Kakiemon (柿右衛門), first called Kisaemon (喜三右衛門), is known for vivid ceramics. He is said to have changed name after the persimmon, kaki (柿), subject of his first admired work.
+
+## Glossary
+- 完熟 (かんじゅく) fully ripe
+- 畑 (はたけ) field
+- 永田照喜治 (Nagata Terukichi) real-life farmer
+- 緑健農法 (Ryokuken nōhō) Ryokuken method
+- 永田農法 (Nagata nōhō) Nagata method
+- 柿右衛門 (Kakiemon) potter
+- 喜三右衛門 (Kisaemon) potter's first name

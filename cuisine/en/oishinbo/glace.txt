@@ -1,0 +1,21 @@
+nom: Ice cream and overrun
+en_clair: The amount of air makes the texture.
+resume: How incorporated air changes the texture of ice cream.
+legendes_photos: dense frozen custard | gelato | ice cream | soft serve | kendo | iaijutsu | a Masamune sword at the Tokyo National Museum
+
+## The essentials
+Ice cream is milk and sugar churned while freezing. Air matters a lot to its texture: its share is the overrun, the percentage gain in volume (100%: as much air as mix). The more air, the lighter the ice cream.
+- Very little air: dense, rich "frozen custard".
+- A bit more air and less fat: Italian gelato, denser and more flavourful than ordinary ice cream.
+- Even more air: soft serve.
+{{mw-054-custard}} {{mw-054-gelato}} {{mw-054-cornet}} {{mw-054-soft}}
+## In the margin: the sword
+Around this story come kendo (剣道), fencing with bamboo swords (竹刀, shinai), and iaijutsu (居合術), drawing, cutting and sheathing in one motion; test cutting on straw bundles is tameshigiri (試し切り). Masamune (正宗) is a legendary swordsmith: lending one of his blades speaks of its owner's wealth and rank.
+{{mw-054-kendo}} {{mw-054-iai}} {{mw-054-masamune}}
+
+## Glossary
+- 剣道 (kendō) bamboo-sword fencing
+- 竹刀 (shinai) bamboo sword
+- 居合術 (iaijutsu) art of drawing and cutting
+- 試し切り (tameshigiri) test cutting
+- 正宗 (Masamune) legendary swordsmith

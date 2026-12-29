@@ -1,0 +1,47 @@
+nom: Riz au nori juste mijoté, sauce liée
+japonais: さっと煮た海苔のあんかけご飯
+litteral: 
+romaji: 
+anglais: Rice with barely simmered nori and thick sauce
+francais: 
+en_clair: Du riz chaud, du nori cuit à peine et une sauce au dashi.
+autres_noms: 
+theme: 
+liens: nori-tsukudani-gohan, katsuobushi
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: riz, nori, dashi, ankake
+tome: 52
+chapitre: 481
+pages: 
+episode: 
+image: t52-nori-riz.jpg
+planches: t52-nori-riz.jpg | Le riz au nori juste mijoté : p.197; t52-nori-casserole.jpg | Le nori mijoté à la casserole : p.198; t52-ankake.jpg | La sauce liée versée sur le riz : p.199
+statut: à vérifier
+resume: Ce n’est pas un tsukudani, ces petits mets mijotés longtemps dans le soja et le sucre.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source est un tsukudani plus longuement réduit.
+sources: https://delishkitchen.tv/recipes/212418915601482970
+verification: tome 52 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Un nori de première qualité est mijoté quelques instants dans un dashi de bonite avec un peu de soja : il garde son parfum, ce que ferait perdre une longue cuisson de tsukudani. Posé sur du riz tout juste cuit, il est nappé d’une sauce liée d’un dashi riche en bonite.
+
+## À savoir
+Servez aussitôt ; gardez peu.
+
+## Recette simple
+### Ingrédients
+- 4 feuilles de nori
+- 150 ml de dashi
+- 1 cuillère à café de sauce de soja
+- Pour la sauce : 200 ml de dashi riche, 1 cuillère à café de soja, 1 cuillère à café de fécule
+- 2 bols de riz
+
+### Étapes
+1. Déchirez le nori dans le dashi avec le soja.
+2. Laissez frémir 1 minute seulement.
+3. Liez le dashi de la sauce avec la fécule délayée.
+4. Posez le nori sur le riz chaud.
+5. Nappez.

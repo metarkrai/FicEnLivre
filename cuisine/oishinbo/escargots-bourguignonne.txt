@@ -1,0 +1,22 @@
+nom: Escargots au beurre persillé
+japonais: エスカルゴ
+romaji: esukarugo
+anglais: escargots in garlic butter
+francais: escargots au beurre persillé
+en_clair: Escargots cuits au beurre d'ail et d'herbes.
+liens: 
+pays: France
+saveur: salé
+familles: 
+type: plat
+tome: 4
+chapitre: 30
+statut: à vérifier
+resume: Escargots cuits dans leur coquille au beurre d'ail et aux herbes.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-030-escargots.jpg | Escargots au beurre persillé
+notes_mw: oui
+
+## L'essentiel
+Des escargots cuits dans leur coquille au beurre d'ail et aux herbes, servis chauds. On les accorde avec des vins blancs ou du saké.
+{{mw-030-escargots}}

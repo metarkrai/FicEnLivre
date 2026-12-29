@@ -1,0 +1,32 @@
+nom: Cuisiner contre les nausées (tsuwari)
+japonais: つわりを乗り切る料理
+litteral: 
+romaji: 
+anglais: Cooking through morning sickness
+francais: 
+en_clair: Des plats doux et un peu acides quand l’appétit manque.
+autres_noms: 
+theme: 
+liens: jagaimo-potage, jagaimo-pancake-pomme, yamaimo-sanbaizu, koya-dofu, torigara-ojiya
+pays: Japon
+saveur: salé
+familles: légume
+type: thème
+etiquettes: grossesse, nausées, repas doux
+tome: 51
+chapitre: 466
+pages: 
+episode: 
+image: t51-jagaimo-ume.jpg
+planches: t51-jagaimo-ume.jpg | La pomme de terre à la prune salée : p.64; t51-hakusai.jpg | Le chou chinois assaisonné : p.65; t51-nishime.jpg | Les légumes et le poulet mijotés : p.65; t51-mame.jpg | Les haricots au sucre : p.66; t51-wakame.jpg | Le wakame au vinaigre : p.66
+statut: à vérifier
+resume: Yamaoka fait ses courses en croyant sa femme enceinte.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Idées du manga : potage de pomme de terre ([[jagaimo-potage]]) ; pomme de terre bouillie à la prune salée passée ; pancake à la compote de pommes ([[jagaimo-pancake-pomme]]) ; igname en julienne ([[yamaimo-sanbaizu]]) ; chou chinois attendri et assaisonné ou mijoté au consommé ; légumes et poulet mijotés (nishime) ; kōya-dōfu ([[koya-dofu]]) ; haricots sucrés ; wakame au vinaigre ; soboro de bœuf ([[soboro-universel]]) ; bouillon congelé pour une bouillie de riz ([[torigara-ojiya]]). À préparer d’avance, pour avoir toujours quelque chose à grignoter.
+
+## À savoir
+Des vomissements qui empêchent de boire ou de manger, ou une perte de poids, demandent un médecin. Pendant la grossesse, évitez crudités douteuses, viande et poisson crus. Ce ne sont pas des conseils médicaux.

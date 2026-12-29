@@ -1,0 +1,19 @@
+nom: Mochi
+en_clair: Springy glutinous rice dough.
+resume: Springy glutinous rice dough.
+litteral: pounded rice cake
+legendes: The pestle in the mortar | Turning the dough between two blows | The wooden mallet | Pinching off balls by hand | Mochi with natto | Mochi with azuki paste | Mochi with kinako | Laying the mochi on nori | Adding butter | Pouring the shoyu | Rolling | The dried, cracked kagami mochi | Frying the pieces of mochi
+
+## The essentials
+Glutinous rice steamed then pounded with a wooden mallet (kine) in a mortar (usu) while another person turns it between blows. Fresh and pinched into balls, it has a spring and softness that factory mochi, sometimes merely extruded, lacks. Grilled, in New Year soup (ozōni) or sweet.
+{{t31-mochi-pilon}} {{t31-mochi-mortier}} {{t31-mochi-maillet}} {{t31-mochi-pincer}}
+## Ways to eat it
+Grated daikon ([[karami-mochi]]), nattō, kinako, azuki paste.
+{{t31-mochi-natto}} {{t31-mochi-anko}} {{t31-mochi-kinako}}
+Buttered isobe: hot mochi on a nori sheet, slightly flattened, a knob of butter, a dash of shōyu, roll and bite.
+{{t31-isobe-nori}} {{t31-isobe-beurre}} {{t31-isobe-shoyu}} {{t31-isobe-rouler}}
+## Kagami mochi
+The New Year offering, eaten afterwards fried or in soup: dry and cracked, it is broken with a mallet and fried (see [[kagami-mochi-okaki]]).
+{{t53-mochi-fendu}} {{t53-mochi-friture}}
+## Good to know
+Real choking risk: small bites, chew well, watch children and the elderly.

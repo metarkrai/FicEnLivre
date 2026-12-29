@@ -1,0 +1,65 @@
+nom: Ancêtre des tantanmen
+japonais: 坦々麺の原型
+litteral: 
+romaji: tantanmen no genkei
+anglais: 
+francais: 
+en_clair: Nouilles à la sauce de cacahuètes, de sansho et de porc sauté.
+autres_noms: 
+theme: nouilles
+liens: ramen, nouilles, miso, chine
+pays: Chine
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nouilles, cacahuètes
+tome: 
+tome_jeu_ds: 88
+chapitre: 
+episode: 
+image: ds-046-sq.jpg
+planches: ds-046-large.jpg |; ds-etape-0579.jpg | Préparer les cacahuètes; ds-etape-0580.jpg | Préparer les ingrédients; ds-etape-0581.jpg | Mélanger les ingrédients et préparer la sauce; ds-etape-0582.jpg | Cuire la viande hachée, Finir
+statut: à vérifier
+resume: Sauce d'arachide à l'huile de soja, au sansho et aux crevettes séchées, nouilles garnies de porc.
+note_interne: Fiche tirée du jeu DS (recette n°46) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°46
+verification: 
+
+## L'essentiel
+Les tantanmen à l'origine du Sichuan : une sauce épaisse aux cacahuètes, porc haché assaisonné et bouillon.
+{{ds-046-large}} {{ds-etape-0579}}
+## La sauce
+Cacahuètes légèrement grillées et concassées, huile de soja jusqu'à consistance lisse, ail sauté, sanshō, ciboule, crevettes séchées, zha cai, shoyu, huile pimentée, vinaigre et bouillon. L'essentiel est de bien mêler hachis, assaisonnements et bouillon.
+{{ds-etape-0580}} {{ds-etape-0581}}
+## La viande
+Porc haché sauté puis assaisonné de tianmianjiang ou de miso Hatchō.
+{{ds-etape-0582}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- nouilles chinoises : 2 pièce(s)
+- porc haché : 50 g
+- ciboule (négi) : 1 c. à soupe
+- ail : 1 gousse(s)
+- cacahuètes : 50 g
+- crevettes séchées : 8 g
+- zha cai : 20 g
+- baies de sansho : 1 c. à café
+- bouillon de carcasses de poulet : 80 ml
+- tianmianjiang : 1 c. à soupe
+- shoyu : 1 c. à soupe
+- vinaigre : 1 c. à café
+- huile pimentée : 2 c. à café
+- huile de soja : 2 c. à soupe
+- huile de sésame : 2 c. à café
+
+### Étapes
+1. Mêlez cacahuètes et huile de soja en pâte lisse.
+2. Sautez l'ail dans l'huile de soja, ajoutez sansho, ciboule, crevettes séchées, zha cai, mêlez aux cacahuètes ; assaisonnez de shoyu, huile pimentée, vinaigre, allongez de bouillon : la sauce.
+3. Sautez le porc à l'huile de sésame, assaisonnez.
+4. Mettez les nouilles dans la sauce, garnissez de porc et de ciboule.
+
+## Lexique
+- 担々麺 (たんたんめん) tantanmen
+- 花椒 (ほあじゃお) poivre de Sichuan
+- 山椒 (さんしょう) sansho

@@ -1,0 +1,30 @@
+nom: French-toast pancakes
+en_clair: Cold pancake dipped in egg and milk and browned in butter.
+resume: Pancake doused in maple syrup, dipped in egg, milk and sugar, browned in butter.
+legendes:  | Soaking with syrup | Making the egg batter, Coating and cooking | 
+
+## The essentials
+A cooled pancake treated like French toast: maple syrup, a sweet egg-milk bath, browned in butter on both sides.
+{{ds-050-large}} {{ds-etape-0594}} {{ds-etape-0595}}
+## Technique
+Plenty of syrup so it oozes at each bite: more luxurious. For this, a cold pancake is better than one fresh from the pan.
+{{ds-etape-0596}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- pancakes: 2
+- eggs: 1
+- milk: 100 ml
+- sugar: 1 tablespoon
+- maple syrup: 3 tablespoons
+- butter: 30 g
+
+### Steps
+1. Pour maple syrup over the pancakes.
+2. Dip them in the egg beaten with milk and sugar.
+3. Brown on both sides in butter.
+
+## Glossary
+- ホットケーキ pancake
+- フレンチトースト French toast
+- メープルシロップ maple syrup

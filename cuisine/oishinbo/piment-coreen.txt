@@ -1,0 +1,49 @@
+nom: Piment coréen : entier, en fils, en poudre
+japonais: 唐辛子
+litteral: moutarde de Chine piquante
+romaji: tōgarashi
+anglais: Korean chili (gochugaru)
+francais: piment coréen
+en_clair: Les différentes formes du piment au marché.
+autres_noms: gochugaru, silgochu
+theme: coree
+liens: coree, kimchi, geotjeori, gopchang-guk
+pays: Corée
+saveur: salé
+familles: épice
+type: ingrédient
+etiquettes: 
+tome: 22, 55
+chapitre: 204, 502
+pages: p.138
+episode: 
+image: t22-piment-entier.jpg
+planches: t22-piment-entier.jpg | Entiers : p.138; t22-piment-fils.jpg | En fils : p.138; t22-piment-poudres.jpg | En poudre, grosse et fine : p.138; t55-piments-secs.jpg | Piments au marché et sur pied : p.67
+statut: à vérifier
+resume: Au marché de Séoul : piments entiers, fils très fins, poudre grossière et poudre fine.
+note_interne: 
+sources: https://www.maangchi.com/recipe/baechu-geotjeori
+verification: 2026-12-24, lu page par page ; usages vérifiés en ligne
+photos: mw-084-coreen.jpg | le Korean Red ; mw-084-takanotsume.jpg | le takanotsume (« serre de faucon »)
+notes_mw: oui
+
+## L'essentiel
+En Corée, le piment rouge se vend entier, en fils fins comme des cheveux, ou moulu en poudre grosse ou fine (gochugaru). Il est plus doux et plus fruité que beaucoup de poudres du commerce : on n'emploie souvent que la peau, sans les graines. Passé par le Japon avant d'arriver en Corée, le piment y donne, sous un climat froid, des fruits très parfumés, moins piquants qu'en Thaïlande ou au Mexique.
+{{t22-piment-entier}} {{t22-piment-fils}} {{t22-piment-poudres}} {{t55-piments-secs}}
+## Coréen ou japonais
+Deux cultivars d'une même espèce, Capsicum annuum, mais très différents : le Korean Red du gochugaru fait environ 1 500 unités Scoville ; le takanotsume japonais, « serre de faucon », environ 10 000.
+{{mw-084-coreen}} {{mw-084-takanotsume}}
+## En cuisine
+Poudre grosse pour le [[kimchi]], fine pour colorer soupes et sauces, fils en décor. La garder à l'abri de la lumière, au frais.
+
+## Recette simple
+### Ingrédients
+- du gochugaru (piment coréen en flocons), en épicerie coréenne
+
+### Étapes
+1. Choisissez une poudre d'un rouge vif, à l'odeur douce.
+2. Commencez par une petite quantité et ajustez au goût.
+
+## Lexique
+- 唐辛子 (とうがらし) piment
+- 糸唐辛子 (いととうがらし) piment en fils

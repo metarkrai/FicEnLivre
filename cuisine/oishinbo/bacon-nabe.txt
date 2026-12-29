@@ -1,0 +1,53 @@
+nom: Marmite au bacon
+japonais: ベーコン鍋
+litteral: 
+romaji: bēkon nabe
+anglais: 
+francais: 
+en_clair: Pot-au-feu rapide de bacon, pommes de terre et chou chinois.
+autres_noms: 
+theme: 
+liens: bacon-maison
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe
+tome: 28
+tome_jeu_ds: 57
+chapitre: 255
+episode: 
+image: ds-029-sq.jpg
+planches: ds-029-large.jpg |; ds-etape-0531.jpg | Cuire les pommes de terre dans la soupe; ds-etape-0532.jpg | Ajouter les ingrédients et mijoter; t28-bacon-pommes.jpg | Pommes de terre et oignons cuisent d'abord dans le bouillon : p.42; t28-bacon-marmite.jpg | Le chou chinois ajouté en dernier : p.42; t28-bacon-poivre.jpg | Servi en bol, poivre noir du moulin : p.43; t28-bacon-patate.jpg | Les pommes de terre gorgées des sucs : p.46
+statut: à vérifier
+resume: Bouillon de bœuf aux pommes de terre, bacon et chou chinois, poivre noir à table.
+note_interne: Fiche tirée du jeu DS (recette n°29) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°29
+verification:
+
+## L'essentiel
+Un pot-au-feu au bacon : dans un bouillon de carcasse de poulet et de bœuf maigre, pommes de terre et oignons cuisent d'abord ; le bacon s'ajoute quand ils sont cuits, le chou chinois quand son gras devient translucide ; poivre noir au moulin dans le bol. Les pommes de terre boivent les sucs.
+{{ds-029-large}} {{t28-bacon-pommes}} {{t28-bacon-marmite}} {{t28-bacon-poivre}} {{t28-bacon-patate}}
+## Technique
+Il faut un bon bacon, coupé un peu épais, source d'umami et de mâche ; couper gros pommes de terre et oignons pour un plat généreux.
+{{ds-etape-0531}} {{ds-etape-0532}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- bacon : 400 g
+- pommes de terre : 4 pièce(s)
+- chou chinois : 1/4 pied(s)
+- oignon : 2 pièce(s)
+- bouillon de carcasses de poulet ou de bœuf maigre : 1.5 l
+- sel : selon le goût
+- sésame noir : selon le goût
+
+### Étapes
+1. Mijotez oignon et pommes de terre dans le bouillon salé.
+2. Ajoutez le bacon ; quand le gras devient translucide, les feuilles de chou.
+3. Servez avec du poivre noir.
+
+## Lexique
+- ベーコン bacon
+- 白菜 chou chinois
+- じゃが芋 pomme de terre

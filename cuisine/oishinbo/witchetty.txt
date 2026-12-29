@@ -1,0 +1,33 @@
+nom: Larve witchetty
+japonais: ウィチェティ・グラブ
+romaji: wichetī gurabu
+anglais: witchetty grub
+francais: 
+en_clair: Grosse larve, aliment aborigène.
+autres_noms: 
+theme: australie
+liens: cuisine-aborigene
+pays: Australie
+saveur: salé
+familles: insecte
+type: ingrédient
+etiquettes: insolite
+tome: 35, 59
+chapitre: 318, 319, 543
+episode: 
+image: t35-larve-dessin.jpg
+statut: à vérifier
+sources: 
+resume: Grosse larve, aliment aborigène.
+
+planches: t35-larve-dessin.jpg | La larve dessinée : p.46; t35-larve-main.jpg | Une larve sortie de la racine : p.51; t35-larve-poele.jpg | Les larves jetées dans le beurre fondu : p.53; t35-larve-grillee.jpg | Grillées, salées et poivrées : p.54; t59-witchetty-larves.jpg | Les larves witchetty du potage : p.175; t59-witchetty-potage.jpg | Le potage aux larves witchetty : p.176
+
+## L'essentiel
+Larve d'un grand papillon de nuit qui vit dans les racines, aliment protéiné des Aborigènes d'Australie, au goût d'œuf et de noix (rappelant aussi la cervelle d'agneau ou la laitance). Voir [[cuisine-aborigene]].
+{{t35-larve-dessin}} {{t35-larve-main}} {{t59-witchetty-larves}}
+## Préparations
+- Grillée dans la cendre, ou roulée dans du beurre fondu jusqu'à dorer et gonfler, salée et poivrée ; la tête, dure, se laisse.
+- En potage lisse et délicat de larves pilées, imaginé par un chef français de Sydney ; d'abord horrifiés, des juges se voient rappeler que le Japon mange des larves de guêpe (hachinoko).
+{{t35-larve-poele}} {{t35-larve-grillee}} {{t59-witchetty-potage}}
+## À savoir
+Seulement d'une filière sûre et avec un guide ; les insectes peuvent déclencher des allergies, proches de celles aux crustacés.

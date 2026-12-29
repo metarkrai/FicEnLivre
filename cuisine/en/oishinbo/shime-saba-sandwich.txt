@@ -1,0 +1,35 @@
+nom: Cured mackerel sandwich
+en_clair: Mackerel salted then vinegared, with horseradish on toast.
+resume: Mackerel salted 30 min to 1 h, vinegared, skinned, served on toast with horseradish.
+legendes: | Salting the mackerel, Desalting the mackerel | Curing the mackerel | Slicing the mackerel, Laying the mackerel on the bread | Marinated mackerel sandwich: p.25
+
+## The essentials
+A sandwich of vinegared mackerel on well-buttered toast, half Japanese half Western: Westerners do eat marinated herring with bread. It also goes with [[sake|sake]].
+{{t47-sandwich-saba-2}} {{ds-037-large}}
+## Preparation
+Salt the mackerel all over, rinse quickly in lightly salted water, then marinate in sweetened rice vinegar until the surface whitens. Grated horseradish replaces wasabi; crisp toast goes surprisingly well.
+{{ds-etape-0559}} {{ds-etape-0560}} {{ds-etape-0561}}
+## Good to know
+Vinegar does not kill [[anisakis]]: freeze the mackerel first at −20 °C for at least 24 hours.
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- mackerel: half a fillet
+- sandwich bread: 6 slices
+- salt: to taste
+- butter: to taste
+- rice vinegar: 30 ml
+- sugar: 30 g
+- sudachi: 1
+- horseradish: to taste
+
+### Steps
+1. Cover the fillets with salt, 30 min to 1 h; rinse quickly in lightly salted water.
+2. Cure in the sweet vinegar until the surface whitens.
+3. Peel off the thin skin, slice.
+4. Lay on buttered bread with the horseradish.
+
+## Glossary
+- 鯖 (さば) mackerel
+- 〆る (しめる) to cure in vinegar
+- 辣根 (わさびだいこん) horseradish

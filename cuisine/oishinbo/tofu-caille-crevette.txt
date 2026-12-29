@@ -1,0 +1,68 @@
+nom: Tofu farci à la caille et aux crevettes
+japonais: うずら肉と海老のひと口豆腐
+litteral: 
+romaji: uzura-niku to ebi no hitokuchi tōfu
+anglais: 
+francais: 
+en_clair: Petits cubes de tofu creusés et fourrés, mijotés dans un dashi clair.
+autres_noms: 
+theme: tofu
+liens: tofu, dashi, natto, shoyu
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, tofu farci, kuzu, insolite
+tome: 32
+chapitre: 296
+episode: 
+image: ds-009-sq.jpg
+planches: ds-009-large.jpg |; ds-etape-0467.jpg | Hacher la caille, Préparer les crevettes; ds-etape-0468.jpg | Mijoter; ds-etape-0469.jpg | Garnir le tofu; ds-etape-0472.jpg | Cuire le tofu; ds-etape-0471.jpg | ; t32-tofu-caille-bol.jpg | Les deux cubes farcis servis dans leur bouillon : p.152; t32-tofu-caille-mijote.jpg | Réchauffer les cubes farcis dans le dashi : p.153
+statut: à vérifier
+resume: Bouchées de tofu fourrées de caille hachée ou de crevettes au natto de Daitokuji, mijotées au dashi.
+note_interne: Fiche tirée du jeu DS (recette n°9) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°9
+verification: 
+
+## L'essentiel
+Un essai de « tofu ultime » qui exploite la douceur et la force du [[tofu|tofu]] : des cubes creusés, farcis et réchauffés dans le [[dashi|dashi]], à avaler d'une bouchée à la cuillère.
+{{t32-tofu-caille-bol}} {{ds-009-large}}
+## Deux farces
+Caille hachée avec du daikon grossièrement râpé, relevée de piment ; et crevettes hachées au nattō de Daitokuji (fermenté, salé) avec des feuilles de seri : chacune liée au kuzu.
+{{ds-etape-0467}} {{ds-etape-0468}} {{ds-etape-0469}}
+## Cuisson
+Cuire à frémissement dans un dashi au shoyu clair, et finir en réchauffant simplement.
+{{t32-tofu-caille-mijote}} {{ds-etape-0471}} {{ds-etape-0472}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+
+Farce à la caille :
+- tofu soyeux (kinugoshi) : 1 bloc(s)
+- chair de caille : 20 g
+- daikon : 2 cm
+- piment rouge (takanotsume) : 1/2 pièce(s)
+- fécule de kuzu : 1 c. à soupe
+- dashi de bonite : 2 tasse(s) de 200 ml
+- dashi de bonite : 1/2 tasse(s) de 200 ml
+- shoyu clair : 2.5 c. à café
+
+Farce aux crevettes :
+- tofu soyeux (kinugoshi) : 1 bloc(s)
+- crevettes shiba : 20 g
+- natto de Daitokuji : 1 c. à café
+- feuilles de seri (persil japonais) : un peu
+- fécule de kuzu : 1 c. à soupe
+- dashi de bonite : 2 tasse(s) de 200 ml
+- dashi de bonite : 1/2 tasse(s) de 200 ml
+
+### Étapes
+1. Farce 1 : mijotez la caille et le daikon juste couverts de dashi ; à l'ébullition ajoutez shoyu clair et piment, liez au kuzu.
+2. Farce 2 : mijotez crevettes et natto dans du dashi, liez au kuzu.
+3. Creusez le centre de chaque cube de tofu, garnissez de l'une des deux farces, une feuille de seri sur la seconde.
+4. Mijotez tous les cubes à frémissement dans un dashi au shoyu clair.
+
+## Lexique
+- 鶉 (うずら) caille
+- 葛 (くず) kuzu
+- 大徳寺納豆 (だいとくじなっとう) natto de Daitokuji

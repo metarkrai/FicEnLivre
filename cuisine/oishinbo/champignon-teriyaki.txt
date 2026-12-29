@@ -1,0 +1,47 @@
+nom: Champignons teriyaki
+japonais: マッシュルームの照り焼き
+litteral: 
+romaji: masshurūmu no teriyaki
+anglais: 
+francais: 
+en_clair: Champignons de Paris laqués shoyu-mirin-saké sur braise, zeste de yuzu.
+autres_noms: 
+theme: 
+liens: shoyu, mirin, sake, champignon-kani-tempura
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, brochette, charbon
+tome: 45
+chapitre: 405
+episode: 
+image: ds-064-sq.jpg
+planches: ds-064-large.jpg |; ds-etape-0064.jpg | Embrocher les champignons; ds-etape-0065.jpg | Préparer la sauce; ds-etape-0066.jpg | Griller les champignons; ds-etape-0067.jpg | ; ds-etape-0068.jpg | Finir; t45-champ-brochettes.jpg | Champignons teriyaki sur le charbon : p.21
+statut: à vérifier
+resume: Champignons embrochés, laqués plusieurs fois et grillés au charbon, finis au zeste de yuzu.
+note_interne: Fiche tirée du jeu DS (recette n°64) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées.  Le jeu la situait au tome 22 (histoire n°2) : aucun chapitre de ce tome ne porte ce titre (vérifié le 25/12/2026), attribution retirée.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°64
+verification: 
+
+## L'essentiel
+Des champignons en brochettes, badigeonnés plusieurs fois au pinceau d'une sauce de shoyu, mirin et [[sake|saké]], grillés sur le charbon : la sauce les imprègne et les fait briller, la surface se ride légèrement ; au dernier moment, un zeste de yuzu râpé. Ils vont bien avec le saké et le riz : le champignon de Paris ne sert pas qu'à la cuisine occidentale.
+{{ds-064-large}} {{t45-champ-brochettes}} {{ds-etape-0064}} {{ds-etape-0065}} {{ds-etape-0066}} {{ds-etape-0067}} {{ds-etape-0068}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- champignons de Paris : 8 pièce(s)
+- shoyu : 1 c. à soupe
+- mirin : 1 c. à soupe
+- saké : 1/2 c. à soupe
+- yuzu : selon le goût
+
+### Étapes
+1. Mêlez shoyu, mirin et saké.
+2. Grillez les brochettes au charbon en les badigeonnant plusieurs fois.
+3. Quand la surface se ride légèrement, râpez du zeste de yuzu dessus.
+
+## Lexique
+- 照り焼き (てりやき) laqué
+- 柚子 yuzu
+- 串 (くし) brochette

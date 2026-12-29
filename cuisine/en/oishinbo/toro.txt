@@ -1,0 +1,21 @@
+nom: Toro: fatty tuna belly
+en_clair: The fatty, melting part of tuna.
+resume: The fatty part of the tuna belly, with a rich, immediate taste.
+litteral: from torori, melting
+autres_noms: 
+legendes: Fatty tuna nigiri | The block of fatty belly | The block of ōtoro grilled over charcoal | Grilled ōtoro sliced like sashimi
+legendes_photos: otoro, chutoro and akami
+
+## The essentials
+Toro is tuna belly: ōtoro for the fattiest part, chūtoro for the medium. Compared with white fish its richness is felt at once, even by a child.
+{{t23-toro-nigiri}} {{mw-073-thon}}
+## Technique
+As sushi or sashimi, sliced against the grain. A block of ōtoro can also be grilled over charcoal then sliced like sashimi: [[otoro-sumibiyaki]].
+{{t23-toro-bloc}} {{t53-grill}} {{t53-tranches}}
+
+## Good to know
+To eat it raw, buy fish sold for that purpose. Tuna, a large predator, builds up mercury: France's food safety agency (Anses) advises pregnant or breastfeeding women and children under 3 to limit it. It also advises against raw fish in pregnancy and for young children.
+
+## Glossary
+- 大トロ (otoro) very fatty belly
+- 中トロ (chutoro) medium fatty belly

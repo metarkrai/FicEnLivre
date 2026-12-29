@@ -1,0 +1,41 @@
+nom: Udon
+en_clair: Thick, springy wheat noodles.
+resume: Thick wheat noodles whose quality is measured by the koshi, their springy firmness.
+legendes: Wrestlers kneading udon dough | Udon served in a tub | Kamaage: udon served in its cooking water: p.170 | The big pot of water for udon: p.80 | Kneading udon dough by hand: p.89 | Cutting the dough into noodles: p.89 | Rubbing the udon under cold water: p.91 | Smooth udon drained on a basket: p.92
+legendes_photos: Kamaage udon
+
+## The essentials
+Udon (うどん) is a thick noodle of wheat flour, water and salt, wider than soba or ramen. Its quality lies in koshi: a firm, springy bite, neither hard nor soft, under a smooth, almost translucent surface that slides down the throat. It is eaten hot in soup or cold, dipped in broth.
+{{t53-udon-tamis}} {{t10-udon-baquet}} {{mw-032-kamaage}}
+## Kneading
+Koshi comes from gluten, a network of wheat gliadin and glutenin that hydrate and organise under kneading; salt tightens it. Water: about 46 to 48% of the flour weight, salted to about 10%, with less salt and a shorter rest in winter. The dough is folded crosswise, so stiff at last that it is trodden ([[riz-pates-desserts|foot kneading]]), rested about two hours, rolled, folded and cut into even strips. Too little water makes the bite excessive and lumpy; a little more gives a gentle resistance: a small difference changes the taste greatly.
+{{t53-petrissage}} {{t10-udon-petrissage2}} {{t53-coupe}}
+## Cooking
+Plenty of water, strong heat but water at about 98 °C, without rolling bubbles that damage the surface, and a short time. Too much heat roughens the surface; too little leaves the noodle soft: the starch must gelatinise to the core. Drain on a sieve and wash in very cold water, rubbing off the stickiness.
+{{t53-marmite}} {{t53-lavage}}
+## Eating
+- Kamaage (釜揚げうどん): lifted from the cooking water unrinsed, served in a tub with its water, with sauce and toppings.
+- Kamaage with [[sesame]] sauce: about 3 tbsp sesame paste, 150 ml broth and 2 tbsp soy sauce (reconstructed proportions).
+- Cold, in plenty of iced water; as [[kitsune-udon|kitsune]] or [[nabeyaki-udon|hotpot]]; as [[chanko-udon]].
+- Wide simmered noodles: see [[houtou]].
+The broth, based on [[dashi]] and [[shoyu]], is dark with koikuchi in the East, pale with usukuchi in the West.
+{{t43-kamaage}}
+
+## Simple recipe
+### Ingredients
+- 300 g soft wheat flour, 140 ml water and 15 g salt
+- for the broth: 600 ml [[dashi|dashi]], 2 tablespoons [[shoyu|shoyu]], 1 tablespoon mirin
+- chopped spring onion to garnish
+
+### Steps
+1. Make the dough following the [[riz-pates-desserts|foot kneading]] fiche: kneading, 2-hour rest, rolling to 4 mm.
+2. Cut the noodles into 5 mm wide strips and flour them so they do not stick.
+3. Bring a large pan of water to the boil and drop in the noodles for 10 to 12 minutes, stirring at first.
+4. Rinse them in cold water, rubbing gently to remove the starch, then drain.
+5. Heat the broth with the soy sauce and mirin, pour it over the noodles reheated in a ladle of hot water and top with spring onion.
+
+## Glossary
+- 腰 (こし) springy firmness of noodles
+- 饂飩 (うどん) udon
+- 足踏み (あしぶみ) foot kneading
+- 釜揚げうどん (kamaage udon) udon served in cooking water

@@ -1,0 +1,35 @@
+nom: Sobagaki (buckwheat dumpling paste)
+en_clair: Buckwheat flour worked with boiling water, eaten with shoyu.
+resume: The simplest way to eat buckwheat: flour and boiling water, beaten in a bowl.
+litteral: stirred buckwheat
+autres_noms: 
+legendes: Beating flour and water | The shaped sobagaki | Served
+legendes_photos: Buckwheat seeds | Seed layers and their flours
+
+## The essentials
+Boiling water on buckwheat flour, beaten fast and hard, gives a supple, fragrant dough shaped into small oblong dumplings, eaten with a little shōyu. Its simplicity pleases all the more after a rich meal, and it is said to keep more protein than noodles, which lose some to the cooking water.
+{{t21-sobagaki-battre}} {{t21-sobagaki-boulettes}} {{t21-sobagaki-bol}}
+## Technique
+In a bowl (wan-gaki) with boiling water; or in a pan (nabe-gaki), flour and water mixed then stirred over heat, which cooks better and suits beginners.
+## Buckwheat flours
+Despite its English name, buckwheat is not a cereal but a flowering plant; its seeds are usually hulled before milling. The soft starchy heart gives the first flour; outer layers are more fragrant and grainier. Hikigurumi (挽きぐるみ) mills the whole seed, shell included: the hardest to work.
+{{mw-012-graines}} {{mw-012-farines}}
+## Good to know
+Buckwheat allergy can be severe.
+
+## Simple recipe
+### Ingredients (serves 2)
+- 100 g pure buckwheat flour
+- 200 ml water
+- shoyu and wasabi
+
+### Steps
+1. Mix the flour with cold water in a small pan, with no lumps.
+2. Heat on medium, stirring all the time with a spatula.
+3. When the paste thickens, lower the heat and work it for 2 to 3 minutes, until smooth and glossy.
+4. Shape with two wet spoons and serve at once with shoyu and wasabi.
+
+## Glossary
+- 蕎麦掻き (sobagaki) stirred buckwheat
+- そば粉 (sobako) buckwheat flour
+- 挽きぐるみ (hikigurumi) whole buckwheat flour

@@ -1,0 +1,63 @@
+nom: Udon
+japonais: 饂飩
+litteral: 
+romaji: udon
+anglais: udon
+francais: udon
+en_clair: Grosses nouilles de blé, élastiques.
+autres_noms: 
+theme: nouilles
+liens: shoyu, dashi, riz-pates-desserts, chanko-udon, houtou, nabeyaki-udon, suiton, sesame, udonsuki, kitsune-udon
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 4, 10, 25, 29, 39, 43, 53
+chapitre: 32, 83, 235, 265, 355, 396, 485
+episode: 30
+image: t10-udon-petrissage2.jpg
+planches: t10-udon-petrissage2.jpg | Lutteurs pétrissant la pâte à udon ; t10-udon-baquet.jpg | Udon servis dans un baquet; t43-kamaage.jpg | Le kamaage : udon servi dans l’eau de cuisson : p.170; t53-marmite.jpg | La grande marmite d’eau pour les udon : p.80; t53-petrissage.jpg | La pâte à udon pétrie à la main : p.89; t53-coupe.jpg | La pâte découpée en nouilles : p.89; t53-lavage.jpg | Les udon frottés sous l’eau froide : p.91; t53-udon-tamis.jpg | Les udon lisses égouttés sur un tamis : p.92
+statut: à vérifier
+resume: Grosses nouilles de blé dont la qualité se mesure au koshi, leur fermeté élastique.
+note_interne: 
+sources: 
+verification:
+photos: mw-032-kamaage.jpg | Kamaage udon
+notes_mw: oui
+
+## L'essentiel
+L'udon (うどん) est une nouille épaisse de farine de blé, d'eau et de sel, plus large que la soba ou le ramen. Sa qualité tient au koshi : une mâche ferme et élastique, ni dure ni molle, sous une surface lisse presque translucide qui glisse dans la gorge. On la mange chaude en soupe ou froide, trempée dans un bouillon.
+{{t53-udon-tamis}} {{t10-udon-baquet}} {{mw-032-kamaage}}
+## Pétrir
+Le koshi vient du gluten, réseau formé par la gliadine et la gluténine du blé, qui s'hydratent et s'organisent sous le pétrissage ; le sel le resserre. Eau : environ 46 à 48 % du poids de la farine, salée à environ 10 %, avec moins de sel et un repos plus court en hiver. La pâte est repliée en croisant les sens, si ferme à la fin qu'on la foule aux pieds ([[riz-pates-desserts|pétrissage au pied]]), reposée environ deux heures, étalée au rouleau, pliée et coupée en lanières régulières. Trop peu d'eau rend la mâche excessive et grumeleuse ; un peu plus d'eau donne une résistance douce : un faible écart change fortement le goût.
+{{t53-petrissage}} {{t10-udon-petrissage2}} {{t53-coupe}}
+## Cuire
+Beaucoup d'eau, un feu fort mais une eau à environ 98 °C, sans gros bouillons qui abîment la surface, et un temps court. Trop de chaleur rend la surface rugueuse ; pas assez, la nouille est molle : l'amidon doit se gélatiniser à cœur. Égoutter sur un tamis et laver à l'eau très froide en frottant pour ôter le gluant.
+{{t53-marmite}} {{t53-lavage}}
+## Manger
+- Kamaage (釜揚げうどん) : sorti de l'eau de cuisson sans être rincé, servi dans un baquet avec son eau, avec sauce et garnitures.
+- Kamaage à la sauce [[sesame|sésame]] : environ 3 c. à soupe de pâte de sésame, 150 ml de bouillon et 2 c. à soupe de sauce soja (proportions reconstituées).
+- Froid, dans beaucoup d'eau glacée ; en [[kitsune-udon|kitsune]] ou en [[nabeyaki-udon|marmite]] ; en [[chanko-udon]].
+- Nouilles larges mijotées : voir [[houtou]].
+Le bouillon, à base de [[dashi]] et de [[shoyu]], est sombre à la sauce koikuchi dans l'Est, clair à l'usukuchi dans l'Ouest.
+{{t43-kamaage}}
+
+## Recette simple
+### Ingrédients
+- 300 g de farine de blé tendre, 140 ml d'eau et 15 g de sel
+- pour le bouillon : 600 ml de [[dashi]], 2 cuillères à soupe de [[shoyu]], 1 cuillère à soupe de mirin
+- ciboule hachée en garniture
+
+### Étapes
+1. Préparez la pâte selon la fiche [[riz-pates-desserts|Pétrissage au pied]] : pétrissage, repos de 2 heures, étalage à 4 mm.
+2. Coupez les nouilles en lanières de 5 mm de large et farinez-les pour qu'elles ne collent pas.
+3. Faites bouillir une grande casserole d'eau et plongez-y les nouilles 10 à 12 minutes en remuant au début.
+4. Rincez-les à l'eau froide en les frottant légèrement pour retirer l'amidon, puis égouttez.
+5. Chauffez le bouillon avec la sauce soja et le mirin, versez-le sur les nouilles réchauffées dans une louche d'eau chaude et garnissez de ciboule.
+
+## Lexique
+- 腰 (こし) fermeté élastique des nouilles
+- 饂飩 (うどん) udon
+- 足踏み (あしぶみ) pétrissage au pied
+- 釜揚げうどん (kamaage udon) udon servis dans leur eau

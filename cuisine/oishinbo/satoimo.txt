@@ -1,0 +1,13 @@
+nom: Satoimo (taro)
+japonais: 里芋
+en_clair: Petit taro à chair fondante et un peu gluante.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Toujours cuit : cru, il irrite. Il se mijote ou se cuit à la vapeur.

@@ -1,0 +1,50 @@
+nom: Boulettes de calmar frites, sauce liée
+japonais: イカの揚げ団子のあんかけ
+litteral: 
+romaji: 
+anglais: Fried squid balls in thickened sauce
+francais: 
+en_clair: Des boulettes de calmar au yuzu, frites et nappées.
+autres_noms: 
+theme: 
+liens: ika-frais, ika-korokke
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: calmar, friture, yuzu, ankake
+tome: 51
+chapitre: 468
+pages: 
+episode: 
+image: t51-ika-hache.jpg
+planches: t51-ika-hache.jpg | Le calmar haché au couteau : p.109; t51-ika-mortier.jpg | La pâte pilée au mortier : p.109; t51-ika-frit.jpg | La friture des boulettes : p.109; t51-ika-plat.jpg | Les boulettes de calmar en sauce liée : p.109
+statut: à vérifier
+resume: Le yuzu s’échappe à la première bouchée.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source ajoute du hanpen et des somen.
+sources: https://delishkitchen.tv/recipes/261978546568692947
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le calmar est coupé fin, haché au couteau puis pilé au mortier avec jus de yuzu, poivre et blanc d’œuf pour lier. Les boulettes sont frites puis nappées d’un dashi au soja, mirin et saké lié au kuzu.
+
+## À savoir
+Séchez bien le calmar ; l’huile saute. Cuisez à cœur.
+
+## Recette simple
+### Ingrédients
+- 300 g de calmar nettoyé
+- 1 blanc d’œuf
+- 1 cuillère à soupe de jus de yuzu
+- Poivre
+- 200 ml de dashi
+- 1 cuillère à soupe de soja, de mirin, de saké
+- 1 cuillère à café de kuzu
+- Huile
+
+### Étapes
+1. Hachez le calmar au couteau.
+2. Pilez avec yuzu, poivre et blanc d’œuf.
+3. Formez des boulettes et frites à 170 °C 4 à 5 minutes.
+4. Chauffez le dashi avec soja, mirin, saké, liez au kuzu délayé.
+5. Nappez les boulettes.

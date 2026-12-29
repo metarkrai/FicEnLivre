@@ -1,0 +1,75 @@
+nom: Hiyashi chūka fait maison
+japonais: 冷やし中華
+litteral: nouilles chinoises glacées
+romaji: hiyashi chūka
+anglais: cold Chinese noodles
+francais: nouilles chinoises froides
+en_clair: Nouilles de blé froides, servies avec un bouillon de poulet vinaigré et des garnitures en lanières.
+autres_noms: 冷麺, 五色涼拌麺, 涼拌麺 (liángbàn miàn)
+theme: nouilles
+liens: zhusheng-mian, ramen, kansui, jidori, kurobuta, shoyu, mirin, sake, su, nouilles, chine
+pays: Japon
+saveur: salé, acide
+familles: nouilles
+type: plat
+etiquettes: nouilles, froid, bouillon, poulet, vinaigre, été
+tome: 8
+chapitre: 68, 69, 70
+episode: 36
+image: t08-hc-paquets.jpg
+planches: t08-hc-paquets.jpg | Quatre nouilles du commerce ; t08-hc-eau.jpg | Casserole d'eau bouillante ; t08-hc-rincage.jpg | Nouilles rincées à l'eau froide ; t08-hc-soupe.jpg | Bouillon clair ; t08-hc-assaisonnement.jpg | Sauce soja, saké et mirin de qualité ; t08-hc-vinaigre.jpg | Vinaigre rouge de Chine ; t08-hc-verser.jpg | Bouillon versé sur les nouilles ; t08-hc-plat.jpg | Nouilles en rayons sur le plat
+statut: à vérifier
+resume: Nouilles de farine d'œuf froides, bouillon de poulet entier, sauce de soja et de vinaigre, garnitures simples : tout est fait avec de bons produits.
+note_interne: Dans les premières pages, le manga affirme que les nouilles vendues sont de mauvais goût à cause de la farine importée traitée, de l'eau de kansui et de colorants ; je n'ai pas retrouvé de source pour ces chiffres, voir a-verifier. Le récit ajoute plus loin qu'un convive voudrait des condiments chinois pour un plat chinois : à relire (lecture partielle).
+sources: chapitre ; rurubu.jp/andmore/article/14420 (origine à Sendai, 1937, restaurant Ryūtei) ; dime.jp/genre/912668 ; hugkum.sho.jp/703819 (Yōsukō Saikan à Tokyo, 1933, présentation en montagne) ; theculturetrip.com (nouilles au bambou)
+verification: Recette et gestes relus dans le chapitre ; histoire du plat recoupée avec trois sources ; affirmations sur les farines non vérifiées.
+photos: mw-068-chuka.jpg | hiyashi chūka ; mw-068-naengmyeon.jpg | naengmyeon coréen ; mw-070-shoyu.jpg | la sauce soja Mitsuboshi ; mw-070-vinaigres.jpg | le vinaigre rouge à la rose ; mw-070-shaoxing.jpg | le vin de Shaoxing Pagoda
+notes_mw: oui
+
+## L'essentiel
+Le hiyashi chūka (冷やし中華), « froid chinois » (de chūka soba, autre nom des ramen), est une invention japonaise des années 1930, créée pour vendre des nouilles en été : le Ryūtei de Sendai revendique 1937, le Yōsukō Saikan de Tokyo 1933, avec une présentation en montagne. Dans le Kansai, on dit reimen (冷麺). Nouilles froides, bouillon vinaigré et garnitures : concombre, lanières d'omelette, porc rôti ou jambon, tomate. Il rappelle le naengmyeon (냉면) coréen : nouilles de sarrasin ou de fécule de pomme de terre, bouillon glacé, œuf dur, concombre, poire et bœuf.
+{{mw-068-chuka}} {{t08-hc-plat}} {{mw-068-naengmyeon}}
+## Tout refaire maison
+Les nouilles du commerce sont souvent dures sans être élastiques, sans parfum d'œuf ni de blé ; les goûter seules, avec un simple bouillon de katsuobushi, les démasque.
+{{t08-hc-paquets}}
+- Nouilles : farine du pays non traitée et œufs, sans eau alcaline, pétries au bambou ([[zhusheng-mian]]), reposées puis coupées.
+- Cuisson : à gros bouillons, puis laver et frotter à l'eau froide, presser.
+- Bouillon : deux poules de deux ans entières, longuement cuites, filtré.
+{{t08-hc-eau}} {{t08-hc-rincage}} {{t08-hc-soupe}}
+## L'assaisonnement
+Sauce soja de fèves entières et blé, saké et mirin, chauffés un instant pour calmer l'odeur crue du soja, et un peu de vinaigre rouge de Chine. Repères de marques : sauce soja Mitsuboshi (三ツ星醤油), saké Sumiyoshi (住吉), mirin de Mikawa (三河みりん), vinaigre du Zhejiang (浙江), province réputée pour ses vinaigres naturels, rouge vif : sans doute un vinaigre rouge (大红浙醋) ou à la rose (玫瑰醋, des boutons de rose infusés dans le vinaigre, imitables avec un vinaigre rouge) ; la marque de la bouteille, Gold Plum, est surtout connue pour le vinaigre noir de Chinkiang (镇江). Une variante chinoise emploie la sauce soja supérieure Narcissus (超級醤油) et le vin de Shaoxing Pagoda (塔牌绍兴酒) à la place du saké et du mirin. Ce vin de riz est censé venir de Shaoxing, dans le Zhejiang, mais bien des vins de cuisine chinois portent ce nom quelle que soit leur origine.
+{{t08-hc-assaisonnement}} {{mw-070-shoyu}} {{t08-hc-vinaigre}} {{mw-070-vinaigres}} {{mw-070-shaoxing}}
+## Montage
+Porc noir rôti, omelette très fine et concombre salé ; nouilles en rayons sur un grand plat, dressées en montagne, bouillon froid versé autour.
+{{t08-hc-verser}}
+
+## Recette simple
+### Ingrédients
+- 4 poignées de nouilles fines à l'œuf (environ 400 g)
+- 800 ml de bouillon de poulet filtré et refroidi, 4 cuillères à soupe de [[shoyu]], 1 cuillère à soupe de [[sake]], 1 cuillère à soupe de [[mirin]], 4 cuillères à soupe de vinaigre, 1 cuillère à café de sucre
+- 100 g de rôti de porc ([[kurobuta]]), 2 œufs, 1 concombre, du sel
+
+### Étapes
+1. Faites bouillir le bouillon avec la sauce soja, le saké et le mirin 1 minute, laissez refroidir, puis ajoutez le vinaigre et le sucre.
+2. Battez les œufs avec une pincée de sel et faites cuire de fines crêpes dans une poêle huilée ; coupez-les en lanières.
+3. Salez le concombre, laissez-le dégorger 10 minutes, pressez-le, puis coupez-le en bâtonnets.
+4. Cuisez les nouilles à grande eau selon l'indication du paquet, rincez-les à l'eau froide en les frottant doucement, puis égouttez-les bien.
+5. Disposez les nouilles sur un grand plat, rangez en rayons le porc, l'omelette et le concombre, et versez le bouillon froid.
+
+## Lexique
+- 冷やし (ひやし) rafraîchi
+- 中華麺 (ちゅうかめん) nouilles chinoises
+- 錦糸卵 (きんしたまご) omelette en fils
+- 焼豚 (やきぶた) porc rôti
+- 冷やし中華 (hiyashi chūka) nouilles froides « à la chinoise »
+- 冷麺 (reimen) nom du Kansai
+- 냉면 (naengmyeon, coréen) nouilles froides coréennes
+- 三ツ星醤油 (Mitsuboshi shōyu) marque de sauce soja
+- 住吉 (Sumiyoshi) marque de saké
+- 三河みりん (Mikawa mirin) mirin de Mikawa
+- 浙江 (Zhèjiāng, chinois) province du Zhejiang
+- 玫瑰醋 (méiguī cù, chinois) vinaigre à la rose
+- 大红浙醋 (dàhóng zhècù, chinois) vinaigre rouge du Zhejiang
+- 镇江 (Zhènjiāng, chinois) Chinkiang, ville du vinaigre noir
+- 超級醤油 (chinois) sauce soja supérieure
+- 塔牌绍兴酒 (Tǎpái Shàoxīng jiǔ, chinois) vin de Shaoxing marque Pagoda

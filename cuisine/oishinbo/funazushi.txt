@@ -1,0 +1,68 @@
+nom: Funazushi
+japonais: 鮒寿司
+litteral: sushi de carassin
+romaji: funazushi
+anglais: funazushi
+francais: sushi de carassin fermenté
+en_clair: Carassin salé puis fermenté dans le riz, au parfum de fromage.
+autres_noms: 
+theme: poisson-cru
+liens: narezushi, kusaya, livarot, fromages, sake, bizen-yaki, black-bass
+pays: Japon
+saveur: acide
+familles: poisson
+type: fabrication
+etiquettes: fermentation, lac Biwa, nigorobuna, insolite
+tome: 5, 36, 60
+chapitre: 40, 333, 548
+episode: 
+image: t05-funazushi-g2.jpg
+planches: t05-funazushi-g2.jpg | Farcir de riz le poisson ; t05-funazushi-g3.jpg | Laver les poissons salés ; t05-funazushi-g4.jpg | Couches de riz et de poisson dans le fût; t36-funazushi-assiette.jpg | Le funazushi servi : p.161; t36-funazushi-riz.jpg | Les carassins dans le riz : p.166; t60-funazushi-plat.jpg | Le funazushi tranché sur son plat : p.83; t60-nigorobuna.jpg | Les carassins nigorobuna : p.85
+statut: à vérifier
+resume: Carassin du lac Biwa salé pendant des mois, puis fermenté dans le riz.
+note_interne: 
+sources: 
+verification: 
+conservation: se garde longtemps
+photos: mw-040-funazushi.jpg | le funazushi ; mw-040-ochazuke.jpg | funazushi en ochazuke
+notes_mw: oui
+
+## L'essentiel
+Le funazushi (鮒寿し) est un carassin (nigorobuna, famille des cyprinidés) du lac Biwa, pêché au printemps, plein d'œufs, salé puis fermenté des mois dans du riz sous un poids : un poisson acide, au parfum de fromage, aux arêtes devenues tendres. C'est un narezushi (voir [[narezushi]]), la forme ancienne du sushi, faite pour conserver le poisson, fabriquée depuis des siècles dans la préfecture de Shiga pour les fêtes.
+{{t36-funazushi-assiette}} {{t60-funazushi-plat}} {{mw-040-funazushi}}
+## La fabrication
+Les poissons sont salés aussitôt pêchés, vidés sans abîmer les œufs. Vers la canicule, on les lave, on les sèche à l'ombre et on les farcit de riz cuit jusqu'à la gorge, puis on les range en couches avec le riz dans un tonneau, sous une pierre et un peu d'eau renouvelée.
+{{t60-nigorobuna}} {{t05-funazushi-g3}} {{t05-funazushi-g2}} {{t05-funazushi-g4}} {{t36-funazushi-riz}}
+## À table
+En ouverture d'un repas avec un saké pur riz, ou en ochazuke (お茶づけ), sur du riz arrosé de thé.
+{{mw-040-ochazuke}}
+## Un mets devenu cher
+Une pièce coûtait 2 000 à 3 000 yens vers le milieu des années 1980 et environ 10 000 une dizaine d'années plus tard : les roselières où les carassins pondent ont été détruites par l'aménagement des rives, la pollution (dont les pesticides) a fait des dégâts et le [[black-bass]] mange les œufs. En France, le carassin commun est le plus proche parent.
+## À savoir
+La préfecture de Shiga recommande de partir de poissons salés vendus par un poissonnier, de les laver à fond, d'utiliser du riz refroidi et de lester d'environ le double de la masse. Plus il fait chaud, plus la fermentation va vite.
+
+## Recette simple
+### Ingrédients
+- 5 kg de nigorobuna (carassin) déjà salés depuis le printemps, vidés, avec les œufs
+- 3 sho 3 go (environ 6 kg) de riz cuit, refroidi à température ambiante
+- 1 go de saké (environ 180 ml) pour mouiller les mains et le riz, un peu de sel
+- Un tonneau ou un seau de pickle de 30 litres, des sacs plastique propres, 30 kg de poids
+
+### Étapes
+1. Rincez les poissons salés à l'eau courante, en versant l'eau par la bouche pour ôter le sel du ventre sans perdre les œufs.
+2. Frottez-les à la brosse pour retirer les écailles et les parties noires, essuyez-les puis suspendez-les à l'ombre quelques heures.
+3. Farcissez chaque poisson de riz depuis la tête jusqu'à la gorge, avec les doigts mouillés de saké.
+4. Tapissez le fût de riz, rangez les poissons sans les superposer, couvrez de riz, puis recommencez en couches serrées.
+5. Fermez avec un sac, posez le couvercle et le poids, puis laissez fermenter à l'ombre en chassant l'air et en gardant un peu d'eau en surface.
+6. Attendez plusieurs mois (autour du Nouvel An pour la version familiale) avant d'ouvrir, en tranchant en fines lamelles.
+
+## Recette détaillée
+La fermentation lactique rend les arêtes tendres : on mange le poisson avec son riz, que l'on laisse dans l'assiette ou que l'on met en ochazuke avec du thé chaud. Cette recette est une transposition de la méthode publiée par la préfecture ; ne la suivre qu'après avoir lu la source officielle complète.
+
+## Lexique
+- 鮒 (ふな) carassin
+- 飯漬け (いいづけ) mise en riz
+- 重石 (おもし) poids
+- 鮒寿し (funazushi) sushi fermenté de carassin
+- なれずし (narezushi) forme ancienne du sushi, fermentée
+- お茶づけ (ochazuke) riz arrosé de thé

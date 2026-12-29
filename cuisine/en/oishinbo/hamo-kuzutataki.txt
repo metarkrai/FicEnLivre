@@ -1,0 +1,47 @@
+nom: Kuzu-coated hamo in broth
+en_clair: Long Japanese fish, scored, dusted with kuzu starch and poached: the flesh opens like a flower.
+resume: Summer in Kyoto: hamo, the long fish with a thousand small bones, finely scored then poached, in broth or with a salted plum purée.
+legendes: Flowering hamo and plum sauce: p.130 | Kuzu-dusted hamo in broth: p.130 | Flowering hamo and umeboshi sauce | Scored pike conger fillets: p.84 | Poaching the pike conger: p.84 | Peony pike conger with plum sauce: p.85 | Pike conger and water shield soup: p.86 | The bone-cutting knife: p.88 | The close cuts of honekiri: p.88 | Clumsy and good bone-cutting: p.89 | A pike conger on kombu: p.70 | Scalded pike conger (otoshi): p.78
+
+## The essentials
+Hamo, an eel-shaped fish with long teeth, is the emblem of summer in Kyōto; the best is said to come from the Inland Sea near Akashi. Its flesh is full of small bones. Scalded after scoring, it opens like a peony (botan-hamo), refreshing in hot weather. It also goes into [[dobin-mushi]] with matsutake.
+{{t50-hamo-entier}} {{t45-hamo-pivoine}} {{t23-hamo-botan}} {{t13-hamo-botan}}
+## Honekiri (骨切り)
+The knife is long and heavy. With the skin flat on the board, set the tip and cut pushing forward, blade parallel to the board, never cutting the skin: over 7 cuts per centimetre. A tilted blade leaves ragged cuts and torn flesh; badly scored, it is rough and falls apart in poaching. A professional skill.
+{{t45-hamo-couteau}} {{t45-hamo-filets}} {{t45-hamo-honekiri}} {{t45-hamo-compare}}
+## Kuzu-tataki and otoshi
+Kuzu starch is patted between the cuts: a smooth veil keeps it tender. Or otoshi: the flesh dipped in boiling water then into iced water to firm; very simple, but only the right timing draws out all the flavour.
+{{t45-hamo-pocher}} {{t50-otoshi}}
+## Two ways to serve
+- In a bowl of broth, with [[junsai]] for colour.
+- Chilled, with [[umeboshi]] purée loosened with sake, mirin and a little light soy.
+{{t45-hamo-bol}} {{t13-hamo-bol}}
+Grilled and glazed, see [[hamo-kabayaki]].
+
+## Good to know
+Rare in France; conger does not really replace it. A firm white fish fillet scored on the flesh side works. See [[hon-kuzu]]; failing that, potato starch.
+
+## Simple recipe
+### Ingredients
+- 200 g hamo fillet already scored by the fishmonger (or firm white fish)
+- 30 g kuzu starch (or potato starch)
+- 400 ml dashi (Japanese bonito and kelp broth)
+- 1 pinch of salt and 1 teaspoon light soy sauce
+- 1 salted plum (umeboshi), stoned and sieved
+- Some yuzu or lime zest
+
+### Steps
+1. Salt the fish lightly, leave 10 minutes, then wipe and cut into 3 cm pieces.
+2. Dust starch between the cuts with a brush, then shake off the excess.
+3. Lower the pieces, skin down, into simmering water for 2 minutes, until cooked through.
+4. Heat the dashi with the salt and soy sauce without boiling it.
+5. Put a piece in each bowl, pour the broth down the side, add the zest and the plum purée.
+
+## Detailed recipe
+For the cold version, dip the poached pieces in iced water a few seconds, drain, and serve with the plum purée loosened with a little dashi.
+
+## Glossary
+- 鱧 (はも) hamo
+- 骨切り (ほねきり) cutting the bones
+- 葛叩き (くずたたき) kuzu dusting
+- 梅の裏ごし sieved plum purée

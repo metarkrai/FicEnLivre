@@ -1,0 +1,32 @@
+nom: Junmai-shu
+japonais: 純米酒
+litteral: 
+romaji: 
+anglais: Junmai sake
+francais: 
+en_clair: Un saké fait de riz, de koji et d’eau, sans alcool ajouté.
+autres_noms: 
+theme: 
+liens: sake, koji, sanbai-zojo, ginjo-shu, honjozo-shu, degustation-sake
+pays: Japon
+saveur: salé
+familles: boisson
+type: notion
+etiquettes: saké, junmai, riz
+tome: 54
+chapitre: 493, 494, 498
+pages: 
+episode: 
+image: t54-junmai.jpg
+planches: t54-junmai.jpg | Une bouteille de junmai : p.90; t54-quatre-junmai.jpg | Des junmai de petites brasseries : p.163
+statut: à vérifier
+resume: Le saké « de riz seul », que le manga présente comme le vrai.
+note_interne: Définitions recoupées sur le site de l’administration fiscale japonaise.
+sources: https://www.nta.go.jp/taxes/sake/hyoji/seishu/gaiyo/02.htm
+verification: tome 54 lu page par page ; fiche de repères
+
+## L'essentiel
+Le junmai ne contient que riz, [[koji]] et eau. Yamaoka s’étonne qu’il faille préciser « pur riz » pour un saké : on ne dit pas « vin pur raisin ». Il défend surtout les petites brasseries régionales, qui brassent encore des junmai et des ginjō quand les grands fabricants allongent leur saké ([[sanbai-zojo]]). En 1994, selon le récit, le junmai ne faisait que 4,1 % des ventes.
+
+## À savoir
+L’alcool est à consommer avec modération ; il est à éviter pendant la grossesse. Depuis 2004, la loi japonaise n’impose plus de taux de polissage au junmai.

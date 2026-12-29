@@ -1,0 +1,57 @@
+nom: Suimono
+japonais: 吸い物
+litteral: chose à aspirer
+romaji: suimono
+anglais: clear soup
+francais: soupe claire japonaise
+en_clair: Bouillon clair de bonite et kombu, servi avec peu de garniture.
+autres_noms: お吸い物 (osuimono) ; 清まし汁 (sumashijiru)
+theme: dashi
+liens: dashi, kombu, katsuobushi, umami, consomme, shoyu, sake
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: bouillon clair, dashi, fu, kombu
+tome: 6, 14
+chapitre: 50, 130
+episode: 
+image: t06-suimono-g1.jpg
+planches: t06-suimono-g1.jpg | Suimono aux boules de fu dans un bol laqué ; t06-suimono-g2.jpg | Verser le bouillon dans les bols; t14-wanmono-trois.jpg | Trois bols : hamo, daurade, crevette : p.172
+statut: à vérifier
+resume: Dashi de kombu et de bonite assaisonné d'un peu de saké, de sauce soja et de sel, servi avec de petites boules de fu.
+note_interne: Épisode de l'anime non indiqué dans le tableau de référence. Méthode du chef et durées relues sur l'exemplaire ; le consommé occidental est opposé au suimono dans le chapitre (voir consomme).
+sources: nippon.com/ja/japan-topics/c15310 (bonite et kombu, synergie du goût) ; city.minato.tokyo.jp (mise en œuvre d'un dashi : kombu retiré avant l'ébullition)
+verification: Étapes de la page relues ; durées indicatives.
+photos: mw-050-suimono.jpg | suimono au temari-fu ; mw-050-temari.jpg | des balles temari
+notes_mw: oui
+
+## L'essentiel
+Le suimono (吸い物) est un bouillon clair de [[dashi]], bien plus léger que la soupe miso : tout le goût vient du [[kombu]] et du [[katsuobushi]], avec un peu de saké, de sauce soja et de sel, et une garniture minime. L'acide glutamique du kombu et l'acide inosinique de la bonite se renforcent l'un l'autre.
+{{t14-wanmono-trois}}
+## Les temari-fu
+Des boules de temari-fu (手まり麩) flottent dans un bol laqué, pour goûter le bouillon seul. Le fu est le gluten de blé, tiré de la pâte une fois l'amidon retiré : spongieux, il s'imbibe de bouillon. La temari, balle traditionnelle, inspire sa forme et ses couleurs.
+{{t06-suimono-g1}} {{mw-050-suimono}} {{mw-050-temari}}
+## Technique
+Tout tient à l'extraction du dashi : retirer le kombu avant l'ébullition pour éviter l'odeur d'algue, retirer la bonite dès qu'elle commence à couler pour éviter l'odeur de poisson, filtrer sans presser (voir [[dashi]]). Assaisonner à la fin avec un peu de saké bouilli, de la sauce soja claire et du sel.
+{{t06-suimono-g2}}
+
+## Recette simple
+### Ingrédients
+- 600 ml de dashi de kombu et de bonite, préparé comme dans la fiche [[dashi]]
+- 1 cuillère à café de [[sake]], 1 cuillère à café de [[shoyu]] clair et 1 pincée de sel
+- 12 petites boules de fu (temari-fu) ou une autre garniture légère (tofu, cives)
+
+### Étapes
+1. Faites chauffer le dashi filtré dans une casserole et ajoutez le saké, en le laissant frémir 30 secondes pour évaporer l'alcool.
+2. Assaisonnez avec la sauce soja et le sel, goûtez, et corrigez avec très peu de sel pour ne pas masquer le bouillon.
+3. Réhydratez les temari-fu dans de l'eau chaude 2 minutes, puis égouttez-les.
+4. Disposez trois boules de fu dans chaque bol chaud et versez le bouillon bien chaud à côté, sans éclabousser.
+5. Servez aussitôt : un suimono se boit chaud, avant que le parfum ne retombe.
+
+## Lexique
+- 吸い物 (すいもの) soupe claire
+- 麩 (ふ) gluten de blé séché
+- 手毬麩 (てまりふ) fu en forme de petite balle
+- 出汁 (だし) bouillon
+- 手まり麩 (temari-fu) gluten en petites balles

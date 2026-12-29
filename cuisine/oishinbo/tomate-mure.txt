@@ -1,0 +1,46 @@
+nom: Tomate mûrie sur pied
+japonais: 完熟トマト
+litteral: 
+romaji: kanjuku tomato
+anglais: vine-ripened tomato
+francais: tomate mûrie sur pied
+en_clair: Tomate cueillie rouge, très parfumée.
+autres_noms: 
+theme: 
+liens: salade-trempee
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: 
+tome: 1, 7, 34
+chapitre: 8, 53, 316
+episode: 3
+image: t01-tomate-mure.jpg
+planches: t07-tomate-g1.jpg | Tomate mûre coupée : chair douce, parfum de fruit; t34-tomate-pot.jpg | La tomate servie sur pied, en pot : p.194; t34-tomate-cueillie.jpg | Chacun cueille sa tomate à table : p.196
+statut: à vérifier
+sources: 
+resume: Tomate cueillie rouge, très parfumée.
+saison: été
+photos: mw-053-tomates.jpg | des tomates
+notes_mw: oui
+
+## L'essentiel
+Cueillie verte, la tomate rougit pendant le transport sans retrouver parfum ni goût. Mûrie sur pied et mangée aussitôt, elle sent fort : chair douce, parfum de fruit.
+{{t07-tomate-g1}} {{mw-053-tomates}}
+## La tomate sur pied en salade
+Apporter à table des plants en pot chargés de tomates mûres : chacun cueille la sienne et la croque, avec ou sans sel. Une salade sert à ouvrir l'appétit et à égayer la table avec le légume de saison, sans obligation de feuilles ni de sauce.
+{{t34-tomate-pot}} {{t34-tomate-cueillie}}
+## La culture à l'eau mesurée
+La méthode Ryokuken (緑健農法), ou méthode Nagata (永田農法), de l'agriculteur Nagata Terukichi (永田照喜治) : en serre, on arrose juste assez pour que la plante ne flétrisse pas, sur une terre de montagne pauvre et caillouteuse, avec un engrais très dilué dans l'eau ; les racines s'étendent loin et les feuilles se couvrent de poils fins. On lui attribue une tomate rouge profond, au parfum de pomme, avec trente fois la vitamine C et une plus grande récolte (chiffres non vérifiés). Les récoltes diffèrent réellement en goût et en nutriments, mais beaucoup la disent irrégulière, avec un risque élevé d'échec. L'explication avancée est fragile : les poils (trichomes) n'absorbent pas l'eau de l'air, ils limitent la transpiration d'une plante stressée.
+## Kakiemon
+Le potier Kakiemon (柿右衛門), d'abord appelé Kisaemon (喜三右衛門), est connu pour ses céramiques éclatantes. Il aurait changé de nom en référence au kaki (柿), sujet de sa première œuvre remarquée.
+
+## Lexique
+- 完熟 (かんじゅく) mûri à point
+- 畑 (はたけ) champ
+- 永田照喜治 (Nagata Terukichi) agriculteur réel
+- 緑健農法 (Ryokuken nōhō) méthode Ryokuken
+- 永田農法 (Nagata nōhō) méthode Nagata
+- 柿右衛門 (Kakiemon) potier
+- 喜三右衛門 (Kisaemon) premier nom du potier

@@ -1,0 +1,43 @@
+nom: Hoto
+en_clair: Broad wheat noodles simmered with vegetables in miso broth, a Yamanashi speciality.
+resume: Flat, saltless noodles dropped raw into a miso broth: the flour thickens the broth, and squash, taro and vegetables make it a complete dish.
+autres_noms: かぼちゃほうとう, 煮込みほうとう
+legendes: The steaming pot of hoto | Bonito and kombu broth | Vegetables before cutting | Vegetables dropped into the broth | Noodles dropped raw into the pot
+legendes_photos: hoto | salad of ark shell and mirugai
+
+## The essentials
+Hōtō (ほうとう) is a Yamanashi dish: wide noodles simmered raw in miso broth with plenty of vegetables (squash, taro, carrot, scallion, konnyaku, fried tofu, mushrooms). The noodle flour thickens the broth, making it smooth and nourishing. Listed among traditional dishes by the Ministry of Agriculture, it is eaten mostly in winter; similar forms exist from Kantō to Kyūshū (oikkomi, dagojiru).
+{{mw-083-hoto}} {{t10-houtou-plat}}
+## Technique
+- Dough: wheat flour and warm water, no salt or long rest, with little spring; rolled thin, folded and cut into strips about 1 cm wide.
+- Broth: kombu and bonito simmered long. For a refined dashi (ichiban dashi, 一番ダシ) they are removed before boiling, but here the rustic ingredients would cover its aroma.
+- Medium-cut vegetables first, then the raw unrinsed noodles, 10 to 15 minutes covered.
+- Mostly miso, a little shōyu at the end to keep the aroma.
+{{t10-houtou-dashi}} {{t10-houtou-legumes}} {{t10-houtou-pot}} {{t10-houtou-udon}}
+## Another mountain table
+In the same region a lodge also serves European-style dishes: a salad of ark shell (赤貝, akagai) and mirugai (ミル貝), sole meunière (舌ビラメ, shita-birame), duck à l'orange. Hot local hōtō makes a sharp contrast.
+{{mw-083-salade}}
+
+## Simple recipe
+### Ingredients
+- 320 g wheat flour, 160 ml lukewarm water, a little starch for dusting
+- 1 litre water, 10 cm [[kombu|kombu]] and 15 g [[katsuobushi|katsuobushi]] ([[dashi|dashi]])
+- 250 g kabocha squash, 2 taros, 1 carrot, 1 spring onion, 1/2 block of [[konnyaku|konnyaku]], 1 [[aburaage|aburaage]], 4 shiitake
+- 4 tablespoons [[miso|miso]], 1 teaspoon [[shoyu|shoyu]]
+
+### Steps
+1. Knead the flour with the lukewarm water into a firm dough, rest 30 minutes under a damp cloth.
+2. Roll to 3 mm, flour, fold, then cut into 1 cm strips.
+3. Bring the dashi to the boil in a heavy pot, add taro, carrot, squash and konnyaku, and cook 10 minutes.
+4. Add the noodles, shaken free of flour, the mushrooms and fried tofu, then simmer 10 minutes, stirring gently.
+5. Loosen the miso in a little broth, pour in at the end with the shoyu, add the spring onion and serve in the pot.
+
+## Glossary
+- ほうとう (ほうとう) Yamanashi flat noodles in miso
+- 南瓜 (かぼちゃ) squash
+- 打ち粉 (うちこ) starch or flour for dusting dough
+- 里芋 (さといも) taro
+- 一番ダシ (ichiban dashi) first dashi
+- 赤貝 (akagai) ark shell
+- ミル貝 (mirugai) long-siphon clam
+- 舌ビラメ (shitabirame) sole

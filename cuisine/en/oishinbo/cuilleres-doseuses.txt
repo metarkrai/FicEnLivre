@@ -1,0 +1,8 @@
+nom: Measuring spoons
+en_clair: Large spoon 15 ml, small 5 ml.
+resume: Large spoon 15 ml, small 5 ml.
+## The essentials
+Large = 15 ml, small = 5 ml; three small make one large.
+## Glossary
+- 大さじ (おおさじ) tablespoon 15 ml
+- 小さじ (こさじ) teaspoon 5 ml

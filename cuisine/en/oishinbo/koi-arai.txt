@@ -1,0 +1,36 @@
+nom: Carp arai
+en_clair: Slices of very fresh carp, firmed in iced water.
+resume: Thin slices of live carp, washed in iced water then dipped in a vinegar miso.
+litteral: washed carp
+legendes: Scaling the live carp | The bowl of arai with vinegar miso | The carp as arai
+legendes_photos: common carp | ornamental koi (nishikigoi) | carp arai with karashi-sumiso
+
+## The essentials
+The common carp (鯉, koi), a hardy freshwater fish, is the same species as the ornamental carp Japan calls nishikigoi (錦鯉). As [[poisson-decoupe|arai]], it is sliced very thin and rinsed in iced water to firm the flesh, then dipped in [[karashi-su-miso]] (辛子酢味噌: mustard, vinegar, miso). It is a dish of river and lake inns, where the carp stays alive in a tank until ordered.
+{{mw-036-carpe}} {{mw-036-koi}} {{mw-036-arai}} {{t30-koi-arai-assiette}}
+## Technique
+Choose a clean-water carp and let it purge for several days in fresh water. Scale, fillet a just-killed fish, slice, rinse in iced water until the slices are firm and slightly translucent, drain on a cloth. Very fresh, it has no muddy smell.
+{{t05-koi-g1}} {{t05-koi-g2}}
+## Good to know
+Raw freshwater fish can carry parasites, notably flukes (see [[parasites-eau-douce]]). Eat it this way only from a safe source, at a trusted house, or choose cooked carp ([[koikoku]]).
+
+## Simple recipe
+### Ingredients
+- 1 small live carp from a clear river, purged several days in clean water (failing that, a very fresh white fish fillet)
+- Ice and very cold water
+- For dipping: [[karashi-su-miso|karashi su-miso]], made in advance
+
+### Steps
+1. Scale the fish under cold water, paying attention to the base of the fins, then gut it without piercing the gall bladder.
+2. Cut the two fillets, remove skin and bones, then slice very thin, on the diagonal, in a single stroke of the blade.
+3. Plunge the slices into a large bowl of iced water and stir gently until they firm up and curl.
+4. Drain on a clean cloth, arrange on crushed ice and serve with the vinegar miso.
+
+## Detailed recipe
+The bowl of iced water must stay very cold: add ice during rinsing and do not leave the slices in more than a minute, or the flesh turns washed out. Karashi su-miso (miso, vinegar, mustard) neutralises the slight smell of freshwater flesh.
+
+## Glossary
+- 鯉 (こい) carp
+- 洗い (あらい) slices rinsed in iced water
+- 錦鯉 (nishikigoi) ornamental carp
+- 辛子酢味噌 (karashi su-miso) mustard vinegar miso

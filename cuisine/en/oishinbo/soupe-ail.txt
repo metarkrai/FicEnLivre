@@ -1,0 +1,34 @@
+nom: Garlic soup with beef fat
+en_clair: Wakame broth with garlic browned in beef fat.
+resume: A quick broth whose garlic is browned in beef fat before the water is poured in.
+legendes:  | Frying the garlic |  | Making the soup | Browning the garlic in beef fat: p.208 | Adding the stock: p.208 | The wakame soup: p.208 | Garlic and wakame soup
+
+## The essentials
+A [[ail|garlic]] and wakame soup, reputed to be fortifying: an off-form baseball player eats it, but his way of making it is the problem.
+{{t37-soupe-ail-wakame}} {{t13-soupe-ail-bol}} {{ds-010-large}}
+## Technique
+Melt beef fat on low, brown cloves cut in 3 or 4, add chicken or beef stock (or water), rehydrated wakame, then salt, pepper and a few drops of sesame oil. Garlic burns fast and turns bitter: cook it gently and long, soft and more fragrant.
+{{t13-soupe-ail-dorer}} {{ds-etape-0474}} {{ds-etape-0475}} {{t13-soupe-ail-mouiller}} {{ds-etape-0476}}
+## Stock version
+On a lean beef and bone stock: vegetables and meat first stir-fried in a wok.
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- garlic: 3 cloves
+- wakame: 80 g
+- chicken carcass or beef bone stock: 400 ml
+- salt: 1/2 teaspoon
+- pepper: a little
+- beef fat: 30 g
+- sesame oil: 1/2 teaspoon
+
+### Steps
+1. Melt the beef fat on low heat in the pan.
+2. When the grease runs, add the garlic and brown.
+3. Pour in the stock; at the boil add the wakame, salt and pepper.
+4. Finish with sesame oil and white of leek in threads.
+
+## Glossary
+- にんにく garlic
+- わかめ wakame
+- 牛脂 (ぎゅうし) beef fat

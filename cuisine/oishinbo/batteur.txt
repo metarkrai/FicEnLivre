@@ -1,0 +1,31 @@
+nom: Batteur électrique
+japonais: ハンドミキサー
+litteral: 
+romaji: hando mikisā
+anglais: 
+francais: 
+en_clair: Batteur à main : mousses en peu de temps.
+autres_noms: 
+theme: 
+liens: mayonnaise-variantes
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, appareil électrique
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Batteur à main : mousses en peu de temps.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°39
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Les fouets tournants montent en mousse en peu de temps ce qui est long à la main : mayonnaise, meringue, pâtisserie.
+
+## Lexique
+- ハンドミキサー batteur

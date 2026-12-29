@@ -1,0 +1,10 @@
+nom: Black tea
+en_clair: Fully oxidised leaves.
+resume: Fully oxidised leaves.
+legendes: Tea leaves and the strained soup
+
+## The essentials
+Darjeeling, fragrant and light, milder and rounder than brisk, deep-coloured Ceylon (Sri Lanka). Darjeeling tightens the taste of a tomato consommé: see [[consomme-tomate-the]].
+{{t52-the}}
+## Technique
+Boiling water, warmed pot, time by leaf size.

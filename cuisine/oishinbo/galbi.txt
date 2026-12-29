@@ -1,0 +1,57 @@
+nom: Galbi
+japonais: カルビ・クイ
+litteral: côtes
+romaji: karubi kui
+anglais: galbi (Korean grilled short ribs)
+francais: travers coréens
+en_clair: Côtes de bœuf marinées et grillées.
+autres_noms: 
+theme: coree
+liens: coree, yakiniku-bloc
+pays: Corée
+saveur: salé
+familles: viande
+type: plat
+etiquettes: grillade
+tome: 22
+chapitre: 204, 205
+episode: 
+image: t22-galbi-gril.jpg
+verification: 2026-12-24, lu page par page ; recette de base d'après koreanbapsang ; non testé
+planches: t22-boeuf-chambre.jpg | Les pièces en chambre froide : p.141; t22-galbi-marinade-bol.jpg | La marinade prête depuis la veille : p.154; t22-galbi-des.jpg | Les côtes préparées : p.160; t22-galbi-cotes.jpg | La viande autour des côtes : p.160; t22-galbi-os.jpg | Un morceau avec son os : p.161; t22-galbi-inciser.jpg | Couper le long de l'os : p.162; t22-galbi-ouvrir.jpg | Dérouler la viande : p.162; t22-galbi-ruban.jpg | La viande ouverte en une longue bande : p.162; t22-malt-riz.jpg | La farine de riz gluant dans l'eau de malt : p.163; t22-sirop-malt.jpg | Le sirop de malt : p.164; t22-meju.jpg | Boulettes de soja fermenté séché : p.164; t22-galbi-masser.jpg | Masser la viande dans la sauce : p.165; t22-galbi-gril.jpg | Sur la grille : p.166; t22-galbi-ciseaux.jpg | Couper aux ciseaux : p.167; t22-tsukedare.jpg | La sauce de table aux jus de fruits : p.167; t22-galbi-sanchu.jpg | Le paquet dans une feuille de sanchu : p.168
+statut: à vérifier
+sources: https://www.koreanbapsang.com/wprm_print/6646; https://www.mhlw.go.jp/content/000991923.pdf
+resume: Des côtes de bœuf ouvertes en bande, marinées dans une sauce douce, grillées et roulées dans une feuille.
+
+## L'essentiel
+Le galbi est la viande autour des côtes, marinée au soja, sucre, ail, sésame et souvent poire, puis grillée. Beaucoup de restaurants japonais servent de la poitrine sans os ; la version coréenne garde l'os, qu'on ronge à la main.
+{{t22-galbi-cotes}} {{t22-galbi-os}} {{t22-galbi-des}}
+## La viande
+Une bête rouge coréenne de 36 mois, maturée 2 semaines. Découpe fine ou incisée pour que la marinade pénètre : inciser le long de l'os, puis ouvrir la viande en plusieurs fois en une longue bande restée attachée.
+{{t22-boeuf-chambre}} {{t22-galbi-inciser}} {{t22-galbi-ouvrir}} {{t22-galbi-ruban}}
+## Les deux sauces
+- À masser, sucrée au sirop de malt : orge germée pressée dans l'eau, farine de riz gluant, quelques heures au tiède puis réduction ; puis soja, saké, poudre de pâte de soja fermentée et, à froid, poivre, ciboule, ail, sésame, jus de gingembre, huile de sésame.
+- De table, légère : jus de pomme, de sudachi et de citron.
+{{t22-malt-riz}} {{t22-sirop-malt}} {{t22-meju}} {{t22-galbi-marinade-bol}} {{t22-tsukedare}}
+## Mariner, griller, manger
+La viande marine 1 journée (goût fondu) ou 15 minutes (goût de viande plus net). Grillée, elle se coupe aux ciseaux et s'enveloppe dans une feuille de laitue coréenne (sanchu) avec blanc de poireau émincé, ail, piment frais et gochujang.
+{{t22-galbi-masser}} {{t22-galbi-gril}} {{t22-galbi-ciseaux}} {{t22-galbi-sanchu}}
+## À savoir
+Cuire le bœuf à cœur (75 °C pendant 1 minute ou équivalent) ; pinces différentes pour la viande crue et la viande cuite.
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1,2 kg de côtes de bœuf coupées en travers (coupe « LA galbi »)
+- 1/2 poire asiatique ou 1 pomme, râpée ; 1/2 oignon râpé
+- 2 cuillères à soupe d'ail haché, 1 cuillère à café de gingembre
+- 120 ml de sauce soja, 120 ml d'eau
+- 3 cuillères à soupe de sucre, 2 cuillères à soupe de miel, 60 ml de mirin (vin de riz doux)
+- 2 cuillères à soupe d'huile de sésame grillé, 3 ciboules, du poivre
+- des feuilles de laitue, du gochujang (pâte de piment)
+
+### Étapes
+1. Rincez la viande pour ôter les éclats d'os et épongez-la.
+2. Mélangez tous les ingrédients de la marinade et massez-en la viande.
+3. Laissez au réfrigérateur 8 heures.
+4. Grillez à feu moyen-vif 2 à 3 minutes par face, jusqu'à ce que la viande soit cuite à cœur.
+5. Coupez aux ciseaux et servez dans les feuilles ; ne réutilisez pas la marinade crue à table.

@@ -1,0 +1,22 @@
+nom: Sole à la meunière
+japonais: 舌平目のムニエル
+romaji: shitabirame no munieru
+anglais: sole meunière
+francais: sole à la meunière
+en_clair: Sole poêlée au beurre noisette et citron.
+liens: 
+pays: France
+saveur: salé
+familles: poisson
+type: plat
+tome: 3
+chapitre: 21
+statut: à vérifier
+resume: Filets de sole au beurre noisette, citron, câpres et herbes.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-021-sole.jpg | Sole à la meunière ; mw-083-sole.jpg | sole meunière
+notes_mw: oui
+
+## L'essentiel
+La sole est poêlée puis nappée d'une sauce meunière, un beurre noisette au citron, garnie de câpres et d'herbes. Un grand plat français, que les gourmets opposés aux sauces au beurre jugent noyer le poisson.
+{{mw-021-sole}} {{mw-083-sole}}

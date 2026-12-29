@@ -1,0 +1,13 @@
+nom: Ankake (sauce liée)
+japonais: あんかけ
+en_clair: Bouillon épaissi à la fécule, versé sur un plat.
+liens: 
+pays: Japon
+saveur: salé
+familles: céréale
+type: technique
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Un bouillon assaisonné est lié avec de la fécule délayée dans l’eau froide, puis versé sur du riz, des nouilles, du tofu ou du poisson. La sauce nappe l’aliment et garde la chaleur.

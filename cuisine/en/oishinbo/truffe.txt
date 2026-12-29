@@ -1,0 +1,8 @@
+nom: Truffle
+en_clair: Underground mushroom with a powerful aroma.
+resume: An underground mushroom highly prized for its powerful, rich flavour.
+legendes_photos: Black truffles | truffle salad | whole truffles
+
+## The essentials
+The truffle is an underground fungus much sought for its powerful, rich aroma, served for instance in a salad at a banquet. It is associated with pigs, long used to find and dig it up; because they damage the mycelium, dogs are now preferred, as they do not care to eat truffles and do not try to dig them out.
+{{mw-002-truffe}} {{mw-040-truffes}} {{mw-040-salade-truffe}}

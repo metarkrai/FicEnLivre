@@ -1,0 +1,33 @@
+nom: Chicken rice
+en_clair: Rice topped with sautéed chicken and burdock, mixed in the bowl.
+resume: Topping of thigh skin and meat stir-fried in the wok with burdock, set on the rice and mixed.
+legendes:  | Preparing the ingredients, Stir-frying the ingredients |  |  | Mixing the ingredients into the rice
+
+## The essentials
+Yoshino (Ōita) chicken rice, made with chicken and burdock only.
+{{ds-035-large}} {{ds-etape-0552}}
+## Technique
+Separate skin and meat: the skin renders fat that coats each grain; the meat whitens with a pinch of garlic, then the burdock (shaved and soaked) is seasoned with sake, sugar and shoyu until the juice nearly vanishes. Season firmly to stand up to the burdock.
+{{ds-etape-0553}} {{ds-etape-0554}} {{ds-etape-0555}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- chicken thigh: 1 piece
+- burdock: 1
+- garlic: 1 clove
+- shoyu: 2 tablespoons
+- sugar: 1 tablespoon
+- sake: 2 tablespoons
+- uncooked rice: 2 gō (180 ml measures of rice)
+
+### Steps
+1. Separate skin and meat, chop coarsely.
+2. Scrape the burdock, shave it into slivers, soak in water.
+3. In a hot wok, crisp the skin, add garlic and meat until it turns white, then the burdock.
+4. Sake, sugar, then shoyu until the juices have almost gone.
+5. Spread over the hot rice, cover 1 min 30, leave 15 min, mix.
+
+## Glossary
+- 鶏 (とり) chicken
+- 牛蒡 (ごぼう) burdock
+- 炊き込み (たきこみ) rice cooked with ingredients

@@ -1,0 +1,112 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Épisode 1",
+   "niveaux": [
+    "BOUCLE ZERO : Découverte"
+   ]
+  },
+  {
+   "n": 10,
+   "debut": "Épisode 9",
+   "niveaux": [
+    "BOUCLE UN : Annabelle"
+   ]
+  },
+  {
+   "n": 21,
+   "debut": "Épisode 19",
+   "niveaux": [
+    "BOUCLE DEUX : Mika et Luna"
+   ]
+  },
+  {
+   "n": 28,
+   "debut": "Épisode 25",
+   "niveaux": [
+    "BOUCLE TROIS"
+   ]
+  },
+  {
+   "n": 46,
+   "debut": "Réveil",
+   "niveaux": [
+    "FIN"
+   ]
+  },
+  {
+   "n": 47,
+   "debut": "Prologue",
+   "niveaux": [
+    "What-if : Oswalbroad"
+   ]
+  }
+ ],
+ "masquer": [],
+ "titres": [
+  "avantpropos",
+  "episode1",
+  "episode2",
+  "episode3",
+  "episode4",
+  "episode5",
+  "episode6",
+  "episode7",
+  "episode8",
+  "episode9",
+  "episode10",
+  "episode11",
+  "episode12",
+  "episode13",
+  "episode14",
+  "dernierrecapitulatifofficieldespersonnagesparlop",
+  "episode15",
+  "episode16",
+  "episode17",
+  "episode18",
+  "episode19",
+  "episode20",
+  "episode21",
+  "episode22",
+  "episode23",
+  "episode24",
+  "theoriesvalideesspoil",
+  "episode25",
+  "episode26",
+  "episode27",
+  "episode28",
+  "episode29",
+  "episode30",
+  "episode31",
+  "episode32",
+  "episode33",
+  "episode34",
+  "episode35",
+  "episode36",
+  "episode37",
+  "episode38",
+  "episode39",
+  "episode40",
+  "episode41",
+  "episode42",
+  "reveil",
+  "prologue",
+  "episode1",
+  "episode2",
+  "episode3",
+  "episode4",
+  "episode5",
+  "episode6",
+  "episode7",
+  "episode8",
+  "episode9",
+  "clapdefin"
+ ]
+}

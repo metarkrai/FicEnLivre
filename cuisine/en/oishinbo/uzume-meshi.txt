@@ -1,0 +1,60 @@
+nom: Uzume-meshi (rice that hides its filling)
+en_clair: Bowl of small dice simmered in a clear broth, covered with rice, with wasabi and nori.
+resume: Small dice of tofu, shiitake and carrot simmered in a dense dashi, covered with hot rice, flavoured with wasabi and nori.
+litteral: buried rice
+legendes:  | The finished bowl, nori and wasabi | Pouring in the broth, then the rice | Dashi with kombu, katsuobushi and soaking water | Making the dashi, Preparing the ingredients | Cooking in the pot, Serving in the bowl
+legendes_photos: uzume-meshi | Japanese-style beef Stroganoff | happosai | paella-style pilaf
+
+## The essentials
+Uzume-meshi (うずめめし, from uzume, "to bury") is a speciality of Shimane, notably Tsuwano (see [[shimane]]): the bowl seems to hold white rice in broth; stirring reveals small dice of tofu, mushroom and carrot underneath, with wasabi and nori. The name is said to come from hiding good things under the rice, discreetly, in a time of restrictions. The simple homely ingredients vary. It is eaten like tea over rice, quickly and several bowls at a time.
+{{ds-032-large}} {{mw-081-uzume}} {{t09-uzume-g1}}
+## Technique
+- Dashi: [[kombu]] and plenty of [[katsuobushi]], plus the strained soaking water of dried shiitake, whose [[umami]] adds up (see [[dashi]]).
+- Cutting: firm tofu in 1 cm cubes, shiitake in 5 mm cubes, carrot finer, so everything cooks together.
+- Cooking: a few minutes in the dashi with sake (brought to a boil) and light shoyu; the tofu must not boil.
+- Season a little more than a suimono, since rice dilutes, but lightly enough to let the dashi speak.
+- Garnish and broth on or under hot rice, then grated wasabi, crumbled nori and mitsuba at the last moment: the hot broth lifts their aroma.
+{{t09-uzume-g3}} {{ds-etape-0541}} {{ds-etape-0542}} {{t09-uzume-g2}}
+## Quantities (serves 2)
+- tofu: 1 block
+- dried shiitake: 3
+- carrot: 1
+- light shoyu: 1.5 tbsp
+- sake: 1 tbsp
+- nori, wasabi, mitsuba: to taste
+- cooked rice: 800 g
+- kombu: 10 cm
+- katsuobushi: 20 g
+## "Mother's cooking"
+The dish is served in a bar called Ofukuro (おふくろ), literally "bag" but familiarly "mum": "ofukuro no aji" (おふくろの味) means mother's cooking. Smart Japanese-style dishes appear too: beef Stroganoff on white rice (mustard, onion, mushrooms), crumbed gobies (ハゼ, haze) with tartare sauce, happōsai (八宝菜, a Chinese stir-fry of eight ingredients thickened with starch) and paella-style pilaf (in Japan, rice cooked in stock with European seasoning).
+{{mw-081-stroganoff}} {{mw-081-happosai}} {{mw-081-paella}}
+
+## Simple recipe
+### Ingredients
+- 5 g [[kombu|kombu]], 15 g [[katsuobushi|katsuobushi]], 2 dried shiitake
+- 1/4 block firm [[tofu|tofu]] (100 g), 1/3 carrot
+- 1 tablespoon [[shoyu|shoyu]], 1 tablespoon [[sake|sake]], a pinch of salt
+- 2 bowls hot [[riz|rice]], 1/2 teaspoon grated [[wasabi|wasabi]], nori, a few mitsuba leaves
+
+### Steps
+1. Soak the shiitake in 100 ml water 2 hours, then cut into 5 mm cubes and strain the soaking water.
+2. Heat 400 ml water with the kombu, remove it before boiling, add the katsuobushi, leave 2 minutes then strain, and add the soaking water.
+3. Put the shiitake and finely diced carrot in this dashi, add shōyu, sake and salt, and simmer 5 minutes.
+4. Add the tofu in 1 cm cubes and heat 2 more minutes without boiling.
+5. Pour filling and broth into two bowls, cover with hot rice and add the wasabi, crumbled nori and mitsuba.
+6. Serve covered, and mix at the table to release the aroma.
+
+## Detailed recipe
+The Tsuwano version adds diced kamaboko and is made with freshly cooked rice, whose steam keeps the scent of wasabi until the lid is opened. Tubers, such as taro, or diced chicken can replace the tofu. The wasabi is always added last.
+
+## Glossary
+- うずめる to bury
+- 昆布 (こんぶ) kombu seaweed
+- 干し椎茸 (ほししいたけ) dried shiitake
+- 戻し汁 (もどしじる) soaking water
+- 三つ葉 (みつば) mitsuba
+- うずめめし (uzume-meshi) rice with hidden toppings
+- おふくろ (ofukuro) mum
+- おふくろの味 (ofukuro no aji) mum's cooking
+- ハゼ (haze) goby
+- 八宝菜 (happōsai) eight-treasure stir-fry

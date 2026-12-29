@@ -1,0 +1,74 @@
+nom: Katsuobushi
+japonais: 鰹節
+litteral: morceau de bonite
+romaji: katsuobushi
+anglais: dried bonito
+francais: bonite séchée
+en_clair: Bonite cuite, fumée et séchée.
+autres_noms: 
+theme: dashi
+liens: dashi, kombu, umami, niboshi, suimono, soba
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 1, 6, 14, 51, 61
+chapitre: 7, 50, 122, 472, 554
+episode: 12
+image: t01-katsuobushi.jpg
+planches: t01-katsuobushi-g1.jpg | Le rabot : vérifier la lame ; t01-katsuobushi-g2.jpg | Régler la lame à petits coups ; t01-katsuobushi-g3.jpg | Racler le bloc avec un éclat de verre ; t01-katsuobushi-g4.jpg | Raboter la bonite ; t06-katsuobushi-g1.jpg | Poissons alignés pour être levés en filets ; t06-katsuobushi-g2.jpg | Filet de bonite sur la planche ; t06-katsuobushi-g3.jpg | Fumage : filets sur claies, 8 à 15 jours ; t06-katsuobushi-g4.jpg | Sortir les claies du fumoir ; t06-katsuobushi-g5.jpg | Arabushi séché au soleil ; t06-katsuobushi-g6.jpg | Parer la chair autour de l'arabushi ; t06-katsuobushi-g7.jpg | Claies de filets sous moisissure ; t06-katsuobushi-g8.jpg | Coupe d'un filet de bonite; t14-katsuobushi-raboter.jpg | Raboter le katsuobushi : p.7; t14-katsuobushi-lame.jpg | La lame du rabot : p.7; t51-bushi.jpg | Les filets séchés pour le bouillon : p.188
+statut: à vérifier
+sources: maff.go.jp (arabushi : cuit et fumé à répétition, humidité ≤ 26 %) ; nippon.com/ja/japan-topics/c15310 (synergie inosinate et glutamate)
+resume: Bonite cuite, fumée et séchée.
+conservation: se garde longtemps
+photos: mw-004-bonite.jpg | Les côtés obushi (dos) et mebushi (ventre) ; mw-050-peluche.jpg | les parties de la bonite (en peluche) ; mw-050-katsuobushi.jpg | katsuobushi et ses copeaux ; mw-050-fabrique.jpg | une fabrique de katsuobushi
+notes_mw: oui
+
+## L'essentiel
+Le katsuobushi (かつおぶし) est de la bonite cuite, fumée à répétition et séchée jusqu'à devenir dure comme du bois, puis rabotée en copeaux, ces flocons qui dansent sur bien des plats. Il apporte l'acide inosinique, qui se renforce avec le glutamate du [[kombu]] : l'association des deux est très logique. Celui de Makurazaki passe pour le meilleur.
+{{mw-050-katsuobushi}} {{mw-050-fabrique}}
+## Les morceaux
+On ôte la tête puis on lève deux filets en gardant l'arête à part (sanmai oroshi, 三枚下ろし).
+- Petit poisson : un filet entier donne un kamebushi (亀節).
+- Gros poisson : chaque filet est séparé en dos (obushi ou osubushi, 雄節, au goût plus net) et ventre (mebushi ou mesubushi, 雌節) ; ce sont les honbushi (本節).
+{{mw-050-peluche}} {{mw-004-bonite}} {{t06-katsuobushi-g1}} {{t06-katsuobushi-g2}}
+## La fabrication
+- Cuisson à l'eau : bouilli mais pas encore fumé, c'est le namaribushi (ナマリ節).
+- Fumage (焙乾, baikan) : sur des claies, la fumée par en dessous, puis une nuit de repos, 8 à 10 fois et jusqu'à 15 : on obtient l'arabushi (荒節), dur et fumé.
+- Séchage au soleil et parage.
+- Moisissure (カビ付け) : 10 à 14 jours de moisissure vert-bleu, brossée puis séchée au soleil, environ cinq fois. Le bloc brunit, les protéines se transforment en acides aminés et l'eau baisse : c'est le karebushi, qui sonne clair quand on le frappe.
+Compter environ 5 à 6 mois en tout.
+{{t06-katsuobushi-g3}} {{t06-katsuobushi-g4}} {{t06-katsuobushi-g5}} {{t06-katsuobushi-g6}} {{t06-katsuobushi-g7}} {{t06-katsuobushi-g8}}
+## Raboter
+On râpe au dernier moment, sur un rabot posé sur sa boîte à tiroir, la lame réglée au petit maillet et parfaitement affûtée : les copeaux sont presque transparents. Une astuce racle d'abord la surface du bloc avec un éclat de verre ; à la maison, préférer le dos d'un couteau, sans risque d'éclat dans l'aliment.
+{{t01-katsuobushi-g1}} {{t01-katsuobushi-g2}} {{t01-katsuobushi-g3}} {{t01-katsuobushi-g4}} {{t14-katsuobushi-lame}} {{t14-katsuobushi-raboter}}
+## En dashi
+Infusion brève, sans presser ; retirer du feu juste avant le retour de l'ébullition et filtrer. Trop cuit, le bouillon sent le poisson. Pour les soba, on peut mêler bonite, sōda-bushi et saba-bushi de second choix : une forme abîmée change peu le goût.
+{{t51-bushi}}
+## Une coutume
+On offrait du [[katsuobushi|katsuobushi]] avec un chat que l'on donne.
+
+## Recette simple
+### Ingrédients
+- Un bloc de katsuobushi bien sec, qui sonne clair quand on le frappe
+- Un rabot à bonite à lame affûtée, avec sa boîte qui recueille les copeaux
+- Un chiffon propre et le dos d’un couteau pour nettoyer la surface du bloc
+
+### Étapes
+1. Regardez la lame à contre-jour et réglez-la par petits coups de maillet : elle doit dépasser très peu.
+2. Raclez la surface du bloc pour retirer la couche poudreuse et grasse avant de commencer à raboter.
+3. Tenez le bloc à pleine main et faites-le glisser à plat sur la lame, d’un geste long et régulier.
+4. Ouvrez le tiroir et utilisez aussitôt les copeaux, fins au point de laisser passer la lumière.
+
+## Lexique
+- 削る (けずる) raboter
+- 鰹 (かつお) bonite
+- 三枚下ろし (sanmai oroshi) levée en trois
+- 亀節 (kamebushi) filet entier de petite bonite
+- 雄節 (obushi) filet du dos
+- 雌節 (mebushi) filet du ventre
+- 本節 (honbushi) quartiers de grosse bonite
+- ナマリ節 (namaribushi) bonite bouillie non fumée
+- 荒節 (arabushi) bonite fumée
+- かつおぶし (katsuobushi) bonite séchée

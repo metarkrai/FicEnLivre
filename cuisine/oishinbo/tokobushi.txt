@@ -1,0 +1,33 @@
+nom: Tokobushi vapeur au saké
+japonais: とこぶしの酒蒸し
+litteral: 
+romaji: tokobushi no sakamushi
+anglais: sake-steamed small abalone
+francais: 
+en_clair: Petit coquillage cousin de l’ormeau, au saké.
+autres_noms: 
+theme: 
+liens: tokobushi-gohan
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: 
+tome: 1, 17
+chapitre: 4, 158
+episode: 2
+image: t01-tokobushi.jpg
+statut: à vérifier
+sources: 
+planches: t17-tokobushi-panier.jpg | Tokobushi dans un panier : p.203
+resume: Petit coquillage cousin de l’ormeau, au saké.
+photos: mw-029-tokobushi.jpg | Tokobushi
+
+## L'essentiel
+Petit coquillage proche de l'ormeau. La cuisson vapeur au saké lui donne une saveur profonde. Mijoté au saké et à la sauce soja, décoquillé et sans son foie, il parfume aussi le riz ([[tokobushi-gohan]]).
+{{mw-029-tokobushi}}
+{{t17-tokobushi-panier}}
+
+## Lexique
+- 常節 (とこぶし) petit ormeau
+- 酒蒸し (さかむし) vapeur au saké

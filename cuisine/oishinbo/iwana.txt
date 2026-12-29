@@ -1,0 +1,25 @@
+nom: Iwana (omble de rivière)
+japonais: 岩魚
+romaji: iwana
+anglais: Japanese char
+francais: iwana (omble de rivière)
+en_clair: Poisson de rivière de la famille des salmonidés.
+liens: 
+pays: Japon
+saveur: neutre
+familles: poisson
+type: ingrédient
+tome: 6
+chapitre: 47
+statut: à vérifier
+resume: Omble des cours d'eau de montagne japonais.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-047-iwana.jpg | un omble (iwana)
+notes_mw: oui
+
+## L'essentiel
+L'iwana (イワナ) est un omble des rivières de montagne. Comme bien des poissons de rivière, il se cache dans l'eau calme pour passer l'hiver. (Le manga ne nomme pas ses poissons de rivière ; l'identification à l'iwana est une supposition.)
+{{mw-047-iwana}}
+
+## Lexique
+- イワナ (iwana) omble de montagne

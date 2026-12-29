@@ -1,0 +1,46 @@
+nom: Grès de Bizen
+japonais: 備前焼
+litteral: poterie de Bizen
+romaji: Bizen-yaki
+anglais: Bizen ware
+francais: grès de Bizen
+en_clair: Une vaisselle sans émail, cuite au bois.
+autres_noms: 
+theme: 
+liens: sake, funazushi
+pays: Japon
+saveur: autres
+familles: ustensile
+type: fabrication
+etiquettes: 
+tome: 36
+chapitre: 333
+pages: 157-179
+episode: 
+image: t36-bizen-bol.jpg
+planches: t36-bizen-bol.jpg | Un grand bol peint : p.158; t36-bizen-four.jpg | Le four à bois en pente : p.160; t36-bizen-coupe.jpg | Une coupe à saké : p.160; t36-bizen-tokkuri.jpg | La bouteille à saké de Bizen : p.159; t36-bizen-paille.jpg | La paille dessine les traits rouges : p.164
+statut: à vérifier
+resume: Terre et feu seulement : la cendre et la paille dessinent le décor de cette vaisselle.
+note_interne: 
+sources: https://online.bunka.go.jp/index.php/heritages/detail/204243 , https://www.okayama-kanko.jp/feature/bizenyaki/2 , https://kaken.nii.ac.jp/ja/report/KAKENHI-PROJECT-17750199/177501992005jisseki
+verification: 2026-12-25, tome 36 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+photos: mw-038-bizen.jpg | céramiques de Bizen ; mw-038-warizansho.jpg | bols warizanshō et poivre du Sichuan
+notes_mw: oui
+
+## L'essentiel
+Le grès de Bizen (備前), de l'ancienne province de ce nom, n'a ni émail ni peinture. Il est fait d'une argile collante d'Imbe, prise sous les rizières, longuement reposée et riche en matière organique, qui se prête mal à l'émail : sa solidité vient de la seule argile. C'est une vaisselle née du riz, choisie pour des repas entiers : plat, coupes, bouteille à saké.
+{{t36-bizen-bol}} {{t36-bizen-coupe}} {{t36-bizen-tokkuri}} {{mw-038-bizen}}
+## Cuisson et décors
+Les pièces cuisent plusieurs jours au pin rouge dans un four à bois en pente. La cendre se dépose et fond en mouchetures. La paille posée entre deux pièces laisse des traits rouges, le hidasuki. Un objet posé sur un plat pendant la cuisson laisse des ronds appelés botamochi (牡丹餅), du nom du gâteau de riz.
+{{t36-bizen-four}} {{t36-bizen-paille}}
+## Formes
+Le bol warizanshō (割山椒) tient son nom de sa forme : « wari », fendu, et « sanshō », le poivre japonais, comme une baie ouverte. Le wanmono (椀物) est un plat servi dans un bol, souvent une soupe.
+{{mw-038-warizansho}}
+
+## Lexique
+- 備前焼 (びぜんやき) grès de Bizen
+- 緋襷 (ひだすき) traits rouges laissés par la paille
+- 田土 (たつち) terre de rizière
+- 牡丹餅 (botamochi) marques rondes sur une poterie de Bizen
+- 割山椒 (warizanshō) bol en forme de baie de sanshō ouverte
+- 椀物 (wanmono) mets servi en bol (soupe)

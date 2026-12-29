@@ -1,0 +1,57 @@
+nom: Chausson de taro frit à nid d'abeille
+japonais: 蜂巣荔芋角
+litteral: corne de taro en nid d'abeille
+romaji: hōsō rei-uo-kaku
+anglais: fried taro dumpling (wu gok)
+francais: chausson de taro frit
+en_clair: Boulette de purée de taro farcie de viande et crevette, frite jusqu'à former une dentelle croustillante.
+autres_noms: 芋角, 蜂巣芋角, 荔浦芋角 (fēng cháo yù jiǎo)
+theme: chine
+liens: yum-cha, tempura, chine
+pays: Chine
+saveur: salé
+familles: légume
+type: plat
+etiquettes: taro, friture, dim sum, farce, nid d'abeille
+tome: 8
+chapitre: 62
+episode: 56
+image: t08-yum-wugok.jpg
+planches: t08-yum-wugok.jpg | Les chaussons frits, croûte en fils
+statut: à vérifier
+resume: Une purée de taro mêlée de fécule, farcie puis frite : la surface forme des fils croustillants, l'intérieur reste moelleux.
+note_interne: Le manga parle de yatsugashira (taro) écrasé et de farce à cinq éléments. Les proportions viennent d'un blog de cuisine chinois, à ajuster ; le nom « Lipu » désigne un taro réputé du Guangxi.
+sources: kuomama.blogspot.com (芋角 recette, purée de taro + fécule de blé + farce) ; mpdeluxe.mingpao.com (nom 荔浦芋角 ou 蜂巢芋角, croûte en fils fins)
+verification: Principe relu dans le chapitre ; dosages à confirmer par un essai.
+photos: mw-063-wugok.jpg | chaussons de taro frits
+notes_mw: oui
+
+## L'essentiel
+Le wu kok, ou fong chau lai wu kok (蜂巢荔芋角), est un chausson de taro en « nid d'abeille » des dim sum : une coque de taro écrasé, en forme d'œuf allongé, frite jusqu'à former en surface des fils et des alvéoles, croquante et aérée, autour d'une farce en sauce. Devenu rare sur les cartes, il a été en partie remplacé par d'autres chaussons frits.
+{{t08-yum-wugok}} {{mw-063-wugok}}
+## Technique
+- Taro : cuit à la vapeur puis écrasé chaud, sans les morceaux durs.
+- Fécule : de l'amidon de blé ébouillanté, figé en pâte translucide, mêlé à la purée, rend la pâte souple et fine.
+- Farce : champignon noir, volaille et crevette sautés au wok (cinq ingrédients dans la version du manga), liés à la fécule, refroidis avant de farcir.
+- Friture à 160-170 °C, en roulant le chausson jusqu'à doré ; trop chaud, la croûte brunit sans cuire à cœur.
+
+## Recette simple
+### Ingrédients
+- 400 g de taro pelé, 80 g de fécule de blé, 25 g de saindoux ou de beurre, 1 pincée de sel
+- 100 g de poulet, 100 g de crevettes décortiquées et 4 champignons noirs parfumés réhydratés, coupés en petits dés
+- 1 cuillère à café de fécule diluée dans 2 cuillères à soupe d'eau et 1 cuillère à soupe de sauce soja
+- de l'huile pour friture
+
+### Étapes
+1. Coupez le taro en morceaux et cuisez-le 25 minutes à la vapeur, jusqu'à ce qu'un couteau le traverse sans résistance.
+2. Écrasez-le finement, mêlez-y le sel, le saindoux et la fécule ébouillantée (80 g de fécule, 80 ml d'eau bouillante), puis pétrissez jusqu'à une pâte lisse.
+3. Faites sauter poulet, crevettes et champignons 3 minutes, ajoutez la sauce soja et la fécule diluée, puis laissez refroidir.
+4. Divisez la pâte en 12 boules de 40 g, aplatissez-les, garnissez chacune d'une cuillère de farce et refermez en ovale.
+5. Faites frire à 165 °C pendant 5 à 6 minutes, en retournant les chaussons, jusqu'à ce qu'ils soient dorés et croustillants.
+
+## Lexique
+- 芋 (いも) taro, 八つ頭 (やつがしら)
+- 蜂巣 (はちのす) nid d'abeille
+- 五目 (ごもく) cinq ingrédients mêlés
+- 揚げる (あげる) frire
+- 蜂巢荔芋角 (fong chau lai wu kok, cantonais) chausson de taro « nid d'abeille »

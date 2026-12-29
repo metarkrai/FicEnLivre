@@ -1,0 +1,39 @@
+nom: Kanbutsu (produits séchés)
+japonais: 乾物
+litteral: chose séchée
+romaji: kanbutsu
+anglais: dried foods (kanbutsu)
+francais: produits séchés
+en_clair: Aliments séchés au soleil ou au vent, dont la saveur se concentre et change.
+autres_noms: 干物 (himono, séché de poisson)
+theme: 
+liens: hoshi-awabi, kombu, katsuobushi, ubagai-zosui, matsumae-zuke, hoshi-kaibashira-tofu, namako-kabu-nikomi
+pays: Japon
+saveur: umami
+familles: cuisine
+type: thème
+etiquettes: séchage, concentration, umami, chine, conservation
+tome: 10, 40
+chapitre: 90, 370
+episode: 
+image: t40-ika-surume.jpg
+planches: t40-ika-surume.jpg | Le calmar frais et séché : p.198; t40-sechage.jpg | Le séchage au soleil : p.199
+statut: à vérifier
+resume: Le séchage ne sert pas seulement à conserver : il concentre les goûts et les transforme, d'où la cuisine chinoise de produits secs réhydratés.
+note_interne: Le chapitre fait de l'ormeau et du concombre de mer séchés des exemples : en Chine, on les sèche parce que leur saveur n'apparaît qu'après séchage puis cuisson, pas seulement pour les garder.
+sources: chapitre
+verification: Relu dans le chapitre.
+conservation: se garde longtemps
+photos: mw-090-seches.jpg | ubagai (mactre séchée)
+
+## L'essentiel
+Les kanbutsu sont les aliments séchés : kombu, bonite, shiitake, ormeau, concombre de mer, noix de Saint-Jacques, calmar, mactres, daikon, etc. On sèche pour conserver, mais aussi pour faire apparaître un goût : le soleil concentre les saveurs et crée des arômes que le frais n'a pas. Ne connaître que le cru, c'est ne voir qu'une face, ce qui vaut aussi pour les personnes. Exemple : le calmar séché devient surume (voir [[matsumae-zuke]]).
+{{t40-ika-surume}} {{mw-090-seches}}
+## Technique
+- Principe : l'eau part, sucres et acides aminés se concentrent ; réhydratation et cuisson les libèrent dans l'eau de trempage, à réutiliser.
+- Réhydratation : à froid et longuement pour les produits durs (ormeau), plus vite pour les légumes.
+{{t40-sechage}}
+
+## Lexique
+- 乾物 (かんぶつ) produits séchés
+- 戻し汁 (もどしじる) eau de trempage

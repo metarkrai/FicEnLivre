@@ -1,0 +1,50 @@
+nom: Sawara au miso en sac de gaze
+japonais: 鰆の味噌漬け
+litteral: 
+romaji: 
+anglais: Miso-cured Spanish mackerel
+francais: 
+en_clair: Des filets de sawara salés, puis marinés au miso à travers une gaze.
+autres_noms: 
+theme: 
+liens: miso, mirin, yuzu, sawara-yuanzuke, kinmedai-nitsuke
+pays: Japon
+saveur: salé
+familles: poisson
+type: fabrication
+etiquettes: sawara, miso, marinade
+tome: 54
+chapitre: 492
+pages: 
+episode: 
+image: t54-miso-filets.jpg
+planches: t54-miso-filets.jpg | Les filets prêts à mariner au miso : p.38; t54-sawara.jpg | Le sawara entier : p.39; t54-salage.jpg | Le salage avant le miso : p.39; t54-miso-bac.jpg | Le poisson enveloppé dans le miso : p.40; t54-gaze.jpg | Le sac de gaze qui sépare le miso : p.41
+statut: à vérifier
+resume: La gaze parfume le poisson sans que le miso colle ni brûle.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/463186655369494882
+verification: tome 54 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le [[sawara-yuanzuke|sawara]] est salé d’abord : le sel tire l’eau, sinon elle passe dans le miso et le poisson prend une odeur. Le miso mêle du blanc de Kyoto et du rouge (Sendai ou Niigata), avec saké, [[mirin]] et jus de [[yuzu]]. Le secret : le poisson est glissé dans un sac de gaze grossière, couché entre deux couches de [[miso]]. Il en prend le goût sans que la pâte colle : il grille sans brûler. Au moins deux jours au froid.
+
+## À savoir
+Utilisez du poisson très frais et cuisez-le à cœur. Le miso brûle vite : grillez à feu moyen. Contient poisson et soja.
+
+## Recette simple
+### Ingrédients
+- 4 filets de sawara (ou de maquereau)
+- 1 cuillère à café de sel
+- 200 g de miso blanc
+- 80 g de miso rouge
+- 3 cuillères à soupe de saké
+- 3 cuillères à soupe de mirin
+- 1 cuillère à soupe de jus de yuzu
+- gaze alimentaire
+
+### Étapes
+1. Salez les filets, attendez 20 minutes et essuyez l’eau.
+2. Mélangez les deux miso, le saké, le mirin et le yuzu.
+3. Étalez la moitié dans un plat, posez les filets dans la gaze, couvrez du reste.
+4. Laissez 2 jours au réfrigérateur.
+5. Sortez les filets de la gaze et grillez à feu moyen.

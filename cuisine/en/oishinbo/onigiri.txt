@@ -1,0 +1,35 @@
+nom: Onigiri
+en_clair: Hand-shaped rice, plain or filled.
+resume: Hand-shaped rice, plain or filled.
+litteral: pressed in the hand
+legendes: | Shaping the onigiri and frying it | Pouring the dashi and serving | Onigiri on a bamboo leaf | Umeboshi onigiri on a bamboo leaf | Giant onigiri | Shaping the ball with hot rice | Umeboshi in the middle | Onigiri and chilled sake | Three onigiri on a bamboo leaf | Five-ingredient onigiri | Tororo-kombu onigiri in a lunch box: p.188 | Kurita's rice balls: freshly milled rice, sea salt and old umeboshi: p.20 | Salt made from seawater: p.22 | Rice balls made with Australian rice: p.151
+legendes_photos: Rice balls
+
+## The essentials
+The rice ball, called onigiri (お握り, from "to grasp") or omusubi (お結び, from "to bind") depending on the region, is judged as strictly as sushi: rice, salt and pressure count. Salted, with [[umeboshi]], or grilled with shōyu or miso, it is the simplest dish, and it can win after a long French dinner. Cooled, it goes very well with [[nukazuke]] and spring water.
+{{mw-003-onigiri}} {{t21-onigiri}} {{t23-onigiri-bambou}} {{t36-onigiri-trois}}
+## Rice is everything
+Rice stored as unhulled grain (Shōnai, say) and polished that morning, sea salt, old umeboshi (from Odawara): the difference from badly cooked old rice is obvious. Japanese rice grown with care, even in Australia or California, is judged this way.
+{{t59-onigiri-kurita}} {{t59-sel-marin}} {{t59-onigiri-australie}}
+## Shaping
+Wet salted hands, hot rice, light pressure; umeboshi in the middle, a strip of nori or a bamboo leaf. There are giant onigiri too.
+{{t26-faconner}} {{t26-umeboshi}} {{t23-onigiri-geant}}
+## Versions
+- With chilled sake and umeboshi balls, then [[yaki-onigiri|grilled with miso]] and [[age-onigiri|fried, in broth]].
+- Filled with kombu tsukudani and wrapped in tororo kombu just before eating; in bentō with chicken, simmered vegetables, omelette and pickles.
+- Rice with chirimen-jako and sanshō berries, wrapped in salted takana.
+- Ground black sesame, chopped walnuts and honey, dusted with kinako.
+- With nori tsukudani, or fried chicken (thigh marinated 15 minutes in shōyu, garlic and ginger), sprinkled with yukari.
+{{t26-sake}} {{t49-onigiri-tororo}}
+## Five-filling version
+For 8 (untested): 300 g Japanese rice, 36 cl water, 5 g dried hijiki, 2 dried shiitake, 1/3 carrot, 60 g lotus root, 1 tbsp light shōyu and 1 of mirin. Cook everything on top of the rice; shape warm and wrap in nori.
+{{t37-onigiri-gomoku}}
+## Fried, in broth
+For 1: 200 g cooked rice, 1 umeboshi, 200 ml bonito dashi, 1/2 tbsp light shōyu, 2 tsp sake, oil, mitsuba. Shape, fry at 180 °C, pour on the dashi; a bonito-rich dashi gives body. Break up the soaked grains before eating.
+{{ds-etape-0571}} {{ds-etape-0572}} {{ds-044-large}}
+## Good to know
+Prepare cleanly (film or gloves) and do not leave long at room temperature.
+
+## Glossary
+- お握り (おにぎり) rice ball
+- お結び (omusubi) rice ball

@@ -1,0 +1,48 @@
+nom: Tsukudani d’anguille au sanshō
+japonais: 鰻の佃煮
+litteral: 
+romaji: 
+anglais: Eel tsukudani with sansho
+francais: 
+en_clair: De l’anguille mijotée longuement dans la sauce soja avec du sanshō, à manger en petites bouchées avec le riz ou le saké.
+autres_noms: 
+theme: 
+liens: shoyu, sansho, unagi-kabayaki, tsukudani
+pays: Japon
+saveur: salé
+familles: poisson, anguillidés
+type: plat
+etiquettes: anguille, mijoté, conserve, sanshō
+tome: 61
+chapitre: 555
+pages: 
+episode: 
+image: t61-unagi-tsukudani.jpg
+planches: t61-unagi-tsukudani.jpg | Le tsukudani d'anguille au sanshō : p.30
+statut: à vérifier
+resume: Une anguille moelleuse, moins grasse qu’en kabayaki.
+note_interne: 
+sources: https://www.honda.co.jp/fishing/picture-book/anago/recipe/menu02/ ; https://allabout.co.jp/gm/gc/56890/
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+L’anguille (famille des anguillidés) est mijotée doucement avec du [[sansho|sanshō]] dans une sauce de [[shoyu|sauce soja]], saké et mirin jusqu’à ce que le jus soit presque parti. La chair devient tendre et parfumée, une partie du gras part dans la sauce, ce qui la distingue du [[unagi-kabayaki|kabayaki]] grillé. C’est un [[tsukudani|tsukudani]], un petit plat très assaisonné qui accompagne le riz. L’anguille d’Europe de nos rivières (Anguilla anguilla) est la cousine directe de l’anguille japonaise, mais elle est en danger critique : achetez une anguille d’élevage autorisée ou remplacez-la par du congre.
+
+## À savoir
+Le sang d’anguille crue est toxique : cuisez à cœur et lavez planche et couteau. Se garde quelques jours au froid.
+
+## Recette simple
+### Ingrédients
+- 300 g d’anguille ou de congre en filets
+- 60 ml de sauce soja
+- 60 ml de saké
+- 2 cuillerées à soupe de mirin
+- 1 à 2 cuillerées à soupe de sucre
+- 1 cuillerée à soupe de sanshō au naturel
+- quelques lamelles de gingembre
+
+### Étapes
+1. Ébouillantez le poisson, grattez la peau et coupez en morceaux.
+2. Portez à ébullition saké, soja, sucre et gingembre.
+3. Ajoutez le poisson, couvrez d’un papier et cuisez à feu doux 20 à 30 minutes.
+4. Ajoutez le mirin et le sanshō, réduisez 10 minutes jusqu’à presque sec.

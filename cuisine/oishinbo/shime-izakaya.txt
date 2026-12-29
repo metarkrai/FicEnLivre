@@ -1,0 +1,32 @@
+nom: Le « shime » : finir la soirée à l’izakaya
+japonais: 居酒屋の締め
+litteral: 
+romaji: 
+anglais: Shime, the closing dish at an izakaya
+francais: 
+en_clair: Le dernier plat qui conclut une soirée arrosée : nouilles ou sucreries.
+autres_noms: 
+theme: 
+liens: kitsune-udon, shiratama, mochi, tokoroten
+pays: Japon
+saveur: salé
+familles: repas
+type: thème
+etiquettes: izakaya
+tome: 60
+chapitre: 547
+pages: 
+episode: 
+image: t60-shime-nouilles.jpg
+planches: t60-shime-nouilles.jpg | Des bols de nouilles pour finir : p.63; t60-shime-desserts.jpg | Des desserts à l'occidentale pour finir : p.64; t60-shime-wagashi.jpg | Douceurs japonaises et mochi au nori : p.63
+statut: à vérifier
+resume: La proposition qui convainc le patron : offrir de quoi terminer sur place.
+note_interne: 
+sources: 
+verification: tome 60 lu page par page ; fiche de repères
+
+## L'essentiel
+Après le saké, beaucoup veulent une dernière chose qui clôt le repas, et vont la chercher ailleurs. Yamaoka et Kurita proposent une carte de fin : des nouilles fines en bouillon (nyūmen), des [[kitsune-udon]], des udon au curry ou des ramen ; pour le sucré, des boulettes [[shiratama]] aux haricots rouges, un anmitsu, du [[mochi]] grillé entouré de nori (isobemaki), du [[tokoroten]], ou des desserts à l’occidentale (yaourt glacé, parfait au chocolat, milk-shake, donuts). Le patron reconnaît qu’il n’y avait pas pensé.
+
+## À savoir
+Les mochi collent : risque d’étouffement, surtout pour les personnes âgées et les jeunes enfants. Les couper petits.

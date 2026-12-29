@@ -1,0 +1,13 @@
+nom: Tsukudani
+japonais: 佃煮
+en_clair: Petit mets longuement mijoté dans le soja et le sucre.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Le tsukudani est un condiment très salé et un peu sucré : algues, petits poissons, coquillages ou bœuf mijotés longtemps dans la sauce soja, le mirin et le sucre jusqu’à évaporation presque complète. On en met une petite cuillerée sur du riz. Il se garde plus longtemps qu’un plat ordinaire.

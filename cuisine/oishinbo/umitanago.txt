@@ -1,0 +1,48 @@
+nom: Umitanago (perche de mer vivipare)
+japonais: ウミタナゴ
+litteral: 
+romaji: 
+anglais: Umitanago (Japanese surfperch)
+francais: 
+en_clair: Un petit poisson côtier à chair blanche qui met au monde des petits déjà formés, mijoté dans la sauce soja.
+autres_noms: 
+theme: 
+liens: shoyu
+pays: Japon
+saveur: salé
+familles: poisson, embiotocidés
+type: plat
+etiquettes: poisson, vivipare, mijoté, coutume
+tome: 61
+chapitre: 560
+pages: 
+episode: 
+image: t61-tanago-plat.jpg
+planches: t61-tanago-plat.jpg | Les umitanago mijotés : p.141; t61-tanago-mer.jpg | L'umitanago, poisson qui met bas : p.152; t61-tanago-boites.jpg | Deux préparations : mijoté, ou grillé puis mijoté : p.151
+statut: à vérifier
+resume: Porte-bonheur d’accouchement au Tōhoku, mauvais augure à Shimane.
+note_interne: 
+sources: https://www.pref.okayama.lg.jp/page/detail-30227.html
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+L’umitanago (Ditrema temminckii, famille des embiotocidés) garde ses œufs dans son ventre : les alevins naissent tout formés, souvent la queue la première. Au Tōhoku, on en offre donc à une femme enceinte pour un accouchement facile ; à Shimane, on l’évite par crainte d’un bébé qui se présente par le siège. La chair blanche est fine, pauvre en petites arêtes et se détache bien : on le mijote tel quel (goût léger) ou après l’avoir grillé (chair plus ferme, goût plus riche). Il n’existe pas de poisson de cette famille en France ; pour la cuisine, prenez un petit sar ou une petite dorade grise (sparidés).
+
+## À savoir
+Videz et cuisez à cœur. Pendant la grossesse, évitez le saké non évaporé et le poisson cru.
+
+## Recette simple
+### Ingrédients
+- 2 umitanago ou petites dorades
+- 100 ml de saké
+- 100 ml d’eau
+- 3 cuillerées à soupe de sauce soja
+- 2 cuillerées à soupe de mirin
+- 1 cuillerée à soupe de sucre
+- gingembre
+
+### Étapes
+1. Écaillez, videz, entaillez les flancs ; facultatif : grillez les deux faces.
+2. Portez à ébullition le liquide avec le gingembre.
+3. Ajoutez les poissons, couvrez d’un papier et cuisez 10 à 12 minutes en arrosant.
+4. Laissez reposer avant de servir.

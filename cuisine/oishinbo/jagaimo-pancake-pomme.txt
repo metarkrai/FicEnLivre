@@ -1,0 +1,48 @@
+nom: Pancake de pommes de terre aux pommes
+japonais: じゃがいものパンケーキ
+litteral: 
+romaji: 
+anglais: Potato pancake with apple
+francais: 
+en_clair: Une galette de pomme de terre nappée de compote de pommes.
+autres_noms: 
+theme: 
+liens: cuisine-nausees
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: pomme de terre, pancake, pomme
+tome: 51
+chapitre: 466
+pages: 
+episode: 
+image: t51-pancake.jpg
+planches: t51-pancake.jpg | Le pancake de pomme de terre aux pommes : p.64
+statut: à vérifier
+resume: L’aigre-doux de la pomme réveille l’appétit.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source donne une sauce au fromage frais, sans pomme.
+sources: https://delishkitchen.tv/recipes/539239828760297895
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On nappe largement la galette de pommes cuites sucrées et écrasées.
+
+## À savoir
+Cuisez bien le cœur (œuf).
+
+## Recette simple
+### Ingrédients
+- 2 pommes de terre
+- 1/4 d’oignon
+- 1 œuf
+- 2 cuillères à soupe de farine
+- Sel, huile
+- 2 pommes, 1 cuillère à soupe de sucre, citron
+
+### Étapes
+1. Faites compoter les pommes avec sucre et citron 15 minutes, puis écrasez.
+2. Râpez pommes de terre et oignon, essorez.
+3. Mêlez à l’œuf, la farine, le sel.
+4. Cuisez de petites galettes 3 minutes par face.
+5. Nappez de compote.

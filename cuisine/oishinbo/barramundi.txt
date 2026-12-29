@@ -1,0 +1,48 @@
+nom: Barramundi
+japonais: バラマンディ
+romaji: baramandi
+anglais: barramundi
+francais: barramundi
+en_clair: Grand poisson des eaux tropicales.
+autres_noms: 
+theme: australie
+liens: cuisine-aborigene, barramundi-paperbark
+pays: Australie
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 37, 44
+chapitre: 337, 338, 400
+episode: 
+image: t37-barramundi-peche.jpg
+statut: à vérifier
+sources: 
+resume: Grand poisson des eaux tropicales.
+
+planches: t37-barramundi-peche.jpg | Un barramundi ferré : p.59; t37-barramundi-plat.jpg | Le barramundi servi avec de la coriandre : p.79; t37-crepine.jpg | Dans la crépine : p.80; t37-lotus.jpg | Le paquet de lotus dans la braise : p.80; t44-barramundi-entier.jpg | Le barramundi : p.90
+
+## L'essentiel
+Poisson blanc et ferme des rivières et estuaires du nord de l'Australie, qui dépasse 1 mètre.
+{{t37-barramundi-peche}} {{t44-barramundi-entier}}
+## En cuisine
+- Salé, poivré, parfumé de sanshō et d'échalote, enveloppé de crépine de porc puis de deux feuilles de lotus vertes et cuit à l'étouffée dans les braises ; on l'ouvre à table et on le couvre de coriandre.
+- En écorce de paperbark : voir [[barramundi-paperbark|barramundi en écorce]].
+- À la vapeur ou grillé.
+{{t37-crepine}} {{t37-lotus}} {{t37-barramundi-plat}}
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 poisson blanc entier d'environ 1 kg (barramundi, bar ou daurade), vidé et écaillé
+- 150 g de crépine de porc
+- 2 grandes feuilles de lotus séchées (ou feuilles de bananier)
+- 2 échalotes
+- Sel, poivre, sanshō
+- 1 bouquet de coriandre
+
+### Étapes
+1. Tremper les feuilles de lotus 20 minutes dans l'eau chaude et rincer la crépine à l'eau froide.
+2. Saler et poivrer le poisson dedans et dehors, puis le frotter de sanshō et d'échalote hachée.
+3. L'envelopper de crépine, puis serrer les deux feuilles autour et ficeler le paquet.
+4. Cuire sur une plaque à 200 °C en chaleur statique (180 °C en chaleur tournante) pendant 40 minutes.
+5. Vérifier que la chair se détache de l'arête, ouvrir le paquet et couvrir de coriandre ciselée.

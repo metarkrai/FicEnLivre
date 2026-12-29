@@ -1,0 +1,31 @@
+nom: Iburigakko
+japonais: いぶりがっこ
+litteral: pickle fumé (dialecte d’Akita)
+romaji: iburigakko
+anglais: smoked daikon pickle
+francais: 
+en_clair: Daikon fumé puis mariné, d’Akita.
+autres_noms: 
+theme: tsukemono
+liens: daikon-frais, susudake
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: 
+tome: 37
+chapitre: 341
+episode: 
+image: t37-iburigakko-plat.jpg
+statut: à vérifier
+sources: 
+resume: Daikon fumé puis mariné, d’Akita.
+
+planches: t37-iburigakko-plat.jpg | Un daikon fumé entier : p.147; t37-iburigakko-tranches.jpg | En tranches : p.148; t37-daikon-pendus.jpg | Les daikon suspendus : p.149; t37-daikon-irori.jpg | Au-dessus du foyer : p.149; t37-irori.jpg | Le foyer creusé dans le sol : p.149
+
+## L'essentiel
+L'iburigakko est un daikon fumé puis mis en saumure. Ailleurs on sèche le daikon dehors sous l'avant-toit ; à Akita, au climat froid et humide, on le suspend au-dessus de l'irori, le foyer creusé dans le sol : la fumée lui donne sa couleur sombre et son parfum, puis vient la saumure comme pour le takuan.
+{{t37-daikon-pendus}} {{t37-irori}} {{t37-daikon-irori}} {{t37-iburigakko-plat}}
+## À table
+En tranches fines, très bon avec un fromage frais.
+{{t37-iburigakko-tranches}}

@@ -1,0 +1,53 @@
+nom: Légumes-racines, bulbes et tubercules
+japonais: 根菜・芋
+litteral: 
+romaji: konsai, imo
+anglais: 
+francais: 
+en_clair: Radis blanc, bardane, carotte, oignon, ail, taro, patate douce, pomme de terre, ignames, bulbe de lis.
+autres_noms: 
+theme: 
+liens: daikon-frais, jinenjo, tororo-jiru, jagaimo-butter-ni, carotte-bio
+pays: Japon
+saveur: 
+familles: légume
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, racine
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Radis blanc, bardane, carotte, oignon, ail, taro, patate douce, pomme de terre, ignames, bulbe de lis.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Repères sur les légumes-racines et tubercules.
+## Daikon
+Plus de cent variétés au Japon ; la plus produite est l'aokubi (collet vert), type miyashige ; aussi nerima, miura, shōgoin (Kyoto) et l'énorme sakurajima.
+## Gobo (bardane)
+Terreux et âcre, mais l'âcreté retirée il donne caractère et noblesse aux plats. Peu calorique, riche en fibres, venu d'Eurasie par la Chine comme plante médicinale ; presque seul le Japon le mange.
+## Carotte et oignon
+La carotte, riche en carotène (mot venu de « carrot »), a un type oriental fin et long et un occidental épais et court ; voir aussi la carotte bio. L'oignon, arrivé à l'ère Meiji, peut être très fort cru, mais il existe des doux (blanc, rouge à anneaux).
+## Ail
+Aide à digérer les protéines. Râpé, il est bien plus agressif : le cuire, il garde ses vertus et devient bien meilleur.
+## Satoimo (taro) et pomme de terre
+Le taro, antérieur au riz (époque Jōmon), fut le principal tubercule jusqu'à Edo ; les fils et petits-fils de l'« oyaimo » symbolisent la descendance, et sa tige se mange (zuiki). La pomme de terre, arrivée par Jakarta (« Jagatara »), apporte amidon et vitamines ; germes et parties verdies contiennent de la solanine, toxique : les retirer.
+## Patate douce
+Ne ferait pas grossir : une part de l'amidon, non digérée, agit comme fibre ; riche en vitamine C.
+## Ignames : nagaimo, tsukune-imo, yamato-imo, jinenjō
+Les « yamaimo » sont d'une espèce différente du jinenjō. Le nagaimo, d'origine chinoise, pousse en région froide (Hokkaidō, Nagano, Iwate). Le jinenjō, igname sauvage, très collant, au goût dense et net, se râpe en tororo ; ses bulbilles (mukago) ont un goût proche, plus sauvage.
+## Yurine et myōga
+Le yurine, bulbe de lis (oni-yuri et yama-yuri seulement, les autres sont amers), est presque tout amidon, un peu de protéines, riche en potassium. Le myōga a un parfum fort et âpre ; l'idée qu'il fait oublier est une croyance sans base.
+
+## Lexique
+- 大根 (だいこん) radis blanc
+- 牛蒡 (ごぼう) bardane
+- 里芋 (さといも) taro
+- 長芋 (ながいも) igname longue
+- 自然薯 (じねんじょ) igname sauvage
+- 百合根 (ゆりね) bulbe de lis
+- 茗荷 (みょうが) myōga

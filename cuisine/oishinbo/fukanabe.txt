@@ -1,0 +1,32 @@
+nom: Marmite profonde
+japonais: 深鍋
+litteral: 
+romaji: fukanabe
+anglais: 
+francais: faitout
+en_clair: Casserole haute pour mijoter, bouillir et frire.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, casserole
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Casserole haute pour mijoter, bouillir et frire.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°5
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Faitout pour mijotés, bouillis et fritures. La marmite haute (zundō) a une profondeur à peu près égale à son diamètre : l'évaporation est faible, le liquide réduit peu ; idéale pour de longs bouillons. La demi-marmite est plus petite, pour les plats mijotés. La casserole à pâtes en est une variante.
+
+## Lexique
+- 深鍋 (ふかなべ) casserole profonde
+- 寸胴 (ずんどう) marmite cylindrique

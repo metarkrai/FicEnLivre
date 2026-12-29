@@ -1,0 +1,44 @@
+nom: Thé aux pommes
+japonais: アップルティー
+litteral: 
+romaji: appuru tī
+anglais: 
+francais: 
+en_clair: Peaux de pomme rouge infusées dans l'eau, rose pâle, avec le thé.
+autres_noms: 
+theme: the
+liens: the-noir, kogyoku, tarte-pommes-kogyoku
+pays: Occident
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, thé
+tome: 14
+chapitre: 126
+episode: 
+image: ds-103-sq.jpg
+planches: ds-103-large.jpg |; ds-etape-0360.jpg | Infuser les peaux de pomme Kōgyoku; ds-etape-0361.jpg | Préparer le thé noir; ds-etape-0358.jpg |; t14-the-pommes-tasse.jpg | La tasse de thé aux pommes : p.91; t14-the-pommes-clair.jpg | Le thé aux pommes, clair et parfumé : p.101; t14-the-pommes-peaux.jpg | Les peaux de kōgyoku infusent dans l'eau : p.106
+statut: à vérifier
+resume: Eau parfumée aux peaux de pomme rouge, versée sur du thé.
+note_interne: Fiche tirée du jeu DS (recette n°103) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°103
+verification: 
+
+## L'essentiel
+Un thé noir préparé avec l'eau des peaux de pomme : des peaux de [[kogyoku]] bouillent jusqu'à ce que l'eau rosisse, puis on la verse sur la théière. Une tasse riche, au parfum frais de fruit, sans arôme ajouté. Il accompagne la [[tarte-pommes-kogyoku|tarte]].
+{{ds-103-large}} {{t14-the-pommes-peaux}} {{ds-etape-0358}} {{ds-etape-0360}} {{ds-etape-0361}} {{t14-the-pommes-clair}} {{t14-the-pommes-tasse}}
+## La pomme
+Les fruits japonais actuels sont faits pour être sucrés, au détriment du parfum et de l'acidité d'origine. La Kōgyoku, elle, gagne en parfum à la cuisson.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- peaux de pomme : 1 pièce(s)
+- thé noir : c. à café 3 tasse(s)
+
+### Étapes
+1. Chauffez l'eau avec les peaux de pomme à feu moyen jusqu'au rose pâle.
+2. Mettez le thé dans la théière, versez l'eau.
+
+## Lexique
+- 林檎 pomme
+- 紅茶 (こうちゃ) thé noir

@@ -1,0 +1,307 @@
+﻿# Infos par fiction : statut, topic original, sommaire.
+# Statut : Terminée, En cours, Hiatus, Incomplète ou Abandonnée. Laisser vide = rien d'affiché.
+# PDF : autres PDF faits par d'autres personnes : « PDF : Édition Pichon | Tome 3 = lien » (texte avant « | » = édition ; plusieurs
+#   liens d'une même édition = menu). Sans « | », le texte est l'édition.
+# Topic / Sommaire : coller l'adresse après les « : ». Pour plusieurs liens, répéter la ligne
+# avec un nom devant l'adresse, par exemple :  Topic : Run 2 = https://...
+#   -> un seul lien donne un bouton, plusieurs donnent un menu « Consulter les topics ».
+# Un bloc vaut pour tous les tomes du même titre et du même auteur. Pour un tome à part,
+# ajouter un bloc avec son titre complet : [Titre – Tome 2 | Auteur]
+# Ne pas modifier les titres ni les auteurs entre crochets.
+
+[24h pour se DEPUCELER | Fouforum]
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-76134695-1-0-1-0-24h-pour-se-depuceler.htm
+Sommaire : https://www.jeuxvideo.com/forums/message/1277793767
+
+[Bienvenue dans la police criminelle monsieur Célestin Chancla | PubliusOvidius]
+# 2 volumes
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-75061977-1-0-1-0-fic-bienvenue-dans-la-police-criminelle-monsieur-celestin-chancla.htm
+Sommaire : https://www.jeuxvideo.com/forums/message/1290482041
+PDF : Édition Pichon = https://drive.google.com/file/d/1WaeLqTnRDzo3W30u4mZW1H29FcyuD8e8/view
+PDF : Édition DDS | Sans les choix = https://drive.google.com/file/d/1JBzpIBi7Qmp3q_SgGYQIbU5aVG3fODBG/view
+PDF : Édition DDS | Avec les choix = https://drive.google.com/file/d/1hNpzTZP4TkZIgzVaIev7fRoh_w8wzar2/view
+PDF : Édition DDS | Entre-deux = https://drive.google.com/file/d/1rtUIe_97oGuPMCsuEzkrX8dMiU7b2ijh/view
+
+[Bizarre ce colis y a pas de nom dessus | PatateChaude]
+# 3 volumes
+Statut : Abandonnée
+Topic : https://www.jeuxvideo.com/forums/42-51-74053711-1-0-1-0-bizarre-ce-colis-y-a-pas-de-nom-dessus.htm
+Sommaire : 
+
+[Célestin ! Encore à ton entraînement ? | JadeOrlabitte]
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-75358543-1-0-1-0-celestin-encore-a-ton-entrainement.htm
+Sommaire : 
+
+[Célestin c'est de la sueur ou... | Trollge]
+# 3 volumes
+Statut : Terminée
+Topic : Run 1 = https://www.jeuxvideo.com/forums/42-51-73304997-1-0-1-0-celestin-c-est-de-la-sueur-ou-run-1.htm
+Topic : Run 2 = https://www.jeuxvideo.com/forums/42-51-73283434-1-0-1-0-celestin-c-est-de-la-sueur-ou-run-2.htm
+Topic : Run 3 = https://www.jeuxvideo.com/forums/42-51-73306045-1-0-1-0-celestin-c-est-de-la-sueur-ou-run-3.htm
+Topic : Run 4 = https://www.jeuxvideo.com/forums/42-51-73328267-1-0-1-0-celestin-c-est-de-la-sueur-ou-run-4.htm
+Topic : Run 5 = https://www.jeuxvideo.com/forums/42-51-73294098-1-0-1-0-celestin-c-est-de-la-sueur-ou-run-5.htm
+Topic : Run 5 V.2 = https://www.jeuxvideo.com/forums/42-51-73348851-1-0-1-0-celestin-c-est-de-la-sueur-ou-run-5-v-2.htm
+Topic : Run 6 = https://www.jeuxvideo.com/forums/42-51-73337477-1-0-1-0-celestin-c-est-de-la-sueur-ou-run-6.htm
+Topic : Run 7 = https://www.jeuxvideo.com/forums/42-51-73375679-1-0-1-0-celestin-c-est-de-la-sueur-ou-run-7.htm
+Topic : Run 8 = https://jvarchive.com/forums/42-51-73459656-1-0-1-0-celestin-c-est-de-la-sueur-ou-run-8
+Sommaire : Run 4 = https://www.jeuxvideo.com/forums/message/1218176627
+Sommaire : Run 5 V.2 = https://www.jeuxvideo.com/forums/message/1218553075
+Sommaire : Run 7 = https://www.jeuxvideo.com/forums/message/1240391527
+Sommaire : Run 8 = https://jvarchive.com/forums/message/1250531832
+
+[Célestin dans le monde des Pokémon | Avaltout_Shiny]
+# 2 volumes
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-63118799-1-0-1-0-risitas-celestin-dans-le-monde-des-pokemon.htm
+Sommaire : https://www.jeuxvideo.com/forums/message/1295568287
+PDF : Édition Avav = https://drive.google.com/drive/folders/1OqoQB5eoFMpPEdEK0aqFSzfeK98vghpq
+
+[Célestin passe la seconde là | Trollge]
+Statut : Abandonnée
+Topic : https://www.jeuxvideo.com/forums/42-51-71979724-1-0-1-0-celestin-passe-la-seconde-la.htm
+Sommaire : https://www.jeuxvideo.com/forums/message/1217489148
+
+[Célestin, concentre toi sur tes maths, la magie ça n'existe pas mon garçon | Trollge]
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-76076788-1-0-1-0-fic-celestin-concentre-toi-sur-tes-maths-la-magie-ca-n-existe-pas-mon-garcon.htm
+Sommaire : https://docs.google.com/spreadsheets/d/1y1cjh23WhfCQ-Vt6Ed_MftQhSkXoqObCuHsRR9SAQbs/edit?gid=0#gid=0
+
+[Célestin, dans mon bureau, à 16h ! | Trollge]
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-71371631-1-0-1-0-risisekai-celestin-dans-mon-bureau-a-16h.htm
+Sommaire : https://www.jeuxvideo.com/forums/message/1206303415
+
+[Célestin, membre de la TEAM ROCKET | MasskoDeter]
+# 2 volumes
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-70923334-1-0-1-0-celestin-membre-de-la-team-rocket.htm
+Sommaire : https://www.jeuxvideo.com/forums/42-51-70923334-447-0-1-0-celestin-membre-de-la-team-rocket.htm
+PDF : Édition Avav = https://drive.google.com/drive/folders/1l6l73wqSGM85FzZzWXDS5X79vkaJi0eJ
+
+[Célestin, mon chéri, il y a une lettre de la part d’un certain Poudlard pour toi | Arseneur]
+# 2 volumes
+Statut : Hiatus
+Topic : Topic 1 = https://www.jeuxvideo.com/forums/42-51-72948356-1-0-1-0-celestin-mon-cheri-il-y-a-une-lettre-de-la-part-d-un-certain-poudlard-pour-toi.htm
+Topic : Topic 2 = https://www.jeuxvideo.com/forums/42-51-76664099-1-0-1-0-celestin-mon-cheri-il-y-a-une-lettre-de-la-part-d-un-certain-poudlard-pour-toi.htm
+Sommaire : 
+PDF : Édition Pichon | 1re année = https://drive.google.com/file/d/1NOfSPTnR4_i85SY38brbrcQrNSGIGMrN/view
+PDF : Édition Pichon | 2e année = https://drive.google.com/file/d/11kzBEVto8kBZkD5K20IY3j2VT3ysOVrn/view
+
+[Célestin, tu veux voir le nouvel anime qui vient de sortir ? | Juralion]
+# 2 volumes
+Statut : Hiatus
+Topic : https://www.jeuxvideo.com/forums/42-51-73408480-1-0-1-0-celestin-tu-veux-voir-le-nouvel-anime-qui-vient-de-sortir.htm
+Sommaire : https://www.jeuxvideo.com/forums/message/1262660720
+
+[Dis Célestin, ça te dit de venir à ma soirée ? | LekeyKonteur]
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-73960275-1-0-1-0-fic-dis-celestin-ca-te-dit-de-venir-a-ma-soiree.htm
+Sommaire : https://www.jeuxvideo.com/forums/message/1254007619
+
+[Dis Célestin, ça te dit de venir à ma soirée ? | LekeyKonteur]
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-75717717-1-0-1-0-fic-quand-vous-integrez-l-universite.htm
+Sommaire : Quand vous intégrez l’université = https://www.jeuxvideo.com/forums/message/1307631357
+Sommaire : Les deux fics = https://www.jeuxvideo.com/forums/message/1287632875
+
+[Euh mec attends, il est à toi ce cahier ? | MasskoDeter]
+# 4 volumes
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-74521366-1-0-1-0-euh-mec-attends-il-est-a-toi-ce-cahier.htm
+Sommaire : https://docs.google.com/spreadsheets/d/1TlW7IfM8utDUQ-TvgCMwdC8RINEfwWDBvOSy_w3wtJo/edit?gid=924132996#gid=924132996
+PDF : Édition Pichon | Tomes 1 et 2 = https://drive.google.com/file/d/1Kvn4YRyeX0g3pyEYn4lub5UUpqIfiYm4/view
+PDF : Édition Pichon | Tome 3 = https://drive.google.com/file/d/1Cddg6S9PxLPWBZ1JVUIq0PY2cPZf_rSn/view
+PDF : Édition Pichon | Tome 4 = https://drive.google.com/file/d/1dWJ0fKR-NCFxhlPsHkCXGfM-6U7Od0v0/view
+PDF : Édition Pichon | Tome 5 = https://drive.google.com/file/d/1IW0YZY03EeIoxGSIisFDW_z-GZGJOg_N/view
+PDF : Édition Pichon | Tome 6 = https://drive.google.com/file/d/1tCrzvddHAflhxefY-ErLx-tDE2xj968B/view
+PDF : Édition Pichon | Tome 7 = https://drive.google.com/file/d/1tAEpsIKhbDTBKQ7jo3lbWnep0V0vEdqu/view
+
+[L’héritage des Chen | LaPetanque]
+# 3 volumes
+Statut : Hiatus
+Topic : https://www.jeuxvideo.com/forums/42-51-76761251-1-0-1-0-fic-a-choix-l-heritage-des-chen.htm
+Sommaire : 
+
+[Madame c’est la police, ouvrez la porte | PatateChaude]
+Statut : Abandonnée
+Topic : https://www.jeuxvideo.com/forums/42-51-71956590-1-0-1-0-madame-c-est-la-police-ouvrez-la-porte.htm
+Sommaire : 
+
+[Madame, c’est vrai que si quelqu’un meurt on a tous notre diplôme ? | Collectif]
+# 5 volumes
+Statut : Terminée
+Topic : 
+Sommaire : 
+
+[Madame, c’est vrai que si quelqu’un meurt on a tous notre diplôme ? | MasskoDeter]
+# 5 volumes
+Statut : Terminée
+Topic : Topic 1 = https://www.jeuxvideo.com/forums/42-51-72844654-1-0-1-0-madame-c-est-vrai-que-si-quelqu-un-meurt-on-a-tous-notre-diplome.htm
+Topic : Topic 2 = https://www.jeuxvideo.com/forums/42-51-73707292-1-0-1-0-madame-c-est-vrai-que-si-quelqu-un-meurt-on-a-tous-notre-diplome.htm
+Sommaire : https://www.jeuxvideo.com/forums/42-51-73707292-1492-0-1-0-madame-c-est-vrai-que-si-quelqu-un-meurt-on-a-tous-notre-diplome.htm
+PDF : Édition Avav = https://drive.google.com/drive/folders/1ZOlSHgUg9MiEoUpnjM7I7_JonD82ppyP
+
+[Nouvelles littéraires | PubliusOvidius]
+Statut : En cours
+Topic : 
+Sommaire : 
+
+[Pandome | GeneralCoin]
+Statut : Terminée
+Topic : 
+Sommaire : 
+
+[Pléiade des Pavés Œufés | EggishFart]
+Statut : En cours
+Topic : 
+Sommaire : 
+
+[Pokémon : Kalos du Sud | Collectif]
+# 5 volumes
+Statut : En cours
+Topic : 
+Sommaire : 
+
+[Pokémon : Kalos du Sud | VLT]
+# 6 volumes
+Statut : En cours
+Topic : https://www.jeuxvideo.com/forums/42-51-74572247-1-0-1-0-fiction-pokemon-kalos-du-sud.htm
+Sommaire : https://docs.google.com/spreadsheets/d/1z3b7ZmssjPEmDDmByTUVuUOhe11zWKfSI5LURe-PIh8/edit?gid=845515090#gid=845515090
+
+[Putain Célestin ! C’est encore dégueulasse par terre !! | Khey_Mantah]
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-75126762-1-0-1-0-fic-putain-celestin-c-est-encore-degueulasse-par-terre.htm
+Sommaire : https://www.jeuxvideo.com/forums/message/1324760954
+
+[Quand VOUS êtes LE PIRE dresseur Pokémon | LePatriarche]
+# 5 volumes
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-70424192-1-0-1-0-fic-a-choix-quand-vous-etes-le-pire-dresseur-pokemon.htm
+Sommaire : Partie 1 = https://www.jeuxvideo.com/forums/message/1316043608
+Sommaire : Partie 2 = https://www.jeuxvideo.com/forums/message/1316043624
+Sommaire : Partie 3 = https://www.jeuxvideo.com/forums/message/1316043648
+Sommaire : Partie 4 = https://www.jeuxvideo.com/forums/message/1316043656
+Sommaire : Partie 5 = https://www.jeuxvideo.com/forums/message/1316043664
+Sommaire : Spin-offs = https://www.jeuxvideo.com/forums/message/1316043688
+PDF : | Partie 1 = https://drive.google.com/file/d/1StIi4PcZYeHwZPXFH5V7wfKRUEkxSzff/view
+PDF : | Partie 2 = https://drive.google.com/file/d/1vRC9T76jlw6UKYqNvjssjONDK1CeVtVY/view
+PDF : Édition Avav = https://drive.google.com/drive/folders/1oDOSqgPYZqRHqoKwD5yOiZVC3EIDCpTj
+
+[Quand vous êtes un Pokémon LÉGENDAIRE | MasskoDeter]
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-50-47777262-1-0-1-0-fic-quand-vous-etes-un-pokemon-legendaire.htm
+Sommaire : https://www.jeuxvideo.com/forums/42-50-47777262-63-0-1-0-fic-quand-vous-etes-un-pokemon-legendaire.htm
+PDF : Édition Avav = https://drive.google.com/file/d/1NZ6ip6kOdxX6o_iyGomKaaeAUblKr9-0/view
+
+[Si tu manges 3 HAMBOURGERS, tu vas MOURIR ! | Hambourger]
+Statut : Hiatus
+Topic : https://www.jeuxvideo.com/forums/42-51-74917262-1-0-1-0-si-tu-manges-3-hambourgers-tu-vas-mourir.htm
+Sommaire : https://docs.google.com/spreadsheets/d/1xVSs4gSc7cZPyZEaAQCpMxD9H9gVe6EvS0oCoAZoYYM/edit?gid=1357005909#gid=1357005909
+
+[Un mois pour séduire une fille | [JV]Dragonite]
+# 2 volumes
+Statut : Terminée
+Topic : https://www.jeuxvideo.com/forums/42-51-70756374-1-0-1-0-risitas-un-mois-pour-sortir-avec-une-fille.htm
+Sommaire : https://www.jeuxvideo.com/forums/message/1220726758
+
+[💎💃🕺Madame, soyez la bienvenue dans ✨Les Gemmes à Boire✨ 😉💎 | Vune]
+Statut : En cours
+Topic : https://www.jeuxvideo.com/forums/42-51-76975940-1-0-1-0-madame-soyez-la-bienvenue-dans-les-gemmes-a-boire.htm
+Sommaire : https://www.jeuxvideo.com/forums/message/1299303340
+
+[ALLEZ Célestin CHOISIS un POUVOIR | tothemoonaya]
+Statut : Terminée
+
+[Bonjour madame, je viens pour un entretien d'embauche | Brad_Delsonne]
+Statut : En cours
+
+[Célestin et Célestine, duo de choc | Brad_Delsonne]
+Statut : Terminée
+
+[Célestin à la Soul Society | Bl0op]
+Statut : En cours
+PDF : Édition PubliusOvidius = https://drive.google.com/drive/folders/17QW5mKZMH7JsGsYgcti2Wf6un8RvB7Nu
+
+[On va au parc Spirou les enfants | PatateChaude]
+Statut : Abandonnée
+
+[Quelqu’un sait où est passée la brigade de Célestin Chancla ? | PubliusOvidius]
+Statut : En cours
+
+[Vous êtes déjà venu à la pension Almaroy ? | PubliusOvidius]
+Statut : Terminée
+PDF : Édition Pichon = https://drive.google.com/file/d/1AVddoOlhFDleJlWOrUTf2LPpoHN3qHtc/view
+
+[Euh mec attends, il est à toi ce cahier ? | Collectif]
+Statut : Terminée
+Topic : 
+Sommaire : 
+
+[Chroniques d'Edoria [JdR] | Trollge]
+Statut : Abandonnée
+Topic : 
+Sommaire : 
+
+[Hardi les Gars, Debout, Debout les Morts ! | HistoireDrBan]
+Statut : En cours
+Topic : 
+Sommaire : 
+
+[N'emmerdez jamais des Narcotrafiquants ! | Khey_Mantah]
+Statut : Terminée
+Topic : 
+Sommaire : 
+
+[Bon ! Ce coup-ci je le réveille ! | Khey_Mantah]
+Statut : Terminée
+Topic : 
+Sommaire : 
+
+[Réveille-toi, sac à ronfles ! J'vais pas te le répéter en boucle | PubliusOvidius]
+Statut : Terminée
+Topic : 
+Sommaire : 
+
+[Célestin, seigneur noir des Sith | Stormsurge]
+Statut : Terminée
+Topic : 
+Sommaire : 
+
+[… Lieutenant double-yfreitor ? | vikocow]
+Statut : En cours
+Topic : 
+Sommaire : 
+
+[Des weshs à Poudlard | MrJ0ker78]
+Statut : Terminée
+Topic : 
+Sommaire :
+PDF : https://www.fichier-pdf.fr/2021/01/28/risitasdesweshsapoudlard/risitasdesweshsapoudlard.pdf
+
+[Célestin et son HAREM à la conquête du ONE PIECE | Mreow_]
+Statut : En cours
+
+[Quand VOUS êtes CÉLESTIN, le tueur de yes-life | LePatriarche]
+Statut : Incomplète
+PDF : https://www.fichier-pdf.fr/2017/07/08/quand-vous-etes-cElestin-le-tueur-de-yes-life/quand-vous-etes-cElestin-le-tueur-de-yes-life.pdf
+
+[Le French guy à la fac | brocanteur12]
+Statut : Terminée
+
+[Fic | Trollge]
+Statut : Terminée
+
+[Quand VOUS incarnez Célestin | LePatriarche]
+PDF : https://www.fichier-pdf.fr/2017/06/29/lepatriarche-quand-vous-incarnez-celestin/lepatriarche-quand-vous-incarnez-celestin.pdf
+
+[Il est 1h15, c’est l’heure d’aller cambrioler une maison | Shima_Saito21]
+Statut : Terminée, Incomplète
+
+[Haha vous êtes cons les gars arrêtez | PatateChaude]
+Statut : Terminée
+
+[Madame y a le président MACRON dans la cour de l'école | PatateChaude]
+Statut : Abandonnée

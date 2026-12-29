@@ -1,0 +1,80 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Jour 1 – Lundi",
+   "niveaux": [
+    "Jour 1 – Lundi"
+   ]
+  },
+  {
+   "n": 14,
+   "debut": "Jour 2 – Mardi",
+   "niveaux": [
+    "Jour 2 – Mardi"
+   ]
+  },
+  {
+   "n": 30,
+   "debut": "Jour 3 – Mercredi",
+   "niveaux": [
+    "Jour 3 – Mercredi"
+   ]
+  }
+ ],
+ "masquer": [],
+ "renommer": {
+  "3": "Chapitre 1 : L’ouverture 🌅",
+  "4": "Chapitre 2 : Émeraude. 💚",
+  "5": "Chapitre 3 : Diffusion 💭",
+  "6": "Chapitre 4 : Collaboration 🤝",
+  "7": "Chapitre 5 : Noir ⚫️",
+  "8": "Chapitre 6 : Dehors 🚪",
+  "9": "Chapitre 7 : Fourmi 🐜",
+  "10": "Chapitre 8 : Nelson 🧩",
+  "11": "Chapitre 9 : Forme 🪞",
+  "12": "Chapitre 10 : Poker 🃏",
+  "15": "Chapitre 11 : Terrasse 🍹"
+ },
+ "titres": [
+  "avantpropos",
+  "jour1lundi",
+  "chapitre1louverture",
+  "chapitre2emeraude",
+  "chapitre3diffusion",
+  "chapitre4collaboration",
+  "chapitre5noir",
+  "chapitre6dehors",
+  "chapitre7fourmi",
+  "chapitre8nelson",
+  "chapitre9forme",
+  "chapitre10poker",
+  "findelapremierejournee",
+  "jour2mardi",
+  "chapitre11terrasse",
+  "chapitre12vin",
+  "chapitre13ivresse",
+  "chapitre14instable",
+  "chapitre15romeo",
+  "chapitre16elizabeth",
+  "chapitre17pression",
+  "chapitre18kasongo",
+  "chapitre19elegance",
+  "chapitre20allitaliana",
+  "primapartevalentina",
+  "secondapartegrandioso",
+  "chapitre21dignite",
+  "chapitre22confiance",
+  "findeladeuxiemejournee",
+  "jour3mercredi",
+  "chapitre23rosemonde",
+  "chapitre24eleonore",
+  "chapitre25corsaire"
+ ]
+}

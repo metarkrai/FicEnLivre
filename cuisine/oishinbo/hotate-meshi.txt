@@ -1,0 +1,61 @@
+nom: Riz aux saint-jacques
+japonais: ホタテめし
+litteral: 
+romaji: hotate-meshi
+anglais: 
+francais: 
+en_clair: Riz cuit au dashi avec saint-jacques grillées en dernier.
+autres_noms: 
+theme: 
+liens: dashi, kombu, katsuobushi, riz, shoyu, sake, hotate-teriyaki
+pays: Japon
+saveur: salé
+familles: riz-nouille
+type: plat
+etiquettes: jeu DS, riz cuit, saint-jacques, teriyaki, vapeur
+tome: 45
+tome_jeu_ds: 86
+chapitre: 411
+episode: 
+image: ds-034-sq.jpg
+planches: ds-034-large.jpg |; ds-etape-0546.jpg | Faire le dashi et le passer; ds-etape-0547.jpg | ; ds-etape-0549.jpg | ; ds-etape-0551.jpg | Cuire le riz à la vapeur, Mêler le riz et les Saint-Jacques; ds-etape-0550.jpg | Griller les Saint-Jacques; t45-hotate-meshi.jpg | Saint-jacques teriyaki sur le riz vapeur : p.153
+statut: à vérifier
+resume: Riz cuit à la vapeur au dashi léger au shoyu, couronné de saint-jacques laquées saké-shoyu.
+note_interne: Fiche tirée du jeu DS (recette n°34) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°34
+verification: tome 45 lu page par page (chapitre 411) ; recette non testée
+saison: automne, hiver
+
+## L'essentiel
+Le riz, égoutté une heure, cuit à la vapeur avec un dashi de kombu et de bonite légèrement assaisonné au soja. Les saint-jacques, laquées de saké et de sauce soja, sont grillées : dorées dessus, encore crues au centre. On les pose sur le riz presque prêt et on repasse 3 à 5 minutes à la vapeur : elles restent moelleuses et parfument le riz. Servir en bol avec du kinome ou de la ciboulette. Voir aussi [[hotate-teriyaki]].
+{{ds-034-large}} {{t45-hotate-meshi}}
+## Repères de quantités
+Pour 300 g de riz japonais : 4 grosses noix, 1 c. à soupe de sauce soja claire dans le dashi, puis 1 c. à soupe de saké et 1 de sauce soja pour laquer.
+## Technique
+L'essentiel est la cuisson des noix : seulement figer la surface au gril, puis un dernier coup de vapeur, à l'instinct.
+{{ds-etape-0546}} {{ds-etape-0547}} {{ds-etape-0549}} {{ds-etape-0550}} {{ds-etape-0551}}
+## À savoir
+Pour les personnes fragiles, la noix doit être opaque à cœur.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- saint-jacques : 2 pièce(s)
+- kombu : 10 cm
+- bonite séchée (katsuobushi) : 20 g
+- shoyu : 10 ml
+- riz cru : 2 gō (180 ml de riz)
+
+Sauce :
+- shoyu : 1/2 c. à soupe
+- saké : 1/2 c. à soupe
+
+### Étapes
+1. Préparez le dashi : kombu retiré avant l'ébullition, bonite à feu éteint, filtrée.
+2. Cuisez le riz au dashi assaisonné à la vapeur.
+3. Badigeonnez les saint-jacques de saké-shoyu, grillez.
+4. Posez-les sur le riz cuit, finissez 5 min de vapeur.
+
+## Lexique
+- 帆立飯 (ほたてめし) riz aux saint-jacques
+- 蒸す (むす) cuire à la vapeur
+- 出汁 (だし) dashi

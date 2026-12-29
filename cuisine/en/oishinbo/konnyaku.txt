@@ -1,0 +1,43 @@
+nom: Konnyaku
+en_clair: Firm jelly made from the konjac tuber.
+resume: Firm jelly made from the konjac tuber.
+litteral: konjac
+legendes: Konjac corms in a crate: p.71 | A three-year-old corm: p.84 | Rice straw burned for ash: p.85 | The clarified ash water: p.85 | Grating the corm into the ash water: p.86 | The balls boiling: p.87 | Slicing thinly for sashimi: p.88 | The plate of konjac sashimi: p.79
+legendes_photos: konjac root | konjac jelly
+
+## The essentials
+Konjac (コンニャク) is a tuber, but in Japan the word mostly means the springy, almost calorie-free jelly made from it. It is served as sashimi, simmered, in oden or as thin noodles in hotpots.
+{{mw-060-racine}} {{mw-060-konnyaku}} {{t57-konjac-caisse}}
+## Industrial or hand-made
+The industrial product, set with lime from powder, can be grainy and smell strong; scalding removes the odour. True konnyaku is made from the fresh tuber (konnyaku-imo, an arum that takes about three years to grow; the old "wadama" variety is the best) and exists only in the cold season.
+{{t57-konjac-tubercule}}
+## The old way
+1. Burn rice straw, drop the still-black ash into hot water and let settle: this gives a clear lye (aku).
+2. Grate the peeled tubers straight into it, wearing gloves (raw konjac badly irritates skin).
+3. Mix until the paste sets; more tuber gives a firmer jelly.
+4. Shape into balls, boil about 20 minutes and refresh.
+{{t57-konjac-paille}} {{t57-konjac-lessive}} {{t57-konjac-raper}} {{t57-konjac-bouillir}}
+## As sashimi
+Thin slices, plain first for the aroma, then with [[shoyu]] and sudachi or ginger. There is also a "frozen konnyaku" in Yunnan and a "konjac tofu" in Fujian.
+{{t57-konjac-trancher}} {{t57-konjac-sashimi}}
+## Good to know
+Choking risk with jellies and large pieces.
+
+## Simple recipe (fresh konjac, to be tested)
+### Ingredients
+- 500 g konjac corms
+- 1.7 litres lukewarm water
+- 5 g food-grade calcium hydroxide (food lime)
+- 100 ml water to dissolve the lime
+
+### Steps
+1. Wear gloves. Wash the corms, cut out the buds and cut them up.
+2. Boil for 30 minutes, then peel while hot.
+3. Blend in batches with the lukewarm water, then stir for 5 minutes until the paste thickens.
+4. Add the dissolved lime, mix for 1 minute and spread in a tray. Let set for 1 hour to 1 hour 30.
+5. Cut and boil for 1 hour to remove the harshness. Cool before serving.
+
+Lime is caustic: protect eyes and skin. Do not use wood or straw ash of unknown origin.
+
+## Glossary
+- コンニャク (konnyaku) konjac

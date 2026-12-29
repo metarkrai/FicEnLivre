@@ -1,0 +1,52 @@
+nom: Kiritanpo-nabe (marmite d’Akita)
+japonais: きりたんぽ鍋
+litteral: 
+romaji: 
+anglais: Kiritanpo hot pot
+francais: 
+en_clair: Une marmite au poulet, aux légumes d’Akita et aux bâtonnets de riz grillés.
+autres_noms: 
+theme: 
+liens: kiritanpo, hinai-jidori, gobo, negi, shoyu
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: nabe, Akita, poulet, seri, gobo
+tome: 56
+chapitre: 512, 513, 514
+pages: 
+episode: 
+image: t56-nabe-tokyo.jpg
+planches: t56-nabe-tokyo.jpg | La marmite de kiritanpo : p.96; t56-nabe-akita.jpg | La marmite sur la braise à Ōdate : p.129
+statut: à vérifier
+resume: La saveur d’un bouillon de poulet fermier avec du riz grillé.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/177195973297045908
+verification: tome 56 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le bouillon de poulet, très parfumé quand on emploie la volaille d’Akita (voir [[hinai-jidori]]), est assaisonné à la sauce soja. On y met du [[negi]], du [[gobo]], du seri (persil japonais), des champignons et les [[kiritanpo]] grillés. Le manga compare une marmite de restaurant de Tokyo, qui n’a « que la forme », à celle d’Ōdate, où la volaille, le riz, le charbon et les légumes du pays se répondent. On mange dès que le riz est chaud, avant qu’il ne se défasse.
+
+## À savoir
+Cuisez le poulet à cœur (75 °C). La marmite et la braise brûlent. Contient soja.
+
+## Recette simple
+### Ingrédients
+- 6 kiritanpo grillés
+- 300 g de cuisse de poulet fermier
+- 1 litre de bouillon de poulet
+- 2 poireaux
+- 1/2 racine de gobo
+- 200 g de maitake
+- 1 botte de seri (ou de cresson)
+- 3 cuillères à soupe de sauce soja
+- 2 cuillères à soupe de saké
+- 1 cuillère à soupe de mirin
+
+### Étapes
+1. Coupez le gobo en copeaux et rincez-le ; coupez poulet, poireaux et champignons.
+2. Portez le bouillon à ébullition avec saké, mirin et sauce soja.
+3. Ajoutez le poulet et le gobo, écumez et laissez 10 minutes à feu doux.
+4. Ajoutez champignons et poireaux, puis les kiritanpo.
+5. En fin de cuisson, ajoutez le seri et servez aussitôt.

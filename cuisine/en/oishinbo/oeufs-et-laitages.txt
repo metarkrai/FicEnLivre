@@ -1,0 +1,21 @@
+nom: Eggs, milk, cream, butter, cheeses
+en_clair: Fresh egg, milk, cream, butter, cheeses (camembert, mozzarella, parmesan).
+resume: Fresh egg, milk, cream, butter, cheeses (camembert, mozzarella, parmesan).
+
+## The essentials
+Notes on eggs and dairy.
+## Egg
+Always fresh: rough shell, and once cracked it stays domed; a spreading white is old, the weakened chalazae no longer holding the yolk. See the fresh egg card.
+## Milk and cream
+Milk is rich in calcium, protein and fat; the best is said to be low-temperature pasteurised with nothing added, well packaged. Fresh cream (nama-kurīmu) strictly is separated milk fat, otherwise it must read "food made from dairy products"; in practice imitations with additives are all called "cream".
+## Butter
+Churned milk fat, with cream essential to French cooking; salted or not, and cultured in Europe.
+## Cheese
+Two kinds: natural (real cheese) and processed (heated blend of natural ones), see the cheese card. Powdered cheese is not necessarily parmesan even under the name (see the parmesan card). Camembert, a bloomy-rind cow's-milk cheese from the village of that name (north-west France), is tightly regulated. Mozzarella from Campania near Naples was originally buffalo milk (now cow too), mild with little smell: the pizza cheese.
+
+## Glossary
+- 卵 (たまご) egg
+- 牛乳 (ぎゅうにゅう) milk
+- バター butter
+- 生クリーム cream
+- チーズ cheese

@@ -1,0 +1,16 @@
+nom: Ryotei (Japanese fine dining)
+en_clair: High-end Japanese restaurant, by reservation, with private rooms.
+resume: A Japanese fine dining establishment and the names of those who work there.
+
+## The essentials
+A ryōtei (料亭) is a Japanese fine-dining house: refined setting, a menu set by the chef and changing daily, usually by reservation, in private rooms where business can be discussed.
+## Who does what
+- Itamae (板前): any Japanese-cuisine cook, sushi included; hanaita (花板): the head of the kitchen.
+- Okami (女将): the woman running service, entertainment and welcome; nakai (仲居): the waitresses.
+
+## Glossary
+- 料亭 (ryōtei) fine Japanese restaurant
+- 板前 (itamae) cook
+- 花板 (hanaita) head chef
+- 女将 (okami) hostess-manager
+- 仲居 (nakai) waitress

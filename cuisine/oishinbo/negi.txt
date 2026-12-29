@@ -1,0 +1,20 @@
+nom: Negi (ciboule japonaise)
+japonais: ねぎ
+en_clair: Longue ciboule, entre l’oignon nouveau et le poireau.
+liens: shimonita-negi
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+tome: 61
+chapitre: 557
+planches: t61-champ-negi.jpg | Le champ de negi : buttés ou non, tout change : p.88
+image: t61-champ-negi.jpg
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Le negi long de Tokyo ressemble à un poireau fin ; celui de Kyoto est plus vert. Cru, il relève les plats ; cuit, il devient doux. Famille des amaryllidacées, comme le poireau. En France, la ciboule ou le jeune poireau le remplacent.
+{{t61-champ-negi}}
+## Trois negi
+Dans une [[negi-tori-nabe|marmite de poulet]] : le kujō de Kyoto (vert, parfumé), le senju de Tokyo (blanc, moelleux) et le [[shimonita-negi|shimonita]] de Gunma. La différence vient de la culture : les negi blancs sont buttés de terre pour allonger le blanc.

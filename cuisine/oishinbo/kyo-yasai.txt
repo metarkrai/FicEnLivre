@@ -1,0 +1,22 @@
+nom: Légumes de Kyōto (Kyō-yasai)
+japonais: 京野菜
+romaji: Kyō yasai
+anglais: Kyoto vegetables
+francais: légumes de kyōto (kyō-yasai)
+en_clair: Variétés de légumes propres à Kyōto.
+liens: 
+pays: Japon
+saveur: neutre
+familles: légume
+type: ingrédient
+tome: 6
+chapitre: 47
+statut: à vérifier
+resume: Légumes traditionnels de Kyōto, réputés pour leur goût et leur allure.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-047-legumes.jpg | assortiment de légumes de Kyōto
+notes_mw: oui
+
+## L'essentiel
+Les légumes de Kyōto (kyō-yasai) sont des variétés locales célébrées pour leur goût, leurs qualités nutritives et souvent leur allure singulière, comme le daikon shōgoin, rond.
+{{mw-047-legumes}}

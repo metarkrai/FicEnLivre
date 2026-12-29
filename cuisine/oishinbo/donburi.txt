@@ -1,0 +1,13 @@
+nom: Donburi
+japonais: 丼
+en_clair: Grand bol de riz couvert d’une garniture.
+liens: 
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Le mot désigne le bol et le repas : riz chaud couvert de viande, de poisson, d’œuf ou de tempura, avec sa sauce. Les noms en « -don » en viennent.

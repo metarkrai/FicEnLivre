@@ -1,0 +1,19 @@
+nom: Wasanbon
+en_clair: Fine artisan sugar from Shikoku.
+resume: Fine artisan sugar from Shikoku.
+litteral: three Japanese trays (after the way the sugar is worked)
+legendes: A handful of sugar | The raw sugar crystallising | Breaking up the set sugar | Wrapping in cloth | The lever press | Stones at the end of the lever | The molasses draining | Kneading the sugar by hand | The lightened sugar | Moulding into sweets
+
+## The essentials
+Wasanbon (和三盆) is a sugar from a particular cane, chikutō (竹糖), lighter and more refined than ordinary sugar; its very fine grain melts fast. Once reserved for the shōgun and lords, it is one of the "three whites" of Sanuki, with salt and cotton. Its name is said to recall the repeated working of sugar on a tray.
+{{t37-wasanbon-main}}
+## How it is made
+At the Baikō-dō house (Kagawa prefecture), cane is pressed in the cold season. The juice, boiled and cooled, gives shiroshita-tō, brown sugar still full of molasses, which rests at least two weeks. It is broken up, wrapped in cloth and pressed under a lever bar weighted with stones. Then it is **kneaded by hand on a work board (the "boat")** with a little water and pressed again, 5 to 6 times: it goes from brown to very pale yellow, never pure white, since it keeps minerals.
+{{t37-shiroshita}} {{t37-concasser}} {{t37-envelopper}} {{t37-presse}} {{t37-pierres}} {{t37-melasse}} {{t37-petrir}} {{t37-sucre-clair}}
+## The sweets
+Moulded in wood then air-dried, it makes small sweets for tea.
+{{t37-moules}}
+
+## Glossary
+- 和三盆 (wasanbon) fine artisan sugar
+- 竹糖 (chikutō) cane variety

@@ -1,0 +1,36 @@
+nom: Cuisine d’Australie
+japonais: オーストラリア料理
+romaji: Ōsutoraria ryōri
+anglais: Australian food
+francais: 
+en_clair: Produits australiens et aborigènes.
+autres_noms: 
+theme: 
+liens: cuisine-aborigene, crocodile-en-croute, saumon-tasmanie, emeu-steak-pomme-poire, veau-de-lait-steak, nashi, miel, champignons, soba, truite-de-mer-confite, macadamia, wallaby-steak, osechi
+pays: Australie
+saveur: salé
+familles: cuisine
+type: thème
+etiquettes: 
+tome: 33, 37, 40, 44, 59
+chapitre: 302, 303, 304, 336, 337, 338, 363, 364, 365, 366, 397, 398, 399, 400, 537, 538, 539, 540, 541, 542, 543, 544
+episode: 
+image: t40-fromage-chevre.jpg
+planches: t40-fromage-chevre.jpg | Un fromage de chèvre : p.75 ; t44-cigale.jpg | La cigale de mer de la baie de Moreton : p.43 ; t44-crabe-spanner.jpg | Le spanner crab, à la carapace en éventail : p.42 ; t59-crabe-geant.jpg | Le crabe géant de Tasmanie sur son plat de fête : p.184 ; t59-parc-huitres.jpg | Les parcs à huîtres de la Hawkesbury : p.187
+statut: à vérifier
+sources: 
+resume: Produits australiens et aborigènes.
+
+## L'essentiel
+L'Australie offre une cuisine de produits d'un pays que l'on rêve peu pollué (affirmations qui datent de 1993). Voir [[barramundi]], [[marron]], [[witchetty]], [[kangourou]].
+## Le Nord
+[[cuisine-aborigene|La cuisine aborigène]], [[crocodile-en-croute|le crocodile en croûte]], [[raie-aborigene|la raie]] et [[fourmis-comestibles|les fourmis]].
+## La Tasmanie et l'Australie-Occidentale
+[[saumon-tasmanie|Saumon d'élevage]], air du cap Grim, [[miel|miel de leatherwood]], eau de pluie ([[eau]]), [[emeu-steak-pomme-poire|émeu]], [[veau-de-lait-steak|veau de lait]], [[marron]], fruits (pommes, [[nashi]]), vins de prune et fromage de chèvre fermier. Crabe géant de Tasmanie.
+{{t40-fromage-chevre}} {{t59-crabe-geant}}
+## Le Queensland
+[[fruits-queensland|Fruits tropicaux]], [[truite-corail|truite de corail]], [[crabe-spanner|spanner crab]], cigale de mer de la baie de Moreton, [[autruche]], [[barramundi-paperbark|barramundi en écorce]], [[poivre-vert|poivre vert]] et [[cerise-de-cafe|cerises de café]].
+{{t44-cigale}} {{t44-crabe-spanner}}
+## La Nouvelle-Galles du Sud
+Champignons géants ([[champignons]]), huîtres de la Hawkesbury, soba au sarrasin de Tasmanie ([[soba]]), [[truite-de-mer-confite|truite de mer confite]], [[macadamia]], [[wallaby-steak|wallaby]], et même un [[osechi]] et un [[bento-jubako|bentō]] aux produits du pays.
+{{t59-parc-huitres}}

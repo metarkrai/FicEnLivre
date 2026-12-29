@@ -1,0 +1,45 @@
+nom: Sashimi de noix de coco
+japonais: ヤシの実の刺身
+litteral: 
+romaji: 
+anglais: Coconut sashimi
+francais: 
+en_clair: De fines lames de chair de coco fraîche, mangées comme un poisson cru.
+autres_noms: 
+theme: shojin
+liens: shojin, shiso, wasabi
+pays: Japon
+saveur: salé
+familles: fruit
+type: plat
+etiquettes: noix de coco, sashimi, shōjin
+tome: 55
+chapitre: 505, 506
+pages: 
+episode: 
+image: t55-coco-plat.jpg
+planches: t55-coco-plat.jpg | Le « sashimi » blanc sur feuille de shiso : p.134; t55-coco-fruit.jpg | La noix de coco et son cocotier : p.140; t55-coco-trempe.jpg | Une lamelle trempée dans la sauce : p.140
+statut: à vérifier
+resume: Un sashimi sans poisson ni calmar, pour les convives végétariens.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: https://mothership.sg/2021/08/coconut-sashimi
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La chair blanche de l’intérieur de la coque est taillée en biais, en lames fines, et posée sur une feuille de [[shiso]]. On la trempe dans la sauce soja au [[wasabi]]. Grasse et ferme, elle évoque le calmar ; des convives la prennent pour tel avant de se raviser. Le récit attribue l’idée à un restaurant de cuisine des temples ([[shojin]]), Daigo, à Shiba (Tokyo).
+
+## À savoir
+Choisissez une noix de coco jeune, à chair tendre. Une fois ouverte, gardez la chair au froid et mangez-la dans la journée. Contient du soja (sauce).
+
+## Recette simple
+### Ingrédients
+- 1 noix de coco jeune
+- 4 feuilles de shiso
+- sauce soja
+- wasabi
+
+### Étapes
+1. Ouvrez la noix et gardez l’eau pour la boire.
+2. Détachez la chair à la cuillère et ôtez la peau brune s’il y en a.
+3. Taillez en lames fines, en biais.
+4. Dressez sur le shiso avec le wasabi et la sauce soja.

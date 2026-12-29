@@ -1,0 +1,7 @@
+nom: Purée sieve
+en_clair: Sieve for refining texture.
+resume: Sieve for refining texture.
+## The essentials
+Removes impurities and grains. Hard foods are pressed on the mesh with a spatula. The texture comes out smooth.
+## Glossary
+- 裏ごし器 (うらごしき) sieve

@@ -1,0 +1,35 @@
+nom: Glace et foisonnement
+japonais: アイスクリーム
+romaji: aisukurīmu
+anglais: ice cream
+francais: glace et foisonnement
+en_clair: La part d'air fait la texture d'une glace.
+liens: 
+pays: Europe
+saveur: sucré
+familles: 
+type: notion
+tome: 7
+chapitre: 54
+statut: à vérifier
+resume: Comment l'air incorporé change la texture d'une crème glacée.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-054-custard.jpg | une glace dense, façon frozen custard ; mw-054-gelato.jpg | le gelato ; mw-054-cornet.jpg | une crème glacée ; mw-054-soft.jpg | une glace à l'italienne (soft serve) ; mw-054-kendo.jpg | le kendo ; mw-054-iai.jpg | le iaijutsu ; mw-054-masamune.jpg | un sabre de Masamune au musée national de Tōkyō
+notes_mw: oui
+
+## L'essentiel
+La glace est faite de lait et de sucre battus pendant la congélation. L'air compte beaucoup dans sa texture : sa part s'appelle le foisonnement (overrun), le gain de volume en pourcentage (100 % : autant d'air que de mélange). Plus il y en a, plus la glace est légère.
+- Très peu d'air : une glace dense et riche, le « frozen custard ».
+- Un peu plus d'air et moins de matière grasse : le gelato italien, plus dense et parfumé que la glace courante.
+- Encore plus d'air : la glace à l'italienne (soft serve).
+{{mw-054-custard}} {{mw-054-gelato}} {{mw-054-cornet}} {{mw-054-soft}}
+## En marge : le sabre
+Autour de ce récit, on croise le kendo (剣道), escrime au sabre de bambou (竹刀, shinai), et le iaijutsu (居合術), l'art de dégainer, couper et rengainer d'un seul geste ; la coupe d'essai sur des bottes de paille est le tameshigiri (試し切り). Masamune (正宗) est un forgeron légendaire : prêter l'un de ses sabres dit la fortune et le rang de son propriétaire.
+{{mw-054-kendo}} {{mw-054-iai}} {{mw-054-masamune}}
+
+## Lexique
+- 剣道 (kendō) escrime au sabre de bambou
+- 竹刀 (shinai) sabre de bambou
+- 居合術 (iaijutsu) art de dégainer et couper
+- 試し切り (tameshigiri) coupe d'essai
+- 正宗 (Masamune) forgeron de sabres légendaire

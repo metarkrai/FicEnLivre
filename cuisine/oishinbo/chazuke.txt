@@ -1,0 +1,13 @@
+nom: Chazuke (riz au thé)
+japonais: 茶漬け
+en_clair: Riz arrosé de thé ou de bouillon chaud.
+liens: 
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Un bol de riz avec une garniture salée (poisson, prune, algue), arrosé de thé vert ou de dashi. Plat léger de fin de repas.

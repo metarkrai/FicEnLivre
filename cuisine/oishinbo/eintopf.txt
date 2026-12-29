@@ -1,0 +1,22 @@
+nom: Eintopf (potée allemande)
+japonais: アイントプフ
+romaji: aintopufu
+anglais: Eintopf
+francais: eintopf (potée allemande)
+en_clair: Potée allemande d'un seul pot.
+liens: sauerbraten
+pays: Autres
+saveur: salé
+familles: viande
+type: plat
+tome: 2
+chapitre: 15
+statut: à vérifier
+resume: Potée allemande, ici à la choucroute et aux saucisses.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-015-eintopf.jpg | Potée choucroute et saucisses
+notes_mw: oui
+
+## L'essentiel
+L'eintopf est une potée complète allemande, aux ingrédients variables, cuite dans une seule marmite : viande, choucroute, saucisses. On y met par exemple des saucisses de Francfort (porc et bœuf, façon hot-dog) ; certains lui préfèrent le liverwurst, saucisse de foie parfois si lisse qu'on la tartine.
+{{mw-015-eintopf}}

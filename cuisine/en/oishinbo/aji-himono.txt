@@ -1,0 +1,38 @@
+nom: Aji no himono: dried horse mackerel
+en_clair: Horse mackerel split, brined and dried.
+resume: Horse mackerel split open, soaked in salt water, dried, then grilled.
+litteral: dried fish of horse mackerel
+autres_noms: aji hiraki
+legendes: Dried horse mackerel on the grill | Very fresh horse mackerel in the bucket | Scrubbing the black membrane under water | Soaking in salt water | Drying on a rack, flesh side up | Frozen horse mackerel for industry | Dried horse mackerel for breakfast: p.112 | Dried butterfish: p.113 | Dried barracuda: p.113 | Whole dried sardine: p.113 | Yûko’s Japanese breakfast: p.10 | Dried saury with the head on: p.13 | Dried horse mackerel without the head: p.14
+
+## The essentials
+Himono is fish opened, salted, dried then grilled. Home drying in sun and wind stands against the factory product, made from frozen horse mackerel in hot-air dryers, now the rule: a wild-caught, sun-dried one is rare.
+{{t29-aji-grille}} {{t42-aji-himono}} {{t29-aji-usine}}
+## Technique
+Start with very fresh fish, open and gut it, scrub the black belly membrane under water, soak in brine, then dry on a rack, flesh up, in the wind, until the surface is dry. In summer avoid full sun, which heats the fish.
+{{t29-aji-frais}} {{t29-aji-nettoyage}} {{t29-aji-saumure}} {{t29-aji-sechage}}
+## The dried fish tray
+With horse mackerel: kamasu (barracuda), ibodai, with a prized slight astringency, whole sardine (maruboshi), [[kusaya|kusaya]] and sanma (saury). Some remove the mackerel's head, finding it unpleasant; for lovers, head and belly bones are part of the pleasure.
+{{t42-himono-ibodai}} {{t42-himono-kamasu}} {{t42-himono-iwashi}} {{t48-petit-dejeuner}} {{t48-sanma-himono}} {{t48-aji-sans-tete}}
+## Good to know
+Outdoors in warm or damp weather fish can spoil: drying in the fridge, on a rack and uncovered, is safer. Cook well (at least 60 °C for 1 minute against anisakis), eat soon or freeze.
+
+## Simple recipe
+### Ingredients (serves 2)
+- 2 very fresh horse mackerel
+- 500 ml water and 30 to 50 g salt (a 6 to 10 % brine)
+
+### Steps
+1. Split the fish from the belly or the back, gut and rinse carefully.
+2. Soak 60 minutes in the brine in the refrigerator.
+3. Rinse briefly and pat dry with kitchen paper.
+4. Lay flesh side up on a rack and dry in the refrigerator, uncovered, until the surface is dry.
+5. Grill over medium heat until cooked through.
+
+## Detailed recipe
+Brine strength depends on how fatty the fish is and on taste: the manga uses water as salty as the sea (about 3 %) for two hours, Japanese recipes about 10 % for 60 minutes.
+
+## Glossary
+- 干物 (ひもの) dried fish
+- 天日干し (てんぴぼし) sun drying
+- 腹開き (はらびらき) splitting from the belly

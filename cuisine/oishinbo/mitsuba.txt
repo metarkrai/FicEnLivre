@@ -1,0 +1,13 @@
+nom: Mitsuba
+japonais: 三つ葉
+en_clair: Herbe à trois feuilles, proche du persil et du céleri.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+On l’ajoute en fin de cuisson aux bouillons, au riz et aux œufs. À défaut : persil plat ou feuilles de céleri.

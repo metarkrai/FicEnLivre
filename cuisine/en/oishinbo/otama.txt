@@ -1,0 +1,8 @@
+nom: Ladle
+en_clair: Round ladle, also used as a measure.
+resume: Round ladle, also used as a measure.
+## The essentials
+The ladle holds a fixed amount: it is used for measuring. Two common sizes, 90 cc (half a go) and 180 cc (one go); the one used in Japanese cooking (hasseki-dama) holds about 150 cc.
+## Glossary
+- お玉 (おたま) ladle
+- 合 (ごう) unit of 180 ml

@@ -1,0 +1,49 @@
+nom: Truite de mer confite à basse température et kombu
+japonais: オーシャン・トラウトの低温調理
+litteral: 
+romaji: 
+anglais: Confit ocean trout with kombu
+francais: 
+en_clair: Un pavé de truite noyé dans l’huile d’olive, cuit très doucement, couvert de kombu et de ciboulette.
+autres_noms: 
+theme: australie
+liens: kombu, tsukudani, saumon-tasmanie, australie
+pays: Australie
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: australie, basse température
+tome: 59
+chapitre: 542
+pages: 
+episode: 
+image: t59-truite-assiette.jpg
+planches: t59-truite-assiette.jpg | La truite de mer sous sa couche de kombu : p.139; t59-truite-huile.jpg | La truite noyée dans l'huile d'olive : p.143
+statut: à vérifier
+resume: Le plat signature d’un chef japonais de Sydney : la chair paraît crue mais elle a juste pris.
+note_interne: Le manga dit moins de 50 °C ; la recette publiée (SBS) va à 70 °C pendant 6 à 7 minutes. Durées à tester.
+sources: https://www.sbs.com.au/food/recipes/confit-ocean-trout
+verification: tome 59 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le chef Wakuda, installé à Sydney, poivre la truite, la plonge dans l’huile d’olive et la passe au four vapeur à moins de 50 °C. Sur le dessus, du [[kombu]] haché au goût de [[tsukudani]] et de la ciboulette fine (asatsuki) : le manga précise que le kombu est le seul assaisonnement. La truite de mer d’Australie est une truite arc-en-ciel élevée en eau salée.
+
+Famille : salmonidés. En France, les poissons proches sont la truite de mer, la truite arc-en-ciel et le saumon atlantique.
+
+## À savoir
+Une cuisson à 50 ou 70 °C aussi courte ne garantit pas la destruction des parasites ni des bactéries : choisir un poisson très frais prévu pour être mangé cru, ou congelé au préalable à −20 °C au moins 24 heures (7 jours dans un congélateur ménager). À éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 2 pavés de truite de mer ou de saumon sans peau (150 g chacun)
+- Huile d’olive (assez pour les couvrir)
+- Poivre noir
+- 3 cuillères à soupe de tsukudani de kombu, haché
+- Ciboulette
+- Quelques gouttes de citron (facultatif)
+
+### Étapes
+1. Poivrez les pavés et posez-les dans un petit plat ; couvrez d’huile d’olive.
+2. Chauffez l’huile doucement, au bain-marie ou à four très doux, sans dépasser 70 °C, et gardez au thermomètre.
+3. Retirez au bout de 10 à 15 minutes, quand la chair s’effeuille mais reste translucide.
+4. Égouttez, couvrez de kombu haché et de ciboulette ciselée, servez tiède.

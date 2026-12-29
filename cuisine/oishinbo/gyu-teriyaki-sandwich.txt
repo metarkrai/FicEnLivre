@@ -1,0 +1,48 @@
+nom: Sandwich au bœuf teriyaki
+japonais: 牛の照り焼きサンドイッチ
+litteral: 
+romaji: 
+anglais: Beef teriyaki sandwich
+francais: 
+en_clair: Du bœuf maigre mariné au saké et au soja, avec de la laitue.
+autres_noms: 
+theme: 
+liens: sake, shoyu, teriyaki
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: sandwich, bœuf, teriyaki
+tome: 54
+chapitre: 499
+pages: 
+episode: 
+image: t54-coupe-sandwich.jpg
+planches: t54-coupe-sandwich.jpg | La coupe du sandwich : p.181; t54-marinade.jpg | Le bœuf mariné au saké et au soja : p.191; t54-teriyaki-sandwich.jpg | Le sandwich au bœuf teriyaki : p.192
+statut: à vérifier
+resume: Le jus de cuisson réduit fait la sauce.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/142547209081061645
+verification: tome 54 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des tranches fines de bœuf peu gras marinent dans du [[sake]] et de la sauce soja, puis cuisent à la poêle. On réduit le jus de cuisson avec la marinade pour une sauce, on y retrempe la viande, et on la glisse avec de la laitue dans du pain grillé bien beurré. Dans le récit, c’est la proposition de Kurita pour la boutique de sandwichs.
+
+## À savoir
+Jetez la marinade crue ou faites-la bouillir. Contient blé, soja et lait.
+
+## Recette simple
+### Ingrédients
+- 200 g de bœuf maigre en fines tranches
+- 2 cuillères à soupe de saké
+- 2 cuillères à soupe de sauce soja
+- 4 feuilles de laitue
+- 4 tranches de pain de mie
+- beurre
+
+### Étapes
+1. Marinez le bœuf 15 minutes dans le saké et la sauce soja.
+2. Égouttez et saisissez à la poêle.
+3. Faites bouillir la marinade et le jus jusqu’à épaississement.
+4. Retrempez la viande dans la sauce.
+5. Grillez le pain, beurrez, garnissez de laitue et de bœuf.

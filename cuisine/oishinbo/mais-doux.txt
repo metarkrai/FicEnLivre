@@ -1,0 +1,33 @@
+nom: Maïs doux
+japonais: スウィートコーン
+litteral: 
+romaji: suwīto kōn
+anglais: 
+francais: maïs doux
+en_clair: Maïs sucré comme un fruit, à manger tôt.
+autres_noms: 
+theme: 
+liens: soupe-mais-crabe
+pays: Japon
+saveur: 
+familles: légume
+type: ingrédient
+etiquettes: jeu DS, légume
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Maïs sucré comme un fruit, à manger tôt.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+saison: été
+
+## L'essentiel
+Aussi sucré qu'un fruit, tendre, juteux, parfumé. Mais après la récolte, le sucre et les nutriments diminuent de moitié : à manger fraîchement cueilli, de préférence le matin quand le sucre est au plus haut.
+
+## Lexique
+- スウィートコーン maïs doux
+- もぎたて cueilli à l'instant

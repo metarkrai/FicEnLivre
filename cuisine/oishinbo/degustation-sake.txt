@@ -1,0 +1,32 @@
+nom: Dégustation de saké à l’aveugle
+japonais: 利き酒会
+litteral: 
+romaji: 
+anglais: Blind sake tasting
+francais: 
+en_clair: Goûter des sakés numérotés, noter, recracher, rincer la bouche.
+autres_noms: 
+theme: 
+liens: sake, junmai-shu, vin-et-sake-mer
+pays: Japon
+saveur: salé
+familles: boisson
+type: notion
+etiquettes: saké, dégustation, junmai
+tome: 54
+chapitre: 494, 498
+pages: 
+episode: 
+image: t54-bouteilles-lettres.jpg
+planches: t54-bouteilles-lettres.jpg | Les bouteilles sans étiquette, marquées d’une lettre : p.84; t54-crachoir.jpg | Le récipient où l’on recrache : p.169; t54-feuille.jpg | La feuille de notation : p.169; t54-numero.jpg | La bouteille numérotée : p.170
+statut: à vérifier
+resume: 53 junmai, des notes de 3 à 1, et des surprises.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 54 lu page par page ; fiche de repères
+
+## L'essentiel
+Au club Shusen-no-kai, 53 junmai numérotés sont goûtés à l’aveugle, chacun noté de 3 à 1. On recrache dans le récipient prévu et l’on boit de l’eau de temps en temps, sinon le nez et la langue se fatiguent. Plusieurs convives notent mal leur propre favori : l’étiquette influence le jugement. Plus tôt, on goûte aussi des bouteilles sans étiquette, marquées d’une lettre.
+
+## À savoir
+Recrachez : l’ivresse fausse le jugement. L’alcool est à consommer avec modération ; il est à éviter pendant la grossesse.

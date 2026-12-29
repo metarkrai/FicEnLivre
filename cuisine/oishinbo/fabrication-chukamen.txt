@@ -1,0 +1,62 @@
+nom: Nouilles chinoises étirées à la main
+japonais: 手延べ中華麺
+litteral: 
+romaji: tenobe chūkamen
+anglais: hand-pulled noodles
+francais: nouilles étirées à la main
+en_clair: Pâte pétrie, reposée, étirée et repliée.
+autres_noms: 
+theme: nouilles
+liens: kansui, ramen, bouillon-ramen
+pays: Japon
+saveur: salé
+familles: céréale
+type: fabrication
+etiquettes: 
+tome: 2, 38
+chapitre: 17, 345, 346, 347, 348, 349
+episode: 24
+image: t02-fabrication-chukamen-1.jpg
+planches: t02-fabrication-chukamen-1.jpg | La pâte; t02-fabrication-chukamen-2.jpg | Premier étirage; t02-fabrication-chukamen-3.jpg | Étirer et replier; t02-fabrication-chukamen-4.jpg | Les fils se multiplient; t02-fabrication-chukamen-5.jpg | Pochage; t38-caisse-nouilles.jpg | Les nouilles rangées en caisse pour maturer : p.43; t38-petrir.jpg | Pétrir la pâte à nouilles : p.58; t38-mache-nouilles.jpg | La tenue des nouilles sous la dent : p.86; t38-eau-farine.jpg | Ajouter l'eau et le kansui à la farine : p.104; t38-etirer.jpg | Étirer le boudin de pâte : p.104; t38-etirer-fils.jpg | Les fils se multiplient : p.105; t38-couper.jpg | Couper la pâte abaissée : p.105; t38-udon-comparaison.jpg | L'udon, plus moelleux, pour comparer : p.115; t38-sac-prime-hard.jpg | La farine australienne Prime Hard : p.116; t38-farine-main.jpg | La farine à nouilles : p.117; t38-bambou.jpg | Presser la pâte avec une perche de bambou : p.118; t38-essai-abc.jpg | Comparer les nouilles avec et sans œuf : p.120
+statut: à vérifier
+sources: 
+resume: Pâte pétrie, reposée, étirée et repliée.
+
+## L'essentiel
+La tenue des nouilles chinoises vient du gluten (gliadine et gluténine). Le [[kansui]], eau alcaline, le renforce ; en excès, il jaunit la pâte et laisse un goût de bicarbonate.
+{{t02-fabrication-chukamen-1}} {{t38-eau-farine}}
+## La tenue
+Le koshi a quatre visages : la coupure nette (putsuri), la coupure brusque (puttsun), la résistance moelleuse avant de céder (mochimochi) et le ferme qui rebondit (shikoshiko).
+{{t38-mache-nouilles}}
+## La farine
+La Prime Hard d'Australie, riche en protéines (13 % ou plus), est recommandée ; l'udon demande une farine moyenne, plus riche en moelleux d'amidon.
+{{t38-sac-prime-hard}} {{t38-farine-main}} {{t38-udon-comparaison}}
+## Technique
+- Pétrir, laisser reposer, étirer et replier jusqu'à des fils fins ; ou abaisser et couper.
+- On peut presser la pâte en s'asseyant sur un long bambou : un réseau de gluten serré sans étirer à la main.
+- Dans les échoppes, les nouilles mûrissent un à deux jours avant cuisson.
+- Cuire en grande eau : un bouillonnement trop violent abîme la surface et le goût fuit.
+{{t38-petrir}} {{t38-etirer}} {{t02-fabrication-chukamen-2}} {{t02-fabrication-chukamen-3}} {{t02-fabrication-chukamen-4}} {{t38-etirer-fils}} {{t38-couper}} {{t38-bambou}} {{t38-caisse-nouilles}} {{t02-fabrication-chukamen-5}}
+## Avec ou sans œuf
+Après trois essais, une pâte à l'œuf, un peu plus fine, plus salée et plus travaillée, peut l'emporter.
+{{t38-essai-abc}}
+
+## Recette simple
+### Ingrédients
+- 500 g de farine de blé assez riche en gluten (T45 de gruau ou T65)
+- Environ 230 ml d'eau et 5 g de sel
+- Du kansui, mélange de sels alcalins, dosé selon l'emballage
+- Un peu de farine ou de fécule pour que les fils ne collent pas
+
+### Étapes
+1. Dissolvez le sel et le kansui dans l'eau, versez sur la farine et pétrissez longuement jusqu'à obtenir une pâte lisse.
+2. Couvrez la pâte et laissez-la reposer pour que le réseau de gluten se détende et devienne extensible.
+3. Roulez un long boudin, étirez-le en écartant les bras, puis pliez-le en deux et recommencez plusieurs fois.
+4. Farinez entre chaque pliage pour séparer les fils, puis coupez les extrémités épaisses tenues dans les mains.
+5. Plongez aussitôt les nouilles dans une grande marmite d'eau bouillante, égouttez-les et servez-les dans un bouillon chaud.
+
+## Lexique
+- 麺 (めん) nouilles
+- 練る (ねる) pétrir
+- 腰 (こし) tenue, nerf
+- 梘水 (かんすい) eau alcaline

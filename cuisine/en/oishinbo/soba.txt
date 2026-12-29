@@ -1,0 +1,32 @@
+nom: Soba
+en_clair: Buckwheat noodles, cold or hot.
+resume: Buckwheat noodles, cold or hot.
+litteral: buckwheat
+legendes: Year-end soba delivered in boxes: p.162 | Buckwheat seeds | Zaru soba | Buckwheat in flower | New soba, greenish | Sack of Tasmanian buckwheat | Boiling in a big pot | Cold soba on a slatted tray, with the sauce | Fresh soba on their slatted box: p.168 | Boiling in plenty of water: p.185 | Boiling soba in a basket: p.184 | Tempura soba at the counter: p.185 | Fresh noodles delivered in trays: p.186 | Cutting the noodles by hand: p.110 | Buckwheat grown in Tasmania: p.116 | Soba in hot broth: p.112 | Cold soba on a tray with its dipping sauce: p.112 | New-crop soba on its tray: p.106 | Buckwheat kept cold: p.106 | Kneading, boiling and rinsing: three uses of water: p.110
+legendes_photos: Cold soba
+
+## The essentials
+Soba (そば or 蕎麦) is one of Japan's emblematic noodles, made from buckwheat. Most also contain wheat, because pure buckwheat, very low in gluten, breaks easily: 100% buckwheat is more delicate and takes skill. The most fragrant buckwheat is freshly harvested and milled.
+{{mw-012-soba}} {{t23-soba-champ}} {{t23-soba-graines}} {{t23-soba-seiro}}
+## New crop and season
+The harvest is in autumn: greenish shin-soba smells best; with it, here from Nagano, skip wasabi and leek, which erase aroma and sweetness (see [[oroshi-soba]] and [[yakumi]]). By summer the flour is a year old, and a saying goes that even a dog will not take it. Solutions: grow in the southern hemisphere, in Tasmania (about 40° south), cool, dewy, with wide day-night swings; or store grain cold under nitrogen and mill just before kneading.
+{{t23-soba-nouveau}} {{t23-soba-sac}} {{t59-soba-champ}} {{t60-soba-zaru}} {{t60-soba-grains}}
+## Kneading and cooking
+Kneading, boiling and rinsing need very good [[eau|water]]: even filtered tap water can harden the taste. Hand-cut noodles are boiled in plenty of water, which makes them smooth and firm; they were once steamed ([[mushi-soba|mushi soba]]), hence the seiro tray. See [[sobagaki]] for the uncut dough.
+{{t59-soba-coupe}} {{t60-soba-eau}} {{t23-soba-cuisson}} {{t43-soba-pochage}} {{t43-soba-boite}} {{t51-panier}}
+## At table
+- Cold on a tray (zaru soba, [[mori-soba]]) with sauce.
+- In hot broth (kake).
+- With tempura at a standing counter: boiled to order, one portion per basket, broth of second-grade dried fish without glutamate.
+- Toshikoshi soba: on the last working day of the year, noodles that "cross the year", lucky even if a little soft.
+{{t32-zaru-soba-plateau}} {{t59-soba-zaru}} {{t59-soba-kake}} {{t51-soba-tempura}} {{t51-soba-caisses}} {{t15-toshikoshi-boites}}
+## Styles
+Two historic houses: Yabu (藪そば), with a powerful tsuyu; Sarashina (更科), pure white noodles of first flour, tender and light, with a light tsuyu. In Sydney too, a restaurant wins Australians over to "SOBA".
+## Good to know
+Buckwheat allergy can be severe.
+
+## Glossary
+- そば (soba) buckwheat, buckwheat noodles
+- 蕎麦 (soba) same, in kanji
+- 藪そば (Yabu soba) soba style and house
+- 更科 (Sarashina) white noodles

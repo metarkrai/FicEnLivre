@@ -1,0 +1,34 @@
+nom: Black-bass (achigan à grande bouche)
+japonais: ブラックバス
+litteral: 
+romaji: 
+anglais: Largemouth black bass
+francais: 
+en_clair: Un poisson d’eau douce américain, très combatif, introduit au Japon.
+autres_noms: 
+theme: 
+liens: funazushi, ayu, parasites-eau-douce
+pays: Amérique du Nord
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: pêche, environnement
+tome: 60
+chapitre: 548
+pages: 
+episode: 
+image: t60-blackbass.jpg
+planches: t60-blackbass.jpg | Un black-bass pêché au lac Biwa : p.87
+statut: à vérifier
+resume: La vedette de la pêche sportive, accusée de dévorer les œufs des poissons du lac Biwa.
+note_interne: 
+sources: https://www.fishipedia.fr/fr/poissons/micropterus-salmoides
+verification: tome 60 lu page par page ; fiche de repères
+
+## L'essentiel
+Famille : centrarchidés (la même que la perche-soleil). En France, l’espèce a été introduite à la fin du XIXe siècle et vit dans de nombreux plans d’eau ; les poissons français d’aspect et de cuisine proches sont la perche et la perche-soleil.
+
+Dans le manga, un militant de la protection de la nature pêche le black-bass et le relâche. Yamaoka lui répond que ce poisson étranger, relâché par des pêcheurs dans tout le pays après son introduction au lac Ashi comme poisson de table, mange les œufs des nigorobuna (le carassin du [[funazushi]]) et menace aussi l’[[ayu]].
+
+## À savoir
+Ne jamais transporter ni relâcher un poisson vivant dans un autre plan d’eau. Se renseigner sur les règles de pêche locales. À manger bien cuit (parasites d’eau douce).

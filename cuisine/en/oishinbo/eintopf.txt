@@ -1,0 +1,8 @@
+nom: Eintopf (German one-pot stew)
+en_clair: German one-pot stew.
+resume: A German stew, here with sauerkraut and sausages.
+legendes_photos: Sauerkraut stew with sausages
+
+## The essentials
+Eintopf is a complete German one-pot stew with varying ingredients: meat, sauerkraut, sausages. It may hold frankfurters (pork and beef, hot-dog style); some would rather have liverwurst, a liver sausage sometimes smooth enough to spread.
+{{mw-015-eintopf}}

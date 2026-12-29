@@ -1,0 +1,11 @@
+nom: Kobu-cha (kelp tea)
+en_clair: Hot drink made with kelp.
+resume: Kelp steeped in hot water.
+legendes_photos: Kelp tea
+
+## The essentials
+Kobu-cha (コブ茶) is kombu seaweed infused in hot water. In Japan it is sometimes called "kombucha"; elsewhere that word means a tea fermented by yeasts and bacteria, unrelated to the seaweed.
+{{mw-034-kobucha}}
+
+## Glossary
+- コブ茶 (kobucha) kombu tea

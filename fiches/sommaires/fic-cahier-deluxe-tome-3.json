@@ -1,0 +1,100 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Chapitre 63",
+   "niveaux": [
+    "Seconde partie - La Vie, La Mort, et tout ce qu'il y a entre les deux",
+    "Arc 5 : Seules au milieu des croix"
+   ]
+  },
+  {
+   "n": 27,
+   "debut": "Chapitre 79",
+   "niveaux": [
+    "Seconde partie - La Vie, La Mort, et tout ce qu'il y a entre les deux",
+    "Arc 6 : Un sourire sur un masque à deux visages"
+   ]
+  },
+  {
+   "n": 48,
+   "debut": "Règles du Jeu de la Vie et de la Mort : The Rulebook.",
+   "niveaux": [
+    "Règles du Jeu de la Vie et de la Mort : The Rulebook."
+   ]
+  }
+ ],
+ "masquer": [
+  3,
+  6,
+  7,
+  11,
+  12,
+  14,
+  18,
+  25,
+  26,
+  28,
+  44,
+  45,
+  47,
+  48
+ ],
+ "titres": [
+  "avantpropos",
+  "chapitre63",
+  "annexeduchapitre",
+  "chapitre64",
+  "chapitre65",
+  "annexeduchapitre",
+  "revealofficiellebodycountderoxane",
+  "chapitre66",
+  "chapitre67",
+  "chapitre68",
+  "annexeduchapitre",
+  "whatifchoix3",
+  "chapitre69",
+  "annexeduchapitre",
+  "chapitre70",
+  "chapitre71",
+  "chapitre72",
+  "annexeduchapitre",
+  "chapitre73",
+  "chapitre74",
+  "chapitre75",
+  "chapitre76",
+  "chapitre77",
+  "chapitre78",
+  "annexeduchapitre",
+  "quiddalan",
+  "chapitre79",
+  "annexeduchapitre",
+  "chapitre80",
+  "chapitre81",
+  "chapitre82",
+  "chapitre83",
+  "chapitre84",
+  "chapitre85",
+  "chapitre86",
+  "chapitre87",
+  "chapitre88",
+  "chapitre89",
+  "chapitre90",
+  "chapitre91",
+  "chapitre92",
+  "chapitre93",
+  "chapitre94",
+  "annexeduchapitre",
+  "whatifretardavecla1",
+  "chapitre95",
+  "annexeduchapitre",
+  "reglesdujeudelavieetdelamorttherulebook",
+  "globecalendrierdesevenementsprincipauxdelaficglobe"
+ ]
+}

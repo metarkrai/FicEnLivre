@@ -1,0 +1,39 @@
+nom: Ayu tempura
+en_clair: Small whole ayu fried in a very light batter in sesame oil.
+resume: Choosing an ayu of about 10 cm from a good river and frying it in a light sesame oil gives a tempura where the bitterness of the innards stays mild.
+litteral: river fish tempura
+autres_noms: 稚鮎の天ぷら
+legendes: Ayu on the leaf | Dipped in the batter | In the oil bath | Tempura draining on paper | Second ayu tempura | A young ayu in tempura: p.129
+legendes_photos: sweetfish tempura
+
+## The essentials
+The whole ayu, coated in batter and fried, is eaten with bones and innards, so size matters: about 10 cm. Too big, the skin and backbone harden; too small, it has no flavour. Very young ayu are also eaten head and bones included, delicate flesh with plenty of taste.
+The river counts: a wide, fast current where the fish has grazed the algae on the stones, like the Hozu in a good year. Between rivers the difference shows mostly in the aroma.
+{{t08-ayu-feuilles}} {{t43-chiayu-tempura}}
+## Technique
+- Oil: Japanese white sesame gently toasted then pressed, less aromatic than a heavily toasted oil, which lets the fish speak; it scents without weighing down.
+- Batter: very light, with iced water, barely mixed and never beaten.
+- Frying: about 170-180 °C, a few fish at a time to keep the oil hot.
+- Serving: drain on paper and eat at once. The ayu keeps its fresh-grass flavour and slight bitterness.
+{{t08-ayu-pate}} {{t08-ayu-friture}} {{t08-ayu-tempura}} {{t08-ayu-tempura2}} {{mw-067-tempura}}
+
+## Simple recipe
+### Ingredients
+- 8 small ayu of 10 cm, gutted or not (depending on size), patted dry
+- 100 g sifted wheat flour, 150 ml iced water, a few ice cubes, 1 pinch of salt
+- untoasted white sesame oil, or neutral oil mixed with sesame
+- sea salt, and mustard or vinegar for dipping
+
+### Steps
+1. Salt the ayu lightly, dry them, then flour them thinly.
+2. Mix the sifted flour, iced water and salt with chopsticks, leaving a few lumps, without stirring.
+3. Heat the oil to 175 °C and dip the fish, held by the tail, into the batter.
+4. Fry four or five at a time, about 3 minutes, turning, until the batter is pale and crisp.
+5. Drain on kitchen paper and serve at once, with sea salt.
+
+## Glossary
+- 鮎 (あゆ) ayu, river fish
+- 胡麻油 (ごまあぶら) sesame oil
+- 玉締め (たましめ) pressing
+- 衣 (ころも) tempura batter
+- 鮎のテンプラ (ayu no tenpura) ayu tempura

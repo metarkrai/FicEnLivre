@@ -1,0 +1,20 @@
+nom: Soy sauce (shoyu)
+en_clair: Liquid seasoning of fermented soybeans and wheat.
+resume: Liquid seasoning of fermented soybeans and wheat.
+litteral: oil (juice) of fermented sauce
+legendes: The bottle of soy sauce: p.199 | Long-aged soy sauce: p.200
+legendes_photos: Mitsuboshi soy sauce
+
+## The essentials
+Soybeans, wheat, salt and [[koji]]: fermentation in brine then pressing. Two families: honjōzō (traditional brewing) and blends with soy residue or additives. The truest is naturally fermented, matured two summers with daily stirring of the moromi, from Japanese soybeans with no additives.
+{{t38-bouteille-shoyu}} {{mw-070-shoyu}}
+## Types
+- Koikuchi: common, dark.
+- Usukuchi: pale but saltier.
+- Tamari: almost no wheat.
+{{t38-shoyu-bol}}
+
+## In cooking
+A long-matured natural sauce (whole soybeans, two summers of fermentation plus one more) brings plenty of glutamate, with a rounder taste and no marine smell: enough to rival nam pla in a broth.
+## Good to know
+Quick versions add hydrolysed protein, sugar or flavourings: read the ingredient list.

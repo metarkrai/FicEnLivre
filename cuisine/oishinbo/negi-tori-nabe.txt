@@ -1,0 +1,49 @@
+nom: Marmite de poulet aux trois negi
+japonais: 鳥鍋
+litteral: 
+romaji: 
+anglais: Chicken hotpot with three kinds of negi
+francais: 
+en_clair: Une marmite de poulet où la vraie vedette est la longue ciboule japonaise : trois variétés cuites à la suite pour les comparer.
+autres_noms: 
+theme: 
+liens: negi, shimonita-negi, kombu
+pays: Japon
+saveur: salé
+familles: volaille, légume
+type: plat
+etiquettes: marmite, poulet, negi
+tome: 61
+chapitre: 557
+pages: 
+episode: 
+image: t61-tori-nabe.jpg
+planches: t61-tori-nabe.jpg | La marmite de poulet prête à cuire : p.85; t61-trois-negi.jpg | Les negi, vedettes de la marmite : p.86
+statut: à vérifier
+resume: Poulet d’abord, puis le negi de Kyoto, de Tokyo et de Gunma.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/373593884132901128
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On commence par le poulet seul dans la marmite, puis on goûte trois [[negi|negi]] : le kujō de Kyoto, aux feuilles vertes croquantes et très parfumées ; le senju de la région de Tokyo, au long fût blanc, moelleux et doux ; le [[shimonita-negi|shimonita]] de Gunma, gros et court, piquant cru et fondant une fois cuit. Dans le manga, cette marmite sert à faire comprendre à un jeune romancier qu’un détail oublié peut changer tout un récit.
+
+## À savoir
+Le poulet doit être cuit à cœur (75 °C) et les ustensiles du cru ne servent pas au cuit. Les negi chauds restent brûlants au centre.
+
+## Recette simple
+### Ingrédients
+- 600 g de cuisse de poulet
+- 1 morceau de kombu (5 g)
+- 1 litre d’eau
+- 3 cuillerées à soupe de saké
+- 1 cuillerée à café de sel
+- 3 sortes de ciboule ou de jeunes poireaux
+- ponzu
+
+### Étapes
+1. Faites tremper le kombu 30 minutes dans l’eau.
+2. Chauffez, retirez le kombu avant l’ébullition, ajoutez le poulet, écumez.
+3. Salez, ajoutez le saké et cuisez 10 minutes à feu doux.
+4. Mangez le poulet, puis ajoutez les negi variété par variété.
+5. Trempez dans le ponzu.

@@ -1,0 +1,18 @@
+nom: Azuki
+japonais: 小豆
+en_clair: Petit haricot rouge, base de la pâte sucrée anko.
+liens: anko
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+tome: 56
+chapitre: 511
+image: t56-an-cuisson.jpg
+planches: t56-an-cuisson.jpg | La cuisson des haricots au grand chaudron : p.63
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Cuit avec du sucre, le haricot rouge donne l'anko des pâtisseries japonaises ; il colore aussi le riz de fête. La Chine fourrait ses manju de viande ; les moines zen l'ont remplacée par des haricots, et l'azuki japonais, sélectionné au fil du temps, l'a emporté par son parfum. Voir [[anko]].
+{{t56-an-cuisson}}

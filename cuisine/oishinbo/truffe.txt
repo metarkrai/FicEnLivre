@@ -1,0 +1,22 @@
+nom: Truffe
+japonais: トリュフ
+romaji: toryufu
+anglais: truffle
+francais: truffe
+en_clair: Champignon souterrain au parfum puissant.
+liens: foie-gras
+pays: France
+saveur: neutre
+familles: champignon
+type: ingrédient
+tome: 1
+chapitre: 2
+statut: à vérifier
+resume: Champignon souterrain très recherché pour son parfum puissant et riche.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-002-truffe.jpg | Truffes noires ; mw-040-salade-truffe.jpg | salade à la truffe ; mw-040-truffes.jpg | des truffes entières
+notes_mw: oui
+
+## L'essentiel
+La truffe est un champignon souterrain très recherché pour son parfum puissant et riche, servi par exemple en salade dans un banquet. On l'associe aux cochons, longtemps employés pour la repérer et la déterrer ; comme ils abîment le mycélium en fouillant, on préfère aujourd'hui les chiens, qui n'aiment pas la manger et n'essaient pas de la déterrer.
+{{mw-002-truffe}} {{mw-040-truffes}} {{mw-040-salade-truffe}}

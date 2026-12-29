@@ -1,0 +1,36 @@
+nom: Straw-made natto
+en_clair: Natto made the old way in a straw bundle, with the bacterium naturally present on the straw.
+resume: Cooked soybeans packed piping hot into scalded straw, kept at about 40 °C for a day: the straw brings the natto bacterium.
+litteral: straw natto
+autres_noms: わらづと納豆
+legendes: Straw bundle and tray of natto | Opened bundle with the hot soybeans | Tightened bundle, kept at 40 °C | Two bowls of natto | Stringy natto and daitokuji
+legendes_photos: natto in straw
+
+## The essentials
+Traditional nattō is made in rice straw, which naturally carries the bacterium. The wrapping matters as much as the bean: with the same beans, straw nattō and polystyrene-tub nattō, seeded with cultured bacteria, smell different. It differs from daitokuji nattō, a dry, stringless fermented soybean: two fermentations of different kinds.
+{{t08-natto-wara}} {{mw-066-paille}}
+## Technique
+- Scald the straw with boiling water: other germs die, the nattō bacterium survives as a spore.
+- Open the bundle in the middle, pour in the just-cooked, hot soybeans, which wakes the spore; tighten at the top.
+- Keep at about 40 °C (the bacterium works between 40 and 42 °C) for 15 to 24 hours.
+- It needs oxygen: the bundle breathes through the straw.
+{{t08-natto-wara-ouvert}} {{t08-natto-presse}} {{t08-natto-bols}} {{t08-natto-types}}
+
+## Simple recipe
+### Ingredients
+- 200 g dry soybeans, soaked overnight
+- 1 bundle of clean, untreated rice straw, or 3 handfuls of chopped straw
+- boiling water for scalding
+
+### Steps
+1. Cook the soaked beans until one crushes between two fingers, about 1 hour in a casserole or 20 minutes under pressure.
+2. Plunge the straw into boiling water a few minutes, then drain.
+3. Open the bundle in the middle and pour in the hot beans, without waiting, packing them with a spoon.
+4. Tighten the bundle at the top, wrap in a cloth and keep at about 40 °C for a day (cool box with a hot water bottle).
+5. The natto is ready when the beans pull into long strings; keep it cold.
+
+## Glossary
+- 納豆菌 (なっとうきん) natto bacterium
+- 藁 (わら) rice straw
+- 煮豆 (にまめ) cooked soybeans
+- 保温 (ほおん) keeping warm

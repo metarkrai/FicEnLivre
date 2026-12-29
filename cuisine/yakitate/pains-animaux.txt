@@ -1,0 +1,27 @@
+nom: Pains en forme d’animaux
+japonais: 
+romaji: 
+anglais: 
+francais: 
+en_clair: Façonnage et couleurs.
+autres_noms: 
+theme: cuisson
+liens: 
+pays: Japon
+saveur: 
+familles: pain
+type: technique
+etiquettes: 
+tome: 5
+chapitre: 
+episode: 
+image: y05-pain-tortue.jpg
+planches: y05-tortue-dragon-p9.jpg | Le pain tortue d'Azuma : p.9; y05-tortue-p10.jpg | La tortue, vue de profil : p.10; y05-pain-crabe.jpg | Le pain crabe de Katsuo : p.49; y05-pain-cochon.jpg | Le pain visage souriant (cochon) : p.50
+statut: à vérifier
+resume: Façonnage et couleurs.
+
+## L'essentiel
+Tortue colorée en vert, dragon tressé.
+
+## À savoir
+Colorants alimentaires uniquement.

@@ -1,0 +1,8 @@
+nom: Japanese teapot
+en_clair: Small teapot with a side handle.
+resume: Small teapot with a side handle.
+## The essentials
+Invented in China, the small teapot is used all over Asia where tea is drunk.
+## Glossary
+- 急須 (きゅうす) teapot
+- 茶 (ちゃ) tea

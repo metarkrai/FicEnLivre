@@ -1,0 +1,54 @@
+nom: Tetchan-nabe (marmite d’abats)
+japonais: テッチャン鍋
+litteral: 
+romaji: 
+anglais: Tetchan hot pot
+francais: 
+en_clair: Une marmite coréenne du Japon au gros intestin de bœuf, pimentée et pleine de légumes.
+autres_noms: 
+theme: coree
+liens: coree, miso, abats-preparation, gopchang-guk
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: abats, marmite, gochujang, miso
+tome: 55
+chapitre: 501
+pages: 
+episode: 
+image: t55-tetchan-plateau.jpg
+planches: t55-tetchan-plateau.jpg | Les abats et les légumes prêts à cuire : p.40; t55-tetchan-bol.jpg | La marmite servie au bol : p.41; t55-abats-coreens.jpg | Des morceaux d’abats de bœuf : p.42
+statut: à vérifier
+resume: Des abats croquants et sucrés dans un bouillon au miso et au piment.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/393287523201188192
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+« Tetchan » désigne en coréen le gros intestin. On y ajoute la panse de bœuf en nid d’abeille (« hachinosu ») et l’estomac de porc, nettoyés et blanchis pour ôter l’odeur. Le bouillon est au [[miso]] et au [[sauces-et-ferments|gochujang]], avec beaucoup de sésame ; chou chinois, germes de soja, ciboule et autres légumes cuisent avec. Le gras et le collant des abats donnent un goût sucré qui grandit quand on mâche. Le manga précise qu’à Osaka on parle de « horumon-yaki » pour les abats grillés, d’un mot du Kansai qui veut dire « ce qu’on jette ».
+
+## À savoir
+Le manga fait « juste passer » les abats dans la marmite : ne le faites qu’avec des abats déjà blanchis longuement. Les abats se gâtent vite : achetez-les du jour, gardez-les au froid et cuisez-les à cœur (au moins 75 °C).
+
+## Recette simple
+### Ingrédients
+- 300 g de gros intestin de bœuf nettoyé
+- 200 g de bonnet ou de feuillet cuit
+- 1/4 de chou chinois
+- 200 g de germes de soja
+- 2 oignons nouveaux
+- 2 cuillères à soupe de gochujang
+- 2 cuillères à soupe de miso
+- 2 cuillères à soupe de sauce soja
+- 1 cuillère à soupe de mirin
+- 2 gousses d’ail râpées
+- 3 cuillères à soupe de sésame
+- 600 ml de bouillon
+
+### Étapes
+1. Blanchissez les abats 10 minutes à l’eau bouillante, jetez l’eau, rincez et coupez-les.
+2. Mélangez gochujang, miso, sauce soja, mirin, ail et sésame, puis enrobez-en les abats 30 minutes au froid.
+3. Mettez les légumes dans la marmite, posez les abats dessus et versez le bouillon.
+4. Portez à ébullition, écumez, couvrez et laissez mijoter 10 à 15 minutes jusqu’à cuisson à cœur.
+5. Servez dans des bols.

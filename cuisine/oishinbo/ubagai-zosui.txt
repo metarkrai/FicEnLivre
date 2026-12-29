@@ -1,0 +1,65 @@
+nom: Ubagai-zōsui (soupe de riz à la mactre séchée)
+japonais: 姥貝雑炊
+litteral: soupe de riz à l'ubagai
+romaji: ubagai zōsui
+anglais: dried surf clam rice porridge
+francais: 
+en_clair: Soupe de riz parfumée au bouillon de grosses mactres séchées, à la saveur proche de l'ormeau.
+autres_noms: 姥貝, 北寄貝 (hokkigai)
+theme: riz
+liens: hoshi-awabi, kanbutsu, sake, shoyu, riz, okayu
+pays: Japon
+saveur: salé, umami
+familles: coquillage
+type: plat
+etiquettes: riz, mactre, ubagai, séché, soupe, mitsuba
+tome: 10
+chapitre: 90
+episode: 
+image: t10-ubagai-casserole.jpg
+planches: t10-ubagai-casserole.jpg | Mactres dans la casserole ; t10-ubagai-panier.jpg | Mactres séchées au panier ; t10-ubagai-riz.jpg | Riz rincé à la passoire ; t10-ubagai-riz2.jpg | Riz versé dans le bouillon ; t10-ubagai-bol.jpg | Soupe servie au bol ; t10-hokki-sushi.jpg | Sushi de hokkigai frais
+statut: à vérifier
+resume: Les mactres séchées, mises à mijoter seules avec saké et shoyu, donnent un bouillon profond qui cuit le riz rincé ; mitsuba en finition.
+note_interne: Le manga distingue hokkigai (cru, sushi) et ubagai (séché), alors qu'il s'agit du même coquillage, Pseudocardium sachalinense ; la différence est l'état (frais ou séché). À mettre en à vérifier dans le fichier.
+sources: chapitre ; sources japonaises : ubagai = Pseudocardium sachalinense
+verification: Recette relue dans le chapitre ; naming recoupé.
+photos: mw-090-seches.jpg | ubagai (mactre séchée) ; mw-090-crues.jpg | hokkigai cru ; mw-090-coquille.jpg | mactres dans leur coquille ; mw-090-zosui.jpg | ubagai-zōsui refait d'après le chapitre ; mw-090-sushi.jpg | sushis de hokkigai ; mw-090-hara.jpg | l'actrice Hara Setsuko
+notes_mw: oui
+
+## L'essentiel
+Une soupe de riz aux mactres séchées : le coquillage, mis dans le pot sans autre bouillon, libère une saveur proche de celle de l'ormeau. Avec un peu de saké et de shoyu puis du riz rincé, le plat se fait en peu de minutes et se termine par un brin de mitsuba.
+{{t10-ubagai-casserole}} {{t10-ubagai-bol}} {{mw-090-zosui}}
+## La mactre
+La mactre hokkigai (北寄貝) s'appelle aussi ubagai (ウバ貝). « Ubagai » peut désigner le hokkigai séché, mais la distinction n'est pas générale : au Japon les deux noms s'emploient indifféremment. « Uba » veut dire « vieille femme », d'où un jeu avec « ubazakura » (うば桜), femme âgée à la beauté délicate comme le cerisier.
+{{mw-090-coquille}} {{mw-090-crues}} {{mw-090-seches}} {{t10-ubagai-panier}}
+## Technique
+- Un à un coquillage et demi par personne.
+- Eau, mactres séchées, saké et un peu de shoyu ; laisser infuser jusqu'à ce que le goût soit bien sorti.
+- Riz cuit puis rincé à la passoire pour ôter l'amidon collant, ajouté quand le bouillon est bien extrait ; la soupe est prête quand les grains éclatent.
+- Mitsuba haché sur le dessus.
+{{t10-ubagai-riz}} {{t10-ubagai-riz2}}
+## En sushi
+Le hokkigai frais fait aussi de bons sushi.
+{{t10-hokki-sushi}} {{mw-090-sushi}}
+## Hara Setsuko
+L'actrice fictive Mihara Setsuko (美原節子), évoquée à propos de Kitahara, est clairement inspirée de Hara Setsuko (原節子), née en 1920, vedette de nombreux films primés, aimée des cinéastes Kurosawa et Ozu. Son dernier film date de 1962 ; elle s'est ensuite retirée, disant avoir perdu la passion de jouer, ce qui n'a pas empêché les rumeurs. Elle est morte en 2015 à 95 ans, ce qu'on n'a appris que des mois plus tard.
+{{mw-090-hara}}
+
+## Recette simple
+### Ingrédients
+- 4 mactres séchées (ubagai), 1 litre d'eau, 2 cuillères à soupe de [[sake]], 1 cuillère à soupe de [[shoyu]]
+- 300 g de [[riz]] cuit, un peu de mitsuba
+
+### Étapes
+1. Faites tremper les mactres dans l'eau quelques heures puis portez-les doucement à frémissement avec le saké.
+2. Quand le bouillon a bien pris le goût, ajoutez le shoyu.
+3. Rincez le riz cuit sur une passoire sous l'eau pour ôter son collant, puis versez-le dans le bouillon.
+4. Mijotez jusqu'à ce que les grains éclatent, puis ajoutez le mitsuba et servez.
+
+## Lexique
+- 姥貝 (うばがい) mactre de Sakhaline séchée
+- 北寄貝 (ほっきがい) même coquillage, frais
+- 雑炊 (ぞうすい) soupe de riz
+- ウバ貝 (ubagai) mactre de Sakhaline
+- うば桜 (ubazakura) femme mûre encore séduisante
+- 美原節子 (Mihara Setsuko) actrice fictive

@@ -1,0 +1,57 @@
+nom: Tako (poulpe)
+japonais: 蛸
+litteral: 
+romaji: tako
+anglais: octopus
+francais: poulpe
+en_clair: Poulpe commun, très consommé au Japon.
+autres_noms: タコ, 真蛸 (madako)
+theme: 
+liens: takoyaki, poulpe-huile-olive, poisson-blanc, anisakis, maguro-nakaochi
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: mollusque, céphalopode
+tome: 4, 23, 55
+chapitre: 35, 217, 507, 508
+episode: 
+image: t04-tako-g1.jpg
+planches: t04-tako-g1.jpg | Frotter le poulpe ; t04-tako-g2.jpg | Le plonger peu à peu dans l'eau chaude; t23-tako-bras.jpg | Un bras de poulpe : p.219; t23-tako-peler.jpg | On retire la peau : p.219; t23-tako-emincer.jpg | Tranches très fines : p.220; t23-tako-ponzu.jpg | Usuzukuri et ponzu : p.221; t55-tako-deux.jpg | Deux poulpes à comparer : p.179; t55-tako-cru.jpg | Un poulpe cru sur sa claie : p.181; t55-tako-ventouses.jpg | Des ventouses de tailles différentes : p.192; t55-tako-eau.jpg | L’ébouillantage du poulpe : p.194; t55-tako-petri.jpg | Le poulpe massé à la main : p.198
+statut: à vérifier
+resume: Poulpe commun, ferme et parfumé, qui se cuit rapidement ou très longuement.
+note_interne: Le manga affirme que la plupart des poulpes dits « d'Akashi » sont des produits congelés importés ; non vérifié. Le Japon consomme beaucoup de poulpe, la production nationale étant inférieure aux importations (surtout d'Afrique de l'Ouest, selon un article de 2018 relayé par Tsurinews).
+sources: 
+verification: 
+saison: été
+
+## L'essentiel
+Le poulpe commun (madako) vit un an à un an et demi et se prend surtout dans des pots (takotsubo) ou au chalut. Chair ferme, corsée et un peu sucrée ; aliment du quotidien (takoyaki, salades vinaigrées, sashimi). Le poulpe d'Akashi, pris dans un détroit riche en crabes et crevettes, a des tentacules épais et parfumés ; on en pêche cinq fois moins qu'avant, d'où son prix.
+{{t55-tako-deux}} {{t23-tako-bras}}
+## Choisir
+Ventouses bien marquées, chair brillante, odeur de mer propre.
+## Préparer
+Cru, il est ferme et croquant. Deux poulpes identiques peuvent différer : massé à la main au sel (qui ôte la couche gluante), il reste bon ; massé à la machine et cuit avec plus de sel, ses ventouses rétrécissent, ses pattes s'amincissent, la chair durcit et se délave. Bien le frotter au sel, rincer (ventouses comprises), ébouillanter environ 2 minutes par 100 g puis plonger dans l'eau glacée : les tentacules se resserrent et rougissent. Une cuisson longue et douce l'attendrit.
+{{t04-tako-g1}} {{t55-tako-petri}} {{t04-tako-g2}} {{t55-tako-eau}} {{t55-tako-cru}} {{t55-tako-ventouses}}
+## En usuzukuri
+La peau d'un bras retirée, la chair crue se taille en rondelles presque transparentes avec du ponzu : pelée, elle n'a presque ni odeur ni gras ; bouillie ou mijotée, elle prend son parfum.
+{{t23-tako-peler}} {{t23-tako-emincer}} {{t23-tako-ponzu}}
+## À savoir
+Pour un usage cru : un poulpe vendu pour le sashimi, congelé à −20 °C à cœur au moins 24 heures.
+
+## Recette simple
+### Ingrédients
+- 1 tentacule de poulpe frais d'environ 300 g, nettoyé
+- 1 poignée de gros sel pour frotter la peau, de l'eau
+- vinaigre de riz, sauce soja et wasabi pour servir
+
+### Étapes
+1. Frottez le tentacule au gros sel pendant quelques minutes pour retirer le mucus, puis rincez à l'eau claire.
+2. Portez à frémissement une casserole d'eau et plongez-y le tentacule par l'extrémité fine, puis retirez-le au bout de 20 secondes pour recommencer deux fois.
+3. Laissez-le cuire ensuite 2 à 3 minutes selon sa taille, jusqu'à ce qu'il soit rouge, puis plongez-le dans de l'eau glacée.
+4. Séchez-le et coupez-le en tranches obliques de 5 mm environ.
+5. Servez avec du vinaigre de riz, de la sauce soja et un peu de wasabi.
+
+## Lexique
+- 蛸 (たこ) poulpe
+- 焼 (や) griller, cuire

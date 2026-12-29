@@ -1,0 +1,61 @@
+nom: Salade tiède
+japonais: 温野菜サラダ
+litteral: salade de légumes tièdes
+romaji: on-yasai sarada
+anglais: warm salad
+francais: salade tiède
+en_clair: Légumes blanchis servis tièdes avec une vinaigrette fraîche.
+autres_noms: 
+theme: 
+liens: su, shoyu
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: légumes, vinaigrette, blanchi
+tome: 5
+chapitre: 42
+episode: 64
+image: t05-salade-tiede-g1.jpg
+planches: t05-salade-tiede-g1.jpg | Blanchir les légumes ; t05-salade-tiede-g2.jpg | Goûter la vinaigrette ; t05-salade-tiede-g3.jpg | Alternatives : ohitashi et wakame
+statut: à vérifier
+resume: Légumes blanchis servis tièdes, avec une vinaigrette faite juste avant.
+note_interne: 
+sources: 
+verification: 
+photos: mw-042-komatsuna.jpg | ohitashi de komatsuna ; mw-042-legumes.jpg | carottes et haricots verts au dashi ; mw-042-wakame.jpg | wakame vinaigré
+notes_mw: oui
+
+## L'essentiel
+Des légumes brièvement blanchis, qui diminuent de volume et se mangent en plus grande quantité, avec une vinaigrette fraîche faite au dernier moment plutôt qu'une sauce en bouteille.
+{{t05-salade-tiede-g1}} {{t05-salade-tiede-g2}}
+## Technique
+Cuire dans une eau très salée juste le temps d'assouplir, égoutter sans rincer. Émulsionner huile, vinaigre et sel au moment de servir.
+## À la japonaise
+Ohitashi de komatsuna (小松菜おひたし), salade froide dont les légumes s'imprègnent de dashi, avec carottes (ニンジン) et haricots verts (インゲン) émincés, et wakame (ワカメ) vinaigré.
+{{mw-042-komatsuna}} {{mw-042-legumes}} {{mw-042-wakame}} {{t05-salade-tiede-g3}}
+## À savoir
+Les affirmations de santé qu'on attache à ce plat sont à prendre avec prudence.
+
+## Recette simple
+### Ingrédients
+- 300 g de légumes variés : brocoli, carottes, haricots verts, petits choux
+- 2 cuillères à soupe d'huile d'olive ou de tournesol, 1 cuillère à soupe de [[su]] ou de jus de citron
+- 1 pincée de sel, un peu de poivre
+
+### Étapes
+1. Coupez les légumes en morceaux réguliers, du plus dur au plus tendre.
+2. Plongez-les dans de l'eau bouillante salée, en commençant par les carottes, puis le brocoli et les haricots.
+3. Égouttez-les après 1 à 3 minutes selon leur épaisseur, et laissez refroidir un instant.
+4. Mélangez l'huile, le vinaigre et le sel, versez sur les légumes encore tièdes et servez.
+
+## Recette détaillée
+Le manga mentionne plusieurs huiles (tournesol, coton, maïs, olive) et déconseille le colza : ce point reste à vérifier. En alternative, des komatsuna, des carottes et des haricots sautés à l'eau puis servis en ohitashi, ou du wakame au vinaigre.
+
+## Lexique
+- 温野菜 (おんやさい) légumes cuits servis tièdes
+- 油 (あぶら) huile
+- 小松菜おひたし (komatsuna ohitashi) épinard-moutarde au dashi
+- ニンジン (ninjin) carotte
+- インゲン (ingen) haricots verts
+- ワカメ (wakame) algue wakame

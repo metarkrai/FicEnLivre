@@ -1,0 +1,34 @@
+nom: Aigamo: crossbred duck
+en_clair: A cross between wild and domestic duck, raised for its meat.
+resume: A cross of wild and domestic duck, aigamo replaces hunted duck at the table.
+litteral: crossbred duck
+autres_noms: kamo
+legendes: The meat arranged as a rose | Aigamo, a cross of mallard and domestic duck | Slices seared on the griddle | Ducks hung up after the hunt | Decoys on the water for hunting | Wild ducks in flight | The duck platter for the hot pot: p.211 | Slices on the iron plate: p.212 | Pickled-plum sake and soy dip: p.212
+
+## The essentials
+"Kamo" means duck in Japan; aigamo, a cross of mallard and domestic duck, joins their qualities: less heavy than a farm duck, less strong than a wild mallard, reliably farmed and available all year, with a gamey taste. The great wild duck hotpot is judged superior, but aigamo is lighter.
+{{t25-canard-vol}} {{t25-aigamo-oiseau}} {{t48-kamo-nabe}}
+## Technique
+Slice thinly, slightly on the bias, arrange as a rosette, then sear briefly at table on a very hot iron plate rubbed with fat, with leek: the fat under the skin scents the vegetables. Dip in sake whose alcohol has been boiled off with a pickled plum, lengthened with soy.
+{{t25-aigamo-rosace}} {{t25-aigamo-grill}} {{t48-kamo-grill}} {{t48-sauce-ume}}
+## Hunting
+Wild duck hunting is regulated and seasonal (it opens in mid-November in Japan).
+{{t25-canard-leurres}} {{t25-canard-pendu}}
+## Good to know
+Duck is served pink; for fragile people, cook to 75 °C at the centre for 1 minute.
+
+## Simple recipe
+### Ingredients (serves 2)
+- 1 duck breast or 300 g duck fillet
+- 1 leek
+- salt, soy sauce
+
+### Steps
+1. Score the skin, salt and let the meat come to temperature.
+2. Sear skin side down on medium heat until the fat melts, then turn.
+3. Cook 2 to 3 minutes on the flesh side to keep the centre pink, then rest 5 minutes.
+4. Slice thinly and serve with the leek grilled in the fat and a little soy sauce.
+
+## Glossary
+- 鴨 (kamo) duck
+- 合鴨 (aigamo) crossbred duck

@@ -1,0 +1,32 @@
+nom: Pilon
+japonais: すりこぎ
+litteral: 
+romaji: surikogi
+anglais: 
+francais: pilon
+en_clair: Bâton de bois pour le suribachi.
+autres_noms: 
+theme: 
+liens: suribachi
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, mortier
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Bâton de bois pour le suribachi.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°29
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Taille et forme varient selon l'usage. Comme le mortier a son surnom, il s'appelle aussi atari-bō.
+
+## Lexique
+- すりこぎ pilon
+- 当たり棒 (あたりぼう) pilon porte-bonheur

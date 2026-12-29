@@ -1,0 +1,45 @@
+nom: Agneau et mouton
+japonais: ラム・マトン
+litteral: lamb et mutton (mots anglais)
+romaji: ramu, maton
+anglais: lamb and mutton
+francais: agneau et mouton
+en_clair: Ce qui distingue l'agneau du mouton et d'où vient l'odeur forte.
+autres_noms: 
+theme: 
+liens: jingisukan, agneau-croute-sel, agneau-sauce-moutarde, tarte-potiron-haricots, osechi
+pays: Japon
+saveur: salé
+familles: viande
+type: ingrédient
+etiquettes: 
+tome: 23, 56, 59
+chapitre: 212, 517, 544
+pages: p.108-110
+episode: 
+image: t23-agneau-cotes.jpg
+planches: t23-agneau-cotes.jpg | Côtes d'agneau rosées : p.108; t23-agneau-moutons.jpg | Mouton et agneau : p.109; t23-agneau-carre.jpg | Carré et sa graisse : p.109; t23-agneau-chilled.jpg | Viande réfrigérée, jamais congelée : p.110; t56-agneau-cotes.jpg | Les côtes d’agneau grillées : p.193; t59-agneau-sashimi.jpg | Sashimi d'agneau à la japonaise : p.187
+statut: à vérifier
+resume: L'agneau a une viande douce ; l'odeur forte du mouton vient surtout de sa graisse.
+note_interne: 
+sources: 
+verification: 2026-12-24, tome 23 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+photos: mw-013-presale.jpg | Moutons de pré-salé devant le Mont-Saint-Michel
+notes_mw: oui
+
+## L'essentiel
+La limite entre agneau (ramu) et mouton (maton) se place vers 1 an, à l'arrivée des dents définitives. En vieillissant, la graisse prend une odeur marquée. La mauvaise réputation de la viande au Japon viendrait de l'époque où l'on élevait les moutons pour la laine et où l'on mangeait des bêtes âgées, mal conservées.
+En Australie, c'est la viande la plus aimée. L'agneau de pré-salé, élevé sur les prés salés des côtes (surtout en Normandie et en Picardie), broute des herbes chargées de sel et sa viande passe pour meilleure.
+{{t23-agneau-moutons}} {{mw-013-presale}}
+## Choisir et préparer
+La viande réfrigérée (chilled), gardée autour de 1 à 2 °C sans être congelée, conserve mieux sa texture. Parez le gras pour adoucir le goût.
+{{t23-agneau-chilled}} {{t23-agneau-carre}}
+## Cuisson et plats
+Les côtelettes se saisissent vivement et restent rosées à cœur si la pièce est entière ; elles sont excellentes au barbecue. La viande hachée ou attendrie doit être cuite à cœur.
+{{t23-agneau-cotes}} {{t56-agneau-cotes}}
+On sert aussi l'agneau en sashimi, à la japonaise, par exemple dans un [[osechi]] aux produits australiens : une viande fraîche ne sent pas la bête. Crue, elle peut toutefois porter des parasites et des bactéries : à la maison, mieux vaut la cuire. Pour un repas sans viande, voir la [[tarte-potiron-haricots]].
+{{t59-agneau-sashimi}}
+
+## Lexique
+- ラム agneau
+- マトン mouton

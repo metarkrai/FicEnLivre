@@ -1,0 +1,18 @@
+nom: Takuan
+japonais: 沢庵
+en_clair: Radis daikon séché puis conservé dans le son et le sel.
+liens: tsukemono
+pays: Japon
+saveur: salé
+familles: légume
+type: fabrication
+tome: 60
+chapitre: 545
+planches: t60-takuan-tranche.jpg | Une tranche de takuan maison : p.16
+image: t60-takuan-tranche.jpg
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Pickle de daikon jaune et croquant servi avec le riz. Le bon a une couleur ambrée naturelle, contrairement à ceux teints au colorant et dopés à l'exhausteur ; le secret : des radis bien séchés avant la saumure, un dosage juste du sel et un long mûrissement, sans pointe agressive.
+{{t60-takuan-tranche}}

@@ -1,0 +1,64 @@
+nom: Katsudon
+japonais: カツ丼
+litteral: bol de côtelette
+romaji: katsudon
+anglais: pork cutlet rice bowl
+francais: bol de riz à la côtelette
+en_clair: Bol de riz garni de porc pané et d'œuf.
+autres_noms: かつ丼
+theme: 
+liens: tonkatsu, riz, dashi, mirin, shoyu, katsuobushi, curry-nanban
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: donburi, œuf, porc
+tome: 4, 34, 48
+chapitre: 31, 311, 436
+episode: 20
+image: t04-katsudon-g2.jpg
+planches: t04-katsudon-g2.jpg | Glisser le tout sur le riz; t34-katsudon-nanban.jpg | Un bol de katsudon à côté d'un curry nanban : p.84; t34-katsudon-oeuf.jpg | Le porc pané pris dans l'œuf et le dashi : p.84; t48-oyako-nabe.jpg | Les poêlons à manche pour les donburi : p.31
+statut: à vérifier
+resume: Tonkatsu mijoté dans un bouillon sucré-salé, lié à l'œuf et posé sur du riz.
+note_interne: 
+sources: 
+verification:
+photos: mw-031-beigoma.jpg | Toupies beigoma ; mw-031-arene.jpg | L'arène des beigoma ; mw-031-billes.jpg | Billes ; mw-031-menko.jpg | Cartes menko ; mw-031-kobai.jpg | Boîte de caramels Kobai ; mw-031-katsudon.jpg | Katsudon
+notes_mw: oui
+
+## L'essentiel
+Le katsudon (カツ丼) est un [[tonkatsu]] tranché, mijoté avec de l'oignon dans un bouillon sucré-salé, lié à l'œuf à moitié pris et posé sur du riz blanc, dans un grand bol (donburi). Un coup de génie : une côtelette venue de la cuisine occidentale, frite à la façon du tempura, mariée au bouillon au soja. La panure s'imprègne de jus, la viande reste tendre, le riz absorbe tout : un vrai plat de réconfort. On peut choisir du porc kurobuta.
+{{t34-katsudon-nanban}} {{mw-031-katsudon}}
+## Technique
+Partir d'un tonkatsu fraîchement frit (réchauffé, sa panure est molle). Dans un poêlon à manche, droit ou vertical (ce dernier fait glisser le tout d'un geste sur le bol), ramollir l'oignon émincé dans le tsuyu de [[dashi]], [[mirin]] et [[shoyu]], poser le porc tranché, verser l'œuf battu en deux fois : la première prend, la seconde, au bouillonnement, reste crémeuse. Couvrir 30 secondes, glisser sur le riz, ajouter quelques feuilles de mitsuba. Voir aussi le [[curry-nanban]].
+{{t48-oyako-nabe}} {{t34-katsudon-oeuf}} {{t04-katsudon-g2}}
+## Autour de l'histoire : les jouets d'autrefois
+- Beigoma (ベーゴマ) : petites toupies de métal lancées sur une toile tendue sur un seau ; la première sortie ou arrêtée a perdu. Le Beyblade en descend.
+- Billes (ビー玉, biidama) : on chasse les billes adverses d'un cercle.
+- Menko (メンコ) : cartes de carton qu'on abat fort pour retourner celles de l'adversaire.
+- Cartes de baseball des caramels Kobai (紅梅キャラメル), qui n'imprimaient que des joueurs des Yomiuri Giants.
+{{mw-031-beigoma}} {{mw-031-arene}} {{mw-031-billes}} {{mw-031-menko}} {{mw-031-kobai}}
+
+## Recette simple
+### Ingrédients
+- 1 tonkatsu prêt (voir [[tonkatsu]]), tranché en bandes de 2 cm
+- 1/2 oignon émincé finement
+- 120 ml de dashi, 1 cuillère à soupe de mirin, 1 cuillère à soupe de sauce soja, 1 cuillère à café de sucre
+- 2 œufs battus
+- 1 bol de [[riz]] chaud ; quelques feuilles de mitsuba ou de persil plat
+
+### Étapes
+1. Portez à frémissement le dashi, le mirin, la sauce soja et le sucre dans une petite poêle à bords bas.
+2. Ajoutez l'oignon et laissez-le cuire 2 minutes, jusqu'à ce qu'il soit translucide.
+3. Posez le tonkatsu tranché sur l'oignon, sans le retourner, puis versez environ les deux tiers de l'œuf battu en cercle.
+4. Quand le bord prend, versez le reste de l'œuf, couvrez 30 secondes à feu doux, puis éteignez : le centre doit rester coulant.
+5. Faites glisser le tout sur le riz chaud, ajoutez le mitsuba et servez aussitôt.
+
+## Lexique
+- 丼 (どん) bol de riz garni
+- 卵 (たまご) œuf
+- カツ丼 (katsudon) côtelette panée sur riz
+- ベーゴマ (beigoma) petites toupies de métal
+- ビー玉 (biidama) billes
+- メンコ (menko) cartes à retourner
+- 紅梅キャラメル (Kōbai kyarameru) caramels Kobai

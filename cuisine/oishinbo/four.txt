@@ -1,0 +1,32 @@
+nom: Four
+japonais: オーブン
+litteral: 
+romaji: ōbun
+anglais: 
+francais: four
+en_clair: Enceinte fermée qui cuit par la chaleur du haut et du bas et par la vapeur.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, cuisson électrique
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Enceinte fermée qui cuit par la chaleur du haut et du bas et par la vapeur.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°33
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Boîte fermée où la plaque se pose sur une grille : chaleur d'en haut et d'en bas, vapeur retenue dedans. Pour gratins, rôtis, pâtisseries, pains et gâteaux.
+
+## Lexique
+- オーブン four
+- 天板 (てんばん) plaque de four

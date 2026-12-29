@@ -1,0 +1,32 @@
+nom: Shamo (coq de combat japonais)
+japonais: 軍鶏
+litteral: 
+romaji: 
+anglais: Shamo gamefowl
+francais: 
+en_clair: Une race de poulet de combat, élevée aujourd’hui pour sa chair ferme.
+autres_noms: 
+theme: 
+liens: shamo-nabe, yakitori, jidori
+pays: Japon
+saveur: salé
+familles: volaille
+type: ingrédient
+etiquettes: shamo, coq de combat, élevage, race
+tome: 58
+chapitre: 527, 529
+pages: 
+episode: 
+image: t58-shamo-coq.jpg
+planches: t58-shamo-coq.jpg | Un coq shamo : p.18; t58-shamo-combat.jpg | Deux coqs qui se battent : p.20; t58-shamo-plat.jpg | Le shamo servi à table : p.23
+statut: à vérifier
+resume: Bagarreur et peu fécond, donc rare, et très goûteux.
+note_interne: 
+sources: 
+verification: tome 58 lu page par page ; fiche de repères
+
+## L'essentiel
+Le shamo (le mot s’écrit « poulet de l’armée ») servait aux combats de coqs, encore pratiqués en Asie du Sud-Est et mal vus au Japon, où parier est interdit. L’éleveur du récit garde un seul mâle par groupe, car deux mâles se battent jusqu’à la mort. Selon lui, le shamo s’accouple environ une fois tous les sept jours, contre tous les trois ou quatre pour un poulet ordinaire, avec 60 % d’œufs fécondés contre 90 % : d’où sa rareté. Sa chair n’est ni trop molle ni trop dure et rend beaucoup de jus. Le récit s’en sert pour parler de violence : le but n’est pas d’imiter le coq, mais de ne pas lui ressembler.
+
+## À savoir
+Dans le manga on déguste aussi son foie cru. Ne le faites pas : le foie et la volaille crus peuvent porter le Campylobacter ; cuisez à cœur (au moins 70 °C pendant 2 minutes).

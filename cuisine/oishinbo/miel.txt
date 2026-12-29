@@ -1,0 +1,29 @@
+nom: Miel
+japonais: 蜂蜜
+romaji: hachimitsu
+anglais: honey
+francais: miel
+en_clair: Miels japonais.
+autres_noms: 
+theme: 
+liens: australie
+pays: Japon
+saveur: sucré
+familles: sucre
+type: ingrédient
+etiquettes: 
+tome: 40, 105
+chapitre: 364
+episode: 
+image: t40-ruches.jpg
+planches: t40-ruches.jpg | Les ruches près des leatherwoods : p.58; t40-rayon-miel.jpg | Un cadre chargé de miel : p.59
+statut: à vérifier
+sources: 
+resume: Miels japonais.
+conservation: se garde longtemps
+
+## L'essentiel
+Miels de néflier, de renge (astragale), de cerisier ; l'abeille japonaise donne des miels de fleurs mêlées. En Tasmanie, des ruches posées près des leatherwoods donnent un miel très parfumé sans être écœurant, goûté tout juste récolté sur le cadre.
+{{t40-ruches}} {{t40-rayon-miel}}
+## À savoir
+Jamais de miel à un nourrisson de moins d'un an (risque de botulisme).

@@ -1,0 +1,32 @@
+nom: Beef tsukudani sandwich
+en_clair: Reduced simmered beef, crumbled, mixed with mayonnaise, with cucumber.
+resume: Beef simmered with ginger until the liquid is gone, crumbled, bound with mayonnaise on buttered bread with cucumber.
+legendes:  | Simmering the beef in the sauce, Making the soboro, Filling the sandwich bread | Beef tsukudani and cucumber sandwich
+
+## The essentials
+Beef cooked in shoyu, sugar and sake until the liquid has gone (tsukudani), then pounded in a suribachi; once cold, bound with mayonnaise and laid on cucumber slices in sandwich bread.
+{{ds-039-large}} {{t43-sandwich-tsukudani}} {{ds-etape-0564}}
+## Resting
+Beef tsukudani keeps a very long time and has a thousand uses; two days' rest after cooking improves taste and aroma.
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- beef: 200 g
+- cucumber: 2
+- mayonnaise: 2 tablespoons
+- sandwich bread: 6 slices
+- butter: to taste
+- grated ginger: 1 teaspoon
+- shoyu: 2 tablespoons
+- sugar: 3 tablespoons
+- sake: 1 tablespoon
+
+### Steps
+1. Simmer beef, ginger, shoyu, sugar and sake until the liquid has gone.
+2. Pound in the suribachi, let cool, bind with mayonnaise.
+3. Fill the buttered bread with cucumber and beef.
+
+## Glossary
+- 佃煮 (つくだに) tsukudani
+- きゅうり cucumber
+- マヨネーズ mayonnaise

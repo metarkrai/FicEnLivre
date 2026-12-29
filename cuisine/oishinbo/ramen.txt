@@ -1,0 +1,51 @@
+nom: Ramen
+japonais: ラーメン
+litteral: nouilles étirées (du chinois lamian)
+romaji: rāmen
+anglais: ramen
+francais: ramen
+en_clair: Nouilles en bouillon d’origine chinoise.
+autres_noms: 
+theme: nouilles
+liens: fabrication-chukamen, hiyashi-chuka, zhusheng-mian, kansui, bouillon-ramen, shoyu-ramen, shio-ramen, miso-ramen, menma, nibuta
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 2, 8, 38, 70
+chapitre: 17, 68, 69, 70, 344, 345, 346, 349, 350, 351
+episode: 24
+image: ds-069-sq.jpg
+planches: ds-069-large.jpg |; ds-etape-0095.jpg | Préparer le miso de viande; ds-etape-0097.jpg |; ds-etape-0098.jpg |; ds-etape-0099.jpg | Préparer la soupe; ds-etape-0100.jpg |; ds-etape-0094.jpg | Dresser; t38-camion-ryusei.jpg | La camionnette-échoppe de ramen : p.15; t38-bol-yatai.jpg | Le bol de ramen de l'échoppe ambulante : p.16; t38-egoutter.jpg | Égoutter les nouilles à la passoire : p.25; t38-bol-ramen-porc.jpg | Un bol de ramen au porc : p.61; t38-ramen-hache.jpg | Le ramen à la viande hachée : p.122; t38-ramen-boeuf.jpg | Le ramen au bœuf mijoté : p.123; t38-bol-kaibara.jpg | Le ramen servi à Kaibara : p.155
+statut: à vérifier
+sources: 
+resume: Nouilles en bouillon d’origine chinoise.
+photos: mw-017-ramen.jpg | Chūka soba
+notes_mw: oui
+
+## L'essentiel
+La chūka soba (中華そば) n'est pas une soba : elle n'a pas de sarrasin mais de la farine de blé et de l'œuf, dans un bouillon chaud avec, souvent, char siu et œuf. On dit surtout ramen (ラーメン), du chinois la mian (拉麺), « nouilles étirées » ; « chūka soba » était courant dans les années 1950, avant que les ramen instantanés n'imposent le mot vers 1960. On a aussi dit Nankin soba (南京そば) au début de Meiji, puis Shina soba (支那そば), terme blessant à éviter.
+{{mw-017-ramen}} {{t38-bol-yatai}} {{t38-camion-ryusei}}
+## Quatre éléments
+Bouillon, assaisonnement de base, nouilles, garnitures. La nouille et sa cuisson comptent autant que le [[bouillon-ramen|bouillon]] ; la mâche (koshi) vient de la farine, de l'eau et du [[kansui]] (voir [[fabrication-chukamen]]). Un bouillon chargé d'huile et d'épices empêche de goûter le blé : pour juger une nouille, la manger dans un simple bouillon de katsuobushi.
+{{t38-egoutter}}
+## Monter le bol
+L'assaisonnement dans le bol chaud, le bouillon, les nouilles égouttées, puis les garnitures.
+## Les styles
+- [[shoyu-ramen|Sauce soja façon Tokyo]], [[miso-ramen|miso]], [[shio-ramen|sel]].
+- Viande hachée : porc et bœuf sautés au gingembre, à l'ail et à l'huile de sésame, miso Hatchō et sauce soja.
+- Bœuf longuement mijoté au soja, au saké et au gingembre.
+- Froid : [[hiyashi-chuka]], avec des nouilles au bambou ([[zhusheng-mian]]).
+{{t38-bol-ramen-porc}} {{t38-ramen-hache}} {{t38-ramen-boeuf}} {{t38-bol-kaibara}}
+## Au miso de viande
+Faire un niku-miso : ail à l'huile de sésame, oignon, porc, shiitake, ciboulette chinoise et [[miso|miso]] Hatchō délayé au saké. Tout préparer avant de sauter, à feu vif pour évaporer l'eau et concentrer le goût, bien marqué. Verser un dashi de bonite abondant, puis les nouilles dans le bol chaud.
+Pour 2 personnes : 2 portions de nouilles chinoises, 200 g de porc haché, 40 g d'oignon, 2 shiitake, 6 brins de ciboulette chinoise, 2 gousses d'ail, 1/2 ciboule, 2 c. à soupe de miso Hatchō, 1,5 c. à soupe de saké, 2 c. à soupe d'huile de sésame, 20 g de katsuobushi, 3 c. à soupe de shōyu clair.
+{{ds-etape-0095}} {{ds-etape-0097}} {{ds-etape-0098}} {{ds-etape-0099}} {{ds-etape-0100}} {{ds-etape-0094}} {{ds-069-large}}
+
+## Lexique
+- 中華そば (chūka soba) nouilles « à la chinoise »
+- ラーメン (rāmen) ramen
+- 拉麺 (lāmiàn, chinois) nouilles étirées
+- 支那そば (Shina soba) ancien nom à éviter
+- 南京そば (Nankin soba) ancien nom de l'ère Meiji

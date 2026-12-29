@@ -1,0 +1,45 @@
+nom: Sésame (goma)
+japonais: 胡麻
+litteral: 
+romaji: goma
+anglais: sesame
+francais: sésame
+en_clair: Graine oléagineuse blanche ou noire.
+autres_noms: 
+theme: 
+liens: goma-dofu, goma-yogoshi, goma-shiruko, goma-abura-tamashime, shabu-shabu-kochi, poulet-fume-mochi-sesame
+pays: Japon
+saveur: torréfié
+familles: sésame
+type: ingrédient
+etiquettes: graine, huile, broyage
+tome: 39
+chapitre: 355
+pages: 
+episode: 
+image: t39-sesame-plant.jpg
+planches: t39-sesame-plant.jpg | La plante et sa capsule : p.63; t39-sesame-graines.jpg | Graines blanches et noires : p.64; t39-sesame-piler.jpg | Broyer le sésame pour mieux le digérer : p.64
+statut: à vérifier
+resume: Entier pour le parfum, broyé pour le profit nutritif.
+note_interne: Affirmations de santé présentées comme celles du manga. Histoire : d’après le manga p.63.
+sources: 
+verification: tome 39 lu page par page ; affirmations du manga non vérifiées
+photos: mw-065-sesame.jpg | graines de sésame ; mw-067-pressoir.jpg | un pressoir tamajime
+notes_mw: oui
+
+## L'essentiel
+La graine a une enveloppe dure : avalée entière, elle se digère mal. Broyée au mortier (suribachi), elle livre son huile et son parfum ; entière, elle éclate sous la dent et embaume la bouche. On la cultivait déjà vers 3000 avant notre ère dans la vallée du Nil et en Mésopotamie, puis en Chine.
+{{t39-sesame-plant}} {{t39-sesame-graines}} {{mw-065-sesame}}
+## Technique
+Griller à sec à feu doux et broyer juste avant l'usage. En japonais, « moudre le sésame » (goma suri) veut aussi dire flatter quelqu'un.
+{{t39-sesame-piler}}
+## L'huile
+Pressée à froid par le procédé tamajime (玉締め), « presser avec une boule » : la machine écrase les graines dans des sacs poreux, sans chaleur ajoutée. Riche en acide oléique, elle s'oxyde moins vite que l'huile de soja et passe pour aider contre le cholestérol.
+{{mw-067-pressoir}}
+## À savoir
+Le sésame est un allergène courant.
+
+## Lexique
+- すり胡麻 (すりごま) sésame moulu
+- 練り胡麻 (ねりごま) pâte de sésame
+- 玉締め (tamajime) pressage à froid à la boule

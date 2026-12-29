@@ -1,0 +1,33 @@
+nom: Soupe de champignons à l’allemande
+japonais: マッシュルームスープ
+litteral: 
+romaji: masshurūmu sūpu
+anglais: mushroom soup
+francais: 
+en_clair: Aux champignons de Paris.
+autres_noms: 
+theme: 
+liens: kartoffelpuffer
+pays: Allemagne
+saveur: salé
+familles: champignon
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 15
+episode: 107
+image: t02-soupe-champignons-1.jpg
+planches: t02-soupe-champignons-1.jpg | La soupe servie
+statut: à vérifier
+sources: 
+resume: Soupe de champignons de Paris, plat de souvenir.
+photos: mw-015-pilzsuppe.jpg | Soupe claire aux champignons
+notes_mw: oui
+
+## L'essentiel
+Une soupe aux champignons claire, non crémeuse (« klare Pilzsuppe »), avec de gros morceaux charnus comme le cèpe ou des croûtons. Avec des [[kartoffelpuffer]], elle montre une cuisine allemande plus délicate qu'on ne croit.
+{{t02-soupe-champignons-1}} {{mw-015-pilzsuppe}}
+
+## Lexique
+- 料理 (りょうり) cuisine, plat
+- 思い出 (おもいで) souvenir

@@ -1,0 +1,49 @@
+nom: Rakugo (art du récit)
+japonais: 落語
+romaji: rakugo
+anglais: rakugo storytelling
+francais: rakugo (art du récit)
+en_clair: Art japonais du récit comique, assis.
+liens: tofu
+pays: Japon
+saveur: neutre
+familles: 
+type: notion
+tome: 7
+chapitre: 57
+statut: à vérifier
+resume: Art traditionnel du récit, et les histoires citées au chapitre 57.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-057-rakugo.jpg | un conteur de rakugo
+notes_mw: oui
+
+## L'essentiel
+Le rakugo (落語) est l'art japonais traditionnel du récit : le conteur, rakugoka (落語家), seul et à genoux en seiza, parfois accompagné au shamisen, n'a que sa voix, ses mains, un éventail ou une serviette. Beaucoup d'histoires sont comiques et finissent sur une chute (落ち, ochi). Les conteurs appartiennent à des écoles, ont des rangs et prennent le nom de l'école et un nom de scène.
+{{mw-057-rakugo}}
+## Les mots du métier
+- Ōkanban (大看板) : le plus haut rang.
+- Shin'uchi (真打ち) : maître, qui ouvre ou clôt les spectacles et peut prendre des élèves.
+- Kōza (高座) : l'estrade ; hi-mōsen (緋毛氈) : le drap rouge qui marque la scène.
+- Ani-san (兄さん) : « grand frère », ainsi qu'un cadet appelle son aîné.
+- « Lave-toi la figure à la soupe miso » : « réveille-toi et regarde les choses en face ».
+## Trois histoires
+- Chihayaburu (千早ぶる) part d'un poème du Hyakunin Isshu (百人一首), d'Ariwara no Narihira : « Même au temps des dieux, on n'a rien ouï de tel : la rivière Tatsuta teinte ses eaux d'écarlate. » Interrogé sur son sens, le sage du quartier, qui l'ignore, invente un mélodrame : la courtisane Chihaya repousse le lutteur Tatsutagawa, Kamiyo ne l'écoute pas non plus, on lui refuse même l'okara (« kara »), et elle se jette à l'eau.
+- Sudōfu (酢豆腐) : des jeunes gens désargentés font passer un tofu oublié et pourri pour un mets rare auprès d'un prétentieux qui, pour ne pas avouer son ignorance, le déclare « tofu au vinaigre » et en avale une bouchée. Quand on lui en offre encore : « Non merci, on n'en prend qu'une. » Ne mangez pas d'aliment avarié.
+- Funatoku (船徳), « Toku le passeur » : Tokubei, fils de famille renié, est recueilli chez un loueur de barques. Un jour de fête, deux clients tiennent à monter avec ce maladroit ; il s'échoue, tourne en rond, fait tanguer la barque, perd une ombrelle et n'arrive pas à accoster à Ōsanbashi : les clients finissent à gué. « Ça va, le batelier ? — Ça va. Mais une fois à terre, trouvez-moi un passeur pour rentrer à Yanagibashi. »
+## Henry Black
+Henry James Black a existé : australien et non américain, il fut le premier rakugoka étranger du Japon, sous le nom de Kairakutei (快楽亭) Black I. Aucune trace du livre sur le tofu ni du nom de plume « Stan Black » que le manga lui prête : hormis son nom et son métier, le personnage n'a rien du vrai.
+
+## Lexique
+- 落語 (rakugo) art du récit
+- 落語家 (rakugoka) conteur
+- 落ち (ochi) chute de l'histoire
+- 快楽亭 (Kairakutei) nom d'école de conteurs
+- 千早ぶる (Chihayaburu) titre d'une histoire
+- 百人一首 (Hyakunin isshu) anthologie de cent poèmes
+- 酢豆腐 (sudōfu) tofu au vinaigre
+- 大看板 (ōkanban) plus haut rang
+- 真打ち (shin'uchi) maître conteur
+- 緋毛氈 (hi-mōsen) drap rouge de scène
+- 高座 (kōza) estrade du conteur
+- 兄さん (ani-san) grand frère, aîné
+- 船徳 (Funatoku) « Toku le passeur »

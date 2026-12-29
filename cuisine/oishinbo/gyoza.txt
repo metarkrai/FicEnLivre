@@ -1,0 +1,50 @@
+nom: Gyōza
+japonais: 餃子
+litteral: raviolis (lecture chinoise « jiaozi »)
+romaji: gyōza
+anglais: potsticker dumplings
+francais: raviolis grillés
+en_clair: Raviolis d’origine chinoise.
+autres_noms: 
+theme: chine
+liens: sui-gyoza, gyoza-vapeur-riz, gyoza-bouillon, gyoza-sucre-noir, ha-kau
+pays: Japon, Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: 
+tome: 17, 57
+chapitre: 150, 151, 152, 526
+episode: 
+image: ds-068-sq.jpg
+planches: ds-068-large.jpg |; ds-etape-0090.jpg | Trancher le chinchard; ds-etape-0091.jpg | ; ds-etape-0092.jpg | ; ds-etape-0087.jpg | Hacher le chinchard; ds-etape-0093.jpg | Envelopper dans la pâte de gyōza; ds-etape-0088.jpg | Frire les gyōza; ds-etape-0086.jpg | Tremper dans la sauce pour manger; t17-gyoza-assiette.jpg | Gyōza grillés : p.3; t17-gyoza-chaine.jpg | Gyōza d’une chaîne de restaurants : p.8; t17-gyoza-pate-farce.jpg | La peau et la farce : p.22; t17-gyoza-ingredients.jpg | Porc, chou chinois, ail et gingembre : p.23; t17-gyoza-coupe.jpg | L’intérieur d’un gyōza : p.25; t17-gyoza-variete.jpg | Des farces différentes : p.31; t17-gyoza-saumon.jpg | Farce au saumon : p.32; t17-gyoza-miso.jpg | Farce au miso rouge : p.33; t17-gyoza-ail.jpg | Farce à l’ail : p.34; t17-gyoza-poele.jpg | Gyōza à la poêle : p.61; t17-gyoza-vinaigre-noir.jpg | Avec du vinaigre noir sucré : p.58; t57-gyoza-yudofu.jpg | Raviolis et tofu dans la marmite : p.197
+statut: à vérifier
+sources: 
+resume: Raviolis d’origine chinoise.
+
+## L'essentiel
+Fine pâte de blé autour d'une farce de porc, chou, ciboule chinoise et ail. Les gyōza japonais classiques sont saisis d'un côté à la poêle, arrosés d'eau, couverts pour cuire à la vapeur, puis découverts pour recroustiller.
+{{t17-gyoza-assiette}} {{ds-068-large}} {{t17-gyoza-pate-farce}} {{t17-gyoza-coupe}} {{t17-gyoza-poele}}
+## Les farces
+La plus simple, celle d'une petite chaîne : porc haché, chou chinois, ail et gingembre, dans une peau achetée. Il en existe cent : ciboulette chinoise (nira) ; saumon cuit émietté, chou chinois, gingembre et ail ; porc rôti (chāshū) haché, chou chinois et ail ; germes de soja, chou et porc liés au miso rouge avec beaucoup d'ail ; ail haché seul.
+{{t17-gyoza-chaine}} {{t17-gyoza-ingredients}} {{t17-gyoza-variete}} {{t17-gyoza-saumon}} {{t17-gyoza-miso}} {{t17-gyoza-ail}}
+## Trois façons chez un spécialiste
+[[gyoza-vapeur-riz|À la vapeur aux pousses de pois]], [[ha-kau]], [[gyoza-bouillon|grillés remplis de bouillon]], puis en « yu-dōfu gyōza » : dans une marmite en terre, les raviolis pochent les premiers, on baisse le feu et on ajoute le tofu, qui boit leur goût ; sauce de [[shoyu]], vinaigre et yuzu-koshō de Kyūshū. Le vinaigre noir sucré les accompagne aussi.
+{{t57-gyoza-yudofu}} {{t17-gyoza-vinaigre-noir}}
+## Au tofu chaud
+Farce de porc, chou blanchi pressé, ciboulette chinoise et ciboule ; pochés dans l'eau frémissante, puis on ajoute des cubes de tofu ; sauce shoyu, vinaigre, yuzu-koshō.
+## Au chinchard
+Hacher le chinchard au couteau en morceaux d'environ 5 mm (pas plus fin, pour garder la texture d'un tataki), tapoter, envelopper, frire d'un coup à feu vif dans beaucoup d'huile ; servir avec moutarde et gingembre-shoyu. Très bon à demi-cru, avec un poisson pour sashimi.
+{{ds-etape-0086}} {{ds-etape-0087}} {{ds-etape-0088}} {{ds-etape-0090}} {{ds-etape-0091}} {{ds-etape-0092}} {{ds-etape-0093}}
+Quantités pour 2 personnes :
+- chinchard : 3 poissons
+- pâtes à gyōza : 24 feuilles
+- huile, shoyu, moutarde japonaise (karashi), gingembre : selon le goût
+## À savoir
+Le porc se cuit à cœur. Un poisson mangé à demi-cru doit être destiné à la consommation crue.
+
+## Recette détaillée : gyōza grillés maison, environ 40 pièces
+**Peau** : 250 g de farine de force, 50 g de farine ordinaire, 6 g de sel, 150 g d’eau bouillante. Pétrir, filmer, laisser reposer 1 heure. Diviser en 40, abaisser en disques de 8 cm.
+**Farce** : 250 g de porc haché, 500 g de chou chinois haché, salé puis bien pressé, 50 g de ciboulette chinoise, 1 gousse d’ail, 3 g de gingembre, 1 cuillère à soupe de saké, 1 cuillère à café de sauce soja, 1 cuillère à soupe d’huile de sésame.
+Fermer les gyōza en plissant un bord. Les dorer à la poêle huilée 2 minutes, verser de l’eau jusqu’au tiers de leur hauteur, couvrir environ 6 minutes, puis découvrir pour faire recroustiller.
+La farce contient du porc : cuisez jusqu’à 71 °C au cœur.

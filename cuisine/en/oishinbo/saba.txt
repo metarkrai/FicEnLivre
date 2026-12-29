@@ -1,0 +1,23 @@
+nom: Mackerel (saba)
+en_clair: A so-called common fish, superb when it stays put.
+resume: A so-called common fish, superb when it stays put.
+legendes: The mackerel caught | At the sushi chef's | As sashimi | The salted plums of the miso mackerel: p.202 | Umeboshi full of the mackerel's taste: p.203
+legendes_photos: Shime saba | Matsuwa mackerel
+
+## The essentials
+Some mackerel (鯖, saba) stay near the Hayama rocks instead of migrating: fatty, fragrant, very rare, line-caught with small live anchovies. They recall Matsuwa saba, a Kanagawa appellation with golden bellies. Ma-saba (chub mackerel) is best in autumn; spotted goma-saba spawns late in winter and is eaten in summer.
+{{t02-saba-1}} {{mw-016-matsuwa}}
+## At table
+Rarely raw: its strong taste stands up to vinegar, which preserves without crushing it (unlike sea bream or tuna). This is shime-saba (しめ鯖), salted then vinegared. Pressed: [[sabazushi]].
+{{mw-016-shimesaba}} {{t02-saba-2}} {{t02-saba-3}}
+## In miso, with a plum
+An umeboshi simmered with the fish softens its smell and takes on its taste.
+{{t15-saba-ume-bol}} {{t15-saba-ume}}
+## Good to know
+**Do not eat it raw** at home: high risk of [[anisakis]], which vinegar does not kill, and rapid spoilage (histamine).
+
+## Glossary
+- 鯖 (さば) mackerel
+- 釣る (つる) to line fish
+- 下魚 (げざかな) ordinary fish
+- しめ鯖 (shime-saba) vinegared mackerel

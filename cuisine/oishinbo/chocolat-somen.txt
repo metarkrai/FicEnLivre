@@ -1,0 +1,50 @@
+nom: Sōmen au chocolat, sirop à la rose
+japonais: チョコレートそうめん
+litteral: 
+romaji: 
+anglais: Chocolate somen in rose syrup
+francais: 
+en_clair: Des fils de ganache pressés dans un sirop à la rose glacé.
+autres_noms: 
+theme: 
+liens: cacao, somen
+pays: Japon
+saveur: sucré
+familles: dessert
+type: plat
+etiquettes: chocolat, rose, ganache
+tome: 57
+chapitre: 525
+pages: 
+episode: 
+image: t57-somen-buse.jpg
+planches: t57-somen-buse.jpg | Presser la ganache par une filière : p.169; t57-somen-sirop.jpg | Des fils de chocolat levés du sirop : p.169; t57-somen-presser.jpg | Presser directement dans le sirop glacé : p.173; t57-somen-coupe.jpg | La coupe de sōmen au chocolat : p.178
+statut: à vérifier
+resume: Frais et parfumé, il fond sur la langue ; c’est le dessert de la réconciliation.
+note_interne: Recette reconstituée : le manga ne donne pas de quantités.
+sources: 
+verification: tome 57 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des fils de chocolat fins comme des [[somen|sōmen]] flottent dans un sirop parfumé à la rose. Trois essais : le chocolat noir, trop dur ; le chocolat au lait additionné de sirop de glucose, mou mais collant et proche des soba ; enfin la ganache, avec huile végétale et un peu d’alcool, qui fond bien. La clé : presser la ganache directement dans le sirop refroidi avec des glaçons, pour que les fils ne collent pas et ne fondent pas.
+
+## À savoir
+N’utilisez que de l’eau de rose alimentaire : l’huile essentielle de parfumerie ne se mange pas. La version d’ici remplace l’alcool par de la crème ; elle reste à tester.
+
+## Recette simple
+### Ingrédients
+- 100 g de chocolat au lait
+- 40 g de crème liquide
+- 10 g d’huile neutre
+- 150 g de sucre
+- 300 g d’eau
+- 1 à 2 cuillères à soupe d’eau de rose alimentaire
+- Des glaçons
+
+### Étapes
+1. Faites un sirop avec l’eau et le sucre, refroidissez-le, puis ajoutez l’eau de rose.
+2. Faites fondre le chocolat avec la crème chaude et l’huile.
+3. Laissez tiédir jusqu’à une consistance de pommade souple.
+4. Mettez la ganache dans une poche à douille très fine ou un presse-purée à petits trous.
+5. Ajoutez des glaçons au sirop et pressez les fils directement dedans.
+6. Servez aussitôt dans des coupes.

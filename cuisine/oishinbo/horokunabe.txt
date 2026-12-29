@@ -1,0 +1,33 @@
+nom: Plat en terre à griller
+japonais: 焙烙鍋
+litteral: 
+romaji: hōrokunabe
+anglais: 
+francais: 
+en_clair: Terre cuite rouge-brun cuite à basse température, pour griller et cuire à l'étouffée.
+autres_noms: 
+theme: 
+liens: hojicha
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, casserole, terre
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Terre cuite rouge-brun cuite à basse température, pour griller et cuire à l'étouffée.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°9
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Poterie non vernie, cuite à basse température, d'un rouge-brun chaud. À l'origine employée à Sanuki pour griller des fèves au soja ; sert à torréfier thé, café, céréales (arôme), ou à cuire à l'étouffée poissons et légumes sans altérer leur goût.
+
+## Lexique
+- 焙烙 (ほうろく) poêle en terre
+- 煎る (いる) griller à sec
+- 素焼き (すやき) terre non vernie

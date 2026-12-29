@@ -1,0 +1,23 @@
+nom: Apple tea
+en_clair: Red apple peels infused in water until pale pink, with the tea.
+resume: Water scented with red apple peels, poured over tea.
+legendes:  | Infusing the Kōgyoku apple peels | Making the black tea |  | The cup of apple tea: p.91 | The apple tea, clear and fragrant: p.101 | Kōgyoku peels infusing in the water: p.106
+
+## The essentials
+Black tea made with apple-peel water: [[kogyoku]] peels are boiled until the water turns pink, then poured over the pot. A rich cup with a fresh fruit scent and no added flavouring. It goes with the [[tarte-pommes-kogyoku|tart]].
+{{ds-103-large}} {{t14-the-pommes-peaux}} {{ds-etape-0358}} {{ds-etape-0360}} {{ds-etape-0361}} {{t14-the-pommes-clair}} {{t14-the-pommes-tasse}}
+## The apple
+Today's Japanese fruit is bred for sweetness at the expense of its original aroma and acidity. Kōgyoku gains aroma when cooked.
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- apple peels: from 1 apple
+- black tea: teaspoons for 3 cups
+
+### Steps
+1. Heat the water with the apple peels over medium heat until pale pink.
+2. Put the tea in the teapot and pour in the water.
+
+## Glossary
+- 林檎 apple
+- 紅茶 (こうちゃ) black tea

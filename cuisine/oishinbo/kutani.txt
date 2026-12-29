@@ -1,0 +1,26 @@
+nom: Vaisselle : porcelaine ko-kutani
+japonais: 古九谷
+romaji: kokutani
+anglais: Ko-Kutani porcelain
+francais: vaisselle : porcelaine ko-kutani
+en_clair: Porcelaine japonaise ancienne aux couleurs vives.
+liens: fugu
+pays: Japon
+saveur: neutre
+familles: 
+type: notion
+tome: 3
+chapitre: 20
+statut: à vérifier
+resume: Grands plats de Kutani, dont les pièces anciennes sont rares et précieuses.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-020-kutani.jpg | Plat dans le style ko-kutani
+notes_mw: oui
+
+## L'essentiel
+Le kutani (九谷) est un style de porcelaine aux couleurs vives et dominantes, né au village de Kutani. Le ko-kutani (古九谷, « vieux kutani ») n'a été produit que pendant une période limitée, les fours ayant fermé en 1750 : ses pièces sont rares et très précieuses.
+{{mw-020-kutani}}
+
+## Lexique
+- 九谷 (Kutani) porcelaine de Kutani
+- 古九谷 (ko-Kutani) Kutani ancien

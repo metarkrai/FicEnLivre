@@ -1,0 +1,43 @@
+nom: Hoba-yaki
+en_clair: Flavoured miso grilled on a large magnolia leaf set on a small stove.
+resume: Miso and ginkgo nuts grilled on a magnolia leaf set over a small stove.
+litteral: grilled on a magnolia leaf
+autres_noms: 朴葉味噌 (hōba-miso)
+legendes: Miso and ginkgo on the leaf over the stove | Room of the inn where hoba-yaki is served | Miso on the leaf over charcoal | Dried magnolia leaves | The miso on rice
+legendes_photos: hobayaki | ginkgo hobayaki
+
+## The essentials
+Hōba-yaki (朴葉焼き) is grilling on a large magnolia leaf (hōba) set over a small stove: the leaf is both griddle and plate, resists the fire and leaves a forest aroma. It is a specialty of the Hida country (Gifu), where magnolia abounds: foresters used the leaves as plates, and in winter frozen pickles were warmed on them with miso.
+{{t21-hoba-feuilles}} {{t06-hoba-yaki-g0}} {{mw-040-hoba}}
+## Technique
+Soak the dry leaf about ten minutes in water, plain or salted, to soften it. On a stove or charcoal brazier, spread miso, add toppings and heat gently until it bubbles and lightly caramelises. Eat with hot rice.
+{{t06-hoba-yaki-g1}} {{t21-hoba-gril}}
+## Variations
+- Miso with ginkgo nuts (ginnan no hōba-yaki, ギンナンのホウ葉焼き), or with scallion and mushrooms.
+- Grilled miso mixed with chopped salted napa cabbage, over rice (see [[hida-tsukemono]]).
+- As a grilled assortment at a banquet, alongside matsutake.
+{{mw-047-ginnan}} {{t21-hoba-riz}}
+
+## Simple recipe
+### Ingredients
+- 1 dried magnolia leaf (or failing that a small square of thick baking paper)
+- 3 tablespoons [[miso|miso]], 1 tablespoon [[mirin|mirin]] and 1 tablespoon [[sake|sake]]
+- 1 sliced spring onion and 2 diced fresh shiitake
+- 6 shelled ginkgo nuts, or walnuts, for the manga version
+
+### Steps
+1. Soak the leaf 10 minutes in water, then pat dry and set on a small rack over a stove.
+2. Mix the miso with the mirin and sake, then add the spring onion and shiitake.
+3. Spread this mixture in a thick mound in the centre of the leaf and arrange the nuts around it.
+4. Heat gently 4 to 5 minutes, until the miso bubbles, darkens and gives off a toasted smell.
+5. Serve on the leaf, with hot rice, taking the miso with chopsticks.
+
+## Detailed recipe
+Without a stove, a pan over medium heat with the leaf in it gives a similar result; an oven at 200 °C for 5 to 6 minutes also works. Ginkgo nuts should only be eaten in small quantities.
+
+## Glossary
+- 朴葉 (ほおば) magnolia leaf
+- 銀杏 (ぎんなん) ginkgo nut
+- 味噌 (みそ) miso
+- ギンナンのホウ葉焼き (ginnan no hōba-yaki) ginkgo nuts on magnolia leaf
+- 朴葉焼き (hōba-yaki) grilling on a magnolia leaf

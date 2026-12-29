@@ -1,0 +1,20 @@
+nom: Nori
+japonais: 海苔
+en_clair: Algue séchée en fines feuilles, celle des maki.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+photos: mw-089-nori-culture.jpg | la culture de l'algue rouge à nori ; mw-089-nori.jpg | des feuilles de nori
+notes_mw: oui
+
+## L'essentiel
+Le nori (ノリ) est une algue rouge, le plus souvent le susabi nori (スサビノリ, Pyropia yezoensis), cultivée, récoltée, hachée puis séchée en feuilles comme du papier. Grillée, elle devient croustillante et parfumée ; elle garnit ou enveloppe sushi et onigiri.
+{{mw-089-nori-culture}} {{mw-089-nori}}
+
+## Lexique
+- ノリ (nori) algue en feuilles
+- スサビノリ (susabi nori) espèce courante de nori

@@ -1,0 +1,71 @@
+nom: Tempura
+japonais: 天ぷら
+litteral: probablement du portugais, lié aux jours maigres
+romaji: tenpura
+anglais: tempura
+francais: 
+en_clair: Friture en pâte très légère.
+autres_noms: 天麩羅
+liens: dashi, daikon-frais, ayu-tempura, nukadoko, tsumikusa, tempura-biere, tai-shabu-nabe
+pays: Japon
+saveur: salé
+familles: poisson, légume
+type: plat
+etiquettes: friture, crevette
+tome: 1, 8, 18, 27, 35, 56
+chapitre: 6, 71, 163, 248, 319, 515
+episode: 2
+image: t01-tempura.jpg
+planches: t01-tempura-g1.jpg | Le plan de travail avant friture ; t01-tempura-g2.jpg | Se rincer les mains ; t01-tempura-g3.jpg | Casser l’œuf dans le bol ; t01-tempura-g4.jpg | Battre la pâte, brièvement ; t01-tempura-g5.jpg | La friture dans la bassine de fonte ; t08-tempura-assiette.jpg | Plateau de tempura et bol de riz; t18-tempura-friture.jpg | La friture : p.103; t18-tempura-grille.jpg | Les crevettes égouttées : p.103; t18-tendon-sauce.jpg | Verser la sauce sur le tendon : p.104; t18-tendon-bol.jpg | Le tendon à l’ouverture : p.105; t27-friture-feuilles.jpg | Les jeunes feuilles frites dans une pâte fine : p.92; t35-tempura-fouet.jpg | Une pâte trop battue : p.63; t35-tempura-eau-oeuf.jpg | L'eau glacée à l'œuf préparée à part : p.64; t35-tempura-grumeaux.jpg | Une pâte à peine mélangée, avec des grumeaux : p.66; t35-tempura-crevettes.jpg | Des crevettes qui montrent la qualité de la friture : p.65; t56-tai-tempura.jpg | La daurade en tempura : p.156
+statut: à vérifier
+resume: Poissons, crustacés et légumes frits dans une pâte très légère.
+conservation: à consommer tout de suite
+photos: mw-006-tempura.jpg | Tempura de crevettes ; mw-071-kakiage.jpg | un kakiage
+notes_mw: oui
+
+## L'essentiel
+La tempura (天ぷら) est une friture japonaise à la croûte jaune pâle et feuilletée. Sa pâte emploie une farine légère, pauvre en protéines, là où les pâtes à frire ordinaires prennent une farine lourde et souvent du lait. Hors du Japon, le plus proche est le fish and chips à la bière, dont le gaz aère la pâte. On juge un cuisinier avant même la friture : mains, bouche, dents, ni parfum ni tabac.
+{{t08-tempura-assiette}} {{mw-006-tempura}} {{t01-tempura-g2}}
+## La pâte
+- Œufs froids, farine sortie du froid, eau glacée.
+- Battre l'œuf dans l'eau glacée **avant** d'ajouter la farine.
+- Mélanger vite et très peu : les grumeaux ne gênent pas, une pâte travaillée développe le gluten et devient lourde et dure.
+- La préparer en petites quantités, à la dernière minute, et frire aussitôt.
+{{t01-tempura-g1}} {{t01-tempura-g3}} {{t35-tempura-eau-oeuf}} {{t01-tempura-g4}} {{t35-tempura-grumeaux}} {{t35-tempura-fouet}}
+## La friture
+À l'oreille : quand la friture est prête, les bulles deviennent plus petites et le crépitement monte. Pour la juger, goûter avec du sel plutôt qu'avec la sauce. Pour le pissenlit et les jeunes feuilles, pâte très légère : tremper vite, égoutter, frire ; une pâte épaisse masque la feuille. Le poisson de rivière se frit à l'huile de sésame blanche pressée, légère (voir [[ayu-tempura]]).
+{{t01-tempura-g5}} {{t18-tempura-friture}} {{t18-tempura-grille}} {{t35-tempura-crevettes}} {{t27-friture-feuilles}}
+## Retrouver le croquant
+Une tempura un peu molle et grasse en bouche se corrige par une pâte plus légère et une friture plus hardie ; un bon [[nukazuke]] rafraîchit le palais.
+## Kakiage et tendon
+Le kakiage (カキアゲ) lie dans la pâte des légumes ou produits de la mer hachés, frits en galette : un bon emploi du reste de pâte, souvent en fin de repas, sur un bol de riz.
+Le tendon, à la mode de l'Est : friture à l'huile de sésame, pâte un peu plus épaisse, sauce sucrée-salée plus foncée, couvercle posé un instant pour étuver.
+Sauce rapide pour 2 bols : 2 c. à soupe de mentsuyu concentré 2 fois, 1 c. à soupe de sauce soja, 1 c. à soupe de mirin, ½ c. à soupe de sucre, 3 c. à soupe d'eau, à chauffer doucement (non testée).
+{{mw-071-kakiage}} {{t18-tendon-sauce}} {{t18-tendon-bol}}
+## La daurade
+Quand la marmite casse, on termine la daurade en tempura : des tranches frites et mangées aussitôt, chaudes et moelleuses.
+{{t56-tai-tempura}}
+
+## Recette simple
+### Ingrédients
+- 100 g de farine pauvre en gluten (farine à pâtisserie), gardée au frais
+- 1 œuf et 160 ml d'eau glacée
+- 8 crevettes décortiquées et des légumes en tranches fines, bien essuyés
+- De l'huile de friture neutre et un peu de farine pour enrober
+
+### Étapes
+1. Battez l'œuf dans l'eau glacée, versez la farine et mélangez à peine, en laissant volontairement des grumeaux.
+2. Chauffez l'huile à 170-180 °C dans une casserole large sans la remplir plus qu'à moitié.
+3. Farinez légèrement chaque ingrédient, trempez-le dans la pâte, puis glissez-le doucement dans l'huile chaude.
+4. Faites frire par petites quantités jusqu'à ce que le crépitement devienne fin et que l'enrobage soit croustillant.
+5. Égouttez sur une grille et mangez tout de suite, avec du sel ou une sauce à tremper.
+
+## Recette détaillée
+Le froid de la pâte et le peu de mélange limitent le gluten. Le crépitement change à mesure que l'eau s'échappe : il devient plus aigu et plus fin quand la friture est prête.
+
+## Lexique
+- 油 (あぶら) huile
+- 揚げる (あげる) frire
+- 衣 (ころも) pâte d’enrobage
+- カキアゲ (kakiage) beignet mêlé
+- 天ぷら (tenpura) friture légère

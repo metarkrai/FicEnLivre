@@ -1,0 +1,49 @@
+nom: Salaisons, pickles et condiments secs
+japonais: 漬物・保存食
+litteral: 
+romaji: tsukemono, hozonshoku
+anglais: 
+francais: 
+en_clair: Umeboshi, kimchi, zhacai, sésame, yukari.
+autres_noms: 
+theme: 
+liens: umeboshi, kimchi, tsukemono
+pays: Japon
+saveur: 
+familles: conserve
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, conserve
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Umeboshi, kimchi, zhacai, sésame, yukari.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+photos: mw-073-cornichons.jpg | des cornichons à l'aneth
+notes_mw: oui
+
+## L'essentiel
+Saler, sécher ou mariner : quelques conserves courantes au Japon et ailleurs.
+## Umeboshi
+Longue à faire : des prunes salées puis séchées au soleil en pleine canicule (doyō-boshi). L'umeboshi traditionnel passe pour antibactérien et contient de l'acide citrique naturel.
+## Kimchi
+Terme général coréen pour des légumes salés (chou chinois, radis) avec salaisons de la mer, piment et ail ; le nom vient de « chimchae », légumes salés. Il se mange tel quel, sauté ou en marmite.
+## Zhacai (zāsai)
+Tubercule d'une variété de moutarde confit au piment et au sel : dans la bouillie, les nouilles, les gyōza, en ochazuke. En Chine, on le traite comme un ingrédient plutôt que comme un condiment à manger seul.
+## Pickles à l'occidentale
+« Pickles » (ピクルス) évoque d'abord des concombres, entiers ou coupés, dans la saumure ou le vinaigre avec herbes et épices ; l'aneth donne les dill pickles.
+{{mw-073-cornichons}}
+## Sésame et yukari
+Le sésame, plante africaine passée par la Chine et cultivée au Japon dès l'époque Jōmon, est dur et sans arôme cru : on le grille ; ingrédient, assaisonnement et épice, il donne aussi une huile. Le yukari est un furikake de feuilles de shiso rouge salées, séchées et hachées, au pigment antioxydant ; le mot désignait autrefois la couleur violette.
+
+## Lexique
+- 梅干し (うめぼし) umeboshi
+- キムチ kimchi
+- ザーサイ zhacai
+- 胡麻 (ごま) sésame
+- ゆかり yukari
+- ピクルス (pikurusu) pickles à l'occidentale

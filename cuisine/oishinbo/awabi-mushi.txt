@@ -1,0 +1,55 @@
+nom: Ormeau vapeur à la façon d’Edo
+japonais: 江戸風蒸しアワビ
+litteral: 
+romaji: Edo-fū mushi awabi
+anglais: Edo-style steamed abalone
+francais: ormeau à la façon d’Edo
+en_clair: Ormeau mijoté doucement, servi froid.
+autres_noms: 
+theme: 
+liens: tokobushi, awabi
+pays: Japon
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: 
+tome: 2, 13, 59
+chapitre: 13, 120, 544
+episode: 
+image: t02-awabi-mushi-1.jpg
+planches: t02-awabi-mushi-1.jpg | Ormeau tranché, servi froid; t13-awabi-nigiri.jpg | Nigiri d'ormeau vapeur : p.183; t59-ormeaux.jpg | Ormeau « lèvre verte » et ormeau « lèvre noire » : p.186
+statut: à vérifier
+sources: 
+resume: Ormeau mijoté doucement, servi froid.
+saison: été, automne
+photos: mw-013-ormeau.jpg | Ormeau cuit à la vapeur
+notes_mw: oui
+
+## L'essentiel
+Technique des maisons de sushi de Tokyo, dite « ormeau à la façon d'Edo » : tendre et délicat. L'ormeau étant ferme, on le cuisait à la vapeur de saké pendant 4 à 5 heures, à feu surveillé, puis on le laissait refroidir pour en tirer tout le goût. La version française le cuit à la vapeur de vin blanc.
+{{t02-awabi-mushi-1}} {{mw-013-ormeau}}
+## Technique
+Cuire juste couvert d'eau ou à la vapeur, à feu doux, puis laisser refroidir avant de trancher.
+## En sushi
+Taillé plus épais que l'ormeau cru, l'ormeau vapeur se pose sur le riz : moelleux et fondant au lieu de croquant. Voir [[awabi]].
+{{t13-awabi-nigiri}}
+## Choisir l'ormeau
+L'ormeau japonais a le bord noir. En Australie, l'ormeau « lèvre verte », souple, ferme et très parfumé à la vapeur, est préféré au « lèvre noire ».
+{{t59-ormeaux}}
+
+## Recette simple
+### Ingrédients
+- 2 à 4 ormeaux vivants et bien fermes, de pêche ou d'élevage autorisé
+- Du gros sel pour les brosser
+- De l'eau et du saké à parts égales, de quoi les couvrir à peine
+
+### Étapes
+1. Brossez la chair avec du gros sel sous l'eau froide pour enlever le dépôt sombre et visqueux.
+2. Décoquillez chaque ormeau avec une grosse cuillère, puis retirez les viscères et la petite bouche dure.
+3. Rangez-les dans une casserole, couvrez à peine d'eau et de saké, puis posez un couvercle.
+4. Cuisez très doucement, sans gros bouillons, jusqu'à ce qu'une pique traverse la chair sans résistance.
+5. Laissez refroidir dans leur jus, rangez au réfrigérateur, puis taillez en tranches épaisses juste avant de servir.
+
+## Lexique
+- 鮑 (あわび) ormeau
+- 冷製 (れいせい) servi froid

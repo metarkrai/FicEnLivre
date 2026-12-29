@@ -1,0 +1,58 @@
+nom: Aji no himono : chinchard séché
+japonais: アジの干物
+litteral: poisson séché de chinchard
+romaji: aji no himono
+anglais: dried horse mackerel
+francais: chinchard séché
+en_clair: Chinchard ouvert, salé à la saumure puis séché.
+autres_noms: aji hiraki, chinchard en himono
+theme: 
+liens: himono-hone, tai-himono, kusaya, petit-dejeuner-japonais
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: séchage, conservation
+tome: 29, 42, 48
+chapitre: 264, 384, 387, 435
+pages: 29-44
+episode: 
+image: t29-aji-grille.jpg
+planches: t29-aji-grille.jpg | Le chinchard séché sur le gril : p.29; t29-aji-frais.jpg | Des chinchards très frais dans le seau : p.34; t29-aji-nettoyage.jpg | Gratter la membrane noire sous l’eau : p.34; t29-aji-saumure.jpg | Tremper dans l’eau salée : p.34; t29-aji-sechage.jpg | Sécher sur une grille, chair vers le haut : p.35; t29-aji-usine.jpg | Des chinchards congelés pour l’industrie : p.37; t42-aji-himono.jpg | Le chinchard séché du matin : p.112; t42-himono-ibodai.jpg | L’ibodai séché : p.113; t42-himono-kamasu.jpg | Le kamasu séché : p.113; t42-himono-iwashi.jpg | La sardine entière séchée : p.113; t48-petit-dejeuner.jpg | Le petit-déjeuner japonais de Yûko : p.10; t48-sanma-himono.jpg | Sanma séché, tête comprise : p.13; t48-aji-sans-tete.jpg | Chinchard séché sans la tête : p.14
+statut: à vérifier
+resume: Chinchard ouvert, trempé dans l'eau salée puis séché avant d'être grillé.
+note_interne: Le manga sèche au soleil ; la fiche recommande le réfrigérateur.
+sources: https://delishkitchen.tv/recipes/362271321662424127 ; https://serai.jp/gourmet/1155809 ; https://www.pref.chiba.lg.jp/suisan/sakana/kaimononikki/aji.html ; https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 29 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Le himono est un poisson ouvert, salé, séché puis grillé. Le séchage maison au soleil et au vent s'oppose au produit d'usine, fait de chinchards congelés passés au séchoir à air chaud, devenu la règle : un chinchard de pêche sauvage séché au soleil est rare.
+{{t29-aji-grille}} {{t42-aji-himono}} {{t29-aji-usine}}
+## Technique
+Partir d'un poisson très frais, l'ouvrir, le vider, frotter la membrane noire du ventre à la brosse sous l'eau, le tremper dans l'eau salée, puis le sécher sur une grille, chair vers le haut, au vent, jusqu'à surface sèche. L'été, éviter le plein soleil, qui chauffe le poisson.
+{{t29-aji-frais}} {{t29-aji-nettoyage}} {{t29-aji-saumure}} {{t29-aji-sechage}}
+## Le plateau des poissons séchés
+Avec le chinchard : kamasu (barracuda), ibodai, à la pointe d'âpreté appréciée, sardine entière (maruboshi), [[kusaya|kusaya]] et sanma (balaou). Certains retirent la tête du chinchard, jugée désagréable ; pour les amateurs, tête et arêtes du ventre font partie du plaisir.
+{{t42-himono-ibodai}} {{t42-himono-kamasu}} {{t42-himono-iwashi}} {{t48-petit-dejeuner}} {{t48-sanma-himono}} {{t48-aji-sans-tete}}
+## À savoir
+Dehors par temps chaud ou humide, le poisson peut se gâter : sécher au réfrigérateur, sur une grille et non couvert, est plus sûr. Bien cuire (au moins 60 °C pendant 1 minute contre l'anisakis), manger vite ou congeler.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 2 chinchards très frais
+- 500 ml d'eau et 30 à 50 g de sel (saumure de 6 à 10 %)
+
+### Étapes
+1. Ouvrir les chinchards par le ventre ou par le dos, les vider et les rincer soigneusement.
+2. Les tremper 60 minutes au réfrigérateur dans l'eau salée.
+3. Les rincer rapidement et les essuyer avec du papier absorbant.
+4. Les poser chair vers le haut sur une grille et les sécher au réfrigérateur, sans couvercle, jusqu'à ce que la surface soit sèche.
+5. Les griller à feu moyen jusqu'à cuisson complète.
+
+## Recette détaillée
+La force de la saumure dépend du gras du poisson et du goût : le manga utilise une eau salée comme la mer (environ 3 %) pendant deux heures, des recettes japonaises environ 10 % pendant 60 minutes.
+
+## Lexique
+- 干物 (ひもの) poisson séché
+- 天日干し (てんぴぼし) séchage au soleil
+- 腹開き (はらびらき) ouverture par le ventre

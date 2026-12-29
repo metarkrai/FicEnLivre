@@ -1,0 +1,67 @@
+nom: Salaisons et produits de la mer transformés
+japonais: 海産加工品
+litteral: 
+romaji: kaisan kakōhin
+anglais: 
+francais: 
+en_clair: Shiokara, œufs, shirasu, kombu transformé, chikuwa, nori, wakame.
+autres_noms: 
+theme: 
+liens: ika-kimo-shiokara, oeufs-de-poisson, kombu, nori-tsukudani-gohan, shirasu-aburaage-don, karasumi
+pays: Japon
+saveur: 
+familles: produits de la mer
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, salaison
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Shiokara, œufs, shirasu, kombu transformé, chikuwa, nori, wakame.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Produits salés, séchés ou fermentés dérivés des poissons, œufs et algues.
+
+## Détail
+### Salaison de krill (ami)
+Krill salé, indispensable au kimchi, qui donne de la profondeur ; en Corée, on y trempe aussi le porc bouilli.
+
+### Salaison de calmar (ika no shiokara)
+Chair et foie de calmar fermentés. Trois types : blanc (peau retirée), rouge (avec la peau), noir (avec l'encre) ; de plus en plus mûrs et profonds dans cet ordre.
+
+### Katsuo shiokara (shuto)
+Entrailles de bonite très fraîche, mûries et fermentées : puissant. Mélangé avec du parmesan, un amuse-bouche à saké.
+
+### Ikura et sujiko
+L'ikura est l'œuf de saumon égrené, mis en saumure ; le sujiko est la poche d'œufs entière salée, à membrane collante. L'ikura aurait été nommé en russe pour distinguer les œufs égrenés.
+
+### Tarako
+Œufs de colin d'Alaska (pas de morue) salés. Choisir de gros, bien mûrs : grains plus gros, croquants même grillés.
+
+### Shirasu
+Alevins de sardine. Kamaage : cuits à l'eau juste après la pêche, doux, blancs et moelleux. Shirasu-boshi : bouillis dans l'eau salée puis séchés au soleil. Plus secs : chirimen-jako.
+
+### Tatami-iwashi
+Plaque de shirasu séchée au soleil sur un cadre grillagé ; un peu amère seule, mais très riche avec du nori cuit.
+
+### Kombu transformé
+Tsukudani de kombu : mijoté au shōyu, sucre, mirin ; sur la bouillie de riz. Tororo kombu : kombu mariné au vinaigre puis râpé ; le « noir » vient de la surface (acide), le « blanc » du cœur ; oboro est encore plus fin.
+
+### Chikuwa
+Pâte de poisson blanc broyé avec sel, sucre et fécule, cuite autour d'un bâton : nom dû à la section en anneau de bambou.
+
+### Nori et wakame
+Le nori est une algue étalée en feuilles et séchée. Le wakame est répandu sur les côtes japonaises ; sa base est le mekabu.
+
+## Lexique
+- 塩辛 (しおから) salaison
+- 筋子 (すじこ) poche d'œufs de saumon
+- しらす shirasu
+- たたみ鰯 sardine-tatami
+- とろろ昆布 kombu râpé
+- ちくわ chikuwa

@@ -1,0 +1,35 @@
+nom: Salmon kasu-jiru
+en_clair: Thick soup of salted salmon and vegetables with sake lees.
+resume: Salted salmon and winter vegetables cooked in a kombu broth, then enriched with sake lees.
+litteral: lees soup with salmon
+autres_noms: 三平汁 (sanpei-jiru)
+legendes: The pot of salmon | A whole salted salmon | The sake-lees soup, vegetable version
+
+## The essentials
+A nourishing winter soup with sake lees: big pieces of whole salted salmon (aramaki, a year-end fish), head included, potatoes, carrot, daikon and konjac; it warms people who have just put out a fire, after a glass of [[amazake-sake-kasu|amazake]]. A vegetable version with daikon, carrot, shiitake and konjac makes a warm evening snack.
+{{t21-kasujiru-marmite}} {{t21-aramaki}} {{t37-kasujiru}}
+## Technique
+[[kombu|Kombu]] gives the base; konjac torn by hand takes flavour better than a clean slice; dissolve the lees separately in a little broth before adding.
+## Good to know
+The lees keep some alcohol (mind children). Salted salmon salts a lot: taste before adding miso.
+
+## Simple recipe
+### Ingredients (serves 4)
+- 4 pieces of salted salmon (about 300 g)
+- 200 g daikon, 1 carrot, 2 potatoes
+- 1/2 block of konjac
+- 1 liter water and a 10 cm piece of kombu
+- 120 g sake lees
+- 2 tablespoons white miso
+- sliced spring onion
+
+### Steps
+1. Leave the kombu in the water for 30 minutes, then remove it at the first simmer.
+2. Add the daikon, carrot, potatoes and torn konjac, and cook for 10 minutes.
+3. Add the salmon, skim and cook 8 to 10 minutes more, until cooked through.
+4. Dissolve the lees in a ladle of broth, pour into the pot with the miso.
+5. Simmer for 5 minutes without boiling hard, then serve with the spring onion.
+
+## Glossary
+- 粕汁 (kasujiru) sake-lees soup
+- 新巻鮭 (aramakizake) whole salted salmon

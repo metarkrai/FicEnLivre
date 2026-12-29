@@ -1,0 +1,32 @@
+nom: Umeshu
+japonais: 梅酒
+litteral: alcool de prune ume
+romaji: umeshu
+anglais: plum liqueur
+francais: liqueur de prune
+en_clair: Prunes ume macérées dans l’alcool et le sucre.
+autres_noms: 
+theme: alcools
+liens: umeboshi
+pays: Japon
+saveur: sucré
+familles: boisson
+type: fabrication
+etiquettes: 
+tome: 33, 103
+chapitre: 307
+episode: 
+image: t33-umeshu-verre.jpg
+statut: à vérifier
+sources: 
+resume: Prunes ume macérées dans l’alcool et le sucre.
+conservation: se garde longtemps
+planches: t33-umeshu-verre.jpg | Un verre d'umeshu en apéritif : p.197
+
+## L'essentiel
+Liqueur de prunes vertes, sucre candi et alcool. Un verre d'umeshu maison, des prunes du jardin, gardé dix ans, ouvre le repas : parfum arrondi et fin de bouche fraîche.
+{{t33-umeshu-verre}}
+## Technique
+Laver, sécher, ôter les pédoncules, laisser macérer des mois à l'abri de la lumière.
+## À savoir
+Alcool : modération.

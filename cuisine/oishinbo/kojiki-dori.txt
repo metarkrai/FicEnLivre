@@ -1,0 +1,61 @@
+nom: Poulet du mendiant
+japonais: 乞食鶏
+litteral: poulet du mendiant
+romaji: kojiki-dori
+anglais: beggar's chicken
+francais: poulet du mendiant
+en_clair: Poulet farci, enveloppé de feuilles de lotus et d'argile, cuit lentement.
+autres_noms: 
+theme: chine
+liens: chine, shoyu, sake
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: poulet, lotus, argile, four, insolite
+tome: 5, 20
+chapitre: 40, 181
+episode: 
+image: t05-kojiki-dori-g1.jpg
+planches: t05-kojiki-dori-g1.jpg | Casser la croûte au marteau ; t05-kojiki-dori-g2.jpg | Le poulet dans les feuilles de lotus; t20-kojiki-croute.jpg | La boule d'argile cuite : p.79; t20-kojiki-marteau.jpg | Ouvrir au maillet : p.80; t20-kojiki-ouvert.jpg | Le poulet dans ses feuilles : p.80; t20-kojiki-marinade.jpg | La marinade : p.82; t20-kojiki-farce.jpg | La farce sautée : p.82; t20-kojiki-farcir.jpg | Farcir le poulet : p.82; t20-kojiki-lotus.jpg | Envelopper de lotus : p.82
+statut: à vérifier
+resume: Poulet farci, enveloppé de feuilles de lotus et de glaise, cuit longuement puis cassé au marteau.
+note_interne: 
+sources: https://www.maff.go.jp/j/pr/annual/pdf/toriryouri.pdf
+verification: 
+photos: mw-040-mendiant.jpg | le poulet du mendiant
+notes_mw: oui
+
+## L'essentiel
+Le poulet du mendiant (叫化鸡, jiào huā jī) est un poulet entier farci, enveloppé de feuilles de lotus puis d'une croûte d'argile qui le scelle : il cuit lentement dans son jus et les parfums du lotus, et l'on casse la croûte au marteau à table. Plat chinois de la région de Hangzhou ; la légende veut qu'un mendiant ait cuit ainsi une poule volée. On le voit aussi emballé dans l'aluminium, et l'argile est souvent remplacée par une pâte de farine et de sel.
+{{mw-040-mendiant}} {{t20-kojiki-croute}}
+## Préparer
+Marinade : sauce hoisin, soja chinois foncé, sauce d'huître et vin de Shaoxing. Farce hachée fin et sautée : poireau, poivron vert, daitōsai (légume saumuré proche du zāsai), gras de porc, shiitake séché et gingembre.
+{{t20-kojiki-marinade}} {{t20-kojiki-farce}} {{t20-kojiki-farcir}}
+## Envelopper et cuire
+Feuilles de lotus puis épaisse couche de glaise, sans la moindre fissure. Au four de restaurant : 1 heure à feu vif puis 5 heures à feu doux, la chair se détache de l'os et reste très humide. À la maison, vérifier que le cœur atteint 75 °C pendant au moins 1 minute.
+{{t20-kojiki-lotus}} {{t05-kojiki-dori-g2}}
+## Ouvrir
+{{t20-kojiki-marteau}} {{t05-kojiki-dori-g1}} {{t20-kojiki-ouvert}}
+
+## Recette simple
+### Ingrédients
+- 1 poulet fermier de 1,2 kg environ, désossé en partie ou entier
+- Farce : champignons, oignon, riz cuit ou viande hachée, assaisonnés de soja et de saké
+- 2 grandes feuilles de lotus séchées, ramollies à l'eau chaude
+- Croûte : 1 kg de farine et 400 g de gros sel, environ 500 ml d'eau
+
+### Étapes
+1. Frottez le poulet de sel, de saké et de soja, laissez-le mariner 1 heure, puis remplissez-le de farce.
+2. Enveloppez-le dans les feuilles de lotus, en les repliant bien, et ficelez le paquet.
+3. Pétrissez la farine, le sel et l'eau pour obtenir une pâte ferme, puis étalez-la en une couche de 5 mm autour du paquet, sans la déchirer.
+4. Enfournez à 180 °C pendant 30 minutes, puis baissez à 160 °C et poursuivez la cuisson environ 3 heures.
+5. Laissez reposer 15 minutes, cassez la croûte au marteau, retirez les feuilles et servez.
+
+## Recette détaillée
+Les durées viennent d'une recette de four domestique : à la braise, il faut compter plus de temps et de patience. La croûte de pâte n'est pas à manger (trop salée) : c'est un moule de cuisson.
+
+## Lexique
+- 乞食 (こじき) mendiant
+- 蓮の葉 (はすのは) feuille de lotus
+- 叫化鸡 (jiào huā jī, chinois) poulet du mendiant

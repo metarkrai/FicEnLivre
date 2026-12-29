@@ -1,0 +1,25 @@
+nom: Zōsui (soupe de riz)
+japonais: 雑炊
+romaji: zōsui
+anglais: zosui rice porridge
+francais: zōsui (soupe de riz)
+en_clair: Riz cuit dans le bouillon restant d'une fondue.
+liens: suppon-nabe
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+tome: 3
+chapitre: 20
+statut: à vérifier
+resume: Riz mijoté dans le bouillon d'un nabe.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-020-zosui.jpg | Zōsui
+notes_mw: oui
+
+## L'essentiel
+Une fois le contenu d'un nabe mangé, beaucoup de foyers japonais font avec le bouillon restant un zōsui (雑炊), une soupe de riz : le riz s'imprègne du bouillon en cuisant. Chaud, liquide et facile à avaler, c'est aussi le plat des jours de maladie, comme la soupe au poulet des Américains.
+{{mw-020-zosui}}
+
+## Lexique
+- 雑炊 (zōsui) soupe de riz

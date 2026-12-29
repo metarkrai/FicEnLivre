@@ -1,0 +1,47 @@
+nom: Milk pudding (flan au lait et farine grillée)
+japonais: ミルクプディング
+litteral: 
+romaji: 
+anglais: Milk pudding
+francais: 
+en_clair: Lait épaissi à la farine torréfiée, à peine gélifié.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: sucré
+familles: dessert
+type: plat
+etiquettes: lait, gélatine, dessert
+tome: 58
+chapitre: 534
+pages: 
+episode: 
+image: t58-pudding-lait.jpg
+planches: t58-pudding-lait.jpg | Le pudding au lait démoulé : p.177; t58-pudding-farine.jpg | Torréfier la farine : p.177; t58-pudding-verser.jpg | Délayer avec du lait : p.177; t58-pudding-gelatine.jpg | Très peu de gélatine : p.178
+statut: à vérifier
+resume: Tremblant et doux, comme une nourriture de bébé qui réconforte les adultes.
+note_interne: Le manga ne donne pas de quantités : proportions reconstituées, non testées.
+sources: 
+verification: tome 58 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Yūko sert à un père découragé un pudding au lait. La farine de blé est d’abord bien torréfiée à sec, ce qui lui donne une odeur de grillé, puis délayée dans beaucoup de lait, sucrée et prise avec très peu de gélatine : trop de gélatine durcit la crème. Elle doit frissonner à peine et fondre sur la langue. L’un des convives remarque qu’elle conviendrait aussi à un bébé qui commence à manger.
+
+## À savoir
+Contient lait et blé. Pour un bébé, demandez d’abord au médecin, ne sucrez pas et n’ajoutez jamais de miel avant 1 an. Avec si peu de gélatine, le démoulage est délicat : servez dans des ramequins si besoin.
+
+## Recette simple
+### Ingrédients
+- 25 g de farine de blé
+- 500 ml de lait
+- 40 g de sucre
+- 4 g de gélatine en poudre
+- 2 cuillères à soupe d’eau
+
+### Étapes
+1. Faites gonfler la gélatine dans l’eau froide.
+2. Torréfiez la farine à sec en remuant jusqu’à une odeur de biscuit, sans la noircir.
+3. Hors du feu, délayez peu à peu avec le lait froid.
+4. Cuisez à feu doux en fouettant 3 à 5 minutes, sucrez et ajoutez la gélatine.
+5. Passez, versez dans des moules et réfrigérez au moins 4 heures.

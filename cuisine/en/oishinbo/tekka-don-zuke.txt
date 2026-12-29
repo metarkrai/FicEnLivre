@@ -1,0 +1,35 @@
+nom: Marinated tekkadon
+en_clair: Tuna marinated 2-3 h in shoyu, in two layers of rice and nori.
+resume: Sliced tuna laid in shoyu for 2-3 h, on two layers of rice with crumbled nori.
+legendes: | Slicing the tuna | Marinating the tuna |  | Plating |  |  | The tuna slices: p.109 | Dipping in soy sauce: p.110 | The two-layer bowl: p.110 | Haru’s zuke-don: p.138
+
+## The essentials
+Zuke-don: tuna marinated in soy on rice, as once done for sushi. The marinade penetrates and draws out the fish's taste.
+{{t46-zuke-don}} {{t18-tekka-bol}} {{ds-065-large}}
+## Marinade
+8 to 10 mm slices (a bit thick, cut on the slant, or they turn too salty), not overlapping, covered with [[shoyu|soy sauce]] only, no [[mirin|mirin]] or [[sake|sake]]: wrapped 2-3 h in the fridge, or just a few minutes so as not to toughen.
+{{t18-tekka-tranches}} {{t18-tekka-marinade}} {{ds-etape-0069}} {{ds-etape-0070}} {{ds-etape-0071}} {{ds-etape-0072}}
+## Assembly
+In two tiers: rice, nori, tuna, then rice and tuna again.
+{{ds-etape-0073}} {{ds-etape-0074}}
+## Good to know
+Tuna eaten raw: freeze 7 days at -20 °C first; limit in pregnancy and young children.
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- tuna: 20 slices
+- nori: 2 sheets
+- shoyu: to taste
+- wasabi: to taste
+- cooked rice: 500 g
+
+### Steps
+1. Spread out the tuna without overlapping, cover with shoyu, wrap, 2-3 h in the fridge.
+2. Fill the bowl one third with rice, crumbled nori, marinated tuna.
+3. Second layer of rice, nori, tuna.
+4. Freshly grated wasabi.
+
+## Glossary
+- 鉄火丼 (てっかどん) tuna bowl
+- 漬け (づけ) marinated in shoyu
+- 鮪 tuna

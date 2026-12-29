@@ -1,0 +1,44 @@
+nom: Sandwich au jambon à l’américaine
+japonais: アメリカ風ハムサンドイッチ
+litteral: 
+romaji: 
+anglais: American-style ham sandwich
+francais: 
+en_clair: Beaucoup de tranches très fines de jambon entre deux pains.
+autres_noms: 
+theme: 
+liens: gyu-teriyaki-sandwich, ebi-tamago-sandwich, tarako-paste-sandwich, hikiniku-tofu-sandwich
+pays: États-Unis
+saveur: salé
+familles: viande
+type: plat
+etiquettes: sandwich, jambon
+tome: 54
+chapitre: 499
+pages: 
+episode: 
+image: t54-americain.jpg
+planches: t54-americain.jpg | Le sandwich à l’américaine, garni à l’excès : p.193; t54-jambon.jpg | Le sandwich au jambon en nombreuses tranches : p.199
+statut: à vérifier
+resume: La solution de la boutique : ni plus, ni moins, du jambon à volonté.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 54 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des clients étrangers se plaignent : au Japon, le sandwich au jambon ne contient qu’une tranche fine comme du papier. On prépare donc un sandwich à l’américaine avec de nombreuses tranches fines de jambon, généreusement empilées. Avant cela, une famille propose un géant qui accumule jambon, saucisse, œuf, tomate, rosbif, luzerne, laitue, bacon et betterave. C’est le simple sandwich au jambon qui emporte le marché.
+
+## À savoir
+Le jambon est salé : gardez-le au froid et consommez vite. Contient blé et lait.
+
+## Recette simple
+### Ingrédients
+- 4 tranches de pain de mie
+- 150 g de jambon en tranches très fines
+- beurre
+- moutarde
+
+### Étapes
+1. Beurrez le pain et ajoutez un peu de moutarde.
+2. Pliez les tranches de jambon et empilez-les en hauteur.
+3. Fermez, pressez légèrement et coupez en deux.

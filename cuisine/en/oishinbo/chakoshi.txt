@@ -1,0 +1,8 @@
+nom: Tea strainer
+en_clair: Strainer that holds back tea leaves and dust.
+resume: Strainer that holds back tea leaves and dust.
+## The essentials
+In woven bamboo or metal. For Chinese tea, it is first poured through the strainer into a small pitcher (chahai), which evens out the strength of the tea.
+## Glossary
+- 茶漉し (ちゃこし) tea strainer
+- 茶海 (ちゃかい) tea pitcher

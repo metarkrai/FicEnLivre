@@ -1,0 +1,49 @@
+nom: Épinard japonais ancien
+japonais: 在来種のほうれん草
+litteral: 
+romaji: zairaishu no hōrensō
+anglais: 
+francais: 
+en_clair: Feuilles longues pointues, tige fine, racine très rouge.
+autres_noms: 
+theme: 
+liens: celeri, ohitashi-horenso
+pays: Japon
+saveur: 
+familles: légume
+type: ingrédient
+etiquettes: jeu DS, légume
+tome: 32, 42
+chapitre: 295, 387
+episode: 
+image: t32-horenso-japonais.jpg
+planches: t32-horenso-japonais.jpg | L'épinard japonais : feuilles découpées et pointues : p.129; t32-horenso-occidental.jpg | L'épinard occidental : feuilles rondes : p.129; t32-horenso-salade.jpg | Salade d'épinards à l'huile de noix et au kabosu : p.128; t42-epinards-deux.jpg | Épinard japonais et épinard occidental : p.171
+statut: à vérifier
+resume: Feuilles longues pointues, tige fine, racine très rouge.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+saison: hiver
+
+## L'essentiel
+L'épinard japonais ancien a des feuilles longues, profondément découpées et pointues, des tiges fines et une racine bien rouge ; moins âpre et plus croquant, meilleur en hiver, il monte vite en graine si on le sème pour l'été. L'épinard occidental, à feuilles rondes, tiges épaisses et racine pâle, pousse toute l'année et rend davantage : il l'a presque remplacé.
+{{t32-horenso-japonais}} {{t32-horenso-occidental}} {{t42-epinards-deux}}
+## En cuisine
+L'ancien est préféré pour l'ohitashi. En salade, à l'huile de noix et au kabosu, il peut rendre l'appétit à un vieil homme.
+{{t32-horenso-salade}}
+
+## Recette simple
+### Ingrédients
+- 150 g de jeunes épinards très frais
+- 3 cuillères à soupe d'huile de noix
+- 1 cuillère à soupe de jus de kabosu (agrume japonais vert ; à défaut, citron vert)
+- 1 pincée de sel
+
+### Étapes
+1. Lavez les feuilles à plusieurs eaux et essorez-les très soigneusement.
+2. Fouettez l'huile de noix avec le jus et le sel jusqu'à ce que la sauce épaississe un peu.
+3. Arrosez les épinards au dernier moment et mélangez avec les mains.
+
+## Lexique
+- ほうれん草 épinard
+- 在来種 (ざいらいしゅ) variété locale

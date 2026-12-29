@@ -1,0 +1,41 @@
+nom: Gyokuro
+en_clair: Very mild shade-grown green tea.
+resume: Very mild shade-grown green tea, rich in theanine.
+litteral: jade dew
+legendes: Gyokuro leaves | Pouring lukewarm water over the leaves | The gyokuro set and spring water | Leaves as fine as needles | Pouring cold spring water
+legendes_photos: Gyokuro leaves | Shaded tea bushes
+
+## The essentials
+Gyokuro (玉露) is a loose-leaf green tea whose bushes are shaded (覆下栽培) for about three weeks before picking. Deprived of light, the leaves build up theanine (a source of [[umami]]) and make fewer bitter catechins. Darker, sweeter and less bitter than ordinary [[sencha|sencha tea]], it has glossy needle-thin leaves and a marine aroma.
+{{t04-gyokuro-g1}} {{t29-gyokuro-feuilles}} {{mw-034-gyokuro}} {{mw-034-ombrage}}
+## Processing
+The young shoots, hand-picked for the best, are steamed to stop oxidation, rolled and dried. Most sencha follow the laborious Uji method (宇治製法), whose key step is rolling the leaves. Uji, in Kyoto, is the cradle of Japanese tea technique, and ujicha (宇治茶) meets high standards. The fine hairs on young leaves (trichomes) protect them: finding them in the tea points to a young, fresh harvest.
+## Brewing
+Excessive heat releases bitterness: the water must be lukewarm, used sparingly, and the tea served in tiny cups.
+{{t29-gyokuro-plateau}} {{t04-gyokuro-g2}}
+Cold-brewed (mizudashi): plenty of leaves in a small pot and a long wait give an emerald liquor, sweet and barely bitter. At home: 10 g to 150 ml of cold drinking water, 60 to 120 minutes in the fridge (untested proportion). Drink the same day; avoid untreated spring water, which is not safe to drink.
+{{t29-gyokuro-eau-froide}}
+## Good to know
+The infused leaves are sometimes eaten, dressed with ponzu. Cheap tea sold as gyokuro may be [[faux-gyokuro]].
+
+## Simple recipe
+### Ingredients
+- 10 g gyokuro leaves (about 2 level tablespoons) for 3 people
+- 3 small cups of water (about 20 ml each: the cup is filled 7/10)
+
+### Steps
+1. Boil water, pour it into the cups to warm them, then into the teapot to cool it.
+2. For superior quality, wait until the water is about 50 °C; for ordinary quality, about 60 °C.
+3. Put the leaves in the teapot and pour in the cooled water; infuse about 2 minutes.
+4. Pour alternating between the cups so each has the same strength, and drain the last drop, the most concentrated.
+5. For a second infusion, use cooled water and wait only about 30 seconds.
+
+## Glossary
+- 玉 (たま) pearl, jade
+- 露 (つゆ) dew
+- 茶 (ちゃ) tea
+- 煎茶 (sencha) leaf green tea
+- 玉露 (gyokuro) shaded green tea
+- 覆下栽培 (ōishita saibai) shade growing
+- 宇治製法 (Uji seihō) Uji method
+- 宇治茶 (Ujicha) Uji tea

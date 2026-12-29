@@ -1,0 +1,59 @@
+nom: Le glutamate ajouté dans le bouillon
+japonais: 化学調味料
+litteral: assaisonnement chimique
+romaji: kagaku chōmiryō
+anglais: added MSG (monosodium glutamate)
+francais: glutamate ajouté
+en_clair: Poudre de glutamate qui renforce le goût salé-savoureux d'un bouillon.
+autres_noms: うま味調味料, グルタミン酸ナトリウム, 味の素
+theme: umami
+liens: umami, dashi, kombu, katsuobushi, suppon, consomme, ramen
+pays: Japon
+saveur: umami
+familles: condiment
+type: notion
+etiquettes: umami, glutamate, dégustation, bouillon, test
+tome: 9, 38
+chapitre: 79, 348, 352
+episode: 
+image: t09-suppon-g1.jpg
+planches: t09-suppon-g1.jpg | Les trois bols marqués イ, ロ et ハ; t09-suppon-g2.jpg | Bol de bouillon clair vu de près; t38-saliere.jpg | Le flacon de glutamate, resté vide : p.182
+statut: à vérifier
+resume: Un bouillon clair auquel on ajoute plus ou moins de glutamate se goûte à l'aveugle ; une dose forte écrase les nuances.
+note_interne: Le test est montré avec trois bols de bouillon de tortue clair marqués イ, ロ, ハ : イ avec un quart de petite cuillère de poudre, ロ avec trois cuillères à oreille, ハ sans rien. Sur trente dégustateurs, 24 préfèrent イ et 25 donnent ハ pour le moins bon ; deux Américains répondent à l'inverse. Les proportions sont du récit, non vérifiées ; le glutamate de sodium est un additif autorisé et sans danger aux doses d'usage, nous ne reprenons pas ici les propos du manga sur la santé. Aucune source officielle consultée : voir a-verifier.
+sources: 
+verification: Test relu sur l'exemplaire ; aucune dose recoupée.
+photos: mw-079-cuillere.jpg | le bout d'un cure-oreille, cuillère à doser
+notes_mw: oui
+
+## L'essentiel
+Le glutamate de sodium est la forme en poudre de l'un des goûts [[umami]], celui que donnent l'algue [[kombu]] et les légumes mûrs ; le chimiste japonais Kikunae Ikeda l'a isolé du kombu en 1908. L'inosinate, lui, vient du poisson et de la viande, en particulier du [[katsuobushi]] : un bon [[dashi]] réunit les deux. En excès dans un bouillon clair, le glutamate donne un goût plein mais plat, qui recouvre les saveurs fines ; en très petite dose, il se remarque à peine.
+{{mw-079-cuillere}} {{t38-saliere}}
+## Dans les ramen
+Beaucoup d'échoppes en mettent généreusement, entre autres pour couvrir l'amertume du kansui ; os, viande, poisson, légumes et une bonne sauce soja suffisent à s'en passer.
+## Goûter à l'aveugle
+Préparer trois bols du même bouillon clair ([[dashi]] ou [[consomme]]) : rien, une pincée à peine perceptible, une dose plus forte. Marquer les bols par-dessous, goûter à température égale avec de l'eau entre deux, classer avant de regarder.
+{{t09-suppon-g1}} {{t09-suppon-g2}}
+## À savoir
+Le « syndrome du restaurant chinois » n'est pas établi scientifiquement, et le glutamate est un additif autorisé, tenu pour sûr. L'affaire part d'une lettre publiée dans le New England Journal of Medicine sous le nom d'un certain Robert Ho ; le Dr Howard Steel a plus tard affirmé l'avoir écrite par canular. Elle a glissé d'une discussion médicale au préjugé raciste, et la mauvaise réputation est restée.
+
+## Recette simple
+### Ingrédients
+- 600 ml de dashi clair, tiède
+- 1 pincée de poudre de glutamate
+- 3 bols identiques et de quoi les marquer
+
+### Étapes
+1. Répartissez le dashi dans les trois bols, en parts égales.
+2. Ajoutez la pincée de poudre dans le deuxième bol et trois pincées dans le troisième, et mélangez bien.
+3. Marquez les bols sous la soucoupe, mélangez les bols et goûtez-les.
+4. Notez l'ordre de préférence, puis levez les marques pour savoir lesquels vous avez choisis.
+
+## Recette détaillée
+Le test se fait avec un bouillon clair, comme le [[suppon]] ou un consommé : sans graisse ni garniture, rien ne masque la différence entre les bols.
+
+## Lexique
+- 化学調味料 (かがくちょうみりょう) assaisonnement chimique
+- 旨味 (うまみ) saveur savoureuse
+- グルタミン酸 (グルタミンさん) acide glutamique
+- イノシン酸 (イノシンさん) acide inosinique

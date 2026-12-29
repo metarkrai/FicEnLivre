@@ -1,0 +1,13 @@
+nom: Kabayaki
+japonais: 蒲焼き
+en_clair: Poisson ouvert, grillé et laqué à la sauce sucrée.
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: technique
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Surtout pour l’anguille : ouverte, embrochée, grillée (parfois aussi cuite à la vapeur) et nappée plusieurs fois de soja sucré.

@@ -1,0 +1,54 @@
+nom: Ayu
+japonais: 鮎
+litteral: 
+romaji: ayu
+anglais: sweetfish
+francais: ayu
+en_clair: Poisson de rivière au parfum délicat.
+autres_noms: 
+theme: 
+liens: ayu-tempura, ayu-papillote, tempura, uruka, ayu-sugatazushi, black-bass
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 1, 8, 13, 19, 34, 39, 56, 60, 61
+chapitre: 4, 67, 117, 169, 309, 358, 360, 509, 548, 555
+episode: 2
+image: t01-ayu.jpg
+planches: t13-ayu-comparaison.jpg | Ayu sur le panier : p.122; t19-bassin-truites.jpg | Un ruisseau dans le jardin pour pêcher son poisson : p.20; t19-truites-brochettes.jpg | Poissons en brochettes sur le charbon : p.20; t19-poissons-grilles.jpg | Manger le poisson dès la sortie du feu : p.21; t34-ayu-sel.jpg | Des ayu piqués en vague et grillés au sel : p.40; t34-ayu-vivier.jpg | La pêche du jour gardée vivante : p.39; t34-ayu-leurre.jpg | La pêche à l'ayu appelant sur la rivière : p.39; t39-ayu-cormorans.jpg | La pêche au cormoran sur la Nagara : p.120; t39-ayu-poisson.jpg | Un ayu : comparer les nageoires : p.130; t39-ayu-nageoire.jpg | La petite nageoire adipeuse : p.131; t39-ayu-bassins.jpg | Les bassins d'élevage : p.132; t39-ayu-grilles.jpg | Ayu grillés au sel : p.179; t56-ayu-grille.jpg | L’ayu grillé sur sa feuille : p.6; t60-ayu.jpg | L'ayu, à griller au sel : p.73; t60-tomozuri.jpg | La pêche à l'ayu appelant : p.78; t61-ayu-plateau.jpg | L'ayu de belle forme servi au plateau : p.41
+statut: à vérifier
+sources: 
+resume: Poisson de rivière au parfum délicat.
+photos: mw-004-ayu.jpg | Ayu grillés ; mw-067-couverture.jpg | Tsuribaka Nisshi, tome 1
+notes_mw: oui
+
+## L'essentiel
+L'ayu (鮎, famille des plécoglossidés) est le poisson de rivière de l'été, au parfum délicat et à la saveur légèrement sucrée ; en France, le plus proche à table est l'éperlan, son cousin lointain. Il ne vit qu'un an, d'où son nom de « poisson de l'année ». Né en rivière, il descend à la mer puis remonte en mai.
+{{t13-ayu-comparaison}} {{mw-004-ayu}}
+## Choisir : la rivière et l'origine
+Son goût dépend de la rivière : courant, largeur et algues des pierres, qui changent d'une année à l'autre. Après de grosses pluies qui lessivent les pierres, la mousse disparaît et le poisson est maigre, sans parfum. Avant l'ouverture de la pêche (souvent début juin), il vient d'élevage et manque de l'arôme attendu.
+L'ayu sauvage broute les algues et défend son territoire : silhouette fine, mâchoire marquée, bouche pointue, nageoires plus grandes, petite nageoire adipeuse couleur azuki qui rougit avec une alimentation naturelle (noirâtre chez l'élevage). L'ayu d'élevage, nourri sans effort, est plus rond, aux traits mous. Le sauvage l'emporte nettement pour le parfum et le foie.
+{{t39-ayu-poisson}} {{t39-ayu-nageoire}} {{t39-ayu-bassins}}
+## La pêche
+- À l'appelant (tomo-zuri) : un ayu vivant équipé d'un hameçon nage dans le courant et accroche l'intrus qui défend son territoire. Certains jugent la technique cruelle.
+- Au cormoran, comme sur la Nagara : l'oiseau dressé plonge, avale le poisson et le recrache ; le poisson, tué aussitôt, est réputé meilleur.
+- Au filet, dans un petit cours d'eau aménagé, pour le griller sur place.
+{{t34-ayu-leurre}} {{t34-ayu-vivier}} {{t60-tomozuri}} {{t39-ayu-cormorans}} {{t19-bassin-truites}}
+Les rivières bétonnées ou barrées à l'estuaire ne laissent plus toujours l'ayu se reproduire ; on y relâche chaque année des alevins du lac Biwa, qui ne sont pas tout à fait « naturels ». Le [[black-bass]] menace aussi cette réserve.
+## Cuisine
+Le trio d'été : grillé au sel, en [[ayu-sugatazushi|sushi vinaigré]] et en [[uruka]].
+- Au sel : piqué en vague sur la brochette, salé, grillé entier sur la braise et mangé dès la sortie du feu.
+- En tempura : un ayu d'environ 10 cm ; plus gros, la peau et les arêtes durcissent, plus petit, il manque de goût (voir [[ayu-tempura]]).
+- En sushi : chair raffermie au vinaigre, arête centrale retirée ; les entrailles deviennent de l'uruka. C'est aussi la façon de sauver un poisson maigre.
+{{t34-ayu-sel}} {{t19-truites-brochettes}} {{t19-poissons-grilles}} {{t39-ayu-grilles}} {{t56-ayu-grille}} {{t60-ayu}} {{t61-ayu-plateau}}
+## À savoir
+À manger bien cuit : les poissons d'eau douce peuvent porter des parasites.
+## Clin d'œil
+L'ayu a ses fanatiques de pêche : on croise les héros de Tsuribaka Nisshi (釣りバカ日誌), manga de Big Comic Original publié par Shōgakukan, comme Oishinbo, et adapté en anime et en films : Hama-chan (Hamasaki Densuke), fou de pêche, son patron Sū-san (Suzuki Ichinosuke) et son chef de service Sasaki Kazuo, qui regrette de l'avoir initié.
+{{mw-067-couverture}}
+
+## Lexique
+- 鮎 (あゆ) ayu, poisson de rivière
+- 釣りバカ日誌 (Tsuribaka nisshi) manga de pêche

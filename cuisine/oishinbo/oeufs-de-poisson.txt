@@ -1,0 +1,53 @@
+nom: Œufs de poisson
+japonais: 魚卵
+litteral: œufs de poisson
+romaji: gyoran
+anglais: fish roe
+francais: œufs de poisson
+en_clair: Les œufs de hareng, saumon, lieu et mulet vus dans un quiz de saison.
+autres_noms: 数の子 (kazunoko, hareng) ; いくら (ikura, saumon) ; たらこ (tarako, lieu) ; このこ (konoko, concombre de mer)
+theme: karasumi
+liens: karasumi, kuchiko, ika-kimo-shiokara, zoni, karashi-mentaiko
+pays: Japon
+saveur: salé
+familles: poisson
+type: notion
+etiquettes: œufs, hareng, saumon, lieu, mulet
+tome: 6, 21
+chapitre: 48, 196
+episode: 91
+image: t06-tarako-g1.jpg
+planches: t06-tarako-g1.jpg | Poisson et poche d'œufs; t21-lieu-oeufs.jpg | Le lieu et ses œufs : p.193; t21-tarako-grille.jpg | Tarako grillés : p.192
+statut: à vérifier
+resume: Kazunoko (hareng), ikura (saumon), tarako (lieu) et karasumi (mulet) : ce qui les distingue et ce qui fait leur qualité.
+note_interne: Ikura du saumon pêché en mer plus fin que celui d'un saumon remonté en rivière : affirmation du manga, non recoupée. Mulet du karasumi pris en octobre-novembre à Nagasaki, novembre-décembre à Taïwan : à recouper.
+sources: 
+verification: Non recoupé en ligne ; définitions courantes.
+photos: mw-048-kazunoko.jpg | kazunoko (œufs de hareng) ; mw-048-ikura.jpg | ikura (œufs de saumon) ; mw-048-konoko.jpg | konoko (ovaires d'holothurie) ; mw-048-madarako.jpg | madarako (œufs de morue du Pacifique) ; mw-048-umisomen.jpg | umi-sōmen, œufs de lièvre de mer ; mw-048-lievre.jpg | le lièvre de mer
+notes_mw: oui
+
+## L'essentiel
+- Kazunoko (数の子) : œufs de hareng, vendus salés.
+- Ikura (いくら) : œufs de saumon, gros, translucides et orange ; ceux d'un saumon pêché en mer seraient plus fins que ceux d'un saumon remonté en rivière, à la peau épaissie et au grain grossier.
+- Tarako (たらこ) : œufs de lieu d'Alaska (すけそうだら, suketōdara ou sukesōdara) ; madarako (まだらこ) : œufs de morue du Pacifique (真だら, madara), plus gros.
+- Konoko (このこ) : ovaires du concombre de mer ([[kuchiko]]).
+- [[karasumi]] : œufs de mulet salés et séchés.
+- Caviar béluga : œufs d'esturgeon.
+- Umi-sōmen (海そうめん) : œufs du lièvre de mer (アメフラシ, amefurashi), qui lâche un nuage d'encre violette pour se défendre.
+{{mw-048-kazunoko}} {{mw-048-ikura}} {{mw-048-madarako}} {{mw-048-konoko}} {{mw-048-umisomen}} {{mw-048-lievre}} {{t06-tarako-g1}} {{t21-lieu-oeufs}}
+## Choisir
+Le produit prime sur la recette. Les mulets pris en octobre-novembre (Nagasaki) ou novembre-décembre (Taïwan) donnent un karasumi fin ; après la mi-janvier, des œufs trop gros, rugueux et sans onctuosité. Substitut : [[ika-kimo-shiokara]]. Pour griller le tarako, de grosses poches bien mûres restent agréables et friables ; les petites deviennent compactes et pâteuses. Voir [[karashi-mentaiko]].
+{{t21-tarako-grille}}
+Les œufs crus sont rouge pâle ; préparé, le tarako est d'un rouge plus vif.
+
+## Lexique
+- 数の子 (かずのこ) œufs de hareng
+- いくら (いくら) œufs de saumon
+- たらこ (たらこ) œufs de lieu
+- 海そうめん (うみそうめん) cordons d'œufs de lièvre de mer
+- イクラ (ikura) œufs de saumon
+- このこ (konoko) ovaires de concombre de mer
+- すけそうだら (sukesōdara) lieu d'Alaska
+- まだらこ (madarako) œufs de morue
+- 真だら (madara) morue du Pacifique
+- アメフラシ (amefurashi) lièvre de mer

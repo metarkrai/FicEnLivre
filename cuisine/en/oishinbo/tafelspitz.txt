@@ -1,0 +1,8 @@
+nom: Tafelspitz
+en_clair: Beef simmered in broth.
+resume: Beef salted then simmered with vegetables, served sliced.
+legendes_photos: Tafelspitz
+
+## The essentials
+Tafelspitz is beef cooked gently in water or stock, with vegetables and aromatics. It may be salted before poaching.
+{{mw-015-tafelspitz}}

@@ -1,0 +1,52 @@
+nom: Jibuni de Kanazawa
+japonais: 治部煮
+litteral: 
+romaji: 
+anglais: Jibuni
+francais: 
+en_clair: Un mijoté de canard ou de poulet fariné, dans un bouillon sucré-salé.
+autres_noms: 
+theme: 
+liens: nama-fu, dashi, sake, shoyu, mirin
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: Kanazawa, mijoté, poulet, canard
+tome: 53
+chapitre: 487
+pages: 
+episode: 
+image: t53-jibuni-marmite.jpg
+planches: t53-jibuni-marmite.jpg | Le jibuni qui mijote : p.129; t53-poulet.jpg | Le poulet choisi pour le jibuni : p.130; t53-fu.jpg | Le gluten frais (nama-fu) : p.130; t53-farine.jpg | Le poulet fariné avant cuisson : p.131; t53-asperges.jpg | Les asperges blanchies à part : p.131; t53-jibuni-bol.jpg | Le dressage dans un bol peu profond : p.133
+statut: à vérifier
+resume: La farine protège la viande et épaissit le bouillon.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/183133546473325600
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Spécialité de Kanazawa : canard en saison (autrefois la grive, aujourd’hui protégée) ou poulet, roulé dans la farine, puis mijoté dans le [[shoyu]], le [[sake]] et un peu de [[mirin]]. On cuit d’abord la viande, puis les légumes dans le même bouillon (carotte, shiitake, bardane, [[nama-fu]] ou sudare-fu à Kanazawa). Les asperges se blanchissent à part et ne passent qu’un instant à la fin. Dans un bol peu profond, les légumes d’abord, la viande au centre.
+
+## À savoir
+Cuisez le poulet à cœur. Le canard rosé n’est pas sans risque pour les personnes fragiles. Contient blé et soja.
+
+## Recette simple
+### Ingrédients
+- 250 g de cuisse de poulet ou de filet de canard
+- farine
+- 40 cl de dashi
+- 2 cuillères à soupe de sauce soja
+- 2 cuillères à soupe de saké
+- 1 cuillère à soupe de mirin
+- 1 carotte, 4 shiitake, ½ bardane, du fu
+- 4 asperges
+- wasabi
+
+### Étapes
+1. Coupez la viande en tranches épaisses en biais, salez, farinez.
+2. Blanchissez les asperges à part.
+3. Portez le bouillon à ébullition, cuisez la viande 5 minutes à feu doux en écumant, puis réservez-la.
+4. Cuisez carotte, shiitake, bardane et fu dans le même bouillon, environ 5 minutes.
+5. Remettez la viande et ajoutez les asperges un instant.
+6. Servez dans un bol peu profond avec un peu de wasabi.

@@ -1,0 +1,55 @@
+nom: Eau
+japonais: 水
+romaji: mizu
+anglais: water
+francais: 
+en_clair: L’eau change le goût des plats.
+autres_noms: 
+theme: 
+liens: australie, sel-naturel, petit-dejeuner-japonais, mizumeshi, suzuki-arai, rosee-de-rose
+pays: Japon
+saveur: 
+familles: boisson
+type: thème
+etiquettes: 
+tome: 1, 40, 41, 42, 60
+chapitre: 1, 366, 378, 387, 549, 550, 551, 553
+episode: 1
+image: t01-eau.jpg
+planches: t01-eau-g1.jpg | Trois eaux, trois tofu; t40-trois-eaux.jpg | Trois verres d’eau à comparer : p.94; t40-citerne.jpg | L’eau de pluie tirée de la citerne : p.96; t41-wakamizu.jpg | Les trois verres d’eau à goûter : p.158; t42-verre-eau.jpg | Le premier verre d’eau du matin : p.164; t60-eaux-bouteilles.jpg | Les eaux minérales du commerce : p.100; t60-bouilloire.jpg | Faire bouillir l'eau du robinet : p.145; t60-station.jpg | Les bassins d'une station de traitement : p.133; t60-algues.jpg | Les algues des retenues, cause d'une odeur de moisi : p.130
+statut: à vérifier
+sources: 
+resume: L’eau change le goût des plats.
+
+## L'essentiel
+La dureté et le goût de l'eau jouent sur le [[dashi]], le [[riz]], le [[the]], le [[tofu]]. On reconnaît au goût l'eau du robinet (odeur de chlore), de puits (une pointe salée sur un ancien fond marin) et de source de montagne (goût de calcium, comme à Tanzawa). L'eau décide de plats comme le [[mizumeshi]], l'[[suzuki-arai|arai de bar]] ou la [[rosee-de-rose]].
+{{t01-eau-g1}} {{t60-eaux-bouteilles}}
+## Comparer à l'aveugle
+- Une eau de pluie douce de Tasmanie, recueillie du toit par des gouttières dans une cuve au robinet placé au-dessus du fond, peut être préférée à deux eaux minérales.
+- Une eau de rivière du mont Rausu (Shiretoko), douce et sans rien qui gêne ; une eau de puits du mont Iwate, bonne mais plus dure en fin de bouche ; l'eau du robinet de Tokyo, à l'odeur de chlore et de moisi.
+{{t40-trois-eaux}} {{t40-citerne}} {{t41-wakamizu}}
+## L'eau du matin et du Nouvel An
+La wakamizu, première eau puisée au Nouvel An, passait pour écarter les malheurs. Boire un verre d'eau le matin, avant le lait ou le thé, compte beaucoup pour le corps et sert de test de santé : une eau sans goût annoncerait un corps mal en point. On puisait autrefois au puits ; on achète aujourd'hui son eau (ici une eau souterraine d'Australie pasteurisée à basse température).
+{{t42-verre-eau}}
+## Le goût du robinet
+Le Japon reçoit beaucoup de pluie mais, rapportée à la population, moins que la moyenne mondiale. Chlore, ammoniaque et algues des retenues donnent le mauvais goût. Les usines décantent, filtrent sur sable et chlorent ; le charbon actif enlève une partie des substances dissoutes. Le chlore peut former des trihalométhanes, suspectés cancérogènes (chiffres et normes de 1993).
+{{t60-station}} {{t60-algues}}
+Que faire : un filtre à charbon actif, ou bouillir. Ne pas couper le feu dès l'ébullition, moment où les trihalométhanes sont au plus haut : laisser encore 5 minutes à petit feu (d'autres conseillent 10 à 15 minutes), couvercle ouvert, en aérant. L'eau bouillie n'a plus de chlore : la refroidir, la garder au frais et la boire vite. Seule la protection des sources règle le fond du problème.
+{{t60-bouilloire}}
+## À savoir
+Ne pas boire d'eau de pluie, de source ou de puits sans traitement ni analyse : toit, gouttières, cuve ou sol peuvent la contaminer, même dans un air propre.
+
+## Recette simple
+### Ingrédients
+- Trois eaux différentes, servies dans des verres identiques repérés au dos par une lettre
+- Trois petits blocs de tofu du même jour, chacun gardé dans l’une de ces eaux
+
+### Étapes
+1. Servez les trois verres à la même température, sans dire lequel contient quelle eau.
+2. Goûtez lentement chaque eau et notez l’odeur, la douceur, une pointe salée ou minérale.
+3. Goûtez ensuite les tofus et cherchez quelle eau correspond à chacun, puis dévoilez les lettres.
+
+## Lexique
+- 水 (みず) eau
+- 井戸水 (いどみず) eau de puits
+- 水道水 (すいどうすい) eau du robinet

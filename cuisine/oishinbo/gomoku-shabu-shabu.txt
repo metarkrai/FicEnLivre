@@ -1,0 +1,50 @@
+nom: Shabu-shabu aux trésors de la mer et de la montagne
+japonais: 五目しゃぶしゃぶ
+litteral: 
+romaji: 
+anglais: Mixed shabu-shabu
+francais: 
+en_clair: Une marmite où l’on trempe crevettes, palourdes, bœuf, yuba et légumes.
+autres_noms: 
+theme: 
+liens: dashi, katsuobushi, kombu, ponzu, nuoc-mam, yuba, hamaguri
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: shabu-shabu, fondue, crevette, palourde
+tome: 53
+chapitre: 490
+pages: 
+episode: 
+image: t53-nabe.jpg
+planches: t53-nabe.jpg | La marmite de shabu-shabu : p.183; t53-plateau.jpg | Le plateau d’ingrédients de la mer et de la montagne : p.195; t53-sauces.jpg | Les sauces d’accompagnement : p.196; t53-boeuf.jpg | La tranche de bœuf juste passée au bouillon : p.198
+statut: à vérifier
+resume: Chacun choisit sa bouchée et sa sauce, sans trop la cuire.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/525069169675207010
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Dans un [[dashi]] de [[katsuobushi]] et de [[kombu]] : crevettes vivantes, palourdes hamaguri, fines tranches de bœuf juste agitées, yuba frais, mizuna (kyōna) et légumes. Plusieurs sauces : [[ponzu]], sésame, shottsuru (sauce de poisson d’Akita), [[nuoc-mam]] et piment. Le secret est de ne rien trop cuire.
+
+## À savoir
+Cuisez à cœur les coquillages (jetez ceux qui restent fermés) et les crevettes. Utilisez des baguettes différentes pour le cru et le cuit. Allergènes : crustacés, mollusques, soja, sésame, poisson.
+
+## Recette simple
+### Ingrédients
+- 1 litre de dashi (kombu et katsuobushi)
+- 8 crevettes
+- 8 palourdes
+- 200 g de bœuf en fines tranches
+- 100 g de yuba frais
+- 1 botte de mizuna, chou chinois, champignons
+- ponzu et sauce au sésame
+- shottsuru ou nuoc-mam, piment
+
+### Étapes
+1. Faites dégorger les palourdes et préparez le dashi.
+2. Portez le dashi à frémissement à table.
+3. Plongez les palourdes et les crevettes, puis les légumes durs.
+4. Agitez le bœuf quelques secondes, ajoutez le yuba et le mizuna.
+5. Trempez dans la sauce choisie.

@@ -1,0 +1,31 @@
+nom: Mitarashi mochi
+en_clair: Charcoal-grilled rice flour mochi with a thick shoyu and sugar sauce.
+resume: Steamed rice flour dough, pounded, grilled over charcoal, coated with a sweet-salty sauce.
+legendes:  | Making the dough |  | Pulling off the dough and steaming | Pounding the dough and cooling it, Gathering the dough and grilling | Making the sauce and coating
+
+## The essentials
+Rice-flour (joshinko) dumplings grilled and coated in a sweet-salty sauce; shaped into an oval cake rather than skewered, they taste different.
+{{ds-102-large}} {{ds-etape-0353}}
+## The dough
+Kneaded with 70 °C water to earlobe softness (for good chew), steamed 20 minutes, pounded, 2 minutes in iced water, gathered and grilled.
+{{ds-etape-0354}} {{ds-etape-0355}} {{ds-etape-0356}} {{ds-etape-0357}}
+## The sauce
+1 part shoyu, 2 sugar, 2 mirin by one Japanese source; or water, shoyu, sugar and slaked starch.
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- rice flour (joshinko): 150 g
+- shoyu: 2 tablespoons
+- sugar: 4 tablespoons
+- starch slurry: 2/3 tablespoon
+
+### Steps
+1. Knead the flour with water at 70 °C until as soft as an earlobe.
+2. Steam 20 min, pound in the suribachi, cool 2 min in iced water, knead.
+3. Form balls and grill over charcoal.
+4. Sauce: heat water, shoyu and sugar; thicken with the starch slurry.
+
+## Glossary
+- みたらし団子 mitarashi dumplings
+- 上新粉 (じょうしんこ) rice flour
+- 餅 mochi

@@ -1,0 +1,40 @@
+nom: Beef tendon rice bowl
+en_clair: Beef tendon simmered very long until meltingly soft, served on rice.
+resume: Beef tendon, the cheapest meat, turns meltingly soft after blanching and then a very long gentle cooking with sake, ginger and shoyu.
+litteral: sinewy beef rice bowl
+autres_noms: 牛すじ煮込み丼
+legendes: Beef tendons in the pot | Rice bowl covered with simmered tendon | Steaming bowl topped with tendon and rice
+legendes_photos: tendon gyu-don
+
+## The essentials
+Gyūdon (牛丼) is a rice bowl (donburi) topped with beef, usually slices simmered in dashi with onion and egg. Here tendon (suji-niku), tough and cheap, is used, without onion or egg: with time it turns gelatinous and more melting than costly beef.
+{{t09-gyudon-g2}} {{t09-gyudon-g3}} {{mw-076-gyudon}}
+## Technique
+- Blanching: large pieces covered with cold water, boiled about ten minutes then rinsed in warm water; this first water, full of scum and smell, is thrown away.
+- Simmering: fresh water, sake, sliced ginger, shōyu; a barely visible simmer, lid ajar, never letting it catch, topping up as needed. The most patient version takes two days, even three.
+- Pressure cooker: 20 to 30 minutes under pressure replace hours of low heat, followed by a simmer for flavour.
+- Texture: the tendons are ready when the tongue can crush them; chilled, the sauce sets to a jelly that melts again when heated.
+{{t09-gyudon-g1}}
+
+## Simple recipe
+### Ingredients
+- 500 g beef tendon (shin with tendon, or short ribs)
+- 100 ml [[sake|sake]], 3 slices of fresh ginger
+- 4 tablespoons [[shoyu|shoyu]] and 1 tablespoon [[mirin|mirin]]
+- 2 bowls of hot [[riz|rice]] and chopped spring onion
+
+### Steps
+1. Cover the tendon with cold water, bring to the boil, boil 10 minutes, drain, rinse carefully and cut into 3 cm pieces.
+2. Return to the pan with 800 ml water, the sake and ginger, bring to the boil and skim.
+3. Turn the heat to minimum, half cover and simmer about 3 hours, or 30 minutes in a pressure cooker then 30 minutes uncovered.
+4. Add the shoyu and mirin, then simmer another 30 minutes until the sauce is reduced and glossy.
+5. Serve on hot rice, with a little sauce and spring onion.
+
+## Detailed recipe
+The manga version needs two days of very gentle simmering: it can be reproduced in a casserole in a 90 °C oven or in a slow cooker, checking the water level. Making a clean broth is essential: if blanching is skipped, the dish keeps a meaty smell. The next day the dish is better, as the jelly has taken on the ginger aroma.
+
+## Glossary
+- スジ肉 (スジにく) beef tendon
+- 牛丼 (ぎゅうどん) beef rice bowl
+- 弱火 (よわび) low heat
+- 煮込む (にこむ) to simmer long

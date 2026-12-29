@@ -1,0 +1,41 @@
+nom: Okayu
+en_clair: Rice cooked in plenty of water.
+resume: Rice cooked in plenty of water.
+legendes: Okayu in an earthenware pot | Water mill polishing rice | Rice stored in a cold room | Seven-herb porridge | White porridge and its small side dishes | Crumbled beef with ginger | Hama-natto | Simmered butterbur stalks and clams | Simmered kombu cut into needles | Rice poured into the iron kettle | The bowl of okayu, with just salt | Sweet potato rice porridge: p.21 | Okayu in its earthenware pot
+legendes_photos: okayu
+
+## The essentials
+Okayu is Japanese rice porridge, mild and digestible, cousin of Chinese congee (粥). For a tired stomach it is eaten hot, soft and in small amounts, with nothing strong or fatty; it is also made to comfort someone after a hard day, in an earthen pot.
+{{t12-okayu-g1}} {{mw-089-okayu}}
+{{t31-okayu-riz}} {{t31-okayu-sel}} {{t58-okayu-marmite}} {{t12-okayu-g2}} {{t12-okayu-g3}}
+
+## Technique
+Cook over very low heat without much stirring. Fresh rice gives a paler, more fragrant okayu: in summer stored rice soon smells stale, so keep it cold or use the latest harvest. Rice polished slowly on a water-mill stone and sun-dried heats less than in a fast machine: the starch is better preserved.
+## Versions
+- With salt alone and plenty of water in an iron kettle ([[tedorigama]]): the simplicity shows the care given to rice, rinsing, water and fire.
+- Imo-gayu: with cubes of sweet potato (satsuma-imo), sweet and comforting.
+- Nanakusa-gayu: with seven herbs, on 7 January.
+- See also [[asagayu-hyotei]] and [[kyudai-gayu]].
+{{t21-nanakusa}} {{t48-imo-gayu}}
+
+## Toppings
+Small, very tasty accompaniments to set on the porridge: lean beef simmered with ginger, sake and shoyu then crumbled (soboro); Hamamatsu hama-nattō (salted dry fermented black beans, see [[natto]]) chopped with a drop of shoyu; butterbur stems (kyarabuki) and clams simmered in shoyu, chopped together; simmered [[kombu]] in needles, tucked into the porridge and covered for 1 minute.
+{{t21-kayu-garnitures}} {{t21-soboro}} {{t21-hamanatto}} {{t21-kyarabuki}} {{t21-kombu-aiguilles}}
+
+## Simple recipe
+### Ingredients
+- 1 cup (180 ml) good round rice
+- 5 cups water
+- 1 pinch salt, optionally a salted plum (umeboshi)
+
+### Steps
+1. Wash the rice in clean water until the water is almost clear, then drain.
+2. Put it in an earthenware pot with the water, rest twenty minutes, then bring to the boil on medium heat.
+3. Stir once to unstick the grains from the bottom, cover leaving a small gap for steam and turn to very low heat.
+4. Cook about forty minutes without stirring, until the grains are swollen and melting.
+5. Salt barely, serve very hot in a bowl, with a salted plum beside it.
+
+## Glossary
+- 粥 (かゆ) rice porridge
+- 土鍋 (どなべ) earthenware pot
+- 水車 (すいしゃ) water mill

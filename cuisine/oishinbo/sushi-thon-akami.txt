@@ -1,0 +1,58 @@
+nom: Cinq sushi de thon maigre
+japonais: マグロの赤身の寿司
+litteral: 
+romaji: 
+anglais: Five lean tuna sushi
+francais: 
+en_clair: Des sushi d’akami qui ne diffèrent que par le détail.
+autres_noms: 
+theme: 
+liens: honmaguro, wasabi, nigirizushi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: sushi, maguro, riz vinaigré, wasabi
+tome: 52
+chapitre: 480
+pages: 
+episode: 
+image: t52-sushi.jpg
+planches: t52-sushi.jpg | Cinq sushi de thon maigre : p.166; t52-shari.jpg | On évente le riz vinaigré : p.169
+statut: à vérifier
+resume: Même aspect, cinq différences à deviner.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/201399309504087121
+verification: tome 52 lu page par page ; recette reconstituée, non testée
+photos: mw-073-thon.jpg | ōtoro, chūtoro et akami
+notes_mw: oui
+
+## L'essentiel
+Le thon rouge (本マグロ, hon maguro) offre une chair maigre, akami (赤身), et du gras, toro (トロ), en deux qualités : chūtoro (中トロ), mi-gras, et ōtoro (大トロ), très gras.
+{{mw-073-thon}}
+## Cinq sushi d'apparence identique
+Une épreuve compare cinq sushi de thon maigre : trois thons (germon frais, thon rouge du Sud congelé, thon rouge frais), deux riz (de la région de Shiga ou koshihikari), l'assaisonnement du riz (vinaigre et mirin, avec ou sans un peu de sucre) et le wasabi (rhizome d'Izu Amagi de sept ans ou de Nagano, ce dernier mêlé d'un peu de poudre). Seul un palais très fin repère ce dernier détail.
+{{t52-sushi}} {{t52-shari}}
+## À savoir
+Poisson cru : uniquement destiné à cet usage, gardé au froid ; à éviter pour les femmes enceintes, jeunes enfants et personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 200 g d’akami de thon pour sushi
+- 2 gô de riz japonais
+- 4 cuillères à soupe de vinaigre de riz, 2 de sucre, 1 cuillère à café de sel
+- Wasabi frais
+
+### Étapes
+1. Cuisez le riz avec un peu moins d’eau.
+2. Dissolvez sucre et sel dans le vinaigre.
+3. Assaisonnez le riz chaud en coupant, éventez.
+4. Tranchez le thon.
+5. Formez les boulettes, ajoutez un point de wasabi et le poisson.
+
+## Lexique
+- 本マグロ (hon maguro) thon rouge
+- 赤身 (akami) chair maigre
+- トロ (toro) chair grasse
+- 中トロ (chūtoro) mi-gras
+- 大トロ (ōtoro) très gras

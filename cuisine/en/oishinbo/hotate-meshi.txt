@@ -1,0 +1,38 @@
+nom: Scallop rice
+en_clair: Rice cooked in dashi with scallops grilled at the end.
+resume: Rice steamed with a light shoyu dashi, crowned with sake-shoyu glazed scallops.
+legendes:  | Making and straining the dashi |  |  | Steaming the rice, Mixing rice and scallops | Grilling the scallops | Teriyaki scallop on steamed rice: p.153
+
+## The essentials
+Rice, drained an hour, is steamed with a kombu and bonito dashi lightly seasoned with soy. The scallops, glazed with sake and soy, are grilled: golden on top, still raw in the centre. Set them on the almost-done rice and steam 3 to 5 more minutes: they stay tender and scent the rice. Serve in bowls with kinome or chives. See also [[hotate-teriyaki]].
+{{ds-034-large}} {{t45-hotate-meshi}}
+## Quantities
+For 300 g Japanese rice: 4 large scallops, 1 tbsp light soy in the dashi, then 1 tbsp sake and 1 tbsp soy to glaze.
+## Technique
+The key is cooking the scallops: just set the surface on the grill, then a last puff of steam, by instinct.
+{{ds-etape-0546}} {{ds-etape-0547}} {{ds-etape-0549}} {{ds-etape-0550}} {{ds-etape-0551}}
+## Good to know
+For fragile people, the scallop must be opaque through.
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- scallops: 2
+- kombu: 10 cm
+- dried bonito (katsuobushi): 20 g
+- shoyu: 10 ml
+- raw rice: 2 gō (1 gō = 180 ml of rice)
+
+Sauce:
+- shoyu: 1/2 tablespoon
+- sake: 1/2 tablespoon
+
+### Steps
+1. Make the dashi: kombu removed before boiling, bonito added off the heat, strained.
+2. Steam the rice with the seasoned dashi.
+3. Brush the scallops with sake-shoyu and grill.
+4. Lay them on the cooked rice and finish with 5 min of steam.
+
+## Glossary
+- 帆立飯 (ほたてめし) scallop rice
+- 蒸す (むす) to steam
+- 出汁 (だし) dashi

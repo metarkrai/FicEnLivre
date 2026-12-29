@@ -1,0 +1,55 @@
+nom: Saké
+japonais: 日本酒
+litteral: 
+romaji: nihonshu
+anglais: sake
+francais: saké
+en_clair: Boisson fermentée de riz.
+autres_noms: 
+theme: alcools
+liens: koji, riz, sanbai-zojo, bizen-yaki, funazushi, junmai-shu, ginjo-shu, honjozo-shu, sake-classement, degustation-sake
+pays: Japon
+saveur: salé
+familles: boisson
+type: fabrication
+etiquettes: 
+tome: 19, 36, 54
+chapitre: 171, 333, 493, 494, 496, 497
+episode: 
+image: t19-sake-eau-bols.jpg
+statut: à vérifier
+sources: 
+planches: t19-sake-eau-bols.jpg | Trois eaux à reconnaître pour un saké : p.65; t36-sake-cuve.jpg | La cuve de saké : p.166; t54-charbon.jpg | Le charbon actif ajouté au saké : p.142; t54-bouteilles-bar.jpg | Trois sakés de caractères différents : p.147
+resume: Boisson fermentée de riz.
+photos: mw-030-daiginjo.jpg | Kikuhime daiginjō
+notes_mw: oui
+
+## L'essentiel
+Le saké, en japonais nihonshu (日本酒 ; « sake » désigne tout alcool), vient de la fermentation de riz poli avec eau, [[koji]] et levures. Junmaishu (純米酒), « pur riz » : sans alcool ajouté, parfum doux et frais, goût ferme sans lourdeur, qui s'accorde à bien des plats et n'accentue pas l'odeur du poisson. Ginjō (吟醸), à riz plus poli et fermentation lente, et daiginjō (大吟醸), plus encore : arômes fins.
+{{t36-sake-cuve}} {{mw-030-daiginjo}}
+## L'eau et le maître brasseur
+Le tōji dirige tout : polissage, lavage, koji, fermentation. L'eau est la première matière : un bon patron sait la reconnaître.
+{{t19-sake-eau-bols}}
+## À table
+Frais, tempéré ou chaud selon le type ([[kan-sake|saké tiédi]]), en accordant l'intensité au plat ; un junmai accompagne par exemple le funazushi, dans des coupes de Bizen. Voir aussi [[vin-et-sake-mer]] et la [[degustation-sake|dégustation de 53 junmai]].
+## Les familles et les étiquettes
+[[junmai-shu]], [[honjozo-shu]], [[ginjo-shu]], [[sanbai-zojo|saké allongé]], [[nigori-zake]] ; grades et mentions : [[sake-classement]]. Le charbon actif en excès enlève le goût ; un saké vieilli dix ans devient ambré et doux ; la température de garde compte.
+{{t54-charbon}} {{t54-bouteilles-bar}}
+## Quelques maisons
+Sumiyoshi (住吉, Yamagata), Kikuhime daiginjō (菊姫, Ishikawa), Shikisakura Kahō (四季桜・花宝, Tochigi), Hakutaka gokujō (白鷹・極上, Nada), Koshino Karoku (越乃・鹿六, Niigata), et peut-être Bishu Ranman d'Akita (« Bishu », 美酒). « Daimeika » (大銘加) est une marque fictive, qui se prononce comme « grand industriel » (大メーカー).
+## À savoir
+Alcool : à consommer avec modération.
+
+## Lexique
+- 日本酒 (nihonshu) saké japonais
+- 純米酒 (junmaishu) saké pur riz
+- 吟醸 (ginjō) fermentation lente, riz très poli
+- 大吟醸 (daiginjō) ginjō de grade supérieur
+- 大銘加 (Daimeika) marque fictive
+- 美酒 (bishu) « bon saké »
+- 住吉 (Sumiyoshi) saké de Yamagata
+- 菊姫 (Kikuhime) saké d'Ishikawa
+- 四季桜・花宝 (Shikizakura Kahō) saké de Tochigi
+- 白鷹・極上 (Hakutaka gokujō) saké de Nada
+- 越乃・鹿六 (Koshino Karoku) saké de Niigata
+- 大メーカー (dai mēkā) grand fabricant

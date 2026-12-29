@@ -1,0 +1,52 @@
+nom: Tofu
+japonais: 豆腐
+litteral: haricot « caillé »
+romaji: tōfu
+anglais: tofu
+francais: tofu
+en_clair: Lait de soja caillé et moulé.
+autres_noms: 
+liens: soupe-miso, mizutaki, eau, nigari, fabrication-tofu, tofu-steak, tofu-ankake, tofu-misozuke, tofu-cheese-age, tofu-awabi-nira
+pays: Japon
+saveur: salé
+familles: soja
+type: thème
+etiquettes: tofu, eau, dégustation
+tome: 1, 7, 32
+chapitre: 1, 57, 296, 297, 298
+episode: 1
+image: t01-tofu.jpg
+statut: à vérifier
+resume: Le tofu goûté pour lui-même, où la qualité du soja et de l'eau fait tout.
+photos: mw-057-momen.jpg | tofu ferme (momen) ; mw-057-glace.jpg | glace au tofu ; mw-057-salade.jpg | salade de tofu
+notes_mw: oui
+
+## L'essentiel
+Le tofu est du lait de soja caillé puis moulé. Types : [[tofu-momen]] (ferme, pressé donc dense), [[tofu-kinugoshi]] (soyeux), [[zaru-dofu]]. Fabrication : [[fabrication-tofu]], [[nigari]]. Dérivés : [[yuba]], [[okara]], [[aburaage]], [[koya-dofu]], [[tofuyo]].
+{{mw-057-momen}}
+## Choisir
+Il perd vite son parfum et supporte mal le voyage : le goûter près de l'atelier. Les meilleurs reposent sur du soja japonais, une bonne [[eau]] et un vrai [[nigari]].
+## Un tofu pour chaque plat
+Plutôt que de chercher un tofu unique, faire varier soja, fermeté et goût selon la cuisson : [[tofu-steak|steak de tofu]], [[tofu-awabi-nira|marmite]], [[tofu-ankake|tofu nappé]]. Il entre aussi dans des glaces et des salades.
+{{mw-057-salade}} {{mw-057-glace}}
+
+## Recette simple
+### Ingrédients
+- 1 bloc de tofu soyeux de bonne qualité, à la date la plus récente
+- Une tige de ciboule et un petit morceau de gingembre frais
+- Un filet de sauce soja
+
+### Étapes
+1. Gardez le tofu bien au froid, puis égouttez-le délicatement en le posant quelques minutes sur du papier absorbant.
+2. Coupez-le en gros cubes avec une lame mouillée et déposez-les dans des bols sans les briser.
+3. Servez la ciboule émincée, le gingembre râpé et le soja à part, après avoir goûté une bouchée nature.
+
+## Recette détaillée
+Version hiyayakko. Pour comparer comme dans une dégustation : servir deux ou trois tofus différents à la même température, sans sauce à la première bouchée.
+
+## Lexique
+- 豆腐 (とうふ) tofu
+- 大豆 (だいず) soja
+- 水 (みず) eau
+- 木綿豆腐 (momen-dōfu) tofu ferme
+- 絹ごし豆腐 (kinugoshi-dōfu) tofu soyeux

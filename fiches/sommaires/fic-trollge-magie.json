@@ -1,0 +1,69 @@
+{
+ "source": "retouches utilisateur",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Chapitre 1",
+   "niveaux": [
+    "Saison 1",
+    "PARTIE 1 : Oxygène"
+   ]
+  },
+  {
+   "n": 28,
+   "debut": "Chapitre 27",
+   "niveaux": [
+    "Saison 2",
+    "PARTIE 2 : BRANATE"
+   ]
+  }
+ ],
+ "masquer": [],
+ "titres": [
+  "avantpropos",
+  "chapitre1",
+  "chapitre2",
+  "chapitre3",
+  "chapitre4",
+  "chapitre5",
+  "chapitre6",
+  "chapitre7",
+  "chapitre8",
+  "chapitre9",
+  "chapitre10",
+  "chapitre11",
+  "chapitre12",
+  "chapitre13",
+  "chapitre14",
+  "chapitre15",
+  "chapitre16",
+  "chapitre17",
+  "chapitre18",
+  "chapitre19",
+  "chapitre20",
+  "chapitre21",
+  "chapitre22",
+  "chapitre23",
+  "chapitre24",
+  "chapitre25",
+  "chapitre26",
+  "chapitre27",
+  "chapitre28",
+  "chapitre29",
+  "chapitre30",
+  "chapitre31",
+  "chapitre32",
+  "chapitre33",
+  "chapitre34",
+  "chapitre35",
+  "chapitre36",
+  "chapitre37",
+  "fin",
+  "motsdelauteuretdeslecteurs"
+ ]
+}

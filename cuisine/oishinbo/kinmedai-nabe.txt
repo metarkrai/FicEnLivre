@@ -1,0 +1,54 @@
+nom: Marmite de kinmedai
+japonais: キンメダイの鍋
+litteral: 
+romaji: kinmedai no nabe
+anglais: 
+francais: 
+en_clair: Poisson de profondeur ébouillanté (yubiki) puis cuit dans un dashi de kombu.
+autres_noms: 
+theme: 
+liens: kombu, dashi, shoyu, osechi
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe, poisson
+tome: 57
+tome_jeu_ds: 78
+chapitre: 518
+episode: 
+image: ds-031-sq.jpg
+planches: ds-031-large.jpg |; ds-etape-0539.jpg | Préparer; ds-etape-0540.jpg | Faire le dashi de kombu, Finir; t57-kinmedai-peche.jpg | Deux kinmedai pêchés au large d’Enoshima : p.18; t57-kinmedai-pieces.jpg | Le kinmedai en morceaux sur le plateau : p.23; t57-kinmedai-marmite.jpg | Les morceaux passés dans le bouillon frémissant : p.24
+statut: à vérifier
+resume: Kinmedai en morceaux, ébouillantés pour retirer l'odeur, cuits dans du dashi de kombu, sauce au yuzu.
+note_interne: Fiche tirée du jeu DS (recette n°31) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°31
+verification: 
+saison: automne, hiver
+
+## L'essentiel
+Une marmite de kinmedai (béryx) : le poisson, d'abord échaudé (yu-biki, posé peau en haut sur une passoire et arrosé d'eau bouillante), nage en petites quantités dans un [[dashi|dashi]] de [[kombu|kombu]] (retiré juste avant l'ébullition), puis se mange avec du yuzu et du [[shoyu]]. La chair devient légère et son goût particulier disparaît. La daurade (tai) est le poisson de fête ; le kinmedai ne convient pas à l'[[osechi]], mais il fait une marmite splendide pour un repas du Nouvel An improvisé.
+{{ds-031-large}} {{t57-kinmedai-peche}} {{t57-kinmedai-marmite}}
+## Technique
+Ne pas trop cuire.
+{{ds-etape-0539}} {{t57-kinmedai-pieces}} {{ds-etape-0540}}
+## Le poisson
+Famille des bérycidés, pêché à plus de 150 m de fond (ici au large d'Enoshima) ; en France, les béryx long et commun de l'Atlantique sont très proches.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- kinmedai : 1 poisson(s)
+- kombu : 60 g
+- jus de yuzu : 60 ml
+- shoyu : 100 ml
+
+### Étapes
+1. Écaillez, levez en trois filets, coupez en bouchées.
+2. Posez sur une passoire peau en haut, arrosez d'eau bouillante.
+3. Chauffez le kombu dans l'eau froide, retirez avant l'ébullition.
+4. Cuisez le poisson à feu moyen dans le dashi, servez avec shoyu et yuzu.
+
+## Lexique
+- 金目鯛 (きんめだい) kinmedai
+- 湯引き (ゆびき) ébouillanter
+- 柚子 (ゆず) yuzu

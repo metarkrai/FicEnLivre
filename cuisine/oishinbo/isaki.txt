@@ -1,0 +1,25 @@
+nom: Isaki (grondeur à trois lignes)
+japonais: 伊佐木
+romaji: isaki
+anglais: threeline grunt (chicken grunt)
+francais: isaki (grondeur à trois lignes)
+en_clair: Poisson blanc d'été.
+liens: suzuki-arai
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+tome: 2
+chapitre: 14
+statut: à vérifier
+resume: Poisson blanc estival, servi notamment en sashimi.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-014-isaki.jpg | Isaki ; mw-014-isaki-sashimi.jpg | Sashimi d'isaki
+notes_mw: oui
+
+## L'essentiel
+L'isaki (イサキ) est un poisson blanc de l'été, à la chair claire traversée d'une nette ligne rouge. Il se mange notamment en sashimi.
+{{mw-014-isaki}} {{mw-014-isaki-sashimi}}
+
+## Lexique
+- イサキ (isaki) grondeur, poisson d'été

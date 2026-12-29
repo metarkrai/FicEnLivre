@@ -1,0 +1,61 @@
+nom: Yum cha (dim sum au salon de thé)
+japonais: 飲茶
+litteral: boire du thé
+romaji: yamucha
+anglais: yum cha
+francais: 
+en_clair: Repas cantonais de petites bouchées chaudes servies avec du thé.
+autres_noms: 点心 (dim sum), ヤムチャ
+theme: chine
+liens: wugok, shumai, paigu-douchi, zhima-qiu, congee, chine, chinmi, natto
+pays: Chine
+saveur: salé, sucré
+familles: plat
+type: plat
+etiquettes: dim sum, vapeur, thé, chariots, canton, hong kong
+tome: 8
+chapitre: 62, 63
+episode: 56
+image: t08-yum-xianfen.jpg
+planches: t08-yum-xianfen.jpg | Raviolis vapeur au crabe dans leur panier ; t08-yum-chariots.jpg | Chariots de paniers vapeur ; t08-yum-youtiao.jpg | Beignet salé de la bouillie ; t08-yum-yupian.jpg | Chariot de plats chauds ; t08-yum-yuchi.jpg | Raviolis au requin
+statut: à vérifier
+resume: Le thé accompagne de petits plats vapeur ou frits, choisis sur des chariots : on picore et on change de goût à chaque panier.
+note_interne: Le chapitre est surtout un défilé de plats ; les recettes détaillées sont dans les fiches liées. Les noms chinois sont ceux du manga, transcrits en pinyin ; les prononciations cantonaises (har gow, siu mai…) diffèrent.
+sources: chapitre ; wikipedia (yum cha) ; recettes citées dans les fiches liées
+verification: Liste des plats relue sur l'exemplaire ; usages généraux de la table non recoupés point par point.
+photos: mw-062-salle.jpg | une salle de yum cha ; mw-062-chariot.jpg | le chariot de paniers vapeur ; mw-062-the.jpg | on sert le thé ; mw-063-fanguo.jpg | fun guo ; mw-063-ailerons.jpg | raviolis façon aileron de requin ; mw-063-daifuku.jpg | daifuku sur feuille de pérille ; mw-063-wuren.jpg | gâteau de lune aux noix (wu ren)
+notes_mw: oui
+
+## L'essentiel
+Yum cha (飲茶, « boire le thé ») est la coutume cantonaise de manger des dim sum (点心) en buvant du thé, surtout le matin ou à midi, souvent en famille ou entre amis, à Hong Kong et au Guangdong. Des chariots de paniers vapeur circulent et chacun choisit à leur passage. On alterne salé et sucré, le thé nettoyant le palais entre deux plats ; chaque bouchée a sa pâte, sa cuisson et sa farce, d'où l'intérêt de goûter beaucoup de petites choses.
+{{mw-062-salle}} {{mw-062-chariot}} {{t08-yum-chariots}}
+## Le thé
+La théière se remplit à volonté : on soulève le couvercle pour signaler qu'elle est vide. Il revient d'usage au plus jeune de servir les autres, en suivant l'ordre d'ancienneté.
+{{mw-062-the}}
+## Les plats
+Les dim sum n'ont d'autre point commun que d'être servis au yum cha : vapeur, frits ou bouillis, salés ou sucrés.
+- Fun guo (鮮粉果, xiān fěn guǒ) : raviolis vapeur à peau transparente, ici à la chair et aux œufs de crabe.
+- [[wugok]] (蜂巣荔芋角) : chausson de taro frit.
+- [[shumai]] (三星醸焼売) : trois garnitures, porc rôti, champignon noir parfumé, volaille.
+- [[paigu-douchi]] (豉汁蒸排骨) : travers de porc vapeur aux haricots noirs fermentés.
+- Raviolis « à l'aileron » (魚翅餃, yu chi kau) : autrefois au requin, aujourd'hui avec un faux aileron, des vermicelles de riz, ou rien.
+- Bouillie au poisson (魚片粥, yú piàn zhōu) : [[congee]] garni de fines tranches de poisson blanc, avec un beignet salé et de la coriandre.
+- [[zhima-qiu]] (芝麻球) : boules de sésame frites.
+- Gâteau de riz glutineux en feuille de pérille (菓蓉櫃葉角) : noix de coco, kumquat et courge d'hiver confits, graines de pastèque. Ce plat intrigue même des lecteurs chinois : peut-être un mochi farci de wu ren (noix et fruits, comme les gâteaux de lune), la feuille de pérille suggérant une invention ou une influence japonaise.
+{{t08-yum-xianfen}} {{mw-063-fanguo}} {{t08-yum-yuchi}} {{mw-063-ailerons}} {{t08-yum-youtiao}} {{t08-yum-yupian}} {{mw-063-daifuku}} {{mw-063-wuren}}
+## Technique
+- Pâtes translucides : fécule de blé (sans gluten) et eau bouillante, souples et transparentes après la vapeur.
+- Vapeur : paniers de bambou empilés sur une eau frémissante, 8 à 12 minutes selon la farce.
+- Friture : pâte de taro, de riz glutineux ou de farine de riz, farcie puis plongée dans une huile moyennement chaude.
+- Farces : plusieurs ingrédients coupés petit, pour une bouchée mêlée.
+## À savoir
+La pêche à l'aileron menace les requins.
+
+## Lexique
+- 飲茶 (ヤムチャ) boire du thé, repas de dim sum
+- 点心 (てんしん) petites bouchées
+- 蒸籠 (せいろ) panier vapeur de bambou
+- 香菜 (シャンツァイ) coriandre
+- 鮮粉果 (fun guo, cantonais) raviolis vapeur
+- 魚翅餃 (yu chi kau, cantonais) raviolis à l'aileron
+- 菓容㯗葉角 (gu yong ji yip kau, cantonais) chausson mal identifié

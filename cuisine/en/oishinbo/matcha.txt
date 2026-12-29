@@ -1,0 +1,27 @@
+nom: Matcha
+en_clair: Shade-grown green tea ground to powder.
+resume: Shade-grown green tea ground to powder.
+litteral: ground tea
+legendes: Water heated on a makeshift brazier | Whisking the matcha
+legendes_photos: tea ceremony utensils | a Shino-style bowl | Sen no Rikyu
+
+## The essentials
+Matcha is shaded tea leaves, stripped of their veins and ground to powder. The tea ceremony (茶道, chadō or sadō) is an art grounded in sincerity and humility; Sen no Rikyū (千利休), tea master to Oda Nobunaga and Toyotomi Hideyoshi, is often regarded as the founder of its present form. His love of sincerity and rejection of excess are still famous.
+{{mw-055-rikyu}} {{mw-055-ceremonie}}
+## Making it
+Sift, add a little hot water and whisk with a chasen (茶筅) in a bowl (茶碗, chawan).
+{{t31-matcha-fouet}}
+## In ceremony
+The host, a maiko (舞妓) for instance, whisks the tea; a sweet is served while waiting, here a manjū; the first to drink wipes the bowl with a cloth (茶巾, chakin). Movements stay graceful and restrained. The bowls are admired too, such as the old Shino style with white glaze and tiny pinholes.
+{{mw-055-shino}}
+## Without ceremony
+One can also heat water on a brazier under a bridge and offer whisked tea to homeless people, without tea room or rules: what matters is the heart of the one who receives it.
+{{t31-matcha-feu}}
+
+## Glossary
+- 茶道 (chadō, sadō) way of tea
+- 舞妓 (maiko) apprentice geisha
+- 茶碗 (chawan) tea bowl
+- 茶筅 (chasen) tea whisk
+- 茶巾 (chakin) tea cloth
+- 千利休 (Sen no Rikyū) tea master

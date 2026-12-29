@@ -1,0 +1,30 @@
+nom: Tarako paste sandwich
+en_clair: Cooked tarako mixed with mayonnaise and basil, between mustard-buttered bread.
+resume: Tarako cooked through on low heat, crumbled, mixed with mayonnaise and basil, with mustard.
+legendes: | Cooking the tarako | Preparing the tarako paste | Spreading the baguette with tarako | The tarako paste sandwich: p.190 | Grilling the tarako: p.190
+
+## The essentials
+Sandwiches where everyone brings an idea: firm grilled tarako crumbled into mayonnaise with chopped basil, on mustard-buttered bread.
+{{t54-tarako-sandwich}} {{ds-079-large}}
+## Technique
+Cook the tarako skinless; it is salty, so taste and add mayonnaise little by little. The paste also fills onigiri.
+{{t54-tarako-grill}} {{ds-etape-0163}} {{ds-etape-0164}} {{ds-etape-0158}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- tarako: 1 pair of sacs
+- basil: 3 leaves
+- mayonnaise: 2 tablespoons
+- butter: to taste
+- Japanese mustard (karashi): to taste
+- sandwich bread: to taste
+
+### Steps
+1. Cook the tarako on low heat through to the centre, remove the skin, crumble.
+2. Mix in mayonnaise and basil.
+3. Spread the bread with butter and mustard, add the paste.
+
+## Glossary
+- たらこ tarako
+- バジル basil
+- マスタード mustard

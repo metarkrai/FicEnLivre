@@ -1,0 +1,59 @@
+nom: Riz cuit au poulet et à l'oignon
+japonais: 鶏肉と玉ねぎの炊き込みご飯
+litteral: 
+romaji: toriniku to tamanegi no takikomi gohan
+anglais: 
+francais: 
+en_clair: Riz cuit en marmite de terre avec cuisses de poulet et oignon en peigne.
+autres_noms: 
+theme: 
+liens: riz, shoyu, sake, gohan-kamado
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, riz cuit
+tome: 
+tome_jeu_ds: 41
+chapitre: 
+episode: 
+image: ds-092-sq.jpg
+planches: ds-092-large.jpg |; ds-etape-0250.jpg | Couper les ingrédients; ds-etape-0253.jpg | Disposer dans la marmite et chauffer; ds-etape-0254.jpg | ; ds-etape-0255.jpg | Couper le poulet étuvé; ds-etape-0256.jpg | ; ds-etape-0257.jpg | Préparer la sauce et enrober la viande; ds-etape-0258.jpg | ; ds-etape-0259.jpg | Dresser
+statut: à vérifier
+resume: Riz, shoyu et saké en marmite de terre ; oignons et cuisses dessus ; poulet effilé et enrobé de sauce.
+note_interne: Fiche tirée du jeu DS (recette n°92) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°92
+verification: 
+
+## L'essentiel
+Un riz cuit avec poulet et oignon, dont les douceurs s'additionnent, le poulet effiloché enrobé d'une sauce de saké et shoyu bouillis.
+{{ds-092-large}} {{ds-etape-0250}}
+## Cuisson
+L'oignon rend beaucoup d'eau : ajuster l'eau de cuisson. Feu fort jusqu'à la vapeur, puis doux 15 minutes et 15 minutes de repos.
+{{ds-etape-0253}} {{ds-etape-0254}}
+## Le poulet
+Retiré, désossé, effiloché, enrobé de saké et shoyu bouillis (sauce sans alcool).
+{{ds-etape-0255}} {{ds-etape-0256}} {{ds-etape-0257}} {{ds-etape-0258}} {{ds-etape-0259}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- riz cru : 2 gō (180 ml de riz)
+- cuisse de poulet : 2 pièce(s)
+- oignon : 2 pièce(s)
+- shoyu : 1.5 c. à soupe
+- saké : 1 c. à soupe
+
+Sauce :
+- shoyu : 2 c. à soupe
+- saké : 3 c. à soupe
+
+### Étapes
+1. Mettez riz, eau, shoyu, saké dans la marmite de terre, oignons espacés, cuisses dessus.
+2. Feu fort ; dès que la vapeur sort, feu doux 15 min, puis 15 min de repos.
+3. Retirez le poulet, désossez, effilez.
+4. Bouillez saké et shoyu, enrobez le poulet, mêlez le riz à l'oignon.
+
+## Lexique
+- 炊き込みご飯 (たきこみごはん) riz cuit avec garniture
+- 玉葱 oignon
+- 土鍋 (どなべ) marmite de terre

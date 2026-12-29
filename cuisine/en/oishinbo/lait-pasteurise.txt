@@ -1,0 +1,20 @@
+nom: Low-temperature pasteurised milk
+en_clair: Milk gently heated and not standardised, which keeps its flavour.
+resume: The glass that opens the Western breakfast.
+legendes: A glass of unstandardised milk: p.150
+legendes_photos: a Japanese milk carton
+
+## The essentials
+Pasteurisation destroys the dangerous bacteria of raw milk. The gentler the heat, the better milk keeps the taste and smell of real milk, especially if unstandardised (composition not adjusted).
+{{t42-lait}}
+## Heat treatments
+- Low temperature: about 63 to 65 °C for 30 minutes.
+- HTST: 72 °C for 15 to 20 seconds.
+- Many milks in Japan: 120 °C for 2 seconds, called ordinary pasteurisation there.
+- UHT (long life): about 140 °C for 2 seconds; it keeps far longer, probably at the cost of taste.
+High heat can damage vitamin D and reduce calcium solubility and absorption.
+## The carton
+Cartons can give milk a papery taste (Journal of Dairy Science study, 2023). In 1989 the New York Times reported dioxin passing from carton to milk, in amounts judged negligible; processes may have changed since.
+{{mw-088-brique}}
+## Good to know
+Raw milk is not advised for young children, pregnant women or frail people. Pasteurised milk is kept cold and for few days.

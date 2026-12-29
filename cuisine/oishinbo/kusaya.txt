@@ -1,0 +1,55 @@
+nom: Kusaya
+japonais: くさや
+litteral: (poisson) puant
+romaji: kusaya
+anglais: kusaya
+francais: kusaya
+en_clair: Poisson séché dans une saumure fermentée, à l'odeur très forte.
+autres_noms: 
+theme: poisson-cru
+liens: narezushi, fromages, livarot, funazushi, aji-himono
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: poisson séché, fermenté, odeur forte, insolite
+tome: 5, 42, 61
+chapitre: 40, 384, 559
+episode: 
+image: t05-kusaya-g1.jpg
+planches: t05-kusaya-g1.jpg | Le kusaya sur l'assiette; t42-kusaya.jpg | La kusaya : p.112; t61-kusaya.jpg | La kusaya, odeur réservée aux initiés : p.125
+statut: à vérifier
+resume: Poisson séché dans une saumure fermentée, grillé avant de le manger.
+note_interne: 
+sources: 
+verification: 
+conservation: se garde longtemps
+photos: mw-040-kusaya.jpg | le kusaya
+notes_mw: oui
+
+## L'essentiel
+Le kusaya (クサヤ), spécialité des îles d'Izu, est un poisson ouvert et séché après un bain dans une saumure jamais renouvelée : la même sert des années, des décennies, voire des siècles, transmise de génération en génération. D'où une odeur très forte et un goût profond et salé, réputé n'être compris que des Japonais. On emploie surtout la comète maquereau (クサヤモロ, kusayamoro).
+{{mw-040-kusaya}} {{t05-kusaya-g1}} {{t61-kusaya}}
+## Préparer et servir
+Le poisson trempe une nuit dans la saumure (kusaya-jiru), puis sèche au soleil. Grillé à feu doux sur la braise, effiloché à la main, il se mange avec du saké, ou parmi les poissons séchés d'un petit-déjeuner japonais.
+{{t42-kusaya}}
+
+## Recette simple
+### Ingrédients
+- 2 kusaya (poisson séché des îles Izu)
+- 1 cuillère à soupe de saké pour humecter, du citron vert ou du sudachi pour servir
+
+### Étapes
+1. Humectez légèrement le poisson avec du saké, sans le laver.
+2. Grillez-le à feu doux, 3 minutes de chaque côté, jusqu'à ce que la chair soit sèche et légèrement dorée, en aérant la cuisine.
+3. Détachez la chair en filaments à la main, ôtez la peau et les arêtes.
+4. Servez-la sur une assiette, avec un trait de citron vert, avec du saké ou du riz chaud.
+
+## Recette détaillée
+L'odeur est très forte : on grille à l'extérieur ou sous une hotte puissante. Le manga compare la force de ce poisson à celle du [[livarot]], sans préférence.
+
+## Lexique
+- 臭い (くさい) qui sent fort
+- 干物 (ひもの) poisson séché
+- クサヤ (kusaya) poisson séché en saumure ancienne
+- クサヤモロ (kusayamoro) comète maquereau

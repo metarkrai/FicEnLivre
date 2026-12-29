@@ -1,0 +1,28 @@
+nom: Daitokuji nattō
+japonais: 大徳寺納豆
+romaji: Daitokuji nattō
+anglais: Daitokuji natto
+francais: daitokuji nattō
+en_clair: Soja fermenté noir et salé, peu collant.
+liens: natto
+pays: Japon
+saveur: salé
+familles: soja
+type: condiment
+tome: 5
+chapitre: 38
+statut: à vérifier
+resume: Fèves de soja fermentées, noires et salées, très différentes du nattō ordinaire.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-038-daitokuji.jpg | le Daitokuji nattō ; mw-038-boules.jpg | présentation proche du plat de Kyōgoku ; mw-066-daitokuji.jpg | le Daitokuji nattō
+notes_mw: oui
+
+## L'essentiel
+Le Daitokuji nattō (大徳寺納豆) est noir, ferme, sans fils gluants et moins odorant que le nattō ordinaire. Il est fermenté avec le kōji et non avec la bactérie du nattō, d'où un goût salé proche du miso. Des moines de temples comme le Daitoku-ji l'auraient mis au point à partir de techniques rapportées de Chine.
+{{mw-038-daitokuji}} {{mw-066-daitokuji}}
+## En cuisine
+On peut l'entourer de tranches de daurade.
+{{mw-038-boules}}
+
+## Lexique
+- 大徳寺納豆 (Daitokuji nattō) soja fermenté sec du temple Daitoku-ji

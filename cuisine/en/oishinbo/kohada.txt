@@ -1,0 +1,29 @@
+nom: Kohada
+en_clair: Small fish marinated for sushi.
+resume: Small fish marinated for sushi.
+litteral: little skin
+legendes: Salted kohada fillets on a basket | Trimming the fillet for sushi | A kohada nigiri | Salting the fillets by hand | Salt for the vinegared rice and for the fish | Shinko nigiri: p.164 | Shinko on their tray: p.179 | Shinko, kohada, konoshiro: p.184 | Opening a shinko: p.195 | Shinko in vinegar: p.195 | Draining the fillets: p.196
+
+## The essentials
+Kohada sushi is the classic test of a sushi chef. Around Tokyo the fish is shinko when tiny (about 5 cm), kohada at about 10 cm, konoshiro full grown (to 25 cm, for grilling or frying). Shinko exists only a few summer weeks: two nigiri make an old customer feel ready to live another year. Outside sushi nothing shows it off.
+{{t33-kohada-nigiri}} {{t45-shinko-nigiri}} {{t45-konoshiro}}
+## Salt first
+The taste stays thin and limp while the salt is poor: no vinegar or seasoning replaces this base, here as in the sushi rice. Salt, rinse, marinate: amounts follow size and fat.
+{{t33-kohada-salage}} {{t33-kohada-panier}} {{t33-kohada-riz-sel}} {{t33-kohada-taille}}
+## Preparing shinko
+Open each little fish along the belly, remove backbone and ribs. Dry-salted too much they would be ruined: dip in brine as strong as seawater (tate-jio), then about 30 minutes in sweetened diluted vinegar. Press gently, set on a sieve, keep cold until shaping. The same goes for [[bouze-sushi|Tokushima bōze]].
+{{t45-shinko-ouvrir}} {{t45-shinko-vinaigre}} {{t45-shinko-egoutter}} {{t45-shinko-panier}}
+## Good to know
+Vinegar does not kill [[anisakis]].
+
+## Simple recipe
+### Ingredients
+- 6 small fillets of kohada (or very fresh sardine), frozen beforehand
+- Sea salt
+- Rice vinegar
+
+### Steps
+1. First freeze the fillets for 7 days at -20 °C, then thaw them in the fridge.
+2. Lay them on a sieve, salt both sides and leave 30 minutes in the cold.
+3. Rinse quickly, pat dry, then rinse with a little vinegar.
+4. Cover with vinegar for 15 minutes, drain and keep cold until serving.

@@ -1,0 +1,41 @@
+nom: Unshū mikan et Kishū mikan
+japonais: 温州みかん
+litteral: 
+romaji: 
+anglais: Satsuma and Kishu mandarins
+francais: 
+en_clair: La mandarine japonaise sans pépins et sa petite cousine à pépins.
+autres_noms: 
+theme: 
+liens: fruits-agrumes
+pays: Japon
+saveur: sucré
+familles: fruit
+type: ingrédient
+etiquettes: agrume, hiver, histoire
+tome: 57
+chapitre: 519
+pages: 
+episode: 
+image: t57-mikan-paniers.jpg
+planches: t57-mikan-paniers.jpg | Deux sortes de mandarines en paniers : p.43; t57-mikan-arbre.jpg | Les fruits sur l’arbre : p.46; t57-mikan-quartiers.jpg | La mandarine ouverte, sans pépins : p.46
+statut: à vérifier
+resume: À l’époque d’Edo, la mandarine des marchands n’était pas celle qu’on mange aujourd’hui.
+note_interne: 
+sources: https://www.maff.go.jp/j/pr/aff/1701/spe1_01.html
+verification: tome 57 lu page par page ; recette non testée
+
+## L'essentiel
+La mandarine que les Japonais appellent « mikan » est aujourd’hui l’unshū mikan (satsuma) : grosse, sucrée, sans pépins, à peau qui s’enlève à la main. Le tome raconte que celle que le marchand Kinokuniya Bunzaemon portait par bateau de Kii vers Edo était la kishū mikan, petite et pleine de pépins. L’unshū serait né par hasard au début de l’époque d’Edo, dans la région de Nagasaki et Kagoshima, mais on l’évitait alors : un fruit « sans enfants » était de mauvais augure. Il s’est répandu à l’ère Meiji. Une erreur de décor dans un feuilleton historique part de là.
+
+## À savoir
+Malgré son nom (Wenzhou, ville chinoise), l’unshū est une variété née au Japon. En France, la clémentine et la satsuma de Corse en sont proches.
+
+## Recette simple
+### Ingrédients
+- 4 mandarines sans pépins non traitées
+
+### Étapes
+1. Rincez les fruits et séchez-les.
+2. Placez-les au congélateur 2 heures pour des « reitō mikan » (mandarines glacées).
+3. Laissez-les reposer 10 minutes, puis pelez et mangez.

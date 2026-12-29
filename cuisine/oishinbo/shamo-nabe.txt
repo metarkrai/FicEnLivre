@@ -1,0 +1,52 @@
+nom: Marmite de shamo
+japonais: 軍鶏鍋
+litteral: 
+romaji: 
+anglais: Shamo hot pot
+francais: 
+en_clair: Morceaux de shamo et légumes cuits à la marmite et partagés.
+autres_noms: 
+theme: nabe
+liens: shamo, nabe
+pays: Japon
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: nabe, shamo, partage
+tome: 58
+chapitre: 529
+pages: 
+episode: 
+image: t58-shamo-marmite.jpg
+planches: t58-shamo-marmite.jpg | La marmite de shamo : p.69
+statut: à vérifier
+resume: On pioche tous dans la même marmite : c’est le repas de la réconciliation.
+note_interne: Proportions usuelles d’un nabe au soja, non testées ; le manga ne donne pas de quantités.
+sources: 
+verification: tome 58 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Pour fêter la fin du harcèlement, on prépare en plein air une marmite de shamo. L’idée du récit est que manger dans un même plat renforce le sentiment de groupe.
+
+## À savoir
+Le shamo se trouve rarement hors du Japon : un bon poulet fermier à chair ferme convient. Cuisez la volaille à cœur.
+
+## Recette simple
+### Ingrédients
+- 600 g de poulet fermier en morceaux
+- 1 bardane (gobō) ou 2 carottes
+- 4 champignons shiitake
+- 2 poireaux
+- 1 bouquet de mizuna ou d’épinards
+- 600 ml de dashi ou de bouillon
+- 4 cuillères à soupe de sauce soja
+- 3 cuillères à soupe de mirin
+- 2 cuillères à soupe de saké
+- 1 cuillère à soupe de sucre
+
+### Étapes
+1. Taillez la bardane en copeaux et rincez-les.
+2. Portez à ébullition le dashi avec la sauce soja, le mirin, le saké et le sucre.
+3. Ajoutez le poulet, écumez et laissez mijoter 20 à 30 minutes.
+4. Ajoutez bardane, poireaux et champignons et cuisez 10 minutes.
+5. Finissez avec les feuilles vertes et servez au centre de la table.

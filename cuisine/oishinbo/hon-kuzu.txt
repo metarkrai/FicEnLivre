@@ -1,0 +1,42 @@
+nom: Vraie fécule de kudzu
+japonais: 本葛粉
+litteral: 
+romaji: hon-kuzuko
+anglais: 
+francais: 
+en_clair: Fécule de pur kudzu, notamment de Yoshino.
+autres_noms: 
+theme: 
+liens: wasanbon, kuzu-buta
+pays: Japon
+saveur: 
+familles: féculent
+type: ingrédient
+etiquettes: jeu DS, fécule, Nara
+tome: 55
+chapitre: 506
+episode: 
+image: t55-kuzu-bac.jpg
+planches: t55-kuzu-bac.jpg | Le kuzu pris dans un bac au bain-marie : p.150 ; t55-kuzu-bandes.jpg | La nappe découpée en bandes : p.151
+statut: à vérifier
+resume: Fécule de pur kudzu, notamment de Yoshino.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+conservation: se garde longtemps
+photos: mw-019-kuzu.jpg | Kuzu ; mw-019-sakura.jpg | Kuzu-zakura
+notes_mw: oui
+
+## L'essentiel
+Le kuzu (葛, kudzu) est une plante dont la racine donne une fécule blanche, employée comme une farine : elle épaissit et peut prendre l'eau en gelée. Le hon-kuzu est fait uniquement de kudzu ; celui de Yoshino (Nara) est célèbre et très supérieur aux imitations. Il se prépare en hiver, le froid limitant les bactéries dans les bassins à l'air libre. La plante sert aussi à un remède traditionnel (kakkontō), et une boisson chaude de fécule passe pour redonner des forces.
+{{mw-019-kuzu}}
+## En cuisine
+- Kuzu-zakura (葛桜) : wagashi de pâte de haricots rouges enrobée d'une fine gelée, d'ordinaire un peu élastique et collante ; avec du kuzu de Yoshino, elle est plus délicate.
+- Une nappe cuite au bain-marie, découpée et frite, imite le gras de porc (voir [[kuzu-buta]]).
+{{mw-019-sakura}} {{t55-kuzu-bac}} {{t55-kuzu-bandes}}
+
+## Lexique
+- 本葛粉 (ほんくずこ) fécule de kudzu
+- 葛湯 (くずゆ) boisson de kudzu
+- 吉野葛 kudzu de Yoshino
+- 葛桜 (kuzu-zakura) douceur à la gelée de kuzu

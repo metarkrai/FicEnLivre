@@ -1,0 +1,13 @@
+nom: Teriyaki
+japonais: 照り焼き
+en_clair: Grillade laquée au soja et au mirin.
+liens: 
+pays: Japon
+saveur: salé
+familles: viande
+type: technique
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Viande ou poisson saisi puis enrobé d’une sauce soja, mirin, saké et sucre qui réduit et devient brillante.

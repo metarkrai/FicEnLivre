@@ -1,0 +1,12 @@
+nom: Koji
+en_clair: Rice, barley or soybeans seeded with a mould.
+resume: Rice, barley or soybeans seeded with a mould.
+litteral: grain mould
+legendes_photos: Preparing the moromi
+
+## The essentials
+Kōji (麹) is both the mould Aspergillus oryzae (sometimes wrongly called a yeast) and the rice or grain it grows on. It turns starch and protein into sugars and amino acids: it is the base of miso, shōyu, sake, shōchū and even rice vinegar. Described in China as early as 300 BC, it has been named Japan's "national fungus".
+{{mw-022-moromi}}
+
+## Glossary
+- 麹 (kōji) fermentation mould

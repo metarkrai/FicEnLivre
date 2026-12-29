@@ -1,0 +1,28 @@
+nom: Yōshoku (cuisine occidentale du Japon)
+japonais: 洋食
+romaji: yōshoku
+anglais: Japanese Western cuisine
+francais: yōshoku (cuisine occidentale du japon)
+en_clair: Plats d'inspiration occidentale adaptés au goût japonais.
+liens: omelette-nature, porc-whisky
+pays: Japon
+saveur: neutre
+familles: 
+type: notion
+tome: 6
+chapitre: 46
+statut: à vérifier
+resume: Cuisine japonaise d'inspiration européenne et américaine.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-046-omelette.jpg | omelette nature ; mw-046-porc.jpg | porc sauté ; mw-046-hamburg.jpg | steak haché à la japonaise
+notes_mw: oui
+
+## L'essentiel
+Le yōshoku (洋食) réunit les plats japonais fortement influencés par les cuisines d'Europe et d'Amérique, souvent modifiés au goût local, par opposition à la cuisine japonaise ou asiatique : omelette, porc sauté, steak haché (hamburg), katsu, curry et korokke, devenus des plats japonais à part entière.
+{{mw-046-omelette}} {{mw-046-porc}} {{mw-046-hamburg}}
+## La fête de la majorité
+Le jour du Passage à l'âge adulte est férié, le deuxième lundi de janvier. Les jeunes qui ont 20 ans dans l'année (la majorité est passée à 18 ans en 2022) sont invités à la cérémonie seijin-shiki (成人式), avec discours et cadeaux.
+
+## Lexique
+- 洋食 (yōshoku) cuisine à l'occidentale
+- 成人式 (seijin-shiki) cérémonie de la majorité

@@ -1,0 +1,55 @@
+nom: Shumai aux trois farces
+japonais: 三星醸焼売
+litteral: shumai farci trois étoiles
+romaji: sansei jō shūmai
+anglais: three-star shumai
+francais: raviolis ouverts vapeur
+en_clair: Petites boules de viande vapeur dans une peau fine, ici avec trois garnitures différentes.
+autres_noms: 焼売, シュウマイ, siu mai
+theme: chine
+liens: yum-cha, shoyu, chine
+pays: Chine
+saveur: salé
+familles: viande
+type: plat
+etiquettes: dim sum, vapeur, porc, champignon, crevette
+tome: 8
+chapitre: 62
+episode: 56
+image: t08-yum-shumai.jpg
+planches: t08-yum-shumai.jpg | Trois shumai aux garnitures différentes
+statut: à vérifier
+resume: Farce de porc haché relevée de champignon et de crevette, parfumée au gingembre, cuite à la vapeur dans une peau fine.
+note_interne: Le chapitre montre trois shumai de garnitures différentes (porc rôti, champignon noir parfumé, volaille). La recette de base vient de sites de cuisine japonais ; les garnitures du manga sont posées en dessus, sans dosage.
+sources: macaro-ni.jp/48011 (porc, oignon, ciboule, shiitake séché, noix de Saint-Jacques, 10 min vapeur) ; allabout.co.jp/gm/gc/24325 (porc gras moyen, chou, fécule, assaisonnement)
+verification: Garnitures du chapitre relues ; recette de base issue de deux sites, durée vérifiée.
+photos: mw-063-shumai.jpg | siu mai
+notes_mw: oui
+
+## L'essentiel
+Le siu mai (shumai en japonais) du yum cha est une bouchée de porc haché à demi enveloppée d'une peau jaune et fine, cuite à la vapeur sur papier. Le sam sing siu mai (三星釀燒賣), « trois variétés », en aligne trois, distinguées par la garniture du dessus : porc rôti, shiitake entier, volaille, chacune donnant son parfum à la même farce. La version japonaise est souvent plus riche en oignon, la cantonaise plus charnue, avec crevette et porc plus gras.
+{{t08-yum-shumai}} {{mw-063-shumai}}
+## Technique
+- Farce : porc assez gras malaxé avec le sel jusqu'à coller, puis oignon haché fin (mêlé de fécule pour qu'il ne rende pas son eau), ciboule, gingembre, sauce soja ; du shiitake séché réhydraté ajoute du goût.
+- Façonnage : une cuillère de farce sur la peau tenue dans la main en cercle, serrer en cylindre ouvert, lisser le dessus.
+- Vapeur forte, environ 10 minutes pour une taille moyenne.
+
+## Recette simple
+### Ingrédients
+- 250 g de porc haché gras, 1/2 oignon haché fin, 1 ciboule hachée, 3 shiitake séchés réhydratés et hachés
+- 1 cuillère à soupe de fécule de pomme de terre, 1 cuillère à soupe de sauce soja ([[shoyu]]), 1 cuillère à café de sucre, 1 cuillère à café d'huile de sésame, 1 pincée de sel
+- 20 peaux de shumai, 20 petits pois ou 20 crevettes décortiquées pour garnir
+
+### Étapes
+1. Malaxez le porc avec le sel, le sucre, la sauce soja et l'huile de sésame, jusqu'à ce qu'il devienne collant.
+2. Mélangez l'oignon avec la fécule, ajoutez-le avec le shiitake et la ciboule, puis remuez la farce.
+3. Prenez une peau dans la paume, déposez une cuillère de farce au centre, serrez la peau autour pour former un cylindre et lissez le dessus.
+4. Posez sur chaque shumai un petit pois ou une crevette, et rangez sur du papier sulfurisé dans un panier vapeur.
+5. Cuisez 10 minutes à la vapeur vive, puis servez chaud avec de la moutarde et de la sauce soja.
+
+## Lexique
+- 焼売 (シュウマイ) shumai
+- 干し椎茸 (ほししいたけ) shiitake séché
+- 片栗粉 (かたくりこ) fécule de pomme de terre
+- 蒸す (むす) cuire à la vapeur
+- 三星釀燒賣 (sam sing siu mai, cantonais) trois variétés de siu mai

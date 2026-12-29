@@ -1,0 +1,34 @@
+nom: Panier-vapeur
+japonais: 蒸籠
+litteral: 
+romaji: seirō
+anglais: 
+francais: panier-vapeur
+en_clair: Panier en bois ou bambou posé sur un récipient pour cuire à la vapeur.
+autres_noms: 
+theme: 
+liens: sekihan-manju, shumai, mushi-soba
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, cuisson vapeur
+tome: 43
+chapitre: 396
+episode: 
+image: t43-seiro-claie.jpg
+planches: t43-seiro-claie.jpg | Le seiro et sa claie : p.179 ; t43-seiro-etages.jpg | Les paniers-vapeur empilés : p.182 ; t43-seiro-soba.jpg | Les soba servis sur le seiro : p.183
+statut: à vérifier
+resume: Panier en bois ou bambou posé sur un récipient pour cuire à la vapeur.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°11
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Le panier-vapeur, posé sur une marmite d'eau frémissante : riz gluant (sekihan), chawanmushi, brioches farcies (manju), dim sum servis dans leur petit panier, viande ou poisson sur assiette. Le plateau à claie des soba froides en garde le nom, souvenir d'une époque où elles cuisaient à la vapeur.
+{{t43-seiro-claie}} {{t43-seiro-etages}} {{t43-seiro-soba}}
+
+## Lexique
+- 蒸籠 (せいろ) panier-vapeur
+- 赤飯 (せきはん) riz gluant aux haricots rouges
+- 茶碗蒸し (ちゃわんむし) flan salé vapeur

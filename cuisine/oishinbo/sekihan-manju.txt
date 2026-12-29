@@ -1,0 +1,53 @@
+nom: Manju au riz rouge
+japonais: 赤飯まんじゅう
+litteral: 
+romaji: sekihan manjū
+anglais: 
+francais: 
+en_clair: Pâte vapeur levée enrobant du riz gluant aux jujubes.
+autres_noms: 
+theme: wagashi
+liens: mochi, wagashi, shamo-nabe, mame-gohan
+pays: Chine / Japon
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, vapeur
+tome: 58, 59
+tome_jeu_ds: 82
+chapitre: 528, 529, 544
+episode: 
+image: ds-052-sq.jpg
+planches: ds-052-large.jpg |; ds-etape-0600.jpg | Faire tremper le riz gluant, Cuire le riz gluant à la vapeur, Préparer la pâte de l'enveloppe, Envelopper le riz et cuire à la vapeur; t58-manju-geant.jpg | La grosse brioche vapeur : p.48; t58-manju-coupe.jpg | Le riz rouge à l’intérieur : p.51; t58-manju-jujube.jpg | Riz gluant, jujubes et sucre candi : p.55; t58-manju-envelopper.jpg | Envelopper le riz dans la pâte : p.55; t58-manju-trois.jpg | Les brioches cuites : p.55; t59-sekihan-manju-coupe.jpg | Le manju au riz rouge du bentō : p.195
+statut: à vérifier
+resume: Riz gluant cuit à la vapeur avec jujubes et sucre candi, enrobé d'une pâte levée, cuit 10 min à la vapeur.
+note_interne: Fiche tirée du jeu DS (recette n°52) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°52
+verification: 
+
+## L'essentiel
+Une grosse brioche vapeur farcie de riz rouge sans haricots azuki : riz gluant gorgé de plus d'eau que pour un sekihan, jujubes séchés et sucre candi dessus. Le riz rouge, servi aux jours heureux, rappelle à un collégien harcelé la joie d'avant. En dernier mets d'un bentō australien, elle unit le blé des Australiens et le riz des Japonais (voir [[mame-gohan]]).
+{{ds-052-large}} {{t58-manju-geant}} {{t58-manju-coupe}} {{t59-sekihan-manju-coupe}}
+## Technique
+Riz trempé une nuit, cuit à la vapeur sur linge avec jujubes et sucre candi (kōri-zatō, pour une douceur légère) ; la pâte (farine, levure, sucre dans 30 ml d'eau chaude), aplatie autour du riz, repasse à la vapeur.
+{{t58-manju-jujube}} {{ds-etape-0600}} {{t58-manju-envelopper}} {{t58-manju-trois}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- riz gluant : 2 gō (180 ml de riz)
+- sucre candi : 120 g
+- jujubes séchés : 10 pièce(s)
+- levure chimique : 1 g
+- sucre : 75 g
+- farine de blé : 150 g
+
+### Étapes
+1. Vapeur du riz sur linge avec jujubes et sucre candi.
+2. Dissolvez le sucre dans 30 ml d'eau chaude, pétrissez avec farine et levure.
+3. Aplatissez des disques, enveloppez le riz.
+4. Vapeur 10 min.
+
+## Lexique
+- 赤飯 (せきはん) riz rouge
+- 饅頭 (まんじゅう) brioche vapeur
+- 蒸す (むす) cuire à la vapeur

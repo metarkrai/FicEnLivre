@@ -1,0 +1,39 @@
+nom: Shima-aji
+japonais: 縞鯵
+litteral: «chinchard rayé»
+romaji: shima-aji
+anglais: striped jack
+francais: carangue
+en_clair: Carangue très recherchée en sashimi.
+autres_noms: 
+theme: poisson-cru
+liens: poisson-decoupe, mame-gohan
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 2, 59
+chapitre: 11, 544
+episode: 4
+image: t02-shima-aji-1.jpg
+planches: t02-shima-aji-1.jpg | Shima-aji en vivier ; t02-shima-aji-2.jpg | Sur la glace; t59-shimaaji-shime.jpg | Shima-aji mariné : p.194
+statut: à vérifier
+sources: 
+resume: Carangue très recherchée en sashimi.
+photos: mw-011-shimaaji.jpg | Sashimi de shima-aji
+notes_mw: oui
+
+## L'essentiel
+La shima-aji (シマアジ, carangue rayée), famille des carangidés, est un poisson peu gras d'une douceur très rafraîchissante, de grande qualité, réputé en sashimi (île d'Ōshima). Très cher au Japon, il se vend à prix ordinaire en Australie. En France, le plus proche est le chinchard ; la liche et la sériole, plus grasses, conviennent aussi.
+{{t02-shima-aji-1}} {{t02-shima-aji-2}} {{mw-011-shimaaji}}
+## Mariné
+On le traite en shime, comme un maquereau (voir [[mame-gohan]]) : saler les filets 30 minutes, rincer, tremper 10 à 15 minutes dans du vinaigre de riz.
+{{t59-shimaaji-shime}}
+## À savoir
+Cru, saisi à la glace ou mariné, risque d'[[anisakis]] : la glace, le vinaigre et le sel ne le tuent pas. Utiliser un poisson congelé à −20 °C au moins 24 heures (7 jours au congélateur ménager).
+
+## Lexique
+- 縞 (しま) rayure
+- 鯵 (あじ) chinchard
+- シマアジ (shima-aji) carangue rayée

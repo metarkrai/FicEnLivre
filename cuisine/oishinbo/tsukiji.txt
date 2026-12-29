@@ -1,0 +1,30 @@
+nom: Marché de Tsukiji
+japonais: 築地市場
+romaji: Tsukiji shijō
+anglais: Tsukiji fish market
+francais: marché de tsukiji
+en_clair: Grand marché au poisson de Tokyo jusqu'en 2018.
+liens: 
+pays: Japon
+saveur: neutre
+familles: 
+type: notion
+tome: 4
+chapitre: 28
+statut: à vérifier
+resume: Le marché de gros de Tokyo, déplacé à Toyosu en 2018.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-028-marche.jpg | Étals du marché de Tsukiji ; mw-028-kabuki.jpg | Acteur de kabuki
+notes_mw: oui
+
+## L'essentiel
+Le marché central de Tsukiji, à Tokyo, a été le plus grand marché au poisson du Japon, conçu sur mesure pour des activités de très grande ampleur. Ouvert en 1935, il a fonctionné jusqu'en 2018, année de son transfert à Toyosu. Le site d'origine garde un marché extérieur, plus petit, devenu surtout touristique.
+{{mw-028-marche}}
+## Kabuki et oyama
+Le kabuki (歌舞伎) est le théâtre traditionnel japonais : maquillage appuyé (kumadori, 隈取), costumes élaborés, diction chantante, récits de héros et de la vie d'autrefois. La première troupe connue, menée par la prêtresse Izumo no Okuni, ne comptait que des femmes ; le lien persistant avec la prostitution en a ensuite fait un art masculin. Les rôles féminins reviennent aux oyama (女形, ou onnagata).
+{{mw-028-kabuki}}
+
+## Lexique
+- 歌舞伎 (kabuki) théâtre traditionnel
+- 隈取 (kumadori) maquillage de kabuki
+- 女形 (oyama, onnagata) acteur de rôles féminins

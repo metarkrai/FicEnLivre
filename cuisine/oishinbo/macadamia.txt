@@ -1,0 +1,32 @@
+nom: Noix de macadamia
+japonais: マカデミア・ナッツ
+litteral: 
+romaji: 
+anglais: Macadamia nut
+francais: 
+en_clair: Une noix ronde et très grasse, à coque très dure, originaire d’Australie.
+autres_noms: 
+theme: australie
+liens: australie
+pays: Australie
+saveur: sucré
+familles: fruit à coque
+type: ingrédient
+etiquettes: australie
+tome: 59
+chapitre: 542
+pages: 
+episode: 
+image: t59-macadamia-verger.jpg
+planches: t59-macadamia-verger.jpg | Un verger de macadamias : p.152; t59-macadamia-arbre.jpg | Les fruits sur l'arbre : p.152; t59-macadamia-noix.jpg | La coque dure et l'amande ronde : p.152
+statut: à vérifier
+resume: On la croit hawaïenne, mais l’arbre vient d’Australie.
+note_interne: 
+sources: https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/australian-nut
+verification: tome 59 lu page par page ; fiche de repères
+
+## L'essentiel
+Dans le manga, l’équipe visite un verger à Goonellabah, en Nouvelle-Galles du Sud. Le producteur rappelle que l’arbre est australien : des Américains l’ont emporté à Hawaï, où la culture a si bien réussi que le monde la croit hawaïenne, avec ses chocolats souvenirs. Voir [[australie|la cuisine d’Australie]].
+
+## À savoir
+Allergie possible aux fruits à coque. Ne pas en donner entières aux jeunes enfants (étouffement). La macadamia est toxique pour les chiens.

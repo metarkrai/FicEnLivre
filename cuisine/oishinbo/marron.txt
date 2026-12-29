@@ -1,0 +1,31 @@
+nom: Marron (écrevisse)
+japonais: マロン
+romaji: maron
+anglais: marron (crayfish)
+francais: marron
+en_clair: Grosse écrevisse d’Australie-Occidentale.
+autres_noms: 
+theme: australie
+liens: australie
+pays: Australie
+saveur: salé
+familles: crustacé
+type: ingrédient
+etiquettes: 
+tome: 40
+chapitre: 365, 366
+episode: 
+image: t40-marron-vivant.jpg
+planches: t40-marron-vivant.jpg | Un marron tenu en main : p.71; t40-marron-plat.jpg | Le marron poché servi : p.106; t40-marron-sauce.jpg | La sauce au sésame et à la coriandre : p.107
+statut: à vérifier
+sources: 
+resume: Grosse écrevisse d’Australie-Occidentale.
+
+## L'essentiel
+Une écrevisse d'eau douce d'Australie-Occidentale, nommée « marron » pour sa carapace sombre ; chair douce proche du homard, rien à voir avec la châtaigne. Élevée en bassins dans ses conditions sauvages, sans antibiotiques, elle se poche simplement (ou se cuit brièvement au beurre).
+{{t40-marron-vivant}} {{t40-marron-plat}}
+## La sauce
+2 c. à soupe de sauce soja, 1 d'huile de sésame, 1 piment, coriandre ciselée, à ajuster.
+{{t40-marron-sauce}}
+## Cuisson
+Endormir 30 minutes au congélateur (sans congeler), puis plonger dans l'eau bouillante salée jusqu'à carapace rouge vif et chair blanche, environ 8 à 10 minutes pour 150 à 200 g (durée reconstituée).

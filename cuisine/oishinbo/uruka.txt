@@ -1,0 +1,35 @@
+nom: Uruka (entrailles d’ayu salées)
+japonais: うるか
+litteral: 
+romaji: 
+anglais: Salted sweetfish entrails
+francais: 
+en_clair: Les entrailles de l’ayu, hachées et salées, mûries en bocal.
+autres_noms: 
+theme: 
+liens: ayu, shiokara, ayu-sugatazushi, sake
+pays: Japon
+saveur: salé
+familles: poisson
+type: fabrication
+etiquettes: ayu, shiokara, saké, fermentation
+tome: 56, 60, 61
+chapitre: 509, 548, 555
+pages: 
+episode: 
+image: t56-uruka-bols.jpg
+planches: t56-uruka-bols.jpg | L’uruka servi en petits plats : p.20; t56-uruka-hache.jpg | Les entrailles hachées au couteau : p.24; t56-uruka-bocal.jpg | La mise en bocal : p.24; t60-uruka.jpg | L'uruka, salaison d'entrailles : p.73
+statut: à vérifier
+resume: Un condiment amer et très parfumé, pour le saké.
+note_interne: 
+sources: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/uruka.html
+verification: tome 56 lu page par page ; fiche de repères
+
+## L'essentiel
+Le [[shiokara]] de l'[[ayu]] : le « nigauruka » (amer) fait des seules entrailles, le « shiro uruka » des œufs ou de la laitance d'automne, le « kirikomi uruka » avec la chair hachée. Les entrailles réunies de plusieurs ayu donnent le parfum du poisson, lié à la mousse qu'il broute. Servi en très petite quantité avec du saké, préparé sur place et rapporté en cadeau à savourer longtemps.
+{{t56-uruka-bols}} {{t60-uruka}}
+## Fabrication
+Retirer les entrailles, les laver, les essuyer, les hacher au couteau, les saler, les égoutter sur un tamis pour chasser l'eau à l'odeur forte, mettre en bocal ; environ trois semaines pour que le goût se fasse.
+{{t56-uruka-hache}} {{t56-uruka-bocal}}
+## À savoir
+Ne pas le préparer à la maison : l'ayu, poisson d'eau douce, peut porter des parasites que le sel ne détruit pas à coup sûr. L'acheter tout prêt. Très salé.

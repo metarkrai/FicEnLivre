@@ -1,0 +1,9 @@
+nom: Spatulas
+en_clair: Wooden, rubber or metal spatula.
+resume: Wooden, rubber or metal spatula.
+## The essentials
+Three families: the wooden spatula, for stirring and making a roux on the heat; rubber (maryse), mainly in pastry; metal (stainless or brass), for okonomiyaki.
+## Glossary
+- ヘラ spatula
+- 木ベラ (きべら) wooden spatula
+- お好み焼き okonomiyaki

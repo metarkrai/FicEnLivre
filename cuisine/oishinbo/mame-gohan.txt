@@ -1,0 +1,44 @@
+nom: Mame gohan : riz aux petits pois
+japonais: 豆ご飯
+litteral: 
+romaji: 
+anglais: Mame gohan
+francais: 
+en_clair: Du riz salé aux petits pois.
+autres_noms: 
+theme: 
+liens: bento-bureau, bento-jubako, shima-aji, terrine-legumes, ecrevisses-beurre-ail, sekihan-manju
+pays: Japon
+saveur: salé
+familles: riz-nouille
+type: plat
+etiquettes: riz, petits pois
+tome: 49, 59
+chapitre: 453, 454, 544
+pages: 
+episode: 
+image: t49-mame-gohan.jpg
+planches: t49-mame-gohan.jpg | Le riz aux petits pois : p.190; t59-bento-australie.jpg | Le bentō du duel, avec son riz aux petits pois : p.192
+statut: à vérifier
+resume: Juste un peu de sel et les pois de printemps.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/198029415836287398
+verification: tome 49 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Riz légèrement salé, parsemé de petits pois. Fait avec du riz de Nouvelle-Galles du Sud, il ouvre un [[bento-jubako|bentō]] de duel : [[shima-aji]] mariné, [[terrine-legumes|terrine de légumes]], salade au jambon d'émeu, [[ecrevisses-beurre-ail|écrevisse à l'ail]] et [[sekihan-manju|manju au riz rouge]].
+{{t49-mame-gohan}} {{t59-bento-australie}}
+## À savoir
+À manger le jour même.
+
+## Recette simple
+### Ingrédients
+- 2 go de riz (360 ml)
+- 100 g de petits pois écossés
+- 1 morceau de kombu de 5 cm
+- Sel
+
+### Étapes
+1. Cuisez le riz avec 1/2 cuillère à café de sel et le kombu.
+2. Faites bouillir les pois à l’eau salée jusqu’à tendreté.
+3. Retirez le kombu et mêlez les pois au riz.

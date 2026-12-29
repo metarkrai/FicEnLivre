@@ -1,0 +1,44 @@
+nom: Kinton de potiron
+japonais: かぼちゃのきんとん
+litteral: 
+romaji: 
+anglais: Pumpkin kinton
+francais: 
+en_clair: Purée sucrée de potiron passée au tamis et détendue au lait.
+autres_noms: 
+theme: 
+liens: kinton-wagashi, kuri-kinton
+pays: Japon
+saveur: sucré
+familles: légume
+type: plat
+etiquettes: goûter, potiron, enfant
+tome: 58
+chapitre: 535
+pages: 
+episode: 
+image: t58-kinton-kabocha.jpg
+planches: t58-kinton-kabocha.jpg | Le kinton de potiron et le flan : p.187
+statut: à vérifier
+resume: Le goût du potiron reste net : bon pour les bébés comme pour les grands.
+note_interne: Proportions reconstituées, non testées.
+sources: 
+verification: tome 58 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+À la crèche, chaque enfant reçoit un goûter selon ses goûts. Pour une fillette, c’est un kinton de potiron : on cuit le potiron, on le passe au tamis, on ajoute du lait et on sucre. La directrice rappelle que les enfants ont un palais fin et refusent ce qu’un adulte trouve mauvais.
+
+## À savoir
+Pour un bébé, ne sucrez pas ou très peu et pas de miel avant 1 an.
+
+## Recette simple
+### Ingrédients
+- 300 g de potiron (kabocha)
+- 3 à 4 cuillères à soupe de lait
+- 1 cuillère à soupe de sucre
+
+### Étapes
+1. Épépinez, pelez et coupez le potiron.
+2. Cuisez-le à la vapeur 15 minutes.
+3. Passez-le au tamis.
+4. Ajoutez le lait et le sucre et mélangez sur feu doux 2 minutes.

@@ -1,0 +1,26 @@
+nom: Oike senbei
+japonais: 御池せんべい
+romaji: Oike senbei
+anglais: Oike senbei
+francais: oike senbei
+en_clair: Galette sucrée de Kyōto qui fond en bouche.
+liens: senbei-shoyu
+pays: Japon
+saveur: sucré
+familles: 
+type: dessert
+tome: 7
+chapitre: 55
+statut: à vérifier
+resume: Senbei sucré, spécialité de la maison Kameya Yoshinaga à Kyōto.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-055-oike.jpg | les boîtes rouges de l'Oike senbei
+notes_mw: oui
+
+## L'essentiel
+La plupart des senbei sont salés à la sauce soja ; l'Oike senbei (御池せんべい) est glacé au sirop de miel ou au sucre et fond dans la bouche. C'est une spécialité de la vieille maison de wagashi Kameya Yoshinaga, à Kyoto.
+{{mw-055-oike}}
+
+## Lexique
+- 御池せんべい (Oike senbei) galette sucrée de Kyoto
+- 大池せんべい (Ōike senbei) graphie fautive du même

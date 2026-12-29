@@ -1,0 +1,31 @@
+nom: Ciseaux de cuisine
+japonais: キッチンバサミ
+litteral: 
+romaji: kitchin basami
+anglais: 
+francais: 
+en_clair: Ciseaux pour découper facilement.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Ciseaux pour découper facilement.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°36
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Certains modèles coupent crabe et noix ou ouvrent bouteilles et boîtes.
+
+## Lexique
+- キッチンバサミ ciseaux de cuisine

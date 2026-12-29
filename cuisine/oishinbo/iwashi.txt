@@ -1,0 +1,50 @@
+nom: Iwashi : la sardine au Japon
+japonais: 鰯
+litteral: poisson faible
+romaji: iwashi
+anglais: sardine
+francais: sardine
+en_clair: Un petit poisson bleu bon marché, qui se prête à beaucoup de préparations.
+autres_noms: 
+theme: 
+liens: iwashi-nanbanzuke, iwashi-tsumire, iwashi-yukke, anisakis, wasabi, repas-souzai-yuzan
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: cru
+tome: 25, 47, 61
+chapitre: 234, 431, 555
+pages: p.157-182
+episode: 
+image: t25-iwashi-sardine.jpg
+planches: t25-iwashi-sardine.jpg | La sardine, longtemps tenue pour un poisson de peu : p.179; t25-iwashi-ouvrir.jpg | Ouvrir la sardine à la main : p.180; t25-iwashi-sashimi.jpg | En sashimi, avec du gingembre : p.176; t47-sardines.jpg | Les sardines pêchées du jour : p.219; t61-iwashi-sashimi.jpg | Sashimi de sardine à la sauce soja au gingembre : p.31
+statut: à vérifier
+resume: Longtemps jugée poisson de peu, la sardine fraîche peut tenir la table d'un grand restaurant.
+note_interne: 
+sources: https://www.maff.go.jp/j/syouan/anisakis_chirashi.pdf
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La sardine, longtemps tenue pour un poisson de peu, peut faire un repas entier : sashimi, marinade, palets frits, soupe de boulettes, steak haché, tartare. La fraîcheur décide de tout, car sa chair grasse s'abîme vite. La maiwashi de 17 à 18 cm, au plus gras de la saison, est la meilleure : légèrement salée et grillée, sans aucune odeur désagréable. Famille des clupéidés, c'est à une espèce près celle de nos côtes.
+{{t25-iwashi-sardine}} {{t47-sardines}}
+## Technique
+Elle s'ouvre **à la main** : ôter tête et viscères, glisser le pouce le long de l'arête pour lever la chair. En sashimi, gingembre râpé plutôt que [[wasabi]], avec de la sauce soja.
+{{t25-iwashi-ouvrir}} {{t25-iwashi-sashimi}} {{t61-iwashi-sashimi}}
+## À savoir
+Crue : risque d'[[anisakis]]. Congeler à −20 °C au moins 24 heures avant, ou cuire (60 °C pendant 1 minute).
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- 6 sardines très fraîches
+- 1 morceau de gingembre
+- sauce soja
+
+### Étapes
+1. Ouvrez les sardines à la main, retirez l'arête et parez les côtés.
+2. Congelez les filets à −20 °C au moins 24 heures, puis décongelez au réfrigérateur.
+3. Ôtez la peau, coupez en lanières et servez avec le gingembre râpé et la sauce soja.
+
+## Lexique
+- 鰯 (いわし) sardine
+- 手開き (てびらき) ouvrir à la main

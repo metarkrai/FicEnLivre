@@ -1,0 +1,60 @@
+nom: Donburi de bœuf sur riz à l'ail
+japonais: ガーリックライスの牛肉丼
+litteral: 
+romaji: gārikku raisu no gyūniku-don
+anglais: 
+francais: 
+en_clair: Faux-filet rosé sur riz à l'ail au gras croustillant.
+autres_noms: 
+theme: 
+liens: cuissons-et-feu, steak-charbon-maturation, shoyu, riz, teppanyaki-steak
+pays: Occident
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, donburi, boeuf
+tome: 46, 58
+tome_jeu_ds: 88
+chapitre: 419, 532
+episode: 
+image: ds-073-sq.jpg
+planches: ds-073-large.jpg |; ds-etape-0123.jpg | Couper l'échine; ds-etape-0124.jpg | Griller le gras; ds-etape-0125.jpg | Griller l'échine; ds-etape-0126.jpg | ; ds-etape-0127.jpg | Préparer la sauce; ds-etape-0128.jpg | Faire le riz à l'ail; ds-etape-0129.jpg | ; ds-etape-0101.jpg | Dresser; t46-gyu-parer.jpg | Détacher le gras de la longe : p.139; t46-gyu-gras.jpg | Faire croustiller le gras en dés : p.139; t46-gyu-sauce.jpg | Beurre et soja dans le jus : p.139; t46-gyu-bol.jpg | Le bol de bœuf terminé : p.140; t58-teppan-riz-ail.jpg | Le riz à l’ail sur la plaque : p.135
+statut: à vérifier
+resume: Gras de faux-filet fondu, viande saisie miyuki, sauce au jus et beurre, riz à l'ail sauté.
+note_interne: Fiche tirée du jeu DS (recette n°73) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°73
+verification: 
+
+## L'essentiel
+Un bol de bœuf sur riz à l'ail : on détache le gras de la longe, on le coupe en dés de 7 mm et on le fait fondre à feu moyen jusqu'à diminuer de moitié et croustiller, puis on le réserve. Dans la même poêle on saisit la viande, dorée dehors (« miyuki ») et rosée à cœur. Beurre et sauce soja ajoutés au gras et au jus donnent la sauce. On refait fondre du beurre avec beaucoup d'ail en lamelles, on ajoute le gras croustillant et le riz, on saute vivement, on pose la viande en tranches d'environ 1 cm et on verse la sauce.
+{{t46-gyu-bol}} {{ds-073-large}} {{t46-gyu-parer}} {{t46-gyu-gras}} {{t46-gyu-sauce}}
+## Au teppan
+Au restaurant de [[teppanyaki-steak|teppan]], on finit par un riz à l'ail : un peu de gras de bœuf haché, l'ail revenu dedans, puis le riz.
+{{t58-teppan-riz-ail}}
+## Technique
+La sauce à la graisse et au jus de la viande concentre l'umami ; s'il y a trop de graisse, elle est huileuse : en jeter une partie avant de poêler.
+{{ds-etape-0123}} {{ds-etape-0124}} {{ds-etape-0125}} {{ds-etape-0126}} {{ds-etape-0127}} {{ds-etape-0128}} {{ds-etape-0129}} {{ds-etape-0101}}
+## À savoir
+Saisie mais crue à cœur : seulement pour une pièce entière bien fraîche, jamais de viande hachée ; les personnes fragiles la cuiront à cœur.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- faux-filet de bœuf : 250 g
+- ail : 3 gousse(s)
+- beurre : 20 g–30 g
+- shoyu : 1 c. à soupe
+- sel : un peu
+- poivre : un peu
+- riz cuit : 400 g
+
+### Étapes
+1. Découpez le gras en dés de 7 mm, fondez-le à feu moyen jusqu'à réduire de moitié et blondir ; retirez, gardez la graisse.
+2. Saisissez la viande salée poivrée : surface dorée, cœur rosé.
+3. Sauce : jus restant, beurre, shoyu.
+4. Riz à l'ail : ail en tranches dans le beurre à feu doux ; remettez le gras croustillant, riz à feu vif, sel, poivre.
+5. Garnissez de viande en tranches de 1 cm, nappez de sauce.
+
+## Lexique
+- ガーリックライス riz à l'ail
+- サーロイン faux-filet
+- ステーキ steak

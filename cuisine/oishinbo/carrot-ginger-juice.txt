@@ -1,0 +1,48 @@
+nom: Jus de carotte, gingembre et miel
+japonais: ニンジンとショウガと蜂蜜のジュース
+litteral: 
+romaji: ninjin to shōga to hachimitsu no jūsu
+anglais: 
+francais: 
+en_clair: Jus frais pressé à la passoire, miel.
+autres_noms: 
+theme: 
+liens: miel, carotte-bio
+pays: Japon
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, jus
+tome: 51
+chapitre: 469
+episode: 
+image: ds-105-sq.jpg
+planches: ds-105-large.jpg |; ds-etape-0366.jpg | Râper les ingrédients; ds-etape-0367.jpg | Presser le jus; ds-etape-0364.jpg | Finir le jus; t51-ninjin-jus.jpg | Le jus de carotte au miel : p.128
+statut: à vérifier
+resume: Carotte et gingembre râpés, pressés sur papier dans une passoire, miel.
+note_interne: Fiche tirée du jeu DS (recette n°105) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées.  Le jeu la situait au tome 27 (histoire n°2) : aucun chapitre de ce tome ne porte ce titre (vérifié le 25/12/2026), attribution retirée.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°105
+verification: 
+
+## L'essentiel
+Un jus de carotte et de gingembre, à boire frais, remède populaire contre le rhume. Une variante sans gingembre adoucit le jus de carotte avec un peu de miel.
+{{ds-105-large}} {{t51-ninjin-jus}}
+## Technique
+Le [[decoupes-et-outils|gingembre]] râpé debout garde ses fibres ; couché, les fibres sont coupées plus fin, on en tire plus de principes actifs et, sans fibres gênantes, il convient aux jus.
+{{ds-etape-0366}} {{ds-etape-0367}} {{ds-etape-0364}}
+## À savoir
+Pas de miel avant 1 an.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- carotte : 1 pièce(s)
+- gingembre : 1 morceau(x)
+- miel : 1/2 c. à soupe
+
+### Étapes
+1. Pressez carotte et gingembre sur un papier dans une passoire.
+2. Mêlez le miel, buvez frais.
+
+## Lexique
+- 人参 (にんじん) carotte
+- 蜂蜜 (はちみつ) miel

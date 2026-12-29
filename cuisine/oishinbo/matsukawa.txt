@@ -1,0 +1,25 @@
+nom: Sashimi matsukawa (écorce de pin)
+japonais: 松皮造り
+romaji: matsukawa-zukuri
+anglais: pine bark sashimi
+francais: sashimi matsukawa (écorce de pin)
+en_clair: Daurade servie avec sa peau, comme une écorce.
+liens: 
+pays: Japon
+saveur: neutre
+familles: poisson
+type: technique
+tome: 5
+chapitre: 38
+statut: à vérifier
+resume: Découpe de sashimi qui garde la peau de la daurade, dont le relief évoque l'écorce de pin.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-038-matsukawa.jpg | daurade en matsukawa ; mw-038-ecorce.jpg | l'écorce de pin
+notes_mw: oui
+
+## L'essentiel
+En façon matsukawa (松皮, « écorce de pin »), le sashimi de daurade garde sa peau, saisie : son relief rappelle l'écorce du pin. C'est une présentation courante.
+{{mw-038-matsukawa}} {{mw-038-ecorce}}
+
+## Lexique
+- 松皮 (matsukawa) « écorce de pin »

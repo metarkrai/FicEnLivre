@@ -1,0 +1,50 @@
+nom: Bol de quenelle de palourde
+japonais: 蛤のしんじょ椀
+litteral: 
+romaji: 
+anglais: Clam shinjo soup
+francais: 
+en_clair: Une quenelle de poisson et de palourde, cuite à la vapeur dans la coquille.
+autres_noms: 
+theme: 
+liens: hamaguri, dashi, sansho, mitsuba, vin-et-sake-mer
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: hamaguri, shinjo, bouillon clair
+tome: 54
+chapitre: 493
+pages: 
+episode: 
+image: t54-shinjo.jpg
+planches: t54-shinjo.jpg | La quenelle de palourde en bol : p.54
+statut: à vérifier
+resume: La « fleur » de la cuisine japonaise : le bol clair.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 54 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+De la chair de poisson blanc broyée comme pour un kamaboko reçoit la palourde [[hamaguri]] coupée menu et du blanc d’œuf ; on remplit les coquilles et on cuit à la vapeur, puis on sert dans un bouillon clair. Le manga dit que ce type de bol est la fleur de la cuisine japonaise, et qu’un grand vin rouge ne s’y accorde pas.
+
+## À savoir
+Jetez les palourdes qui restent fermées après cuisson. Allergènes : poisson, mollusques, œuf.
+
+## Recette simple
+### Ingrédients
+- 200 g de poisson blanc
+- 8 palourdes
+- 1 blanc d’œuf
+- 1 cuillère à café de fécule
+- 1 pincée de sel
+- 50 cl de dashi
+- 1 cuillère à café de sauce soja claire
+- feuilles de sansho ou de mitsuba
+
+### Étapes
+1. Faites dégorger les palourdes, ouvrez-les à la vapeur et hachez la chair ; gardez les coquilles.
+2. Broyez le poisson avec le sel, puis ajoutez blanc d’œuf et fécule.
+3. Mêlez la palourde et remplissez les coquilles.
+4. Cuisez à la vapeur 8 à 10 minutes.
+5. Posez dans un bol, versez le dashi chaud assaisonné et ajoutez une feuille.

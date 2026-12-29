@@ -1,0 +1,47 @@
+nom: Tamago-dōfu (flan d’œuf au dashi)
+japonais: 卵豆腐
+litteral: 
+romaji: 
+anglais: Tamago-dofu (chilled egg and dashi custard)
+francais: 
+en_clair: Un flan salé, lisse et froid, fait seulement d’œufs et de bouillon dashi, taillé en carrés comme du tofu.
+autres_noms: 
+theme: 
+liens: oeuf-frais, dashi, tofu
+pays: Japon
+saveur: salé
+familles: œuf
+type: plat
+etiquettes: œuf, dashi, vapeur, froid
+tome: 61
+chapitre: 556
+pages: 
+episode: 
+image: t61-tamago-tamis.jpg
+planches: t61-tamago-tamis.jpg | Les œufs passés au tamis : p.61; t61-tamago-bac.jpg | L'appareil versé dans le moule : p.62; t61-tamago-dofu.jpg | Le tamago-dofu lisse servi frais : p.64
+statut: à vérifier
+resume: Un plat d’apparence simple qui juge la précision d’un cuisinier.
+note_interne: La source vérifie le rapport œuf-liquide (environ 1 pour 1,5) ; la cuisson vapeur suit le manga.
+sources: https://delishkitchen.tv/recipes/260112378597737683
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Malgré son nom, il n’y a pas de [[tofu|tofu]] dedans. Les [[oeuf-frais|œufs]] sont cassés, débarrassés des chalazes (les petits cordons blancs), battus en coupant le blanc avec des baguettes sans tourner, puis passés deux fois au tamis. On les mélange au [[dashi|dashi]] froid avec de la sauce soja claire et du mirin, sans faire de mousse. Le mélange cuit à la vapeur dans un moule plat : feu fort pour chauffer le moule, puis feu doux 10 à 15 minutes. Des baguettes sous le moule évitent que le fond chauffe trop. S’il est trop cuit, des trous (« su ») apparaissent et le flan est raté.
+
+## À savoir
+L’œuf doit être pris à cœur ; refroidissez vite et mangez dans les 24 heures. Déconseillé cru ou tremblant aux personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 4 œufs très frais (environ 200 ml)
+- 300 ml de dashi froid
+- 1 cuillerée à café de sauce soja claire
+- 1 cuillerée à café de mirin
+- 1 pincée de sel
+
+### Étapes
+1. Battez les œufs en « coupant » avec les baguettes, sans mousse.
+2. Ajoutez le dashi et l’assaisonnement, filtrez deux fois.
+3. Versez dans un moule tapissé, retirez les bulles.
+4. Cuisez à la vapeur 2 minutes à feu fort puis 12 à 15 minutes à feu doux, baguettes sous le moule.
+5. Refroidissez, mettez au froid 1 heure et découpez.

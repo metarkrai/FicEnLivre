@@ -1,0 +1,59 @@
+nom: Poulet frit croustillant à la chinoise
+japonais: フライドチキン (中華風)
+litteral: 
+romaji: furaido chikin
+anglais: Chinese crispy fried chicken
+francais: poulet croustillant
+en_clair: Poulet entier ébouillanté, enduit de maltose-vinaigre, séché puis arrosé d'huile chaude au wok.
+autres_noms: 脆皮鶏, 炸子鶏
+theme: chine
+liens: chine, jidori, kobato-karaage
+pays: Chine
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: poulet, frit, peau croustillante, maltose, wok, huile
+tome: 10, 61
+chapitre: 91, 562
+episode: 
+image: t10-poulet-grille.jpg
+planches: t10-poulet-grille.jpg | Poulet grillé ; t10-poulet-autocuiseur.jpg | Autocuiseur du poulet du commerce ; t10-poulet-boite.jpg | Poulet dans sa boîte ; t10-poulet-prepare.jpg | Poulet préparé ; t10-poulet-passoire.jpg | Poulet sur la passoire au-dessus du wok ; t10-poulet-arrosage.jpg | Arrosage à l'huile ; t10-poulet-plat.jpg | Poulet servi; t61-poulet-frit.jpg | Le poulet frit découpé : p.197
+statut: à vérifier
+resume: Le poulet entier est salé, ébouillanté, enduit de maltose dans du vinaigre et séché ; puis on l'arrose d'huile tiède puis très chaude, pour une peau craquante et une chair juteuse.
+note_interne: Dans le chapitre, le poulet frit du commerce est souvent précuit à l'autocuiseur : peau molle, odeur de poulet d'élevage. Procédé chinois proche du poulet croustillant cantonais (maltose + vinaigre) confirmé par les sources.
+sources: chapitre ; recettes cantonaises de poulet croustillant (maltose et vinaigre)
+verification: Relu dans le chapitre ; technique recoupée.
+photos: mw-091-americain.jpg | poulet frit à l'américaine ; mw-091-chinois.jpg | zha zi ji, poulet croustillant cantonais ; mw-091-araignee.jpg | une araignée à friture
+notes_mw: oui
+
+## L'essentiel
+Le zha zi ji (炸子鸡), poulet croustillant cantonais (Hong Kong et Guangdong), n'a aucun enrobage : la peau, arrosée d'huile, devient craquante et la chair reste tendre. À l'inverse, le poulet frit à l'américaine, lié au sud des États-Unis, est enrobé de pâte ou de chapelure, parfois cuit sous pression par des chaînes comme KFC : la pression élève le point d'ébullition et garde l'eau dans la chair, que les uns jugent juteuse, les autres détrempée, avec une peau molle et une odeur de poulet d'élevage.
+{{mw-091-chinois}} {{mw-091-americain}} {{t10-poulet-plat}} {{t10-poulet-boite}} {{t10-poulet-autocuiseur}}
+## Technique
+- Préparation : poulet vidé, frotté à l'intérieur de sel et poivre.
+- Peau : ébouillantée, badigeonnée de maltose délayé dans du vinaigre, séchée à l'air.
+- Cuisson : posé sur une passoire au-dessus d'un wok d'huile d'arachide, on l'arrose d'abord à basse température pour cuire au centre en gardant les jus.
+- Finition : une fois cuit à cœur, arroser d'huile très chaude pour dorer et faire craquer.
+L'ustensile idéal est une araignée (炸鏈, zhà liàn) à treillis sur manche.
+{{t10-poulet-prepare}} {{t10-poulet-passoire}} {{t10-poulet-arrosage}} {{t10-poulet-grille}} {{mw-091-araignee}}
+## La volaille
+Un poulet élevé sous contrat, nourri de son de riz, de légumes et de coquilles broyées (voir [[jidori]]). Frits de la même façon, poulet, pigeonneau et caille se comparent bien : le poulet est net et croquant sous la dent.
+{{t61-poulet-frit}}
+
+## Recette simple
+### Ingrédients
+- 1 poulet fermier de 1,2 kg, 2 cuillères à café de sel, du poivre
+- 1 cuillère à soupe de maltose, 1 cuillère à soupe de vinaigre, 1 litre d'huile d'arachide
+
+### Étapes
+1. Frottez l'intérieur du poulet avec le sel et le poivre.
+2. Ébouillantez la peau, puis badigeonnez-la de maltose délayé dans le vinaigre.
+3. Séchez le poulet à l'air frais pendant plusieurs heures.
+4. Chauffez l'huile dans le wok et arrosez d'abord à température modérée pendant 10 minutes.
+5. Montez la chaleur et arrosez encore jusqu'à ce que la peau soit dorée et craquante.
+
+## Lexique
+- 水飴 (みずあめ) maltose
+- 中華鍋 (ちゅうかなべ) wok
+- 炸子鸡 (zha zi ji, chinois) poulet frit croustillant cantonais
+- 炸鏈 (zhà liàn, chinois) araignée à friture

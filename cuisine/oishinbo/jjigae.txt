@@ -1,0 +1,48 @@
+nom: Jjigae
+japonais: 찌개
+litteral: ragoût
+romaji: jjigae
+anglais: Korean stew
+francais: ragoût coréen
+en_clair: Marmite coréenne relevée.
+autres_noms: 
+theme: coree
+liens: coree
+pays: Corée
+saveur: salé
+familles: soupe
+type: plat
+etiquettes: 
+tome: 22
+chapitre: 202
+episode: 
+image: ds-082-sq.jpg
+planches: ds-082-large.jpg |; ds-etape-1404.jpg | Cuire le poisson blanc, Couper le piment et la carotte; ds-etape-0177.jpg | Réduire l'ail en pâte; ds-etape-0178.jpg | Mettre le radis et le poisson dans la marmite; ds-etape-0179.jpg | ; ds-etape-0180.jpg | Ajouter les ingrédients et assaisonner; ds-etape-0181.jpg | ; ds-etape-0183.jpg | Finir; ds-etape-0184.jpg |; t22-ail-mortier.jpg | Écraser l'ail au mortier : p.103; t22-poisson-troncons.jpg | Le poisson blanc en tronçons : p.102; t22-daikon-dabord.jpg | Le daikon d'abord, dans l'eau froide : p.103; t22-gochujang-passoire.jpg | Délayer le gochujang à travers une passoire : p.104; t22-jjigae-marmite.jpg | La marmite de poisson et coquillages : p.104
+statut: à vérifier
+sources: 
+resume: Marmite coréenne relevée.
+
+## L'essentiel
+Le jjigae (chigae) est le nom coréen des ragoûts en marmite, à base de pâte de soja (doenjang), de piment (gochujang) ou de kimchi, servis bouillonnants avec du riz. Présenté comme un plat de lendemain de fête : une coutume, pas un remède.
+{{t22-jjigae-marmite}} {{ds-082-large}}
+## Le ragoût de poisson
+Souvent au colin d'Alaska, remplacé ici par un autre poisson blanc (ainame).
+1. Écraser l'ail au mortier avec le piment.
+2. Daikon en lamelles de 5 mm d'abord, dans l'eau froide.
+3. À ébullition, le poisson, puis palourdes, moules, huîtres, piments rouges et verts, carotte, piment en poudre et beaucoup d'ail.
+4. Délayer le gochujang à travers une passoire et couvrir.
+5. Huîtres à la fin pour garder leur goût, shungiku en dernier, feu éteint ; on peut finir avec des nouilles chinoises.
+{{t22-ail-mortier}} {{t22-daikon-dabord}} {{t22-poisson-troncons}} {{t22-gochujang-passoire}} {{ds-etape-1404}} {{ds-etape-0177}} {{ds-etape-0178}} {{ds-etape-0179}} {{ds-etape-0180}} {{ds-etape-0181}} {{ds-etape-0183}} {{ds-etape-0184}}
+## Quantités (pour 2 personnes)
+- poisson blanc : 1
+- palourdes : 25
+- huîtres : 15
+- daikon : 1/4
+- carotte : 1/2
+- shungiku : 1 botte
+- piments rouges et verts : 5 de chaque
+- ail : 3 gousses
+- gochujang : 6 à 8 c. à soupe
+- piment en poudre (ichimi) : 1 c. à café
+## À savoir
+Bien cuire poisson et coquillages, ce qui parfume aussi le bouillon.

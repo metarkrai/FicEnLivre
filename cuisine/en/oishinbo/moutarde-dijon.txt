@@ -1,0 +1,12 @@
+nom: Dijon mustard
+en_clair: Mild and pungent mustard from Dijon.
+resume: Mild and pungent mustard from Dijon.
+legendes: Dijon mustard served with the pot-au-feu: p.22
+
+## The essentials
+Dijon (east-central France) is famous for its mustard, mellow in aroma with a clean bite, sold with herbs and many other variants. It goes with [[pot-au-feu]].
+{{t53-moutarde}}
+
+## Glossary
+- ディジョン Dijon
+- マスタード mustard

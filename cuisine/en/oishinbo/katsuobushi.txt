@@ -1,0 +1,54 @@
+nom: Katsuobushi
+en_clair: Cooked, smoked and dried bonito.
+resume: Cooked, smoked and dried bonito.
+litteral: piece of bonito
+legendes: The plane: checking the blade | Adjusting the blade with little taps | Scraping the block with a shard of glass | Shaving the bonito | Fish lined up to be filleted | Bonito fillet on the board | Smoking: fillets on racks, 8 to 15 days | Taking the racks out of the smokehouse | Sun-dried arabushi | Trimming the flesh around the arabushi | Racks of fillets under mould | Cross-section of a bonito fillet | Shaving the katsuobushi: p.7 | The blade of the plane: p.7 | Dried fillets for the stock: p.188
+legendes_photos: The obushi (back) and mebushi (belly) sides | the parts of a bonito (as a plush) | katsuobushi and its flakes | a katsuobushi factory
+
+## The essentials
+Katsuobushi (かつおぶし) is bonito cooked, repeatedly smoked and dried until hard as wood, then shaved into the flakes that dance on many dishes. It supplies inosinic acid, which is amplified by the glutamate of [[kombu]]: pairing the two is very logical. Makurazaki's is considered the best.
+{{mw-050-katsuobushi}} {{mw-050-fabrique}}
+## The cuts
+Remove the head and lift two fillets, leaving the backbone apart (sanmai oroshi, 三枚下ろし).
+- Small fish: a whole fillet gives a kamebushi (亀節).
+- Large fish: each fillet is split into back (obushi or osubushi, 雄節, cleaner tasting) and belly (mebushi or mesubushi, 雌節); these are the honbushi (本節).
+{{mw-050-peluche}} {{mw-004-bonite}} {{t06-katsuobushi-g1}} {{t06-katsuobushi-g2}}
+## Making it
+- Boiling: cooked but not yet smoked, it is namaribushi (ナマリ節).
+- Smoking (焙乾, baikan): on racks, smoke from below, then a night's rest, 8 to 10 times and up to 15: the result is arabushi (荒節), hard and smoky.
+- Sun-drying and trimming.
+- Moulding (カビ付け): 10 to 14 days of blue-green mould, brushed off and sun-dried, about five times. The block browns, proteins turn into amino acids and water drops: this is karebushi, which rings clear when struck.
+About 5 to 6 months in all.
+{{t06-katsuobushi-g3}} {{t06-katsuobushi-g4}} {{t06-katsuobushi-g5}} {{t06-katsuobushi-g6}} {{t06-katsuobushi-g7}} {{t06-katsuobushi-g8}}
+## Shaving
+Shave at the last moment, on a plane set over its drawer box, the blade adjusted with a small mallet and perfectly sharp: the shavings are almost transparent. One trick first scrapes the block with a shard of glass; at home use the back of a knife, with no risk of splinters in the food.
+{{t01-katsuobushi-g1}} {{t01-katsuobushi-g2}} {{t01-katsuobushi-g3}} {{t01-katsuobushi-g4}} {{t14-katsuobushi-lame}} {{t14-katsuobushi-raboter}}
+## In dashi
+A brief infusion, without pressing; take off the heat just before it returns to the boil and strain. Overcooked, the stock smells fishy. For soba, second-grade bonito, sōda-bushi and saba-bushi can be mixed: a damaged shape barely changes the taste.
+{{t51-bushi}}
+## A custom
+A [[katsuobushi|katsuobushi]] used to be offered along with a cat being given away.
+
+## Simple recipe
+### Ingredients
+- A very dry block of katsuobushi, which rings clear when struck
+- A bonito plane with a sharp blade, with its box to collect the shavings
+- A clean cloth and the back of a knife to clean the surface of the block
+
+### Steps
+1. Look at the blade against the light and adjust it with little mallet taps: it should protrude very little.
+2. Scrape the surface of the block to remove the powdery, greasy layer before starting to shave.
+3. Hold the block in your whole hand and slide it flat over the blade, in a long, even movement.
+4. Open the drawer and use the shavings at once, fine enough to let light through.
+
+## Glossary
+- 削る (けずる) to shave
+- 鰹 (かつお) bonito
+- 三枚下ろし (sanmai oroshi) three-piece filleting
+- 亀節 (kamebushi) whole fillet of small bonito
+- 雄節 (obushi) back fillet
+- 雌節 (mebushi) belly fillet
+- 本節 (honbushi) quarters of large bonito
+- ナマリ節 (namaribushi) boiled unsmoked bonito
+- 荒節 (arabushi) smoked bonito
+- かつおぶし (katsuobushi) dried bonito

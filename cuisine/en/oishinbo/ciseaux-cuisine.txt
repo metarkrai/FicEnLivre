@@ -1,0 +1,7 @@
+nom: Kitchen scissors
+en_clair: Scissors for easy cutting.
+resume: Scissors for easy cutting.
+## The essentials
+Some models cut crab and nuts or open bottles and tins.
+## Glossary
+- キッチンバサミ kitchen scissors

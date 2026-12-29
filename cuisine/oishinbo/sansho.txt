@@ -1,0 +1,19 @@
+nom: Sanshō
+japonais: 山椒
+en_clair: Baie japonaise citronnée qui picote la langue.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+photos: mw-043-sansho.jpg | broyer avec un pilon en bois de sanshō
+notes_mw: oui
+
+## L'essentiel
+Le sanshō (山椒) est un poivrier japonais, cousin du poivre du Sichuan. La poudre accompagne l'anguille grillée ; les jeunes feuilles (kinome) décorent et parfument les bouillons. Le bois sert aussi : une branche écorcée et nettoyée, employée comme pilon, parfume le miso ou d'autres préparations d'une agréable note boisée. On prête à ce bois des vertus médicinales.
+{{mw-043-sansho}}
+
+## Lexique
+- 山椒 (sanshō) poivrier du Japon

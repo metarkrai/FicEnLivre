@@ -1,0 +1,69 @@
+nom: Onigiri au tsukudani de nori et au poulet frit
+japonais: 海苔の佃煮おむすび、鶏の唐揚げおむすび
+litteral: 
+romaji: nori no tsukudani omusubi, tori no karaage omusubi
+anglais: 
+francais: 
+en_clair: Deux farces d'onigiri : nori mijoté, ou poulet mariné frit et yukari.
+autres_noms: 
+theme: 
+liens: onigiri, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, onigiri
+tome: 
+tome_jeu_ds: 91
+chapitre: 
+episode: 
+image: ds-075-sq.jpg
+planches: ds-075-large.jpg |; ds-etape-0138.jpg | Préparer le tsukudani de nori; ds-etape-0139.jpg | Mouler l'onigiri; ds-etape-0140.jpg | Assaisonner le poulet; ds-etape-0141.jpg | Frire le poulet et mouler; ds-etape-0137.jpg | 
+statut: à vérifier
+resume: Onigiri au nori mijoté (tsukudani) ou au poulet karaage, saupoudré de yukari.
+note_interne: Fiche tirée du jeu DS (recette n°75) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°75
+verification: 
+saison: hiver
+
+## L'essentiel
+Deux onigiri d'un duel fondé sur le terroir : au tsukudani de [[asakusa-nori|nori]] et au poulet karaage nature, qui rend son umami en giclant.
+{{ds-075-large}} {{ds-etape-0137}} {{ds-etape-0139}}
+## Le tsukudani
+Nori déchiré mijoté avec shoyu et saké jusqu'à évaporation, sans trop assaisonner : le parfum vient de la qualité du nori. Il brûle facilement : ne pas quitter la casserole.
+{{ds-etape-0138}}
+## Le poulet
+Cuisse en bouchées, marinée 15 minutes au shoyu, ail et gingembre, bien essuyée avant de frire.
+{{ds-etape-0140}} {{ds-etape-0141}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+
+Onigiri au tsukudani de nori :
+- nori : 4 feuille(s)
+- nori : 1/2 feuille(s)
+- shoyu : 2 c. à soupe
+- saké : 2 c. à soupe
+- sel : selon le goût
+- riz cuit : 200 g
+
+Onigiri au poulet frit :
+- cuisse de poulet : 200 g
+- yukari : selon le goût
+- huile : selon le goût
+- riz cuit : 200 g
+
+Sauce de marinade :
+- shoyu : 2 c. à café
+- ail râpé : 1/2 c. à café
+- gingembre râpé : 1/2 c. à café
+
+### Étapes
+1. Tsukudani : mijotez nori, shoyu et saké en remuant jusqu'à évaporation.
+2. Marinez le poulet 15 min, épongez, faites frire à haute température.
+3. Salez le riz aux mains, farcissez, enveloppez de nori grillé ; poulet : saupoudrez de yukari.
+
+## Lexique
+- おむすび omusubi
+- 紫蘇 (しそ) shiso
+- ゆかり yukari

@@ -1,0 +1,55 @@
+nom: Riz au kamado
+japonais: 竈炊きご飯
+litteral: riz cuit au four à bois
+romaji: kamado-daki gohan
+anglais: rice cooked in a kamado
+francais: riz cuit au four à bois
+en_clair: Riz trié grain par grain et cuit au feu de bois.
+autres_noms: 
+theme: riz
+liens: riz, soupe-miso, shijimi-misoshiru, eau
+pays: Japon
+saveur: doux
+familles: céréale
+type: plat
+etiquettes: riz, kamado, tri des grains
+tome: 5, 47
+chapitre: 43, 431
+episode: 
+image: t05-tri-du-riz-g1.jpg
+planches: t05-tri-du-riz-g1.jpg | Trier le riz sur un plateau noir ; t05-gohan-misoshiru-g1.jpg | Le riz et la soupe servis; t47-riz-hagama.jpg | La marmite à riz sur le feu de bois : p.218
+statut: à vérifier
+resume: Riz de qualité trié grain par grain, lavé à l'eau de source et cuit au feu de bois.
+note_interne: 
+sources: 
+verification: 
+photos: mw-043-kamado.jpg | un kamado à trois marmites
+notes_mw: oui
+
+## L'essentiel
+Le kamado (カマド) est le fourneau traditionnel à bois : un foyer entouré d'argile ou de maçonnerie, avec au-dessus une ouverture ajustée à la marmite à riz, la marmite à collerette (hagama), elle-même souvent appelée kamado. Un grand riz tient au grain (par exemple un Koshihikari de Niigata sans pesticide, séché au soleil), au paddy décortiqué la veille, à l'eau de source, au feu de bois et, surtout, au tri : des grains homogènes cuisent à égalité.
+{{mw-043-kamado}} {{t47-riz-hagama}}
+## Technique
+Étaler les grains sur un plateau noir et retirer un à un les grains cassés, troubles ou de taille anormale. Laver, tremper, cuire à feu de bois vif puis laisser étuver ; en fin de cuisson, une poignée de paille sèche jetée dans le feu donne un dernier coup de chaleur.
+{{t05-tri-du-riz-g1}} {{t05-gohan-misoshiru-g1}}
+
+## Recette simple
+### Ingrédients
+- 3 go (environ 450 g) de riz japonais de qualité, de préférence récent et poli juste avant
+- Environ 600 ml d'eau de source ou d'eau douce non chlorée
+- Un plateau noir ou une assiette sombre pour le tri
+
+### Étapes
+1. Étalez le riz sur le plateau noir et retirez les grains cassés, troubles, trop gros ou trop petits.
+2. Lavez rapidement le riz à l'eau froide en le frottant doucement, en 2 à 3 eaux, jusqu'à ce que l'eau soit presque claire.
+3. Laissez-le tremper 30 minutes dans l'eau de cuisson, puis égouttez-le dans un tamis pendant 10 minutes.
+4. Cuisez-le dans une marmite à couvercle lourd : feu vif jusqu'au bouillon, puis feu doux 12 à 15 minutes.
+5. Éteignez et laissez étuver 10 à 15 minutes sans soulever le couvercle, puis aérez le riz à la spatule mouillée.
+
+## Recette détaillée
+Les durées de cuisson sont celles d'une cuisson domestique en marmite et sont à vérifier ; le kamado demande un feu fort puis faible, géré au bois. Les grains homogènes évitent les défauts de dureté ou de pâte.
+
+## Lexique
+- 竈 (かまど) fourneau à bois
+- 飯 (めし) riz cuit
+- カマド (kamado) fourneau à bois

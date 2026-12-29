@@ -1,0 +1,43 @@
+nom: Hand-pulled Chinese noodles
+en_clair: Dough kneaded, rested, stretched and folded.
+resume: Dough kneaded, rested, stretched and folded.
+legendes: The dough | First stretch | Stretching and folding | The strands multiply | Boiling | Noodles resting in their box: p.43 | Kneading the noodle dough: p.58 | The bite of the noodles: p.86 | Adding water and kansui to the flour: p.104 | Stretching the dough rope: p.104 | The strands multiply: p.105 | Cutting the rolled dough: p.105 | Udon, softer, for comparison: p.115 | Australian Prime Hard flour: p.116 | The noodle flour: p.117 | Pressing the dough with a bamboo pole: p.118 | Comparing noodles with and without egg: p.120
+
+## The essentials
+The bite of Chinese noodles comes from gluten (gliadin and glutenin). [[kansui]], alkaline water, strengthens it; too much yellows the dough and leaves a taste of baking soda.
+{{t02-fabrication-chukamen-1}} {{t38-eau-farine}}
+## The bite
+Koshi has four faces: the clean break (putsuri), the sudden snap (puttsun), soft resistance before giving (mochimochi) and firm bounce (shikoshiko).
+{{t38-mache-nouilles}}
+## The flour
+Australian Prime Hard, rich in protein (13% or more), is recommended; udon needs a medium flour with more starchy softness.
+{{t38-sac-prime-hard}} {{t38-farine-main}} {{t38-udon-comparaison}}
+## Technique
+- Knead, rest, stretch and fold into fine strands; or roll and cut.
+- The dough can be pressed by sitting on a long bamboo pole: a tight gluten network without hand-pulling.
+- In noodle shops the noodles mature one or two days before cooking.
+- Boil in plenty of water: too violent a boil damages the surface and flavour escapes.
+{{t38-petrir}} {{t38-etirer}} {{t02-fabrication-chukamen-2}} {{t02-fabrication-chukamen-3}} {{t02-fabrication-chukamen-4}} {{t38-etirer-fils}} {{t38-couper}} {{t38-bambou}} {{t38-caisse-nouilles}} {{t02-fabrication-chukamen-5}}
+## With or without egg
+After three trials, an egg dough, a little thinner, saltier and more worked, can win.
+{{t38-essai-abc}}
+
+## Simple recipe
+### Ingredients
+- 500 g fairly high-gluten wheat flour (strong or bread flour)
+- About 230 ml water and 5 g salt
+- Kansui, a blend of alkaline salts, dosed as the packet says
+- A little flour or starch so the strands do not stick
+
+### Steps
+1. Dissolve the salt and kansui in the water, pour over the flour and knead at length to a smooth dough.
+2. Cover and rest the dough so the gluten network relaxes and becomes stretchy.
+3. Roll a long log, stretch it by spreading your arms, then fold in two and repeat several times.
+4. Flour between each fold to separate the strands, then cut off the thick ends held in your hands.
+5. Drop the noodles at once into a large pot of boiling water, drain and serve in hot broth.
+
+## Glossary
+- 麺 (めん) noodles
+- 練る (ねる) to knead
+- 腰 (こし) body, bite
+- 梘水 (かんすい) alkaline water

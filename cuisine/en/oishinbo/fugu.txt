@@ -1,0 +1,30 @@
+nom: Fugu
+en_clair: Toxic fish reserved for qualified preparers.
+resume: Toxic fish reserved for qualified preparers.
+litteral: river pig
+legendes: Fried fugu pieces: p.157 | Split fugu head: p.158 | What is left: the bones: p.159 | Stuffed cabbage on its sauce: p.133 | The milt inside: p.133 | Fugu-chiri, the fugu hot pot | Fugu milt | Cut fugu, sudachi and condiments | Ponzu squeezed to order | Thick slices passed through the broth | Thinly sliced fugu | Fugu to grill under chilli radish | On the grill, one side only | The grilled bones | The copper shabu-shabu pot: p.31 | The trimmed fugu fillet: p.41 | Fugu slices and the pot: p.42 | A quick swish in the broth: p.44 | The appetiser tray: egg, fugu, tuna, tofuyo, beef: p.240 | Fried fugu head: p.242
+legendes_photos: The shiro part of torafugu | Fugu sashimi | Fuguchiri
+
+## The essentials
+Fugu (フグ), with very firm, delicate flesh, is eaten in translucent slices, in hotpot or fried. Tora-fugu (トラフグ, tiger puffer) is the most sought after, especially its "shiro" part; it ranks among the great sashimi with tuna, seabream or ayu.
+{{mw-016-fugu}} {{t37-fugusashi}} {{mw-020-fugusashi}}
+## Good to know: a deadly poison
+Tetrodotoxin, with no antidote, acts fast on nerves and muscles; it concentrates mainly in the liver and other organs and survives cooking. **Fugu is never prepared at home**: in Japan only certified cooks cut it. Its sale is banned in the European Union. No recipe is given here.
+## In restaurants
+- **Sashimi** (fugusashi): very thin slices arranged as a rosette; they may also rest a few minutes on kombu (see [[sashimi-sur-kombu]]).
+- **Fugu-chiri** (ちり鍋): pieces poached with vegetables and tofu in plain water, with freshly squeezed ponzu and mild chilli.
+- **Shabu-shabu**: each slice barely dipped in a copper chimney pot; the surface whitens, the centre stays raw. Overcooking ruins it. Ponzu, scallion, chilli radish.
+- **Grilled**: thick slices under grated chilli radish and scallion, grilled on one side only then dipped in ponzu; the bones, grilled both sides, are gnawed like a harmonica.
+- **Fried**: the head, split and quartered with its skin, as salt-and-pepper karaage, is judged the best of all.
+- **Milt** (shirako): in hotpot, or wrapped in cabbage, steamed and served on a kuzu-thickened broth, at the risk of its richness hiding the cabbage.
+{{t31-fuguchiri-table}} {{mw-020-fuguchiri}} {{t31-fuguchiri-plat}} {{t31-fugu-ponzu}} {{t31-fugu-shabu}} {{t31-fugu-shirako}}
+{{t48-shabu-nabe}} {{t48-fugu-filet}} {{t48-fugu-tranches}} {{t48-fugu-tremper}}
+{{t37-yakifugu-plat}} {{t37-yakifugu-gril}} {{t37-fugu-os}}
+{{t15-fugu-tete}} {{t15-fugu-karaage-plat}} {{t15-fugu-os}} {{t47-fugu-karaage}} {{t47-plateau-zensai}}
+{{t16-chou-farci}} {{t16-chou-farci-coupe}}
+
+## Glossary
+- フグ (fugu) pufferfish
+- ちり鍋 (chirinabe) fish hotpot in plain broth
+- トラフグ (torafugu) tiger puffer
+- シロ (shiro) a prized part of fugu

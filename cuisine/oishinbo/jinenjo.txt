@@ -1,0 +1,50 @@
+nom: Jinenjo (igname sauvage)
+japonais: 自然薯
+litteral: igname naturelle
+romaji: jinenjo
+anglais: wild Japanese yam (jinenjo)
+francais: igname sauvage japonaise
+en_clair: Longue racine sauvage à chair très collante, râpée pour le tororo.
+autres_noms: 山芋 (yamaimo, sens large), 自然生, 山のうなぎ
+theme: 
+liens: tororo-jiru, riz
+pays: Japon
+saveur: neutre
+familles: légume
+type: ingrédient
+etiquettes: igname, racine, sauvage, collant, automne, déterrer, insolite
+tome: 10
+chapitre: 87
+episode: 80
+image: t10-jinenjo-trou.jpg
+planches: t10-jinenjo-trou.jpg | Creuser sans briser la racine
+statut: à vérifier
+resume: Racine sauvage de Dioscorea japonica, très collante et parfumée, qu'il faut déterrer entière sans la briser avant de la râper pour en faire du tororo.
+note_interne: Le chapitre souligne qu'on la déterre en suivant la liane desséchée, sans la briser, et qu'elle peut atteindre presque 2 m. Selon des sources japonaises, la saison va de la mi-octobre à décembre ; la peau et la chair peuvent faire démanger les mains.
+sources: chapitre ; nippon.com/ja/japan-topics/c15313 (jinenjo : plante indigène, très collante) ; delishkitchen.tv/articles/514 (saison mi-octobre à décembre, « anguille de montagne ») ; macaro-ni.jp/32750 (râper au mortier ; irritation possible)
+verification: Déterrage relu dans le chapitre ; saison et nom recoupés.
+saison: automne
+photos: mw-087-jinenjo.jpg | des jinenjo ; mw-087-yamato.jpg | des yamato-imo ; mw-087-nagaimo.jpg | des nagaimo ; mw-087-kamakura.jpg | le sanctuaire Kamakura-gū ; mw-087-zuisenji.jpg | le jardin du temple Zuisen-ji ; mw-087-narcisses.jpg | des narcisses
+notes_mw: oui
+
+## L'essentiel
+Les yamaimo (山芋) sont des ignames riches en amidon gluant. Le jinenjo (自然薯) est l'igname sauvage des montagnes du Japon : une racine longue, sinueuse et profonde, à la chair très collante et au goût plus marqué que les ignames cultivées, le yamato-imo (やまと芋), japonais et courant, ou le nagaimo (長芋), chinois et plus aqueux. Devenue rare à l'état sauvage, elle se vend surtout cultivée ; sa vigueur la fait surnommer « anguille de la montagne ».
+{{mw-087-jinenjo}} {{mw-087-yamato}} {{mw-087-nagaimo}}
+## La déterrer
+En hiver, la liane sèche en surface signale la racine. On creuse un large trou autour, sans choc : une racine de près de 2 m casse facilement et perd alors sa valeur. Fraîchement déterrée, elle est à son meilleur.
+{{t10-jinenjo-trou}}
+## En cuisine
+Plus elle est collante, plus on la râpe fin, au mortier, en la tenant par la peau. La chair crue peut démanger : se laver les mains après.
+## Sur le chemin : Kamakura
+L'Ōtōnomiya (大塔宮), ou Kamakura-gū (鎌倉宮), sanctuaire shintō ; et le Zuisen-ji (瑞泉寺), temple bouddhique réputé pour la variété de ses fleurs.
+{{mw-087-kamakura}} {{mw-087-zuisenji}} {{mw-087-narcisses}}
+
+## Lexique
+- 自然薯 (じねんじょ) igname sauvage
+- 山芋 (やまいも) nom courant des ignames collantes
+- 蔓 (つる) liane
+- やまと芋 (yamato-imo) igname japonaise
+- 長芋 (nagaimo) igname de Chine
+- 大塔宮 (Ōtōnomiya) sanctuaire de Kamakura
+- 鎌倉宮 (Kamakura-gū) même sanctuaire
+- 瑞泉寺 (Zuisen-ji) temple de Kamakura

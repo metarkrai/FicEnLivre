@@ -1,0 +1,47 @@
+nom: Soboro polyvalent
+japonais: 万能そぼろ
+litteral: 
+romaji: bannō soboro
+anglais: 
+francais: 
+en_clair: Bœuf mijoté à sec 2 jours puis mixé en poudre.
+autres_noms: 
+theme: 
+liens: shoyu, sake, cuisine-nausees
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, condiment
+tome: 51
+tome_jeu_ds: 80
+chapitre: 466
+episode: 
+image: ds-113-sq.jpg
+planches: ds-113-large.jpg |; ds-etape-0395.jpg | Couper le bœuf et le gingembre; ds-etape-0396.jpg | Cuire les ingrédients et laisser reposer; ds-etape-0397.jpg | ; ds-etape-1405.jpg | Réduire le bœuf en poudre; t51-soboro.jpg | Le soboro de bœuf : p.66
+statut: à vérifier
+resume: Bœuf et gingembre en lamelles de 3 mm, mijotés au shoyu et saké jusqu'à évaporation, mixés en poudre.
+note_interne: Fiche tirée du jeu DS (recette n°113) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°113
+verification: 
+photos: mw-089-soboro.jpg | soboro de bœuf
+
+## L'essentiel
+Un soboro de bœuf maigre, à poser sur le riz, sur un toast ou sur des udon nature. Son secret est le repos de 2 jours au frais : juste faits, le soboro et le tsukudani de bœuf ne sont pas très bons, le bœuf gagnant beaucoup en goût et en parfum en mûrissant.
+{{mw-089-soboro}}
+{{ds-113-large}} {{t51-soboro}} {{ds-etape-0395}} {{ds-etape-0396}} {{ds-etape-0397}} {{ds-etape-1405}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- cuisse de bœuf : 300 g
+- gingembre : 20 g
+- shoyu : 2 c. à soupe
+- saké : 3 c. à soupe
+
+### Étapes
+1. Mijotez à feu moyen jusqu'à évaporation totale.
+2. Laissez reposer 2 jours au frais, mixez en poudre.
+
+## Lexique
+- そぼろ soboro
+- 牛肉 bœuf

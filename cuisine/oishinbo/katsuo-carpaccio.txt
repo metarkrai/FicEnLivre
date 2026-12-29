@@ -1,0 +1,63 @@
+nom: Carpaccio de bonite
+japonais: カツオのカルパッチョ
+litteral: 
+romaji: katsuo no karupatcho
+anglais: 
+francais: 
+en_clair: Bonite en tranches de 3 mm au pesto de shiso et vinaigrette.
+autres_noms: 
+theme: 
+liens: katsuo-tataki, katsuobushi, shoyu
+pays: Italie / Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, poisson cru
+tome: 23
+tome_jeu_ds: 73
+chapitre: 211
+episode: 
+image: ds-117-sq.jpg
+planches: ds-117-large.jpg |; ds-etape-0413.jpg | Assaisonner et trancher la bonite; ds-etape-0414.jpg | ; ds-etape-0415.jpg | Broyer les ingrédients; ds-etape-0416.jpg | Préparer la vinaigrette, Préparer la sauce et napper; t23-katsuo-badigeon.jpg | On badigeonne de shōyu : p.86; t23-katsuo-pate.jpg | La pâte au mortier : p.86; t23-katsuo-rosace.jpg | Tranches fines en rosace : p.85
+statut: à vérifier
+resume: Pavé de bonite mariné 10 min au shoyu, en tranches de 3 mm, pesto de shiso, câpres et basilic.
+note_interne: Fiche tirée du jeu DS (recette n°117) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°117
+verification: 
+saison: automne
+conservation: à consommer tout de suite
+
+## L'essentiel
+Le pavé de bonite est badigeonné de shōyu, reposé un moment au froid, puis tranché très fin (environ 3 mm) en rosace ; une pâte d'ail, câpres, shiso vert, basilic et thym, pilée d'avance au suribachi, est détendue avec une vinaigrette juste avant de napper.
+{{t23-katsuo-rosace}} {{ds-117-large}} {{t23-katsuo-badigeon}} {{t23-katsuo-pate}}
+## La saison
+La jeune bonite (hatsugatsuo) est maigre, celle d'automne plus grasse ; une sauce grasse donne à la première la richesse de la seconde. Ne pas mélanger la vinaigrette d'avance : assaisonner juste avant de servir.
+{{ds-etape-0413}} {{ds-etape-0414}} {{ds-etape-0415}} {{ds-etape-0416}}
+## À savoir
+Poisson cru : risque d'[[anisakis]] ; prendre une bonite destinée à être mangée crue, ou congelée au préalable.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- bonite : 1/2 pavé(s)
+- shoyu : selon le goût
+- basilic : 1 brin(s)
+- shiso vert : 5 feuille(s)
+- câpres : 1 c. à soupe
+- thym : 1/2 feuille(s)
+- ail : 1 gousse(s)
+
+Vinaigrette française :
+- huile : 3 c. à soupe
+- vinaigre : 1 c. à soupe
+- sel : un peu
+- poivre : un peu
+
+### Étapes
+1. Badigeonnez la bonite de shoyu, 10 min.
+2. Tranchez à 3 mm.
+3. Pilez le pesto au suribachi, nappez de vinaigrette et de pesto.
+
+## Lexique
+- 鰹 (かつお) bonite
+- カルパッチョ carpaccio
+- 紫蘇 shiso

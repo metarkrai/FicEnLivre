@@ -1,0 +1,13 @@
+nom: Nigari
+en_clair: Coagulant from sea water.
+resume: Coagulant from sea water.
+legendes_photos: irihama salt field
+
+## The essentials
+Nigari (にがり) is the bitter liquid, rich in magnesium chloride and minerals, left in the vats once salt is taken from seawater. It curdles soy milk into tofu (see [[fabrication-tofu]]).
+{{mw-038-saline}}
+## Other coagulants
+Natural nigari has become rare. Industry uses magnesium chloride extracted from sea salt, calcium sulphate (gentler, easier to dose, slow, yielding more blocks) or glucono-delta-lactone (GDL). They mainly give different firmness: GDL makes the most watery, usually silken, tofu; calcium sulphate is in between.
+
+## Glossary
+- にがり (nigari) tofu coagulant

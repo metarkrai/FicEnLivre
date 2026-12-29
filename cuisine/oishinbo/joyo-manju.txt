@@ -1,0 +1,58 @@
+nom: Jōyo manjū (petit pain à l’igname)
+japonais: 薯蕷饅頭
+litteral: 
+romaji: 
+anglais: Japanese yam manju
+francais: 
+en_clair: Une boule de pâte de haricots dans une peau blanche à l’igname, cuite à la vapeur.
+autres_noms: 
+theme: wagashi
+liens: wagashi, anko, yamaimo
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: plat
+etiquettes: manjū, igname, koshi-an, vapeur
+tome: 56
+chapitre: 510
+pages: 
+episode: 
+image: t56-joyo.jpg
+planches: t56-joyo.jpg | Les manju à l’igname dans leur boîte : p.33
+statut: à vérifier
+resume: Un wagashi moelleux et blanc, au goût discret.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/427812105769452010
+verification: tome 56 lu page par page ; recette reconstituée, non testée
+photos: mw-019-manju.jpg | Jōyo manjū
+notes_mw: oui
+
+## L'essentiel
+Le manjū (饅頭) est un petit pain fourré cuit à la vapeur. Dans le jōyo (薯蕷) manjū, la fécule de l'igname remplace la farine de blé : de la farine de riz travaillée avec du [[yamaimo]] râpé donne une peau blanche et souple. On emploie par exemple l'igname yamato (大和芋), spécialité de Gunma, très féculente et élastique. C'est un [[wagashi]] de confiseur.
+{{mw-019-manju}} {{t56-joyo}}
+## La garniture
+Une boule d'[[anko|koshi-an]], pâte de haricots rouges lisse (an, 餡), faite de préférence avec des dainagon (大納言) de Tanba, réputés meilleurs que les azuki (小豆) ordinaires.
+## À savoir
+Le yamaimo cru peut piquer les mains. La vapeur brûle : ouvrir le couvercle loin de soi.
+
+## Recette simple
+### Ingrédients
+- 60 g d’igname japonaise (yamaimo)
+- 100 g de sucre
+- 80 g de farine de riz fine (jōshinko)
+- 200 g de koshi-an
+
+### Étapes
+1. Divisez le koshi-an en 8 boules.
+2. Râpez l’igname très fin et incorporez le sucre en trois fois.
+3. Versez la farine de riz dans un saladier, posez la pâte d’igname dessus et incorporez peu à peu, du bout des doigts, jusqu’à une pâte souple.
+4. Divisez en 8, aplatissez et enveloppez les boules de haricots.
+5. Humectez très légèrement et cuisez à la vapeur 10 à 12 minutes.
+
+## Lexique
+- 饅頭 (manjū) petit pain fourré
+- 薯蕷 (jōyo) igname
+- 大和芋 (yamato-imo) igname yamato
+- 餡 (an) pâte de haricots
+- 大納言 (dainagon) gros haricot azuki
+- 小豆 (azuki) haricot azuki

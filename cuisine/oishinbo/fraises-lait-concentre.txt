@@ -1,0 +1,22 @@
+nom: Fraises au lait concentré
+japonais: いちごミルク
+romaji: ichigo miruku
+anglais: strawberries in condensed milk
+francais: fraises au lait concentré
+en_clair: Fraises nappées de lait concentré.
+liens: 
+pays: Japon
+saveur: sucré
+familles: fruit
+type: dessert
+tome: 7
+chapitre: 55
+statut: à vérifier
+resume: Des fraises servies avec du lait concentré sucré.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-055-fraises.jpg | fraises au lait concentré
+notes_mw: oui
+
+## L'essentiel
+Des fraises servies avec du lait concentré sucré. Choisissez-les acidulées et peu sucrées pour équilibrer la douceur.
+{{mw-055-fraises}}

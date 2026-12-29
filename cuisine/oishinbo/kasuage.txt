@@ -1,0 +1,32 @@
+nom: Écumoire à tempura
+japonais: かす揚げ
+litteral: 
+romaji: kasuage
+anglais: 
+francais: 
+en_clair: Pour retirer les débris de friture et sortir les fritures.
+autres_noms: 
+theme: 
+liens: tempura
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, friture
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Pour retirer les débris de friture et sortir les fritures.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°44
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Sert à écumer les miettes de tempura (tenkasu) et à sortir les fritures. Les débris laissés dans l'huile brûlent, l'encrassent et donnent un goût de brûlé.
+
+## Lexique
+- かす揚げ écumoire à friture
+- 天かす (てんかす) miettes de tempura

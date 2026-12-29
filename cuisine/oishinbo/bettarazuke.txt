@@ -1,0 +1,25 @@
+nom: Bettarazuke
+japonais: べったら漬け
+romaji: bettarazuke
+anglais: bettarazuke pickled daikon
+francais: bettarazuke
+en_clair: Daikon mariné, spécialité de Tokyo.
+liens: unagi-kabayaki
+pays: Japon
+saveur: sucré
+familles: légume
+type: plat
+tome: 3
+chapitre: 18
+statut: à vérifier
+resume: Saumure sucrée de daikon, spécialité de Tokyo (Edo).
+sources: chapitre ; notes de Mugiwara325
+photos: mw-018-bettara.jpg | Bettarazuke
+notes_mw: oui
+
+## L'essentiel
+Le bettarazuke (べったら漬け) est un daikon mariné à la texture collante et un peu gluante, spécialité de Tokyo (l'ancienne Edo).
+{{mw-018-bettara}}
+
+## Lexique
+- べったら漬け (bettarazuke) saumure sucrée de daikon

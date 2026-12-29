@@ -1,0 +1,45 @@
+nom: Ōtoro grillé au charbon
+japonais: 大トロの炭火焼き
+litteral: 
+romaji: 
+anglais: Charcoal-grilled ōtoro
+francais: 
+en_clair: Un bloc de ventre de thon très gras, saisi au charbon puis tranché.
+autres_noms: 
+theme: 
+liens: toro, honmaguro, wasabi, shoyu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: thon, charbon, ōtoro
+tome: 53
+chapitre: 488
+pages: 
+episode: 
+image: t53-grill.jpg
+planches: t53-grill.jpg | Le bloc d’ōtoro grillé au charbon : p.154; t53-tranches.jpg | L’ōtoro grillé, tranché comme un sashimi : p.157
+statut: à vérifier
+resume: Saisir sans cuire à cœur, pour garder le cru au centre.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Un bloc d’[[toro|ōtoro]] de thon rouge, gros comme une demi-plaquette de beurre, est embroché et grillé sur des braises sans trop cuire. On le tranche comme un sashimi et on le mange avec de la sauce soja et du [[wasabi]]. Le gras fond en surface et s’allège.
+
+## À savoir
+Le centre reste cru : prenez un thon destiné à être mangé cru, traité contre les parasites, et gardez-le au froid. Femmes enceintes et jeunes enfants : évitez. Le thon rouge est une espèce surveillée.
+
+## Recette simple
+### Ingrédients
+- 200 g de ventre de thon (ōtoro ou chūtoro) en un bloc
+- sel
+- sauce soja
+- wasabi
+
+### Étapes
+1. Essuyez le bloc et traversez-le de deux brochettes.
+2. Grillez à braise vive, 20 à 30 secondes par face, jusqu’à une couleur dorée.
+3. Laissez reposer quelques instants, puis tranchez à la largeur d’un sashimi.
+4. Servez avec la sauce soja et le wasabi.

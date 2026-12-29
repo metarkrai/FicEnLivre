@@ -1,0 +1,55 @@
+nom: Sushi d'ayu entier (sugata-zushi)
+japonais: 若鮎の姿寿司
+litteral: sushi à l'image du poisson
+romaji: ayu no sugata-zushi
+anglais: whole sweetfish sushi
+francais: 
+en_clair: Ayu ouvert posé en entier sur du riz vinaigré.
+autres_noms: 
+theme: riz
+liens: ayu, su, riz, narezushi, osechi, uruka
+pays: Japon
+saveur: salé
+familles: poisson, riz
+type: plat
+etiquettes: sushi, été, ayu
+tome: 33, 41, 56, 60
+chapitre: 306, 378, 509, 548
+pages: 168
+episode: 
+image: t33-ayu-sugata.jpg
+planches: t33-ayu-sugata.jpg | Jeune ayu entier sur son riz : p.168; t41-ayu-narezushi.jpg | L’ayu fermenté dans le riz : p.166; t56-ayu-zushi.jpg | Le sushi d’ayu coupé en bouchées : p.19; t56-ayu-ouvert.jpg | L’ayu ouvert par le ventre : p.22; t56-ayu-passoire.jpg | Les ayu salés qui s’égouttent : p.23; t56-ayu-presse.jpg | Le riz serré dans un linge : p.23; t60-ayuzushi.jpg | Le sushi d'ayu vinaigré : p.73
+statut: à vérifier
+resume: Un plat de début d'été qui garde la forme du poisson sur son riz.
+note_interne: Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026). Ayu au vinaigre (p.168). Temps de sel et de vinaigre reconstitués, non testés.
+sources: pref.wakayama.lg.jp (ayu-zushi : grillé puis mijoté avant d'être pressé) ; pref.okayama.jp (sugata-zushi mariné) ; macaro-ni.jp/75598 (parasite de l'ayu cru)
+verification: Recette recoupée en ligne le 25/12/2026, non testée ; récit lu page par page (tome 33).
+
+## L'essentiel
+L'[[ayu]], ouvert et désarêté, retrouve sa forme de la tête à la queue sur un boudin de riz vinaigré, pressé sans excès (au contraire des sushis en moule très tassés du Kansai) : l'équilibre entre la douceur de la chair et le vinaigre fait le plat. On le sert avec l'[[uruka]] et un saké junmai, ou on le rapporte de la partie de pêche.
+{{t33-ayu-sugata}} {{t56-ayu-zushi}} {{t60-ayuzushi}}
+## Technique
+Ouvrir par le ventre, désarêter, laver, saler, égoutter 3 heures au réfrigérateur sur une passoire inclinée, mariner au vinaigre, garnir de riz. Poser le poisson peau dessus et serrer doucement dans un torchon humide pour épouser le riz.
+{{t56-ayu-ouvert}} {{t56-ayu-passoire}} {{t56-ayu-presse}}
+## La version fermentée de Tottori
+Pour le Nouvel An, les ayu salés l'été sont dessalés vers le 20 décembre, farcis de riz mêlé de koji et empilés en tonneau avec du riz : cinq jours après, ce narezushi à l'odeur forte est prêt. Fermentation à risque : ne pas l'essayer sans savoir-faire.
+{{t41-ayu-narezushi}}
+## À savoir
+Poisson d'eau douce mariné sans cuisson, il peut porter un petit parasite : le congeler plusieurs jours à −20 °C réduit le risque sans le garantir. À éviter pour les femmes enceintes, jeunes enfants et personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 4 petits ayu très frais (ou petites truites)
+- Sel
+- 200 ml de vinaigre de riz, 2 cuillères à soupe de sucre
+- 300 g de riz à sushi cuit et assaisonné au vinaigre
+
+### Étapes
+1. Ouvrez les poissons par le dos en gardant la tête et la queue, puis retirez les entrailles et l'arête.
+2. Salez-les des deux côtés et laissez-les 1 heure au réfrigérateur.
+3. Rincez-les, séchez-les et faites-les mariner 30 minutes au froid dans le vinaigre sucré.
+4. Façonnez quatre boudins de riz à la longueur des poissons.
+5. Posez un poisson sur chaque boudin, peau dessus, pressez dans un torchon et coupez en bouchées.
+
+## Lexique
+- 姿寿司 (すがたずし) sushi au poisson entier

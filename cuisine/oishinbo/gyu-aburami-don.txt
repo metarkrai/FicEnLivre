@@ -1,0 +1,48 @@
+nom: Donburi de gras de bœuf
+japonais: 牛脂身丼
+litteral: 
+romaji: 
+anglais: Beef fat rice bowl
+francais: 
+en_clair: Des parures et du gras de bœuf hachés, sautés, sur du riz et du nori.
+autres_noms: 
+theme: 
+liens: nori, sake, shoyu
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, donburi, gras
+tome: 53
+chapitre: 488
+pages: 
+episode: 
+image: t53-wok-gras.jpg
+planches: t53-wok-gras.jpg | Le gras de bœuf haché sauté : p.155; t53-don-gras.jpg | Le bol de gras de bœuf au chou salé : p.155
+statut: à vérifier
+resume: Les parures que l’on jette deviennent un bol très riche.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les parures et le gras, coupés finement, sont sautés à la poêle sans trop cuire, avec de la sauce soja et un peu de [[sake]]. On verse le tout, jus et graisse compris, sur du riz couvert de [[nori]] grillé déchiré, avec du chou chinois saumuré à côté.
+
+## À savoir
+Plat très gras et salé, à manger de temps en temps. Utilisez du bœuf frais et cuisez-le bien, surtout s’il est haché.
+
+## Recette simple
+### Ingrédients
+- 150 g de parures de bœuf avec du gras
+- 1 cuillère à soupe de sauce soja
+- 1 cuillère à soupe de saké
+- 2 bols de riz chaud
+- 1 feuille de nori
+- chou chinois saumuré
+
+### Étapes
+1. Hachez grossièrement la viande et coupez le gras finement.
+2. Faites fondre le gras à la poêle, ajoutez la viande et sautez brièvement.
+3. Ajoutez la sauce soja et le saké.
+4. Déchirez le nori grillé sur le riz, versez la viande et tout le jus.
+5. Servez avec le chou saumuré.

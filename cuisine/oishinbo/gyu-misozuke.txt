@@ -1,0 +1,46 @@
+nom: Tranches de bœuf marinées au miso et grillées
+japonais: 牛肉の味噌漬け
+litteral: 
+romaji: 
+anglais: Miso-marinated grilled beef
+francais: 
+en_clair: Du bœuf fin au miso, grillé.
+autres_noms: 
+theme: 
+liens: bento-bureau
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, miso, grillade
+tome: 47, 49, 61
+chapitre: 428, 454, 555
+pages: 
+episode: 
+image: t47-boeuf-miso.jpg
+planches: t47-boeuf-miso.jpg | Les tranches de bœuf marinées au miso, grillées : p.150; t49-bento-misozuke.jpg | Le bentō de bœuf au miso : p.217; t61-miso-zuke.jpg | La poitrine de bœuf au miso, grillée : p.43
+statut: à vérifier
+resume: Un plat de la table familiale.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source est un sauté au miso, pas un misozuke.
+sources: https://delishkitchen.tv/recipes/207296269016629652
+verification: tome 47 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Du bœuf mariné au miso puis grillé : en tranches fines, ou la poitrine, un jour dans un mélange de miso hatchō et de miso rouge de Sendai détendu au saké, grillée au charbon. Il garnit une boîte à repas japonaise avec riz en carrés, tofu frit mijoté, kinpira et nuta de wakame.
+{{t47-boeuf-miso}} {{t61-miso-zuke}} {{t49-bento-misozuke}}
+## À savoir
+Le miso brûle vite : essuyer le surplus et cuire à feu modéré, jusqu'à cœur.
+
+## Recette simple
+### Ingrédients
+- 200 g de bœuf en tranches fines
+- 1 cuillère à soupe de miso, 1 de mirin, 1 de saké
+- 1 cuillère à café de sucre
+- 1/2 cuillère à café d’ail râpé
+- Huile
+
+### Étapes
+1. Mélangez la marinade.
+2. Enrobez les tranches et laissez 30 minutes au frais.
+3. Essuyez le surplus.
+4. Grillez à feu moyen, environ 1 minute par face.

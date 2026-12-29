@@ -1,0 +1,43 @@
+nom: Riz froid à l’eau de source (mizumeshi)
+japonais: 水飯
+litteral: 
+romaji: 
+anglais: Cold rice in spring water (mizumeshi)
+francais: 
+en_clair: Un bol de riz cuit, refroidi, sur lequel on verse une très bonne eau froide.
+autres_noms: 
+theme: 
+liens: eau, riz
+pays: Japon
+saveur: nature
+familles: riz-nouille
+type: plat
+etiquettes: duel, eau
+tome: 60
+chapitre: 551, 552
+pages: 
+episode: 
+image: t60-source.jpg
+planches: t60-source.jpg | L'eau de source du temple : p.153; t60-mizumeshi-seau.jpg | Le riz froid, le seau et la louche : p.157; t60-mizumeshi-verse.jpg | L'eau versée sur le riz froid : p.158; t60-mizumeshi-bol.jpg | Le bol de riz à l'eau : p.160; t60-mizumeshi-riz.jpg | Laver, cuire et garder le riz : p.161
+statut: à vérifier
+resume: Rien que du riz et de l’eau : le plat que Yamaoka propose pour le duel sur l’eau.
+note_interne: 
+sources: 
+verification: tome 60 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Il faut un excellent riz, bien lavé et parfaitement cuit, gardé dans un baquet de bois à couvercle (ohitsu) : froid, il reste souple. On verse dessus une eau de source très froide. Le froid atténue l’odeur du riz chaud, et l’eau laisse sentir sa douceur et son umami. Yamaoka et Kurita le destinaient au duel, mais un juge l’avait déjà goûté, préparé par Yūzan ; l’idée vient du récit d’un moine zen. Voir [[eau]] et [[riz]].
+
+## À savoir
+Le riz cuit laissé à température ambiante peut développer Bacillus cereus, dont la toxine résiste au réchauffage : le refroidir vite, le garder au réfrigérateur et le manger dans les 24 heures. N’utiliser qu’une eau potable ; pas d’eau de source non contrôlée.
+
+## Recette simple
+### Ingrédients
+- 150 g de riz japonais cru
+- 180 ml d’eau pour la cuisson
+- 500 ml d’eau minérale peu minéralisée très froide
+
+### Étapes
+1. Lavez le riz jusqu’à ce que l’eau soit presque claire, laissez-le tremper 30 minutes et cuisez-le.
+2. Laissez-le reposer 10 minutes, puis étalez-le pour le refroidir vite et mettez-le au frais, couvert.
+3. Répartissez dans des bols et versez l’eau très froide au dernier moment.

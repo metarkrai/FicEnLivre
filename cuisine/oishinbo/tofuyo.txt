@@ -1,0 +1,35 @@
+nom: Tōfuyō
+japonais: 豆腐餻
+litteral: préparation raffinée de tofu
+romaji: tōfuyō
+anglais: fermented tofu (Okinawa)
+francais: 
+en_clair: Tofu fermenté d’Okinawa.
+autres_noms: 
+theme: tofu
+liens: awamori, shinji-okinawa
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: insolite
+tome: 28, 47, 67
+chapitre: 256, 432
+episode: 
+image: t28-tofuyo-bol.jpg
+statut: à vérifier
+sources: 
+resume: Tofu fermenté d’Okinawa.
+
+planches: t28-tofuyo-bol.jpg | Un cube de tōfuyō, qu'on entame du bout d'un bâtonnet : p.65; t28-tofuyo-etapes.jpg | Séchage des cubes, koji et jarre d'affinage : p.66; t28-tofuyo-coupe.jpg | La chair orangée sous la surface : p.67; t47-tofuyo-bocal.jpg | Les cubes de tōfuyō en bocal : p.242
+
+## L'essentiel
+Spécialité d'Okinawa : des cubes de tofu séchés puis affinés environ six mois dans du koji de riz et du koji rouge à l'awamori. Pâte fondante et puissante, qui évoque un fromage pétri au saké ; la teinte orangée vient du koji rouge. Son parfum réveille quelque chose qui dormait dans le corps.
+{{t28-tofuyo-bol}} {{t28-tofuyo-coupe}} {{t47-tofuyo-bocal}}
+## Fabrication
+Cubes séchés à l'ombre, retournés toutes les 2 à 3 heures jusqu'à devenir collants, lavés à l'awamori, puis immergés dans les koji délayés à l'awamori.
+{{t28-tofuyo-etapes}}
+## Dégustation
+En très petites bouchées, du bout d'un bâtonnet.
+## À savoir
+Pas de recette maison : la fermentation demande une vraie maîtrise, et un koji rouge mal produit peut contenir une toxine (citrinine).

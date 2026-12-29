@@ -1,0 +1,49 @@
+nom: Consommé à la tomate et au thé Darjeeling
+japonais: トマトと紅茶のコンソメスープ
+litteral: 
+romaji: 
+anglais: Tomato and Darjeeling tea consommé
+francais: 
+en_clair: Un consommé de jarret avec jus de tomate et thé.
+autres_noms: 
+theme: 
+liens: consomme, the-noir
+pays: Australie
+saveur: salé
+familles: viande
+type: plat
+etiquettes: consommé, tomate, thé, darjeeling
+tome: 52
+chapitre: 478, 479
+pages: 
+episode: 
+image: t52-soupe.jpg
+planches: t52-soupe.jpg | La soupe limpide dans sa tasse : p.133; t52-marmite.jpg | Le consommé dans sa marmite : p.137; t52-the.jpg | Les feuilles de thé et la soupe filtrée : p.149
+statut: à vérifier
+resume: La soupe du grand concours télévisé.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source est un consommé classique, sans thé.
+sources: https://cravingtasty.com/beef-consomme/
+verification: tome 52 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La soupe vient d’un chef japonais de Sydney : un consommé de jarret de bœuf, dans lequel on cuit des tomates avant de ne garder que le jus filtré, puis du thé Darjeeling infusé. Le thé, qui vient resserrer un goût qui deviendrait mou, est la surprise : tout l’art est de l’ajouter sans qu’on le devine. La tomate apporte l’acidité et le sucré, le thé la tenue.
+
+## À savoir
+Ne laissez pas refroidir lentement un grand bouillon : refroidissez vite et gardez 2 jours au plus au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 1 kg de jarret de bœuf
+- 2,5 litres d’eau froide
+- 1 oignon, 1 carotte, 1 branche de céleri
+- 4 tomates mûres
+- 4 blancs d’œufs et 200 g de bœuf maigre haché (clarification)
+- 1 à 2 cuillères à café de thé Darjeeling dans 150 ml d’eau
+- Sel
+
+### Étapes
+1. Faites un bouillon avec le jarret et les légumes, 3 à 4 heures à petit frémissement ; dégraissez.
+2. Refroidissez, puis mêlez le haché et les blancs au bouillon froid.
+3. Chauffez doucement et laissez frémir 1 h 30 sans bouillir ; filtrez au linge.
+4. Faites frémir les tomates dans le consommé et filtrez le jus.
+5. Infusez le thé 2 minutes, filtrez, ajoutez peu à peu en goûtant, salez.

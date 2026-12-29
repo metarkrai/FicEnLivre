@@ -1,0 +1,32 @@
+nom: Bol à mélanger
+japonais: ボウル
+litteral: 
+romaji: bōru
+anglais: 
+francais: bol
+en_clair: Bol profond pour mélanger.
+autres_noms: 
+theme: 
+liens: gyudon-tendon
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Bol profond pour mélanger.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°22
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+En inox solide, de plusieurs tailles. « Beef bowl » désigne en anglais le gyūdon.
+
+## Lexique
+- ボウル bol
+- 牛丼 (ぎゅうどん) bol de bœuf

@@ -1,0 +1,49 @@
+nom: Shibazuke : aubergine et concombre au shiso rouge
+japonais: 柴漬け
+litteral: 
+romaji: 
+anglais: Shibazuke, eggplant and cucumber pickled with red shiso
+francais: 
+en_clair: Des légumes d’été salés avec du shiso rouge, violets et acidulés.
+autres_noms: 
+theme: 
+liens: tsukemono, nukazuke
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: tsukemono
+tome: 60
+chapitre: 545
+pages: 
+episode: 
+image: t60-shibazuke.jpg
+planches: t60-shibazuke.jpg | Le shibazuke aux gros morceaux : p.16
+statut: à vérifier
+resume: Un pickle de Kyoto, meilleur en gros morceaux qu’en hachis.
+note_interne: Le manga montre le résultat sans recette.
+sources: https://delishkitchen.tv/recipes/454368121210274835
+verification: tome 60 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Chez Madame Fukuda, le shibazuke mêle aubergine, concombre et pousses de gingembre japonais (myōga) coupés en gros morceaux. Dans le commerce, les légumes sont souvent hachés pour mariner plus vite, et ils y perdent leur goût. C’est l’un des [[tsukemono]] de la maison.
+
+## À savoir
+Garder au réfrigérateur et manger dans les 2 semaines. Utiliser des ustensiles propres à chaque service.
+
+## Recette simple
+### Ingrédients
+- 3 concombres (300 g)
+- 2 aubergines (160 g)
+- 2 myōga (ou un peu de gingembre)
+- 2 cuillères à café de sel pour les légumes
+- 200 g de shiso rouge
+- 2 cuillères à café de sel pour le shiso
+- 1 cuillère à soupe de sucre
+- 2 cuillères à soupe de vinaigre
+
+### Étapes
+1. Coupez les légumes en tranches biaises de 1 cm, salez-les dans un sac, pressez et laissez une demi-journée, puis essorez bien.
+2. Frottez les feuilles de shiso avec le sel jusqu’à ce qu’elles rendent leur eau, puis essorez.
+3. Mélangez sucre, vinaigre, shiso et légumes dans un sac, videz l’air.
+4. Posez un poids et laissez 1 jour au réfrigérateur en retournant une ou deux fois.

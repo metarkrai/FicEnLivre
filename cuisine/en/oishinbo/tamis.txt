@@ -1,0 +1,7 @@
+nom: Sieve
+en_clair: For sorting grains or aerating flour.
+resume: For sorting grains or aerating flour.
+## The essentials
+Separates rice by size and loosens flour. Failing that, a colander will do.
+## Glossary
+- ふるい sieve

@@ -1,0 +1,46 @@
+nom: Aubergine grillée à la bonite
+japonais: 焼き茄子
+litteral: 
+romaji: 
+anglais: Grilled aubergine with bonito flakes
+francais: 
+en_clair: Une aubergine grillée, pelée, servie avec bonite et gingembre.
+autres_noms: 
+theme: 
+liens: nasu-mushi, nasu-chuka-zuke, katsuobushi
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: aubergine, gril, katsuobushi
+tome: 51
+chapitre: 464
+pages: 
+episode: 
+image: t51-yaki-nasu.jpg
+planches: t51-yaki-nasu.jpg | L’aubergine grillée à la bonite : p.19
+statut: à vérifier
+resume: La peau est brûlée puis retirée : la chair reste sucrée.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/292870003735134525
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Grillez l’aubergine sur le charbon jusqu’à ce que la peau soit bien noire et la chair molle, pelez-la, couvrez de copeaux de bonite et servez avec gingembre râpé et soja. Le propriétaire objecte que la peau a aussi du goût ; la jeune femme répond que c’est la recette apprise de sa mère.
+
+## À savoir
+Laissez tiédir un peu avant de peler. 
+
+## Recette simple
+### Ingrédients
+- 4 aubergines
+- 1 cuillère à café de gingembre râpé
+- 4 g de copeaux de bonite
+- 1 cuillère à soupe de sauce de soja
+
+### Étapes
+1. Incisez le tour du calice et piquez la peau.
+2. Grillez sur braise ou au four à 200 °C (tournante 180 °C) 30 minutes, en retournant.
+3. Enveloppez 5 minutes, puis pelez.
+4. Coupez en quartiers.
+5. Ajoutez gingembre, bonite et soja.

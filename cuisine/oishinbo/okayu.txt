@@ -1,0 +1,59 @@
+nom: Okayu
+japonais: お粥
+romaji: okayu
+anglais: rice porridge
+francais: bouillie de riz
+en_clair: Riz cuit dans beaucoup d’eau.
+autres_noms: 
+theme: riz
+liens: riz-nature, chine, asagayu-hyotei, kyudai-gayu, tedorigama, matcha
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 12, 21, 31, 48, 58, 63, 65
+chapitre: 102, 188, 286, 435, 531
+episode: 39
+image: t12-okayu-g1.jpg
+planches: t12-okayu-g1.jpg | Okayu en marmite de terre ; t12-okayu-g2.jpg | Moulin à eau pour polir le riz ; t12-okayu-g3.jpg | Riz stocké en chambre froide ; t21-nanakusa.jpg | Bouillie aux sept herbes : p.16 ; t21-kayu-garnitures.jpg | Bouillie blanche et ses petits accompagnements : p.17 ; t21-soboro.jpg | Bœuf émietté au gingembre : p.18 ; t21-hamanatto.jpg | Hama-nattō : p.18 ; t21-kyarabuki.jpg | Kyarabuki et palourdes mijotés : p.19 ; t21-kombu-aiguilles.jpg | Kombu mijoté coupé en aiguilles : p.19 ; t31-okayu-riz.jpg | Le riz versé dans la bouilloire en fonte : p.125 ; t31-okayu-sel.jpg | Le bol d'okayu, avec seulement du sel : p.125 ; t48-imo-gayu.jpg | Le gruau à la patate douce : p.21 ; t58-okayu-marmite.jpg | L'okayu dans sa marmite de terre : p.113
+statut: à vérifier
+sources: 
+resume: Riz cuit dans beaucoup d’eau.
+photos: mw-089-okayu.jpg | okayu
+
+## L'essentiel
+L'okayu est le gruau de riz japonais, doux et digeste, cousin du congee chinois (粥). Quand l'estomac est fatigué, on le mange chaud, mou et en petite quantité, sans plats forts ni gras ; on en prépare aussi pour réconforter quelqu'un après une journée difficile, dans une marmite de terre.
+{{t12-okayu-g1}} {{mw-089-okayu}}
+{{t31-okayu-riz}} {{t31-okayu-sel}} {{t58-okayu-marmite}} {{t12-okayu-g2}} {{t12-okayu-g3}}
+
+## Technique
+Cuire à feu très doux sans trop remuer. Un riz frais donne un okayu plus clair et plus parfumé : en été, le riz stocké prend vite une odeur de vieux, on le garde au froid ou on prend la dernière récolte. Un riz poli lentement à la meule d'un moulin à eau et séché au soleil chauffe moins qu'en machine rapide : l'amidon est mieux préservé.
+## Versions
+- Au sel seul, avec beaucoup d'eau dans une bouilloire en fonte ([[tedorigama]]) : la simplicité laisse voir le soin mis au riz, au rinçage, à l'eau et au feu.
+- Imo-gayu : avec des cubes de patate douce (satsuma-imo), doux et réconfortant.
+- Nanakusa-gayu : aux sept herbes, le 7 janvier.
+- Voir aussi [[asagayu-hyotei]] et [[kyudai-gayu]].
+{{t21-nanakusa}} {{t48-imo-gayu}}
+
+## Les garnitures
+De petits accompagnements très savoureux à poser sur la bouillie : bœuf maigre mijoté au gingembre, saké et shoyu puis émietté (soboro) ; hama-nattō de Hamamatsu (haricots noirs fermentés, salés et secs, voir [[natto]]) haché avec une goutte de shoyu ; tiges de pétasite (kyarabuki) et palourdes mijotées au shoyu, hachées ensemble ; [[kombu]] mijoté en aiguilles, enfoui dans la bouillie et couvert 1 minute.
+{{t21-kayu-garnitures}} {{t21-soboro}} {{t21-hamanatto}} {{t21-kyarabuki}} {{t21-kombu-aiguilles}}
+
+## Recette simple
+### Ingrédients
+- 1 tasse (180 ml) de riz rond de bonne qualité
+- 5 tasses d'eau
+- 1 pincée de sel, éventuellement une prune salée (umeboshi)
+
+### Étapes
+1. Lavez le riz à l'eau claire jusqu'à ce que l'eau soit presque limpide, puis égouttez-le.
+2. Mettez-le dans une marmite en terre avec l'eau, laissez reposer vingt minutes, puis portez à ébullition à feu moyen.
+3. Remuez une seule fois pour décoller les grains du fond, couvrez en laissant un petit passage pour la vapeur et baissez à feu très doux.
+4. Laissez cuire environ quarante minutes sans remuer, jusqu'à ce que les grains soient gonflés et fondants.
+5. Salez à peine, servez très chaud dans un bol, avec une prune salée à côté.
+
+## Lexique
+- 粥 (かゆ) bouillie de riz
+- 土鍋 (どなべ) marmite en terre
+- 水車 (すいしゃ) moulin à eau

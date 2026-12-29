@@ -1,0 +1,31 @@
+nom: Bacon hot pot
+en_clair: Quick stew of bacon, potatoes and Chinese cabbage.
+resume: Beef broth with potatoes, bacon and Chinese cabbage, black pepper at the table.
+legendes:  | Cooking the potatoes in the soup | Adding the ingredients and simmering | Potatoes and onions cook first in the stock | Chinese cabbage added last | Served in a bowl with freshly ground black pepper | Potatoes soaked in the juices
+
+## The essentials
+A bacon pot-au-feu: in a broth of chicken carcass and lean beef, potatoes and onions cook first; bacon goes in once they are done, Chinese cabbage when its fat turns translucent; black pepper ground into the bowl. The potatoes drink up the juices.
+{{ds-029-large}} {{t28-bacon-pommes}} {{t28-bacon-marmite}} {{t28-bacon-poivre}} {{t28-bacon-patate}}
+## Technique
+Use good bacon cut rather thick, for umami and bite; cut potatoes and onions large for a generous dish.
+{{ds-etape-0531}} {{ds-etape-0532}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- bacon: 400 g
+- potatoes: 4
+- Chinese cabbage: 1/4 head
+- onions: 2
+- chicken carcass or lean beef stock: 1.5 l
+- salt: to taste
+- black sesame: to taste
+
+### Steps
+1. Simmer onion and potatoes in the salted stock.
+2. Add the bacon; when the fat turns translucent, add the cabbage leaves.
+3. Serve with black pepper.
+
+## Glossary
+- ベーコン bacon
+- 白菜 Chinese cabbage
+- じゃが芋 potato

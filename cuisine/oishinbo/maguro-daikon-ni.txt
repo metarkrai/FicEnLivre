@@ -1,0 +1,49 @@
+nom: Thon et daikon mijotés
+japonais: 鮪と大根の煮付け
+litteral: 
+romaji: 
+anglais: Simmered tuna and daikon
+francais: 
+en_clair: Des morceaux de thon et de radis blanc cuits au gingembre et à la sauce soja.
+autres_noms: 
+theme: 
+liens: maguro-shoga-ni, daikon-frais, sake, honmaguro
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: thon, daikon, Yaizu
+tome: 53
+chapitre: 489
+pages: 
+episode: 
+image: t53-maguro-daikon.jpg
+planches: t53-maguro-daikon.jpg | Le thon et le daikon mijotés : p.175
+statut: à vérifier
+resume: Un plat de la région de Yaizu, avec du thon surgelé.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/186465126734365094
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le port de Yaizu reçoit du thon surgelé, que l’on fait mijoter avec de gros morceaux de [[daikon-frais|daikon]], du gingembre, du [[sake]] et de la sauce soja. Cuisiné ainsi, le thon bon marché donne un plat familial. Pour le thon seul au gingembre, voir [[maguro-shoga-ni]].
+
+## À savoir
+Décongelez le thon au réfrigérateur et cuisez-le à cœur. Contient poisson, soja et blé.
+
+## Recette simple
+### Ingrédients
+- 300 g de thon (surgelé possible)
+- 400 g de daikon
+- 1 morceau de gingembre
+- 4 cuillères à soupe de saké
+- 3 cuillères à soupe de sauce soja
+- 1 cuillère à soupe de sucre
+- 30 cl d’eau
+
+### Étapes
+1. Coupez le daikon en gros morceaux et précuisez-les 10 minutes à l’eau.
+2. Coupez le thon en cubes et ébouillantez-les quelques secondes.
+3. Portez l’eau, le saké, le sucre, la sauce soja et le gingembre à ébullition.
+4. Ajoutez le daikon puis le thon, couvrez et mijotez 15 à 20 minutes.
+5. Laissez reposer 10 minutes avant de servir.

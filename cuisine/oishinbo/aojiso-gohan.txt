@@ -1,0 +1,43 @@
+nom: Riz au shiso vert
+japonais: 青紫蘇ご飯
+litteral: 
+romaji: 
+anglais: Green shiso rice
+francais: 
+en_clair: Du riz chaud saupoudré de shiso ciselé.
+autres_noms: 
+theme: 
+liens: cuisine-nausees, gyu-teriyaki-herbes
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: riz, shiso, herbes
+tome: 52
+chapitre: 476
+pages: 
+episode: 
+image: t52-shiso.jpg
+planches: t52-shiso.jpg | Le shiso ciselé tombe sur le riz : p.90
+statut: à vérifier
+resume: Le parfum du shiso couvre l’odeur du riz.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source ajoute des umeboshi.
+sources: https://delishkitchen.tv/recipes/388776830519214408
+verification: tome 52 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Pendant la grossesse, l’odeur du riz chaud peut écœurer. Futaki emporte du shiso ciselé à saupoudrer : le riz passe mieux.
+
+## À savoir
+Lavez bien les feuilles.
+
+## Recette simple
+### Ingrédients
+- 2 bols de riz chaud (environ 300 g)
+- 4 à 6 feuilles de shiso vert
+- 1 pincée de sel ou de sésame
+
+### Étapes
+1. Ôtez les tiges, roulez et ciselez le shiso.
+2. Parsemez sur le riz chaud.
+3. Ajoutez sel ou sésame et mêlez sans écraser.

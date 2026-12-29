@@ -1,0 +1,57 @@
+nom: Fish: killing, cutting and sashimi
+en_clair: From live fish to sashimi: killing, filleting, slicing, marinating.
+resume: All the raw fish and cutting techniques, together.
+legendes: Ikejime: The spike to the head | Ikejime: Cut at the tail | Ikejime: Bleeding | Ikezukuri (sashimi from a live fish): Sashimi compared | Ikezukuri (sashimi from a live fish): Filleting | Cutting sashimi (yanagiba): Blade drawn: clean cut | Cutting sashimi (yanagiba): Blade pushed: crushed cut | Matsukawa-zukuri: The tightened skin | Matsukawa-zukuri: The matsukawa-zukuri platter | Bled and unbled sea bass: p.124 | Matsukawa: boiling water over gauze, then iced water | Sea bream skin, tightened | Yanagiba and the thinner fugu knife | A live sea bream: p.130 | The spike in one blow: p.131 | The knife slid in through the gill: p.131 | The fish under ice, no fresh water: p.132 | Opening the sea bass with a knife | Sea bass sashimi on the platter
+
+## The essentials
+The fish gestures: killing (ikejime), filleting in three, slicing sashimi, iced-water rinsing (arai), scalded skin (matsukawa-zukuri) and a few tricks.
+## Ikejime
+Ikejime (活けジメ), "instant killing", is the Japanese fishermen's way of killing fish quickly and without suffering: a spike into the brain stops reflex movements; gills and tail are then cut and the fish bled in seawater. For sea bream, a knife slid through the gill cuts the spinal cord and main vessel. After that no fresh water on the flesh: wrap it and put ice on top. A thrashing fish uses up its ATP, the source of inosinate (umami) during resting; rigor comes later. The flesh is firmer and keeps better, and a rest in the cold develops flavour.
+Nojime means slow death in air or on ice, without bleeding (usage of the word varies by region). An ikejime sea bass shows cuts behind the head and at the base of the tail; without them it is less good and cheaper.
+{{t02-ikejime-1}} {{t02-ikejime-2}} {{t02-ikejime-3}} {{t40-daurade-vive}} {{t40-ikejime-crochet}} {{t40-ikejime-ouie}} {{t40-poisson-glace}} {{t13-suzuki-ikejime}}
+## Filleting in three
+Upper fillet, backbone, lower fillet. Deba and yanagiba are ground on one side only: laid flat, the edge points slightly up; if too much flesh stays on the bone, run the flat of the blade level.
+{{t60-suzuki-couteau}}
+## Slicing sashimi
+The cut makes the texture. A long unchipped yanagiba, drawn its whole length in one stroke towards you: smooth surface, clean cells. Pushing an ordinary knife crushes them, the flesh oxidises and loses taste. Firm flesh (sea bream, [[fugu]], scorpion fish): very thin slices, with a thinner, more flexible knife if needed; soft flesh (tuna): thick. See also [[kamishio]].
+{{t02-couteau-sashimi-1}} {{t02-couteau-sashimi-2}} {{t27-couteaux}} {{t60-suzuki-sashimi}}
+## Ikezukuri (on a live fish)
+Slices arranged on the fish make a show, but that does not guarantee taste: a fish kept a week in a tank starves, stresses and thins.
+{{t02-ikezukuri-1}} {{t02-ikezukuri-2}}
+## Arai
+Very thin slices of very fresh fish rinsed in iced water: the flesh turns firm and clean.
+## Matsukawa-zukuri
+Scalded then iced, the skin tightens into a rough surface like pine bark, turns tender, and you taste the fat beneath, very fragrant in sea bream. Pour boiling water over the skin only, through gauze or paper, for seconds (too long cooks the flesh), then ice at once and wipe. Also called shimofuri-zukuri; sea bream, flounder and grouper are prepared this way, notably in kaiseki.
+{{t27-matsukawa}} {{t27-matsukawa-peau}} {{t05-tai-matsukawa-g1}} {{t05-tai-matsukawa-g2}}
+Ingredients: 1 very fresh, scaled sea bream or sea bass fillet with skin; 1 litre boiling water; a large bowl of iced water; wasabi, grated daikon, sesame oil or soy sauce.
+1. Fillet skin up on a tilted board, covered with kitchen paper.
+2. Pour from top to bottom until the skin curls.
+3. Plunge at once into iced water until completely cold.
+4. Wipe, wrap in fresh paper and chill 20 to 30 minutes.
+5. Slice 1 to 1.5 cm thick, skin up.
+## Two tricks
+- Prawn: once shelled, hook a toothpick into the back and slowly draw out the gut; left in, it crunches and smells strong.
+- Tuna in soy: 2 to 3 hours is enough; longer, the flesh hardens.
+## Good to know: parasites
+Raw fish: buy fish meant to be eaten raw and treated against [[anisakis]]. Neither ikejime, ice, vinegar nor salt kills it. Freshwater fish carry other parasites.
+
+## Glossary
+- 締める (しめる) to kill, to firm
+- 血抜き (ちぬき) bleeding
+- 氷 (こおり) ice
+- 活ける (いける) to keep alive
+- 造り (つくり) sashimi, preparation
+- 水槽 (すいそう) fish tank
+- 三枚おろし (さんまいおろし) filleting in three
+- 出刃 (でば) fish knife
+- 柳刃 (やなぎば) sashimi knife
+- 包丁 (ほうちょう) kitchen knife
+- 刺身 (さしみ) sashimi
+- 切断面 (せつだんめん) cut surface
+- 松皮 (まつかわ) pine bark
+- 湯引き (ゆびき) quick scalding
+- 背ワタ (せわた) back vein
+- 海老 (えび) prawn
+- ヅケ soy marinade
+- 刺身 (さしみ) raw fish
+- 活けジメ (ikejime) instant killing

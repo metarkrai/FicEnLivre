@@ -1,0 +1,51 @@
+nom: Tarte au potiron et haricots blancs à la tomate
+japonais: カボチャのパイと白インゲン豆のトマトソース煮込み
+litteral: 
+romaji: 
+anglais: Pumpkin pie with white beans in tomato
+francais: 
+en_clair: Une tarte feuilletée au potiron, avec des haricots blancs mijotés à la tomate.
+autres_noms: 
+theme: 
+liens: agneau-mouton
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: potiron, haricots blancs, végétarien, tomate
+tome: 56
+chapitre: 517
+pages: 
+episode: 
+image: t56-potiron-haricots.jpg
+planches: t56-potiron-haricots.jpg | La tarte au potiron et les haricots : p.193
+statut: à vérifier
+resume: Le menu végétarien servi à une journaliste au barbecue.
+note_interne: Recette reconstituée d’après le manga seul, non testée. La source en ligne ne donne qu’une tarte au potiron proche.
+sources: https://delishkitchen.tv/recipes/212567071555323098
+verification: tome 56 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Pendant que les autres mangent des côtes d’agneau grillées, on prépare pour une invitée végétarienne une tarte au potiron et un plat de haricots blancs à la sauce tomate. Le récit s’en sert pour interroger le refus de manger de la viande, puis montre en film que les plantes aussi sont vivantes.
+
+## À savoir
+La pâte du commerce peut contenir du beurre : lisez l’étiquette pour un convive végétalien.
+
+## Recette simple
+### Ingrédients
+- 1 pâte feuilletée
+- 400 g de potiron
+- 1 oignon
+- 1 jaune d’œuf pour dorer
+- 250 g de haricots blancs cuits
+- 400 g de tomates concassées
+- 1 gousse d’ail
+- 2 cuillères à soupe d’huile d’olive
+- thym, sel, poivre
+
+### Étapes
+1. Coupez le potiron en dés et cuisez-les 10 minutes à la vapeur, puis écrasez-les avec l’oignon revenu à l’huile, salez et poivrez.
+2. Garnissez la pâte, refermez et dorez au jaune d’œuf.
+3. Cuisez au four à 200 °C (180 °C en chaleur tournante) 25 minutes.
+4. Faites revenir l’ail, ajoutez tomates et thym, laissez réduire 10 minutes.
+5. Ajoutez les haricots et mijotez 10 minutes.

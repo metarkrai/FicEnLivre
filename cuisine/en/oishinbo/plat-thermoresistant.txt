@@ -1,0 +1,8 @@
+nom: Heat-resistant dish
+en_clair: Dish designed to withstand thermal shock.
+resume: Dish designed to withstand thermal shock.
+## The essentials
+Glass, ceramic or resin with low expansion. The game's benchmarks: 120 °C and above for boiling water or microwave, 150 °C and above for direct flame, 200-400 °C for the oven. Some "super resistant" dishes go from freezer to flame or oven.
+## Glossary
+- 耐熱容器 (たいねつようき) heat-resistant dish
+- 電子レンジ microwave oven

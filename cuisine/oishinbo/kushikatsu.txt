@@ -1,0 +1,51 @@
+nom: Kushikatsu (brochettes panées)
+japonais: 串カツ
+litteral: 
+romaji: 
+anglais: Kushikatsu (breaded skewers)
+francais: 
+en_clair: Brochettes panées et frites, trempées dans une sauce commune.
+autres_noms: 
+theme: 
+liens: gyu-kushiage, takegushi, tonkatsu, shoyu
+pays: Japon
+saveur: salé
+familles: viande, légume
+type: plat
+etiquettes: friture, brochette, Kansai, sauce
+tome: 58
+chapitre: 530
+pages: 
+episode: 
+image: t58-kushi-aoto.jpg
+planches: t58-kushi-aoto.jpg | Brochettes de piments verts : p.77; t58-kushi-sauce.jpg | Tremper une seule fois dans la sauce : p.77; t58-kushi-hotate.jpg | Brochettes de saint-jacques panées : p.80; t58-kushi-katsu.jpg | Les kushikatsu sortis de la friture : p.88; t58-kushi-boeuf-poireau.jpg | Bœuf et poireau japonais : p.90; t58-kushi-porc-oignon.jpg | Porc et oignon : p.90
+statut: à vérifier
+resume: On ne trempe qu’une fois : la brochette entamée ne retourne pas dans la sauce.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/182264636337291622
+verification: tome 58 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le kushikatsu (ou kushiage) vient du Kansai : des brochettes panées à la chapelure, frites et trempées dans un bac de sauce partagé par les clients. La règle : un seul trempage, avant la première bouchée. Le restaurateur filtre la sauce chaque soir et la complète. Le manga défile piments verts, saint-jacques et champignons, puis lance une querelle : au Kansai on fait le kushikatsu au bœuf et au poireau japonais (negi), ailleurs au porc et à l’oignon. Chacun se croit seul dans le vrai.
+
+## À savoir
+À la maison, donnez à chacun son bol de sauce. Cuisez le porc à cœur et surveillez l’huile ; ne la laissez jamais sans surveillance.
+
+## Recette simple
+### Ingrédients
+- 300 g de bœuf ou d’échine de porc
+- 2 poireaux ou 2 oignons
+- 8 piments verts doux
+- 8 noix de saint-jacques
+- 1 œuf, 100 g de farine, 70 ml de lait, 100 ml d’eau
+- Chapelure fine
+- Huile de friture
+- Sauce : 2 cuillères à soupe de sauce soja, 2 de sauce Worcestershire, 1 de ketchup, 2 cuillères à café de sucre, 100 ml de dashi de kombu
+
+### Étapes
+1. Faites bouillir les ingrédients de la sauce, puis laissez refroidir.
+2. Enfilez viande, légumes et saint-jacques sur des piques.
+3. Fouettez œuf, eau et lait avec la farine.
+4. Trempez les brochettes dans la pâte puis roulez-les dans la chapelure.
+5. Faites frire à 180 °C 2 à 4 minutes et égouttez.
+6. Servez avec la sauce et du chou cru.

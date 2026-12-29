@@ -1,0 +1,26 @@
+nom: Anguille de rizière
+japonais: 鳝糊
+romaji: shàn hú
+anglais: rice eel
+francais: anguille de rizière
+en_clair: Anguilles de rizière sautées, arrosées d'huile bouillante.
+liens: 
+pays: Chine
+saveur: salé
+familles: poisson
+type: plat
+tome: 5
+chapitre: 40
+statut: à vérifier
+resume: Plat chinois d'anguilles de rizière sautées, terminé à l'huile bouillante.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-040-tauna.jpg | anguilles de rizière arrosées d'huile
+notes_mw: oui
+
+## L'essentiel
+Les anguilles de rizière (鳝糊, shàn hú en chinois ; 田うなぎ, ta-unagi en japonais) sont sautées à la poêle, puis arrosées d'huile bouillante au moment de servir, un tour de main chinois employé surtout pour le poisson.
+{{mw-040-tauna}}
+
+## Lexique
+- 鳝糊 (shàn hú, chinois) anguilles de rizière sautées
+- 田うなぎ (ta-unagi) anguille de rizière

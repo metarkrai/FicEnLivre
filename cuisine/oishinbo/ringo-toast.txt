@@ -1,0 +1,48 @@
+nom: Toast aux pommes
+japonais: リンゴトースト
+litteral: 
+romaji: ringo tōsuto
+anglais: 
+francais: 
+en_clair: Lamelles de pomme sautées au sucre sur pain grillé beurré.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, toast
+tome: 
+tome_jeu_ds: 89
+chapitre: 
+episode: 
+image: ds-100-sq.jpg
+planches: ds-100-large.jpg |; ds-etape-0346.jpg | Couper la pomme, Cuire la pomme; ds-etape-0347.jpg | ; ds-etape-0345.jpg | Disposer les pommes sur le pain
+statut: à vérifier
+resume: Pommes en lamelles de 5 à 7 mm, sautées au sucre à feu moyen, sans les cuire trop, sur pain grillé.
+note_interne: Fiche tirée du jeu DS (recette n°100) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°100
+verification: 
+
+## L'essentiel
+Des pommes cuites posées sur une tartine, un dîner de nuit : garder de la tenue avec une cuisson courte.
+{{ds-100-large}} {{ds-etape-0345}}
+## Technique
+Trop cuite, la pomme s'effondre et perd la moitié de son goût. Plus de sucre et beaucoup de beurre donnent du corps.
+{{ds-etape-0346}} {{ds-etape-0347}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- pomme : 1 pièce(s)
+- sucre : 50 g
+- beurre : selon le goût
+- pain de mie : 2 tranche(s)
+
+### Étapes
+1. Sautez les pommes avec le sucre à feu moyen sans trop cuire.
+2. Disposez sur le pain grillé beurré.
+
+## Lexique
+- 林檎 (りんご) pomme
+- トースト toast

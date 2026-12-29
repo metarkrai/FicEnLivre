@@ -1,0 +1,32 @@
+nom: Honjōzō-shu
+japonais: 本醸造酒
+litteral: 
+romaji: 
+anglais: Honjozo sake
+francais: 
+en_clair: Un saké auquel on ajoute un peu d’alcool de brasserie, sans sucre.
+autres_noms: 
+theme: 
+liens: sake, junmai-shu, sanbai-zojo
+pays: Japon
+saveur: salé
+familles: boisson
+type: notion
+etiquettes: saké, honjozo, alcool ajouté
+tome: 54
+chapitre: 495
+pages: 
+episode: 
+image: t54-honjozo.jpg
+planches: t54-honjozo.jpg | L’étiquette honjozo : p.96
+statut: à vérifier
+resume: Le nom suggère le « vrai » brassage, mais de l’alcool est ajouté.
+note_interne: Définitions recoupées sur le site de l’administration fiscale japonaise.
+sources: https://www.nta.go.jp/taxes/sake/hyoji/seishu/gaiyo/02.htm
+verification: tome 54 lu page par page ; fiche de repères
+
+## L'essentiel
+Le honjōzō se fait avec riz poli à 70 % au plus, [[koji]] et de l’alcool de brasserie limité à 10 % du poids du riz blanc. Le manga donne l’exemple d’une tonne de riz : environ 2 100 litres de [[junmai-shu]] à 17 %, ou 2 806 litres de honjōzō, soit un tiers de plus. Le volume ajouté est de l’alcool et de l’eau. Le personnage juge le nom trompeur ; il reproche au goût d’être plus mince.
+
+## À savoir
+Les chiffres sont ceux du récit, calculés avec la règle de l’époque. L’alcool est à consommer avec modération ; il est à éviter pendant la grossesse.

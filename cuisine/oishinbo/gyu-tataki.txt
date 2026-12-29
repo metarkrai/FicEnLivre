@@ -1,0 +1,49 @@
+nom: Tataki de bœuf
+japonais: 牛肉のたたき
+litteral: 
+romaji: 
+anglais: Beef tataki
+francais: 
+en_clair: Un filet saisi, cru au cœur, mariné au saké et soja.
+autres_noms: 
+theme: 
+liens: katsuo-tataki, carpaccio-boeuf, roti-boeuf-vin-rouge
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, tataki, soja
+tome: 51
+chapitre: 464
+pages: 
+episode: 
+image: t51-tataki-coupe.jpg
+planches: t51-tataki-coupe.jpg | On tranche le filet saisi : p.17; t51-tataki-plat.jpg | Le tataki de bœuf au wasabi : p.22; t51-oignon.jpg | L’oignon rincé, au vinaigre et soja : p.23
+statut: à vérifier
+resume: Saisi en bloc, refroidi, tranché à 5 mm.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée. La source est un rosbif à la poêle.
+sources: https://delishkitchen.tv/recipes/324328191265079737
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le filet entier est roulé dans la poêle jusqu’à coloration, plongé dans un mélange de saké et de soja, mis au frais, puis tranché à environ 5 mm. On le mange avec moutarde japonaise ou wasabi. Chez Haru, on l’accompagne d’oignon rincé, vinaigre et soja ; la fille le juge ainsi plus franc avec ce condiment. Le manga précise qu’il faut du wagyu pour ce goût.
+
+## À savoir
+Le cœur reste cru : viande entière très fraîche, surface bien saisie ; à éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 300 g de filet de bœuf entier
+- 2 cuillères à soupe de saké
+- 2 cuillères à soupe de sauce de soja
+- 1 oignon
+- 1 cuillère à soupe de vinaigre
+- Wasabi ou moutarde
+- Huile
+
+### Étapes
+1. Chauffez la poêle et saisissez toutes les faces, 1 à 2 minutes par face.
+2. Faites bouillir le saké, ajoutez le soja.
+3. Enveloppez la viande avec la marinade et mettez 1 heure au frais.
+4. Émincez l’oignon, rincez-le, égouttez, ajoutez vinaigre et un peu de soja.
+5. Tranchez à 5 mm et servez avec le wasabi.

@@ -1,0 +1,37 @@
+nom: Water
+en_clair: Water changes the taste of dishes.
+resume: Water changes the taste of dishes.
+legendes: Three waters, three tofus | Three glasses of water to compare: p.94 | Rainwater drawn from the tank: p.96 | Three glasses of water to taste: p.158 | The first glass of water of the day: p.164 | Bottled mineral waters: p.100 | Boiling tap water: p.145 | The basins of a treatment plant: p.133 | Algae in reservoirs, source of a musty smell: p.130
+
+## The essentials
+Water hardness and taste affect [[dashi]], [[riz|rice]], [[the|tea]] and [[tofu]]. Tap water (chlorine smell), well water (a hint of salt on former seabed) and mountain spring water (calcium taste, as at Tanzawa) can be told apart. Water decides dishes such as [[mizumeshi]], [[suzuki-arai|sea bass arai]] or [[rosee-de-rose]].
+{{t01-eau-g1}} {{t60-eaux-bouteilles}}
+## Blind tasting
+- Soft Tasmanian rainwater, gathered from the roof by gutters into a tank with its tap above the bottom, can be preferred to two mineral waters.
+- River water from Mount Rausu (Shiretoko), soft with nothing jarring; well water from Mount Iwate, good but harder at the finish; Tokyo tap water, smelling of chlorine and mould.
+{{t40-trois-eaux}} {{t40-citerne}} {{t41-wakamizu}}
+## Morning and New Year water
+Wakamizu, the first water drawn at New Year, was said to ward off misfortune. A glass of water in the morning, before milk or tea, matters much for the body and serves as a health test: water with no taste would signal a body in poor shape. Water once came from the well; now we buy it (here Australian groundwater pasteurised at low temperature).
+{{t42-verre-eau}}
+## The taste of tap water
+Japan gets much rain but, per head, less than the world average. Chlorine, ammonia and reservoir algae give the bad taste. Plants settle, sand-filter and chlorinate; activated carbon removes part of the dissolved substances. Chlorine can form trihalomethanes, suspected carcinogens (figures and standards of 1993).
+{{t60-station}} {{t60-algues}}
+What to do: an activated carbon filter, or boil. Do not turn off the heat at the boil, when trihalomethanes peak: leave 5 more minutes on low (others advise 10 to 15), lid off, ventilating. Boiled water has no chlorine left: cool it, keep it cold and drink it soon. Only protecting sources solves the root problem.
+{{t60-bouilloire}}
+## Good to know
+Do not drink rain, spring or well water without treatment or testing: roof, gutters, tank or soil can contaminate it, even in clean air.
+
+## Simple recipe
+### Ingredients
+- Three different waters, served in identical glasses marked underneath with a letter
+- Three small blocks of tofu from the same day, each kept in one of these waters
+
+### Steps
+1. Serve the three glasses at the same temperature, without saying which holds which water.
+2. Taste each water slowly and note the smell, sweetness, any salty or mineral hint.
+3. Then taste the tofus and work out which water goes with each, then reveal the letters.
+
+## Glossary
+- 水 (みず) water
+- 井戸水 (いどみず) well water
+- 水道水 (すいどうすい) tap water

@@ -1,0 +1,40 @@
+nom: Wasanbon
+japonais: 和三盆
+litteral: trois plateaux japonais (d’après le travail du sucre)
+romaji: wasanbon
+anglais: wasanbon sugar
+francais: 
+en_clair: Sucre fin artisanal de Shikoku.
+autres_noms: 
+theme: wagashi
+liens: 
+pays: Japon
+saveur: sucré
+familles: sucre
+type: ingrédient
+etiquettes: 
+tome: 37
+chapitre: 335
+episode: 
+image: t37-wasanbon-main.jpg
+statut: à vérifier
+sources: 
+resume: Sucre fin artisanal de Shikoku.
+conservation: se garde longtemps
+
+planches: t37-wasanbon-main.jpg | Une poignée de sucre : p.14; t37-shiroshita.jpg | Le sucre brut qui cristallise : p.17; t37-concasser.jpg | Défaire le sucre pris : p.18; t37-envelopper.jpg | Envelopper dans la toile : p.18; t37-presse.jpg | La presse à levier : p.18; t37-pierres.jpg | Les pierres au bout du levier : p.18; t37-melasse.jpg | La mélasse s'écoule : p.19; t37-petrir.jpg | Pétrir le sucre à la main : p.19; t37-sucre-clair.jpg | Le sucre éclairci : p.20; t37-moules.jpg | Le moulage en bonbons : p.21
+notes_mw: oui
+
+## L'essentiel
+Le wasanbon (和三盆) est un sucre tiré d'une canne particulière, la chikutō (竹糖), au goût plus léger et plus raffiné que le sucre ordinaire ; son grain très fin fond vite. Autrefois réservé au shōgun et aux seigneurs, il compte parmi les « trois blancs » du Sanuki, avec le sel et le coton. Son nom évoquerait le travail du sucre répété sur un plateau.
+{{t37-wasanbon-main}}
+## Comment il se fait
+À la maison Baikō-dō (préfecture de Kagawa), la canne est pressée à la saison froide. Le jus cuit et refroidi donne le shiroshita-tō, sucre brun encore plein de mélasse, qui repose au moins deux semaines. On le défait, on l'enveloppe dans une toile et on le presse sous une barre à levier chargée de pierres. Puis on le **pétrit à la main sur un plan de travail (le « bateau »)** avec un peu d'eau et on le presse de nouveau, 5 à 6 fois : il passe du brun au jaune très pâle, sans devenir blanc pur, car il garde des minéraux.
+{{t37-shiroshita}} {{t37-concasser}} {{t37-envelopper}} {{t37-presse}} {{t37-pierres}} {{t37-melasse}} {{t37-petrir}} {{t37-sucre-clair}}
+## Les bonbons
+Moulé dans du bois puis séché à l'air, il donne des petits bonbons pour le thé.
+{{t37-moules}}
+
+## Lexique
+- 和三盆 (wasanbon) sucre fin artisanal
+- 竹糖 (chikutō) variété de canne

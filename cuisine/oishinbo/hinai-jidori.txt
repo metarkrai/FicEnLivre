@@ -1,0 +1,42 @@
+nom: Poulet Hinai-jidori d’Akita
+japonais: 比内地鶏
+litteral: 
+romaji: 
+anglais: Hinai chicken
+francais: 
+en_clair: Une volaille d’Akita élevée dehors, issue d’un coq de race protégée et d’une Rhode Island.
+autres_noms: 
+theme: 
+liens: jidori, kiritanpo-nabe
+pays: Japon
+saveur: salé
+familles: volaille
+type: ingrédient
+etiquettes: volaille, Akita, jidori, élevage
+tome: 56
+chapitre: 513, 514
+pages: 
+episode: 
+image: t56-hinai-poules.jpg
+planches: t56-hinai-poules.jpg | Les volailles Hinai en liberté : p.112; t56-hinai-grille.jpg | La volaille grillée au sel : p.126
+statut: à vérifier
+resume: Un goût net, une chair ferme, sans odeur de gras.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: https://tabi-mag.jp/hinaijidori/
+verification: tome 56 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La race d’origine, le Hinai-dori, est un monument naturel depuis 1942 et ne se mange plus. On élève l’hybride Hinai-jidori, issu d’un coq Hinai et d’une poule Rhode Island Red. Selon l’éleveur du récit, il vit 5 à 6 mois (deux fois plus qu’un poulet industriel), dans des bâtiments aérés et sur des rizières au repos, où il mange aussi des insectes et des herbes. Sa chair, simplement grillée au sel sur le charbon, est ferme, juteuse et sans odeur. Voir aussi [[jidori]].
+
+## À savoir
+Il est difficile à trouver hors du Japon : prenez un bon poulet fermier. Cuisez à cœur (75 °C).
+
+## Recette simple
+### Ingrédients
+- 2 cuisses de poulet fermier
+- 1 cuillère à café de sel
+
+### Étapes
+1. Salez la volaille 30 minutes avant.
+2. Grillez sur la braise côté peau d’abord, à feu moyen, en la retournant.
+3. Vérifiez qu’elle est cuite à cœur, laissez reposer 5 minutes et tranchez.

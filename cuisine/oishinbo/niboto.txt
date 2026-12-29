@@ -1,0 +1,51 @@
+nom: Nibōtō (larges nouilles mijotées au miso)
+japonais: 煮ぼうとう
+litteral: 
+romaji: 
+anglais: Niboto noodle stew
+francais: 
+en_clair: Des nouilles de blé maison, mijotées directement avec des légumes dans un bouillon au miso.
+autres_noms: 
+theme: nouilles
+liens: houtou, udon, miso, dashi, satoimo, aburaage
+pays: Japon
+saveur: salé
+familles: céréales
+type: plat
+etiquettes: nouilles, miso, légumes, Saitama
+tome: 56
+chapitre: 512
+pages: 
+episode: 
+image: t56-niboto-marmite.jpg
+planches: t56-niboto-marmite.jpg | La marmite de nibōtō au miso : p.72; t56-niboto-bol.jpg | Les larges nouilles levées du bol : p.72
+statut: à vérifier
+resume: Le plat d’une grand-mère de la campagne, riche et réchauffant.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/329975017586558189
+verification: tome 56 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Yamaoka apprend la recette d’une grand-mère du Saitama. On mijote des [[udon]] maison avec du [[negi]], de la carotte, du [[shiitake]], du [[daikon-frais|daikon]], du [[satoimo]] et de l’[[aburaage]] dans un [[dashi]] de [[katsuobushi]] relevé au [[miso]]. Le nom viendrait de « ni » (mijoter) et de « hōtō », les nouilles de Yamanashi (voir [[houtou]]) : le plat témoignerait d’échanges entre les deux régions. Les nouilles sont fermes mais douces en bouche.
+
+## À savoir
+Les nouilles fraîches épaississent le bouillon avec leur farine : remuez et ajoutez de l’eau au besoin. Contient gluten, poisson et soja.
+
+## Recette simple
+### Ingrédients
+- 300 g de nouilles de blé larges, fraîches
+- 1 litre de dashi au katsuobushi
+- 1 poireau
+- 1 carotte
+- 150 g de daikon
+- 2 taros
+- 4 shiitake
+- 1 feuille d’aburaage
+- 3 à 4 cuillères à soupe de miso
+
+### Étapes
+1. Coupez les légumes et l’aburaage en morceaux.
+2. Faites cuire daikon, carotte et taro 10 minutes dans le dashi.
+3. Ajoutez shiitake, aburaage et la moitié du miso.
+4. Ajoutez les nouilles en les séparant et laissez mijoter 8 à 10 minutes.
+5. Ajoutez le poireau et le reste du miso, sans bouillir fort.

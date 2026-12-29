@@ -1,0 +1,53 @@
+nom: Mori soba
+japonais: もりそば
+litteral: «sarrasin empilé»
+romaji: mori soba
+anglais: cold soba on a tray
+francais: soba froides
+en_clair: Nouilles de sarrasin froides à tremper.
+autres_noms: 
+theme: nouilles
+liens: soba-tsuyu, eau
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: 
+tome: 2
+chapitre: 12
+episode: 5
+image: t02-mori-soba-1.jpg
+planches: t02-mori-soba-1.jpg | Nouilles crues ; t02-mori-soba-2.jpg | La passoire ; t02-mori-soba-3.jpg | Lavage à l’eau ; t02-mori-soba-4.jpg | Service sur claie
+statut: à vérifier
+sources: 
+resume: Nouilles de sarrasin froides à tremper.
+conservation: à consommer tout de suite
+notes_mw: oui
+
+## L'essentiel
+[[soba]] froides servies en petit tas (mori) sur une claie, avec wasabi, condiments et [[soba-tsuyu]]. On commande « un mori » (もり), c'est aussi la façon de compter les portions. Ici les nouilles sont 100 % sarrasin japonais, sans farine de blé.
+{{t02-mori-soba-1}} {{t02-mori-soba-4}}
+## Technique
+Cuire à feu fort dans beaucoup d'eau, laver à l'eau froide, finir avec une eau sans odeur de chlore. On aspire, sans trop mâcher.
+{{t02-mori-soba-2}} {{t02-mori-soba-3}}
+## À savoir
+Le sarrasin est un allergène puissant.
+
+## Recette simple
+### Ingrédients
+- 100 à 130 g de soba fraîches par personne, si possible riches en sarrasin
+- De la sauce soba-tsuyu bien froide
+- Un peu de wasabi et de ciboule finement émincée
+
+### Étapes
+1. Portez une très grande quantité d'eau à gros bouillons pour que la température ne retombe pas.
+2. Éparpillez les nouilles dans la marmite et cuisez-les brièvement, selon leur épaisseur ou les indications du paquet.
+3. Égouttez-les puis lavez-les sous l'eau froide en les frottant doucement pour retirer l'amidon gluant.
+4. Rincez une dernière fois avec une eau au goût neutre, égouttez soigneusement et dressez sur un plateau en bambou.
+5. Servez avec le bol de sauce : trempez seulement le bout des nouilles avant de les aspirer.
+
+## Lexique
+- 蕎麦 (そば) sarrasin
+- 茹でる (ゆでる) pocher
+- 水洗い (みずあらい) lavage à l’eau
+- もり (mori) une portion en tas

@@ -1,0 +1,42 @@
+nom: Chanko udon
+en_clair: Udon cooked in the broth of a sumo hot pot.
+resume: Udon dropped into the chanko-nabe broth at the end of the wrestlers' meal.
+litteral: chanko udon
+legendes_photos: Sumo wrestler | Ryogoku Kokugikan and its suspended roof | Chanko nabe
+
+## The essentials
+Chanko-nabe (ちゃんこ鍋, see [[chanko-nabe]]) is the hearty hotpot of sumo wrestlers, eaten in quantity to gain weight: meat, fish, tofu and vegetables. The meat is traditionally chicken, because a sumo must stay on two feet like a chicken, though this is no strict rule. At the end of the meal, udon are cooked in the broth enriched with all the juices: chanko-udon.
+{{mw-032-chanko}}
+## Technique
+The udon, preferably fresh, go into the boiling broth, come out as soon as tender and are served in the same broth; you can break in an egg or add spring onion. Their firm bite stands several minutes in the pot.
+## The sumo world
+Sumo (相撲) is one of Japan's most famous sports. Wrestlers in their mawashi belt (廻し) are trained by a master (親方, oyakata) in a stable (部屋, heya) recognised by the Japan Sumo Association, and take a ring name (四股名, shikona) that may change with rank. The main divisions are makuuchi (幕内), juryo (十両) and makushita (幕下); at the top are the titles ozeki (大関) and yokozuna (横綱). A tournament final (千秋楽, senshuraku) is watched at Tokyo's Ryogoku Kokugikan, with its suspended roof, from four-person masu (升) boxes.
+{{mw-032-lutteur}} {{mw-032-kokugikan}}
+
+## Simple recipe
+### Ingredients
+- 1 litre broth left from a chicken and vegetable stew
+- 400 g fresh [[udon|udon]]
+- 2 eggs, chopped spring onion, a dash of soy sauce
+
+### Steps
+1. Bring the broth to the boil and check its seasoning.
+2. Add the udon and cook 3 to 4 minutes without stirring much.
+3. Break the eggs into the broth, cover 1 minute then turn off the heat.
+4. Serve in large bowls with the spring onion.
+
+## Glossary
+- 相撲 (すもう) sumo
+- 鍋 (なべ) pot
+- 廻し (mawashi) sumo belt
+- 親方 (oyakata) stable master
+- 部屋 (heya) sumo stable
+- 四股名 (shikona) ring name
+- 幕内 (makuuchi) top division
+- 十両 (jūryō) second division
+- 幕下 (makushita) third division
+- 大関 (ōzeki) second rank
+- 横綱 (yokozuna) highest rank
+- 千秋楽 (senshūraku) last day of the tournament
+- 升 (masu) box seats
+- ちゃんこ鍋 (chanko nabe) wrestlers' hotpot

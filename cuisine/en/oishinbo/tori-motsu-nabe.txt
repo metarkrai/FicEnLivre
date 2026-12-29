@@ -1,0 +1,34 @@
+nom: Chicken offal hotpot
+en_clair: Chicken offal seared in skin fat, simmered with sake and shoyu.
+resume: Offal seared in chicken skin fat, simmered with sake, finished with shoyu.
+legendes: | Preparing the offal | Sautéing the ingredients | Finishing by simmering | The little shamo offal pot: p.131
+
+## The essentials
+Chicken offal and skin cooked with only [[sake|sake]] and [[shoyu|soy sauce]], almost a pan dish, seasoned rather strongly. With shamo cock you recognise its testes, counted with delight.
+{{t43-shamo-motsu}} {{ds-030-large}}
+## Technique
+If the smell bothers, soak offal 30 minutes in milk. Render the skin's fat slowly in hot cast iron before adding the offal, which it sears.
+{{ds-etape-0534}} {{ds-etape-0535}} {{ds-etape-0536}}
+## Good to know
+Cook poultry offal through (75 °C for 1 minute).
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- chicken skin: 150 g
+- chicken livers: 200 g
+- chicken hearts: 200 g
+- chicken gizzards: 200 g
+- Japanese leek (negi): 2
+- shoyu: 1 tablespoon
+- sake: 150 ml
+
+### Steps
+1. Soak the offal 30 min in milk if needed, rinse.
+2. Very hot cast iron pot: crisp the skin over high heat.
+3. When the fat comes out, sear the offal, add the leek.
+4. Pour over the sake, simmer, finish with shoyu.
+
+## Glossary
+- もつ offal
+- 鶏皮 (とりかわ) chicken skin
+- 鉄鍋 (てつなべ) cast iron pot

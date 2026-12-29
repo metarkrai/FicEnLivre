@@ -1,0 +1,34 @@
+nom: Crabe géant de Tasmanie (king crab)
+japonais: タスマニアのキング・クラブ
+litteral: 
+romaji: 
+anglais: Tasmanian giant crab (king crab)
+francais: 
+en_clair: Un crabe énorme des eaux profondes du sud de l’Australie, à la chair douce et pleine.
+autres_noms: 
+theme: australie
+liens: crabes, ponzu, nuoc-mam, osechi, australie
+pays: Australie
+saveur: salé
+familles: crustacé
+type: ingrédient
+etiquettes: osechi, australie
+tome: 59
+chapitre: 544
+pages: 
+episode: 
+image: t59-crabe-geant.jpg
+planches: t59-crabe-geant.jpg | Le crabe géant de Tasmanie sur son plat de fête : p.184; t59-crabe-garni.jpg | La chair effilochée remise sous la carapace : p.188
+statut: à vérifier
+resume: La pièce maîtresse de l’osechi australien : cuit à la vapeur, décortiqué et remis sous sa carapace.
+note_interne: 
+sources: https://fishing.tas.gov.au/species/crab-giant
+verification: tome 59 lu page par page ; fiche de repères
+
+## L'essentiel
+Le manga l’appelle « king crab » : il vit si profond qu’il n’est pêché couramment que depuis peu, grâce à de nouvelles méthodes. Malgré sa taille, sa chair n’a rien de fade. Il est cuit à la vapeur, décortiqué, puis la chair est replacée sous la carapace, à tremper dans du [[ponzu]] ou dans une sauce vietnamienne au [[nuoc-mam]].
+
+Il s’agit du crabe géant Pseudocarcinus gigas, qui peut atteindre 17 kg et vit entre 140 et 270 mètres. En France, le plus proche à table est le tourteau ; ce n’est pas le crabe royal du Pacifique Nord.
+
+## À savoir
+Crustacé : allergie possible. Cuire vivant ou tout juste tué, jamais mort depuis longtemps ; l’endormir au froid avant.

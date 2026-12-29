@@ -1,0 +1,64 @@
+nom: Yuba
+japonais: 湯葉
+litteral: peau d’eau chaude (étymologie discutée)
+romaji: yuba
+anglais: tofu skin
+francais: peau de lait de soja
+en_clair: Pellicule formée sur le lait de soja chaud.
+autres_noms: 
+theme: tofu
+liens: gojiru, soja-et-legumineuses, yuba-gratin, suya-yuba, gomoku-shabu-shabu
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 12, 27, 53, 61
+chapitre: 107, 252, 484, 490, 555
+episode: 73
+image: ds-005-sq.jpg
+planches: ds-005-large.jpg |; ds-etape-0444.jpg | Préparer la sauce du gratin; ds-etape-0446.jpg | ; ds-etape-0448.jpg | ; ds-etape-0449.jpg | Ajuster la sauce; ds-etape-0450.jpg | Mélanger les ingrédients, Cuire au four ; t12-yuba-g2.jpg | Lever la peau aux baguettes ; t12-yuba-g3.jpg | Une marmite de soja, sur le feu doux; t27-frit.jpg | Le yuba frit et salé : p.174; t27-farci.jpg | Le paquet de yuba farci, dans son bouillon : p.174; t27-farce.jpg | Les ingrédients de la farce : p.175; t27-vapeur.jpg | La cuisson à l'étouffée, avec du fenouil : p.175; t27-feuilles.jpg | Les feuilles de yuba suspendues : p.182; t53-nama-yuba.jpg | Le yuba frais dans la marmite : p.198; t61-nama-yuba.jpg | Le yuba frais fait à la maison : p.42
+statut: à vérifier
+sources: 
+resume: Pellicule formée sur le lait de soja chaud.
+
+## L'essentiel
+La peau qui se forme à la surface du lait de soja chaud, levée à la baguette, fraîche ou séchée. Spécialité de Kyoto et Nikkō, douce et riche, tout le goût du soja.
+{{ds-005-large}} {{t12-yuba-g2}} {{t27-feuilles}}
+## La fabrication
+Soja trempé une nuit, broyé, et lait tout juste fait chauffé sur un petit réchaud : un lait déjà refroidi puis réchauffé forme mal la peau.
+{{t12-yuba-g3}}
+## Frais ou séché
+Frais (nama-yuba) : avec wasabi et shoyu, ou quelques gouttes de sauce soja nature ; au shabu-shabu (voir [[gomoku-shabu-shabu]]). Séché : réhydraté en soupe ou mijoté.
+{{t61-nama-yuba}} {{t53-nama-yuba}}
+## Frit, farci ou imitation
+- Frit : feuilles passées à l'huile et salées, croustillantes, avec le saké.
+- Farci : crevette, châtaigne d'eau (kuwai), shiitake, pousse de bambou et porc hachés, enveloppés, puis cuits à l'étouffée dans un bouillon de volaille aux graines de fenouil.
+- Épais, frit puis braisé au fenouil et au gingembre, il imite le canard dans un repas végétarien chinois ([[suya-yuba]]).
+- Dans une marmite « aux trois sojas » : lait de soja et dashi de kombu à parts égales, tofu, yuba et ginkgo.
+{{t27-frit}} {{t27-farce}} {{t27-farci}} {{t27-vapeur}}
+## En gratin
+La douceur du yuba s'accorde au gratin onctueux ; allonger la béchamel au bouillon respecte mieux sa délicatesse. Lait chauffé à 60 °C ajouté peu à peu, oignon et champignons étuvés, yuba en bouchées, fromage râpé, au four jusqu'à belle couleur. Voir [[yuba-gratin]].
+{{ds-etape-0444}} {{ds-etape-0446}} {{ds-etape-0448}} {{ds-etape-0449}} {{ds-etape-0450}}
+## Quantités du gratin (2 personnes)
+- yuba frais : 200 g
+- oignon : 1/2
+- champignons de Paris : 6
+- bouillon de carcasses de poulet : 60 ml
+- sel : 1/2 c. à café
+- poivre : un peu
+- beurre : 30 g
+- parmesan râpé : 2 c. à soupe
+- béchamel : 140 g de farine, 100 g de beurre, 800 ml de lait
+
+## Recette simple
+### Ingrédients
+- 500 ml de lait de soja nature, sans sucre, le plus frais possible
+- De la sauce soja et du wasabi frais ou en tube
+
+### Étapes
+1. Versez le lait de soja dans une petite casserole large et peu profonde, et chauffez tout doucement, sans jamais bouillir.
+2. Laissez frémir à peine : une peau se forme à la surface au bout de quelques minutes.
+3. Glissez des baguettes sous un bord de la peau et soulevez-la d'un geste lent, en la laissant égoutter.
+4. Posez-la dans un petit bol avec un peu de sauce soja et de wasabi, et mangez-la aussitôt, tant qu'elle est tiède.
+5. Recommencez avec le lait restant : chaque nouvelle peau est un peu plus fine.

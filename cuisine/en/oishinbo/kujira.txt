@@ -1,0 +1,49 @@
+nom: Kujira (whale): the cuts and their cooking
+en_clair: Whale meat, skin and offal, an old Japanese cuisine.
+resume: Which part of the whale was eaten, and how, in Japan and Korea. A cultural card, with no recipe.
+autres_noms: 고래고기 (gorae gogi, Korea), isana
+legendes: Butchering on the beach, in the past: p.6 | Factory ship hauling up a catch: p.13 | The belly grooves, which give unesu: p.71 | Right whale, with long baleen: p.97 | Tail as sashimi, intestine and rinsed skin: p.9 | Slice of onomi dipped in sauce: p.10 | Sashimi platter in a rosette: p.31 | Sashimi rolled around chives: p.32 | Tail marinated in white miso: p.105 | Red meat tartare: p.105 | Rinsed skin and blubber (sarashi kujira): p.10 | Kakiage of rinsed skin and ginger: p.105 | Sliced intestine and blubber: p.34 | Baleen mechanism of a bunraku puppet head: p.95 | Three slices of raw whale tail meat: p.186 | The whale at the heart of the debate: p.170 | A tin of yamato-ni whale: p.128
+
+## The essentials
+In Japan as in south-east Korea, whale was long eaten almost whole: flesh, skin, fat, tongue, tail and entrails, each cut with its name and preparation. **Trade in these products is banned in the European Union**: this card tells the story and gives no recipe.
+{{t13-kujira-baleine-franche}} {{t13-kujira-depecage}} {{t13-kujira-navire-usine}}
+## Japan: the flesh
+- **Akami** (赤身), lean red meat from back and belly, the most plentiful: as sashimi, steak, tatsuta-age (marinated then starch-fried), or harihari-nabe, Osaka's hotpot with mizuna.
+- **Onomi** (尾の身), the upper tail, marbled: the most prized, especially raw, between fish and meat, odourless, melting; carried just above 0 °C it ripens.
+- **Kanoko** (鹿の子), around the jaw, speckled flesh in fat, firmer: very thin slices, raw, in sukiyaki or hotpot.
+- Other preparations: sashimi rolled round chives (soy with spicy daikon and kabosu), tail in white miso (saikyō-zuke), pan-seared tartare; canned yamato-ni (sweet-salty) on [[hango-gohan|mess-tin]] rice, a taste of childhood.
+{{t13-kujira-trois-plats}} {{t47-onomi}} {{t13-kujira-onomi}} {{t13-kujira-sashimi}} {{t13-kujira-asatsuki}} {{t13-kujira-saikyo}} {{t13-kujira-tartare}} {{t61-yamatoni}}
+## Japan: skin, fat, tongue and tail
+- **Unesu** (畝須), the grooved throat and belly (white fat and red meat): salted, boiled and sliced thin, it is "whale bacon".
+- **Honkawa** (本皮), skin with fat: raw, in soup or salted. Dried after the oil is rendered it becomes **koro**, simmered in oden.
+- **Sarashi kujira** (さらし鯨): thin skin and fat, scalded and rinsed, also as ginger kakiage.
+- **Saezuri** (さえずり), the very fatty tongue: sashimi or oden.
+- **Oba** or obake (尾羽), the gelatinous tail fin: salted, sliced and scalded, it turns white and light.
+{{t13-kujira-sillons}} {{t13-kujira-sarashi}} {{t13-kujira-kakiage}}
+## Japan: offal, cartilage, baleen
+- **Hyakuhiro** (百尋), the small intestine: boiled or steamed, then sliced.
+- **Mamewata** (豆腸), the kidneys; heart and stomach are eaten too.
+- **Kaburabone** (蕪骨), skull cartilage, sliced and marinated in sake lees: Saga's matsuura-zuke.
+- **Baleen**, the flexible mouth plates, once worked the heads of bunraku puppets.
+{{t13-kujira-intestin}} {{t13-kujira-fanon}}
+## Korea: Ulsan and Jangsaengpo harbour
+Whale is said to offer "twelve flavours" there. It was served to mourners' visitors; since 1986 restaurants rely on whales caught by accident in nets.
+- **Suyuk** (수육): boiled, sliced, with salt or anchovy sauce.
+- **Une** (우네): throat and belly, raw, much liked.
+- **Obegi** (오베기): long-salted tail and fins, scalded and sliced, with chojang (vinegared chilli paste).
+- **Yukhoe** (육회): seasoned raw strips with pear.
+- **Offal** (intestine, kidneys, lungs), strong smelling, and rib **soup**.
+## Regions and times
+Japan knew whale in school canteens (tatsuta-age, yamato-ni). In Nagasaki "salted whale" means belly; in Kumamoto or Kagoshima, tail; in Saga, back skin.
+## The debate
+Whaling is internationally regulated and still hotly disputed; Japan left the International Whaling Commission in 2019 and hunts in its own waters. Some argue that everyone eats animals others refuse to eat, and should look at their own contradictions.
+{{t56-baleine}}
+## Good to know
+Badly thawed sashimi is inedible. Cetaceans can concentrate mercury. Importing whale meat is banned in France.
+
+## Glossary
+- 鯨 (くじら) whale; 고래 (gorae) in Korean
+- 尾の身 (おのみ) top of the tail
+- 畝須 (うねす) grooved throat and belly
+- 尾羽 (おば) tail fluke
+- 百尋 (ひゃくひろ) intestine

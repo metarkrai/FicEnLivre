@@ -1,0 +1,45 @@
+nom: Kangourou
+japonais: カンガルー
+romaji: kangarū
+anglais: kangaroo meat
+francais: viande de kangourou
+en_clair: Viande rouge très maigre.
+autres_noms: 
+theme: australie
+liens: porto
+pays: Australie
+saveur: salé
+familles: viande
+type: ingrédient
+etiquettes: 
+tome: 33, 35
+chapitre: 302, 318, 320
+episode: 
+image: t33-kangourou-plat.jpg
+statut: à vérifier
+sources: foodsafety.asn.au/safe-cooking-temperatures (pièces entières : 63 °C puis repos)
+resume: Viande rouge très maigre.
+planches: t33-kangourou-plat.jpg | Selle de kangourou, sauce au vin et aux mûres : p.89; t33-kangourou-coupe.jpg | Un morceau tendre et sans gras : p.90; t33-kangourou-mures.jpg | Les mûres de la sauce : p.91; t35-kangourou-roti.jpg | Le rôti de kangourou et ses asperges : p.82; t35-kangourou-marinade.jpg | La viande entière dans le vin rouge : p.84
+
+## L'essentiel
+Une vraie viande de table à la saveur de gibier. La selle (le dos, au-dessus des reins) est tendre comme un filet de bœuf et très maigre ; sa mauvaise réputation venait d'une viande mal saignée, mal découpée ou mal décongelée. La sauce associe jus de viande, vin rouge et mûres, comme pour un gibier ; des baies australiennes conviendraient aussi.
+{{t33-kangourou-plat}} {{t33-kangourou-coupe}} {{t33-kangourou-mures}}
+## Saisie ou rôtie rosée
+Saisir vite et laisser reposer : trop cuite, elle durcit. Ou passer un bloc de filet une nuit dans un pinot noir avec épices et herbes, puis rôtir : bord bruni, cœur rosé ; sauce aux sucs, crème et un trait de [[porto]] très vieux.
+{{t35-kangourou-marinade}} {{t35-kangourou-roti}}
+## Version maison (non testée)
+400 g de filet marinés une nuit au frais dans 20 cl de vin rouge ; éponger, saisir sur toutes les faces, cuire 12 minutes à 200 °C en chaleur statique (180 °C tournante), reposer 10 minutes ; déglacer avec un peu de marinade bouillie, 10 cl de crème et 1 c. à soupe de porto.
+## À savoir
+Une viande pas cuite à cœur peut porter des bactéries : la cuisson rosée est réservée aux adultes en bonne santé.
+
+## Recette simple
+### Ingrédients
+- 2 pavés de kangourou de 150 g
+- 100 ml de vin rouge, 100 ml de fond
+- 80 g de mûres, 1 noix de beurre, sel, poivre
+
+### Étapes
+1. Sortez la viande 20 minutes à l'avance, séchez-la, puis huilez et salez-la.
+2. Saisissez-la 2 à 3 minutes par face, en gardant le cœur rosé.
+3. Laissez-la reposer 5 minutes sous une feuille, le temps de faire la sauce.
+4. Déglacez au vin, ajoutez le fond et les mûres, réduisez de moitié et liez au beurre.

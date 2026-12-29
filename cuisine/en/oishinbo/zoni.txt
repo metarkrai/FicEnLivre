@@ -1,0 +1,52 @@
+nom: Zōni
+en_clair: New Year mochi soup whose recipe changes by region.
+resume: New Year mochi soup: clear broth in Edo, white miso in Kyoto, fish and ago dashi in Hakata.
+litteral: simmered mixture
+autres_noms: お雑煮 (ozōni)
+legendes: Edo zōni: clear broth, duck and komatsuna | Kyoto zōni with white miso | Zōni with salmon and ikura (Aomori according to the manga) | Hakata zōni | Zōni with black hanpen | Spiny lobster zōni | Beef zōni
+legendes_photos: Hakata zoni, from Fukuoka | Kyoto zoni with white miso | Nanbu zoni, from Aomori | Tokyo (Edo) zoni with duck
+
+## The essentials
+Zōni (雑煮) is the New Year [[mochi]] soup, often served apart from the osechi (お節), festive dishes packed in tiered boxes (jūbako, 重箱). It is defined by the occasion more than by its ingredients, which change almost from prefecture to prefecture. The mochi draws the first border: round west of Sekigahara, square to the east.
+## Four versions
+- Edo (Tōkyō): clear [[katsuobushi]] broth, grilled square mochi, komatsuna, duck, two slices of [[kamaboko-maison]].
+- Kyōto: sweet white miso, boiled round mochi, taro (yatsugashira) or yam.
+- Hakata (Fukuoka): [[ago-dashi|ago]] broth (アゴ, dried grilled flying fish) and ara grouper (アラ).
+- Nanbu (Aomori): salmon and its roe ([[oeufs-de-poisson]]), mushrooms, chicken and vegetables.
+{{t06-zoni-edo-g1}} {{mw-045-tokyo}} {{t06-zoni-kyoto-g1}} {{mw-045-kyoto}} {{t06-zoni-hakata-g1}} {{mw-045-hakata}} {{t06-zoni-aomori-g1}} {{mw-045-nanbu}}
+## Technique
+- Clear zōni: grill the square mochi until it puffs and browns in spots, set it in the bowl, cover with hot broth.
+- White miso zōni: boil the round mochi, then put it in broth where the [[miso]] was dissolved off the heat to keep its aroma.
+- Cook the garnish apart so as not to cloud the broth.
+## A zōni contest
+Seven versions judged in a department store: [[zoni-yaizu|Yaizu]], [[zoni-nagasaki-kakuni|Nagasaki]], [[zoni-ise-ebi|Ise]], [[zoni-fugu|Inland Sea]], [[zoni-tai|Ōhara]], [[zoni-gyu|Sanda]], and yellowtail in [[zoni-buri-ago|ago broth]], which lets a young woman find the taste of her childhood again.
+{{t41-zoni-yaizu}} {{t41-zoni-iseebi}} {{t41-zoni-boeuf}}
+## Good to know
+Sticky mochi is a choking risk: small bites, especially for children and the elderly.
+
+## Simple recipe
+### Ingredients
+- 800 ml bonito and kombu [[dashi|dashi]]
+- 4 square mochi (about 50 g each)
+- 150 g komatsuna, or spinach, and 100 g chicken or duck in thin slices
+- 1 teaspoon light soy sauce, 1 pinch salt and a few slices of kamaboko
+
+### Steps
+1. Boil the komatsuna 1 minute in salted water, run it under cold water, squeeze it and cut into 4 cm lengths.
+2. Poach the chicken or duck 3 minutes in the hot dashi, take it out and skim the broth before seasoning with light soy sauce and salt.
+3. Toast the mochi in the oven or a dry pan until golden and puffed, turning so they do not burn.
+4. Put one mochi per bowl, add chicken, komatsuna and kamaboko, then pour in the very hot broth.
+
+## Detailed recipe
+For the Kyoto version, allow 100 ml dashi per bowl and 2 tablespoons white miso for 400 ml, dissolved in a little lukewarm broth before adding to the pan, off the heat. The round mochi is boiled separately about 5 minutes, until soft. For Hakata, replace the bonito broth with ago dashi and add a seasonal oily fish (see the manga notes). The mochi in the manga's bowls (two per bowl in Edo) can be reduced to one.
+
+## Glossary
+- 雑煮 (ぞうに) New Year mochi soup
+- 餅 (もち) mochi, glutinous rice cake
+- 丸餅 (まるもち) round mochi
+- 角餅 (かくもち) square mochi
+- 白味噌 (しろみそ) sweet white miso
+- お節 (osechi) New Year dishes
+- 重箱 (jūbako) tiered boxes
+- アラ (ara) grouper
+- アゴ (ago) flying fish

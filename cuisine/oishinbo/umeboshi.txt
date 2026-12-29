@@ -1,0 +1,40 @@
+nom: Umeboshi
+japonais: 梅干し
+litteral: prune ume séchée
+romaji: umeboshi
+anglais: pickled plum
+francais: prune salée
+en_clair: Prune japonaise salée et séchée.
+autres_noms: 
+theme: tsukemono
+liens: onigiri, petit-dejeuner-japonais
+pays: Japon
+saveur: salé
+familles: fruit
+type: ingrédient
+etiquettes: 
+tome: 23, 35, 42, 59, 61, 63
+chapitre: 210, 317, 383, 387, 536, 559
+episode: 
+image: t23-umeboshi-pots.jpg
+statut: à vérifier
+sources: 
+resume: Prune japonaise salée et séchée.
+conservation: se garde longtemps
+
+planches: t23-umeboshi-pots.jpg | Jarre maison et barquettes du commerce : p.63; t23-umeboshi-assiettes.jpg | Deux umeboshi à comparer : p.63; t23-umeboshi-jarre.jpg | Ume au sel dans la jarre : p.64; t35-ume-sel.jpg | Les fruits et le sel avant la mise en jarre : p.19; t35-ume-macere.jpg | Les ume dans leur jus salé : p.19; t35-ume-barquettes.jpg | Des prunes du commerce en sachet et en barquette : p.15; t35-ume-jarre.jpg | Une jarre de prunes à l'ancienne : p.17; t42-koume.jpg | Les petites prunes salées contre le trop sucré : p.76; t42-umeboshi-dix.jpg | Des umeboshi de dix ans : p.172; t59-umeboshi-odawara.jpg | Des umeboshi d'Odawara gardés vingt ans : p.22; t61-ume-sucre.jpg | L'umeboshi au sucre, pour le thé : p.135
+
+## L'essentiel
+Fruit de l'ume (proche de l'abricot), salé, parfois coloré au shiso, séché au soleil : sur le riz, en onigiri, en ochazuke. La traditionnelle ne contient que des ume et du sel : le jus (ume-su) sort seul, le shiso rouge donne la couleur, puis les fruits sèchent au plus chaud de l'été (doyō-boshi). Sur l'étiquette, une liste courte (ume, sel, shiso) désigne ce produit.
+{{t23-umeboshi-assiettes}} {{t23-umeboshi-jarre}} {{t35-ume-jarre}}
+## Le sel
+La méthode ancienne met au moins 20 % de sel sur le poids des fruits ; la chair atteint 20 à 25 %, très salée, ce qui ne pose pas de problème en quantité modérée. Le sel tire l'eau et conserve.
+{{t35-ume-sel}} {{t35-ume-macere}}
+## Les produits du commerce
+Beaucoup sont marinés dans un assaisonnement vinaigré avec colorants et exhausteurs. Les « peu salées » sont souvent salées puis dessalées à l'eau, ce qui emporte acidité et goût, puis réassaisonnées (glutamate, acide acétique, colorant), parfois avec de l'alcool pour tenir ; beaucoup viennent de prunes salées importées. À 4 ou 5 % de sel, elles moisissent vite une fois ouvertes, surtout dans un repas emporté resté au chaud.
+{{t23-umeboshi-pots}} {{t35-ume-barquettes}}
+## Âge et petites prunes
+Des umeboshi de 10 ans gardent leur sel, enveloppé par le goût de prune, doux et rond ; celles de 20 ans, d'Odawara dans un [[onigiri]], ont un sel arrondi, une acidité sans mordant et un parfum délicat. Les petites prunes (koume) salées maison équilibrent le shiruko trop sucré. Sucrées, des umeboshi servies avec le thé étaient une douceur précieuse des campagnes pauvres.
+{{t42-umeboshi-dix}} {{t59-umeboshi-odawara}} {{t42-koume}} {{t61-ume-sucre}}
+## À savoir
+Les peu salées : au réfrigérateur, jeter tout fruit moisi.

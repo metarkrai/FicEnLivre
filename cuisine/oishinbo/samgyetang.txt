@@ -1,0 +1,46 @@
+nom: Samgyetang
+japonais: 삼계탕
+litteral: soupe de poulet au ginseng
+romaji: samgyetang
+anglais: ginseng chicken soup
+francais: soupe de poulet au ginseng
+en_clair: Jeune poulet farci mijoté.
+autres_noms: 
+theme: coree
+liens: mul-kimchi
+pays: Corée
+saveur: salé
+familles: volaille
+type: plat
+etiquettes: 
+tome: 50
+chapitre: 455
+episode: 
+image: t50-samgyetang.jpg
+planches: t50-samgyetang.jpg | Le poulet au ginseng dans la marmite : p.24
+statut: à vérifier
+note_interne: Recette reconstituée à partir du manga ; la source publiée est une version courte aux morceaux de poulet, non testée.
+verification: 2026-12-26, tome 50 lu page par page ; recette reconstituée, non testée
+sources: https://delishkitchen.tv/recipes/358808321676805254
+resume: Jeune poulet farci mijoté.
+
+## L'essentiel
+Après le kimchi froid, la soupe chaude : un poulet entier vidé, farci de riz gluant, de ginseng, de jujubes et d'ail, cousu et mijoté environ 3 heures à feu très doux. Chacun sale et poivre à table.
+{{t50-samgyetang}}
+## À savoir
+Cuire à cœur (75 °C pendant 1 minute).
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 1 petit poulet entier d’environ 1,2 kg
+- 100 g de riz gluant, trempé 1 heure
+- 4 gousses d’ail
+- 1 racine de ginseng et 4 jujubes séchés
+- 1 poireau, 4 tranches de gingembre
+- environ 2 litres d’eau, sel et poivre
+### Étapes
+1. Rincez et essuyez l’intérieur du poulet.
+2. Farcissez-le du riz égoutté et de l’ail, sans tasser, puis cousez ou fermez avec une pique.
+3. Couvrez d’eau avec le ginseng, les jujubes, le poireau et le gingembre ; portez à ébullition et écumez.
+4. Laissez mijoter à feu très doux 2 à 3 heures, couvert.
+5. Vérifiez la cuisson à cœur, farce comprise, puis servez avec sel et poivre.

@@ -1,0 +1,29 @@
+nom: Kaiseki: the meal of the tea ceremony
+en_clair: A small meal for tea, one soup and three dishes.
+resume: Yamaoka makes it the culmination of his ultimate menu.
+legendes: The kaiseki meal: p.267 | The tea-ceremony kettle: p.272 | Softer rice, served sparingly: p.276
+legendes_photos: Fried kisu | Mukago | Karasumi | Chakin-zushi
+
+## The essentials
+Kaiseki (懐石料理) is first the meal of the tea ceremony, now a kind of Japanese multi-course dinner served at inns (ryokan) or fine restaurants, by reservation, with a menu set by the chef; more relaxed forms exist today. The luxury lies neither in price nor complexity but in the host's attention, which the guest feels. Hyōtei in Kyoto, a teahouse some 400 years ago, is a benchmark.
+{{t47-kaiseki}} {{t47-chanoyu}}
+## The structure
+The base is "one soup, three dishes": the [[shiromiso-zoni-wan|soup]], the [[tai-kobujime-mukozuke|mukōzuke]], the [[kamo-gan-wan|simmered bowl]] (counted as a dish) and the [[managatsuo-yuan-yaki|grilled dish]], with a small amount of slightly soft rice. [[utsuwa|Tableware]] matters greatly.
+{{t47-meshi}}
+A longer meal usually includes appetiser, soup, sashimi, vegetables, main dish, rice and dessert, according to the season and the chef.
+## The start of a menu
+- Tsukidashi (突出し), the appetiser, here a tray of three: kisu no bainiku-yaki (キスの梅肉焼き), whiting fillet rolled round plum flesh and lightly grilled (or fried); mukago no uni-yaki (むかごのウニ焼き), little aerial tubers with sea urchin; karasumi (カラスミ), sliced dried mullet roe.
+- Kawarizakana (替り肴), to refresh the palate: sardine chakin-zushi.
+- Suimono (吸い物), pounded shrimp soup, usually served later.
+- Otsukuri (お造り), the sashimi: bonito.
+{{mw-021-kisu}} {{mw-021-mukago}} {{mw-021-karasumi}} {{mw-021-chakin}}
+
+## Glossary
+- 懐石料理 (kaiseki ryōri) multi-course meal
+- 突出し (tsukidashi) appetiser
+- 替り肴 (kawarizakana) interlude dish
+- 吸い物 (suimono) clear soup
+- お造り (otsukuri) sashimi
+- キスの梅肉焼き (kisu no bainiku-yaki) whiting grilled with plum
+- むかごのウニ焼き (mukago no uni-yaki) yam bulbils with sea urchin
+- カラスミ (karasumi) mullet bottarga

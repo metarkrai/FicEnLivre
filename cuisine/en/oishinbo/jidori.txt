@@ -1,0 +1,21 @@
+nom: Outdoor-raised chicken
+en_clair: Poultry that runs about in the sun and eats a varied diet.
+resume: Poultry that runs about in the sun and eats a varied diet.
+litteral: "local chicken"
+legendes: Hen raised on the ground | She searches for her food | Cutting up the bird | Contract hens | Laying nests | Crushed shells for calcium | Free-ranging Hinai chickens | The chicken grilled with salt
+
+## The essentials
+Jidori is free-range poultry: sun, exercise, worms, insects and grass. It is the opposite of the industrial broiler (a word unrelated to the oven grill of the same name), raised crowded in dim light and slaughtered at about two months. The [[hinai-jidori]] of Akita is raised 5 to 6 months. As you chew, the flavour keeps coming: rich without being heavy.
+{{t01-jidori-g1}} {{t01-jidori-g2}} {{t56-hinai-poules}}
+## Good husbandry
+Some farms work under contract with consumers: organic rice bran, vegetables, crushed shells for calcium, no excess maize (said to give an odour; unverified) and no antibiotics in the feed.
+{{t10-ferme-poules}} {{t10-ferme-nids}} {{t10-ferme-coquilles}}
+## In the kitchen
+Simply salt-grilled, or as [[poulet-croustillant]].
+{{t01-jidori-g3}} {{t56-hinai-grille}}
+## Good to know
+"Fresh" does not mean safe raw: cook chicken through, 75 °C for at least 1 minute.
+
+## Glossary
+- 地鶏 (じどり) free-range chicken
+- 養鶏場 (ようけいじょう) poultry farm

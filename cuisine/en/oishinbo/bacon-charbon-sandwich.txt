@@ -1,0 +1,39 @@
+nom: Charcoal-smoked bacon and bacon and eggs
+en_clair: Bacon grilled over embers or in a pan, with eggs fried in its fat.
+resume: Bacon smoked on a rack over embers, sandwich with mustard; pan version with eggs in the fat.
+legendes:  | Grilling the bacon | Filling the bread with bacon | Grilling the bacon |  | Frying the egg | Bacon laid on the grid over charcoal | Fat dripping on the embers smokes it on the way | Grilled slices laid on mustard bread | The toasted sandwich filled with bacon alone
+
+## The essentials
+A sandwich of bacon alone, grilled over embers, on generously mustarded toast, with no lettuce or tomato. Fat drips onto the embers and its smoke scents the slice; the bacon is ready when slightly shrunk with translucent fat, not dried out.
+{{ds-062-large}} {{t28-bacon-grille}} {{t28-bacon-fumee}} {{t28-bacon-pose}} {{t28-bacon-toast}}
+## Technique
+- No flames: they burn and waste the effect of far infrared. Fan them out and grill in the smoke.
+- In a pan: low heat, turning until crisp while patiently letting the fat run, then fry eggs in that fat.
+{{ds-etape-0052}} {{ds-etape-0053}} {{ds-etape-0054}} {{ds-etape-0055}} {{ds-etape-0056}}
+## Good to know
+See also the [[bacon-nabe|bacon hotpot]].
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+
+Bacon sandwich:
+- bacon: 3 rashers
+- mustard: to taste
+- sandwich bread: 2 slices
+
+Bacon and eggs:
+- bacon: 6 rashers
+- eggs: 1
+- salt: a little
+- pepper: a little
+
+### Steps
+1. Embers: lay the bacon on the hot rack, remove when it has shrunk and the fat is translucent.
+2. Pan: low heat, turn until crisp.
+3. Fry the eggs in the fat, yolk soft, salt and pepper.
+4. Make the sandwich with the mustard.
+
+## Glossary
+- 燻製 (くんせい) smoking
+- ベーコン bacon
+- 炭火 (すみび) charcoal fire

@@ -1,0 +1,22 @@
+nom: Sesame (goma)
+en_clair: White or black oil seed.
+resume: Whole for aroma, ground for nourishment.
+legendes: The plant and its pod: p.63 | White and black seeds: p.64 | Grinding sesame so it digests better: p.64
+legendes_photos: sesame seeds | a tamajime press
+
+## The essentials
+The seed has a hard husk: swallowed whole it digests poorly. Ground in a mortar (suribachi) it gives up its oil and aroma; whole, it bursts under the teeth and fills the mouth with scent. It was grown around 3000 BC in the Nile valley and Mesopotamia, then in China.
+{{t39-sesame-plant}} {{t39-sesame-graines}} {{mw-065-sesame}}
+## Technique
+Dry-toast over low heat and grind just before use. In Japanese, "grinding sesame" (goma suri) also means flattering someone.
+{{t39-sesame-piler}}
+## The oil
+Cold-pressed by the tamajime (玉締め) process, "pressing with a ball": the machine crushes the seeds in porous bags with no added heat. Rich in oleic acid, it oxidises more slowly than soybean oil and is said to help against cholesterol.
+{{mw-067-pressoir}}
+## Good to know
+Sesame is a common allergen.
+
+## Glossary
+- すり胡麻 (すりごま) ground sesame
+- 練り胡麻 (ねりごま) sesame paste
+- 玉締め (tamajime) cold ball pressing

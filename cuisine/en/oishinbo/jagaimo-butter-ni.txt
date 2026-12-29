@@ -1,0 +1,30 @@
+nom: Potatoes simmered in butter
+en_clair: Potatoes simmered 4 hours in dashi and salted butter.
+resume: Potatoes that rise then sink during four hours of very gentle cooking.
+legendes:  | Soaking the potatoes | Making the katsuobushi dashi | Simmering with butter | Simmering further | 
+
+## The essentials
+Potatoes simmered very long: very little salt and sugar, plenty of bonito [[dashi|dashi]], salted butter. After 40 minutes they float then sink; at 2 h 30 they float again. Rest 4 hours; better next day. Enough to reconcile anyone with potatoes.
+{{ds-080-large}} {{ds-etape-1406}} {{ds-etape-0166}} {{ds-etape-0167}}
+## Technique
+Very low heat from the start, without poking with chopsticks; a large pan and enough dashi for them to swim.
+{{ds-etape-0168}} {{ds-etape-0169}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 2)
+- potatoes: 10
+- butter: 200–225 g
+- dried bonito (katsuobushi): 150 g
+- sugar: a little
+- salt: a little
+
+### Steps
+1. Soak the peeled potatoes to remove the starch.
+2. Put them in the dashi with salt, sugar and butter.
+3. Simmer very gently: they rise after 40 min, sink, rise again after about 2 h 30.
+4. Another 30 min on very low heat; rest 4 hours.
+
+## Glossary
+- じゃが芋 potato
+- バター butter
+- 煮る (にる) to simmer

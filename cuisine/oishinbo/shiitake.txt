@@ -1,0 +1,13 @@
+nom: Shiitake
+japonais: 椎茸
+en_clair: Champignon brun cultivé sur bois, très utilisé séché.
+liens: 
+pays: Japon
+saveur: salé
+familles: champignon
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Frais, il est charnu ; séché, il donne un bouillon très parfumé. Trempez-le plusieurs heures à froid. Cuisez-le bien.

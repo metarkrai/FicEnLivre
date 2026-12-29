@@ -1,0 +1,8 @@
+nom: Measuring cup
+en_clair: One cup is 200 cc; rice is measured in gō of 180 ml.
+resume: One cup is 200 cc; rice is measured in gō of 180 ml.
+## The essentials
+1 cup = 200 cc; rice is counted in gō (180 ml).
+## Glossary
+- 計量カップ measuring cup
+- 合 (ごう) unit of 180 ml

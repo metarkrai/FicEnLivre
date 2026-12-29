@@ -1,0 +1,26 @@
+nom: Teriyaki mushrooms
+en_clair: Button mushrooms glazed with shoyu, mirin and sake over embers, yuzu zest.
+resume: Mushrooms on skewers, glazed several times and charcoal-grilled, finished with yuzu zest.
+legendes: | Skewering the mushrooms | Making the sauce | Grilling the mushrooms |  | Finishing | Charcoal teriyaki mushrooms: p.21
+
+## The essentials
+Skewered mushrooms, brushed several times with a sauce of shoyu, mirin and [[sake|sake]] and grilled over charcoal: the sauce soaks in and makes them shine, the surface wrinkles slightly; at the last moment, grated yuzu zest. They go well with sake and rice: the button mushroom is not only for Western cooking.
+{{ds-064-large}} {{t45-champ-brochettes}} {{ds-etape-0064}} {{ds-etape-0065}} {{ds-etape-0066}} {{ds-etape-0067}} {{ds-etape-0068}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- button mushrooms: 8
+- shoyu: 1 tablespoon
+- mirin: 1 tablespoon
+- sake: 1/2 tablespoon
+- yuzu: to taste
+
+### Steps
+1. Mix shoyu, mirin and sake.
+2. Grill the skewers over charcoal, brushing several times.
+3. When the surface wrinkles slightly, grate yuzu zest over.
+
+## Glossary
+- 照り焼き (てりやき) glazed grilling
+- 柚子 yuzu
+- 串 (くし) skewer

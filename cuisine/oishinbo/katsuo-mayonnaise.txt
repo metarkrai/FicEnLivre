@@ -1,0 +1,38 @@
+nom: Bonite à la mayonnaise et au shōyu
+japonais: カツオのマヨネーズ醤油
+litteral: 
+romaji: katsuo no mayonēzu jōyu
+anglais: bonito sashimi with mayonnaise soy sauce
+francais: 
+en_clair: Sashimi de bonite trempé dans mayonnaise et soja.
+autres_noms: 
+theme: 
+liens: shoyu, anisakis, katsuo-tataki
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 3
+chapitre: 21
+episode: 
+image: t03-katsuo-mayonnaise-2.jpg
+planches: t03-katsuo-mayonnaise-1.jpg | La tranche de bonite ; t03-katsuo-mayonnaise-2.jpg | La mayonnaise dans la sauce
+statut: à vérifier
+sources: 
+resume: 
+saison: automne
+photos: mw-021-katsuo.jpg | Bonite à la mayonnaise à la télévision (TV Tokyo, 2018)
+notes_mw: oui
+
+## L'essentiel
+De la mayonnaise avec la bonite, à la place du gingembre : elle enveloppe l'odeur forte du poisson et lui donne de la rondeur. On attribue cet usage aux pêcheurs partis au loin ; son origine est difficile à vérifier, mais au port de Katsuura (préfecture de Chiba), l'alliance est très appréciée.
+{{mw-021-katsuo}}
+## Préparation
+{{t03-katsuo-mayonnaise-1}} {{t03-katsuo-mayonnaise-2}}
+## À savoir
+La bonite peut porter des [[anisakis|parasites]] : à la maison, la saisir, ou prendre un poisson préparé par un professionnel pour être mangé cru.
+
+## Lexique
+- 鰹 (かつお) bonite
+- 刺身 (さしみ) poisson cru tranché

@@ -1,0 +1,13 @@
+nom: Ponzu
+japonais: ポン酢
+en_clair: Sauce acidulée aux agrumes et à la sauce soja.
+liens: 
+pays: Japon
+saveur: salé
+familles: fruit
+type: fabrication
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Jus d’agrumes (yuzu, sudachi, citron) avec sauce soja, souvent un peu de dashi. On y trempe les fondues, le poisson et le tofu.

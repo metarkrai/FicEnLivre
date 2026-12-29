@@ -1,0 +1,36 @@
+nom: Whole barbecued pork ribs
+en_clair: A whole rack of pork ribs, then cut up.
+resume: The whole piece, ribs included, cooked gently: the meat against the bone is the best.
+legendes: Whole pork ribs on the grill: cover | A whole rack of ribs: p.90 | The brick hearth: p.91 | Cutting between the bones: p.91 | Pork ribs on the grill: p.22: p.22 | Everyone finishes the sauce to their taste: p.22: p.22
+
+## The essentials
+The whole rack cooked in one piece over a hearth, then cut between the bones. Japan mostly knows separate ribs; the whole version comes from American contests, with a base sauce each finishes to taste before grilling and eating their own ribs.
+{{t15-travers-couverture}} {{t15-travers-plateau}} {{t15-travers-barbecue}} {{t19-ribs-gril}} {{t19-ribs-sauces}}
+## Technique
+Long indirect cooking: coals to the side, lid closed. Remove the membrane on the bone side so seasoning penetrates.
+{{t15-travers-decoupe}}
+## Good to know
+Cook pork through.
+
+## Simple recipe
+### Ingredients
+- 1.5 kg pork ribs in one piece
+- 1 tablespoon coarse salt
+- 3 tablespoons soy sauce
+- 2 tablespoons honey
+- 1 garlic clove and a piece of ginger, grated
+
+### Steps
+1. Pull off the thin membrane on the bone side with a cloth.
+2. Mix soy, honey, garlic and ginger, salt the meat and coat it.
+3. Leave in the fridge at least 3 hours.
+4. Bake at 150 °C conventional (130 °C fan) for 2 and a half hours, bone side down, under baking paper.
+5. Uncover, brush with the marinade, boiled first, and brown 15 minutes at 200 °C.
+6. Check the meat is cooked through (at least 70 °C) and cut between the bones.
+
+## Detailed recipe
+On the barbecue: indirect heat at 150-165 °C, about 3 hours.
+
+## Glossary
+- スペアリブ pork ribs
+- 炉 (ろ) hearth

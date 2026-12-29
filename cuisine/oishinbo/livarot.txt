@@ -1,0 +1,53 @@
+nom: Livarot
+japonais: リヴァロ
+litteral: 
+romaji: rivaro
+anglais: Livarot
+francais: livarot
+en_clair: Fromage normand à croûte lavée, très odorant.
+autres_noms: 
+theme: fromages
+liens: fromages, kusaya, funazushi
+pays: Japon
+saveur: salé
+familles: laitage
+type: ingrédient
+etiquettes: fromage, croûte lavée, Normandie
+tome: 5
+chapitre: 40
+episode: 
+image: t05-livarot-g1.jpg
+planches: t05-livarot-g1.jpg | Tranches de livarot
+statut: à vérifier
+resume: Fromage normand de lait de vache à croûte lavée, ceinturé de lisières.
+note_interne: 
+sources: 
+verification: 
+photos: mw-040-livarot.jpg | le livarot
+notes_mw: oui
+
+## L'essentiel
+Le livarot est un fromage AOP du Pays d'Auge, en Normandie : lait de vache, pâte molle, croûte lavée orangée, odeur très prononcée mais pâte souple et douce. Comme le [[kusaya]] ou le [[funazushi]], il cache des saveurs fines sous une odeur forte. Son odeur et sa couleur sont liées à la bactérie Brevibacterium linens, comme pour le pont-l'évêque.
+{{mw-040-livarot}} {{t05-livarot-g1}}
+## Croûtes lavées et autres
+L'affinage en cave humide, avec brossage et lavage à la saumure, fait la croûte. Le gruyère, souvent rangé avec l'emmental parmi les pâtes « nettoyées », est en réalité à croûte lavée à la saumure (pas au vin), ce qui le rend plus ferme et peut-être moins odorant.
+## Servir
+À température ambiante, avec du pain et du cidre. Le conserver enveloppé dans du papier, au bac à légumes.
+
+## Recette simple
+### Ingrédients
+- 1 livarot bien affiné, sorti du réfrigérateur 1 heure avant
+- 4 tranches de pain de campagne
+- 1 verre de cidre brut ou de vin blanc sec
+
+### Étapes
+1. Sortez le fromage 1 heure à l'avance, pour que la pâte devienne souple.
+2. Coupez-le en lamelles, croûte comprise, ou retirez la croûte si son goût est trop fort.
+3. Servez avec le pain et le cidre.
+
+## Recette détaillée
+La croûte se mange, mais son goût est plus marqué : il est possible de la retirer. On évite de couper le fromage trop longtemps à l'avance, car l'odeur se développe à l'air.
+
+## Lexique
+- チーズ (ちーず) fromage
+- 洗いチーズ (あらいちーず) fromage à croûte lavée

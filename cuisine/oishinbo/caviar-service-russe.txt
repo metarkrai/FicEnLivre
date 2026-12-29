@@ -1,0 +1,59 @@
+nom: Caviar à la russe
+japonais: キャビア
+litteral: 
+romaji: kyabia
+anglais: caviar, served Russian style
+francais: caviar
+en_clair: Œufs d'esturgeon salés, servis frais sur du pain noir, avec de la vodka glacée.
+autres_noms: 
+theme: 
+liens: sake, caviar-chazuke, tonburi, ikura-artificiel
+pays: Russie
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: œufs de poisson, vodka, pain noir, conserve
+tome: 12, 30, 57
+chapitre: 104, 273, 274, 523
+episode: 
+image: t12-caviar-service-russe-g1.jpg
+planches: t12-caviar-service-russe-g1.jpg | Le caviar à la cuillère, sur le pain noir ; t12-caviar-service-russe-g2.jpg | La boîte ouverte, le pain en tranches fines; t30-caviar-plateau.jpg | Le caviar et ses accompagnements : p.36; t30-caviar-condiments.jpg | Oignon, blanc et jaune d'œuf, pain noir : p.37; t30-caviar-cuillere.jpg | Le caviar nature, à la cuillère : p.39; t57-faux-caviar.jpg | Un faux caviar et ses garnitures : p.128
+statut: à vérifier
+resume: Le caviar se sert très frais, avec une cuillère qui ne le fausse pas, sur du pain noir en tranches fines, avec de la vodka glacée.
+note_interne: Chapitre : exposition sur l'or ; le caviar est servi à la russe avec une cuillère en or (manche en forme d'esturgeon), parce que les autres métaux changent le goût. Esturgeons de la mer Caspienne. Vodka et pain noir en fines tranches. Le chapitre insiste sur le tas généreux de caviar sur le pain. Pas de quantité, pas de marque retenue.
+sources: 
+verification: Cuillère : nacre, corne ou os plutôt que métal courant, à confirmer avec une source d'épicerie fine.
+
+## L'essentiel
+Le caviar, œufs d'esturgeon doucement salés, se sert à la russe glacé, avec de la vodka, sur de très fines tranches de pain noir : le salé fin ressort d'autant mieux que le pain est neutre et ferme.
+{{t12-caviar-service-russe-g1}} {{t12-caviar-service-russe-g2}}
+## Technique
+- **La cuillère** : fer et argent donnent un goût métallique ; nacre, corne ou or.
+- **Le pain** : noir de seigle, tranché très fin ; couche de caviar généreuse, sans écraser les œufs.
+- **La boisson** : vodka très froide, à petites gorgées entre deux bouchées.
+- **Le froid** : la boîte reste sur la glace jusqu'au dernier moment.
+## Deux écoles
+L'une ajoute oignon haché, blanc et jaune d'œuf dur écrasés, citron et pain noir, puis de la vodka. L'autre juge ces garnitures bonnes pour un caviar moyen : un très bon caviar se mange seul, sur la langue, avec une cuillère en or. Voir aussi [[caviar-chazuke]] et [[tonburi]].
+{{t30-caviar-plateau}} {{t30-caviar-condiments}} {{t30-caviar-cuillere}}
+## Les imitations
+Un faux caviar peut être fait d'œufs de poissons d'eau douce de la famille de la carpe, teints pour ressembler à l'esturgeon : grains petits, sans rondeur en bouche.
+{{t57-faux-caviar}}
+
+## Recette simple
+### Ingrédients
+- 50 g de caviar d'esturgeon, en boîte, très frais
+- 4 tranches de pain noir de seigle, coupées très fines
+- De la vodka bien glacée
+- De la glace pilée pour poser la boîte
+
+### Étapes
+1. Posez la boîte fermée sur un lit de glace pilée une demi-heure avant de servir.
+2. Coupez le pain noir en tranches très fines, puis en carrés ou en triangles.
+3. Ouvrez la boîte au dernier moment, sans remuer le caviar, et prélevez-le avec une cuillère de nacre ou de corne.
+4. Posez une grosse cuillerée de caviar sur chaque tranche de pain, sans l'écraser.
+5. Servez aussitôt avec un petit verre de vodka glacée.
+
+## Lexique
+- キャビア caviar
+- 黒パン (くろパン) pain noir
+- ウォッカ vodka

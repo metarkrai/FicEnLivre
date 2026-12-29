@@ -1,0 +1,26 @@
+nom: Apple toast
+en_clair: Apple slices sautéed with sugar on buttered toast.
+resume: Apple slices 5 to 7 mm thick, sautéed with sugar on medium heat without overcooking, on toast.
+legendes:  | Cutting the apple, Cooking the apple |  | Arranging the apples on the bread
+
+## The essentials
+Cooked apples on toast, a late-night snack: keep their shape with a short cooking.
+{{ds-100-large}} {{ds-etape-0345}}
+## Technique
+Overcooked, the apple collapses and loses half its taste. More sugar and plenty of butter give body.
+{{ds-etape-0346}} {{ds-etape-0347}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- apple: 1
+- sugar: 50 g
+- butter: to taste
+- sandwich bread: 2 slices
+
+### Steps
+1. Sauté the apples with the sugar on medium heat without overcooking.
+2. Arrange on the buttered toast.
+
+## Glossary
+- 林檎 (りんご) apple
+- トースト toast

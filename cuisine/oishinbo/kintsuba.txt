@@ -1,0 +1,50 @@
+nom: Kintsuba (pavés de haricots enrobés et dorés)
+japonais: 金つば
+litteral: 
+romaji: 
+anglais: Kintsuba
+francais: 
+en_clair: Des carrés de pâte de haricots en grains, enrobés d’une pâte légère et dorés.
+autres_noms: 
+theme: wagashi
+liens: wagashi, anko, azuki, kanten
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: plat
+etiquettes: kintsuba, tsubu-an, kanten, plaque
+tome: 56
+chapitre: 510
+pages: 
+episode: 
+image: t56-kintsuba.jpg
+planches: t56-kintsuba.jpg | Les kintsuba dorés à la plaque : p.34
+statut: à vérifier
+resume: Un wagashi simple où l’on sent les grains.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/184987770106676256
+verification: tome 56 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La pâte de haricots à grains entiers ([[anko|tsubu-an]]) est prise en forme de pain comme un yōkan, coupée en cubes, puis chacune des six faces est trempée dans de la farine délayée à l’eau et dorée sur la plaque. La fine croûte maintient la forme sans cacher le haricot.
+
+## À savoir
+La plaque et le sucre brûlent : travaillez à feu doux.
+
+## Recette simple
+### Ingrédients
+- 300 g de tsubu-an
+- 2 g d’agar-agar en poudre
+- 100 ml d’eau
+- 1 cuillère à soupe de farine de riz gluant
+- 5 cuillères à soupe de farine
+- 1 cuillère à soupe de sucre
+- 5 cuillères à soupe d’eau
+- un peu d’huile
+
+### Étapes
+1. Faites bouillir l’agar dans l’eau 1 minute.
+2. Hors du feu, mêlez le tsubu-an, coulez dans un moule filmé d’environ 13 × 10 cm et laissez prendre au réfrigérateur 1 heure.
+3. Coupez en 12 cubes.
+4. Mélangez la farine de riz, la farine, le sucre et l’eau sans grumeaux.
+5. Huilez légèrement une poêle à feu doux, trempez une face à la fois et dorez-la.

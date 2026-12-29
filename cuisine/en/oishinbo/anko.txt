@@ -1,0 +1,34 @@
+nom: Anko
+en_clair: Sweet bean paste.
+resume: Sweet bean paste.
+litteral: filling (of a sweet)
+legendes: Boiling the beans in a big cauldron: p.63 | The machine that separates the skins: p.63 | The paste pressed in a bag: p.64 | The paste left to drain on a cloth: p.65
+legendes_photos: anko tonkatsu
+
+## The essentials
+A sweet bean paste, usually of azuki. Tsubuan: beans kept whole. Koshian: smooth, skins removed. A careful anko is a light paste with no heavy taste, far from slapdash [[wagashi]].
+{{t56-an-cuisson}} {{mw-063-anko}}
+## Technique
+Cook the beans, throw away the first water, sweeten once tender.
+{{t56-an-broyage}} {{t56-an-presse}} {{t56-an-caisse}}
+
+## A confectioner's koshian
+Tanba [[azuki]] stored around 10 °C, washed the day before, cooked, the first water discarded just once. A machine separates the skins; the pulp is rinsed three times, the scum thrown out, then pressed in a bag. The sugar (shiro-zarame) is dissolved and boiled first, then the raw paste added in three goes and worked. It spends 2 to 3 days in a box with an openwork base so the syrup drains.
+
+## Simple recipe
+### Ingredients
+- 200 g dried azuki
+- 200 g sugar
+- 150 ml water for the syrup
+- a pinch of salt
+
+### Steps
+1. Wash the beans. Cover with water, boil 3 minutes and drain.
+2. Cover with fresh water and cook gently 40 minutes or more until they crush.
+3. Press through a sieve, rinsing with water to remove the skins.
+4. Pour the purée into a cloth, rinse and squeeze.
+5. Boil sugar and water, add the paste and stir over medium heat until thick. Add salt and cool flat.
+
+## Glossary
+- 餡 (あん) sweet bean paste
+- 小豆 (あずき) azuki bean

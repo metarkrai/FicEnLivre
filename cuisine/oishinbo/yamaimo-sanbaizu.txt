@@ -1,0 +1,45 @@
+nom: Igname en julienne au vinaigre
+japonais: 山芋の細切り 酢醤油
+litteral: 
+romaji: 
+anglais: Shredded mountain yam with vinegar soy
+francais: 
+en_clair: Une julienne d’igname crue, vinaigre-soja et nori.
+autres_noms: 
+theme: 
+liens: yamaimo-nukazuke, cuisine-nausees
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: igname, vinaigre, nori
+tome: 51
+chapitre: 466
+pages: 
+episode: 
+image: t51-yamaimo.jpg
+planches: t51-yamaimo.jpg | L’igname en julienne au vinaigre : p.64; t51-yamaimo-cru.jpg | L’igname de montagne : p.64
+statut: à vérifier
+resume: Frais, croquant, un peu acide.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/394184092221964685
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+L’igname de montagne est coupée en fines lanières, arrosée de vinaigre et de soja et parsemée de nori.
+
+## À savoir
+L’igname crue peut irriter la peau et provoque des allergies.
+
+## Recette simple
+### Ingrédients
+- 200 g d’igname (nagaimo)
+- 1 cuillère à soupe de vinaigre
+- 1 cuillère à café de sauce de soja
+- 50 ml d’eau
+- Nori émietté
+
+### Étapes
+1. Pelez et coupez en lanières de 3 mm.
+2. Mélangez vinaigre, soja et eau.
+3. Arrosez au dernier moment et parsemez de nori.

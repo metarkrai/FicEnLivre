@@ -1,0 +1,8 @@
+nom: Stone mill
+en_clair: Stone mill for grinding cereals.
+resume: Stone mill for grinding cereals.
+## The essentials
+Two large stacked millstones, or a small pounding pestle. Stone-ground soba heats little: the flour stays fresh and keeps its flavour.
+## Glossary
+- 石臼 (いしうす) stone mill
+- そば粉 buckwheat flour

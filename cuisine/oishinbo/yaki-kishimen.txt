@@ -1,0 +1,52 @@
+nom: Kishimen sauté
+japonais: 焼ききしめん
+litteral: 
+romaji: yaki-kishimen
+anglais: 
+francais: 
+en_clair: Nouilles plates sautées à l'huile d'arachide, sauce ail-gingembre-shoyu.
+autres_noms: 
+theme: nouilles
+liens: udon, shoyu
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nouilles, sauté
+tome: 
+tome_jeu_ds: 65
+chapitre: 
+episode: 
+image: ds-057-sq.jpg
+planches: ds-057-large.jpg |; ds-etape-0018.jpg | Préparer la sauce; ds-etape-0019.jpg | Cuire les kishimen; ds-etape-0020.jpg | ; ds-etape-0021.jpg | Sauter les kishimen; ds-etape-0022.jpg | ; ds-etape-0023.jpg | 
+statut: à vérifier
+resume: Kishimen cuits, rincés en frottant, sautés à feu vif dans l'huile d'arachide avec une sauce shoyu-ail-gingembre.
+note_interne: Fiche tirée du jeu DS (recette n°57) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°57
+verification: 
+
+## L'essentiel
+Des nouilles plates sautées au wok, avec une sauce caramélisée sur la paroi.
+{{ds-057-large}} {{ds-etape-0018}}
+## Technique
+Frotter les nouilles sous l'eau courante pour ôter le gluant ; verser la sauce sur la paroi du wok ; les saisir jusqu'à de petites taches brun foncé, en faisant des pauses pour les écouter crépiter. La cuisson des nouilles reste affaire de goût.
+{{ds-etape-0019}} {{ds-etape-0020}} {{ds-etape-0021}} {{ds-etape-0022}} {{ds-etape-0023}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- kishimen : 200 g
+- ail : 1 gousse(s)
+- gingembre : 1 morceau(x)
+- shoyu : 2 c. à soupe
+- huile d'arachide : 2 c. à soupe
+
+### Étapes
+1. Cuisez les kishimen, rincez en frottant, égouttez bien.
+2. Sautez à feu vif dans l'huile d'arachide.
+3. Versez la sauce sur la paroi, mêlez vite.
+4. Laissez attacher de temps en temps pour dorer.
+
+## Lexique
+- 焼き (やき) grillé, sauté
+- きしめん kishimen
+- 生姜 (しょうが) gingembre

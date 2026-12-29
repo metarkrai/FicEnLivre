@@ -1,0 +1,52 @@
+nom: Crème et beurre frais
+japonais: 生クリームとバター
+litteral: «crème crue et beurre»
+romaji: nama-kurīmu to batā
+anglais: fresh cream and butter
+francais: crème et beurre
+en_clair: Crème séparée du lait d’une seule vache, battue sur place.
+autres_noms: 
+theme: 
+liens: pain-frais
+pays: Japon
+saveur: salé
+familles: laitage
+type: fabrication
+etiquettes: 
+tome: 1, 42
+chapitre: 5, 386
+episode: 
+image: t01-beurre-fermier.jpg
+planches: t01-beurre-fermier-g1.jpg | Le bocal et le beurre emballé ; t01-beurre-fermier-g2.jpg | Le poisson à la sauce au beurre; t42-beurre-coupe.jpg | Le beurre baratté juste avant le repas : p.154; t42-beurre-emballage.jpg | Le beurre du commerce s’oxyde une fois ouvert : p.157
+statut: à vérifier
+sources: 
+resume: Crème séparée du lait d’une seule vache, battue sur place.
+photos: mw-005-ecremeuse.jpg | Écrémeuse
+notes_mw: oui
+
+## L'essentiel
+Le beurre est un socle de la cuisine française : si la crème et le beurre sont mauvais, le plat l'est aussi. Le lait du commerce mélange de nombreux troupeaux ; un beurre fermier garde le goût d'un seul.
+{{t01-beurre-fermier-g1}} {{t01-beurre-fermier-g2}}
+## Fabrication
+L'écrémeuse sépare la crème du lait par la force centrifuge : la sortie du haut donne la crème, celle du bas le lait écrémé. Baratter aussitôt donne un beurre ferme, moins humide.
+{{mw-005-ecremeuse}}
+## Fraîcheur
+Le beurre s'oxyde dès sa fabrication, et plus vite encore une fois déballé : traitez-le comme un poisson cru. Le plus savoureux est baratté juste avant le repas, avec le lait du matin ; son goût s'estompe au-delà d'une demi-heure environ.
+{{t42-beurre-coupe}} {{t42-beurre-emballage}}
+## À savoir
+À la maison, utilisez du lait et de la crème pasteurisés.
+
+## Recette simple
+### Ingrédients
+- 50 cl de crème liquide entière pasteurisée, la plus fraîche possible
+- Un grand bocal à vis propre, de l’eau glacée et une pincée de sel (facultatif)
+
+### Étapes
+1. Remplissez le bocal à moitié avec la crème à peine fraîche, puis fermez-le très soigneusement.
+2. Secouez énergiquement jusqu’à ce que des grains jaunes se séparent d’un liquide clair, le babeurre.
+3. Égouttez, puis pétrissez le beurre dans l’eau glacée en changeant l’eau jusqu’à ce qu’elle reste claire.
+4. Salez si vous le souhaitez, emballez dans du papier et gardez au réfrigérateur quelques jours seulement.
+
+## Lexique
+- 牛乳 (ぎゅうにゅう) lait de vache
+- 牧場 (ぼくじょう) ferme d’élevage

@@ -1,0 +1,42 @@
+nom: Riz froid dans la soupe miso froide
+japonais: 冷や飯と冷たい味噌汁
+litteral: 
+romaji: 
+anglais: Cold rice in cold miso soup
+francais: 
+en_clair: Une boule de riz froid déposée dans un bol de soupe miso refroidie, avec du saké frais à côté.
+autres_noms: 
+theme: 
+liens: soupe-miso, sake
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: riz froid, miso, été
+tome: 61
+chapitre: 559
+pages: 
+episode: 
+image: t61-hiyameshi.jpg
+planches: t61-hiyameshi.jpg | Le riz froid dans la soupe miso froide : p.134; t61-hiya-trio.jpg | Miso froid, riz froid et saké frais : p.133
+statut: à vérifier
+resume: Un plaisir rustique que le manga juge irrésistible.
+note_interne: 
+sources: 
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La [[soupe-miso|soupe miso]] bien froide garde son parfum et le riz froid devient plus sucré qu’il n’y paraît tiède. On pose le riz d’un bloc dans le bol et on le mange à la cuillère ou aux baguettes, avec un verre de [[sake|saké]] non chauffé. La manière est peu élégante, admet le manga, mais le goût est net et vigoureux.
+
+## À savoir
+Le riz cuit laissé à température ambiante peut porter Bacillus cereus : réfrigérez-le vite après cuisson.
+
+## Recette simple
+### Ingrédients
+- 1 bol de soupe miso refroidie au réfrigérateur
+- 1 petit bol de riz cuit réfrigéré
+
+### Étapes
+1. Réfrigérez la soupe et le riz.
+2. Versez la soupe dans un bol.
+3. Déposez le riz d’un bloc et mangez aussitôt.

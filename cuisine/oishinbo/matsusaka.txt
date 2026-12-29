@@ -1,0 +1,39 @@
+nom: Bœuf de Matsusaka
+japonais: 松阪牛
+litteral: 
+romaji: Matsusaka-gyū
+anglais: Matsusaka beef
+francais: bœuf de Matsusaka
+en_clair: Bœuf japonais très persillé.
+autres_noms: 
+theme: 
+liens: daikon-frais
+pays: Japon
+saveur: salé
+familles: viande
+type: ingrédient
+etiquettes: 
+tome: 1
+chapitre: 5
+episode: 
+image: t01-matsusaka.jpg
+planches: t01-matsusaka-g1.jpg | La grillade sur le brasero
+statut: à vérifier
+sources: 
+resume: Bœuf japonais très persillé.
+photos: mw-005-boeuf.jpg | Sashimi de bœuf de Kōbe
+notes_mw: oui
+
+## L'essentiel
+Le bœuf de Matsusaka (préfecture de Mie) est l'un des trois grands wagyū du Japon, avec ceux de Kōbe et de Yonezawa. Une pratique d'élevage citée : de la bière pour stimuler l'appétit. Plus la viande est persillée, plus elle est tendre.
+{{t01-matsusaka-g1}}
+## À table
+Filet grillé sur une grille, avec daikon râpé, sauce sésame, ponzu ou wasabi-shōyu. On le sert aussi en sashimi (la photo montre du bœuf de Kōbe).
+{{mw-005-boeuf}}
+## À savoir
+La viande de bœuf crue présente un risque d'intoxication : pas de recette crue ici.
+
+## Lexique
+- 松阪牛 (まつさかうし) bœuf de Matsusaka
+- 網焼き (あみやき) grillé sur grille
+- 大根おろし (だいこんおろし) daikon râpé

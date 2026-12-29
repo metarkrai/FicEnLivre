@@ -1,0 +1,34 @@
+nom: Kimchi
+en_clair: Korean fermented vegetables.
+resume: Korean fermented vegetables.
+litteral: soaked vegetables (probable etymology)
+legendes: Tubs for salting the cabbage | Fish and shellfish brines | Dried Korean chillies | Snipped Chinese chives | Kimchi served in little bowls | The vegetables in their brine | The mul-kimchi broth
+legendes_photos: baechu kimchi | kkakdugi | oi sobagi (stuffed cucumber) | dongchimi | saeu-jeot (salted shrimp) | myeolchi-jeot (salted anchovy) | gejang (salted crab) | geutjeot, fermented abalone innards
+
+## The essentials
+Kimchi (김치), Korea's most famous food, is lacto-fermented vegetables, salted then seasoned with chilli, garlic, ginger and often salted seafood, jeotgal (젓갈). Its aroma comes from the union of fermented vegetables and marine amino acids; some industrial products replace these with a chemical enhancer. Good kimchi is never too hot: Korean chilli is mellow.
+{{mw-084-baechu}} {{t10-kimchi-bacs}} {{t10-kimchi-piments}} {{t10-kimchi-nira}}
+## Varieties
+The best known is baechu-kimchi (배추김치), with napa cabbage. Also kkakdugi (깍두기, cubed radish), oi sobagi (오이소박이, stuffed cucumber) and dongchimi (동치미, radish in brine). These are banchan (반찬), side dishes served with the meal.
+{{mw-084-kkakdugi}} {{mw-084-oisobagi}} {{mw-084-dongchimi}} {{t10-kimchi-bols}}
+## Water kimchi
+[[mul-kimchi]], in a clear brine without thick chilli paste, is drunk like a cold soup.
+{{t50-mul-legumes}} {{t50-mul-bouillon}}
+## Jeotgal
+Saeu-jeot (새우젓, shrimp), myeolchi-jeot (멸치젓, anchovy) and gejang (게장, crab), among others.
+{{t10-kimchi-saumures}} {{mw-084-saeujeot}} {{mw-084-myeolchijeot}} {{mw-084-gejang}} {{mw-084-geutjeot}}
+
+## Detailed recipe
+The chapter compares a shop's kimchi and a hotel's. The shop's is richer: raw oyster, abalone, pear, finely cut Chinese chives and kombu, with salted seafood (small shrimp, small salted fish, pine nuts, crab). Its taste comes from lactic fermentation, the umami of the vegetables and the amino acids of the fish. The hotel kimchi contains only garlic, salt and chilli with a chemical seasoning. The chilli must come from Korea: its heat is round, whereas the same seeds sown in Japan give a sharp heat.
+
+## Glossary
+- 김치 (kimchi, coréen) fermented vegetables
+- 배추김치 (baechu-kimchi) cabbage kimchi
+- 깍두기 (kkakdugi) cubed radish kimchi
+- 오이소박이 (oi sobagi) stuffed cucumber
+- 동치미 (dongchimi) radish water kimchi
+- 반찬 (banchan) side dishes
+- 젓갈 (jeotgal) salted seafood
+- 새우젓 (saeu-jeot) salted shrimp
+- 멸치젓 (myeolchi-jeot) salted anchovy
+- 게장 (gejang) marinated crab

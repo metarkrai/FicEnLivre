@@ -1,0 +1,46 @@
+nom: Thon gratté sur l’arête (negitoro, nakaochi)
+japonais: マグロの中落ち・ネギトロ
+litteral: 
+romaji: 
+anglais: Scraped tuna (nakaochi)
+francais: 
+en_clair: La chair grattée sur l’arête et sous la peau du thon, hachée et servie au shiso.
+autres_noms: 
+theme: 
+liens: toro, honmaguro, shiso, wasabi, tako
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: thon, nakaochi, negitoro, sashimi
+tome: 55
+chapitre: 507, 508
+pages: 
+episode: 
+image: t55-thon-entier.jpg
+planches: t55-thon-entier.jpg | Un thon entier : p.181; t55-thon-arete.jpg | La chair restée sur l’arête : p.196; t55-thon-gratte.jpg | La chair grattée à la coquille : p.196; t55-thon-peau.jpg | Le gras raclé sous la peau : p.197; t55-thon-tataki.jpg | Le thon haché servi au shiso : p.179
+statut: à vérifier
+resume: Les morceaux qu’on croit bons à jeter sont les meilleurs.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/anisakis.html
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Après les filets, il reste beaucoup de chair sur l’arête et sous la peau. On la gratte avec une cuillère ou un coquillage, on la hache à peine et on la sert en tataki. La chair près de l’os est pleine de goût, et le gras sous la peau rappelle le [[toro]]. Un critique dédaigne le « negitoro » ; il goûte à l’aveugle et le trouve supérieur à un très bon thon rouge maigre : ces chairs viennent d’un thon frais, jamais congelé. Le poisson et le poulpe comparés viennent d’un restaurant populaire, pas d’une maison chère.
+
+## À savoir
+Famille des scombridés. En France : le thon rouge de Méditerranée, de pêche réglementée, ou le germon. La chair grattée se contamine vite : préparez-la au dernier moment, sur des surfaces propres, et mangez-la aussitôt. Poisson cru : risque de parasites (anisakis). Congelez-le d’abord au moins 24 heures à −20 °C ; vinaigre, sel et wasabi ne suffisent pas. À éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 200 g de parures de thon de qualité sashimi, préalablement congelées
+- 1 cuillère à soupe de ciboule hachée
+- 4 feuilles de shiso
+- gingembre râpé ou wasabi
+- sauce soja
+
+### Étapes
+1. Décongelez le thon au réfrigérateur et épongez-le.
+2. Grattez la chair des fibres avec une cuillère.
+3. Hachez-la à peine au couteau avec la ciboule.
+4. Dressez sur les feuilles de shiso et servez avec gingembre ou wasabi et sauce soja.

@@ -1,0 +1,228 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 12 : Douleur en service continu",
+    "Essai 1 - SHIFT 1"
+   ]
+  },
+  {
+   "n": 8,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 12 : Douleur en service continu",
+    "Essai 2 - SHIFT 1"
+   ]
+  },
+  {
+   "n": 13,
+   "debut": "Episode 6",
+   "niveaux": [
+    "Run 12 : Douleur en service continu",
+    "REPOS 1"
+   ]
+  },
+  {
+   "n": 16,
+   "debut": "Episode 9",
+   "niveaux": [
+    "Run 12 : Douleur en service continu",
+    "SHIFT 2"
+   ]
+  },
+  {
+   "n": 21,
+   "debut": "Episode 14",
+   "niveaux": [
+    "Run 12 : Douleur en service continu",
+    "REPOS 2"
+   ]
+  },
+  {
+   "n": 29,
+   "debut": "Episode 1",
+   "niveaux": [
+    "Run 13 : Célestin sifflote la VOISINE de pallier",
+    "Première journée"
+   ]
+  },
+  {
+   "n": 34,
+   "debut": "Episode 6",
+   "niveaux": [
+    "Run 13 : Célestin sifflote la VOISINE de pallier",
+    "Deuxième journée"
+   ]
+  },
+  {
+   "n": 42,
+   "debut": "Episode 14",
+   "niveaux": [
+    "Run 13 : Célestin sifflote la VOISINE de pallier",
+    "Troisième journée"
+   ]
+  },
+  {
+   "n": 47,
+   "debut": "Episode 19",
+   "niveaux": [
+    "Run 13 : Célestin sifflote la VOISINE de pallier",
+    "Troisième nuit"
+   ]
+  },
+  {
+   "n": 51,
+   "debut": "Episode 23",
+   "niveaux": [
+    "Run 13 : Célestin sifflote la VOISINE de pallier",
+    "Quatrième journée"
+   ]
+  },
+  {
+   "n": 57,
+   "debut": "Episode 29",
+   "niveaux": [
+    "Run 13 : Célestin sifflote la VOISINE de pallier",
+    "La pure soirée, première partie (21h00 – 00h00)"
+   ]
+  },
+  {
+   "n": 64,
+   "debut": "Episode 36",
+   "niveaux": [
+    "Run 13 : Célestin sifflote la VOISINE de pallier",
+    "La pure soirée, deuxième partie (1h00-3h30)"
+   ]
+  },
+  {
+   "n": 72,
+   "debut": "Episode 44",
+   "niveaux": [
+    "Run 13 : Célestin sifflote la VOISINE de pallier",
+    "La pure soirée, troisième et dernière partie (3h30-5h00)"
+   ]
+  },
+  {
+   "n": 79,
+   "debut": "Episode 51",
+   "niveaux": [
+    "Run 13 : Célestin sifflote la VOISINE de pallier",
+    "Endgame"
+   ]
+  },
+  {
+   "n": 91,
+   "debut": "Fin choisie",
+   "niveaux": [
+    "Run 13 : Célestin sifflote la VOISINE de pallier",
+    "Epilogue"
+   ]
+  }
+ ],
+ "masquer": [],
+ "segments_petits": true,
+ "titres": [
+  "avantpropos",
+  "episode1",
+  "recapitulatifdesbonusdecelestin",
+  "episode2",
+  "episode3",
+  "episode4",
+  "episode5",
+  "episode1",
+  "episode2",
+  "episode3",
+  "episode4",
+  "episode5",
+  "episode6",
+  "episode7",
+  "episode8",
+  "episode9",
+  "episode10",
+  "episode11",
+  "episode12",
+  "episode13",
+  "episode14",
+  "episode15",
+  "episode16",
+  "episode17",
+  "episode18",
+  "episode19",
+  "episode20",
+  "episode21",
+  "episode1",
+  "episode2",
+  "episode3",
+  "episode4",
+  "episode5",
+  "episode6",
+  "episode7",
+  "episode8",
+  "episode9",
+  "episode10",
+  "episode11",
+  "episode12",
+  "episode13",
+  "episode14",
+  "episode15",
+  "episode16",
+  "episode17",
+  "episode18",
+  "episode19",
+  "episode20",
+  "episode21",
+  "episode22",
+  "episode23",
+  "episode24",
+  "episode25",
+  "episode26",
+  "episode27",
+  "episode28",
+  "episode29",
+  "episode30",
+  "episode31",
+  "episode32",
+  "episode33",
+  "episode34",
+  "episode35",
+  "episode36",
+  "episode37",
+  "episode38",
+  "episode39",
+  "episode40",
+  "episode41",
+  "episode42",
+  "episode43",
+  "episode44",
+  "episode45",
+  "episode46",
+  "episode47",
+  "episode48",
+  "episode49",
+  "episode50",
+  "episode51",
+  "episode52interruptionn1",
+  "episode53interruptionn2",
+  "episode54interruptionn3",
+  "episode55interruptionn4",
+  "episode56",
+  "episode57",
+  "episode58interruptionn5",
+  "episode59",
+  "episode60",
+  "episode61",
+  "episode62",
+  "finchoisie",
+  "findelaissee",
+  "motdelafin",
+  "questionsreponsesavecleslecteurs"
+ ]
+}

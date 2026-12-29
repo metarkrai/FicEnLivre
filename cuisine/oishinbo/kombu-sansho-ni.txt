@@ -1,0 +1,48 @@
+nom: Kombu mijoté aux baies de sanshō
+japonais: 山椒の実と昆布の煮物
+litteral: 
+romaji: 
+anglais: Kombu simmered with sansho berries
+francais: 
+en_clair: Des lanières de kombu mijotées avec beaucoup de bonite séchée et de sauce soja, parfumées à la fin de baies et de feuilles de sanshō.
+autres_noms: 
+theme: 
+liens: kombu, katsuobushi, sansho, shoyu
+pays: Japon
+saveur: salé
+familles: algue
+type: plat
+etiquettes: kombu, sanshō, mijoté
+tome: 61
+chapitre: 555
+pages: 
+episode: 
+image: t61-sansho-ajoute.jpg
+planches: t61-sansho-ajoute.jpg | Le sanshō ajouté au kombu qui mijote : p.42; t61-kombu-sansho.jpg | Le kombu mijoté aux baies de sanshō : p.41
+statut: à vérifier
+resume: Un accompagnement noir et brillant, piquant et parfumé.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/383867808443794476 ; https://macaro-ni.jp/57135
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le [[kombu|kombu]] coupé en fines lanières cuit avec une bonne quantité de [[katsuobushi|katsuobushi]] et un mélange de sauce soja claire (usukuchi) et foncée. Quand le kombu est très tendre, on ajoute les baies de [[sansho|sanshō]] et quelques feuilles, on redonne un bouillon et on laisse reposer à couvert. Il doit avoir du parfum et un joli brillant.
+
+## À savoir
+Le sanshō engourdit la langue : dosez selon les convives. Le kombu apporte beaucoup d’iode, à consommer en petites portions.
+
+## Recette simple
+### Ingrédients
+- 50 g de kombu (celui qui a servi au bouillon)
+- 30 g de katsuobushi
+- 2 cuillerées à soupe de saké et de mirin
+- 1 cuillerée à soupe de sucre
+- 2 cuillerées à soupe de sauce soja
+- 100 ml d’eau
+- 2 cuillerées à soupe de sanshō au naturel
+
+### Étapes
+1. Coupez le kombu en fines lanières.
+2. Portez à ébullition avec la bonite, l’eau et l’assaisonnement.
+3. Cuisez 10 à 15 minutes en remuant jusqu’à ce que le jus disparaisse.
+4. Ajoutez le sanshō, donnez un bouillon et laissez reposer 10 minutes.

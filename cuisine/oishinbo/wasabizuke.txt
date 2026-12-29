@@ -1,0 +1,45 @@
+nom: Wasabi-zuke (wasabi à la lie de saké)
+japonais: わさび漬け
+litteral: 
+romaji: 
+anglais: Wasabi-zuke (wasabi pickled in sake lees)
+francais: 
+en_clair: Des tiges et feuilles de wasabi hachées, salées, puis pétries avec de la lie de saké : un condiment piquant et parfumé.
+autres_noms: 
+theme: 
+liens: wasabi, sake, natto
+pays: Japon
+saveur: salé
+familles: légume
+type: condiment
+etiquettes: wasabi, lie de saké, condiment, fermentation
+tome: 61
+chapitre: 559
+pages: 
+episode: 
+image: t61-natto-wasabi.jpg
+planches: t61-natto-wasabi.jpg | Le wasabizuke mêlé au nattō haché : p.129
+statut: à vérifier
+resume: Dans le manga, on le mêle au nattō sur le riz chaud.
+note_interne: La source officielle ne donne pas de quantités : proportions reconstruites.
+sources: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/wasabi_zuke.html
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On hache le [[wasabi|wasabi]] (tiges, feuilles, un peu de racine), on le sale une nuit, on l’essore puis on le pétrit avec la lie de saké (sakekasu, le résidu du pressage du [[sake|saké]]). Le pétrissage fait monter le piquant ; on attend 2 à 3 jours. Le manga le mélange à du [[natto|nattō]] haché avec un peu de sauce soja.
+
+## À savoir
+La lie de saké contient de l’alcool : à éviter pour les enfants et les femmes enceintes. À garder au froid.
+
+## Recette simple
+### Ingrédients
+- 150 g de tiges et feuilles de wasabi (ou tiges de moutarde et un peu de wasabi râpé)
+- 1 cuillerée à café de sel
+- 150 g de lie de saké souple
+- 1 cuillerée à soupe de sucre
+
+### Étapes
+1. Hachez finement, salez et laissez une nuit au froid.
+2. Essorez fortement.
+3. Pétrissez avec la lie et le sucre.
+4. Enfermez dans un bocal et attendez 2 jours au froid.

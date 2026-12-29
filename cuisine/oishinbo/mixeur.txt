@@ -1,0 +1,31 @@
+nom: Blender
+japonais: ミキサー
+litteral: 
+romaji: mikisā
+anglais: 
+francais: 
+en_clair: Appareil pour broyer et mélanger : jus, soupes.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, appareil électrique
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Appareil pour broyer et mélanger : jus, soupes.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°38
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Sert à broyer aliments et poudres ; jus maison et soupes.
+
+## Lexique
+- ミキサー mixeur

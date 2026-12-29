@@ -1,0 +1,48 @@
+nom: Huîtres frites sautées au poireau et au gingembre
+japonais: 牡蠣の葱生姜炒め
+litteral: 
+romaji: 
+anglais: Fried oysters with leek and ginger
+francais: 
+en_clair: Des huîtres enrobées, frites, puis sautées avec poireau et gingembre.
+autres_noms: 
+theme: australie
+liens: osechi, kaki-fry, australie
+pays: Japon / Australie
+saveur: salé
+familles: coquillage
+type: plat
+etiquettes: osechi, australie
+tome: 59
+chapitre: 544
+pages: 
+episode: 
+image: t59-huitres-sautees.jpg
+planches: t59-huitres-sautees.jpg | Huîtres frites puis sautées au gingembre : p.187; t59-parc-huitres.jpg | Les parcs à huîtres de la Hawkesbury : p.187
+statut: à vérifier
+resume: Le plat d’huîtres de l’osechi australien, façon cuisine chinoise.
+note_interne: Friture des huîtres recoupée avec une recette japonaise publiée ; assaisonnement reconstitué.
+sources: https://delishkitchen.tv/recipes/219671797530886427
+verification: tome 59 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Sur le plateau de l’[[osechi]] composé avec des produits d’Australie, les huîtres sont enrobées, passées à l’huile, puis sautées au poireau (negi) et au gingembre. Elles viennent de l’estuaire de la rivière Hawkesbury, près de Sydney, où l’élevage s’est développé avec l’aide d’un institut japonais, selon le manga. Voir aussi [[kaki-fry|les huîtres panées (kaki fry)]].
+
+## À savoir
+Huîtres cuites à cœur (au moins 85 °C à cœur pendant environ 1 minute et demie contre les virus). Jeter celles qui sont ouvertes avant cuisson ou qui sentent mauvais.
+
+## Recette simple
+### Ingrédients
+- 12 huîtres décoquillées
+- 1 blanc de poireau
+- 10 g de gingembre
+- 2 cuillères à soupe de fécule
+- 1 cuillère à soupe de saké
+- 1 cuillère à soupe de sauce soja
+- Huile
+
+### Étapes
+1. Rincez les huîtres, séchez-les bien et enrobez-les de fécule.
+2. Faites-les frire dans 1 à 2 cm d’huile environ 3 minutes, puis égouttez.
+3. Videz l’huile, faites revenir le poireau en tronçons et le gingembre en filaments.
+4. Remettez les huîtres, ajoutez saké et soja, enrobez 30 secondes et servez.

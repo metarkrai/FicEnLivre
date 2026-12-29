@@ -1,0 +1,21 @@
+nom: Zaru-dōfu
+en_clair: Tofu drained in a basket.
+resume: Tofu drained in a basket.
+litteral: basket tofu
+legendes: Ladling the curds into a cloth-lined basket | Drained under its own weight
+
+## The essentials
+Fresh warm [[tofu|tofu]] curd ladled into a cloth-lined basket drains 5 minutes under its own weight with nothing on top: firmer than silken yet very soft, keeping some tasty whey.
+{{t22-zaru-puiser}} {{t22-zaru-bloc}}
+## At table
+Soy sauce, bonito-kombu dashi, or miso with sanshō pepper. Very fragile, it can be fried wrapped in thin Japanese paper.
+
+## Simple recipe
+### Ingredients (serves 2)
+- fresh curds from [[kumidashi-dofu]] (500 ml soy milk and nigari)
+
+### Steps
+1. Line a small sieve with a damp fine cloth.
+2. Ladle the curds into it without breaking them.
+3. Let drain for 5 minutes without pressing.
+4. Serve at once with the chosen sauce.

@@ -1,0 +1,13 @@
+nom: Steamer basket
+en_clair: Wooden or bamboo basket set over a container for steaming.
+resume: Wooden or bamboo basket set over a container for steaming.
+legendes: The seiro and its slatted tray | Stacked steamers | Soba served on the seiro
+
+## The essentials
+The steaming basket set over a pot of simmering water: glutinous rice (sekihan), chawanmushi, filled buns (manju), dim sum served in their little basket, meat or fish on a plate. The slatted tray of cold soba keeps the name, from when they were steamed.
+{{t43-seiro-claie}} {{t43-seiro-etages}} {{t43-seiro-soba}}
+
+## Glossary
+- 蒸籠 (せいろ) steamer basket
+- 赤飯 (せきはん) glutinous rice with red beans
+- 茶碗蒸し (ちゃわんむし) steamed savoury custard

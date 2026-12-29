@@ -1,0 +1,19 @@
+nom: Umami
+en_clair: The savoury taste, alongside sweet, salty, sour, bitter.
+resume: The savoury taste, alongside sweet, salty, sour, bitter.
+litteral: delicious taste
+legendes: Five jars: three stocks and two sauces: p.180
+
+## The essentials
+In everyday Japanese, umami (旨味) means "good taste, savour". The word entered science in 1908 with Professor Kikunae Ikeda, for the flavour of kombu then katsuobushi dashi; it is now the fifth basic taste. Ikeda also isolated and synthesised monosodium glutamate.
+## The three carriers
+- Glutamate: [[kombu]], soy sauce, fish sauce, vegetables.
+- Inosinate: [[katsuobushi]], dried fish, meat, poultry.
+- Guanylate: dried shiitake.
+## The pairing
+Glutamate and inosinate together strengthen the taste markedly: the principle of mixed dashi and the key to a ramen broth. Five flasks show it: Japanese dashi, Chinese ham stock, veal stock, raw soy sauce and nam pla.
+{{t38-cinq-flacons}}
+Disodium inosinate (E631), an additive naturally present in fish and meat, is said to have no umami taste of its own but to lower the perception threshold and boost the umami present; it is often paired with glutamate.
+
+## Glossary
+- 旨味 (umami) savoury taste

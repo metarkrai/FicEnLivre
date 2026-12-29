@@ -1,0 +1,42 @@
+nom: Champignons : shiitaké, truffe, champignon de Paris
+japonais: きのこ
+litteral: 
+romaji: kinoko
+anglais: 
+francais: 
+en_clair: Shiitaké, truffe, champignon de Paris et sa version géante.
+autres_noms: 
+theme: 
+liens: champignons-farcis-gratin, soupe-champignons, champignon-teriyaki, ise-ebi-truffe, champignon-salade-goma, champignon-kani-tempura, champignon-gratin-blanc
+pays: Japon
+saveur: 
+familles: champignon
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, champignon
+tome: 45, 59
+chapitre: 405, 538, 539
+episode: 
+image: t45-champ-ouverts.jpg
+planches: t45-champ-ouverts.jpg | Champignons de Paris à chapeau ouvert : p.22; t45-champ-ouvert-ferme.jpg | Chapeau ouvert et chapeau fermé : p.25; t59-salade-champignons.jpg | Salade de champignons de Paris crus : p.62; t59-champignons-sol.jpg | Le champignon de Paris, né en forêt : p.73; t59-champignonniere.jpg | La champignonnière : 18 à 19 °C et 70 % d'humidité : p.75; t59-champignon-geant.jpg | Deux ou trois jours de plus et il devient géant : p.77
+statut: à vérifier
+resume: Shiitaké, truffe, champignon de Paris et sa version géante.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## Le champignon de Paris
+« Mushroom » désigne en anglais tous les champignons ; au Japon, c'est le tsukuritake. Il donne le meilleur avec de l'huile ou du lait et de la chaleur : texture lisse, parfum qui monte. Au Japon on le mange surtout avant l'ouverture du chapeau ; laissé grandir, il prend un goût plus profond, « adulte », un arôme plus fort, une chair charnue et tendre au grain fin. Voir [[champignon-salade-goma|la salade]], [[champignon-kani-tempura|les tempuras]], [[champignon-gratin-blanc|le gratin]] et [[champignons-farcis-gratin|les champignons farcis gratinés]]. Cru en salade, le choisir très frais et bien nettoyé.
+{{t45-champ-ouverts}} {{t45-champ-ouvert-ferme}} {{t59-salade-champignons}} {{t59-champignons-sol}}
+## En champignonnière
+En Nouvelle-Galles du Sud, on le cultive sur un compost de paille de blé, coques de graines de coton et fiente de poule, préparé en 7 jours. Ensemencé puis mis en sacs, il pousse à 18-19 °C et 70 % d'humidité ; les premiers sortent après environ 4 semaines, puis on récolte 4 fois en 4 semaines. Laissé 2 ou 3 jours de plus, il dépasse 10 cm de chapeau.
+{{t59-champignonniere}} {{t59-champignon-geant}}
+## Le shiitake
+Un des meilleurs champignons. Frais, simplement grillé au charbon, il est excellent ; séché, il est ferme, plus fort en goût et en parfum. Son guanylate, associé à la bonite ou au kombu, multiplie l'umami par dix et plus ; il donne aussi un dashi. Autrefois récolte aléatoire, il est cultivé toute l'année.
+## La truffe
+Elle pousse au pied des arbres, très parfumée ; récoltée dans des zones limitées comme le Périgord et difficile à cultiver, elle compte parmi les trois mets les plus rares. On la râpe crue, on l'insère dans un foie gras, on l'ajoute à un sandwich ou à un beurre doux.
+
+## Lexique
+- 椎茸 (しいたけ) shiitaké
+- トリュフ truffe
+- マッシュルーム champignon de Paris
+- グアニル酸 guanylate

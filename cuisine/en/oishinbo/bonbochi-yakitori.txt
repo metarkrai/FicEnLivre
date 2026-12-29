@@ -1,0 +1,34 @@
+nom: Bonbochi: grilled chicken tail
+en_clair: The fatty tip of the chicken's rump, grilled on a skewer.
+resume: Chicken tail on skewers, seasoned with salt and pepper only.
+litteral: rump
+autres_noms: bonjiri
+legendes: Skewers on a small brazier | The tip of the chicken's rump | The cover keeps the skewers warm | Salt and pepper only | Hens raised with care | Bonbochi with salt: p.55
+
+## The essentials
+Bonbochi (or bonjiri) is the tip of the chicken's tail: almost all fat, under a skin that turns crisp. It is served skewered and salted, on a small lidded brazier that keeps it hot at table.
+{{t29-bonbochi-poulet}} {{t48-bonbochi}} {{t29-bonbochi-brasero}}
+## Technique
+Remove the oil gland (a small yellow spot at the tip) and the little bone, skewer, salt and pepper, grill over low heat so the fat melts and the skin crisps.
+{{t29-bonbochi-gril}} {{t29-bonbochi-cloche}}
+## The quality of the bird
+It matters a lot: the tail of a hastily reared chicken smells strong.
+{{t29-poules}}
+## Good to know
+Cook through (75 °C for 1 minute). No embers in a closed room without ventilation, because of carbon monoxide.
+
+## Simple recipe
+### Ingredients (serves 2)
+- 10 chicken tails (300 g)
+- sea salt and pepper
+- 4 bamboo skewers soaked in water
+
+### Steps
+1. Remove leftover feathers, the oil gland and the little bone with the tip of a knife.
+2. Thread the pieces onto the skewers, not too tightly.
+3. Salt and pepper just before cooking.
+4. Grill over medium-low heat, turning often, until the skin is golden and the inside cooked.
+
+## Glossary
+- ぼんじり (bonjiri) poultry tail
+- 焼き鳥 (やきとり) chicken skewers

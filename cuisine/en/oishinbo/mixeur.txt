@@ -1,0 +1,7 @@
+nom: Blender
+en_clair: Appliance for crushing and blending: juices, soups.
+resume: Appliance for crushing and blending: juices, soups.
+## The essentials
+Used to crush foods and powders; home-made juices and soups.
+## Glossary
+- ミキサー blender

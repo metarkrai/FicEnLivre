@@ -1,0 +1,52 @@
+nom: Ankimo
+japonais: あん肝
+litteral: 
+romaji: ankimo
+anglais: monkfish liver
+francais: foie de lotte
+en_clair: Foie de lotte cuit à la vapeur.
+autres_noms: 
+liens: dashi, daikon-frais, lotte, foie-gras, osechi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: abats, saké, vapeur, ponzu, insolite
+tome: 1, 41
+chapitre: 2, 378
+episode: 1
+image: t01-ankimo.jpg
+planches: t01-ankimo-g1.jpg | Laver le foie au saké ; t01-ankimo-g2.jpg | La marmite vapeur ; t01-ankimo-g3.jpg | La tranche servie; t41-ankimo41.jpg | Le foie de lotte en tranches : p.165
+statut: à vérifier
+resume: Foie de lotte roulé et cuit à la vapeur, souvent surnommé le foie gras de la mer.
+photos: mw-002-ankimo.jpg | Foie de lotte (ankimo)
+notes_mw: oui
+
+## L'essentiel
+L'ankimo est le foie de lotte, un mets bien connu au Japon mais dont le goût s'apprend. Face au [[foie-gras]], il est riche mais net en bouche, et la fraîcheur supprime l'odeur de poisson. C'est une spécialité d'Ibaraki.
+La lotte a un estomac extensible qui lui permet d'avaler de grosses proies, ce que rend possible son absence de côtes.
+{{mw-002-ankimo}} {{t41-ankimo41}}
+## Technique
+On choisit un foie bien gras et très frais, on le lave au saké puis on le cuit simplement à la vapeur, avant de le servir en tranches.
+{{t01-ankimo-g1}} {{t01-ankimo-g2}} {{t01-ankimo-g3}}
+
+## Recette simple
+### Ingrédients
+- 400 g de foie de lotte très frais, ferme et rosé, sans taches (à commander au poissonnier)
+- 1 cuillère à soupe de sel fin et 10 cl de saké pour retirer les odeurs
+- Pour servir : sauce ponzu (soja et agrumes), ciboule émincée, daikon râpé
+
+### Étapes
+1. Étalez le foie, retirez la fine membrane et suivez les veines à la pointe du couteau pour les ôter.
+2. Salez-le sur toutes les faces, laissez-le dégorger 20 minutes, puis rincez-le et essuyez-le avec soin.
+3. Faites-le mariner 20 minutes au frais dans le saké, puis égouttez-le sur du papier absorbant.
+4. Posez les morceaux sur un film alimentaire et roulez-les bien serré pour former un boudin régulier.
+5. Piquez le film pour chasser l'air, puis cuisez le boudin à la vapeur environ 30 minutes, jusqu'à cuisson à cœur.
+6. Laissez refroidir complètement au réfrigérateur, tranchez, puis servez avec le ponzu, la ciboule et le daikon.
+
+## Recette détaillée
+Le dégorgeage au sel puis au lait ou à l'eau salée enlève l'amertume. Après roulage, piquer le film pour chasser l'air. Cuire à cœur, puis laisser une nuit au froid : les tranches se tiennent mieux.
+
+## Lexique
+- 肝 (きも) foie
+- 酒 (さけ) saké

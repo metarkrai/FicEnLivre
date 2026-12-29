@@ -1,0 +1,51 @@
+nom: Cuisine du Kansai et du Kanto
+japonais: 関西と関東
+litteral: l'ouest et l'est du Japon
+romaji: Kansai to Kantō
+anglais: Kansai and Kanto cooking
+francais: 
+en_clair: Ce qui distingue la cuisine d'Osaka-Kyoto de celle de Tokyo.
+autres_noms: Kansai, Kanto
+theme: 
+liens: tempura, unagi-kabayaki, udon, udon-katsuobushi-umeboshi
+pays: Japon
+saveur: salé
+familles: 
+type: thème
+etiquettes: 
+tome: 29
+chapitre: 265
+pages: 50-59
+episode: 
+image: t29-tempura-kansai.jpg
+planches: t29-tempura-kansai.jpg | La tempura pâle du Kansai : p.51; t29-tempura-kanto.jpg | La tempura plus colorée du Kanto : p.51; t29-unagi-kanto.jpg | L’anguille : vapeur puis gril : p.52
+statut: à vérifier
+resume: Tempura, anguille, udon : la querelle de l'ouest et de l'est.
+note_interne: 
+sources: 
+verification: 2026-12-25, tome 29 japonais lu page par page
+photos: mw-066-carte.jpg | le Kansai et le Kantō ; mw-066-coiffure.jpg | la coiffure bunkin takashimada
+notes_mw: oui
+
+## L'essentiel
+À table, le Japon se partage entre le Kansai (Osaka, Kyoto, et par extension tout l'ouest) et le Kantō (Tokyo et tout l'est). Aucune école n'est meilleure : ce sont des goûts et des habitudes, et les clichés qui suivent sont à prendre comme tels.
+{{mw-066-carte}}
+## Deux manières
+- Viande : plutôt du bœuf à l'ouest, du porc à l'est.
+- Poisson : la daurade à l'ouest, le thon à l'est ; le poisson cru se dit « otsukuri » à l'ouest, « sashimi » à l'est.
+- Nattō : peu aimé à l'ouest, apprécié à l'est.
+- Miso : blanc à l'ouest, rouge à l'est.
+- Tempura : pâle, frite dans une huile légère à l'ouest ; colorée par l'huile de sésame à l'est.
+- Anguille : ouverte par le ventre et grillée sans vapeur à l'ouest ; ouverte par le dos, passée à la vapeur entre deux grillades à l'est.
+- Udon : bouillon pâle à l'ouest, foncé et riche en shōyu à l'est, pour une teneur en sel voisine.
+{{t29-tempura-kansai}} {{t29-tempura-kanto}} {{t29-unagi-kanto}}
+« Edomae » désigne à l'origine les poissons de la baie devant Edo, l'ancienne Tokyo.
+## Une fiancée de chaque côté
+Le mariage d'un couple mêlant les deux régions fait revenir ces différences. La mariée traditionnelle porte la coiffure bunkin takashimada (文金高島田).
+{{mw-066-coiffure}}
+
+## Lexique
+- 関西 (かんさい) Kansai
+- 関東 (かんとう) Kanto
+- 江戸前 (えどまえ) de la baie d'Edo
+- 文金高島田 (bunkin takashimada) coiffure de mariée

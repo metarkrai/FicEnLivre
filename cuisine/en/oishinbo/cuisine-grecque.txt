@@ -1,0 +1,25 @@
+nom: Greek cuisine: moussaka and dolmadakia
+en_clair: Aubergine bake, stuffed vine leaves, fish.
+legendes: Moussaka | Dolmadakia | Fish and vine leaves
+legendes_photos: Moussaka | Dolmadakia | Psari plaki | Kakavia | Whole-roasted branzino
+
+## The essentials
+- **Moussaka**: aubergine and minced meat gratin under a creamy topping.
+- **Dolmadakia**: rice and meat rolled in vine leaves, then simmered, with or without sauce.
+- **Kakavia**: fishermen's soup of fish and seafood, close to a Japanese fish hotpot.
+- **Psari plaki**: fish baked with herbs and vegetables.
+- **Whole roast fish**, such as sea bass, much eaten around the Mediterranean.
+{{t03-cuisine-grecque-1}} {{mw-024-moussaka}} {{t03-cuisine-grecque-2}} {{mw-024-dolma}} {{mw-024-kakavia}} {{t03-cuisine-grecque-3}} {{mw-024-plaki}} {{mw-024-bar}}
+
+## Simple recipe
+### Ingredients
+- 30 vine leaves in brine
+- 150 g short-grain rice and 200 g minced meat
+- 1 onion, dill or mint, olive oil and a lemon
+
+### Steps
+1. Rinse the vine leaves, dip them one minute in boiling water and cut off the stems.
+2. Mix the raw rice, meat, chopped onion, herbs, salt and a dash of oil.
+3. Put a spoonful of filling on each leaf, fold in the sides then roll, not too tight.
+4. Pack them tightly in a pan, pour over lemon and oil, cover with water and set a plate on top.
+5. Simmer covered until the rice is tender and the meat cooked through.

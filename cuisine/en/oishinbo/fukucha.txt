@@ -1,0 +1,26 @@
+nom: Fukucha
+en_clair: Auspicious tea: roasted black bean and kombu knot.
+resume: New Year tea: dry-roasted black bean and a kombu knot in the cup.
+legendes:  | Dry-roasting the black beans, toasting the kombu | Making the fukucha |  | A bowl of tea with bean and kombu | Roasted black beans and flame-toasted kombu
+
+## The essentials
+Fukucha, a good-luck tea, is drunk at New Year, at Setsubun and on happy occasions: black soybeans dry-roasted until the skin cracks and [[kombu|kombu]] (2 cm knotted strips), with hot water poured over. Pickled plums or sanshō are sometimes added.
+{{ds-104-large}} {{t27-bol}}
+## Technique
+Passing the kombu over a flame removes excess sea taste; the roasted bean adds aroma. Tea and kombu both contain glutamic acid, hence their match. Made this way it is a real drink, not only a charm.
+{{t27-haricot-kombu}} {{ds-etape-0359}} {{ds-etape-0362}} {{ds-etape-0363}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- black beans: 50 g
+- kombu: 4 squares of 2 cm
+
+### Steps
+1. Dry-roast the beans until the skin cracks.
+2. Toast the kombu.
+3. Pour hot water over the tea, one bean and one kombu knot per cup.
+
+## Glossary
+- 福茶 (ふくちゃ) happiness tea
+- 黒豆 (くろまめ) black bean
+- 昆布 kombu

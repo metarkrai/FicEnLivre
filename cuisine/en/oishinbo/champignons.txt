@@ -1,0 +1,21 @@
+nom: Mushrooms: shiitake, truffle, button mushroom
+en_clair: Shiitake, truffle, button mushroom and its giant version.
+resume: Shiitake, truffle, button mushroom and its giant version.
+legendes: Open-cap button mushrooms: p.22 | Open cap and closed cap: p.25 | A salad of raw button mushrooms: p.62 | Button mushrooms first grew wild: p.73 | The growing room: 18 to 19 °C and 70 % humidity: p.75 | Two or three more days and it turns huge: p.77
+
+## The button mushroom
+"Mushroom" in English covers all fungi; in Japan the button mushroom is tsukuritake. It gives its best with oil or milk and heat: smooth texture, rising aroma. In Japan it is mostly eaten before the cap opens; left to grow, it takes a deeper, "adult" taste, a stronger aroma, a meaty tender fine-grained flesh. See [[champignon-salade-goma|the salad]], [[champignon-kani-tempura|the tempura]], [[champignon-gratin-blanc|the gratin]] and [[champignons-farcis-gratin|the stuffed gratin]]. For raw salad choose very fresh and clean well.
+{{t45-champ-ouverts}} {{t45-champ-ouvert-ferme}} {{t59-salade-champignons}} {{t59-champignons-sol}}
+## In the mushroom farm
+In New South Wales it is grown on a compost of wheat straw, cottonseed hulls and poultry droppings, prepared in 7 days. Spawned then bagged, it grows at 18-19 °C and 70% humidity; the first appear after about 4 weeks, then 4 harvests over 4 weeks. Left 2 or 3 days more, its cap passes 10 cm.
+{{t59-champignonniere}} {{t59-champignon-geant}}
+## Shiitake
+One of the best mushrooms. Fresh, simply grilled over charcoal, it is excellent; dried, firm, stronger in taste and aroma. Its guanylate, with bonito or kombu, multiplies umami tenfold and more; it also makes a dashi. Once a chance harvest, it is now grown all year.
+## Truffle
+It grows at the foot of trees, very fragrant; gathered in limited areas such as Périgord and hard to farm, it is one of the three rarest foods. It is shaved raw, inserted into foie gras, added to a sandwich or to sweet butter.
+
+## Glossary
+- 椎茸 (しいたけ) shiitake
+- トリュフ truffle
+- マッシュルーム button mushroom
+- グアニル酸 guanylate

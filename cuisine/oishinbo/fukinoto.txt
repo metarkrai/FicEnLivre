@@ -1,0 +1,58 @@
+nom: Fukinotō
+japonais: 蕗の薹
+litteral: bourgeon de pétasite
+romaji: fukinotō
+anglais: butterbur flower buds
+francais: bourgeon floral de pétasite
+en_clair: Boutons de pétasite du Japon, récoltés sous la neige, au goût amer.
+autres_noms: フキノトウ ; ふき味噌 (fuki-miso)
+theme: 
+liens: miso, cuissons-et-feu, tempura, hoba-yaki
+pays: Japon
+saveur: amer
+familles: légume
+type: ingrédient
+etiquettes: plante sauvage, printemps, amer, dengaku
+tome: 6
+chapitre: 47
+episode: 
+image: t06-fukinoto-g1.jpg
+planches: t06-fukinoto-g1.jpg | Un fukinotō tenu à la main ; t06-fukinoto-dengaku-g1.jpg | Fukinotō en dengaku
+statut: à vérifier
+resume: Bourgeons de pétasite récoltés en fin d'hiver, amers, à blanchir puis à manger en dengaku, en fuki-miso ou en tempura.
+note_interne: Le texte relu ne donne pas de quantités : valeurs indicatives. Le dengaku du manga est servi sur une assiette plate avec une sauce miso sucrée.
+sources: macaro-ni.jp/11603 (blanchir 3 minutes, tremper, toxines) ; pref.kyoto.jp (décoller la première couche, tremper) ; all about (tempura)
+verification: Blanchiment recoupé avec deux sources ; une toxine naturelle (pyrrolizidines) impose de ne pas manger cru.
+conservation: à consommer tout de suite
+photos: mw-047-fukinoto.jpg | jeunes pousses de pétasite ; mw-047-dengaku.jpg | dengaku au fukinotō
+notes_mw: oui
+
+## L'essentiel
+Le fukinotō (フキノトウ) est le bourgeon floral du pétasite (fuki), qui perce la neige à la fin de l'hiver : une petite boule vert pâle ou brun rouge enveloppée d'écailles, au parfum frais et à l'amertume prononcée. Plante sauvage cueillie vers février, il annonce le printemps.
+{{t06-fukinoto-g1}} {{mw-047-fukinoto}}
+## En cuisine
+Retirer la base brune et les écailles abîmées, laver, blanchir 2 à 3 minutes à l'eau salée, rafraîchir puis laisser tremper de quelques minutes à une nuit selon l'amertume voulue. Ne pas le manger cru.
+- En dengaku (田楽) : nappé de miso sucré ou cuit dans une pâte de miso, garni de pousses fraîches.
+- En tempura, qui adoucit l'amertume : écailles ouvertes en fleur, farinées et plongées dans une pâte légère.
+{{t06-fukinoto-dengaku-g1}} {{mw-047-dengaku}}
+
+## Recette simple
+### Ingrédients
+- 8 fukinotō de belle taille
+- 3 cuillères à soupe de [[miso]] (roux ou blanc), 1 cuillère à soupe de [[mirin]], 1 cuillère à soupe de [[sake]] et 1 cuillère à café de sucre
+- 1 cuillère à café d'huile
+
+### Étapes
+1. Ôtez la base brune et les écailles flétries, lavez les bourgeons et blanchissez-les 3 minutes dans l'eau salée bouillante.
+2. Passez-les à l'eau froide, laissez-les tremper 15 minutes pour atténuer l'amertume, puis égouttez-les et séchez-les.
+3. Chauffez le miso, le mirin, le sake et le sucre dans une petite casserole en remuant, jusqu'à obtenir une sauce épaisse et brillante.
+4. Fendez chaque bourgeon en deux, nappez-le de sauce et passez-le 2 minutes sous un gril chaud, jusqu'à ce que le miso colore légèrement.
+
+## Recette détaillée
+Pour du fuki-miso à tartiner, hachez les bourgeons blanchis, faites-les revenir 1 minute dans l'huile, puis ajoutez le mélange miso, mirin, sake et sucre et laissez épaissir à feu doux. Il se conserve quelques jours au réfrigérateur et accompagne le riz, comme un [[cuissons-et-feu|Miso grillé (yaki-miso)]]. On le retrouve aussi grillé sur une feuille de magnolia ([[hoba-yaki]]).
+
+## Lexique
+- 蕗の薹 (ふきのとう) bourgeon de pétasite
+- 田楽 (でんがく) brochette ou plat grillé nappé de miso
+- 灰汁 (あく) amertume, écume
+- フキノトウ (fukinotō) bouton de pétasite

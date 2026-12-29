@@ -1,0 +1,25 @@
+nom: Bizen ware
+en_clair: Unglazed wood-fired stoneware.
+resume: Only earth and fire: ash and straw draw the decoration.
+litteral: Bizen pottery
+autres_noms: 
+legendes: A large painted bowl | The sloping wood kiln | A saké cup | The Bizen saké bottle | Straw draws red lines
+legendes_photos: Bizen ware | warizansho bowls and Sichuan pepper
+
+## The essentials
+Bizen (備前) ware, from the old province of that name, has neither glaze nor paint. It is made from a sticky clay from Imbe, dug from under rice fields, long rested and rich in organic matter, which takes glaze badly: its strength comes from the clay alone. It is tableware born of rice, used for whole meals: platter, cups, sake bottle.
+{{t36-bizen-bol}} {{t36-bizen-coupe}} {{t36-bizen-tokkuri}} {{mw-038-bizen}}
+## Firing and patterns
+Pieces are fired for several days with red pine in a sloping wood kiln. Ash settles and melts into speckles. Straw placed between pieces leaves red streaks, hidasuki. Something resting on a plate during firing leaves round marks called botamochi (牡丹餅), after the rice cake.
+{{t36-bizen-four}} {{t36-bizen-paille}}
+## Shapes
+The warizansho (割山椒) bowl is named for its shape: "wari", split, and "sansho", Japanese pepper, like an opened berry. Wanmono (椀物) is a dish served in a bowl, often a soup.
+{{mw-038-warizansho}}
+
+## Glossary
+- 備前焼 (Bizen-yaki) Bizen ware
+- 緋襷 (hidasuki) red marks left by straw
+- 田土 (tatsuchi) paddy clay
+- 牡丹餅 (botamochi) round marks on Bizen ware
+- 割山椒 (warizanshō) bowl shaped like a split sanshō berry
+- 椀物 (wanmono) dish served in a lidded bowl

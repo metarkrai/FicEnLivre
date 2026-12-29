@@ -1,0 +1,37 @@
+nom: Vinaigre de riz
+japonais: 米酢
+litteral: 
+romaji: komezu
+anglais: rice vinegar
+francais: vinaigre de riz
+en_clair: Vinaigre doux de riz.
+autres_noms: 
+theme: riz
+liens: nigirizushi, dressings-salade, akagai-sunomono
+pays: Japon
+saveur: 
+familles: fermentation
+type: fabrication
+etiquettes: 
+tome: 34, 36, 66
+chapitre: 314, 333
+episode: 
+image: t34-vinaigres-bouteilles.jpg
+statut: à vérifier
+sources: 
+resume: Vinaigre doux de riz.
+conservation: se garde longtemps
+
+planches: t34-vinaigres-bouteilles.jpg | Vinaigre de riz complet, de riz, de cidre et de vin : p.150; t34-su-cuve.jpg | La fermentation du riz en cuve : p.152; t34-su-bassin.jpg | La fermentation acétique dans le bac : p.153; t34-su-bouteilles.jpg | Deux vinaigres de riz à comparer : p.153; t36-komezu-bouteille.jpg | Le vinaigre de riz : p.167
+
+## L'essentiel
+Alcool de riz transformé en acide acétique ; le vinaigre noir (kurozu) vieillit plus longtemps. Il assaisonne le riz à sushi.
+{{t36-komezu-bouteille}} {{t34-vinaigres-bouteilles}}
+## Ce que dit l'étiquette
+Au Japon, un « vinaigre de riz » (komezu) doit contenir au moins 40 g de riz par litre ; le reste peut venir d'alcool de distillation, avec des assaisonnements. Le « pur riz » (junmai-su) n'emploie que du riz, ce qui en demande bien plus. Beaucoup de vinaigres vendus sont allongés d'alcool de brasserie et de nutriments artificiels.
+{{t34-su-bouteilles}}
+## Fabrication
+Traditionnelle : moût de saké (environ un mois), fermentation acétique avec un vinaigre « levain » (un à trois mois), puis vieillissement de cinq mois à un an. Rapide, en cuve brassée : quelques jours.
+{{t34-su-cuve}} {{t34-su-bassin}}
+## À table
+En Europe, les salades se font au vinaigre de vin ou de cidre ; pour coquillages et algues, le vinaigre de riz est préférable, les autres accentuant l'odeur marine.

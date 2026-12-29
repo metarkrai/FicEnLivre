@@ -1,0 +1,32 @@
+nom: Nigori-zake
+japonais: にごり酒
+litteral: 
+romaji: 
+anglais: Cloudy sake
+francais: 
+en_clair: Un saké trouble, qui garde une partie du dépôt de fermentation.
+autres_noms: 
+theme: 
+liens: sake, ginjo-shu
+pays: Japon
+saveur: salé
+familles: boisson
+type: notion
+etiquettes: saké, nigori
+tome: 54
+chapitre: 497
+pages: 
+episode: 
+image: t54-nigori.jpg
+planches: t54-nigori.jpg | Le saké trouble versé : p.139; t54-nigori-coupe.jpg | La coupe de saké trouble : p.139
+statut: à vérifier
+resume: Trouble mais léger : celui d’Otokoyama est fait avec du riz très poli.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 54 lu page par page ; fiche de repères
+
+## L'essentiel
+Le saké trouble n’est pas forcément un saké grossier. Au bar, un nigori d’Otokoyama (Hokkaido), brassé avec un riz poli comme pour un ginjō, se révèle frais et léger, à l’inverse de ce qu’on attend d’un doburoku.
+
+## À savoir
+Agitez doucement avant de servir (s’il est pétillant, ouvrez lentement). L’alcool est à consommer avec modération ; il est à éviter pendant la grossesse.

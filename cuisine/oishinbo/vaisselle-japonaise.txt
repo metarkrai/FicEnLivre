@@ -1,0 +1,31 @@
+nom: Vaisselle : céramique shino et manaita-zara
+japonais: 紅志野菖蒲文平鉢
+romaji: beni shino shōbumon hirabachi
+anglais: Japanese tableware: Shino ware and manaita plates
+francais: vaisselle : céramique shino et manaita-zara
+en_clair: Céramiques japonaises pour présenter le poisson.
+liens: saba
+pays: Japon
+saveur: neutre
+familles: 
+type: notion
+tome: 2
+chapitre: 16
+statut: à vérifier
+resume: La céramique shino à décor d'iris et les longues assiettes plates pour le poisson.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-016-shino.jpg | Plat shino de Rosanjin (comparable) ; mw-016-manaita.jpg | Manaita-zara
+notes_mw: oui
+
+## L'essentiel
+Au Japon, la vaisselle fait partie du plat.
+## Une coupe admirée
+Un « beni shino shōbumon hirabachi » (紅志野菖蒲文平鉢) se décrit par son nom : beni, rouge profond ; shino, style ancien de céramique à glaçure blanche piquée de petits trous ; shōbumon, décor d'iris ; hirabachi, coupe plate. Le potier-gastronome Rosanjin en a fait de comparables.
+{{mw-016-shino}}
+## Le manaita-zara
+La « manaita-zara » (まな板皿) est une longue assiette rectangulaire presque plate, souvent employée pour le poisson, notamment dans les restaurants de sushis.
+{{mw-016-manaita}}
+
+## Lexique
+- 紅志野菖蒲文平鉢 (beni-Shino shōbumon hirabachi) plat Shino rouge à décor d'iris
+- まな板皿 (manaita-zara) assiette longue en planche

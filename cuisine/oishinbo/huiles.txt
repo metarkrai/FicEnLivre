@@ -1,0 +1,47 @@
+nom: Huiles et graisses de cuisson
+japonais: 食用油
+litteral: 
+romaji: shokuyōyu
+anglais: 
+francais: 
+en_clair: Huile de sésame, olive, soja, coton, arachide, colza, ra-yu.
+autres_noms: 
+theme: 
+liens: huile-olive, goma-abura-tamashime, tempura, porc-morceaux, dressings-salade
+pays: Japon
+saveur: 
+familles: huile
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, huile
+tome: 34
+chapitre: 315
+episode: 
+image: t34-huiles-salade.jpg
+planches: t34-huiles-salade.jpg | Trois huiles de table de trois marques : p.158; t34-huiles-pures.jpg | Huiles d'une seule plante : colza, coton, maïs : p.160
+statut: à vérifier
+resume: Huile de sésame, olive, soja, coton, arachide, colza, ra-yu.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+photos: mw-042-colza.jpg | huile de colza ; mw-067-pressoir.jpg | un pressoir tamajime
+notes_mw: oui
+
+## L'essentiel
+Au Japon, on a longtemps distingué l'« huile à tempura » (friture) et l'« huile à salade » (plus raffinée) sans se demander de quelles plantes elles venaient. La « salad oil » est le plus souvent un mélange d'huiles très raffinées (soja, maïs, coton, colza, tournesol, carthame…). Mieux vaut choisir une huile d'une seule plante, dont le nom est écrit, et l'accorder aux légumes : sésame, olive, noix, amande…
+{{t34-huiles-salade}} {{t34-huiles-pures}}
+## Les principales huiles
+- [[huile-olive|Olive]] : riche en acide oléique, associé à un moindre mauvais cholestérol.
+- Sésame : la graine en contient environ 50 % ; la meilleure est la première pression tamajime. Riche en acides oléique et linoléique, elle vieillit lentement.
+- Colza (canola) : riche en graisses mono-insaturées, pauvre en saturées, avec parfois un peu d'acides gras trans ; certains réservent le nom « canola » à une huile extraite à haute température et filtrée chimiquement.
+- Soja : fabriquée au Japon depuis longtemps, légère et neutre, c'est l'une des huiles de cuisson les plus produites au monde.
+- Coton : goût rond et léger, stable à la chaleur, riche en vitamine E, peu oxydable ; friture, sauté, assaisonnement, et étirage des sōmen à la main.
+- Arachide : légère et nette malgré l'image grasse de la cacahuète, elle résiste bien à la chaleur.
+- Rā-yu : huile de sésame ou végétale chauffée avec du piment. En Chine, on n'en met pas sur les gyōza ; cet usage est né au Japon après la guerre.
+- Saindoux et graisse de bœuf : graisses animales, à côté des huiles.
+{{mw-067-pressoir}} {{mw-042-colza}}
+
+## Lexique
+- 油 (あぶら) huile
+- 胡麻油 (ごまあぶら) huile de sésame
+- 落花生油 (らっかせいゆ) huile d'arachide
+- ラー油 ra-yu

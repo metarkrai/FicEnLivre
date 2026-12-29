@@ -1,0 +1,43 @@
+nom: Œufs, lait, crème, beurre, fromages
+japonais: 卵・乳製品
+litteral: 
+romaji: tamago, nyūseihin
+anglais: 
+francais: 
+en_clair: Œuf frais, lait, crème, beurre, fromages (camembert, mozzarella, parmesan).
+autres_noms: 
+theme: 
+liens: oeuf-frais, riz-pates-desserts, fromages, parmesan, cuissons-et-feu
+pays: Japon
+saveur: 
+familles: produit laitier
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, œuf, lait
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Œuf frais, lait, crème, beurre, fromages (camembert, mozzarella, parmesan).
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Repères sur les œufs et les produits laitiers.
+## Œuf
+Toujours frais : coquille rugueuse, et cassé il reste bombé ; un blanc qui s'étale est vieux, les chalazes affaiblies ne soutenant plus le jaune. Voir la fiche sur l'œuf frais.
+## Lait et crème
+Le lait est riche en calcium, protéines et lipides ; le meilleur serait un lait pasteurisé à basse température sans ajout, dans un emballage bien choisi. La crème fraîche (nama-kurīmu) est au sens strict la matière grasse du lait séparée, sinon la mention est « aliment à base de produits laitiers » ; en pratique, les imitations à additifs sont toutes appelées « crème ».
+## Beurre
+Matière grasse du lait malaxée, indispensable avec la crème à la cuisine française ; salé ou non, et fermenté en Europe.
+## Fromages
+Deux catégories : naturel (le vrai fromage) et fondu (mélange de naturels chauffé), voir la fiche sur les fromages. Un fromage en poudre n'est pas forcément du parmesan même s'il en porte le nom (voir la fiche sur le parmesan). Le camembert, à croûte fleurie et au lait de vache, vient du village du même nom (nord-ouest de la France) ; sa fabrication est très encadrée. La mozzarella de Campanie, près de Naples, était à l'origine au lait de bufflonne (aujourd'hui aussi de vache), douce et peu odorante : le fromage de la pizza.
+
+## Lexique
+- 卵 (たまご) œuf
+- 牛乳 (ぎゅうにゅう) lait
+- バター beurre
+- 生クリーム crème
+- チーズ fromage

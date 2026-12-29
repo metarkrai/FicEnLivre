@@ -1,0 +1,46 @@
+nom: Sea bream somen
+en_clair: Sea bream flesh made into fine threads.
+resume: Sea bream flesh worked into fine threads, served like somen.
+litteral: sea bream somen
+legendes: The sea bream somen | Sea bream noodles in clear broth: p.41 | The paste pushed through small holes into hot water: p.42
+legendes_photos: fish paste noodles
+
+## The essentials
+Sea bream uo-sōmen (魚そうめん), also called surimi-men (すり身めん), are fish noodles: pounded flesh pressed into fine threads, served ice cold in a clear broth. This kaiseki dish shows the lightness and finesse of bream (see [[tai-tomokawa]]).
+{{t05-tai-somen-g1}} {{t42-uo-somen-bol}} {{mw-038-somen}}
+## Technique
+Very fresh flesh is grated or pounded, well worked with a little egg or egg white, then pushed through small holes into simmering water. The threads firm up and are at once chilled in iced water.
+{{t42-uo-somen-presse}}
+## Serving
+In a kombu and bonito broth, with mitsuba and yuzu zest, all chilled until it makes your teeth ache, with an ice-cold junmai ginjō sake.
+## Milestone birthdays
+The dish marks a 77th birthday (喜寿, kiju), associated with purple. Other milestones: 60 (還暦, kanreki), 70 (古希, koki), 80 (傘寿, sanju), 88 (米寿, beiju), 90 (卒寿, sotsuju) and 99 (白寿, hakuju).
+
+## Simple recipe
+### Ingredients
+- 200 g very fresh sea bream flesh without skin or bones
+- 1 egg white, 1 pinch salt, 1 teaspoon starch
+- 400 ml clear [[dashi|dashi]], chilled, seasoned with a little soy sauce
+- Spring onion, grated ginger
+
+### Steps
+1. Chop the flesh then pound it in a mortar with the salt to a sticky, smooth paste.
+2. Fold in the egg white and starch, then sieve the paste to make it fine.
+3. Push the paste into simmering water through a colander with large holes or a press, in a thin stream.
+4. Lift out the threads as soon as they rise, plunge into iced water, then drain.
+5. Serve in the cold dashi, with spring onion and a little ginger.
+
+## Detailed recipe
+The paste must stay cold throughout: set the pounding bowl on an ice bath. The manga does not give the detailed method: this one is reconstructed from a classic preparation and remains to be checked.
+
+## Glossary
+- 素麺 (そうめん) thin wheat noodles
+- 魚そうめん (uo-sōmen) fish noodles
+- すり身めん (surimi-men) surimi noodles
+- 喜寿 (kiju) 77th birthday
+- 還暦 (kanreki) 60th birthday
+- 古希 (koki) 70th birthday
+- 傘寿 (sanju) 80th birthday
+- 米寿 (beiju) 88th birthday
+- 卒寿 (sotsuju) 90th birthday
+- 白寿 (hakuju) 99th birthday

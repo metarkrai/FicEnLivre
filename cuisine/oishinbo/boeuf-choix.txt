@@ -1,0 +1,69 @@
+nom: Choisir un bon bœuf
+japonais: 牛肉の選び方
+litteral: comment choisir le bœuf
+romaji: gyūniku no erabikata
+anglais: choosing good beef
+francais: choisir le bœuf
+en_clair: Âge, sexe, élevage et maturation qui font le goût de la viande.
+autres_noms: 
+theme: 
+liens: cuissons-et-feu, kochi, matsusaka, umami, kurobuta, steak-charbon-maturation, hamburger, boeuf-nicoise-foie-gras, yukke, veau-de-lait-steak
+pays: Japon
+saveur: 
+familles: viande
+type: notion
+etiquettes: bœuf, maturation, élevage, génisse
+tome: 6, 9, 18, 19, 33, 40, 43
+chapitre: 51, 80, 159, 160, 174, 306, 366, 394
+episode: 49
+image: t18-boeuf-persille.jpg
+planches: t18-boeuf-persille.jpg | Bœuf très persillé en sashimi : p.8; t18-boeuf-persille-gras.jpg | Le réseau de gras du persillé : p.17; t18-gras-thon.jpg | Le gras du thon fond dans la bouche : p.18; t18-gras-boeuf.jpg | Le gras du bœuf fond plus haut : p.18; t18-boeuf-decoupe.jpg | Les morceaux du bœuf : p.39; t19-cinq-viandes.jpg | Cinq viandes crues à reconnaître : p.134; t33-boeuf-cubes.jpg | Cubes de filet au cœur rosé dans un bouillon : p.169; t40-boeuf-persille.jpg | Une pièce de bœuf persillée : p.101; t40-boeuf-herbe.jpg | Une pièce de bœuf à l’herbe : p.102; t43-sirloin.jpg | Un faux-filet de Sanda grillé au charbon, au sel seul : p.132
+statut: à vérifier
+resume: Une génisse qui n'a pas vêlé, élevée au moins trois ans, abattue puis maturée dix à quinze jours : tel est le bœuf que le manga juge bon.
+note_interne: Âge d'abattage (36 mois), femelle jamais vêlée, mâle castré moins bon, aliment maison préféré à l'aliment composé : propos du chapitre, non recoupés. Durée de maturation : le manga dit 10 jours à 2 semaines, les sources officielles donnent 5 à 10 jours en usage courant (Ehime) ou 10 à 15 jours sous vide à 2 °C (Toyama).
+sources: pref.ehime.jp/uploaded/attachment/2084.pdf (5 à 10 jours de maturation courante) ; taffrc.pref.toyama.jp (10 à 15 jours sous vide à 2 °C)
+verification: Durée de maturation recoupée avec deux instituts préfectoraux ; le reste, avis du chapitre.
+photos: mw-051-akaushi.jpg | des bœufs akaushi de Tosa ; mw-051-miyazaki.jpg | un bœuf de Miyazaki ; mw-051-steak.jpg | faux-filet de Miyazaki
+notes_mw: oui
+
+## L'essentiel
+Le meilleur bœuf vient d'une femelle qui n'a jamais vêlé, élevée au moins trois ans avec soin ; le mâle castré ou la bête trop jeune donnent moins bon. Abattu vers 18 mois après un engraissement rapide, l'animal a une chair pâle et sans goût, proche du veau. On juge un animal vivant à sa charpente, à son poil brillant, à l'éclat de l'œil et au nez humide ; des céréales et de la paille de riz préparées à la ferme donneraient plus de goût que l'aliment composé industriel.
+## Races et élevages
+Parmi les bœufs réputés : celui de Miyazaki (宮崎牛), à robe noire, très persillé ; le Tosa-akaushi (土佐赤牛) de [[kochi]], « vache rouge » brun-roux, qui équilibre bien maigre et gras ; celui de Sanda.
+{{mw-051-miyazaki}} {{mw-051-akaushi}}
+Le bœuf nourri à l'herbe au pâturage (grass-fed) est maigre, ferme et au goût marqué : les Australiens le préfèrent. Le persillé s'obtient aux céréales, avec peu d'exercice.
+{{t40-boeuf-herbe}} {{t40-boeuf-persille}}
+## Morceaux et maturation
+{{t18-boeuf-decoupe}}
+Après la rigidité, la maturation décompose les protéines en acides aminés et le goût gagne en profondeur : compter 5 à 14 jours, ou 10 à 15 jours sous vide à 2 °C pour une viande plus marquée.
+## Persillé ou maigre
+Le gras du bœuf fond plus haut que celui du thon : en sashimi, un bœuf très persillé paraît cireux. Gardez le persillé pour le steak ou le sukiyaki et prenez, pour le cru, des morceaux maigres de la cuisse. La viande rouge et maigre convient aussi au [[hamburger]] et au foie gras ([[boeuf-nicoise-foie-gras]]).
+{{t18-boeuf-persille}} {{t18-boeuf-persille-gras}} {{t18-gras-thon}} {{t18-gras-boeuf}}
+## Cuisson
+- Une longe de bon bœuf se mange saignante, avec du sel et du poivre seulement (voir [[cuissons-et-feu|Steak saisi, reposé puis couvert]]) ; un faux-filet de Sanda grillé au charbon se contente de sel.
+- Au gril au charbon, voir [[steak-charbon-maturation]].
+- En cubes : griller longuement un filet, parer tout l'extérieur et ne garder que le cœur, rosé mais chaud, servi dans un peu de bouillon, avec soja et moutarde ou soja et wasabi.
+{{t43-sirloin}} {{mw-051-steak}} {{t33-boeuf-cubes}}
+## À savoir
+Cerf (rouge sombre, grain fin), cheval, bœuf, agneau et canard crus se distinguent à la couleur, à la texture et à l'odeur ; ce n'est pas une invitation à les manger crus. Abuser d'une seule famille d'aliments est mauvais : les bonnes proportions dépendent de chacun.
+{{t19-cinq-viandes}}
+
+## Recette simple
+### Ingrédients
+- 1 steak de longe (sirloin) de 2 cm d'épaisseur, de bœuf maturé
+- Du sel fin et du poivre du moulin
+- 1 cuillère à café d'huile neutre
+
+### Étapes
+1. Sortez la viande une heure avant la cuisson et séchez-la soigneusement au papier absorbant.
+2. Faites chauffer une poêle épaisse à feu très vif avec l'huile jusqu'à ce qu'elle fume légèrement.
+3. Saisissez le steak 2 minutes par face sans le toucher, pour obtenir une croûte brune.
+4. Laissez reposer 3 minutes sur une grille, salez et poivrez, puis servez saignant, sans sauce.
+
+## Lexique
+- 牛肉 (ぎゅうにく) bœuf
+- 熟成 (じゅくせい) maturation
+- 雌牛 (めうし) vache, génisse
+- 去勢 (きょせい) castré
+- 土佐赤牛 (Tosa akaushi) vache rouge de Tosa
+- 宮崎牛 (Miyazaki-gyū) bœuf de Miyazaki

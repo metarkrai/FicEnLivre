@@ -1,0 +1,36 @@
+nom: Dashi
+en_clair: Japanese basic stock, with a role close to our stocks.
+resume: The basic stock of Japanese cooking.
+litteral: extracted (juice)
+legendes: The flakes falling into the water | Stopping at the first simmer | A big pinch of flakes | Straining without delay | Kombu in cold water, heated gently | Removing the kombu before the boil | Bonito added just before the boil | Straining through gauze
+
+## The essentials
+Dashi (出汁, だし) is the quick stock behind Japanese soups, sauces and simmered dishes. Sources: [[kombu]], [[katsuobushi]], [[niboshi]], dried shiitake; its taste: [[umami]]. It is chosen to suit the dish: kombu alone for fish, kombu and katsuobushi for a clear soup; for [[soba-tsuyu]], on the contrary, thick shavings and long reduction. With a little soy sauce it makes suimono soup (吸い物); fish is also simmered in it (煮魚).
+## With kombu and bonito
+Kombu in cold water, heated gently, removed before boiling; the katsuobushi, shaved as fine as possible, goes in just before the boil, and the heat is turned off. When the flakes have stopped swirling, strain through cheesecloth at once: this draws the umami without fishiness. Guide: about 20 g bonito and a 10 cm square of kombu per litre of water.
+{{t06-dashi-g1}} {{t06-dashi-g2}} {{t06-dashi-g3}} {{t06-dashi-g4}}
+{{t01-dashi-g3}} {{t01-dashi-g1}} {{t01-dashi-g2}} {{t01-dashi-g4}}
+
+## Simple recipe
+### Ingredients
+- 1 litre water, preferably soft
+- 10 g kombu, a large dried seaweed sold in Japanese grocers
+- 20 g katsuobushi, flakes of dried smoked bonito
+
+### Steps
+1. Wipe the kombu gently without rubbing, then soak it 30 minutes in cold water.
+2. Heat gently and remove the seaweed before the boil, when small bubbles appear at the bottom.
+3. Bring to a simmer, shower the bonito flakes into the pan and turn off the heat at once.
+4. After 2 minutes, strain through a cloth-lined sieve, without pressing the flakes, to avoid bitterness.
+
+## Detailed recipe
+Flakes shaved at the last moment are more fragrant. Keep the kombu and bonito for a second stock or a furikake.
+
+A restaurant chef's method (chapter 50): put the kombu in cold water and heat; at about 10 minutes, before the boil, remove it (or it smells of seaweed) and turn the heat off for a moment. Turn it up again and add the bonito just before the boil; stop as soon as the flakes swirl, rise and start to sink (any longer and the stock smells fishy). Strain through 2 to 3 layers of gauze over a sieve, without pressing the flakes or returning their juice to the stock. Season with a little sake heated to drive off the alcohol, soy sauce and salt: see [[suimono|suimono]]. The taste comes from pairing the glutamate of kombu with the inosinate of bonito.
+
+## Glossary
+- 出汁 (だし) stock
+- 昆布 (こんぶ) kombu seaweed
+- 鰹節 (かつおぶし) dried bonito
+- 吸い物 (suimono) clear soup
+- 魚の煮物 (sakana no nimono) simmered fish

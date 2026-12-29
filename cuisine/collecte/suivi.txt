@@ -1,0 +1,84 @@
+SUIVI - Dictionnaire cuisine Oishinbo / Yakitate (état au 5 décembre 2026)
+
+TOMES RELUS SUR EXEMPLAIRE
+- Oishinbo tome 1, japonais, scan fourni : lu en entier (235 images, chapitres 1 à 9).
+  Détail : cuisine/collecte/oishinbo/tome-01.md ; 26 vignettes dans cuisine/images/.
+
+- Oishinbo tome 2, japonais, scan fourni : lu en entier (217 images, chapitres 10 à 17).
+  Détail : cuisine/collecte/oishinbo/tome-02.md ; galeries d'étapes t02-*.
+- Oishinbo tome 3, japonais, scan fourni : lu en entier (chapitres 18 à 26).
+  Détail : cuisine/collecte/oishinbo/tome-03.md ; galeries t03-*.
+- Tome 1 complété : lexique et galeries pour les fiches principales.
+
+TOMES TRAITÉS D'APRÈS LE WEB (résumés et sommaires, pas de lecture des planches)
+- Oishinbo : voir les fichiers de cuisine/collecte/oishinbo/ (un par tome ou groupe de tomes).
+
+CORRESPONDANCE CHAPITRES / ANIME
+- Oishinbo tomes 1 à 36 (chapitres 1 à 334, 136 épisodes + 2 spéciaux) : oishinbo-chapitres-anime.md (PDF fourni).
+
+SITES PARCOURUS
+- https://igmonostone.com (106 liens)
+- https://animatetimes.com (6 liens)
+- https://www.mhlw.go.jp (2 liens)
+- https://shogakukan-comic.jp (2 liens)
+- https://yakitate.fandom.com (1 liens)
+- https://www.shogakukan.co.jp (1 liens)
+- https://www.pref.osaka.lg.jp (1 liens)
+- https://www.maff.go.jp (1 liens)
+- https://www.digital-comic.jp (1 liens)
+- https://sp.handycomic.jp (1 liens)
+- https://mechacomic.jp (1 liens)
+- https://ja.wikipedia.org (1 liens)
+- https://honcierge.jp (1 liens)
+- https://enpedia.org (1 liens)
+- https://en.wikipedia.org (1 liens)
+- https://ebookjapan.yahoo.co.jp (1 liens)
+- https://docs.google.com (1 liens)
+- https://csbs.shogakukan.co.jp (1 liens)
+- https://comic.k-manga.jp (1 liens)
+- https://cal.syoboi.jp (1 liens)
+- https://booklive.jp (1 liens)
+- https://www.city.machida.tokyo.jp (cuisson des viandes)
+(liste tirée des adresses citées dans cuisine/ ; des pages consultées sans être citées peuvent manquer)
+
+NON UTILISÉ
+- Mises en ligne non autorisées de scans (liens archive.org).
+- ja.wikid.org (refus des robots), japan.nusutto.jp (page en boucle).
+
+FICHES
+- Oishinbo : 185. Yakitate!! Japan : 48.
+
+À FAIRE
+- Relire les anciennes fiches ; tome 91 (dernières histoires) ; Yakitate : chapitres et épisodes.
+- Tome 4 : fiches et vignettes faites pour les chapitres 27 et 31 à 35 ; chapitres 28 à 30 relus : vignettes pour hama-nabe, bambou, kuchiko ; fiche kuchiko ajoutée ; chapitre 28 sans technique à illustrer.
+- Tomes 5 et suivants sur exemplaire quand les scans arrivent.
+
+Tome 5 (scan, 6 décembre 2026) : 21 nouvelles fiches (fabrication-miso, yaki-miso, koi-arai, koikoku, suzuki-hoyaki, aodake-yaki, matsukawa-zukuri, tai-somen, tai-himono, tai-unohana, curry-maison, kojiki-dori, togan, kusaya, livarot, funazushi, shabusuki, salade-tiede, gohan-kamado, shijimi-misoshiru, kaki-cru). Vignettes t05-*. Nouvelle section « Repères » (histoire, origine) placée après la recette, repliée sur le site. Total : 206 fiches Oishinbo.
+
+Tome 6 (scan, 6 décembre 2026) : chapitres 45 à 52 lus en entier ; 16 nouvelles fiches (kamaboko-maison, zoni, omelette-nature, oeuf-frais, porc-whisky, fukinoto, hoba-yaki, ika-kimo-shiokara, oeufs-de-poisson, wasabi, suimono, consomme, boeuf-choix, kisu-unohana-ae, tai-chazuke, hashi) et 5 fiches enrichies (dashi, katsuobushi, kombu, wasabi-oroshi, karasumi). Vignettes t06-*. Total : 222 fiches Oishinbo.
+
+Tome 7 (scan, 6 décembre 2026) : chapitres 53 à 61 lus en entier ; 5 nouvelles fiches (glace-air, nigiri-quantite-riz, tai-sauvage-elevage, oeuf-au-plat, menu-legumes-sans-huile) et 4 fiches enrichies (fabrication-tofu, tomate-mure, nigirizushi, nigari). Vignettes t07-* (34). Total : 227 fiches Oishinbo.
+
+Tome 9 (scan, 6 décembre 2026) : chapitres 72 à 81 lus en entier ; tome 8 non fourni. 8 nouvelles fiches (hamburger, pain-complet-levure-raisin, boeuf-nicoise-foie-gras, gyudon-tendon, kawahagi-kimo, macaroni-farcis-moelle, glutamate-ajoute, steak-charbon-maturation) et 5 fiches complétées (fotiaoqiang, uzume-meshi, suppon, foie-gras, boeuf-choix). Vignettes t09-* (31). Total : 235 fiches Oishinbo.
+
+Tome 8 (scan, 6 décembre 2026) : chapitres 62 à 71 lus en entier ; 11 nouvelles fiches (yum-cha, wugok, shumai, paigu-douchi, zhima-qiu, cacahuetes-beurre, natto-wara, ayu-tempura, hiyashi-chuka, zhusheng-mian, nukadoko) et 6 fiches complétées (natto, nukazuke, ayu, tempura, ramen, congee). Vignettes t08-* (45). Total : 246 fiches Oishinbo.
+
+Tome 10 (scan, 6 décembre 2026) : chapitres 82 à 91 lus en entier ; 15 nouvelles fiches (ara-nabe, chanko-nabe, houtou, kuromame, osechi, jinenjo, tororo-jiru, lait-pasteurisation, habanori, budai, hoshi-awabi, kanbutsu, ubagai-zosui, kusu, poulet-croustillant) et 9 fiches complétées (awamori, kimchi, shochu, yamanashi, jidori, coree, chanko-udon, udon, petrissage-au-pied). Vignettes t10-* (54). Total : 261 fiches Oishinbo.
+
+Jeu Nintendo DS « 美味しんぼ DSレシピ集 » (extraction de la ROM, 6 décembre 2026) : 119 recettes lues et résumées dans cuisine/collecte/oishinbo/jeu-ds-recettes.md ; 12 fiches complétées par un paragraphe « Version du jeu DS » (cacahuetes-beurre, medamayaki-don, porc-whisky, katsuo-tataki, tai-chazuke, uzume-meshi, aburaage, consomme, onigiri, gyoza, natto, yuba).
+
+Jeu DS « 美味しんぼ DSレシピ集 » (6 décembre 2026) : 119 recettes lues ; 95 nouvelles fiches (étiquette jeu DS, images ds-NNN.jpg), 21 fiches existantes liées à une recette du jeu (14 avec photo, 7 avec paragraphe). Quantités reconstituées pour 2 personnes, à vérifier. Total : 357 fiches Oishinbo.
+
+Jeu DS, suite (6 décembre 2026) : tome et histoire du manga ajoutés en Repères pour les 119 recettes ; 66 fiches ustensile (type ustensile), 21 fiches technique, 23 fiches produit authentique + 20 enrichies, calendrier-saisons, champs saison et conservation (filtres du site), page quiz.html (116 questions). Total : 467 fiches Oishinbo. À faire : fiches ingrédients du jeu (Syokuzai, 332 entrées, texte nettoyé dans la ROM extraite), anecdotes des conseils (Advice) et des personnages (Chara), crédit studio si on retrouve les noms.
+
+Lot 3 (jeu DS) : 22 fiches d'ingrédients groupées, conseils du jeu ajoutés à 114 fiches, quiz porté à 248 questions liées aux fiches, entrée « Quiz de cuisine » dans le menu. Total : 489 fiches Oishinbo.
+
+Lot 3 (suite) : sections « Conseil » avec liens vers les fiches, fiche personnages (jeu DS). Total : 490 fiches Oishinbo.
+
+Photos larges du jeu DS (ds-NNN-large.jpg, 256x112, plus nettes) ajoutées en tête des planches de 114 fiches de recettes.
+
+Vignettes carrées des cartes remplacées par des recadrages des photos larges du jeu DS (ds-NNN-sq.jpg, 224 px).
+
+Photos d'étapes du jeu DS (Multi, 498 images) ajoutées aux planches de 115 fiches, légendes en français ; table image/étape trouvée dans DataBaseTezyun (fichiers 240 à 359).
+Tome 11 relu le 7 déc. : 9 fiches (fond de veau, saindoux, poisson vapeur, nuoc-mam, poisson salé, saucisse chinoise, cochon de lait, nid d'hirondelle, laitance de morue).
+Tome 12 relu le 8 déc. : 12 fiches (okayu, senbei, ichigo daifuku, feuille d'or, caviar, hama-nabe, yuba, gojiru, curry japonais, curry à la moelle, xiaolongbao, laobing).

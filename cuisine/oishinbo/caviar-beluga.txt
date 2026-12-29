@@ -1,0 +1,25 @@
+nom: Caviar béluga
+japonais: キャビア
+romaji: kyabia
+anglais: beluga caviar
+francais: caviar béluga
+en_clair: Œufs de l'esturgeon béluga, le caviar le plus cher.
+liens: 
+pays: Autres
+saveur: salé
+familles: poisson
+type: ingrédient
+tome: 1
+chapitre: 2
+statut: à vérifier
+resume: Caviar de l'esturgeon béluga, le plus cher qui soit, issu d'une espèce menacée.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-002-caviar.jpg | Caviar ; mw-048-caviar.jpg | caviar béluga ; mw-048-esturgeon.jpg | l'esturgeon béluga ; mw-084-caviar.jpg | tourte au caviar
+notes_mw: oui
+
+## L'essentiel
+Le caviar, ce sont des œufs d'esturgeon salés. Le plus cher vient du béluga, un esturgeon des mers de la région du Caucase.
+{{mw-002-caviar}} {{mw-048-caviar}} {{mw-084-caviar}}
+## Une espèce en danger
+Surpêché, le béluga est en danger critique d'extinction et l'importation de son caviar est interdite aux États-Unis. Beaucoup de caviars viennent donc d'esturgeons hybrides.
+{{mw-048-esturgeon}}

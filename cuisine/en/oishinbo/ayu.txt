@@ -1,0 +1,34 @@
+nom: Ayu
+en_clair: River fish with a delicate fragrance.
+resume: River fish with a delicate fragrance.
+legendes: Ayu on the basket: p.122 | A stream in the garden to catch your own fish: p.20 | Skewered fish over charcoal: p.20 | Eating the fish straight off the fire: p.21 | The day's catch kept alive | Decoy ayu fishing on the river | Ayu skewered in a wave and salt-grilled | Cormorant fishing on the Nagara: p.120 | An ayu: compare the fins: p.130 | The small adipose fin: p.131 | The rearing ponds: p.132 | Salt-grilled ayu: p.179 | Grilled sweetfish on a leaf: p.6 | Ayu, to be salt-grilled: p.73 | Fishing with a live decoy ayu: p.78 | A shapely ayu served on a tray: p.41
+legendes_photos: Grilled sweetfish | Tsuribaka Nisshi, volume 1
+
+## The essentials
+Ayu (鮎, sweetfish, family Plecoglossidae) is the river fish of summer, with a delicate aroma and mildly sweet flavour; in France the closest on the table is its distant cousin, the smelt. It lives only one year, hence the name "year fish". Born in the river, it goes down to the sea and comes back up in May.
+{{t13-ayu-comparaison}} {{mw-004-ayu}}
+## Choosing: the river and the origin
+Its taste depends on the river: current, width and the algae on the stones, which change from year to year. After heavy rain scours the stones, the moss disappears and the fish is thin and scentless. Before the fishing season opens (often early June) it comes from farms and lacks the expected aroma.
+Wild ayu grazes on algae and defends its territory: slim shape, marked jaw, pointed mouth, bigger fins and a small azuki-coloured adipose fin that reddens on natural food (blackish in farmed fish). Farmed ayu, fed without effort, is rounder with soft features. Wild clearly wins for aroma and liver.
+{{t39-ayu-poisson}} {{t39-ayu-nageoire}} {{t39-ayu-bassins}}
+## Fishing
+- With a decoy (tomo-zuri): a live ayu rigged with a hook swims in the current and snags the intruder defending its territory. Some consider it cruel.
+- With cormorants, as on the Nagara: the trained bird dives, swallows the fish and gives it back; killed at once, the fish is said to be better.
+- With a net, in a small landscaped stream, to grill it on the spot.
+{{t34-ayu-leurre}} {{t34-ayu-vivier}} {{t60-tomozuri}} {{t39-ayu-cormorans}} {{t19-bassin-truites}}
+Concreted rivers, or ones blocked by estuary weirs, no longer always let ayu breed; fry from Lake Biwa are released every year and are not quite "natural". The [[black-bass]] threatens that stock too.
+## Cooking
+The summer trio: salt-grilled, as [[ayu-sugatazushi|vinegared sushi]] and as [[uruka]].
+- Salted: skewered in a wave shape, salted, grilled whole over charcoal and eaten straight off the fire.
+- As tempura: an ayu of about 10 cm; bigger, skin and bones harden, smaller, it lacks taste (see [[ayu-tempura|ayu tempura]]).
+- As sushi: flesh firmed in vinegar, backbone removed; the innards become uruka. This is also how a thin fish is rescued.
+{{t34-ayu-sel}} {{t19-truites-brochettes}} {{t19-poissons-grilles}} {{t39-ayu-grilles}} {{t56-ayu-grille}} {{t60-ayu}} {{t61-ayu-plateau}}
+## Good to know
+Eat it well cooked: freshwater fish can carry parasites.
+## A nod
+Ayu has its fishing fanatics: the heroes of Tsuribaka Nisshi (釣りバカ日誌) make an appearance, a manga from Big Comic Original published by Shogakukan, like Oishinbo, and adapted to anime and films: Hama-chan (Hamasaki Densuke), mad about fishing, his boss Suu-san (Suzuki Ichinosuke) and his director Sasaki Kazuo, who regrets introducing him to it.
+{{mw-067-couverture}}
+
+## Glossary
+- 鮎 (あゆ) ayu, river fish
+- 釣りバカ日誌 (Tsuribaka nisshi) a fishing manga

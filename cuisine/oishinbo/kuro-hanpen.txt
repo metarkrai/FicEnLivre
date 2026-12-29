@@ -1,0 +1,47 @@
+nom: Kuro hanpen
+japonais: 黒はんぺん
+litteral: 
+romaji: 
+anglais: Kuro hanpen
+francais: 
+en_clair: Une galette grise de sardines broyées avec les arêtes, puis pochée.
+autres_noms: 
+theme: 
+liens: suribachi, iwashi, iwashi-tsumire
+pays: Japon
+saveur: salé
+familles: poisson
+type: fabrication
+etiquettes: sardine, surimi, Shizuoka
+tome: 53
+chapitre: 489
+pages: 
+episode: 
+image: t53-hanbe.jpg
+planches: t53-hanbe.jpg | Les kuro hanpen de Yaizu : p.178; t53-broyage.jpg | La sardine broyée puis pochée : p.179
+statut: à vérifier
+resume: La spécialité de Yaizu et de Shizuoka, la cuisine de la mère.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://macaro-ni.jp/32633 ; https://cookpad.com/recipe/4826923
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Contrairement au hanpen blanc et mousseux de Tokyo, le kuro hanpen broie la sardine entière avec la peau et les arêtes au [[suribachi]], avec œuf et fécule, puis on le poche. On le mange avec de la sauce soja, mijoté sucré-salé, ou pané et frit.
+
+## À savoir
+Sardine fraîche indispensable ; retirez la tête et les viscères. Cuisez à cœur. Allergènes : poisson, œuf.
+
+## Recette simple
+### Ingrédients
+- 400 g de sardines fraîches
+- 1 blanc d’œuf
+- 2 cuillères à soupe de fécule
+- ½ cuillère à café de sel
+- 1 cuillère à café de gingembre
+
+### Étapes
+1. Étêtez, videz et rincez les sardines.
+2. Broyez-les longuement avec les arêtes au suribachi (ou au mixeur).
+3. Ajoutez sel, gingembre, blanc d’œuf et fécule et travaillez jusqu’à une pâte collante.
+4. Façonnez des demi-lunes plates et pochez-les 3 à 4 minutes dans l’eau frémissante.
+5. Égouttez et servez avec de la sauce soja, ou panez et faites frire.

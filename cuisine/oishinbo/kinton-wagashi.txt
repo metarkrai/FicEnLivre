@@ -1,0 +1,43 @@
+nom: Kinton (wagashi en filaments)
+japonais: きんとん
+litteral: 
+romaji: 
+anglais: Kinton sweet
+francais: 
+en_clair: Un cœur de haricot rouge couvert de fins filaments de pâte de haricots blancs.
+autres_noms: 
+theme: wagashi
+liens: wagashi, anko, azuki
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: plat
+etiquettes: kinton, an, wagashi, haricots
+tome: 56
+chapitre: 510, 511
+pages: 
+episode: 
+image: t56-kinton.jpg
+planches: t56-kinton.jpg | Le kinton en filaments : p.34; t56-kinton-assiette.jpg | Un kinton sur plat laqué : p.61
+statut: à vérifier
+resume: La pâtisserie qui ressemble à une fleur, à manger fraîche.
+note_interne: Recette reconstituée d’après le manga seul, non testée. La source en ligne ne donne qu’un wagashi proche.
+sources: https://delishkitchen.tv/recipes/444591248448160161
+verification: tome 56 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On passe de la pâte de haricots blancs (shiro-an, faite avec l’azuki blanc) à travers un tamis pour obtenir des filaments, qu’on pose un à un autour d’une boule d’[[anko|an]] rouge. Le manga en sert comme exemple de wagashi frais : léger, parfumé, qui ne colle pas. À ne pas confondre avec le [[kuri-kinton]] du Nouvel An, une purée de patate douce aux marrons.
+
+## À savoir
+Mangez-le le jour même, couvert, pour qu’il ne sèche pas.
+
+## Recette simple
+### Ingrédients
+- 200 g de shiro-an (pâte de haricots blancs sucrée)
+- 120 g de koshi-an rouge
+
+### Étapes
+1. Divisez le koshi-an en 8 boules.
+2. Desséchez légèrement le shiro-an à feu doux s’il colle.
+3. Passez-le à travers un tamis grossier en appuyant avec une spatule pour former des filaments.
+4. Avec des baguettes, posez les filaments autour de chaque boule, sans presser.

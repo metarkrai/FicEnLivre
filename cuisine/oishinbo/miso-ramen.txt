@@ -1,0 +1,58 @@
+nom: Rāmen au miso et porc haché, bouillon de bonite
+japonais: 味噌ラーメン
+litteral: 
+romaji: miso rāmen
+anglais: 
+francais: 
+en_clair: Nouilles en bouillon, sauce de porc au miso.
+autres_noms: 
+theme: nouilles
+liens: ramen, miso, katsuobushi, yakiboshi, yakibuta, bouillon-ramen, nibuta
+pays: Japon
+saveur: salé
+familles: viande, nouilles
+type: plat
+etiquettes: bouillon
+tome: 19, 38
+chapitre: 170, 349
+pages: 
+episode: 
+image: t19-katsuobushi-rabot.jpg
+planches: t19-katsuobushi-rabot.jpg | Râper la bonite pour le bouillon : p.41; t19-niku-miso-ail.jpg | Porc haché et légumes au sésame : p.41; t19-niku-miso.jpg | Ajouter le miso délayé : p.41; t19-ramen-bouillon.jpg | Verser le bouillon de bonite : p.42; t19-ramen-negi.jpg | Poireau haché à volonté : p.42; t19-ramen-bol.jpg | Le rāmen au poisson grillé séché : p.44; t38-ramen-miso.jpg | Le ramen au miso : p.123
+statut: à vérifier
+resume: Un rāmen rapide : bouillon de bonite léger, porc haché au miso foncé et beaucoup de poireau.
+note_interne: quantités reconstruites
+sources: https://macaro-ni.jp/47634 ; https://www.mhlw.go.jp/content/000991923.pdf
+verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+
+## L'essentiel
+Du rāmen au miso, improvisé au comptoir : au lieu du bouillon d'os habituel, un bouillon de bonite séchée ([[katsuobushi]]) peu salé, juste relevé de sauce soja, sur lequel on pose une sauce de porc haché au miso, d'où vient le goût. Voir [[ramen]].
+{{t38-ramen-miso}} {{t19-ramen-bol}}
+## La sauce au miso
+Ail, ciboule chinoise (nira), shiitake et oignon hachés, sautés avec le porc dans beaucoup d'huile de sésame, puis [[miso]] foncé (hatchō) délayé au saké.
+{{t19-katsuobushi-rabot}} {{t19-niku-miso-ail}} {{t19-niku-miso}} {{t19-ramen-bouillon}} {{t19-ramen-negi}}
+## Version riche
+Bouillon de carcasses, têtes et pattes de poulet, os et tête de porc, maquereau séché et kombu ; huit parts de miso de Sendai pour deux de Shinshū ; par-dessus un [[nibuta|porc mijoté]] qui tient tête au miso, ciboule et germes de soja. Quantités reconstituées, non testées.
+
+## Recette simple
+### Ingrédients
+- 200 g de porc haché
+- 2 portions de nouilles rāmen
+- 700 ml d'eau
+- 20 g de katsuobushi (copeaux de bonite séchée)
+- 1 c. à soupe de sauce soja
+- 2 c. à soupe de miso foncé (hatchō si possible)
+- 2 c. à soupe de saké
+- 2 c. à soupe d'huile de sésame grillé
+- 1 gousse d'ail
+- ½ oignon
+- 3 champignons shiitake
+- ½ botte de nira (ciboule chinoise)
+- 1 poireau (le blanc)
+
+### Étapes
+1. Portez l'eau à ébullition, coupez le feu, ajoutez la bonite, attendez 3 minutes puis filtrez.
+2. Hachez finement l'ail, l'oignon, les shiitake, la nira et, à part, le poireau.
+3. Faites sauter le porc et les légumes dans l'huile de sésame jusqu'à ce que la viande soit cuite à cœur.
+4. Ajoutez le miso délayé dans le saké et laissez réduire une à deux minutes.
+5. Cuisez les nouilles, versez dessus le bouillon relevé de sauce soja, puis le hachis et le poireau.

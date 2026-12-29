@@ -1,0 +1,70 @@
+nom: Fotiaoqiang (le Bouddha saute le mur)
+japonais: 仏跳牆
+litteral: le Bouddha saute le mur
+romaji: fótiàoqiáng (butchōshō)
+anglais: Buddha Jumps Over the Wall
+francais: le Bouddha saute le mur
+en_clair: Grande soupe du Fujian aux produits séchés mijotée en jarre scellée.
+autres_noms: 佛跳墙, ぶっちょうしょう
+theme: chine
+liens: chine, dashi, umami, glutamate-ajoute, boeuf-nicoise-foie-gras, soupe-ultime-suppon
+pays: Chine
+saveur: salé
+familles: soupe
+type: plat
+etiquettes: soupe, produits séchés, vin de Shaoxing, jarre, ormeau, insolite
+tome: 9, 11, 47
+chapitre: 75, 95, 96, 97, 433
+episode: 26
+image: t09-fotiao-g1.jpg
+planches: t09-fotiao-g1.jpg | La jarre scellée ; t09-fotiao-g2.jpg | Bouillon ambré à la cuillère ; t09-fotiao-g3.jpg | Ormeau, pétoncle séché, shiitake, concombre de mer ; t09-fotiao-g4.jpg | Poulet à os noirs ; t11-fotiao-g1.jpg | Couvercle ôté, la soupe à Hong Kong; t47-fotiao-pot.jpg | La jarre du Bouddha saute le mur : p.259; t47-fotiao-jarre.jpg | La grande jarre et ses produits secs : p.260
+statut: à vérifier
+resume: Soupe ambrée au parfum puissant, faite de produits séchés choisis un à un et cuits à la vapeur pendant plusieurs heures dans une jarre scellée.
+note_interne: Le chapitre cite : ormeau séché, pétoncle séché (noix de Saint-Jacques), shiitake, concombre de mer, vessie natatoire de poisson, queue de cerf de la province du Jilin, poulet à os noirs, ginseng de Corée, baies de goji, et une civette. La civette et le cerf sont retirés de la recette : civette déconseillée, cerf d'élevage rare ; on garde l'esprit du plat. Durée du chapitre : 6 à 8 heures à la vapeur dans une jarre fermée au papier. Les recettes en ligne donnent plutôt 2 à 4 heures après une préparation séparée de chaque produit.
+sources: fj.gov.cn/english (jarre à petite ouverture, scellée à la feuille de lotus) ; chinaculture.org (ormeau cuit à la vapeur, concombre de mer à part, puis tout dans la jarre de vin de Shaoxing, 2 heures sur braises) ; airasia.com (produits séchés trempés plus de 20 heures, préparés séparément) ; en.wikipedia.org/wiki/Buddha_Jumps_Over_the_Wall (de nombreux ingrédients, vin jaune important)
+verification: Liste et durée du chapitre relues ; méthode recoupée avec cinq sources.
+photos: mw-075-jarre.jpg | le fo tiao qiang ; mw-075-ormeaux.jpg | ormeaux séchés ; mw-075-conpoy.jpg | noix de Saint-Jacques séchées ; mw-075-holothuries.jpg | holothuries ; mw-075-vessie.jpg | vessie natatoire ; mw-075-shiitake.jpg | shiitake ; mw-075-salamandre.jpg | salamandre géante de Chine ; mw-075-cerf.jpg | queues de cerf séchées ; mw-075-silkie.jpg | poule soie ; mw-075-civette.jpg | la civette palmiste ; mw-075-ginseng.jpg | ginseng ; mw-075-goji.jpg | baies de goji
+notes_mw: oui
+
+## L'essentiel
+Le fotiaoqiang (佛跳墙, en cantonais fatt tiew cheong), « le Bouddha saute le mur », est une grande soupe du Fujian dont le nom dit un parfum si fort qu'un moine aurait sauté un mur pour y goûter. Quantité de produits secs de grande qualité cuisent doucement pendant des heures dans une jarre, en un bouillon ambré, limpide et complexe. On le sert souvent avec ses ingrédients, qui varient selon le lieu, le chef et la saison, parfois en bouillon clair. Dans un restaurant de Hong Kong, on le commande à l'avance avec un budget, qui peut dépasser 500 000 yens pour quatre ou cinq.
+{{t09-fotiao-g2}} {{t11-fotiao-g1}} {{mw-075-jarre}} {{t47-fotiao-pot}}
+## Les ingrédients
+Ormeau séché, noix de Saint-Jacques séchée (conpoy), holothurie, vessie natatoire, shiitake, jambon, volaille (dont la poule soie à os noirs, 乌鸡), plantes tonifiantes (ginseng, baies de goji). Les versions les plus luxueuses ajoutent de la queue de cerf (spécialité du Jilin), de la civette palmiste (果狸) ou de la salamandre géante de Chine, une espèce en danger chassée pour sa chair.
+{{t09-fotiao-g3}} {{t09-fotiao-g4}} {{t47-fotiao-jarre}}
+{{mw-075-ormeaux}} {{mw-075-conpoy}} {{mw-075-holothuries}} {{mw-075-vessie}} {{mw-075-shiitake}} {{mw-075-salamandre}} {{mw-075-cerf}} {{mw-075-silkie}} {{mw-075-civette}} {{mw-075-ginseng}} {{mw-075-goji}}
+## Technique
+- Trempage : ormeau, holothurie et vessie natatoire plusieurs jours à l'eau froide renouvelée ; pétoncles et champignons une nuit.
+- Chaque produit est blanchi, cuit à la vapeur ou mijoté à part pour perdre son odeur et rester ferme.
+- Montage dans une jarre à petite ouverture : au fond ce qui donne le goût, au-dessus les produits fragiles ; vin de Shaoxing et bouillon juste à couvert.
+- Couvercle scellé au papier ou à la feuille de lotus, cuisson à la vapeur douce sans jamais ouvrir : 3 à 4 heures pour une version moderne, jusqu'à 6 à 8 heures.
+{{t09-fotiao-g1}}
+
+## Recette simple
+### Ingrédients
+- 2 ormeaux séchés ou en boîte, 6 grosses noix de pétoncle séchées, 4 shiitake secs
+- 100 g de concombre de mer réhydraté, 50 g de vessie natatoire réhydratée
+- 1 poulet fermier, ou poule à os noirs, de 1 kg, et 100 g de jambon sec
+- 10 g de ginseng, 10 g de baies de goji
+- 300 ml de vin de Shaoxing, 1 L de bouillon de poulet, du gingembre
+
+### Étapes
+1. Réhydratez les produits secs plusieurs jours à l'eau froide en la changeant, puis blanchissez-les 3 minutes avec du gingembre.
+2. Blanchissez le poulet coupé en gros morceaux et le jambon, puis rincez.
+3. Rangez poulet, jambon, champignons et pétoncles dans une jarre, puis ormeau, concombre de mer et vessie natatoire dessus.
+4. Ajoutez le ginseng, le goji, le vin de Shaoxing et le bouillon chaud presque à hauteur.
+5. Fermez la jarre avec du papier et cuisez à la vapeur douce 4 heures, sans ouvrir.
+6. Servez la soupe très chaude avec quelques morceaux de chaque produit, sans l'assaisonner de plus.
+
+## Recette détaillée
+À la maison, une cocotte en fonte fermée avec une bande de pâte ou de papier fait office de jarre ; on la met au four à 120 °C pour imiter la vapeur douce. Choisissez des ormeaux d'élevage et des produits d'une provenance contrôlée. La soupe est meilleure le lendemain.
+
+## Lexique
+- 仏跳牆 (ぶっちょうしょう) Bouddha saute le mur
+- 干しアワビ (ほしアワビ) ormeau séché
+- 干し貝柱 (ほしかいばしら) noix de pétoncle séchée
+- ナマコ concombre de mer
+- 魚の浮袋 (さかなのうきぶくろ) vessie natatoire
+- 佛跳墙 (fó tiào qiáng, chinois) « le Bouddha saute le mur »
+- 乌鸡 (wū jī, chinois) poule soie à chair noire
+- 果狸 (guǒ lí, chinois) civette palmiste

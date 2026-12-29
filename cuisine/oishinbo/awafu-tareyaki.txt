@@ -1,0 +1,46 @@
+nom: Awafu grillé à la sauce (gluten au millet)
+japonais: 粟麩のたれ焼き
+litteral: 
+romaji: 
+anglais: Glazed grilled millet gluten
+francais: 
+en_clair: Du gluten frais au millet doré à la poêle puis laqué sur la braise.
+autres_noms: 
+theme: shojin
+liens: shojin, nama-fu, mirin, sake
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: nama-fu, millet, laquage, shōjin
+tome: 55
+chapitre: 506
+pages: 
+episode: 
+image: t55-awafu-plat.jpg
+planches: t55-awafu-plat.jpg | L’awafu grillé à la sauce : p.147; t55-awafu-poele.jpg | Les tranches dorées à la poêle : p.148; t55-awafu-gril.jpg | La cuisson sur la braise : p.148
+statut: à vérifier
+resume: Un « faux gibier » de temple, moelleux et grumeleux.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/184132347862450534
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+L’awafu est un [[nama-fu]] (la protéine du blé) mêlé de millet. On le coupe en tranches, on le dore à la poêle, on le trempe dans une sauce de sauce soja, mirin et saké, puis on le passe deux ou trois fois sur la braise en le retrempant. Le millet donne du croquant sous la dent, et le laquage fait ressortir la douceur naturelle du gluten : des convives ont peine à croire que tout est végétal.
+
+## À savoir
+Contient du gluten et du soja. Le nama-fu se vend surgelé dans les épiceries japonaises ; à défaut, le seitan.
+
+## Recette simple
+### Ingrédients
+- 200 g d’awafu (ou de seitan)
+- 2 cuillères à soupe de sauce soja
+- 2 cuillères à soupe de mirin
+- 1 cuillère à soupe de saké
+- 1 cuillère à café d’huile
+
+### Étapes
+1. Coupez l’awafu en tranches de 1,5 cm avec un couteau humide.
+2. Dorez-les à feu moyen dans l’huile, 2 minutes par face.
+3. Mêlez sauce soja, mirin et saké et faites réduire 2 minutes.
+4. Trempez les tranches puis grillez-les 1 minute par face sur la braise ou au gril, deux à trois fois.

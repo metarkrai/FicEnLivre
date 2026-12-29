@@ -1,0 +1,14 @@
+nom: Yamaimo (igname)
+japonais: 山芋
+en_clair: Igname japonaise que l’on râpe en purée gluante.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+photos: mw-087-nagaimo.jpg | des nagaimo
+
+## L'essentiel
+Elle se mange crue, râpée (tororo) ou en bâtonnets croquants. La peau peut irriter les mains.

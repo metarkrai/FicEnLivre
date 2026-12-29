@@ -1,0 +1,26 @@
+nom: Kitaōji Rosanjin
+japonais: 北大路魯山人
+romaji: Kitaōji Rosanjin
+anglais: Kitaoji Rosanjin
+francais: kitaōji rosanjin
+en_clair: Gastronome et artiste, modèle de Kaibara Yūzan.
+liens: sukiyaki
+pays: Japon
+saveur: neutre
+familles: 
+type: notion
+tome: 5
+chapitre: 41
+statut: à vérifier
+resume: Personnage réel, gastronome et artiste, qui a inspiré Kaibara Yūzan.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-041-rosanjin.jpg | Kitaōji Rosanjin
+notes_mw: oui
+
+## L'essentiel
+Kitaōji Rosanjin (北大路魯山人), grand gastronome et artiste japonais au caractère irritable, a inspiré le personnage de Kaibara Yūzan. Il a fondé le véritable Club des gastronomes puis le restaurant Hoshigaoka Saryō (星岡茶寮). Mécontent de la sauce d'un restaurant français de canard à Tokyo, il aurait sorti ses propres wasabi et sauce soja.
+{{mw-041-rosanjin}}
+
+## Lexique
+- 北大路魯山人 (Kitaōji Rosanjin) gastronome et potier
+- 星岡茶寮 (Hoshigaoka saryō) son restaurant

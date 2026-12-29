@@ -1,0 +1,43 @@
+nom: Le lait pasteurisé à basse température
+japonais: 低温殺菌牛乳
+litteral: 
+romaji: 
+anglais: Low-temperature pasteurised milk
+francais: 
+en_clair: Un lait chauffé doucement et non standardisé, qui garde son goût.
+autres_noms: 
+theme: 
+liens: beurre-fermier, yaourt-maison
+pays: Japon
+saveur: 
+familles: lait
+type: ingrédient
+etiquettes: lait, petit-déjeuner
+tome: 42
+chapitre: 386
+pages: 
+episode: 
+image: t42-lait.jpg
+planches: t42-lait.jpg | Un verre de lait non standardisé : p.150
+statut: à vérifier
+resume: Le verre qui ouvre le petit-déjeuner à l’occidentale.
+note_interne: 
+sources: 
+verification: tome 42 lu page par page ; repères de température courants, non vérifiés ici
+photos: mw-088-brique.jpg | une brique de lait japonaise
+notes_mw: oui
+
+## L'essentiel
+La pasteurisation détruit les bactéries dangereuses du lait cru. Plus la chaleur est douce, mieux le lait garde le goût et l'odeur du vrai lait, surtout s'il n'est pas standardisé (composition non ajustée).
+{{t42-lait}}
+## Les barèmes
+- Basse température : environ 63 à 65 °C pendant 30 minutes.
+- HTST : 72 °C pendant 15 à 20 secondes.
+- Au Japon, beaucoup de laits : 120 °C pendant 2 secondes, appelé là-bas pasteurisation ordinaire.
+- UHT (longue conservation) : environ 140 °C pendant 2 secondes ; il se garde bien plus longtemps, au prix sans doute du goût.
+La forte chaleur peut altérer la vitamine D et réduire la solubilité et l'absorption du calcium.
+## La brique en carton
+Le carton peut donner au lait un goût de papier (étude du Journal of Dairy Science, 2023). En 1989, le New York Times signalait un passage de dioxine du carton au lait, en quantité jugée négligeable ; les procédés ont pu changer depuis.
+{{mw-088-brique}}
+## À savoir
+Le lait cru est déconseillé aux jeunes enfants, aux femmes enceintes et aux personnes fragiles. Un lait pasteurisé se garde au froid et peu de jours.

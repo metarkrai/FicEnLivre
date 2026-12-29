@@ -1,0 +1,13 @@
+nom: Furikake
+japonais: ふりかけ
+en_clair: Assaisonnement sec à saupoudrer sur le riz.
+liens: 
+pays: Japon
+saveur: salé
+familles: céréale
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Mélange de poisson séché, sésame, algue, sel et sucre, très varié selon les marques et les maisons.

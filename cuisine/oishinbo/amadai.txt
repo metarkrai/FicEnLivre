@@ -1,0 +1,48 @@
+nom: Amadai (guji)
+japonais: 甘鯛（ぐじ）
+litteral: 
+romaji: 
+anglais: Tilefish (amadai, guji)
+francais: 
+en_clair: Un poisson blanc à chair douce, rouge, blanc ou jaune.
+autres_noms: 
+theme: 
+liens: wakasa-yaki, amadai-takenokawa
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: amadai, guji, Kyoto
+tome: 43
+chapitre: 392, 393
+pages: 
+episode: 
+image: t43-amadai-tas.jpg
+planches: t43-amadai-tas.jpg | La pêche d’amadai blancs : p.86; t43-amadai-un.jpg | Un amadai blanc entier : p.87; t43-amadai-repas.jpg | Tout un repas d’amadai : soupe, mijoté, vapeur, grillé : p.95; t43-amadai-ecaillage.jpg | On ouvre le poisson : p.89
+statut: à vérifier
+resume: Le « guji » de Kyoto, dont les trois couleurs n’ont pas la même valeur.
+note_interne: 
+sources: 
+verification: tome 43 lu page par page ; fiche d’ingrédient
+photos: mw-038-himono.jpg | amadai séché et salé (himono) ; mw-074-amadai.jpg | amadai poêlé, sauce verdurette ; mw-077-guji.jpg | amadai (guji)
+notes_mw: oui
+
+## L'essentiel
+L'amadai (甘鯛), ou guji (ぐじ) à Kyōto notamment, est le poisson-tuile. Son « dai » est le « tai » (鯛) de la daurade, d'où les jeux de mots entre les deux poissons.
+Il en existe trois : rouge, blanc et jaune. Les bonnes maisons de Kyōto prennent le rouge, le meilleur ; le blanc lui est inférieur et le jaune plus encore. Dans la baie de Sagami, on pêche souvent du blanc.
+{{t43-amadai-un}} {{t43-amadai-tas}}
+## Frais ou séché
+Un pêcheur en fait un repas complet : sashimi, grillé, mijoté, soupe claire, tempura et vapeur.
+{{t43-amadai-repas}} {{mw-077-guji}}
+La pêche de Wakasa, légèrement salée sur place puis portée à Kyōto, donne une chair plus ferme et plus goûteuse : voir [[wakasa-yaki|wakasa-yaki]]. Salé et séché (himono), l'amadai passe pour un poisson raffiné.
+{{mw-038-himono}}
+## À la française
+On peut le cuire « à poêler », c'est-à-dire à couvert, en cocotte ou au four, dans son propre jus, avec par exemple une sauce tomate et une sauce au poivron vert, ou une verdurette.
+{{mw-074-amadai}}
+## À savoir
+La chair est molle et s'abîme vite : ouvrez, salez tôt et gardez au froid. Pour le sashimi, il faut un poisson vendu pour être mangé cru.
+{{t43-amadai-ecaillage}}
+
+## Lexique
+- 甘鯛 (amadai) amadai, tilefish
+- ぐじ (guji) nom de l'amadai à Kyoto

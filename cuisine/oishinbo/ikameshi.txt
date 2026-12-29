@@ -1,0 +1,62 @@
+nom: Ikameshi : calmar farci au riz
+japonais: イカメシ
+litteral: calmar-riz
+romaji: ikameshi
+anglais: squid stuffed with rice
+francais: calmar farci au riz
+en_clair: Petits calmars remplis de riz gluant, mijotés dans une sauce sucrée-salée.
+autres_noms: ika-meshi
+theme: riz
+liens: anisakis, ika-frais, osechi
+pays: Japon
+saveur: salé
+familles: mollusque, céphalopode, riz
+type: plat
+etiquettes: 
+tome: 30, 41
+chapitre: 276, 378
+pages: 104-108
+episode: 
+image: t30-ikameshi-boite.jpg
+planches: t30-ikameshi-boite.jpg | Les calmars farcis, tranchés : p.104; t30-ikameshi-calmar.jpg | Un calmar de petite taille : p.105; t30-ikameshi-laver.jpg | L'intérieur lavé : p.106; t30-ikameshi-farcir.jpg | Le riz glissé dans le manteau : p.106; t30-ikameshi-cure-dent.jpg | L'ouverture fermée au cure-dent : p.106; t30-ikameshi-prets.jpg | Les calmars prêts à cuire : p.106; t30-ikameshi-marmite.jpg | Dans l'assaisonnement bouillant : p.107; t30-ikameshi-couvercle.jpg | Le couvercle tombant : p.107; t30-ikameshi-tranche.jpg | La coupe, riz gonflé : p.107; t41-ikameshi41.jpg | Le calmar farci de riz gluant : p.165
+statut: à vérifier
+resume: Des petits calmars farcis de riz gluant et mijotés au shōyu, spécialité de Hakodate.
+note_interne: Méthode du manga ; quantités reconstituées d'après trois recettes publiées.
+sources: https://macaro-ni.jp/110725 ; https://delishkitchen.tv/recipes/188193495243030932 ; https://kadenfan.hitachi.co.jp/ih/recipe/pc/h300t/t059.html
+verification: 2026-12-25, tome 30 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+Une spécialité de Hakodate (Hokkaidō) : le corps d'un petit calmar rempli de riz gluant, mijoté dans shōyu, saké, mirin et sucre ; le riz gonfle et s'imprègne du jus. Servi en rondelles, il garnit aussi une boîte du Nouvel An, avec les tentacules hachés dans le riz et du gingembre.
+{{t30-ikameshi-boite}} {{t30-ikameshi-tranche}} {{t41-ikameshi41}}
+## Technique
+Calmars de 15 à 20 cm de corps (plus gros, trop de riz et goût déséquilibré), vidés et lavés ; remplir à moitié seulement, fermer au cure-dent, couvrir d'un couvercle tombant (otoshi-buta) posé sur les calmars et laisser réduire.
+{{t30-ikameshi-calmar}} {{t30-ikameshi-laver}} {{t30-ikameshi-farcir}} {{t30-ikameshi-cure-dent}} {{t30-ikameshi-prets}} {{t30-ikameshi-marmite}} {{t30-ikameshi-couvercle}}
+## À savoir
+Des calmars très frais ou bien surgelés donnent une chair tendre et sans odeur. Le long mijotage détruit les parasites ([[anisakis]]).
+
+## Recette simple
+### Ingrédients (pour 2 à 3 personnes)
+- 4 petits calmars (corps de 15 à 20 cm), nettoyés
+- 90 g de riz gluant (mochigome)
+- 300 ml d'eau
+- 3 cuillères à soupe de shōyu
+- 3 cuillères à soupe de saké
+- 2 cuillères à soupe de mirin
+- 1,5 cuillère à soupe de sucre
+
+### Étapes
+1. Lavez le riz et faites-le tremper au moins 60 minutes, puis égouttez-le.
+2. Retirez les tentacules, les entrailles et la plume des calmars, puis rincez bien l'intérieur.
+3. Glissez le riz dans chaque corps jusqu'à mi-hauteur.
+4. Fermez l'ouverture avec un cure-dent passé en couture.
+5. Portez l'eau et les assaisonnements à ébullition et rangez les calmars dans la casserole.
+6. Posez un couvercle tombant et laissez mijoter 40 minutes à petit feu, en retournant une fois.
+7. Retirez le couvercle, faites réduire la sauce, laissez tiédir puis tranchez.
+
+## Recette détaillée
+Les tentacules hachés peuvent se glisser dans le riz. En autocuiseur, la cuisson est bien plus courte. Pour des calmars entiers, comptez environ un tiers de riz en moins si le corps est large.
+
+## Lexique
+- イカ (いか) calmar
+- もち米 (もちごめ) riz gluant
+- 落とし蓋 (おとしぶた) couvercle tombant

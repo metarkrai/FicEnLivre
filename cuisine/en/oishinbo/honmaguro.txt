@@ -1,0 +1,12 @@
+nom: Bluefin tuna (hon-maguro)
+en_clair: The best tuna, with no fishy smell, each piece has its own taste.
+resume: The best tuna, with no fishy smell, each piece has its own taste.
+legendes: An albacore: p.168 | A bluefin tuna: p.168
+
+## The essentials
+A top-grade tuna does not smell of fish: its scent is fresh, almost sweet. Toro is excellent, but other parts surprise: near the tail (sunazuri), the top of the head (nōten), the fin under the dorsal… a few centimetres change the taste. It is compared with fresh albacore and frozen southern bluefin: see [[sushi-thon-akami]].
+{{t52-hon-maguro}} {{t52-bincho}}
+
+## Glossary
+- 本マグロ (ほんマグロ) bluefin tuna
+- トロ toro, fatty belly

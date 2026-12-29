@@ -1,0 +1,45 @@
+nom: Kiritanpo (riz écrasé grillé en bâtonnet)
+japonais: きりたんぽ
+litteral: 
+romaji: 
+anglais: Kiritanpo
+francais: 
+en_clair: Du riz cuit écrasé, moulé autour d’une broche et grillé à la braise.
+autres_noms: 
+theme: 
+liens: kiritanpo-nabe, riz
+pays: Japon
+saveur: salé
+familles: céréales
+type: plat
+etiquettes: riz, Akita, braise, hiver
+tome: 56
+chapitre: 513, 514
+pages: 
+episode: 
+image: t56-kiritanpo-gril.jpg
+planches: t56-kiritanpo-gril.jpg | Les broches de riz devant la braise : p.97; t56-kiritanpo-cercle.jpg | Les kiritanpo grillés en cercle : p.132; t56-kiritanpo-pince.jpg | Un kiritanpo pris aux baguettes : p.130
+statut: à vérifier
+resume: La spécialité d’Akita, à griller juste avant de manger.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/177195973297045908
+verification: tome 56 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On écrase à demi du riz chaud, on l’enroule autour d’une grosse broche et on le fait dorer sur un bon charbon (le restaurant d’Ōdate utilise du binchōtan et un mélange de riz Sasanishiki et Kiyonishiki). Le manga insiste : un kiritanpo grillé au gaz ou à l’électricité, ou gardé une journée, perd son parfum. La pointe dorée et le cœur moelleux, sans coller comme un mochi, font tout le plaisir. Il finit dans le [[kiritanpo-nabe]].
+
+## À savoir
+La broche et la braise brûlent : utilisez des gants. Le riz cuit ne se garde pas longtemps à température ambiante.
+
+## Recette simple
+### Ingrédients
+- 450 g de riz japonais cuit et chaud
+- un peu d’eau salée
+- baguettes jetables
+
+### Étapes
+1. Écrasez le riz au rouleau ou au pilon en gardant quelques grains.
+2. Mains humides d’eau salée, façonnez-le en boudins autour des baguettes.
+3. Laissez sécher 10 minutes.
+4. Grillez sur la braise (ou sous le gril 5 à 8 minutes) en tournant, jusqu’à ce que la surface dore.
+5. Retirez la broche et coupez en biais.

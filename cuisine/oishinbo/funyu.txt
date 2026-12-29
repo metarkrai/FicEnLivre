@@ -1,0 +1,25 @@
+nom: Fu ru (tofu fermenté)
+japonais: 腐乳
+romaji: fǔ rǔ
+anglais: fermented bean curd
+francais: fu ru (tofu fermenté)
+en_clair: Tofu fermenté crémeux à l'odeur forte.
+liens: tofuyo
+pays: Chine
+saveur: salé
+familles: soja
+type: condiment
+tome: 5
+chapitre: 40
+statut: à vérifier
+resume: Tofu fermenté chinois, crémeux et salé.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-040-funyu.jpg | tofu fermenté (fu ru)
+notes_mw: oui
+
+## L'essentiel
+Le fu ru (腐乳, fǔ rǔ) est un tofu fermenté chinois, crémeux et salé, à l'odeur forte. Il sert notamment dans certains plats de « tofu puant » ; celui-ci se mange toutefois plus souvent frit, et n'a pas cet aspect crémeux.
+{{mw-040-funyu}}
+
+## Lexique
+- 腐乳 (fǔ rǔ, chinois) tofu fermenté

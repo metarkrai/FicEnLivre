@@ -1,0 +1,52 @@
+nom: Döner kebab (viande à la broche verticale)
+japonais: ドネル・ケバブ
+litteral: 
+romaji: 
+anglais: Doner kebab
+francais: 
+en_clair: De fines tranches de viande empilées, grillées en tournant et rasées à mesure.
+autres_noms: 
+theme: 
+liens: kebab-agneau, agneau-mouton
+pays: Turquie
+saveur: salé
+familles: viande
+type: plat
+etiquettes: kebab, broche, pain plat, turc
+tome: 55
+chapitre: 504
+pages: 
+episode: 
+image: t55-doner-stand.jpg
+planches: t55-doner-stand.jpg | Le stand turc à la fête : p.110; t55-doner-broche.jpg | La broche verticale de viande : p.111; t55-doner-pain.jpg | La viande rasée sur le pain plat : p.111
+statut: à vérifier
+resume: La viande tournante des stands turcs, servie sur du pain plat.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://www.slate.fr/culture/79562/vraie-recette-doner-kebab ; https://cooking-ez.com/monde/recipe-home-made-doner-kebab.php
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+« Döner » veut dire « qui tourne » et « kebab » viande grillée. On enfile de fines tranches de viande en un gros bloc autour d’une broche verticale, on le cuit à feu direct, et on rase la surface dorée à mesure. La viande est servie sur un pain plat avec oignon, persil, tomate et laitue : le piquant et la douceur des légumes adoucissent la force de la viande. Sur le stand de la fête, on précise que la viande est préparée selon les règles religieuses musulmanes. Voir aussi l’[[kebab-agneau|adana et le shish kebab]].
+
+## À savoir
+Sans broche, cuisez les tranches au four ou à la poêle très chaude et vérifiez qu’elles sont cuites à cœur.
+
+## Recette simple
+### Ingrédients
+- 800 g d’épaule d’agneau ou de bœuf en tranches fines
+- 150 g de yaourt
+- 2 cuillères à soupe d’huile d’olive
+- 1 cuillère à soupe de jus de citron
+- 2 gousses d’ail
+- 1 cuillère à café de thym
+- 1 cuillère à café de cumin
+- 1/2 cuillère à café de piment
+- 1,5 cuillère à café de sel
+- pains plats, oignon, persil, tomate, laitue
+
+### Étapes
+1. Mélangez la marinade et la viande, puis réservez une nuit au réfrigérateur.
+2. Empilez les tranches bien serrées dans un moule à cake.
+3. Cuisez au four à 200 °C (180 °C en chaleur tournante) 50 à 60 minutes, jusqu’à cuisson à cœur.
+4. Tranchez très finement le bloc et passez les copeaux 3 minutes sous le gril.
+5. Servez sur le pain avec les légumes.

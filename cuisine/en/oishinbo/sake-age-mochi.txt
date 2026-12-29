@@ -1,0 +1,41 @@
+nom: Fried salmon mochi
+en_clair: Ball of wheat and glutinous rice dough, filled with chopped salmon.
+resume: Fried balls of soft dough made with wheat starch and shiratamako, filled with salmon and spring onion.
+legendes:  | Cutting the salmon and making the filling | Making the mochi wrapper | Wrapping the filling | Frying | The fried salmon patties with coriander | Chopping the red flesh | Frying | Closing the filling in the dough | Cut open, soft
+
+## The essentials
+Fried salmon cakes: the red flesh, finely chopped with plenty of spring onion, sesame oil, salt and pepper, is sealed in a Chinese-style mochi dough and fried; fat and oil make up for the dryness of cooked salmon. Served with coriander or water spinach. A dish from a salmon duel.
+{{t30-agemochi-plat}} {{ds-015-large}} {{t30-agemochi-coupe}}
+## The dough
+Two doughs combined: wheat starch with hot water and sweet shiratamako, softened with lard (sesame oil and lard) to earlobe softness.
+{{ds-etape-0495}}
+## Filling and frying
+Use only the red flesh: skin and fatty belly give a fishy smell. Seal the filling between two rounds and fry at 170 °C in peanut oil.
+{{t30-agemochi-hacher}} {{ds-etape-0494}} {{t30-agemochi-envelopper}} {{ds-etape-0496}} {{t30-agemochi-frire}} {{ds-etape-0497}}
+## Good to know
+The salmon filling must cook through.
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- salmon: 3 slices
+- Japanese leek (negi): 2/3
+- salt: 1 teaspoon
+- pepper: a little
+- sesame oil: 1 tablespoon
+- peanut oil: to taste
+- wheat starch (fuko): 100 g
+- shiratamako: 200 g
+- sugar: 50 g
+- lard: 50 g
+
+### Steps
+1. Mix salmon, leek, salt, pepper, sesame oil: the filling.
+2. Knead each dough, combine them, add the lard, knead until as soft as an earlobe.
+3. Roll into a log, cut into balls the size of a ping-pong ball, flatten to 5 mm.
+4. Enclose the filling between two rounds, seal well.
+5. Fry at 170 °C until the balls puff up and brown lightly.
+
+## Glossary
+- 鮭 (さけ) salmon
+- 白玉粉 (しらたまこ) glutinous rice flour
+- ラード lard

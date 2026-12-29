@@ -1,0 +1,13 @@
+nom: Yuzu
+japonais: 柚子
+en_clair: Agrume japonais très parfumé, utilisé surtout pour son zeste.
+liens: 
+pays: Japon
+saveur: salé
+familles: fruit
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Petit agrume à peau bosselée. Son jus est acide ; son zeste parfume bouillons, sauces et desserts. À défaut : citron et un peu de mandarine.

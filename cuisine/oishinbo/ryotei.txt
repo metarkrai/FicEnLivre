@@ -1,0 +1,30 @@
+nom: Ryōtei (grand restaurant japonais)
+japonais: 料亭
+romaji: ryōtei
+anglais: ryotei, Japanese fine dining
+francais: grand restaurant japonais traditionnel
+en_clair: Restaurant japonais haut de gamme, sur réservation, en salons privés.
+liens: dashi, suimono
+pays: Japon
+saveur: neutre
+familles: 
+type: notion
+tome: 1
+chapitre: 7
+statut: à vérifier
+resume: Établissement de grande cuisine japonaise et les noms de ceux qui y travaillent.
+sources: chapitre ; notes de Mugiwara325
+notes_mw: oui
+
+## L'essentiel
+Le ryōtei (料亭) est la grande table japonaise : cadre raffiné, menu fixé par le chef et changé chaque jour, en général sur réservation, dans des salons privés où l'on peut parler affaires.
+## Qui fait quoi
+- Itamae (板前) : tout cuisinier de cuisine japonaise, sushis compris ; hanaita (花板) : le chef de la cuisine.
+- Okami (女将) : la femme qui dirige le service, les divertissements et l'accueil ; nakai (仲居) : les serveuses.
+
+## Lexique
+- 料亭 (ryōtei) grand restaurant japonais
+- 板前 (itamae) cuisinier
+- 花板 (hanaita) chef de cuisine
+- 女将 (okami) patronne de salle
+- 仲居 (nakai) serveuse

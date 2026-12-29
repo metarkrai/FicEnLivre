@@ -1,0 +1,34 @@
+nom: Pomme Kōgyoku
+japonais: 紅玉
+litteral: 
+romaji: kōgyoku
+anglais: 
+francais: 
+en_clair: Vieille variété acide qui devient exquise cuite.
+autres_noms: 
+theme: 
+liens: prune-jam, ringo-toast, tarte-pommes-kogyoku, apple-tea
+pays: Japon
+saveur: 
+familles: fruit
+type: ingrédient
+etiquettes: jeu DS, fruit
+tome: 14
+chapitre: 126
+episode: 
+image: t14-pommes-kogyoku.jpg
+planches: t14-pommes-kogyoku.jpg | La grosse pomme sucrée et la petite kōgyoku : p.104; t14-pommier.jpg | Les pommes sur l'arbre : p.105
+statut: à vérifier
+resume: Vieille variété acide qui devient exquise cuite.
+note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue du manga, non recoupés.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
+verification: Non recoupé en ligne (contenu du jeu DS).
+saison: automne
+
+## L'essentiel
+La kōgyoku est très acide, peu faite pour être croquée ; cuite, elle gagne un parfum vif, et avec du sucre acidité et douceur s'équilibrent : compotes et confitures. Les variétés modernes, sélectionnées pour le sucre, perdent parfum et relief à la cuisson ; elle reste vive.
+{{t14-pommes-kogyoku}} {{t14-pommier}}
+
+## Lexique
+- 紅玉 (こうぎょく) pomme Jonathan
+- 煮リンゴ compote de pomme

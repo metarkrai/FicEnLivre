@@ -1,0 +1,36 @@
+nom: How to tell a fresh egg
+en_clair: Three things to judge an egg and look after the egg pan.
+resume: A fresh egg is judged broken on a plate: domed yolk, thick white that does not spread; the egg pan is used for eggs only.
+litteral: fresh egg
+autres_noms: 卵 (tamago)
+legendes: Two eggs, rough or smooth shell | Fresh egg broken on a plate | Old egg, spread white | Wiping the egg pan with a cloth | Cage farming: p.54 | Heritage hen reared outdoors: p.54 | Hens in the henhouse: p.56 | A first egg: p.55 | An egg: cheap and nourishing, but to be watched: p.64
+
+## The essentials
+Judge an egg by cracking it: on a flat plate a fresh one keeps a domed yolk inside a thick white that holds together; an old one spreads, the yolk flattens and the white goes watery, because the yolk membrane weakens and the chalaza (カラザ), the band holding it central, loosens. A fresh shell is also said to be rough, an old one smooth and shiny.
+{{t06-oeuf-frais-g1}} {{t06-oeuf-frais-g2}} {{t06-oeuf-frais-g3}} {{t43-oeuf-paille}}
+## Storing
+Pointed end down (air chamber up), cool, away from knocks.
+## The egg pan
+Kept for eggs only, never onion, tomato, garlic or ginger: a sauté smell passes into the omelette. Wipe it hot with a dry cloth rather than washing, to keep its protective fat; wash non-stick pans gently in warm water.
+{{t06-poele-oeuf-g1}}
+## Farming
+Hens in cramped cages on antibiotic feed, without ground or sun, are said to lay ill-smelling eggs; a hardy hen (Gotō 130) kept outdoors on rice, wheat and bran lays less but gives a deeper yolk. A young hen's "first egg" is reputed rich, without real proof: what counts is the bird's health and monitoring.
+{{t15-poules-cage}} {{t15-coq}} {{t15-poulailler}} {{t15-premier-oeuf}}
+## Good to know
+An infected hen can lay an egg already carrying salmonella, which cooking kills. Babies, pregnant women, the elderly and the ill should avoid raw or runny egg; cook to 70 °C at the centre.
+
+## Simple recipe
+### Ingredients
+- 1 egg of the day and 1 egg over two weeks old, to compare
+- 2 flat white plates
+
+### Steps
+1. Break each egg on a separate plate, against the rim of the plate so the yolk does not open.
+2. Compare the height of the yolk and the spread of the white, looking at the plate from the side, then from above.
+3. Keep the fresher egg for dishes where it stays visible ([[omelette-nature|plain omelette]], fried egg), and the other for baking.
+
+## Glossary
+- 新鮮 (しんせん) fresh
+- 卵黄 (らんおう) egg yolk
+- 卵白 (らんぱく) egg white
+- カラザ (からざ) chalaza

@@ -1,0 +1,27 @@
+nom: Banana cocktail
+en_clair: Banana blended with milk, rum and ice.
+resume: Banana and milk blended with rum and ice, vanilla.
+legendes:  | Blending | Topping up with rum and mixing | Finishing
+
+## The essentials
+A cocktail of blended banana topped up with rum, drunk cold.
+{{ds-109-large}} {{ds-etape-0374}} {{ds-etape-0377}} {{ds-etape-0378}}
+## The banana
+The long banana dominating the Japanese market has no acidity, aroma or sweetness. A short one (apple or finger banana) is better.
+## Good to know
+Contains alcohol.
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- small bananas: 1
+- milk: 100 ml
+- vanilla pod: 1/4
+- rum: as you like
+
+### Steps
+1. Blend the banana and milk.
+2. Add rum, ice and vanilla, and blend.
+
+## Glossary
+- バナナ banana
+- ラム酒 (ラムしゅ) rum

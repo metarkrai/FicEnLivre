@@ -1,0 +1,44 @@
+nom: Gyūnyū kuzumochi (lait au kudzu)
+japonais: 牛乳葛餅
+litteral: 
+romaji: 
+anglais: Milk kuzumochi
+francais: 
+en_clair: Lait sucré épaissi à la fécule de kudzu.
+autres_noms: 
+theme: 
+liens: hon-kuzu
+pays: Japon
+saveur: sucré
+familles: dessert
+type: plat
+etiquettes: kudzu, lait, goûter
+tome: 58
+chapitre: 535
+pages: 
+episode: 
+image: t58-kuzumochi-lait.jpg
+planches: t58-kuzumochi-lait.jpg | Le kuzumochi au lait : p.196
+statut: à vérifier
+resume: Une crème douce et souple, servie tiède à un bébé.
+note_interne: Proportions adaptées (moins de fécule pour une crème à la cuillère), non testées.
+sources: https://www.meiji.co.jp/meiji-shokuiku/shokuikurecipe/recipe/0002.html
+verification: tome 58 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+À la crèche, on sert à un bébé un « gyūnyū kuzumochi » : du lait sucré, chauffé puis épaissi avec de la [[hon-kuzu|vraie fécule de kudzu]]. L’enfant le préfère à la purée de pêche en pot, ce qui étonne sa grand-tante.
+
+## À savoir
+Laissez tiédir avant de servir. Pas de miel avant 1 an. La version raffermie, en cubes, est élastique et peut étouffer un tout-petit.
+
+## Recette simple
+### Ingrédients
+- 30 g de fécule de kudzu
+- 400 ml de lait
+- 1 cuillère à soupe de sucre
+
+### Étapes
+1. Délayez la fécule dans un peu de lait froid.
+2. Ajoutez le reste du lait et le sucre, puis filtrez.
+3. Chauffez à feu doux en remuant jusqu’à ce que la crème devienne brillante, environ 5 minutes.
+4. Servez tiède à la cuillère.

@@ -1,0 +1,53 @@
+nom: Gopchang-guk (soupe d’abats coréenne)
+japonais: コプチャン・クッ
+litteral: 
+romaji: 
+anglais: Korean offal soup
+francais: 
+en_clair: Une soupe de tripes de bœuf, de fougères et de germes de soja, rouge de piment mais douce.
+autres_noms: 
+theme: coree
+liens: coree, piment-coreen, tetchan-nabe
+pays: Corée
+saveur: salé
+familles: viande
+type: plat
+etiquettes: abats, soupe coréenne, piment, fougère
+tome: 55
+chapitre: 502
+pages: 
+episode: 
+image: t55-gopchang-bol.jpg
+planches: t55-gopchang-bol.jpg | La soupe d’abats rouge de piment : p.65
+statut: à vérifier
+resume: La soupe qui réconcilie : rouge à l’œil, moins forte qu’on croit.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/296780289567360125 ; https://delishkitchen.tv/recipes/393287523201188192
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On mijote ensemble estomac, cœur, foie et gros intestin de bœuf avec des fougères (warabi), des germes de soja et des tiges de taro. Le piment coréen colore fortement le bouillon mais le goût reste rond : c’est un piment parfumé, moins fort que ceux de Thaïlande ou du Mexique. Le récit dit que cette soupe nourrissait les Coréens venus au Japon, avec des ingrédients peu chers et riches. Avec du riz, elle fait un repas complet.
+
+## À savoir
+La fougère crue est toxique : achetez du warabi ou de la fougère coréenne (gosari) déjà préparés. Les abats se gâtent vite : achetez-les du jour, gardez-les au froid et cuisez-les à cœur (au moins 75 °C).
+
+## Recette simple
+### Ingrédients
+- 400 g d’abats de bœuf mêlés (tripes cuites, cœur, gros intestin)
+- 100 g de foie
+- 150 g de fougère préparée
+- 200 g de germes de soja
+- 100 g de tiges de taro préparées ou de poireau
+- 2 cuillères à soupe de piment coréen en flocons
+- 1 cuillère à soupe d’huile de sésame
+- 3 gousses d’ail
+- 2 cuillères à soupe de sauce soja
+- 1,5 l d’eau
+- sel
+
+### Étapes
+1. Blanchissez les abats (sauf le foie), rincez et coupez-les en bouchées.
+2. Faites-les mijoter 1 heure dans l’eau en écumant.
+3. Mélangez le piment, l’huile de sésame, l’ail écrasé et la sauce soja, puis enrobez-en les légumes.
+4. Ajoutez les légumes au bouillon et laissez 20 minutes.
+5. Ajoutez le foie en lamelles en fin de cuisson, 10 minutes, jusqu’à cuisson à cœur, puis salez.

@@ -1,0 +1,8 @@
+nom: Food processor
+en_clair: Chops, grinds, mixes; changing the blade changes the use.
+resume: Chops, grinds, mixes; changing the blade changes the use.
+## The essentials
+Chops, grinds and mixes fast. Depending on the blade: hamburger mince, breadcrumbs, juice.
+## Glossary
+- フードプロセッサー food processor
+- パン粉 (ぱんこ) breadcrumbs

@@ -1,0 +1,75 @@
+nom: Menu de légumes sans huile
+japonais: 野菜のフルコース
+litteral: plein repas de légumes
+romaji: yasai no furu kōsu
+anglais: vegetable course menu without oil
+francais: menu de légumes sans matière grasse
+en_clair: Repas de huit plats de légumes cuisinés sans huile, beurre ni crème, pour qui doit rester maigre.
+autres_noms: 
+theme: 
+liens: consomme, daikon-frais, boeuf-choix, kisu-unohana-ae
+pays: France
+saveur: salé
+familles: légume
+type: plat
+etiquettes: légumes, sans huile, menu, cuisine française, régime
+tome: 7
+chapitre: 60, 61
+episode: 67
+image: t07-legumes-g9.jpg
+planches: t07-legumes-g9.jpg | Endives à la sauce d'herbes ; t07-legumes-g1.jpg | Tomates à la provençale ; t07-legumes-g2.jpg | Courgettes grillées à l'estragon ; t07-legumes-g3.jpg | Julienne de céleri au vinaigre ; t07-legumes-g4.jpg | Carotte et luzerne au citron vert ; t07-legumes-g5.jpg | Pois gourmands, sauce de poivron rouge ; t07-legumes-g6.jpg | Daikon au consommé ; t07-legumes-g7.jpg | Kaiware et tomate fraîche ; t07-legumes-g8.jpg | Tartare de bœuf maigre sans huile
+statut: à vérifier
+resume: Huit plats de légumes cuits sans corps gras, dont de la viande maigre crue, pour concilier plaisir et faible apport en calories.
+note_interne: Le manga ne donne pas de quantités : la fiche reprend les plats montrés et leur assaisonnement. Le plat de viande (60 g de bœuf maigre hachée) et le fait que le menu soit sans huile sont dans le texte ; les recettes ci-dessous sont reconstituées. Épisode 67 de l'anime : tableau de référence.
+sources: 
+verification: Plats relus sur l'exemplaire ; recettes reconstituées, non recoupées en ligne.
+photos: mw-061-takiawase.jpg | fu, crevettes et yuba mijotés ; mw-061-aubergine.jpg | aubergines braisées ; mw-061-achara.jpg | un achara-ae refait par un lecteur ; mw-061-carpaccio.jpg | carpaccio (supposé) ; mw-061-tielle.jpg | tielle sétoise (supposé) ; mw-061-poireaux.jpg | poireaux vinaigrette ; mw-061-endives.jpg | des endives ; mw-061-celeri.jpg | salade de céleri-rave en julienne ; mw-061-carottes.jpg | salade de carottes et de luzerne ; mw-061-tomates.jpg | tomates à la provençale ; mw-061-courgettes.jpg | courgettes grillées ; mw-061-estragon.jpg | l'estragon ; mw-061-feves.jpg | fèves et pois mange-tout ; mw-061-asperges.jpg | asperges vertes au citron ; mw-061-daikon.jpg | daikon mijoté au consommé ; mw-061-germes.jpg | pousses de daikon et tomates
+notes_mw: oui
+
+## L'essentiel
+Un repas de légumes sans huile, sans beurre et sans crème, préparé pour un boxeur par le chef d'un restaurant français : la richesse vient des herbes, des acidités et de la cuisson douce. La cuisine française, riche en matières grasses, laisse peu de place aux légumes en plat principal, que les cuisines japonaise et chinoise mettent au premier plan.
+## Technique
+Cuire au bouillon ou à la vapeur, relever d'herbes fraîches (estragon, cerfeuil), de vinaigre, de jus de citron vert, de tomates et de légumes amers, dresser croquant et chaud.
+{{mw-061-estragon}}
+## Les plats français
+- Endives à la sauce aux herbes.
+- Tomates cerises à la provençale ; courgettes grillées à l'estragon.
+- Julienne de céleri au vinaigre ; carottes et luzerne au citron vert.
+- Fèves et pois mange-tout à la sauce au poivron rouge ; asperges au citron.
+- Daikon mijoté au consommé ; pousses de daikon à la sauce tomate fraîche.
+- Poireaux « à la Villon » (sans doute des poireaux vinaigrette) ; carpaccio et tielle sétoise (tourte au poulpe et à la tomate) sont des identifications supposées.
+- Seule viande : un tartare de bœuf maigre sans huile, haché fin, aux herbes et condiments, en petite portion (environ 60 g). La viande crue présente un risque sanitaire.
+{{t07-legumes-g9}} {{mw-061-endives}} {{t07-legumes-g1}} {{mw-061-tomates}} {{t07-legumes-g2}} {{mw-061-courgettes}} {{t07-legumes-g3}} {{mw-061-celeri}} {{t07-legumes-g4}} {{mw-061-carottes}} {{t07-legumes-g5}} {{mw-061-feves}} {{mw-061-asperges}} {{t07-legumes-g6}} {{mw-061-daikon}} {{t07-legumes-g7}} {{mw-061-germes}} {{mw-061-poireaux}} {{mw-061-carpaccio}} {{mw-061-tielle}} {{t07-legumes-g8}}
+## Côté japonais
+- Fu, crevettes et yuba mijotés (麩と海老と湯葉の炊き合わせ), verdis par du pétasite.
+- Aubergines aoni (ナスの青煮), cuites en gardant leur couleur vive, ou nibitashi (ナス煮浸し), sans huile.
+- Achara-ae (あちゃら和え), salade au vinaigre et au piment, d'origine apparemment portugaise (acharazuke).
+{{mw-061-takiawase}} {{mw-061-aubergine}} {{mw-061-achara}}
+
+## Recette simple
+### Ingrédients
+- 2 endives, 4 petites tomates, 2 courgettes, 1 branche de céleri, 1 carotte, 100 g de pois gourmands
+- 1 poireau, 1/2 radis noir ou daikon, 1 petite poignée de germes de luzerne
+- Estragon frais, 2 citrons verts, 2 cuillères à soupe de vinaigre, bouillon de bœuf dégraissé
+- 60 g de bœuf maigre haché pour le tartare
+
+### Étapes
+1. Taillez la branche de céleri et la carotte en fine julienne, assaisonnez-les d'un trait de vinaigre seulement, sans huile.
+2. Grillez les courgettes en lamelles sur une poêle sèche antiadhésive, puis parfumez-les d'estragon haché.
+3. Faites cuire les tomates 10 minutes au four à 160 °C avec de l'ail et des herbes de Provence, sans huile.
+4. Pochez les endives 10 minutes dans un bouillon dégraissé, servez-les avec une sauce d'herbes fraîches mixées.
+5. Faites mijoter le poireau et le daikon en rondelles dans le consommé ([[consomme]]) jusqu'à ce qu'ils soient fondants.
+6. Mélangez le bœuf haché avec des herbes, du vinaigre et un peu de sel, sans huile, et servez-le en boule avec une feuille de salade.
+
+## Recette détaillée
+Les huit plats du menu : endives (sauce d'herbes d'Antibes), tomates à la provençale, courgettes grillées à l'estragon, julienne de céleri au vinaigre, salade de carotte et de luzerne au citron vert, pois gourmands et sauce au poivron rouge, asperges vertes et citron, tartare de bœuf maigre ; suivis d'un daikon au consommé et de poireaux en bouillon, avec des germes de radis (kaiware) en sauce de tomate fraîche.
+
+## Lexique
+- 野菜 (やさい) légume
+- フルコース (ふるこーす) menu complet
+- 油 (あぶら) huile, graisse
+- 酢 (す) vinaigre
+- 麩と海老と湯葉の炊き合わせ (fu to ebi to yuba no takiawase) gluten, crevettes et yuba mijotés
+- ナスの青煮 (nasu no aoni) aubergines mijotées vertes
+- ナス煮浸し (nasu nibitashi) aubergines mijotées et imbibées
+- あちゃら和え (achara-ae) salade au vinaigre et piment

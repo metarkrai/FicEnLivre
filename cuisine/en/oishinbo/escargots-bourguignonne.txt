@@ -1,0 +1,8 @@
+nom: Escargots in garlic butter
+en_clair: Snails cooked in herb and garlic butter.
+resume: Snails cooked in their shells with garlic butter and herbs.
+legendes_photos: Escargots in garlic butter
+
+## The essentials
+Snails cooked in their shells with garlic and herb butter, served hot. They pair with white wines or sake.
+{{mw-030-escargots}}

@@ -1,0 +1,14 @@
+nom: Oden
+en_clair: Japanese hotpot in light dashi.
+resume: Japanese hotpot in light dashi.
+litteral: shortened form of "dengaku", a skewered dish
+legendes: Oden tray: p.71 | Octopus skewers: p.74 | A large oden pan with its many ingredients | Oden warmers, served with chameshi (tea rice) | Daikon, fish cakes and a kombu roll | A plate of oden with an octopus tentacle
+
+## The essentials
+Daikon, egg, konnyaku, fried tofu and fish cakes simmer gently. Around Osaka it is often called kantō-ni ("Kantō simmer"); a Cantonese origin of the word is suggested without proof. Saezuri, [[kujira|whale]] tongue, was found in it.
+{{t32-oden-grand-bac}} {{t16-oden-bac}}
+## Technique
+Par-boil the daikon; never boil hard. The ideal pot is [[nabe-oden-cuivre|hammered copper]].
+## Fillings and tastes
+Satsuma-age (fried fish cake), hanpen, octopus, daikon, rolls, balls, and [[satoimo-yuba-oden|taro balls in yuba]]. Kantō style it comes with chameshi (rice cooked in tea or soy). Some like oden with kombu, others leave it out because its sea smell takes over.
+{{t16-oden-poulpe}} {{t32-oden-assiette-poulpe}} {{t32-oden-kanto}} {{t32-oden-rechauds}}

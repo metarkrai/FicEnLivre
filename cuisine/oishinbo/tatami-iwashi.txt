@@ -1,0 +1,32 @@
+nom: Tatami-iwashi (feuille d’alevins séchés)
+japonais: たたみ鰯
+litteral: 
+romaji: 
+anglais: Tatami iwashi (dried whitebait sheets)
+francais: 
+en_clair: De minuscules alevins d’anchois séchés ensemble en une fine feuille, qu’on passe à la flamme pour la rendre croustillante.
+autres_noms: 
+theme: 
+liens: iwashi-maruboshi, nori-tsukudani-gohan
+pays: Japon
+saveur: salé
+familles: poisson, engraulidés
+type: ingrédient
+etiquettes: alevins, séché, grillé, anchois
+tome: 61
+chapitre: 558
+pages: 
+episode: 
+image: t61-tatami-feuilles.jpg
+planches: t61-tatami-feuilles.jpg | Les feuilles de tatami-iwashi : p.107; t61-tatami-grille.jpg | Le tatami-iwashi passé à la flamme : p.108
+statut: à vérifier
+resume: Un croustillant légèrement amer pour le riz ou le saké.
+note_interne: 
+sources: https://www.pref.aichi.jp/suisan/osakana/info/008.pdf
+verification: tome 61 lu page par page ; fiche de repères
+
+## L'essentiel
+Les alevins d’anchois japonais (famille des engraulidés, les [[iwashi-maruboshi|iwashi]] au sens large) sont étalés crus sur des cadres comme du papier puis séchés au soleil. On les grille rapidement des deux côtés, sans les brûler, et on les brise sur le riz. Leur légère amertume demande un partenaire : dans le manga, du [[nori-tsukudani-gohan|nori mijoté]]. En France, la poutine de Nice, des alevins de sardine ou d’anchois, est la plus proche parente ; sa pêche est très encadrée.
+
+## À savoir
+Très salé et riche en arêtes fines ; une feuille brûle en quelques secondes. Allergène : poisson.

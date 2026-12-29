@@ -1,0 +1,9 @@
+nom: Frying pan
+en_clair: Pan with a handle, for grilling and sautéing.
+resume: Pan with a handle, for grilling and sautéing.
+## The essentials
+A shallow pan with a handle, in iron or aluminium. Iron needs care; aluminium dominates at home but sticks and burns faster, hence its non-stick fluoropolymer (Teflon) coating, whose friction is very low.
+## Glossary
+- フライパン frying pan
+- 鉄 (てつ) iron
+- テフロン Teflon

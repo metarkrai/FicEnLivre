@@ -1,0 +1,15 @@
+nom: Cheeses
+en_clair: Families and pairings seen from Japan.
+resume: Families and pairings seen from Japan.
+legendes: Cheese canapés: p.124 | Goat cheeses: p.126 | The three great blues: p.127 | Camembert and brie: p.128
+
+## The essentials
+Fresh, stretched (mozzarella), bloomy rind (camembert, brie), washed rind (livarot), blue (roquefort), pressed (cheddar, mimolette) and cooked (parmigiano) cheeses. Natural cheese is alive; processed cheese is remelted and stabilised, and Japan long took it for cheese itself. Mozzarella, gorgonzola, emmental… each has its character.
+{{t50-canapes}}
+## Some greats
+- Goat's cheeses, supple and not overpowering, much loved in France.
+- The three great blues: roquefort (ewe), stilton and gorgonzola (cow).
+- Camembert and brie: cow's milk seeded with white mould; take them out of the fridge a while before eating. AOC camembert comes from Normandy and follows the traditional method.
+{{t50-chevre}} {{t50-bleus}} {{t50-croute-fleurie}}
+## Good to know
+Raw milk: avoid in pregnancy and for young children.

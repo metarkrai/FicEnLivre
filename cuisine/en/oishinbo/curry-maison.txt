@@ -1,0 +1,41 @@
+nom: Homemade curry powder
+en_clair: A spice blend ground at home, the base of a curry.
+resume: A blend of turmeric, cardamom, pepper, cinnamon and other spices, ground in a mortar.
+litteral: homemade curry powder
+legendes: The spices of the blend | The spices of the blend, wide view | Very finely chopped onions | Onions in the pan | The roux stirred with a spatula | Tins of Japanese curry powder
+legendes_photos: chenpi, dried tangerine peel
+
+## The essentials
+A hand-mixed powder: turmeric gives the base and colour, mild spices (cardamom, cinnamon, nutmeg) round it off, chilli and pepper give strength. Onions fried in ghee (clarified butter) form the foundation. In India there is no "curry powder": each dish has its own blend, and [[garam-masala]] is only a finishing mix (see [[curry-histoire]]).
+{{t05-curry-g1}} {{t05-curry-g2}} {{t24-jap-poudre}}
+## A detailed blend
+- Turmeric 30 g, coriander seed 35 g, cumin 11 g, cardamom 10 g
+- Black peppercorns 7 g, mustard seed 6 g
+- Thyme 5 g, ginger 5 g, cinnamon 4 g, allspice 4 g
+- Nutmeg 3 g, fenugreek 3 g, cloves 3 g, mace 2 g, red chilli powder 1 g
+- To finish: 5 g cocoa and 5 g chenpi (陳皮, dried tangerine peel)
+Some of these are inferred from an abbreviated list (coriander, cumin, mustard, mace, fenugreek, cloves, allspice and ginger are probable readings).
+{{mw-039-chenpi}}
+## Technique
+Weigh the spices separately, dry-toast them briefly to wake their aroma, then pound them together. Chop the onions very fine and fry them long and gently in ghee before adding the powder, the meat or seafood, then water.
+{{t05-curry-g3}} {{t05-curry-g4}} {{t05-curry-g5}}
+
+## Simple recipe
+### Ingredients
+- For the powder: 30 g turmeric, 10 g cardamom, 7 g pepper, 5 g thyme, 5 g cocoa, 5 g dried citrus peel, 4 g cinnamon, 3 g nutmeg, 1 g red chilli
+- For the curry: 3 large onions very finely chopped, 2 tablespoons ghee, 400 g meat or seafood, 600 ml water or stock, salt
+
+### Steps
+1. Fry the onions in ghee over low heat until golden brown, stirring often.
+2. Add 2 tablespoons of the powder and cook 1 minute so it releases its aroma.
+3. Add the meat, brown it, then pour in hot water and simmer gently until cooked.
+4. Adjust the salt and serve with rice.
+
+## Detailed recipe
+The manga does not read out the whole list: the sheet shows only the initials (turmeric, chilli, pepper, cinnamon, then cardamom, thyme, nutmeg, and other unread initials in between), and the text skips several spices. Complete with coriander and cumin, the base of many curries; the others are to be found in later volumes, where curry comes back at length. For a milder curry, reduce the chilli; more fat (ghee) makes the sauce rounder.
+
+## Glossary
+- カレー粉 (カレーこ) curry powder
+- ギー (ギー) ghee, clarified butter
+- ココア (kokoa) cocoa
+- 陳皮 (chenpi, chinois) dried tangerine peel

@@ -1,0 +1,62 @@
+nom: Konnyaku
+japonais: 蒟蒻
+litteral: konjac
+romaji: konnyaku
+anglais: konjac
+francais: konjac
+en_clair: Gelée ferme tirée du tubercule de konjac.
+autres_noms: 
+theme: shojin
+liens: oden, shoyu
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: 
+tome: 57, 110
+chapitre: 521
+episode: 
+image: t57-konjac-caisse.jpg
+planches: t57-konjac-caisse.jpg | Les tubercules de konjac en caisse : p.71; t57-konjac-tubercule.jpg | Un tubercule de trois ans : p.84; t57-konjac-paille.jpg | La paille de riz brûlée pour la cendre : p.85; t57-konjac-lessive.jpg | L’eau de cendre clarifiée : p.85; t57-konjac-raper.jpg | Râper le tubercule dans l’eau de cendre : p.86; t57-konjac-bouillir.jpg | Les boules cuisent dans l’eau : p.87; t57-konjac-trancher.jpg | Trancher finement pour le sashimi : p.88; t57-konjac-sashimi.jpg | L’assiette de sashimi de konjac : p.79
+statut: à vérifier
+sources: https://delishkitchen.tv/recipes/374909544402257136
+resume: Gelée ferme tirée du tubercule de konjac.
+photos: mw-060-racine.jpg | des tubercules de konjac ; mw-060-konnyaku.jpg | la gelée de konjac
+notes_mw: oui
+
+## L'essentiel
+Le konjac (コンニャク) est un tubercule, mais au Japon le mot désigne surtout la gelée élastique qu'on en tire, presque sans calories. On la sert en sashimi, mijotée, dans l'oden ou en fines nouilles dans les fondues.
+{{mw-060-racine}} {{mw-060-konnyaku}} {{t57-konjac-caisse}}
+## Industriel ou artisanal
+Le produit industriel, pris à la chaux à partir de poudre, peut être grumeleux et sentir fort ; l'ébouillanter ôte l'odeur. Le vrai konnyaku se fait avec le tubercule frais (konnyaku-imo, une aracée qui met environ trois ans à grossir ; la variété ancienne « wadama » est la meilleure) et n'existe qu'en saison froide.
+{{t57-konjac-tubercule}}
+## À l'ancienne
+1. Brûler de la paille de riz, jeter les cendres encore noires dans l'eau chaude, décanter : on obtient une lessive claire (aku).
+2. Râper les tubercules épluchés directement dans cette lessive, avec des gants (cru, le konjac irrite fortement la peau).
+3. Mélanger jusqu'à ce que la pâte prenne ; plus de tubercule donne une gelée plus ferme.
+4. Former des boules, les cuire environ 20 minutes à l'eau et les rafraîchir.
+{{t57-konjac-paille}} {{t57-konjac-lessive}} {{t57-konjac-raper}} {{t57-konjac-bouillir}}
+## En sashimi
+Tranches fines, d'abord nature pour le parfum, puis avec [[shoyu]] et sudachi ou gingembre. On trouve aussi un « konnyaku gelé » au Yunnan et un « tofu de konjac » au Fujian.
+{{t57-konjac-trancher}} {{t57-konjac-sashimi}}
+## À savoir
+Risque d'étouffement avec les gelées et les gros morceaux.
+
+## Recette simple (avec du konjac frais, à tester)
+### Ingrédients
+- 500 g de tubercules de konjac
+- 1,7 litre d’eau tiède
+- 5 g d’hydroxyde de calcium alimentaire (chaux alimentaire)
+- 100 ml d’eau pour dissoudre la chaux
+
+### Étapes
+1. Enfilez des gants. Lavez les tubercules, ôtez les bourgeons et coupez-les.
+2. Cuisez-les 30 minutes à l’eau, puis pelez-les chauds.
+3. Mixez en plusieurs fois avec l’eau tiède, puis remuez 5 minutes jusqu’à ce que la pâte épaississe.
+4. Ajoutez la chaux délayée, mélangez 1 minute et étalez dans un plat. Laissez prendre 1 heure à 1 heure 30.
+5. Coupez et cuisez 1 heure à l’eau bouillante pour enlever l’âcreté. Rafraîchissez avant de servir.
+
+La chaux est caustique : protégez les yeux et la peau. N’utilisez pas de cendre de bois ou de paille dont vous ne connaissez pas la provenance.
+
+## Lexique
+- コンニャク (konnyaku) konjac

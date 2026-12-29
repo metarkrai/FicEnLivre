@@ -1,0 +1,37 @@
+nom: Suimono
+en_clair: Clear bonito and kombu broth, served with little garnish.
+resume: Kombu and bonito dashi seasoned with a little sake, soy sauce and salt, served with little fu balls.
+litteral: something to sip
+autres_noms: お吸い物 (osuimono) ; 清まし汁 (sumashijiru)
+legendes: Suimono with fu balls in a lacquer bowl | Pouring the broth into bowls | Three bowls: hamo, sea bream, prawn: p.172
+legendes_photos: suimono with temari-fu | temari balls
+
+## The essentials
+Suimono (吸い物) is a clear [[dashi]] broth, much lighter than miso soup: all the taste comes from [[kombu]] and [[katsuobushi]], with a little sake, soy sauce and salt, and a minimal garnish. The glutamic acid of kombu and the inosinic acid of bonito reinforce each other.
+{{t14-wanmono-trois}}
+## Temari-fu
+Little temari-fu (手まり麩) balls float in a lacquer bowl, so the broth can be tasted on its own. Fu is wheat gluten, taken from dough once the starch is washed out: spongy, it soaks up broth. The temari, a traditional ball, inspires its shape and colours.
+{{t06-suimono-g1}} {{mw-050-suimono}} {{mw-050-temari}}
+## Technique
+Everything lies in the dashi: take out the kombu before boiling to avoid a seaweed smell, take out the bonito as soon as it starts to sink to avoid a fishy smell, strain without pressing (see [[dashi]]). Season at the end with a little boiled sake, light soy sauce and salt.
+{{t06-suimono-g2}}
+
+## Simple recipe
+### Ingredients
+- 600 ml kombu and bonito dashi, made as in the [[dashi|dashi]] entry
+- 1 teaspoon [[sake|sake]], 1 teaspoon light [[shoyu|shoyu]] and 1 pinch salt
+- 12 little fu balls (temari-fu) or another light garnish (tofu, chives)
+
+### Steps
+1. Heat the strained dashi in a pan and add the sake, letting it simmer 30 seconds to evaporate the alcohol.
+2. Season with the soy sauce and salt, taste, and correct with very little salt so as not to mask the broth.
+3. Rehydrate the temari-fu in hot water 2 minutes, then drain.
+4. Put three fu balls in each hot bowl and pour the hot broth in beside them, without splashing.
+5. Serve at once: a suimono is drunk hot, before the fragrance fades.
+
+## Glossary
+- 吸い物 (すいもの) clear soup
+- 麩 (ふ) dried wheat gluten
+- 手毬麩 (てまりふ) fu shaped like a little ball
+- 出汁 (だし) stock
+- 手まり麩 (temari-fu) ball-shaped gluten

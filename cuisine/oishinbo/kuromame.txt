@@ -1,0 +1,74 @@
+nom: Kuromame (haricots noirs sucrés d'osechi)
+japonais: 黒豆
+litteral: haricots noirs
+romaji: kuromame
+anglais: sweet black soybeans (kuromame)
+francais: soja noir confit
+en_clair: Soja noir cuit 5 jours dans un sirop de plus en plus sucré, pour rester gonflé et brillant.
+autres_noms: 黒豆煮, 丹波黒豆 (variété de Tamba)
+theme: 
+liens: osechi, tofu, miso, su
+pays: Japon
+saveur: sucré
+familles: soja
+type: plat
+etiquettes: soja noir, osechi, nouvel an, sucre, fer, sirop
+tome: 10
+chapitre: 86
+episode: 88
+image: t10-kuro-cuisson.jpg
+planches: t10-kuro-cuisson.jpg | Haricots mijotés dans le pot ; t10-kuro-egoutter.jpg | Égouttage au tamis ; t10-kuro-refroidir.jpg | Eau ajoutée par petites quantités ; t10-kuro-sucre1.jpg | Haricots trempés dans le sirop ; t10-kuro-final.jpg | Haricots finis dans un sirop épais
+statut: à vérifier
+resume: Rester gonflé, lisse et noir brillant demande cinq jours : trempage, cuisson douce avec un fer, eau froide ajoutée en route, refroidissement lent et sirop de plus en plus dense.
+note_interne: La recette du chapitre dure cinq jours dans un restaurant. La coloration vient du pigment (anthocyanine) du tégument qui se fixe sur le fer ; le manga cite le fer ou la marmite de fonte. Les chiffres de temps sont ceux du chapitre.
+sources: chapitre ; furunavi.jp/discovery/?p=8215 (usage dans l'osechi, cuisson avec clou rouillé) ; media.jreast.co.jp/articles/3604 (trempage 10 h, fer, sucre en plusieurs fois) ; macaro-ni.jp/116006 (fer ou marmite en fonte pour la couleur)
+verification: Étapes relues page par page dans le chapitre ; usage du fer recoupé.
+photos: mw-086-kuromame.jpg | des kuromame ; mw-086-meiji.jpg | le dohyō-iri d'un yokozuna au sanctuaire Meiji
+notes_mw: oui
+
+## L'essentiel
+Les kuromame (黒豆), soja noir mijoté dans un sirop sucré, sont indispensables aux osechi du Nouvel An : on les offre pour la santé et le travail (mame signifie à la fois « haricot » et « zèle »). Ils doivent rester gonflés, tendres, noir brillant et sans peau fripée. La méthode longue, en cinq jours, évite à chaque étape que la peau se ride ; les recettes de ménage, bien plus courtes, donnent un résultat plus simple.
+{{mw-086-kuromame}} {{t10-kuro-final}}
+## Technique
+- Trempage : une nuit à l'eau froide ; écarter les grains à peau fendue.
+- Couleur : marmite en fonte, ou quelques clous propres ; le pigment se fixe sur le fer et donne un noir profond.
+- Eau « de surprise » : 20 à 30 minutes après l'ébullition, ajouter un peu d'eau froide pour que la peau ne plisse pas.
+- Cuisson : à feu doux jusqu'au soir, éteindre, reprendre le lendemain jusqu'à ce que grain et peau s'écrasent de même entre les doigts.
+- Refroidissement lent : quand le liquide est tiède, ajouter l'eau froide par petites quantités ; un refroidissement brusque ou l'air sur les grains chauds fripe la peau.
+- Sucre : sirop d'abord léger puis de plus en plus dense ; trop dense d'emblée, il tire l'eau du grain et le ride.
+{{t10-kuro-cuisson}} {{t10-kuro-refroidir}} {{t10-kuro-egoutter}} {{t10-kuro-sucre1}}
+## Nouvel An et sumo
+Le même Nouvel An voit un yokozuna faire son entrée rituelle (土俵入り, dohyō-iri) au sanctuaire Meiji de Tokyo, ou dezu-iri (手数入り), avec à sa droite le porte-sabre (太刀持ち, tachimochi) et à sa gauche le « balayeur de rosée » (露払い, tsuyuharai).
+Quelques mots : heya (部屋), l'écurie ; yokozuna (横綱), le plus haut rang (ō-yokozuna, 大横綱, désigne un yokozuna très distingué sans être un rang) ; sekiwake (関脇), deux rangs en dessous ; sekitori (関取), lutteur d'un rang notable, et seki (関), son titre de politesse ; yobidashi (呼び出し), appariteur du ring.
+{{mw-086-meiji}}
+
+## Recette simple
+### Ingrédients
+- 250 g de soja noir de Tamba (variété la plus réputée), 1 litre d'eau pour le trempage
+- 200 g de sucre blanc ou de sucre roux, 400 ml d'eau, 1 cuillère à soupe de [[shoyu]], 1 pincée de sel
+- 5 clous de fer propres (ou une marmite en fonte)
+
+### Étapes
+1. Rincez les haricots, retirez ceux qui sont fendus et trempez-les une nuit dans de l'eau froide.
+2. Faites bouillir les haricots avec leur eau de trempage et les clous, ajoutez une tasse d'eau froide quand l'ébullition reprend, puis cuisez 4 à 6 heures à feu très doux en écumant.
+3. Laissez refroidir dans le liquide en ajoutant de l'eau tiède par petites quantités, puis reprenez la cuisson le lendemain jusqu'à ce qu'ils soient tendres.
+4. Préparez un premier sirop faible (50 g de sucre pour 400 ml d'eau), trempez-y les haricots égouttés et laissez-les reposer une nuit.
+5. Chaque jour suivant, retirez les haricots, ajoutez du sucre dans le sirop, faites-le frémir, laissez refroidir et remettez les haricots ; le cinquième jour, finissez avec le sirop voulu et le shoyu.
+6. Conservez au frais dans le sirop jusqu'au Nouvel An.
+
+## Lexique
+- 黒豆 (くろまめ) soja noir
+- びっくり水 (びっくりみず) eau froide versée dans l'eau bouillante
+- 浸透圧 (しんとうあつ) pression osmotique
+- 重箱 (じゅうばこ) boîte laquée à étages
+- 部屋 (heya) écurie de sumo
+- 横綱 (yokozuna) grade suprême
+- 大横綱 (ō-yokozuna) yokozuna très distingué
+- 関脇 (sekiwake) troisième grade
+- 関 (seki) titre de politesse d'un lutteur
+- 関取 (sekitori) lutteur de rang notable
+- 呼び出し (yobidashi) appariteur du ring
+- 手数入り (dezu-iri) entrée rituelle du yokozuna
+- 土俵入り (dohyō-iri) entrée sur le ring
+- 太刀持ち (tachimochi) porte-sabre
+- 露払い (tsuyuharai) « balayeur de rosée »

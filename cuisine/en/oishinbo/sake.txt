@@ -1,0 +1,35 @@
+nom: Sake
+en_clair: Fermented rice drink.
+resume: Fermented rice drink.
+legendes: Three waters to recognise for a sake: p.65: p.65 | The saké vat | Activated charcoal added to sake: p.142 | Three sakes of different character: p.147
+legendes_photos: Kikuhime daiginjo
+
+## The essentials
+Sake, nihonshu (日本酒) in Japanese ("sake" means any alcohol), comes from fermenting polished rice with water, [[koji]] and yeast. Junmaishu (純米酒), "pure rice": no added alcohol, a gentle fresh aroma, firm but not heavy, it goes with many dishes and does not accentuate fishy smells. Ginjō (吟醸), with more polished rice and slow fermentation, and daiginjō (大吟醸), more so: fine aromas.
+{{t36-sake-cuve}} {{mw-030-daiginjo}}
+## Water and the master brewer
+The tōji runs everything: polishing, washing, koji, fermentation. Water is the first ingredient: a good owner can recognise it.
+{{t19-sake-eau-bols}}
+## At table
+Chilled, room temperature or warm depending on type ([[kan-sake|warmed sake]]), matching intensity to the dish; a junmai goes with funazushi, for instance, in Bizen cups. See also [[vin-et-sake-mer]] and the [[degustation-sake|tasting of 53 junmai]].
+## Families and labels
+[[junmai-shu]], [[honjozo-shu]], [[ginjo-shu]], [[sanbai-zojo|stretched sake]], [[nigori-zake]]; grades and terms: [[sake-classement]]. Too much activated charcoal strips the taste; sake aged ten years turns amber and mellow; storage temperature matters.
+{{t54-charbon}} {{t54-bouteilles-bar}}
+## A few houses
+Sumiyoshi (住吉, Yamagata), Kikuhime daiginjō (菊姫, Ishikawa), Shikisakura Kahō (四季桜・花宝, Tochigi), Hakutaka gokujō (白鷹・極上, Nada), Koshino Karoku (越乃・鹿六, Niigata), and perhaps Bishu Ranman of Akita ("Bishu", 美酒). "Daimeika" (大銘加) is a fictional brand, pronounced like "big manufacturer" (大メーカー).
+## Good to know
+Alcohol: drink in moderation.
+
+## Glossary
+- 日本酒 (nihonshu) Japanese sake
+- 純米酒 (junmaishu) pure rice sake
+- 吟醸 (ginjō) slow-brewed, highly polished
+- 大吟醸 (daiginjō) top ginjō grade
+- 大銘加 (Daimeika) fictional brand
+- 美酒 (bishu) "fine sake"
+- 住吉 (Sumiyoshi) Yamagata sake
+- 菊姫 (Kikuhime) Ishikawa sake
+- 四季桜・花宝 (Shikizakura Kahō) Tochigi sake
+- 白鷹・極上 (Hakutaka gokujō) Nada sake
+- 越乃・鹿六 (Koshino Karoku) Niigata sake
+- 大メーカー (dai mēkā) big manufacturer

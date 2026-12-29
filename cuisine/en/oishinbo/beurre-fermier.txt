@@ -1,0 +1,33 @@
+nom: Fresh cream and butter
+en_clair: Cream separated from the milk of a single cow, churned on the spot.
+resume: Cream separated from the milk of a single cow, churned on the spot.
+litteral: "raw cream and butter"
+legendes: The jar and the wrapped butter | Fish with butter sauce | Butter churned just before the meal: p.154 | Shop butter oxidises once unwrapped: p.157
+legendes_photos: Cream separator
+
+## The essentials
+Butter is a foundation of French cooking: if the cream and butter are bad, so is the dish. Shop milk mixes many herds; farm butter keeps the taste of one.
+{{t01-beurre-fermier-g1}} {{t01-beurre-fermier-g2}}
+## Making it
+A cream separator splits cream from milk by centrifugal force: the upper spout gives cream, the lower one skimmed milk. Churning at once gives a firm, less watery butter.
+{{mw-005-ecremeuse}}
+## Freshness
+Butter oxidises from the moment it is made, faster once unwrapped: treat it like raw fish. The tastiest is churned just before the meal from the morning's milk; its flavour fades after about half an hour.
+{{t42-beurre-coupe}} {{t42-beurre-emballage}}
+## Good to know
+At home, use pasteurised milk and cream.
+
+## Simple recipe
+### Ingredients
+- 500 ml pasteurised full-fat liquid cream, as fresh as possible
+- A large clean screw-top jar, iced water and a pinch of salt (optional)
+
+### Steps
+1. Half fill the jar with the fresh cream, then close it very carefully.
+2. Shake hard until yellow grains separate from a clear liquid, the buttermilk.
+3. Drain, then knead the butter in iced water, changing the water until it stays clear.
+4. Salt if you wish, wrap in paper and keep in the fridge for a few days only.
+
+## Glossary
+- 牛乳 (ぎゅうにゅう) cow's milk
+- 牧場 (ぼくじょう) livestock farm

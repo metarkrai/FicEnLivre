@@ -1,0 +1,28 @@
+nom: Thé noir
+japonais: 紅茶
+romaji: kōcha
+anglais: black tea
+francais: thé noir
+en_clair: Feuilles entièrement oxydées.
+autres_noms: 
+theme: the
+liens: consomme-tomate-the
+pays: Inde, Sri Lanka
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: 
+tome: 52, 66
+chapitre: 479
+episode: 
+image: t52-the.jpg
+planches: t52-the.jpg | Les feuilles de thé et la soupe filtrée : p.149
+statut: à vérifier
+sources: 
+resume: Feuilles entièrement oxydées.
+
+## L'essentiel
+Le Darjeeling, parfumé, léger, plus doux et plus rond que le Ceylan (Sri Lanka), vif et coloré. Le Darjeeling resserre le goût d'un consommé à la tomate : voir [[consomme-tomate-the]].
+{{t52-the}}
+## Technique
+Eau bouillante, théière préchauffée, durée selon la taille des feuilles.

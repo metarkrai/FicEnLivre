@@ -1,0 +1,50 @@
+nom: Pancake de patate douce
+japonais: サツマイモのパンケーキ
+litteral: 
+romaji: satsumaimo no pankēki
+anglais: 
+francais: 
+en_clair: Pâte à la patate douce râpée avec sa peau, au beurre, kuromitsu.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: sucré
+familles: 
+type: plat
+etiquettes: jeu DS, dessert
+tome: 
+tome_jeu_ds: 78
+chapitre: 
+episode: 
+image: ds-099-sq.jpg
+planches: ds-099-large.jpg |; ds-etape-0341.jpg | Préparer la pâte de patate douce et de lait; ds-etape-0342.jpg | ; ds-etape-0343.jpg | Cuire à la poêle; ds-etape-0344.jpg | 
+statut: à vérifier
+resume: Patate douce râpée avec sa peau mêlée de lait, cuite au beurre, arrosée de sirop de sucre noir.
+note_interne: Fiche tirée du jeu DS (recette n°99) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°99
+verification: 
+
+## L'essentiel
+Un pancake à la patate douce et au lait, cuit à la poêle.
+{{ds-099-large}} {{ds-etape-0341}} {{ds-etape-0342}}
+## Technique
+Râper la patate douce avec sa peau, riche en calcium et en vitamines : meilleur pour la nutrition et la couleur. Secouer la poêle à feu moyen-doux ; retourner quand les bords dorent.
+{{ds-etape-0343}} {{ds-etape-0344}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- patate douce : 300 g
+- lait : 2–3 c. à soupe
+- beurre : 30 g
+- kuromitsu (sirop de sucre noir) : selon le goût
+
+### Étapes
+1. Mêlez patate râpée et lait.
+2. Beurre à feu moyen-doux, versez la pâte, secouez.
+3. Retournez quand les bords dorent, servez au kuromitsu.
+
+## Lexique
+- 薩摩芋 (さつまいも) patate douce
+- 黒蜜 (くろみつ) sirop de sucre noir
+- パンケーキ pancake

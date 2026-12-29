@@ -1,0 +1,31 @@
+nom: Konpeitō
+japonais: 金平糖
+litteral: sucre-confit, du portugais « confeito »
+romaji: konpeitō
+anglais: sugar candy
+francais: 
+en_clair: Petite dragée de sucre à pointes.
+autres_noms: 
+theme: wagashi
+liens: 
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: plat
+etiquettes: 
+tome: 47
+chapitre: 424, 425
+episode: 
+image: t47-sucreries.jpg
+planches: t47-sucreries.jpg | La boîte de sucreries, dont des konpeitō : p.60; t47-konpeito-grains.jpg | Les konpeitō et leurs cornes : p.61; t47-konpeito-sachets.jpg | Les sachets de konpeitō faits à la main : p.69; t47-atelier.jpg | La grande bassine inclinée de l’atelier : p.80; t47-grains.jpg | Les grains qui roulent dans la bassine : p.80; t47-croissance.jpg | La croissance, du 3e jour à la 2e semaine : p.85
+statut: à vérifier
+sources: 
+resume: Petite dragée de sucre à pointes.
+conservation: se garde longtemps
+
+## L'essentiel
+La petite sucrerie à cornes, introduite par les Portugais au XVIe siècle (le mot vient de « confeito »), et passée par la cour de Nobunaga. Le sucre se conserve très longtemps. Parfums : gingembre, sucre noir ou cannelle (nikki).
+{{t47-sucreries}} {{t47-konpeito-grains}} {{t47-konpeito-sachets}}
+## La fabrication
+Une grande bassine inclinée et chauffée tourne ; on part d'un noyau (autrefois une graine de pavot, aujourd'hui souvent un grain de riz gluant concassé) arrosé de sirop peu à peu en remuant sans arrêt. Il faut environ deux semaines : les cornes apparaissent vers le 3e jour, et le grain atteint près de 1 cm.
+{{t47-atelier}} {{t47-grains}} {{t47-croissance}}

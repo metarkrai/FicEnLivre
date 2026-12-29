@@ -1,0 +1,52 @@
+nom: Le kaiseki : le repas de la cérémonie du thé
+japonais: 懐石料理
+litteral: 
+romaji: 
+anglais: Kaiseki: the meal of the tea ceremony
+francais: 
+en_clair: Un petit repas pour le thé, une soupe et trois mets.
+autres_noms: 
+theme: 
+liens: sencha, utsuwa
+pays: Japon
+saveur: salé
+familles: autre
+type: notion
+etiquettes: kaiseki, thé, ichiju-sansai
+tome: 47
+chapitre: 433, 434
+pages: 
+episode: 
+image: t47-kaiseki.jpg
+planches: t47-kaiseki.jpg | Le repas kaiseki : p.267; t47-chanoyu.jpg | La bouilloire de la cérémonie du thé : p.272; t47-meshi.jpg | Le riz un peu tendre, servi en petite quantité : p.276
+statut: à vérifier
+resume: Yamaoka en fait l’aboutissement de son menu ultime.
+note_interne: 
+sources: 
+verification: tome 47 lu page par page ; non testé
+photos: mw-021-kisu.jpg | Kisu en beignets ; mw-021-mukago.jpg | Mukago ; mw-021-karasumi.jpg | Karasumi ; mw-021-chakin.jpg | Chakin-zushi
+notes_mw: oui
+
+## L'essentiel
+Le kaiseki (懐石料理) est d'abord le repas de la cérémonie du thé, devenu une sorte de grand repas à services japonais, servi en auberge (ryokan) ou à grande table, sur réservation, au menu fixé par le chef ; il en existe aujourd'hui des formes plus décontractées. Le luxe n'y est ni dans le prix ni dans la complication, mais dans l'attention de l'hôte, que l'invité ressent. Le Hyōtei de Kyoto, ancienne maison de thé d'il y a environ 400 ans, en est une référence.
+{{t47-kaiseki}} {{t47-chanoyu}}
+## La structure
+La base « une soupe, trois mets » : la [[shiromiso-zoni-wan|soupe]], le [[tai-kobujime-mukozuke|mukōzuke]], le [[kamo-gan-wan|bol mijoté]] (compté comme un mets) et le [[managatsuo-yuan-yaki|grillé]], avec un riz un peu tendre en petite quantité. La [[utsuwa|vaisselle]] compte beaucoup.
+{{t47-meshi}}
+Un repas plus long comprend en général entrée, soupe, sashimi, légumes, plat principal, riz et dessert, selon la saison et l'inspiration du chef.
+## Un début de menu
+- Tsukidashi (突出し), l'entrée, ici un plateau de trois mets : kisu no bainiku-yaki (キスの梅肉焼き), filet de kisu roulé autour de chair de prune et légèrement grillé (ou frit) ; mukago no uni-yaki (むかごのウニ焼き), petits tubercules aériens à l'oursin ; karasumi (カラスミ), œufs de mulet séchés en tranches.
+- Kawarizakana (替り肴), pour rafraîchir le palais : chakin-zushi à la sardine.
+- Suimono (吸い物), soupe de crevettes pilées, d'habitude servie plus tard.
+- Otsukuri (お造り), le sashimi : de la bonite.
+{{mw-021-kisu}} {{mw-021-mukago}} {{mw-021-karasumi}} {{mw-021-chakin}}
+
+## Lexique
+- 懐石料理 (kaiseki ryōri) repas à services
+- 突出し (tsukidashi) entrée
+- 替り肴 (kawarizakana) mets intermédiaire
+- 吸い物 (suimono) soupe claire
+- お造り (otsukuri) sashimi
+- キスの梅肉焼き (kisu no bainiku-yaki) sillago grillé à la prune
+- むかごのウニ焼き (mukago no uni-yaki) bulbilles d'igname à l'oursin
+- カラスミ (karasumi) poutargue de mulet

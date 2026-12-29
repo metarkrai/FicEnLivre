@@ -1,0 +1,56 @@
+nom: Reconnaître un œuf frais
+japonais: 新鮮な卵
+litteral: œuf frais
+romaji: shinsen na tamago
+anglais: telling a fresh egg
+francais: œuf frais
+en_clair: Trois gestes pour juger un œuf et entretenir la poêle à œufs.
+autres_noms: 卵 (tamago)
+theme: 
+liens: omelette-nature, beurre-fermier, oeuf-truffe, jaune-oeuf-miso, sugomori-pain-soupe
+pays: Japon
+saveur: 
+familles: œuf
+type: notion
+etiquettes: œuf, fraîcheur, poêle, chalaze
+tome: 6, 15, 43
+chapitre: 46, 134, 391
+episode: 68
+image: t06-oeuf-frais-g1.jpg
+planches: t06-oeuf-frais-g1.jpg | Deux œufs, coquille rugueuse ou lisse ; t06-oeuf-frais-g2.jpg | Œuf frais cassé sur une assiette ; t06-oeuf-frais-g3.jpg | Œuf ancien, blanc étalé ; t06-poele-oeuf-g1.jpg | Essuyer la poêle à œufs au chiffon; t15-poules-cage.jpg | Élevage en cages : p.54; t15-coq.jpg | Poule de race élevée dehors : p.54; t15-poulailler.jpg | Poules au poulailler : p.56; t15-premier-oeuf.jpg | Un premier œuf : p.55; t43-oeuf-paille.jpg | Un œuf : bon marché, nourrissant, mais à surveiller : p.64
+statut: à vérifier
+resume: Un œuf frais se juge cassé sur une assiette : jaune bombé, blanc épais qui ne s'étale pas ; la poêle à œufs ne sert qu'aux œufs.
+note_interne: Coquille rugueuse = œuf frais : affirmation du manga ; une page scolaire japonaise la présente comme un critère ancien, peu fiable aujourd'hui. Chalaze (カラザ) : bande qui centre le jaune, relâchée avec le temps. Poêle jamais lavée : conseil de la poêle en fer du manga.
+sources: pref.osaka.lg.jp/nanbukaho/tikusannsinkou/tamago.html ; city.meguro.tokyo.jp/seikatsueisei/kenkoufukushi/eisei/tamago.html
+verification: Critère du blanc épais et du jaune bombé recoupé avec deux préfectures.
+conservation: à consommer tout de suite
+
+## L'essentiel
+Un œuf se juge cassé : sur une assiette plate, un œuf frais garde un jaune bombé entouré d'un blanc épais qui reste groupé ; un vieil œuf s'étale, le jaune s'aplatit, le blanc devient aqueux, car la membrane du jaune faiblit et la chalaze (カラザ), la bande qui le tient au centre, se relâche. On dit aussi que la coquille d'un œuf frais est rugueuse, celle d'un ancien lisse et brillante.
+{{t06-oeuf-frais-g1}} {{t06-oeuf-frais-g2}} {{t06-oeuf-frais-g3}} {{t43-oeuf-paille}}
+## Conserver
+La pointe en bas (chambre à air en haut), au frais, loin des chocs.
+## La poêle à œufs
+Réservée aux œufs, jamais aux oignons, tomates, ail ou gingembre : une odeur de sauté passe dans l'omelette. L'essuyer à chaud au chiffon sec plutôt que la laver, pour garder sa graisse protectrice ; les antiadhésives se lavent doucement à l'eau tiède.
+{{t06-poele-oeuf-g1}}
+## L'élevage
+Des poules en cage étroite, nourries d'aliments à antibiotiques et sans sol ni soleil, pondraient des œufs à mauvaise odeur ; une poule rustique (Gotō 130) élevée dehors au riz, blé et son pond moins mais son jaune est plus marqué. Le « premier œuf » d'une jeune poule est réputé riche, sans vraie preuve : ce qui compte, c'est la santé et le suivi de l'animal.
+{{t15-poules-cage}} {{t15-coq}} {{t15-poulailler}} {{t15-premier-oeuf}}
+## À savoir
+Une poule infectée peut pondre un œuf déjà contaminé par la salmonelle, qui meurt à la cuisson. Bébés, femmes enceintes, personnes âgées et malades évitent l'œuf cru ou peu cuit ; cuire à 70 °C à cœur.
+
+## Recette simple
+### Ingrédients
+- 1 œuf du jour et 1 œuf de plus de deux semaines, pour comparer
+- 2 assiettes plates blanches
+
+### Étapes
+1. Cassez chaque œuf sur une assiette distincte, du bord de l'assiette pour que le jaune ne s'ouvre pas.
+2. Comparez la hauteur du jaune et l'étendue du blanc en regardant l'assiette de côté, puis de dessus.
+3. Posez l'œuf le plus frais pour les préparations où il reste visible ([[omelette-nature]], œuf au plat), et l'autre pour la pâtisserie.
+
+## Lexique
+- 新鮮 (しんせん) frais
+- 卵黄 (らんおう) jaune d'œuf
+- 卵白 (らんぱく) blanc d'œuf
+- カラザ (からざ) chalaze

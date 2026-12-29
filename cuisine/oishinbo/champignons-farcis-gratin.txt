@@ -1,0 +1,70 @@
+nom: Champignons farcis gratinés à la sauce tomate
+japonais: マッシュルームのトマトソースグラタン詰め
+litteral: 
+romaji: masshurūmu no tomato sōsu guratan-zume
+anglais: 
+francais: 
+en_clair: Gros champignons de Paris garnis de sauce tomate et de béchamel gratinée.
+autres_noms: 
+theme: 
+liens: champignons
+pays: France / Italie
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, gratin, béchamel
+tome: 59
+tome_jeu_ds: 66
+chapitre: 539
+episode: 
+image: ds-003-sq.jpg
+planches: ds-003-large.jpg |; ds-etape-0436.jpg | Préparer la sauce tomate; ds-etape-0444.jpg | Préparer la sauce du gratin; ds-etape-0446.jpg | ; ds-etape-0448.jpg | ; ds-etape-0437.jpg | Monter le gratin; ds-etape-0438.jpg | Terminer; t59-champignons-plateaux.jpg | Des champignons de plus de 10 cm : p.80; t59-champignons-gratines.jpg | Les deux champignons sortis du four : p.82; t59-champignon-tomate.jpg | Garniture à la sauce tomate : p.83; t59-champignon-fromage.jpg | Le fromage avant le four : p.83
+statut: à vérifier
+resume: Chapeaux de champignons remplis de sauce tomate et de béchamel au bacon, gratinés au four.
+note_interne: Fiche tirée du jeu DS (recette n°3) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°3
+verification: 
+
+## L'essentiel
+Des champignons géants de plus de 10 cm, au chapeau ouvert, garnis et passés au four très chaud, fromage dessus. La chair épaisse libère un jus abondant ; on coupe et mange le champignon entier, qui n'est pas qu'un récipient. Voir [[champignons]].
+{{t59-champignons-plateaux}} {{ds-003-large}} {{t59-champignons-gratines}}
+## Deux garnitures
+- Sauce tomate (tomates en boîte, oignon, ail, huile d'olive) et fromage.
+- Béchamel au bacon et à l'oignon (roux blond, lait tiède versé peu à peu), puis fromage.
+Les deux sauces peuvent se préparer à part et se verser côte à côte dans chaque chapeau.
+{{t59-champignon-tomate}} {{ds-etape-0436}} {{ds-etape-0444}} {{ds-etape-0446}} {{ds-etape-0448}} {{ds-etape-0437}} {{t59-champignon-fromage}} {{ds-etape-0438}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 3 personnes)
+- gros champignons de Paris : 8 pièce(s)
+- fromage : 100 g
+
+Sauce tomate :
+- tomates pelées en boîte : 1 boîte(s)
+- oignon : 1/2 pièce(s)
+- ail : 1 gousse(s)
+- sel : 1/2 c. à café
+- poivre : un peu
+- huile d'olive : 1/2 c. à soupe
+
+Gratin :
+- bacon : 2 tranche(s)
+- oignon : 1/2 pièce(s)
+- sel : 1/2 c. à café
+- poivre : un peu
+- huile d'olive : 1/2 c. à soupe
+- beurre : 50 g
+- farine de blé : 140 g
+- lait : 400 ml
+
+### Étapes
+1. Sauce tomate : faites revenir ail et oignon hachés dans l'huile d'olive, ajoutez les tomates, mijotez 10 min, salez, poivrez.
+2. Béchamel : fondez le beurre, ajoutez la farine d'un coup ; quand le mélange devient granuleux, versez le lait tiède en petites quantités en fouettant, puis réduisez à feu doux jusqu'à consistance un peu épaisse.
+3. Faites revenir bacon et oignon en dés ; quand le bacon rend sa graisse, mêlez la béchamel.
+4. Remplissez chaque chapeau d'une cuillère de chaque sauce, couvrez de fromage.
+5. Enfournez à 230 °C jusqu'à belle coloration (environ 10 min).
+
+## Lexique
+- マッシュルーム champignon de Paris
+- グラタン gratin
+- ホワイトソース béchamel

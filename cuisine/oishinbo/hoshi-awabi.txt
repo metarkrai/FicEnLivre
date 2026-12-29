@@ -1,0 +1,42 @@
+nom: Hoshi-awabi (ormeau séché)
+japonais: 干し鮑
+litteral: ormeau séché
+romaji: hoshi-awabi
+anglais: dried abalone
+francais: ormeau séché
+en_clair: Ormeau séché au soleil puis réhydraté, bien plus parfumé que frais.
+autres_noms: 干鮑, 乾鮑, 明鮑
+theme: 
+liens: kanbutsu, awabi-mushi, tokobushi, poisson-decoupe, awabi
+pays: Japon
+saveur: salé, umami
+familles: coquillage
+type: ingrédient
+etiquettes: ormeau, séché, goto, nagasaki, chine, réhydratation
+tome: 10, 13, 40
+chapitre: 90, 120, 370
+episode: 
+image: t10-awabi-sec-plat.jpg
+planches: t10-awabi-sec-plat.jpg | Ormeaux séchés ; t10-awabi-namako-secs.jpg | Ormeaux et concombres de mer séchés ; t10-awabi-kimo.jpg | Foie d'ormeau; t13-awabi-seche-braise.jpg | Ormeaux séchés braisés : p.185; t13-awabi-seche-tranche.jpg | Tranche d'ormeau séché braisé : p.186; t40-awabi-laitue.jpg | Ormeau cru et ormeau séché mijoté : p.195
+statut: à vérifier
+resume: Séché puis longuement réhydraté, l'ormeau libère un parfum et une profondeur qu'il n'a pas frais, et se mange en soupe, en riz ou braisé.
+note_interne: Le chapitre cite les îles Gotō de Nagasaki comme zone de production d'ormeau séché pour la Chine. La chair fraîche est simplement croquante ; le séchage et la cuisson libèrent une saveur plus complexe.
+sources: chapitre ; sources japonaises sur l'ormeau séché (production à Nagasaki, exportation vers la Chine)
+verification: Relu dans le chapitre ; production non recoupée en détail.
+conservation: se garde longtemps
+
+## L'essentiel
+L'ormeau séché (hoshi-awabi) est un produit de luxe chinois et japonais : ouvert, bouilli, salé puis séché longtemps au soleil, comme le concombre de mer des îles Gotō. Réhydraté, il reste ferme mais a pris une saveur profonde et complexe que la chair fraîche, simplement croquante, n'a pas. Voir [[kanbutsu]].
+{{t10-awabi-sec-plat}} {{t10-awabi-namako-secs}}
+## Technique
+- Tremper plusieurs jours dans de l'eau froide changée régulièrement, jusqu'à souplesse.
+- Mijoter longuement et doucement dans un bouillon ; le jus se réutilise.
+- Trancher en soupe, braiser à la sauce soja ou ajouter au riz.
+## Deux plats
+- Braisé à la chinoise : mijoté longuement, servi entier sur des légumes en filaments, au goût bien plus concentré que le frais.
+- À la laitue : mijoté au saké et au soja, tranché fin sur la laitue dont le croquant lui convient, à côté d'ormeau cru en sashimi.
+{{t13-awabi-seche-braise}} {{t13-awabi-seche-tranche}} {{t40-awabi-laitue}} {{t10-awabi-kimo}}
+
+## Lexique
+- 干し鮑 (ほしあわび) ormeau séché
+- 戻す (もどす) réhydrater

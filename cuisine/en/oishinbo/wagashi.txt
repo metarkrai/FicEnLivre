@@ -1,0 +1,22 @@
+nom: Wagashi
+en_clair: Japanese confectionery.
+resume: Japanese confectionery.
+litteral: Japanese sweet
+legendes: Seasonal assortment | An assortment of Japanese sweets: p.44
+legendes_photos: Sakura-shaped higashi
+
+## The essentials
+Okashi (お菓子) means sweets in general; wagashi (和菓子) is traditional Japanese confectionery, made mostly from plant ingredients ([[anko]], rice, agar, fine sugars) and shaped into delicate forms, like little poems. See [[yokan]], [[monaka]], [[wasanbon]], [[kanten]], [[konpeito]].
+{{t03-wagashi-1}} {{t56-wagashi-choix}}
+## Dry or fresh
+Higashi (干菓子) is a dry wagashi with under 10% water.
+{{mw-019-higashi}}
+## Quality first
+Those who say they hate wagashi have often tasted careless ones. Well made pieces change everything: [[joyo-manju]], [[kinton-wagashi|kinton]], [[kintsuba]], a careful [[anko]].
+## The finest sweets
+Among a duel's contenders: muscat [[monaka]], [[dagashi|popular sweets]], and two persimmon preparations, the [[kaki-yokan|jelly]] and the [[jiro-hoshigaki|half-dried fruit]].
+
+## Glossary
+- お菓子 (okashi) sweets
+- 和菓子 (wagashi) Japanese confectionery
+- 干菓子 (higashi) dry sweet

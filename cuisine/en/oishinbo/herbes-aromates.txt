@@ -1,0 +1,31 @@
+nom: Fresh herbs and aromatics
+en_clair: Shiso, ginger, coriander, basil, parsley, thyme, chives, horseradish, wasabi.
+resume: Shiso, ginger, coriander, basil, parsley, thyme, chives, horseradish, wasabi.
+legendes: A peppermint plant | Crumpling the leaf to smell it | A small ball of sea bream sushi with shredded shiso
+
+## Shiso
+Green shiso (ōba) flavours many dishes; red colours umeboshi. Its aroma (perillaldehyde) whets appetite and preserves, hence its role as sashimi garnish. Shredded finer than a needle, it is mixed into rice for sea bream temari-zushi; wash the leaves carefully before cutting.
+{{t32-temari-shiso}}
+## Mint
+Mint (hakka) is not only a chewing-gum flavour: in Vietnam it goes with dishes such as [[cha-gio]]. Crush a leaf to smell it. Sage, dill, oregano and thyme also feature.
+{{t19-menthe-pot}} {{t19-menthe-feuille}}
+## Other herbs and aromatics
+- **Ginger**: a very aromatic root, as an infusion for colds.
+- **Coriander** (xiāngcài, pakuchi): a strong smell that divides; the milder dried seeds are essential to curry.
+- **Basil**: from tropical Asia, lively and fresh, with olive oil, tomato, garlic; known in Japan as "mebōki" (its seeds swell into jelly).
+- **Parsley**: Mediterranean, mostly garnish or chopped; flat (Italian) or curly, brought to Japan by the Dutch ("oranda-zeri").
+- **Thyme**: powerful, antiseptic, for meats and soups; it withstands long cooking.
+- **Chives** (Western asatsuki): close to negi, in eggs or to finish.
+- **Horseradish**: grated white root for meats, the base of powdered wasabi.
+- **Wasabi**: the real one is grated; powders and tubes contain horseradish and additives; volatile, it evaporates when stirred into shōyu.
+- **Leek**: large, mild; cooked, melting and sweet.
+- **Capers**: buds of a Mediterranean caper bush preserved in salt.
+
+## Glossary
+- 紫蘇 (しそ) shiso
+- 生姜 (しょうが) ginger
+- 香菜 (こうさい) coriander
+- バジリコ basil
+- パセリ parsley
+- タイム thyme
+- ワサビ wasabi

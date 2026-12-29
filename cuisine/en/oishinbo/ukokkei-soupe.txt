@@ -1,0 +1,33 @@
+nom: Silkie chicken medicinal soup
+en_clair: Silkie chicken, ginseng and scallops cooked in steam.
+resume: The strengthening broth that opens Yūzan's menu.
+litteral: silkie soup
+autres_noms: silkie, yakuzen
+legendes: Silkie chicken, ginseng, scallops, fish maw and goji | The broth served in its bowl | Chinese soup with silkie chicken: p.39
+
+## The essentials
+Silkie chicken (ukokkei), white plumage and black skin, steamed over 4 hours with dried scallops, fish swim bladder, goji berries and ginseng. A Chinese version for a convalescent adds chicken, Chinese ham, shiitake and garlic; she does not recognise the soup she wanted, see [[flaedlesuppe]].
+{{t28-ukokkei-bol}} {{t41-soupe-chinoise-medicinale}}
+## Technique
+Everything goes in a lidded pot in a steamer: the broth stays clear and concentrated.
+{{t28-ukokkei-ingredients}}
+## Good to know
+Ginseng interacts with some medicines: caution on anticoagulants or diabetes drugs, and in pregnancy. Silkie chicken is sold in Chinese grocers, often frozen.
+
+## Simple recipe
+### Ingredients (serves 4)
+- 500 g silkie chicken pieces (or free-range chicken)
+- 4 dried scallops
+- 1 ginseng root
+- 1 tablespoon goji berries
+- 1 litre water, salt
+
+### Steps
+1. Soak the scallops in a little water overnight in the fridge.
+2. Blanch the chicken for two minutes and rinse it.
+3. Put all the ingredients and liquids in a covered heatproof pot.
+4. Steam gently for 4 hours, watching the water level, then salt.
+
+## Glossary
+- 薬膳 (やくぜん) medicinal cooking
+- 烏骨鶏 (うこっけい) silkie chicken

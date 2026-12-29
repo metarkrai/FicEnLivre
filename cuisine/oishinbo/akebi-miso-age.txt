@@ -1,0 +1,52 @@
+nom: Peaux d’akebi farcies au miso et frites
+japonais: アケビの味噌詰め揚げ
+litteral: 
+romaji: 
+anglais: Fried akebi stuffed with miso mushrooms
+francais: 
+en_clair: La peau du fruit farcie de champignons et de gobo au miso, puis frite.
+autres_noms: 
+theme: 
+liens: akebi, miso, shiitake, gobo, shiso
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: akebi, farci, friture, miso
+tome: 55
+chapitre: 503
+pages: 
+episode: 
+image: t55-akebi-julienne.jpg
+planches: t55-akebi-julienne.jpg | Les champignons et le gobo détaillés : p.88; t55-akebi-miso.jpg | La farce liée au miso : p.88; t55-akebi-farci.jpg | La peau d’akebi remplie puis piquée : p.89; t55-akebi-friture.jpg | La friture à petite puis forte température : p.89; t55-akebi-plat.jpg | Les akebi farcis servis : p.87
+statut: à vérifier
+resume: La recette de famille : rien ne se perd du fruit d’automne.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/214430112555205701
+verification: tome 55 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La pulpe est ôtée. La peau reçoit un mélange de [[shiitake]] frais, de shimeji, de [[gobo]] et de [[shiso]] rouge en fine julienne, liés avec un miso mêlé, 7 parts de blanc pour 3 de rouge. On ferme avec un cure-dent pour que la peau ne s’ouvre pas, on frit d’abord doucement, puis on passe un instant dans une huile plus chaude pour finir. La cuisson adoucit l’amertume et garde le goût de la montagne.
+
+## À savoir
+La peau garde une amertume, c’est normal. Friture : ne laissez jamais l’huile sans surveillance. Contient du soja.
+
+## Recette simple
+### Ingrédients
+- 4 akebi (ou 4 petites aubergines)
+- 4 shiitake frais
+- 100 g de shimeji
+- 1/2 racine de gobo
+- 6 feuilles de shiso rouge
+- 2 cuillères à soupe de miso blanc
+- 2 cuillères à café de miso rouge
+- 1 cuillère à soupe de mirin
+- huile de friture
+- cure-dents
+
+### Étapes
+1. Fendez les akebi et retirez la pulpe à la cuillère.
+2. Émincez champignons, gobo et shiso ; faites revenir le gobo et les champignons 5 minutes.
+3. Hors du feu, liez avec les deux miso, le mirin et le shiso.
+4. Remplissez les peaux et fermez avec des cure-dents.
+5. Faites frire à 150 °C environ 4 minutes, puis à 180 °C 30 secondes. Égouttez.

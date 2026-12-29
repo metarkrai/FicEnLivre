@@ -1,0 +1,19 @@
+nom: Kansui
+en_clair: Alkaline salts for ramen noodles.
+resume: Alkaline salts for ramen noodles.
+litteral: alkaline water
+legendes: Three noodles, three alkaline waters: p.91 | The three kansui solutions: p.103 | Cooking and comparing the three tests: p.107
+
+## The essentials
+Kansui is a food-grade mix of sodium and potassium carbonates, sometimes polyphosphates; the name is said to come from the alkaline salt lakes of north-west China. It helps gluten and gives yellow colour, spring and aroma: alkali turns the flour's pigments (flavonoids) yellow, so the colour need not come from egg. Too much: noodles too yellow, a baking soda smell, lost bite.
+{{t38-trois-bouteilles}}
+## Three doughs compared
+- Full mix: the ordinary noodle.
+- Polyphosphates only: a supple, springy, odourless noodle.
+- Carbonates only: a hard brittle dough that cannot be pulled.
+A good flour needs only salt; kansui mostly gave body to poorly refined flours.
+{{t38-trois-bols}} {{t38-cuisson-essai}}
+## Technique
+Measure precisely; food grade only.
+## Good to know
+Some blame polyphosphates for harming bones and teeth: that is an opinion; phosphates are authorised additives with a daily limit. Never use household soda instead.

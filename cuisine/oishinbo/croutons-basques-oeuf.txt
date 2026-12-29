@@ -1,0 +1,54 @@
+nom: Croûtons basques à l'œuf frit
+japonais: バスク風クルトンのフライドエッグのせ
+litteral: 
+romaji: Basuku-fū kurutonn no furaido eggu nose
+anglais: 
+francais: 
+en_clair: Dés de pain frits à l'huile d'olive, bacon, jambon cru et œuf frit.
+autres_noms: 
+theme: 
+liens: oeuf-au-plat, jambon-cru
+pays: France / Espagne
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, œuf, pain frit
+tome: 
+tome_jeu_ds: 84
+chapitre: 
+episode: 
+image: ds-013-sq.jpg
+planches: ds-013-large.jpg |; ds-etape-0486.jpg | Frire le pain de mie; ds-etape-0487.jpg | Faire revenir le bacon; ds-etape-0488.jpg | Sauter ensemble, Finir avec l'œuf; ds-etape-0489.jpg | 
+statut: à vérifier
+resume: Dés de pain frits, parfumés à l'ail, bacon et jambon cru, couronnés d'un œuf frit dans l'huile d'olive.
+note_interne: Fiche tirée du jeu DS (recette n°13) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°13
+verification: 
+
+## L'essentiel
+Des croûtons de pain de mie frits à 180 °C, imprégnés d'huile d'olive à l'ail avec du bacon croustillant, et un œuf cuit dans beaucoup d'huile d'olive chaude, arrosé jusqu'à ce que le blanc soit ferme, le jaune restant presque cru. Aucun assaisonnement : le sel du [[bacon-nabe|bacon]] et du jambon cru suffit. Un plat venu d'Espagne.
+{{ds-013-large}} {{ds-etape-0486}} {{ds-etape-0487}} {{ds-etape-0488}} {{ds-etape-0489}}
+## À savoir
+Jaune presque cru : œufs extra frais, à éviter pour les personnes fragiles.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- pain de mie : 3 tranche(s)
+- bacon : 6 tranche(s)
+- jambon cru : 50 g
+- œufs : 3 pièce(s)
+- ail : 1 gousse(s)
+- huile d'olive : 1 c. à soupe
+- huile d'olive : 200 ml
+- huile : selon le goût
+
+### Étapes
+1. Faites frire les dés de pain dans l'huile à 180 °C jusqu'à belle couleur.
+2. Faites croustiller le bacon à feu moyen-doux, retirez-le, essuyez la poêle.
+3. Faites revenir l'ail dans l'huile d'olive, remettez bacon, jambon cru et croûtons, mêlez, dressez.
+4. Chauffez beaucoup d'huile d'olive, cassez l'œuf, arrosez-le jusqu'à blanc ferme et jaune coulant, posez sur les croûtons.
+
+## Lexique
+- バスク Pays basque
+- クルトン croûton
+- 目玉焼き (めだまやき) œuf au plat

@@ -1,0 +1,51 @@
+nom: Abalone (awabi): five ways of cooking it
+en_clair: Firm-fleshed shellfish: raw, simmered in soy, steamed, fried, dried or as a steak.
+resume: From crunchy raw to braised dried, each way of cooking completely changes the texture and taste of abalone.
+legendes: Abalones in their shells: p.173 | Sliced Yamanashi nigai: p.182 | Abalone tempura: p.184
+legendes_photos: Abalone | Tokobushi | Ise lobster onigarayaki | Seabream ikezukuri | Flounder ikezukuri
+
+## The essentials
+Abalone (アワビ) is a single-shelled mollusc, one of the most expensive seafoods, along with tokobushi (a smaller abalone), turban shell (sazae), sea urchin and Ise lobster. Raw, it is crunchy; steamed, soft; fried, it keeps its sea aroma; dried, it gains a deep flavour; as a steak, it surprises.
+{{t13-awabi-entier}} {{mw-029-awabi}} {{mw-029-tokobushi}}
+## Preparations
+- Raw in iced salt water: [[awabi-mizugai]].
+- Steamed, then possibly as sushi: [[awabi-mushi]].
+- Dried then braised Chinese style: [[hoshi-awabi]].
+- Pan-fried whole: [[awabi-steak]].
+- Nigai (煮貝), a Yamanashi specialty: simmered in soy sauce, born as a preserve in a landlocked province.
+- As tempura: pieces in a light batter, fried quickly.
+{{t13-awabi-nigai}} {{t13-awabi-tempura}}
+## Other luxury seafood
+Ise lobster is served as onigarayaki (鬼がら焼き: split, brushed with sauce and grilled); seabream and flounder as ikezukuri (活け造り), sashimi of a living fish.
+{{mw-029-iseebi}} {{mw-029-tai}} {{mw-029-hirame}}
+## Good to know
+Scrub the flesh with coarse salt and a brush and remove the hard mouth. Fishing is regulated in France (sizes, seasons): buy farmed or legally caught. Eat the liver well cooked.
+
+## Simple recipe
+### Ingredients
+- 4 small cleaned abalones (nigai)
+- 100 ml soy sauce
+- 100 ml sake
+- 50 ml mirin (sweet rice wine)
+- 200 ml water
+
+### Steps
+1. Bring the soy, sake, mirin and water to a simmer in a small pan.
+2. Add the abalones, cover with baking paper laid on the liquid and cook on very low heat 20 minutes.
+3. Cool quickly in the liquid, then refrigerate overnight.
+4. Slice thinly on the slant and serve cold; eat within 2 days.
+
+## Detailed recipe
+Tempura version: barely mix 60 g flour, 100 ml iced water and an egg yolk, coat well-dried cubes of abalone and fry at 175 °C for 1 minute.
+
+## Glossary
+- 鮑 (あわび) abalone
+- 煮貝 (にがい) abalone simmered in soy
+- 天ぷら (てんぷら) tempura
+- アワビ (awabi) abalone
+- トコブシ (tokobushi) small abalone
+- サザエ (sazae) turban shell
+- ウニ (uni) sea urchin
+- 伊勢海老 (ise-ebi) Ise spiny lobster
+- 鬼がら焼き (onigarayaki) split and grilled in the shell
+- 活け造り (ikezukuri) sashimi of a live fish

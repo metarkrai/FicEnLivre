@@ -1,0 +1,55 @@
+nom: Kuchiko
+japonais: くちこ
+litteral: 
+romaji: kuchiko
+anglais: dried sea cucumber ovary
+francais: 
+en_clair: Ovaires de concombre de mer, séchés ou salés.
+autres_noms: クチコ, このこ (konoko)
+theme: 
+liens: karasumi, sake, sanbai-zojo, namako-sunomono, konowata
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: abats, séché, accompagnement du saké, insolite
+tome: 4, 43
+chapitre: 30, 389
+episode: 
+image: t04-kuchiko-g1.jpg
+planches: t04-kuchiko-g1.jpg | Kuchiko, oursin et karasumi en assiette; t43-kuchiko-fils.jpg | Les ovaires mis à sécher sur des cordes : p.20; t43-kuchiko-triangles.jpg | Les triangles de kuchiko au soleil d’hiver : p.21; t43-kuchiko-grille.jpg | Le kuchiko passé sur la grille : p.21; t43-kuchiko-frais.jpg | Le kuchiko frais, mangé tel quel : p.23
+statut: à vérifier
+resume: Ovaires de concombre de mer, fins et concentrés, qui accompagnent le saké.
+note_interne: 
+sources: 
+verification: 
+photos: mw-023-kuchiko.jpg | Kuchiko au séchage ; mw-030-kuchiko.jpg | Kuchiko
+notes_mw: oui
+
+## L'essentiel
+Le kuchiko (クチコ) est fait des ovaires du concombre de mer (namako), séchés en fins triangles ou éventails plats (on dit aussi konoko). Avec la poutargue et l'oursin, il compte parmi les trois grands mets rares du Japon. Son goût d'iode, salé et très concentré, se marie au saké et s'entend mal avec le vin blanc.
+{{t04-kuchiko-g1}} {{mw-023-kuchiko}} {{mw-030-kuchiko}}
+## Le séchage dans le Noto
+À Nanao, on distingue l'ovaire, orange chez la femelle, des testicules blancs. Les ovaires rincés sont tendus en triangles sur des cordes, avec des doigts mouillés d'eau salée, sans autre assaisonnement, puis séchés au soleil doux d'hiver 10 à 20 jours, jamais sous la pluie ni en plein soleil.
+{{t43-kuchiko-fils}} {{t43-kuchiko-triangles}}
+## À table
+- Séché : passé quelques secondes à la flamme douce sans noircir, il devient parfumé et complexe ; coupé en lamelles très fines, avec un saké pur riz bien frais.
+- Frais, mangé tel quel : plus doux que séché, certains le préfèrent même au namako au vinaigre.
+{{t43-kuchiko-grille}} {{t43-kuchiko-frais}}
+## Conservation
+Au réfrigérateur, bien enveloppé : il garde une humidité qui le rend fragile.
+
+## Recette simple
+### Ingrédients
+- 1 morceau de kuchiko séché (environ 20 g)
+- 1 petit verre de saké junmai frais
+
+### Étapes
+1. Chauffez doucement le kuchiko à la flamme d'un gril, 10 secondes par face, pour réveiller son parfum.
+2. Laissez-le tiédir, puis coupez-le en tranches fines avec un couteau bien aiguisé.
+3. Servez-le tel quel dans une petite assiette, avec le saké.
+
+## Lexique
+- 海鼠 (なまこ) concombre de mer
+- 子 (こ) œufs, petits
+- クチコ (kuchiko) ovaires de concombre de mer

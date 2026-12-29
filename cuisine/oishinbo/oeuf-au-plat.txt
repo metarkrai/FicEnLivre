@@ -1,0 +1,63 @@
+nom: Œuf au plat
+japonais: 目玉焼き
+litteral: œil frit
+romaji: medamayaki
+anglais: fried egg
+francais: œuf au plat
+en_clair: Œuf cuit à la poêle, d'un côté (sunny-side up) ou des deux (turnover).
+autres_noms: サニーサイドアップ (sunny-side up) ; ターンオーバー (turn over) ; 蒸し焼き目玉
+theme: oeuf-frais
+liens: oeuf-frais, omelette-nature, beurre-fermier, riz
+pays: Japon
+saveur: salé
+familles: œuf
+type: plat
+etiquettes: œuf, poêle, vapeur, couvercle, beurre
+tome: 7
+chapitre: 59
+episode: 47
+image: t07-oeuf-g3.jpg
+planches: t07-oeuf-g3.jpg | Œufs au plat vus de dessus ; t07-oeuf-g1.jpg | Beurre, œuf cassé, couvercle ; t07-oeuf-g2.jpg | Feu très doux : le dessus blanchit sous couvercle
+statut: à vérifier
+resume: Œuf cuit un côté ou deux ; dans le chapitre, une variante sous couvercle cuit le dessus à la vapeur sans retourner.
+note_interne: Dans le manga, un participant à un faux congrès international propose la cuisson sous couvercle ; quantité d'eau, durée et feu : chiffres tirés d'autres recettes. Détails de la discussion sur la manière de manger omis (affaire de goût).
+sources: macaro-ni.jp/42027 (cuisson à couvercle, feu doux 2 min 30 à 3 min) ; lifehacker.jp/article/130601egg_fried (beurre, un peu d'eau, couvercle 30 s) ; macaro-ni.jp/41243 (retourner puis cuire peu)
+verification: Technique du manga relue ; durées recoupées avec trois recettes japonaises.
+photos: mw-059-medama.jpg | un œuf au plat medama-yaki ; mw-059-coulant.jpg | œuf au plat au jaune coulant ; mw-059-shichimi.jpg | œuf au shichimi ; mw-059-couvercle.jpg | cuisson à couvert ; mw-059-ketchup.jpg | avec du ketchup
+notes_mw: oui
+
+## L'essentiel
+Au Japon, l'œuf au plat côté jaune en l'air est le medama-yaki (目玉焼き) ; les anglophones disent « sunny-side up » (サニイサイドアップ), et « turnover » (ターンオーバー) quand on le retourne. Retourné, on règle librement la cuisson du jaune, mais il risque de crever. Troisième voie : la cuisson à couvert, où le dessus blanchit sans retourner.
+{{mw-059-medama}} {{mw-059-coulant}} {{t07-oeuf-g3}}
+## Technique
+- Poêle bien culottée, huilée et chauffée.
+- Faire fondre le beurre, casser l'œuf dès qu'il a fondu, couvrir aussitôt et baisser au feu très doux.
+- Sur deux faces : la première moins longtemps que la seconde.
+- Un œuf très frais ([[oeuf-frais]]) a un blanc épais qui ne s'étale pas.
+{{t07-oeuf-g1}} {{t07-oeuf-g2}} {{mw-059-couvercle}}
+## Assaisonner
+Au shichimi, au ketchup, chacun ses goûts.
+{{mw-059-shichimi}} {{mw-059-ketchup}}
+
+## Recette simple
+### Ingrédients
+- 2 œufs très frais, cassés d'abord dans une tasse
+- 10 g de beurre doux et 1 pincée de sel
+- Un couvercle qui ferme bien la poêle (20 cm)
+
+### Étapes
+1. Faites fondre le beurre à feu moyen dans la poêle, sans qu'il brunisse.
+2. Faites glisser les œufs de la tasse, puis couvrez immédiatement, et baissez le feu au minimum.
+3. Cuisez 2 minutes 30 à 3 minutes, jusqu'à ce que le blanc soit pris et que le jaune soit recouvert d'un voile blanc, mais encore souple.
+4. Salez à la sortie de la poêle et servez aussitôt, seul ou sur du [[riz]] ou une tranche de pain grillé.
+
+## Recette détaillée
+Pour un œuf retourné : cuire d'abord à feu moyen environ 1 minute, glisser une spatule large sous l'œuf en soutenant le jaune, le retourner et cuire encore 20 secondes pour un jaune coulant, 1 minute pour un jaune dur. Une version plus rapide ajoute une cuillère à soupe d'eau avant de couvrir, pour une cuisson à la vapeur. Contrairement à l'[[omelette-nature]], le jaune reste entier et ne se mélange pas au blanc.
+
+## Lexique
+- 目玉焼き (めだまやき) œuf au plat
+- 蒸し焼き (むしやき) cuit à la vapeur dans la poêle
+- 黄身 (きみ) jaune
+- 白身 (しろみ) blanc
+- サニイサイドアップ (sanī saido appu) jaune en haut
+- ターンオーバー (tān ōbā) œuf retourné

@@ -1,0 +1,32 @@
+nom: Ramen
+en_clair: Noodles in broth, of Chinese origin.
+resume: Noodles in broth, of Chinese origin.
+litteral: pulled noodles (from Chinese lamian)
+legendes: | Making the meat miso |  |  | Making the soup |  | Plating | The ramen food truck: p.15 | The bowl from the food truck: p.16 | Draining the noodles in a strainer: p.25 | A bowl of ramen with pork: p.61 | Ramen with minced meat: p.122 | Ramen with simmered beef: p.123 | The ramen served to Kaibara: p.155
+legendes_photos: Chuka soba
+
+## The essentials
+Chūka soba (中華そば) is not soba: it has no buckwheat but wheat flour and egg, in a hot broth often with char siu and egg. It is mostly called ramen (ラーメン), from Chinese la mian (拉麺), "pulled noodles"; "chūka soba" was common in the 1950s before instant ramen established the word around 1960. It was also called Nankin soba (南京そば) in early Meiji, then Shina soba (支那そば), an offensive term to avoid.
+{{mw-017-ramen}} {{t38-bol-yatai}} {{t38-camion-ryusei}}
+## Four elements
+Broth, base seasoning, noodles, toppings. The noodle and its cooking matter as much as the [[bouillon-ramen|broth]]; bite (koshi) comes from flour, water and [[kansui]] (see [[fabrication-chukamen]]). A broth loaded with oil and spices hides the wheat: to judge a noodle, eat it in a plain katsuobushi broth.
+{{t38-egoutter}}
+## Building the bowl
+Seasoning in the hot bowl, broth, drained noodles, then toppings.
+## Styles
+- [[shoyu-ramen|Tokyo-style soy sauce]], [[miso-ramen|miso]], [[shio-ramen|salt]].
+- Minced meat: pork and beef fried with ginger, garlic and sesame oil, Hatchō miso and soy sauce.
+- Beef long simmered in soy, sake and ginger.
+- Cold: [[hiyashi-chuka]], with bamboo noodles ([[zhusheng-mian]]).
+{{t38-bol-ramen-porc}} {{t38-ramen-hache}} {{t38-ramen-boeuf}} {{t38-bol-kaibara}}
+## With meat miso
+Make a niku-miso: garlic in sesame oil, onion, pork, shiitake, garlic chives and Hatchō [[miso|miso]] thinned with sake. Prepare everything before frying, over high heat to evaporate water and concentrate a bold taste. Pour on plenty of bonito dashi, with the noodles in the hot bowl.
+For 2: 2 portions Chinese noodles, 200 g minced pork, 40 g onion, 2 shiitake, 6 garlic chive stalks, 2 garlic cloves, 1/2 spring onion, 2 tbsp Hatchō miso, 1.5 tbsp sake, 2 tbsp sesame oil, 20 g katsuobushi, 3 tbsp light shōyu.
+{{ds-etape-0095}} {{ds-etape-0097}} {{ds-etape-0098}} {{ds-etape-0099}} {{ds-etape-0100}} {{ds-etape-0094}} {{ds-069-large}}
+
+## Glossary
+- 中華そば (chūka soba) "Chinese" noodles
+- ラーメン (rāmen) ramen
+- 拉麺 (lāmiàn, chinois) pulled noodles
+- 支那そば (Shina soba) old name to avoid
+- 南京そば (Nankin soba) Meiji-era name

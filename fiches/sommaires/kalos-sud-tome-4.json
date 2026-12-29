@@ -1,0 +1,100 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Épisode 296",
+   "niveaux": [
+    "Arc 6 : Consolidation",
+    "Segment 1 : Accalmie"
+   ]
+  },
+  {
+   "n": 27,
+   "debut": "Épisode 319",
+   "niveaux": [
+    "Arc 6 : Consolidation",
+    "Segment 2 : Collusion"
+   ]
+  },
+  {
+   "n": 51,
+   "debut": "Équipes de Célestin et de ses partenaires",
+   "niveaux": [
+    "Annexes"
+   ]
+  }
+ ],
+ "masquer": [
+  6,
+  10,
+  46
+ ],
+ "titres": [
+  "avantpropos",
+  "episode296",
+  "episode297",
+  "episode298",
+  "episode299",
+  "rappelsurlesmysteres",
+  "episode300",
+  "episode301",
+  "episode302",
+  "minijeu",
+  "episode303",
+  "episode304",
+  "episode305",
+  "episode306",
+  "episode307",
+  "episode308",
+  "episode309",
+  "episode310",
+  "episode311",
+  "episode312",
+  "episode313",
+  "episode314",
+  "episode315",
+  "episode316",
+  "episode317",
+  "episode318",
+  "episode319",
+  "episode320",
+  "episode321",
+  "episode322",
+  "episode323",
+  "episode324",
+  "episode325",
+  "episode326",
+  "episode327",
+  "episode328",
+  "episode329",
+  "episode330",
+  "episode331",
+  "episode332",
+  "episode333",
+  "episode334",
+  "episode335",
+  "episode336",
+  "episode337",
+  "inventairenourriture",
+  "episode338",
+  "episode339",
+  "episode340",
+  "episode341",
+  "equipesdecelestinetdesespartenaires",
+  "cartesdekalossudetdeslieuxdinteret",
+  "listedesarenesetdeschampions",
+  "pokedexformesnouvelles",
+  "bilandesmysteres",
+  "mecaniquesdelafic",
+  "tabledestypes",
+  "pavestrategiedescogolined",
+  "tierlistdesprofesseursdechaqueregion",
+  "creationsdelecteurs"
+ ]
+}

@@ -1,0 +1,13 @@
+nom: Hijiki
+japonais: ひじき
+en_clair: Algue noire en petits brins, mijotée avec des légumes.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Vendue séchée, réhydratée puis mijotée. Elle contient de l’arsenic : plusieurs autorités sanitaires déconseillent d’en manger régulièrement.

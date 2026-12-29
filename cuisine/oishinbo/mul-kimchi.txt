@@ -1,0 +1,58 @@
+nom: Mul-kimchi
+japonais: 水キムチ
+litteral: 
+romaji: mizu-kimuchi (mul-kimchi)
+anglais: 
+francais: 
+en_clair: Kimchi à l'eau, doux et acidulé, aux lamelles de daikon et chou.
+autres_noms: 
+theme: 
+liens: kimchi, daikon-frais, geotjeori, coree, samgyetang
+pays: Corée
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, fermentation, légumes
+tome: 22, 50
+tome_jeu_ds: 82
+chapitre: 203, 455
+episode: 
+image: ds-025-sq.jpg
+planches: ds-025-large.jpg |; ds-etape-0515.jpg | Couper les ingrédients, Laisser reposer une nuit et finir; t22-mul-pate.jpg | La bouillie de farine délayée : p.127; t22-mul-legumes.jpg | Fanes de daikon, ciboule, piment, ail : p.127; t22-mul-verser.jpg | Ajouter piment, légumes et sel : p.127; t22-mul-bol.jpg | Le mul-kimchi servi : p.131; t50-mul-bouillon.jpg | Le bouillon de mul-kimchi : p.22; t50-mul-legumes.jpg | Les légumes dans leur eau salée : p.23
+statut: à vérifier
+resume: Légumes salés une nuit, puis mis à mûrir dans leur eau salée avec de la poire.
+note_interne: Fiche tirée du jeu DS (recette n°25) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. Taux de sel 3 % donné par le jeu ; sources japonaises : 2-3 % du poids des légumes, fermentation quelques heures à 1-3 jours à température ambiante selon la saison.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°25
+verification: 
+conservation: à consommer tout de suite
+photos: mw-084-dongchimi.jpg | dongchimi
+
+## L'essentiel
+Le mul-kimchi est un kimchi à l'eau, qu'on boit autant qu'on mange, à la saveur fraîche, aigre et douce ; on le sert froid, volontiers comme remède de gueule de bois. Le sel (3 % du poids des légumes) fait sortir leur eau, qui sert de saumure ; une poire en lanières apporte le sucre de la fermentation. Des recettes japonaises récentes comptent 2 à 3 % de sel et quelques jours à température ambiante avant le froid. Au frais, il continue de mûrir lentement.
+{{mw-084-dongchimi}}
+{{ds-025-large}} {{ds-etape-0515}} {{t22-mul-pate}} {{t22-mul-legumes}} {{t22-mul-verser}} {{t22-mul-bol}} {{t50-mul-bouillon}} {{t50-mul-legumes}}
+
+## Les variantes
+- Daikon et chou chinois en bâtonnets, ciboulette wakegi et sel ; quand les légumes ont rendu leur eau, ajouter poire en filaments, eau et sel, puis laisser fermenter.
+- Avec une bouillie claire : délayer un peu de farine dans l'eau, cuire, allonger d'eau bouillie refroidie, ajouter piment en poudre, fanes de daikon, ciboule fine, minari (cousin aquatique du céleri), piment rouge, ail et sel. Après 2 à 3 jours, on boit ce jus acidulé.
+- La recette coréenne ajoute du piment ; sans piment, on goûte mieux la fermentation des légumes.
+## À savoir
+Bocal propre, légumes immergés, réfrigérateur dès que le goût devient acidulé ; jeter en cas de moisissure ou d'odeur anormale.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 1 personne)
+- daikon : 120 g
+- chou chinois : 100 g
+- ciboulette japonaise (wakegi) : 50 g
+- poire : 1/4 pièce(s)
+- sel : 8 g
+
+### Étapes
+1. Mêlez les légumes au sel, laissez une nuit : l'eau sort.
+2. Ajoutez la poire et la ciboulette, complétez d'eau salée.
+3. Gardez au frais pour une maturation lente.
+
+## Lexique
+- 水 (みず) eau
+- 梨 (なし) poire
+- 白菜 (はくさい) chou chinois

@@ -1,0 +1,55 @@
+nom: Riz au poulet
+japonais: 鶏めし
+litteral: 
+romaji: tori-meshi
+anglais: 
+francais: 
+en_clair: Riz garni de poulet et de bardane sautés, mêlé au bol.
+autres_noms: 
+theme: 
+liens: riz, shoyu, sake
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, riz
+tome: 
+tome_jeu_ds: 45
+chapitre: 
+episode: 
+image: ds-035-sq.jpg
+planches: ds-035-large.jpg |; ds-etape-0552.jpg | Préparer les ingrédients, Sauter les ingrédients; ds-etape-0553.jpg | ; ds-etape-0554.jpg | ; ds-etape-0555.jpg | Mêler les ingrédients au riz
+statut: à vérifier
+resume: Garniture de peau et chair de cuisse sautées au wok avec la bardane, posée sur le riz et mêlée.
+note_interne: Fiche tirée du jeu DS (recette n°35) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°35
+verification: 
+
+## L'essentiel
+Le riz au poulet de Yoshino (Ōita), fait de poulet et de bardane seulement.
+{{ds-035-large}} {{ds-etape-0552}}
+## Technique
+Séparer peau et chair : la peau rend sa graisse, qui enrobe chaque grain ; la chair blanchit avec une pincée d'ail, puis la bardane (râpée en copeaux et trempée) est assaisonnée de saké, sucre et shoyu jusqu'à ce que le jus disparaisse presque. Assaisonner fermement pour tenir tête à la bardane.
+{{ds-etape-0553}} {{ds-etape-0554}} {{ds-etape-0555}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- cuisse de poulet : 1 tranche(s)
+- bardane : 1 pièce(s)
+- ail : 1 gousse(s)
+- shoyu : 2 c. à soupe
+- sucre : 1 c. à soupe
+- saké : 2 c. à soupe
+- riz cru : 2 gō (180 ml de riz)
+
+### Étapes
+1. Séparez peau et chair, hachez grossièrement.
+2. Gratter la bardane, la râper en copeaux, la tremper dans l'eau.
+3. Au wok chaud, faites croustiller la peau, ajoutez ail et chair jusqu'à blanchissement, puis la bardane.
+4. Saké, sucre, puis shoyu jusqu'à ce que le jus ait presque disparu.
+5. Étalez sur le riz chaud, couvrez 1 min 30, laissez 15 min, mêlez.
+
+## Lexique
+- 鶏 (とり) poulet
+- 牛蒡 (ごぼう) bardane
+- 炊き込み (たきこみ) riz cuit avec garniture

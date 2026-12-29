@@ -1,0 +1,409 @@
+{
+ "sticker": "<img src=\"../../img/76/7658959ad0345b61.webp\" loading=\"lazy\" alt=\"\" width=\"136\" height=\"102\" style=\"width:4.636em\">",
+ "intro": "L&#x27;auteur de cette fiction prenant un malin plaisir à employer des termes obscurs, le Narrateur se propose de vous aider à y voir plus clair.",
+ "entrees": [
+  {
+   "mot": "Ad hoc",
+   "html": "<span class=\"g\">Ad hoc</span> : qui convient",
+   "tome": null
+  },
+  {
+   "mot": "Airain",
+   "html": "<span class=\"g\">Airain</span> : bronze",
+   "tome": 1
+  },
+  {
+   "mot": "Arantèle",
+   "html": "<span class=\"g\">Arantèle</span> : toile d&#x27;araignée",
+   "tome": 1
+  },
+  {
+   "mot": "Arpion",
+   "html": "<span class=\"g\">Arpion</span> : pied (argot)",
+   "tome": 2
+  },
+  {
+   "mot": "Atermoyer",
+   "html": "<span class=\"g\">Atermoyer</span> : différer, gagner du temps",
+   "tome": 4
+  },
+  {
+   "mot": "Âtre",
+   "html": "<span class=\"g\">Âtre</span> : partie de la cheminée où brule le feu",
+   "tome": 1
+  },
+  {
+   "mot": "Augure",
+   "html": "<span class=\"g\">Augure</span> : présage",
+   "tome": 2
+  },
+  {
+   "mot": "Barguigner",
+   "html": "<span class=\"g\">Barguigner</span> : hésiter, rechigner",
+   "tome": 2
+  },
+  {
+   "mot": "Bistre",
+   "html": "<span class=\"g\">Bistre</span> : brun (couleur des suies d&#x27;une cheminée)",
+   "tome": 1
+  },
+  {
+   "mot": "Capiteux",
+   "html": "<span class=\"g\">Capiteux</span> : qui monte à la tête",
+   "tome": 1
+  },
+  {
+   "mot": "Captieux",
+   "html": "<span class=\"g\">Captieux</span> : trompeur, piégeux",
+   "tome": 1
+  },
+  {
+   "mot": "Cathèdre",
+   "html": "<span class=\"g\">Cathèdre</span> : siège à haut dossier, siège d&#x27;honneur",
+   "tome": 1,
+   "nouveau": true
+  },
+  {
+   "mot": "Catoptromancie",
+   "html": "<span class=\"g\">Catoptromancie</span> : divination par les miroirs",
+   "tome": 2
+  },
+  {
+   "mot": "Céruléen",
+   "html": "<span class=\"g\">Céruléen</span> : bleu profond",
+   "tome": 1
+  },
+  {
+   "mot": "Chamarré",
+   "html": "<span class=\"g\">Chamarré</span> : paré d&#x27;ornements souvent colorés",
+   "tome": 1
+  },
+  {
+   "mot": "Cinabre",
+   "html": "<span class=\"g\">Cinabre</span> : rouge intense",
+   "tome": 2
+  },
+  {
+   "mot": "Colifichet",
+   "html": "<span class=\"g\">Colifichet</span> : objet sans valeur, babiole",
+   "tome": 1
+  },
+  {
+   "mot": "Conatus",
+   "html": "<span class=\"g\">Conatus</span> : effort de persévérer dans son être (Spinoza)",
+   "tome": 2
+  },
+  {
+   "mot": "Dégoiser",
+   "html": "<span class=\"g\">Dégoiser</span> : parler de façon volubile (argot)",
+   "tome": 4
+  },
+  {
+   "mot": "Déontologisme",
+   "html": "<span class=\"g\">Déontologisme</span> : courant éthique qui juge la moralité d&#x27;un acte selon sa conformité à un <span class=\"i\">devoir</span> (Kant)",
+   "tome": 4
+  },
+  {
+   "mot": "Diacritique",
+   "html": "<span class=\"g\">Diacritique</span> : élément adjoint à une lettre pour en modifier la valeur",
+   "tome": 2
+  },
+  {
+   "mot": "Diégétique",
+   "html": "<span class=\"g\">Diégétique</span> : relatif au récit",
+   "tome": 2
+  },
+  {
+   "mot": "Dilacérer",
+   "html": "<span class=\"g\">Dilacérer</span> : mettre en pièces, déchirer",
+   "tome": 1
+  },
+  {
+   "mot": "Échoir à",
+   "html": "<span class=\"g\">Échoir à</span> : être dévolu à",
+   "tome": 2
+  },
+  {
+   "mot": "Élégie",
+   "html": "<span class=\"g\">Élégie</span> : poème lyrique souvent triste ou mélancolique",
+   "tome": 2
+  },
+  {
+   "mot": "Empyrée",
+   "html": "<span class=\"g\">Empyrée</span> : le plus haut des cieux, séjour des dieux",
+   "tome": 2,
+   "nouveau": true
+  },
+  {
+   "mot": "Esgourde",
+   "html": "<span class=\"g\">Esgourde</span> : oreille (argot)",
+   "tome": 2
+  },
+  {
+   "mot": "Exorde",
+   "html": "<span class=\"g\">Exorde</span> : début d&#x27;un discours",
+   "tome": 4,
+   "nouveau": true
+  },
+  {
+   "mot": "Faconde",
+   "html": "<span class=\"g\">Faconde</span> : éloquence abondante et facile",
+   "tome": 4,
+   "nouveau": true
+  },
+  {
+   "mot": "Fourches caudines",
+   "html": "<span class=\"g\">Fourches caudines</span> : épreuve humiliante imposée par le vainqueur",
+   "tome": 2,
+   "nouveau": true
+  },
+  {
+   "mot": "Fuligineux",
+   "html": "<span class=\"g\">Fuligineux</span> : couleur de suie",
+   "tome": 2,
+   "nouveau": true
+  },
+  {
+   "mot": "Futhark",
+   "html": "<span class=\"g\">Futhark</span> : alphabet runique",
+   "tome": 2
+  },
+  {
+   "mot": "Gésir",
+   "html": "<span class=\"g\">Gésir</span> : être couché, étendu sans vie",
+   "tome": 1,
+   "nouveau": true
+  },
+  {
+   "mot": "Gibbeuse",
+   "html": "<span class=\"g\">Gibbeuse</span> : bossue (phase de la lune aux trois-quarts pleine)",
+   "tome": 1
+  },
+  {
+   "mot": "Homérique",
+   "html": "<span class=\"g\">Homérique</span> : mémorable par son intensité",
+   "tome": 1
+  },
+  {
+   "mot": "Horion",
+   "html": "<span class=\"g\">Horion</span> : coup violent",
+   "tome": 2,
+   "nouveau": true
+  },
+  {
+   "mot": "Hybris",
+   "html": "<span class=\"g\">Hybris</span> : démesure, orgueil excessif (grec)",
+   "tome": 3,
+   "nouveau": true
+  },
+  {
+   "mot": "Idoine",
+   "html": "<span class=\"g\">Idoine</span> : qui convient",
+   "tome": 1
+  },
+  {
+   "mot": "Immanence",
+   "html": "<span class=\"g\">Immanence</span> : caractère de ce qui reste contenu dans l&#x27;être, sans transcendance",
+   "tome": 2,
+   "nouveau": true
+  },
+  {
+   "mot": "Incarnat",
+   "html": "<span class=\"g\">Incarnat</span> : rouge clair et vif",
+   "tome": 1
+  },
+  {
+   "mot": "Jacter",
+   "html": "<span class=\"g\">Jacter</span> : bavarder (argot)",
+   "tome": 2
+  },
+  {
+   "mot": "Kyrielle",
+   "html": "<span class=\"g\">Kyrielle</span> : multitude",
+   "tome": 1
+  },
+  {
+   "mot": "Lacanien",
+   "html": "<span class=\"g\">Lacanien</span> : relatif au psychiatre Jacques Lacan",
+   "tome": 2
+  },
+  {
+   "mot": "Linguer",
+   "html": "<span class=\"g\">Linguer</span> : larder de coups de couteau",
+   "tome": 4
+  },
+  {
+   "mot": "Loustic",
+   "html": "<span class=\"g\">Loustic</span> : boute-en-train, plaisantin",
+   "tome": 4
+  },
+  {
+   "mot": "Marmoréen",
+   "html": "<span class=\"g\">Marmoréen</span> : qui évoque le marbre (blanc, froid, immobile)",
+   "tome": 2,
+   "nouveau": true
+  },
+  {
+   "mot": "Mistral",
+   "html": "<span class=\"g\">Mistral</span> : vent du nord",
+   "tome": 2
+  },
+  {
+   "mot": "Monogramme",
+   "html": "<span class=\"g\">Monogramme</span> : symbole composé des lettres d&#x27;un nom",
+   "tome": 1
+  },
+  {
+   "mot": "Nébuleux",
+   "html": "<span class=\"g\">Nébuleux</span> : relatif aux nuages, par extension obscur",
+   "tome": 1
+  },
+  {
+   "mot": "Nitescence",
+   "html": "<span class=\"g\">Nitescence</span> : clarté, brillance",
+   "tome": 2
+  },
+  {
+   "mot": "Nivéen",
+   "html": "<span class=\"g\">Nivéen</span> : blanc",
+   "tome": 1
+  },
+  {
+   "mot": "Ocre",
+   "html": "<span class=\"g\">Ocre</span> : rouge-brun",
+   "tome": 1
+  },
+  {
+   "mot": "Oligopole",
+   "html": "<span class=\"g\">Oligopole</span> : marché avec un petit nombre de vendeurs",
+   "tome": 1
+  },
+  {
+   "mot": "Pétoire",
+   "html": "<span class=\"g\">Pétoire</span> : arme à feu (argot)",
+   "tome": 4
+  },
+  {
+   "mot": "Propitiatoire",
+   "html": "<span class=\"g\">Propitiatoire</span> : qui rend les dieux favorables",
+   "tome": 2,
+   "nouveau": true
+  },
+  {
+   "mot": "Prosaïque",
+   "html": "<span class=\"g\">Prosaïque</span> : terre-à-terre",
+   "tome": 2
+  },
+  {
+   "mot": "Prunelle",
+   "html": "<span class=\"g\">Prunelle</span> : pupille de l&#x27;œil, par extension œil",
+   "tome": 1
+  },
+  {
+   "mot": "Raisiné",
+   "html": "<span class=\"g\">Raisiné</span> : sang (argot)",
+   "tome": 4
+  },
+  {
+   "mot": "Réification",
+   "html": "<span class=\"g\">Réification</span> : fait de transformer une personne en chose",
+   "tome": 4,
+   "nouveau": true
+  },
+  {
+   "mot": "Rodomontade",
+   "html": "<span class=\"g\">Rodomontade</span> : fanfaronnade, vantardise",
+   "tome": 4,
+   "nouveau": true
+  },
+  {
+   "mot": "Rubicond",
+   "html": "<span class=\"g\">Rubicond</span> : rouge, congestionné",
+   "tome": 2,
+   "nouveau": true
+  },
+  {
+   "mot": "Se faire chanter ramona",
+   "html": "<span class=\"g\">Se faire chanter ramona</span> : se faire réprimander (argot)",
+   "tome": 4
+  },
+  {
+   "mot": "Sibyllin",
+   "html": "<span class=\"g\">Sibyllin</span> : énigmatique",
+   "tome": 2
+  },
+  {
+   "mot": "Sinécure",
+   "html": "<span class=\"g\">Sinécure</span> : tâche difficile",
+   "tome": 1
+  },
+  {
+   "mot": "Smaragdin",
+   "html": "<span class=\"g\">Smaragdin</span> : vert émeraude",
+   "tome": 1
+  },
+  {
+   "mot": "Smut",
+   "html": "<span class=\"g\">Smut</span> : contenu sexuel explicite",
+   "tome": 2
+  },
+  {
+   "mot": "Sobriquet",
+   "html": "<span class=\"g\">Sobriquet</span> : surnom parfois péjoratif",
+   "tome": 1
+  },
+  {
+   "mot": "Sourdre",
+   "html": "<span class=\"g\">Sourdre</span> : jaillir, naître",
+   "tome": 2,
+   "nouveau": true
+  },
+  {
+   "mot": "Superfétatoire",
+   "html": "<span class=\"g\">Superfétatoire</span> : qui s&#x27;ajoute inutilement",
+   "tome": 4,
+   "nouveau": true
+  },
+  {
+   "mot": "Trope",
+   "html": "<span class=\"g\">Trope</span> : schéma narratif récurrent",
+   "tome": 2
+  },
+  {
+   "mot": "Turbide",
+   "html": "<span class=\"g\">Turbide</span> : troublé, agité",
+   "tome": 2
+  },
+  {
+   "mot": "Turne",
+   "html": "<span class=\"g\">Turne</span> : chambre (argot)",
+   "tome": 2
+  },
+  {
+   "mot": "Übermensch",
+   "html": "<span class=\"g\">Übermensch</span> : surhomme (Nietzsche)",
+   "tome": 4
+  },
+  {
+   "mot": "Untermensch",
+   "html": "<span class=\"g\">Untermensch</span> : sous-homme (Nietzsche)",
+   "tome": 4
+  },
+  {
+   "mot": "Utilitarisme",
+   "html": "<span class=\"g\">Utilitarisme</span> : <span class=\"i\">le plus grand bonheur du plus grand nombre</span> (Bentham)",
+   "tome": 4
+  },
+  {
+   "mot": "Vermeil",
+   "html": "<span class=\"g\">Vermeil</span> : rouge vif plus foncé que l&#x27;incarnat",
+   "tome": 1
+  },
+  {
+   "mot": "Vouer aux gémonies",
+   "html": "<span class=\"g\">Vouer aux gémonies</span> : livrer à l&#x27;opprobre public",
+   "tome": 2,
+   "nouveau": true
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+nom: Sea bass arai
+en_clair: Thin slices of sea bass firmed in iced water.
+resume: Thin slices of sea bass firmed in iced water.
+litteral: "washed sea bass"
+legendes: Ice and fish | Shaving the ice | Arai in its bowl | Bowl set on ice | Sea bass sashimi: p.161 | Filleting the sea bass: p.177 | The slice swished in iced water: p.189 | The flesh contracts: p.189 | Arai made at the table: p.188 | The bowl of iced spring water: p.179
+legendes_photos: Sea bass arai on ice | Sea bass arai
+
+## The essentials
+Arai (洗い) of sea bass (スズキ, suzuki) is a summer sashimi: slices thinner than usual are washed in iced water, which removes excess fat and smell; the flesh firms and turns crisp. It is usually served on a bed of ice.
+{{mw-033-arai}} {{mw-014-arai}} {{t02-suzuki-arai-4}}
+## Water, the heart of the dish
+The flesh drinks the water: with poor water it turns bland, hence the bad name of many restaurant arai. Best is iced spring water. Each diner can swish the slices in their own bowl until the flesh tightens, then dip them in sauce.
+{{t60-arai-eau}} {{t60-arai-plateau}} {{t60-arai-rincage}} {{t60-arai-chair}}
+## Technique
+The cut decides everything: a crushing cut lets juice out and water in. Finely shaved ice chills faster.
+{{t60-arai-filet}} {{t02-suzuki-arai-1}} {{t02-suzuki-arai-2}} {{t02-suzuki-arai-3}}
+## In a meal
+After the clear soup ([[suzuki-ushio-jiru|the soup]]), the bass sashimi, fat yet clean, then [[suzuki-nakaochi-yaki|the grilled bones]].
+{{t44-sashimi}}
+## The fish
+Family Lateolabracidae (Japanese sea bass). In France the closest is the European or spotted sea bass.
+## Good to know
+Raw or ice-scalded fish: risk of [[anisakis]]. Ice, vinegar and salt do not kill it.
+
+## Glossary
+- 鱸 (すずき) sea bass
+- 洗い (あらい) slices rinsed in iced water
+- 歯ごたえ (はごたえ) crunch
+- スズキ (suzuki) sea bass

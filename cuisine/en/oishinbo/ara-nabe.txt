@@ -1,0 +1,42 @@
+nom: Ara-nabe (giant grouper hot pot)
+en_clair: Kyushu fish cut into big pieces, simmered with vegetables and tofu.
+resume: In Kyushu, "ara" means a large fish of the grouper family (kue): it is cut at the joints and simmered with vegetables, the eye and lips being the most sought-after pieces.
+litteral: ara hot pot
+autres_noms: クエ鍋 (kue-nabe), アラ鍋
+legendes: The whole fish on the board | Taking the fish apart with a deba | Blade between the bones of the fish | The boned fish on the board | The hot pot served with vegetables and tofu | The ara and its pot | The big grouper at the market: p.55 | Grouper and vegetables for the pot: p.58
+legendes_photos: amberjack scraps hotpot | longtooth grouper hotpot | a 40 kg longtooth grouper dressed with a small knife
+
+## The essentials
+In Kyushu, "ara" (アラ) means a large rockfish, the kue (Epinephelus bruneus), a longtooth grouper with firm, fatty flesh, associated with Fukuoka. Rare, expensive and slow-growing, it is eaten mostly in winter, as a hotpot, very thin sashimi or broth; in Hakata its hotpot is considered the best.
+The same word means fish scraps (bones, guts, head), hence the mix-ups. Other fish (kijihata, akahata, saw-edged perch) are also sold under this name at far lower prices. In Australia the Queensland groper, a reef grouper of 50 to 100 kg, resembles it.
+{{t10-ara-entier}} {{mw-082-decoupe}} {{t44-groper}}
+## Butchering
+A big fish is taken apart with a small deba knife, finding the gaps between joints rather than forcing through bone, giving bone-in pieces, cheeks, head and belly.
+{{t10-ara-decoupe}} {{t10-ara-d3}} {{t10-ara-d4}}
+## The hotpot
+The fish simmers in large pieces with cabbage, tofu and mushrooms in a clear broth: the flesh stays firm and juicy. The most prized parts are the eye, rich and creamy, and the lips, plump, springy and sweet. Serve with ponzu, chilli-grated radish (momiji-oroshi) and spring onion; in Australia, with a lime ponzu.
+{{t10-ara-nabe}} {{mw-082-merou}} {{t31-ara-poisson}} {{t44-groper-nabe}}
+A hotpot of scraps, here amberjack (ブリ, buri), is tasty but a bit meagre for a grand occasion: a whole fish, well cut, is still better.
+{{mw-082-buri}}
+
+## Simple recipe
+### Ingredients
+- 800 g pieces of kue or firm-fleshed large grouper, with bone, cheek and head if possible (serves 4)
+- 1 10 cm piece of [[kombu|kombu]], 1.5 litres water, 2 tablespoons [[sake|sake]]
+- 1/4 Chinese cabbage, 1 block of firm [[tofu|tofu]], 6 shiitake mushrooms, 2 spring onions
+- ponzu, grated red radish and chopped spring onion for the sauce
+
+### Steps
+1. Scald the fish pieces for a few seconds, rinse in cold water, removing scales and blood, then drain.
+2. Put the kombu in the cold water of the pot and heat gently; remove it just before boiling and add the sake.
+3. Put in the head and bone pieces first, then simmer 10 minutes over medium heat, skimming.
+4. Add the cabbage, tofu and mushrooms, then cook another 8 to 10 minutes until the flesh comes away from the bone without drying.
+5. Serve each piece with ponzu mixed with grated radish and spring onion, and finish with rice or noodles cooked in the broth.
+
+## Glossary
+- 荒 (あら) fish trimmings, also the name of kue in Kyushu (あら)
+- 鍋 (なべ) pot, simmered dish
+- 出刃 (でば) fish butchery knife
+- 目玉 (めだま) eyeball
+- アラ (ara) fish trimmings; also a grouper
+- ブリ (buri) yellowtail

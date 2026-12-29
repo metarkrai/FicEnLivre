@@ -1,0 +1,116 @@
+{
+ "source": "sommaire du PDF (Google Drive), lu le 2026-12-10",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Chapitre 1",
+   "niveaux": [
+    "Arc 1"
+   ]
+  },
+  {
+   "n": 6,
+   "debut": "Chapitre 5",
+   "niveaux": [
+    "Arc 2"
+   ]
+  },
+  {
+   "n": 15,
+   "debut": "Chapitre 14",
+   "niveaux": [
+    "Arc 3"
+   ]
+  },
+  {
+   "n": 30,
+   "debut": "Chapitre 29",
+   "niveaux": [
+    "Arc 4"
+   ]
+  },
+  {
+   "n": 40,
+   "debut": "VLT fait le choix 4 IRL",
+   "niveaux": [
+    "Annexe : Pavés et spin-offs"
+   ]
+  },
+  {
+   "n": 49,
+   "debut": "Bonne nuit Bolosse-kun",
+   "niveaux": [
+    "Spin-off : Bolosse-kun par HistoireDrBan"
+   ]
+  }
+ ],
+ "masquer": [],
+ "titres": [
+  "avantpropos",
+  "chapitre1",
+  "chapitre2",
+  "chapitre3",
+  "chapitre4",
+  "chapitre5",
+  "chapitre6",
+  "chapitre7",
+  "chapitre8",
+  "chapitre9",
+  "chapitre10",
+  "chapitre11",
+  "chapitre12",
+  "chapitre13",
+  "chapitre14",
+  "chapitre15",
+  "chapitre16",
+  "chapitre17",
+  "chapitre18",
+  "chapitre19",
+  "chapitre20",
+  "chapitre21",
+  "chapitre22",
+  "chapitre23",
+  "chapitre24",
+  "chapitre25",
+  "chapitre26",
+  "chapitre27",
+  "chapitre28",
+  "chapitre29",
+  "bilandeschoix",
+  "chapitre30",
+  "chapitre31",
+  "chapitre32",
+  "chapitre33",
+  "chapitre34",
+  "chapitre35",
+  "chapitre36",
+  "messagedelauteur",
+  "vltfaitlechoix4irl",
+  "le1010dreamdejulescigogne",
+  "leopourdarkmarlou",
+  "levoyagedekekjulescigogne",
+  "lepacteducumdarkmarlou",
+  "poketruthdarkmarlou",
+  "currywarspersonaren1",
+  "currywarspersonaren2",
+  "publicitepourmariage",
+  "bonnenuitbolossekun",
+  "bonbainbolossekun",
+  "bonvolbolossekun",
+  "bontravailbolossekun",
+  "bongarconbolossekun",
+  "bonspectaclebolossekun",
+  "bonrevebolossekun",
+  "bonchoixbolossekun",
+  "bonretablissementbolossekun",
+  "bonneenquetebolossekun"
+ ],
+ "image_debut": {
+  "49": "img/av/histoiredrban.webp@9.292"
+ }
+}

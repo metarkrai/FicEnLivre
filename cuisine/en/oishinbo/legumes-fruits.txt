@@ -1,0 +1,30 @@
+nom: Fruiting vegetables: cucumber, aubergine, tomato, pepper, maize
+en_clair: Cucumber, aubergine, tomato, peeled tomato, paprika, maize, ginkgo.
+resume: Cucumber, aubergine, tomato, peeled tomato, paprika, maize, ginkgo.
+legendes: Washing green peppers: p.96 | The strawberry and its hull: p.100
+
+## The essentials
+Notes on fruit vegetables: freshness, uses and precautions.
+{{t58-poivron-lavage}} {{t58-fraise-calice}}
+## Cucumber
+The summer vegetable, cool and crunchy. Prickly warts (ibo) are a freshness sign. See the card on bloom.
+## Aubergine (nasu)
+It loves oil; stir-fried with meat, onion and pepper it is good, but alone it shows its taste better. A good one is supple, springy, thin-skinned and even; unexpected lightness for its size means spongy flesh.
+## Tomato
+From the Andes. Often picked green to survive transport, at the cost of aroma; ripe, it has the true taste. Rich in lycopene, an antioxidant. Canned "whole" means whole peeled tomatoes in juice, which can be good (organic if possible).
+## Paprika
+A coloured sweet pepper, not hot, with a chilli-like aroma, improved in Hungary (the Hungarian word for "pepper"); thick sweet flesh.
+## Maize
+One of the three great cereals: sweet, popping or hard (flour) corn. Long a substitute cereal, hence an undeserved bad name.
+## Ginkgo (ginnan)
+The ginkgo seed, whose pulp smells foul: chawanmushi, nabe, hōba-yaki or kakiage. Mildly toxic in excess, especially for children: moderation.
+## Good to know
+Wash peppers before cutting; remove the strawberry calyx, where bits lodge: wash the strawberry with its calyx first, then hull, so it does not take up water.
+
+## Glossary
+- 胡瓜 (きゅうり) cucumber
+- 茄子 (なす) aubergine
+- トマト tomato
+- パプリカ paprika
+- 玉蜀黍 (とうもろこし) maize
+- 銀杏 (ぎんなん) ginkgo

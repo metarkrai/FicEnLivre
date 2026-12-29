@@ -1,0 +1,50 @@
+nom: Ha-kau : raviolis vapeur aux crevettes
+japonais: 蝦餃
+litteral: 
+romaji: 
+anglais: Har gow (shrimp dumplings)
+francais: 
+en_clair: Raviolis cantonais à peau translucide, farcis de crevette.
+autres_noms: 
+theme: chine
+liens: gyoza-vapeur-riz, gyoza
+pays: Chine
+saveur: salé
+familles: crustacé
+type: plat
+etiquettes: dim sum, vapeur, crevette, Canton
+tome: 57
+chapitre: 526
+pages: 
+episode: 
+image: t57-hakau-panier.jpg
+planches: t57-hakau-panier.jpg | Les ha-kau dans leur panier : p.194; t57-hakau-farce.jpg | Garnir : pâte de crevette et petite crevette entière : p.195
+statut: à vérifier
+resume: Une pâte de crevette et une petite crevette entière : deux textures.
+note_interne: Quantités de pâte reconstituées ; non testées.
+sources: https://macaro-ni.jp/41266
+verification: tome 57 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au restaurant de gyōza, le patron sert des ha-kau (蝦餃) à la cantonaise : de la chair de crevette (shiba-ebi) broyée, avec au centre une petite crevette entière, dans une peau à la farine de riz. La farce est moelleuse, la crevette entière résiste sous la dent. Certains ajoutent de la coriandre, d’autres non, à Canton comme à Hong Kong. Voir aussi [[gyoza-vapeur-riz]].
+
+## À savoir
+La peau des restaurants est souvent faite d’amidon de blé et de tapioca. Crevettes crues : gardez-les au froid et cuisez à cœur.
+
+## Recette simple
+### Ingrédients
+- 80 g d’amidon de blé (ou farine de riz fine)
+- 20 g de fécule de tapioca
+- 130 ml d’eau bouillante
+- 1 cuillère à café d’huile
+- 200 g de crevettes crues décortiquées
+- 12 petites crevettes crues entières
+- Sel, 1 cuillère à café d’huile de sésame
+- Coriandre (facultatif)
+
+### Étapes
+1. Versez l’eau bouillante sur les amidons, mélangez, ajoutez l’huile et pétrissez.
+2. Hachez la moitié des crevettes en pâte avec le sel et le sésame, gardez l’autre moitié en petits morceaux et mêlez.
+3. Divisez la pâte en 12 boules et abaissez-les très fin.
+4. Garnissez de pâte de crevette et d’une crevette entière, plissez et fermez.
+5. Cuisez à la vapeur 7 à 8 minutes sur du papier cuisson.

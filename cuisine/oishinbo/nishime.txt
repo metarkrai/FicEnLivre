@@ -1,0 +1,52 @@
+nom: Nishime de poulet et légumes
+japonais: 鶏と野菜の煮しめ
+litteral: 
+romaji: 
+anglais: Simmered chicken and vegetables (nishime)
+francais: 
+en_clair: Poulet et légumes mijotés ensemble puis roulés dans le jus.
+autres_noms: 
+theme: 
+liens: osechi, shoyu, satoimo-renkon-nikkorogashi
+pays: Japon
+saveur: salé
+familles: viande, légume
+type: plat
+etiquettes: mijoté, nouvel an, poulet
+tome: 57
+chapitre: 518
+pages: 
+episode: 
+image: t57-nishime-bol.jpg
+planches: t57-nishime-bol.jpg | Poulet et légumes mijotés du Nouvel An : p.21
+statut: à vérifier
+resume: Le plat rustique d’un Nouvel An sauvé.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/215752838465192219
+verification: tome 57 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les chiens et les chats ont ravagé l’[[osechi]] ; Yamaoka refait un repas avec le poulet et les légumes qu’une vieille dame, qui connaît le maître de maison depuis l’enfance, a élevés et cultivés. Le nishime, ici « nikkorogashi » (on fait rouler les morceaux dans le jus), n’est pas raffiné, mais au Kantō c’est un goût important, qu’on ne manquait pas quand la famille se réunissait. Il l’accompagne d’un saké junmai ginjō.
+
+## À savoir
+Coupez les morceaux de taille égale. Meilleur refroidi puis réchauffé, et il se garde 2 à 3 jours au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 300 g de cuisse de poulet
+- 400 g de taros (ou pommes de terre fermes)
+- 250 g de daikon ou de carottes
+- 2 lamelles de gingembre
+- 1 cuillère à soupe d’huile
+- 1 cuillère à soupe de saké
+- 2 cuillères à soupe de mirin
+- 2 cuillères à soupe de [[shoyu]]
+- 1/2 cuillère à soupe de sucre
+- 200 ml d’eau
+
+### Étapes
+1. Pelez les taros, frottez-les au sel et rincez-les ; coupez les légumes.
+2. Faites colorer le poulet dans l’huile.
+3. Ajoutez les légumes, puis l’eau et les assaisonnements.
+4. Couvrez et mijotez 10 à 15 minutes à feu moyen-doux.
+5. Découvrez et faites réduire en roulant les morceaux dans le jus.

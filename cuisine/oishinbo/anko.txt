@@ -1,0 +1,52 @@
+nom: Anko
+japonais: 餡
+litteral: farce (de pâtisserie)
+romaji: anko
+anglais: sweet bean paste
+francais: pâte de haricot rouge
+en_clair: Haricots sucrés en pâte.
+autres_noms: 
+theme: wagashi
+liens: wagashi, azuki, joyo-manju, kinton-wagashi, kintsuba
+pays: Japon
+saveur: sucré
+familles: confiserie
+type: ingrédient
+etiquettes: 
+tome: 56
+chapitre: 510, 511
+episode: 
+planches: t56-an-cuisson.jpg | La cuisson des haricots au grand chaudron : p.63; t56-an-broyage.jpg | La machine qui sépare les peaux : p.63; t56-an-presse.jpg | La purée pressée dans un sac : p.64; t56-an-caisse.jpg | La pâte mise à égoutter sur un linge : p.65
+image: t56-an-cuisson.jpg
+statut: à vérifier
+sources: https://delishkitchen.tv/recipes/303033031822672207
+resume: Haricots sucrés en pâte.
+photos: mw-063-anko.jpg | anko tonkatsu
+
+## L'essentiel
+Pâte sucrée de haricots, le plus souvent d'azuki. Tsubuan : grains gardés. Koshian : lisse, peaux retirées. Un anko soigné donne une pâte légère, sans goût lourd, loin des [[wagashi]] bâclés.
+{{t56-an-cuisson}} {{mw-063-anko}}
+## Technique
+Cuire les haricots, jeter la première eau, sucrer une fois tendres.
+{{t56-an-broyage}} {{t56-an-presse}} {{t56-an-caisse}}
+
+## Le koshian d'un confiseur
+[[azuki|Azuki]] de Tanba gardés vers 10 °C, lavés la veille, cuits, première eau jetée une seule fois. Une machine sépare les peaux ; la chair est rincée trois fois, l'écume jetée, puis pressée dans un sac. Le sucre (shiro-zarame) est d'abord dissous et bouilli, puis la pâte crue ajoutée en trois fois et travaillée. Elle passe 2 à 3 jours dans une caisse à fond ajouré pour que le sirop s'égoutte.
+
+## Recette simple
+### Ingrédients
+- 200 g d’azuki secs
+- 200 g de sucre
+- 150 ml d’eau pour le sirop
+- 1 pincée de sel
+
+### Étapes
+1. Lavez les haricots. Couvrez-les d’eau, faites bouillir 3 minutes, jetez l’eau.
+2. Recouvrez d’eau fraîche et cuisez à petit feu 40 minutes ou plus, jusqu’à ce qu’ils s’écrasent.
+3. Passez-les au tamis en les rinçant à l’eau pour retirer les peaux.
+4. Versez la purée dans un linge, rincez et pressez.
+5. Faites bouillir le sucre et l’eau, ajoutez la pâte et remuez à feu moyen jusqu’à ce qu’elle épaississe. Ajoutez le sel et laissez refroidir à plat.
+
+## Lexique
+- 餡 (あん) pâte de haricot sucrée
+- 小豆 (あずき) haricot azuki

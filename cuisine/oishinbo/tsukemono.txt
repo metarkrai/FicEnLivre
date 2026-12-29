@@ -1,0 +1,31 @@
+nom: Tsukemono
+japonais: 漬物
+litteral: chose marinée
+romaji: tsukemono
+anglais: Japanese pickles
+francais: légumes en saumure
+en_clair: Légumes salés, fermentés ou marinés.
+autres_noms: 
+theme: 
+liens: shibazuke, takuan, nukazuke, iburigakko
+pays: Japon
+saveur: salé
+familles: légume
+type: thème
+etiquettes: 
+tome: 60
+chapitre: 545
+episode: 
+image: t60-carte-tsukemono.jpg
+planches: t60-carte-tsukemono.jpg | Les tsukemono des régions du Japon : p.7; t60-jarres.jpg | La réserve de jarres à pickles : p.17
+statut: à vérifier
+sources: 
+resume: Légumes salés, fermentés ou marinés.
+conservation: se garde longtemps
+
+## L'essentiel
+Les pickles qui accompagnent le riz : au sel, au son de riz ([[nukazuke]]), à la prune salée ([[umeboshi]]) ou fumés ([[iburigakko]]). Les Japonais en mangent tant qu'ils mangent du riz. Ceux des supermarchés sont gorgés d'exhausteurs, de conservateurs et de colorants ; chez soi, une réserve de jarres garde le [[takuan]] bien séché et mûri, le [[shibazuke]] et les légumes au son.
+{{t60-jarres}}
+## Régions
+Parmi les spécialités : matsumae-zuke, iburigakko, [[funazushi|poisson fermenté]] et nara-zuke.
+{{t60-carte-tsukemono}}

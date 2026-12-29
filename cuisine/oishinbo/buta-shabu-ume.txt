@@ -1,0 +1,62 @@
+nom: Shabu-shabu de porc, sauce à l'ume
+japonais: 豚のしゃぶしゃぶ
+litteral: 
+romaji: buta no shabu-shabu
+anglais: 
+francais: 
+en_clair: Porc et épinards passés dans le dashi, sauce de saké réduit aux umeboshi et sésame.
+autres_noms: 
+theme: 
+liens: umeboshi, kombu, dashi, shoyu, sake, riz, tofu
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, nabe
+tome: 
+tome_jeu_ds: 82
+chapitre: 
+episode: 
+image: ds-076-sq.jpg
+planches: ds-076-large.jpg |; ds-etape-0143.jpg | Préparer le nikiri; ds-etape-0144.jpg | Préparer la sauce; ds-etape-0146.jpg | Faire le dashi; ds-etape-0148.jpg | Façon de manger le shabu-shabu; ds-etape-0147.jpg | Le plaisir après le shabu-shabu
+statut: à vérifier
+resume: Porc et épinards au dashi de kombu, avec une sauce ume préparée la veille.
+note_interne: Fiche tirée du jeu DS (recette n°76) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°76
+verification: 
+
+## L'essentiel
+Un shabu-shabu de porc relevé d'une sauce à l'[[umeboshi|umeboshi]] : le « nikiri », [[sake|saké]] et prunes salées mijotés et réduits aux 7/10, repose une nuit (ce qui accentue l'acidité fraîche), puis est passé et mêlé à du shoyu et à beaucoup de sésame broyé. En fin de repas : tofu et riz arrosé de sauce au dashi.
+{{ds-076-large}} {{ds-etape-0143}} {{ds-etape-0144}} {{ds-etape-0146}} {{ds-etape-0148}} {{ds-etape-0147}}
+## La viande
+Le porc noir de Tanegashima en donne la meilleure version.
+## À savoir
+Cuire le porc à cœur.
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+- longe de porc : 300 g
+- épinards : 1 botte(s)
+- gingembre : 1 pièce(s)
+- kombu : 20 g
+
+Sauce :
+- umeboshi : 6 pièce(s)
+- saké : 6 gō (180 ml de riz)
+- sésame moulu : 1 tasse(s) de 200 ml
+- shoyu : 5 c. à soupe
+
+Pour finir :
+- tofu : 1/2 bloc(s)
+- riz cuit : 300 g
+
+### Étapes
+1. La veille : mijotez saké et umeboshi, réduisez aux 7/10, laissez une nuit.
+2. Passez, mêlez shoyu et sésame.
+3. Dashi de kombu et gingembre dans la marmite, passez porc et épinards.
+4. Finissez avec le tofu et le riz au dashi.
+
+## Lexique
+- しゃぶしゃぶ shabu-shabu
+- 梅干し umeboshi
+- 出汁 dashi

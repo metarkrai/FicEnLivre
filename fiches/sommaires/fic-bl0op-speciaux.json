@@ -1,0 +1,889 @@
+{
+ "source": "classeur de correspondance (construire_paves.py)",
+ "groupes": [
+  {
+   "n": 1,
+   "debut": "Avant-propos",
+   "niveaux": []
+  },
+  {
+   "n": 2,
+   "debut": "Compassion et co-sentiment",
+   "niveaux": [
+    "Chapitre 18"
+   ]
+  },
+  {
+   "n": 3,
+   "debut": "Inventaire des personnages (Chapitre 33 - Bonus 11)",
+   "niveaux": [
+    "Chapitre 21"
+   ]
+  },
+  {
+   "n": 4,
+   "debut": "Numérologie",
+   "niveaux": [
+    "Bonus V"
+   ]
+  },
+  {
+   "n": 5,
+   "debut": "Y a des combos meilleurs que d'autres !",
+   "niveaux": [
+    "Bonus VI"
+   ]
+  },
+  {
+   "n": 6,
+   "debut": "Inventaire des personnages (Chapitre 45 - Bonus 15)",
+   "niveaux": [
+    "Chapitre 23"
+   ]
+  },
+  {
+   "n": 8,
+   "debut": "Pour LKK",
+   "niveaux": [
+    "Chapitre 24"
+   ]
+  },
+  {
+   "n": 10,
+   "debut": "Migraine",
+   "niveaux": [
+    "Bonus VIII"
+   ]
+  },
+  {
+   "n": 11,
+   "debut": "Statistiques au chapitre 24",
+   "niveaux": [
+    "Chapitre 25"
+   ]
+  },
+  {
+   "n": 14,
+   "debut": "BingOpale",
+   "niveaux": [
+    "Bonus IX"
+   ]
+  },
+  {
+   "n": 15,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 26"
+   ]
+  },
+  {
+   "n": 16,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 27"
+   ]
+  },
+  {
+   "n": 17,
+   "debut": "Maîtresse, pardonnez-moi...",
+   "niveaux": [
+    "Chapitre 28"
+   ]
+  },
+  {
+   "n": 22,
+   "debut": "Un problème avec les zanpakuto... ?",
+   "niveaux": [
+    "Bonus X"
+   ]
+  },
+  {
+   "n": 24,
+   "debut": "Spin-off de Neuf Sanglant : what-if Fern Lieden",
+   "niveaux": [
+    "Chapitre 29"
+   ]
+  },
+  {
+   "n": 27,
+   "debut": "Responsabilité de l'auteur",
+   "niveaux": [
+    "Chapitre 30"
+   ]
+  },
+  {
+   "n": 31,
+   "debut": "Je ne suis plus pro-Amanda...",
+   "niveaux": [
+    "Bonus XI"
+   ]
+  },
+  {
+   "n": 35,
+   "debut": "Citation",
+   "niveaux": [
+    "Bonus XI"
+   ]
+  },
+  {
+   "n": 36,
+   "debut": "Théories sur la licorne",
+   "niveaux": [
+    "Chapitre 32"
+   ]
+  },
+  {
+   "n": 39,
+   "debut": "Florilège d'OST (combat)",
+   "niveaux": [
+    "Chapitre 33"
+   ]
+  },
+  {
+   "n": 42,
+   "debut": "Inventaire des personnages (Chapitre 22 - Bonus 7)",
+   "niveaux": [
+    "Chapitre 34"
+   ]
+  },
+  {
+   "n": 44,
+   "debut": "Précisions sur les sorts",
+   "niveaux": [
+    "Bonus XII"
+   ]
+  },
+  {
+   "n": 45,
+   "debut": "Citation",
+   "niveaux": [
+    "Bonus XII"
+   ]
+  },
+  {
+   "n": 46,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 35"
+   ]
+  },
+  {
+   "n": 47,
+   "debut": "Explication de l'énigme : SPOIL",
+   "niveaux": [
+    "Chapitre 37"
+   ]
+  },
+  {
+   "n": 49,
+   "debut": "La révolte et ses conséquences",
+   "niveaux": [
+    "Bonus XIII"
+   ]
+  },
+  {
+   "n": 50,
+   "debut": "Le cycle des réincarnations",
+   "niveaux": [
+    "Chapitre 38"
+   ]
+  },
+  {
+   "n": 52,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 39"
+   ]
+  },
+  {
+   "n": 53,
+   "debut": "Inventaire",
+   "niveaux": [
+    "Chapitre 40"
+   ]
+  },
+  {
+   "n": 56,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 41"
+   ]
+  },
+  {
+   "n": 57,
+   "debut": "SPOIL : explication des choix du combat",
+   "niveaux": [
+    "Chapitre 42"
+   ]
+  },
+  {
+   "n": 59,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 43"
+   ]
+  },
+  {
+   "n": 60,
+   "debut": "SPOIL : explication des choix du combat",
+   "niveaux": [
+    "Chapitre 44"
+   ]
+  },
+  {
+   "n": 62,
+   "debut": "Vous ne serez plus jamais seul...",
+   "niveaux": [
+    "Chapitre 45"
+   ]
+  },
+  {
+   "n": 64,
+   "debut": "Lanières et sens du toucher",
+   "niveaux": [
+    "Bonus XV"
+   ]
+  },
+  {
+   "n": 66,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 47"
+   ]
+  },
+  {
+   "n": 67,
+   "debut": "Retour sur le vote précédent",
+   "niveaux": [
+    "Chapitre 48"
+   ]
+  },
+  {
+   "n": 68,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 49"
+   ]
+  },
+  {
+   "n": 69,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 50"
+   ]
+  },
+  {
+   "n": 70,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 51"
+   ]
+  },
+  {
+   "n": 71,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 52"
+   ]
+  },
+  {
+   "n": 72,
+   "debut": "Petite prophétie sur la fic...",
+   "niveaux": [
+    "Chapitre 53"
+   ]
+  },
+  {
+   "n": 74,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 54"
+   ]
+  },
+  {
+   "n": 75,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 57"
+   ]
+  },
+  {
+   "n": 76,
+   "debut": "L'Éthique de Spinoza par le Pr. Arawn",
+   "niveaux": [
+    "Chapitre 58"
+   ]
+  },
+  {
+   "n": 78,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 59"
+   ]
+  },
+  {
+   "n": 79,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 60"
+   ]
+  },
+  {
+   "n": 80,
+   "debut": "Chroniques milanaises par le maître Ovide",
+   "niveaux": [
+    "Chapitre 62"
+   ]
+  },
+  {
+   "n": 82,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 63"
+   ]
+  },
+  {
+   "n": 83,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 64"
+   ]
+  },
+  {
+   "n": 84,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 65"
+   ]
+  },
+  {
+   "n": 85,
+   "debut": "GRIMOIRE",
+   "niveaux": [
+    "Chapitre 66"
+   ]
+  },
+  {
+   "n": 87,
+   "debut": "Pilule rose",
+   "niveaux": [
+    "Chapitre 67"
+   ]
+  },
+  {
+   "n": 91,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 68"
+   ]
+  },
+  {
+   "n": 92,
+   "debut": "Ah, merde",
+   "niveaux": [
+    "Chapitre 69"
+   ]
+  },
+  {
+   "n": 93,
+   "debut": "Classement des 2A",
+   "niveaux": [
+    "Bonus XIX"
+   ]
+  },
+  {
+   "n": 94,
+   "debut": "Citation",
+   "niveaux": [
+    "Bonus XIX"
+   ]
+  },
+  {
+   "n": 95,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 70"
+   ]
+  },
+  {
+   "n": 96,
+   "debut": "Précisions sur le vote",
+   "niveaux": [
+    "Chapitre 71"
+   ]
+  },
+  {
+   "n": 97,
+   "debut": "Citation",
+   "niveaux": [
+    "Bonus XX"
+   ]
+  },
+  {
+   "n": 98,
+   "debut": "Citation eco+",
+   "niveaux": [
+    "Chapitre 73"
+   ]
+  },
+  {
+   "n": 99,
+   "debut": "Pokedex",
+   "niveaux": [
+    "Chapitre 74"
+   ]
+  },
+  {
+   "n": 101,
+   "debut": "DIVULGÂCHAGE : retour sur le vote précédent",
+   "niveaux": [
+    "Chapitre 75"
+   ]
+  },
+  {
+   "n": 102,
+   "debut": "PRÉCISION SUR LE VOTE EN COURS",
+   "niveaux": [
+    "Bonus XXI"
+   ]
+  },
+  {
+   "n": 103,
+   "debut": "Citation",
+   "niveaux": [
+    "Bonus XXI"
+   ]
+  },
+  {
+   "n": 104,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 76"
+   ]
+  },
+  {
+   "n": 105,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 77"
+   ]
+  },
+  {
+   "n": 106,
+   "debut": "RÉCAP PARTIEL 4 LAMES ET 4 FAMILLES",
+   "niveaux": [
+    "Chapitre 79"
+   ]
+  },
+  {
+   "n": 108,
+   "debut": "SPOILER : WHAT-IF VOTE PRÉCÉDENT",
+   "niveaux": [
+    "Chapitre 80"
+   ]
+  },
+  {
+   "n": 111,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 81"
+   ]
+  },
+  {
+   "n": 112,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 82"
+   ]
+  },
+  {
+   "n": 113,
+   "debut": "Inventaire des personnages (chapitre 20)",
+   "niveaux": [
+    "Chapitre 83"
+   ]
+  },
+  {
+   "n": 117,
+   "debut": "De l'Agrume...",
+   "niveaux": [
+    "Chapitre 84"
+   ]
+  },
+  {
+   "n": 120,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 85"
+   ]
+  },
+  {
+   "n": 121,
+   "debut": "Dommage (ÉgalitéED)",
+   "niveaux": [
+    "Chapitre 86"
+   ]
+  },
+  {
+   "n": 125,
+   "debut": "Érato, c'est quoi ?",
+   "niveaux": [
+    "Chapitre 87"
+   ]
+  },
+  {
+   "n": 127,
+   "debut": "Merci prinsali",
+   "niveaux": [
+    "Chapitre 88"
+   ]
+  },
+  {
+   "n": 129,
+   "debut": "ERRATUM",
+   "niveaux": [
+    "Bonus XXIII"
+   ]
+  },
+  {
+   "n": 130,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 89"
+   ]
+  },
+  {
+   "n": 131,
+   "debut": "Pavé Narration et Histoire d'avav",
+   "niveaux": [
+    "Chapitre 90"
+   ]
+  },
+  {
+   "n": 133,
+   "debut": "SPOIL : Résultats du tirage au sort",
+   "niveaux": [
+    "Bonus XXIV"
+   ]
+  },
+  {
+   "n": 135,
+   "debut": "Citation",
+   "niveaux": [
+    "Bonus XXIV"
+   ]
+  },
+  {
+   "n": 136,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 91"
+   ]
+  },
+  {
+   "n": 137,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 92"
+   ]
+  },
+  {
+   "n": 138,
+   "debut": "SPOIL : Comme un Prinsali",
+   "niveaux": [
+    "Chapitre 93"
+   ]
+  },
+  {
+   "n": 140,
+   "debut": "Citation",
+   "niveaux": [
+    "Chapitre 94"
+   ]
+  },
+  {
+   "n": 141,
+   "debut": "JE VEUX MES DONUTS",
+   "niveaux": [
+    "Chapitre 96"
+   ]
+  },
+  {
+   "n": 144,
+   "debut": "SPOIL : what-if approximatif vs clown",
+   "niveaux": [
+    "Bonus XXV"
+   ]
+  },
+  {
+   "n": 145,
+   "debut": "Un monde sans donut (Arawn)",
+   "niveaux": [
+    "Bonus XXV"
+   ]
+  },
+  {
+   "n": 148,
+   "debut": "Citation",
+   "niveaux": [
+    "Bonus XXV"
+   ]
+  },
+  {
+   "n": 149,
+   "debut": "Le Narrateur vous explique l'hypocrisie de l'auteur",
+   "niveaux": [
+    "Chapitre 97"
+   ]
+  },
+  {
+   "n": 154,
+   "debut": "Citation... ?",
+   "niveaux": [
+    "Chapitre 98"
+   ]
+  },
+  {
+   "n": 155,
+   "debut": "Résultat du tirage au sort",
+   "niveaux": [
+    "Chapitre 99"
+   ]
+  },
+  {
+   "n": 157,
+   "debut": "SPOIL : Marlou le sniper d'énigme",
+   "niveaux": [
+    "Chapitre 100"
+   ]
+  },
+  {
+   "n": 158,
+   "debut": "Restauration des musiques d'ambiance du chap. 101",
+   "niveaux": [
+    "Chapitre 101"
+   ]
+  },
+  {
+   "n": 159,
+   "debut": "Citation chronophage",
+   "niveaux": [
+    "Chapitre 102"
+   ]
+  },
+  {
+   "n": 160,
+   "debut": "SPOIL : Retour détaillé sur le combat contre Dassonville",
+   "niveaux": [
+    "Chapitre 103"
+   ]
+  },
+  {
+   "n": 165,
+   "debut": "Pavé Opimissime du Maître des Métamorphoses",
+   "niveaux": [
+    "Bonus XXVI"
+   ]
+  },
+  {
+   "n": 166,
+   "debut": "De toute façon tout le monde sait que... (L3MMI)",
+   "niveaux": [
+    "Bonus XXVI"
+   ]
+  },
+  {
+   "n": 167,
+   "debut": "Citation",
+   "niveaux": [
+    "Bonus XXVII"
+   ]
+  },
+  {
+   "n": 168,
+   "debut": "Dictionnaire",
+   "niveaux": [
+    "Chapitre 104"
+   ]
+  },
+  {
+   "n": 170,
+   "debut": "OPENING du tome 1 par Lupin-le ROI",
+   "niveaux": [
+    "Fin du livre"
+   ]
+  }
+ ],
+ "titres": [
+  "avantpropos",
+  "compassionetcosentiment",
+  "inventairedespersonnageschapitre33bonus11",
+  "numerologie",
+  "yadescombosmeilleursquedautres",
+  "inventairedespersonnageschapitre45bonus15",
+  "brisure",
+  "pourlkk",
+  "bienspasser",
+  "migraine",
+  "statistiquesauchapitre24",
+  "narratologie",
+  "citation",
+  "bingopale",
+  "citation",
+  "citation",
+  "maitressepardonnezmoi",
+  "inventairedespersonnageschapitre82bonus21",
+  "quelquesreflexionssurlapossibilitedunretouraparis",
+  "generalisteouspecialiste",
+  "citation",
+  "unproblemeavecleszanpakuto",
+  "markmywords",
+  "spinoffdeneufsanglantwhatiffernlieden",
+  "spinoffneufsanglant2",
+  "citation",
+  "responsabilitedelauteur",
+  "leplannapasfonctionne",
+  "spinoffneufsanglant3",
+  "citation",
+  "jenesuisplusproamanda",
+  "spinofffraudonniardalasoulsocietychapitre1",
+  "remerciementspage201",
+  "jegaussecertes",
+  "citation",
+  "theoriessurlalicorne",
+  "spinoffneufsanglant4fin",
+  "citation",
+  "florilegedostcombat",
+  "spinoffvunewhatifbagarre",
+  "citation",
+  "inventairedespersonnageschapitre22bonus7",
+  "inventairedespersonnagessuite",
+  "precisionssurlessorts",
+  "citation",
+  "citation",
+  "explicationdelenigmespoil",
+  "citation",
+  "larevolteetsesconsequences",
+  "lecycledesreincarnations",
+  "citation",
+  "citation",
+  "inventaire",
+  "theoriessurlesrunes",
+  "citation",
+  "citation",
+  "spoilexplicationdeschoixducombat",
+  "citation",
+  "citation",
+  "spoilexplicationdeschoixducombat",
+  "citation",
+  "vousneserezplusjamaisseul",
+  "citation",
+  "lanieresetsensdutoucher",
+  "inventairedespersonnageschapitre27bonus9",
+  "citation",
+  "retoursurlevoteprecedent",
+  "citation",
+  "citation",
+  "citation",
+  "citation",
+  "petiteprophetiesurlafic",
+  "citation",
+  "citation",
+  "citation",
+  "lethiquedespinozaparleprarawn",
+  "leslimitesdudeterminismeparpantomimes",
+  "citation",
+  "citation",
+  "chroniquesmilanaisesparlemaitreovide",
+  "citation",
+  "citation",
+  "citation",
+  "citation",
+  "grimoire",
+  "citation",
+  "pilulerose",
+  "couverturedesaintvalentinparhapimeal",
+  "tictac",
+  "citation",
+  "citation",
+  "ahmerde",
+  "classementdes2a",
+  "citation",
+  "citation",
+  "precisionssurlevote",
+  "citation",
+  "citationeco",
+  "pokedex",
+  "citation",
+  "divulgachageretoursurlevoteprecedent",
+  "precisionsurlevoteencours",
+  "citation",
+  "citation",
+  "citation",
+  "recappartiel4lameset4familles",
+  "citation",
+  "spoilerwhatifvoteprecedent",
+  "tuesbriselenarrateur",
+  "citation",
+  "citation",
+  "citation",
+  "inventairedespersonnageschapitre20",
+  "inventairedespersonnagesuite",
+  "leretourdubro",
+  "citationsmisogynes",
+  "delagrume",
+  "spoilvelleitesdemeutre",
+  "citation",
+  "citation",
+  "dommageegaliteed",
+  "danslatetedelopparboulgour40",
+  "lasuiteparboulgour40",
+  "citation",
+  "eratocestquoi",
+  "citation",
+  "merciprinsali",
+  "citation",
+  "erratum",
+  "citation",
+  "pavenarrationethistoiredavav",
+  "secondpave",
+  "spoilresultatsdutirageausort",
+  "brefsremerciementspage500",
+  "citation",
+  "citation",
+  "citation",
+  "spoilcommeunprinsali",
+  "citation",
+  "citation",
+  "jeveuxmesdonuts",
+  "lesondudonut",
+  "sortn0ledonut",
+  "spoilwhatifapproximatifvsclown",
+  "unmondesansdonutarawn",
+  "mercibaledroch",
+  "redpillduzprinsali",
+  "citation",
+  "lenarrateurvousexpliquelhypocrisiedelauteur",
+  "droitdereponsedunarrateur",
+  "retourdelareinedesrevues",
+  "piluleindigo",
+  "citation",
+  "citation",
+  "resultatdutirageausort",
+  "citation",
+  "spoilmarloulesniperdenigme",
+  "restaurationdesmusiquesdambianceduchap101",
+  "citationchronophage",
+  "spoilretourdetaillesurlecombatcontredassonville",
+  "recapdesrunesetdiacritiquesparelvalentinois",
+  "siongagneparprinsali",
+  "questionpourunleonidel3mmi",
+  "potentieldenfoiraxforrestblues",
+  "paveopimissimedumaitredesmetamorphoses",
+  "detoutefacontoutlemondesaitquel3mmi",
+  "citation",
+  "dictionnaire",
+  "referencespoetiques",
+  "openingdutome1parlupinleroi"
+ ]
+}

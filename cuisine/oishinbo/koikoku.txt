@@ -1,0 +1,54 @@
+nom: Koikoku, soupe de miso à la carpe
+japonais: 鯉こく
+litteral: soupe épaisse de carpe
+romaji: koikoku
+anglais: carp miso soup
+francais: soupe de carpe au miso
+en_clair: Carpe mijotée longuement dans un bouillon de miso.
+autres_noms: 
+theme: soja-fermente
+liens: miso, koi-arai, soupe-miso, dashi
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: carpe, miso, mijoté, plein air, insolite
+tome: 5
+chapitre: 36
+episode: 
+image: t05-koikoku-g1.jpg
+planches: t05-koikoku-g1.jpg | La marmite de koikoku
+statut: à vérifier
+resume: La carpe en tronçons mijote longtemps dans un bouillon de miso, sur un feu de bois.
+note_interne: 
+sources: 
+verification: 
+photos: mw-036-carpe.jpg | la carpe commune ; mw-036-koikoku.jpg | la soupe koikoku
+notes_mw: oui
+
+## L'essentiel
+Le koikoku est la carpe mijotée en soupe au [[miso]] : tronçons épais avec peau et arêtes, longuement cuits, le miso couvrant l'odeur de vase. Son nom vient du kokushō (こくしょう), potée campagnarde au miso et aux légumes. Plat de pêcheurs et d'auberges de montagne, cuit dehors dans une grande marmite, il se mange plutôt en hiver qu'en plein été.
+{{mw-036-carpe}} {{mw-036-koikoku}} {{t05-koikoku-g1}}
+## Technique
+Partir à l'eau froide avec un peu de gingembre, amener doucement à frémissement, écumer, puis cuire à feu très doux. Délayer le miso dans une louche de bouillon et l'ajouter en seconde partie de cuisson, sans plus bouillir à gros bouillons.
+
+## Recette simple
+### Ingrédients
+- 1 carpe vidée et écaillée, coupée en tronçons de 3 à 4 cm avec la peau et les arêtes
+- Environ 1,5 litre d'eau, 4 à 5 tranches de gingembre frais
+- 100 g de [[miso]] rouge ou mélangé, 1 cuillère à soupe de sucre, de la ciboule émincée
+
+### Étapes
+1. Plongez les tronçons dans l'eau froide, portez doucement à frémissement et retirez l'écume qui monte.
+2. Ajoutez le gingembre, couvrez à moitié et laissez mijoter à feu très doux pendant au moins une heure.
+3. Délayez le miso dans une louche de bouillon puis versez-le dans la marmite avec le sucre.
+4. Poursuivez la cuisson 20 à 30 minutes jusqu'à ce que la chair se détache et que les arêtes s'écrasent.
+5. Servez bien chaud dans des bols avec la ciboule hachée.
+
+## Recette détaillée
+Le manga fait cuire la soupe au feu de bois dans une grande marmite, après avoir préparé la carpe en arai ([[koi-arai]]) : on mange ainsi tout le poisson, chair crue puis soupe. Plus la cuisson est longue et douce, plus les arêtes deviennent tendres ; la durée exacte dépend de la taille des tronçons.
+
+## Lexique
+- 鯉こく (こいこく) soupe de carpe au miso
+- 生姜 (しょうが) gingembre
+- こくしょう (kokushō) potée au miso

@@ -1,0 +1,54 @@
+nom: Tsumire : boulettes et palets de sardine
+japonais: いわしのつみれ
+litteral: chair « cueillie » de sardine
+romaji: iwashi no tsumire
+anglais: sardine fish balls
+francais: boulettes de sardine
+en_clair: De la sardine hachée au gingembre et au poireau, pochée, frite ou poêlée.
+autres_noms: tsumire-jiru, koban-age
+theme: 
+liens: iwashi, miso
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: 
+tome: 25, 46
+chapitre: 234, 421
+pages: p.179-180
+episode: 
+image: t25-tsumire.jpg
+planches: t25-koban.jpg | Les palets de sardine frits : p.177; t25-tsumire.jpg | Le bouillon aux boulettes de sardine : p.178; t25-iwashi-hamburg.jpg | Le steak haché de sardine : p.178; t46-iwashi-boulettes.jpg | Boulettes de sardine frites et daikon : p.175
+statut: à vérifier
+resume: Une même farce de sardine donne une soupe, des palets frits ou un steak.
+note_interne: 
+sources: https://www.pref.chiba.lg.jp/sj-katsuura/documents/iwasi4.pdf
+verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+
+## L'essentiel
+La chair de sardine hachée, assaisonnée de gingembre et de poireau, se façonne en boulettes pochées en soupe (tsumire-jiru), en palets ovales frits (koban-age), en steak haché ou en boulettes frites. Un poisson tenu pour vulgaire montre ainsi sa force.
+{{t25-tsumire}} {{t25-koban}} {{t25-iwashi-hamburg}}
+## Technique
+Pour les palets, on n'ôte que la tête et les viscères : les arêtes sont broyées avec le reste. Pour la soupe, lever les filets et ôter la peau, pour une texture fine.
+## Boulettes frites au daikon
+Chair hachée le plus fin possible, arêtes comprises (les sardines étant petites), puis longuement travaillée : c'est le secret. Frites, elles se couvrent de beaucoup de daikon râpé, arrosé de sudachi et de sauce soja : sardine, gingembre, huile et sudachi se répondent.
+{{t46-iwashi-boulettes}}
+
+## Recette simple
+### Ingrédients (pour 4 personnes)
+- 8 sardines
+- 1 cuillère à soupe de miso, 1 de fécule, 1 petit œuf
+- 10 g de gingembre, 1/2 poireau
+- 1 l d'eau, 75 g de daikon, 3 shiitake
+- 1 cuillère à soupe de sauce soja, sel
+
+### Étapes
+1. Levez les filets, ôtez la peau et hachez la chair finement au couteau.
+2. Ajoutez miso, gingembre, poireau haché, œuf et fécule, puis travaillez la pâte.
+3. Faites bouillir l'eau avec le daikon et les champignons.
+4. Façonnez des boulettes à la cuillère et pochez-les jusqu'à ce qu'elles remontent, puis 2 minutes de plus.
+5. Assaisonnez avec la sauce soja et le sel.
+
+## Lexique
+- つみれ boulette de poisson
+- 小判揚げ (こばんあげ) palet frit en forme de pièce ancienne

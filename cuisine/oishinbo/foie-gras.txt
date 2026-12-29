@@ -1,0 +1,41 @@
+nom: Foie gras
+japonais: フォアグラ
+litteral: 
+romaji: foagura
+anglais: foie gras
+francais: foie gras
+en_clair: Foie gras d’oie ou de canard.
+autres_noms: 
+theme: 
+liens: ankimo, boeuf-nicoise-foie-gras, foie-gras-chou, sesame, foie-gras-jaune-caille
+pays: France
+saveur: salé
+familles: volaille
+type: ingrédient
+etiquettes: 
+tome: 1, 9, 15, 21, 39, 50
+chapitre: 2, 74, 75, 135, 195, 355, 463
+episode: 1
+image: t01-foie-gras.jpg
+planches: t01-foie-gras-g1.jpg | La tranche et ses truffes ; t21-foie-oie.jpg | Tranches de foie gras : p.167 ; t39-terrine-sesame.jpg | Terrine de foie gras enrobée de sésame : p.61 ; t50-foie-gras.jpg | Le foie gras au jaune de caille : p.198
+statut: à vérifier
+sources: 
+resume: Foie gras d’oie ou de canard.
+photos: mw-002-foie-gras.jpg | Foie gras
+notes_mw: oui
+
+## L'essentiel
+Le foie gras est un foie engraissé par gavage : les oiseaux reçoivent maïs et graisse par un tube. À l'origine d'oie, il est aujourd'hui plus souvent de canard. Très gras et lisse, presque comme du beurre, il se compare au foie de lotte, l'[[ankimo]]. Un foie d'oie sauvage, non gavée, est une rareté au parfum plus net, au goût profond et à la fin de bouche légère.
+{{mw-002-foie-gras}} {{t21-foie-oie}}
+## Poêlé
+Cru, en tranches de 1 cm bien froides, on le sale puis on le saisit environ 1 minute par face dans une poêle très chaude sans matière grasse ; il fond vite. Il s'associe au filet de bœuf maigre et à la truffe (voir [[boeuf-nicoise-foie-gras]]), ou se sert poêlé à table et badigeonné de jaune de caille au soja (voir [[foie-gras-jaune-caille]]).
+{{t01-foie-gras-g1}} {{t50-foie-gras}}
+## En terrine
+Roulée dans le sésame avant d'être tranchée, la terrine offre un contraste entre le croquant et le fondant. Servir bien froid ; faite maison, elle exige une cuisson et une chaîne du froid rigoureuses, sinon achetez-la prête et roulez-la dans le sésame grillé.
+{{t39-terrine-sesame}}
+## Avec quel vin
+Les grands rouges comme le Château Mouton Rothschild (surtout cabernet-sauvignon) ou la Romanée-Conti (surtout pinot noir) comptent parmi les plus chers.
+
+## Lexique
+- 肝 (きも) foie
+- 珍味 (ちんみ) mets rare

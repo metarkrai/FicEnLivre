@@ -1,0 +1,48 @@
+nom: Nattō
+japonais: 納豆
+litteral: haricots mis en réserve (étymologie discutée)
+romaji: nattō
+anglais: natto
+francais: 
+en_clair: Soja fermenté filant.
+autres_noms: 
+theme: soja-fermente
+liens: natto-wara, riz-nature, paigu-douchi, oyako-dofu, nori-gohan, riz-thai, wasabizuke
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 8, 22, 27, 48, 49, 61
+chapitre: 66, 199, 245, 435, 447, 559
+episode: 63
+image: t08-natto-bols.jpg
+planches: ds-055-large.jpg | ; ds-etape-0006.jpg | Mélanger le natto ; ds-etape-0007.jpg | Mélanger encore le natto ; ds-etape-0008.jpg | Verser le thé ; t22-natto-fils.jpg | Les fils du nattō haché : p.35 ; t27-natto-fils.jpg | Les fils du nattō bien mélangé : p.9 ; t27-shoyu.jpg | La sauce soja vient seulement après : p.9 ; t48-natto.jpg | Le natto qu’on mélange : p.12 ; t61-natto-riz.jpg | Nattō au wasabizuke sur le riz : p.129 ; t49-natto-riz-thai.jpg | Le nattō sur le riz thaï : p.63
+statut: à vérifier
+sources: chapitre 66 (tome 8) ; voir [[natto-wara]]
+resume: Soja fermenté filant.
+saison: printemps
+photos: mw-066-natto.jpg | le nattō filant
+notes_mw: oui
+
+## L'essentiel
+Le nattō (納豆) est du soja cuit fermenté par Bacillus subtilis var. natto, bactérie qui survit même à l'eau bouillante sous forme d'endospores. Odeur forte, grains liés de longs fils. Le courant s'appelle itohiki nattō (糸引き納豆), le « nattō filant » du Kantō ; le Daitokuji nattō, fermenté sec et salé, ne file pas et ressemble au douchi chinois (voir [[paigu-douchi]]).
+{{mw-066-natto}} {{t48-natto}}
+## Le choisir
+Récent. Celui en paille semble avoir une odeur plus légère que celui en barquette (voir [[natto-wara]]).
+## Le battre
+D'abord seul, longuement, aux baguettes, jusqu'à ce que des fils blancs enveloppent tous les grains ; le shōyu vient ensuite, car versé au début il empêche les fils de se former. La moutarde (karashi) adoucit l'odeur : son essence réagit avec l'ammoniac en composés moins piquants au nez.
+{{ds-etape-0006}} {{t22-natto-fils}} {{t27-natto-fils}} {{t27-shoyu}}
+## À table
+- Sur du riz chaud, avec moutarde et ciboule ; certains jugent que jaune d'œuf et ciboule sont inutiles.
+- Haché fin au couteau, avec du tofu froid ([[oyako-dofu]]) ou avec [[wasabizuke|wasabi-zuke]] et sauce soja sur le riz brûlant.
+- Sur du riz thaï, dont il complète le parfum.
+- En chazuke : battu jusqu'à devenir lisse (un peu de shōyu à chaque fois qu'il durcit), moutarde et ciboule, sur riz tiède, puis thé versé.
+{{ds-etape-0007}} {{ds-etape-0008}} {{ds-055-large}} {{t61-natto-riz}} {{t49-natto-riz-thai}}
+Pour 1 personne : 50 g de nattō, 1 c. à soupe de ciboule, 1 c. à café de shōyu, moutarde au goût, 1 c. à soupe de thé en poudre, 100 g de riz cuit.
+## À savoir
+Très riche en vitamine K : avis médical sous anticoagulants.
+
+## Lexique
+- 納豆 (nattō) soja fermenté
+- 糸引き納豆 (itohiki nattō) nattō filant

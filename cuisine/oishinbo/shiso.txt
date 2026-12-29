@@ -1,0 +1,13 @@
+nom: Shiso
+japonais: 紫蘇
+en_clair: Feuille aromatique, entre menthe, basilic et cumin.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+
+## L'essentiel
+Plante de la famille de la menthe. Le shiso vert se mange cru avec le poisson ou le riz ; le rouge colore les prunes salées (umeboshi).

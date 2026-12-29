@@ -1,0 +1,45 @@
+nom: Cuisine coréenne
+japonais: 韓国料理
+romaji: Kankoku ryōri
+anglais: Korean cuisine
+francais: 
+en_clair: Fermentations, piment, grillades, soupes.
+autres_noms: 
+theme: 
+liens: kimchi, galbi, galbi-jjim-tako, jeon, yaksik, geotjeori, mul-kimchi, sujeonggwa, piment-coreen, tachiuo, tetchan-nabe, gopchang-guk
+pays: Corée
+saveur: salé
+familles: cuisine
+type: thème
+etiquettes: 
+tome: 10, 22, 50, 55
+chapitre: 84, 202, 203, 455, 501, 502
+episode: 
+image: t22-jjim-crabe.jpg
+planches: t22-jjim-crabe.jpg | Autre chim : au crabe : p.130 ; t55-sans-piment.jpg | Des plats coréens sans piment : p.63 ; t50-mul-bouillon.jpg | Le bouillon de mul-kimchi : p.22
+statut: à vérifier
+sources: 
+resume: Fermentations, piment, grillades, soupes.
+photos: mw-084-saumon.jpg | saumon fumé ; mw-084-oursin.jpg | pâtes à l'oursin ; mw-084-geutjeot.jpg | geutjeot, viscères d'ormeau fermentés
+notes_mw: oui
+
+## L'essentiel
+La cuisine coréenne ne se résume pas au piment : le poisson passé à l'œuf, les galettes à la ciboule ou le jarret mijoté s'en passent. Voir [[kimchi]], [[jjigae]], [[samgyetang]], [[galbi]].
+{{t55-sans-piment}}
+## Manières de cuire
+- Jjigae : ragoût en marmite (voir [[jjigae]]).
+- Jjim : à la vapeur ou à l'étuvée, comme le [[galbi-jjim-tako]] ou le crabe.
+- [[jeon]] : bouchées enrobées d'œuf et poêlées.
+- Douceurs : [[yaksik]], [[sujeonggwa]].
+- Légumes : [[mul-kimchi]], [[geotjeori]].
+{{t22-jjim-crabe}}
+{{t50-mul-bouillon}}
+
+## Chez les Coréens du Japon
+On y mange du [[tachiuo|sabre cru]] enveloppé dans une feuille avec gochujang et ail, du [[tetchan-nabe]] au gros intestin et du [[gopchang-guk]], soupe d'abats rouge mais douce.
+## À la table d'un grand hôtel
+Saumon fumé, tourte au caviar, raviolis à l'oursin (ici illustrés par des pâtes) et geutjeot (게웃젓), viscères d'ormeau salés et fermentés.
+{{mw-084-saumon}} {{mw-084-oursin}} {{mw-084-geutjeot}}
+
+## Lexique
+- 게웃젓 (geutjeot, coréen) viscères d'ormeau fermentés

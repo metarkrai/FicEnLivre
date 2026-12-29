@@ -1,0 +1,41 @@
+nom: Zaru-dōfu
+japonais: ざる豆腐
+litteral: tofu en panier
+romaji: zaru-dōfu
+anglais: basket tofu
+francais: 
+en_clair: Tofu égoutté dans un panier.
+autres_noms: 
+theme: tofu
+liens: tofu-momen, tofu-kinugoshi, kumidashi-dofu, fabrication-tofu
+pays: Japon
+saveur: salé
+familles: soja
+type: ingrédient
+etiquettes: 
+tome: 22
+chapitre: 201
+episode: 
+image: t22-zaru-puiser.jpg
+verification: 2026-12-24, lu page par page ; non testé
+planches: t22-zaru-puiser.jpg | Puiser le caillé dans un panier garni d'une toile : p.85; t22-zaru-bloc.jpg | Égoutté par son propre poids : p.86
+statut: à vérifier
+sources: https://delishkitchen.tv/
+resume: Tofu égoutté dans un panier.
+conservation: à consommer tout de suite
+
+## L'essentiel
+Le caillé de [[tofu]] frais et chaud, versé à la louche dans un panier garni d'une toile, s'égoutte 5 minutes sous son propre poids, sans rien dessus : plus ferme qu'un soyeux et pourtant très moelleux, il garde une part de petit-lait savoureux.
+{{t22-zaru-puiser}} {{t22-zaru-bloc}}
+## À table
+Sauce soja, dashi de bonite et kombu, ou miso au poivre sanshō. Très fragile, il peut se frire enveloppé dans un papier japonais fin.
+
+## Recette simple
+### Ingrédients (pour 2 personnes)
+- du caillé frais de [[kumidashi-dofu]] (500 ml de lait de soja et nigari)
+
+### Étapes
+1. Garnissez une petite passoire d'une toile fine humide.
+2. Déposez-y le caillé à la louche sans le briser.
+3. Laissez égoutter 5 minutes sans presser.
+4. Servez aussitôt avec la sauce choisie.

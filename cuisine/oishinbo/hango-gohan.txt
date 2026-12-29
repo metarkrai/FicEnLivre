@@ -1,0 +1,43 @@
+nom: Riz cuit à la gamelle (hangō)
+japonais: 飯盒のご飯
+litteral: 
+romaji: 
+anglais: Rice cooked in a Japanese mess tin
+francais: 
+en_clair: Du riz cuit sur le feu dans la gamelle militaire ou de camping en forme de haricot, puis servi en dôme sur le couvercle.
+autres_noms: 
+theme: 
+liens: kujira, gohan-kamado
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: riz, camping, feu de bois
+tome: 61
+chapitre: 559
+pages: 
+episode: 
+image: t61-gamelles.jpg
+planches: t61-gamelles.jpg | Les gamelles à riz du concours : p.127; t61-gamelle-riz.jpg | Le riz dressé dans le couvercle intérieur : p.128
+statut: à vérifier
+resume: Le goût des souvenirs d’excursion.
+note_interne: 
+sources: https://camphack.nap-camp.com/208
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La gamelle (hangō) a une forme courbe pour se porter à la hanche. Le riz lavé trempe, cuit à petit feu couvert puis repose ; on le dresse en montagne sur le couvercle intérieur. Le manga le sert avec de la [[kujira|baleine]] en boîte, souvenir d’une époque de pénurie. Pour la cuisson en marmite japonaise, voir aussi [[gohan-kamado|le riz au kamado]].
+
+## À savoir
+Gamelle brûlante : gants et feu stable ; jamais de réchaud sous une tente fermée (monoxyde de carbone).
+
+## Recette simple
+### Ingrédients
+- 300 g de riz japonais (2 gō)
+- 380 ml d’eau
+
+### Étapes
+1. Lavez le riz et laissez tremper 30 à 60 minutes.
+2. Chauffez à feu moyen jusqu’à l’ébullition.
+3. Couvrez et cuisez à feu très doux environ 25 minutes.
+4. Hors du feu, laissez reposer 10 minutes et mélangez.

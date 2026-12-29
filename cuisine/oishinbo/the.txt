@@ -1,0 +1,28 @@
+nom: Thé
+japonais: 茶
+romaji: cha
+anglais: tea
+francais: 
+en_clair: Du thé vert japonais au thé noir.
+autres_noms: 
+theme: 
+liens: 
+pays: Japon
+saveur: 
+familles: boisson
+type: thème
+etiquettes: 
+tome: 19, 29, 66
+chapitre: 171, 268
+episode: 
+image: t19-dobin-the.jpg
+statut: à vérifier
+sources: 
+planches: t19-dobin-the.jpg | Le pot de terre cuite à thé des gares : p.61
+resume: Du thé vert japonais au thé noir.
+
+## L'essentiel
+Tous les thés viennent du même théier ; la différence tient à l'oxydation. Voir [[sencha]], [[gyokuro]], [[matcha]], [[the-noir]].
+{{t19-dobin-the}}
+## Le thé des gares
+Le thé des boîtes-repas de train était autrefois vendu dans un petit pot de terre cuite ; un pot en plastique rempli d'eau bouillante peut donner une odeur désagréable : préférer céramique, verre ou inox.

@@ -1,0 +1,54 @@
+nom: Mizutaki
+japonais: 水炊き
+litteral: cuit à l’eau
+romaji: mizutaki
+anglais: mizutaki (chicken hot pot)
+francais: 
+en_clair: Marmite de poulet au bouillon clair.
+autres_noms: 
+liens: dashi, daikon-frais, tofu, jidori, carotte-bio
+pays: Japon
+saveur: salé
+familles: viande, légume
+type: plat
+etiquettes: fondue, poulet, ponzu
+tome: 1, 51
+chapitre: 9, 469
+episode: 25
+image: t01-mizutaki.jpg
+planches: t01-mizutaki-g1.jpg | La marmite à table; t51-poulet-legumes.jpg | Le poulet et les légumes d’Omachi : p.116; t51-torinabe.jpg | La marmite de poulet : p.124
+statut: à vérifier
+resume: Fondue de poulet cuite dans un bouillon clair, trempée dans le ponzu.
+photos: mw-009-mizutaki.jpg | Mizutaki de poulet
+notes_mw: oui
+
+## L'essentiel
+Le mizutaki de poulet (鳥の水たき) est une fondue où poulet et légumes cuisent dans de l'eau ou un bouillon très léger, à la différence du shabu-shabu ou du sukiyaki : l'eau doit prendre le goût de ce qu'on y met. Tout tient donc à la volaille : un poulet élevé dehors ([[jidori]]) donne un goût qui monte à la mâche, riche sans lourdeur ni mauvaise odeur.
+{{mw-009-mizutaki}} {{t01-mizutaki-g1}}
+## Les bons produits
+Poulet d'élevage fermier et légumes sans pesticide ni engrais chimique : chou chinois, daikon, carotte, poireau, shiitake. Une telle marmite peut réconcilier un enfant avec le poulet et les légumes.
+{{t51-poulet-legumes}} {{t51-torinabe}}
+## À savoir
+Cuire le poulet à cœur : 75 °C pendant au moins 1 minute (ministère japonais de la Santé).
+
+## Recette simple
+### Ingrédients
+- 800 g de morceaux de poulet avec os et peau, qui donnent le goût du bouillon
+- 10 g de kombu et 1,5 litre d'eau
+- Du chou chinois, un poireau, des shiitake et un bloc de tofu ferme
+- De la sauce ponzu (soja et agrumes) pour tremper
+
+### Étapes
+1. Plongez le poulet une minute dans l'eau bouillante, puis rincez-le pour retirer le sang et les impuretés.
+2. Mettez-le dans la marmite avec l'eau froide et le kombu, et retirez l'algue juste avant l'ébullition.
+3. Laissez cuire 45 minutes à petit feu en écumant régulièrement, jusqu'à ce que la viande soit bien tendre.
+4. Ajoutez les légumes coupés en gros morceaux et le tofu, d'abord les plus longs à cuire.
+5. Chacun se sert à table dans la marmite et trempe les morceaux dans un petit bol de ponzu.
+
+## Recette détaillée
+Une ébullition vive donne un bouillon blanc et riche, un frémissement un bouillon limpide. Finir avec du riz dans le bouillon (zosui).
+
+## Lexique
+- 鶏 (とり) poulet
+- 鍋 (なべ) marmite
+- 鳥の水たき (tori no mizutaki) poulet à l'eau en marmite

@@ -1,0 +1,32 @@
+nom: Cacao : de la fève au chocolat
+japonais: カカオ
+litteral: 
+romaji: 
+anglais: Cacao: from bean to chocolate
+francais: 
+en_clair: Fèves fermentées, torréfiées, broyées : pâte, beurre et poudre de cacao.
+autres_noms: 
+theme: 
+liens: chocolat-somen
+pays: Régions tropicales
+saveur: amer
+familles: fève
+type: ingrédient
+etiquettes: cacao, chocolat, fermentation
+tome: 57
+chapitre: 525
+pages: 
+episode: 
+image: t57-chocolat-pralines.jpg
+planches: t57-chocolat-pralines.jpg | Des chocolats de fantaisie : p.161; t57-cacao-feves.jpg | La cabosse et les fèves fermentées : p.167; t57-cacao-masse.jpg | La pâte de cacao : p.167; t57-cacao-beurre.jpg | Le beurre de cacao : p.167
+statut: à vérifier
+resume: Sans fermentation, pas de parfum de chocolat.
+note_interne: 
+sources: https://www.meiji.co.jp/learned/factory/chocolate/slide.html
+verification: tome 57 lu page par page ; fiche de repères
+
+## L'essentiel
+La cabosse, en forme de ballon de rugby, renferme quelques dizaines de fèves (« 40 à 60 » dit le manga, 30 à 40 selon le fabricant japonais Meiji) entourées d’une pulpe blanche. On laisse fermenter : la pulpe coule et les fèves prennent leur couleur et leur parfum. Séchées, torréfiées puis broyées, elles donnent la « pâte de cacao ». Pressée, celle-ci se sépare en « beurre de cacao » et en tourteau ; le tourteau broyé est la poudre de cacao. Le cacaoyer pousse sous les tropiques, pas en France ni en Belgique : ces pays transforment la fève.
+
+## À savoir
+Le chocolat « sweet » contient surtout pâte, beurre et sucre ; le chocolat au lait ajoute du lait. La fermentation et la torréfaction ne se font pas à la maison avec des fèves fraîches rares.

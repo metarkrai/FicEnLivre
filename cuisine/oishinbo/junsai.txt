@@ -1,0 +1,57 @@
+nom: Junsai
+japonais: 蓴菜
+litteral: «herbe d’eau chun»
+romaji: junsai
+anglais: water shield
+francais: brasénie
+en_clair: Jeunes pousses d’une plante d’eau, enrobées d’un gel.
+autres_noms: 
+theme: 
+liens: hiryozu, goma-dofu
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+etiquettes: 
+tome: 1, 45, 50
+chapitre: 4, 408, 409, 456
+episode: 2
+image: t01-junsai.jpg
+planches: t45-junsai-etang.jpg | L’étang à junsai : p.108; t45-junsai-bourgeon.jpg | La pousse dans son gel : p.109; t45-junsai-bol.jpg | Junsai au sudachi et wasabi : p.112; t50-junsai-champ.jpg | La culture du junsai dans une rizière en jachère : p.38; t50-junsai-deux.jpg | Deux qualités de junsai côte à côte : p.39
+statut: à vérifier
+sources: https://delishkitchen.tv/recipes/154683032987500947
+resume: Jeunes pousses d’une plante d’eau, enrobées d’un gel.
+photos: mw-004-junsai.jpg | Junsai
+notes_mw: oui
+
+## L'essentiel
+Le junsai (じゅん菜), ou brasénie, est une plante d'eau vivace, parfois confondue avec le nénuphar : ses jeunes pousses et feuilles sont enveloppées d'une gelée transparente (mucilage). Glissant et croquant, presque sans goût et pourtant d'une réelle saveur, il est surprenant de finesse quand il est frais, bien supérieur à celui en bocal.
+{{t45-junsai-bourgeon}} {{mw-004-junsai}}
+## La cueillette
+On le cueille en barque ; les pousses les mieux gainées sont les meilleures. Les étangs de Kyoto qui en donnaient ont presque tous disparu.
+{{t45-junsai-etang}}
+## À table
+- Dans une soupe claire au dashi (osumashi, おすまし).
+- Avec du jus de sudachi, du soja au mirin et un peu de wasabi râpé ; le vinaigre de riz écraserait son parfum.
+{{t45-junsai-bol}}
+## Le choisir
+Un junsai de premier choix est vert vif, très gélatineux et croquant ; celui cultivé sur des rizières en jachère du Tōhoku peut être plus terne, plus gros et pauvre en parfum. Mêlés, on ne le remarque pas ; goûtés à part, la différence est nette : on ne mélange pas les qualités pour faire du volume.
+{{t50-junsai-champ}} {{t50-junsai-deux}}
+
+## Recette simple
+### Ingrédients
+- 100 g de junsai (en bocal ou sachet)
+- 1 cuillère à soupe de mirin
+- 1 cuillère à soupe de sauce de soja
+- Le jus d’un sudachi ou d’un demi-citron vert
+- Un peu de wasabi
+
+### Étapes
+1. Chauffez le mirin quelques secondes pour évaporer l’alcool, laissez refroidir, ajoutez le soja et mettez au froid.
+2. Rincez vite le junsai à l’eau froide et égouttez.
+3. Mélangez avec l’agrume et la sauce, servez très frais avec un peu de wasabi.
+
+## Lexique
+- 蓴菜 (じゅんさい) jeune pousse aquatique
+- おすまし (osumashi) soupe claire
+- じゅん菜 (junsai) brasénie

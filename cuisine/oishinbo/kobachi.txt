@@ -1,0 +1,33 @@
+nom: Petit bol
+japonais: 小鉢
+litteral: 
+romaji: kobachi
+anglais: 
+francais: petit bol
+en_clair: Petit bol pour les plats d'accompagnement.
+autres_noms: 
+theme: 
+liens: hachi
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, vaisselle
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Petit bol pour les plats d'accompagnement.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°15
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Très employé à la maison pour les légumes passés à l'eau (ohitashi) et les plats au vinaigre ; au restaurant, il sert pour l'amuse-bouche (tsukidashi). Un même plat change d'allure selon le récipient.
+
+## Lexique
+- 小鉢 (こばち) petit bol
+- おひたし légumes blanchis assaisonnés
+- 酢の物 (すのもの) plat au vinaigre

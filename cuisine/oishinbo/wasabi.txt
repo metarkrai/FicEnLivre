@@ -1,0 +1,71 @@
+nom: Wasabi
+japonais: 山葵
+litteral: mauve de montagne
+romaji: wasabi
+anglais: wasabi (Japanese horseradish)
+francais: wasabi
+en_clair: Rhizome vert très piquant, râpé frais pour le sashimi et les sushis.
+autres_noms: 本わさび (hon-wasabi) ; 沢わさび ; 水わさび
+theme: 
+liens: decoupes-et-outils, poisson-decoupe, nigirizushi, shoyu, poisson-cru, yakumi, asperge, sushi-thon-akami
+pays: Japon
+saveur: piquant
+familles: condiment
+type: ingrédient
+etiquettes: wasabi, rhizome, piquant, volatil, culture en eau
+tome: 6, 32, 33, 52, 58
+chapitre: 49, 293, 299, 480, 531
+episode: 
+image: t06-wasabi-terrasses-g1.jpg
+planches: t06-wasabi-terrasses-g1.jpg | Champs de wasabi en terrasses de pierre ; t06-wasabi-plante-g1.jpg | Pied de wasabi et ses feuilles ; t06-wasabi-recolte-g1.jpg | Arracher le wasabi dans l'eau ; t06-wasabi-eau-g1.jpg | Eau claire sur un fond de petit gravier ; t06-wasabi-g1.jpg | Râper le wasabi sur une râpe à dents ; t06-wasabi-g3.jpg | Wasabi entier avec feuilles et racines ; t06-wasabi-sashimi-g1.jpg | Une tranche posée sur le wasabi, trempée côté poisson ; t06-wasabi-soja-g1.jpg | Le geste à éviter : remuer le wasabi dans le soja; t32-wasabi-rhizome.jpg | Un rhizome de wasabi entier : p.87; t52-wasabi-champ.jpg | La wasabière : p.169; t52-wasabi.jpg | Le rhizome de wasabi d’Amagi : p.172; t58-wasabi-rape.jpg | Une râpe à gros grain pour le wasabi : p.104
+statut: à vérifier
+resume: Rhizome cultivé en eau claire, râpé très fin à la dernière minute ; son piquant s'évapore vite, surtout dans la sauce soja.
+note_interne: Manga : cinq ans pour une grosse racine de première qualité. La préfecture de Shizuoka donne 12 à 18 mois selon la variété (voir a-verifier.md). L'ordre « ne pas dissoudre dans le soja » est le conseil du manga : certains cuisiniers le dissolvent sans dommage.
+sources: pref.shizuoka.jp (Izu : 18 mois pour mazuma, 12 pour les autres ; eau à 13-15 °C) ; jetro.go.jp/agriportal/pickup/wasabi.html (eau à 10-15 °C, sable et gravier, raifort différent) ; maff.go.jp (giahs : terrasses de pierre, 1892)
+verification: Culture recoupée avec trois sources officielles ; usage avec la sauce soja : avis du manga.
+photos: mw-028-rape.jpg | Râpe en peau de requin ; mw-049-racine.jpg | racines de wasabi ; mw-049-ferme.jpg | une wasabiraie à Izu
+notes_mw: oui
+
+## L'essentiel
+Le wasabi (ワサビ, Eutrema japonicum) est une plante des torrents de montagne dont on râpe le rhizome vert. Difficile à cultiver, il est souvent remplacé dans les pâtes du commerce par du raifort ou de la moutarde teintés en vert.
+{{t06-wasabi-g3}} {{mw-049-racine}} {{t32-wasabi-rhizome}}
+## Le piquant
+Il n'existe pas dans la racine entière : il se forme quand les cellules sont brisées, le composé piquant (isothiocyanate d'allyle) se libérant au râpage, sans besoin d'oxygène, contrairement à une vieille théorie née sans doute d'une confusion entre les caractères d'« enzyme » (酵素, kōso) et d'« oxygène » (酸素, sanso). Il est volatil : il faiblit si le wasabi attend ou trempe dans la sauce soja.
+## Râper et manger
+- Râper fin, au dernier moment. La peau de requin (samegawa oroshi, サメ皮おろし), abrasive comme du papier de verre, donne une pâte bien plus fine qu'une râpe en métal ; une râpe trop grossière laisse les cellules entières, sans parfum ni piquant.
+- Le poser sur le poisson sans le mélanger au [[shoyu]], et tremper côté poisson.
+- Pour faire ressortir le goût du thon, rien ne l'égale face au kombu mijoté, à la moutarde, à la poutargue ou au radis râpé (voir [[yakumi]]).
+{{t06-wasabi-g1}} {{mw-028-rape}} {{t58-wasabi-rape}} {{t06-wasabi-sashimi-g1}} {{t06-wasabi-soja-g1}}
+## Culture
+Le wasabi de rivière (sawa-wasabi, mizu-wasabi) pousse dans une eau claire, à 10-15 °C, qui coule en continu sur du gravier et du sable sans boue : elle ne se trouble pas quand on y met la main. À Izu, les terrasses de pierres (tatami-ishi) forment des escaliers ; elles datent de la fin du XIXe siècle, et le wasabi de rivière de Shizuoka figure au patrimoine agricole mondial de la FAO. La récolte se fait à la main, plante entière arrachée de l'eau. Un rhizome d'Izu Amagi de sept ans se compare à ceux de Nagano.
+{{t06-wasabi-terrasses-g1}} {{mw-049-ferme}} {{t52-wasabi-champ}} {{t06-wasabi-eau-g1}} {{t06-wasabi-plante-g1}} {{t06-wasabi-recolte-g1}} {{t52-wasabi}}
+## Les feuilles aussi
+Feuilles et tiges, hachées, gardées 3 à 4 jours dans la sauce soja et le saké puis mêlées de rhizome râpé, assaisonnent des [[asperge|asperges grillées]].
+## À savoir
+À ne pas confondre avec le raifort (seiyō-wasabi), autre crucifère.
+
+## Recette simple
+### Ingrédients
+- 1 rhizome de wasabi frais, de 10 cm environ
+- 1 râpe très fine (peau de requin ou céramique), voir [[decoupes-et-outils|Râpe à peau de requin]]
+- Du poisson cru frais, tranché (voir [[poisson-decoupe|Sashimi]])
+
+### Étapes
+1. Rincez le rhizome sous l'eau froide et coupez le haut des tiges, en gardant le rhizome intact.
+2. Pelez la base seulement, juste assez pour avoir une surface propre.
+3. Tenez le rhizome presque vertical contre la râpe et tracez de petits cercles lents et réguliers pendant 1 à 2 minutes.
+4. Rassemblez la pâte en petit tas avec un couteau et utilisez-la dans les minutes qui suivent.
+5. Posez une pincée de wasabi sur la tranche de poisson, trempez la tranche dans la sauce soja du côté poisson, puis mangez : on goûte d'abord la douceur du poisson, puis le piquant monte au nez.
+
+## Recette détaillée
+Le wasabi râpé perd son parfum en quelques minutes : râpez-en peu à la fois, et enveloppez le rhizome dans un linge humide au réfrigérateur entre deux usages. Une pâte plus fine et crémeuse (peau de requin, ou céramique) est plus piquante et plus parfumée qu'une purée grossière : la finesse écrase davantage de cellules. Dans un bol de [[nigirizushi]], une petite quantité suffit.
+
+## Lexique
+- 山葵 (わさび) wasabi
+- 辛味 (からみ) piquant
+- 鮫皮 (さめがわ) peau de requin
+- 刺身 (さしみ) poisson cru tranché
+- ワサビ (wasabi) raifort japonais
+- 酵素 (kōso) enzyme
+- 酸素 (sanso) oxygène
+- サメ皮おろし (samegawa oroshi) râpe en peau de requin

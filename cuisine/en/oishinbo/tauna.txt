@@ -1,0 +1,12 @@
+nom: Rice eel stir-fry
+en_clair: Stir-fried rice eels finished with boiling oil.
+resume: A Chinese dish of stir-fried rice eels, finished with boiling oil.
+legendes_photos: rice eels finished with hot oil
+
+## The essentials
+Rice-field eels (鳝糊, shàn hú in Chinese; 田うなぎ, ta-unagi in Japanese) are stir-fried, then doused with boiling oil when served, a Chinese finishing touch used mostly for fish.
+{{mw-040-tauna}}
+
+## Glossary
+- 鳝糊 (shàn hú, chinois) stir-fried rice-field eel
+- 田うなぎ (ta-unagi) rice-field eel

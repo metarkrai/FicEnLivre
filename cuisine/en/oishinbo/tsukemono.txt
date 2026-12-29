@@ -1,0 +1,12 @@
+nom: Tsukemono
+en_clair: Salted, fermented or pickled vegetables.
+resume: Salted, fermented or pickled vegetables.
+litteral: pickled thing
+legendes: Pickles from the regions of Japan: p.7 | The store room of pickling jars: p.17
+
+## The essentials
+Pickles that go with rice: in salt, rice bran ([[nukazuke]]), salted plum ([[umeboshi]]) or smoked ([[iburigakko]]). Japanese eat them as long as they eat rice. Supermarket ones are full of enhancers, preservatives and colouring; at home, a store of jars keeps well-dried, ripened [[takuan]], [[shibazuke]] and bran-pickled vegetables.
+{{t60-jarres}}
+## Regions
+Specialities include matsumae-zuke, iburigakko, [[funazushi|fermented fish]] and nara-zuke.
+{{t60-carte-tsukemono}}

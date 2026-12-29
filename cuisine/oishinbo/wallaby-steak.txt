@@ -1,0 +1,49 @@
+nom: Steak de wallaby aux baies de pepperberry
+japonais: ワラビーのステーキ
+litteral: 
+romaji: 
+anglais: Wallaby steak with pepperberry sauce
+francais: 
+en_clair: Un petit kangourou servi rosé, avec une sauce aux baies poivrées de Tasmanie.
+autres_noms: 
+theme: australie
+liens: kangourou, cuisine-aborigene, australie
+pays: Australie
+saveur: salé
+familles: viande
+type: plat
+etiquettes: australie, gibier
+tome: 59
+chapitre: 543
+pages: 
+episode: 
+image: t59-wallaby-assiette.jpg
+planches: t59-wallaby-assiette.jpg | Steak de wallaby, igname et épinards : p.178; t59-wallaby-animal.jpg | Le wallaby, un petit kangourou : p.178; t59-wallaby-tranche.jpg | Une viande servie rosée : p.178
+statut: à vérifier
+resume: Une viande sauvage rendue fine par la technique française.
+note_interne: Sauce du manga reconstituée avec une recette publiée aux mûres et pepperberry.
+sources: https://recipe.communitygarden.org.au/recipe/peppered-wallaby-fillet/
+verification: tome 59 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Au restaurant Riberries de Sydney, le chef Bruneteau cuisine à la française des produits qu’utilisaient les Aborigènes. Le wallaby, cousin plus petit du [[kangourou]], est saisi rosé, nappé d’une sauce aux pepper berries de Tasmanie, avec de l’igname grillée (yamaimo) et des épinards sautés. Le manga le dit tendre, juteux, sans odeur forte.
+
+## À savoir
+Viande de gibier servie rosée : à cuire à cœur pour les femmes enceintes, les jeunes enfants et les personnes fragiles. Le « pepper berry » de Tasmanie est difficile à trouver : du poivre concassé le remplace.
+
+## Recette simple
+### Ingrédients
+- 2 filets de wallaby ou de kangourou (environ 250 g en tout)
+- 100 g de mûres
+- 1 cuillère à soupe de sucre
+- 2 cuillères à soupe d’eau
+- 25 g de beurre
+- 1 cuillère à café de pepperberry ou de poivre concassé
+- Sel, huile
+
+### Étapes
+1. Salez et poivrez la viande.
+2. Saisissez-la quelques secondes à 1 minute par face dans une poêle très chaude.
+3. Finissez 5 minutes au four à 200 °C en chaleur statique (ou 180 °C en chaleur tournante), puis laissez reposer 5 minutes.
+4. Faites fondre les mûres avec le sucre et l’eau, filtrez, liez au beurre et poivrez.
+5. Tranchez et nappez.

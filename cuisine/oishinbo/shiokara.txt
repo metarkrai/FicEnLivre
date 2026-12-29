@@ -1,0 +1,19 @@
+nom: Shiokara
+japonais: 塩辛
+en_clair: Poisson ou calmar fermenté au sel avec ses viscères.
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: fabrication
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+photos: mw-048-shiokara.jpg | shiokara
+notes_mw: oui
+
+## L'essentiel
+Le shiokara (塩辛) est une salaison, presque toujours de produits de la mer : on couvre l'aliment de sel pour en tirer l'eau et le conserver longtemps. Très salé et puissant, il se mange en petite quantité avec du saké ou du riz. À réserver à une préparation maîtrisée.
+{{mw-048-shiokara}}
+
+## Lexique
+- 塩辛 (shiokara) salaison de produits de la mer

@@ -1,0 +1,36 @@
+nom: Miso
+japonais: 味噌
+litteral: (nom propre, sens d’origine incertain)
+romaji: miso
+anglais: miso
+francais: miso
+en_clair: Pâte de soja fermentée et salée.
+autres_noms: 
+theme: soja-fermente
+liens: soupe-miso, koji, fabrication-miso, cuissons-et-feu, shijimi-misoshiru
+pays: Japon
+saveur: salé
+familles: soja
+type: fabrication
+etiquettes: 
+tome: 5
+chapitre: 36
+episode: 
+image: 
+statut: à vérifier
+sources: 
+resume: Pâte de soja fermentée et salée.
+conservation: se garde longtemps
+photos: mw-036-miso.jpg | le miso
+notes_mw: oui
+
+## L'essentiel
+Le miso (味噌) est une pâte de soja cuit et salé, fermentée au [[koji]] de riz, d'orge ou de soja. On le connaît surtout par la soupe miso, mais il entre dans bien d'autres plats. Blanc : fermentation courte, doux ; rouge : longue, corsé.
+{{mw-036-miso}}
+## Fabrication
+Du soja japonais, de préférence sans pesticide, trempé, cuit, refroidi, mêlé au kōji et au sel, mis en cuve sous un poids plus d'un an. Une maturation rapide sur un soja médiocre se gâte vite, malgré le sel, et demande conservateurs et additifs.
+## En cuisine
+L'ajouter en fin de cuisson, hors ébullition, pour garder l'arôme.
+
+## Lexique
+- 味噌 (miso) pâte de soja fermenté

@@ -1,0 +1,46 @@
+nom: Funazushi
+en_clair: Crucian carp salted then fermented in rice, with a cheese-like aroma.
+resume: Crucian carp from Lake Biwa salted for months, then fermented in rice.
+litteral: crucian carp sushi
+legendes: Stuffing the fish with rice | Washing the salted fish | Layers of rice and fish in the barrel | The funazushi served | Crucian carp in the rice | Funazushi sliced on its dish: p.83 | Nigorobuna crucian carp: p.85
+legendes_photos: funazushi | funazushi ochazuke
+
+## The essentials
+Funazushi (鮒寿し) is crucian carp (nigorobuna, carp family) from Lake Biwa, caught in spring full of roe, salted then fermented for months in rice under a weight: a sour fish with a cheese-like smell and softened bones. It is a narezushi (see [[narezushi]]), the old form of sushi, made to preserve fish, produced for centuries in Shiga prefecture for festivals.
+{{t36-funazushi-assiette}} {{t60-funazushi-plat}} {{mw-040-funazushi}}
+## Making it
+The fish are salted as soon as caught and gutted without damaging the roe. Around midsummer they are washed, dried in the shade and stuffed with cooked rice up to the throat, then layered with rice in a barrel under a stone and a little renewed water.
+{{t60-nigorobuna}} {{t05-funazushi-g3}} {{t05-funazushi-g2}} {{t05-funazushi-g4}} {{t36-funazushi-riz}}
+## At table
+To open a meal with pure rice sake, or as ochazuke (お茶づけ), on rice with tea poured over.
+{{mw-040-ochazuke}}
+## Now expensive
+A fish cost 2,000 to 3,000 yen in the mid 1980s and about 10,000 some ten years later: the reed beds where crucian carp spawn were destroyed by shoreline works, pollution (including pesticides) took its toll and [[black-bass]] eat the eggs. In France the common crucian carp is the closest relative.
+## Good to know
+Shiga prefecture advises starting from salted fish sold by a fishmonger, washing them thoroughly, using cooled rice and weighting with about twice the mass. The warmer it is, the faster fermentation goes.
+
+## Simple recipe
+### Ingredients
+- 5 kg nigorobuna (crucian carp) salted since spring, gutted, with the roe
+- 3 shō 3 gō (about 6 kg) cooked rice, cooled to room temperature
+- 1 gō sake (about 180 ml) to moisten hands and rice, a little salt
+- A 30 litre barrel or pickling tub, clean plastic bags, 30 kg of weights
+
+### Steps
+1. Rinse the salted fish under running water, pouring water through the mouth to remove the salt from the belly without losing the roe.
+2. Brush them to remove scales and black parts, wipe them then hang them in the shade a few hours.
+3. Stuff each fish with rice from head to throat, with fingers moistened with sake.
+4. Line the barrel with rice, lay the fish without stacking them, cover with rice, then repeat in tight layers.
+5. Close with a bag, set the lid and weight, then ferment in the shade, driving out air and keeping a little water on top.
+6. Wait several months (around New Year for the family version) before opening, and cut into thin slices.
+
+## Detailed recipe
+Lactic fermentation softens the bones: the fish is eaten with its rice, which is left on the plate or used in ochazuke with hot tea. This recipe is a transposition of the method published by the prefecture; follow it only after reading the full official source.
+
+## Glossary
+- 鮒 (ふな) crucian carp
+- 飯漬け (いいづけ) packing in rice
+- 重石 (おもし) weight
+- 鮒寿し (funazushi) fermented crucian carp sushi
+- なれずし (narezushi) old fermented sushi
+- お茶づけ (ochazuke) rice with tea

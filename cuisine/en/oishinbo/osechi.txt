@@ -1,0 +1,45 @@
+nom: Osechi (New Year's meal)
+en_clair: Cold, keeping dishes served in tiered lacquer boxes for the New Year.
+resume: Dishes prepared ahead, simmered or marinated, arranged in lacquer boxes: each carries a wish for the year.
+litteral: festive dishes
+autres_noms: 御節料理
+legendes: A luxury box: p.203 | The stacked boxes: p.205 | An osechi meal | Kazunoko | Kobu-maki | Tai (sea bream) | Gomame | Kuromame | Specialities from all over Japan: p.164 | Osechi boxes brought to work: p.182 | The New Year osechi boxes: p.183 | New Year simmered chicken and vegetables | The pieces in the simmering broth
+legendes_photos: osechi in jubako boxes | sandhill crane steak (not a protected species) | stewed turtle
+
+## The essentials
+Osechi (おせち) are dishes made before New Year and packed in tiered lacquer boxes (重箱, jūbako), so that no one cooks in the first days of the year. Sugar, salt, vinegar and long cooking stand in for refrigeration. On New Year's morning they come with [[zoni]] and [[mochi]].
+{{t20-osechi-jubako}} {{t31-osechi-table}} {{mw-086-jubako}}
+## The wishes in the dishes
+- Kazunoko (herring roe): many descendants.
+- Kobu-maki (kombu rolls): a pun on "yorokobu", to rejoice.
+- Sea bream (tai): "medetai", a happy event.
+- Gomame (candied little sardines): good health (mame).
+- [[kuromame]]: working hard; the long method takes five days.
+{{t31-osechi-kazunoko}} {{t31-osechi-kobumaki}} {{t31-osechi-tai}} {{t31-osechi-gomame}} {{t31-osechi-kuromame}}
+## Making and packing
+Let everything cool completely before closing; separate dishes with leaves so flavours do not mingle.
+## Tradition, luxury, regions
+Luxury boxes (lobster gratin, lacquered duck, abalone, foie gras, truffle, caviar, bottarga, cured ham) are not enough if the meaning of the feast is lost.
+{{t20-osechi-luxe}} {{t41-osechi-boites}}
+- Classics that last three days without relighting the stove: [[haze-kanroni|candied gobies]], [[ebi-uni-shiokara|shrimp with sea urchin]], [[kamo-froid-fenouil|cold duck]], [[gyuniku-karakara-ni|dried beef]], [[kabu-umezu-zuke|turnip in plum vinegar]], [[datemaki]], [[uzura-meatloaf|quail loaf]].
+- Regional specialties brought together: [[ikameshi]], [[ankimo]], [[yurine-hana]], [[yuba-age-ni]], [[ayu-sugatazushi]], [[yamaimo-kazunoko]], [[kurobuta-kasuzuke]], [[sawara-yuanzuke]], [[kaburazushi]], [[sukugarasu-dofu]], [[ei-nikogori]].
+- A bare meal (water, salt, sea bream, rice, miso soup) to raise the alarm on pollution.
+{{t41-osechi-regions}}
+## When all is lost
+Dogs and cats wreck the boxes and shops are shut: [[nishime|chicken and vegetable nishime]] and a [[kinmedai-nabe|kinmedai hotpot]], land and sea, move a guest back from Brazil more than a luxury osechi.
+{{t57-nishime-bol}} {{t57-kinmedai-marmite}}
+## In Australia
+Christmas and New Year are only a week apart: an osechi of Australian produce ([[crabe-geant-tasmanie|giant crab]], steamed and shabu-shabu abalone, lamb sashimi, [[kaki-negi-shoga|oysters with leek and ginger]], namasu of lotus, daikon and carrot) can enter homes.
+{{t59-osechi-australie}}
+## Rarities of an old menu
+Some old menus include grilled crane leg (鶴, tsuru, a symbol of long life, now protected in Japan; the photo shows an American species) and turtle (亀, kame; the photo shows green turtle, which is threatened). These species should not be eaten.
+{{mw-086-grue}} {{mw-086-tortue}}
+
+## Glossary
+- 重箱 (じゅうばこ) tiered lacquer box
+- 正月 (しょうがつ) New Year
+- 黒豆 (くろまめ) black soybeans
+- おせち (osechi) New Year dishes
+- 鶴 (tsuru) crane
+- 禁鳥 (kinchō) protected bird
+- 亀 (kame) turtle

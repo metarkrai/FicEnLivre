@@ -1,0 +1,32 @@
+nom: Aspect parfait ou vrai goût
+japonais: 食べ物の見た目
+litteral: 
+romaji: 
+anglais: Looks versus real taste
+francais: 
+en_clair: Ce que l’on perd en choisissant à l’œil.
+autres_noms: 
+theme: 
+liens: aramaki-jake, honmaguro
+pays: Japon
+saveur: salé
+familles: légume
+type: thème
+etiquettes: choix, couleur, agriculture
+tome: 52
+chapitre: 474
+pages: 
+episode: 
+image: t52-hakusai.jpg
+planches: t52-hakusai.jpg | Chou chinois avec et sans trous d’insectes : p.31; t52-concombres.jpg | Concombre droit et concombre courbe : p.31; t52-tarako.jpg | Deux œufs de colin, teints ou non : p.32; t52-thon-saku.jpg | Thon maigre et thon gras : p.32; t52-boeuf.jpg | Bœuf maigre et bœuf persillé : p.33; t52-renkon.jpg | Deux racines de lotus, blanchie ou non : p.33; t52-gaine.jpg | Le concombre redressé dans une gaine : p.40
+statut: à vérifier
+resume: Une enquête sur les choix d’une nouvelle génération.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 52 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On montre à des jeunes adultes des paires d’aliments : ils choisissent le concombre droit (redressé dans une gaine de plastique), le chou chinois sans trou (souvent au prix de plus de traitements), les œufs de colin teints en rouge, le bœuf très persillé et le thon gras, la racine de lotus blanche (souvent blanchie), le saumon le plus rouge. Yamaoka répond que la forme courbe est naturelle, que les trous d’insectes ne sont pas un défaut, que la couleur peut venir d’un colorant ou d’un blanchiment, et que le gras n’est pas le seul goût : le maigre de la viande et du thon a sa propre saveur.
+
+## À savoir
+Ce sont les opinions du récit, qui datent des années 1990 ; les règles sur les colorants et les traitements varient selon les pays. Des trous d’insectes ne garantissent pas l’absence de traitement.

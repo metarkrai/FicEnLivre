@@ -1,0 +1,30 @@
+nom: Simple broad bean soup
+en_clair: Sieved broad bean purée thinned with milk.
+resume: Broad beans boiled in salted water, skinned, sieved while hot, thinned with milk.
+legendes:  | Cooking the beans, Cooking the beans further | Sieving the beans |  | Adding the milk to make the soup |  | 
+
+## The essentials
+A broad bean velouté: boiled in salted water, peeled, simmered and skimmed, pressed hot through a fine [[tamis|sieve]], then thinned with their liquid and milk little by little.
+{{ds-084-large}} {{ds-etape-0194}} {{ds-etape-0195}}
+## Technique
+Use the cooking liquid; cook peeled beans just covered so the taste is not diluted; sieve while hot, or it turns sticky.
+{{ds-etape-0196}} {{ds-etape-0197}} {{ds-etape-0198}} {{ds-etape-0199}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 3)
+- broad beans: 20
+- milk: 70 ml
+- salt: a little
+- pepper: a little
+- chives: to taste
+
+### Steps
+1. Cook the beans in salted water, remove the skins.
+2. Put them back in boiling water, simmer and skim.
+3. Sieve while still hot, keep the liquid.
+4. Mix purée and liquid, add the milk little by little, salt, pepper, chives.
+
+## Glossary
+- 空豆 (そらまめ) broad bean
+- スープ soup
+- 牛乳 (ぎゅうにゅう) milk

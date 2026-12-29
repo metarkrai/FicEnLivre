@@ -1,0 +1,38 @@
+nom: Mochi
+japonais: 餅
+litteral: pâte de riz pilé
+romaji: mochi
+anglais: rice cake
+francais: 
+en_clair: Pâte élastique de riz gluant.
+autres_noms: 
+theme: riz
+liens: karami-mochi, natto, kagami-mochi-okaki
+pays: Japon
+saveur: 
+familles: céréale
+type: ingrédient
+etiquettes: 
+tome: 31, 53
+chapitre: 283, 486
+episode: 
+image: t31-mochi-pilon.jpg
+statut: à vérifier
+sources: 
+resume: Pâte élastique de riz gluant.
+
+planches: t31-mochi-pilon.jpg | Le pilon dans le mortier : p.60 ; t31-mochi-mortier.jpg | Retourner la pâte entre deux coups : p.61 ; t31-mochi-maillet.jpg | Le maillet de bois : p.61 ; t31-mochi-pincer.jpg | Pincer des boules à la main : p.62 ; t31-mochi-natto.jpg | Mochi au nattō : p.63 ; t31-mochi-anko.jpg | Mochi à la pâte d'azuki : p.64 ; t31-mochi-kinako.jpg | Mochi au kinako : p.64 ; t31-isobe-nori.jpg | Poser le mochi sur du nori : p.64 ; t31-isobe-beurre.jpg | Ajouter du beurre : p.64 ; t31-isobe-shoyu.jpg | Verser le shōyu : p.64 ; t31-isobe-rouler.jpg | Rouler : p.64 ; t53-mochi-fendu.jpg | Le kagami mochi sec et craquelé : p.112 ; t53-mochi-friture.jpg | Les morceaux de mochi frits : p.112
+
+## L'essentiel
+Du riz gluant cuit à la vapeur puis pilé au maillet de bois (kine) dans un mortier (usu), pendant qu'une autre personne le retourne entre les coups. Tout juste pilé et pincé en boules, il a une élasticité et une douceur que le mochi industriel, parfois seulement extrudé, n'a pas. Grillé, en soupe de Nouvel An (ozōni) ou sucré.
+{{t31-mochi-pilon}} {{t31-mochi-mortier}} {{t31-mochi-maillet}} {{t31-mochi-pincer}}
+## Façons de le manger
+Daikon râpé ([[karami-mochi]]), nattō, kinako, pâte d'azuki.
+{{t31-mochi-natto}} {{t31-mochi-anko}} {{t31-mochi-kinako}}
+Isobe au beurre : un mochi chaud sur une feuille de nori, un peu aplati, une noisette de beurre, un filet de shōyu, rouler et croquer.
+{{t31-isobe-nori}} {{t31-isobe-beurre}} {{t31-isobe-shoyu}} {{t31-isobe-rouler}}
+## Le kagami mochi
+Offrande du Nouvel An, mangée ensuite frite ou en soupe : sec et fendu, il se brise au maillet et se frit (voir [[kagami-mochi-okaki]]).
+{{t53-mochi-fendu}} {{t53-mochi-friture}}
+## À savoir
+Risque réel d'étouffement : petites bouchées, bien mâcher, surveiller les enfants et les personnes âgées.

@@ -1,0 +1,31 @@
+nom: Yakitori
+en_clair: Grilled chicken skewers, salted or sauced.
+resume: Free-range chicken skewers grilled over direct heat.
+litteral: grilled bird
+legendes: Assorted skewers over charcoal: p.7 | Gizzard skewers: p.8 | Liver glazed with sauce: p.10 | Shamo thigh, gizzard and liver: p.131 | Skewers over charcoal: p.49 | Tsukune with tare and salt: p.55 | Tender skewers of steamed chicken: p.66 | Salted liver and meatballs: p.67 | Shamo skewers and wings: p.22
+
+## The essentials
+A skewer owes its aroma to free-range chicken and direct grilling over embers, the simplest way and the best showcase for the meat. With [[shamo]] (wings, liver, skin, meat), a flesh neither soft nor tough, very juicy, with odourless liver: "platinum yakitori".
+{{t39-brochettes-gril}} {{t48-gril}} {{t43-shamo-broches}} {{t58-shamo-brochettes}}
+## Technique
+Gizzards (sunagimo) with salt; liver glazed with the house sauce; same-size pieces to cook evenly. Tsukune served one in tare, one in salt. Tender chicken is steamed first then grilled fast, to stay soft.
+{{t39-gesiers}} {{t39-foie-tare}} {{t48-tsukune}} {{t48-poulet-tendre}} {{t48-foie}}
+## Good to know
+Cook poultry and offal through (75 °C for 1 minute): Campylobacter is common on raw or pink chicken. Sauce that has touched raw meat must boil before returning to cooked meat.
+
+## Simple recipe
+### Ingredients
+- 300 g chicken thigh, 200 g gizzards, 200 g livers
+- 2 tablespoons mirin, 1 tablespoon sugar, 2 tablespoons soy sauce (sauce)
+- salt, bamboo skewers soaked in water
+
+### Steps
+1. Cut the thigh into 15 pieces, halve the gizzards (remove the white parts), cut the livers into bites (remove clots and fat).
+2. Thread each kind separately, without gaps.
+3. Boil the sauce 1 to 2 minutes until it coats.
+4. Grill over charcoal or under the grill: salt the gizzards; glaze livers and thigh at the end.
+5. Check that the inside is no longer pink before serving.
+
+## Glossary
+- 砂肝 (すなぎも) gizzard
+- 直火 (じかび) direct heat

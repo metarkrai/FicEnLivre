@@ -1,0 +1,11 @@
+nom: Dry-cured ham
+en_clair: Salted and dried ham.
+resume: Salted and dried ham.
+legendes: The whole ham
+
+## The essentials
+A dry-cured ham whose aroma and taste have nothing to do with ordinary ham, a gift from a French chef. Beef ham exists, but since France is known for its pork ham, this is most likely pork.
+{{t01-jambon-cru-g1}}
+
+## Glossary
+- 生ハム (なまハム) dry-cured ham

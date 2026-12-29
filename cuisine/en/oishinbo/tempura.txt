@@ -1,0 +1,53 @@
+nom: Tempura
+en_clair: Deep-frying in a very light batter.
+resume: Fish, shellfish and vegetables fried in a very light batter.
+litteral: probably from Portuguese, linked to fasting days
+legendes: The worktop before frying | Rinsing the hands | Breaking the egg into the bowl | Beating the batter, briefly | Frying in the cast iron pot | Tray of tempura and bowl of rice | Frying: p.103 | The drained prawns: p.103 | Pouring the sauce over the tendon: p.104 | The tendon being uncovered: p.105 | Young leaves fried in a thin batter | An overbeaten batter | Iced egg water prepared apart | Barely mixed batter, with lumps | Prawns that show the quality of the frying | Sea bream tempura: p.156
+legendes_photos: Shrimp tempura | kakiage
+
+## The essentials
+Tempura (天ぷら) is Japanese frying with a pale yellow, flaky crust. Its batter uses light low-protein flour, where ordinary frying batters take heavy flour and often milk. Outside Japan the closest is beer-battered fish and chips, whose gas lightens the batter. A cook is judged before any frying: hands, mouth, teeth, no scent and no tobacco.
+{{t08-tempura-assiette}} {{mw-006-tempura}} {{t01-tempura-g2}}
+## The batter
+- Cold eggs, flour from the fridge, iced water.
+- Beat the egg into the iced water **before** adding flour.
+- Mix fast and very little: lumps do no harm, a worked batter develops gluten and turns heavy and tough.
+- Make it in small amounts at the last minute and fry at once.
+{{t01-tempura-g1}} {{t01-tempura-g3}} {{t35-tempura-eau-oeuf}} {{t01-tempura-g4}} {{t35-tempura-grumeaux}} {{t35-tempura-fouet}}
+## Frying
+By ear: when the oil is ready the bubbles get smaller and the crackle rises. To judge a fry, taste with salt rather than sauce. For dandelion and young leaves, a very light batter: dip quickly, drain, fry; a thick batter hides the leaf. River fish is fried in light pressed white sesame oil (see [[ayu-tempura]]).
+{{t01-tempura-g5}} {{t18-tempura-friture}} {{t18-tempura-grille}} {{t35-tempura-crevettes}} {{t27-friture-feuilles}}
+## Getting the crunch back
+A slightly limp, greasy tempura is fixed with a lighter batter and bolder frying; a good [[nukazuke]] refreshes the palate.
+## Kakiage and tendon
+Kakiage (カキアゲ) binds chopped vegetables or seafood in batter, fried as a patty: a good use for leftover batter, often at the end of a meal, on a bowl of rice.
+Eastern-style tendon: fried in sesame oil, slightly thicker batter, darker sweet-salty sauce, lid on for a moment to steam.
+Quick sauce for 2 bowls: 2 tbsp double-strength mentsuyu, 1 tbsp soy sauce, 1 tbsp mirin, ½ tbsp sugar, 3 tbsp water, warmed gently (untested).
+{{mw-071-kakiage}} {{t18-tendon-sauce}} {{t18-tendon-bol}}
+## Sea bream
+When the pot breaks, the bream is finished as tempura: slices fried and eaten at once, hot and tender.
+{{t56-tai-tempura}}
+
+## Simple recipe
+### Ingredients
+- 100 g low-gluten flour (cake flour), kept chilled
+- 1 egg and 160 ml iced water
+- 8 peeled prawns and thinly sliced vegetables, well dried
+- Neutral frying oil and a little flour for dusting
+
+### Steps
+1. Beat the egg into the iced water, tip in the flour and barely mix, deliberately leaving lumps.
+2. Heat the oil to 170-180 °C in a wide pan without filling it more than halfway.
+3. Lightly flour each ingredient, dip it in the batter, then slide it gently into the hot oil.
+4. Fry in small batches until the crackling becomes fine and the coating is crisp.
+5. Drain on a rack and eat at once, with salt or a dipping sauce.
+
+## Detailed recipe
+The cold batter and minimal mixing limit the gluten. The crackling changes as the water escapes: it becomes sharper and finer when the frying is ready.
+
+## Glossary
+- 油 (あぶら) oil
+- 揚げる (あげる) to deep-fry
+- 衣 (ころも) coating batter
+- カキアゲ (kakiage) mixed fritter
+- 天ぷら (tenpura) light deep-frying

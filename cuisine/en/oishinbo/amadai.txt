@@ -1,0 +1,25 @@
+nom: Tilefish (amadai, guji)
+en_clair: A sweet-fleshed white fish, red, white or yellow.
+resume: Kyoto’s guji, whose three colours are not of equal worth.
+legendes: A catch of white tilefish: p.86 | A whole white tilefish: p.87 | A whole tilefish meal: soup, simmered, steamed, grilled: p.95 | Opening the fish: p.89
+legendes_photos: salt-dried tilefish | tilefish à poêler in verdurette sauce | tilefish (guji)
+
+## The essentials
+Amadai (甘鯛), called guji (ぐじ) notably in Kyoto, is the tilefish. The "dai" in its name is the "tai" (鯛) of seabream, hence the puns between the two fish.
+There are three kinds: red, white and yellow. Good Kyoto restaurants use the red, the best; the white is inferior and the yellow more so. In Sagami Bay the white one is often caught.
+{{t43-amadai-un}} {{t43-amadai-tas}}
+## Fresh or dried
+A fisherman makes a whole meal of it: sashimi, grilled, simmered, clear soup, tempura and steamed.
+{{t43-amadai-repas}} {{mw-077-guji}}
+Wakasa catch, lightly salted on the spot then carried to Kyoto, has firmer, tastier flesh: see [[wakasa-yaki|wakasa-yaki]]. Salted and dried (himono), amadai is considered a refined fish.
+{{mw-038-himono}}
+## The French way
+It can be cooked "à poêler", that is covered, in a casserole or the oven, in its own juices, served for instance with a tomato sauce and a green pepper sauce, or a verdurette.
+{{mw-074-amadai}}
+## Good to know
+The flesh is soft and spoils quickly: open it, salt it early and keep it cold. For sashimi you need a fish sold to be eaten raw.
+{{t43-amadai-ecaillage}}
+
+## Glossary
+- 甘鯛 (amadai) tilefish
+- ぐじ (guji) Kyoto name for tilefish

@@ -1,0 +1,52 @@
+nom: Herbes et aromates frais
+japonais: 香草・薬味
+litteral: 
+romaji: kōsō, yakumi
+anglais: 
+francais: 
+en_clair: Shiso, gingembre, coriandre, basilic, persil, thym, ciboulette, raifort, wasabi.
+autres_noms: 
+theme: 
+liens: wasabi, decoupes-et-outils, yakumi
+pays: Japon
+saveur: 
+familles: herbe
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, herbe
+tome: 19, 32
+chapitre: 177, 295
+episode: 
+image: t19-menthe-pot.jpg
+planches: t19-menthe-pot.jpg | Un pied de menthe poivrée : p.193; t19-menthe-feuille.jpg | Froisser la feuille pour sentir : p.193; t32-temari-shiso.jpg | Petite boule de sushi à la daurade et au shiso ciselé : p.118
+statut: à vérifier
+resume: Shiso, gingembre, coriandre, basilic, persil, thym, ciboulette, raifort, wasabi.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## Shiso
+Le shiso vert (ōba) parfume de nombreux plats ; le rouge colore les umeboshi. Son arôme (périlla-aldéhyde) ouvre l'appétit et conserve, d'où son rôle de garniture de sashimi. Ciselé plus fin qu'une aiguille, il se mêle au riz de temari-zushi à la daurade ; laver les feuilles avec soin avant de les couper.
+{{t32-temari-shiso}}
+## Menthe
+La menthe (hakka) n'est pas qu'un parfum de chewing-gum : au Vietnam, elle accompagne les plats comme les [[cha-gio]]. Froisser une feuille pour sentir son parfum. Sauge, aneth, origan et thym sont aussi de la partie.
+{{t19-menthe-pot}} {{t19-menthe-feuille}}
+## Autres herbes et aromates
+- **Gingembre** : racine très aromatique, en tisane quand on s'enrhume.
+- **Coriandre** (xiāngcài, pakuchi) : odeur forte qui divise ; les graines séchées, plus douces, sont indispensables au curry.
+- **Basilic** : d'Asie tropicale, vif et frais, avec huile d'olive, tomate, ail ; au Japon sous le nom de « mebōki » (ses graines gonflent en gelée).
+- **Persil** : méditerranéen, surtout en garniture ou haché ; plat (italien) ou frisé, arrivé au Japon par les Hollandais (« oranda-zeri »).
+- **Thym** : puissant, antiseptique, pour viandes et soupes ; il résiste à la longue cuisson.
+- **Ciboulette** (asatsuki d'Occident) : proche du négi, dans les œufs ou en finition.
+- **Raifort** : racine blanche râpée pour les viandes, base du wasabi en poudre.
+- **Wasabi** : le vrai se râpe ; poudres et tubes contiennent raifort et additifs ; volatil, il s'évapore dilué dans le shōyu.
+- **Poireau occidental** : gros, doux ; cuit, fondant et sucré.
+- **Câpres** : boutons de câprier méditerranéen confits au sel.
+
+## Lexique
+- 紫蘇 (しそ) shiso
+- 生姜 (しょうが) gingembre
+- 香菜 (こうさい) coriandre
+- バジリコ basilic
+- パセリ persil
+- タイム thym
+- ワサビ wasabi

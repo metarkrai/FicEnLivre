@@ -1,0 +1,19 @@
+nom: Shichimi tōgarashi
+japonais: 七味唐辛子
+en_clair: Mélange de sept épices où domine le piment.
+liens: 
+pays: Japon
+saveur: salé
+familles: légume
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+photos: mw-059-shichimi.jpg | œuf au shichimi
+notes_mw: oui
+
+## L'essentiel
+Le shichimi tōgarashi (七味唐辛子), « sept épices au piment », est aussi courant au Japon que le sel et le poivre en Occident : un mélange moulu légèrement piquant et acidulé (piment, sanshō, sésame, zeste, algue et graines selon les maisons), dont on saupoudre nouilles, bouillons ou œufs.
+{{mw-059-shichimi}}
+
+## Lexique
+- 七味唐辛子 (shichimi tōgarashi) sept épices au piment

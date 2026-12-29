@@ -1,0 +1,44 @@
+nom: Nama-fu: fresh wheat gluten
+en_clair: Soft dough made from wheat protein alone.
+resume: A flour dough is washed under water: the starch goes, the gluten stays, and gives nama-fu.
+legendes: Wheat flour in water: p.152 | Washing the dough under water: p.153 | The gluten that remains: p.154 | Simmered butterbur and nama-fu: p.149 | Mock fish of gluten and nori: p.65 | Mock chicken stir-fried with celery: p.66 | Slices browned in the pan | Grilling over charcoal
+legendes_photos: yomogi-fu
+
+## The essentials
+Nama-fu is fresh wheat gluten, a food of temple and Kyoto cooking, soft and very mild, naturally pale cream. After the war it even served as a makeshift "chewing gum".
+{{t17-fuki-namafu}}
+## Making it
+Knead a flour dough to build the gluten network, then wash it under water, changing the water as it turns white, until only gluten remains.
+{{t17-gluten-farine}} {{t17-gluten-lavage}} {{t17-gluten-boule}}
+## Types and dishes
+- Yomogi-fu (よもぎ麩), with mugwort.
+- Awafu, with millet, browned then glazed over embers (see [[awafu-tareyaki]]).
+- Chinese vegetarian cooking: mock "white fish" (with nori stuck on, fried then simmered with qing cai) and mock "chicken" stir-fried with celery (see [[suya-yuba]]).
+- Simmered with butterbur.
+{{mw-061-yomogi}} {{t55-awafu-poele}} {{t55-awafu-gril}} {{t53-faux-poisson}} {{t53-faux-poulet}}
+## Good to know
+Contains wheat: forbidden with coeliac disease. Does not keep long.
+
+## Simple recipe
+### Ingredients
+- 300 g strong flour (rich in protein)
+- 150 ml water and 1/4 teaspoon salt
+- 70 g shiratamako (granulated glutinous rice flour)
+- 30 ml extra water
+
+### Steps
+1. Mix the salted water into the flour, knead about 10 minutes then rest 1 hour covered.
+2. Work the ball in a basin of water, renewing the cloudy water, for 30 to 60 minutes.
+3. Weigh the gluten obtained: about 150 g is needed.
+4. Blend it with the glutinous rice flour and water, cover with a damp cloth and rest 1 hour.
+5. Shape a block, then steam about 20 minutes on baking paper.
+6. Cool in water, wipe and cut with a wet knife.
+
+## Detailed recipe
+**With fuki** (butterbur, a stem with a fresh bitter taste): simmer prepared lengths of fuki and balls of nama-fu in a light dashi with light soy sauce. The balls can be decorated with coloured threads, like a temari ball.
+
+## Glossary
+- 生麩 (なまふ) fresh gluten
+- グルテン gluten
+- 蕗 (ふき) Japanese butterbur
+- よもぎ麩 (yomogi-fu) mugwort gluten

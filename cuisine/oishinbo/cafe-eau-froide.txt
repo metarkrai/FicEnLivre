@@ -1,0 +1,44 @@
+nom: Café à l’eau froide (Dutch coffee)
+japonais: 水出しコーヒー
+litteral: 
+romaji: 
+anglais: Cold-drip coffee
+francais: 
+en_clair: Du café extrait goutte à goutte à l’eau froide pendant des heures.
+autres_noms: 
+theme: 
+liens: cerise-de-cafe
+pays: Japon
+saveur: salé
+familles: boisson
+type: fabrication
+etiquettes: café, eau froide, goutte à goutte
+tome: 54
+chapitre: 491
+pages: 
+episode: 
+image: t54-dripper.jpg
+planches: t54-dripper.jpg | Le goutte-à-goutte d’eau froide : p.7; t54-boule-eau.jpg | La boule de verre remplie d’eau : p.12; t54-verre-cafe.jpg | Le café froid servi au verre : p.13; t54-bain-marie.jpg | Le pichet réchauffé au bain-marie : p.16
+statut: à vérifier
+resume: Une extraction lente qui garde le parfum du grain fraîchement torréfié.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://coffee-labo.co.jp/recipe/cold-brew/
+verification: tome 54 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Un collectionneur montre son appareil en verre, le « Dutch coffee ». On met dans l’entonnoir du café fraîchement torréfié et moulu, dans la boule de l’eau douce (ou filtrée), et on règle le robinet à environ une goutte par seconde : il faut une douzaine d’heures. L’eau bouillante fait perdre le parfum et rend amer ; à froid, le goût reste net. On le boit frais, avec de la crème ou du sirop si on veut ; pour le boire chaud, on réchauffe le pichet au bain-marie. Le personnage recommande de moudre de façon à retirer la pellicule du grain, sinon le café prend une âcreté.
+
+## À savoir
+Gardez l’extrait au réfrigérateur et buvez-le dans les 3 à 4 jours. Sans appareil, la macération à froid donne un résultat proche.
+
+## Recette simple
+### Ingrédients
+- 50 g de café fraîchement torréfié, mouture grossière
+- 500 ml d’eau douce ou filtrée
+
+### Étapes
+1. Mettez le café moulu dans un bocal (ou dans l’entonnoir de l’appareil).
+2. Versez l’eau froide (goutte à goutte : environ 1 goutte par seconde, 12 heures).
+3. En macération, laissez 8 à 12 heures au réfrigérateur, sans dépasser 12 heures.
+4. Filtrez avec un filtre en papier ou un linge fin.
+5. Servez frais, à allonger d’eau si le concentré est trop fort.

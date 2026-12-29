@@ -1,0 +1,86 @@
+nom: Thés et boissons alcoolisées
+japonais: 茶・酒
+litteral: 
+romaji: cha, sake
+anglais: 
+francais: 
+en_clair: Thé noir, poudre de thé, bancha, matcha, saké pur riz, whisky, vodka, vins, calvados, xérès, gin, rhum, soda.
+autres_noms: 
+theme: 
+liens: sake, whisky, matcha, hojicha, the-noir, vanilla-ice
+pays: Japon
+saveur: 
+familles: boisson
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, boisson
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Thé noir, poudre de thé, bancha, matcha, saké pur riz, whisky, vodka, vins, calvados, xérès, gin, rhum, soda.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les boissons.
+
+## Détail
+### Thé noir
+Des feuilles cueillies, fermentées et séchées ; le thé chinois est arrivé en Europe au XVIIe siècle et est devenu le thé noir au goût anglais. Les feuilles noircissent en fermentant naturellement ; le thé japonais, lui, est chauffé pour arrêter la fermentation.
+
+### Konacha
+Poudre de thé vert récupérée à la fin du travail du thé. Infusion très foncée mais goût net et frais ; c'est le « agari » des sushis : il rafraîchit la bouche et réduit l'odeur de poisson.
+
+### Bancha
+Pas seulement un thé bon marché : feuilles récoltées après l'été, ou écartées lors de la fabrication du sencha. À l'origine, nom du thé de tous les jours ; Kyō-bancha, Awa-bancha… selon les régions. Se torréfie à sec.
+
+### Matcha
+Feuilles ombragées, cuites à la vapeur, non roulées, séchées, moulues à la meule de pierre. On boit la feuille entière : tanin, catéchines. Meilleur = vert vif (couleur de fauvette).
+
+### Saké
+Deux grandes catégories : pur riz (junmai) et avec alcool ajouté. Le pur riz est plus souple, plus délicat. Ginjō, etc. : riz poli fortement. Le junmai s'accorde à de nombreux plats.
+
+### Whisky
+Distillat de malt, du mot celtique « eau de vie » ; le scotch est célèbre. Single malt (un seul orge maltée), grain (maïs, etc.), blend (mélange).
+
+### Vodka
+Eau-de-vie de céréales d'Europe de l'Est, plus de 40°. Apparue en Russie vers le XIIe siècle ; répandue après la révolution de 1917 quand des Russes exilés à Paris en ont fabriqué.
+
+### Vin rouge
+Raisins fermentés avec peau et pépins ; plus de tanin, donc plus astringent et sec ; à environ 18 °C.
+
+### Vin blanc
+Jus de raisin blanc pressé seul ; plus léger ; sec à environ 10 °C, doux à environ 6 °C.
+
+### Calvados
+Eau-de-vie de cidre du Calvados (Normandie) ; apéritif, digestif, pâtisserie. Appellation contrôlée comme le vin ou le fromage.
+
+### Xérès (sherry)
+Vin blanc d'Andalousie autour de Jerez ; seul celui de là-bas porte ce nom. Doux en digestif, sec en apéritif, frais ; aussi en cuisine.
+
+### Gin
+Dit « inventé par les Hollandais, raffiné par les Anglais, glorifié par les Américains » : incolore, net, au genièvre ; à l'origine remède d'un médecin hollandais.
+
+### Rhum
+Mélasse de canne fermentée et distillée, caramel ajouté ; Antilles, très consommé en Amérique latine ; 40 à 50°. Pâtisserie.
+
+### Hōbeop-ju (法酒)
+Alcool coréen de riz gluant, aux règles de fabrication et de dégustation strictes ; goût proche du saké.
+
+### Eau gazeuse
+Eau où du CO₂ est dissous, artificielle ou naturelle (source). Ajoutée aux alcools, ses bulles rafraîchissent.
+
+### Glace salée
+Mélanger de la glace et du sel abaisse vite la température (mélange réfrigérant). Avec du chlorure de calcium, jusqu'à −55 °C ; dry ice et éthanol, jusqu'à −72 °C (chiffres du jeu).
+
+## Lexique
+- 紅茶 (こうちゃ) thé noir
+- 粉茶 (こなちゃ) thé en poudre
+- 番茶 (ばんちゃ) bancha
+- 抹茶 (まっちゃ) matcha
+- 純米酒 (じゅんまいしゅ) saké pur riz
+- ウイスキー whisky
+- ワイン vin

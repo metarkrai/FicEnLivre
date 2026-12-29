@@ -1,0 +1,49 @@
+nom: Pain frit au bacon, jambon cru et œufs frits, à la basque
+japonais: 揚げパンと目玉焼き
+litteral: 
+romaji: 
+anglais: Basque fried bread with bacon, ham and eggs
+francais: 
+en_clair: Des dés de pain frits, mêlés à l’ail, au bacon et au jambon cru, sous des œufs au jaune coulant.
+autres_noms: 
+theme: 
+liens: oeuf-au-plat
+pays: Espagne
+saveur: salé
+familles: œuf, pain
+type: plat
+etiquettes: espagnol, petit déjeuner
+tome: 59
+chapitre: 537
+pages: 
+episode: 
+image: t59-migas-ingredients.jpg
+planches: t59-migas-ingredients.jpg | Pain, œufs, bacon et jambon cru : p.39; t59-migas-pain-frit.jpg | Les dés de pain frits à l'huile : p.40; t59-migas-pain-ajoute.jpg | Le pain rejoint bacon, jambon et ail : p.41; t59-oeufs-huile.jpg | Les œufs arrosés d'huile chaude : p.42; t59-migas-plat.jpg | Les œufs posés sur le pain : p.43
+statut: à vérifier
+resume: Un plat de maison appris au Pays basque espagnol, fait avec du pain, des œufs et du porc salé.
+note_interne: Recette du manga reconstituée ; quantités recoupées avec des migas aux œufs publiées.
+sources: https://jamesbeard.org/recipes/migas-con-huevo-frito/print
+verification: tome 59 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Un vieux cuisinier japonais prépare ce plat devant son apprenti, qui doute que l’Australie puisse lui apprendre quoi que ce soit. Il l’a appris de gens de la campagne, au Pays basque espagnol. Le pain boit l’huile parfumée par l’ail, le bacon et le jambon, puis le jaune d’œuf vient lier le tout. En Espagne, ce type de plat au pain s’appelle des « migas ». Voir aussi [[oeuf-au-plat|l’œuf au plat japonais (medamayaki)]].
+
+## À savoir
+L’œuf au jaune coulant reste presque cru : pour un jeune enfant, une femme enceinte ou une personne fragile, cuire le jaune à cœur. L’huile de friture est très chaude : ne jamais laisser la poêle sans surveillance.
+
+## Recette simple
+### Ingrédients
+- 4 tranches de pain de mie ou de pain de la veille
+- 100 g de bacon (poitrine fumée)
+- 60 g de jambon cru
+- 2 gousses d’ail
+- Huile d’olive (environ 150 ml, en partie réutilisée)
+- 4 œufs
+
+### Étapes
+1. Coupez le pain en dés de 2 cm et faites-les dorer dans l’huile, puis égouttez.
+2. Coupez le bacon et le jambon en lanières ; faites le bacon bien croustillant et jetez sa graisse.
+3. Dans une poêle propre avec un filet d’huile d’olive, chauffez l’ail haché, puis ajoutez le bacon et, à la fin, le jambon cru, à peine chauffé.
+4. Ajoutez le pain et mélangez pour qu’il boive l’huile parfumée ; répartissez dans des petites cocottes.
+5. Chauffez une bonne couche d’huile, cassez les œufs et arrosez-les d’huile à la louche : le blanc gonfle, le jaune reste coulant.
+6. Posez les œufs sur le pain et percez le jaune à table.

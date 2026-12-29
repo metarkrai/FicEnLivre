@@ -1,0 +1,44 @@
+nom: Maquereau (saba)
+japonais: 鯖
+litteral: 
+romaji: saba
+anglais: mackerel
+francais: maquereau
+en_clair: Poisson dit commun, superbe quand il est sédentaire.
+autres_noms: 
+theme: poisson-cru
+liens: anisakis, sabazushi, cuisine-des-restes
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+etiquettes: 
+tome: 2, 13, 15
+chapitre: 16, 118, 140
+episode: 6
+image: t02-saba-1.jpg
+planches: t02-saba-1.jpg | Le maquereau pris ; t02-saba-2.jpg | Chez le sushiya ; t02-saba-3.jpg | En sashimi; t15-saba-ume-bol.jpg | Les prunes salées du maquereau au miso : p.202; t15-saba-ume.jpg | Umeboshi gorgée du goût du maquereau : p.203
+statut: à vérifier
+sources: 
+resume: Poisson dit commun, superbe quand il est sédentaire.
+saison: été, automne
+photos: mw-016-shimesaba.jpg | Shime-saba ; mw-016-matsuwa.jpg | Maquereaux Matsuwa
+notes_mw: oui
+
+## L'essentiel
+Certains maquereaux (鯖, saba) restent près des rochers de Hayama au lieu de migrer : gras, parfumés, rarissimes, pêchés à la ligne avec de petits anchois vivants. Ils rappellent le Matsuwa saba, appellation de maquereaux de Kanagawa au ventre doré. Le ma-saba est à son meilleur en automne ; le goma-saba, tacheté, fraie vers la fin de l'hiver et se mange en été.
+{{t02-saba-1}} {{mw-016-matsuwa}}
+## À table
+Rarement cru : son goût fort supporte le vinaigre, qui le conserve sans l'écraser (à la différence de la daurade ou du thon). C'est le shime-saba (しめ鯖), salé puis vinaigré. En version pressée : [[sabazushi]].
+{{mw-016-shimesaba}} {{t02-saba-2}} {{t02-saba-3}}
+## Au miso, avec une prune
+Une umeboshi mijotée avec le poisson atténue son odeur et prend son goût.
+{{t15-saba-ume-bol}} {{t15-saba-ume}}
+## À savoir
+**Ne pas le manger cru** à la maison : risque élevé d'[[anisakis]], que le vinaigre ne détruit pas, et dégradation rapide (histamine).
+
+## Lexique
+- 鯖 (さば) maquereau
+- 釣る (つる) pêcher à la ligne
+- 下魚 (げざかな) poisson ordinaire
+- しめ鯖 (shime-saba) maquereau mariné au vinaigre

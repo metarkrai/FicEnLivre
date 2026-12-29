@@ -1,0 +1,28 @@
+nom: Natto
+en_clair: Stringy fermented soybeans.
+resume: Stringy fermented soybeans.
+litteral: beans put by (etymology debated)
+legendes:  | Mixing the natto | Mixing the natto again | Pouring the tea | The threads of chopped natto | Well-mixed natto threads | Soy sauce comes only afterwards | Stirring the natto: p.12 | Natto with wasabizuke on rice: p.129 | Nattō on Thai rice
+legendes_photos: stringy natto
+
+## The essentials
+Nattō (納豆) is cooked soybeans fermented by Bacillus subtilis var. natto, a bacterium that survives even boiling water as endospores. Strong smell, beans linked by long strings. The usual kind is itohiki nattō (糸引き納豆), the stringy nattō of Kantō; Daitokuji nattō, dry-fermented and salty, is not stringy and resembles Chinese douchi (see [[paigu-douchi]]).
+{{mw-066-natto}} {{t48-natto}}
+## Choosing it
+Fresh-made. Straw-packed nattō seems to smell milder than the tray kind (see [[natto-wara]]).
+## Beating it
+First alone, at length, with chopsticks, until white threads wrap every bean; shōyu comes afterwards, as added first it stops the threads forming. Mustard (karashi) tames the smell: its essential oil reacts with ammonia into compounds less sharp to the nose.
+{{ds-etape-0006}} {{t22-natto-fils}} {{t27-natto-fils}} {{t27-shoyu}}
+## At table
+- On hot rice, with mustard and scallion; some think egg yolk and scallion are unnecessary.
+- Finely chopped by knife, with cold tofu ([[oyako-dofu]]), or with [[wasabizuke|wasabi-zuke]] and soy sauce on piping hot rice.
+- On Thai rice, whose aroma it completes.
+- As chazuke: beaten until smooth (a little shōyu each time it stiffens), mustard and scallion, on warm rice, then tea poured over.
+{{ds-etape-0007}} {{ds-etape-0008}} {{ds-055-large}} {{t61-natto-riz}} {{t49-natto-riz-thai}}
+For 1 serving: 50 g nattō, 1 tbsp scallion, 1 tsp shōyu, mustard to taste, 1 tbsp powdered tea, 100 g cooked rice.
+## Good to know
+Very rich in vitamin K: seek medical advice if on anticoagulants.
+
+## Glossary
+- 納豆 (nattō) fermented soybeans
+- 糸引き納豆 (itohiki nattō) stringy nattō

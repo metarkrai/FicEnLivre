@@ -1,0 +1,46 @@
+nom: Riz aux shirasu frais
+japonais: 釜揚げしらすご飯
+litteral: 
+romaji: 
+anglais: Rice with fresh shirasu
+francais: 
+en_clair: Des alevins juste pochés sur du riz vinaigré, avec shiso et sésame.
+autres_noms: 
+theme: 
+liens: shiso, shirasu-aburaage-don
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: shirasu, shiso, sésame
+tome: 53
+chapitre: 489
+pages: 
+episode: 
+image: t53-shirasu.jpg
+planches: t53-shirasu.jpg | Le riz aux alevins fraîchement pochés : p.177
+statut: à vérifier
+resume: La fraîcheur du port : alevins tièdes, shiso et sésame grillé.
+note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
+sources: https://delishkitchen.tv/recipes/381143725671186926
+verification: tome 53 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les shirasu kamaage sortent de l’eau salée bouillante, moelleux. On les pose sur du riz vinaigré avec du [[shiso]] vert en filaments et du sésame grillé. Voir aussi [[shirasu-aburaage-don]], avec aburaage et daikon râpé.
+
+## À savoir
+Les alevins se gâtent vite : mangez-les le jour même et gardez-les au froid. Allergène : poisson.
+
+## Recette simple
+### Ingrédients
+- 2 bols de riz chaud
+- 1 cuillère à soupe de vinaigre de riz, 1 cuillère à café de sucre, 1 pincée de sel
+- 80 g de shirasu pochés
+- 4 feuilles de shiso
+- 1 cuillère à soupe de sésame grillé
+
+### Étapes
+1. Assaisonnez le riz chaud avec le vinaigre, le sucre et le sel.
+2. Taillez le shiso en filaments.
+3. Posez les shirasu sur le riz.
+4. Parsemez de shiso et de sésame.

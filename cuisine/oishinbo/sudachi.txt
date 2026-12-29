@@ -1,0 +1,25 @@
+nom: Sudachi
+japonais: 酢橘
+romaji: sudachi
+anglais: sudachi citrus
+francais: sudachi
+en_clair: Petit agrume vert japonais, très acidulé.
+liens: ayu-papillote
+pays: Japon
+saveur: acide
+familles: fruit
+type: ingrédient
+tome: 2
+chapitre: 13
+statut: à vérifier
+resume: Agrume japonais vert, frais et acide, spécialité de Tokushima.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-013-sudachi.jpg | Sudachi
+notes_mw: oui
+
+## L'essentiel
+Le sudachi (スダチ) est un petit agrume vert japonais, à peu près aussi frais et léger que le yuzu, avec l'acidité des citrons verts. On le presse sur les poissons et les plats. C'est la spécialité de Tokushima.
+{{mw-013-sudachi}}
+
+## Lexique
+- スダチ (sudachi) petit agrume vert

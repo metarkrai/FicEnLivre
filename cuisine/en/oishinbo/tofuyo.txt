@@ -1,0 +1,16 @@
+nom: Tōfuyō
+en_clair: Fermented tofu from Okinawa.
+resume: Fermented tofu from Okinawa.
+litteral: refined tofu preparation
+legendes: A cube of tōfuyō, taken with the tip of a small stick | Drying the cubes, koji and the ageing jar | The orange-tinted flesh under the surface | Tofuyo cubes in their jar: p.242
+
+## The essentials
+An Okinawa speciality: dried tofu cubes aged about six months in rice koji and red koji with awamori. A melting, powerful paste, like cheese kneaded with sake; the orange tint comes from red koji. Its aroma wakes something asleep in the body.
+{{t28-tofuyo-bol}} {{t28-tofuyo-coupe}} {{t47-tofuyo-bocal}}
+## Making it
+Cubes dried in the shade, turned every 2 to 3 hours until sticky, washed in awamori, then steeped in the koji thinned with awamori.
+{{t28-tofuyo-etapes}}
+## Tasting
+In tiny bites, off the tip of a pick.
+## Good to know
+No home recipe: the fermentation needs real skill, and badly made red koji can hold a toxin (citrinin).

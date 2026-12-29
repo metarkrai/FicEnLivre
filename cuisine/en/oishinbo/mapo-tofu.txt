@@ -1,0 +1,11 @@
+nom: Mapo tofu
+en_clair: Tofu in a spicy Sichuan sauce.
+resume: Tofu in a spicy Sichuan sauce.
+litteral: pockmarked old woman's tofu
+legendes: Mapo tofu in the lunch box
+
+## The essentials
+Tofu, minced meat, chilli bean paste (doubanjiang) and Sichuan pepper. It has its place in a lunch box beside burdock beef and curried potatoes.
+{{t49-mapo-boite}}
+## Technique
+Poach the tofu in salted water before saucing; thicken with starch.

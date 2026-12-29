@@ -1,0 +1,25 @@
+nom: Kobu-cha (infusion de kombu)
+japonais: こぶ茶
+romaji: kobucha
+anglais: kelp tea
+francais: kobu-cha (infusion de kombu)
+en_clair: Boisson chaude au kombu.
+liens: gyokuro, kombu
+pays: Japon
+saveur: salé
+familles: algue
+type: boisson
+tome: 4
+chapitre: 34
+statut: à vérifier
+resume: Kombu infusé dans l'eau chaude.
+sources: chapitre ; notes de Mugiwara325
+photos: mw-034-kobucha.jpg | Kobu-cha
+notes_mw: oui
+
+## L'essentiel
+Le kobu-cha (コブ茶) est une infusion d'algue kombu dans l'eau chaude. Au Japon on l'appelle parfois « kombucha » ; ailleurs, ce mot désigne un thé fermenté par des levures et des bactéries, sans rapport avec l'algue.
+{{mw-034-kobucha}}
+
+## Lexique
+- コブ茶 (kobucha) infusion de kombu

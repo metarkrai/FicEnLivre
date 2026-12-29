@@ -1,0 +1,39 @@
+nom: Mirin
+japonais: 味醂
+litteral: 
+romaji: mirin
+anglais: mirin
+francais: 
+en_clair: Saké de cuisine sucré, à base de riz gluant.
+autres_noms: 本みりん (hon-mirin), みりん風調味料 (mirin-fū)
+theme: 
+liens: sake, koji, shochu, shoyu, katsudon
+pays: Japon
+saveur: sucré
+familles: condiment
+type: ingrédient
+etiquettes: assaisonnement, alcool
+tome: 4
+chapitre: 31
+episode: 20
+image: t04-mirin-g1.jpg
+planches: t04-mirin-g1.jpg | Le mirin et la sauce soja
+statut: à vérifier
+resume: Alcool sucré de riz gluant, de koji et d'alcool, qui donne brillance et rondeur aux sauces.
+note_interne: Chiffres de teneur : environ 14 % d'alcool et 45 % de sucres pour le hon-mirin, moins de 1 % d'alcool pour le mirin-fū.
+sources: 
+verification: 
+conservation: se garde longtemps
+photos: mw-070-mirin.jpg | le mirin de Mikawa
+notes_mw: oui
+
+## L'essentiel
+Le mirin est une sorte de saké moins alcoolisé et plus sucré, surtout employé en cuisine. Le vrai (hon-mirin) est fait de riz gluant, de [[koji]] de riz et d'alcool ([[shochu]]), fermentés plusieurs semaines, l'amidon devenant sucre : environ 14 % d'alcool et 45 % de sucres. Les produits « de type mirin » (mirin-fū) sont des mélanges de sirops, d'arômes et d'acides à moins de 1 % d'alcool, avec au moins 1,5 % de sel pour ne pas être classés comme boisson alcoolisée. Celui de Mikawa est une référence.
+{{mw-070-mirin}} {{t04-mirin-g1}}
+## En cuisine
+Il apporte sucre, brillant et rondeur, adoucit les odeurs du poisson et de la viande et aide l'assaisonnement à pénétrer. Pour chasser l'alcool, le porter à ébullition quelques instants avant d'ajouter le reste. À défaut, du saké et un peu de sucre, en moins rond.
+
+## Lexique
+- 味 (あじ) goût
+- 醂 (りん) caractère rare du mot mirin, évoque le sucre
+- 本 (ほん) vrai, authentique

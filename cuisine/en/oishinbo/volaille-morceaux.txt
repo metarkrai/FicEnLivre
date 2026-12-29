@@ -1,0 +1,39 @@
+nom: Chicken: cuts and offal
+en_clair: Thigh, breast, tenderloin, skin, liver, gizzard, heart, carcass, quail.
+resume: Thigh, breast, tenderloin, skin, liver, gizzard, heart, carcass, quail.
+## The essentials
+Each cut has its own cooking; the fresher offal is, the better (avoid blackish or oozing pieces).
+## Details
+### Thigh
+A hard-working muscle: firm, tasty, juicy. On the bone, simmered whole, it gives more flavour; keeping the skin seals in the juice. Choose pink, glistening meat with no bad smell.
+
+### Breast (mune)
+Skinless, almost as light as the tenderloin; mild. Lean, so it dries out if overcooked: keep it soft.
+
+### Tenderloin (sasami)
+Tender, low in fat, mild taste, named after its bamboo leaf shape. A brief pass through hot water (yubiki) makes it soft outside, firm inside, tastier.
+
+### Skin
+Its fat contains linoleic acid; rich in collagen and vitamin A. The best is the neck (seseri), thin, tender, not very fatty.
+
+### Liver
+The most tender of the offal, rich in iron, vitamin A and folate, low in calories. Well purged of its blood and very fresh, it no longer smells and is even eaten raw.
+
+### Gizzard (sunagimo)
+Muscle covering the stomach; birds, having no teeth, grind with gravel. Crunchy, high in protein, low in calories. Fresh, it is bluish; to sauté, fry or simmer, or even raw (crunchy).
+
+### Heart (hatsu)
+Small round muscle, crunchy, discreet in taste; a good introduction for those who dislike liver.
+
+### Carcass (torigara)
+The remaining bones: a light, economical stock, the base of family soups and ramen. Rich in glutamate, lower in collagen than pork bone, so a clear broth, not cloudy.
+
+### Quail
+Small 15 cm bird of the pheasant family. Meat stronger than chicken, without excess. Minced with the bone into balls, fried, roasted. Its eggs are more nutritious than hens' eggs.
+## Glossary
+- 鶏もも (とりもも) thigh
+- ささみ tenderloin
+- 砂肝 (すなぎも) gizzard
+- ハツ heart
+- 鶏ガラ (とりがら) carcass
+- せせり neck skin

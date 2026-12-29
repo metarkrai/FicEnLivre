@@ -1,0 +1,45 @@
+nom: Pork and Chinese cabbage stir-fry
+en_clair: Pork and cabbage stir-fried in a wok, the pork first passed through oil.
+resume: A simple stir-fry whose secret is first passing the marinated pork through warm oil, then finishing it with the cabbage on high heat.
+legendes: | Preparing, Making the seasoning | Passing through oil | Finishing | Pork and napa cabbage stir-fry: p.29 | Pork cut into strips: p.43 | Pork passed through warm oil: p.43 | Draining the pork after the oil: p.44 | Tossing the cabbage with the pork: p.44
+
+## The essentials
+Stir-fried pork and Chinese cabbage: the meat goes through oil first ("abura-doshi", see [[cuissons-et-feu]]), which keeps it tender while the cabbage stays crisp. A simple Chinese-restaurant dish that can bring back a first love.
+{{t53-sautes}} {{ds-004-large}}
+## Technique
+1. Lean pork in roughly 1 cm sticks, marinated with soy, oil, ginger juice and starch.
+2. About 1 minute in plenty of oil at 120-140 °C, then drain.
+3. In a very hot wok with a little fresh oil: the pork, then the cabbage when the meat is nearly done.
+4. Pour the ready-mixed sauce round and finish fast over high heat.
+{{t53-porc-emince}} {{ds-etape-0440}} {{t53-huile}} {{ds-etape-0441}} {{t53-egoutter}} {{t53-sauter}} {{ds-etape-0442}}
+
+## Simple recipe
+### Ingredients (game quantities, serves 1)
+- Chinese cabbage: 1/4 head
+- pork leg: 200 g
+- oil: 500 ml
+- oil: to taste
+
+Sauce:
+- shoyu: 1 teaspoon
+- ginger: 1 piece
+- starch: 2/3 tablespoon
+- oil: 3 tablespoons
+
+Seasoning:
+- shoyu: 1.5 tablespoons
+- salt: a little
+- sugar: 1 tablespoon
+- sake: 1 tablespoon
+
+### Steps
+1. Marinate the pork 10 min in the marinade.
+2. Heat the wok, oil at 120-140 °C: pass the pork 1 min, drain it.
+3. Pour off most of the oil and heat the wok thoroughly.
+4. Fresh oil: sauté the pork, add the cabbage on high heat and toss quickly.
+5. When the cabbage softens a little, pour in the seasoning and toss fast.
+
+## Glossary
+- 炒める (いためる) to stir-fry
+- 油通し (あぶらどおし) passing through oil
+- 白菜 (はくさい) Chinese cabbage

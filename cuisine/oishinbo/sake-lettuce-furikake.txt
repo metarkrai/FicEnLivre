@@ -1,0 +1,65 @@
+nom: Saumon en rouleaux de laitue et furikake
+japonais: 鮭のレタス巻き、鮭のふりかけ
+litteral: 
+romaji: sake no retasu-maki, sake no furikake
+anglais: 
+francais: 
+en_clair: Saumon salé en soboro mayonnaise-poivre roulé dans la laitue, et furikake maison.
+autres_noms: 
+theme: 
+liens: riz
+pays: Japon
+saveur: salé
+familles: 
+type: plat
+etiquettes: jeu DS, saumon
+tome: 
+tome_jeu_ds: 67
+chapitre: 
+episode: 
+image: ds-081-sq.jpg
+planches: ds-081-large.jpg |; ds-etape-0171.jpg | Griller et émietter le saumon salé, Préparer le saumon et les ingrédients; ds-etape-0172.jpg | Mêler à la mayonnaise; ds-etape-0173.jpg | Envelopper dans la laitue; ds-etape-0174.jpg | ; ds-etape-0175.jpg | Réduire en furikake; ds-etape-0170.jpg | 
+statut: à vérifier
+resume: Saumon salé grillé, émietté au suribachi et lié à la mayonnaise, roulé dans la laitue ; furikake de saumon au sésame et au sansho.
+note_interne: Fiche tirée du jeu DS (recette n°81) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°81
+verification: 
+
+## L'essentiel
+Saumon salé grillé, émietté et mêlé à la mayonnaise, roulé dans une laitue croquante ; et un furikake de saumon.
+{{ds-081-large}} {{ds-etape-0170}} {{ds-etape-0171}}
+## Rouleaux
+Tremper la laitue dans l'eau froide, bien l'essuyer, puis rouler le saumon : croquant et moelleux.
+{{ds-etape-0172}} {{ds-etape-0173}} {{ds-etape-0174}}
+## Furikake
+Saumon mixé, sésame, nori, sanshō, shichimi, chenpi (écorce de mandarine), shiso vert en julienne ajouté au dernier moment. Moudre d'abord le saumon seul, puis le reste : les parfums ressortent mieux.
+{{ds-etape-0175}}
+
+## Recette simple
+### Ingrédients (quantités du jeu, pour 2 personnes)
+
+Rouleaux de laitue :
+- saumon salé : 2 tranche(s)
+- laitue : selon le goût
+- mayonnaise : 3–4 c. à soupe
+- poivre : un peu
+
+Furikake de saumon :
+- saumon salé : 2 tranche(s)
+- shiso vert : 1 botte(s)
+- sésame moulu : 3 c. à soupe
+- sansho en poudre : 1/3 c. à café
+- nori : 1 c. à soupe
+- piment en poudre (ichimi) : 1/3 c. à café
+- poudre de peau de mandarine (chenpi) : 1/3 c. à café
+
+### Étapes
+1. Émiettez le saumon, écrasez-le au suribachi, liez de mayonnaise, poivrez bien.
+2. Enroulez dans la laitue.
+3. Furikake : mêlez saumon mixé, sésame, nori, sansho, shichimi, chenpi.
+4. Ajoutez le shiso en julienne juste avant de manger.
+
+## Lexique
+- 鮭 saumon
+- ふりかけ furikake
+- 山椒 sansho

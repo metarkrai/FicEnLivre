@@ -1,0 +1,48 @@
+nom: Bœuf frit façon nanban sur demi-glace
+japonais: 牛肉の南蛮揚げ
+litteral: 
+romaji: 
+anglais: Nanban-style fried beef on demi-glace
+francais: 
+en_clair: De fines tranches de bœuf maigre frites dans une pâte au curry, posées sur une sauce demi-glace qui bout dans un plat en fonte.
+autres_noms: 
+theme: 
+liens: curry-japonais
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: bœuf, friture, yōshoku, curry
+tome: 61
+chapitre: 554
+pages: 
+episode: 
+image: t61-boeuf-tranche.jpg
+planches: t61-boeuf-tranche.jpg | Le maigre de bœuf tranché fin : p.21; t61-boeuf-pate.jpg | La pâte au curry enrobe la viande : p.21; t61-demi-glace.jpg | La demi-glace versée sur la plaque en fonte : p.22; t61-nanban-age.jpg | Le bœuf frit sur la demi-glace qui bout : p.22
+statut: à vérifier
+resume: La spécialité d’un petit restaurant de cuisine occidentale à la japonaise.
+note_interne: Quantités reconstruites ; la recette consultée est un gyūkatsu (friture de bœuf) pour la température et la durée.
+sources: https://delishkitchen.tv/recipes/224859549662708755
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des tranches de bœuf maigre sont salées, poivrées, farinées, puis trempées dans une pâte d’œuf, d’eau et de farine parfumée au [[curry-japonais|curry]]. Elles sont frites dans beaucoup d’huile jusqu’à être croustillantes. La demi-glace est versée dans un plat en fonte avec des carottes, des haricots verts et des pommes de terre déjà cuits ; le bœuf est posé au milieu et le plat est servi dès que la sauce bout. Le manga appelle ces cuisines « yōshoku » : des plats venus d’Occident et adaptés au Japon.
+
+## À savoir
+Le plat en fonte reste brûlant longtemps : posez-le sur une planche et prévenez les convives. Huile à 180 °C, friture brève pour que la viande reste tendre.
+
+## Recette simple
+### Ingrédients
+- 300 g de bœuf maigre (rumsteck) en fines tranches
+- 1 œuf, 100 ml d’eau froide, 80 g de farine
+- 1 cuillerée à soupe de curry
+- 300 ml de demi-glace
+- carottes, haricots verts, pommes de terre cuits
+- huile à friture, sel, poivre
+
+### Étapes
+1. Salez et poivrez le bœuf, farinez-le légèrement.
+2. Mélangez l’œuf, l’eau, la farine et le curry.
+3. Trempez chaque tranche et faites-la frire 1 à 2 minutes à 180 °C.
+4. Faites chauffer le plat en fonte, versez la demi-glace et les légumes.
+5. Posez le bœuf au centre et servez quand la sauce bout.

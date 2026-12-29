@@ -1,0 +1,26 @@
+nom: Korean cuisine
+en_clair: Fermentation, chilli, grills, soups.
+resume: Fermentation, chilli, grills, soups.
+legendes: Another jjim: with crab | Korean dishes without chilli: p.63 | The mul-kimchi broth
+legendes_photos: smoked salmon | sea urchin pasta | geutjeot, fermented abalone innards
+
+## The essentials
+Korean cooking is not all chilli: egg-battered fish, spring onion pancakes and simmered shank do without it. See [[kimchi]], [[jjigae]], [[samgyetang]], [[galbi]].
+{{t55-sans-piment}}
+## Ways of cooking
+- Jjigae: stew in a pot (see [[jjigae]]).
+- Jjim: steamed or braised, like [[galbi-jjim-tako]] or crab.
+- [[jeon]]: egg-coated pieces fried in a pan.
+- Sweets: [[yaksik]], [[sujeonggwa]].
+- Vegetables: [[mul-kimchi]], [[geotjeori]].
+{{t22-jjim-crabe}}
+{{t50-mul-bouillon}}
+
+## Among Koreans in Japan
+They eat [[tachiuo|raw cutlassfish]] wrapped in a leaf with gochujang and garlic, [[tetchan-nabe]] with large intestine and [[gopchang-guk]], a red but mild offal soup.
+## At a grand hotel table
+Smoked salmon, caviar pie, sea urchin ravioli (illustrated here by pasta) and geutjeot (게웃젓), salted fermented abalone innards.
+{{mw-084-saumon}} {{mw-084-oursin}} {{mw-084-geutjeot}}
+
+## Glossary
+- 게웃젓 (geutjeot, coréen) fermented abalone innards

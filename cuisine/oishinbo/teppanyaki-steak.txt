@@ -1,0 +1,46 @@
+nom: Steak au teppan (plaque chauffante)
+japonais: 鉄板焼きステーキ
+litteral: 
+romaji: 
+anglais: Teppanyaki steak
+francais: 
+en_clair: Pièce de bœuf saisie sur une plaque de fer devant le convive.
+autres_noms: 
+theme: 
+liens: garlic-rice-gyu-don, cuissons-et-feu, plaque-chauffante
+pays: Japon
+saveur: salé
+familles: viande
+type: plat
+etiquettes: teppan, steak, plaque, bœuf
+tome: 58
+chapitre: 532
+pages: 
+episode: 
+image: t58-teppan-steak.jpg
+planches: t58-teppan-steak.jpg | Le steak sur la plaque : p.125; t58-teppan-gras.jpg | Le gras de bœuf pour la cuisson : p.131; t58-teppan-cuisson.jpg | Les steaks qui saisissent : p.132; t58-teppan-assiette.jpg | Servi sur une assiette chaude : p.133; t58-teppan-tranche.jpg | La découpe à la demande : p.133; t58-teppan-legumes.jpg | Haricots verts et shiitake grillés : p.135
+statut: à vérifier
+resume: Gras de bœuf pour la plaque, pas de découpe non demandée, assiette chaude.
+note_interne: Temps de cuisson usuels, non testés.
+sources: 
+verification: tome 58 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le jeune patron d’un restaurant de teppan voit son service critiqué puis corrigé. L’huile de salade, chauffée sur la plaque, prend une odeur d’oxydation : on graisse avec un morceau de gras de bœuf. On ne coupe pas la viande en dés sur le métal, ce qui fait fuir le jus et dessèche les morceaux. On la sert entière sur une assiette de céramique chauffée et l’on demande avant de la trancher. Le cuisinier règle enfin ses brûleurs pour avoir des zones plus ou moins chaudes : sinon un steak commandé saignant reste froid au centre. En accompagnement : haricots verts et shiitake grillés, puis un riz à l’ail au gras de bœuf.
+
+## À savoir
+La viande hachée ou recollée doit être cuite à cœur ; un steak entier peut rester rosé car les bactéries sont en surface.
+
+## Recette simple
+### Ingrédients
+- 2 steaks de 180 à 200 g (faux-filet ou filet)
+- 20 g de gras de bœuf
+- Sel, poivre
+- 150 g de haricots verts, 6 shiitake
+
+### Étapes
+1. Sortez la viande 30 minutes avant et séchez-la.
+2. Chauffez une plaque ou une poêle épaisse et frottez-la avec le gras.
+3. Salez puis saisissez 1 à 2 minutes par face.
+4. Déplacez vers une zone plus douce 2 à 4 minutes selon l’épaisseur.
+5. Servez sur une assiette chaude, entier, avec les légumes grillés.

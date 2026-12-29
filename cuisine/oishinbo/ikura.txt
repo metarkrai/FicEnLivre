@@ -1,0 +1,14 @@
+nom: Ikura (œufs de saumon)
+japonais: イクラ
+en_clair: Gros œufs de saumon orangés, salés ou marinés.
+liens: 
+pays: Japon
+saveur: salé
+familles: poisson
+type: ingrédient
+statut: à vérifier
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+photos: mw-048-ikura.jpg | ikura (œufs de saumon)
+
+## L'essentiel
+Détachés de leur membrane puis salés ou marinés dans la sauce soja. Servis sur riz ou en sushi.

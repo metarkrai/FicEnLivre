@@ -1,0 +1,47 @@
+nom: Bouillie de riz au bouillon d’os
+japonais: 鶏ガラと牛骨のスープのおじや
+litteral: 
+romaji: 
+anglais: Rice porridge in bone broth
+francais: 
+en_clair: Du riz mijoté dans un bouillon de poulet et de bœuf.
+autres_noms: 
+theme: 
+liens: cuisine-nausees, ramen
+pays: Japon
+saveur: salé
+familles: céréale
+type: plat
+etiquettes: bouillon, riz, ojiya
+tome: 51
+chapitre: 466
+pages: 
+episode: 
+image: t51-ojiya.jpg
+planches: t51-ojiya.jpg | La bouillie de riz à la ciboulette : p.66; t51-bouillon.jpg | Les os dans la marmite : p.66
+statut: à vérifier
+resume: Le bouillon se congèle et sert aussi pour les ramen.
+note_interne: Recette reconstituée d’après le manga seul, non testée.
+sources: 
+verification: tome 51 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On demande au boucher des carcasses de poulet et des os de bœuf, on en tire un bouillon qu’on congèle. On y met le riz cuit, on assaisonne au soja et on ajoute de la ciboulette ciselée.
+
+## À savoir
+Faites bouillir le bouillon longtemps, refroidissez-le vite et ne le gardez pas plus de 2 jours au réfrigérateur.
+
+## Recette simple
+### Ingrédients
+- 500 g de carcasses de poulet
+- 500 g d’os de bœuf
+- 3 litres d’eau
+- 300 g de riz cuit
+- Sauce de soja, ciboulette
+
+### Étapes
+1. Blanchissez les os et rincez.
+2. Couvrez d’eau et laissez frémir 4 heures en écumant.
+3. Filtrez, refroidissez, congelez en portions.
+4. Réchauffez, ajoutez le riz et mijotez 10 minutes.
+5. Assaisonnez et parsemez de ciboulette.

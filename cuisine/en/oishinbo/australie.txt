@@ -1,0 +1,18 @@
+nom: Australian cuisine
+en_clair: Australian and Aboriginal produce.
+resume: Australian and Aboriginal produce.
+legendes: A goat’s cheese: p.75 | A Moreton Bay bug | The spanner crab with its fan-shaped shell | The giant Tasmanian crab on its festive platter | Oyster beds on the Hawkesbury
+
+## The essentials
+Australia offers produce cookery from a land dreamed of as little polluted (claims dating from 1993). See [[barramundi]], [[marron]], [[witchetty]], [[kangourou]].
+## The North
+[[cuisine-aborigene|Aboriginal cooking]], [[crocodile-en-croute|crocodile en croûte]], [[raie-aborigene|stingray]] and [[fourmis-comestibles|ants]].
+## Tasmania and Western Australia
+[[saumon-tasmanie|Farmed salmon]], the air of Cape Grim, [[miel|leatherwood honey]], rainwater ([[eau]]), [[emeu-steak-pomme-poire|emu]], [[veau-de-lait-steak|milk-fed veal]], [[marron]], fruit (apples, [[nashi]]), plum wines and farm goat's cheese. Tasmanian giant crab.
+{{t40-fromage-chevre}} {{t59-crabe-geant}}
+## Queensland
+[[fruits-queensland|Tropical fruit]], [[truite-corail|coral trout]], [[crabe-spanner|spanner crab]], Moreton Bay bug, [[autruche|ostrich]], [[barramundi-paperbark|barramundi in bark]], [[poivre-vert|green pepper]] and [[cerise-de-cafe|coffee cherries]].
+{{t44-cigale}} {{t44-crabe-spanner}}
+## New South Wales
+Giant mushrooms ([[champignons]]), Hawkesbury oysters, soba of Tasmanian buckwheat ([[soba]]), [[truite-de-mer-confite|confit sea trout]], [[macadamia]], [[wallaby-steak|wallaby]], and even an [[osechi]] and a [[bento-jubako|bentō]] with local produce.
+{{t59-parc-huitres}}

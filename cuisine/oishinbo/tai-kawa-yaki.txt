@@ -1,0 +1,45 @@
+nom: Peau de daurade grillée sur riz
+japonais: 鯛の皮の炭火焼き
+litteral: 
+romaji: 
+anglais: Charcoal-grilled sea bream skin on rice
+francais: 
+en_clair: La peau retirée du poisson préparé en sashimi, grillée au charbon jusqu’à craquer, puis posée sur le riz brûlant avec un trait de sauce soja.
+autres_noms: 
+theme: 
+liens: tai-sashimi-jukusei, shoyu
+pays: Japon
+saveur: salé
+familles: poisson, sparidés
+type: plat
+etiquettes: daurade, peau, grillé, riz
+tome: 61
+chapitre: 559
+pages: 
+episode: 
+image: t61-peau-grillee.jpg
+planches: t61-peau-grillee.jpg | La peau de daurade grillée au charbon : p.131; t61-peau-riz.jpg | La peau croustillante sur le riz : p.131
+statut: à vérifier
+resume: Rien ne se perd : la peau est un régal à part entière.
+note_interne: 
+sources: 
+verification: tome 61 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La daurade (tai, famille des sparidés) est le poisson de fête au Japon ; la daurade royale et la dorade rose de nos côtes en sont les proches cousines. Après avoir levé les filets et retiré la peau pour le [[tai-sashimi-jukusei|sashimi]], on la grille sur la braise : on obtient un parfum grillé et un gras fondant côté chair. Versez une goutte de [[shoyu|sauce soja]] tant que la peau est chaude et mangez sur le riz.
+
+## À savoir
+Écaillez soigneusement avant de lever la peau. Le sashimi qui l’accompagne demande un poisson traité contre les parasites (congélation à -20 °C au moins 24 heures).
+
+## Recette simple
+### Ingrédients
+- la peau d’une daurade écaillée
+- 1 pincée de sel
+- quelques gouttes de sauce soja
+- riz chaud
+
+### Étapes
+1. Essuyez la peau, salez à peine.
+2. Posez-la à plat sur une grille au-dessus de braises ou sous un gril très chaud.
+3. Grillez 1 à 2 minutes par face jusqu’à ce qu’elle croustille.
+4. Posez sur le riz et ajoutez la sauce soja.

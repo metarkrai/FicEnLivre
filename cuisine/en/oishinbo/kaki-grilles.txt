@@ -1,0 +1,38 @@
+nom: Grilled oysters and their sauces
+en_clair: Oysters cooked on the grill or in the oven, with soy-sudachi, miso or sansho.
+resume: Three sauces for grilled oysters: soy and citrus, miso, sansho leaves and bottarga.
+litteral: grilled oysters
+legendes: Oysters ready to grill: p.155 | The oysters on the grill: p.156 | Grilled, with miso sauce: p.163 | With sansho and karasumi: p.192 | Warm oysters with saffron and lemongrass
+
+## The essentials
+A grilled oyster is basted with its own juice and eaten barely cooked, still soft.
+{{t20-huitre-grille-pose}} {{t20-huitre-grille}}
+## Accompaniments
+- Soy sauce, sake, sudachi juice (a small green citrus), sesame and spring onion.
+- Sendai red miso loosened with mirin and sudachi.
+- A reduction of the juice with grated sanshō leaves, under powdered bottarga.
+{{t20-huitre-miso}} {{t20-huitre-sansho}}
+## With saffron and lemongrass
+In Franco-Chinese cooking, rock oysters scented with a liqueur, a little soy, saffron and lemongrass go into the oven and are served barely warm, with the softness and aroma of a raw oyster.
+{{t33-huitres-safran}}
+## Good to know
+Barely cooked, an oyster is still raw as far as microbes (norovirus) go: buy oysters sold for eating raw. For fragile people, heat to 85-90 °C at the centre for 90 seconds.
+
+## Simple recipe
+### Ingredients (12 oysters)
+- 12 cupped oysters
+- **Citrus sauce**: 1 tablespoon soy, 1 of sake, 1 of sudachi or lime juice, a few drops of sesame oil, chopped spring onion
+- **Miso sauce**: 2 tablespoons miso, 1 of mirin, 1 teaspoon lime juice
+
+### Steps
+1. Open the oysters or lay them closed on the grill, cupped side down.
+2. Heat on high until the juice simmers at the edges, keeping the centre of the flesh barely set.
+3. Add the chosen sauce and let it heat a moment in the shell.
+4. Serve at once, using tongs: the shells burn.
+
+## Detailed recipe
+Sansho version: brush with sake and soy, put in the oven, remove the flesh, reduce the juice with grated sansho leaves, roll the oyster in grilled, pounded [[karasumi|karasumi]], then coat.
+
+## Glossary
+- 酢橘 (すだち) sudachi
+- 山椒 (さんしょう) Japanese pepper

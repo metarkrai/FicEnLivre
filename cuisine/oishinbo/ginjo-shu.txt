@@ -1,0 +1,32 @@
+nom: Ginjō et daiginjō
+japonais: 吟醸酒と大吟醸酒
+litteral: 
+romaji: 
+anglais: Ginjo and daiginjo sake
+francais: 
+en_clair: Un saké de riz très poli, brassé avec soin et au parfum fruité.
+autres_noms: 
+theme: 
+liens: sake, koji, junmai-shu, honjozo-shu, sake-classement
+pays: Japon
+saveur: salé
+familles: boisson
+type: notion
+etiquettes: saké, ginjo, daiginjo, riz poli
+tome: 54
+chapitre: 495
+pages: 
+episode: 
+image: t54-grains.jpg
+planches: t54-grains.jpg | Le riz poli de plus en plus petit : p.101; t54-lavage.jpg | Le riz lavé à la main : p.103; t54-koshiki.jpg | La cuisson du riz à la vapeur au koshiki : p.103; t54-koji-buta.jpg | Le koji préparé en petites caissettes : p.103; t54-pressurage.jpg | Le pressurage en sacs : p.104
+statut: à vérifier
+resume: Un riz usé jusqu’à 50 % ou moins pour le daiginjō.
+note_interne: Définitions recoupées sur le site de l’administration fiscale japonaise.
+sources: https://www.nta.go.jp/taxes/sake/hyoji/seishu/gaiyo/02.htm
+verification: tome 54 lu page par page ; fiche de repères
+
+## L'essentiel
+Le ginjō vient d’un riz poli à 60 % au plus (40 % retirés), le daiginjō à 50 % au plus. Les couches externes du grain portent des protéines ; le cœur est plus riche en amidon. Selon le manga, polir 30 % prend une dizaine d’heures, 50 % une quarantaine. Le ginjō se lave à la main, se cuit à la vapeur au koshiki, reçoit un [[koji]] préparé en petites caissettes, et se presse en sacs. Il est fragile à la chaleur et à la lumière : à garder au froid. Le personnage critique l’ajout d’alcool aux ginjō et préfère le junmai daiginjō.
+
+## À savoir
+L’alcool est à consommer avec modération ; il est à éviter pendant la grossesse. Les durées de polissage sont celles du récit.

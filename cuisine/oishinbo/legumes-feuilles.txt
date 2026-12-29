@@ -1,0 +1,78 @@
+nom: Légumes-feuilles et tiges
+japonais: 葉物野菜
+litteral: 
+romaji: hamono yasai
+anglais: 
+francais: 
+en_clair: Poireau japonais, nira, mizuna, chrysanthème comestible, chou chinois, bok choy, pousses de pois, laitue.
+autres_noms: 
+theme: 
+liens: epinard-japonais, mizutaki, mapo-tofu
+pays: Japon
+saveur: 
+familles: légume
+type: ingrédient
+etiquettes: jeu DS, dictionnaire des ingrédients, légume
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Poireau japonais, nira, mizuna, chrysanthème comestible, chou chinois, bok choy, pousses de pois, laitue.
+note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Notes du jeu sur les légumes-feuilles courants.
+
+## Détail
+### Négi (poireau japonais)
+Deux familles : le ha-negi (feuilles vertes) et le nebuka-negi (tige blanche, buttée). Le Kansai préfère le ha-negi, vif et parfumé ; le Kantō le nebuka, fondant et sucré, car le sol froid et pauvre rend le ha-negi dur. Wakegi : croisement de négi et d'oignon, multiplié par division de touffe, feuilles fines et parfum doux, pour les nuta et en condiment ; au Kantō, le mot désigne parfois le wake-negi, plus courant.
+
+### Nira (ciboulette chinoise)
+Odeur forte, réchauffe ; foie-nira sauté, farce de gyōza. Le ki-nira (jaune) est cultivé à l'abri de la lumière : doux et tendre.
+
+### Mizuna
+Feuille croquante sans âcreté, bon contre les odeurs de viande ; célèbre dans le hari-hari nabe. Cultivée depuis longtemps autour de Kyōto (le mibuna en est une variante).
+
+### Shungiku (chrysanthème comestible)
+Indispensable au nabe ; mangé seulement en Asie de l'Est.
+
+### Hakusai (chou chinois)
+Léger, riche en vitamines, fibres. Fines lanières avec une vinaigrette, ou cuit au bouillon, il est aussi un grand classique des tsukemono et des nabe. Il est arrivé au Japon au début de l'ère Meiji.
+
+### Chingensai (bok choy)
+Léger, sans amertume, croquant ; ne se défait pas à la cuisson : mijotés, sautés, soupes. Riche en calcium. Le type à tige blanche s'appelle paï-tsai.
+
+### Tōmyō (pousses de pois)
+Les feuilles les plus tendres du pois avant fleurs et fruits ; très employé en cuisine chinoise, cuit vite.
+
+### Takana
+Variété de moutarde (karashina) cultivée surtout au Kyūshū ; feuilles larges, charnues, piquantes. Salée et lacto-fermentée (takana-zuke), elle se mange telle quelle, dans un riz sauté ou des oyaki.
+
+### Laitue
+95 % d'eau. En France sautée, en Chine mijotée à la crème ou sautée. Son nom vient du latin pour « lait » (la sève).
+
+### Mitsuba
+Feuilles à trois lobes, parfumées, en garniture de soupes claires et de donburi ; consommée seulement en Chine et au Japon.
+
+### Seri
+Plante des marais, l'une des sept herbes du printemps ; parfum vif, amertume agréable.
+
+### Épinard
+Voir la fiche sur l'épinard ancien. Il contient de l'acide oxalique : modération.
+
+### Asatsuki
+Ciboule fine à saveur douce et couleur vive, en condiment.
+
+## Lexique
+- ねぎ négi
+- 白菜 (はくさい) chou chinois
+- 水菜 (みずな) mizuna
+- 春菊 (しゅんぎく) chrysanthème
+- 青梗菜 (チンゲンサイ) bok choy
+- 豆苗 (とうみょう) pousses de pois
+- 高菜 (たかな) takana
+- 三つ葉 (みつば) mitsuba

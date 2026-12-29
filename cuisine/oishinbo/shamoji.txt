@@ -1,0 +1,33 @@
+nom: Spatule à riz
+japonais: 杓文字
+litteral: 
+romaji: shamoji
+anglais: 
+francais: 
+en_clair: Spatule plate pour servir le riz et mélanger la vinaigrette du riz à sushi.
+autres_noms: 
+theme: 
+liens: riz, nigirizushi
+pays: Japon
+saveur: 
+familles: ustensile
+type: ustensile
+etiquettes: jeu DS, accessoire, riz
+tome: 
+chapitre: 
+episode: 
+image: 
+planches: 
+statut: à vérifier
+resume: Spatule plate pour servir le riz et mélanger la vinaigrette du riz à sushi.
+note_interne: Texte tiré des fiches d'aide du jeu DS, reformulé ; non recoupé hors du jeu.
+sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche outil n°12
+verification: Non recoupé en ligne (contenu du jeu DS).
+
+## L'essentiel
+Bout ovale, bois, bambou ou résine, rigide mais légèrement souple. Le riz cuit colle : tremper la spatule dans l'eau avant l'usage. Sert aussi à incorporer le vinaigre au riz de sushi. À Miyajima, un moine aurait lancé le shamoji comme souvenir de pèlerinage, sa forme évoquant le biwa de la déesse Benten.
+
+## Lexique
+- 杓文字 (しゃもじ) spatule à riz
+- 宮島 (みやじま) île de Miyajima
+- 酢飯 (すめし) riz vinaigré
