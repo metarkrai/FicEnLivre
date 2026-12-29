@@ -1,7 +1,7 @@
 nom: Okayu
 en_clair: Rice cooked in plenty of water.
 resume: Rice cooked in plenty of water.
-legendes: Okayu in an earthenware pot | Water mill polishing rice | Rice stored in a cold room | Seven-herb porridge | White porridge and its small side dishes | Crumbled beef with ginger | Hama-natto | Simmered butterbur stalks and clams | Simmered kombu cut into needles | Rice poured into the iron kettle | The bowl of okayu, with just salt | Sweet potato rice porridge: p.21 | Okayu in its earthenware pot
+legendes: Okayu in an earthenware pot | Water mill polishing rice | Rice stored in a cold room | Seven-herb porridge | White porridge and its small side dishes | Crumbled beef with ginger | Hama-natto | Simmered butterbur stalks and clams | Simmered kombu cut into needles | Rice poured into the iron kettle | The bowl of okayu, with just salt | Sweet potato rice porridge: p.21 | Okayu in its earthenware pot | Raw rice poured into the stock: p.126 | Beaten egg poured in a thin stream: p.127 | Egg porridge in its clay pot: p.127
 legendes_photos: okayu
 
 ## The essentials
@@ -17,6 +17,8 @@ Cook over very low heat without much stirring. Fresh rice gives a paler, more fr
 - Nanakusa-gayu: with seven herbs, on 7 January.
 - See also [[asagayu-hyotei]] and [[kyudai-gayu]].
 {{t21-nanakusa}} {{t48-imo-gayu}}
+- Western style, for the morning after: washed rice cooked from raw in plenty of lean beef stock in a clay pot; just before serving, beaten egg poured in a thread and quickly stirred with chopsticks, so it forms fine ribbons without coating the grains. Salt only, soy to scent if you like; overcooked egg turns hard and smelly.
+{{t63-riz-donabe}} {{t63-oeuf-file}} {{t63-gruau-oeuf}}
 
 ## Toppings
 Small, very tasty accompaniments to set on the porridge: lean beef simmered with ginger, sake and shoyu then crumbled (soboro); Hamamatsu hama-nattō (salted dry fermented black beans, see [[natto]]) chopped with a drop of shoyu; butterbur stems (kyarabuki) and clams simmered in shoyu, chopped together; simmered [[kombu]] in needles, tucked into the porridge and covered for 1 minute.

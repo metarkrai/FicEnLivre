@@ -13,12 +13,12 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, saumon
-tome: 
+tome: 63
 tome_jeu_ds: 67
-chapitre: 
+chapitre: 573
 episode: 
 image: ds-081-sq.jpg
-planches: ds-081-large.jpg |; ds-etape-0171.jpg | Griller et émietter le saumon salé, Préparer le saumon et les ingrédients; ds-etape-0172.jpg | Mêler à la mayonnaise; ds-etape-0173.jpg | Envelopper dans la laitue; ds-etape-0174.jpg | ; ds-etape-0175.jpg | Réduire en furikake; ds-etape-0170.jpg | 
+planches: ds-081-large.jpg |; ds-etape-0171.jpg | Griller et émietter le saumon salé, Préparer le saumon et les ingrédients; ds-etape-0172.jpg | Mêler à la mayonnaise; ds-etape-0173.jpg | Envelopper dans la laitue; ds-etape-0174.jpg | ; ds-etape-0175.jpg | Réduire en furikake; ds-etape-0170.jpg |; t63-laitue.jpg | Le saumon roulé dans la laitue : p.41; t63-epices.jpg | Sésame, sanshō et nori pour le furikake : p.42; t63-furikake.jpg | Le furikake de saumon au shiso : p.43
 statut: à vérifier
 resume: Saumon salé grillé, émietté au suribachi et lié à la mayonnaise, roulé dans la laitue ; furikake de saumon au sésame et au sansho.
 note_interne: Fiche tirée du jeu DS (recette n°81) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 2 pers.) ; les étapes sont reformulées. 
@@ -28,6 +28,8 @@ verification:
 ## L'essentiel
 Saumon salé grillé, émietté et mêlé à la mayonnaise, roulé dans une laitue croquante ; et un furikake de saumon.
 {{ds-081-large}} {{ds-etape-0170}} {{ds-etape-0171}}
+Avec du saumon salé en quantité, on en fait un menu entier : avec le saumon à la [[shiozake-kasuzuke|lie de saké]], ces rouleaux et ce furikake ont donné à la cantine de l’histoire un menu primé. La mayonnaise donne du corps au saumon grillé, la laitue reste croquante. Faute de mixeur, on broie au suribachi.
+{{t63-laitue}} {{t63-epices}} {{t63-furikake}}
 ## Rouleaux
 Tremper la laitue dans l'eau froide, bien l'essuyer, puis rouler le saumon : croquant et moelleux.
 {{ds-etape-0172}} {{ds-etape-0173}} {{ds-etape-0174}}

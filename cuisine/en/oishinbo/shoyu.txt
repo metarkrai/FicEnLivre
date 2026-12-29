@@ -2,7 +2,7 @@ nom: Soy sauce (shoyu)
 en_clair: Liquid seasoning of fermented soybeans and wheat.
 resume: Liquid seasoning of fermented soybeans and wheat.
 litteral: oil (juice) of fermented sauce
-legendes: The bottle of soy sauce: p.199 | Long-aged soy sauce: p.200
+legendes: The bottle of soy sauce: p.199 | Long-aged soy sauce: p.200 | The five soy sauces: p.9
 legendes_photos: Mitsuboshi soy sauce
 
 ## The essentials
@@ -13,8 +13,17 @@ Soybeans, wheat, salt and [[koji]]: fermentation in brine then pressing. Two fam
 - Usukuchi: pale but saltier.
 - Tamari: almost no wheat.
 {{t38-shoyu-bol}}
+- Shiro (white): very pale, mostly wheat.
+- Saishikomi (“double brewed”): brewed with unheated soy sauce instead of brine, thick and deep.
+{{t63-soja-cinq}}
 
 ## In cooking
 A long-matured natural sauce (whole soybeans, two summers of fermentation plus one more) brings plenty of glutamate, with a rounder taste and no marine smell: enough to rival nam pla in a broth.
+It is worked in many ways: ponzu-shoyu with cod milt, the reduced sauce (tsume) on sushi, tempura dip, happo stock with light soy. Before it, people salted with [[irizake]].
+
 ## Good to know
 Quick versions add hydrolysed protein, sugar or flavourings: read the ingredient list.
+
+## Glossary
+- 白醤油 (しろしょうゆ) white soy sauce
+- 再仕込み醤油 (さいしこみしょうゆ) double-brewed soy sauce

@@ -2,13 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 43
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 180
-
-## Tome 63 (2)
-
-- Okayu (`okayu`)
-- Umeboshi (`umeboshi`)
+- Fiches à compléter pour au moins un tome : 42
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 177
 
 ## Tome 64 (2)
 
@@ -145,7 +140,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (180)
+## Sans tome (177)
 
 - Ankake (sauce liée) (`ankake`)
 - Bac plat (`bac-inox`)
@@ -268,7 +263,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Robot de cuisine (`robot-cuisine`)
 - Rouleau à pâtisserie (`rouleau`)
 - Baguettes de cuisine (`saibashi`)
-- Saumon en rouleaux de laitue et furikake (`sake-lettuce-furikake`)
 - Saumon sakeji (`sakeji`)
 - Marmite aux trois soja (`sandai-mame-nabe`)
 - Sanshō (`sansho`)
@@ -287,7 +281,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Shiso (`shiso`)
 - Soja, haricots et légumineuses (`soja-et-legumineuses`)
 - Soja fermenté (`soja-fermente`)
-- Soupe simple de fèves (`soupe-feves`)
 - Soupe de maïs et de crabe (`soupe-mais-crabe`)
 - Spatules (`spatule`)
 - Sucres, sel, vinaigres, miel (`sucre-sel-vinaigre`)
@@ -313,7 +306,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Riz au poulet (`tori-meshi`)
 - Riz cuit au poulet et à l'oignon (`tori-tamanegi-takikomi`)
 - Tsukudani (`tsukudani`)
-- Oyakodon aux tsukune (`tsukune-oyakodon`)
 - Éventail (`uchiwa`)
 - Glace à la vanille (`vanilla-ice`)
 - Verre à mélange (`verre-melange`)

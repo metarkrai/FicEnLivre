@@ -13,9 +13,9 @@ saveur: salé
 familles: soja
 type: fabrication
 etiquettes: 
-tome: 38
-planches: t38-bouteille-shoyu.jpg | La bouteille de sauce soja : p.199; t38-shoyu-bol.jpg | La sauce soja de longue maturation : p.200
-chapitre: 352
+tome: 38, 63
+planches: t38-bouteille-shoyu.jpg | La bouteille de sauce soja : p.199; t38-shoyu-bol.jpg | La sauce soja de longue maturation : p.200; t63-soja-cinq.jpg | Les cinq sauces soja : blanche, claire, foncée, tamari et double brassage : p.9
+chapitre: 352, 572
 episode: 
 image: t38-bouteille-shoyu.jpg
 statut: à vérifier
@@ -31,9 +31,18 @@ Soja, blé, sel et [[koji]] : fermentation en saumure puis pressage. Deux famill
 - Koikuchi : courante, foncée.
 - Usukuchi : claire mais plus salée.
 - Tamari : presque sans blé.
+- Shiro (blanche) : très pâle, à dominante de blé.
+- Saishikomi (« double brassage ») : brassée avec de la sauce soja non chauffée au lieu de saumure, épaisse et profonde.
+{{t63-soja-cinq}}
 {{t38-shoyu-bol}}
 
 ## En cuisine
 Une sauce naturelle de longue maturation (soja entier, deux étés de fermentation puis un de plus) apporte beaucoup de glutamate, avec un goût rond et sans odeur marine : de quoi rivaliser avec le nam pla dans un bouillon.
+On la travaille de bien des façons : ponzu-shōyu avec les œufs de cabillaud, sauce réduite (tsume) des sushis, jus des tempura, bouillon happō à la sauce claire. Avant elle, on salait à l’[[irizake]].
+
 ## À savoir
 Les versions rapides ajoutent protéines hydrolysées, sucre ou arômes : lire la liste des ingrédients.
+
+## Lexique
+- 白醤油 (しろしょうゆ) sauce soja blanche
+- 再仕込み醤油 (さいしこみしょうゆ) sauce soja à double brassage

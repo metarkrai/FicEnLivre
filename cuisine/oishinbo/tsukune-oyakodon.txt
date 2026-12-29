@@ -13,12 +13,12 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, donburi
-tome: 
+tome: 63
 tome_jeu_ds: 63
-chapitre: 
+chapitre: 578
 episode: 
 image: ds-085-sq.jpg
-planches: ds-085-large.jpg |; ds-etape-0201.jpg | Hacher le blanc de poulet; ds-etape-0202.jpg | Préparer la farce du tsukune; ds-etape-0203.jpg | ; ds-etape-0204.jpg | Cuire la farce dans le bouillon du donburi; ds-etape-0205.jpg | ; ds-etape-0206.jpg | Ajouter l'œuf et dresser
+planches: ds-085-large.jpg |; ds-etape-0201.jpg | Hacher le blanc de poulet; ds-etape-0202.jpg | Préparer la farce du tsukune; ds-etape-0203.jpg | ; ds-etape-0204.jpg | Cuire la farce dans le bouillon du donburi; ds-etape-0205.jpg | ; ds-etape-0206.jpg | Ajouter l'œuf et dresser; t63-blanc-hache.jpg | Le blanc de poulet haché au couteau : p.155; t63-yamaimo.jpg | L’igname râpée pour lier : p.155; t63-boulettes.jpg | Les boulettes glissées dans le bouillon : p.156; t63-oeuf-don.jpg | L’œuf battu versé autour : p.156; t63-don-tsukune.jpg | Le bol aux boulettes et au mitsuba : p.154
 statut: à vérifier
 resume: Boulettes moelleuses de poulet, yamaimo et œuf mijotées dans la sauce don, sur riz.
 note_interne: Fiche tirée du jeu DS (recette n°85) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
@@ -28,6 +28,8 @@ verification:
 ## L'essentiel
 Un oyakodon aux boulettes de poulet moelleuses, formées directement dans la sauce frémissante.
 {{ds-085-large}} {{ds-etape-0201}}
+Ces boulettes moelleuses et nourrissantes se mangent même quand on ne peut rien mâcher de dur : c’est le plat qu’une vieille femme préparait avec affection pour Shirō enfant. Le bouillon est celui d’un [[oyakodon]] ordinaire : dashi de kombu et de bonite, sauce soja, saké et mirin. On les garnit de mitsuba.
+{{t63-blanc-hache}} {{t63-yamaimo}} {{t63-boulettes}} {{t63-oeuf-don}} {{t63-don-tsukune}}
 ## La farce
 Blanc de poulet haché malaxé au sel jusqu'au collant, puis lié à l'igname (yamaimo) râpée et à l'œuf : texture collante et onctueuse, moelleux garanti.
 {{ds-etape-0202}} {{ds-etape-0203}}

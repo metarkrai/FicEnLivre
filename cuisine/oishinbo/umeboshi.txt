@@ -14,7 +14,7 @@ familles: fruit
 type: ingrédient
 etiquettes: 
 tome: 23, 35, 42, 59, 61, 63
-chapitre: 210, 317, 383, 387, 536, 559
+chapitre: 210, 317, 383, 387, 536, 559, 580
 episode: 
 image: t23-umeboshi-pots.jpg
 statut: à vérifier
@@ -36,5 +36,7 @@ Beaucoup sont marinés dans un assaisonnement vinaigré avec colorants et exhaus
 ## Âge et petites prunes
 Des umeboshi de 10 ans gardent leur sel, enveloppé par le goût de prune, doux et rond ; celles de 20 ans, d'Odawara dans un [[onigiri]], ont un sel arrondi, une acidité sans mordant et un parfum délicat. Les petites prunes (koume) salées maison équilibrent le shiruko trop sucré. Sucrées, des umeboshi servies avec le thé étaient une douceur précieuse des campagnes pauvres.
 {{t42-umeboshi-dix}} {{t59-umeboshi-odawara}} {{t42-koume}} {{t61-ume-sucre}}
+Dans le noyau se cache une petite amande, « tenjin-sama », qu’on ajoute au [[ume-chazuke-tenjin|chazuke]] quand la prune a au moins dix ans.
+
 ## À savoir
 Les peu salées : au réfrigérateur, jeter tout fruit moisi.

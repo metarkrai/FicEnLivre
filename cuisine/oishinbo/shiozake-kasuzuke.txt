@@ -1,0 +1,55 @@
+nom: Saumon salé à la lie de saké, peau grillée
+japonais: 鮭の粕漬け焼き
+litteral: 
+romaji: 
+anglais: Salted salmon cured in sake lees, grilled skin
+francais: 
+en_clair: Du saumon salé mariné dans la lie de saké et le mirin puis grillé ; sa peau grillée, trempée au soja, finit sur le riz.
+autres_noms: 
+theme: 
+liens: amazake-sake-kasu, sake-lettuce-furikake, shoyu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: saumon, lie de saké, grill, anti-gaspillage
+tome: 63
+chapitre: 573
+pages: 
+episode: 
+image: t63-plateau-saumon.jpg
+planches: t63-plateau-saumon.jpg | Le menu tout saumon : p.39; t63-lie-mirin.jpg | La lie de saké travaillée au mirin : p.40; t63-gaze.jpg | Le saumon couché dans la lie, entre deux gazes : p.40; t63-saumon-gril.jpg | Le saumon grillé : p.40; t63-peau-riz.jpg | La peau grillée à la sauce soja sur le riz : p.44
+statut: à vérifier
+resume: Rien du saumon ne se perd.
+note_interne: La source marine une demi-journée à 1 jour ; le manga, environ une semaine.
+sources: https://delishkitchen.tv/recipes/427812055572022352
+verification: tome 63 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le saumon salé (salmonidé, comme notre truite de mer) n’a pas à rester un simple poisson grillé. La lie de saké ([[amazake-sake-kasu|sake-kasu]]) est travaillée avec du mirin jusqu’à devenir souple, étalée, couverte de gaze ; on y couche le saumon, qu’on recouvre de même, environ une semaine. La chair devient moelleuse, translucide, d’une couleur d’écaille et d’un goût profond ; on la grille jusqu’à coloration.
+{{t63-lie-mirin}} {{t63-gaze}} {{t63-saumon-gril}}
+La peau, qui reste quand on émiette la chair pour les [[sake-lettuce-furikake|rouleaux et le furikake]], est grillée croustillante puis trempée dans la [[shoyu|sauce soja]] : l’odeur de poisson disparaît et la graisse sous la peau donne du fond. Sur du riz chaud, elle est redoutable. Au menu complet, on sert aussi le rouleau de laitue, le furikake et une soupe miso.
+{{t63-peau-riz}} {{t63-plateau-saumon}}
+
+## À savoir
+Gardez le saumon au réfrigérateur pendant toute la marinade. Cuisez à cœur ; la lie contient un peu d’alcool. La lie brûle vite : essuyez-la avant de griller.
+
+## Recette simple
+### Ingrédients
+- 4 pavés de saumon légèrement salé
+- 200 g de lie de saké
+- 3 cuillerées à soupe de mirin
+- 1 cuillerée à soupe de saké
+- 2 morceaux de gaze
+
+### Étapes
+1. Assouplissez la lie au micro-ondes et mêlez mirin et saké.
+2. Étalez-en la moitié, couvrez de gaze, posez le saumon, gaze, puis le reste de lie.
+3. Laissez 1 à 7 jours au réfrigérateur.
+4. Ôtez la gaze et la lie, essuyez.
+5. Grillez à feu moyen 4 à 5 minutes par face, à cœur.
+
+## Lexique
+- 酒粕 (さけかす) lie de saké
+- 新巻き鮭 (あらまきざけ) saumon salé entier
+- 鮭の皮 (さけのかわ) peau de saumon

@@ -13,8 +13,8 @@ saveur: piquant
 familles: condiment
 type: ingrédient
 etiquettes: wasabi, rhizome, piquant, volatil, culture en eau
-tome: 6, 32, 33, 52, 58
-chapitre: 49, 293, 299, 480, 531
+tome: 6, 32, 33, 52, 58, 63
+chapitre: 49, 293, 299, 480, 531, 575
 episode: 
 image: t06-wasabi-terrasses-g1.jpg
 planches: t06-wasabi-terrasses-g1.jpg | Champs de wasabi en terrasses de pierre ; t06-wasabi-plante-g1.jpg | Pied de wasabi et ses feuilles ; t06-wasabi-recolte-g1.jpg | Arracher le wasabi dans l'eau ; t06-wasabi-eau-g1.jpg | Eau claire sur un fond de petit gravier ; t06-wasabi-g1.jpg | Râper le wasabi sur une râpe à dents ; t06-wasabi-g3.jpg | Wasabi entier avec feuilles et racines ; t06-wasabi-sashimi-g1.jpg | Une tranche posée sur le wasabi, trempée côté poisson ; t06-wasabi-soja-g1.jpg | Le geste à éviter : remuer le wasabi dans le soja; t32-wasabi-rhizome.jpg | Un rhizome de wasabi entier : p.87; t52-wasabi-champ.jpg | La wasabière : p.169; t52-wasabi.jpg | Le rhizome de wasabi d’Amagi : p.172; t58-wasabi-rape.jpg | Une râpe à gros grain pour le wasabi : p.104
@@ -36,6 +36,7 @@ Il n'existe pas dans la racine entière : il se forme quand les cellules sont br
 - Le poser sur le poisson sans le mélanger au [[shoyu]], et tremper côté poisson.
 - Pour faire ressortir le goût du thon, rien ne l'égale face au kombu mijoté, à la moutarde, à la poutargue ou au radis râpé (voir [[yakumi]]).
 {{t06-wasabi-g1}} {{mw-028-rape}} {{t58-wasabi-rape}} {{t06-wasabi-sashimi-g1}} {{t06-wasabi-soja-g1}}
+- Son cousin le [[raifort-sashimi|raifort]] convient mieux à la sériole grasse et au maquereau mariné.
 ## Culture
 Le wasabi de rivière (sawa-wasabi, mizu-wasabi) pousse dans une eau claire, à 10-15 °C, qui coule en continu sur du gravier et du sable sans boue : elle ne se trouble pas quand on y met la main. À Izu, les terrasses de pierres (tatami-ishi) forment des escaliers ; elles datent de la fin du XIXe siècle, et le wasabi de rivière de Shizuoka figure au patrimoine agricole mondial de la FAO. La récolte se fait à la main, plante entière arrachée de l'eau. Un rhizome d'Izu Amagi de sept ans se compare à ceux de Nagano.
 {{t06-wasabi-terrasses-g1}} {{mw-049-ferme}} {{t52-wasabi-champ}} {{t06-wasabi-eau-g1}} {{t06-wasabi-plante-g1}} {{t06-wasabi-recolte-g1}} {{t52-wasabi}}

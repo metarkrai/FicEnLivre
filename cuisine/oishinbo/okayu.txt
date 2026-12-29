@@ -13,10 +13,10 @@ familles: céréale
 type: plat
 etiquettes: 
 tome: 12, 21, 31, 48, 58, 63, 65
-chapitre: 102, 188, 286, 435, 531
+chapitre: 102, 188, 286, 435, 531, 577
 episode: 39
 image: t12-okayu-g1.jpg
-planches: t12-okayu-g1.jpg | Okayu en marmite de terre ; t12-okayu-g2.jpg | Moulin à eau pour polir le riz ; t12-okayu-g3.jpg | Riz stocké en chambre froide ; t21-nanakusa.jpg | Bouillie aux sept herbes : p.16 ; t21-kayu-garnitures.jpg | Bouillie blanche et ses petits accompagnements : p.17 ; t21-soboro.jpg | Bœuf émietté au gingembre : p.18 ; t21-hamanatto.jpg | Hama-nattō : p.18 ; t21-kyarabuki.jpg | Kyarabuki et palourdes mijotés : p.19 ; t21-kombu-aiguilles.jpg | Kombu mijoté coupé en aiguilles : p.19 ; t31-okayu-riz.jpg | Le riz versé dans la bouilloire en fonte : p.125 ; t31-okayu-sel.jpg | Le bol d'okayu, avec seulement du sel : p.125 ; t48-imo-gayu.jpg | Le gruau à la patate douce : p.21 ; t58-okayu-marmite.jpg | L'okayu dans sa marmite de terre : p.113
+planches: t12-okayu-g1.jpg | Okayu en marmite de terre ; t12-okayu-g2.jpg | Moulin à eau pour polir le riz ; t12-okayu-g3.jpg | Riz stocké en chambre froide ; t21-nanakusa.jpg | Bouillie aux sept herbes : p.16 ; t21-kayu-garnitures.jpg | Bouillie blanche et ses petits accompagnements : p.17 ; t21-soboro.jpg | Bœuf émietté au gingembre : p.18 ; t21-hamanatto.jpg | Hama-nattō : p.18 ; t21-kyarabuki.jpg | Kyarabuki et palourdes mijotés : p.19 ; t21-kombu-aiguilles.jpg | Kombu mijoté coupé en aiguilles : p.19 ; t31-okayu-riz.jpg | Le riz versé dans la bouilloire en fonte : p.125 ; t31-okayu-sel.jpg | Le bol d'okayu, avec seulement du sel : p.125 ; t48-imo-gayu.jpg | Le gruau à la patate douce : p.21 ; t58-okayu-marmite.jpg | L'okayu dans sa marmite de terre : p.113; t63-riz-donabe.jpg | Le riz versé cru dans le bouillon : p.126; t63-oeuf-file.jpg | L’œuf battu versé en filet : p.127; t63-gruau-oeuf.jpg | Le gruau à l’œuf dans sa marmite : p.127
 statut: à vérifier
 sources: 
 resume: Riz cuit dans beaucoup d’eau.
@@ -35,6 +35,8 @@ Cuire à feu très doux sans trop remuer. Un riz frais donne un okayu plus clair
 - Nanakusa-gayu : aux sept herbes, le 7 janvier.
 - Voir aussi [[asagayu-hyotei]] et [[kyudai-gayu]].
 {{t21-nanakusa}} {{t48-imo-gayu}}
+- À l’occidentale, pour un lendemain de boisson : le riz lavé cuit cru dans beaucoup de fond de bœuf maigre, en marmite de terre ; juste avant de servir, l’œuf battu versé en filet et vite remué aux baguettes, pour qu’il forme de fins rubans sans enrober le grain. Sel seulement, sauce soja pour parfumer si l’on veut ; trop cuit, l’œuf durcit et sent.
+{{t63-riz-donabe}} {{t63-oeuf-file}} {{t63-gruau-oeuf}}
 
 ## Les garnitures
 De petits accompagnements très savoureux à poser sur la bouillie : bœuf maigre mijoté au gingembre, saké et shoyu puis émietté (soboro) ; hama-nattō de Hamamatsu (haricots noirs fermentés, salés et secs, voir [[natto]]) haché avec une goutte de shoyu ; tiges de pétasite (kyarabuki) et palourdes mijotées au shoyu, hachées ensemble ; [[kombu]] mijoté en aiguilles, enfoui dans la bouillie et couvert 1 minute.

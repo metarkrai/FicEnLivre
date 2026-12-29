@@ -1,0 +1,50 @@
+nom: Beurre fermenté, fondu et clarifié
+japonais: 発酵バターと澄ましバター
+litteral: 
+romaji: 
+anglais: Cultured, melted and clarified butter
+francais: 
+en_clair: Trois façons d’avoir du beurre, et trois goûts différents pour le même aliment.
+autres_noms: 
+theme: 
+liens: beurre-fermier, himeji-butter-yaki
+pays: Japon
+saveur: salé
+familles: produit laitier
+type: technique
+etiquettes: beurre, fermentation, cuisine française, cuisson
+tome: 63
+chapitre: 572
+pages: 
+episode: 
+image: t63-deux-beurres.jpg
+planches: t63-deux-beurres.jpg | Le beurre ordinaire et le beurre fermenté : p.21; t63-baratte.jpg | Le beurre baratté à la ferme : p.22; t63-haricots.jpg | Les haricots verts au beurre fondu : p.23; t63-casseroles.jpg | Beurre fondu et beurre clarifié : p.24
+statut: à vérifier
+resume: Le beurre se choisit selon ce qu’il accompagne.
+note_interne: 
+sources: https://en.wikipedia.org/wiki/Clarified_butter
+verification: tome 63 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+La cuisine française au beurre n’a pas « partout le même goût ». Le beurre ordinaire du Japon et des États-Unis n’est pas fermenté ; en Europe, le beurre fermenté est courant : à la ferme, la crème fermente toute seule en mûrissant, et en usine on pasteurise le lait puis on ajoute des ferments. Il est un peu acide et bien plus parfumé.
+{{t63-deux-beurres}} {{t63-baratte}}
+Le beurre simplement fondu garde son petit-lait : il est trouble, et plus goûteux. Laissez-le reposer : le petit-lait tombe, la matière grasse monte, et ce qu’on prélève au-dessus est le beurre clarifié, limpide et léger. Sur des haricots verts, le clarifié paraît trop léger ; le fondu trouble leur tient tête. Pour un [[himeji-butter-yaki|poisson à chair blanche]], c’est l’inverse : le clarifié fait ressortir sa finesse sans la couvrir.
+{{t63-casseroles}} {{t63-haricots}}
+On peut ensuite l’enrichir de caviar, d’amandes, d’ail ou d’anchois. Voir aussi [[beurre-fermier]].
+
+## À savoir
+Le petit-lait contient du lactose et des protéines de lait : le beurre clarifié en garde des traces et reste déconseillé en cas d’allergie au lait.
+
+## Recette simple
+### Ingrédients
+- 200 g de beurre doux
+
+### Étapes
+1. Faites fondre le beurre à feu très doux ou au bain-marie, sans remuer.
+2. Laissez reposer 10 minutes.
+3. Écumez, puis prélevez à la louche le gras limpide en laissant le dépôt blanc.
+
+## Lexique
+- 発酵バター (はっこうばたー) beurre fermenté
+- 澄ましバター (すましバター) beurre clarifié
+- 乳漿 (にゅうしょう) petit-lait

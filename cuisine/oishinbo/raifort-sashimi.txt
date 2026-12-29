@@ -1,0 +1,51 @@
+nom: Raifort et sashimi
+japonais: ホース・ラディッシュ (ワサビ大根)
+litteral: 
+romaji: 
+anglais: Horseradish with sashimi
+francais: 
+en_clair: Le raifort, « radis wasabi » au Japon, accompagne certains sashimi mieux que le wasabi.
+autres_noms: 
+theme: 
+liens: wasabi, shime-saba-sandwich
+pays: Japon
+saveur: salé
+familles: condiment
+type: ingrédient
+etiquettes: raifort, sashimi, condiment, poisson
+tome: 63
+chapitre: 575
+pages: 
+episode: 
+image: t63-raifort.jpg
+planches: t63-raifort.jpg | Les racines de raifort : p.85; t63-rape-deux.jpg | Wasabi et raifort râpés, côte à côte : p.86; t63-sashimi.jpg | Thon rouge, sériole et maquereau mariné : p.86; t63-raper.jpg | Râper le raifort : p.88
+statut: à vérifier
+resume: Moins fort que le wasabi, et plus enveloppant.
+note_interne: 
+sources: 
+verification: tome 63 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le raifort, cousin du [[wasabi|wasabi]] dans la famille des choux, a un parfum et un piquant plus doux. Il n’est pas étranger au Japon : c’est la matière du wasabi en poudre. On le râpe au dernier moment.
+{{t63-raifort}} {{t63-raper}}
+Râpés à part, on compare : sur le thon rouge maigre (scombridé), les deux vont bien et le wasabi garde l’avantage. Sur la sériole grasse (buri, famille des Carangidés, comme la liche), au parfum marqué et parfois lourd, le wasabi ressort trop, tandis que le raifort enveloppe et adoucit. Sur le maquereau mariné (scombridé), qu’on sert d’habitude au gingembre, le raifort efface l’odeur sans heurter le goût : il l’emporte.
+{{t63-sashimi}} {{t63-rape-deux}}
+
+## À savoir
+Poisson cru : congelez-le au moins 24 heures à -20 °C contre les anisakis (maquereau mariné compris). Râpez le raifort dans une pièce aérée.
+
+## Recette simple
+### Ingrédients
+- 1 morceau de raifort frais
+- sashimi de thon, de sériole, de maquereau mariné
+- sauce soja
+
+### Étapes
+1. Pelez le raifort et râpez-le finement au dernier moment.
+2. Posez-en un peu sur chaque tranche, sans le délayer dans la sauce.
+3. Trempez à peine dans la sauce soja.
+
+## Lexique
+- 山葵大根 (わさびだいこん) raifort
+- 〆鯖 (しめさば) maquereau mariné
+- 鰤 (ぶり) sériole

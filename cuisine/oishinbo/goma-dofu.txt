@@ -13,19 +13,21 @@ saveur: salé
 familles: sésame
 type: plat
 etiquettes: 
-tome: 26, 39, 48, 50
-chapitre: 238, 355, 440, 456
+tome: 26, 39, 48, 50, 63
+chapitre: 238, 355, 440, 456, 572
 episode: 
 image: t26-griller.jpg
 statut: à vérifier
 sources: 
 resume: Flan de sésame, sans soja.
 
-planches: t26-griller.jpg | Griller le sésame blanc sans le brûler : p.63; t26-piler.jpg | Piler au mortier jusqu'à ce que l'huile perle : p.63; t26-presser.jpg | Malaxer dans l'eau, le sésame enveloppé d'un linge : p.63; t26-remuer.jpg | Cuire avec le kuzu en remuant sans arrêt : p.63; t26-mouler.jpg | Verser dans le moule et refroidir : p.63; t26-servir.jpg | Arroser d'un bouillon de kombu : p.64; t39-gomadofu-miso.jpg | Goma-dōfu nappé de miso blanc : p.60; t48-goma-dofu.jpg | Le tofu de sésame du temple : p.128; t50-junsai-goma.jpg | Junsai et goma-dōfu : p.29
+planches: t26-griller.jpg | Griller le sésame blanc sans le brûler : p.63; t26-piler.jpg | Piler au mortier jusqu'à ce que l'huile perle : p.63; t26-presser.jpg | Malaxer dans l'eau, le sésame enveloppé d'un linge : p.63; t26-remuer.jpg | Cuire avec le kuzu en remuant sans arrêt : p.63; t26-mouler.jpg | Verser dans le moule et refroidir : p.63; t26-servir.jpg | Arroser d'un bouillon de kombu : p.64; t39-gomadofu-miso.jpg | Goma-dōfu nappé de miso blanc : p.60; t48-goma-dofu.jpg | Le tofu de sésame du temple : p.128; t50-junsai-goma.jpg | Junsai et goma-dōfu : p.29; t63-sesame-ikura.jpg | Le goma-dōfu aux œufs de saumon : p.15
 
 ## L'essentiel
 Le « tofu » de sésame ne contient pas de lait de soja : pâte de sésame et fécule de kuzu. Plat de la cuisine des temples, il ouvre volontiers un repas : avec des [[goma-yogoshi|épinards au sésame]] dans un menu tout sésame, nappé de miso blanc, avec une bouillie de riz et des légumes saumurés au petit déjeuner, ou en été dans un saladier de cristal avec du [[junsai]] frais (doré pâle et vert, moelleux et glissant).
 {{t48-goma-dofu}} {{t39-gomadofu-miso}} {{t50-junsai-goma}}
+Servi en entrée avec quelques œufs de saumon (ikura), l’orange sur le blanc, et assaisonné à l’[[irizake]] plutôt qu’à la sauce soja.
+{{t63-sesame-ikura}}
 ## Technique
 Griller le sésame blanc à la main sans le brûler, le piler au mortier jusqu'à ce que l'huile perle, l'envelopper dans un linge et le malaxer dans l'eau : jeter les peaux, garder le lait. Le cuire avec du kuzu de Yoshino et du sel en remuant longuement, jusqu'à une pâte lisse et élastique et jusqu'à voir le fond ; mouler, refroidir 1 à 2 heures. Arroser d'un bouillon de kombu seul, sans poisson. La pâte toute faite ou le robot laissent de l'amertume.
 {{t26-griller}} {{t26-piler}} {{t26-presser}} {{t26-remuer}} {{t26-mouler}} {{t26-servir}}

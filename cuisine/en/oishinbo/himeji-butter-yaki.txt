@@ -1,0 +1,27 @@
+nom: Japanese goatfish cooked in butter
+en_clair: Fillets of himeji, a small red white-fleshed fish, seared in clarified butter.
+resume: The butter must not cover the fish.
+legendes: Japanese goatfish cooked in butter: p.20 | Frying fish in clarified butter: p.25
+## The essentials
+Himeji is a goatfish (family Mullidae), a close cousin of red mullet: in France use red mullet (rouget-barbet), from the same family. Its white flesh has a fine aroma. The same fillet changes with the butter: with ordinary butter it is plain, with cultured butter fragrant and slightly sour, and with [[beurre-fermente-clarifie|clarified butter]] pure and light, which shows it off best. A little [[shoyu|soy sauce]] over the butter gives a Japanese taste.
+{{t63-himeji}} {{t63-poisson-clarifie}}
+
+## Good to know
+Cook the fish through and remove bones.
+
+## Simple recipe
+### Ingredients
+- 4 red mullet fillets
+- 30 g clarified butter
+- salt
+- a few drops of soy sauce
+
+### Steps
+1. Salt the fillets and pat dry.
+2. Heat the clarified butter on medium-high.
+3. Cook skin side 2 to 3 minutes, turn for 1 minute.
+4. Serve, if you like, with a few drops of soy sauce.
+
+## Glossary
+- ヒメジ (himeji) Japanese goatfish
+- バター焼き (バターやき) butter frying

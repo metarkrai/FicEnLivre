@@ -1,0 +1,28 @@
+nom: Irizake, cooked salted sake
+en_clair: Sake heated with salt until the alcohol is gone: the seasoning used before soy sauce.
+resume: Seasoning without colouring or masking.
+legendes: Salted sake heated to drive off the alcohol: p.18
+## The essentials
+Irizake is sake with salt added, heated to drive off the alcohol. It was a seasoning before [[shoyu|soy sauce]] became common. It salts without colouring: on sesame tofu it leaves the curd and salmon roe visible. With fatty tuna sashimi, a palate used to soy finds it merely salty and flat: it suits delicate flavours. Modern recipes add pickled plum, kombu and dried bonito to round it out.
+{{t63-irizake}}
+
+## Good to know
+Keep it chilled in a scalded jar and use it soon. A little alcohol may remain.
+
+## Simple recipe
+### Ingredients
+- 200 ml sake
+- 1 umeboshi
+- 5 cm kombu
+- 2 g dried bonito
+- salt to taste
+
+### Steps
+1. Soak the kombu 2 hours in the sake, then remove.
+2. Add the crushed umeboshi and bring to a gentle boil.
+3. Reduce by about half, around 5 minutes, add bonito and turn off.
+4. Strain once the flakes sink and adjust the salt.
+
+## Glossary
+- 煎り酒 (いりざけ) irizake
+- 日本酒 (にほんしゅ) sake

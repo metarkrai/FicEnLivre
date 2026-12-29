@@ -1,0 +1,27 @@
+nom: Cultured, melted and clarified butter
+en_clair: Three kinds of butter, and three different tastes for the same food.
+resume: Butter is chosen to suit what it goes with.
+legendes: Ordinary and cultured butter: p.21 | Butter churned on the farm: p.22 | Green beans with melted butter: p.23 | Melted and clarified butter: p.24
+## The essentials
+French butter cooking does not “all taste the same”. Ordinary butter in Japan and the United States is not fermented; in Europe cultured butter is common: on farms the cream ferments by itself as it ripens, and factories pasteurise the milk then add cultures. It is slightly sour and much more fragrant.
+{{t63-deux-beurres}} {{t63-baratte}}
+Butter that is merely melted keeps its milk solids: it is cloudy and tastier. Let it rest: the watery part sinks, the fat rises, and what you take from the top is clarified butter, clear and light. On green beans the clarified one seems too light; the cloudy melted one stands up to them. For a [[himeji-butter-yaki|white fish]] it is the reverse: clarified butter brings out its delicacy without covering it.
+{{t63-casseroles}} {{t63-haricots}}
+It can then be enriched with caviar, almonds, garlic or anchovy. See also [[beurre-fermier]].
+
+## Good to know
+The milk solids hold lactose and proteins: clarified butter keeps traces and is not safe for milk allergy.
+
+## Simple recipe
+### Ingredients
+- 200 g unsalted butter
+
+### Steps
+1. Melt the butter over very low heat or a bain-marie without stirring.
+2. Let rest 10 minutes.
+3. Skim, then ladle off the clear fat, leaving the white deposit.
+
+## Glossary
+- 発酵バター (はっこうばたー) cultured butter
+- 澄ましバター (すましバター) clarified butter
+- 乳漿 (にゅうしょう) whey

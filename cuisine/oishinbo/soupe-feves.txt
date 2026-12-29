@@ -13,12 +13,12 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, soupe
-tome: 
+tome: 63
 tome_jeu_ds: 73
-chapitre: 
+chapitre: 577
 episode: 
 image: ds-084-sq.jpg
-planches: ds-084-large.jpg |; ds-etape-0195.jpg | Cuire les fèves, Cuire encore les fèves; ds-etape-0196.jpg | Passer les fèves au tamis; ds-etape-0197.jpg | ; ds-etape-0198.jpg | Ajouter le lait pour faire la soupe; ds-etape-0199.jpg | ; ds-etape-0194.jpg | 
+planches: ds-084-large.jpg |; ds-etape-0195.jpg | Cuire les fèves, Cuire encore les fèves; ds-etape-0196.jpg | Passer les fèves au tamis; ds-etape-0197.jpg | ; ds-etape-0198.jpg | Ajouter le lait pour faire la soupe; ds-etape-0199.jpg | ; ds-etape-0194.jpg |; t63-cosses.jpg | Écosser les fèves : p.124; t63-tamis.jpg | Les fèves passées au tamis encore chaudes : p.125; t63-soupe-verte.jpg | La soupe de fèves à la ciboulette : p.129
 statut: à vérifier
 resume: Fèves cuites à l'eau salée, pelées, passées au tamis encore chaudes, allongées de lait.
 note_interne: Fiche tirée du jeu DS (recette n°84) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées. 
@@ -28,6 +28,8 @@ verification:
 ## L'essentiel
 Un velouté de fèves : cuites à l'eau salée, pelées, mijotées en écumant, passées chaudes au [[tamis|tamis]] fin, puis allongées de leur liquide et de lait peu à peu.
 {{ds-084-large}} {{ds-etape-0194}} {{ds-etape-0195}}
+Très fraîches, les fèves n’ont besoin ni de bouillon ni de fond, qui étoufferaient leur goût vif : on assaisonne de sel et de poivre, on parsème de ciboulette. Sa couleur vert émeraude et son parfum de printemps reposent l’estomac, notamment après un excès de boisson.
+{{t63-cosses}} {{t63-tamis}} {{t63-soupe-verte}}
 ## Technique
 Utiliser le jus de cuisson ; cuire les fèves pelées juste couvertes d'eau pour ne pas diluer leur goût ; tamiser tant qu'elles sont chaudes, sinon c'est collant.
 {{ds-etape-0196}} {{ds-etape-0197}} {{ds-etape-0198}} {{ds-etape-0199}}

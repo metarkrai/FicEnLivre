@@ -1,11 +1,13 @@
 nom: Salmon lettuce rolls and furikake
 en_clair: Salted salmon crumbled with mayonnaise and pepper rolled in lettuce, and home-made furikake.
 resume: Grilled salted salmon, crumbled in a suribachi and bound with mayonnaise, rolled in lettuce; salmon furikake with sesame and sansho.
-legendes:  | Grilling and crumbling the salted salmon, Preparing the salmon and ingredients | Mixing with mayonnaise | Wrapping in lettuce |  | Reducing to furikake | 
+legendes:  | Grilling and crumbling the salted salmon, Preparing the salmon and ingredients | Mixing with mayonnaise | Wrapping in lettuce |  | Reducing to furikake |  | Salmon rolled in lettuce: p.41 | Sesame, sansho and nori for the furikake: p.42 | Salmon furikake with shiso: p.43
 
 ## The essentials
 Grilled salted salmon flaked with mayonnaise and rolled in crisp lettuce; and a salmon furikake.
 {{ds-081-large}} {{ds-etape-0170}} {{ds-etape-0171}}
+With plenty of salted salmon you can build a whole menu: with the [[shiozake-kasuzuke|sake-lees salmon]], these rolls and this furikake won the story’s staff canteen a prize. Mayonnaise gives body to the grilled salmon, the lettuce stays crisp. Without a processor, grind in a suribachi.
+{{t63-laitue}} {{t63-epices}} {{t63-furikake}}
 ## Rolls
 Dip the lettuce in cold water, dry well, then roll the salmon: crisp and soft.
 {{ds-etape-0172}} {{ds-etape-0173}} {{ds-etape-0174}}

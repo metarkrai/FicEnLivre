@@ -1,0 +1,51 @@
+nom: Irizake (saké salé cuit)
+japonais: 煎り酒
+litteral: 
+romaji: 
+anglais: Irizake, cooked salted sake
+francais: 
+en_clair: Du saké chauffé avec du sel jusqu’à ce que l’alcool parte : l’assaisonnement d’avant la sauce soja.
+autres_noms: 
+theme: 
+liens: shoyu
+pays: Japon
+saveur: salé
+familles: assaisonnement
+type: plat
+etiquettes: saké, assaisonnement, histoire, sashimi
+tome: 63
+chapitre: 572
+pages: 
+episode: 
+image: t63-irizake.jpg
+planches: t63-irizake.jpg | Le saké salé chauffé pour chasser l’alcool : p.18
+statut: à vérifier
+resume: Saler sans colorer ni masquer.
+note_interne: Le manga ne donne que saké et sel ; la recette ajoute prune, kombu et bonite d’après une source japonaise.
+sources: https://delishkitchen.tv/recipes/293626077463445914
+verification: tome 63 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+L’irizake est du saké auquel on ajoute du sel et qu’on chauffe pour chasser l’alcool. Il servait d’assaisonnement quand la [[shoyu|sauce soja]] n’était pas encore répandue. Il sale sans colorer : sur du goma-dofu, il laisse voir le flan et les œufs de saumon. Avec du sashimi de thon gras, un palais habitué au soja le trouve seulement salé et fade : c’est un assaisonnement pour des goûts discrets. Des recettes actuelles y ajoutent prune salée, kombu et bonite séchée pour l’arrondir.
+{{t63-irizake}}
+
+## À savoir
+Gardez-le au réfrigérateur dans un bocal ébouillanté et consommez-le vite. Il peut rester un peu d’alcool.
+
+## Recette simple
+### Ingrédients
+- 200 ml de saké
+- 1 umeboshi
+- 5 cm de kombu
+- 2 g de bonite séchée
+- sel au goût
+
+### Étapes
+1. Laissez tremper le kombu 2 heures dans le saké, puis retirez-le.
+2. Ajoutez l’umeboshi écrasée et portez à petits bouillons.
+3. Réduisez de moitié environ 5 minutes, ajoutez la bonite et coupez le feu.
+4. Filtrez quand la bonite est tombée au fond et ajustez le sel.
+
+## Lexique
+- 煎り酒 (いりざけ) saké salé cuit
+- 日本酒 (にほんしゅ) saké

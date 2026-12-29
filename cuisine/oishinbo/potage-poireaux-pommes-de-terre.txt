@@ -1,0 +1,58 @@
+nom: Potage de poireaux et pommes de terre à la purée
+japonais: ジャガイモとリークのスープ
+litteral: 
+romaji: 
+anglais: Leek and potato soup with mashed potato
+francais: 
+en_clair: Un potage clair au fond de volaille et de bœuf, sans crème ni beurre, avec au centre un petit dôme de purée.
+autres_noms: 
+theme: 
+liens: jagaimo-potage, boeuf-morceaux
+pays: Japon
+saveur: salé
+familles: légume
+type: plat
+etiquettes: pomme de terre, poireau, potage, fond
+tome: 63
+chapitre: 574
+pages: 
+episode: 
+image: t63-poireaux-pdt.jpg
+planches: t63-poireaux-pdt.jpg | Les pommes de terre et les poireaux : p.62; t63-poireau-emince.jpg | Le poireau taillé en fines rondelles : p.63; t63-fond.jpg | Le fond de volaille et de bœuf : p.64; t63-pdt-des.jpg | Les dés de pomme de terre dans le fond : p.64; t63-ecrasee.jpg | La moitié des dés écrasée en purée : p.65; t63-potage-servi.jpg | Le potage et son dôme de purée : p.66
+statut: à vérifier
+resume: Pour ceux qui aiment les pommes de terre par-dessus tout.
+note_interne: 
+sources: https://www.cuisineculinaire.com/soupe-poireaux-pommes-de-terre-potage-parmentier
+verification: tome 63 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On prépare d’avance un fond de carcasse de poulet, d’os et de jarret de [[boeuf-morceaux|bœuf]]. Le poireau (leek en anglais, « poreau-negi » au Japon), coupé en fines rondelles, est fondu à l’huile d’olive, parfumé de curcuma, de fenouil et d’une pincée de muscade, avec des lardons en fin de cuisson.
+{{t63-poireaux-pdt}} {{t63-poireau-emince}} {{t63-fond}}
+Les pommes de terre, en dés, cuisent dans le fond salé. On les retire ; le poireau fondu va dans le fond. La moitié des pommes de terre écrasées avec du persil retourne dans la soupe, qui devient un potage ; le reste est dressé à la poche au milieu de l’assiette.
+{{t63-pdt-des}} {{t63-ecrasee}} {{t63-potage-servi}}
+Sans crème ni beurre, la soupe reste légère et douce ; la purée à côté donne une seconde texture, plus moelleuse. Différent du [[jagaimo-potage|potage au lait]].
+
+## À savoir
+Refroidissez vite le fond et les restes, et gardez-les au réfrigérateur 2 jours au plus.
+
+## Recette simple
+### Ingrédients
+- 1 litre de fond de volaille et de bœuf
+- 3 poireaux
+- 500 g de pommes de terre
+- 2 cuillerées à soupe d’huile d’olive
+- 50 g de lardons
+- 1/4 cuillerée à café de curcuma, 1/4 de graines de fenouil, muscade
+- persil, sel
+
+### Étapes
+1. Émincez les poireaux et fondez-les à l’huile avec les épices, puis les lardons.
+2. Cuisez les pommes de terre en dés dans le fond salé 15 minutes.
+3. Retirez-les et mettez les poireaux dans le fond.
+4. Écrasez les pommes de terre avec le persil haché.
+5. Rendez-en la moitié à la soupe et pochez le reste au centre des assiettes.
+
+## Lexique
+- ポロネギ (poronegi) poireau
+- 鳥ガラ (とりがら) carcasse de poulet
+- ターメリック (tāmerikku) curcuma

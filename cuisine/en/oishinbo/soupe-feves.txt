@@ -1,11 +1,13 @@
 nom: Simple broad bean soup
 en_clair: Sieved broad bean purée thinned with milk.
 resume: Broad beans boiled in salted water, skinned, sieved while hot, thinned with milk.
-legendes:  | Cooking the beans, Cooking the beans further | Sieving the beans |  | Adding the milk to make the soup |  | 
+legendes:  | Cooking the beans, Cooking the beans further | Sieving the beans |  | Adding the milk to make the soup |  |  | Shelling broad beans: p.124 | Beans sieved while hot: p.125 | Broad bean soup with chives: p.129
 
 ## The essentials
 A broad bean velouté: boiled in salted water, peeled, simmered and skimmed, pressed hot through a fine [[tamis|sieve]], then thinned with their liquid and milk little by little.
 {{ds-084-large}} {{ds-etape-0194}} {{ds-etape-0195}}
+When very fresh, broad beans need neither stock nor broth, which would smother their lively taste: season with salt and pepper and scatter chives. The emerald colour and spring scent rest the stomach, especially after too much drink.
+{{t63-cosses}} {{t63-tamis}} {{t63-soupe-verte}}
 ## Technique
 Use the cooking liquid; cook peeled beans just covered so the taste is not diluted; sieve while hot, or it turns sticky.
 {{ds-etape-0196}} {{ds-etape-0197}} {{ds-etape-0198}} {{ds-etape-0199}}

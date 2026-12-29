@@ -2,11 +2,13 @@ nom: Goma-dōfu
 en_clair: Sesame custard, without soy.
 resume: Sesame custard, without soy.
 litteral: sesame tofu
-legendes: Toasting white sesame without burning it | Pounding until the oil beads | Kneading the sesame in water, wrapped in cloth | Cooking with kuzu, stirring constantly | Pouring into the mould and chilling | Pouring kombu stock over | Goma-dofu topped with white miso: p.60 | The temple’s sesame tofu: p.128 | Junsai with sesame tofu: p.29
+legendes: Toasting white sesame without burning it | Pounding until the oil beads | Kneading the sesame in water, wrapped in cloth | Cooking with kuzu, stirring constantly | Pouring into the mould and chilling | Pouring kombu stock over | Goma-dofu topped with white miso: p.60 | The temple’s sesame tofu: p.128 | Junsai with sesame tofu: p.29 | Sesame tofu with salmon roe: p.15
 
 ## The essentials
 Sesame "tofu" has no soy milk: sesame paste and kuzu starch. A dish of temple cooking, it often opens a meal: with [[goma-yogoshi|sesame spinach]] in an all-sesame menu, topped with white miso, with rice gruel and pickles at breakfast, or in summer in a crystal bowl with fresh [[junsai]] (pale gold and green, soft and slippery).
 {{t48-goma-dofu}} {{t39-gomadofu-miso}} {{t50-junsai-goma}}
+Served as a starter with a few salmon eggs (ikura), orange on white, seasoned with [[irizake]] rather than soy sauce.
+{{t63-sesame-ikura}}
 ## Technique
 Toast white sesame by hand without burning, pound in a mortar until the oil beads, wrap in cloth and knead in water: discard the skins, keep the milk. Cook with Yoshino kuzu and salt, stirring long, until smooth and elastic and the bottom of the pot shows; mould and chill 1 to 2 hours. Pour over a kombu-only broth, no fish. Ready-made paste or a food processor leave bitterness.
 {{t26-griller}} {{t26-piler}} {{t26-presser}} {{t26-remuer}} {{t26-mouler}} {{t26-servir}}

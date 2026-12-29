@@ -1,0 +1,57 @@
+nom: Katsudon de poulet (« oyako katsudon »)
+japonais: 親子カツ丼
+litteral: 
+romaji: 
+anglais: Chicken katsudon, the “oyako katsudon”
+francais: 
+en_clair: Du blanc de poulet pané et frit, nappé d’œuf et servi sur du riz : entre l’oyakodon et le katsudon.
+autres_noms: 
+theme: 
+liens: katsudon, oyakodon, mitsuba
+pays: Japon
+saveur: salé
+familles: viande, riz
+type: plat
+etiquettes: poulet, œuf, donburi, friture
+tome: 63
+chapitre: 579
+pages: 
+episode: 
+image: t63-blancs.jpg
+planches: t63-blancs.jpg | Les blancs de poulet : p.176; t63-friture.jpg | La friture du poulet pané : p.177; t63-tranches.jpg | Le poulet pané tranché : p.177; t63-oeuf-katsu.jpg | L’œuf versé sur les tranches : p.177; t63-katsudon-poulet.jpg | Le katsudon de poulet : p.175
+statut: à vérifier
+resume: La saveur du « parent et enfant », avec le croustillant d’une côtelette.
+note_interne: 
+sources: https://delishkitchen.tv/recipes/222541460887569491
+verification: tome 63 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le [[katsudon|katsudon]] ordinaire marie porc et œuf, deux « étrangers » ; avec du poulet, la côtelette et l’œuf sont « parent et enfant », comme dans l’[[oyakodon|oyakodon]]. La panure frite ajoute un parfum grillé et une profondeur que le poulet bouilli n’a pas, tout en restant plus léger que le porc.
+{{t63-blancs}} {{t63-friture}} {{t63-tranches}}
+La côtelette est tranchée, réchauffée quelques instants dans le bouillon sucré-salé, couverte d’œuf battu juste pris, glissée sur le riz et couronnée de [[mitsuba|mitsuba]].
+{{t63-oeuf-katsu}} {{t63-katsudon-poulet}}
+
+## À savoir
+Cuisez le poulet à cœur (75 °C, plus de rose) ; surveillez l’huile ; l’œuf peu cuit est déconseillé aux femmes enceintes, jeunes enfants et personnes fragiles.
+
+## Recette simple
+### Ingrédients
+- 2 blancs de poulet
+- farine, 1 œuf, chapelure, huile
+- 200 ml de dashi, 2 cuillerées à soupe de sauce soja, 2 de mirin, 1 cuillerée à café de sucre
+- 1 oignon
+- 3 œufs
+- riz chaud
+- mitsuba
+
+### Étapes
+1. Ouvrez les blancs en portefeuille, salez, panez.
+2. Faites frire à 170 °C 3 à 4 minutes par face, à cœur, puis tranchez.
+3. Portez le bouillon à frémissement avec l’oignon émincé.
+4. Posez les tranches, versez l’œuf battu en filet et couvrez 1 minute.
+5. Glissez sur le riz et garnissez de mitsuba.
+
+## Lexique
+- 親子丼 (おやこどん) bol « parent et enfant »
+- チキンカツ (chikin katsu) poulet pané
+- 三つ葉 (みつば) mitsuba

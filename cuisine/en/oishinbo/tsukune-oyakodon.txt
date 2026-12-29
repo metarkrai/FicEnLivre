@@ -1,11 +1,13 @@
 nom: Tsukune oyakodon
 en_clair: Soft chicken breast balls with yamaimo, poured egg.
 resume: Soft balls of chicken, yamaimo and egg simmered in donburi sauce, on rice.
-legendes:  | Mincing the chicken breast | Preparing the tsukune mixture |  | Cooking the mixture in the donburi broth |  | Adding the egg and plating
+legendes:  | Mincing the chicken breast | Preparing the tsukune mixture |  | Cooking the mixture in the donburi broth |  | Adding the egg and plating | Chicken breast chopped by knife: p.155 | Grated yam to bind: p.155 | Meatballs slipped into the broth: p.156 | Beaten egg poured around: p.156 | The meatball bowl with mitsuba: p.154
 
 ## The essentials
 An oyakodon with soft chicken balls shaped straight into the simmering sauce.
 {{ds-085-large}} {{ds-etape-0201}}
+These soft, filling meatballs can be eaten even when nothing hard can be chewed: an old woman made them with affection for the young Shirō. The broth is that of an ordinary [[oyakodon]]: kombu and bonito dashi, soy sauce, sake and mirin. Top with mitsuba.
+{{t63-blanc-hache}} {{t63-yamaimo}} {{t63-boulettes}} {{t63-oeuf-don}} {{t63-don-tsukune}}
 ## The mixture
 Minced chicken breast kneaded with salt until sticky, then bound with grated yam (yamaimo) and egg: a sticky, creamy texture, soft for sure.
 {{ds-etape-0202}} {{ds-etape-0203}}

@@ -1,0 +1,35 @@
+nom: Leek and potato soup with mashed potato
+en_clair: A light soup on chicken and beef stock, without cream or butter, with a small mound of mash in the centre.
+resume: For those who love potatoes above all.
+legendes: Potatoes and leeks: p.62 | Leek cut into thin rounds: p.63 | The chicken and beef stock: p.64 | Diced potatoes in the stock: p.64 | Half the dice mashed: p.65 | The soup with its mound of mash: p.66
+## The essentials
+Stock is made ahead from chicken carcass, bone and [[boeuf-morceaux|beef]] shin. The leek, cut into thin rounds, is softened in olive oil with turmeric, fennel and a pinch of nutmeg, with bacon added at the end.
+{{t63-poireaux-pdt}} {{t63-poireau-emince}} {{t63-fond}}
+Diced potatoes cook in the salted stock. They are lifted out and the softened leek goes into the stock. Half the potatoes, mashed with parsley, go back into the soup to thicken it; the rest is piped into the middle of the plate.
+{{t63-pdt-des}} {{t63-ecrasee}} {{t63-potage-servi}}
+Without cream or butter the soup stays light and gentle; the mash beside gives a second, softer texture. Unlike the [[jagaimo-potage|milk potage]].
+
+## Good to know
+Cool stock and leftovers quickly and keep chilled no more than 2 days.
+
+## Simple recipe
+### Ingredients
+- 1 litre chicken and beef stock
+- 3 leeks
+- 500 g potatoes
+- 2 tablespoons olive oil
+- 50 g bacon
+- 1/4 teaspoon turmeric, 1/4 fennel seed, nutmeg
+- parsley, salt
+
+### Steps
+1. Slice leeks and soften in oil with spices, then bacon.
+2. Cook diced potatoes in the salted stock 15 minutes.
+3. Lift them out and add the leeks to the stock.
+4. Mash the potatoes with chopped parsley.
+5. Return half to the soup and pipe the rest in the plates.
+
+## Glossary
+- ポロネギ (poronegi) leek
+- 鳥ガラ (とりがら) chicken carcass
+- ターメリック (tāmerikku) turmeric

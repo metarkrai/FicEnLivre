@@ -1,0 +1,51 @@
+nom: Ochazuke à l’umeboshi et à l’amande du noyau
+japonais: 梅茶漬けと天神様
+litteral: 
+romaji: 
+anglais: Ume ochazuke with the stone’s kernel
+francais: 
+en_clair: Du riz arrosé de thé, garni de chair d’umeboshi et de la petite amande cachée dans son noyau.
+autres_noms: 
+theme: 
+liens: umeboshi, chazuke
+pays: Japon
+saveur: salé
+familles: riz
+type: plat
+etiquettes: riz, thé, umeboshi, chazuke
+tome: 63
+chapitre: 580
+pages: 
+episode: 
+image: t63-noyau.jpg
+planches: t63-noyau.jpg | Fendre le noyau avec le dos du couteau : p.202; t63-amande.jpg | L’amande du noyau : p.202; t63-chazuke.jpg | L’ochazuke à l’umeboshi et au nori : p.201
+statut: à vérifier
+resume: Le petit repas qui éclaircit la tête après l’alcool.
+note_interne: 
+sources: https://www.maff.go.jp/j/syouan/syoku_anzen/anzen/r0405/umework.html
+verification: tome 63 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+On effiloche la chair d’une [[umeboshi|umeboshi]] ancienne, on fend le noyau avec le dos du couteau et on en sort l’amande, appelée « tenjin-sama » (le dieu Tenjin, qui habite le noyau). Sa fine peau ôtée, hachée fin, elle rejoint la chair sur le riz avec du nori, puis on verse le [[chazuke|thé ou le bouillon]].
+{{t63-noyau}} {{t63-amande}} {{t63-chazuke}}
+L’amande apporte une pointe parfumée qui redresse le goût : après avoir bu, l’impression trouble s’efface. Il faut une prune d’au moins dix ans, dont le sel et le noyau se sont adoucis. Ce plat est celui que la mère de Shirō préparait à Yūzan.
+
+## À savoir
+Les noyaux de prunes contiennent des composés cyanogènes, qui diminuent avec la salaison et le vieillissement sans qu’on puisse garantir leur absence : jamais d’amande de prune fraîche ou verte, pas plus d’une ou deux, et pas pour les enfants. Attention aux dents en cassant le noyau.
+
+## Recette simple
+### Ingrédients
+- 1 bol de riz chaud
+- 1 umeboshi ancienne
+- nori en lanières
+- 150 ml de thé vert chaud ou de dashi
+
+### Étapes
+1. Détachez la chair de l’umeboshi.
+2. Fendez le noyau avec le dos du couteau, retirez la peau de l’amande et hachez-la.
+3. Posez chair, amande et nori sur le riz.
+4. Versez le thé brûlant et mangez aussitôt.
+
+## Lexique
+- 天神様 (てんじんさま) amande du noyau d’ume
+- 梅茶漬け (うめちゃづけ) ochazuke à l’umeboshi

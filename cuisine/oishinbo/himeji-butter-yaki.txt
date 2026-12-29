@@ -1,0 +1,50 @@
+nom: Rouget japonais au beurre
+japonais: ヒメジのバター焼き
+litteral: 
+romaji: 
+anglais: Japanese goatfish cooked in butter
+francais: 
+en_clair: Des filets de himeji, petit poisson rouge à chair blanche, saisis au beurre clarifié.
+autres_noms: 
+theme: 
+liens: beurre-fermente-clarifie, shoyu
+pays: Japon
+saveur: salé
+familles: poisson
+type: plat
+etiquettes: poisson, beurre, poêle
+tome: 63
+chapitre: 572
+pages: 
+episode: 
+image: t63-himeji.jpg
+planches: t63-himeji.jpg | Les rougets japonais au beurre : p.20; t63-poisson-clarifie.jpg | La cuisson du poisson au beurre clarifié : p.25
+statut: à vérifier
+resume: Le beurre ne doit pas couvrir le poisson.
+note_interne: 
+sources: 
+verification: tome 63 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le himeji est un mulle (famille des Mullidés), proche cousin du rouget de nos côtes : en France, prenez du rouget-barbet, de la même famille. Sa chair blanche a un parfum fin. Le même filet change selon le beurre : avec le beurre ordinaire, il est banal ; avec le beurre fermenté, parfumé et légèrement acide ; avec le [[beurre-fermente-clarifie|beurre clarifié]], pur et léger, ce qui le met le mieux en valeur. Un peu de [[shoyu|sauce soja]] versée sur le beurre donne le goût japonais.
+{{t63-himeji}} {{t63-poisson-clarifie}}
+
+## À savoir
+Cuisez le poisson à cœur et retirez les arêtes.
+
+## Recette simple
+### Ingrédients
+- 4 filets de rouget-barbet
+- 30 g de beurre clarifié
+- sel
+- quelques gouttes de sauce soja
+
+### Étapes
+1. Salez les filets et épongez-les.
+2. Chauffez le beurre clarifié à feu moyen-vif.
+3. Cuisez côté peau 2 à 3 minutes, retournez 1 minute.
+4. Servez avec, si vous voulez, quelques gouttes de sauce soja.
+
+## Lexique
+- ヒメジ (himeji) mulle japonais
+- バター焼き (バターやき) cuisson au beurre
