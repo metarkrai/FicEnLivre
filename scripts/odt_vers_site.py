@@ -235,6 +235,8 @@ def bandes_noires(im):
     return tuple(zone) if zone != [0, 0, l, h] else None
 
 ROGNAGES = {}   # empreinte -> (zone à garder ou None, part de la largeur conservée)
+# bandes noires repérées après coup, à l'œil : empreinte -> zone à garder (après le rognage automatique)
+RECADRAGES = json.loads(f.read_text(encoding="utf-8")) if (f := RACINE / "fiches" / "recadrages.json").exists() else {}
 PRETES = {}     # empreinte -> (nom du fichier, attributs HTML, part de la largeur conservée)
 LUES = {}       # (ODT, chemin dans l'ODT) -> empreinte
 
@@ -245,6 +247,10 @@ def preparer(cle, data):
     if cle not in ROGNAGES:
         with Image.open(io.BytesIO(data)) as im:
             zone = bandes_noires(im)
+            if cle in RECADRAGES:
+                x, y = zone[:2] if zone else (0, 0)
+                g, h, d, bas = RECADRAGES[cle]
+                zone = (x + g, y + h, x + d, y + bas)
             ROGNAGES[cle] = zone, (zone[2] - zone[0]) / im.width if zone else 1
     zone, garde = ROGNAGES[cle]
     nom = cle[:2] + "/" + cle + ("-r" if zone else "") + ".webp"

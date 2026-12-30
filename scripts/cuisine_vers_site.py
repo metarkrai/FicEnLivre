@@ -70,7 +70,7 @@ def vignette(nom):
     from PIL import Image
     couleur = nom.startswith(("ds-", "mw-"))      # photos du jeu DS et de Mugiwara325 : couleur
     im = Image.open(src).convert("RGB" if couleur else "L")
-    im.thumbnail((480, 480))
+    im.thumbnail((480, 320))      # affichage : 320 px de haut au plus (cuisine.css)
     cible = SITE / "img" / f"{empreinte(src)}.webp"
     cible.parent.mkdir(parents=True, exist_ok=True)
     im.save(cible, "WEBP", quality=70 if couleur else 68, method=6)
