@@ -24,9 +24,13 @@ resume: Les pattes palmées du canard, désossées, parfumées au fenouil, à la
 note_interne: durées reconstituées, non testées
 sources: https://recipeland.com/recipe/v/duck-webs-in-oyster-sauce-37986 ; https://www.daydaycook.com/en/recipe/red-braised-duck-feet ; https://www.mhlw.go.jp/content/000991923.pdf
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-176-pattes-canard.jpg | pattes de canard à la vapeur
+notes_mw: oui
 
 ## L'essentiel
 Un repas entier autour du « pied » : on commence par des palmes de canard, croquantes et gélatineuses, très appréciées en Chine.
+Les pattes de volaille sont très appréciées en Asie ; on peut les désosser, comme ici pour le canard, mais on les sert le plus souvent avec l'os, qu'on recrache après avoir sucé peau et chair.
+{{mw-176-pattes-canard}}
 
 ## Technique
 Désossées, elles cuisent à la vapeur couverte avec sauce soja, vin de Shaoxing (vin de riz chinois) et fenouil, puis on les sert refroidies.

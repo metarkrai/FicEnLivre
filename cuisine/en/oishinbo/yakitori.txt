@@ -3,10 +3,13 @@ en_clair: Grilled chicken skewers, salted or sauced.
 resume: Free-range chicken skewers grilled over direct heat.
 litteral: grilled bird
 legendes: Assorted skewers over charcoal: p.7 | Gizzard skewers: p.8 | Liver glazed with sauce: p.10 | Shamo thigh, gizzard and liver: p.131 | Skewers over charcoal: p.49 | Tsukune with tare and salt: p.55 | Tender skewers of steamed chicken: p.66 | Salted liver and meatballs: p.67 | Shamo skewers and wings: p.22
+legendes_photos: yakitori of various cuts
 
 ## The essentials
 A skewer owes its aroma to free-range chicken and direct grilling over embers, the simplest way and the best showcase for the meat. With [[shamo]] (wings, liver, skin, meat), a flesh neither soft nor tough, very juicy, with odourless liver: "platinum yakitori".
 {{t39-brochettes-gril}} {{t48-gril}} {{t43-shamo-broches}} {{t58-shamo-brochettes}}
+{{mw-170-yakitori}}
+
 ## Technique
 Gizzards (sunagimo) with salt; liver glazed with the house sauce; same-size pieces to cook evenly. Tsukune served one in tare, one in salt. Tender chicken is steamed first then grilled fast, to stay soft.
 {{t39-gesiers}} {{t39-foie-tare}} {{t48-tsukune}} {{t48-poulet-tendre}} {{t48-foie}}

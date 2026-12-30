@@ -24,12 +24,14 @@ resume: Au Kantō on verse une sauce ; au Kansai on grille la viande avec sucre 
 note_interne: Recette reconstituée à partir du manga et de recettes publiées proches, non testée.
 sources: https://delishkitchen.tv/recipes/184115574924641407
 verification: tome 48 lu page par page ; recette reconstituée, non testée
-photos: mw-041-sukiyaki.jpg | le sukiyaki ; mw-041-shabu.jpg | le shabu-shabu
+photos: mw-041-sukiyaki.jpg | le sukiyaki ; mw-041-shabu.jpg | le shabu-shabu ; mw-170-sukiyaki.jpg | sukiyaki (スキヤキ)
 notes_mw: oui
 
 ## L'essentiel
 Le sukiyaki (スキヤキ) réunit de fines tranches de viande, le plus souvent du bœuf, des légumes, du tofu grillé et des shirataki, mijotés dans une marmite de fonte avec un assaisonnement sucré à la sauce soja ; on trempe volontiers chaque bouchée dans un œuf cru. Celui qui mène la marmite tient à ce que tout le monde soit là. Le shabu-shabu (しゃぶしゃぶ) réunit à peu près les mêmes ingrédients, gardés à part : on agite la viande dans le bouillon brûlant puis on la retire aussitôt, avec une sauce au sésame ou ponzu.
 {{t48-sukiyaki-titre}} {{mw-041-sukiyaki}} {{mw-041-shabu}}
+{{mw-170-sukiyaki}}
+
 ## Kantō et Kansai
 - Au Kantō, on emploie le warishita (割した, soja allongé de dashi), versé dans la marmite avant la viande, qui mijote plus qu'elle ne grille.
 - Au Kansai, pas de warishita : on fait fondre le gras de bœuf, on étale la viande, on la saupoudre d'un peu de sucre, puis, quand elle grésille, on ajoute un filet de soja. Peu de sucre, sinon tout est gâché.

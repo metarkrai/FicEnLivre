@@ -24,9 +24,13 @@ resume: Une galette très fine de ciboule chinoise et de carotte, servie avec du
 note_interne: quantités d’après les recettes publiées, non testée
 sources: https://www.maangchi.com/recipe/buchujeon ; https://www.koreanbapsang.com/?p=4451 ; https://www.sbs.com.au/food/recipes/garlic-chive-and-spring-onion-chijimi
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-173-chijimi.jpg | galette coréenne ; mw-173-okonomiyaki.jpg | okonomiyaki japonais
+notes_mw: oui
 
 ## L'essentiel
 Un garçon qui tient un stand d'okonomiyaki doit se démarquer : le héros lui apprend cette galette coréenne, qui ne demande que de la farine, de l'eau, de la nira (ciboule chinoise, à feuilles plates et goût d'ail) et de la carotte.
+Au Japon on dit « chijimi » (チヂミ), d'après le coréen jijim'i (지짐이), mot du Gyeongsang ; ailleurs en Corée la galette s'appelle buchimgae (부침개). Elle se trempe souvent dans une sauce vinaigrée. L'okonomiyaki (お好み焼き) japonais, lui, est une galette épaisse au chou, garnie à volonté, presque toujours nappée de mayonnaise et de sauce Worcestershire, avec aonori et katsuobushi.
+{{mw-173-chijimi}} {{mw-173-okonomiyaki}}
 
 ## Technique
 Couper la nira en tronçons de 3 cm et la carotte à la même taille. Étaler la pâte très fine. Avant de retourner, verser un filet d'huile sur le dessus : la seconde face dore sans attacher. Couper en bouchées et poser du [[kimchi]] haché sur la galette chaude.

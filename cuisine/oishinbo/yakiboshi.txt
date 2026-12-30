@@ -24,9 +24,13 @@ resume: Du poisson grillé puis séché, qui donne un bouillon plus rond que le 
 note_interne: recette de bouillon non testée
 sources: https://serai.jp/?p=355436 ; https://www.pref.aomori.lg.jp:443/soshiki/kenmin/hi-renkei/files/2018-1211-1427.pdf
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-170-yakiboshi.jpg | himemasu en yakiboshi ; mw-170-ramen-yakiboshi.jpg | rāmen au bouillon de yakiboshi ; mw-170-plymouth.jpg | poule Plymouth Rock ; mw-170-landrace.jpg | porc Landrace ; mw-170-sashimi-poulet.jpg | sashimi de blanc de poulet ; mw-170-poulet-roti.jpg | poulet rôti ; mw-170-jambon.jpg | jambon de porc
+notes_mw: oui
 
 ## L'essentiel
 Le niboshi, petit poisson séché ordinaire, est d'abord bouilli. Le yakiboshi, lui, est grillé avant de sécher. Dans ce tome, il est fait avec du himemasu, une petite truite de lac (saumon rouge resté en eau douce), et sert au bouillon d'un rāmen.
+Le yakiboshi (焼き干し) est grillé puis séché, le niboshi (煮干し) bouilli en saumure puis séché : le premier garde mieux les saveurs et prend un goût grillé. Ici avec le himemasu (ヒメマス, saumon kokanee). Le plan du village mise aussi sur l'élevage : poules Plymouth Rock, porcs Landrace (d'origine danoise), poulet rôti, jambon et sashimi de blanc de poulet (cru, à risque : la volaille crue peut porter Campylobacter et salmonelles).
+{{mw-170-yakiboshi}} {{mw-170-ramen-yakiboshi}} {{mw-170-plymouth}} {{mw-170-landrace}} {{mw-170-sashimi-poulet}} {{mw-170-poulet-roti}} {{mw-170-jambon}}
 
 ## Technique
 On l'utilise comme le [[niboshi]] : trempage dans l'eau froide, puis chauffage doux et filtrage.

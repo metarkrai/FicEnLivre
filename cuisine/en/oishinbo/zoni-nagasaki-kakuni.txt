@@ -2,8 +2,12 @@ nom: Nagasaki braised pork zoni
 en_clair: Clear bonito soup with braised pork belly and round mochi.
 resume: Braised pork, from the shippoku table.
 legendes: Zoni with braised pork: p.197
+legendes_photos: pork kakuni
+
 ## The essentials
 The [[dongpo-rou|braised pork]] comes from Nagasaki’s [[shippoku]] cuisine; without Chinese fennel it suits bonito dashi, with spinach and round mochi. The manga notes much of the fat is gone, which suits older people.
+Kakuni (角煮) is braised pork belly.
+{{mw-170-kakuni}}
 
 ## Good to know
 Mochi is a choking hazard: small pieces, eaten slowly, especially by children and the elderly.

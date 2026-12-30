@@ -24,10 +24,14 @@ resume: Brochettes de poulet élevé en liberté, grillées à feu direct.
 note_interne: Sauce et gestes reconstitués d’après deux recettes à la poêle ; le manga ne donne pas de quantités.
 sources: https://delishkitchen.tv/recipes/201100468313653606 ; https://delishkitchen.tv/recipes/236761925420057720 ; https://www.mhlw.go.jp/file/06-Seisakujouhou-11130500-Shokuhinanzenbu/0000087849.pdf
 verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+photos: mw-170-yakitori.jpg | yakitori de divers morceaux
+notes_mw: oui
 
 ## L'essentiel
 La brochette doit son parfum à un poulet élevé en liberté et à la cuisson directe sur la braise, la méthode la plus simple et celle qui met le mieux en valeur la viande. Avec du [[shamo]] (ailes, foie, peau, chair), une viande ni molle ni dure, très juteuse, au foie sans odeur forte : un « yakitori de platine ».
 {{t39-brochettes-gril}} {{t48-gril}} {{t43-shamo-broches}} {{t58-shamo-brochettes}}
+{{mw-170-yakitori}}
+
 ## Technique
 Gésiers (sunagimo) au sel ; foie nappé de la sauce de la maison ; morceaux de même taille pour cuire au même rythme. Tsukune servies l'une au tare, l'autre au sel. Le poulet tendre est d'abord passé à la vapeur puis grillé vivement, pour rester moelleux.
 {{t39-gesiers}} {{t39-foie-tare}} {{t48-tsukune}} {{t48-poulet-tendre}} {{t48-foie}}

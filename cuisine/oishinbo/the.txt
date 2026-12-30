@@ -20,9 +20,13 @@ statut: à vérifier
 sources: 
 planches: t19-dobin-the.jpg | Le pot de terre cuite à thé des gares : p.61
 resume: Du thé vert japonais au thé noir.
+photos: mw-171-bouteille-the.jpg | la petite bouteille en plastique du récit ; mw-171-pots-the.jpg | les anciens pots en terre cuite
+notes_mw: oui
 
 ## L'essentiel
 Tous les thés viennent du même théier ; la différence tient à l'oxydation. Voir [[sencha]], [[gyokuro]], [[matcha]], [[the-noir]].
 {{t19-dobin-the}}
 ## Le thé des gares
 Le thé des boîtes-repas de train était autrefois vendu dans un petit pot de terre cuite ; un pot en plastique rempli d'eau bouillante peut donner une odeur désagréable : préférer céramique, verre ou inox.
+{{mw-171-bouteille-the}} {{mw-171-pots-the}}
+

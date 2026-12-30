@@ -24,9 +24,13 @@ resume: Le porc braisé, héritage de la table shippoku.
 note_interne: Quantités reconstituées d’après la description du manga.
 sources: city.nagasaki.lg.jp/kosodate/530000/536000/p039661.html (zōni de Nagasaki, autre garniture)
 verification: tome 41 lu page par page ; recette reconstituée, non testée
+photos: mw-170-kakuni.jpg | kakuni de porc
+notes_mw: oui
 
 ## L'essentiel
 Le [[dongpo-rou|porc braisé]] vient de la cuisine [[shippoku]] de Nagasaki ; sans le fenouil chinois, il s’accorde au dashi de bonite, avec des épinards et des mochi ronds. Le manga précise qu’une bonne partie de la graisse est partie, ce qui convient aux personnes âgées.
+Le kakuni (角煮) est de la poitrine de porc braisée.
+{{mw-170-kakuni}}
 
 ## À savoir
 Le mochi est un risque d’étouffement : petits morceaux, lentement, surtout pour les enfants et les personnes âgées.

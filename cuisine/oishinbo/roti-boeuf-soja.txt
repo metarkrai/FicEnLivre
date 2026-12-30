@@ -21,12 +21,14 @@ planches: t02-roti-boeuf-soja-1.jpg | La pièce nappée
 statut: à vérifier
 sources: https://www.city.machida.tokyo.jp/iryo/hokenjo/syokuhin/oshirase/tabemonomimiyori01.files/mimiyori56.pdf
 resume: Gros bloc rôti, une goutte de soja en secret.
-photos: mw-013-rumsteck.jpg | Pièce de bœuf saignante
+photos: mw-013-rumsteck.jpg | Pièce de bœuf saignante ; mw-170-roast-beef.jpg | rôti de bœuf
 notes_mw: oui
 
 ## L'essentiel
 Rôtir une grosse pièce pour n'en servir que le cœur rosé, nappé d'une sauce au porto et au jus réduits, beurre, truffe et champignon hachés, avec **une goutte de sauce soja**. Le bœuf de Hirado (Nagasaki) est élevé sur des prés salés par le vent marin.
 {{t02-roti-boeuf-soja-1}} {{mw-013-rumsteck}}
+{{mw-170-roast-beef}}
+
 ## La pièce
 Le cœur d'un rumsteck ou d'une tranche (« round »), grosse pièce de la croupe et l'une des plus dures, demande beaucoup de soin pour rester tendre, surtout au centre.
 ## À savoir

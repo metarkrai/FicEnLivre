@@ -2,6 +2,7 @@ nom: Fresh herbs and aromatics
 en_clair: Shiso, ginger, coriander, basil, parsley, thyme, chives, horseradish, wasabi.
 resume: Shiso, ginger, coriander, basil, parsley, thyme, chives, horseradish, wasabi.
 legendes: A peppermint plant | Crumpling the leaf to smell it | A small ball of sea bream sushi with shredded shiso
+legendes_photos: peppermint | sage | thyme | oregano | dill
 
 ## Shiso
 Green shiso (ōba) flavours many dishes; red colours umeboshi. Its aroma (perillaldehyde) whets appetite and preserves, hence its role as sashimi garnish. Shredded finer than a needle, it is mixed into rice for sea bream temari-zushi; wash the leaves carefully before cutting.
@@ -20,6 +21,10 @@ Mint (hakka) is not only a chewing-gum flavour: in Vietnam it goes with dishes s
 - **Wasabi**: the real one is grated; powders and tubes contain horseradish and additives; volatile, it evaporates when stirred into shōyu.
 - **Leek**: large, mild; cooked, melting and sweet.
 - **Capers**: buds of a Mediterranean caper bush preserved in salt.
+
+## Other herbs
+The story's Tokyo herb garden seems fictitious, inspired by the Uenohara Herb Garden (上野原ハーブガーデン), whose head gardener Osada Emiko (長田恵美子) appears to be the story's Osada.
+{{mw-177-menthe}} {{mw-177-sauge}} {{mw-177-thym}} {{mw-177-origan}} {{mw-177-aneth}}
 
 ## Glossary
 - 紫蘇 (しそ) shiso

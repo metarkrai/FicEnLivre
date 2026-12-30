@@ -24,9 +24,12 @@ resume: Les pattes donnent au bouillon son corps et un goût franc de volaille.
 note_interne: recette non testée
 sources: https://omnivorescookbook.com/braised-chicken-feet/ ; https://www.mhlw.go.jp/content/000991923.pdf
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-176-pattes-poulet.jpg | soupe de pattes de poulet
+notes_mw: oui
 
 ## L'essentiel
 Les pattes de poulet, faites surtout de peau et de tendons, donnent une soupe riche en gélatine, relevée de poireau et de gingembre.
+{{mw-176-pattes-poulet}}
 
 ## Recette simple
 ### Ingrédients

@@ -24,9 +24,13 @@ resume: Le bas de la patte, fumé, puis mijoté dans beaucoup de vin rouge avec 
 note_interne: durées reconstituées, non testées
 sources: https://dubocalalassiette.fr/blog/cuisson-jambonneau-fume/ ; https://aufilduthym.fr/pot-au-feu-jarret-porc/?print=pdf
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-176-jarret.jpg | jarret braisé au vin rouge
+notes_mw: oui
 
 ## L'essentiel
 Dernier plat du repas : la partie située sous le genou du porc, fumée, puis mijotée avec du vin rouge et des légumes. Le fumé passe dans la sauce.
+Dans le récit, les jarrets sont fumés avant d'être braisés.
+{{mw-176-jarret}}
 
 ## Recette simple
 ### Ingrédients

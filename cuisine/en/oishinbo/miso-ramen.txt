@@ -2,10 +2,14 @@ nom: Miso and minced pork ramen with bonito broth
 en_clair: Noodles in broth, pork and miso sauce.
 resume: A quick ramen: a light bonito broth, minced pork with dark miso and plenty of leek.
 legendes: Shaving the bonito for the broth: p.41: p.41 | Minced pork and vegetables in sesame: p.41: p.41 | Adding the loosened miso: p.41: p.41 | Pouring the bonito broth: p.42: p.42 | Chopped leek to taste: p.42: p.42 | Ramen with grilled dried fish: p.44: p.44 | Miso ramen: p.123
+legendes_photos: the story's ramen
 
 ## The essentials
 Miso ramen improvised at the counter: instead of the usual bone broth, a lightly salted dried bonito ([[katsuobushi]]) broth sharpened with soy, topped with a minced pork miso sauce that gives the flavour. See [[ramen]].
 {{t38-ramen-miso}} {{t19-ramen-bol}}
+The broth here comes from katsuobushi, unusual for ramen; the "meat miso" mixes Hatcho miso and minced pork, under a heap of spring onion.
+{{mw-170-miso-ramen}}
+
 ## The miso sauce
 Chopped garlic, Chinese chives (nira), shiitake and onion fried with pork in plenty of sesame oil, then dark [[miso]] (hatchō) thinned with sake.
 {{t19-katsuobushi-rabot}} {{t19-niku-miso-ail}} {{t19-niku-miso}} {{t19-ramen-bouillon}} {{t19-ramen-negi}}

@@ -23,7 +23,7 @@ resume: Une génisse qui n'a pas vêlé, élevée au moins trois ans, abattue pu
 note_interne: Âge d'abattage (36 mois), femelle jamais vêlée, mâle castré moins bon, aliment maison préféré à l'aliment composé : propos du chapitre, non recoupés. Durée de maturation : le manga dit 10 jours à 2 semaines, les sources officielles donnent 5 à 10 jours en usage courant (Ehime) ou 10 à 15 jours sous vide à 2 °C (Toyama).
 sources: pref.ehime.jp/uploaded/attachment/2084.pdf (5 à 10 jours de maturation courante) ; taffrc.pref.toyama.jp (10 à 15 jours sous vide à 2 °C)
 verification: Durée de maturation recoupée avec deux instituts préfectoraux ; le reste, avis du chapitre.
-photos: mw-051-akaushi.jpg | des bœufs akaushi de Tosa ; mw-051-miyazaki.jpg | un bœuf de Miyazaki ; mw-051-steak.jpg | faux-filet de Miyazaki ; mw-159-sashimi-boeuf.jpg | sashimi de bœuf
+photos: mw-051-akaushi.jpg | des bœufs akaushi de Tosa ; mw-051-miyazaki.jpg | un bœuf de Miyazaki ; mw-051-steak.jpg | faux-filet de Miyazaki ; mw-159-sashimi-boeuf.jpg | sashimi de bœuf ; mw-170-steak.jpg | un steak de bœuf ; mw-174-cerf.jpg | A : cerf ; mw-174-cheval.jpg | B : cheval ; mw-174-aigamo.jpg | C : canard aigamo ; mw-174-boeuf.jpg | D : bœuf ; mw-174-agneau.jpg | E : agneau
 notes_mw: oui
 
 ## L'essentiel
@@ -47,9 +47,13 @@ Les graisses ne fondent pas à la même température : celle du thon vers 37 °C
 - Au gril au charbon, voir [[steak-charbon-maturation]].
 - En cubes : griller longuement un filet, parer tout l'extérieur et ne garder que le cœur, rosé mais chaud, servi dans un peu de bouillon, avec soja et moutarde ou soja et wasabi.
 {{t43-sirloin}} {{mw-051-steak}} {{t33-boeuf-cubes}}
+{{mw-170-steak}}
+
 ## À savoir
 Cerf (rouge sombre, grain fin), cheval, bœuf, agneau et canard crus se distinguent à la couleur, à la texture et à l'odeur ; ce n'est pas une invitation à les manger crus. Abuser d'une seule famille d'aliments est mauvais : les bonnes proportions dépendent de chacun.
 {{t19-cinq-viandes}}
+Le test du récit, à l'œil seul : A cerf, B cheval, C canard aigamo, D bœuf, E agneau.
+{{mw-174-cerf}} {{mw-174-cheval}} {{mw-174-aigamo}} {{mw-174-boeuf}} {{mw-174-agneau}}
 
 ## Recette simple
 ### Ingrédients

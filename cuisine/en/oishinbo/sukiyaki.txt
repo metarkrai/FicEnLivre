@@ -2,11 +2,13 @@ nom: Sukiyaki, Kansai and Kanto styles
 en_clair: Thin beef cooked in an iron pot with sugar and soy, then vegetables.
 resume: In Kanto a sauce is poured in; in Kansai the meat is seared with sugar and soy.
 legendes: Sukiyaki in its iron pot: p.137 | Kanto-style warishita sauce: p.151 | Sugar straight on the meat: p.156 | A dash of soy sauce: p.156 | Vegetables after the meat: p.157
-legendes_photos: sukiyaki | shabu-shabu
+legendes_photos: sukiyaki | shabu-shabu | sukiyaki (スキヤキ)
 
 ## The essentials
 Sukiyaki (スキヤキ) brings together thin slices of meat, usually beef, vegetables, grilled tofu and shirataki, simmered in an iron pot with a sweet soy seasoning; each bite is often dipped in raw egg. Whoever runs the pot wants everyone there. Shabu-shabu (しゃぶしゃぶ) has much the same ingredients, kept apart: the meat is swished in hot broth and taken out at once, with sesame or ponzu sauce.
 {{t48-sukiyaki-titre}} {{mw-041-sukiyaki}} {{mw-041-shabu}}
+{{mw-170-sukiyaki}}
+
 ## Kantō and Kansai
 - In Kantō, warishita (割した, soy let down with dashi) goes into the pot before the meat, which simmers more than it sears.
 - In Kansai there is no warishita: beef fat is melted, the meat spread out and sprinkled with a little sugar, then, when it sizzles, a dash of soy added. Little sugar, or all is spoiled.

@@ -23,6 +23,8 @@ resume: Shiso, gingembre, coriandre, basilic, persil, thym, ciboulette, raifort,
 note_interne: Résumé reformulé des fiches ingrédients du jeu ; non recoupé hors du jeu.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), dictionnaire d'ingrédients
 verification: Non recoupé en ligne (contenu du jeu DS).
+photos: mw-177-menthe.jpg | menthe poivrée ; mw-177-sauge.jpg | sauge ; mw-177-thym.jpg | thym ; mw-177-origan.jpg | origan ; mw-177-aneth.jpg | aneth
+notes_mw: oui
 
 ## Shiso
 Le shiso vert (ōba) parfume de nombreux plats ; le rouge colore les umeboshi. Son arôme (périlla-aldéhyde) ouvre l'appétit et conserve, d'où son rôle de garniture de sashimi. Ciselé plus fin qu'une aiguille, il se mêle au riz de temari-zushi à la daurade ; laver les feuilles avec soin avant de les couper.
@@ -41,6 +43,8 @@ La menthe (hakka) n'est pas qu'un parfum de chewing-gum : au Vietnam, elle accom
 - **Wasabi** : le vrai se râpe ; poudres et tubes contiennent raifort et additifs ; volatil, il s'évapore dilué dans le shōyu.
 - **Poireau occidental** : gros, doux ; cuit, fondant et sucré.
 - **Câpres** : boutons de câprier méditerranéen confits au sel.
+Le jardin d'herbes de Tōkyō du récit semble fictif, inspiré de l'Uenohara Herb Garden (上野原ハーブガーデン), dont la jardinière en chef, Osada Emiko (長田恵美子), paraît être l'Osada du récit.
+{{mw-177-menthe}} {{mw-177-sauge}} {{mw-177-thym}} {{mw-177-origan}} {{mw-177-aneth}}
 
 ## Lexique
 - 紫蘇 (しそ) shiso

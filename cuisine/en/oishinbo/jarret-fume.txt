@@ -2,8 +2,13 @@ nom: Smoked pork hock in red wine
 en_clair: Smoked knuckle simmered in wine.
 resume: The bottom of the leg, smoked, then simmered in plenty of red wine with onion, garlic, potatoes and celery.
 legendes: Smoked hock simmered with its vegetables: p.177: p.177
+legendes_photos: hock braised in red wine
+
 ## The essentials
 The last dish of the meal: the part below the pig's knee, smoked, then simmered with red wine and vegetables. The smoke passes into the sauce.
+In the story the hocks are smoked before braising.
+{{mw-176-jarret}}
+
 ## Simple recipe
 ### Ingredients
 - 2 smoked pork hocks (uncooked)

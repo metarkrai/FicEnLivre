@@ -24,13 +24,15 @@ resume: La pièce entière, côtes comprises, cuite doucement : la viande contre
 note_interne: 
 sources: weber.com/FR (travers de porc, cuisson indirecte) ; anses.fr (porc cuit à 70 °C)
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
-photos: mw-135-travers.jpg | travers entiers sur le gril
+photos: mw-135-travers.jpg | travers entiers sur le gril ; mw-169-travers-gril.jpg | travers sur le gril ; mw-169-travers-sauce.jpg | nappés de sauce
 notes_mw: oui
 
 ## L'essentiel
 Le carré de côtes entier cuit d'un seul tenant sur un foyer, puis coupé entre les os. Au Japon on connaît surtout les côtes séparées ; la version entière vient des concours américains, avec une sauce de base que chacun complète à son goût avant de griller et manger ses propres travers.
 {{t15-travers-couverture}} {{t15-travers-plateau}} {{t15-travers-barbecue}} {{t19-ribs-gril}} {{t19-ribs-sauces}}
 {{mw-135-travers}}
+Les spare ribs sont les côtes du côté du ventre, plus grandes et charnues que les baby back ribs du dos. Le mot « spare » ne veut pas dire « restes » : il viendrait du bas allemand ribbespêr, « broche à côtes ».
+{{mw-169-travers-gril}} {{mw-169-travers-sauce}}
 
 ## Technique
 Cuisson indirecte et longue : braises à côté, couvercle fermé. Ôter la membrane côté os pour que l'assaisonnement pénètre.

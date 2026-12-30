@@ -24,9 +24,13 @@ resume: Pieds de porc longuement bouillis, chair et peau émincées, trempées d
 note_interne: sauce reconstituée, non testée
 sources: https://delishkitchen.tv/recipes/302672333724713253 ; https://macaro-ni.jp/47729
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-176-jokbal.jpg | jokbal (족발)
+notes_mw: oui
 
 ## L'essentiel
 Le pied de porc bouilli devient moelleux et collant. Ici on ne sert que la peau et la chair, en fines lamelles, avec un miso délayé au saké et relevé de piment. Cuit à la vapeur puis braisé au vin rouge, haché, il garnit aussi une [[tonsoku-crepe|crêpe croustillante]].
+Proche du plat du récit : le jokbal (족발) coréen, pieds de porc braisés et tranchés.
+{{mw-176-jokbal}}
 
 ## Recette simple
 ### Ingrédients

@@ -21,7 +21,7 @@ planches: t13-ayu-comparaison.jpg | Ayu sur le panier : p.122; t19-bassin-truite
 statut: à vérifier
 sources: 
 resume: Poisson de rivière au parfum délicat.
-photos: mw-004-ayu.jpg | Ayu grillés ; mw-067-couverture.jpg | Tsuribaka Nisshi, tome 1 ; mw-117-ayu.jpg | ayu d'élevage (en haut) et sauvage (en bas)
+photos: mw-004-ayu.jpg | Ayu grillés ; mw-067-couverture.jpg | Tsuribaka Nisshi, tome 1 ; mw-117-ayu.jpg | ayu d'élevage (en haut) et sauvage (en bas) ; mw-169-masu.jpg | truite masu ; mw-169-ayu.jpg | ayu ; mw-169-brochettes-ayu.jpg | ayu grillés autour du feu
 notes_mw: oui
 
 ## L'essentiel
@@ -45,6 +45,9 @@ Le trio d'été : grillé au sel, en [[ayu-sugatazushi|sushi vinaigré]] et en [
 - En tempura : un ayu d'environ 10 cm ; plus gros, la peau et les arêtes durcissent, plus petit, il manque de goût (voir [[ayu-tempura]]).
 - En sushi : chair raffermie au vinaigre, arête centrale retirée ; les entrailles deviennent de l'uruka. C'est aussi la façon de sauver un poisson maigre.
 {{t34-ayu-sel}} {{t19-truites-brochettes}} {{t19-poissons-grilles}} {{t39-ayu-grilles}} {{t56-ayu-grille}} {{t60-ayu}} {{t61-ayu-plateau}}
+La truite masu (マス) et l'ayu (アユ) se grillent en brochettes plantées autour d'un feu de charbon de bois ; les deux ont alors le même aspect.
+{{mw-169-masu}} {{mw-169-ayu}} {{mw-169-brochettes-ayu}}
+
 ## À savoir
 À manger bien cuit : les poissons d'eau douce peuvent porter des parasites.
 ## Clin d'œil

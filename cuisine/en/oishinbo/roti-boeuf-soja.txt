@@ -2,11 +2,13 @@ nom: Heart of roast beef, port sauce
 en_clair: Large roasted joint, with a secret drop of soy.
 resume: Large roasted joint, with a secret drop of soy.
 legendes: The joint coated with sauce
-legendes_photos: Rare middle cut
+legendes_photos: Rare middle cut | roast beef
 
 ## The essentials
 Roast a large piece and serve only the pink heart, coated in a sauce of reduced port and juices, butter, chopped truffle and mushroom, with **a drop of soy sauce**. Hirado beef (Nagasaki) is raised on meadows salted by the sea wind.
 {{t02-roti-boeuf-soja-1}} {{mw-013-rumsteck}}
+{{mw-170-roast-beef}}
+
 ## The cut
 The heart of a rump or round, a large cut from the hindquarter and one of the toughest, takes great care to stay tender, especially in the middle.
 ## Good to know

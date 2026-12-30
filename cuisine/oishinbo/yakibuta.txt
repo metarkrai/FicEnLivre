@@ -24,9 +24,13 @@ resume: La vraie tranche de porc du rāmen : rôtie, elle garde plus de goût qu
 note_interne: recette classique ajoutée, le manga ne donne pas de quantités ; non testée
 sources: https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-170-charsiu.jpg | char siu cantonais (叉燒)
+notes_mw: oui
 
 ## L'essentiel
 Beaucoup de restaurants de rāmen servent en guise de « chāshū » du porc simplement mijoté. Le héros préfère du porc réellement rôti, qui garde son jus et son goût.
+Le char siu cantonais (叉燒) est mariné puis rôti ; la version japonaise est roulée et braisée dans un liquide.
+{{mw-170-charsiu}}
 
 ## À savoir
 Le porc se mange bien cuit : au moins 71 °C à cœur.

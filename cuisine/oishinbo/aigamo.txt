@@ -24,10 +24,15 @@ resume: Croisé de sauvage et de domestique, l'aigamo remplace le canard chassé
 note_interne: 
 sources: https://www.mhlw.go.jp/content/000991923.pdf
 verification: 2026-12-25, tome 25 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
+photos: mw-174-canards-domestiques.jpg | canards domestiques ; mw-174-canards-sauvages.jpg | canards sauvages ; mw-174-canard-aigamo.jpg | un aigamo
+notes_mw: oui
 
 ## L'essentiel
 « Kamo » désigne le canard au Japon ; l'aigamo, croisé de colvert et de canard domestique, réunit leurs qualités : moins lourd qu'un canard de ferme, moins puissant qu'un colvert sauvage, d'élevage régulier et disponible toute l'année, avec un goût proche du gibier. La grande marmite au canard sauvage est jugée supérieure, mais l'aigamo est plus léger.
 {{t25-canard-vol}} {{t25-aigamo-oiseau}} {{t48-kamo-nabe}}
+L'aigamo (合鴨) est un canard d'élevage, croisement du canard sauvage (鴨, kamo) et du canard domestique (アヒル, ahiru) : le goût du premier, la facilité d'élevage du second.
+{{mw-174-canards-domestiques}} {{mw-174-canards-sauvages}} {{mw-174-canard-aigamo}}
+
 ## Technique
 Trancher finement, un peu en biais, dresser en rosace puis saisir quelques instants à table sur une plaque de fer bien chaude, frottée de gras, avec du poireau : la graisse sous la peau parfume les légumes. On trempe dans un saké dont l'alcool a été évaporé avec une prune salée, allongé de soja.
 {{t25-aigamo-rosace}} {{t25-aigamo-grill}} {{t48-kamo-grill}} {{t48-sauce-ume}}

@@ -24,9 +24,13 @@ resume: Le truc d’un chef : ajouter à la sauce le bas des asperges, mixé et 
 note_interne: quantités et cuisson de la mousse reconstituées, non testées
 sources: https://gaultmillau.ch/fr/recettes/asperges-sauce-hollandaise-vinaigrette-604162 ; https://www.iterroir.fr/pdf/mousseline-d-asperges-vertes-a-la-pistache-i-terroir.pdf
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-175-mousse.jpg | mousse de Saint-Jacques ; mw-175-asperges.jpg | asperges
+notes_mw: oui
 
 ## L'essentiel
 Deux assiettes identiques à l'œil : une mousse de Saint-Jacques, des pointes d'asperges vertes et une sauce au jaune d'œuf, citron et beurre. Il faut trouver la différence.
+Aucune photo du plat exact : voici une mousse de Saint-Jacques (ici sauce homard et nanohana) et des asperges ; imaginez une sauce au beurre citronné et les asperges posées sur la mousse.
+{{mw-175-mousse}} {{mw-175-asperges}}
 
 ## Technique
 Le bas des tiges, dur et un peu amer, ne va pas dans l'assiette. Le chef le mixe avec du fond (bouillon de cuisine), le passe et l'ajoute en petite quantité à la sauce : cette pointe d'amertume lui donne de la profondeur.

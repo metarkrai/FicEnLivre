@@ -24,9 +24,12 @@ resume: Langue de bœuf grillée d’un seul côté, garnie d’oignon haché pi
 note_interne: Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026). Un seul côté grillé.
 sources: https://delishkitchen.tv/recipes/198914460805497190 ; https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-172-gyutan.jpg | langue de bœuf (牛タン)
+notes_mw: oui
 
 ## L'essentiel
 Pour réconcilier deux journaux après des mots malheureux (une « affaire de langue »), le héros sert… de la langue.
+{{mw-172-gyutan}}
 
 ## Technique
 Salez et poivrez juste avant de poser sur la braise, sinon le jus sort trop tôt. Le personnage ne grille qu'un côté, jusqu'à ce que la tranche se courbe et que du jus perle : on évite ainsi de dessécher la viande. À part, il mélange de l'oignon très finement haché avec du piment coréen en poudre (moins fort et plus doux que le piment japonais), et de l'ail selon le goût. On pose ce mélange sur la tranche et on roule.

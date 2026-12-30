@@ -2,8 +2,12 @@ nom: Chicken feet soup with ginger
 en_clair: Gelatinous chicken feet broth.
 resume: The feet give the broth its body and a frank poultry taste.
 legendes: Chicken feet in soup: p.176: p.176
+legendes_photos: chicken feet soup
+
 ## The essentials
 Chicken feet, mostly skin and tendons, make a soup rich in gelatine, lifted with leek and ginger.
+{{mw-176-pattes-poulet}}
+
 ## Simple recipe
 ### Ingredients
 - 500 g chicken feet

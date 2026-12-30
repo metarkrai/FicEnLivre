@@ -2,7 +2,7 @@ nom: Ayu
 en_clair: River fish with a delicate fragrance.
 resume: River fish with a delicate fragrance.
 legendes: Ayu on the basket: p.122 | A stream in the garden to catch your own fish: p.20 | Skewered fish over charcoal: p.20 | Eating the fish straight off the fire: p.21 | The day's catch kept alive | Decoy ayu fishing on the river | Ayu skewered in a wave and salt-grilled | Cormorant fishing on the Nagara: p.120 | An ayu: compare the fins: p.130 | The small adipose fin: p.131 | The rearing ponds: p.132 | Salt-grilled ayu: p.179 | Grilled sweetfish on a leaf: p.6 | Ayu, to be salt-grilled: p.73 | Fishing with a live decoy ayu: p.78 | A shapely ayu served on a tray: p.41
-legendes_photos: Grilled sweetfish | Tsuribaka Nisshi, volume 1 | farmed ayu (top) and wild (bottom)
+legendes_photos: Grilled sweetfish | Tsuribaka Nisshi, volume 1 | farmed ayu (top) and wild (bottom) | masu trout | ayu | ayu grilled around the fire
 
 ## The essentials
 Ayu (鮎, sweetfish, family Plecoglossidae) is the river fish of summer, with a delicate aroma and mildly sweet flavour; in France the closest on the table is its distant cousin, the smelt. It lives only one year, hence the name "year fish". Born in the river, it goes down to the sea and comes back up in May.
@@ -25,6 +25,9 @@ The summer trio: salt-grilled, as [[ayu-sugatazushi|vinegared sushi]] and as [[u
 - As tempura: an ayu of about 10 cm; bigger, skin and bones harden, smaller, it lacks taste (see [[ayu-tempura|ayu tempura]]).
 - As sushi: flesh firmed in vinegar, backbone removed; the innards become uruka. This is also how a thin fish is rescued.
 {{t34-ayu-sel}} {{t19-truites-brochettes}} {{t19-poissons-grilles}} {{t39-ayu-grilles}} {{t56-ayu-grille}} {{t60-ayu}} {{t61-ayu-plateau}}
+Masu trout (マス) and ayu (アユ) are grilled on skewers planted around a charcoal fire; both then look alike.
+{{mw-169-masu}} {{mw-169-ayu}} {{mw-169-brochettes-ayu}}
+
 ## Good to know
 Eat it well cooked: freshwater fish can carry parasites.
 ## A nod

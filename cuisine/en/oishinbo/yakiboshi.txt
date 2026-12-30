@@ -2,8 +2,13 @@ nom: Yakiboshi: small fish grilled then dried
 en_clair: Grilled and dried fish, for stock.
 resume: Fish grilled then dried, which gives a rounder stock than fish simply boiled and dried.
 legendes: Fish grilled then dried: p.45: p.45 | Himemasu, a lake trout: p.45: p.45
+legendes_photos: himemasu yakiboshi | ramen in yakiboshi broth | Plymouth Rock hen | Landrace pig | chicken breast sashimi | roast chicken | pork ham
+
 ## The essentials
 Niboshi, the ordinary small dried fish, is boiled first. Yakiboshi is grilled before drying. In this volume, it is made with himemasu, a small lake trout (a sockeye salmon that stayed in fresh water), and used for a ramen broth.
+Yakiboshi (焼き干し) is grilled then dried, niboshi (煮干し) boiled in brine then dried: the former keeps flavour better and gains a charred taste. Here with himemasu (ヒメマス, kokanee). The village plan also relies on livestock: Plymouth Rock hens, Landrace pigs (of Danish origin), roast chicken, ham and chicken breast sashimi (raw and risky: raw poultry can carry Campylobacter and salmonella).
+{{mw-170-yakiboshi}} {{mw-170-ramen-yakiboshi}} {{mw-170-plymouth}} {{mw-170-landrace}} {{mw-170-sashimi-poulet}} {{mw-170-poulet-roti}} {{mw-170-jambon}}
+
 ## Technique
 It is used like [[niboshi|niboshi]]: soaking in cold water, then gentle heating and straining.
 ## Good to know

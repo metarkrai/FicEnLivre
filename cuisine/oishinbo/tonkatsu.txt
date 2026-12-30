@@ -24,7 +24,7 @@ note_interne: Le manga insiste sur une chapelure maison de pain et sur de la via
 sources: 
 verification: 
 conservation: à consommer tout de suite
-photos: mw-063-anko.jpg | anko tonkatsu ; mw-099-tonkatsu.jpg | un menu tonkatsu ; mw-140-tonkatsu.jpg | tonkatsu imbibé de sauce
+photos: mw-063-anko.jpg | anko tonkatsu ; mw-099-tonkatsu.jpg | un menu tonkatsu ; mw-140-tonkatsu.jpg | tonkatsu imbibé de sauce ; mw-170-tonkatsu.jpg | tonkatsu (トンカツ)
 notes_mw: oui
 
 ## L'essentiel
@@ -32,6 +32,7 @@ Le tonkatsu est une côte de porc épaisse, panée et frite, servie tranchée av
 {{t04-tonkatsu-g1}}
 Le nom vient de « ton » (porc) et de « katsu », abrégé de katsuretsu, transcription de « cutlet ». C'est l'un des plats les plus typiques de la cuisine japonaise à l'occidentale (トンカツ).
 {{mw-099-tonkatsu}}
+{{mw-170-tonkatsu}}
 
 ## Technique
 - Farine, puis œuf battu, puis chapelure : la farine fait adhérer l'œuf, l'œuf fixe la chapelure.

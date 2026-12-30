@@ -4,13 +4,14 @@ resume: Pork cutlet in breadcrumbs, fried and served sliced.
 litteral: pork cutlet
 autres_noms: とんかつ
 legendes: Cutting the pork chop | Sesame oil poured into the pan | Frying | Yesterday's tonkatsu dipped in sauce: p.196
-legendes_photos: anko tonkatsu | a tonkatsu set | sauce-soaked tonkatsu
+legendes_photos: anko tonkatsu | a tonkatsu set | sauce-soaked tonkatsu | tonkatsu (トンカツ)
 
 ## The essentials
 Tonkatsu is a thick pork chop, breaded and fried, served sliced with very finely shredded cabbage, rice, miso soup and a brown sauce. A Japanese take on the European cutlet, popularised in the Meiji era, it succeeds when the meat stays juicy under a thin, crisp, not greasy crust. The same becomes [[katsudon]] on rice with egg.
 {{t04-tonkatsu-g1}}
 The name comes from "ton" (pig) and "katsu", short for katsuretsu, a rendering of "cutlet". It is one of the most typical dishes of Japanese Western-style food (トンカツ).
 {{mw-099-tonkatsu}}
+{{mw-170-tonkatsu}}
 
 ## Technique
 - Flour, then beaten egg, then breadcrumbs: flour makes the egg cling, egg fixes the crumbs.

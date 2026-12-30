@@ -24,10 +24,15 @@ resume: Petits rouleaux de galette de riz frits, roulés dans la laitue avec cor
 note_interne: proportions reconstituées, non testées
 sources: https://thewoksoflife.com/cha-gio-vietnamese-fried-spring-rolls/ ; https://www.sbs.com.au/food/recipe/vietnamese-fried-spring-rolls/jwizhop7h ; https://rasamalaysia.com/wprm_print/762124
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-177-chagio.jpg | chả giò ; mw-177-chagio-salade.jpg | dans la laitue, trempé dans la sauce ; mw-177-goicuon.jpg | gỏi cuốn
+notes_mw: oui
 
 ## L'essentiel
 Les nems vietnamiens (chả giò) sont plus petits que les rouleaux de printemps chinois, et sans menthe, dit un cuisinier vietnamien, ce n'est pas bon. On pose le nem chaud sur une feuille de laitue, on ajoute menthe et coriandre, on roule et on trempe.
 {{t19-nems-plat}} {{t26-plat}} {{t26-feuille}} {{t19-nems-menthe}}
+Les chả giò sont les rouleaux frits ; on les mange seuls ou dans une feuille de laitue, trempés dans le nước chấm (nuoc-mam, citron vert, vinaigre, ail). Les gỏi cuốn, autres rouleaux bien connus, sont en galette de riz et surtout crus (viande et crevettes restent cuites).
+{{mw-177-chagio}} {{mw-177-chagio-salade}} {{mw-177-goicuon}}
+
 ## La farce
 Crevettes fraîches et porc bien hachés, cacahuètes, pousses de soja, ciboule chinoise ; ou porc haché et pâte de crevette, dans une galette de farine de blé.
 {{t19-nems-friture}}

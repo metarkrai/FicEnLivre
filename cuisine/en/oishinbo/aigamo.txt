@@ -4,10 +4,14 @@ resume: A cross of wild and domestic duck, aigamo replaces hunted duck at the ta
 litteral: crossbred duck
 autres_noms: kamo
 legendes: The meat arranged as a rose | Aigamo, a cross of mallard and domestic duck | Slices seared on the griddle | Ducks hung up after the hunt | Decoys on the water for hunting | Wild ducks in flight | The duck platter for the hot pot: p.211 | Slices on the iron plate: p.212 | Pickled-plum sake and soy dip: p.212
+legendes_photos: domestic ducks | wild ducks | an aigamo
 
 ## The essentials
 "Kamo" means duck in Japan; aigamo, a cross of mallard and domestic duck, joins their qualities: less heavy than a farm duck, less strong than a wild mallard, reliably farmed and available all year, with a gamey taste. The great wild duck hotpot is judged superior, but aigamo is lighter.
 {{t25-canard-vol}} {{t25-aigamo-oiseau}} {{t48-kamo-nabe}}
+Aigamo (合鴨) is a farmed duck, a cross of wild duck (鴨, kamo) and domestic duck (アヒル, ahiru): the flavour of the one, the ease of raising of the other.
+{{mw-174-canards-domestiques}} {{mw-174-canards-sauvages}} {{mw-174-canard-aigamo}}
+
 ## Technique
 Slice thinly, slightly on the bias, arrange as a rosette, then sear briefly at table on a very hot iron plate rubbed with fat, with leek: the fat under the skin scents the vegetables. Dip in sake whose alcohol has been boiled off with a pickled plum, lengthened with soy.
 {{t25-aigamo-rosace}} {{t25-aigamo-grill}} {{t48-kamo-grill}} {{t48-sauce-ume}}

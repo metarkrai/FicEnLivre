@@ -3,7 +3,7 @@ en_clair: Age, sex, rearing and ageing that make the taste of the meat.
 resume: A heifer that has not calved, raised at least three years, slaughtered then aged ten to fifteen days: that is the beef the manga judges good.
 litteral: how to choose beef
 legendes: Heavily marbled beef as sashimi: p.8 | The network of fat in marbled beef: p.17 | Tuna fat melts in the mouth: p.18 | Beef fat melts at a higher temperature: p.18 | The cuts of beef: p.39 | Five raw meats to recognise: p.134 | Cubes of fillet, pink in the middle, in a little broth | A marbled cut of beef: p.101 | A cut of grass-fed beef: p.102 | Sanda sirloin over charcoal, salt only: p.132
-legendes_photos: Tosa akaushi cattle | a Miyazaki cow | Miyazaki beef sirloin | beef sashimi
+legendes_photos: Tosa akaushi cattle | a Miyazaki cow | Miyazaki beef sirloin | beef sashimi | a beef steak | A: venison | B: horse | C: aigamo duck | D: beef | E: lamb
 
 ## The essentials
 The best beef comes from a female that has never calved, carefully raised for at least three years; castrated males or too young animals are less good. Slaughtered at about 18 months after fast fattening, the animal has pale, bland flesh close to veal. A live animal is judged by its frame, glossy coat, bright eye and moist nose; cereals and rice straw prepared on the farm are said to give more flavour than industrial feed.
@@ -26,9 +26,13 @@ Fats melt at different temperatures: tuna fat at about 37 °C, body temperature,
 - For the charcoal grill, see [[steak-charbon-maturation]].
 - In cubes: grill a fillet for a long time, trim away the outside and keep only the centre, pink but hot, served in a little broth with soy and mustard or soy and wasabi.
 {{t43-sirloin}} {{mw-051-steak}} {{t33-boeuf-cubes}}
+{{mw-170-steak}}
+
 ## Good to know
 Raw venison (dark red, fine grain), horse, beef, lamb and duck can be told apart by colour, texture and smell; this is no invitation to eat them raw. Overindulging in one food group is unhealthy: the right proportions depend on the person.
 {{t19-cinq-viandes}}
+The story's test, by sight alone: A venison, B horse, C aigamo duck, D beef, E lamb.
+{{mw-174-cerf}} {{mw-174-cheval}} {{mw-174-aigamo}} {{mw-174-boeuf}} {{mw-174-agneau}}
 
 ## Simple recipe
 ### Ingredients
