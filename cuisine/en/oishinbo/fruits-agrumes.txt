@@ -13,6 +13,8 @@ legendes: A crate of sudachi: p.128 | Imported lemons: p.164 | Oranges treated a
 ## Post-harvest treatment
 To travel without moulding, imported citrus often get a fungicide on the skin (imazalil, thiabendazole, etc.), which caused alarm in Japan over lemon slices in tea. These are now allowed within regulated limits and treatments must be declared. For zest or a slice, use untreated or organic fruit; otherwise scrub under warm water.
 {{t14-citrons-importes}} {{t14-oranges-importees}}
+Orthophenylphenol (OPP), a fungicide considered carcinogenic, was banned in Japan in 1975 and American shipments were destroyed; under US pressure the ban was lifted for their citrus in 1977. It is still used in many countries but no longer in the EU. Thiabendazole (TBZ), far less toxic and generally held safe for people, harms aquatic life more once washed away. The study cited in the story, that one lemon slice is enough to cause cancer, could not be found.
+Ethylene dibromide (EDB), highly toxic and a proven carcinogen, was banned in the US in 1984 for grain fumigation, but not for exported citrus. Japan's health ministry had screened American shipments since 1981 and could have excessive ones destroyed. In 1988 Japan opened its market to US beef and oranges, to its farmers' concern.
 ## Other fruit
 - **Pear**: known since the Nihon Shoki; it breaks down protein and tenderises meat (yakiniku sauce). Firm varieties (Nijisseiki) give way to tender ones (Kōsui, Hōsui).
 - **Apple**: see [[kogyoku|Kōgyoku]].
@@ -22,10 +24,6 @@ To travel without moulding, imported citrus often get a fungicide on the skin (i
 - **Prune**: rich in fibre and iron, good fresh, remarkable as jam.
 - **Dried jujube** (natsume): pastry; in China one of the five basic fruits with peach and chestnut; sweet-sour.
 - **Banana**: eating or cooking; the small "señorita" banana of South-East Asia, about 8 cm, thin-skinned and sweet, is good for dessert.
-
-## Post-harvest treatments
-Orthophenylphenol (OPP), a fungicide considered carcinogenic, was banned in Japan in 1975 and American shipments were destroyed; under US pressure the ban was lifted for their citrus in 1977. It is still used in many countries but no longer in the EU. Thiabendazole (TBZ), far less toxic and generally held safe for people, harms aquatic life more once washed away. The study cited in the story, that one lemon slice is enough to cause cancer, could not be found.
-Ethylene dibromide (EDB), highly toxic and a proven carcinogen, was banned in the US in 1984 for grain fumigation, but not for exported citrus. Japan's health ministry had screened American shipments since 1981 and could have excessive ones destroyed. In 1988 Japan opened its market to US beef and oranges, to its farmers' concern.
 
 ## Glossary
 - 柚子 (ゆず) yuzu
