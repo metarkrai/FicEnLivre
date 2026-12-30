@@ -2,16 +2,32 @@ nom: Bird's nest and xuehama in coconut milk
 en_clair: Warm dessert of dried nest and snow frog jelly, in coconut milk.
 resume: A sweet Hong Kong dessert: a dried gelatinous product, rehydrated, served warm in sweetened coconut milk, light and not greasy.
 legendes: Bird's nest in coconut milk | Xuehama: dried snow frog fat | A spoonful | Bird's nest with rock sugar, served cold | The raw nest and seaweed
-legendes_photos: Red bird's nest soup
+legendes_photos: Red bird's nest soup | bird's nest in coconut milk (椰汁燕窝) | dried bird's nests | dried suet kap | rehydrated, cooked in coconut milk | almond tofu (annin-dofu) | sesame balls | black glutinous rice pudding | zhu sheng stuffed with bird's nest | whole quail in broth
 
 ## The essentials
 Two rare dried products, to be rehydrated, make smooth, almost tasteless desserts that take on the flavour of what goes with them, coconut milk or sugar. Chinese dessert aims as much to do the body good as to please.
-- **Bird's nest**: swiftlet nests made of their coagulated saliva (mixed with seaweed); soaked and cooked, they become gelatinous strands like clear vermicelli. Natural red nests, harvested notably in Thailand, are the most expensive.
+- **Bird's nest**: swiftlet nests made of their coagulated saliva; soaked and cooked, they become gelatinous strands like clear vermicelli. Natural red nests, harvested notably in Thailand, are the most expensive.
 - **Xuehama (hasma)**: dried fatty tissue of the snow frog; it swells in water into small gelatinous beads.
 {{t28-nid-brut}} {{t11-dessert-nid-hirondelle-g3}} {{mw-002-nid}}
 ## Technique
 Soak in cold water then rinse. In sweetened coconut milk served warm, it is a dessert easy on the stomach; or the nest is put in a bowl with rock sugar, steamed and served cold.
 {{t11-dessert-nid-hirondelle-g2}} {{t11-dessert-nid-hirondelle-g4}} {{t28-nid-bol}}
+
+## Bird's nest
+Bird's nest (燕窝, yàn wō) is built by cave swiftlets from dried saliva: solid and fibrous when harvested, gelatinous once cooked. Hong Kong is a great consumer but produces none, importing from Indonesia and Malaysia. Swiftlets nest mostly in limestone caves in the jungle, sometimes by the sea, and do not feed on seaweed: the nest contains none. That legend goes back to the Ming scholar Zhang Xie (張燮) in his 東西洋考. Its medicinal virtues, from Chinese medicine, are untested.
+{{mw-095-nid-coco}} {{mw-096-nid-sec}}
+
+## Frog fat
+Suet kap (雪蛤), or "hasma", comes from the frog's sides, around the Fallopian tubes. Its claimed benefits come from Chinese medicine, with no scientific proof.
+{{mw-096-suetkap-sec}} {{mw-096-suetkap}}
+
+## Other Chinese desserts
+Deemed paltry by a lover of French pastry: almond tofu (杏仁どうふ, annin-dōfu), a jelly that is tofu in name only; sesame balls (芝麻球, ji mah kau), glutinous rice balls filled with sesame paste, rolled in sesame and fried; glutinous rice pudding (糯米糕, nuò mǐ gāo), here black rice with red beans.
+{{mw-096-annin}} {{mw-096-boules-sesame}} {{mw-096-nuomigao}}
+
+## Savoury dishes
+The nest also goes into savoury dishes: stuffed into the lacy zhu sheng (竹笙, "bamboo pith", a mushroom despite its name), sometimes with turkey and chicken thigh; or filling a quail served in broth.
+{{mw-097-zhusheng}} {{mw-097-caille}}
 
 ## Simple recipe
 ### Ingredients

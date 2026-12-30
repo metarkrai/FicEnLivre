@@ -23,9 +23,13 @@ resume: Le vrai xiaolongbao cache un bouillon chaud dans la farce : on le fait a
 note_interne: Chapitre : deux restaurants de la même rue. Dans le premier, les « xiaolongbao » sont de petits nikuman sans bouillon, et le restaurant garde sa pâte congelée en grande série. Dans le second, le bouillon coule à la morsure. Le principe de la gelée de bouillon (nikogori) est expliqué à la fin. Aucune quantité ni durée de vapeur dans le chapitre ; la recette est reconstituée.
 sources: 
 verification: Durée de vapeur et dosage de la gelée à tester (recette reconstituée, non vérifiée).
+photos: mw-097-xlb-aileron.jpg | xiaolongbao à l'aileron
+notes_mw: oui
 
 ## L'essentiel
 Un xiaolongbao se reconnaît à son bouillon : si l'on mord dans une boule de viande sans soupe, ce n'est qu'un petit chausson à la viande (nikuman). Ici le bouillon est pris dans une gelée, qu'on mélange à la viande hachée : à la vapeur, la gelée fond, et le bouillon reste enfermé dans la pâte.
+À Hong Kong, on en farcit aussi de soupe d'aileron de requin (小笼包, xiǎo lóng bāo).
+{{mw-097-xlb-aileron}}
 
 ## Technique
 - **La gelée de bouillon** (nikogori) : un bouillon riche en gélatine, pris au froid. Haché en petits dés, il se mêle à la farce encore froide : le bouillon est ainsi « solide » le temps de former les chaussons.

@@ -2,8 +2,13 @@ nom: Cod milt
 en_clair: White cod milt, barely cooked, melting in the mouth.
 resume: Cod milt, very creamy, is eaten cooked in simmering water with ponzu, or poached in a Western sauce.
 legendes: The whole cod | The cod milt | Pot of water and pieces of milt | Cooked milt, served in a bowl
+legendes_photos: raw cod milt | in ponzu with asatsuki and momiji oroshi | in cream soup
+
 ## The essentials
 A winter fish. Milt (shirako) is the white, creamy part of the male cod. It is very perishable: it must come from a very fresh fish. Do not confuse it with roe (tarako), which is grainy.
+Shirako (白子) is the male organ holding the milt, hence its folded shape; here cod milt (鱈の白子). Raw in ponzu, it is topped with asatsuki chives (アサツキ) and momiji oroshi (もみじおろし).
+{{mw-093-shirako-cru}} {{mw-093-shirako-ponzu}} {{mw-093-shirako-soupe}}
+
 ## Technique
 - **Nabe**: plain water in the pot, no stock. The milt, cut into pieces, is plunged in and taken out as soon as cooked, while still soft in the middle: cooked too long, it hardens.
 - **With ponzu**: citrus and soy sauce (ponzu) with chives and daikon grated with chilli (momiji-oroshi).

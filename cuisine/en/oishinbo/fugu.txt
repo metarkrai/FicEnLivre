@@ -3,7 +3,7 @@ en_clair: Toxic fish reserved for qualified preparers.
 resume: Toxic fish reserved for qualified preparers.
 litteral: river pig
 legendes: Fried fugu pieces: p.157 | Split fugu head: p.158 | What is left: the bones: p.159 | Stuffed cabbage on its sauce: p.133 | The milt inside: p.133 | Fugu-chiri, the fugu hot pot | Fugu milt | Cut fugu, sudachi and condiments | Ponzu squeezed to order | Thick slices passed through the broth | Thinly sliced fugu | Fugu to grill under chilli radish | On the grill, one side only | The grilled bones | The copper shabu-shabu pot: p.31 | The trimmed fugu fillet: p.41 | Fugu slices and the pot: p.42 | A quick swish in the broth: p.44 | The appetiser tray: egg, fugu, tuna, tofuyo, beef: p.240 | Fried fugu head: p.242 | The fugu hotpot: p.146 | Fugu sashimi laid like a chrysanthemum: p.148 | Filleting and trimming: p.159 | The long, thin fugu knife: p.164 | The slice drawn in one stroke: p.174 | The slice opened out, wider: p.175
-legendes_photos: The shiro part of torafugu | Fugu sashimi | Fuguchiri
+legendes_photos: The shiro part of torafugu | Fugu sashimi | Fuguchiri | raw fugu milt | fugu milt with asatsuki
 
 ## The essentials
 Fugu (フグ), with very firm, delicate flesh, is eaten in translucent slices, in hotpot or fried. Tora-fugu (トラフグ, tiger puffer) is the most sought after, especially its "shiro" part; it ranks among the great sashimi with tuna, seabream or ayu.
@@ -26,6 +26,10 @@ Tetrodotoxin, with no antidote, acts fast on nerves and muscles; it concentrates
 ## Slicing: drawing the blade
 Fugu flesh is so elastic that it is not cut by pushing: it is “drawn” with a long thin knife, the fugu-hiki, in one stroke. Ichimai-biki gives thin, soft, airy triangles; nimai-biki opens the slice in two into a wider square, chewier under the tooth. Thickness is adjusted to each fish’s firmness, tasting one slice after another. The chrysanthemum sashimi (tessa) and hotpot (tecchiri) are eaten with ponzu, momiji-oroshi (chilli radish) and asatsuki chives. A good knife owes much to whoever sharpens it.
 {{t62-tecchiri}} {{t62-tessa}} {{t62-fugu-filet}} {{t62-fuguhiki}} {{t62-hiki}} {{t62-nimai}}
+
+## Fugu milt
+Fugu milt (フグの白子) is balloon-like, unlike the tubular cod milt. It is served raw or barely cooked, with chives and momiji oroshi.
+{{mw-094-shirako-fugu}} {{mw-094-shirako-fugu-plat}}
 
 ## Glossary
 - フグ (fugu) pufferfish

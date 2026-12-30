@@ -1,8 +1,13 @@
 nom: Scotch whisky
 en_clair: Grain spirit aged in casks.
 resume: Grain spirit aged in casks.
+legendes_photos: 30-year Ballantine's | whisky with a large ice cube
+
 ## The essentials
 Malt: malted barley. Blended: a mix of malt and grain whiskies. The island of Islay gives peaty whiskies.
+Whisky-and-water (mizuwari) is the simplest way to drink it: just add water, here to a 30-year-old Ballantine's, a Scotch.
+{{mw-092-ballantine}} {{mw-092-mizuwari}}
+
 ## Technique
 Malting, mashing, fermentation, distillation, ageing of at least 3 years. A few drops of water open up the aromas.
 ## Good to know

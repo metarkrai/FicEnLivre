@@ -3,7 +3,7 @@ en_clair: Whole chicken scalded, brushed with maltose and vinegar, dried then ba
 resume: The whole chicken is salted, scalded, coated with maltose in vinegar and dried; then basted with warm and then very hot oil, for crackling skin and juicy flesh.
 autres_noms: 脆皮鶏, 炸子鶏
 legendes: Grilled chicken | Pressure cooker of the commercial chicken | Chicken in its box | Prepared chicken | Chicken on the skimmer over the wok | Basting with oil | Chicken served | The fried chicken, carved: p.197
-legendes_photos: American fried chicken | zha zi ji, Cantonese crispy chicken | a spider strainer
+legendes_photos: American fried chicken | zha zi ji, Cantonese crispy chicken | a spider strainer | zha zi ji (炸子鸡) | a "three yellows" chicken
 
 ## The essentials
 Zha zi ji (炸子鸡), Cantonese crispy chicken (Hong Kong and Guangdong), has no coating: oil ladled over the skin makes it crackle while the meat stays tender. American fried chicken, tied to the southern United States, is coated in batter or crumbs, sometimes pressure-fried by chains such as KFC: pressure raises the boiling point and keeps water in the meat, which some call juicy and others soggy, with soft skin and a factory-farm smell.
@@ -18,6 +18,8 @@ The ideal tool is a spider skimmer (炸鏈, zhà liàn), a mesh on a handle.
 ## The bird
 A contract-reared chicken fed rice bran, vegetables and crushed shells (see [[jidori]]). Fried the same way, chicken, squab and quail compare well: the chicken is clean and crunchy to the bite.
 {{t61-poulet-frit}}
+The "golden chicken" served in Hong Kong is likely the Loong Kong chicken (龙岗鸡), also called "three yellows" (三黄鸡, sān huáng jī): golden beak, feathers and legs. From Longgang district in Guangdong, prized for its meatiness; its cooked skin is paler.
+{{mw-095-poulet-croustillant}} {{mw-095-poulet-loongkong}}
 
 ## Simple recipe
 ### Ingredients

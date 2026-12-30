@@ -2,6 +2,7 @@ nom: Nuoc mam
 en_clair: Salty Vietnamese sauce of small fish fermented with salt.
 resume: An amber liquid drawn from small salted, fermented fish, which seasons fresh fish without masking it.
 legendes: The fish sauce, in the hollow of a small dish
+legendes_photos: nuoc mam and small fish
 
 ## The essentials
 A sauce of small salted fish long fermented, the liquid drawn off: very salty and fragrant, a few drops season a dish like salt or soy.
@@ -10,6 +11,8 @@ A sauce of small salted fish long fermented, the liquid drawn off: very salty an
 - Dip for cooked fish: with fresh coriander and sliced green chilli; it suits fish because it tastes of it.
 - For [[cha-gio|spring rolls]]: thinned with lime, vinegar, sugar, garlic and chilli.
 - Hidden seasoning in ramen broth: its Thai cousin (nam pla) suits chicken and dried horse mackerel and adds depth unnoticed.
+Made of anchovies and other small fish salted, fermented and pressed; thinned with water, vinegar and lime it becomes the dipping sauce nước chấm. Japan's counterpart is Akita's shottsuru (しょっつる), also pressed from salt-cured fish.
+{{mw-097-nuocmam}}
 
 ## Glossary
 - 魚醤 (ぎょしょう) fish sauce

@@ -2,8 +2,13 @@ nom: Veal stock
 en_clair: Brown stock of roasted veal bones, the base of French sauces.
 resume: A brown stock of veal bones roasted with vegetables, simmered very long and skimmed: the "dashi" of French cooking.
 legendes: Raw veal bones | Mostly the joints | The bones alone in the oven | Vegetables cut in large pieces | Vegetables slipped between the bones | Turning the vegetables without burning them | Skimming at each simmer | Tinned peeled tomato | The tied bouquet garni | Second stock: bones and vegetables used again | A gelatinous piece added
+legendes_photos: bones and carrots in the pot | filet mignon with truffle and brown sauce | roasted bones with vegetables | a bouquet garni
+
 ## The essentials
 Stock is to the French chef what dashi is to the Japanese cook: a tasty base liquid that carries the sauce. Veal stock is the most neutral of stocks: it has almost no taste of its own, but veal bones give lots of gelatine, which makes a silky jus and supports the taste of the other ingredients. Fish, duck or game stocks are also made, depending on the dish.
+"Fond" is the savoury liquid from simmering bones, the foundation of many French sauces; in English it sometimes means the bits stuck to the pan, which French calls "sucs". Stock (from bones) is often told apart from broth (from meat). Roasted bones give brown veal fond; unroasted ones a lighter, finer white fond.
+{{mw-100-fond}}
+
 ## Technique
 - **Bones**: mostly joints, rich in gelatine, are chosen. Raw bones have had no transformation, unlike the dried bonito or kombu of dashi: they must be worked before adding water, hence the roasting.
 - **Roast the bones alone** first, until well coloured. Then add onion, carrot, shallot, garlic, ginger and herbs, in large pieces slipped between the bones.
@@ -11,6 +16,13 @@ Stock is to the French chef what dashi is to the Japanese cook: a tasty base liq
 - **Add water** in a tall pot, bring to a simmer, skim very often, then keep on low heat. Add celery, leek, tinned peeled tomato and a bouquet garni (tied bay leaves and herbs).
 - **Second stock**: the bones and vegetables left in the pot are covered with water again for a lighter second stock. It is used instead of water to start the first stock of the next batch, which enriches it.
 - **Top up** with a little gelatinous meat (shin, trimmings) or a poultry stock, without excess: too many ingredients muddle the taste.
+- Joints are rich in collagen, which gives thickening gelatine. The second stock from already-cooked bones is the remouillage; compare dashi, where the first (ichiban dashi, 一番ダシ) is the refined one and the second (niban dashi, 二番ダシ), from used bonito and kombu simmered longer, the stronger.
+{{mw-101-os-rotis}} {{mw-101-bouquet}}
+
+## Bone marrow
+Marrow pushed out of the bone stays firm enough to slice and set on a beef fillet, with black truffle and brown sauce.
+{{mw-100-filet}}
+
 ## Simple recipe
 ### Ingredients
 - 2 kg veal bones, mostly joints, chopped by the butcher

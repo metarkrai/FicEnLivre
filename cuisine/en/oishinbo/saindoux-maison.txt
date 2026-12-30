@@ -2,10 +2,15 @@ nom: Home-made lard for frying
 en_clair: Pork fat rendered at home, for frying a tonkatsu.
 resume: Cubes of pork fat are melted with a little water to get pure lard, which gives tonkatsu a clean, crisp fry.
 legendes: Cubing the fat | Dropping the cubes into the pot of water | Straining the melted fat | Slicing the cutlet | Frying in lard: fine bubbles
+legendes_photos: raw fat in cubes | rendered lard
+
 ## The essentials
 Lard is made at home from pork back fat. The rendered fat fries very cleanly: the coating turns crisp, with no taste of oil, and the pork keeps its juices.
 ## Technique
 A little water is put in the bottom of the pot before the fat. At first, the water protects the cubes of fat and stops them burning; as it boils, it releases the fat, then evaporates entirely: only pure lard and little crisp bits remain. Strain. Then fry in this fat: the bubbles are fine, the surface comes out crisp.
+This is "wet" rendering, easier to control; "dry" rendering, without water, lets the fat brown a little and gives a smokier flavour.
+{{mw-099-gras}} {{mw-099-saindoux}}
+
 ## Simple recipe
 ### Ingredients
 - 500 g pork back fat, from the butcher

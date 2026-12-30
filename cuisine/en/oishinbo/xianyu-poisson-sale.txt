@@ -2,8 +2,16 @@ nom: Cantonese salted fish
 en_clair: Salt-preserved fish, fried in thin slices to go with rice.
 resume: Salt-preserved fish that smells strong but, cut into 5 mm slices and pan-fried, makes a very tasty accompaniment to rice.
 legendes: Salted fish, piled on the stall | 5 mm slices, pan-fried in oil
+legendes_photos: salted fish hanging | salted fish
+
 ## The essentials
 Fish put under salt, with a pronounced smell, sold in Hong Kong markets. Very salty: a single 5 mm slice is enough for a bowl of rice. In hot countries, salt is also a way to keep fish on the boat.
+Salted fish (咸鱼, haam ywee) is made from many species; common in southern China and South-East Asia, it is used in tiny amounts.
+{{mw-095-xianyu-sechage}} {{mw-095-xianyu}}
+
+## Good to know
+Chinese-style salted fish is classed a proven (Group 1) carcinogen by the International Agency for Research on Cancer, linked to nasopharyngeal cancer: eat it rarely.
+
 ## Simple recipe
 ### Ingredients
 - 2 slices salted fish (Asian markets), 5 mm thick

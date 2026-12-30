@@ -23,9 +23,16 @@ resume: Poisson conservé sous le sel, qui sent fort mais, coupé en tranches de
 note_interne: Le chapitre : poisson sorti de la mer et enterré sous le sel sur le bateau ; tranches de 5 mm dorées à l'huile dans un wok ; une tranche suffit pour un bol de riz. Aucun temps ni poids.
 sources: 
 verification: 
+photos: mw-095-xianyu-sechage.jpg | poissons salés suspendus ; mw-095-xianyu.jpg | poissons salés
+notes_mw: oui
 
 ## L'essentiel
 Poisson mis sous le sel, d'odeur marquée, vendu sur les marchés de Hong Kong. Très salé : une seule tranche de 5 mm suffit pour un bol de riz. Dans les pays chauds, le sel est aussi un moyen de garder le poisson sur le bateau.
+Le poisson salé (咸鱼, haam ywee) se fait avec de nombreuses espèces ; courant dans le sud de la Chine et en Asie du Sud-Est, il s'emploie en toutes petites quantités.
+{{mw-095-xianyu-sechage}} {{mw-095-xianyu}}
+
+## À savoir
+Le poisson salé à la chinoise est classé cancérogène avéré (groupe 1) par le Centre international de recherche sur le cancer, pour le cancer du nasopharynx : à manger rarement.
 
 ## Recette simple
 ### Ingrédients

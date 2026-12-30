@@ -2,8 +2,15 @@ nom: Cacao: from bean to chocolate
 en_clair: Fermented, roasted and ground beans: cacao mass, butter and powder.
 resume: Without fermentation there is no chocolate aroma.
 legendes: Assorted chocolates: p.161 | The pod and the fermented beans: p.167 | Cacao mass: p.167 | Cocoa butter: p.167
+legendes_photos: a Hello Panda box | Lotte Choco Pie
+
 ## The essentials
 The pod, shaped like a rugby ball, holds a few dozen beans (“40 to 60” says the manga, 30 to 40 according to the Japanese maker Meiji) wrapped in white pulp. They are left to ferment: the pulp runs off and the beans gain their colour and aroma. Dried, roasted and ground, they give cacao mass. Pressed, it splits into cocoa butter and cake; the ground cake is cocoa powder. The cacao tree grows in the tropics, not in France or Belgium, which only process the beans.
 
 ## Good to know
 Dark “sweet” chocolate is mostly mass, butter and sugar; milk chocolate adds milk. Fermenting and roasting are not home jobs, and fresh beans are rare.
+
+## Mass-produced chocolate
+The story's example of mass-produced chocolate is a round coated biscuit, "Fake Choco" (フェイクチョコ): the panda on the box recalls Hello Panda snacks, the shape Choco Pie or Tim Tams.
+{{mw-098-panda}} {{mw-098-chocopie}}
+

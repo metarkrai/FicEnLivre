@@ -2,8 +2,13 @@ nom: Chinese sausage (lap cheong)
 en_clair: Sweet-salty dried pork sausage, reheated in hot water.
 resume: Dried pork sausage from a Hong Kong market, boiled, sliced and eaten with raw leek.
 legendes: Chinese sausages at the market
+legendes_photos: sausages drying at market
+
 ## The essentials
 A dried pork sausage, slightly sweet, sold in strings. It is eaten cooked: plunged into hot water, sliced and served with fine spring onion.
+There are many Chinese sausages, often all lumped as lap cheong (腊肠), a name that strictly means only the dried sweet pork one.
+{{mw-095-lapcheong}}
+
 ## Simple recipe
 ### Ingredients
 - 2 Chinese sausages (lap cheong) from an Asian shop

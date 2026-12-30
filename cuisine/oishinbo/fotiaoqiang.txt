@@ -23,12 +23,15 @@ resume: Soupe ambrée au parfum puissant, faite de produits séchés choisis un 
 note_interne: Le chapitre cite : ormeau séché, pétoncle séché (noix de Saint-Jacques), shiitake, concombre de mer, vessie natatoire de poisson, queue de cerf de la province du Jilin, poulet à os noirs, ginseng de Corée, baies de goji, et une civette. La civette et le cerf sont retirés de la recette : civette déconseillée, cerf d'élevage rare ; on garde l'esprit du plat. Durée du chapitre : 6 à 8 heures à la vapeur dans une jarre fermée au papier. Les recettes en ligne donnent plutôt 2 à 4 heures après une préparation séparée de chaque produit.
 sources: fj.gov.cn/english (jarre à petite ouverture, scellée à la feuille de lotus) ; chinaculture.org (ormeau cuit à la vapeur, concombre de mer à part, puis tout dans la jarre de vin de Shaoxing, 2 heures sur braises) ; airasia.com (produits séchés trempés plus de 20 heures, préparés séparément) ; en.wikipedia.org/wiki/Buddha_Jumps_Over_the_Wall (de nombreux ingrédients, vin jaune important)
 verification: Liste et durée du chapitre relues ; méthode recoupée avec cinq sources.
-photos: mw-075-jarre.jpg | le fo tiao qiang ; mw-075-ormeaux.jpg | ormeaux séchés ; mw-075-conpoy.jpg | noix de Saint-Jacques séchées ; mw-075-holothuries.jpg | holothuries ; mw-075-vessie.jpg | vessie natatoire ; mw-075-shiitake.jpg | shiitake ; mw-075-salamandre.jpg | salamandre géante de Chine ; mw-075-cerf.jpg | queues de cerf séchées ; mw-075-silkie.jpg | poule soie ; mw-075-civette.jpg | la civette palmiste ; mw-075-ginseng.jpg | ginseng ; mw-075-goji.jpg | baies de goji
+photos: mw-075-jarre.jpg | le fo tiao qiang ; mw-075-ormeaux.jpg | ormeaux séchés ; mw-075-conpoy.jpg | noix de Saint-Jacques séchées ; mw-075-holothuries.jpg | holothuries ; mw-075-vessie.jpg | vessie natatoire ; mw-075-shiitake.jpg | shiitake ; mw-075-salamandre.jpg | salamandre géante de Chine ; mw-075-cerf.jpg | queues de cerf séchées ; mw-075-silkie.jpg | poule soie ; mw-075-civette.jpg | la civette palmiste ; mw-075-ginseng.jpg | ginseng ; mw-075-goji.jpg | baies de goji ; mw-095-fotiao.jpg | fatt tiew cheong dans son pot
 notes_mw: oui
 
 ## L'essentiel
 Le fotiaoqiang (佛跳墙, en cantonais fatt tiew cheong), « le Bouddha saute le mur », est une grande soupe du Fujian dont le nom dit un parfum si fort qu'un moine aurait sauté un mur pour y goûter. Quantité de produits secs de grande qualité cuisent doucement pendant des heures dans une jarre, en un bouillon ambré, limpide et complexe. On le sert souvent avec ses ingrédients, qui varient selon le lieu, le chef et la saison, parfois en bouillon clair. Dans un restaurant de Hong Kong, on le commande à l'avance avec un budget, qui peut dépasser 500 000 yens pour quatre ou cinq.
 {{t09-fotiao-g2}} {{t11-fotiao-g1}} {{mw-075-jarre}} {{t47-fotiao-pot}}
+Dans son pot : le fatt tiew cheong (佛跳墙), nom cantonais du fotiaoqiang.
+{{mw-095-fotiao}}
+
 ## Les ingrédients
 Ormeau séché, noix de Saint-Jacques séchée (conpoy), holothurie, vessie natatoire, shiitake, jambon, volaille (dont la poule soie à os noirs, 乌鸡), plantes tonifiantes (ginseng, baies de goji). Les versions les plus luxueuses ajoutent de la queue de cerf (spécialité du Jilin), de la civette palmiste (果狸) ou de la salamandre géante de Chine, une espèce en danger chassée pour sa chair.
 {{t09-fotiao-g3}} {{t09-fotiao-g4}} {{t47-fotiao-jarre}}

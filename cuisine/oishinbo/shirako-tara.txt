@@ -23,9 +23,13 @@ resume: La laitance de morue, très crémeuse, se mange cuite dans une eau frém
 note_interne: Le chapitre oppose la laitance de morue (tara, « madara ») aux œufs de lieu (tarako) et à la laitance de fugu, plus rare. Version au consommé et sauce moutarde et beurre ; version en bol cru avec ponzu, ciboulette et daikon râpé au piment ; version nabe en eau seule. Cuisson à peine tiède au centre dans le manga ; laitance crue non retenue. La cervelle d'agneau panée, servie comme substitut dans le chapitre, n'est pas reprise.
 sources: 
 verification: 
+photos: mw-093-shirako-cru.jpg | laitance de morue crue ; mw-093-shirako-ponzu.jpg | au ponzu, asatsuki et momiji-oroshi ; mw-093-shirako-soupe.jpg | en soupe à la crème
+notes_mw: oui
 
 ## L'essentiel
 Poisson d'hiver. La laitance (shirako) est la partie blanche, crémeuse, de la morue mâle. Elle est très périssable : elle doit venir d'un poisson très frais. Ne la confondez pas avec les œufs (tarako), qui sont granuleux.
+Le shirako (白子) est l'organe du mâle qui contient la semence, d'où sa forme plissée ; ici celui de morue (鱈の白子). Cru au ponzu, il se garnit de ciboulette asatsuki (アサツキ) et de momiji-oroshi (もみじおろし).
+{{mw-093-shirako-cru}} {{mw-093-shirako-ponzu}} {{mw-093-shirako-soupe}}
 
 ## Technique
 - **Nabe** : eau pure dans la marmite, sans bouillon. On y plonge la laitance coupée en morceaux et on la sort dès qu'elle est cuite, quand elle est encore moelleuse au centre : si on la cuit trop, elle durcit.

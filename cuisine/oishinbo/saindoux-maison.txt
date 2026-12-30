@@ -23,12 +23,16 @@ resume: On fait fondre des dés de gras de porc avec un peu d'eau pour obtenir u
 note_interne: Le chapitre montre : dés de gras, un peu d'eau au fond de la marmite, ébullition, l'eau s'évapore, ne reste que la graisse. Aucune température ni quantité lue. Porc noir de Tanegashima nourri de patates douces cité pour la viande. Le chapitre dit que de la mauvaise huile « colle » et sèche mal ; avis du personnage.
 sources: 
 verification: 
+photos: mw-099-gras.jpg | le gras cru en dés ; mw-099-saindoux.jpg | le saindoux fondu
+notes_mw: oui
 
 ## L'essentiel
 Le saindoux se fait à la maison avec le gras de dos du porc. La graisse fondue frit très net : l'enrobage devient croustillant, sans goût d'huile, et le porc garde son jus.
 
 ## Technique
 On met un peu d'eau au fond de la marmite avant le gras. Au début, l'eau protège les dés de gras et les empêche de brûler ; en bouillant, elle libère la graisse, puis s'évapore en entier : il ne reste que le saindoux pur et des petits morceaux croustillants. On filtre à la passoire. On frit ensuite dans cette graisse : les bulles sont fines, la surface sort croustillante.
+C'est la fonte « humide », plus facile à maîtriser ; la fonte « à sec », sans eau, laisse le gras dorer un peu et donne un goût plus fumé.
+{{mw-099-gras}} {{mw-099-saindoux}}
 
 ## Recette simple
 ### Ingrédients

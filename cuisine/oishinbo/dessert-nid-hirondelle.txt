@@ -23,17 +23,33 @@ resume: Dessert sucré de Hong Kong : produit gélatineux séché, réhydraté, 
 note_interne: Chapitre : nid d'hirondelle fait de salive d'oiseaux marins mêlée d'algues, xuehama = tissu gras de grenouille des neiges séché, réhydraté. Sert à l'argument « desserts chinois = aliments nourrissants et peu gras ». Aucun dosage ni temps lu. Provenance sérieuse du nid (rareté, importation) non traitée.
 sources: 
 verification:
-photos: mw-002-nid.jpg | Soupe de nid d'hirondelle rouge
+photos: mw-002-nid.jpg | Soupe de nid d'hirondelle rouge ; mw-095-nid-coco.jpg | nid d'hirondelle au lait de coco (椰汁燕窝) ; mw-096-nid-sec.jpg | nids d'hirondelle secs ; mw-096-suetkap-sec.jpg | suet kap séché ; mw-096-suetkap.jpg | réhydraté, cuit au lait de coco ; mw-096-annin.jpg | tofu d'amande (annin-dōfu) ; mw-096-boules-sesame.jpg | boules au sésame ; mw-096-nuomigao.jpg | gâteau de riz gluant noir ; mw-097-zhusheng.jpg | zhu sheng farci au nid ; mw-097-caille.jpg | caille entière en bouillon
 notes_mw: oui
 
 ## L'essentiel
 Deux produits séchés rares, à réhydrater, donnent des desserts lisses, presque sans goût, qui prennent celui de ce qui les accompagne, lait de coco ou sucre. Le dessert chinois cherche autant à faire du bien au corps qu'à plaire.
-- **Nid d'hirondelle** : nid de salanganes, fait de leur salive coagulée (mêlée d'algues) ; trempé puis cuit, il devient des brins gélatineux comme un vermicelle transparent. Les nids rouges naturels, récoltés notamment en Thaïlande, sont les plus chers.
+- **Nid d'hirondelle** : nid de salanganes, fait de leur salive coagulée ; trempé puis cuit, il devient des brins gélatineux comme un vermicelle transparent. Les nids rouges naturels, récoltés notamment en Thaïlande, sont les plus chers.
 - **Xuehama** : tissu gras de grenouille des neiges, séché ; il gonfle à l'eau en petites boules gélatineuses.
 {{t28-nid-brut}} {{t11-dessert-nid-hirondelle-g3}} {{mw-002-nid}}
 ## Technique
 Tremper dans l'eau froide puis rincer. Au lait de coco sucré et servi tiède, c'est un dessert léger pour l'estomac ; ou bien on met le nid en bol avec du sucre candi, on le cuit à la vapeur et on le sert froid.
 {{t11-dessert-nid-hirondelle-g2}} {{t11-dessert-nid-hirondelle-g4}} {{t28-nid-bol}}
+
+## Le nid d'hirondelle
+Le nid d'hirondelle (燕窝, yàn wō) est fait par la salangane avec sa salive séchée : solide et fibreux à la récolte, il devient gélatineux à la cuisson. Hong Kong en est un des grands consommateurs mais n'en produit pas : il l'importe d'Indonésie et de Malaisie. Les salanganes nichent surtout dans les grottes calcaires des jungles, parfois près de la mer, et ne se nourrissent pas d'algues : le nid n'en contient pas. Cette légende remonterait au lettré Ming Zhang Xie (張燮), dans son 東西洋考. Ses vertus médicinales, tirées de la médecine chinoise, ne sont pas démontrées.
+{{mw-095-nid-coco}} {{mw-096-nid-sec}}
+
+## La graisse de grenouille
+Le suet kap (雪蛤), ou « hasma », est pris sur les flancs de la grenouille, autour des trompes. Les bienfaits qu'on lui prête viennent de la médecine chinoise, sans preuve scientifique.
+{{mw-096-suetkap-sec}} {{mw-096-suetkap}}
+
+## Les autres desserts chinois
+Jugés modestes par un amateur de pâtisserie française : le tofu d'amande (杏仁どうふ, annin-dōfu), une gelée qui n'a de tofu que le nom ; les boules au sésame (芝麻球, ji mah kau), boulettes de riz gluant fourrées de pâte de sésame, roulées dans le sésame et frites ; le gâteau de riz gluant (糯米糕, nuò mǐ gāo), ici au riz noir et aux haricots rouges.
+{{mw-096-annin}} {{mw-096-boules-sesame}} {{mw-096-nuomigao}}
+
+## En plats salés
+Le nid sert aussi en plat salé. Dans des champignons en résille, le zhu sheng (竹笙, « moelle de bambou », un champignon malgré son nom), avec parfois dinde et cuisse de poulet ; ou farcissant une caille servie en bouillon.
+{{mw-097-zhusheng}} {{mw-097-caille}}
 
 ## Recette simple
 ### Ingrédients

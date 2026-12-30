@@ -2,6 +2,7 @@ nom: Water
 en_clair: Water changes the taste of dishes.
 resume: Water changes the taste of dishes.
 legendes: Three waters, three tofus | Three glasses of water to compare: p.94 | Rainwater drawn from the tank: p.96 | Three glasses of water to taste: p.158 | The first glass of water of the day: p.164 | Bottled mineral waters: p.100 | Boiling tap water: p.145 | The basins of a treatment plant: p.133 | Algae in reservoirs, source of a musty smell: p.130
+legendes_photos: a "Maboroshi" waterfall
 
 ## The essentials
 Water hardness and taste affect [[dashi]], [[riz|rice]], [[the|tea]] and [[tofu]]. Tap water (chlorine smell), well water (a hint of salt on former seabed) and mountain spring water (calcium taste, as at Tanzawa) can be told apart. Water decides dishes such as [[mizumeshi]], [[suzuki-arai|sea bass arai]] or [[rosee-de-rose]].
@@ -20,6 +21,10 @@ What to do: an activated carbon filter, or boil. Do not turn off the heat at the
 {{t60-bouilloire}}
 ## Good to know
 Do not drink rain, spring or well water without treatment or testing: roof, gutters, tank or soil can contaminate it, even in clean air.
+
+## Spring water
+The story's "Maboroshi Mountain" cannot be found; the closest is the Maboroshi waterfall in Wakayama, in Kansai. Another, in Shizuoka, is fed by snowmelt from Mt. Fuji and does not flow all year, hence "maboroshi", elusive.
+{{mw-092-cascade}}
 
 ## Simple recipe
 ### Ingredients

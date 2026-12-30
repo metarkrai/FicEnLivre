@@ -23,7 +23,7 @@ resume: Le poulet entier est salé, ébouillanté, enduit de maltose dans du vin
 note_interne: Dans le chapitre, le poulet frit du commerce est souvent précuit à l'autocuiseur : peau molle, odeur de poulet d'élevage. Procédé chinois proche du poulet croustillant cantonais (maltose + vinaigre) confirmé par les sources.
 sources: chapitre ; recettes cantonaises de poulet croustillant (maltose et vinaigre)
 verification: Relu dans le chapitre ; technique recoupée.
-photos: mw-091-americain.jpg | poulet frit à l'américaine ; mw-091-chinois.jpg | zha zi ji, poulet croustillant cantonais ; mw-091-araignee.jpg | une araignée à friture
+photos: mw-091-americain.jpg | poulet frit à l'américaine ; mw-091-chinois.jpg | zha zi ji, poulet croustillant cantonais ; mw-091-araignee.jpg | une araignée à friture ; mw-095-poulet-croustillant.jpg | zha zi ji (炸子鸡) ; mw-095-poulet-loongkong.jpg | un poulet « aux trois jaunes »
 notes_mw: oui
 
 ## L'essentiel
@@ -39,6 +39,8 @@ L'ustensile idéal est une araignée (炸鏈, zhà liàn) à treillis sur manche
 ## La volaille
 Un poulet élevé sous contrat, nourri de son de riz, de légumes et de coquilles broyées (voir [[jidori]]). Frits de la même façon, poulet, pigeonneau et caille se comparent bien : le poulet est net et croquant sous la dent.
 {{t61-poulet-frit}}
+Le « poulet doré » servi à Hong Kong est sans doute le poulet de Loong Kong (龙岗鸡), aussi dit « aux trois jaunes » (三黄鸡, sān huáng jī) : bec, plumes et pattes dorés. Originaire du district de Longgang au Guangdong, il est prisé pour sa chair abondante ; sa peau cuite est plus claire.
+{{mw-095-poulet-croustillant}} {{mw-095-poulet-loongkong}}
 
 ## Recette simple
 ### Ingrédients

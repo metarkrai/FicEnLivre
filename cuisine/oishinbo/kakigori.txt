@@ -1,0 +1,24 @@
+nom: Kakigōri (glace râpée)
+japonais: かき氷
+romaji: kakigōri
+anglais: shaved ice
+francais: glace râpée au sirop
+en_clair: Glace râpée dans un bol et arrosée d'un sirop, gourmandise de l'été.
+autres_noms: 
+liens: eau, azuki
+pays: Japon
+saveur: sucré
+familles: dessert
+type: plat
+tome: 11
+chapitre: 92
+resume: De la glace râpée dans un bol, arrosée de sirop : melon, fraise, « Blue Hawaii » ou simple sirop de sucre.
+statut: à vérifier
+sources: chapitre ; notes de Mugiwara325
+photos: mw-092-kakigori.jpg | les parfums classiques : melon, fraise, Blue Hawaii ; mw-092-sui.jpg | kakigōri « sui », au sirop de sucre
+notes_mw: oui
+
+## L'essentiel
+La glace râpée (かき氷, kakigōri) est une douceur d'été très populaire : de la glace râpée dans un bol, nappée d'un sirop parfumé. Parfums classiques : melon (vert), fraise (rouge), « Blue Hawaii » (bleu). La version « sui » (スイ) n'a que du sirop de sucre.
+{{mw-092-kakigori}} {{mw-092-sui}}
+

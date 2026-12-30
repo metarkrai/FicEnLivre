@@ -21,7 +21,7 @@ statut: à vérifier
 sources: 
 planches: t19-sake-eau-bols.jpg | Trois eaux à reconnaître pour un saké : p.65; t36-sake-cuve.jpg | La cuve de saké : p.166; t54-charbon.jpg | Le charbon actif ajouté au saké : p.142; t54-bouteilles-bar.jpg | Trois sakés de caractères différents : p.147
 resume: Boisson fermentée de riz.
-photos: mw-030-daiginjo.jpg | Kikuhime daiginjō
+photos: mw-030-daiginjo.jpg | Kikuhime daiginjō ; mw-092-tengumai.jpg | le Tengumai d'Ishikawa ; mw-092-kotsuzumi.jpg | le Kotsuzumi de Tamba
 notes_mw: oui
 
 ## L'essentiel
@@ -30,6 +30,9 @@ Le saké, en japonais nihonshu (日本酒 ; « sake » désigne tout alcool), vi
 ## L'eau et le maître brasseur
 Le tōji dirige tout : polissage, lavage, koji, fermentation. L'eau est la première matière : un bon patron sait la reconnaître.
 {{t19-sake-eau-bols}}
+Deux sakés dont l'eau est mise en avant : le Tengumai (天狗舞) d'Ishikawa et le Kotsuzumi (小鼓) de Tamba, primés au concours annuel du saké nouveau. Le concours réel s'appelle 新酒鑑評会 (le récit écrit 新酒鑑定会) ; créé en 1911, il est organisé par l'Institut national de recherche sur le brassage et l'association des fabricants de saké et de shōchū, et note toujours les sakés japonais (2024).
+{{mw-092-tengumai}} {{mw-092-kotsuzumi}}
+
 ## À table
 Frais, tempéré ou chaud selon le type ([[kan-sake|saké tiédi]]), en accordant l'intensité au plat ; un junmai accompagne par exemple le funazushi, dans des coupes de Bizen. Voir aussi [[vin-et-sake-mer]] et la [[degustation-sake|dégustation de 53 junmai]].
 ## Les familles et les étiquettes

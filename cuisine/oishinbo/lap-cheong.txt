@@ -23,9 +23,13 @@ resume: Saucisse de porc séchée du marché de Hong Kong, bouillie, coupée en 
 note_interne: Mention rapide : bouillie pour la réchauffer, rondelles de 5 mm, accompagnée de ciboule tranchée. Le chapitre ajoute que la viande animale ne passe pas à la douane japonaise sans quarantaine : voir règles actuelles.
 sources: 
 verification: 
+photos: mw-095-lapcheong.jpg | saucisses qui sèchent au marché
+notes_mw: oui
 
 ## L'essentiel
 Saucisse sèche de porc, un peu sucrée, vendue en chapelets. Elle se mange cuite : on la plonge dans l'eau chaude, on la coupe en rondelles et on la sert avec de la ciboule fine.
+Il existe bien des saucisses chinoises ; on les range souvent toutes sous le nom de lap cheong (腊肠), qui ne désigne à la lettre que la saucisse de porc séchée et sucrée.
+{{mw-095-lapcheong}}
 
 ## Recette simple
 ### Ingrédients

@@ -23,6 +23,8 @@ resume: Gros poisson cuit à la vapeur juste à point ; le manga sert aussi les 
 note_interne: Cuisson du manga respectée (demande de l’utilisateur, 25/12/2026). Mérou cuit avec un reste de rose le long de l’arête. Deuxième plat : lèvres et joues, nuoc-mam. Aucun temps ni quantité dans le chapitre.
 sources: 
 verification: 
+photos: mw-097-merou-bossu.jpg | le mérou bossu ; mw-097-merou-vapeur.jpg | mérou à la vapeur ; mw-096-leiyuemun.jpg | le portique de Lei Yue Mun ; mw-096-samkatsuen.jpg | le village de Sam Ka Tsuen
+notes_mw: oui
 
 ## L'essentiel
 Un poisson entier cuit à la vapeur, exactement à point, juste jusqu'à l'arête ; plus il est gros, plus c'est difficile. Les morceaux les plus tendres sont les joues, les lèvres et le tour des yeux, parfois servis seuls avec un nuoc-mam. On le fait avec un mérou rare des mers du sud, devenu très cher à Hong Kong, ou avec un mérou rouge d'Okinawa (aka-mībai) à la ciboule et à la coriandre.
@@ -35,6 +37,14 @@ Un poisson entier cuit à la vapeur, exactement à point, juste jusqu'à l'arêt
 {{t11-poisson-vapeur-cantonais-g2}} {{t11-poisson-vapeur-cantonais-g3}}
 ## À la maison
 Un grand poisson demande brûleur et marmite de restaurant : prendre une pièce d'environ 500 g, 12 à 15 minutes, jusqu'à ce que la chair se détache de l'arête.
+
+## Le style qīng zhēng
+Qīng zhēng (清蒸) : le poisson entier est assaisonné de gingembre, coriandre, sauce soja, vin de cuisine, vinaigre, parfois piment, puis cuit à la vapeur (à ne pas confondre avec qīng chǎo, 清炒, un sauté). Le mérou bossu (老鼠斑, lǎo shǔ bān), moucheté de noir, est l'un des « quatre empereurs » des poissons de Hong Kong. Les yeux et les lèvres sont très recherchés, surtout par les anciens.
+{{mw-097-merou-bossu}} {{mw-097-merou-vapeur}}
+
+## Au marché de Lei Yue Mun
+Lei Yue Mun (鯉魚門), à Kowloon, est un vieux village de pêcheurs ; le nom désigne en fait le chenal entre Kowloon et l'île de Hong Kong, mais chacun entend par là ses marchés et ses restaurants de poisson. En chemin, on longe le village de Sam Ka Tsuen (三家村).
+{{mw-096-leiyuemun}} {{mw-096-samkatsuen}}
 
 ## Recette simple
 ### Ingrédients

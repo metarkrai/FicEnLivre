@@ -23,9 +23,13 @@ resume: Bouillon brun d'os de veau rôtis avec des légumes, mijoté très longt
 note_interne: Chapitre : fond du manga comparé au dashi (ingrédients déjà transformés pour le dashi : séchés, fumés ; os crus pour le fond, d'où le rôtissage). Durée de plus de 10 heures lue sur la planche ; non recoupée. Types de veau : lait seul (os fins, fond léger), lait et aliments, veau d'herbe d'Australie importé, veau de réforme. Aucun chiffre de température ou de quantité dans le chapitre.
 sources: 
 verification: 
+photos: mw-100-fond.jpg | os et carottes dans la marmite ; mw-100-filet.jpg | filet mignon à la truffe et sauce brune ; mw-101-os-rotis.jpg | os rôtis avec les légumes ; mw-101-bouquet.jpg | un bouquet garni
+notes_mw: oui
 
 ## L'essentiel
 Le fond est au chef français ce que le dashi est au cuisinier japonais : un liquide de base, goûteux, qui porte la sauce. Le fond de veau est le plus neutre des fonds : il n'a presque pas de goût propre, mais les os de veau donnent beaucoup de gélatine, qui fait un jus onctueux et soutient le goût des autres ingrédients. On fait aussi des fonds de poisson, de canard ou de gibier, selon le plat.
+« Fond » désigne le liquide savoureux tiré du mijotage des os, fondation de bien des sauces françaises ; en anglais, le mot désigne parfois les sucs collés à la poêle, que le français appelle « sucs ». On distingue souvent le stock (d'os) du broth (de viande). Os rôtis : fond brun de veau ; os non rôtis : fond blanc, plus léger et fin.
+{{mw-100-fond}}
 
 ## Technique
 - **Os** : on choisit surtout les articulations, riches en gélatine. Les os crus n'ont subi aucune transformation, contrairement à la bonite ou au kombu séchés du dashi : il faut donc les travailler avant de les mouiller, d'où le rôtissage.
@@ -34,6 +38,12 @@ Le fond est au chef français ce que le dashi est au cuisinier japonais : un liq
 - **Mouiller** dans une marmite haute avec de l'eau, porter à frémissement, écumer très souvent, puis garder à feu doux. Ajouter céleri, poireau, tomate pelée en conserve et un bouquet garni (feuilles de laurier et herbes ficelées).
 - **Remouillage** : les os et légumes restés dans la marmite se remouillent avec de l'eau pour un second fond, plus léger. On l'emploie à la place de l'eau pour mouiller le premier lors d'une nouvelle fabrication, ce qui l'enrichit.
 - **Compléter** avec un peu de morceau gélatineux (jarret, parures) ou un fond de volaille, sans excès : trop de matières troublent le goût.
+- Les articulations sont riches en collagène, qui donne la gélatine épaississante. Le second fond, tiré d'os déjà cuits, s'appelle le remouillage ; à l'inverse du dashi, où le premier (ichiban dashi, 一番ダシ) est le plus délicat et le second (niban dashi, 二番ダシ), tiré de la bonite et du kombu déjà employés et mijotés plus longtemps, le plus fort.
+{{mw-101-os-rotis}} {{mw-101-bouquet}}
+
+## La moelle
+La moelle, poussée hors de l'os, reste assez ferme pour être tranchée et posée sur un filet de bœuf, avec truffe noire et sauce brune.
+{{mw-100-filet}}
 
 ## Recette simple
 ### Ingrédients

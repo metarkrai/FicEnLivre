@@ -23,6 +23,8 @@ resume: Liquide ambré tiré de petits poissons salés et fermentés, qui assais
 note_interne: Le manga la présente comme un assaisonnement « fait de poisson », choisi pour accompagner du poisson ; un personnage la rapproche de la sauce japonaise shottsuru. Rien d'autre dans le chapitre.
 sources: 
 verification: 
+photos: mw-097-nuocmam.jpg | nuoc-mam et petits poissons
+notes_mw: oui
 
 ## L'essentiel
 Sauce faite de petits poissons salés puis longuement fermentés, dont on récupère le liquide : très salée et parfumée, quelques gouttes assaisonnent un plat comme le sel ou la sauce soja.
@@ -31,6 +33,8 @@ Sauce faite de petits poissons salés puis longuement fermentés, dont on récup
 - Trempette pour poisson cuit : avec coriandre fraîche et piment vert émincé ; il s'accorde au poisson parce qu'il en a le goût.
 - Pour les [[cha-gio|nems]] : allongé de citron vert, vinaigre, sucre, ail et piment.
 - Assaisonnement caché d'un bouillon de ramen : la cousine thaïe (nam pla) s'accorde avec poulet et chinchard séché et donne de la profondeur sans qu'on la reconnaisse.
+Fait d'anchois et autres petits poissons salés, fermentés puis pressés ; allongé d'eau, de vinaigre et de citron vert, il devient la sauce à tremper nước chấm. Le Japon a son équivalent, le shottsuru (しょっつる) d'Akita, lui aussi tiré de poisson salé pressé.
+{{mw-097-nuocmam}}
 
 ## Lexique
 - 魚醤 (ぎょしょう) sauce de poisson

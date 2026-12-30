@@ -20,6 +20,8 @@ planches: t01-eau-g1.jpg | Trois eaux, trois tofu; t40-trois-eaux.jpg | Trois ve
 statut: à vérifier
 sources: 
 resume: L’eau change le goût des plats.
+photos: mw-092-cascade.jpg | une cascade « Maboroshi »
+notes_mw: oui
 
 ## L'essentiel
 La dureté et le goût de l'eau jouent sur le [[dashi]], le [[riz]], le [[the]], le [[tofu]]. On reconnaît au goût l'eau du robinet (odeur de chlore), de puits (une pointe salée sur un ancien fond marin) et de source de montagne (goût de calcium, comme à Tanzawa). L'eau décide de plats comme le [[mizumeshi]], l'[[suzuki-arai|arai de bar]] ou la [[rosee-de-rose]].
@@ -38,6 +40,10 @@ Que faire : un filtre à charbon actif, ou bouillir. Ne pas couper le feu dès l
 {{t60-bouilloire}}
 ## À savoir
 Ne pas boire d'eau de pluie, de source ou de puits sans traitement ni analyse : toit, gouttières, cuve ou sol peuvent la contaminer, même dans un air propre.
+
+## L'eau de source
+La « montagne Maboroshi » du récit est introuvable ; le plus proche est la cascade Maboroshi de Wakayama, dans le Kansai. Une autre, à Shizuoka, naît de la fonte des neiges du Fuji et ne coule pas toute l'année, d'où son nom de « maboroshi », insaisissable.
+{{mw-092-cascade}}
 
 ## Recette simple
 ### Ingrédients

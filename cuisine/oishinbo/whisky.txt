@@ -20,9 +20,13 @@ statut: à vérifier
 sources: 
 resume: Eau-de-vie de céréales vieillie en fût.
 conservation: se garde longtemps
+photos: mw-092-ballantine.jpg | Ballantine's 30 ans ; mw-092-mizuwari.jpg | un whisky avec un gros glaçon
+notes_mw: oui
 
 ## L'essentiel
 Malt : orge maltée. Blended : mélange de whiskies de malt et de grain. L'île d'Islay donne des whiskies tourbés.
+Le whisky à l'eau (mizuwari) est la façon la plus simple de le boire : on le coupe d'eau, ici avec un Ballantine's 30 ans d'âge, un scotch.
+{{mw-092-ballantine}} {{mw-092-mizuwari}}
 
 ## Technique
 Maltage, brassage, fermentation, distillation, vieillissement d'au moins 3 ans. Quelques gouttes d'eau ouvrent les arômes.

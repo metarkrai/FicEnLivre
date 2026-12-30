@@ -24,7 +24,8 @@ resume: Un abat à la texture crémeuse, simplement poêlé au beurre et au citr
 note_interne: Quantités reconstituées, recette non testée.
 sources: https://www.cuisine-des-gones.com/recettes-bouchon/Cervelle-d-agneau-meuniere-hugon.pdf , https://www.qooq.com/printpdf/140706 , https://www.mhlw.go.jp/content/000991923.pdf
 verification: 2026-12-25, tome 35 japonais lu page par page ; quantités recoupées sur le web ou reconstituées, recettes non testées
-photos: mw-002-cervelle.jpg | Cervelle d'agneau sautée
+photos: mw-002-cervelle.jpg | Cervelle d'agneau sautée ; mw-094-cervelle-agneau.jpg | cervelle d'agneau panée ; mw-094-cervelle-veau.jpg | cervelle de veau panée
+notes_mw: oui
 
 ## L'essentiel
 Le manga la sert dans un restaurant d'Australie : poêlée dans le beurre, avec du citron. La texture est très fondante.
@@ -34,6 +35,8 @@ Pocher d'abord la cervelle pour la raffermir, puis la fariner : elle se tient à
 
 ## À savoir
 Abat très périssable : l'acheter du jour, bien ferme et nacré, et la cuire à cœur (repère officiel japonais : 75 °C pendant 1 minute). Vérifier auprès du boucher qu'elle est vendue légalement pour la consommation.
+La cervelle est un mets recherché dans bien des cuisines, dont la française. Elle pose la question des maladies à prions : parmi les cervelles cuisinées, seule celle de bœuf a transmis la maladie à l'homme (variante de Creutzfeldt-Jakob). Aucune transmission n'est démontrée pour les autres mammifères, mais la prudence reste de l'éviter.
+{{mw-094-cervelle-agneau}} {{mw-094-cervelle-veau}}
 
 ## Recette simple
 ### Ingrédients (pour 4 personnes)

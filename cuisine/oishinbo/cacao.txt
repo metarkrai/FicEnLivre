@@ -24,9 +24,16 @@ resume: Sans fermentation, pas de parfum de chocolat.
 note_interne: 
 sources: https://www.meiji.co.jp/learned/factory/chocolate/slide.html
 verification: tome 57 lu page par page ; fiche de repères
+photos: mw-098-panda.jpg | la boîte Hello Panda ; mw-098-chocopie.jpg | le Choco Pie de Lotte
+notes_mw: oui
 
 ## L'essentiel
 La cabosse, en forme de ballon de rugby, renferme quelques dizaines de fèves (« 40 à 60 » dit le manga, 30 à 40 selon le fabricant japonais Meiji) entourées d’une pulpe blanche. On laisse fermenter : la pulpe coule et les fèves prennent leur couleur et leur parfum. Séchées, torréfiées puis broyées, elles donnent la « pâte de cacao ». Pressée, celle-ci se sépare en « beurre de cacao » et en tourteau ; le tourteau broyé est la poudre de cacao. Le cacaoyer pousse sous les tropiques, pas en France ni en Belgique : ces pays transforment la fève.
 
 ## À savoir
 Le chocolat « sweet » contient surtout pâte, beurre et sucre ; le chocolat au lait ajoute du lait. La fermentation et la torréfaction ne se font pas à la maison avec des fèves fraîches rares.
+
+## Le chocolat industriel
+L'exemple de chocolat industriel du récit est un biscuit rond enrobé, « Fake Choco » (フェイクチョコ) : le panda de l'emballage rappelle les biscuits Hello Panda, la forme évoque le Choco Pie ou le Tim Tam.
+{{mw-098-panda}} {{mw-098-chocopie}}
+

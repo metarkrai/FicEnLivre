@@ -23,12 +23,15 @@ resume: Cochon de lait rôti entier : on mange la peau croustillante, comme cell
 note_interne: Le chapitre oppose deux versions : peau croustillante mais avec trop de gras restant, contre une peau sans gras restant, qui donne une texture « sablée ». Un personnage dit que la graisse partie, la peau craque ; avis de cuisinier, non chiffré.
 sources: 
 verification: 
-photos: mw-075-porcelet.jpg | cochon de lait rôti
+photos: mw-075-porcelet.jpg | cochon de lait rôti ; mw-095-porcelet.jpg | cochon de lait rôti
 notes_mw: oui
 
 ## L'essentiel
 Le cochon de lait est rôti entier, et l'on sert d'abord la peau seule, en tranches, comme celle du canard laqué : roulée avec sauce douce et lamelles de poireau ou de ciboule dans des bing (餅), ici de fines crêpes de blé. C'est une spécialité de Canton, notamment du restaurant Guangzhou, maison historique de la ville.
 {{t11-cochon-de-lait-canton-g1}} {{t11-cochon-de-lait-canton-g2}} {{mw-075-porcelet}}
+En chinois : 烧乳猪 (shāo rǔ zhū). C'est un des grands plats d'un banquet à Hong Kong.
+{{mw-095-porcelet}}
+
 ## Technique
 Le secret d'une peau craquante est la patience : bien cuite, la couche de gras sous la peau fond et s'écoule, il reste une peau fine et légère qui croque. Menée trop vite, la cuisson laisse du gras et la peau est lourde.
 

@@ -4,11 +4,14 @@ resume: An amber soup with a powerful aroma, made of dried ingredients chosen on
 litteral: Buddha jumps over the wall
 autres_noms: 佛跳墙, ぶっちょうしょう
 legendes: The sealed jar | Amber broth on the spoon | Abalone, dried scallop, shiitake, sea cucumber | Black-boned chicken | Lid off, the soup in Hong Kong | The Buddha jumps over the wall jar: p.259 | The great jar and its dried goods: p.260
-legendes_photos: Buddha Jumps over the Wall | dried abalone | conpoy (dried scallop) | sea cucumbers | fish maw | shiitake mushrooms | Chinese giant salamander | dried deer tails | silkie chicken | palm civet | ginseng | goji berries
+legendes_photos: Buddha Jumps over the Wall | dried abalone | conpoy (dried scallop) | sea cucumbers | fish maw | shiitake mushrooms | Chinese giant salamander | dried deer tails | silkie chicken | palm civet | ginseng | goji berries | fatt tiew cheong in its pot
 
 ## The essentials
 Fotiaoqiang (佛跳墙, fatt tiew cheong in Cantonese), "Buddha jumps over the wall", is a great Fujian soup whose name speaks of an aroma so strong a monk would leap a wall to taste it. Many fine dried goods simmer for hours in a jar into a clear, complex amber broth. It is often served with its ingredients, which vary with place, chef and season, sometimes as a clear broth. At a Hong Kong restaurant it is ordered ahead with a budget, which can exceed 500,000 yen for four or five.
 {{t09-fotiao-g2}} {{t11-fotiao-g1}} {{mw-075-jarre}} {{t47-fotiao-pot}}
+In its pot: fatt tiew cheong (佛跳墙), the Cantonese name of fotiaoqiang.
+{{mw-095-fotiao}}
+
 ## Ingredients
 Dried abalone, dried scallop (conpoy), sea cucumber, fish maw, shiitake, ham, poultry (including black-boned silkie, 乌鸡), tonic plants (ginseng, goji). The most lavish versions add deer tail (a Jilin specialty), palm civet (果狸) or Chinese giant salamander, an endangered species hunted for its meat.
 {{t09-fotiao-g3}} {{t09-fotiao-g4}} {{t47-fotiao-jarre}}

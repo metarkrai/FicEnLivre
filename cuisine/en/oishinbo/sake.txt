@@ -2,7 +2,7 @@ nom: Sake
 en_clair: Fermented rice drink.
 resume: Fermented rice drink.
 legendes: Three waters to recognise for a sake: p.65: p.65 | The saké vat | Activated charcoal added to sake: p.142 | Three sakes of different character: p.147
-legendes_photos: Kikuhime daiginjo
+legendes_photos: Kikuhime daiginjo | Tengumai from Ishikawa | Kotsuzumi from Tamba
 
 ## The essentials
 Sake, nihonshu (日本酒) in Japanese ("sake" means any alcohol), comes from fermenting polished rice with water, [[koji]] and yeast. Junmaishu (純米酒), "pure rice": no added alcohol, a gentle fresh aroma, firm but not heavy, it goes with many dishes and does not accentuate fishy smells. Ginjō (吟醸), with more polished rice and slow fermentation, and daiginjō (大吟醸), more so: fine aromas.
@@ -10,6 +10,9 @@ Sake, nihonshu (日本酒) in Japanese ("sake" means any alcohol), comes from fe
 ## Water and the master brewer
 The tōji runs everything: polishing, washing, koji, fermentation. Water is the first ingredient: a good owner can recognise it.
 {{t19-sake-eau-bols}}
+Two sake whose water is put forward: Tengumai (天狗舞) from Ishikawa and Kotsuzumi (小鼓) from Tamba, gold winners at the annual new sake competition. The real contest is the 新酒鑑評会 (the story writes 新酒鑑定会); founded in 1911, run by the National Research Institute of Brewing and the Japan Sake and Shochu Makers Association, it still judges Japanese sake (2024).
+{{mw-092-tengumai}} {{mw-092-kotsuzumi}}
+
 ## At table
 Chilled, room temperature or warm depending on type ([[kan-sake|warmed sake]]), matching intensity to the dish; a junmai goes with funazushi, for instance, in Bizen cups. See also [[vin-et-sake-mer]] and the [[degustation-sake|tasting of 53 junmai]].
 ## Families and labels
