@@ -24,9 +24,13 @@ resume: Riz cuit à la vapeur, kōji et eau dans des jarres posées en plein air
 note_interne: Le manga précise que le riz est blanchi (crainte des résidus dans le son) ; les producteurs actuels utilisent aussi du riz peu poli ou complet.
 sources: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/tubozukurikurozu.html ; https://www.muji.com/jp/ja/store/articles/shokoku/14621
 verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-118-kurozu.jpg | du vinaigre noir ; mw-118-koji.jpg | riz couvert de kōji jaune ; mw-118-jarres.jpg | jarres de vinaigre noir en fermentation
+notes_mw: oui
 
 ## L'essentiel
 Vinaigre de riz produit à Fukuyama, dans la préfecture de Kagoshima. Des milliers de jarres en terre restent dehors toute l'année ; le climat doux suffit à conduire la fermentation. Il est rond, peu piquant, et fonce en vieillissant.
+On croit souvent qu'il doit sa couleur au riz complet : il peut pourtant se faire avec du riz blanc. La teinte et le goût viennent de la réaction de Maillard sur les glucides du riz.
+{{mw-118-kurozu}} {{mw-118-koji}} {{mw-118-jarres}}
 
 ## Technique
 - On ensemence du riz cuit à la vapeur avec le [[koji]] (moisissure de fermentation), développé jusqu'à devenir bien jaune.
@@ -55,3 +59,4 @@ En sauce pour des raviolis : 1 part de kurozu pour 1 part de sauce de soja et un
 - 黒酢 (くろず) vinaigre noir
 - 壺 (つぼ) jarre
 - 振り麹 (ふりこうじ) kōji saupoudré en surface
+- 米酢 (こめず) vinaigre de riz

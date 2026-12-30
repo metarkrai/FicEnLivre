@@ -22,7 +22,7 @@ statut: à vérifier
 sources: 
 resume: Ormeau mijoté doucement, servi froid.
 saison: été, automne
-photos: mw-013-ormeau.jpg | Ormeau cuit à la vapeur
+photos: mw-013-ormeau.jpg | Ormeau cuit à la vapeur ; mw-120-nigiri.jpg | nigiri d'ormeau vapeur
 notes_mw: oui
 
 ## L'essentiel
@@ -33,6 +33,8 @@ Cuire juste couvert d'eau ou à la vapeur, à feu doux, puis laisser refroidir a
 ## En sushi
 Taillé plus épais que l'ormeau cru, l'ormeau vapeur se pose sur le riz : moelleux et fondant au lieu de croquant. Voir [[awabi]].
 {{t13-awabi-nigiri}}
+{{mw-120-nigiri}}
+
 ## Choisir l'ormeau
 L'ormeau japonais a le bord noir. En Australie, l'ormeau « lèvre verte », souple, ferme et très parfumé à la vapeur, est préféré au « lèvre noire ».
 {{t59-ormeaux}}

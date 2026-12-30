@@ -2,8 +2,13 @@ nom: Mizugai (raw abalone in iced water)
 en_clair: Cubes of raw abalone served in iced salted water.
 resume: Raw abalone cut into large cubes, cooled in salted water with ice: a crunchy summer dish.
 legendes: Mizugai, cubes in iced water: p.179 | A cube of raw abalone: p.180 | Live abalone: p.181
+legendes_photos: mizugai (水貝)
+
 ## The essentials
 A summer dish: cubes of very fresh abalone float in iced salted water with a few vegetables. They are dipped in a soy or vinegar sauce.
+Mizugai (水貝) is eaten raw in salted water.
+{{mw-120-mizugai}}
+
 ## Technique
 Rubbing with coarse salt cleans and firms the flesh; large dice keep the crunch.
 ## Good to know

@@ -2,10 +2,14 @@ nom: Okoze (venomous scorpionfish): fried skin and thin slices
 en_clair: A very ugly and delicious rockfish: skin deep-fried, flesh in very thin slices.
 resume: The skin is removed and fried separately, for its gelatinous softness; the flesh is served in thin slices with a ponzu sauce.
 legendes: The live okoze: p.110 | Removing the skin: p.110 | Filleting: p.110 | Frying the skin: p.110 | Fried skin and its sauce: p.111 | Flesh in thin slices: p.111 | Scorpionfish in very thin slices | The same flesh in thick slices
+legendes_photos: whole stonefish | stonefish karaage | thin-sliced stonefish (薄造り)
 
 ## The essentials
 A bottom fish with a grotesque look and refined flesh. Rather than frying it whole, separate skin and flesh: fry the first (crisp outside, springy inside), cut the second thin in usuzukuri (almost transparent slices), like [[fugu]].
 {{t13-okoze-vivant}} {{t13-okoze-usuzukuri}} {{t13-okoze-peau-frite}}
+The stonefish (オコゼ) is highly venomous: the dorsal spines, which deliver the venom, are removed first.
+{{mw-117-okoze}} {{mw-117-okoze-karaage}} {{mw-117-okoze-usu}}
+
 ## Steps and pairings
 - Take the skin off in one piece, wash, dry, fry; a [[nuoc-mam]] sauce.
 - Flesh: momiji-oroshi (daikon grated with chilli) and ponzu.

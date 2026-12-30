@@ -2,8 +2,13 @@ nom: Kurozu (black rice vinegar)
 en_clair: Amber rice vinegar, fermented outdoors in jars in Kagoshima.
 resume: Steamed rice, koji and water in jars set in the open air: a year later, a mild, deep vinegar.
 legendes: Field of jars: p.143 | Seeding the rice with koji: p.144 | Stirring the koji in a warm room: p.144 | Pouring the koji into the jar: p.145 | A veil of koji on the surface: p.145 | Stirring the jar: p.146 | The vinegar in a ladle: p.147
+legendes_photos: black vinegar | rice covered in yellow koji | black vinegar fermenting in jars
+
 ## The essentials
 A rice vinegar made in Fukuyama, in Kagoshima prefecture. Thousands of earthenware jars stay outdoors all year; the mild climate is enough to drive the fermentation. It is round, not very sharp, and darkens with age.
+It is often thought to owe its colour to brown rice, yet it can be made from white rice. Colour and flavour come from the Maillard reaction on the rice's carbohydrates.
+{{mw-118-kurozu}} {{mw-118-koji}} {{mw-118-jarres}}
+
 ## Technique
 - Steamed rice is seeded with [[koji|koji]] (fermentation mould), grown until bright yellow.
 - The koji, steamed rice and water go into the jar.
@@ -27,3 +32,4 @@ As a sauce for dumplings: 1 part kurozu to 1 part soy sauce and a little shredde
 - 黒酢 (くろず) black vinegar
 - 壺 (つぼ) jar
 - 振り麹 (ふりこうじ) koji sprinkled on the surface
+- 米酢 (komezu) rice vinegar

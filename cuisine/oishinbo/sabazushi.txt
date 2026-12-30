@@ -24,9 +24,13 @@ resume: La spécialité de Kyōto : maquereau salé puis vinaigré, posé sur du
 note_interne: Chapitre 柔らかい酢. Le manga attribue l'intoxication à un vinaigre de synthèse qui pénètre mal : faux, le vinaigre, même pur, ne tue pas l'anisakis ; corrigé sans l'afficher.
 sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf ; https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/anisakis.html ; https://cookpad.com/jp/recipes/19080106
 verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-118-sabazushi.jpg | saba-zushi
+notes_mw: oui
 
 ## L'essentiel
 Un long pain de riz vinaigré coiffé d'un filet de maquereau, roulé dans une feuille de kombu (algue) et tranché au moment de servir. C'est un plat de fête à Kyōto, notamment en été.
+La boutique « Iseya » du récit évoque Idzuu (いづう), maison de Kyōto réputée pour son saba-zushi (鯖ずし).
+{{mw-118-sabazushi}}
 
 ## Technique
 Dans le manga, les filets sont salés 3 à 4 heures, rincés au vinaigre puis laissés 30 à 40 minutes dans un bon [[su|vinaigre de riz]]. Le vinaigre raffermit et parfume, le sel tire l'eau.

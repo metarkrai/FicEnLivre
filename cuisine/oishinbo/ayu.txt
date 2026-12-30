@@ -21,12 +21,14 @@ planches: t13-ayu-comparaison.jpg | Ayu sur le panier : p.122; t19-bassin-truite
 statut: à vérifier
 sources: 
 resume: Poisson de rivière au parfum délicat.
-photos: mw-004-ayu.jpg | Ayu grillés ; mw-067-couverture.jpg | Tsuribaka Nisshi, tome 1
+photos: mw-004-ayu.jpg | Ayu grillés ; mw-067-couverture.jpg | Tsuribaka Nisshi, tome 1 ; mw-117-ayu.jpg | ayu d'élevage (en haut) et sauvage (en bas)
 notes_mw: oui
 
 ## L'essentiel
 L'ayu (鮎, famille des plécoglossidés) est le poisson de rivière de l'été, au parfum délicat et à la saveur légèrement sucrée ; en France, le plus proche à table est l'éperlan, son cousin lointain. Il ne vit qu'un an, d'où son nom de « poisson de l'année ». Né en rivière, il descend à la mer puis remonte en mai.
 {{t13-ayu-comparaison}} {{mw-004-ayu}}
+{{mw-117-ayu}}
+
 ## Choisir : la rivière et l'origine
 Son goût dépend de la rivière : courant, largeur et algues des pierres, qui changent d'une année à l'autre. Après de grosses pluies qui lessivent les pierres, la mousse disparaît et le poisson est maigre, sans parfum. Avant l'ouverture de la pêche (souvent début juin), il vient d'élevage et manque de l'arôme attendu.
 L'ayu sauvage broute les algues et défend son territoire : silhouette fine, mâchoire marquée, bouche pointue, nageoires plus grandes, petite nageoire adipeuse couleur azuki qui rougit avec une alimentation naturelle (noirâtre chez l'élevage). L'ayu d'élevage, nourri sans effort, est plus rond, aux traits mous. Le sauvage l'emporte nettement pour le parfum et le foie.

@@ -24,6 +24,8 @@ note_interne: Le chapitre cite les îles Gotō de Nagasaki comme zone de product
 sources: chapitre ; sources japonaises sur l'ormeau séché (production à Nagasaki, exportation vers la Chine)
 verification: Relu dans le chapitre ; production non recoupée en détail.
 conservation: se garde longtemps
+photos: mw-120-braise.jpg | ormeaux séchés braisés
+notes_mw: oui
 
 ## L'essentiel
 L'ormeau séché (hoshi-awabi) est un produit de luxe chinois et japonais : ouvert, bouilli, salé puis séché longtemps au soleil, comme le concombre de mer des îles Gotō. Réhydraté, il reste ferme mais a pris une saveur profonde et complexe que la chair fraîche, simplement croquante, n'a pas. Voir [[kanbutsu]].
@@ -36,6 +38,7 @@ L'ormeau séché (hoshi-awabi) est un produit de luxe chinois et japonais : ouve
 - Braisé à la chinoise : mijoté longuement, servi entier sur des légumes en filaments, au goût bien plus concentré que le frais.
 - À la laitue : mijoté au saké et au soja, tranché fin sur la laitue dont le croquant lui convient, à côté d'ormeau cru en sashimi.
 {{t13-awabi-seche-braise}} {{t13-awabi-seche-tranche}} {{t40-awabi-laitue}} {{t10-awabi-kimo}}
+{{mw-120-braise}}
 
 ## Lexique
 - 干し鮑 (ほしあわび) ormeau séché

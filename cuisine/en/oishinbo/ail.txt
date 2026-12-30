@@ -2,8 +2,12 @@ nom: Garlic (ninniku): cooking it to spare the stomach
 en_clair: Raw grated garlic is harsh; cooked, it turns mild and melting.
 resume: Steamed, sautéed with miso, baked in foil: three ways to eat lots of garlic without burning or a strong smell.
 legendes: Garlic and grater: p.201 | The whole head: p.204 | Separating the cloves: p.204 | Steamed garlic and miso garlic: p.206 | Garlic baked in foil: p.206 | A cooked, melting clove: p.207
+legendes_photos: garlic bulbs | roasted in foil | steamed | in miso
+
 ## The essentials
 A whole clove smells little. Cut or grated, an enzyme (alliinase) turns a molecule into **allicin**, with a powerful, irritating smell. Heat destroys the enzyme: garlic cooked whole stays mild.
+{{mw-121-ail-cru}} {{mw-121-ail-alu}} {{mw-121-ail-vapeur}} {{mw-121-ail-miso}}
+
 ## Technique
 - Steamed: melting, sweet cloves.
 - Sautéed in oil then seasoned with miso: with rice.

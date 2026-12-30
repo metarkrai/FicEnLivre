@@ -24,6 +24,8 @@ resume: Quel morceau de la baleine se mangeait, et comment, au Japon et en Coré
 note_interne: Fiche élargie à la demande (23/12/2026) : morceaux et préparations, Japon et Corée, sans recette. Langue, joue, nageoire caudale, reins et morceaux coréens ne sont pas dessinés dans le tome. Chapitres 激闘鯨合戦 1-5, numéros déduits. Chiffres de population non repris.
 sources: https://www.uoichi.co.jp/fish_zukan.html ; https://www.shimonoseki-kujira.jp/whale_parts.html ; http://www.94ra.com/kujira/ ; https://www.city.nagasaki.lg.jp/nagazine/nabussan/091201/index.html ; https://www.maff.go.jp/j/pr/aff/1607/spe1_03.html ; https://m.seoul.co.kr/news/2019/02/08/20190208035007 ; https://m.seoul.co.kr/news/2004/03/26/20040326065001 ; https://www.khan.co.kr/article/200302121537581 ; https://eur-lex.europa.eu/eli/reg/1981/348
 verification: tome 13 japonais lu page par page ; morceaux et préparations recoupés sur des sites japonais et coréens (23/12/2026)
+photos: mw-112-onomi.jpg | sashimi de queue (onomi) ; mw-116-tartare.jpg | tartare de baleine ; mw-116-saikyo.jpg | queue marinée et grillée au miso de Kyōto ; mw-112-sarashi.jpg | sarashi kujira (さらし鯨) ; mw-113-unesu.jpg | unesu, la gorge à sillons ; mw-113-peau.jpg | peau et gras en sashimi ; mw-116-kakiage.jpg | kakiage au gingembre (ici de crevette) ; mw-112-hyakuhiro.jpg | hyakuhiro (百ひろ), intestin bouilli ; mw-113-intestin.jpg | intestin tranché ; mw-113-reins.jpg | reins de baleine ; mw-116-bunraku.jpg | une scène de bunraku ; mw-116-tete.jpg | l'intérieur d'une tête de marionnette ; mw-112-rorqual.jpg | rorqual commun ; mw-112-cachalot.jpg | cachalot ; mw-112-franche.jpg | baleine franche du Pacifique Nord ; mw-114-minke.jpg | petit rorqual ; mw-114-bleu.jpg | rorqual bleu
+notes_mw: oui
 
 ## L'essentiel
 Au Japon comme dans le sud-est de la Corée, on a longtemps mangé la baleine presque en entier : chair, peau, gras, langue, queue et entrailles, chaque morceau ayant son nom et sa préparation. **Le commerce de ces produits est interdit dans l'Union européenne** : cette fiche raconte, elle ne donne pas de recette.
@@ -34,6 +36,8 @@ Au Japon comme dans le sud-est de la Corée, on a longtemps mangé la baleine pr
 - **Kanoko** (鹿の子), autour de la mâchoire, chair mouchetée dans le gras, plus ferme : en tranches très fines, crue, en sukiyaki ou en marmite.
 - Autres préparations : sashimi roulé sur de la ciboulette (soja au daikon pimenté et kabosu), queue marinée au miso blanc (saikyō-zuke), tartare poêlé ; en boîte à la façon yamato-ni (sucrée-salée), posée sur le riz à la [[hango-gohan|gamelle]], un goût d'enfance.
 {{t13-kujira-trois-plats}} {{t47-onomi}} {{t13-kujira-onomi}} {{t13-kujira-sashimi}} {{t13-kujira-asatsuki}} {{t13-kujira-saikyo}} {{t13-kujira-tartare}} {{t61-yamatoni}}
+{{mw-112-onomi}} {{mw-116-tartare}} {{mw-116-saikyo}}
+
 ## Japon : peau, gras, langue et queue
 - **Unesu** (畝須), la gorge et le ventre à sillons (gras blanc et viande rouge) : salé, bouilli et tranché fin, c'est le « bacon de baleine ».
 - **Honkawa** (本皮), la peau avec son gras : crue, en soupe, ou salée. Séchée après extraction de l'huile, elle devient le **koro**, mijoté dans l'oden.
@@ -41,12 +45,18 @@ Au Japon comme dans le sud-est de la Corée, on a longtemps mangé la baleine pr
 - **Saezuri** (さえずり), la langue, très grasse : en sashimi ou dans l'oden.
 - **Oba** ou obake (尾羽), la nageoire caudale, gélatineuse : salée, tranchée, ébouillantée, elle devient blanche et légère.
 {{t13-kujira-sillons}} {{t13-kujira-sarashi}} {{t13-kujira-kakiage}}
+Le saikyō-zuke (西京づけ) est une marinade au miso blanc ; le sarashi kujira, lui, est la chair de la nageoire caudale salée puis tranchée fin.
+{{mw-112-sarashi}} {{mw-113-unesu}} {{mw-113-peau}} {{mw-116-kakiage}}
+
 ## Japon : abats, cartilages, fanons
 - **Hyakuhiro** (百尋), l'intestin grêle : bouilli ou à la vapeur, puis tranché.
 - **Mamewata** (豆腸), les reins ; on mange aussi le cœur et l'estomac.
 - **Kaburabone** (蕪骨), cartilage du crâne, émincé et mariné dans la lie de saké : le matsuura-zuke de Saga.
 - Les **fanons**, lames souples de la bouche, ont servi à animer les têtes des marionnettes du bunraku.
 {{t13-kujira-intestin}} {{t13-kujira-fanon}}
+Les marionnettes du bunraku (文楽), sculptées en bois, ont des mécanismes élaborés dont les lanières noires étaient traditionnellement en fanon de baleine franche, aujourd'hui menacée. Un spectacle réunit le récitant (太夫, tayū), le shamisen (三味線) et les poupées (人形), maniées par des montreurs vêtus de noir.
+{{mw-112-hyakuhiro}} {{mw-113-intestin}} {{mw-113-reins}} {{mw-116-bunraku}} {{mw-116-tete}}
+
 ## Corée : Ulsan et le port de Jangsaengpo
 On dit que la baleine y offre « douze saveurs ». On en servait aux visiteurs lors des deuils ; depuis 1986, les restaurants dépendent des baleines prises accidentellement dans les filets.
 - **Suyuk** (수육) : morceaux bouillis puis tranchés, au sel ou à la sauce d'anchois.
@@ -59,8 +69,15 @@ Le Japon a connu la baleine à la cantine scolaire (tatsuta-age, yamato-ni). À 
 ## Le débat
 La chasse est encadrée au niveau international et reste très contestée ; le Japon a quitté la Commission baleinière internationale en 2019 et chasse dans ses eaux. Certains plaident que chacun mange des animaux que d'autres refusent de manger, et qu'il faut regarder ses propres contradictions.
 {{t56-baleine}}
+La Commission baleinière internationale (CBI, 15 membres à l'origine) suit les populations grâce à son comité scientifique et fixe des quotas. En 1982, sur proposition des Seychelles et à la majorité de 75 %, elle vote un moratoire sur la chasse commerciale, effectif en 1986 ; le retour progressif proposé en 1992 par le comité scientifique (Revised Management Procedure) n'a pas été appliqué. Le Japon, d'abord opposé, a retiré son objection en 1985 sous la pression américaine et pratiqué une chasse « scientifique » (environ 300 petits rorquals) ; depuis sa sortie de la CBI en 2019, il chasse le petit rorqual du Nord dans ses eaux. L'Islande a quitté la CBI en 1992 puis y est revenue en 2002 avec une réserve ; la Norvège chasse dans ses eaux grâce à son objection.
+
 ## À savoir
 Un sashimi mal décongelé est immangeable. Les cétacés peuvent concentrer le mercure. L'importation de viande de baleine est interdite en France.
+
+## Les espèces
+Statut sur la liste rouge de l'UICN : rorqual commun (ナガスクジラ, Balaenoptera physalus), vulnérable ; globicéphales (ゴンドウクジラ), préoccupation mineure ; cachalot (マッコウクジラ), vulnérable ; baleines franches (セミクジラ), en danger dans le Pacifique Nord, en danger critique dans l'Atlantique, préoccupation mineure au sud ; petit rorqual (ミンク鯨), quasi menacé au sud, préoccupation mineure au nord ; rorqual bleu (シロナガス鯨), rorqual boréal (イワシ鯨, nom qui peut aussi désigner le rorqual de Bryde), en danger ; baleine à bosse (ザトウ鯨), préoccupation mineure.
+Le récit mêle deux animaux sous le nom semi-kujira : la baleine franche et la baleine boréale (北極セミ鯨, Balaena mysticetus), chassée par les autochtones d'Alaska avec le béluga. Ce ne sont pas eux qui ont décimé la baleine franche : on a appris en 1993 que l'URSS avait chassé illégalement pendant des décennies et falsifié ses chiffres, avec plus de 300 baleines franches du Pacifique Nord prises entre 1963 et 1967. Le mot « Esquimau » employé dans le récit est aujourd'hui jugé péjoratif.
+{{mw-112-rorqual}} {{mw-112-cachalot}} {{mw-112-franche}} {{mw-114-minke}} {{mw-114-bleu}}
 
 ## Lexique
 - 鯨 (くじら) baleine ; 고래 (gorae) en coréen
@@ -68,3 +85,4 @@ Un sashimi mal décongelé est immangeable. Les cétacés peuvent concentrer le 
 - 畝須 (うねす) gorge et ventre à sillons
 - 尾羽 (おば) nageoire caudale
 - 百尋 (ひゃくひろ) intestin
+- 尾の身の刺身 (おのみのさしみ) sashimi de queue

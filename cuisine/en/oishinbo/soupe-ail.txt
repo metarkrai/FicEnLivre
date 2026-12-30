@@ -2,10 +2,14 @@ nom: Garlic soup with beef fat
 en_clair: Wakame broth with garlic browned in beef fat.
 resume: A quick broth whose garlic is browned in beef fat before the water is poured in.
 legendes:  | Frying the garlic |  | Making the soup | Browning the garlic in beef fat: p.208 | Adding the stock: p.208 | The wakame soup: p.208 | Garlic and wakame soup
+legendes_photos: garlic and wakame soup
 
 ## The essentials
 A [[ail|garlic]] and wakame soup, reputed to be fortifying: an off-form baseball player eats it, but his way of making it is the problem.
 {{t37-soupe-ail-wakame}} {{t13-soupe-ail-bol}} {{ds-010-large}}
+Another garlic soup, Korean: miyeok-guk (미역국), a wakame (미역, miyeok) soup, here with garlic added.
+{{mw-121-miyeokguk}}
+
 ## Technique
 Melt beef fat on low, brown cloves cut in 3 or 4, add chicken or beef stock (or water), rehydrated wakame, then salt, pepper and a few drops of sesame oil. Garlic burns fast and turns bitter: cook it gently and long, soft and more fragrant.
 {{t13-soupe-ail-dorer}} {{ds-etape-0474}} {{ds-etape-0475}} {{t13-soupe-ail-mouiller}} {{ds-etape-0476}}

@@ -22,12 +22,15 @@ statut: à vérifier
 sources: 
 resume: Poisson dit commun, superbe quand il est sédentaire.
 saison: été, automne
-photos: mw-016-shimesaba.jpg | Shime-saba ; mw-016-matsuwa.jpg | Maquereaux Matsuwa
+photos: mw-016-shimesaba.jpg | Shime-saba ; mw-016-matsuwa.jpg | Maquereaux Matsuwa ; mw-118-masaba.jpg | masaba ; mw-118-gomasaba.jpg | gomasaba
 notes_mw: oui
 
 ## L'essentiel
 Certains maquereaux (鯖, saba) restent près des rochers de Hayama au lieu de migrer : gras, parfumés, rarissimes, pêchés à la ligne avec de petits anchois vivants. Ils rappellent le Matsuwa saba, appellation de maquereaux de Kanagawa au ventre doré. Le ma-saba est à son meilleur en automne ; le goma-saba, tacheté, fraie vers la fin de l'hiver et se mange en été.
 {{t02-saba-1}} {{mw-016-matsuwa}}
+Deux espèces voisines : le maquereau commun (真鯖, masaba) et le maquereau tacheté (ごま鯖, gomasaba).
+{{mw-118-masaba}} {{mw-118-gomasaba}}
+
 ## À table
 Rarement cru : son goût fort supporte le vinaigre, qui le conserve sans l'écraser (à la différence de la daurade ou du thon). C'est le shime-saba (しめ鯖), salé puis vinaigré. En version pressée : [[sabazushi]].
 {{mw-016-shimesaba}} {{t02-saba-2}} {{t02-saba-3}}

@@ -2,10 +2,14 @@ nom: Kuzu-coated hamo in broth
 en_clair: Long Japanese fish, scored, dusted with kuzu starch and poached: the flesh opens like a flower.
 resume: Summer in Kyoto: hamo, the long fish with a thousand small bones, finely scored then poached, in broth or with a salted plum purée.
 legendes: Flowering hamo and plum sauce: p.130 | Kuzu-dusted hamo in broth: p.130 | Flowering hamo and umeboshi sauce | Scored pike conger fillets: p.84 | Poaching the pike conger: p.84 | Peony pike conger with plum sauce: p.85 | Pike conger and water shield soup: p.86 | The bone-cutting knife: p.88 | The close cuts of honekiri: p.88 | Clumsy and good bone-cutting: p.89 | A pike conger on kombu: p.70 | Scalded pike conger (otoshi): p.78
+legendes_photos: botan-hamo (ボタン鱧) | kudzu-coated pike conger in soup
 
 ## The essentials
 Hamo, an eel-shaped fish with long teeth, is the emblem of summer in Kyōto; the best is said to come from the Inland Sea near Akashi. Its flesh is full of small bones. Scalded after scoring, it opens like a peony (botan-hamo), refreshing in hot weather. It also goes into [[dobin-mushi]] with matsutake.
 {{t50-hamo-entier}} {{t45-hamo-pivoine}} {{t23-hamo-botan}} {{t13-hamo-botan}}
+Scored very finely, bones and all, pike conger flesh opens like a peony: this is botan-hamo (ボタン鱧).
+{{mw-118-botanhamo}} {{mw-118-hamo-soupe}}
+
 ## Honekiri (骨切り)
 The knife is long and heavy. With the skin flat on the board, set the tip and cut pushing forward, blade parallel to the board, never cutting the skin: over 7 cuts per centimetre. A tilted blade leaves ragged cuts and torn flesh; badly scored, it is rough and falls apart in poaching. A professional skill.
 {{t45-hamo-couteau}} {{t45-hamo-filets}} {{t45-hamo-honekiri}} {{t45-hamo-compare}}

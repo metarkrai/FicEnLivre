@@ -24,11 +24,13 @@ resume: Les sōmen de Miwa, étirés à la main, mûris en caisse, noués avant 
 note_interne: Chapitre 涼風そうめん. Proportions de la sauce reconstituées. Le manga décrit un cœur creux comme le macaroni : non repris, non vérifié.
 sources: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/miwa_soumen.html ; https://macaro-ni.jp/55225 ; https://delishkitchen.tv/recipes/252389963746772190
 verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
-photos: mw-110-hiyamugi.jpg | hiyamugi
+photos: mw-110-hiyamugi.jpg | hiyamugi ; mw-119-somen.jpg | sōmen froids ; mw-119-etirage.jpg | l'étirage à la machine ; mw-119-boites.jpg | les sōmen Okina ; mw-119-sechage.jpg | le séchage à l'air
 notes_mw: oui
 
 ## L'essentiel
 Nouilles de blé filiformes, mangées froides en été. Les meilleures sont **étirées à la main** (tenobe) l'hiver, comme celles de Miwa, près de Nara.
+Fines comme des cheveux d'ange, ces nouilles de blé (そうめん) sont d'ordinaire pleines ; les sōmen de Miwa (三輪そうめん), à Nara, tenue pour leur berceau au Japon, sont ici creuses, et l'appellation est protégée. La marque employée est Okina Sōryū no Ito (翁・蒼龍の糸).
+{{mw-119-somen}} {{mw-119-etirage}} {{mw-119-boites}} {{mw-119-sechage}}
 
 ## Technique
 - La pâte est pétrie, roulée en corde, étirée en plusieurs fois avec un peu d'huile, puis tendue entre deux bâtons et séchée au soleil, les fils séparés par de longues baguettes.

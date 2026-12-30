@@ -24,9 +24,13 @@ resume: L’ormeau cru coupé en gros cubes, rafraîchi dans une eau salée aux 
 note_interne: Concentration de l'eau salée (3 %) reconstituée.
 sources: https://macaro-ni.jp/50702
 verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-120-mizugai.jpg | mizugai (水貝)
+notes_mw: oui
 
 ## L'essentiel
 Plat d'été : des cubes d'ormeau très frais flottent dans une eau salée glacée, avec quelques légumes. On les trempe dans une sauce au soja ou au vinaigre.
+Le mizugai (水貝) se mange cru, dans une eau salée.
+{{mw-120-mizugai}}
 
 ## Technique
 Le frottage au gros sel nettoie et raffermit la chair ; les gros dés gardent le croquant.

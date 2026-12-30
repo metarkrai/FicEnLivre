@@ -24,6 +24,7 @@ note_interne: Fiche regroupant 9 anciennes fiches techniques (ikejime, ikezukuri
 sources: Lever les filets en trois : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Retirer le boyau de la crevette : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Thon mariné au soja : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
 verification: regroupement du 08/12/2026, contenus d'origine non revérifiés
 notes_mw: oui
+photos: mw-117-ikejime.jpg | bar tué en ikejime ; mw-117-nojime.jpg | bar sans entaille (présenté comme nojime)
 
 ## L'essentiel
 Les gestes du poisson : abattage (ikejime), levée en trois filets, coupe du sashimi, lavage à l'eau glacée (arai), peau ébouillantée (matsukawa-zukuri), et quelques tours de main.
@@ -31,6 +32,8 @@ Les gestes du poisson : abattage (ikejime), levée en trois filets, coupe du sas
 L'ikejime (活けジメ), « mise à mort instantanée », est la technique des pêcheurs japonais pour tuer le poisson vite et sans souffrance : une pointe dans le cerveau, qui stoppe les mouvements réflexes ; on incise ensuite les ouïes et la queue et on saigne dans l'eau de mer. Pour la daurade, un couteau glissé par l'ouïe coupe moelle et gros vaisseau. Ensuite, pas d'eau douce sur la chair : emballer et poser la glace par-dessus. Un poisson qui se débat épuise son ATP, d'où vient l'inosinate (umami) pendant le repos ; la raideur arrive plus tard. La chair est plus ferme et se garde mieux, et un repos au froid développe la saveur.
 Le nojime désigne la mort lente à l'air ou sur glace, sans saignée (les usages du mot varient selon les régions). On reconnaît un bar ikejime à ses entailles derrière la tête et à la base de la queue ; sans elles, il est moins bon et moins cher.
 {{t02-ikejime-1}} {{t02-ikejime-2}} {{t02-ikejime-3}} {{t40-daurade-vive}} {{t40-ikejime-crochet}} {{t40-ikejime-ouie}} {{t40-poisson-glace}} {{t13-suzuki-ikejime}}
+{{mw-117-ikejime}} {{mw-117-nojime}}
+
 ## Lever les filets en trois
 Filet supérieur, arête, filet inférieur. Le deba et le yanagiba ne sont affûtés que d'un côté : posée à plat, la lame regarde un peu vers le haut ; s'il reste trop de chair sur l'arête, passer le plat de la lame à l'horizontale.
 {{t60-suzuki-couteau}}

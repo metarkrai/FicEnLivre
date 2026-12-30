@@ -2,8 +2,13 @@ nom: Saba-zushi (pressed mackerel sushi)
 en_clair: A roll of vinegared rice topped with cured mackerel, wrapped in kombu.
 resume: The Kyoto speciality: mackerel salted then vinegared, laid on sushi rice and wrapped in a leaf of kombu seaweed.
 legendes: Roll wrapped in kombu: p.134 | A slice: p.134 | Fillets in the dish, black vinegar: p.149 | Pouring vinegar over the fillets: p.149 | The finished saba-zushi: p.152
+legendes_photos: saba-zushi
+
 ## The essentials
 A long loaf of vinegared rice capped with a mackerel fillet, rolled in a leaf of kombu (seaweed) and sliced when served. It is a festive dish in Kyoto, especially in summer.
+The story's "Iseya" shop stands for Idzuu (いづう), a Kyoto house famed for its saba-zushi (鯖ずし).
+{{mw-118-sabazushi}}
+
 ## Technique
 In the manga, the fillets are salted 3 to 4 hours, rinsed with vinegar then left 30 to 40 minutes in a good [[su|rice vinegar]]. The vinegar firms and flavours, the salt draws out water.
 ## Good to know

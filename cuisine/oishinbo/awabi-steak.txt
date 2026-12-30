@@ -24,9 +24,13 @@ resume: Un ormeau entier, incisé en croisillons et poêlé au beurre, dans le s
 note_interne: Temps de cuisson reconstitués, à tester.
 sources: https://delishkitchen.tv/curations/6203 ; https://figaronautisme.meteoconsult.fr/actus-nautisme-lifestyle/2025-10-24/82212-les-ormeaux-le-luxe-discret-de-la-cote-a-la-poele-ou-en-carpaccio
 verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-120-steak.jpg | le steak d'ormeau de l'hôtel Shima Kankō
+notes_mw: oui
 
 ## L'essentiel
 L'ormeau entier est incisé en quadrillage puis saisi comme une pièce de viande. La surface dore, l'intérieur reste juteux et tendre.
+C'est la spécialité du restaurant La Mer the Classic, à l'hôtel Shima Kankō (志摩観光ホテル) ; le chef montré, Takahashi, en était alors le véritable chef, cinquième du nom à ce poste.
+{{mw-120-steak}}
 
 ## Technique
 Les croisillons empêchent la chair de se rétracter et font pénétrer la chaleur. Attendrir en tapant doucement avant cuisson aide aussi.

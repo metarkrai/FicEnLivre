@@ -3,6 +3,7 @@ en_clair: Whale meat, skin and offal, an old Japanese cuisine.
 resume: Which part of the whale was eaten, and how, in Japan and Korea. A cultural card, with no recipe.
 autres_noms: 고래고기 (gorae gogi, Korea), isana
 legendes: Butchering on the beach, in the past: p.6 | Factory ship hauling up a catch: p.13 | The belly grooves, which give unesu: p.71 | Right whale, with long baleen: p.97 | Tail as sashimi, intestine and rinsed skin: p.9 | Slice of onomi dipped in sauce: p.10 | Sashimi platter in a rosette: p.31 | Sashimi rolled around chives: p.32 | Tail marinated in white miso: p.105 | Red meat tartare: p.105 | Rinsed skin and blubber (sarashi kujira): p.10 | Kakiage of rinsed skin and ginger: p.105 | Sliced intestine and blubber: p.34 | Baleen mechanism of a bunraku puppet head: p.95 | Three slices of raw whale tail meat: p.186 | The whale at the heart of the debate: p.170 | A tin of yamato-ni whale: p.128
+legendes_photos: tail sashimi (onomi) | whale steak tartare | tail grilled with Saikyo miso | sarashi kujira (さらし鯨) | unesu, from the ridged throat | skin and fat sashimi | ginger kakiage (shrimp shown) | hyakuhiro (百ひろ), boiled intestine | sliced intestine | whale kidneys | a bunraku scene | inside a puppet head | fin whale | sperm whale | North Pacific right whale | minke whale | blue whale
 
 ## The essentials
 In Japan as in south-east Korea, whale was long eaten almost whole: flesh, skin, fat, tongue, tail and entrails, each cut with its name and preparation. **Trade in these products is banned in the European Union**: this card tells the story and gives no recipe.
@@ -20,12 +21,18 @@ In Japan as in south-east Korea, whale was long eaten almost whole: flesh, skin,
 - **Saezuri** (さえずり), the very fatty tongue: sashimi or oden.
 - **Oba** or obake (尾羽), the gelatinous tail fin: salted, sliced and scalded, it turns white and light.
 {{t13-kujira-sillons}} {{t13-kujira-sarashi}} {{t13-kujira-kakiage}}
+Saikyo-zuke (西京づけ) is a white miso marinade; sarashi kujira is salt-cured meat of the tail fluke, sliced thin.
+{{mw-112-sarashi}} {{mw-113-unesu}} {{mw-113-peau}} {{mw-116-kakiage}}
+
 ## Japan: offal, cartilage, baleen
 - **Hyakuhiro** (百尋), the small intestine: boiled or steamed, then sliced.
 - **Mamewata** (豆腸), the kidneys; heart and stomach are eaten too.
 - **Kaburabone** (蕪骨), skull cartilage, sliced and marinated in sake lees: Saga's matsuura-zuke.
 - **Baleen**, the flexible mouth plates, once worked the heads of bunraku puppets.
 {{t13-kujira-intestin}} {{t13-kujira-fanon}}
+Bunraku (文楽) puppets, carved in wood, have elaborate mechanisms whose black bands were traditionally made of right whale baleen, from a now endangered species. A performance brings together the chanter (太夫, tayu), the shamisen (三味線) and the puppets (人形), worked by stagehands dressed in black.
+{{mw-112-hyakuhiro}} {{mw-113-intestin}} {{mw-113-reins}} {{mw-116-bunraku}} {{mw-116-tete}}
+
 ## Korea: Ulsan and Jangsaengpo harbour
 Whale is said to offer "twelve flavours" there. It was served to mourners' visitors; since 1986 restaurants rely on whales caught by accident in nets.
 - **Suyuk** (수육): boiled, sliced, with salt or anchovy sauce.
@@ -38,8 +45,18 @@ Japan knew whale in school canteens (tatsuta-age, yamato-ni). In Nagasaki "salte
 ## The debate
 Whaling is internationally regulated and still hotly disputed; Japan left the International Whaling Commission in 2019 and hunts in its own waters. Some argue that everyone eats animals others refuse to eat, and should look at their own contradictions.
 {{t56-baleine}}
+The International Whaling Commission (IWC, 15 members at first) monitors populations through its Scientific Committee and sets quotas. In 1982, on a Seychelles proposal and by the required 75 %, it voted a moratorium on commercial whaling, effective 1986; the gradual return proposed in 1992 by the Scientific Committee (Revised Management Procedure) was not applied. Japan, first opposed, withdrew its objection in 1985 under US pressure and ran "scientific" whaling (about 300 minkes); since leaving the IWC in 2019 it hunts northern minkes in its own waters. Iceland left in 1992 and rejoined in 2002 with a reservation; Norway whales in its waters under its objection.
+
 ## Good to know
 Badly thawed sashimi is inedible. Cetaceans can concentrate mercury. Importing whale meat is banned in France.
+
+## Japan: the meat
+{{mw-112-onomi}} {{mw-116-tartare}} {{mw-116-saikyo}}
+
+## The species
+IUCN Red List status: fin whale (ナガスクジラ, Balaenoptera physalus), vulnerable; pilot whales (ゴンドウクジラ), least concern; sperm whale (マッコウクジラ), vulnerable; right whales (セミクジラ), endangered in the North Pacific, critically endangered in the Atlantic, least concern in the south; minke whale (ミンク鯨), near threatened in the south, least concern in the north; blue whale (シロナガス鯨) and sei whale (イワシ鯨, a name that may also mean Bryde's whale), endangered; humpback (ザトウ鯨), least concern.
+The story lumps two animals under semi-kujira: the right whale and the bowhead (北極セミ鯨, Balaena mysticetus), hunted by Alaska Natives along with belugas. They did not cause the right whale's decline: it emerged in 1993 that the USSR had whaled illegally for decades and falsified its figures, taking over 300 North Pacific right whales between 1963 and 1967. The word "Eskimo" used in the story is now considered derogatory.
+{{mw-112-rorqual}} {{mw-112-cachalot}} {{mw-112-franche}} {{mw-114-minke}} {{mw-114-bleu}}
 
 ## Glossary
 - 鯨 (くじら) whale; 고래 (gorae) in Korean
@@ -47,3 +64,4 @@ Badly thawed sashimi is inedible. Cetaceans can concentrate mercury. Importing w
 - 畝須 (うねす) grooved throat and belly
 - 尾羽 (おば) tail fluke
 - 百尋 (ひゃくひろ) intestine
+- 尾の身の刺身 (onomi no sashimi) tail sashimi

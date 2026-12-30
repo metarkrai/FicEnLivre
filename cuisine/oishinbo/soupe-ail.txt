@@ -23,10 +23,15 @@ resume: Bouillon court dont l'ail est doré dans du gras de bœuf avant d'y vers
 note_interne: Fiche tirée du jeu DS (recette n°10) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°10
 verification:
+photos: mw-121-miyeokguk.jpg | ail et wakame en soupe
+notes_mw: oui
 
 ## L'essentiel
 Une soupe d'[[ail]] et de wakame, réputée fortifiante : un joueur de base-ball en méforme en mange, mais c'est sa façon de la préparer qui est en cause.
 {{t37-soupe-ail-wakame}} {{t13-soupe-ail-bol}} {{ds-010-large}}
+Une autre soupe à l'ail, coréenne : le miyeok-guk (미역국), soupe au wakame (미역, miyeok), ici relevée d'ail.
+{{mw-121-miyeokguk}}
+
 ## Technique
 Faire fondre le gras de bœuf à feu doux, y dorer des gousses coupées en 3 ou 4, mouiller au bouillon de poulet ou de bœuf (ou à l'eau), ajouter le wakame réhydraté, puis sel, poivre et quelques gouttes d'huile de sésame. L'ail brûle vite et devient amer : le cuire doucement et longtemps, fondant et plus parfumé.
 {{t13-soupe-ail-dorer}} {{ds-etape-0474}} {{ds-etape-0475}} {{t13-soupe-ail-mouiller}} {{ds-etape-0476}}

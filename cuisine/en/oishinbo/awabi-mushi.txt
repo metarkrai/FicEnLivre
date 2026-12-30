@@ -2,7 +2,7 @@ nom: Edo-style steamed abalone
 en_clair: Gently simmered abalone, served cold.
 resume: Gently simmered abalone, served cold.
 legendes: Sliced abalone, served cold | Steamed abalone nigiri: p.183 | Greenlip and blacklip abalone: p.186
-legendes_photos: Steamed abalone
+legendes_photos: Steamed abalone | steamed abalone nigiri
 
 ## The essentials
 A technique of Tokyo sushi shops, called Edo-style abalone: tender and delicate. As abalone is firm, it used to be steamed over sake for 4 to 5 hours on a watched flame, then left to cool to bring out all the flavour. The French version steams it over white wine.
@@ -12,6 +12,8 @@ Cook just covered with water, or steam, on low heat, then let cool before slicin
 ## As sushi
 Cut thicker than raw abalone, steamed abalone is laid on rice: soft and melting instead of crunchy. See [[awabi]].
 {{t13-awabi-nigiri}}
+{{mw-120-nigiri}}
+
 ## Choosing abalone
 Japanese abalone has a black edge. In Australia the greenlip, supple, firm and very fragrant when steamed, is preferred to the blacklip.
 {{t59-ormeaux}}

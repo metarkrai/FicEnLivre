@@ -2,7 +2,7 @@ nom: Abalone (awabi): five ways of cooking it
 en_clair: Firm-fleshed shellfish: raw, simmered in soy, steamed, fried, dried or as a steak.
 resume: From crunchy raw to braised dried, each way of cooking completely changes the texture and taste of abalone.
 legendes: Abalones in their shells: p.173 | Sliced Yamanashi nigai: p.182 | Abalone tempura: p.184
-legendes_photos: Abalone | Tokobushi | Ise lobster onigarayaki | Seabream ikezukuri | Flounder ikezukuri
+legendes_photos: Abalone | Tokobushi | Ise lobster onigarayaki | Seabream ikezukuri | Flounder ikezukuri | nigai (煮貝) | abalone tempura
 
 ## The essentials
 Abalone (アワビ) is a single-shelled mollusc, one of the most expensive seafoods, along with tokobushi (a smaller abalone), turban shell (sazae), sea urchin and Ise lobster. Raw, it is crunchy; steamed, soft; fried, it keeps its sea aroma; dried, it gains a deep flavour; as a steak, it surprises.
@@ -15,6 +15,9 @@ Abalone (アワビ) is a single-shelled mollusc, one of the most expensive seafo
 - Nigai (煮貝), a Yamanashi specialty: simmered in soy sauce, born as a preserve in a landlocked province.
 - As tempura: pieces in a light batter, fried quickly.
 {{t13-awabi-nigai}} {{t13-awabi-tempura}}
+In Japan it is also served as nigai (煮貝), marinated in soy sauce, and as tempura.
+{{mw-120-nigai}} {{mw-120-tempura}}
+
 ## Other luxury seafood
 Ise lobster is served as onigarayaki (鬼がら焼き: split, brushed with sauce and grilled); seabream and flounder as ikezukuri (活け造り), sashimi of a living fish.
 {{mw-029-iseebi}} {{mw-029-tai}} {{mw-029-hirame}}

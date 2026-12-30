@@ -24,10 +24,15 @@ resume: La peau est ôtée et frite à part, pour son moelleux gélatineux ; la 
 note_interne: Chapitre 料理と絵ごころ. Proportions de la sauce et températures reconstituées, non testées.
 sources: https://tsurihack.com/2003 ; https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
 verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-117-okoze.jpg | okoze entier ; mw-117-okoze-karaage.jpg | karaage d'okoze ; mw-117-okoze-usu.jpg | usu-zukuri d'okoze (薄造り)
+notes_mw: oui
 
 ## L'essentiel
 Poisson de fond au physique grotesque et à la chair raffinée. Plutôt que de le frire entier, on sépare peau et chair : la première frite (croustillante dehors, élastique dedans), la seconde taillée fine en usuzukuri (tranches presque transparentes), comme le [[fugu]].
 {{t13-okoze-vivant}} {{t13-okoze-usuzukuri}} {{t13-okoze-peau-frite}}
+La rascasse-pierre (オコゼ) est très venimeuse : on retire d'abord les épines du dos, par où passe le venin.
+{{mw-117-okoze}} {{mw-117-okoze-karaage}} {{mw-117-okoze-usu}}
+
 ## Gestes et accords
 - Retirer la peau d'un bloc, la laver, la sécher, la frire ; sauce au [[nuoc-mam]].
 - Chair : momiji-oroshi (daikon râpé au piment) et ponzu.
