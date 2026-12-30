@@ -24,9 +24,12 @@ resume: La version d’un cuisinier australien : filet sans peau saisi au beurre
 note_interne: Quantités et durées reconstruites ; non testées.
 sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
 verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-154-same-orange.jpg | requin sauté à l'orange
+notes_mw: oui
 
 ## L'essentiel
 Le beurre et l’agrume couvrent l’odeur du requin et donnent un plat doux, qui surprend par son côté sucré.
+{{mw-154-same-orange}}
 
 ## Recette simple
 ### Ingrédients

@@ -24,9 +24,12 @@ resume: Un morceau de sucre noir dans la peau fond à la cuisson : un dessert po
 note_interne: Quantités choisies par nous ; non testées.
 sources: 
 verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-152-sucre-noir.jpg | le dernier, au sirop de sucre roux
+notes_mw: oui
 
 ## L'essentiel
 Dernier service du repas : la peau de blé renferme du kokutō, sucre de canne brun non raffiné au goût de réglisse et de caramel, qui devient sirop.
+{{mw-152-sucre-noir}}
 
 ## Recette simple
 ### Ingrédients

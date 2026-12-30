@@ -2,10 +2,14 @@ nom: Rice flour steamed gyoza
 en_clair: Steamed dumplings with a translucent rice flour skin.
 resume: A rice flour skin, steamed, turns translucent and lets the colour of the filling show.
 legendes: Baskets of translucent gyoza: p.62 | Pea shoot dumplings in the steamer: p.193
+legendes_photos: steamed dumplings | soup-filled jiaozi
 
 ## The essentials
 Through the supple skin, which clings lightly to the lips, you can see the filling: green for Chinese chive, red for shrimp, white for fish paste. A Cantonese version fills the skin with pea shoots (tōmyō): pick the most tender tips, chop with a little garlic and steam. A rice-flour skin is preferred there to a wheat one.
 {{t17-gyoza-riz-paniers}} {{t57-gyoza-toumyou}}
+The story's wrapper is rice flour; the photo, close to it, uses wheat flour, with broth inside like a xiaolongbao.
+{{mw-152-zhengjiao}} {{mw-152-bouillon-dedans}}
+
 ## Good to know
 Rice dough dries and breaks fast: work in small amounts. In Cantonese restaurants the translucent skin is often wheat starch (ukiko).
 

@@ -2,13 +2,15 @@ nom: Nikogori (fish jelly)
 en_clair: Simmered fish liquid set to jelly in the cold.
 resume: The liquid left from simmered fish sets by itself into jelly in the fridge.
 legendes: Fish liquid set to jelly: p.188 | Flounder jelly with hot rice: p.22
-legendes_photos: leftover broth set to jelly
+legendes_photos: leftover broth set to jelly | shark nikogori
 
 ## The essentials
 Gelatine from skin and bones sets the cooled cooking juice; laid in cubes on hot rice, it melts. Jelly of simmered flounder (hirame) is as good as a side as a snack with sake.
 {{t15-nikogori}} {{t48-nikogori}}
 The liquid left from simmered fish sets to a jelly when chilled.
 {{mw-140-nikogori}}
+The name (煮こごり) means "boiled and set": something rich in gelatine is simmered then left to gel. Shark, full of gelatine, suits it.
+{{mw-153-nikogori}}
 
 ## Technique
 Only gelatine-rich juices set; otherwise a little gelatine helps. Shark skin, very rich, simmered with the flesh in soy, sets by itself: a jelly once sold in Tokyo's popular districts.

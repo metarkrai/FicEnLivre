@@ -2,8 +2,12 @@ nom: Sweet black sugar gyoza
 en_clair: Dessert dumplings filled with brown cane sugar that melts.
 resume: A piece of black sugar in the wrapper melts during cooking: a dessert to end the gyoza meal.
 legendes: The black sugar running out: p.66
+legendes_photos: the last one, filled with brown sugar syrup
+
 ## The essentials
 The last course of the meal: the wheat wrapper holds kokutō, an unrefined brown cane sugar with a taste of liquorice and caramel, which turns into syrup.
+{{mw-152-sucre-noir}}
+
 ## Simple recipe
 ### Ingredients
 - 10 gyoza wrappers

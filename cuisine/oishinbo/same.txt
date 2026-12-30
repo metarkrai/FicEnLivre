@@ -24,6 +24,8 @@ resume: Dans les montagnes de Hiroshima, le requin, appelé « wani », était l
 note_interne: Recette de nanbanzuke adaptée d’une recette au saumon ; non testée. Aucune recette maison de requin cru conservé.
 sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf ; https://delishkitchen.tv/recipes/135529115481538827 ; https://www.croq-kilos.com/actus/recette-de-saumonette-a-la-poele
 verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-153-hokusai.jpg | « Le Lièvre blanc d'Inaba », estampe de Hokusai ; mw-154-mansaku.jpg | le Mansaku chaya ; mw-154-sashimi.jpg | sashimi de wani ; mw-154-yubiki.jpg | yubiki de wani ; mw-154-nanban.jpg | wani en nanbanzuke ; mw-154-frit.jpg | wani frit ; mw-154-chazuke.jpg | wani au thé, refait par un vidéaste ; mw-154-kotake.jpg | kōtake frais ; mw-153-roussette.jpg | soupe de roussette (Palau) ; mw-153-crocodile.jpg | crocodile grillé
+notes_mw: oui
 
 ## L'essentiel
 Dans la région de Chūgoku, « wani » (qui veut aussi dire crocodile) désigne le requin. Sa chair accumule de l'urée qui se change en ammoniac : la putréfaction est retardée, assez pour l'acheminer cru jusqu'aux villages de montagne ; cette même odeur le fait souvent bouder. En Australie, il sert couramment au fish and chips.
@@ -36,6 +38,9 @@ Dans la région de Chūgoku, « wani » (qui veut aussi dire crocodile) désigne
 - **Chazuke** : chair sur du riz, champignon kōtake salé haché, thé ou bouillon brûlant.
 - **Nikogori** : peau et chair mijotées au soja puis prises en gelée ([[nikogori]]).
 {{t17-requin-sashimi}} {{t17-requin-plats}} {{t17-requin-chazuke}} {{t17-requin-nikogori}} {{t17-requin-nikogori-plateau}}
+La conservation au froid donne aujourd'hui un sashimi frais, sans le collant ni l'odeur d'ammoniaque d'autrefois. Le yubuki (湯ぶき, nom local ?) est un sashimi ébouillanté, plus souvent appelé yubiki (湯引き) ; le nanbanzuke (南蛮漬け) marine le poisson frit au vinaigre avec oignon, carotte et poivron. En ochazuke, il se mange avec un champignon salé, le kōtake (香タケ, Sarcodon aspratus), à l'odeur de sauce soja.
+{{mw-154-sashimi}} {{mw-154-yubiki}} {{mw-154-nanban}} {{mw-154-frit}} {{mw-154-chazuke}} {{mw-154-kotake}}
+
 ## Tranches et boulettes
 Fines tranches trempées un instant à l'eau bouillante et boulettes de chair hachée à la vapeur, coiffées de crevette ou de crabe ; sauce d'[[uni|oursin]] détendu au saké bouilli, sauce soja et wasabi râpé.
 {{t33-requin-tranches}} {{t33-requin-sauce-oursin}}
@@ -43,6 +48,15 @@ Fines tranches trempées un instant à l'eau bouillante et boulettes de chair ha
 - L'Anses déconseille le requin (saumonette comprise) aux femmes enceintes ou allaitantes et aux enfants de moins de 3 ans, à cause du mercure.
 - Une légère odeur est normale ; une forte odeur d'ammoniac signale un poisson pas frais : ne pas le consommer.
 - Cru ou seulement saisi : congeler d'abord 7 jours à -20 °C (Anses, contre l'anisakis), ou cuire à 60 °C à cœur au moins 1 minute. Femmes enceintes, jeunes enfants, personnes fragiles : pas de poisson cru.
+
+## Le wani, requin ou crocodile ?
+Dans le conte du « Lièvre blanc d'Inaba », un lièvre traverse la mer en sautant sur le dos de wani (鰐), et le dernier lui arrache la peau pour sa ruse. Le caractère désigne aujourd'hui le crocodile, mais il nommait alors une bête marine aux rangées de dents, que beaucoup tiennent pour le requin.
+Le Mansaku chaya (まんさく茶屋), à Shōbara (Hiroshima), existe : Kobayashi Tomiko (小林富子), la même que dans le récit, y étudie la cuisine de Hiba, dont le wani ryōri (ワニ料理). L'espèce servie serait le requin bleu ou le mako (supposition du traducteur) ; celui d'Horner semble une jeune émissole.
+{{mw-153-hokusai}} {{mw-154-mansaku}}
+
+## Autres viandes rares
+Parmi les autres mets cités : la roussette (chauve-souris frugivore), mangée dans des îles du Pacifique (ici une soupe de Palau ; les espèces insectivores sont évitées, plus à risque de porter des maladies), et le crocodile, consommé de l'Amérique à l'Asie du Sud-Est, à la chair étonnamment blanche une fois cuite.
+{{mw-153-roussette}} {{mw-153-crocodile}}
 
 ## Recette simple
 ### Ingrédients
@@ -64,3 +78,4 @@ Fines tranches trempées un instant à l'eau bouillante et boulettes de chair ha
 - わに nom local du requin
 - 湯引き (ゆびき) blanchi éclair
 - 南蛮漬け (なんばんづけ) frit et mariné au vinaigre
+- 香茸 (こうたけ) champignon kōtake

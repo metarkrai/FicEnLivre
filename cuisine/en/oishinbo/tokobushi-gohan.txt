@@ -2,8 +2,13 @@ nom: Rice with small abalone, the "matsutake of the sea"
 en_clair: Rice cooked with the juices and slices of tokobushi.
 resume: Small abalone simmered then sliced flavour the rice: the texture recalls matsutake.
 legendes: Rice with tokobushi: p.199 | Live tokobushi: p.200 | Cooking with sake and soy sauce: p.200 | Removing the shell and liver: p.200 | Slicing and cooking with the rice: p.201
+legendes_photos: tokobushi rice | matsutake rice for comparison
+
 ## The essentials
 Tokobushi, a small cousin of abalone, is lighter than it. The manga says it is best in early summer on the Shōnan coast.
+In Japanese the characters actually say "sea matsutake rice".
+{{mw-158-tokobushi-riz}} {{mw-158-matsutake-riz}}
+
 ## Simple recipe
 ### Ingredients
 - 8 to 10 live tokobushi (failing that, small farmed abalone)

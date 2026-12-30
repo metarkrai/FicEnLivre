@@ -24,7 +24,7 @@ resume: On lave une pâte de farine sous l’eau : l’amidon s’en va, le glut
 note_interne: Recette publiée reprise, non testée.
 sources: https://delishkitchen.tv/recipes/408342579067748784
 verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
-photos: mw-061-yomogi.jpg | du yomogi-fu
+photos: mw-061-yomogi.jpg | du yomogi-fu ; mw-156-gluten.jpg | gluten lavé à mâcher ; mw-156-fuki.jpg | pétasite (fuki) ; mw-156-temari.jpg | temari-fu
 notes_mw: oui
 
 ## L'essentiel
@@ -39,8 +39,15 @@ Pétrir la pâte de farine pour former le réseau de gluten, puis la laver sous 
 - Cuisine végétarienne chinoise : faux « poisson blanc » (avec du nori collé, frit puis mijoté au chingensai) et faux « poulet » sauté au céleri (voir [[suya-yuba]]).
 - Mijoté avec du pétasite.
 {{mw-061-yomogi}} {{t55-awafu-poele}} {{t55-awafu-gril}} {{t53-faux-poisson}} {{t53-faux-poulet}}
+Le temari-fu (手まり麩) imite les balles temari ; il accompagne ici le pétasite (フキ, fuki), à ne pas confondre avec ses jeunes pousses en bouton.
+{{mw-156-fuki}} {{mw-156-temari}}
+
 ## À savoir
 Contient du blé : interdit en cas de maladie cœliaque. Se garde peu.
+
+## La gomme à mâcher de gluten
+La « gomme » de remplacement du récit est réalisable : on lave la farine de blé, sous un filet d'eau ou simplement dans un bol, pour chasser l'amidon ; reste le gluten. La vraie gomme à mâcher mêle résines naturelles et polymères proches du caoutchouc ; l'avaler est en général sans danger, mais déconseillé.
+{{mw-156-gluten}}
 
 ## Recette simple
 ### Ingrédients

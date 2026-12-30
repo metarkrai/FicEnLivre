@@ -21,13 +21,20 @@ planches: ds-068-large.jpg |; ds-etape-0090.jpg | Trancher le chinchard; ds-etap
 statut: à vérifier
 sources: 
 resume: Raviolis d’origine chinoise.
+photos: mw-150-gyoza.jpg | gyōza poêlés ; mw-151-ciboulette.jpg | à la ciboule de Chine ; mw-151-saumon.jpg | au saumon ; mw-151-miso.jpg | ordinaires, trempés dans une sauce miso ; mw-151-chashu.jpg | au porc laqué ; mw-151-natto.jpg | au nattō ; mw-151-ail.jpg | à l'ail
+notes_mw: oui
 
 ## L'essentiel
 Fine pâte de blé autour d'une farce de porc, chou, ciboule chinoise et ail. Les gyōza japonais classiques sont saisis d'un côté à la poêle, arrosés d'eau, couverts pour cuire à la vapeur, puis découverts pour recroustiller.
 {{t17-gyoza-assiette}} {{ds-068-large}} {{t17-gyoza-pate-farce}} {{t17-gyoza-coupe}} {{t17-gyoza-poele}}
+La forme la plus courante au Japon : une pâte de blé garnie de porc haché, de chou et d'ail, dorée à la poêle sur un côté, trempée dans du vinaigre et de l'huile pimentée. En mandarin, 餃子 se lit jiǎozi et désigne le plus souvent les raviolis bouillis (水饺, shuǐ jiǎo) ; la version poêlée se dit guō tiē (锅贴), la version vapeur zhēng jiǎo (蒸饺).
+{{mw-150-gyoza}}
+
 ## Les farces
 La plus simple, celle d'une petite chaîne : porc haché, chou chinois, ail et gingembre, dans une peau achetée. Il en existe cent : ciboulette chinoise (nira) ; saumon cuit émietté, chou chinois, gingembre et ail ; porc rôti (chāshū) haché, chou chinois et ail ; germes de soja, chou et porc liés au miso rouge avec beaucoup d'ail ; ail haché seul.
 {{t17-gyoza-chaine}} {{t17-gyoza-ingredients}} {{t17-gyoza-variete}} {{t17-gyoza-saumon}} {{t17-gyoza-miso}} {{t17-gyoza-ail}}
+{{mw-151-ciboulette}} {{mw-151-saumon}} {{mw-151-miso}} {{mw-151-chashu}} {{mw-151-natto}} {{mw-151-ail}}
+
 ## Trois façons chez un spécialiste
 [[gyoza-vapeur-riz|À la vapeur aux pousses de pois]], [[ha-kau]], [[gyoza-bouillon|grillés remplis de bouillon]], puis en « yu-dōfu gyōza » : dans une marmite en terre, les raviolis pochent les premiers, on baisse le feu et on ajoute le tofu, qui boit leur goût ; sauce de [[shoyu]], vinaigre et yuzu-koshō de Kyūshū. Le vinaigre noir sucré les accompagne aussi.
 {{t57-gyoza-yudofu}} {{t17-gyoza-vinaigre-noir}}

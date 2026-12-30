@@ -2,8 +2,12 @@ nom: Sui-gyoza (Beijing-style boiled dumplings)
 en_clair: Chinese dumplings boiled in water, with a thick home-made wrapper.
 resume: The Beijing way: home-made dough, filling chopped with a cleaver, boiled, no garlic in the filling.
 legendes: Chopping pork and cabbage with a cleaver: p.53 | The fine mince: p.53 | Rolling out the dough discs: p.54 | The filling in the middle: p.55 | The four-pleat fold: p.55 | Closing with the fingers: p.55 | Boiled gyoza: p.56
+legendes_photos: boiled shui jiao
+
 ## The essentials
 In northern China, the reference gyoza is boiled. It is eaten as soon as it leaves the water, since the skin swells fast. Garlic does not go into the filling: those who like it bite slivers alongside. In Japan, garlic in the filling spread after the war.
+{{mw-152-shuijiao}}
+
 ## Technique
 - Chop pork, prawns and vegetables finely with a cleaver.
 - Mixing pork with the prawns gives the filling body.

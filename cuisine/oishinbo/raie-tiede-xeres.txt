@@ -24,9 +24,13 @@ resume: Raie pochée à l’eau vinaigrée, effilochée et mêlée à une sauce 
 note_interne: Quantités reconstruites ; non testées.
 sources: https://dubocalalassiette.fr/blog/sauce-beurre-capre/ ; https://meilleurduchef.com/fr/recette/aile-raie-capres.html
 verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-155-raie-xeres.jpg | raie au court-bouillon, beurre au xérès
+notes_mw: oui
 
 ## L'essentiel
 La chair de la raie se défait en longs filaments. Tiède, avec un vinaigre doux et du beurre fondu, elle devient une entrée délicate. Le chef du manga emploie un pocheteau d’Hokkaidō (gangiei).
+Le restaurant du récit, « La Raie d'Or », ne semble pas exister ; un blogueur y voit la Côte d'Or de Sanda et son chef. La photo montre un plat de raie de cette maison, au court-bouillon et beurre au xérès.
+{{mw-155-raie-xeres}}
 
 ## Recette simple
 ### Ingrédients

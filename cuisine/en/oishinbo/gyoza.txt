@@ -3,13 +3,19 @@ en_clair: Dumplings of Chinese origin.
 resume: Dumplings of Chinese origin.
 litteral: dumplings (Chinese reading "jiaozi")
 legendes: | Slicing the horse mackerel |  |  | Chopping the horse mackerel | Wrapping in the gyoza skin | Frying the gyoza | Dipping into the sauce to eat | Grilled gyoza: p.3 | Gyoza from a restaurant chain: p.8 | The skin and the filling: p.22 | Pork, Chinese cabbage, garlic and ginger: p.23 | Inside a gyoza: p.25 | Different fillings: p.31 | Salmon filling: p.32 | Red miso filling: p.33 | Garlic filling: p.34 | Pan-fried gyoza: p.61 | With sweet black vinegar: p.58 | Dumplings and tofu in the clay pot: p.197
+legendes_photos: pan-fried gyoza | with chives | with salmon | plain, dipped in miso sauce | char siew gyoza | with natto | with garlic
 
 ## The essentials
 A thin wheat skin around a filling of pork, cabbage, Chinese chive and garlic. Classic Japanese gyōza are seared on one side in a pan, splashed with water, covered to steam, then uncovered to crisp again.
 {{t17-gyoza-assiette}} {{ds-068-large}} {{t17-gyoza-pate-farce}} {{t17-gyoza-coupe}} {{t17-gyoza-poele}}
+The commonest form in Japan: a wheat wrapper filled with minced pork, cabbage and garlic, browned on one side, dipped in vinegar and chilli oil. In Mandarin 餃子 reads jiaozi and mostly means boiled dumplings (水饺, shui jiao); the pan-fried kind is guo tie (锅贴), the steamed kind zheng jiao (蒸饺).
+{{mw-150-gyoza}}
+
 ## Fillings
 The simplest, a small chain's: minced pork, Chinese cabbage, garlic and ginger, in a bought skin. There are a hundred: Chinese chive (nira); flaked cooked salmon, Chinese cabbage, ginger and garlic; chopped roast pork (chāshū), Chinese cabbage and garlic; bean sprouts, cabbage and pork bound with red miso and much garlic; chopped garlic alone.
 {{t17-gyoza-chaine}} {{t17-gyoza-ingredients}} {{t17-gyoza-variete}} {{t17-gyoza-saumon}} {{t17-gyoza-miso}} {{t17-gyoza-ail}}
+{{mw-151-ciboulette}} {{mw-151-saumon}} {{mw-151-miso}} {{mw-151-chashu}} {{mw-151-natto}} {{mw-151-ail}}
+
 ## Three ways at a specialist's
 [[gyoza-vapeur-riz|Steamed with pea shoots]], [[ha-kau]], [[gyoza-bouillon|fried and filled with broth]], then as "yu-dōfu gyōza": in an earthen pot the dumplings poach first, the heat is lowered and tofu added, which drinks their flavour; sauce of [[shoyu]], vinegar and Kyūshū yuzu-koshō. Sweet black vinegar also goes with them.
 {{t57-gyoza-yudofu}} {{t17-gyoza-vinaigre-noir}}

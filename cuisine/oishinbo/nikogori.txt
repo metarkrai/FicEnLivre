@@ -24,7 +24,7 @@ resume: Le jus restant d’un poisson mijoté prend tout seul en gelée au réfr
 note_interne: 
 sources: macaro-ni.jp/32985 ; delishkitchen.tv/articles/330
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
-photos: mw-140-nikogori.jpg | restes de jus pris en gelée
+photos: mw-140-nikogori.jpg | restes de jus pris en gelée ; mw-153-nikogori.jpg | nikogori de requin
 notes_mw: oui
 
 ## L'essentiel
@@ -32,6 +32,8 @@ La gélatine de la peau et des arêtes fait prendre le jus de cuisson refroidi ;
 {{t15-nikogori}} {{t48-nikogori}}
 Le fond de cuisson d'un poisson mijoté, mis au froid, prend en gelée.
 {{mw-140-nikogori}}
+Le nom (煮こごり) veut dire « cuit et pris » : on fait bouillir un aliment riche en gélatine puis on laisse figer. Le requin, très gélatineux, s'y prête.
+{{mw-153-nikogori}}
 
 ## Technique
 Seuls les jus riches en gélatine prennent ; sinon, un peu de gélatine aide. La peau de requin, très riche, mijotée avec la chair à la sauce soja, prend toute seule : une gelée vendue dans les quartiers populaires de Tokyo.

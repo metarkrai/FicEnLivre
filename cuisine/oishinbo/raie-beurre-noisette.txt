@@ -24,9 +24,13 @@ resume: La raie, bouillie puis dorée, nappée de beurre noisette, de câpres et
 note_interne: Le passage au four du manga n’est pas repris dans la recette simple. Aiguillon de la pastenague non mentionné, faute de source.
 sources: https://meilleurduchef.com/fr/recette/aile-raie-capres.html ; https://www.jardiner-malin.fr/recettes/raie-aux-capres-et-beurre-noisette.html ; https://dubocalalassiette.fr/blog/sauce-beurre-capre/ ; https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
 verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-155-raie-noisette.jpg | raie au beurre noisette ; mw-155-gangiei.jpg | la raie gangi-ei ; mw-155-akaei.jpg | la pastenague rouge ; mw-155-cartilage.jpg | cartilage d'aile grillé
+notes_mw: oui
 
 ## L'essentiel
 La partie fine de l’aile, au cartilage croquant, est la plus recherchée. Le Japon utilise aussi la raie pastenague (akaei) et vend des ailerons de raie séchés (eihire) à griller pour accompagner le saké.
+Le restaurant « Le Dodu Dindon » du récit s'inspirerait de la maison Dodue Dinde, dont la couverture du volume montre une raie au beurre noisette. Deux raies sont citées : la gangi-ei (ガンギエイ) d'Hokkaidō et la pastenague rouge (アカエイ, aka-ei). Les ailes grillées avec leur cartilage ont inspiré le plat.
+{{mw-155-raie-noisette}} {{mw-155-gangiei}} {{mw-155-akaei}} {{mw-155-cartilage}}
 
 ## Technique
 - Pocher, puis retirer la peau noire du dessus ; la peau blanche du dessous peut rester.

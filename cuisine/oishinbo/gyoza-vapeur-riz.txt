@@ -24,10 +24,15 @@ resume: Une peau de farine de riz, cuite à la vapeur, devient translucide et la
 note_interne: Dosage adapté de recettes à la farine de riz brun (ministère japonais) et au tapioca ; non testé.
 sources: https://www.maff.go.jp/j/seisan/kakou/mezamasi/recipe/recipe253.html ; https://hugkum.sho.jp/503629 ; https://macaro-ni.jp/41266
 verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-152-zhengjiao.jpg | raviolis à la vapeur ; mw-152-bouillon-dedans.jpg | raviolis au bouillon intérieur
+notes_mw: oui
 
 ## L'essentiel
 À travers la peau souple, qui colle légèrement aux lèvres, on devine la farce : vert pour la ciboulette chinoise, rouge pour la crevette, blanc pour la pâte de poisson. Une version cantonaise garnit la peau de pousses de pois (tōmyō) : on cueille les pointes les plus tendres, on les hache avec un peu d'ail et on cuit à la vapeur. La peau de farine de riz y est préférée à celle de blé.
 {{t17-gyoza-riz-paniers}} {{t57-gyoza-toumyou}}
+La pâte du récit est à la farine de riz ; la photo, proche, est à la farine de blé, avec du bouillon dans le ravioli comme un xiaolongbao.
+{{mw-152-zhengjiao}} {{mw-152-bouillon-dedans}}
+
 ## À savoir
 La pâte de riz sèche et casse vite : travailler par petites quantités. Dans les restaurants cantonais, la peau translucide est souvent faite à l'amidon de blé (ukiko).
 

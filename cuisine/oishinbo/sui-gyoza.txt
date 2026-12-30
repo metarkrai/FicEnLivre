@@ -24,9 +24,12 @@ resume: La façon pékinoise : pâte maison, farce hachée au couperet, cuisson 
 note_interne: Cuisson et quantités reconstruites ; le manga ne les donne pas.
 sources: https://shopping.geocities.jp/mamapan/recipe/recipe635/ ; https://cookpad.com/jp/recipes/17533741 ; https://www.anses.fr/fr/content/la-trichinellose
 verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-152-shuijiao.jpg | shuǐ jiǎo bouillis
+notes_mw: oui
 
 ## L'essentiel
 En Chine du Nord, le gyōza de référence est poché. On le mange dès sa sortie de l’eau, car la peau gonfle vite. L’ail n’entre pas dans la farce : ceux qui l’aiment croquent des lamelles à côté. Au Japon, l’ail dans la farce s’est répandu après la guerre.
+{{mw-152-shuijiao}}
 
 ## Technique
 - Hacher porc, crevettes et légumes finement au couperet.

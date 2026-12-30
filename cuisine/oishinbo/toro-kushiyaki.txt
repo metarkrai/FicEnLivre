@@ -24,10 +24,15 @@ resume: Du ventre de thon en cubes, saisi vivement : doré dehors, tiède et cru
 note_interne: Durée de saisie choisie par nous ; non testée.
 sources: https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
 verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-157-brochettes.jpg | brochettes de thon rouge ; mw-157-thon.jpg | thon rouge ; mw-157-romanee.jpg | Romanée-Conti
+notes_mw: oui
 
 ## L'essentiel
 La partie la plus grasse du thon (ōtoro), d'ordinaire crue, saisie au charbon avec du sel seul : la graisse fond à demi, parfume et fond sur la langue. Un bon cuisinier ne jette pas pour autant le reste du poisson.
 {{t17-toro-braise}} {{t37-toro-braise}} {{t47-toro}}
+Le repas fastueux du récit part du thon rouge (本マグロ, hon-maguro) et de la daurade madai (真鯛), arrosés de Romanée-Conti, grand cru de Bourgogne de pinot noir au prix vertigineux.
+{{mw-157-brochettes}} {{mw-157-thon}} {{mw-157-romanee}}
+
 ## Technique
 Des cubes de thon gras passés brièvement sur la braise.
 {{t17-thon-entier}} {{t17-toro-cubes}}

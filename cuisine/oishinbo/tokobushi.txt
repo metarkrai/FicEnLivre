@@ -21,12 +21,15 @@ statut: à vérifier
 sources: 
 planches: t17-tokobushi-panier.jpg | Tokobushi dans un panier : p.203
 resume: Petit coquillage cousin de l’ormeau, au saké.
-photos: mw-029-tokobushi.jpg | Tokobushi
+photos: mw-029-tokobushi.jpg | Tokobushi ; mw-158-tokobushi-coquille.jpg | tokobushi, côté coquille ; mw-158-tokobushi-pied.jpg | tokobushi, côté pied ; mw-158-awabi-coquille.jpg | ormeau, côté coquille ; mw-158-awabi-pied.jpg | ormeau, côté pied
+notes_mw: oui
 
 ## L'essentiel
 Petit coquillage proche de l'ormeau. La cuisson vapeur au saké lui donne une saveur profonde. Mijoté au saké et à la sauce soja, décoquillé et sans son foie, il parfume aussi le riz ([[tokobushi-gohan]]).
 {{mw-029-tokobushi}}
 {{t17-tokobushi-panier}}
+Le tokobushi (トコブシ, Haliotis diversicolor) ressemble à l'ormeau (アワビ, Haliotis discus) en bien plus petit, avec davantage de trous respiratoires.
+{{mw-158-tokobushi-coquille}} {{mw-158-tokobushi-pied}} {{mw-158-awabi-coquille}} {{mw-158-awabi-pied}}
 
 ## Lexique
 - 常節 (とこぶし) petit ormeau

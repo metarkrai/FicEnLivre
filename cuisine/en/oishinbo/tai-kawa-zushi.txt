@@ -2,8 +2,12 @@ nom: Grilled sea bream skin sushi
 en_clair: Crisp sea bream skin on vinegared rice.
 resume: The skin and the fat lining it, grilled until crackling, set on sushi rice.
 legendes: A large sea bream: p.176 | The skin on the grill: p.176 | Grilled sea bream skin sushi: p.177
+legendes_photos: skin-grilled sea bream | madai sea bream
+
 ## The essentials
 The best flavour of the Japanese red sea bream (madai) lies in the fat under the skin. Grilled, the skin turns crisp and fragrant. The flesh is cooked otherwise: nothing is thrown away.
+{{mw-157-peau}} {{mw-157-madai}}
+
 ## Simple recipe
 ### Ingredients
 - The skin of a well-scaled sea bream, with a little of its fat

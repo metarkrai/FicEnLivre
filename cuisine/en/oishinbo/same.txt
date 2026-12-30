@@ -2,6 +2,7 @@ nom: Shark (wani): the cuisine of the Hiroshima mountains
 en_clair: Shark, a fish that keeps a long time and is eaten raw, fried or in jelly.
 resume: In the Hiroshima mountains, shark, called "wani", was the fresh fish: it kept much better than others.
 legendes: Sharks at sea: p.70 | Shark jelly sold by the piece: p.86 | Portions of shark jelly: p.87 | Sharks landed: p.103 | Shark sashimi: p.104 | Fried, marinated and blanched shark: p.105 | Shark chazuke: p.106 | Thin slices and shark balls | A small whole shark | The sea urchin sauce
+legendes_photos: "The White Hare of Inaba", print by Hokusai | the Mansaku tea house | wani sashimi | blanched wani | wani nanbanzuke | fried wani | wani chazuke, recreated by a YouTuber | fresh koutake | fruit bat soup (Palau) | grilled crocodile
 
 ## The essentials
 In the Chūgoku region, "wani" (also meaning crocodile) is shark. Its flesh builds up urea that turns into ammonia: spoilage is delayed, enough to carry it raw to mountain villages; the same smell puts people off. In Australia it is common in fish and chips.
@@ -14,6 +15,9 @@ In the Chūgoku region, "wani" (also meaning crocodile) is shark. Its flesh buil
 - **Chazuke**: flesh on rice, chopped salted kōtake mushroom, piping tea or broth.
 - **Nikogori**: skin and flesh simmered in soy then set as jelly ([[nikogori]]).
 {{t17-requin-sashimi}} {{t17-requin-plats}} {{t17-requin-chazuke}} {{t17-requin-nikogori}} {{t17-requin-nikogori-plateau}}
+Refrigeration now gives fresh sashimi, without the old stickiness and ammonia smell. Yubuki (湯ぶき, a local name?) is blanched sashimi, more often called yubiki (湯引き); nanbanzuke (南蛮漬け) steeps the fried fish in vinegar with onion, carrot and pepper. In ochazuke it goes with a salted mushroom, koutake (香タケ, Sarcodon aspratus), which smells of soy sauce.
+{{mw-154-sashimi}} {{mw-154-yubiki}} {{mw-154-nanban}} {{mw-154-frit}} {{mw-154-chazuke}} {{mw-154-kotake}}
+
 ## Slices and balls
 Thin slices dipped an instant in boiling water and steamed balls of minced flesh topped with shrimp or crab; [[uni|sea urchin]] sauce loosened with boiled sake, soy and grated wasabi.
 {{t33-requin-tranches}} {{t33-requin-sauce-oursin}}
@@ -21,6 +25,15 @@ Thin slices dipped an instant in boiling water and steamed balls of minced flesh
 - The French food agency (Anses) advises against shark for pregnant or breastfeeding women and children under 3, because of mercury.
 - A slight smell is normal; a strong ammonia smell means it is not fresh: don't eat it.
 - Raw or only seared: freeze first 7 days at -20 °C (Anses, against anisakis), or cook to 60 °C at the core for at least 1 minute. Pregnant women, young children, fragile people: no raw fish.
+
+## Wani, shark or crocodile?
+In the tale of the "White Hare of Inaba", a hare crosses the sea by hopping over wani (鰐), and the last one skins him for his trick. The character now means crocodile, but then named a sea beast with rows of teeth, which many take to be the shark.
+The Mansaku chaya (まんさく茶屋) in Shobara (Hiroshima) is real: Kobayashi Tomiko (小林富子), the same as in the story, studies Hiba's cooking there, including wani ryori (ワニ料理). The species served is perhaps blue or mako shark (the translator's guess); Horner's looks like a young gummy shark.
+{{mw-153-hokusai}} {{mw-154-mansaku}}
+
+## Other unusual meats
+Other foods mentioned: fruit bat, eaten on Pacific islands (here a soup from Palau; insect-eating bats are avoided, as likelier to carry disease), and crocodile, eaten from America to South-East Asia, its meat surprisingly white when cooked.
+{{mw-153-roussette}} {{mw-153-crocodile}}
 
 ## Simple recipe
 ### Ingredients
@@ -42,3 +55,4 @@ Thin slices dipped an instant in boiling water and steamed balls of minced flesh
 - わに local name of the shark
 - 湯引き (ゆびき) flash blanching
 - 南蛮漬け (なんばんづけ) fried and marinated in vinegar
+- 香茸 (kotake) kotake mushroom

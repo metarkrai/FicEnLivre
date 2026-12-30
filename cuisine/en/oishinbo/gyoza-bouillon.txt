@@ -2,10 +2,13 @@ nom: Poached gyoza with hidden broth
 en_clair: Poached dumplings holding broth, like xiaolongbao.
 resume: A broth jelly in the filling melts during cooking and fills the dumpling with soup.
 legendes: Broth gyoza: p.63 | A mouthful on the spoon: p.64 | Pan-fried dumplings filled with broth: p.195 | The broth jelly worked into the filling: p.196
+legendes_photos: dumplings in broth
 
 ## The essentials
 A gelatin-rich broth jelly (nikogori) is sealed in with the vegetable and meat filling: solid cold, it melts in cooking, and the fried dumpling is full of scalding soup. The same idea as Shanghai [[xiaolongbao]].
 {{t17-gyoza-bouillon-bol}} {{t57-gyoza-soupe}} {{t57-gyoza-gelee}} {{t17-gyoza-bouillon-cuillere}}
+{{mw-152-poches}}
+
 ## Good to know
 The filling contains pork: cook to 71 °C at the centre.
 

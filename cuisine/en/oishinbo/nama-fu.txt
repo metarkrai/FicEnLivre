@@ -2,7 +2,7 @@ nom: Nama-fu: fresh wheat gluten
 en_clair: Soft dough made from wheat protein alone.
 resume: A flour dough is washed under water: the starch goes, the gluten stays, and gives nama-fu.
 legendes: Wheat flour in water: p.152 | Washing the dough under water: p.153 | The gluten that remains: p.154 | Simmered butterbur and nama-fu: p.149 | Mock fish of gluten and nori: p.65 | Mock chicken stir-fried with celery: p.66 | Slices browned in the pan | Grilling over charcoal
-legendes_photos: yomogi-fu
+legendes_photos: yomogi-fu | washed gluten to chew | butterbur (fuki) | temari-fu
 
 ## The essentials
 Nama-fu is fresh wheat gluten, a food of temple and Kyoto cooking, soft and very mild, naturally pale cream. After the war it even served as a makeshift "chewing gum".
@@ -18,6 +18,14 @@ Knead a flour dough to build the gluten network, then wash it under water, chang
 {{mw-061-yomogi}} {{t55-awafu-poele}} {{t55-awafu-gril}} {{t53-faux-poisson}} {{t53-faux-poulet}}
 ## Good to know
 Contains wheat: forbidden with coeliac disease. Does not keep long.
+
+## Gluten chewing gum
+The story's substitute "gum" works: wash wheat flour, under running water or just in a bowl, to remove the starch; the gluten remains. Real chewing gum mixes natural resins and rubber-like polymers; swallowing it is generally harmless but not advised.
+{{mw-156-gluten}}
+
+## Kinds and dishes
+Temari-fu (手まり麩) imitates temari handballs; here it goes with butterbur stalks (フキ, fuki), not to be confused with its budding shoots.
+{{mw-156-fuki}} {{mw-156-temari}}
 
 ## Simple recipe
 ### Ingredients

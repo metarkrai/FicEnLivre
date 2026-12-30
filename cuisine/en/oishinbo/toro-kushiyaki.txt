@@ -2,10 +2,14 @@ nom: Salted fatty tuna skewers
 en_clair: Cubes of tuna belly seared over embers, just salted.
 resume: Tuna belly in cubes, seared briskly: golden outside, warm and raw inside.
 legendes: A whole bluefin tuna: p.172 | Cubes of fatty belly: p.174 | Skewers over the embers: p.174 | Fatty tuna skewers | Fatty tuna seared over charcoal: p.242
+legendes_photos: bluefin skewers | bluefin tuna | Romanee-Conti
 
 ## The essentials
 The fattiest part of tuna (ōtoro), usually raw, here seared over charcoal with salt alone: the fat half melts, scents and melts on the tongue. A good cook does not throw away the rest of the fish.
 {{t17-toro-braise}} {{t37-toro-braise}} {{t47-toro}}
+The story's lavish meal starts from bluefin (本マグロ, hon-maguro) and madai sea bream (真鯛), washed down with Romanee-Conti, a Burgundy grand cru of pinot noir at a dizzying price.
+{{mw-157-brochettes}} {{mw-157-thon}} {{mw-157-romanee}}
+
 ## Technique
 Fatty tuna cubes passed briefly over embers.
 {{t17-thon-entier}} {{t17-toro-cubes}}

@@ -2,8 +2,12 @@ nom: Sautéed small shark with orange sauce
 en_clair: Small shark fillet in butter with orange juice.
 resume: An Australian cook's version: skinless fillet seared in butter, flavoured with alcohol and orange juice.
 legendes: The flesh seared in the pan: p.108 | Oranges and liqueur: p.108 | Sautéed shark, orange sauce: p.108
+legendes_photos: shark sauté with orange
+
 ## The essentials
 Butter and citrus cover the shark's smell and give a mild dish that surprises with its sweet side.
+{{mw-154-same-orange}}
+
 ## Simple recipe
 ### Ingredients
 - 500 g dogfish, i.e. a small skinless shark

@@ -24,9 +24,12 @@ resume: La peau et la graisse qui la double, grillées jusqu’à craquer, posé
 note_interne: Recette reconstruite d’après le manga ; non testée.
 sources: 
 verification: tome 17 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-157-peau.jpg | filets de daurade grillés côté peau ; mw-157-madai.jpg | daurade madai
+notes_mw: oui
 
 ## L'essentiel
 La meilleure saveur de la daurade royale japonaise (madai) tient à la graisse sous la peau. Grillée, la peau devient craquante et odorante. La chair se cuisine autrement : rien ne se jette.
+{{mw-157-peau}} {{mw-157-madai}}
 
 ## Recette simple
 ### Ingrédients
