@@ -24,10 +24,13 @@ resume: Une arête débarrassée de sa chair, grillée pour le parfum, puis moui
 note_interne: 
 sources: mod.go.jp/msdf/kanmeshi/menu/jp/034 (arête ébouillantée puis grillée) ; delishkitchen.tv/recipes/189940589020578848 (proportions)
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-130-nakabone.jpg | l'arête (中骨) en bouillon
+notes_mw: oui
 
 ## L'essentiel
 L'arête centrale de la daurade, raclée à fond, grillée puis posée dans le bol ; on verse le dashi dessus. Le sel reste à la limite du perceptible, pour goûter ce qui sort de la moelle. En accompagnement du sashimi, un bouillon clair aux parures (arêtes et tête), avec de fines lanières et une herbe. Voir [[tai-shabu-nabe]].
 {{t14-nakabone-bol}} {{t14-nakabone-arete}} {{t56-tai-suimono}}
+{{mw-130-nakabone}}
 
 ## Recette simple
 ### Ingrédients

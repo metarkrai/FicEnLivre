@@ -24,9 +24,13 @@ resume: Le « poisson sans arêtes » de Shunde : la peau est regarnie de la cha
 note_interne: Truite en remplacement : adaptation non testée.
 sources: today.line.me/hk/v2/article/l2vX0Nv (recette du centre de sécurité alimentaire de Hong Kong) ; zh.wikipedia.org (煎釀鯪魚)
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-125-lingyu-coupe.jpg | la farce dans le poisson ; mw-125-lingyu.jpg | le poisson reconstitué en sauce
+notes_mw: oui
 
 ## L'essentiel
 On sort toute la chair et les arêtes d'un poisson sans abîmer la peau, on hache la chair avec des aromates, on la remet dans la peau et on poêle. Le poisson semble entier, mais se tranche comme une terrine. Le nom se lit : « *lingyu* farci et poêlé » (le *lingyu* est une carpe d'eau douce pleine d'arêtes).
+En cantonais chin yong leng ywee (煎釀鯪魚), en mandarin jiān niàng líng yú. Ce plat est attribué au district de Shunde (Shun Tak), au Guangdong. Le mulet de vase (dace), le plus employé, est très plein d'arêtes : la recette permet de le manger sans s'en soucier ; d'autres poissons d'eau douce conviennent.
+{{mw-125-lingyu-coupe}} {{mw-125-lingyu}}
 
 ## Technique
 La chair hachée et salée est travaillée dans un seul sens jusqu'à devenir collante. Le manga signale qu'il faut la chair de quatre poissons pour bien remplir une seule peau.

@@ -24,12 +24,14 @@ resume: Vapeur pour ôter l’excès de gras, puis un passage sur le feu : le co
 note_interne: Durées vapeur et gril reconstruites, à tester.
 sources: macaro-ni.jp/50134 (salage) ; delishkitchen.tv/recipes/397354140289728909
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
-photos: mw-014-tete.jpg | Tête de daurade grillée
+photos: mw-014-tete.jpg | Tête de daurade grillée ; mw-130-kama.jpg | kama de daurade au sel
 notes_mw: oui
 
 ## L'essentiel
 Le *kama* est le collier du poisson, entre la tête et le corps : un morceau gras et moelleux. On le grille légèrement, on le passe à la vapeur pour ôter le gras, puis on le regrille pour le parfum : la peau reste tendre.
 {{t14-tai-kama}} {{t14-tai-kama-four}}
+{{mw-130-kama}}
+
 ## La tête
 La tête entière se grille aussi (*kabuto-yaki*) ; les restaurants de sushi servent couramment grillées les têtes des gros poissons.
 {{t14-tai-kabutoyaki}} {{mw-014-tete}}

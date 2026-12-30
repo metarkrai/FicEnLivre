@@ -24,15 +24,23 @@ resume: Petite et très goûteuse, si on ne laisse pas tout son goût dans l’e
 note_interne: Barrage de l’estuaire de la Nagara (p.154-177) : positions du manga, non repris comme faits.
 sources: https://delishkitchen.tv/recipes/171536365689766291
 verification: sources consultées le 26/12/2026 ; tome 39 lu page par page ; recette non testée
+photos: mw-131-shijimi-noir.jpg | shijimi noirs ; mw-131-shijimi-jaune.jpg | shijimi jaunes ; mw-131-peche.jpg | la pêche au shijimi ; mw-131-shijimi-riz.jpg | riz aux shijimi ; mw-131-suzuki.jpg | bar en hōsho-yaki ; mw-131-moroge.jpg | crevettes moroge ; mw-131-unagi.jpg | anguille grillée ; mw-131-amasagi.jpg | éperlans amasagi ; mw-131-shirauo.jpg | poissons-glace ; mw-131-koi.jpg | carpe en ito-zukuri ; mw-131-nakaura.jpg | le démontage de l'écluse de Nakaura
+notes_mw: oui
 
 ## L'essentiel
 Les shijimi ne se reproduisent que dans les eaux saumâtres, là où le fleuve et la mer se mêlent. Ceux de l'estuaire de la Nagara, dit le manga, sont d'un goût bien supérieur à ceux de la rivière voisine, la Kiso.
+Le yamato-shijimi (ヤマトシジミ), à coquille noire ou jaune, se pêche au lac Shinji avec une drague à long manche. C'est l'une des « sept délicatesses » du lac, avec le bar (スズキ, en hōsho-yaki), la crevette moroge (モロゲエビ), l'anguille (ウナギ), l'éperlan amasagi (アマサギ), le poisson-glace (シラウオ) et la carpe (コイ, en fines lanières).
+{{mw-131-shijimi-noir}} {{mw-131-shijimi-jaune}} {{mw-131-peche}} {{mw-131-shijimi-riz}} {{mw-131-suzuki}} {{mw-131-moroge}} {{mw-131-unagi}} {{mw-131-amasagi}} {{mw-131-shirauo}} {{mw-131-koi}}
 
 ## Technique
 Cuits longtemps à l'eau, ils donnent un bouillon mais perdent leur goût. Pour garder une chair savoureuse : les mettre dans un plat creux et les cuire à la vapeur, ou au four, juste le temps qu'ils s'ouvrent, puis sortir la chair avec une pique.
 
 ## À savoir
 Faites dégorger 3 à 4 heures dans une eau très peu salée, à l'ombre. Jetez les coquilles cassées et celles qui restent fermées après cuisson. Cuisez-les toujours.
+
+## Le lac Shinji et le dessalement
+Un plan de la préfecture de Shimane (1954) prévoyait de gagner des terres sur le lac Nakaumi et de faire du lac Shinji un réservoir d'eau douce pour les rizières ; l'écluse de Nakaura, achevée en 1974, devait couper l'eau de mer. Face aux riverains et aux pêcheurs, aux proliférations d'algues et à la chute des shijimi, alors que la politique de réduction du riz (1970) ôtait sa raison au projet, le dessalement fut suspendu en 1988, abandonné en 2002, et l'écluse démontée de 2005 à 2009.
+{{mw-131-nakaura}}
 
 ## Repères
 Le manga consacre trois chapitres à la défense de la Nagara contre un barrage d'estuaire, qui priverait le fleuve d'eau saumâtre.

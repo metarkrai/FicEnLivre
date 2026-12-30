@@ -2,8 +2,12 @@ nom: Kōgyoku apple pie
 en_clair: Pie with tart apples, fragrant when baked.
 resume: A mother's pie: sour apples that keep their taste in the oven.
 legendes: Kōgyoku apple pie and apple tea: cover | The whole apple pie: p.87 | A slice of apple pie: p.91 | The slice served with tea: p.100 | The pie with apple slivers: p.105 | The pie out of the oven: p.105
+legendes_photos: apple pie
+
 ## The essentials
 The secret is the variety: the [[kogyoku]], a small, very sour red apple. Big sweet apples give a bland pie that has to be rescued with lemon and flavourings. With kōgyoku, sugar is enough. The peel is used for [[apple-tea|apple tea]].
+{{mw-126-tarte}}
+
 ## Technique
 The apple must stay sour and fragrant: it is cooked with just its share of sugar, without trying to mask it.
 ## Simple recipe

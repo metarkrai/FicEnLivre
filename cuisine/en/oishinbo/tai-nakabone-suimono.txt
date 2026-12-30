@@ -2,10 +2,12 @@ nom: Clear soup with grilled sea bream bone
 en_clair: Scraped backbone, grilled and doused with barely salted dashi.
 resume: A backbone stripped of flesh, grilled for fragrance, then moistened with dashi.
 legendes: The grilled bones in the bowl: p.170 | The backbone, flesh scraped off: p.170 | Clear soup with sea bream trimmings: p.149
+legendes_photos: the backbone (中骨) in soup
 
 ## The essentials
 The sea bream's backbone, scraped clean, grilled and put in the bowl, with dashi poured over. Salt stays barely perceptible, to taste what comes from the marrow. With sashimi, a clear soup of trimmings (bones and head), with fine strips and a herb. See [[tai-shabu-nabe]].
 {{t14-nakabone-bol}} {{t14-nakabone-arete}} {{t56-tai-suimono}}
+{{mw-130-nakabone}}
 
 ## Simple recipe
 ### Ingredients

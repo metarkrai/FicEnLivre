@@ -24,9 +24,12 @@ resume: La même bière change de goût selon la façon de la verser : tout est 
 note_interne: 
 sources: macaro-ni.jp/56569 ; lifehacker.jp/article/121006ebisu-bunka-sai03 ; dime.jp/genre/1002024 (ratio 7:3)
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-123-biere.jpg | deux chopes de bière (ビール)
+notes_mw: oui
 
 ## L'essentiel
 Une mousse fine et serrée couvre la bière, retient le parfum et le gaz, et reste en place jusqu'à la dernière gorgée. Une mousse à grosses bulles s'effondre vite.
+{{mw-123-biere}}
 
 ## Technique
 On laisse d'abord un peu de gaz s'échapper en faisant mousser, puis on reconstruit une mousse fine en versant doucement. Elle indique aussi une bière ni trop froide ni trop tiède.

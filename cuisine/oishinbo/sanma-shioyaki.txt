@@ -24,9 +24,14 @@ resume: Le poisson de l’automne : frais, gras, entrailles comprises, avec du s
 note_interne: 
 sources: macaro-ni.jp/90708 (sel 1 %) ; toshiba-lifestyle.com/jp/microwaves/recipes/detail/908 (durées au gril)
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-128-sanma.jpg | sanma grillé au sel ; mw-128-sanma-ouvert.jpg | avec ses entrailles
+notes_mw: oui
 
 ## L'essentiel
 Le sanma (balaou du Pacifique), long et argenté, est grillé entier et arrosé d'un agrume vert, le [[fruits-agrumes|sudachi]]. Sa chair amère près du ventre fait partie du plaisir.
+Le sanma (サンマ), balaou du Pacifique, est ce poisson long et mince de l'automne, grillé au sel (塩焼き) avec sudachi et daikon râpé, parfois entrailles comprises. Le balaou très gras que décrit le récit semble devenu rare.
+Il a sa légende au rakugo, « Le balaou de Meguro » (目黒のサンマ) : un seigneur affamé, ses serviteurs ayant oublié le repas, goûte chez un paysan de Meguro, loin de la mer, ce poisson alors jugé vulgaire, simplement grillé au charbon ; les balaous préparés ensuite par ses gens, dégraissés, ne le valent pas. Ils venaient du port de Chōshi (Chiba). Le poète Satō Haruo (佐藤春夫, 1892-1964) lui a consacré son « Chant du balaou » (秋刀魚の歌).
+{{mw-128-sanma}} {{mw-128-sanma-ouvert}}
 
 ## À savoir
 Le manga oppose un poisson **congelé** en mer (entrailles effondrées, chair brunâtre et sèche) à un poisson pêché près du port et jamais congelé (graisse épaisse sous la peau, chair très blanche). Il accuse aussi la surpêche, qui fait prendre des poissons trop jeunes et maigres. Les entrailles ne se mangent que sur un poisson très frais et **cuit à cœur**.

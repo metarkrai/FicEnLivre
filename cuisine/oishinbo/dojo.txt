@@ -24,9 +24,13 @@ resume: La loche des rizières japonaises, autrefois partout, raréfiée par les
 note_interne: 
 sources: pref.aichi.jp/eiseiken/5f/gnathostomiasis.html ; city.sendai.jp (gakkouchuu) ; aumo.jp/articles/26182
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-124-dojo.jpg | une loche d'étang ; mw-124-dojo-nabe.jpg | dojō-nabe
+notes_mw: oui
 
 ## L'essentiel
 La dojō est un petit poisson allongé à barbillons qui vivait dans toutes les rizières. Le manga lui reconnaît un goût un peu terreux, qui demande un bon partenaire : la bardane du [[yanagawa-nabe]].
+La loche d'étang (どじょう) se cuit en marmite, le dojō-nabe (どじょう鍋), ou à la façon de Yanagawa.
+{{mw-124-dojo}} {{mw-124-dojo-nabe}}
 
 ## Technique
 - **Grillée au sel** : tête ôtée, poisson ouvert, grillé jusqu'à être croustillant.

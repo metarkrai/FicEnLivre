@@ -24,9 +24,12 @@ resume: Sans miso pour les masquer, les coquillages doivent venir d’un fond sa
 note_interne: Chapitre 10e histoire.
 sources: pref.shimane.lg.jp (199303-34.pdf, dégorgeage à 10 ‰) ; macaro-ni.jp/48887 ; hro.or.jp (ima892.pdf) ; env.go.jp/content/900494122.pdf (abandon du dessalement en 2002)
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-130-sumashi.jpg | soupe claire aux shijimi
+notes_mw: oui
 
 ## L'essentiel
 La soupe claire ne pardonne rien. Au lac Shinji (Matsue, préfecture de Shimane), la même espèce, le *yamato-shijimi*, donne des coquilles noires sur fond de vase et des coquilles claires sur fond de sable. Les noires sentent la vase dans une soupe claire, les claires restent nettes. D'après le manga, Tōkyō préfère les noires, très bien en [[shijimi-misoshiru|soupe de miso]], et le Kansai les claires.
+{{mw-130-sumashi}}
 
 ## Technique
 Faire dégorger dans une eau **salée à 1 %** : une étude de la préfecture de Shimane montre qu'ils y gardent bien plus de saveur que dans l'eau du robinet.

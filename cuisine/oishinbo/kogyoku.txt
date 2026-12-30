@@ -24,10 +24,14 @@ note_interne: Texte du jeu DS reformulé ; jugements de qualité = point de vue 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), fiche « produit authentique »
 verification: Non recoupé en ligne (contenu du jeu DS).
 saison: automne
+photos: mw-126-jonathan.jpg | une pomme Jonathan (Kōgyoku) ; mw-126-shinano.jpg | une Shinano Sweet
+notes_mw: oui
 
 ## L'essentiel
 La kōgyoku est très acide, peu faite pour être croquée ; cuite, elle gagne un parfum vif, et avec du sucre acidité et douceur s'équilibrent : compotes et confitures. Les variétés modernes, sélectionnées pour le sucre, perdent parfum et relief à la cuisson ; elle reste vive.
 {{t14-pommes-kogyoku}} {{t14-pommier}}
+La Kōgyoku (紅玉) est la Jonathan, plutôt acide ; la Shinano Sweet (シナノスイート) est une variété douce. Pour une garniture de tarte ou une confiture, l'acidité aide les pommes à fondre ; la Jonathan y réussit mais se trouve moins aujourd'hui, et la Granny Smith la remplace souvent.
+{{mw-126-jonathan}} {{mw-126-shinano}}
 
 ## Lexique
 - 紅玉 (こうぎょく) pomme Jonathan

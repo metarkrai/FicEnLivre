@@ -2,8 +2,12 @@ nom: Yanagawa-nabe
 en_clair: Split loaches and burdock simmered in a sweet-salty sauce, bound with egg.
 resume: Loach and burdock bring out the best in each other, all bound with egg.
 legendes: Split loaches laid in a star in the pot: p.62 | The pot served at the table: p.63 | Burdock shavings: p.63 | Burdock root (gobō): p.64 | The yanagawa in its dish: p.64
+legendes_photos: Yanagawa nabe (柳川鍋)
+
 ## The essentials
 Split loaches, laid in a star on burdock shavings, simmer in a sweet-salty broth and are then bound with egg. On their own, [[dojo|loach]] and burdock remain a little rustic; together, they complement each other: the manga makes it the image of a comedy duo.
+{{mw-124-yanagawa}}
+
 ## Technique
 Burdock (*gobō*, a long brown root tasting of artichoke) is shaved as one sharpens a pencil, then soaked in water.
 ## Simple recipe

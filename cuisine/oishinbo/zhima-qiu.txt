@@ -23,12 +23,15 @@ resume: Sésame blanc à l'extérieur, pâte de sésame noir à l'intérieur : l
 note_interne: Température d'huile et dosages : recettes japonaises de ごま団子, la farce de sésame noir est la version décrite dans le chapitre.
 sources: macaro-ni.jp/141247 (pâte à farine de riz glutineux + fécule ébouillantée, 160 °C) ; delishkitchen.tv (ごま団子, 160 °C 5-6 min, éviter l'air sous la pâte) ; kadenfan.hitachi.co.jp (départ à 140 °C puis 170 °C)
 verification: Plat vu dans le chapitre ; recette recoupée avec trois sources.
-photos: mw-063-sesame.jpg | boules de sésame
+photos: mw-063-sesame.jpg | boules de sésame ; mw-127-zhima.jpg | boule de sésame fourrée au haricot rouge
 notes_mw: oui
 
 ## L'essentiel
 Les ji mah kau (芝麻球), ou jian dui (煎堆), sont des boules de pâte de riz glutineux (shiratamako) roulées dans le sésame blanc et frites : la boule gonfle, la croûte devient fine et croquante, un vide se forme entre elle et la farce, et l'air chaud s'échappe sous la dent. La farce est de haricot rouge, de lotus, de haricot noir ou de sésame noir, plus raffiné. On les mange brûlantes, pour le contraste entre l'extérieur clair et le cœur sombre.
 {{t08-yum-zhima}} {{t14-zhima-plat}} {{t14-zhima-creux}} {{mw-063-sesame}}
+En cantonais ji mah kau (芝麻球), aussi jian dui (煎堆) ; au Vietnam, bánh cam. La pâte se fourre de diverses garnitures, ici de pâte de haricot rouge.
+{{mw-127-zhima}}
+
 ## Technique
 - Pâte : farine de riz glutineux, sucre et eau tiède, pétrie jusqu'à la souplesse d'un lobe d'oreille ; un peu de saindoux ou d'huile de sésame empêche de craqueler.
 - Farce : chasser l'air autour pour éviter l'éclatement.

@@ -24,9 +24,13 @@ resume: Des frites invendues et refroidies, replongées dans l’huile, gonflent
 note_interne: Anecdote du train : légende.
 sources: cordonbleu.edu/news/technique-pommes-soufflees/fr ; icmpg.hub.inrae.fr (compte rendu pommes soufflées) ; assiettesgourmandes.fr ; en.wikipedia.org/wiki/Pommes_soufflées
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-127-pommes-manga.jpg | à la façon du récit ; mw-127-pommes-soufflees.jpg | pommes soufflées
+notes_mw: oui
 
 ## L'essentiel
 Des rondelles de 3 à 4 mm sont frites une première fois sans colorer, refroidies, puis plongées dans une huile bien plus chaude : l'eau enfermée devient vapeur et les fait gonfler. Creuses et croustillantes, elles sont baptisées « *potato bonbon* » sur un stand de fête étudiante. La même surprise creuse se retrouve dans les [[zhima-qiu|boules de sésame]].
+En japonais « bonbons de pomme de terre » (ポテトボンボン), pour leur forme de bouchée. Il existe aussi une variante où l'on colle deux fines lamelles avant de frire pour obtenir une boule.
+{{mw-127-pommes-manga}} {{mw-127-pommes-soufflees}}
 
 ## Technique
 Épaisseur parfaitement régulière, tranches bien sèches, deux bains. Toutes ne gonflent pas : la réussite dépend aussi de la pomme de terre.

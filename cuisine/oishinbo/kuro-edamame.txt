@@ -24,9 +24,13 @@ resume: Les edamame de soja noir de Tanba, grosses graines brunes qui ne sont pa
 note_interne: 
 sources: maff.go.jp/kinki (syoukai-7.pdf, cuisson à la ferme) ; delishkitchen.tv/recipes/370689018637059218 ; macaro-ni.jp/62565
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-123-edamame.jpg | edamame ; mw-123-kuro-edamame.jpg | edamame de soja noir
+notes_mw: oui
 
 ## L'essentiel
 Ce sont les fèves de soja noir de Tanba (préfecture de Hyōgo) cueillies encore tendres. La graine, brunâtre, paraît abîmée à qui ne connaît que les edamame verts : elle est au contraire sucrée et riche. Saison très courte, en octobre.
+L'edamame (枝豆) est le soja cueilli avant maturité, bouilli dans sa cosse et salé. À Tanba pousse une variété qui noircit en mûrissant, le soja noir (黒豆, kuromame) des repas du Nouvel An : pour l'avoir en edamame, il faut le récolter au bon moment. Certains pressent la cosse avec les doigts plutôt qu'avec la bouche, pour vérifier qu'il n'y a pas d'insecte.
+{{mw-123-edamame}} {{mw-123-kuro-edamame}}
 
 ## Technique
 Cuire le plus vite possible après la cueillette, gousses entières.

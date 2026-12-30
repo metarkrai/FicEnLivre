@@ -24,10 +24,13 @@ resume: Les « langues » orangées de l’oursin ; ceux de Rishiri se nourrisse
 note_interne: 
 sources: pref.ibaraki.jp/nourinsuisan/suishi/kanri/recipe/uni/documents/uni1.pdf (ouverture) ; delishkitchen.tv/recipes/366615090222334216 (100 g d’uni pour 200 g de riz) ; pref.hokkaido.lg.jp/sr/gid/fis084.html (alimentation en algues)
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
-photos: mw-029-uni.jpg | Oursins
+photos: mw-029-uni.jpg | Oursins ; mw-122-uni.jpg | oursins ouverts ; mw-122-uni-coupe.jpg | anatomie de l'oursin ; mw-122-uni-don.jpg | bol de riz à l'oursin
+notes_mw: oui
 
 ## L'essentiel
 On mange les cinq glandes reproductrices de l'oursin, appelées « langues » ou corail. À Rishiri, île au nord de Hokkaidō, des familles entières ouvrent les oursins au retour des barques.
+L'oursin (ウニ) est un cousin de l'étoile de mer ; on n'en mange que les glandes sexuelles (les « langues »). Sa bouche, sous la coque, porte cinq mâchoires disposées en rayon, la « lanterne d'Aristote ». Les oursins d'Hokkaidō sont les plus réputés : on y pêche le kita-murasaki-uni (Strongylocentrotus nudus), dont on attribue la saveur à son régime de kombu plutôt que de wakame.
+{{mw-122-uni}} {{mw-122-uni-coupe}} {{mw-122-uni-don}}
 
 ## Technique
 La bouche est **sous** l'oursin. On découpe autour avec des ciseaux, on retire l'appareil dentaire, on rince à l'eau salée, puis on enlève le tube digestif sans abîmer les langues.

@@ -2,10 +2,13 @@ nom: Kogyoku apple
 en_clair: Old sour variety that becomes exquisite when cooked.
 resume: Old sour variety that becomes exquisite when cooked.
 legendes: The big sweet apple and the small kogyoku: p.104 | Apples on the tree: p.105
+legendes_photos: a Jonathan (Kogyoku) apple | a Shinano Sweet
 
 ## The essentials
 Kōgyoku is very sour, not much for eating raw; cooked, it gains a lively aroma, and with sugar acid and sweet balance: compotes and jams. Modern varieties bred for sweetness lose aroma and relief when cooked; it stays lively.
 {{t14-pommes-kogyoku}} {{t14-pommier}}
+Kogyoku (紅玉) is the Jonathan, on the tart side; Shinano Sweet (シナノスイート) is a sweet variety. For pie filling or jam, acidity helps the apples break down; Jonathan does it well but is harder to find today, and Granny Smith often replaces it.
+{{mw-126-jonathan}} {{mw-126-shinano}}
 
 ## Glossary
 - 紅玉 (こうぎょく) Jonathan apple

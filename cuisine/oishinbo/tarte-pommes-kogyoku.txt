@@ -24,9 +24,12 @@ resume: La tarte d’une mère : des pommes acides qui gardent leur goût à la 
 note_interne: Durée de cuisson estimée, à vérifier au premier essai.
 sources: macaro-ni.jp/50027 (garniture : kōgyoku, sucre, beurre, citron) ; delishkitchen.tv/recipes/182964493070894161 (200 °C)
 verification: tome 14 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-126-tarte.jpg | tarte aux pommes
+notes_mw: oui
 
 ## L'essentiel
 Le secret est la variété : la [[kogyoku]], petite pomme rouge très acide. Les grosses pommes douces donnent une tarte fade qu'il faut rattraper avec citron et arômes. Avec la kōgyoku, le sucre suffit. Les peaux servent au [[apple-tea|thé aux pommes]].
+{{mw-126-tarte}}
 
 ## Technique
 La pomme doit rester acide et parfumée : on la cuit avec sa juste part de sucre, sans chercher à masquer.

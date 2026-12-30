@@ -2,8 +2,13 @@ nom: Dojō (pond loach)
 en_clair: Small long fish of rice paddies, grilled or simmered.
 resume: The loach of Japanese rice paddies, once everywhere, made rare by pesticides.
 legendes: The pond loach in the paddy: p.60 | Loaches, heads removed and opened: p.61 | Salt-grilled loaches: p.61 | The loach pot (dojō nabe): p.62 | The loach: p.63
+legendes_photos: a pond loach | dojo nabe
+
 ## The essentials
 Dojō is a small long fish with barbels that lived in every paddy. The manga grants it a slightly earthy taste, which calls for a good partner: the burdock of [[yanagawa-nabe|Yanagawa nabe]].
+The pond loach (どじょう) is cooked in a hotpot, dojo nabe (どじょう鍋), or Yanagawa style.
+{{mw-124-dojo}} {{mw-124-dojo-nabe}}
+
 ## Technique
 - **Salt-grilled**: head off, fish opened, grilled until crisp.
 - **Dojō nabe** (or *dozeu*, in Tōkyō): whole loaches simmer in a flat pot with lots of Japanese leek.

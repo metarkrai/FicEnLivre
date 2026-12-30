@@ -4,11 +4,14 @@ resume: White sesame outside, black sesame paste inside: the ball puffs up in th
 litteral: sesame ball
 autres_noms: ごま団子, 煎堆 (jiān duī)
 legendes: Sesame balls on a plate | Glutinous rice cake wrapped in shiso | Filling of the cake cut in two | The golden sesame balls: p.118 | The hollow inside of the ball: p.118
-legendes_photos: sesame balls
+legendes_photos: sesame balls | sesame ball with red bean filling
 
 ## The essentials
 Ji mah kau (芝麻球), or jian dui (煎堆), are balls of glutinous rice dough (shiratamako) rolled in white sesame and fried: the ball swells, the crust turns thin and crisp, a hollow forms between it and the filling, and hot air escapes as you bite. The filling is red bean, lotus, black bean or, more refined, black sesame. They are eaten piping hot for the contrast of pale outside and dark heart.
 {{t08-yum-zhima}} {{t14-zhima-plat}} {{t14-zhima-creux}} {{mw-063-sesame}}
+In Cantonese ji mah kau (芝麻球), also jian dui (煎堆); in Vietnam, bánh cam. The dough takes various fillings, here red bean paste.
+{{mw-127-zhima}}
+
 ## Technique
 - Dough: glutinous rice flour, sugar and warm water, kneaded to the softness of an earlobe; a little lard or sesame oil stops cracking.
 - Filling: squeeze out air around it to prevent bursting.

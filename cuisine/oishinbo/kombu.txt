@@ -21,7 +21,7 @@ statut: à vérifier
 sources: 
 resume: Grande algue séchée, source d’umami.
 saison: été
-photos: mw-050-kombu.jpg | kombu séché ; mw-050-bateau.jpg | la récolte du kombu ; mw-050-plage.jpg | kombu étendu sur la plage
+photos: mw-050-kombu.jpg | kombu séché ; mw-050-bateau.jpg | la récolte du kombu ; mw-050-plage.jpg | kombu étendu sur la plage ; mw-122-kombu-varietes.jpg | de gauche à droite : Rishiri, ma-kombu, Rausu, Hidaka, naga-kombu ; mw-122-kombu-morsure.jpg | la morsure d'un oursin ; mw-122-oursins-kombu.jpg | des oursins broutant le kombu
 notes_mw: oui
 
 ## L'essentiel
@@ -30,6 +30,9 @@ Le kombu (昆布) est riche en glutamate. Les variétés (ma, rishiri, rausu, hi
 ## Les grands crus
 - Ma-kombu du sud de Hokkaidō (Ofusabe, Shirakuchihama, le « roi du kombu ») : sur des rochers à plus de 13 m de fond.
 - Rishiri : dashi corsé, salin, parfumé, clair et élégant, indispensable à la cuisine de Kyoto ; très collant, il sert aussi aux oboro et tororo kombu.
+Le kombu de Rishiri (利尻昆布), au nord d'Hokkaidō, passe pour donner un goût plus clair et plus fin, différence sans doute très subtile. Il y a aussi le Rausu (羅臼昆布), de la pointe est, le ma-kombu des côtes de Hakodate, le Hidaka, du sud, et le naga-kombu, du sud-est. Les oursins le broutent et y laissent des trous.
+{{mw-122-kombu-varietes}} {{mw-122-kombu-morsure}} {{mw-122-oursins-kombu}}
+
 ## Récolte et séchage
 La saison commence fin juillet. Une longue perche arrache la « racine » accrochée au rocher ; les algues, jusqu'à 12 m, sont remontées en famille, étalées le jour même en longues rangées sur les galets, retournées au soleil, rentrées le soir, les plis lissés à la main. Elles vieillissent ensuite 2 à 3 ans, ce qui développerait l'acide glutamique (durée à vérifier). Les [[uni|oursins]] broutent les feuilles : un trou rond déclasse le kombu.
 {{t06-kombu-g1}} {{mw-050-bateau}} {{t06-kombu-g2}} {{mw-050-plage}} {{t06-kombu-g3}} {{t14-kombu-sechage}} {{t06-kombu-g4}} {{t14-kombu-trou}} {{t14-kombu-trou-main}}

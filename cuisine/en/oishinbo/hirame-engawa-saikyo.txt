@@ -2,11 +2,14 @@ nom: Flounder engawa in white miso (saikyo-zuke)
 en_clair: Fatty fin muscle of a flatfish, marinated in sweet white miso then grilled.
 resume: The fatty, firm edge of the flatfish, marinated in Kyoto white miso.
 legendes: Flounder engawa marinated in white miso: p.168
-legendes_photos: Flounder engawa
+legendes_photos: Flounder engawa | grilled engawa (without miso here)
 
 ## The essentials
 Engawa (縁側, "veranda") is the thin strip of muscle along the fins of flatfish, fatty and firm. That of hirame (ヒラメ, olive flounder) is eaten as sashimi, or marinated in sweet white miso and grilled.
 {{mw-016-engawa}} {{t14-engawa-saikyo}}
+Engawa (縁側) is the strip of flesh along the fins of a flatfish.
+{{mw-130-engawa}}
+
 ## Technique
 Saikyō miso, sweet and low in salt, burns fast: wipe it off before cooking over low heat.
 ## In a menu

@@ -2,7 +2,7 @@ nom: Kombu
 en_clair: Large dried seaweed, a source of umami.
 resume: Large dried seaweed, a source of umami.
 legendes: Rinsing the kombu under a trickle of water | Plunging the kombu into hot water | Passing it through the water | Taking it out at once | Kombu harvest boats | Tearing off the roots with a long pole | Kombu laid in rows on the pebble beach | Aged kombu, folded into slabs | Bundles of kombu to be put away: p.6 | A kombu pierced with a round hole: p.12 | The round hole made by a sea urchin: p.20 | Rishiri kombu drying on the ground: p.19
-legendes_photos: dried kombu | harvesting kombu | kombu laid out on a beach
+legendes_photos: dried kombu | harvesting kombu | kombu laid out on a beach | left to right: Rishiri, ma-kombu, Rausu, Hidaka, naga-kombu | a sea urchin's bite | urchins feeding on kombu
 
 ## The essentials
 Kombu (昆布) is rich in glutamate. The varieties (ma, rishiri, rausu, hidaka) give different stocks; the best are called makombu (真昆布), such as that of Shiroguchihama (白口浜). For simmered fish, a kombu-only [[dashi]] avoids doubling the fish taste. See also [[suimono]].
@@ -18,6 +18,10 @@ Wipe, or rinse briefly under a trickle without scrubbing; infuse cold or over lo
 {{t01-kombu-g1}} {{t01-kombu-g2}} {{t01-kombu-g3}} {{t01-kombu-g4}}
 ## Good to know
 Very high in iodine: eat in moderation, with care in case of thyroid trouble or pregnancy.
+
+## The great kombu
+Rishiri kombu (利尻昆布), from northern Hokkaido, is held to give a clearer, finer taste, no doubt a subtle difference. There are also Rausu (羅臼昆布), from the eastern tip, ma-kombu from the Hakodate shores, Hidaka from the south and naga-kombu from the south-east. Sea urchins graze on it and leave holes.
+{{mw-122-kombu-varietes}} {{mw-122-kombu-morsure}} {{mw-122-oursins-kombu}}
 
 ## Simple recipe
 ### Ingredients

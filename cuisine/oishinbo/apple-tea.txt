@@ -23,10 +23,14 @@ resume: Eau parfumée aux peaux de pomme rouge, versée sur du thé.
 note_interne: Fiche tirée du jeu DS (recette n°103) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°103
 verification: 
+photos: mw-126-the-pomme.jpg | thé aux pommes
+notes_mw: oui
 
 ## L'essentiel
 Un thé noir préparé avec l'eau des peaux de pomme : des peaux de [[kogyoku]] bouillent jusqu'à ce que l'eau rosisse, puis on la verse sur la théière. Une tasse riche, au parfum frais de fruit, sans arôme ajouté. Il accompagne la [[tarte-pommes-kogyoku|tarte]].
 {{ds-103-large}} {{t14-the-pommes-peaux}} {{ds-etape-0358}} {{ds-etape-0360}} {{ds-etape-0361}} {{t14-the-pommes-clair}} {{t14-the-pommes-tasse}}
+{{mw-126-the-pomme}}
+
 ## La pomme
 Les fruits japonais actuels sont faits pour être sucrés, au détriment du parfum et de l'acidité d'origine. La Kōgyoku, elle, gagne en parfum à la cuisson.
 

@@ -2,11 +2,13 @@ nom: Grilled sea bream collar (kama)
 en_clair: Fatty piece behind the gills, salted, steamed then grilled.
 resume: Steaming to remove excess fat, then a pass over the heat: the collar stays fine.
 legendes: Grilled sea bream head (kabuto-yaki): p.53 | Salt-grilled sea bream collar (kama): p.169 | Steaming then grilling: p.169
-legendes_photos: Grilled seabream head
+legendes_photos: Grilled seabream head | salt-grilled sea bream collar
 
 ## The essentials
 The *kama* is the fish's collar, between head and body: a fatty, tender piece. It is lightly grilled, steamed to remove fat, then grilled again for aroma: the skin stays tender.
 {{t14-tai-kama}} {{t14-tai-kama-four}}
+{{mw-130-kama}}
+
 ## The head
 The whole head is grilled too (*kabuto-yaki*); sushi restaurants commonly serve grilled heads of large fish.
 {{t14-tai-kabutoyaki}} {{mw-014-tete}}
