@@ -20,12 +20,15 @@ planches: t01-tempura-g1.jpg | Le plan de travail avant friture ; t01-tempura-g2
 statut: à vérifier
 resume: Poissons, crustacés et légumes frits dans une pâte très légère.
 conservation: à consommer tout de suite
-photos: mw-006-tempura.jpg | Tempura de crevettes ; mw-071-kakiage.jpg | un kakiage
+photos: mw-006-tempura.jpg | Tempura de crevettes ; mw-071-kakiage.jpg | un kakiage ; mw-163-tendon.jpg | ten-don
 notes_mw: oui
 
 ## L'essentiel
 La tempura (天ぷら) est une friture japonaise à la croûte jaune pâle et feuilletée. Sa pâte emploie une farine légère, pauvre en protéines, là où les pâtes à frire ordinaires prennent une farine lourde et souvent du lait. Hors du Japon, le plus proche est le fish and chips à la bière, dont le gaz aère la pâte. On juge un cuisinier avant même la friture : mains, bouche, dents, ni parfum ni tabac.
 {{t08-tempura-assiette}} {{mw-006-tempura}} {{t01-tempura-g2}}
+Sur un bol de riz, c'est le ten-don (天丼).
+{{mw-163-tendon}}
+
 ## La pâte
 - Œufs froids, farine sortie du froid, eau glacée.
 - Battre l'œuf dans l'eau glacée **avant** d'ajouter la farine.

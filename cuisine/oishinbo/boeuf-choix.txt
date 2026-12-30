@@ -23,7 +23,7 @@ resume: Une génisse qui n'a pas vêlé, élevée au moins trois ans, abattue pu
 note_interne: Âge d'abattage (36 mois), femelle jamais vêlée, mâle castré moins bon, aliment maison préféré à l'aliment composé : propos du chapitre, non recoupés. Durée de maturation : le manga dit 10 jours à 2 semaines, les sources officielles donnent 5 à 10 jours en usage courant (Ehime) ou 10 à 15 jours sous vide à 2 °C (Toyama).
 sources: pref.ehime.jp/uploaded/attachment/2084.pdf (5 à 10 jours de maturation courante) ; taffrc.pref.toyama.jp (10 à 15 jours sous vide à 2 °C)
 verification: Durée de maturation recoupée avec deux instituts préfectoraux ; le reste, avis du chapitre.
-photos: mw-051-akaushi.jpg | des bœufs akaushi de Tosa ; mw-051-miyazaki.jpg | un bœuf de Miyazaki ; mw-051-steak.jpg | faux-filet de Miyazaki
+photos: mw-051-akaushi.jpg | des bœufs akaushi de Tosa ; mw-051-miyazaki.jpg | un bœuf de Miyazaki ; mw-051-steak.jpg | faux-filet de Miyazaki ; mw-159-sashimi-boeuf.jpg | sashimi de bœuf
 notes_mw: oui
 
 ## L'essentiel
@@ -39,6 +39,9 @@ Après la rigidité, la maturation décompose les protéines en acides aminés e
 ## Persillé ou maigre
 Le gras du bœuf fond plus haut que celui du thon : en sashimi, un bœuf très persillé paraît cireux. Gardez le persillé pour le steak ou le sukiyaki et prenez, pour le cru, des morceaux maigres de la cuisse. La viande rouge et maigre convient aussi au [[hamburger]] et au foie gras ([[boeuf-nicoise-foie-gras]]).
 {{t18-boeuf-persille}} {{t18-boeuf-persille-gras}} {{t18-gras-thon}} {{t18-gras-boeuf}}
+Les graisses ne fondent pas à la même température : celle du thon vers 37 °C, celle du corps humain, celle du bœuf plutôt vers 45 °C ; en bouche, elle reste donc solide. Des maisons servent malgré tout du bœuf très persillé en sashimi.
+{{mw-159-sashimi-boeuf}}
+
 ## Cuisson
 - Une longe de bon bœuf se mange saignante, avec du sel et du poivre seulement (voir [[cuissons-et-feu|Steak saisi, reposé puis couvert]]) ; un faux-filet de Sanda grillé au charbon se contente de sel.
 - Au gril au charbon, voir [[steak-charbon-maturation]].

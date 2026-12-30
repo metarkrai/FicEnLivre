@@ -2,6 +2,7 @@ nom: Futomaki (thick sushi roll)
 en_clair: Thick roll with several fillings.
 resume: Thick maki filled with omelette, shiitake, mitsuba and sea bream flakes.
 legendes: Filling the thick roll: p.130 | Slices of futomaki: p.130 | Thick rolls with hamaguri
+legendes_photos: futo-maki (太巻き)
 
 ## The essentials
 A whole sheet of nori and several fillings, for a thick roll that shows its colours when cut.
@@ -10,6 +11,8 @@ A whole sheet of nori and several fillings, for a thick roll that shows its colo
 - Home-made sweet bream flakes (denbu), thick shrimp omelette, sweet-savoury shiitake and blanched mitsuba.
 - With hamaguri: flesh simmered Edo-sushi style (sake, soy, a little sugar), cooled, rolled with cucumber. Steam the clams with sake, keep the flesh, reduce the strained juice with soy and sugar and return the flesh for 5 minutes.
 {{t49-futomaki-hamaguri}}
+Here: sea bream denbu (デンブ), a kind of fish floss, thick omelette (厚焼き卵) with shrimp paste, blanched mitsuba (三ツ葉) and simmered shiitake.
+{{mw-164-futomaki}}
 
 ## Simple recipe
 ### Ingredients

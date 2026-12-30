@@ -2,10 +2,14 @@ nom: Oyakodon (chicken and egg rice bowl)
 en_clair: Chicken and egg over rice.
 resume: Chicken simmered in sake, mirin and soy sauce, bound with egg, served on rice.
 legendes:  |  |  | Pouring the stock into the small pan | The chicken simmers in the seasoned stock | Beaten egg poured in a stream | Sliding onto the rice while the egg is soft | Oyakodon with mitsuba
+legendes_photos: oyako-don
 
 ## The essentials
 Oyako means "parent and child": chicken and egg. Chicken simmers briefly in kombu-katsuobushi dashi with shoyu, sake and mirin; beaten egg poured in a circle, the whole is slid onto rice while the egg is still soft, with mitsuba. A bowl that comforts someone very low.
 {{t18-oyako-bol}} {{t29-oyako-final}}
+Donburi (丼) is a topped rice bowl, its name usually ending in "-don". Oyako (親子) means "parent and child": chicken and egg.
+{{mw-163-oyakodon}}
+
 ## Technique
 Don't overcook the chicken (it loses taste and aroma) or the egg; a lid cooks it further: lift it soon if you like it runny. Mitsuba, akin to parsley and celery, gives the aroma.
 {{t29-oyako-dashi}} {{t18-oyako-poulet}} {{t29-oyako-mijoter}} {{t18-oyako-oeuf}} {{t29-oyako-verser}} {{t29-oyako-glisser}}

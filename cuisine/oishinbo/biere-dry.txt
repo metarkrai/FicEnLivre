@@ -24,12 +24,18 @@ resume: Bière blonde poussée en fermentation, sèche et légère en goût.
 note_interne: contenu repris du manga (1988-89), non vérifié sur le web
 sources: 
 verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-166-dry.jpg | les quatre bières « dry » de 1988 ; mw-167-superdry.jpg | publicité Asahi Super Dry ; mw-166-yebisu.jpg | Premium Yebisu ; mw-166-heartland.jpg | Kirin Heartland ; mw-166-malts.jpg | Suntory The Malt's ; mw-166-sapporo100.jpg | Sapporo 100 ; mw-166-bitter.jpg | une bitter anglaise ; mw-167-malt.jpg | orge germée ; mw-167-maische.jpg | la maische ; mw-167-mout.jpg | le moût ; mw-167-levure.jpg | levure ; mw-167-houblon.jpg | houblon
+notes_mw: oui
 
 ## L'essentiel
 Une bière « dry » (karakuchi, « sèche ») garde peu de sucres après fermentation. Le personnage la trouve piquante mais mince, avec peu de saveur de grain.
+L'Asahi Super Dry a lancé le genre en 1987, léger et facile à boire ; en 1988 Kirin, Sapporo et Suntory ont suivi (la « guerre de la dry », ドライ戦争). Dès 1989 la mode retombait et les concurrents arrêtaient, laissant Asahi vainqueur. Les quatre marques du récit sont fictives mais transparentes : Yuuhi pour Asahi, Pinkiri pour Kirin, Poroporo pour Sapporo, Kanetory pour Suntory. Leurs « vraies » bières en face : Yebisu, Kirin Heartland, Sapporo 100 et Suntory The Malt's. La pale ale anglaise citée est la « bitter », de malt pâle et de houblons anglais.
+{{mw-166-dry}} {{mw-167-superdry}} {{mw-166-yebisu}} {{mw-166-heartland}} {{mw-166-malts}} {{mw-166-sapporo100}} {{mw-166-bitter}}
 
 ## Technique
 Fabrication de base : l’orge germe (malt), le malt concassé est mélangé à l’eau chaude (la maische), le moût est filtré puis bouilli avec le houblon, enfin la levure fermente et la bière mûrit. Selon le tome, les « dry » emploient une levure qui consomme davantage les sucres, et souvent du riz, du maïs ou de l’amidon en plus du malt.
+La levure est ici la clé : sa capacité à changer les sucres du moût en alcool, l'atténuation, est très forte dans les « dry » ; ce n'est pas un additif.
+{{mw-167-malt}} {{mw-167-maische}} {{mw-167-mout}} {{mw-167-levure}} {{mw-167-houblon}}
 
 ## À savoir
 Pour comparer, goûtez à l’aveugle une « dry » et une bière pur malt. Vérifiez aussi la date sur la bouteille : une vieille bière perd son goût. L’alcool est à consommer avec modération.

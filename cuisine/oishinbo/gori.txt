@@ -24,12 +24,16 @@ resume: Petit poisson à grosse tête, apprécié à Kanazawa pour sa saveur fin
 note_interne: pas de recette : poisson introuvable en France
 sources: https://www4.city.kanazawa.lg.jp/material/files/group/33/7goriryouri.pdf ; https://www.pref.nara.jp/secure/81718/wadai1139.pdf
 verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-165-gori-vivant.jpg | un gori vivant ; mw-165-gori-kanroni.jpg | gori en kanroni ; mw-165-gori-sashimi.jpg | sashimi de gori ; mw-165-gori-kotsuzake.jpg | kotsuzake
+notes_mw: oui
 
 ## L'essentiel
 À Kanazawa, on appelle gori un petit chabot d’eau douce (kajika), brun, à grosse tête. Peu beau, il a une chair fine. Il est devenu rare.
 
 ## Détail
 Dans le tome : confit sucré-salé (kanroni), soupe au miso blanc, saké chaud versé sur des gori grillés (kotsu-zake) et fines tranches crues. La ville de Kanazawa cite aussi la friture.
+Le gori (ゴリ), petit chabot de rivière peu avenant, se prépare en kanroni (甘露煮, confit à l'eau, au sucre et au mirin ou saké), en sashimi, au miso blanc avec de la bardane, ou en kotsuzake (骨酒, « saké d'arêtes ») : le poisson grillé est arrosé de saké, comme on le fait aussi de l'omble iwana. Le poète de Kanazawa Murō Saisei (室生犀星) est cité dans ces chapitres, avec son « Petit paysage, sentiment singulier, II » (小景異情 その二).
+{{mw-165-gori-vivant}} {{mw-165-gori-kanroni}} {{mw-165-gori-sashimi}} {{mw-165-gori-kotsuzake}}
 
 ## À savoir
 Ne mangez pas cru un poisson de rivière pêché ou acheté par vous-même : il peut porter des parasites.

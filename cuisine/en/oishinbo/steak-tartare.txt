@@ -2,10 +2,13 @@ nom: Steak tartare
 en_clair: Raw meat chopped with a knife, with its condiments.
 resume: Raw lean meat chopped with a knife, capers, gherkins, onion, served with rye bread.
 legendes: The tartare and its garnishes: p.43 | Olive oil, capers and condiments: p.44 | Rye bread: p.43 | On a slice of rye: p.45
-legendes_photos: steak tartare
+legendes_photos: steak tartare | horse tartare with rye bread
 
 ## The essentials
 A lean meat, chopped with a knife then beaten with the back of the blade. In the volume it is horse (the leg); beef also works.
+The name probably does not come from meat tenderised under Tatar saddles, contrary to what the story says: that is an old myth. It comes from "steak a la tartare", served with tartar sauce; the sauce went, the name stayed.
+{{mw-160-tartare}}
+
 ## Technique
 All the fat is removed. Around the meat: chopped onion, capers, gherkins and parsley, olive oil, salt, pepper and mustard. All is eaten on toasted rye bread.
 ## Good to know

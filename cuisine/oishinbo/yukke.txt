@@ -24,9 +24,13 @@ resume: Bœuf maigre cru, sauce soja, sésame et piment, jaune d’œuf et poire
 note_interne: quantités reconstruites ; recette non testée
 sources: https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs ; https://www.anses.fr/fr/content/que-sont-ehec-et-comment-se-premunir ; https://www.ge.ch/document/41888/telecharger ; https://www.maangchi.com/recipe/yukhoe ; https://honestcooking.com/yukhoe-sesame-soy-and-chili-beef-tartare ; https://www.pref.mie.lg.jp/SHOKUSEI/HP/70500044699.htm
 verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-160-yukhoe.jpg | yukhoe à la poire ; mw-160-presse-sesame.jpg | pressage tamajime de l'huile de sésame ; mw-160-gochujang.jpg | gochujang ; mw-160-yquem.jpg | Château d'Yquem
+notes_mw: oui
 
 ## L'essentiel
 Du bœuf maigre, débarrassé de tout nerf et de tout gras, haché fin et assaisonné. On le mélange à table avec un jaune d’œuf et de la poire en julienne, puis on l’enveloppe dans une feuille de laitue.
+En coréen, yukhoe (육회), prononcé « yukke » au Japon : de la viande crue marinée, souvent du bœuf, parfois du poisson, ici garnie de poire (배, bae). Autour de la marinade : l'huile de sésame pressée à froid à la meule (玉締め, tamajime), le gochujang (고추장), pâte de piment faite de poudre de piment (고춧가루, gochugaru), riz gluant, soja et malt d'orge, et le Château d'Yquem, premier cru supérieur de Sauternes dont les raisins sont atteints de pourriture noble, qui concentre sucres et arômes.
+{{mw-160-yukhoe}} {{mw-160-presse-sesame}} {{mw-160-gochujang}} {{mw-160-yquem}}
 
 ## Technique
 Le personnage choisit du maigre parce que le gras de bœuf ne fond pas en bouche à froid. Sa sauce : sauce soja, huile de sésame, saké, ail et pâte de piment (gochujang), sans sucre.

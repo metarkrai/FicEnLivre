@@ -2,8 +2,13 @@ nom: Maki: thin sushi rolls
 en_clair: Thin roll of vinegared rice in a sheet of nori.
 resume: Vinegared rice and a simple filling, rolled tightly in nori.
 legendes: A platter of maki: p.115 | Rolling with the mat: p.127 | Cut tuna maki: p.128 | Temaki, rolled by hand: p.128 | Kanpyō maki: p.131 | Conger eel and cucumber: p.132 | Salted plum and sesame: p.132 | With takuan pickled radish: p.133 | With wasabi alone: p.134
+legendes_photos: tekka-maki | kanpyo-maki | ana-kyu maki | ark shell mantle and cucumber | sour plum and sesame | oshinko-maki | wasabi-maki | tuna temaki
+
 ## The essentials
 Half a sheet of nori (dried seaweed), vinegared rice and a filling, rolled with a small bamboo mat then cut into pieces.
+Norimaki (のり巻き) rolls a filling in rice and nori: tekka-maki (鉄火巻き, raw tuna), kanpyo-maki (カンピョウ巻き, dried gourd), ana-kyu (アナキュウ, conger and cucumber), ark shell mantle (赤貝のひも) with cucumber, umeboshi and sesame, oshinko-maki (お新香巻き, with takuan), wasabi-maki (ワサビ巻き). Temaki (手巻き) is rolled into a cone and served whole, uncut.
+{{mw-164-tekkamaki}} {{mw-164-kanpyo}} {{mw-164-anakyu}} {{mw-164-akagai}} {{mw-164-ume}} {{mw-164-oshinko}} {{mw-164-wasabi}} {{mw-164-temaki}}
+
 ## Technique
 The rice must be neither too hard nor too soft. The mat serves to squeeze evenly. Temaki (a hand-rolled cone) is criticised in the volume: the nori is hard to bite through.
 ## Details

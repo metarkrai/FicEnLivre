@@ -24,6 +24,8 @@ resume: Feuilles de bancha torréfiées sur braise, infusées vite.
 note_interne: Fiche tirée du jeu DS (recette n°106) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°106
 verification:
+photos: mw-168-hojicha.jpg | hōjicha ; mw-168-hibachi.jpg | hibachi ; mw-168-hojiki.jpg | hōjiki ; mw-168-bancha.jpg | feuilles de bancha
+notes_mw: oui
 
 ## L'essentiel
 Le hōjicha, thé torréfié, est le meilleur torréfié à la main juste avant l'infusion : les feuilles torréfiées à la machine le sont trop et perdent leur douceur. Trop peu, elles gardent un goût d'herbe ; trop, elles sentent le brûlé.
@@ -31,9 +33,16 @@ Le hōjicha, thé torréfié, est le meilleur torréfié à la main juste avant 
 ## Torréfier à la main
 Sur un bancha de tiges et feuilles du premier thé (« kawayanagi »), tenir une feuille de papier japonais épais (hōsho) au-dessus de la braise et la secouer sans arrêt jusqu'à ce que les feuilles brunissent et qu'un filet de fumée monte ; jeter aussitôt dans la théière. Le papier ne doit jamais toucher la braise. À la poêle sèche : thé vert ordinaire, feu moyen-doux, environ 5 minutes en secouant jusqu'au changement de couleur, puis transvaser aussitôt.
 {{t18-hojicha-poelon}} {{t18-hojicha-hibachi}} {{t18-hojicha-papier}} {{t18-hojicha-feuilles}} {{ds-etape-0368}} {{ds-etape-0369}} {{t18-hojicha-theiere}} {{ds-etape-0365}} {{t18-hojicha-tasse}}
+La torréfaction se fait au-dessus d'un hibachi (火鉢), brasero à charbon de bois et cendre, dans un torréfacteur (焙じ器, hōjiki) ou, à défaut, sur du papier.
+{{mw-168-hojicha}} {{mw-168-hibachi}} {{mw-168-hojiki}}
+
 ## Brûlant par forte chaleur
 Par temps caniculaire, un hōjicha brûlant, à l'eau bouillante d'une bouilloire en fonte, désaltère contre toute attente. Le laisser un peu tiédir : une boisson très brûlante abîme la gorge.
 {{t29-hojicha-plateau}} {{t29-hojicha-eau}} {{t29-hojicha-tasse}}
+
+## Le bancha
+Le bancha (番茶) se fait de feuilles plus âgées. La première récolte, ichiban-cha (一番茶), commence vers la 88e nuit après le début du printemps (八十八夜), autour du 1er ou 2 mai ; ses feuilles sont triées, et celles qui ne passent pas donnent le kawayanagi (川柳).
+{{mw-168-bancha}}
 
 ## Recette simple
 ### Ingrédients (quantités du jeu, pour 1 personne)

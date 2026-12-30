@@ -3,11 +3,14 @@ en_clair: Deep-frying in a very light batter.
 resume: Fish, shellfish and vegetables fried in a very light batter.
 litteral: probably from Portuguese, linked to fasting days
 legendes: The worktop before frying | Rinsing the hands | Breaking the egg into the bowl | Beating the batter, briefly | Frying in the cast iron pot | Tray of tempura and bowl of rice | Frying: p.103 | The drained prawns: p.103 | Pouring the sauce over the tendon: p.104 | The tendon being uncovered: p.105 | Young leaves fried in a thin batter | An overbeaten batter | Iced egg water prepared apart | Barely mixed batter, with lumps | Prawns that show the quality of the frying | Sea bream tempura: p.156
-legendes_photos: Shrimp tempura | kakiage
+legendes_photos: Shrimp tempura | kakiage | ten-don
 
 ## The essentials
 Tempura (天ぷら) is Japanese frying with a pale yellow, flaky crust. Its batter uses light low-protein flour, where ordinary frying batters take heavy flour and often milk. Outside Japan the closest is beer-battered fish and chips, whose gas lightens the batter. A cook is judged before any frying: hands, mouth, teeth, no scent and no tobacco.
 {{t08-tempura-assiette}} {{mw-006-tempura}} {{t01-tempura-g2}}
+On a bowl of rice it is ten-don (天丼).
+{{mw-163-tendon}}
+
 ## The batter
 - Cold eggs, flour from the fridge, iced water.
 - Beat the egg into the iced water **before** adding flour.

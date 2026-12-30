@@ -24,10 +24,15 @@ resume: Marmelade au natsumikan, un agrume à écorce épaisse, très acide.
 note_interne: le manga (1988) cite des traitements des agrumes importés : non repris faute de source actuelle ; recette non testée
 sources: https://www.pref.kyoto.jp/tango/no-tango-nokai/documents/13.pdf
 verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-162-marmelade-orange.jpg | marmelade d'orange ; mw-162-natsumikan.jpg | natsumikan sur l'arbre ; mw-162-marmelade-natsumikan.jpg | marmelade de natsumikan
+notes_mw: oui
 
 ## L'essentiel
 Le natsumikan est un agrume japonais à grosse écorce, à peau blanche épaisse et tendre. Sa marmelade est plus pâle que celle d'orange, au parfum plus doux et à l'amertume fraîche : faite de peaux sans pesticides, elle est plus légère et convient au palais japonais, au point de séduire un convive qui n'aimait pas la marmelade.
 {{t18-natsumikan}} {{t18-marmelade-toast}} {{t18-marmelade-cracker}} {{t42-marmelade}}
+La marmelade est une confiture d'agrumes, d'orange le plus souvent, qui emploie l'écorce. Le natsumikan (夏ミカン), aussi appelé amanatsu (甘夏) ou natsudaidai (夏代々), tire ses noms de l'été, saison de sa floraison, mais se cueille en hiver ; il passe pour plus amer et acide que sucré.
+{{mw-162-marmelade-orange}} {{mw-162-natsumikan}} {{mw-162-marmelade-natsumikan}}
+
 ## Technique
 Émincer finement toute l'écorce, peau blanche comprise, puis la rincer en plusieurs eaux pour adoucir l'amertume.
 {{t18-agrumes-coupe}} {{t18-natsumikan-zeste}}

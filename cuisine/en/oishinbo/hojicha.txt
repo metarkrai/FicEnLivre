@@ -2,6 +2,7 @@ nom: Hojicha
 en_clair: Bancha toasted over embers in paper.
 resume: Bancha leaves toasted over embers, infused quickly.
 legendes:  | Heating the bancha in hōsho paper |  | Putting it in the teapot and pouring | Hojicha toasted just before serving: p.8 | The tea roaster: p.203 | The toasted leaves: p.205 | Toasting over embers: p.210 | The paper above the embers: p.221 | Pouring into the teapot: p.221 | Serving at once: p.221 | Steaming cups: p.213 | The bancha before toasting: p.220 | The kettle and cups | Pouring boiling water into the teapot | A scalding tea in great heat
+legendes_photos: hojicha | hibachi | hojiki | bancha leaves
 
 ## The essentials
 Hōjicha, roasted tea, is best roasted by hand just before brewing: machine-roasted leaves are over-done and lose their mildness. Too little and they taste grassy; too much and they smell burnt.
@@ -9,9 +10,16 @@ Hōjicha, roasted tea, is best roasted by hand just before brewing: machine-roas
 ## Roasting by hand
 With bancha of stems and leaves from the first tea ("kawayanagi"), hold a sheet of thick Japanese paper (hōsho) over the embers and shake constantly until the leaves brown and a thread of smoke rises; tip at once into the pot. The paper must never touch the embers. In a dry pan: ordinary green tea, medium-low heat, about 5 minutes shaking until the colour changes, then transfer at once.
 {{t18-hojicha-poelon}} {{t18-hojicha-hibachi}} {{t18-hojicha-papier}} {{t18-hojicha-feuilles}} {{ds-etape-0368}} {{ds-etape-0369}} {{t18-hojicha-theiere}} {{ds-etape-0365}} {{t18-hojicha-tasse}}
+Roasting is done over a hibachi (火鉢), a brazier of charcoal and ash, in a roaster (焙じ器, hojiki) or failing that on paper.
+{{mw-168-hojicha}} {{mw-168-hibachi}} {{mw-168-hojiki}}
+
 ## Scalding in a heatwave
 In sweltering weather a scalding hōjicha, with boiling water from an iron kettle, unexpectedly quenches. Let it cool a little: very hot drinks damage the throat.
 {{t29-hojicha-plateau}} {{t29-hojicha-eau}} {{t29-hojicha-tasse}}
+
+## Bancha
+Bancha (番茶) is made from more mature leaves. The first harvest, ichiban-cha (一番茶), starts around the 88th night after the start of spring (八十八夜), about 1 or 2 May; its leaves are graded, and those that fail make kawayanagi (川柳).
+{{mw-168-bancha}}
 
 ## Simple recipe
 ### Ingredients (game quantities, serves 1)

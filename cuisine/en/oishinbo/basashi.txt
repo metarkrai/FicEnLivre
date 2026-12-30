@@ -2,8 +2,13 @@ nom: Basashi (horse sashimi)
 en_clair: Sliced raw horse meat.
 resume: Slices of raw horse, leaner than beef.
 legendes: Sliced basashi: p.45
+legendes_photos: basashi
+
 ## The essentials
 Basashi is horse meat served in slices, like sashimi. The character chooses a young horse, whose meat is leaner than beef.
+Found across Japan, basashi (馬刺し) is above all associated with Kumamoto.
+{{mw-160-basashi}}
+
 ## Good to know
 Raw or undercooked horse meat can transmit trichina, a parasite. It should be avoided during pregnancy. Buy only inspected meat intended to be eaten raw: freezing at home is no guarantee.
 ## Glossary

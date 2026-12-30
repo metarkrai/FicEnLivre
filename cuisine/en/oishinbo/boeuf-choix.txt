@@ -3,7 +3,7 @@ en_clair: Age, sex, rearing and ageing that make the taste of the meat.
 resume: A heifer that has not calved, raised at least three years, slaughtered then aged ten to fifteen days: that is the beef the manga judges good.
 litteral: how to choose beef
 legendes: Heavily marbled beef as sashimi: p.8 | The network of fat in marbled beef: p.17 | Tuna fat melts in the mouth: p.18 | Beef fat melts at a higher temperature: p.18 | The cuts of beef: p.39 | Five raw meats to recognise: p.134 | Cubes of fillet, pink in the middle, in a little broth | A marbled cut of beef: p.101 | A cut of grass-fed beef: p.102 | Sanda sirloin over charcoal, salt only: p.132
-legendes_photos: Tosa akaushi cattle | a Miyazaki cow | Miyazaki beef sirloin
+legendes_photos: Tosa akaushi cattle | a Miyazaki cow | Miyazaki beef sirloin | beef sashimi
 
 ## The essentials
 The best beef comes from a female that has never calved, carefully raised for at least three years; castrated males or too young animals are less good. Slaughtered at about 18 months after fast fattening, the animal has pale, bland flesh close to veal. A live animal is judged by its frame, glossy coat, bright eye and moist nose; cereals and rice straw prepared on the farm are said to give more flavour than industrial feed.
@@ -18,6 +18,9 @@ After rigor, ageing breaks proteins down into amino acids and the flavour deepen
 ## Marbled or lean
 Beef fat melts at a higher temperature than tuna fat: as sashimi, highly marbled beef seems waxy. Keep marbled beef for steak or sukiyaki and use lean cuts from the leg for raw dishes. Lean red meat also suits the [[hamburger]] and foie gras ([[boeuf-nicoise-foie-gras]]).
 {{t18-boeuf-persille}} {{t18-boeuf-persille-gras}} {{t18-gras-thon}} {{t18-gras-boeuf}}
+Fats melt at different temperatures: tuna fat at about 37 °C, body temperature, beef fat more like 45 °C, so it stays solid in the mouth. Some places still serve highly marbled beef as sashimi.
+{{mw-159-sashimi-boeuf}}
+
 ## Cooking
 - A good loin is eaten rare, with just salt and pepper (see [[cuissons-et-feu|Seared, rested then covered steak]]); a charcoal-grilled Sanda sirloin needs only salt.
 - For the charcoal grill, see [[steak-charbon-maturation]].

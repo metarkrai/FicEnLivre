@@ -24,9 +24,12 @@ resume: Gori et bardane dans un bouillon au seul miso blanc.
 note_interne: pas de quantités : aucune recette fiable trouvée
 sources: https://www4.city.kanazawa.lg.jp/material/files/group/33/7goriryouri.pdf
 verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-165-gori-miso.jpg | gori et bardane au miso blanc
+notes_mw: oui
 
 ## L'essentiel
 Une soupe de Kanazawa : le poisson entier, un peu de bardane (gobō, longue racine) et du miso blanc doux.
+{{mw-165-gori-miso}}
 
 ## Technique
 Pas de dashi : le goût vient du poisson et du miso. Un peu de saké et de sauce soja atténue l’odeur de vase, on écume, et la bardane taillée fin apporte son parfum. Poisson et bardane sont posés dans le bol avant de verser le bouillon.

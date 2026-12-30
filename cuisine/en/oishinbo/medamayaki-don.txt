@@ -3,10 +3,13 @@ en_clair: Runny fried egg on rice.
 resume: Runny fried egg on rice.
 litteral: bowl with fried "eyeball" egg
 legendes:  | Frying the egg | Serving in the bowl | The egg on low heat: p.117 | The egg laid on the rice: p.117 | Breaking the yolk: p.118 | A dash of soy sauce: p.118
+legendes_photos: medamayaki-don (目玉焼き丼)
 
 ## The essentials
 A bowl warmed with hot water, just-cooked rice, an egg fried gently (white set, yolk runny), a dash of [[shoyu|soy sauce]] on the white. Break the yolk and spread it as you eat: umami fills the mouth. No meat or spring onion needed.
 {{t18-medama-bol}} {{ds-018-large}}
+{{mw-164-medamayaki}}
+
 ## Steps
 {{t18-medama-poele}} {{ds-etape-0508}} {{ds-etape-0509}} {{t18-medama-shoyu}} {{t18-medama-jaune}}
 ## Quantities (serves 1)

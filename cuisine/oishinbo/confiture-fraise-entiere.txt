@@ -24,9 +24,13 @@ resume: De petites fraises acides, cuites peu, entières dans un sirop rouge.
 note_interne: durée de cuisson reconstruite ; non testée
 sources: https://www.slate.fr/story/215898/cuisine-recette-meilleure-facon-faire-confiture-fraises ; https://dubocalalassiette.fr/blog/confiture-de-fraises-de-christine-ferber/
 verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-162-fraise-entiere.jpg | fraises entières ; mw-162-confiture-prune-verte.jpg | confiture de prune verte ; mw-162-confiture-fraise.jpg | confiture de fraises ; mw-162-confiture-pomme.jpg | de pommes ; mw-162-confiture-mure.jpg | de mûres ; mw-162-confiture-figue.jpg | de figues ; mw-162-confiture-abricot.jpg | d'abricots ; mw-162-confiture-pruneau.jpg | de pruneaux
+notes_mw: oui
 
 ## L'essentiel
 Des fraises petites et très acides, cuites sans trop réduire : elles restent entières dans un jus couleur rubis. Le manga la sert sur du yaourt.
+Autour de ces fraises non réduites, les confitures du récit : fraise, pomme, mûre, figue, abricot, pruneau, et prune verte.
+{{mw-162-fraise-entiere}} {{mw-162-confiture-prune-verte}} {{mw-162-confiture-fraise}} {{mw-162-confiture-pomme}} {{mw-162-confiture-mure}} {{mw-162-confiture-figue}} {{mw-162-confiture-abricot}} {{mw-162-confiture-pruneau}}
 
 ## Technique
 La macération dans le sucre fait sortir le jus et raccourcit la cuisson. Une cuisson courte garde le parfum, mais la confiture reste coulante.

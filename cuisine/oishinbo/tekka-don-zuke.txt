@@ -25,10 +25,15 @@ note_interne: Fiche tirée du jeu DS (recette n°65) : gestes, ordre et proporti
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°65
 verification: 
 saison: automne, hiver
+photos: mw-163-tekkadon.jpg | tekka-don
+notes_mw: oui
 
 ## L'essentiel
 Le zuke-don : du thon mariné à la sauce soja sur du riz, comme on le faisait autrefois pour les sushis. La marinade pénètre et tire le goût du poisson.
 {{t46-zuke-don}} {{t18-tekka-bol}} {{ds-065-large}}
+Tekka (鉄火), « fer chaud », est aussi l'argot pour un joueur invétéré : le bol se servait souvent dans les tripots. La version à deux couches de thon mariné (zuke) devient un « tekka surprise » (びっくり鉄火, bikkuri tekka).
+{{mw-163-tekkadon}}
+
 ## Marinade
 Tranches de 8 à 10 mm (un peu épaisses, en biseau, sinon trop salées), sans chevauchement, couvertes de [[shoyu|sauce soja]] seule, sans [[mirin|mirin]] ni [[sake|saké]] : filmées 2-3 h au frais, ou quelques minutes seulement pour ne pas durcir.
 {{t18-tekka-tranches}} {{t18-tekka-marinade}} {{ds-etape-0069}} {{ds-etape-0070}} {{ds-etape-0071}} {{ds-etape-0072}}

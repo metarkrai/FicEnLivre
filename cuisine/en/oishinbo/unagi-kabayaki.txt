@@ -1,7 +1,7 @@
 nom: Kabayaki eel
 en_clair: Grilled, steamed, then glazed with sweetened soy sauce.
 legendes: Opening the eel | Trimmed fillets | Over embers, on skewers | Steaming | Dipping in the sauce | Last grilling, well glazed | In a bowl, straight from the grill | The eel on rice: p.96 | The box version, unajū: p.99 | The lidded bowl: p.99
-legendes_photos: Kabayaki over charcoal | Black eel and blue eel
+legendes_photos: Kabayaki over charcoal | Black eel and blue eel | una-don (鰻丼)
 
 ## The essentials
 Unagi (鰻, うなぎ), freshwater eel, is mostly prepared as kabayaki (蒲焼き): coated in a soy sauce and grilled, preferably over charcoal. The careful version is made to order: more than half an hour between opening the fish and serving. Eels with a bluish sheen ("ao-unagi", 青ウナギ), living mainly in brackish water, are held best.
@@ -15,6 +15,9 @@ In a bowl (unadon) the thick layer of rice stays very hot and keeps the eel warm
 With ready-cooked eel: reheat in a pan with 1 tbsp sake, lid on, then serve on rice with the sauce and sanshō (untested).
 ## Good to know
 Eel blood holds a toxin harmful if swallowed; cooking destroys it, which is why eel is never served raw. The European eel is critically endangered: buy only legal, traceable fish, in moderation.
+
+## Unadon or unaju?
+{{mw-163-unadon}}
 
 ## Simple recipe
 ### Ingredients

@@ -24,9 +24,13 @@ resume: Tranches de cheval cru, plus maigres que le bœuf.
 note_interne: pas de recette
 sources: https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs ; https://www.anses.fr/fr/content/que-sont-ehec-et-comment-se-premunir ; https://www.ge.ch/document/41888/telecharger ; https://www.anses.fr/fr/article/trichinellose-maladie-transmissible-viande-insuffisamment-cuite
 verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-160-basashi.jpg | basashi
+notes_mw: oui
 
 ## L'essentiel
 Le basashi est de la viande de cheval servie en tranches, comme un sashimi. Le personnage choisit un jeune cheval, dont la viande est plus maigre que le bœuf.
+On en trouve dans tout le Japon, mais le basashi (馬刺し) est surtout associé à Kumamoto.
+{{mw-160-basashi}}
 
 ## À savoir
 La viande de cheval crue ou peu cuite peut transmettre la trichine, un parasite. Elle est à éviter pendant la grossesse. N’achetez qu’une viande contrôlée, prévue pour être mangée crue : la congélation à la maison n’est pas une garantie.

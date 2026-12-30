@@ -21,7 +21,7 @@ planches: t03-unagi-kabayaki-1.jpg | Ouvrir l’anguille ; t03-unagi-kabayaki-2.
 statut: à vérifier
 sources: https://www.city.machida.tokyo.jp/iryo/hokenjo/syokuhin/oshirase/tabemonomimiyori01.files/mimiyori56.pdf
 resume: 
-photos: mw-018-kabayaki.jpg | Kabayaki sur la braise ; mw-018-anguilles.jpg | Anguille noire et anguille « ao »
+photos: mw-018-kabayaki.jpg | Kabayaki sur la braise ; mw-018-anguilles.jpg | Anguille noire et anguille « ao » ; mw-163-unadon.jpg | una-don (鰻丼)
 notes_mw: oui
 
 ## L'essentiel
@@ -34,6 +34,8 @@ Ouvrir et parer, griller en brochettes, passer à la vapeur, tremper dans la sau
 En bol (unadon), le riz épais reste brûlant et garde l'anguille chaude. En boîte (unajū), c'est plus élégant mais cela refroidit plus vite.
 {{t18-unadon-bol}} {{t18-donburi-bol}} {{t18-unaju-boites}}
 Avec une anguille déjà cuite : la réchauffer à la poêle avec 1 c. à soupe de saké, couvercle posé, puis servir sur le riz avec la sauce et du sanshō (non testé).
+{{mw-163-unadon}}
+
 ## À savoir
 Le sang d'anguille contient une toxine nocive si on l'avale ; la cuisson la détruit, d'où l'anguille jamais servie crue. L'anguille d'Europe est en danger critique : n'en acheter que d'origine légale et traçable, avec modération.
 

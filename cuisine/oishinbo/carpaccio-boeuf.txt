@@ -24,9 +24,13 @@ resume: Bœuf cru en tranches fines sur une assiette frottée d’ail, avec câp
 note_interne: quantités reconstruites ; recette non testée
 sources: https://www.sante.fr/infections-alimentaires-e-coli-comment-proteger-davantage-de-consommateurs ; https://www.anses.fr/fr/content/que-sont-ehec-et-comment-se-premunir ; https://www.ge.ch/document/41888/telecharger ; https://www.demotivateur.fr/food/recette/carpaccio-de-boeuf-34
 verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-160-carpaccio.jpg | carpaccio de bœuf
+notes_mw: oui
 
 ## L'essentiel
 Des tranches de filet fines comme du papier, sur une assiette froide, avec des câpres et une sauce.
+Le carpaccio ne désignait à l'origine que le bœuf ; on le fait aujourd'hui aussi d'autres viandes ou de poisson. Ici avec câpres et copeaux de parmesan.
+{{mw-160-carpaccio}}
 
 ## Technique
 L’assiette est frottée avec une gousse d’ail coupée, puis bien refroidie. Deux sauces sont proposées : une mayonnaise détendue au vin blanc et au vinaigre, ou de l’huile d’olive vierge, avec du parmesan râpé pour une version plus italienne.

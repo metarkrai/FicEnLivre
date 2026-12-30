@@ -24,9 +24,13 @@ resume: Riz vinaigré et une garniture simple, roulés serré dans le nori.
 note_interne: recette non testée
 sources: https://macaro-ni.jp/84104 ; https://www.anses.fr/fr/system/files/ANSES-Ft-RecosPoissons.pdf
 verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-164-tekkamaki.jpg | tekka-maki ; mw-164-kanpyo.jpg | kanpyō-maki ; mw-164-anakyu.jpg | anakyū-maki ; mw-164-akagai.jpg | barbes d'arche et concombre ; mw-164-ume.jpg | umeboshi et sésame ; mw-164-oshinko.jpg | oshinko-maki ; mw-164-wasabi.jpg | wasabi-maki ; mw-164-temaki.jpg | temaki au thon
+notes_mw: oui
 
 ## L'essentiel
 Une demi-feuille de nori (algue séchée), du riz vinaigré et une garniture, roulés avec une petite natte de bambou puis coupés en tronçons.
+Le norimaki (のり巻き) enroule une garniture dans le riz et le nori : tekka-maki (鉄火巻き, thon cru), kanpyō-maki (カンピョウ巻き, courge séchée), anakyū (アナキュウ, congre et concombre), barbes d'arche (赤貝のひも) et concombre, umeboshi et sésame, oshinko-maki (お新香巻き, au takuan), wasabi-maki (ワサビ巻き). Le temaki (手巻き) se roule en cornet et se sert entier, sans être coupé.
+{{mw-164-tekkamaki}} {{mw-164-kanpyo}} {{mw-164-anakyu}} {{mw-164-akagai}} {{mw-164-ume}} {{mw-164-oshinko}} {{mw-164-wasabi}} {{mw-164-temaki}}
 
 ## Technique
 Le riz ne doit être ni trop dur ni trop mou. La natte sert à serrer régulièrement. Le temaki (cornet roulé à la main) est critiqué dans le tome : le nori se coupe mal en bouche.

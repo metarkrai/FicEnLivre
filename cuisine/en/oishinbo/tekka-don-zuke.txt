@@ -2,10 +2,14 @@ nom: Marinated tekkadon
 en_clair: Tuna marinated 2-3 h in shoyu, in two layers of rice and nori.
 resume: Sliced tuna laid in shoyu for 2-3 h, on two layers of rice with crumbled nori.
 legendes: | Slicing the tuna | Marinating the tuna |  | Plating |  |  | The tuna slices: p.109 | Dipping in soy sauce: p.110 | The two-layer bowl: p.110 | Haru’s zuke-don: p.138
+legendes_photos: tekka-don
 
 ## The essentials
 Zuke-don: tuna marinated in soy on rice, as once done for sushi. The marinade penetrates and draws out the fish's taste.
 {{t46-zuke-don}} {{t18-tekka-bol}} {{ds-065-large}}
+Tekka (鉄火), "hot iron", is also slang for a hardened gambler: the bowl was often served in gambling dens. With a hidden second layer of marinated tuna (zuke) it becomes "surprise tekka" (びっくり鉄火, bikkuri tekka).
+{{mw-163-tekkadon}}
+
 ## Marinade
 8 to 10 mm slices (a bit thick, cut on the slant, or they turn too salty), not overlapping, covered with [[shoyu|soy sauce]] only, no [[mirin|mirin]] or [[sake|sake]]: wrapped 2-3 h in the fridge, or just a few minutes so as not to toughen.
 {{t18-tekka-tranches}} {{t18-tekka-marinade}} {{ds-etape-0069}} {{ds-etape-0070}} {{ds-etape-0071}} {{ds-etape-0072}}

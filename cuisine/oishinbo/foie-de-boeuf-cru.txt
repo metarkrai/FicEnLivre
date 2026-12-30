@@ -20,11 +20,20 @@ statut:
 planches: t18-reba-plat.jpg | Le reba-sashi d’autrefois : p.67; t43-reba.jpg | Le foie de bœuf servi cru dans le manga : p.131
 resume: Interdit aujourd'hui. Foie de bœuf mangé cru, à la façon d'un sashimi.
 conservation: à consommer tout de suite
+photos: mw-161-foie-cru.jpg | reba-sashi ; mw-161-pate.jpg | pâté de foie de volaille
+notes_mw: oui
 
 ## Un plat d'autrefois
 Le reba-sashi, foie de bœuf parfaitement saigné servi cru, ne peut plus se vendre ni se servir au Japon depuis le 1er juillet 2012.
 {{t18-reba-plat}} {{t43-reba}}
+{{mw-161-foie-cru}}
+
 ## Pourquoi
 Des bactéries (E. coli entérohémorragiques) peuvent se trouver à l'intérieur même du foie ; aucun moyen sûr de le manger cru n'était connu lors de l'interdiction.
 ## À savoir
 Ne pas le manger cru : cuire à cœur, au moins 75 °C pendant 1 minute, ou 63 °C pendant 30 minutes (ministère japonais de la Santé).
+
+## Cuit, en pâté
+Le récit sert aussi un pâté de foie sans préciser lequel ; la photo est un pâté de foie de volaille.
+{{mw-161-pate}}
+

@@ -24,6 +24,8 @@ resume: Gros maki garni d’omelette, de shiitake, de mitsuba et de flocons de d
 note_interne: recette non testée
 sources: https://macaro-ni.jp/58389?page=7 ; https://delishkitchen.tv/recipes/187157699455091744
 verification: tome 18 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-164-futomaki.jpg | futo-maki (太巻き)
+notes_mw: oui
 
 ## L'essentiel
 Une feuille entière de nori et plusieurs garnitures, pour un rouleau épais qui montre ses couleurs à la coupe.
@@ -32,6 +34,8 @@ Une feuille entière de nori et plusieurs garnitures, pour un rouleau épais qui
 - Flocons sucrés de daurade maison (denbu), omelette épaisse à la crevette, shiitake mijotés sucré-salé et mitsuba blanchi.
 - Aux hamaguri : chair mijotée à la façon des sushis d'Edo (saké, soja, un peu de sucre), refroidie, roulée avec du concombre. Cuire les palourdes à couvert avec le saké, garder la chair, réduire le jus filtré avec soja et sucre et y remettre la chair 5 minutes.
 {{t49-futomaki-hamaguri}}
+Ici : denbu (デンブ) de daurade, sorte de poudre effilochée, omelette épaisse (厚焼き卵) à la pâte de crevette, mitsuba (三ツ葉) blanchi et shiitake mijotés.
+{{mw-164-futomaki}}
 
 ## Recette simple
 ### Ingrédients

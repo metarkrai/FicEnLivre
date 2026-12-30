@@ -21,10 +21,14 @@ planches: ds-018-large.jpg |; ds-etape-0508.jpg | Faire l'œuf au plat; ds-etape
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Œuf au plat coulant sur du riz.
+photos: mw-164-medamayaki.jpg | medamayaki-don (目玉焼き丼)
+notes_mw: oui
 
 ## L'essentiel
 Un bol réchauffé à l'eau chaude, du riz juste cuit, un œuf au plat à feu doux (blanc pris, jaune mollet), un filet de [[shoyu|sauce soja]] sur le blanc. On crève le jaune et on l'étale en mangeant : l'umami envahit la bouche. Ni viande ni ciboule à ajouter.
 {{t18-medama-bol}} {{ds-018-large}}
+{{mw-164-medamayaki}}
+
 ## Gestes
 {{t18-medama-poele}} {{ds-etape-0508}} {{ds-etape-0509}} {{t18-medama-shoyu}} {{t18-medama-jaune}}
 ## Quantités (pour 1 personne)
