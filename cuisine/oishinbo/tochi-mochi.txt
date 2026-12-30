@@ -26,9 +26,13 @@ sources: https://www.pref.saitama.lg.jp/documents/4521/602357.pdf ; https://www.
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: hiver
 conservation: les marrons se gardent séchés
+photos: mw-187-tochimochi.jpg | tochi-mochi ; mw-187-tochi.jpg | marrons du Japon
+notes_mw: oui
 
 ## L'essentiel
 Le marron du Japon (tochi) est très amer tel quel. On le transforme pourtant en un mochi brun au goût profond, ici offert en fin de repas comme le symbole d'une cuisine patiente.
+Le tochi-mochi (トチ餅) vient des montagnes, où le riz pousse mal : le marron (トチの実, tochi no mi) donne du corps à la pâte, mais son âcreté a imposé tout un traitement. On le mange au Nouvel An, avec l'osechi ou dans le zōni ; beaucoup sont aujourd'hui fourrés d'anko.
+{{mw-187-tochimochi}} {{mw-187-tochi}}
 
 ## Technique
 Dans le manga : marrons séchés trempés 2 à 3 jours, pelés dans de l'eau à 60 °C, rincés environ 5 jours à l'eau courante, réchauffés plusieurs fois dans de l'eau à 80 °C sans jamais bouillir, puis mêlés à une bouillie de cendre de chêne et gardés au chaud un jour et une nuit. La cendre lavée, on les mêle à environ deux fois leur poids de riz gluant, on cuit à la vapeur et on pile.

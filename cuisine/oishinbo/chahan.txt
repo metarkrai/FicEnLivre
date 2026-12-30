@@ -23,7 +23,7 @@ resume: Riz sauté où chaque grain reste séparé, légèrement doré et enrob�
 note_interne: Le geste de lancer le riz dans la flamme est spectaculaire en cuisine pro mais dangereux à la maison : on ne le reprend pas dans la recette.
 sources: 
 verification: 
-photos: mw-027-riz.jpg | Riz sauté de Yangzhou ; mw-027-wok.jpg | Le wok au contact des flammes ; mw-027-taijitu.jpg | Soupe en taijitu
+photos: mw-027-riz.jpg | Riz sauté de Yangzhou ; mw-027-wok.jpg | Le wok au contact des flammes ; mw-027-taijitu.jpg | Soupe en taijitu ; mw-185-chahan.jpg | la version du récit, refaite ; mw-185-chahan-oeuf.jpg | avec œuf et glutamate
 notes_mw: oui
 
 ## L'essentiel
@@ -42,6 +42,9 @@ Le « wok hei » (镬气), ou souffle du wok, est ce goût fumé que prennent le
 Une variante élargit l'umami : le shiokara de bonite (entrailles salées et fermentées, voir [[ika-kimo-shiokara|shiokara]]) est d'abord saisi avec la ciboule dans l'huile très chaude, jusqu'à dégager un parfum grillé qui efface l'odeur forte, puis vient le riz. Dosez-le pour ne pas trop saler. Au saindoux, avec du poireau bruni, il se passe de toute autre garniture.
 Quantités pour 1 personne généreuse : 600 g de riz cuit, 3 c. à soupe de shiokara, 1 ciboule, 3 œufs, 3 c. à soupe d'huile.
 {{ds-etape-0045}} {{ds-etape-0046}} {{ds-etape-0047}} {{ds-etape-0049}} {{t20-chahan-shiokara}} {{ds-061-large}}
+Riz sauté au saindoux avec le shiokara et des ciboules dorées. Un lecteur l'a refait : très gras et peu convaincant en l'état ; une seconde version avec œuf et glutamate était bien meilleure.
+{{mw-185-chahan}} {{mw-185-chahan-oeuf}}
+
 ## À table avec
 Le riz sauté accompagne par exemple un porc dongpo et une soupe en taijitu (yin et yang), moitié blanche à l'œuf ou au poulet, moitié verte à la ciboule chinoise.
 {{mw-027-taijitu}}

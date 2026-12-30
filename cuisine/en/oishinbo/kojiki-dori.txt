@@ -3,11 +3,14 @@ en_clair: Stuffed chicken wrapped in lotus leaves and clay, cooked slowly.
 resume: Stuffed chicken, wrapped in lotus leaves and clay, cooked long then cracked open with a hammer.
 litteral: beggar's chicken
 legendes: Breaking the crust with a hammer | The chicken in lotus leaves | The baked ball of clay: p.79 | Opening with a mallet: p.80 | The chicken in its leaves: p.80 | The marinade: p.82 | The sautéed stuffing: p.82 | Stuffing the chicken: p.82 | Wrapping in lotus: p.82
-legendes_photos: beggar's chicken
+legendes_photos: beggar's chicken | in its clay crust | opening the leaves | the opened chicken | pickled da tou cai
 
 ## The essentials
 Beggar's chicken (叫化鸡, jiào huā jī) is a whole stuffed chicken wrapped in lotus leaves then sealed in a clay crust: it cooks slowly in its own juice and the scent of lotus, and the crust is broken with a hammer at table. A Chinese dish from the Hangzhou region; legend has it a beggar cooked a stolen hen this way. It is also seen wrapped in foil, and the clay is often replaced by a flour and salt dough.
 {{mw-040-mendiant}} {{t20-kojiki-croute}}
+In Chinese jiao hua ji (叫化鸡), in Japanese kojiki-dori (乞食鶏). Sealed in clay, the bird steams in its own moisture: mushiyaki (蒸し焼き), covered baking. The stuffing includes da tou cai (大头菜), here pickled root mustard (Brassica juncea napiformis), a cousin of zha cai.
+{{mw-181-argile}} {{mw-181-ouverture}} {{mw-181-poulet}} {{mw-181-datoucai}}
+
 ## Preparing
 Marinade: hoisin sauce, Chinese dark soy, oyster sauce and Shaoxing wine. Finely chopped, sautéed stuffing: leek, green pepper, daitōsai (a pickle close to zāsai), pork fat, dried shiitake and ginger.
 {{t20-kojiki-marinade}} {{t20-kojiki-farce}} {{t20-kojiki-farcir}}

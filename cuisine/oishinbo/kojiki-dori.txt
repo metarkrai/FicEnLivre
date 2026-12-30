@@ -23,12 +23,15 @@ resume: Poulet farci, enveloppé de feuilles de lotus et de glaise, cuit longuem
 note_interne: 
 sources: https://www.maff.go.jp/j/pr/annual/pdf/toriryouri.pdf
 verification: 
-photos: mw-040-mendiant.jpg | le poulet du mendiant
+photos: mw-040-mendiant.jpg | le poulet du mendiant ; mw-181-argile.jpg | dans sa croûte d'argile ; mw-181-ouverture.jpg | à l'ouverture des feuilles ; mw-181-poulet.jpg | le poulet ouvert ; mw-181-datoucai.jpg | dà tóu cài en saumure
 notes_mw: oui
 
 ## L'essentiel
 Le poulet du mendiant (叫化鸡, jiào huā jī) est un poulet entier farci, enveloppé de feuilles de lotus puis d'une croûte d'argile qui le scelle : il cuit lentement dans son jus et les parfums du lotus, et l'on casse la croûte au marteau à table. Plat chinois de la région de Hangzhou ; la légende veut qu'un mendiant ait cuit ainsi une poule volée. On le voit aussi emballé dans l'aluminium, et l'argile est souvent remplacée par une pâte de farine et de sel.
 {{mw-040-mendiant}} {{t20-kojiki-croute}}
+En chinois jiào huā jī (叫化鸡), en japonais kojiki-dori (乞食鶏). Enfermée dans l'argile, la volaille cuit à la vapeur de son propre jus : le mushiyaki (蒸し焼き), ou cuisson à couvert. La farce contient du dà tóu cài (大头菜), ici la moutarde-rave (Brassica juncea napiformis) en saumure, cousine du zhà cài.
+{{mw-181-argile}} {{mw-181-ouverture}} {{mw-181-poulet}} {{mw-181-datoucai}}
+
 ## Préparer
 Marinade : sauce hoisin, soja chinois foncé, sauce d'huître et vin de Shaoxing. Farce hachée fin et sautée : poireau, poivron vert, daitōsai (légume saumuré proche du zāsai), gras de porc, shiitake séché et gingembre.
 {{t20-kojiki-marinade}} {{t20-kojiki-farce}} {{t20-kojiki-farcir}}

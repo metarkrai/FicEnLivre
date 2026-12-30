@@ -24,7 +24,7 @@ note_interne: Le chapitre parle surtout du kuromame ; une scène montre un osech
 sources: chapitre ; furunavi.jp/discovery/?p=8215 (voeux associés aux plats d'osechi, kuromame depuis l'époque Muromachi)
 verification: Anecdote relue dans le chapitre ; liste d'usages recoupée sur une source japonaise.
 conservation: se garde longtemps
-photos: mw-086-jubako.jpg | des osechi en boîtes jūbako ; mw-086-grue.jpg | steak de grue du Canada (espèce non protégée) ; mw-086-tortue.jpg | ragoût de tortue
+photos: mw-086-jubako.jpg | des osechi en boîtes jūbako ; mw-086-grue.jpg | steak de grue du Canada (espèce non protégée) ; mw-086-tortue.jpg | ragoût de tortue ; mw-187-kobumaki.jpg | kobumaki ; mw-187-gomame.jpg | gomame ; mw-187-kuromame.jpg | haricots noirs ; mw-187-datemaki.jpg | datemaki ; mw-187-homard.jpg | homard gratiné ; mw-187-foiegras.jpg | foie gras truffé ; mw-187-canard.jpg | canard rôti ; mw-187-caviar.jpg | caviar ; mw-187-ormeau.jpg | ormeau vapeur ; mw-187-jambon.jpg | jambon tranché fin ; mw-187-patte-ours.jpg | patte d'ours braisée ; mw-187-congre.jpg | congre fumé ; mw-187-karasumi.jpg | karasumi ; mw-187-tataki.jpg | tataki de bœuf
 notes_mw: oui
 
 ## L'essentiel
@@ -37,6 +37,9 @@ Les osechi (おせち) sont les plats préparés avant le Nouvel An et rangés d
 - Gomame (petites sardines caramélisées) : la santé (mame).
 - [[kuromame]] : travailler avec ardeur ; son procédé long demande cinq jours.
 {{t31-osechi-kazunoko}} {{t31-osechi-kobumaki}} {{t31-osechi-tai}} {{t31-osechi-gomame}} {{t31-osechi-kuromame}} {{t62-tai}} {{t62-kazunoko-kobu}}
+Mets « modestes » cités : kobumaki (昆布巻き, rouleaux de kombu), gomame (ゴマメ, petits anchois séchés), haricots noirs (黒豆) et datemaki (伊達巻き, omelette sucrée roulée à la pâte de poisson).
+{{mw-187-kobumaki}} {{mw-187-gomame}} {{mw-187-kuromame}} {{mw-187-datemaki}}
+
 ## Faire et ranger
 Laisser refroidir complètement avant de fermer ; séparer les plats par des feuilles pour que les saveurs ne se mêlent pas.
 ## Tradition, luxe, régions
@@ -55,6 +58,10 @@ Noël et le Nouvel An n'ont qu'une semaine d'écart : un osechi de produits aust
 ## Mets rares d'un menu ancien
 Certains menus anciens comptent de la cuisse de grue grillée (鶴, tsuru, symbole de longévité, aujourd'hui protégée au Japon ; la photo montre une espèce américaine) et de la tortue (亀, kame ; la photo montre de la tortue verte, menacée). Ces espèces ne doivent pas être consommées.
 {{mw-086-grue}} {{mw-086-tortue}}
+
+## Le repas de luxe du récit
+À l'opposé, le repas de Nouvel An du Kinranrō : homard gratiné, foie gras truffé, canard rôti, caviar, ormeau vapeur, jambon en fines tranches, patte d'ours, congre fumé, karasumi et tataki de bœuf (saisi dehors, cru dedans). La patte d'ours, mets prisé de la Chine ancienne, se braise pour son collagène ; le récit ne dit pas comment elle est cuite, et plusieurs espèces d'ours sont aujourd'hui protégées.
+{{mw-187-homard}} {{mw-187-foiegras}} {{mw-187-canard}} {{mw-187-caviar}} {{mw-187-ormeau}} {{mw-187-jambon}} {{mw-187-patte-ours}} {{mw-187-congre}} {{mw-187-karasumi}} {{mw-187-tataki}}
 
 ## Lexique
 - 重箱 (じゅうばこ) boîte laquée à étages

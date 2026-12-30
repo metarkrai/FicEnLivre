@@ -3,8 +3,13 @@ en_clair: A seasoned rack of lamb sealed in a shell of salt and roasted.
 resume: A seasoned rack of lamb, sealed in salt and roasted.
 litteral: lamb baked in a salt kiln
 legendes: The salt crust cracked open: p.108 | The chops served: p.108 | The salt shell out of the oven: p.110
+legendes_photos: the salt crust before baking | lamb ribs out of the salt
+
 ## The essentials
 The rack of lamb, already seasoned, is enclosed in a thick shell of salt that hardens in the oven. The meat cooks in its own juices and stays very fragrant. Of the meats tried in the manga, lamb is the most successful.
+Salt baking seals food under a thick crust (sometimes bound with egg white) that spreads the heat and keeps in the juices.
+{{mw-182-croute-sel}} {{mw-182-agneau}}
+
 ## Technique
 The shell must have no cracks. A thermometer pushed through the crust avoids guessing the doneness.
 ## Simple recipe

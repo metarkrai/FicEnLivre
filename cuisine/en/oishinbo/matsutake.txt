@@ -3,11 +3,14 @@ en_clair: Pine forest mushroom.
 resume: Pine forest mushroom.
 litteral: pine mushroom
 legendes: Matsutake in a basket: p.182 | Grilled matsutake: p.188 | Matsutake on ferns: p.56 | Grilled over embers: p.67 | Dobin-mushi: p.68 | Matsutake wrapped in amadai, in broth: p.68 | Matsutake over charcoal | A squeeze of sudachi | A basket of matsutake | Matsutake baked, with rice and in clear soup: p.132
-legendes_photos: grilled matsutake
+legendes_photos: grilled matsutake | matsutake | grilled matsutake | dobin-mushi | matsutake and tilefish bowl
 
 ## The essentials
 Matsutake (マツタケ) is prized for its aroma, very strong when freshly picked; the smell of cheap ones often comes from added flavouring, and many are imported. It lives in association with red pine roots and forms a white ring of mycelium (shiro) in the soil; the forest must be tended, without thick litter, and forestry stations, as in Hiroshima, are trying to grow it. Those from Tanba are renowned.
 {{t17-matsutake-panier}} {{t20-matsutake-cagette}} {{t23-matsutake-offert}} {{mw-040-matsutake}}
+Matsutake (松茸, Tricholoma matsutake) in Japan lives mainly with red pine (アカマツ); its mycelium forms a white network in the soil, the "shiro" (シロ). Farming it is still out of reach: only two successes are cited, in 1985 in Japan (an inoculated pine sapling fruited after six years, the story's case) and in 2018 in South Korea.
+{{mw-180-matsutake}}
+
 ## Grilling
 Wipe without washing. Whole on a rack over embers or a small charcoal stove, with a squeeze of sudachi (small green citrus). At a banquet it goes, for instance, with vegetables on a magnolia leaf (hōba-yaki).
 {{t17-matsutake-grille}} {{t20-matsutake-gril}} {{t23-matsutake-shichirin}} {{t23-matsutake-sudachi}}
@@ -17,6 +20,8 @@ Wipe without washing. Whole on a rack over embers or a small charcoal stove, wit
 - With rice ([[matsutake-gohan]]).
 - Cooked in an earthenware dish ([[horokunabe|hōroku]]).
 {{t20-matsutake-dobin}} {{t20-matsutake-wan}} {{t61-matsutake-trio}}
+Dobin-mushi (土瓶蒸し) is a broth cooked in a small earthen teapot (dobin); it is also served in a bowl with tilefish (甘鯛).
+{{mw-180-grille}} {{mw-180-dobin}} {{mw-180-amadai}}
 
 ## Glossary
 - マツタケ (matsutake) pine mushroom

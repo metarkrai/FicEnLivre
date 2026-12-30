@@ -26,12 +26,16 @@ sources: https://www.fsc.go.jp/sonota/hazard/H22_29.pdf ; https://www.hokeniryo.
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: automne,hiver
 conservation: 
+photos: mw-183-crabe-paletuvier.jpg | crabe de palétuvier ; mw-183-matsuba.jpg | crabe matsuba ; mw-183-shanghai.jpg | crabe de Shanghai ; mw-183-watari.jpg | watari-gani ; mw-183-ivre-shanghai.jpg | crabe de Shanghai ivre ; mw-183-ivre-watari.jpg | watari-gani ivre ; mw-183-vapeur-shanghai.jpg | crabes de Shanghai à la vapeur ; mw-183-vapeur-paletuvier.jpg | crabe de palétuvier à la vapeur ; mw-183-bouilli-matsuba.jpg | matsuba bouillis
+notes_mw: oui
 
 ## L'essentiel
 - **Matsuba-gani** : crabe des neiges de la côte de Hokuriku, pêché l'hiver ; chair fine et lisse.
 - **Watarigani** : crabe bleu nageur, commun au Japon ; beaucoup de chair au goût franc.
 - **Crabe de Shanghai** (crabe à mitaines) : petit, célèbre à l'automne pour son corail très riche.
 - **Crabe de palétuvier** (mud crab) : très grosses pinces, chair dense au goût de châtaigne.
+Espèces du récit : le crabe de palétuvier (Scylla serrata) ; le matsuba ou echizen (Chionoecetes opilio, crabe des neiges) ; le crabe de Shanghai à mitaines (Eriocheir sinensis) ; le watari-gani ou gazami (Portunus trituberculatus). Le crabe ivre (醉蟹, zuì xiè) est un crabe vivant immergé dans un vin de riz chinois (老酒, lǎo jiǔ) et servi sans cuisson : c'est risqué (parasites, bactéries), l'alcool ne suffit pas à l'assainir.
+{{mw-183-crabe-paletuvier}} {{mw-183-matsuba}} {{mw-183-shanghai}} {{mw-183-watari}} {{mw-183-ivre-shanghai}} {{mw-183-ivre-watari}} {{mw-183-vapeur-shanghai}} {{mw-183-vapeur-paletuvier}} {{mw-183-bouilli-matsuba}}
 
 ## Technique
 Un crabe s'abîme vite après sa mort : on l'achète vivant. Le matsuba se fait bouillir, les crabes de Shanghai et de palétuvier cuisent à la vapeur.

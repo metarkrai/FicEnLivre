@@ -4,8 +4,13 @@ resume: A chicken rubbed with spices, on leeks, in an earthenware dish sealed wi
 litteral: chicken stifled in an unglazed earthen dish
 autres_noms: hōroku, 焙烙
 legendes: The horaku pot: p.94 | A bed of leeks: p.95 | The chicken set on top: p.95 | Sealing the lid with paper: p.95 | On opening: p.96
+legendes_photos: a horaku | horaku-yaki
+
 ## The essentials
 The horaku is an unglazed terracotta dish with a lid. The chicken cooks shut inside: it keeps its fragrance, the skin turns melting and the leeks underneath drink up the fat, which makes them the best garnish.
+A horaku (炮烙) is an unglazed earthen dish thought to give an earthier taste; it usually sits over the fire, and the character puts it in the tandoor to heat all round. Horaku-yaki (炮烙焼き) sets seafood and chestnuts on salt and pine needles: perhaps the idea behind the rival salt dish.
+{{mw-182-horaku}} {{mw-182-horakuyaki}}
+
 ## Technique
 The gap between dish and lid is closed with strips of Japanese paper stuck with starch glue. Without this seal, steam and fragrance escape. A casserole luted with a rope of flour and water dough does the same job.
 ## Simple recipe

@@ -25,10 +25,14 @@ note_interne: Fiche tirée du jeu DS (recette n°97) : gestes, ordre et proporti
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°97
 verification: 
 saison: été, automne
+photos: mw-182-ormeau.jpg | ormeau au wakame en croûte de sel
+notes_mw: oui
 
 ## L'essentiel
 L'ormeau, foie retiré, est emballé dans du wakame frais, enfermé dans une croûte de sel et cuit longtemps à four doux : 100-110 °C pendant 3 h le rendent très tendre. Le foie, cuit à part au saké et passé au tamis, vert vif, fait la sauce, avec du jus de kabosu (agrume vert) et du soja à la bonite.
 {{ds-097-large}} {{t20-awabi-sel-ouvert}} {{t20-awabi-sel-sauce}}
+{{mw-182-ormeau}}
+
 ## La pâte
 Sel gemme, farine de blé forte (environ 10 % du sel) et blanc d'œuf, un blanc à la fois, jusqu'à pouvoir former une boule ferme.
 {{ds-etape-0315}} {{ds-etape-0316}} {{ds-etape-0317}}

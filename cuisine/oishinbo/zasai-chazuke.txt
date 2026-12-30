@@ -26,9 +26,13 @@ sources: https://delishkitchen.tv/curations/7101
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: 
 conservation: 
+photos: mw-178-zasai.jpg | zāsai en saumure ; mw-178-zasai-frais.jpg | zhà cài frais ; mw-178-the-yunnan.jpg | thé du Yunnan
+notes_mw: oui
 
 ## L'essentiel
 Un bol de riz chaud, quelques tranches fines de zāsai (tige renflée d'une moutarde chinoise, salée et épicée), et du thé versé par-dessus. C'est le plat qui l'emporte à la fin d'un banquet : après des mets très riches, le croquant, le piquant du légume et le parfum du thé reposent le palais.
+Le zhà cài (榨菜, ザーサイ en japonais) est la tige renflée d'une moutarde, mise en saumure. Des personnages disent qu'on ne le mange pas en pickle en Chine ; on le fait pourtant au Sichuan depuis longtemps, et il est arrivé au Japon par les restaurants chinois. Le « thé du Yunnan » (云南茶) désigne d'ordinaire le Diān hóng (滇紅茶), thé riche en jeunes bourgeons, doré, plus doux et moins astringent que le sencha habituel du chazuke.
+{{mw-178-zasai}} {{mw-178-zasai-frais}} {{mw-178-the-yunnan}}
 
 ## Technique
 Le zāsai se coupe très fin et se rince brièvement s'il est trop salé. Le thé doit être brûlant : il réchauffe le riz et libère le parfum des épices du légume. Dans le manga, c'est un thé du Yunnan, au parfum marqué.

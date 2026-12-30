@@ -3,15 +3,22 @@ en_clair: Oysters cooked on the grill or in the oven, with soy-sudachi, miso or 
 resume: Three sauces for grilled oysters: soy and citrus, miso, sansho leaves and bottarga.
 litteral: grilled oysters
 legendes: Oysters ready to grill: p.155 | The oysters on the grill: p.156 | Grilled, with miso sauce: p.163 | With sansho and karasumi: p.192 | Warm oysters with saffron and lemongrass
+legendes_photos: oysters on the grill | bayberry shochu | grilled oysters with miso | baked with green sauce (pesto shown) | sansho leaves | sansho leaf pesto
 
 ## The essentials
 A grilled oyster is basted with its own juice and eaten barely cooked, still soft.
 {{t20-huitre-grille-pose}} {{t20-huitre-grille}}
+At Genki-tei the grilled oysters are finished with a soy and sudachi sauce, with yamamomo (山桃, Myrica rubra, Chinese bayberry) shochu cut with soda.
+{{mw-184-huitres-grillees}} {{mw-184-shochu}}
+
 ## Accompaniments
 - Soy sauce, sake, sudachi juice (a small green citrus), sesame and spring onion.
 - Sendai red miso loosened with mirin and sudachi.
 - A reduction of the juice with grated sanshō leaves, under powdered bottarga.
 {{t20-huitre-miso}} {{t20-huitre-sansho}}
+Grilled with miso thinned with sudachi juice (the photo, a dengaku, is thicker).
+{{mw-185-dengaku}} {{mw-186-pesto-four}} {{mw-186-sansho}} {{mw-186-pesto-sansho}}
+
 ## With saffron and lemongrass
 In Franco-Chinese cooking, rock oysters scented with a liqueur, a little soy, saffron and lemongrass go into the oven and are served barely warm, with the softness and aroma of a raw oyster.
 {{t33-huitres-safran}}

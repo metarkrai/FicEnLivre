@@ -26,9 +26,13 @@ sources: https://www.doitinparis.com/fr/recette-poulet-tandoori-25136 ; https://
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: 
 conservation: 
+photos: mw-181-tandoors.jpg | des tandoors en argile ; mw-181-tandoor.jpg | cuisson au tandoor ; mw-181-tandoori.jpg | poulet tandoori
+notes_mw: oui
 
 ## L'essentiel
 Le tandoor est un grand four de terre en forme de jarre, utilisé surtout en Inde du Nord : on colle les pains naan sur sa paroi et on y suspend le poulet. La chaleur rayonne de toutes parts : peau saisie et grillée, chair tendre.
+Le tandoor (en pendjabi ਤੰਦੂਰ) est un four d'argile lié à la cuisine du Pendjab ; les modèles modernes ont souvent une enveloppe d'acier. Les morceaux marinent dans du lait caillé (dahi) et des épices. Le four étant ouvert et la chaleur directe, ce n'est pas une cuisson « à couvert ».
+{{mw-181-tandoors}} {{mw-181-tandoor}} {{mw-181-tandoori}}
 
 ## Technique
 Le yaourt attendrit la chair et fait adhérer les épices. À la maison, un four très chaud avec la viande posée sur une grille remplace le tandoor, sans l'égaler.

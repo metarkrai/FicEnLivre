@@ -26,15 +26,23 @@ sources: https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/f_encyclopedia/no
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: automne,hiver
 conservation: 
+photos: mw-184-huitres-grillees.jpg | huîtres sur le gril ; mw-184-shochu.jpg | shōchū de yamamomo ; mw-185-dengaku.jpg | huîtres grillées au miso ; mw-186-pesto-four.jpg | au four, sauce verte (ici un pesto) ; mw-186-sansho.jpg | feuilles de sanshō ; mw-186-pesto-sansho.jpg | pesto de sanshō
+notes_mw: oui
 
 ## L'essentiel
 L'huître grillée s'arrose de son propre jus, et se mange à peine cuite, encore moelleuse.
 {{t20-huitre-grille-pose}} {{t20-huitre-grille}}
+Chez Genki-tei, on finit les huîtres grillées d'une sauce soja au sudachi, et on boit un shōchū de yamamomo (山桃, Myrica rubra, arbouse de Chine) coupé d'eau gazeuse.
+{{mw-184-huitres-grillees}} {{mw-184-shochu}}
+
 ## Accompagnements
 - Sauce soja, saké, jus de sudachi (petit agrume vert), sésame et ciboule.
 - Miso rouge de Sendai détendu au mirin et au sudachi.
 - Réduction du jus aux feuilles de sanshō râpées, sous de la poutargue en poudre.
 {{t20-huitre-miso}} {{t20-huitre-sansho}}
+Grillées au miso allégé de jus de sudachi (la photo, un dengaku, est plus épaisse).
+{{mw-185-dengaku}} {{mw-186-pesto-four}} {{mw-186-sansho}} {{mw-186-pesto-sansho}}
+
 ## Au safran et à la citronnelle
 Dans la cuisine franco-chinoise, des huîtres de roche parfumées d'une liqueur, d'un peu de sauce soja, de safran et de citronnelle passent au four et se servent à peine tièdes, avec le moelleux et le parfum de l'huître crue.
 {{t33-huitres-safran}}

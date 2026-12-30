@@ -3,10 +3,14 @@ en_clair: Stir-fried with ginger and douchi, or steamed then boiling oil.
 resume: Two Chinese techniques: stir-frying with leeks and douchi, steaming doused with smoking oil.
 litteral: oysters in Chinese cooking
 legendes: Stir-fried with ginger and leek: p.164 | Steamed, leek and coriander: p.194 | Pouring the boiling oil: p.194 | Cantonese steamed oysters
+legendes_photos: oysters stir-fried with douchi | steamed oysters with hot oil
 
 ## The essentials
 Oysters the Chinese way, stir-fried or steamed. Stir-fried: oysters, leek and ginger in the wok, with douchi (fermented black beans). Cantonese steamed (qīng zhēng): oysters in their shells moistened with soy and Shaoxing wine, covered with shredded leek and coriander, then doused with smoking peanut oil; this version wins the duel and often opens a dinner after cold dishes.
 {{t20-huitre-saute}} {{t20-huitre-vapeur}} {{t26-huitres}}
+The final dish is qing zheng oysters: steamed with soy, Shaoxing wine, spring onion and coriander, then doused with boiling oil (油泼, you po) to release the aromas.
+{{mw-185-douchi}} {{mw-186-qingzheng}}
+
 ## Technique
 Do not overcook, or the flesh shrinks. The very hot oil sears the herbs and releases their scent; drink the shell juice.
 {{t20-huitre-huile}}

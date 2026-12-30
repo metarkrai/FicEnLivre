@@ -26,9 +26,13 @@ sources: https://delishkitchen.tv/recipes/321673989539758521 ; https://yomuno.jp
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: automne,hiver
 conservation: 
+photos: mw-179-maitake-arbre.jpg | maitake au pied d'un arbre ; mw-179-maitake.jpg | maitake récolté ; mw-179-nabe.jpg | marmite de poulet au maitake
+notes_mw: oui
 
 ## L'essentiel
 Le maitake (poule des bois) pousse en grosses touffes au pied des chênes et des hêtres. Son nom, « champignon qui danse », viendrait selon le manga de la joie de celui qui le trouve. Il parfume fortement le bouillon d'une marmite de poulet.
+Le maitake (マイタケ, Grifola frondosa) pousse sur les souches, surtout de chêne ; il était alors difficile à cultiver. « Mai » veut dire « danse », d'où les personnages qui parlent de danser.
+{{mw-179-maitake-arbre}} {{mw-179-maitake}} {{mw-179-nabe}}
 
 ## Technique
 On l'effeuille à la main en gros morceaux et on le met quand le poulet est presque cuit : il garde sa mâche et donne son parfum au bouillon.

@@ -26,9 +26,13 @@ sources: https://delishkitchen.tv/recipes/266013555533283666 ; https://macaro-ni
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: 
 conservation: 
+photos: mw-186-tanmen.jpg | tanmen
+notes_mw: oui
 
 ## L'essentiel
 Le tanmen est un bol de nouilles en bouillon clair au sel, sous une montagne de légumes. Les nouilles cuisent à part ; les légumes sont saisis dans un wok très chaud, puis le bouillon est versé directement dedans avant de rejoindre le bol.
+En Chine, tāng miàn (湯麺) désigne simplement des nouilles en bouillon clair ; le tanmen (タンメン), réinvention née à Yokohama, les couvre de légumes sautés, qu'on peut finir à l'huile bouillante. C'est un plat réputé modeste.
+{{mw-186-tanmen}}
 
 ## Technique
 Verser le bouillon dans le wok brûlant le fait jaillir en vapeur et mêle au liquide le goût grillé du sauté. Les légumes restent croquants.

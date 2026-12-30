@@ -4,7 +4,7 @@ resume: Dishes prepared ahead, simmered or marinated, arranged in lacquer boxes:
 litteral: festive dishes
 autres_noms: 御節料理
 legendes: A luxury box: p.203 | The stacked boxes: p.205 | An osechi meal | Kazunoko | Kobu-maki | Tai (sea bream) | Gomame | Kuromame | Specialities from all over Japan: p.164 | Osechi boxes brought to work: p.182 | The New Year osechi boxes: p.183 | New Year simmered chicken and vegetables | The pieces in the simmering broth | The boxes of New Year osechi: p.10 | Sea bream, the fish of happy events: p.19 | Herring roe and kombu rolls: p.19
-legendes_photos: osechi in jubako boxes | sandhill crane steak (not a protected species) | stewed turtle
+legendes_photos: osechi in jubako boxes | sandhill crane steak (not a protected species) | stewed turtle | kobumaki | gomame | black beans | datemaki | lobster gratin | truffled foie gras | roast duck | caviar | steamed abalone | thin-sliced ham | braised bear paw | smoked conger | karasumi | beef tataki
 
 ## The essentials
 Osechi (おせち) are dishes made before New Year and packed in tiered lacquer boxes (重箱, jūbako), so that no one cooks in the first days of the year. Sugar, salt, vinegar and long cooking stand in for refrigeration. On New Year's morning they come with [[zoni]] and [[mochi]].
@@ -34,6 +34,14 @@ Christmas and New Year are only a week apart: an osechi of Australian produce ([
 ## Rarities of an old menu
 Some old menus include grilled crane leg (鶴, tsuru, a symbol of long life, now protected in Japan; the photo shows an American species) and turtle (亀, kame; the photo shows green turtle, which is threatened). These species should not be eaten.
 {{mw-086-grue}} {{mw-086-tortue}}
+
+## What the dishes wish
+"Humble" foods mentioned: kobumaki (昆布巻き, kombu rolls), gomame (ゴマメ, small dried anchovies), black beans (黒豆) and datemaki (伊達巻き, sweet rolled omelette with fish paste).
+{{mw-187-kobumaki}} {{mw-187-gomame}} {{mw-187-kuromame}} {{mw-187-datemaki}}
+
+## The story's luxury meal
+By contrast, the Kinranro New Year meal: lobster gratin, truffled foie gras, roast duck, caviar, steamed abalone, thin ham, bear paw, smoked conger, karasumi and beef tataki (seared outside, raw inside). Bear paw, a delicacy of old China, is braised for its collagen; the story does not say how it is cooked, and several bear species are now protected.
+{{mw-187-homard}} {{mw-187-foiegras}} {{mw-187-canard}} {{mw-187-caviar}} {{mw-187-ormeau}} {{mw-187-jambon}} {{mw-187-patte-ours}} {{mw-187-congre}} {{mw-187-karasumi}} {{mw-187-tataki}}
 
 ## Glossary
 - 重箱 (じゅうばこ) tiered lacquer box

@@ -26,9 +26,13 @@ sources: https://www.doitinparis.com/fr/recette-agneau-croute-de-sel-24255 ; htt
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: 
 conservation: 
+photos: mw-182-croute-sel.jpg | la croûte de sel avant cuisson ; mw-182-agneau.jpg | côtes d'agneau sorties du sel
+notes_mw: oui
 
 ## L'essentiel
 Le carré d'agneau, déjà assaisonné, est enfermé dans une épaisse coque de sel durcie au four. La viande cuit dans son jus et reste très parfumée. Parmi les viandes essayées, c'est l'agneau qui réussit le mieux dans le manga.
+La cuisson au sel enferme l'aliment sous une couche épaisse (parfois liée au blanc d'œuf) qui répartit la chaleur et retient les jus.
+{{mw-182-croute-sel}} {{mw-182-agneau}}
 
 ## Technique
 La coque doit être sans fissure. Un thermomètre piqué à travers la croûte évite de deviner la cuisson.

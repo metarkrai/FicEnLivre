@@ -25,7 +25,7 @@ sources:
 verification: 
 saison: automne, hiver, printemps
 conservation: à consommer tout de suite
-photos: mw-044-huitres.jpg | des huîtres ; mw-044-carte.jpg | le trajet de Yamaoka entre Tokyo et Shima ; mw-143-huitres.jpg | huîtres crues ; mw-143-chablis.jpg | Chablis grand cru ; mw-143-montrachet.jpg | Montrachet ; mw-143-corton.jpg | Corton-Charlemagne ; mw-143-tengumai-yamahai.jpg | Tengumai yamahai
+photos: mw-044-huitres.jpg | des huîtres ; mw-044-carte.jpg | le trajet de Yamaoka entre Tokyo et Shima ; mw-143-huitres.jpg | huîtres crues ; mw-143-chablis.jpg | Chablis grand cru ; mw-143-montrachet.jpg | Montrachet ; mw-143-corton.jpg | Corton-Charlemagne ; mw-143-tengumai-yamahai.jpg | Tengumai yamahai ; mw-184-huitres-citron.jpg | huîtres crues au citron
 notes_mw: oui
 
 ## L'essentiel
@@ -40,6 +40,8 @@ Bien fermée, gardée à moins de 10 °C, creux vers le bas, et ouverte au derni
 {{t20-huitre-crue-citron}} {{t16-huitre-main}}
 Pour qui la trouve trop iodée : une sauce de tomate crue écrasée et passée, un peu d'oignon haché, vin blanc, jus de citron vert, une pincée de piment et estragon, l'huître servie en coupe.
 {{t20-huitre-coupe-tomate}}
+{{mw-184-huitres-citron}}
+
 ## Saké ou vin blanc
 Un avis de gastronome : un saké très pur (junmai ginjō yamahai non pasteurisé, par exemple) vaut mieux qu'un grand chablis, accusé de faire ressortir l'odeur de mer ; de même pour le caviar, les œufs de poisson et le sashimi. À goûter.
 {{t16-sake-bouteille}} {{t16-sake-verre-huitre}} {{t16-chablis}}

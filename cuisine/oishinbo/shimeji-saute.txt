@@ -26,9 +26,13 @@ sources: https://delishkitchen.tv/recipes/155739798785491436
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: automne
 conservation: 
+photos: mw-179-buna.jpg | buna-shimeji ; mw-179-hiratake.jpg | hiratake (pleurote) ; mw-179-tamogi.jpg | shiro-tamogitake ; mw-179-honshimeji.jpg | hon-shimeji ; mw-179-shimeji-beurre.jpg | shimeji sautés au beurre
+notes_mw: oui
 
 ## L'essentiel
 Le hon-shimeji (« shimeji véritable ») est un champignon de forêt, trapu et parfumé, qui pousse dans les pinèdes mêlées de feuillus, comme le [[matsutake]]. Les « shimeji » en barquette du commerce sont d'autres espèces cultivées. Un beurre chaud, du sel, du poivre et quelques gouttes de citron suffisent.
+Le « shimeji » des supermarchés est le buna-shimeji (ブナシメジ) ; sont aussi cités le hiratake (ヒラタケ, pleurote) et le shiro-tamogitake (シロタモギタケ). Tous poussent sur du bois mort et se cultivent sur blocs de sciure. Seul le hon-shimeji (ホンシメジ, le « vrai ») vit en symbiose avec un arbre, comme le matsutake, et se cultive difficilement.
+{{mw-179-buna}} {{mw-179-hiratake}} {{mw-179-tamogi}} {{mw-179-honshimeji}} {{mw-179-shimeji-beurre}}
 
 ## Technique
 Feu vif et cuisson courte : le champignon reste ferme et ne rend pas son eau. Le citron arrive à la toute fin, hors du feu, pour alléger le beurre.

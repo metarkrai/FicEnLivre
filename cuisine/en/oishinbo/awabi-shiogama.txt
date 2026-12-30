@@ -2,10 +2,13 @@ nom: Abalone steamed in a salt crust
 en_clair: Abalone wrapped in wakame under a salt crust, 3 hours in a low oven.
 resume: Abalone rubbed with salt, wrapped in wakame, cooked 3 hours in a salt crust in an oven at 100-110 °C.
 legendes:  | Making the salt crust paste | Making the salt crust |  | Removing the abalone liver |  | Washing the abalone with salt |  | Wrapping the abalone in wakame | Applying the paste |  |  | Baking the crust in the oven |  | Removing the crust and wakame |  |  | Making the rich liver sauce |  |  |  | Abalone under the wakame: p.111 | Slices and liver sauce: p.111
+legendes_photos: salt-baked abalone in wakame
 
 ## The essentials
 The abalone, liver removed, is wrapped in fresh wakame, sealed in a salt crust and cooked long in a low oven: 100-110 °C for 3 hours makes it very tender. The liver, cooked apart with sake and sieved, bright green, makes the sauce, with kabosu juice (a green citrus) and bonito soy.
 {{ds-097-large}} {{t20-awabi-sel-ouvert}} {{t20-awabi-sel-sauce}}
+{{mw-182-ormeau}}
+
 ## The dough
 Rock salt, strong wheat flour (about 10% of the salt) and egg white, one white at a time, until it forms a firm ball.
 {{ds-etape-0315}} {{ds-etape-0316}} {{ds-etape-0317}}

@@ -26,9 +26,13 @@ sources: https://delishkitchen.tv/recipes/180048457036202388 ; https://delishkit
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: 
 conservation: 
+photos: mw-183-saute-douchi.jpg | watari-gani sauté au douchi ; mw-183-saute-ail.jpg | crabe de palétuvier sauté
+notes_mw: oui
 
 ## L'essentiel
 Le crabe, coupé avec sa carapace, est d'abord saisi à l'huile puis sauté avec du douchi (haricots de soja noirs salés et fermentés) et du piment. Le manga le finit avec du vinaigre, de la graisse de poulet et de l'huile de sésame. L'autre version présentée associe le crabe de palétuvier à une sauce au soja et aux fèves de soja vertes (edamame).
+Le watari-gani est sauté au douchi (豆豉), soja noir fermenté ; un autre sauté du récit, au crabe de palétuvier, emploie edamame et sauce soja (la photo est à l'ail).
+{{mw-183-saute-douchi}} {{mw-183-saute-ail}}
 
 ## Technique
 La première friture saisit la chair et fixe le parfum de la carapace ; le sauté doit rester court.

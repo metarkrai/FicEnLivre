@@ -3,8 +3,13 @@ en_clair: Chicken marinated in yoghurt and spices, roasted very hot.
 resume: Chicken marinated in yoghurt, seared in the earthen oven of northern India.
 litteral: tandoor chicken
 legendes: The tandoor oven: p.90 | The chicken on the spit in the oven: p.90 | Tandoori chicken served: p.97
+legendes_photos: clay tandoors | baking in a tandoor | tandoori chicken
+
 ## The essentials
 The tandoor is a large jar-shaped earthen oven, used mainly in northern India: naan breads are stuck to its wall and the chicken hung inside. The heat radiates from all sides: skin seared and grilled, flesh tender.
+The tandoor (Punjabi ਤੰਦੂਰ) is a clay oven tied to Punjabi cooking; modern ones often have a steel casing. The pieces marinate in curd (dahi) and spices. The oven being open and the heat direct, this is not "covered" baking.
+{{mw-181-tandoors}} {{mw-181-tandoor}} {{mw-181-tandoori}}
+
 ## Technique
 The yoghurt tenderises the flesh and makes the spices cling. At home, a very hot oven with the meat on a rack replaces the tandoor, without equalling it.
 ## Simple recipe

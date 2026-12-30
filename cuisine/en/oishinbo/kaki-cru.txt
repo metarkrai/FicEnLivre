@@ -3,7 +3,7 @@ en_clair: Oyster eaten alive, just opened.
 resume: Oyster opened at the last moment, freshness decisive: a scent of the sea, with no fishy smell.
 litteral: raw oyster
 legendes: Raw oysters and lemon | Raw oysters on the shell: p.59 | Sake poured into a wine glass: p.59 | The oyster in hand: p.62 | The bottle of Chablis: p.62 | Unpasteurised yamahai junmai ginjō sake: p.66 | Raw oysters with lemon: p.147 | Raw oyster, tomato and tarragon sauce: p.190
-legendes_photos: oysters | Yamaoka's trip between Tokyo and Shima | raw oysters | Chablis grand cru | Montrachet | Corton-Charlemagne | Tengumai yamahai
+legendes_photos: oysters | Yamaoka's trip between Tokyo and Shima | raw oysters | Chablis grand cru | Montrachet | Corton-Charlemagne | Tengumai yamahai | raw oysters with lemon
 
 ## The essentials
 Oysters (カキ, kaki) are eaten steamed, pan-fried, deep-fried, or raw very soon after harvest: those of the Shima peninsula, eaten less than five hours out of the water, have a fresh sea aroma and a sweetness without fishiness, far from day-old oysters. Freshness is decisive.
@@ -17,6 +17,8 @@ Tightly closed, kept below 10 °C, cupped side down, opened at the last moment; 
 {{t20-huitre-crue-citron}} {{t16-huitre-main}}
 For those who find it too briny: a sauce of crushed, sieved raw tomato, a little chopped onion, white wine, lime juice, a pinch of chilli and tarragon, with the oyster served in a cup.
 {{t20-huitre-coupe-tomate}}
+{{mw-184-huitres-citron}}
+
 ## Sake or white wine
 A gourmet's view: a very pure sake (an unpasteurised yamahai junmai ginjō, say) beats a great Chablis, accused of bringing out the sea smell; likewise for caviar, fish roe and sashimi. Taste for yourself.
 {{t16-sake-bouteille}} {{t16-sake-verre-huitre}} {{t16-chablis}}

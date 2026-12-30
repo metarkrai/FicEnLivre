@@ -26,9 +26,13 @@ sources: https://www.maff.go.jp/j/pr/annual/pdf/toriryouri.pdf
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: 
 conservation: 
+photos: mw-182-horaku.jpg | un hōraku ; mw-182-horakuyaki.jpg | hōraku-yaki
+notes_mw: oui
 
 ## L'essentiel
 Le hōraku est un plat de terre cuite non émaillé, muni d'un couvercle. Le poulet y cuit enfermé : il garde son parfum, la peau devient fondante et les poireaux placés dessous boivent la graisse, ce qui en fait la meilleure garniture.
+Le hōraku (炮烙) est une terrine cuite sans émail, censée donner un goût plus « terreux » ; on la pose d'ordinaire sur le feu, et le personnage l'enfourne dans le tandoor pour chauffer de tous côtés. Le hōraku-yaki (炮烙焼き) range fruits de mer et châtaignes sur un lit de sel et d'aiguilles de pin : c'est peut-être l'idée du plat rival au sel.
+{{mw-182-horaku}} {{mw-182-horakuyaki}}
 
 ## Technique
 La fente entre plat et couvercle est fermée avec des bandes de papier japonais collées à la colle d'amidon. Sans ce joint, la vapeur et le parfum s'échappent. Une cocotte lutée d'un cordon de pâte farine-eau fait le même travail.

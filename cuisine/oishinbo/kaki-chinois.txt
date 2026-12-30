@@ -26,10 +26,15 @@ sources: https://delishkitchen.tv/recipes/163828265562145260 ; https://president
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: automne,hiver
 conservation:
+photos: mw-185-douchi.jpg | huîtres sautées au douchi ; mw-186-qingzheng.jpg | huîtres à la vapeur, à l'huile bouillante
+notes_mw: oui
 
 ## L'essentiel
 Les huîtres à la chinoise, sautées ou à la vapeur. Sautées : huîtres, poireau et gingembre au wok, avec du douchi (haricots noirs fermentés). À la vapeur à la cantonaise (qīng zhēng) : huîtres dans leur coquille mouillées de soja et de vin de Shaoxing, couvertes de poireau en fils et de coriandre, puis arrosées d'huile d'arachide bouillante ; cette version l'emporte en duel et ouvre volontiers un dîner après les plats froids.
 {{t20-huitre-saute}} {{t20-huitre-vapeur}} {{t26-huitres}}
+Le plat final est l'huître qīng zhēng : à la vapeur avec sauce soja, vin de Shaoxing, ciboule et coriandre, puis arrosée d'huile bouillante (油泼, yóu pō) qui fait jaillir les parfums.
+{{mw-185-douchi}} {{mw-186-qingzheng}}
+
 ## Technique
 Ne pas trop cuire, sinon la chair rétrécit. L'huile très chaude saisit les herbes et libère leur parfum ; le jus de la coquille se boit.
 {{t20-huitre-huile}}

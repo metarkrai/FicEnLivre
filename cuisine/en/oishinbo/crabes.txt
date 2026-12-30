@@ -3,11 +3,16 @@ en_clair: Matsuba, watarigani, Shanghai hairy crab, mud crab.
 resume: Four crabs compared: each has its supporters.
 litteral: crab
 legendes: Matsuba-gani: p.123 | Watarigani: p.124 | The claw of a mud crab: p.132 | Three cooked crabs: p.131 | The Shanghai crab: p.132
+legendes_photos: mud crab | matsuba crab | Shanghai crab | watari crab | drunken Shanghai crab | drunken watari crab | steamed Shanghai crabs | steamed mud crab | boiled matsuba crabs
+
 ## The essentials
 - **Matsuba-gani**: snow crab from the Hokuriku coast, caught in winter; fine, smooth flesh.
 - **Watarigani**: blue swimming crab, common in Japan; plenty of flesh with a frank taste.
 - **Shanghai crab** (mitten crab): small, famous in autumn for its very rich roe.
 - **Mud crab**: very big claws, dense flesh with a chestnut taste.
+The story's species: mud crab (Scylla serrata); matsuba or echizen (Chionoecetes opilio, snow crab); Shanghai mitten crab (Eriocheir sinensis); watari-gani or gazami (Portunus trituberculatus). Drunken crab (醉蟹, zui xie) is a live crab steeped in Chinese rice wine (老酒, lao jiu) and served raw: it is risky (parasites, bacteria), as the alcohol does not make it safe.
+{{mw-183-crabe-paletuvier}} {{mw-183-matsuba}} {{mw-183-shanghai}} {{mw-183-watari}} {{mw-183-ivre-shanghai}} {{mw-183-ivre-watari}} {{mw-183-vapeur-shanghai}} {{mw-183-vapeur-paletuvier}} {{mw-183-bouilli-matsuba}}
+
 ## Technique
 A crab spoils quickly after death: buy it alive. Matsuba is boiled; Shanghai and mud crabs are steamed.
 ## Good to know

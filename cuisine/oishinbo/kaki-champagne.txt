@@ -26,9 +26,13 @@ sources: https://www.spar.be/fr/print/pdf/node/3023 ; https://www.elle.be/fr/?p=
 verification: 2026-12-24 : tome 20 lu page par page ; recette recoupée avec les pages listées dans sources ; non testée en cuisine
 saison: hiver
 conservation: 
+photos: mw-185-champagne.jpg | huîtres pochées au sabayon de champagne ; mw-185-belon.jpg | des belons ; mw-186-crues-tomate.jpg | huîtres crues à la tomate ; mw-186-creme-caviar.jpg | pochées, crème et caviar
+notes_mw: oui
 
 ## L'essentiel
 On arrose les huîtres de champagne, on les tiédit à feu doux, puis leur jus rejoint une sauce à l'échalote montée au beurre. Elles retournent dans leur coquille et passent un instant sous le gril. Une variante remplace la sauce par une crème à l'orange surmontée de caviar.
+Kawachi prend des belons, huîtres plates et rondes de la rivière Bélon. La photo montre un sabayon au champagne, proche de la sauce du récit mais avec des jaunes d'œuf, qu'il n'emploie pas. Les plats rivaux : huîtres crues à la tomate et au vin blanc (avec oignon cru, piment et estragon, en verrines), et huîtres pochées à la crème et au caviar (avec jus d'orange et cerfeuil).
+{{mw-185-champagne}} {{mw-185-belon}} {{mw-186-crues-tomate}} {{mw-186-creme-caviar}}
 
 ## Technique
 Ne pas faire bouillir les huîtres : elles durcissent. Le gril ne sert qu'à colorer le dessus.
