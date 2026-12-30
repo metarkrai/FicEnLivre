@@ -2,6 +2,7 @@ nom: Rice
 en_clair: The central grain of the Japanese table.
 resume: The central grain of the Japanese table.
 legendes: The rice grain and its layers | Thai rice on the plate
+legendes_photos: rice watermill in Kanzaki | white and brown rice (different varieties)
 
 ## The essentials
 Short-grain sticky Japanese rice: plain ([[riz-nature]]), porridge ([[okayu]]), pounded ([[mochi]]) or fermented ([[sake]], [[su]]). Brown rice keeps its bran and germ; polishing removes them, and the bran is used for pickles.
@@ -9,3 +10,12 @@ Short-grain sticky Japanese rice: plain ([[riz-nature]]), porridge ([[okayu]]), 
 ## Technique
 Rinse, soak, cook covered, let steam. Long Thai rice is cooked differently: in plenty of water, drained, then steamed. A bad harvest brought a debate on importing [[riz-thai|Thai rice]]: first rejected, then rehabilitated.
 {{t49-riz-thai-assiette}}
+
+## The rice watermill
+In Kanzaki (Saga), as in a few other places in Japan, river water still mills rice: the wheel turns a horizontal shaft whose pegs lift upright pestles, which drop back onto the grain in pits.
+{{mw-102-moulin}}
+
+## Brown rice
+Brown rice (玄米, genmai) is unpolished: it keeps the nutritious bran and germ. Only the inedible hull is removed. Rice is polished because the oils in the bran make it spoil faster, and above all because white rice looks nicer, takes up water better and cooks more easily.
+{{mw-105-genmai}}
+

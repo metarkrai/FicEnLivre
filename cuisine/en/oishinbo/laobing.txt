@@ -3,10 +3,14 @@ en_clair: Layered Chinese flatbread with spring onion and sesame.
 resume: Layered Chinese flatbread with spring onion and sesame.
 litteral: flatbread cooked on iron
 legendes:  | Making the dough and resting it, Scattering leek on the dough | Shaping the dough | Flattening the dough | Browning the dough | Flour, spring onion and sesame oil | The dough rests under a cloth | Rolling the dough very thin | Sesame oil spread on | A pinch of salt | Finely chopped spring onion | Rolling into a tight log | Coiling like a snail | Flattening with the pin to the size of the pan | In the hot pan, on low heat | The golden flatbread, cut into wedges | Cross-section: the spiral layers
+legendes_photos: layered scallion pancake | mung bean lao piah
 
 ## The essentials
 A flaky Chinese flatbread: flour-and-water dough with sesame oil, salt and spring onion, rolled, coiled, flattened and pan-cooked. Crisp outside, soft inside; sesame and spring onion recall a Chinese pie (pai). A makeshift dish from what is left in the cellar when snowed in.
 {{t12-laobing-g11}} {{ds-049-large}} {{t12-laobing-g12}}
+The scallion pancake, attributed to Taiwan, is an unleavened lào bǐng (烙饼), rolled into layers then fried; it is more usually called cōng yóu bǐng (葱油饼), cōng zhuā bǐng (葱抓饼) or wō niú bǐng (蝸牛饼). The characters used in the story, 撈餅, mean something else: the Teochew "lao piah", a small flaky pastry with a sweet or savoury filling, sometimes used instead of mooncakes at the Mid-Autumn Festival.
+{{mw-111-congyoubing}} {{mw-111-laopiah}}
+
 ## The dough
 Flour and water (about 180 ml for 300 g) kneaded to earlobe firmness, rested 1 hour under a cloth: it relaxes and rolls very thin.
 {{t12-laobing-g1}} {{t12-laobing-g2}} {{ds-etape-0590}}

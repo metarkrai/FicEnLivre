@@ -23,9 +23,13 @@ resume: Curry où l'on fait mijoter des tronçons d'os de bœuf avec les légume
 note_interne: Chapitre 109 : réponse du restaurateur au défi du curry sans viande ordinaire. Jarret ou fémur de bœuf coupé en tronçons, cuit avec légumes et épices ; roux ajouté ensuite ; à la fin, la moelle seule est poussée hors de l'os et ajoutée. Le chapitre décrit un goût riche, comparable à un consommé. Pas de durée ni de dose lue.
 sources: 
 verification: Durée de cuisson et choix de l'os (jarret ou fémur) : recoupement avec une source de cuisine à faire.
+photos: mw-109-os-moelle.jpg | os à moelle ; mw-109-curry-moelle.jpg | curry à la moelle
+notes_mw: oui
 
 ## L'essentiel
 Au lieu de viande, on fait cuire des os à moelle de bœuf, coupés en tronçons, avec les légumes et les épices. La moelle, poussée hors de l'os juste avant la fin, fond dans la sauce et lui donne le corps et la profondeur d'un bouillon riche.
+La moelle vient des os coupés en tronçons, avant de passer dans le curry.
+{{mw-109-os-moelle}} {{mw-109-curry-moelle}}
 
 ## Technique
 - **L'os** : du jarret ou du fémur de bœuf, coupé par le boucher en tronçons de la hauteur d'un pouce ou plus.

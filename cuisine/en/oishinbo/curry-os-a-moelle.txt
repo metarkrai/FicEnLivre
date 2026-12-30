@@ -3,8 +3,13 @@ en_clair: Beef curry where the marrow is added at the end, for a very rich broth
 resume: A curry where sections of beef bone are simmered with vegetables and spices, then the marrow is pushed into the sauce at the end.
 litteral: bone marrow curry
 legendes: Marrow bones cut into sections | The curry served on rice
+legendes_photos: marrow bones | bone marrow curry
+
 ## The essentials
 Instead of meat, beef marrow bones cut into sections are cooked with vegetables and spices. The marrow, pushed out of the bone just before the end, melts into the sauce and gives it the body and depth of a rich stock.
+The marrow comes from bones cut into sections before going into the curry.
+{{mw-109-os-moelle}} {{mw-109-curry-moelle}}
+
 ## Technique
 - **The bone**: beef shin or femur, cut by the butcher into sections a thumb high or more.
 - **Cooking**: the bone simmers gently with the vegetables and spices before the roux is added.

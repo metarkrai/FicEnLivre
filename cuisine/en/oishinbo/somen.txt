@@ -2,6 +2,8 @@ nom: Somen (thin noodles) with salted plum sauce
 en_clair: Very thin hand-stretched wheat noodles, served ice cold.
 resume: Miwa somen, hand-stretched, matured in crates, tied before cooking and dipped in a salted plum broth.
 legendes: The dough coiled in the vat: p.165 | Stretching on rollers: p.165 | Stretching between two sticks: p.165 | Drying in the sun: p.166 | Maturing in crates: p.166 | Tying one end of the bundle: p.169 | Boiling in plenty of water: p.169 | Rinsing while holding the knot: p.169 | Cutting below the knot: p.169 | Little one-bite nests: p.169 | Sieved plum thinned with dashi: p.170 | Dipping in the sauce: p.170
+legendes_photos: hiyamugi
+
 ## The essentials
 Thread-thin wheat noodles, eaten cold in summer. The best are **hand-stretched** (tenobe) in winter, like those of Miwa, near Nara.
 ## Technique
@@ -10,6 +12,11 @@ Thread-thin wheat noodles, eaten cold in summer. The best are **hand-stretched**
 - Cooking tip: **tie one end of each bundle with a cotton thread**. The noodles stay parallel, are cut just below the knot and picked up without tangling.
 ## Good to know
 A hand-stretched noodle is smooth, glossy, cream coloured. Rinse it vigorously: this removes starch, salt and surface oil.
+
+## Hiyamugi
+Hiyamugi (冷麦), wheat noodles served cold, are a bit thicker than somen and thinner than udon.
+{{mw-110-hiyamugi}}
+
 ## Simple recipe
 ### Ingredients
 - 200 g somen (4 bundles) for 2

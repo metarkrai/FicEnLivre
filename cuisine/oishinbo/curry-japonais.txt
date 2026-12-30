@@ -23,7 +23,7 @@ resume: Curry épais lié à un roux de farine bien grillé, avec de la poudre d
 note_interne: Chapitres 108-109 : un vieux maître de judo veut ouvrir un stand de curry à Ginza. Le manga définit le curry japonais par son roux, fait de farine bien grillée, qui lie une sauce épaisse sur un riz rond collant ; en Asie du Sud-Est, le curry est fluide et le riz long, sec, cuit en deux eaux. Essais de curry sans viande : morue (en dehors de saison, sans graisse, trop de goût de poisson), atsuage (bon corps mais déjà vu), nama-fu (gluten de blé cru, vu dans la cuisine végétarienne des temples) revenu à l'huile. Baleine et sanglier cités comme trop chers ou difficiles à trouver. Aucune dose lue ; la recette est celle d'un curry maison courant.
 sources: 
 verification: Dosage de la recette reconstitué, non testé. Trucs lus sur planche : seulement le tiers de la poudre torréfié, le reste ajouté cru.
-photos: mw-039-curry.jpg | curry japonais au riz ; mw-039-roux.jpg | les cubes de roux
+photos: mw-039-curry.jpg | curry japonais au riz ; mw-039-roux.jpg | les cubes de roux ; mw-108-curry-porc.jpg | curry japonais au porc ; mw-108-rogan-josh.jpg | rogan josh d'agneau (Inde) ; mw-108-asam-pedas.jpg | kari de tête de poisson asam pedas ; mw-109-atsuage.jpg | atsuage ; mw-109-curry-atsuage.jpg | curry à l'atsuage ; mw-109-namafu.jpg | namafu ; mw-109-curry-namafu.jpg | curry au namafu ; mw-109-tara.jpg | filets de morue ; mw-109-curry-tara.jpg | curry de morue
 notes_mw: oui
 
 ## L'essentiel
@@ -41,6 +41,14 @@ Rond et collant pour la sauce épaisse. Pour un curry fluide à l'indienne, du r
 ## Styles
 Le curry d'hôtel à l'ancienne mise sur une poudre torréfiée, un bon bouillon et une sauce servie en saucière. Dans le Kansai, le riz déjà enrobé de sauce porte un œuf cru qu'on mélange à table : prenez un œuf très frais, ou cuisez-le pour les femmes enceintes, les jeunes enfants et les personnes fragiles.
 {{t24-jap-hotel}} {{t24-jap-oeuf}}
+
+## D'Inde au Japon
+Le curry japonais (カレー), épais et crémeux, avec de gros morceaux de viande et de légumes, sur du riz japonica, passe pour un plat bon marché. Il est venu par les Britanniques, qui avaient condensé les préparations indiennes en « poudre de curry ». En Inde, il n'y a pas un « curry » unique : chaque plat a son nom selon son épaisseur, son piquant et ses ingrédients, et se mange avec des galettes ou du riz basmati. Les curry d'Asie du Sud-Est, comme en Indonésie, mêlent influences indienne et chinoise, sont plus acidulés et fluides (parfois liés au lait de coco) et vont avec le riz jasmin.
+{{mw-108-curry-porc}} {{mw-108-rogan-josh}} {{mw-108-asam-pedas}}
+
+## Garnitures inattendues
+Au lieu de viande : tofu frit épais (厚あげ, atsuage), gluten de blé frais (生麩, namafu) ou morue (鱈, tara).
+{{mw-109-atsuage}} {{mw-109-curry-atsuage}} {{mw-109-namafu}} {{mw-109-curry-namafu}} {{mw-109-tara}} {{mw-109-curry-tara}}
 
 ## Recette simple
 ### Ingrédients

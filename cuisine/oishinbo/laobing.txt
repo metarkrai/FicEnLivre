@@ -21,10 +21,15 @@ planches: ds-049-large.jpg |; ds-etape-0590.jpg | Préparer la pâte et la laiss
 statut: à vérifier
 sources: https://animatetimes.com/news/details.php?id=1796284328
 resume: Galette chinoise feuilletée à la ciboule et au sésame.
+photos: mw-111-congyoubing.jpg | galette aux ciboules feuilletée ; mw-111-laopiah.jpg | lao piah aux haricots mungo
+notes_mw: oui
 
 ## L'essentiel
 Une galette chinoise feuilletée : pâte de farine et d'eau, huile de sésame, sel et ciboule, roulée, enroulée puis aplatie et cuite à la poêle. Surface croustillante, intérieur moelleux ; le sésame et la ciboule font penser à un pâté chinois (pai). Un plat de fortune, avec ce qu'il reste en cave quand on est bloqué par la neige.
 {{t12-laobing-g11}} {{ds-049-large}} {{t12-laobing-g12}}
+La galette aux ciboules, rattachée à Taïwan, est un lào bǐng (烙饼) sans levain, roulé en couches puis frit ; on l'appelle plutôt cōng yóu bǐng (葱油饼), cōng zhuā bǐng (葱抓饼) ou wō niú bǐng (蝸牛饼). Les caractères employés dans le récit, 撈餅, désignent autre chose : le « lao piah » teochew, petite pâtisserie fourrée, sucrée ou salée, à croûte feuilletée, qui remplace parfois le gâteau de lune à la fête de la mi-automne.
+{{mw-111-congyoubing}} {{mw-111-laopiah}}
+
 ## La pâte
 Farine et eau (environ 180 ml pour 300 g) pétries à la fermeté du lobe d'oreille, reposées 1 heure sous un linge : la pâte s'assouplit et s'étale très mince.
 {{t12-laobing-g1}} {{t12-laobing-g2}} {{ds-etape-0590}}

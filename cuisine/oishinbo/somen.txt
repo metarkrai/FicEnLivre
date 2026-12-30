@@ -24,6 +24,8 @@ resume: Les sōmen de Miwa, étirés à la main, mûris en caisse, noués avant 
 note_interne: Chapitre 涼風そうめん. Proportions de la sauce reconstituées. Le manga décrit un cœur creux comme le macaroni : non repris, non vérifié.
 sources: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/miwa_soumen.html ; https://macaro-ni.jp/55225 ; https://delishkitchen.tv/recipes/252389963746772190
 verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-110-hiyamugi.jpg | hiyamugi
+notes_mw: oui
 
 ## L'essentiel
 Nouilles de blé filiformes, mangées froides en été. Les meilleures sont **étirées à la main** (tenobe) l'hiver, comme celles de Miwa, près de Nara.
@@ -35,6 +37,10 @@ Nouilles de blé filiformes, mangées froides en été. Les meilleures sont **é
 
 ## À savoir
 Une nouille étirée à la main est lisse, brillante, de couleur crème. Rincez-la vigoureusement : on enlève ainsi l'amidon, le sel et l'huile de surface.
+
+## Le hiyamugi
+Le hiyamugi (冷麦), nouilles de blé servies froides, est un peu plus épais que le sōmen et plus fin que l'udon.
+{{mw-110-hiyamugi}}
 
 ## Recette simple
 ### Ingrédients

@@ -23,15 +23,23 @@ resume: Feuille d'or pur, sans goût ni réaction : on la pose sur le saké, le 
 note_interne: Chapitre : exposition sur l'or dans un grand magasin. Plats dorés servis dans un restaurant de dégustation : saké à la feuille d'or, wakame et pousses de bambou mijotés avec de la feuille d'or, sashimi et daurade (tai) à la vapeur. L'idée d'une bouilloire à thé en or (Ieyasu Tokugawa) : le fer de la bouilloire en fer se mêle au tanin et noircit le thé, alors que l'or ne change pas l'eau. Le chapitre ajoute que l'or ne se dissout que dans l'eau régale ; usage dentaire cité. Noms de plats non lus avec certitude.
 sources: 
 verification: Qualité alimentaire de la feuille d'or (pureté, carats) et usage en France à vérifier ; noms exacts de plats du chapitre non confirmés.
+photos: mw-104-or-sashimi.jpg | sashimi à la feuille d'or ; mw-104-service-or.jpg | le service à thé en or des Tokugawa
+notes_mw: oui
 
 ## L'essentiel
 L'or pur ne réagit avec presque rien : il n'a ni goût ni odeur, et passe dans le corps sans le changer. On l'emploie donc pour l'éclat, sur un plat, un dessert ou un verre de saké. La feuille est si fine qu'elle se déchire au moindre souffle.
+C'est de l'or véritable battu en feuille, sans aucun goût : il ne sert qu'à l'éclat.
+{{mw-104-or-sashimi}}
 
 ## Technique
 - On manipule la feuille avec une pince de bambou ou un pinceau sec, sans toucher avec les doigts mouillés.
 - On la pose sur un aliment légèrement humide ou huilé : elle accroche et se déchire en éclats.
 - Sur un sashimi, on la dépose sur la tranche de poisson juste avant de servir ; dans une soupe ou un mijoté, on la parsème en dernier pour qu'elle reste brillante.
 - Sur le saké : quelques éclats flottent à la surface, ce qui donne un effet de paillettes.
+
+## Le service à thé en or
+Les ustensiles de thé en or massif des Tokugawa, liés au mariage de Chiyohime, fille du troisième shogun Iemitsu, avec Mitsutomo, reprennent un service presque identique de Toyotomi Hideyoshi, qui recevait dans un salon de thé doré. Ils sont conservés au musée d'art Tokugawa de Nagoya.
+{{mw-104-service-or}}
 
 ## Recette simple
 ### Ingrédients

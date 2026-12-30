@@ -23,9 +23,13 @@ resume: Soupe miso au wakame où l'on verse du soja trempé et broyé (go) : les
 note_interne: Chapitre : même soja trempé et broyé que pour le yuba, mais mêlé à une soupe miso chaude, hors du feu à la limite de l'ébullition. Aucune durée ni quantité dans le chapitre. Ce que le chapitre dit des vertus nutritives du soja n'est pas repris.
 sources: 
 verification: Cuisson du soja cru : le go doit être bien cuit avant de servir ; durée à vérifier.
+photos: mw-107-gojiru.jpg | gojiru
+notes_mw: oui
 
 ## L'essentiel
 Le gojiru est une soupe miso où l'on verse du « go » (呉), du soja trempé et broyé avec son eau. À la chaleur, les protéines se rassemblent et montent en grumeaux légers à la surface : un tofu tout juste fait, nuageux et moelleux. Le goût est celui du soja, sucré et profond. Cuit dans un petit pot sur un réchaud de table, il se mange aussitôt, à la louche.
+Le gō (呉) est le soja broyé avec de l'eau ; filtré, il donnerait le lait de soja. Ajouté à la soupe miso, il fait le gojiru (呉汁).
+{{mw-107-gojiru}}
 
 ## Technique
 - **Le go** : on trempe le soja une nuit dans de l'eau, puis on le broie avec cette eau.

@@ -2,10 +2,14 @@ nom: Caviar served Russian style
 en_clair: Salted sturgeon eggs, served fresh on black bread, with iced vodka.
 resume: Caviar is served very fresh, with a spoon that does not distort its taste, on thin slices of black bread, with iced vodka.
 legendes: Caviar by the spoon, on black bread | The open tin, the bread in thin slices | Caviar and its accompaniments | Onion, egg white and yolk, black bread | Plain caviar by the spoon | A mock caviar with its garnishes: p.128
+legendes_photos: Petrossian caviar tins | a golden spoon | caviar on rye bread
 
 ## The essentials
 Caviar, lightly salted sturgeon eggs, is served Russian style, ice cold with vodka, on very thin slices of black bread: its fine saltiness stands out all the more as the bread is neutral and firm.
 {{t12-caviar-service-russe-g1}} {{t12-caviar-service-russe-g2}}
+Caviar, sturgeon roe lightly salted to preserve it and lift its flavour, is the very image of luxury. The brand shown is Petrossian, a French house run by an Armenian family. It is eaten with non-reactive spoons, gold or mother-of-pearl, or on rye bread.
+{{mw-104-petrossian}} {{mw-104-cuillere}} {{mw-104-seigle}}
+
 ## Technique
 - **The spoon**: iron and silver give a metallic taste; mother-of-pearl, horn or gold.
 - **The bread**: black rye, sliced very thin; a generous layer of caviar, without crushing the eggs.

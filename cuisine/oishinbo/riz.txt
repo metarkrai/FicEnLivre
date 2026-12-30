@@ -21,6 +21,8 @@ sources:
 resume: Le grain central de la table japonaise.
 
 planches: t36-riz-grain.jpg | Le grain de riz et ses enveloppes : p.167 ; t49-riz-thai-assiette.jpg | Le riz thaï dans l'assiette : p.72
+photos: mw-102-moulin.jpg | moulin à riz de Kanzaki ; mw-105-genmai.jpg | riz blanc et riz complet (de variétés différentes)
+notes_mw: oui
 
 ## L'essentiel
 Riz japonais à grain court, collant : cuit nature ([[riz-nature]]), en bouillie ([[okayu]]), pilé ([[mochi]]) ou fermenté ([[sake]], [[su]]). Le riz complet garde enveloppes et germe ; le polissage les retire, et le son sert aux légumes fermentés.
@@ -28,3 +30,12 @@ Riz japonais à grain court, collant : cuit nature ([[riz-nature]]), en bouillie
 ## Technique
 Rincer, tremper, cuire à couvert, laisser étuver. Le riz long thaï se cuit autrement : à grande eau, égoutté puis étuvé. Une mauvaise récolte, et l'importation du [[riz-thai|riz thaï]] est débattue : d'abord rejeté, puis réhabilité.
 {{t49-riz-thai-assiette}}
+
+## Le moulin à eau
+À Kanzaki (Saga), comme en quelques autres lieux du Japon, l'eau d'une rivière blanchit encore le riz : la roue fait tourner un arbre horizontal dont les ergots soulèvent des pilons verticaux, qui retombent sur le grain dans des cuvettes.
+{{mw-102-moulin}}
+
+## Le riz complet
+Le riz complet (玄米, genmai) est du riz non poli : il garde le son et le germe, riches en éléments nutritifs. Seule la balle, immangeable, est retirée. On polit le riz parce que les huiles du son le font rancir plus vite, et surtout parce que le riz blanc est plus beau, absorbe mieux l'eau et cuit plus facilement.
+{{mw-105-genmai}}
+

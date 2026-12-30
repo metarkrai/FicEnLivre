@@ -20,12 +20,15 @@ planches: t12-okayu-g1.jpg | Okayu en marmite de terre ; t12-okayu-g2.jpg | Moul
 statut: à vérifier
 sources: 
 resume: Riz cuit dans beaucoup d’eau.
-photos: mw-089-okayu.jpg | okayu
+photos: mw-089-okayu.jpg | okayu ; mw-102-okayu.jpg | okayu dans son pot de terre
+notes_mw: oui
 
 ## L'essentiel
 L'okayu est le gruau de riz japonais, doux et digeste, cousin du congee chinois (粥). Quand l'estomac est fatigué, on le mange chaud, mou et en petite quantité, sans plats forts ni gras ; on en prépare aussi pour réconforter quelqu'un après une journée difficile, dans une marmite de terre.
 {{t12-okayu-g1}} {{mw-089-okayu}}
 {{t31-okayu-riz}} {{t31-okayu-sel}} {{t58-okayu-marmite}} {{t12-okayu-g2}} {{t12-okayu-g3}}
+Très simple, chaud et léger (おカユ, « congee » en anglais dans certaines régions), c'est le plat type qu'on sert aux malades.
+{{mw-102-okayu}}
 
 ## Technique
 Cuire à feu très doux sans trop remuer. Un riz frais donne un okayu plus clair et plus parfumé : en été, le riz stocké prend vite une odeur de vieux, on le garde au froid ou on prend la dernière récolte. Un riz poli lentement à la meule d'un moulin à eau et séché au soleil chauffe moins qu'en machine rapide : l'amidon est mieux préservé.

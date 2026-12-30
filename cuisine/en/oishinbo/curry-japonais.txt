@@ -3,7 +3,7 @@ en_clair: Thick flour-bound curry served on sticky short-grain rice.
 resume: A thick curry bound with a well-browned flour roux and curry powder, served on sticky short-grain rice; its thick sauce sets it apart from the curries of India or Java.
 litteral: curry rice
 legendes: Japanese curry: rice and thick sauce | The thick sauce holds on the ladle | A ladle of curry on the rice | A piece of wheat gluten in the curry | Curry roux in blocks, powder and granules | Thick sauce over rice | Home-made roux: flour dropping into the pan | Old-style hotel curry in a sauce boat | Kansai-style curry rice with raw egg
-legendes_photos: Japanese curry rice | curry roux blocks
+legendes_photos: Japanese curry rice | curry roux blocks | Japanese pork curry | lamb rogan josh (India) | fish head asam pedas curry | atsuage | atsuage curry | namafu | namafu curry | cod fillets | cod curry
 
 ## The essentials
 Japanese curry (カレー), brought by the British, is rounder and milder than Indian curry. Its thick, smooth sauce, bound with a roux of toasted flour, coats sticky short-grain rice. The curries of India, Java or Thailand are thin and eaten with dry long-grain rice.
@@ -20,6 +20,14 @@ Short-grain and sticky for the thick sauce. For a thin Indian-style curry, long-
 ## Styles
 Old-fashioned hotel curry relies on toasted powder, good stock and sauce served in a sauceboat. In Kansai the rice, already coated in sauce, is topped with a raw egg mixed in at the table: use a very fresh egg, or cook it for pregnant women, young children and fragile people.
 {{t24-jap-hotel}} {{t24-jap-oeuf}}
+
+## From India to Japan
+Japanese curry (カレー), thick and creamy with big chunks of meat and vegetables on japonica rice, is seen as cheap food. It came through the British, who had boiled Indian cooking down to "curry powder". India has no single "curry": dishes are named by thickness, heat and ingredients, and eaten with flatbread or basmati rice. South-East Asian curries, as in Indonesia, mix Indian and Chinese influences, are more sour and thin (sometimes with coconut milk) and go with jasmine rice.
+{{mw-108-curry-porc}} {{mw-108-rogan-josh}} {{mw-108-asam-pedas}}
+
+## Unusual fillings
+Instead of meat: thick fried tofu (厚あげ, atsuage), fresh wheat gluten (生麩, namafu) or cod (鱈, tara).
+{{mw-109-atsuage}} {{mw-109-curry-atsuage}} {{mw-109-namafu}} {{mw-109-curry-namafu}} {{mw-109-tara}} {{mw-109-curry-tara}}
 
 ## Simple recipe
 ### Ingredients

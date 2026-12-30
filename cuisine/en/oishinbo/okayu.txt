@@ -2,12 +2,14 @@ nom: Okayu
 en_clair: Rice cooked in plenty of water.
 resume: Rice cooked in plenty of water.
 legendes: Okayu in an earthenware pot | Water mill polishing rice | Rice stored in a cold room | Seven-herb porridge | White porridge and its small side dishes | Crumbled beef with ginger | Hama-natto | Simmered butterbur stalks and clams | Simmered kombu cut into needles | Rice poured into the iron kettle | The bowl of okayu, with just salt | Sweet potato rice porridge: p.21 | Okayu in its earthenware pot | Raw rice poured into the stock: p.126 | Beaten egg poured in a thin stream: p.127 | Egg porridge in its clay pot: p.127
-legendes_photos: okayu
+legendes_photos: okayu | okayu in its clay pot
 
 ## The essentials
 Okayu is Japanese rice porridge, mild and digestible, cousin of Chinese congee (粥). For a tired stomach it is eaten hot, soft and in small amounts, with nothing strong or fatty; it is also made to comfort someone after a hard day, in an earthen pot.
 {{t12-okayu-g1}} {{mw-089-okayu}}
 {{t31-okayu-riz}} {{t31-okayu-sel}} {{t58-okayu-marmite}} {{t12-okayu-g2}} {{t12-okayu-g3}}
+Very plain, warm and light (おカユ, called congee in some English-speaking regions), it is the typical food for the sick.
+{{mw-102-okayu}}
 
 ## Technique
 Cook over very low heat without much stirring. Fresh rice gives a paler, more fragrant okayu: in summer stored rice soon smells stale, so keep it cold or use the latest harvest. Rice polished slowly on a water-mill stone and sun-dried heats less than in a fast machine: the starch is better preserved.

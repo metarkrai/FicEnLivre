@@ -23,10 +23,15 @@ resume: Le caviar se sert très frais, avec une cuillère qui ne le fausse pas, 
 note_interne: Chapitre : exposition sur l'or ; le caviar est servi à la russe avec une cuillère en or (manche en forme d'esturgeon), parce que les autres métaux changent le goût. Esturgeons de la mer Caspienne. Vodka et pain noir en fines tranches. Le chapitre insiste sur le tas généreux de caviar sur le pain. Pas de quantité, pas de marque retenue.
 sources: 
 verification: Cuillère : nacre, corne ou os plutôt que métal courant, à confirmer avec une source d'épicerie fine.
+photos: mw-104-petrossian.jpg | boîtes de caviar Petrossian ; mw-104-cuillere.jpg | une cuillère dorée ; mw-104-seigle.jpg | caviar sur pain de seigle
+notes_mw: oui
 
 ## L'essentiel
 Le caviar, œufs d'esturgeon doucement salés, se sert à la russe glacé, avec de la vodka, sur de très fines tranches de pain noir : le salé fin ressort d'autant mieux que le pain est neutre et ferme.
 {{t12-caviar-service-russe-g1}} {{t12-caviar-service-russe-g2}}
+Le caviar, œufs d'esturgeon légèrement salés pour les conserver et en relever le goût, est l'image même du luxe. La maison montrée est Petrossian, marque française d'une famille arménienne. On le sert avec des cuillères inertes, en or ou en nacre, ou sur du pain de seigle.
+{{mw-104-petrossian}} {{mw-104-cuillere}} {{mw-104-seigle}}
+
 ## Technique
 - **La cuillère** : fer et argent donnent un goût métallique ; nacre, corne ou or.
 - **Le pain** : noir de seigle, tranché très fin ; couche de caviar généreuse, sans écraser les œufs.

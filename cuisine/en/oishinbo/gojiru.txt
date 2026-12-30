@@ -3,8 +3,13 @@ en_clair: Miso soup into which soaked, ground soybeans are poured, rising in lig
 resume: Wakame miso soup into which soaked, ground soybeans (go) are poured: the proteins rise to the surface in light curds, like a puffed tofu.
 litteral: ground soybean soup
 legendes: Pouring the ground soybeans into the soup | The curds rise to the surface | On the table stove, just under the boil | Wakame gojiru in a bowl
+legendes_photos: gojiru
+
 ## The essentials
 Gojiru is a miso soup into which "go" (呉) is poured: soybeans soaked and ground with their water. With heat, the proteins gather and rise as light curds: a just-made tofu, cloudy and soft. The taste is that of soybean, sweet and deep. Cooked in a small pot on a table stove, it is eaten at once, with a ladle.
+Gō (呉) is soybeans ground with water; strained, it would give soy milk. Added to miso soup it makes gojiru (呉汁).
+{{mw-107-gojiru}}
+
 ## Technique
 - **The go**: soak the soybeans overnight in water, then grind them with that water.
 - **The soup**: a seaweed and miso broth, with wakame. Pour the go into the hot soup, stirring gently.

@@ -22,7 +22,7 @@ statut: à vérifier
 sources: 
 resume: 
 conservation: se garde longtemps
-photos: mw-022-senbei.jpg | Senbei ; mw-022-kakimochi.jpg | Kakimochi ; mw-022-arare.jpg | Hina-arare
+photos: mw-022-senbei.jpg | Senbei ; mw-022-kakimochi.jpg | Kakimochi ; mw-022-arare.jpg | Hina-arare ; mw-103-senbei-shoyu.jpg | senbei au shōyu ; mw-103-norimaki.jpg | norimaki senbei ; mw-103-arare.jpg | arare ; mw-103-shiso.jpg | senbei au shiso
 notes_mw: oui
 
 ## L'essentiel
@@ -34,6 +34,8 @@ Grillées une à une sur le charbon, retournées, badigeonnées de shōyu, vendu
 ## La famille
 D'autres goûts : enroulées de nori, au shiso. Les kakimochi (かきもち) se font presque de même avec du riz gluant ; selon la taille, on parle de kakimochi (comme un senbei), d'okaki (おかき, format biscuit apéritif, le plus courant) ou d'arare (あられ, plus petits, plus souvent frits). Les hina-arare, colorés, accompagnent la fête des poupées.
 {{t12-senbei-shoyu-g2}} {{mw-022-kakimochi}} {{mw-022-arare}}
+Autres variétés : le norimaki senbei, garni d'une feuille de nori, les petits arare de la taille d'un pop-corn, et le senbei au shiso, qui porte une feuille entière (ou du shiso haché dans la pâte).
+{{mw-103-senbei-shoyu}} {{mw-103-norimaki}} {{mw-103-arare}} {{mw-103-shiso}}
 
 ## Recette simple
 ### Ingrédients

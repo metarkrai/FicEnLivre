@@ -1,7 +1,7 @@
 nom: Hand-grilled shoyu senbei
 en_clair: Grilled over charcoal and brushed.
 legendes: Turning on the charcoal grill | Brushing with shoyu | The charcoal grill, turning one by one | Other flavours: seaweed, shiso, arare | Basket of senbei in the window
-legendes_photos: Senbei | Kakimochi | Hina-arare
+legendes_photos: Senbei | Kakimochi | Hina-arare | soy sauce senbei | norimaki senbei | arare | shiso senbei
 
 ## The essentials
 Senbei (煎餅, せんべい) are crackers of ordinary rice (uruchi): rice pounded into dough, chilled, grilled and brushed with soy sauce; they can be very hard. With so few ingredients the quality of the soy sauce shows at once: a good one brings out the taste of the rice.
@@ -12,6 +12,8 @@ Grilled one by one over charcoal, turned, brushed with shōyu, sold the same day
 ## The family
 Other flavours: wrapped in nori, or with shiso. Kakimochi (かきもち) are made much the same way with glutinous rice; by size they are kakimochi (like a senbei), okaki (おかき, snack size, the most common) or arare (あられ, smaller, more often fried). Coloured hina-arare go with the Doll Festival.
 {{t12-senbei-shoyu-g2}} {{mw-022-kakimochi}} {{mw-022-arare}}
+Other kinds: norimaki senbei wrapped in nori, popcorn-sized arare, and shiso senbei, topped with a whole leaf (or with chopped shiso in the dough).
+{{mw-103-senbei-shoyu}} {{mw-103-norimaki}} {{mw-103-arare}} {{mw-103-shiso}}
 
 ## Simple recipe
 ### Ingredients

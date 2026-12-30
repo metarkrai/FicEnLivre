@@ -21,6 +21,8 @@ planches: ds-005-large.jpg |; ds-etape-0444.jpg | Préparer la sauce du gratin; 
 statut: à vérifier
 sources: 
 resume: Pellicule formée sur le lait de soja chaud.
+photos: mw-107-yuba.jpg | le yuba que l'on tire ; mw-107-awayuki.jpg | awayukikan
+notes_mw: oui
 
 ## L'essentiel
 La peau qui se forme à la surface du lait de soja chaud, levée à la baguette, fraîche ou séchée. Spécialité de Kyoto et Nikkō, douce et riche, tout le goût du soja.
@@ -28,6 +30,9 @@ La peau qui se forme à la surface du lait de soja chaud, levée à la baguette,
 ## La fabrication
 Soja trempé une nuit, broyé, et lait tout juste fait chauffé sur un petit réchaud : un lait déjà refroidi puis réchauffé forme mal la peau.
 {{t12-yuba-g3}}
+Pour le tofu, on trempe et broie le soja puis on ajoute du nigari ; pour le yuba (湯葉), pas de nigari : on chauffe doucement et les protéines forment d'elles-mêmes des films en surface. Tiré tout frais, c'est le hikiage yuba (引き上げ湯葉). Les grumeaux d'une peau mal prise rappellent l'awayukikan (淡雪羹), gelée très tendre de blancs d'œufs battus et de kanten.
+{{mw-107-yuba}} {{mw-107-awayuki}}
+
 ## Frais ou séché
 Frais (nama-yuba) : avec wasabi et shoyu, ou quelques gouttes de sauce soja nature ; au shabu-shabu (voir [[gomoku-shabu-shabu]]). Séché : réhydraté en soupe ou mijoté.
 {{t61-nama-yuba}} {{t53-nama-yuba}}
