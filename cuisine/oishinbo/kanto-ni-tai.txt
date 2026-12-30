@@ -23,10 +23,15 @@ resume: Boulettes de daurade frites mijotées longuement dans un dashi clair ave
 note_interne: Fiche tirée du jeu DS (recette n°89) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 3 pers.) ; les étapes sont reformulées.  Le jeu situait l'histoire au tome 35 : elle est au tome 16, ch. 144 (corrigé le 25/12/2026).
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°89
 verification: 
+photos: mw-144-boulettes.jpg | les boulettes, reconstituées par un lecteur
+notes_mw: oui
 
 ## L'essentiel
 Des boulettes de daurade dans un oden : la chair hachée au couteau puis broyée au [[suribachi|suribachi]] jusqu'à devenir collante, avec sel, jus de gingembre, œuf et ciboule ; boulettes de 4-5 cm frites à 170 °C, glissées dans un dashi de kombu et de bonite au shoyu clair, mirin, saké et sel, avec le poulpe. Un plat se juge au plaisir de l'invité.
 {{t16-oden-donabe}} {{ds-089-large}}
+Les boulettes de daurade (鯛の揚げ団子) sont frites puis mijotées en kantō-daki.
+{{mw-144-boulettes}}
+
 ## Technique
 La chair ferme de la daurade est longue à broyer : la hacher d'abord au couteau ; plus on prend de temps, plus la texture est agréable.
 {{t16-daurade-filet}} {{t16-daurade-hacher}} {{t16-daurade-suribachi}} {{t16-daurade-friture}} {{ds-etape-0228}} {{ds-etape-0229}} {{ds-etape-0230}} {{ds-etape-0231}} {{ds-etape-0232}} {{ds-etape-0233}}

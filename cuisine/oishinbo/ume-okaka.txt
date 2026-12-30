@@ -24,9 +24,13 @@ resume: Une cuillerée acide et fumée posée sur le riz, roulée dans une feuil
 note_interne: Quantités reconstruites, non testées.
 sources: https://delishkitchen.tv/recipes/140537681208672755
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-149-ume-okaka.jpg | ume okaka sur riz
+notes_mw: oui
 
 ## L'essentiel
 Des prunes salées maison, hachées et pétries avec du katsuobushi. On en met sur le riz et on roule dans du nori grillé ; certains émiettent le nori dedans.
+L'okaka (梅オカカ) est du katsuobushi mêlé de sauce soja ; on peut l'enrouler dans du nori grillé avec le riz, ou y mêler le nori émietté.
+{{mw-149-ume-okaka}}
 
 ## Recette simple
 ### Ingrédients

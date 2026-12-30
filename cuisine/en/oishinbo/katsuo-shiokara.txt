@@ -2,10 +2,14 @@ nom: Aged bonito shiokara
 en_clair: Salted and fermented bonito innards and flesh.
 resume: A condiment from western Izu, very salty and powerful, presented after fifteen years of keeping.
 legendes: Aged bonito shiokara: p.199 | Bonito shiokara on rice: p.125
+legendes_photos: bonito shiokara on rice
 
 ## The essentials
 Bonito shiokara grows round with the years: a guest's treasure may be fifteen years old, bought at Matsuzaki (western Izu). A touch is enough on piping hot rice; it ranks among dishes of the heart.
 {{t16-katsuo-shiokara}} {{t61-shiokara-riz}}
+The story's (カツオの塩辛) comes from Matsuzaki, in western Izu.
+{{mw-149-shiokara}}
+
 ## Good to know
 **No recipe**: fermenting fish guts at home risks parasites, bacteria and histamine. Buy from a maker and respect the date; keeping it 15 years is not advice.
 

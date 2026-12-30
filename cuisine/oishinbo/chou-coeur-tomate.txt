@@ -24,9 +24,13 @@ resume: La partie qu’on jette, sucrée et croquante, servie en éventail avec 
 note_interne: Non testé.
 sources: manga (aucune recette publiée trouvée)
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-146-chou-video.jpg | à gauche le chou farci à la laitance, à droite les cœurs de chou à la tomate
+notes_mw: oui
 
 ## L'essentiel
 Le vainqueur du duel du chou : de très bons choux cultivés sans pesticides, dont le cœur est aussi sucré qu'un fruit. On le sert cru, en fins bâtonnets, avec de la tomate mûre crue tamisée.
+Ces plats d'artisan n'ont guère de photos ; le vidéaste Umami Kitchen (うまみキッチン) les a refaits en vidéo, avec en face le rouleau de chou à la laitance de fugu en dashi.
+{{mw-146-chou-video}}
 
 ## Technique
 Ne rien masquer : la coupe régulière et la sauce sans cuisson suffisent.

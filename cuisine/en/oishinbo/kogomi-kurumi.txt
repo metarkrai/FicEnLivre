@@ -2,10 +2,14 @@ nom: Kogomi with walnut (fern fiddleheads)
 en_clair: Young fern fiddleheads dressed with a walnut cream.
 resume: A mountain dish from Iwate: fern fiddleheads bound with crushed walnuts.
 legendes: Kogomi fern fiddleheads: p.174 | Kogomi with walnut: p.174 | Mountain dishes of Iwate: p.173 | Japanese wild walnuts: p.175 | Cracking the very hard shell: p.175 | The well-filled inside: p.175 | Angelica shoots and fiddleheads with walnut: p.128
+legendes_photos: kogomi with walnut paste | raw fiddleheads: kogomi and zenmai
 
 ## The essentials
 In spring kogomi fiddleheads (ostrich fern) are picked and salted for the year, then desalted and mixed with Japanese walnuts crushed in a mortar: there, "walnut taste" means "delicious". A mountain dish of Iwate; with angelica-tree buds (tara no me), as ohitashi under walnut sauce, their bitterness is much liked.
 {{t16-kogomi-plat}} {{t16-plats-iwate}} {{t43-sansai-kurumi}}
+Raw kogomi (コゴミ) is easily mistaken for young zenmai (ゼンマイ) fiddleheads, as one character does.
+{{mw-148-kogomi}} {{mw-148-crosses}}
+
 ## Technique
 Hardly bitter, the fiddlehead is briefly blanched; crushed walnut becomes a cream that coats it.
 {{t16-kogomi-pousses}} {{t16-onigurumi}} {{t16-onigurumi-casser}} {{t16-onigurumi-coupe}}

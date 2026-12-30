@@ -24,15 +24,25 @@ resume: Des saucisses qui tiennent sans liant ni colorant : du bon porc et du se
 note_interne: Le récit avance que le nitrite est cancérigène et que les polyphosphates privent l’organisme de calcium : affirmations non reprises comme faits. Sel 1,8-2 % (le tome retient 2 %). Recette non testée.
 sources: https://dubocalalassiette.fr/blog/fabriquer-des-saucisses-de-porc/ ; https://dubocalalassiette.fr/blog/saucisse-fraiche-cuisson/ ; https://www.anses.fr/fr/content/la-trichinellose
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-141-wiener.jpg | wieners ; mw-142-kielbasa.jpg | kiełbasa wiejska, saucisse polonaise ; mw-142-fumee.jpg | de la fumée liquide ; mw-142-shozankan.jpg | les saucisses sans additifs
+notes_mw: oui
 
 ## L'essentiel
 Un couple qui fête ses 50 ans de mariage ne retrouve plus le goût des saucisses d'autrefois. La réponse du tome : du porc de qualité, du sel, des aromates, et un vrai fumage au bois, sans liant ni fixateur de couleur.
+Il s'agit ici de la saucisse en boyau : wiener ou saucisse de Vienne, à peu près la Francfort (certains réservent ce nom au tout porc, la Vienne mêlant porc et bœuf). Une charcuterie fumée polonaise, la kiełbasa, semble aussi avoir inspiré le récit.
+{{mw-141-wiener}} {{mw-142-kielbasa}}
 
 ## Technique
 Le sel dissout une partie des protéines de la viande : en malaxant longtemps la chair salée, elle devient collante et se lie toute seule. Le tome teste 4 % de sel (beaucoup trop salé) puis retient environ 2 %.
 
 ## À savoir
 La liste d'ingrédients des saucisses du commerce peut comporter liants (polyphosphates), fixateur de couleur (nitrite), conservateurs, amidon et exhausteurs : le récit les critique vivement. Sans fixateur, la saucisse cuite est grise et non rose, ce qui est normal. Porc : cuisson à cœur à 71 °C. Ne fumez pas à froid à la maison : la saucisse fraîche n'est pas un produit sec.
+Les nitrites, qui avivent la couleur, sont liés au risque de cancer : à limiter. Les polyphosphates ne nuiraient aux os qu'à des doses excessives. La fumée liquide est de la fumée de bois condensée, puis filtrée : elle donne le même goût, conserve un peu moins bien, et débarrasse d'une partie des composés cancérogènes du fumage, contrairement à ce que le récit laisse entendre.
+{{mw-142-fumee}}
+
+## La maison du récit
+Isawa Heiichi (伊澤平一, écrit 伊沢 dans le manga) présidait alors la société Katsuyama, brasseur officiel de Sendai. Le restaurant du récit, Seiyōken (精養軒), n'a pas été retrouvé sous ce nom ; la société tenait le Shōzankan (勝山館), qui servait des saucisses sans additifs. Le restaurant a fermé, une boutique les vend encore.
+{{mw-142-shozankan}}
 
 ## Recette simple
 ### Ingrédients

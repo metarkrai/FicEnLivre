@@ -24,9 +24,13 @@ resume: Le navet frotté au sel puis baigné de jus de vigne sauvage, devenu rou
 note_interne: Substitution et quantités inventées, non testées.
 sources: manga (geste) ; aucune recette publiée consultée
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-146-yamabudo.jpg | raisins yamabudō ; mw-146-jus.jpg | jus de yamabudō ; mw-148-navet-yamabudo.jpg | navet au jus de yamabudō, pâte de noix ; mw-148-onigurumi.jpg | noix onigurumi
+notes_mw: oui
 
 ## L'essentiel
 Le plat qui renverse le duel : navet légèrement salé, mariné dans du jus de yamabudō (vigne sauvage du Japon) d'Iwate, tranché fin et surmonté de noix sauvages broyées. Trois douceurs : navet, raisin, noix.
+Le yamabudō (山ぶどう, « raisin de montagne »), rouge, très acide et amer, sert surtout en jus ou en vin ; c'est une spécialité du Tōhoku. La noix onigurumi (鬼グルミ, « noix d'ogre ») est une autre espèce que la noix commune : on dit qu'elle tient son nom de sa coque très dure, ou de deux petites « cornes » sur le cerneau.
+{{mw-146-yamabudo}} {{mw-146-jus}} {{mw-148-navet-yamabudo}} {{mw-148-onigurumi}}
 
 ## Technique
 Le sel fait sortir l'eau, le jus acide prend sa place et colore la chair.

@@ -24,9 +24,13 @@ resume: Six radis japonais et ce qu'on en fait.
 note_interne: 
 sources: 
 verification: 2026-12-25, tome 35 japonais lu page par page ; non recoupé en ligne
+photos: mw-149-sakurajima.jpg | daikons de Sakurajima
+notes_mw: oui
 
 ## L'essentiel
 Le manga en présente plusieurs au marché de gros de Tokyo. Venu de Chine par la Corée, le [[daikon-frais|daikon]] compte aujourd'hui plus de cent variétés.
+Le daikon de Sakurajima (桜島大根) est énorme et rond.
+{{mw-149-sakurajima}}
 
 ## Technique
 - **Aokubi** (collet vert) : le plus courant, issu surtout du miyashige d'Aichi.

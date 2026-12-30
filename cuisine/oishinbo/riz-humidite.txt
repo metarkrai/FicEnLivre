@@ -24,9 +24,13 @@ resume: Un grain trop sec ou trop poli se fend au trempage et cuit en bouillie :
 note_interne: Chapitre 145 déduit.
 sources: https://www.maff.go.jp/j/syouan/keikaku/soukatu/okome_summary/02/charact_eristic_03.html
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-145-polisseuse.jpg | polisseuse à riz domestique ; mw-145-fissures.jpg | grains fissurés, gonflés à l'eau ; mw-145-bouillie.jpg | riz pâteux issu de grains fissurés
+notes_mw: oui
 
 ## L'essentiel
 Un riz poli à la maison donne soudain un bol pâteux. Cause : resté longtemps dans son sac près d'une source de chaleur, il avait séché. Au trempage, il a absorbé l'eau trop vite et s'est fissuré.
+La polisseuse domestique, peu connue hors du Japon, use par frottement la couche externe du grain : elle retire le son, et peut aussi rafraîchir un riz blanc dont la surface a vieilli.
+{{mw-145-polisseuse}} {{mw-145-fissures}} {{mw-145-bouillie}}
 
 ## Technique
 La couche d'aleurone (糊粉層), épaisse sur le riz complet, mince sur le riz blanc, freine l'entrée de l'eau. Après lavage, égouttez dans une passoire et regardez : beaucoup de grains fendus annoncent un riz pâteux.

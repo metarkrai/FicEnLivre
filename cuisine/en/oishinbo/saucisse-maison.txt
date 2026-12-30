@@ -2,12 +2,24 @@ nom: Home-made sausages without additives
 en_clair: Minced pork, salt and aromatics, stuffed, smoked then poached.
 resume: Sausages that hold without binder or colouring: good pork and salt, kneaded at length.
 legendes: Polish sausage, mash and pickled cabbage: cover | Grilled sausages and a mug: cover | The piping hot sausage that bursts between the teeth: p.13 | Plate of sausages at the brasserie: p.14 | Black pig carcasses: p.41 | The meat to mince: p.42 | Salt weighed on the meat: p.42 | Through the mincer: p.42 | Onion, garlic and seasonings: p.42 | Filling the casing with a stuffer: p.43 | The shaped sausages: p.43 | Into the smoker: p.43 | Poaching before tasting: p.43 | Weighing salt to adjust: p.44 | The finished sausages: p.45 | Traditional wood smoking: p.29 | Shop sausages and their ingredient list: p.26
+legendes_photos: wieners | kiełbasa wiejska, Polish country sausage | liquid smoke | additive-free sausages
+
 ## The essentials
 A couple celebrating 50 years of marriage can no longer find the taste of the sausages of old. The volume's answer: good pork, salt, aromatics and real wood smoking, with no binder or colour fixative.
+This means sausage in a casing: wiener or Vienna sausage, much the same as a frankfurter (some keep that name for all pork, Vienna mixing pork and beef). A smoked Polish sausage, kiełbasa, also seems to have inspired the story.
+{{mw-141-wiener}} {{mw-142-kielbasa}}
+
 ## Technique
 Salt dissolves part of the meat's protein: by kneading the salted flesh at length, it turns sticky and binds by itself. The volume tries 4 % salt (far too salty) then settles on about 2 %.
 ## Good to know
 The ingredient list of shop sausages may include binders (polyphosphates), colour fixative (nitrite), preservatives, starch and flavour enhancers: the story criticises them sharply. Without fixative, a cooked sausage is grey not pink, which is normal. Pork: cook through to 71 °C. Do not cold-smoke at home: a fresh sausage is not a dried product.
+Nitrites, which brighten colour, are linked to cancer risk: limit them. Polyphosphates would only harm bones at excessive doses. Liquid smoke is wood smoke condensed and filtered: same taste, somewhat weaker preservation, with part of smoking's carcinogenic compounds removed, contrary to what the story suggests.
+{{mw-142-fumee}}
+
+## The house in the story
+Isawa Heiichi (伊澤平一, written 伊沢 in the manga) then headed the Katsuyama company, official brewer of Sendai. The story's restaurant, Seiyoken (精養軒), cannot be found under that name; the company ran the Shozankan (勝山館), which served additive-free sausages. The restaurant has closed, a shop still sells them.
+{{mw-142-shozankan}}
+
 ## Simple recipe
 ### Ingredients
 - 1 kg pork, lean and fat mixed (shoulder and jowl, ask the butcher)

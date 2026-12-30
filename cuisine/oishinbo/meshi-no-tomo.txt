@@ -24,9 +24,13 @@ resume: Sardines séchées, pickles, algues, prune salée : la liste des compagn
 note_interne: 
 sources: manga
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-149-dokaben.jpg | dokaben ; mw-149-bento-isotherme.jpg | boîte isotherme à étages ; mw-149-shiozake.jpg | saumon salé ; mw-149-furuzuke.jpg | concombre furuzuke ; mw-149-furikake.jpg | furikake ; mw-149-kinzanji.jpg | miso de Kinzanji ; mw-149-gingembre.jpg | gingembre au vinaigre de prune ; mw-149-daikon-miso.jpg | daikon au miso ; mw-149-tsukudani.jpg | tsukudani de kombu
+notes_mw: oui
 
 ## L'essentiel
 Le dernier récit fait défiler les accompagnements : mezashi (petites sardines séchées), vieux concombre en saumure, furikake, gingembre au vinaigre de prune, shiokara, miso de Kinzan, tsukudani (mijoté sucré-salé), prune salée, saumon salé, radis râpé.
+Le dokaben (ドカベン) est la grande boîte en aluminium pleine de riz avec peu de garnitures, image de l'ouvrier du bâtiment (土方, dokata), à côté de la boîte isotherme à étages plus moderne. Parmi les compagnons du riz cités : saumon salé (塩鮭, shiozake), concombre furuzuke (古漬, saumuré très longtemps), furikake (ふりかけ), miso de Kinzanji (きんざん寺味噌) de Yuasa (Wakayama), aux légumes en morceaux et mangé tel quel, gingembre au vinaigre de prune, daikon au miso et tsukudani (ツクダニ) de kombu.
+{{mw-149-dokaben}} {{mw-149-bento-isotherme}} {{mw-149-shiozake}} {{mw-149-furuzuke}} {{mw-149-furikake}} {{mw-149-kinzanji}} {{mw-149-gingembre}} {{mw-149-daikon-miso}} {{mw-149-tsukudani}}
 
 ## Technique
 Peu de quantité, beaucoup de goût : le riz frais fait le reste.

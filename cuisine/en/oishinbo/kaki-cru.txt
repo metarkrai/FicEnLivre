@@ -3,7 +3,7 @@ en_clair: Oyster eaten alive, just opened.
 resume: Oyster opened at the last moment, freshness decisive: a scent of the sea, with no fishy smell.
 litteral: raw oyster
 legendes: Raw oysters and lemon | Raw oysters on the shell: p.59 | Sake poured into a wine glass: p.59 | The oyster in hand: p.62 | The bottle of Chablis: p.62 | Unpasteurised yamahai junmai ginjō sake: p.66 | Raw oysters with lemon: p.147 | Raw oyster, tomato and tarragon sauce: p.190
-legendes_photos: oysters | Yamaoka's trip between Tokyo and Shima
+legendes_photos: oysters | Yamaoka's trip between Tokyo and Shima | raw oysters | Chablis grand cru | Montrachet | Corton-Charlemagne | Tengumai yamahai
 
 ## The essentials
 Oysters (カキ, kaki) are eaten steamed, pan-fried, deep-fried, or raw very soon after harvest: those of the Shima peninsula, eaten less than five hours out of the water, have a fresh sea aroma and a sweetness without fishiness, far from day-old oysters. Freshness is decisive.
@@ -20,6 +20,9 @@ For those who find it too briny: a sauce of crushed, sieved raw tomato, a little
 ## Sake or white wine
 A gourmet's view: a very pure sake (an unpasteurised yamahai junmai ginjō, say) beats a great Chablis, accused of bringing out the sea smell; likewise for caviar, fish roe and sashimi. Taste for yourself.
 {{t16-sake-bouteille}} {{t16-sake-verre-huitre}} {{t16-chablis}}
+Among the bottles shown: three grand cru whites, Chablis, Montrachet and Corton-Charlemagne, and a Tengumai yamahai (山廃) daiginjo, a method where rice and koji are not thoroughly mashed and yeast comes in naturally.
+{{mw-143-huitres}} {{mw-143-chablis}} {{mw-143-montrachet}} {{mw-143-corton}} {{mw-143-tengumai-yamahai}}
+
 ## Good to know
 Raw oysters can cause food poisoning. In Japan only those labelled 生食用 ("for raw eating") are eaten raw, others must be cooked; in France, stick to fresh oysters of controlled origin, by the date shown. Children, pregnant women, the elderly and the immunocompromised should avoid raw shellfish.
 

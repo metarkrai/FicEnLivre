@@ -2,8 +2,13 @@ nom: Ume okaka: salted plum and bonito
 en_clair: Chopped umeboshi with bonito flakes.
 resume: A sour, smoky spoonful set on rice, rolled in a sheet of nori.
 legendes: Plum chopped with bonito, with nori: p.200
+legendes_photos: ume okaka on rice
+
 ## The essentials
 Home-made salted plums, chopped and kneaded with katsuobushi. Some is put on rice and rolled in toasted nori; others crumble the nori into it.
+Okaka (梅オカカ) is katsuobushi mixed with soy sauce; wrap it with rice in toasted nori, or mix shredded nori into it.
+{{mw-149-ume-okaka}}
+
 ## Simple recipe
 ### Ingredients
 - 4 umeboshi

@@ -2,8 +2,13 @@ nom: All-malt beer
 en_clair: Beer made only of malt, hops, water and yeast.
 resume: The beer for the sausages of old: no rice, maize or starch, rounder and more fragrant.
 legendes: Sausages and beer: p.25 | The label lists rice and corn starch: p.33
+legendes_photos: Yebisu beer | mugs of beer
+
 ## The essentials
 In the volume, ordinary Japanese beers add rice, maize or starch to the malt, which makes them lighter. An "all malt" beer, German style, has more body.
+Yebisu (ヱビス), from Sapporo, is brewed to German rules, with no rice, corn or added starch. The story mostly targets Japanese "dry" beers, highly attenuated, launched in 1987 by Asahi Super Dry and now mainstream.
+{{mw-142-yebisu}} {{mw-141-chopes}}
+
 ## Technique
 Read the label: "100% malt" (麦芽100%) or a list limited to malt, hops, water and yeast.
 ## Good to know

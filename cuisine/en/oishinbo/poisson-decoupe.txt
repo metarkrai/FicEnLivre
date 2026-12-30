@@ -2,7 +2,7 @@ nom: Fish: killing, cutting and sashimi
 en_clair: From live fish to sashimi: killing, filleting, slicing, marinating.
 resume: All the raw fish and cutting techniques, together.
 legendes: Ikejime: The spike to the head | Ikejime: Cut at the tail | Ikejime: Bleeding | Ikezukuri (sashimi from a live fish): Sashimi compared | Ikezukuri (sashimi from a live fish): Filleting | Cutting sashimi (yanagiba): Blade drawn: clean cut | Cutting sashimi (yanagiba): Blade pushed: crushed cut | Matsukawa-zukuri: The tightened skin | Matsukawa-zukuri: The matsukawa-zukuri platter | Bled and unbled sea bass: p.124 | Matsukawa: boiling water over gauze, then iced water | Sea bream skin, tightened | Yanagiba and the thinner fugu knife | A live sea bream: p.130 | The spike in one blow: p.131 | The knife slid in through the gill: p.131 | The fish under ice, no fresh water: p.132 | Opening the sea bass with a knife | Sea bass sashimi on the platter
-legendes_photos: ikejime sea bass | uncut sea bass (taken as nojime)
+legendes_photos: ikejime sea bass | uncut sea bass (taken as nojime) | tuna tataki
 
 ## The essentials
 The fish gestures: killing (ikejime), filleting in three, slicing sashimi, iced-water rinsing (arai), scalded skin (matsukawa-zukuri) and a few tricks.
@@ -40,6 +40,10 @@ Raw fish: buy fish meant to be eaten raw and treated against [[anisakis]]. Neith
 
 ## Drawing the blade for elastic flesh
 For very firm flesh such as [[fugu]], slice in one stroke by drawing a long thin blade, and adjust thickness to each fish.
+
+## Tataki
+Tataki (たたき) here means minced raw fish, much like tartare; there is another, unminced tataki, common in fish cookery.
+{{mw-144-tataki}}
 
 ## Glossary
 - 締める (しめる) to kill, to firm

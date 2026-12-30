@@ -24,7 +24,7 @@ note_interne: Fiche regroupant 9 anciennes fiches techniques (ikejime, ikezukuri
 sources: Lever les filets en trois : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Retirer le boyau de la crevette : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007) ; Thon mariné au soja : jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007)
 verification: regroupement du 08/12/2026, contenus d'origine non revérifiés
 notes_mw: oui
-photos: mw-117-ikejime.jpg | bar tué en ikejime ; mw-117-nojime.jpg | bar sans entaille (présenté comme nojime)
+photos: mw-117-ikejime.jpg | bar tué en ikejime ; mw-117-nojime.jpg | bar sans entaille (présenté comme nojime) ; mw-144-tataki.jpg | tataki de thon
 
 ## L'essentiel
 Les gestes du poisson : abattage (ikejime), levée en trois filets, coupe du sashimi, lavage à l'eau glacée (arai), peau ébouillantée (matsukawa-zukuri), et quelques tours de main.
@@ -62,6 +62,10 @@ Poisson cru : prendre un poisson destiné à l'être et traité contre l'[[anisa
 
 ## Tirer la lame pour les chairs élastiques
 Pour une chair très ferme comme celle du [[fugu]], on tranche d’un seul geste en tirant une lame longue et fine, et on adapte l’épaisseur à chaque poisson.
+
+## Le tataki
+Le mot tataki (たたき) désigne ici un hachis de poisson cru, proche d'un tartare ; il existe un autre tataki, non haché, courant en cuisine du poisson.
+{{mw-144-tataki}}
 
 ## Lexique
 - 締める (しめる) abattre, raffermir

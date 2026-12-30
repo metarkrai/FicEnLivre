@@ -24,10 +24,15 @@ resume: Condiment de l’ouest d’Izu, très salé et puissant, présenté apr�
 note_interne: Garde de 15 ans non vérifiée.
 sources: manga
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-149-shiokara.jpg | shiokara de bonite sur riz
+notes_mw: oui
 
 ## L'essentiel
 Le shiokara de bonite, qui devient rond avec les années : un trésor d'invité peut avoir quinze ans, acheté à Matsuzaki (ouest d'Izu). Une pointe suffit sur le riz brûlant ; il compte parmi les plats du cœur.
 {{t16-katsuo-shiokara}} {{t61-shiokara-riz}}
+Celui du récit (カツオの塩辛) vient de Matsuzaki, dans l'ouest d'Izu.
+{{mw-149-shiokara}}
+
 ## À savoir
 **Pas de recette** : fermenter des entrailles de poisson à la maison expose aux parasites, aux bactéries et à l'histamine. L'acheter à un fabricant et respecter sa date ; une garde de 15 ans n'est pas un conseil.
 

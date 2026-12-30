@@ -24,9 +24,13 @@ resume: Trois ingrédients pétris à cru : un miso de trois ans, beaucoup de ci
 note_interne: Proportions reconstruites, non testées.
 sources: https://cookpad.com/recipe/717845 ; https://delishkitchen.tv/recipes/186865255584891985
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-149-negimiso.jpg | negi miso
+notes_mw: oui
 
 ## L'essentiel
 L'arme secrète du héros : un miso de trois ans au soja sans pesticides, du long poireau japonais (negi) haché très fin et une montagne de katsuobushi. Meilleur après un jour de repos.
+Le negi miso (ネギミソ) se mêle de katsuobushi ; le miso employé est le Hoshiroku (星六) de Niigata.
+{{mw-149-negimiso}}
 
 ## Recette simple
 ### Ingrédients

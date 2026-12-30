@@ -24,9 +24,13 @@ resume: Croûte craquante, huître juteuse : le plat fétiche d’un petit resta
 note_interne: Temps de friture indicatif, non testé ; la température à cœur prime.
 sources: https://www.fukushihoken.metro.tokyo.jp/shokuhin/noro/files/NVmanual-f4_r05.pdf
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-143-kakifry.jpg | kaki furai
+notes_mw: oui
 
 ## L'essentiel
 Le patron d'un yōshokuya (restaurant de plats occidentaux adaptés au Japon) doute face à un grand chef français. Son kakifry prouve que ce plat de quartier, bien frit, vaut la haute cuisine. Servi avec chou émincé, citron, sauce worcestershire épaisse ou tartare.
+Les huîtres panées frites (カキフライ, kaki furai) se servent souvent avec une sauce tartare.
+{{mw-143-kakifry}}
 
 ## Technique
 Juste cuit : assez pour être sûr, pas au point de rétrécir l'huître. Séchez bien les huîtres avant de paner pour que la croûte tienne.

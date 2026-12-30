@@ -25,7 +25,7 @@ sources:
 verification: 
 saison: automne, hiver, printemps
 conservation: à consommer tout de suite
-photos: mw-044-huitres.jpg | des huîtres ; mw-044-carte.jpg | le trajet de Yamaoka entre Tokyo et Shima
+photos: mw-044-huitres.jpg | des huîtres ; mw-044-carte.jpg | le trajet de Yamaoka entre Tokyo et Shima ; mw-143-huitres.jpg | huîtres crues ; mw-143-chablis.jpg | Chablis grand cru ; mw-143-montrachet.jpg | Montrachet ; mw-143-corton.jpg | Corton-Charlemagne ; mw-143-tengumai-yamahai.jpg | Tengumai yamahai
 notes_mw: oui
 
 ## L'essentiel
@@ -43,6 +43,9 @@ Pour qui la trouve trop iodée : une sauce de tomate crue écrasée et passée, 
 ## Saké ou vin blanc
 Un avis de gastronome : un saké très pur (junmai ginjō yamahai non pasteurisé, par exemple) vaut mieux qu'un grand chablis, accusé de faire ressortir l'odeur de mer ; de même pour le caviar, les œufs de poisson et le sashimi. À goûter.
 {{t16-sake-bouteille}} {{t16-sake-verre-huitre}} {{t16-chablis}}
+Parmi les bouteilles montrées : trois grands crus blancs, Chablis, Montrachet et Corton-Charlemagne, et un Tengumai daiginjō yamahai (山廃), méthode où l'on ne brasse pas à fond le riz et le kōji et où les levures viennent naturellement.
+{{mw-143-huitres}} {{mw-143-chablis}} {{mw-143-montrachet}} {{mw-143-corton}} {{mw-143-tengumai-yamahai}}
+
 ## À savoir
 Les huîtres crues peuvent provoquer des intoxications. Au Japon, seules celles étiquetées 生食用 (« à consommer crues ») se mangent crues, les autres doivent être cuites ; en France, s'en tenir aux huîtres fraîches de provenance contrôlée, à la date indiquée. Enfants, femmes enceintes, personnes âgées ou immunodéprimées évitent les coquillages crus.
 

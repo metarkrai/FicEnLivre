@@ -24,9 +24,13 @@ resume: Le navet présenté entier, farci d’une pâte de champignons de Paris 
 note_interne: Quantités et durée reconstruites, non testées.
 sources: manga ; aucune recette publiée consultée
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-147-navet-farci.jpg | navet farci, refait par un lecteur ; mw-147-cremini.jpg | champignons crémini
+notes_mw: oui
 
 ## L'essentiel
 La « Carte Ultime » évide le navet, le remplit de champignons broyés travaillés au beurre et à la crème, puis le cuit dans un bouillon clair d'os de veau et de bœuf maigre.
+Le « mushroom » (マッシュルーム) désigne au Japon le champignon de Paris (Agaricus bisporus) ; la pâte brune du récit indique la variété brune, crémini. Le navet évidé est mijoté dans un fond de veau.
+{{mw-147-navet-farci}} {{mw-147-cremini}}
 
 ## Technique
 Bouillon léger, proche d'un premier dashi, pour ne pas couvrir le navet. Les champignons noircissent à la cuisson : un peu de citron limite ce défaut.

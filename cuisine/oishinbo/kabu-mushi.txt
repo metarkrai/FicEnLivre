@@ -24,9 +24,13 @@ resume: Navet râpé raffermi à la vapeur et nappé d’un dashi épaissi : dou
 note_interne: Version à la farine de riz = manga ; blanc d’œuf = recettes publiées. Non testé.
 sources: https://www.maff.go.jp/j/seisan/ryutu/engei/IYFV2021/IYFV2021_menu/2_128.html ; https://www.mitsubishielectric.co.jp/club-me/knowledge/washoku03/13kabu/recipes03.html
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-148-navet-rape.jpg | navet râpé
+notes_mw: oui
 
 ## L'essentiel
 Dans le tome, le navet râpé est lié à la farine de riz, pris à la vapeur puis couvert d'un bouillon de bonite et kombu épaissi au kuzu. Jugement : très fin, mais on perd la forme et le croquant du navet.
+Le navet est râpé, pressé en cube, cuit à la vapeur et nappé d'un dashi lié.
+{{mw-148-navet-rape}}
 
 ## Technique
 Égouttez la pulpe sans la presser à sec. La version la plus répandue lie avec un blanc d'œuf monté, pour une texture légère.

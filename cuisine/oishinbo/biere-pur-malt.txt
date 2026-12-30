@@ -24,9 +24,13 @@ resume: La bière des saucisses d’autrefois : sans riz, maïs ni amidon, plus 
 note_interne: 
 sources: manga (étiquettes)
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-142-yebisu.jpg | la bière Yebisu ; mw-141-chopes.jpg | des chopes de bière
+notes_mw: oui
 
 ## L'essentiel
 Dans le tome, les bières japonaises courantes ajoutent au malt du riz, du maïs ou de l'amidon, ce qui les rend plus légères. Une bière « tout malt », à l'allemande, a davantage de corps.
+La Yebisu (ヱビス), de Sapporo, est brassée selon les règles allemandes, sans riz, maïs ni amidon ajouté. Le récit vise surtout les bières « dry » japonaises, très atténuées, lancées en 1987 par l'Asahi Super Dry et devenues courantes.
+{{mw-142-yebisu}} {{mw-141-chopes}}
 
 ## Technique
 Lisez l'étiquette : « 100 % malt » (麦芽100%) ou une liste limitée à malt, houblon, eau et levure.

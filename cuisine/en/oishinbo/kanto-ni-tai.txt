@@ -2,10 +2,14 @@ nom: Fried sea bream balls, Kanto-ni
 en_clair: Oden of sea bream balls, daikon, octopus, chikuwa and grilled tofu.
 resume: Fried sea bream balls simmered long in a clear dashi with daikon, octopus and chikuwa.
 legendes:  | Chopping and grinding the sea bream | Seasoning and making the filling |  | Frying the filling | Adjusting the dashi, Simmering the ingredients |  | Filleting: p.86 | Chopping the flesh with a knife: p.87 | Grinding in the suribachi: p.87 | Frying the balls: p.87 | The balls in the pot: p.88
+legendes_photos: the balls, recreated by a reader
 
 ## The essentials
 Sea bream balls in an oden: the flesh chopped by knife then ground in a [[suribachi|suribachi]] until sticky, with salt, ginger juice, egg and spring onion; 4-5 cm balls fried at 170 °C and slipped into a kombu and bonito dashi with light shoyu, mirin, sake and salt, with octopus. A dish is judged by the guest's pleasure.
 {{t16-oden-donabe}} {{ds-089-large}}
+Sea bream balls (鯛の揚げ団子) are fried then simmered kanto-daki style.
+{{mw-144-boulettes}}
+
 ## Technique
 Firm bream flesh is slow to grind: chop it first; the longer you take, the nicer the texture.
 {{t16-daurade-filet}} {{t16-daurade-hacher}} {{t16-daurade-suribachi}} {{t16-daurade-friture}} {{ds-etape-0228}} {{ds-etape-0229}} {{ds-etape-0230}} {{ds-etape-0231}} {{ds-etape-0232}} {{ds-etape-0233}}

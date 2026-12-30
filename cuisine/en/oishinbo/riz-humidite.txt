@@ -3,8 +3,13 @@ en_clair: Why over-dry rice gives a pasty bowl.
 resume: A grain too dry or too polished cracks in soaking and cooks to mush: rice is to be kept like a fresh product.
 litteral: living rice
 legendes: Home rice polisher: p.99 | Rice turned pasty: p.106 | Where water enters the grain: p.111 | Grains cracked in soaking: p.111 | Cooking according to grain moisture: p.112 | Brown, half-polished and white rice: p.113 | Rice with distinct grains: p.115
+legendes_photos: home rice polisher | cracked grains, soaked | mushy rice from cracked grains
+
 ## The essentials
 Rice polished at home suddenly gives a pasty bowl. Cause: left a long time in its bag near a heat source, it had dried out. In soaking, it absorbed water too fast and cracked.
+The home rice polisher, little known outside Japan, abrades the grain's outer layer: it removes the bran and can also refresh white rice whose surface has gone stale.
+{{mw-145-polisseuse}} {{mw-145-fissures}} {{mw-145-bouillie}}
+
 ## Technique
 The aleurone layer (糊粉層), thick on brown rice, thin on white, slows the entry of water. After washing, drain in a sieve and look: many cracked grains announce pasty rice.
 ## Good to know

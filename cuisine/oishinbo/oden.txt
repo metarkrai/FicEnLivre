@@ -21,10 +21,15 @@ statut: à vérifier
 sources: 
 planches: t16-oden-bac.jpg | Bac à oden : p.71; t16-oden-poulpe.jpg | Brochettes de poulpe : p.74; t32-oden-grand-bac.jpg | Grand bac à oden et ses nombreux ingrédients : p.29; t32-oden-rechauds.jpg | Réchauds à oden, servis avec du chameshi (riz au thé) : p.63; t32-oden-kanto.jpg | Daikon, pâtes de poisson et rouleau de kombu : p.63; t32-oden-assiette-poulpe.jpg | Assiette d'oden avec un tentacule de poulpe : p.25
 resume: Pot-au-feu japonais au dashi léger.
+photos: mw-144-oden.jpg | le bac à oden ; mw-144-saezuri.jpg | saezuri ; mw-144-tako.jpg | poulpe ; mw-144-goboten.jpg | gobōten
+notes_mw: oui
 
 ## L'essentiel
 Daikon, œuf, konnyaku, tofu frit et pâtes de poisson mijotent doucement. Dans la région d'Osaka on l'appelle souvent kantō-ni (« mijoté du Kantō ») ; une origine cantonaise du mot est avancée sans preuve. On y trouvait le saezuri, la langue de [[kujira|baleine]].
 {{t32-oden-grand-bac}} {{t16-oden-bac}}
+Au Kansai, l'oden (おでん) s'appelle kantō-daki (かんと煮). L'origine du nom est disputée : certains, au Kansai, la font venir non du Kantō mais du Guangdong (Canton). On y met notamment daikon, konjac, pâtes de poisson, boulettes, langue de baleine (さえずり, saezuri), poulpe et gobōten (ゴボ天, bardane enrobée de pâte de poisson frite, qui n'est pas une tempura).
+{{mw-144-oden}} {{mw-144-saezuri}} {{mw-144-tako}} {{mw-144-goboten}}
+
 ## Technique
 Précuire le daikon ; ne jamais faire bouillir fort. La marmite idéale est en [[nabe-oden-cuivre|cuivre martelé]].
 ## Garnitures et goûts

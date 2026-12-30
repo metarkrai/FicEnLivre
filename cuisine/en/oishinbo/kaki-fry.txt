@@ -2,8 +2,13 @@ nom: Kakifry (breaded fried oysters)
 en_clair: Oysters coated in Japanese breadcrumbs and fried.
 resume: Crackling crust, juicy oyster: the signature dish of a small restaurant of Japanese-style Western cooking.
 legendes: A fried oyster: p.49 | Plate of fried oysters: p.68 | Tartare sauce: p.68 | The juicy inside: p.68
+legendes_photos: kaki furai
+
 ## The essentials
 The owner of a yōshokuya (restaurant of Western dishes adapted to Japan) doubts himself before a great French chef. His kakifry proves that this neighbourhood dish, well fried, is worth haute cuisine. Served with shredded cabbage, lemon, thick Worcestershire sauce or tartare.
+Breaded fried oysters (カキフライ, kaki furai) are often served with tartar sauce.
+{{mw-143-kakifry}}
+
 ## Technique
 Just cooked: enough to be safe, not so much that the oyster shrinks. Dry the oysters well before coating so the crust holds.
 ## Good to know

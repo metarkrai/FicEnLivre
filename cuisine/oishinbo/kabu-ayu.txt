@@ -24,9 +24,13 @@ resume: Rien que le navet et un bouillon d’ayu (petit poisson de rivière) gri
 note_interne: Quantités reconstruites, non testées.
 sources: manga ; aucune recette publiée consultée
 verification: tome 16 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-147-navet-dashi.jpg | navets entiers au dashi ; mw-147-kabu.jpg | navets kabu ; mw-147-dashi-ayu.jpg | dashi d'ayu
+notes_mw: oui
 
 ## L'essentiel
 L'autre camp mise sur la simplicité : un navet cuit dans un dashi tiré d'ayu grillés puis séchés (yakiboshi), délicat et parfumé.
+Le navet japonais (カブ, kabu) est d'un blanc pur, moins croquant que d'autres variétés. Ici il mijote entier dans un dashi d'ayu séché.
+{{mw-147-navet-dashi}} {{mw-147-kabu}} {{mw-147-dashi-ayu}}
 
 ## Technique
 Un bouillon de poisson doux et net souligne le navet sans l'écraser.
