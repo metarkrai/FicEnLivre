@@ -2,8 +2,13 @@ nom: Bluefin tuna simmered with ginger
 en_clair: Leftover sashimi cooked in soy, sake and ginger.
 resume: Leftover sashimi becomes an accompaniment to rice.
 legendes: Leftover tuna simmered with ginger: p.188
+legendes_photos: tuna marinated in soy
+
 ## The essentials
 Unfinished lean tuna sashimi is cooked at once with soy, sake and ginger.
+Leftover tuna sashimi marinated in soy (with sake and ginger) can then be simmered.
+{{mw-140-thon}}
+
 ## Good to know
 Cook leftovers without delay, kept cold.
 ## Simple recipe

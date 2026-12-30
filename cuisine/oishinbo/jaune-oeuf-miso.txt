@@ -24,9 +24,13 @@ resume: Le jaune cru posé entre deux gazes dans du miso devient ambré, ferme e
 note_interne: 
 sources: macaro-ni.jp/101520 (2 à 4 jours) ; cookpad.com/recipe/3150048 (gaze et creux) ; anses.fr (salmonellose)
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-133-jaunes.jpg | jaunes en cours de marinade ; mw-133-jaune.jpg | jaune mariné au miso
+notes_mw: oui
 
 ## L'essentiel
 L'entrée de la « Carte Suprême » : des jaunes déposés dans des creux au-dessus d'une couche de miso, couverts d'une gaze puis d'une seconde couche. Prêts le troisième jour. Le plat est banal au Japon ; le récit attribue sa réussite aux produits.
+Le jaune mariné au miso (卵の黄身の味噌漬け, tamago no kimi no misozuke) est un plat de la cuisine familiale japonaise, connu de tous.
+{{mw-133-jaunes}} {{mw-133-jaune}}
 
 ## Technique
 Un miso trop doux ou trop astringent ne convient pas : le récit mélange un miso rouge de deux ans, net, et un miso blanc pour une douceur à peine perceptible, tous deux de soja cultivé sans pesticides.

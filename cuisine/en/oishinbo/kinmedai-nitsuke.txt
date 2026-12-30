@@ -2,10 +2,14 @@ nom: Kinme simmered in soy
 en_clair: Fatty red fish poached in a sake, mirin and soy liquid.
 resume: A fatty fish, head included, simmered briefly in a sweet-salty liquid.
 legendes: Simmered kinme, head included: p.120 | Simmered alfonsino: p.149 | Fish placed in boiling broth: p.43
+legendes_photos: simmered kinme
 
 ## The essentials
 Kinme (alfonsino, a red fish with big eyes), nicely fatty, suits short simmering, head and all: a simple dish of canteen and home, served at farewell meals.
 {{t15-kinme-nitsuke-plat}} {{t47-kinme}}
+"Kinme" is short for kinmedai (金目鯛); soy simmering is nitsuke (煮つけ).
+{{mw-137-kinme}}
+
 ## Technique
 Put the fish into the liquid already boiling: the surface sets, juices stay in and it does not smell; started cold, it would lose its taste into the liquid. Cover with a paper disc resting on the liquid.
 {{t54-nitsuke}}

@@ -2,10 +2,14 @@ nom: Lobster: freshness, sashimi and ginger stir-fry
 en_clair: A shellfish whose smell betrays its freshness; head and legs are stir-fried.
 resume: A strong smell signals a shellfish that is no longer fresh; fresh, it smells of almost nothing.
 legendes: Lobster served in San Francisco: p.171 | Australian lobster as sashimi: p.178 | Heads and legs stir-fried with ginger: p.182 | Lobster sautéed with ginger and spring onion
+legendes_photos: Fisherman's Wharf | lobster thermidor | lobster sashimi | Chinese stir-fried lobster
 
 ## The essentials
 The "shellfish" smell some hate comes mostly from decay, which starts soon after death: a perfectly fresh lobster wins over a child put off by a dubious one. The tail is eaten as sashimi (soy and wasabi), head and legs stir-fried Chinese style with spring onion and ginger; spiny lobster too is stir-fried with leek and ginger.
 {{t15-homard-bouilli}} {{t15-homard-sashimi}} {{t15-homard-saute}} {{t37-homard-negi}}
+The story's setting, San Francisco's Fisherman's Wharf, is an old fishing port turned tourist spot (sea lions at Pier 39). Lobster is eaten there as thermidor, sashimi or Chinese stir-fry.
+{{mw-139-wharf}} {{mw-139-thermidor}} {{mw-139-homard-sashimi}} {{mw-139-homard-saute}}
+
 ## Good to know
 Buy live or frozen. Sashimi needs absolute freshness and is not for fragile people.
 

@@ -21,7 +21,7 @@ statut: à vérifier
 sources: 
 resume: Pâte de soja fermentée et salée.
 conservation: se garde longtemps
-photos: mw-036-miso.jpg | le miso
+photos: mw-036-miso.jpg | le miso ; mw-134-miso-rouge.jpg | miso rouge de soja Enrei (Toyama) ; mw-134-miso-blanc.jpg | miso blanc d'Akita
 notes_mw: oui
 
 ## L'essentiel
@@ -31,6 +31,10 @@ Le miso (味噌) est une pâte de soja cuit et salé, fermentée au [[koji]] de 
 Du soja japonais, de préférence sans pesticide, trempé, cuit, refroidi, mêlé au kōji et au sel, mis en cuve sous un poids plus d'un an. Une maturation rapide sur un soja médiocre se gâte vite, malgré le sel, et demande conservateurs et additifs.
 ## En cuisine
 L'ajouter en fin de cuisson, hors ébullition, pour garder l'arôme.
+
+## Rouge et blanc
+Le miso rouge (赤味噌, aka-miso) est fait presque entièrement de soja ; le miso blanc (白味噌, shiro-miso) peut contenir du riz ou de l'orge, qui l'adoucissent. Le hatchō miso (八丁味噌), miso rouge né au village de Hatchō à Okazaki, est fait à 100 % de soja et passe pour la forme la plus pure.
+{{mw-134-miso-rouge}} {{mw-134-miso-blanc}}
 
 ## Lexique
 - 味噌 (miso) pâte de soja fermenté

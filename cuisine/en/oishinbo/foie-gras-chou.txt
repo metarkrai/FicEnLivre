@@ -2,8 +2,12 @@ nom: Foie gras steamed in a cabbage leaf
 en_clair: Fresh foie gras wrapped in cabbage and steamed.
 resume: Overcooked, foie gras in cabbage turns dry: everything is decided to the second at the centre.
 legendes: Foie gras wrapped in a cabbage leaf: p.81 | Cut: overcooked, the liver is dry: p.83
+legendes_photos: foie gras in cabbage leaf
+
 ## The essentials
 Raw foie gras is wrapped in a cabbage leaf then steamed. The dish in the story fails: the cabbage, blanched too long, has lost its crunch and taste; the steaming, too long, has dried the liver.
+{{mw-135-foie-chou}}
+
 ## Technique
 Blanch the cabbage very briefly, as it will cook again. Stop the steam when the centre of the liver is just warm to hot.
 ## Good to know

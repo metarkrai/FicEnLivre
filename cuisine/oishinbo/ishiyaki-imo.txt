@@ -24,6 +24,8 @@ resume: La friandise d’hiver vendue dans la rue : une cuisson lente sur pierre
 note_interne: Vertus : propos du récit.
 sources: macaro-ni.jp/91316 ; delishkitchen.tv/recipes/476508395495490689 ; allabout.co.jp/gm/gc/384938 (feu très doux)
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-136-kintoki.jpg | Kintoki ; mw-136-norin.jpg | Nōrin 1 ; mw-136-anno.jpg | annō-imo ; mw-136-ishiyaki.jpg | patates cuites sur pierres chaudes ; mw-136-charrette.jpg | un marchand et sa charrette
+notes_mw: oui
 
 ## L'essentiel
 Les patates douces entières cuisent sur un lit de cailloux chauffés. La chaleur monte lentement : les enzymes ont le temps de changer l'amidon en sucre, et la peau grille. Au Japon, des vendeurs passent en charrette ou en camionnette en criant leur marchandise.
@@ -33,6 +35,15 @@ Entière, avec la peau, à chaleur douce. Coupée et bouillie, elle perd une par
 
 ## À savoir
 Variétés montrées : Kintoki (chair dorée et farineuse), Kōgen 14 (ronde, peu fibreuse), Nōrin 1 (celle des années de disette d'après-guerre). Elles apportent fibres et vitamine C. En France : patate douce à chair ferme, de 6 à 8 cm de diamètre.
+
+## Les variétés
+Les patates douces (さつま芋) portent souvent le nom de leur région suivi d'un numéro. La Kintoki (金時), ou Naruto-kintoki (鳴門金時), vient de Naruto, à Tokushima ; la Nōrin 1 (農林一号), de Chiba. La « Kōgen 14 » (高原十四号) du récit est introuvable ; la Kōkei 14 (高系十四号) existe mais ne correspond pas. L'annō-imo (安納芋), trapue, ressemble à la description.
+L'amidon protégerait bien la vitamine C de la chaleur, comme le dit le récit.
+{{mw-136-kintoki}} {{mw-136-norin}} {{mw-136-anno}} {{mw-136-ishiyaki}}
+
+## Le slogan des marchands
+Sur les charrettes, depuis l'époque d'Edo : 九里四里うまい十三里半 (kuri yori umai jūsanri han). À la lettre « 9 ri et 4 ri, bon comme 13 ri et demi » (le ri est une ancienne distance) ; à l'oreille « meilleur que les châtaignes » (栗よりうまい), 9 + 4 faisant 13, et le demi en plus.
+{{mw-136-charrette}}
 
 ## Recette simple
 ### Ingrédients
@@ -57,3 +68,4 @@ Une partie des vendeurs venait du Tōhoku, travailler à la ville pendant l'hive
 ## Lexique
 - 石焼き芋 (いしやきいも) patate cuite sur pierres
 - さつま芋 (さつまいも) patate douce
+- 石焼きいも (いしやきいも) patate douce sur pierres

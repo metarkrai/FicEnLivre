@@ -2,7 +2,7 @@ nom: Miso
 en_clair: Fermented, salted soybean paste.
 resume: Fermented, salted soybean paste.
 litteral: (proper word, original meaning uncertain)
-legendes_photos: miso
+legendes_photos: miso | red miso of Enrei soybeans (Toyama) | white miso from Akita
 
 ## The essentials
 Miso (味噌) is a paste of cooked, salted soybeans fermented with rice, barley or soybean [[koji]]. It is best known through miso soup but goes into many other dishes. White: short fermentation, mild; red: long, strong.
@@ -11,6 +11,10 @@ Miso (味噌) is a paste of cooked, salted soybeans fermented with rice, barley 
 Japanese soybeans, preferably pesticide-free, soaked, cooked, cooled, mixed with kōji and salt, and pressed under a weight in a vat for more than a year. A rushed ripening with poor beans spoils quickly despite the salt and needs preservatives and additives.
 ## In the kitchen
 Add it at the end, off the boil, to keep the aroma.
+
+## Red and white
+Red miso (赤味噌, aka-miso) is made almost wholly of soybeans; white miso (白味噌, shiro-miso) may contain rice or barley, which sweeten it. Hatcho miso (八丁味噌), a red miso born in Hatcho village, Okazaki, is 100 % soybean and held to be the purest form.
+{{mw-134-miso-rouge}} {{mw-134-miso-blanc}}
 
 ## Glossary
 - 味噌 (miso) fermented soybean paste

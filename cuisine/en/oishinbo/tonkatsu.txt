@@ -4,7 +4,7 @@ resume: Pork cutlet in breadcrumbs, fried and served sliced.
 litteral: pork cutlet
 autres_noms: とんかつ
 legendes: Cutting the pork chop | Sesame oil poured into the pan | Frying | Yesterday's tonkatsu dipped in sauce: p.196
-legendes_photos: anko tonkatsu | a tonkatsu set
+legendes_photos: anko tonkatsu | a tonkatsu set | sauce-soaked tonkatsu
 
 ## The essentials
 Tonkatsu is a thick pork chop, breaded and fried, served sliced with very finely shredded cabbage, rice, miso soup and a brown sauce. A Japanese take on the European cutlet, popularised in the Meiji era, it succeeds when the meat stays juicy under a thin, crisp, not greasy crust. The same becomes [[katsudon]] on rice with egg.
@@ -23,6 +23,9 @@ Preferably a breed with fine fat, such as Kagoshima [[kurobuta]].
 ## The next day
 Leftover slices, kept overnight in the fridge in sauce, are eaten cold.
 {{t15-tonkatsu-sauce}}
+Another leftover: tonkatsu left overnight to soak in Worcestershire sauce.
+{{mw-140-tonkatsu}}
+
 ## The anko version
 Anko tonkatsu (あんこトンカツ) exists: in Kyōto, the restaurant Nagomi (和) serves ankokatsu (あんこカツ), a thick block of anko wrapped in a thin slice of pork, breaded and fried, with matcha or cream cheese variants.
 {{mw-063-anko}}

@@ -24,10 +24,15 @@ resume: Un poisson gras, tête comprise, mijoté peu de temps dans un jus sucré
 note_interne: 
 sources: allabout.co.jp/gm/gc/186552
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-137-kinme.jpg | kinme mijoté
+notes_mw: oui
 
 ## L'essentiel
 Le kinme (béryx, poisson rouge aux grands yeux), bien gras, se prête au mijotage court, tête comprise : un plat simple de cantine comme de la maison, servi aux repas d'adieu.
 {{t15-kinme-nitsuke-plat}} {{t47-kinme}}
+« Kinme » abrège kinmedai (金目鯛) ; le mijoté au soja est le nitsuke (煮つけ).
+{{mw-137-kinme}}
+
 ## Technique
 Mettre le poisson dans le jus déjà bouillant : la surface se saisit, les sucs ne fuient pas et il ne sent pas ; mis à froid, il perdrait son goût dans le jus. Couvrir d'un disque de papier posé à même le liquide.
 {{t54-nitsuke}}

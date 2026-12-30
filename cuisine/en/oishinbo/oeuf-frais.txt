@@ -4,6 +4,7 @@ resume: A fresh egg is judged broken on a plate: domed yolk, thick white that do
 litteral: fresh egg
 autres_noms: 卵 (tamago)
 legendes: Two eggs, rough or smooth shell | Fresh egg broken on a plate | Old egg, spread white | Wiping the egg pan with a cloth | Cage farming: p.54 | Heritage hen reared outdoors: p.54 | Hens in the henhouse: p.56 | A first egg: p.55 | An egg: cheap and nourishing, but to be watched: p.64
+legendes_photos: large egg and pullet egg | a Goto 130 hen
 
 ## The essentials
 Judge an egg by cracking it: on a flat plate a fresh one keeps a domed yolk inside a thick white that holds together; an old one spreads, the yolk flattens and the white goes watery, because the yolk membrane weakens and the chalaza (カラザ), the band holding it central, loosens. A fresh shell is also said to be rough, an old one smooth and shiny.
@@ -18,6 +19,11 @@ Hens in cramped cages on antibiotic feed, without ground or sun, are said to lay
 {{t15-poules-cage}} {{t15-coq}} {{t15-poulailler}} {{t15-premier-oeuf}}
 ## Good to know
 An infected hen can lay an egg already carrying salmonella, which cooking kills. Babies, pregnant women, the elderly and the ill should avoid raw or runny egg; cook to 70 °C at the centre.
+
+## Pullet eggs
+Strictly, a pullet egg is any egg laid in the first four weeks of laying, not only the very first. Smaller, it is thought richer and creamier, which is unverified.
+The Goto 130 (後藤130) is one of the breeds of the Goto hatchery (後藤孵卵場), founded by Goto Shizuichi (後藤静一) to supply Japanese-bred hens locally; its eggs are considered richer.
+{{mw-134-poulette}} {{mw-134-goto}}
 
 ## Simple recipe
 ### Ingredients

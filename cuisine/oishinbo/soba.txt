@@ -21,7 +21,7 @@ statut: à vérifier
 sources: 
 planches: t15-toshikoshi-boites.jpg | Soba de fin d’année livrés en boîtes : p.162; t23-soba-graines.jpg | Grains de sarrasin : p.135; t23-soba-seiro.jpg | Zaru soba : p.142; t23-soba-champ.jpg | Sarrasin en fleur : p.145; t23-soba-nouveau.jpg | Le soba nouveau, verdâtre : p.150; t23-soba-sac.jpg | Sac de sarrasin de Tasmanie : p.154; t23-soba-cuisson.jpg | Cuisson en grande marmite : p.155; t32-zaru-soba-plateau.jpg | Soba froids sur claie, avec la sauce : p.71; t43-soba-boite.jpg | Les soba fraîches sur leur boîte à claie : p.168; t43-soba-pochage.jpg | La cuisson dans beaucoup d’eau bouillante : p.185; t51-panier.jpg | La cuisson des soba en panier : p.184; t51-soba-tempura.jpg | Le tempura soba du comptoir : p.185; t51-soba-caisses.jpg | Les nouilles fraîches livrées en caisses : p.186; t59-soba-coupe.jpg | Les nouilles coupées à la main : p.110; t59-soba-champ.jpg | Le sarrasin cultivé en Tasmanie : p.116; t59-soba-kake.jpg | Le soba en bouillon chaud : p.112; t59-soba-zaru.jpg | Le soba froid sur son tamis et sa sauce : p.112; t60-soba-zaru.jpg | Le soba nouveau sur son tamis : p.106; t60-soba-grains.jpg | Les grains de sarrasin conservés au froid : p.106; t60-soba-eau.jpg | Pétrir, cuire et rincer : trois usages de l'eau : p.110
 resume: Nouilles de sarrasin, froides ou chaudes.
-photos: mw-012-soba.jpg | Soba froides
+photos: mw-012-soba.jpg | Soba froides ; mw-139-toshikoshi.jpg | toshikoshi soba
 notes_mw: oui
 
 ## L'essentiel
@@ -43,6 +43,10 @@ Pétrir, cuire et rincer demandent une très bonne [[eau]] : même filtrée, cel
 Deux maisons historiques : Yabu (藪そば), au tsuyu puissant ; Sarashina (更科), aux nouilles toutes blanches de première farine, tendres et légères, avec un tsuyu léger. À Sydney aussi, un restaurant fait aimer la « SOBA » à sa clientèle australienne.
 ## À savoir
 L'allergie au sarrasin peut être grave.
+
+## Le toshikoshi soba
+Le dernier jour de l'année, après le grand ménage (お掃除, ōsōji), on mange les soba de passage (年越しそば, toshikoshi soba), pétries très longues : un vœu de longue vie. On offre aussi aux divinités le saké miki (お神酒), qu'on boit ensuite.
+{{mw-139-toshikoshi}}
 
 ## Lexique
 - そば (soba) sarrasin, nouilles de sarrasin

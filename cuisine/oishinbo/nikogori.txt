@@ -24,10 +24,15 @@ resume: Le jus restant d’un poisson mijoté prend tout seul en gelée au réfr
 note_interne: 
 sources: macaro-ni.jp/32985 ; delishkitchen.tv/articles/330
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-140-nikogori.jpg | restes de jus pris en gelée
+notes_mw: oui
 
 ## L'essentiel
 La gélatine de la peau et des arêtes fait prendre le jus de cuisson refroidi ; on le pose en cubes sur du riz chaud, où il fond. Gelée de cardeau (hirame) mijoté, aussi bonne en accompagnement qu'en en-cas avec le saké.
 {{t15-nikogori}} {{t48-nikogori}}
+Le fond de cuisson d'un poisson mijoté, mis au froid, prend en gelée.
+{{mw-140-nikogori}}
+
 ## Technique
 Seuls les jus riches en gélatine prennent ; sinon, un peu de gélatine aide. La peau de requin, très riche, mijotée avec la chair à la sauce soja, prend toute seule : une gelée vendue dans les quartiers populaires de Tokyo.
 

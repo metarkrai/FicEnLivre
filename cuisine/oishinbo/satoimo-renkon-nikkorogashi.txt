@@ -24,9 +24,13 @@ resume: Le plat de cantine sans apprêt : taros et lotus nappés d’un jus réd
 note_interne: 
 sources: delishkitchen.tv/recipes/198044984757191078 ; delishkitchen.tv/recipes/218634224901554459 (assaisonnement)
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-137-satoimo.jpg | taro et lotus mijotés, avec carotte
+notes_mw: oui
 
 ## L'essentiel
 Servi dans une petite cantine de quartier, c'est un mijoté familial : on secoue la casserole en fin de cuisson pour enrober les morceaux d'un jus brillant.
+Le nikkorogashi est un mijoté à base de sauce soja (里芋とレンコンの煮っころがし).
+{{mw-137-satoimo}}
 
 ## Technique
 Blanchir d'abord les taros pour retirer le mucilage, puis réduire à découvert.

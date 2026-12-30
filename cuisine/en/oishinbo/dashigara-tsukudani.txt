@@ -2,8 +2,12 @@ nom: Tsukudani of used kombu and bonito
 en_clair: Stock leftovers simmered with soy and sake.
 resume: The kombu and bonito that have given their stock make a condiment for rice.
 legendes: Kombu and bonito simmered a second time: p.200 | The first stock: p.200
+legendes_photos: kombu and bonito tsukudani
+
 ## The essentials
 The drained kombu and bonito are cut up again and simmered dry in sake and soy. With very good produce, the result stays refined.
+{{mw-140-tsukudani}}
+
 ## Simple recipe
 ### Ingredients
 - 50 g drained kombu (seaweed used for the stock)

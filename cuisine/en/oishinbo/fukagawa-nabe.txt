@@ -2,8 +2,13 @@ nom: Fukagawa nabe (clam and miso pot)
 en_clair: Shelled clams and leeks in a miso broth.
 resume: The working-class dish of the Fukagawa district of Tōkyō: clams, miso, lots of leek, poured over rice.
 legendes: The Fukagawa pot: p.136 | Shelled clam meat: p.136 | Japanese leeks: p.136 | Kombu and miso: p.136
+legendes_photos: Fukagawa nabe (深川鍋)
+
 ## The essentials
 In an earthenware pot, make a kombu broth, dissolve the miso, add the clam meat then, halfway through, plenty of thinly sliced Japanese leek. It is finished over a bowl of rice, without ceremony.
+Shelling the clams is optional. Pouring the hotpot over rice is deemed a bit rude, yet so common that the rice version has its own name, Fukagawa-meshi (深川飯).
+{{mw-137-fukagawa}}
+
 ## Technique
 The clams cook very little, or they toughen.
 ## Simple recipe

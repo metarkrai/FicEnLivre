@@ -24,10 +24,15 @@ resume: Une odeur forte signale un crustacé qui n’est plus frais ; frais, il 
 note_interne: 
 sources: thewoksoflife.com/ginger-scallion-lobster-cantonese ; scmp.com (lobster with ginger and spring onion)
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-139-wharf.jpg | Fisherman's Wharf ; mw-139-thermidor.jpg | homard thermidor ; mw-139-homard-sashimi.jpg | sashimi de homard ; mw-139-homard-saute.jpg | homard sauté à la chinoise
+notes_mw: oui
 
 ## L'essentiel
 L'odeur « de crustacé » que certains détestent vient surtout de la décomposition, qui commence vite après la mort : un homard parfaitement frais réconcilie une enfant dégoûtée par un homard douteux. La queue se mange en sashimi (sauce soja et wasabi), la tête et les pattes sautées à la chinoise avec ciboule et gingembre ; la langouste aussi se saute au poireau et au gingembre.
 {{t15-homard-bouilli}} {{t15-homard-sashimi}} {{t15-homard-saute}} {{t37-homard-negi}}
+Le décor du récit, Fisherman's Wharf à San Francisco, vieux port de pêche devenu lieu touristique (les otaries se voient au Pier 39). On y mange le homard en thermidor, en sashimi ou sauté à la chinoise.
+{{mw-139-wharf}} {{mw-139-thermidor}} {{mw-139-homard-sashimi}} {{mw-139-homard-saute}}
+
 ## À savoir
 Acheter vivant ou surgelé. Le sashimi demande une fraîcheur absolue et ne convient pas aux personnes fragiles.
 

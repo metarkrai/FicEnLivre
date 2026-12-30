@@ -24,9 +24,13 @@ resume: Pour le banquet du Nouvel An, chacun apporte son plat de restes : souven
 note_interne: Recette du riz au tofu reconstituée, non testée.
 sources: manga (idées) ; aucune quantité publiée recherchée
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-140-yudofu.jpg | reste de tofu sur riz ; mw-140-okoge.jpg | onigiri au riz grillé ; mw-140-takuan.jpg | bouts de takuan ; mw-140-suif.jpg | gras de bœuf avant le bouillon ; mw-140-omelette.jpg | omelette à la sauce (ici nappée) ; mw-140-daifuku.jpg | daifuku grillé
+notes_mw: oui
 
 ## L'essentiel
 Le « menu caché » est fait de restes et de petites habitudes dont on a un peu honte. Plusieurs ont leur fiche : [[maguro-shoga-ni]], [[nikogori]], [[himono-hone]], [[dashigara-tsukudani]].
+Parmi les idées de l'équipe : le reste de yudofu sur du riz ; l'okoge (riz grillé du fond) dans des onigiri ; les bouts de takuan (daikon saumuré) mijotés dans un bouillon de poisson ; le gras de bœuf laissé à mijoter dans le sukiyaki ; une omelette poêlée à la sauce Worcestershire ; des daifuku grillés.
+{{mw-140-yudofu}} {{mw-140-okoge}} {{mw-140-takuan}} {{mw-140-suif}} {{mw-140-omelette}} {{mw-140-daifuku}}
 
 ## Technique
 ### Riz au tofu de la veille

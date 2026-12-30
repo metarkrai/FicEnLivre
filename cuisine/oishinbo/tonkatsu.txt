@@ -24,7 +24,7 @@ note_interne: Le manga insiste sur une chapelure maison de pain et sur de la via
 sources: 
 verification: 
 conservation: à consommer tout de suite
-photos: mw-063-anko.jpg | anko tonkatsu ; mw-099-tonkatsu.jpg | un menu tonkatsu
+photos: mw-063-anko.jpg | anko tonkatsu ; mw-099-tonkatsu.jpg | un menu tonkatsu ; mw-140-tonkatsu.jpg | tonkatsu imbibé de sauce
 notes_mw: oui
 
 ## L'essentiel
@@ -44,6 +44,9 @@ De préférence une race à graisse fine, comme le [[kurobuta]] de Kagoshima.
 ## Le lendemain
 Les tranches restantes, gardées une nuit au réfrigérateur dans la sauce, se mangent froides.
 {{t15-tonkatsu-sauce}}
+Autre reste : le tonkatsu laissé une nuit à s'imbiber de sauce Worcestershire.
+{{mw-140-tonkatsu}}
+
 ## La version à l'anko
 L'anko tonkatsu (あんこトンカツ) existe : à Kyōto, le restaurant Nagomi (和) sert l'ankokatsu (あんこカツ), un épais pavé d'anko entouré d'une fine tranche de porc, pané et frit, avec des variantes au matcha ou au fromage frais.
 {{mw-063-anko}}

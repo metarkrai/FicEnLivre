@@ -2,8 +2,13 @@ nom: Soy-rolled taro and lotus root
 en_clair: Root vegetables simmered in a sweet-salty sauce and rolled around to glaze them.
 resume: The unfussy canteen dish: taro and lotus coated in reduced juices.
 legendes: Simmered taro and lotus root: p.120 | Counter dishes at a small eatery: p.119
+legendes_photos: simmered taro and lotus, with carrot
+
 ## The essentials
 Served in a small neighbourhood eatery, it is a home-style simmered dish: the pan is shaken at the end of cooking to coat the pieces in a glossy juice.
+Nikkorogashi is a soy-based simmered dish (里芋とレンコンの煮っころがし).
+{{mw-137-satoimo}}
+
 ## Technique
 Blanch the taro first to remove the slime, then reduce uncovered.
 ## Simple recipe

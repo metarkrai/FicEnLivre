@@ -24,9 +24,13 @@ resume: La petite grenouille chinoise est jugée plus fine que la grosse grenoui
 note_interne: 
 sources: qooq.com/printpdf/140701 (trempage au lait) ; app.ckbk.com (Grenouilles à la mode de Riom, friture à 175 °C)
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-138-grenouille-chine.jpg | Hoplobatrachus chinensis ; mw-138-ouaouaron.jpg | ouaouaron ; mw-138-grenouille.jpg | cuisses en karaage
+notes_mw: oui
 
 ## L'essentiel
 La friture met en valeur une chair blanche, délicate et plus ferme que le poulet. Le récit oppose la *denji* (« poulet des champs »), petite grenouille appréciée en Chine, à la grenouille-taureau d'Amérique, bien plus grosse et plus fade.
+En chinois, tián jī (田鸡, « poulet des rizières ») désigne toute grenouille comestible, mais au sens strict Hoplobatrachus chinensis, la grenouille tigrée (虎纹蛙, hǔ wén wā). Celle servie par erreur est le ouaouaron d'Amérique (Lithobates catesbeianus), qu'on frit dans le sud des États-Unis. Le karaage (からあげ) : mariner, enrober de farine ou de fécule, frire.
+{{mw-138-grenouille-chine}} {{mw-138-ouaouaron}} {{mw-138-grenouille}}
 
 ## À savoir
 Choisir des cuisses d'élevage ou surgelées de provenance connue, et les cuire à cœur.

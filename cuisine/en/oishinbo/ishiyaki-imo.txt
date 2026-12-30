@@ -2,12 +2,24 @@ nom: Ishiyaki-imo (stone-roasted sweet potato)
 en_clair: Whole sweet potato cooked slowly on burning pebbles.
 resume: The winter treat sold in the street: slow cooking on stones that sweetens the flesh.
 legendes: Hot sweet potatoes in a bag: p.95 | Vendors' vans: p.106 | The potato cart: p.108 | Golden, steaming flesh: p.109 | Kintoki variety: p.109 | Kōgen 14 variety: p.109 | Nōrin 1 variety: p.109 | The stone oven: p.110 | Potatoes on the hot pebbles: p.110 | Slow cooking, whole: p.111
+legendes_photos: Kintoki | Norin 1 | anno-imo | stone-baked sweet potatoes | a vendor with a handcart
+
 ## The essentials
 Whole sweet potatoes cook on a bed of heated pebbles. The heat rises slowly: enzymes have time to turn the starch into sugar, and the skin roasts. In Japan, vendors pass with a cart or van calling out their wares.
 ## Technique
 Whole, with the skin, on gentle heat. Cut and boiled, it loses part of its vitamin C into the water.
 ## Good to know
 Varieties shown: Kintoki (golden, floury flesh), Kōgen 14 (round, with little fibre), Nōrin 1 (that of the post-war shortage years). They provide fibre and vitamin C. Elsewhere: a firm-fleshed sweet potato, 6 to 8 cm across.
+
+## The varieties
+Sweet potatoes (さつま芋) are often named for their region plus a number. Kintoki (金時), or Naruto-kintoki (鳴門金時), comes from Naruto, Tokushima; Norin 1 (農林一号) from Chiba. The story's "Kogen 14" (高原十四号) cannot be traced; Kokei 14 (高系十四号) exists but does not match. The stout anno-imo (安納芋) resembles the description.
+Starch does appear to protect vitamin C from heat, as the story says.
+{{mw-136-kintoki}} {{mw-136-norin}} {{mw-136-anno}} {{mw-136-ishiyaki}}
+
+## The vendors' slogan
+On the carts, since Edo times: 九里四里うまい十三里半 (kuri yori umai jusanri han). Literally "9 ri and 4 ri, as good as 13 and a half ri" (the ri is an old distance); by ear, "tastier than chestnuts" (栗よりうまい), 9 + 4 making 13, plus a half for good measure.
+{{mw-136-charrette}}
+
 ## Simple recipe
 ### Ingredients
 - 3 medium sweet potatoes of the same size
@@ -28,3 +40,4 @@ Some of the vendors came from Tōhoku to work in town during the winter, when th
 ## Glossary
 - 石焼き芋 (いしやきいも) stone-roasted potato
 - さつま芋 (さつまいも) sweet potato
+- 石焼きいも (ishiyaki imo) stone-baked sweet potato

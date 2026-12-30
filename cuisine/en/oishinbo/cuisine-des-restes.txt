@@ -2,8 +2,13 @@ nom: Leftover cooking (the hidden menu)
 en_clair: Little salvage dishes everyone makes at home.
 resume: For the New Year banquet, everyone brings their leftover dish: often modest, very good.
 legendes: Leftover tofu in the pot: p.195 | Crumbled tofu on rice with bonito: p.195 | The cast iron rice pot: p.198 | Rice balls from the toasted bottom: p.199 | Radish ends simmered in fish juices: p.199 | The sukiyaki pan: p.201 | Beef fat soaked in sauce: p.201 | Beaten egg with sauce by mistake: p.202 | The mixture cooked in a pan: p.202 | Hardened daifuku grilled again: p.203
+legendes_photos: leftover tofu on rice | crisp rice onigiri | takuan ends | beef fat before the broth | omelette with sauce (poured on top here) | grilled daifuku
+
 ## The essentials
 The "hidden menu" is made of leftovers and little habits one is a bit ashamed of. Several have their entry: [[maguro-shoga-ni|tuna with ginger]], [[nikogori|nikogori]], [[himono-hone|dried fish bones]], [[dashigara-tsukudani|dashi leftover tsukudani]].
+Among the team's ideas: leftover yudofu over rice; okoge (crisp rice from the bottom) in onigiri; takuan (pickled daikon) ends simmered in fish broth; beef fat left to stew in sukiyaki; an omelette fried with Worcestershire sauce; grilled daifuku.
+{{mw-140-yudofu}} {{mw-140-okoge}} {{mw-140-takuan}} {{mw-140-suif}} {{mw-140-omelette}} {{mw-140-daifuku}}
+
 ## Technique
 ### Rice with yesterday's tofu
 The tofu left in the pot is crumbled over rice with a little of its water, covered with bonito flakes and reheated in the microwave under film; pour soy over.

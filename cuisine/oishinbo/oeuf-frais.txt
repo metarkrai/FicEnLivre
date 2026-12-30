@@ -24,6 +24,8 @@ note_interne: Coquille rugueuse = œuf frais : affirmation du manga ; une page s
 sources: pref.osaka.lg.jp/nanbukaho/tikusannsinkou/tamago.html ; city.meguro.tokyo.jp/seikatsueisei/kenkoufukushi/eisei/tamago.html
 verification: Critère du blanc épais et du jaune bombé recoupé avec deux préfectures.
 conservation: à consommer tout de suite
+photos: mw-134-poulette.jpg | œuf normal et œuf de poulette ; mw-134-goto.jpg | une poule Gotō 130
+notes_mw: oui
 
 ## L'essentiel
 Un œuf se juge cassé : sur une assiette plate, un œuf frais garde un jaune bombé entouré d'un blanc épais qui reste groupé ; un vieil œuf s'étale, le jaune s'aplatit, le blanc devient aqueux, car la membrane du jaune faiblit et la chalaze (カラザ), la bande qui le tient au centre, se relâche. On dit aussi que la coquille d'un œuf frais est rugueuse, celle d'un ancien lisse et brillante.
@@ -38,6 +40,11 @@ Des poules en cage étroite, nourries d'aliments à antibiotiques et sans sol ni
 {{t15-poules-cage}} {{t15-coq}} {{t15-poulailler}} {{t15-premier-oeuf}}
 ## À savoir
 Une poule infectée peut pondre un œuf déjà contaminé par la salmonelle, qui meurt à la cuisson. Bébés, femmes enceintes, personnes âgées et malades évitent l'œuf cru ou peu cuit ; cuire à 70 °C à cœur.
+
+## Les œufs de poulette
+Au sens strict, c'est tout œuf pondu dans les quatre premières semaines de ponte, pas seulement le tout premier. Plus petit, il passe pour plus riche et crémeux, ce qui n'est pas vérifié.
+La Gotō 130 (後藤130) est l'une des races du couvoir Gotō (後藤孵卵場), fondé par Gotō Shizuichi (後藤静一) pour des poules japonaises destinées aux éleveurs locaux ; ses œufs sont jugés plus riches.
+{{mw-134-poulette}} {{mw-134-goto}}
 
 ## Recette simple
 ### Ingrédients

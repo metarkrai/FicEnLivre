@@ -2,8 +2,12 @@ nom: Grilled horse mackerel bone and its broth
 en_clair: The bone of a dried fish put back on the embers, then doused with hot water.
 resume: After the dried horse mackerel, the bone is grilled and crunched, or made into soup.
 legendes: Bones of dried horse mackerel: p.197 | The thin film of flesh on the bone: p.197 | The bone back on the embers: p.197 | Hot water and soy on the grilled bone: p.198
+legendes_photos: dried horse mackerel bones | grilled-bone broth
+
 ## The essentials
 Under the backbone of a dried fish remains a thin film of flesh, the part exposed to the sun and the tastiest. The newspaper's boss peels it off and eats it, then regrills the bone until it cracks; in a bowl, with hot water and a dash of soy, it gives a clear soup.
+{{mw-140-arete}} {{mw-140-arete-soupe}}
+
 ## Good to know
 Only crunch small bones that have turned brittle; not for young children.
 ## Simple recipe

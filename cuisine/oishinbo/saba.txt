@@ -22,7 +22,7 @@ statut: à vérifier
 sources: 
 resume: Poisson dit commun, superbe quand il est sédentaire.
 saison: été, automne
-photos: mw-016-shimesaba.jpg | Shime-saba ; mw-016-matsuwa.jpg | Maquereaux Matsuwa ; mw-118-masaba.jpg | masaba ; mw-118-gomasaba.jpg | gomasaba
+photos: mw-016-shimesaba.jpg | Shime-saba ; mw-016-matsuwa.jpg | Maquereaux Matsuwa ; mw-118-masaba.jpg | masaba ; mw-118-gomasaba.jpg | gomasaba ; mw-140-saba-ume.jpg | maquereau au miso et umeboshi
 notes_mw: oui
 
 ## L'essentiel
@@ -37,6 +37,9 @@ Rarement cru : son goût fort supporte le vinaigre, qui le conserve sans l'écra
 ## Au miso, avec une prune
 Une umeboshi mijotée avec le poisson atténue son odeur et prend son goût.
 {{t15-saba-ume-bol}} {{t15-saba-ume}}
+Dans le menu caché, le vrai régal est la prune salée qui a mijoté avec le maquereau pour en ôter l'odeur.
+{{mw-140-saba-ume}}
+
 ## À savoir
 **Ne pas le manger cru** à la maison : risque élevé d'[[anisakis]], que le vinaigre ne détruit pas, et dégradation rapide (histamine).
 

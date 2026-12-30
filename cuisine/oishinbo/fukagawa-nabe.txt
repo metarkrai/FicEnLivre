@@ -24,9 +24,13 @@ resume: Le plat populaire du quartier de Fukagawa à Tōkyō : palourdes, miso, 
 note_interne: 
 sources: alic.go.jp/koho/kikaku03_000194.html ; delishkitchen.tv/recipes/175121550482080849
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-137-fukagawa.jpg | Fukagawa-nabe (深川鍋)
+notes_mw: oui
 
 ## L'essentiel
 Dans une marmite en terre, on prépare un bouillon de kombu, on délaie le miso, on ajoute la chair des palourdes puis, à mi-cuisson, quantité de poireau japonais en fines tranches. On finit sur un bol de riz, sans façons.
+Décortiquer les palourdes est facultatif. Verser la marmite sur le riz passe pour un peu grossier, mais c'est si courant que la version avec riz a son nom, le Fukagawa-meshi (深川飯).
+{{mw-137-fukagawa}}
 
 ## Technique
 Les palourdes cuisent très peu, sinon elles durcissent.

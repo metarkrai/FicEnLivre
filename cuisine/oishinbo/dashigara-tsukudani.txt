@@ -24,9 +24,12 @@ resume: Le kombu et la bonite qui ont donné leur bouillon font un condiment pou
 note_interne: 
 sources: delishkitchen.tv/recipes/383867808443794476 ; macaro-ni.jp/48837
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-140-tsukudani.jpg | kombu et bonite en tsukudani
+notes_mw: oui
 
 ## L'essentiel
 On recoupe le kombu et la bonite égouttés et on les mijote à sec dans saké et soja. Avec de très bons produits, le résultat reste fin.
+{{mw-140-tsukudani}}
 
 ## Recette simple
 ### Ingrédients

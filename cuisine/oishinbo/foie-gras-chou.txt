@@ -24,9 +24,12 @@ resume: Trop cuit, le foie gras en chou devient sec : tout se joue à la seconde
 note_interne: Durée pour escalopes reconstruite, à tester.
 sources: darty.com (foie gras vapeur, lobe de 400 g, 15 minutes)
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-135-foie-chou.jpg | foie gras en feuille de chou
+notes_mw: oui
 
 ## L'essentiel
 Du foie gras cru est enveloppé dans une feuille de chou puis cuit à la vapeur. Le plat du récit est raté : le chou, trop blanchi, a perdu son croquant et son goût ; la vapeur, trop longue, a desséché le foie.
+{{mw-135-foie-chou}}
 
 ## Technique
 Blanchir le chou très brièvement, car il recuira. Arrêter la vapeur quand le cœur du foie est tout juste tiède à chaud.

@@ -24,9 +24,12 @@ resume: Après le chinchard séché, l’arête se grille, se croque, ou fait un
 note_interne: Geste repris du récit, non testé.
 sources: manga (geste) ; aucune recette publiée trouvée
 verification: tome 15 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
+photos: mw-140-arete.jpg | arêtes de chinchard séché ; mw-140-arete-soupe.jpg | bouillon à l'arête grillée
+notes_mw: oui
 
 ## L'essentiel
 Sous l'arête centrale d'un poisson séché reste une fine pellicule de chair, la partie exposée au soleil et la plus savoureuse. Le patron du journal la détache et la mange, puis regrille l'arête jusqu'à ce qu'elle craque ; dans un bol, avec de l'eau chaude et un trait de soja, elle donne une soupe claire.
+{{mw-140-arete}} {{mw-140-arete-soupe}}
 
 ## À savoir
 Ne croquer que de petites arêtes devenues friables ; pas pour les jeunes enfants.

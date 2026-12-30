@@ -3,7 +3,7 @@ en_clair: Buckwheat noodles, cold or hot.
 resume: Buckwheat noodles, cold or hot.
 litteral: buckwheat
 legendes: Year-end soba delivered in boxes: p.162 | Buckwheat seeds | Zaru soba | Buckwheat in flower | New soba, greenish | Sack of Tasmanian buckwheat | Boiling in a big pot | Cold soba on a slatted tray, with the sauce | Fresh soba on their slatted box: p.168 | Boiling in plenty of water: p.185 | Boiling soba in a basket: p.184 | Tempura soba at the counter: p.185 | Fresh noodles delivered in trays: p.186 | Cutting the noodles by hand: p.110 | Buckwheat grown in Tasmania: p.116 | Soba in hot broth: p.112 | Cold soba on a tray with its dipping sauce: p.112 | New-crop soba on its tray: p.106 | Buckwheat kept cold: p.106 | Kneading, boiling and rinsing: three uses of water: p.110
-legendes_photos: Cold soba
+legendes_photos: Cold soba | toshikoshi soba
 
 ## The essentials
 Soba (そば or 蕎麦) is one of Japan's emblematic noodles, made from buckwheat. Most also contain wheat, because pure buckwheat, very low in gluten, breaks easily: 100% buckwheat is more delicate and takes skill. The most fragrant buckwheat is freshly harvested and milled.
@@ -24,6 +24,10 @@ Kneading, boiling and rinsing need very good [[eau|water]]: even filtered tap wa
 Two historic houses: Yabu (藪そば), with a powerful tsuyu; Sarashina (更科), pure white noodles of first flour, tender and light, with a light tsuyu. In Sydney too, a restaurant wins Australians over to "SOBA".
 ## Good to know
 Buckwheat allergy can be severe.
+
+## Toshikoshi soba
+On the last day of the year, after the big clean-up (お掃除, osoji), people eat year-crossing soba (年越しそば, toshikoshi soba), made very long as a wish for long life. Miki sake (お神酒) is offered to the deities, then drunk.
+{{mw-139-toshikoshi}}
 
 ## Glossary
 - そば (soba) buckwheat, buckwheat noodles
