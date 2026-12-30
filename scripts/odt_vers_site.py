@@ -897,6 +897,10 @@ input,select{padding:9px 12px;border:1px solid var(--line);border-radius:8px;bac
 .carte:hover{border-color:var(--sea)}.carte h3 a{text-decoration:none;color:inherit}.carte .row{gap:8px}.carte .btn{min-height:34px;padding:3px 14px}
 .cv{flex:0 0 92px;aspect-ratio:2/3;align-self:flex-start;border-radius:6px;overflow:hidden;background:var(--sea-soft);border:1px solid var(--line);display:grid;place-items:center;font:700 26px var(--display);color:var(--sea)}
 .cv img{width:100%;height:100%;object-fit:fill}
+.cv{position:relative}.cv .bandeau{position:absolute;left:0;bottom:6px;border-radius:0 4px 4px 0}
+.bandeau{display:inline-block;padding:2px 6px;border-radius:4px;background:var(--marker);color:#fff;font:700 10px/1.3 sans-serif;letter-spacing:.06em}.bandeau.up{background:var(--sea);color:var(--surface)}
+.nouv{margin-bottom:16px}.nouv h3{margin:12px 0 6px}.nouv ul{padding-left:20px}.nouv li{margin:4px 0}.nouv small{color:var(--muted)}
+.suite{max-width:72ch;margin:28px auto 0;padding:14px 18px;border:2px solid var(--marker);border-radius:10px;background:var(--surface2)}.suite p{margin:4px 0}
 .infos{display:flex;flex-direction:column;gap:6px;min-width:0;flex:1}.infos h3{font-size:21px}.infos small{color:var(--muted)}
 .tag{display:inline-block;border:1px solid var(--line);background:var(--surface2);color:var(--muted);border-radius:999px;padding:0 .7em;margin:0 4px 4px 0;font-size:.8rem}
 .tag.statut{color:#fff;font-weight:700;border-color:transparent}.tag.terminee{background:#1e7a46}.tag.en-cours{background:#1f65b7}.tag.hiatus{background:#9a5700}.tag.arretee{background:#6b6f80}.tag.incomplete{background:#8a3b6b}
@@ -1211,6 +1215,8 @@ if(f){titre('Cette fiction');lien('☰',document.body.dataset.chap?'Retour au so
 bloc('duo');
 lien('ⓘ','Introduction','introduction.html',page==='introduction');
 lien('⌂','Fictions','index.html',page==='fictions');
+bloc();
+lien('★','Nouveautés','nouveautes.html',page==='nouveautes');
 bloc('duo etat');
 lien('✎','Auteurs','auteurs.html',page==='auteurs');
 lien('▤','État du projet','etat.html',page==='etat');
@@ -1241,18 +1247,18 @@ const serie=f=>f.titre.split(' – ')[0],ouvertes=new Set();
 const rang=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\\d+/)||[0])[0];return (/extra/i.test(s)?3000:s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
 function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie(f)))G.set(serie(f),[]);G.get(serie(f)).push(f)});
  $('compte').textContent='('+G.size+')';
- const carte=f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
-  cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';cv.append(i)}h.append(n);
+ const carte=(f,b=f.badge)=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
+  cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';cv.append(i)}if(b)cv.append(el('span',b.toUpperCase(),'bandeau '+b));h.append(n);
   c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur+(auts(f).length>1||auts(f)[0]!==f.auteur?' ('+auts(f).join(', ')+')':'')),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
   if(f.statut)tags.append(el('span',f.statut_nom,'tag statut '+f.statut));(f.aussi||[]).forEach(x=>tags.append(el('span',x[1],'tag statut '+x[0])));(f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
   const j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
   const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
   r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'),pdf);c.append(j,r);d.append(cv,c);return d};
- $('liste').replaceChildren(...[...G].map(([nom,v])=>{v.sort((a,b)=>rang(a)-rang(b));const premier=carte(v[0]),L=typeof LIENS==='undefined'?null:LIENS[nom];
+ $('liste').replaceChildren(...[...G].map(([nom,v])=>{v.sort((a,b)=>rang(a)-rang(b));const premier=carte(v[0],v[0].badge||(v.slice(1).some(f=>f.badge)?'up':undefined)),L=typeof LIENS==='undefined'?null:LIENS[nom];
   if(v.length<2&&!L)return premier;const z=el('div','','serie'),suite=el('div','','suite');z.append(premier);
   if(L){const a=el('a',L.texte,'lien-serie');a.href=L.url;a.target='_blank';a.rel='noopener';z.append(a)}
   if(v.length>1){const b=el('button','','btn plus'),n=v.length-1,maj=()=>{const o=ouvertes.has(nom);b.textContent=(o?'− Replier':'+ '+n+(n>1?' autres tomes':' autre tome'));b.setAttribute('aria-expanded',o);
-     suite.replaceChildren(...(o?v.slice(1).map(carte):[]))};
+     suite.replaceChildren(...(o?v.slice(1).map(f=>carte(f)):[]))};
    b.type='button';b.onclick=()=>{ouvertes.has(nom)?ouvertes.delete(nom):ouvertes.add(nom);maj()};maj();z.append(b,suite)}
   return z}));
  // entrées hors fictions (fiches/extras.json), toujours en dernier
@@ -1599,7 +1605,9 @@ def lire_infos():
                     print("  statut inconnu, ignoré :", v.strip())
             if sts:
                 bloc["statut"], bloc["aussi"] = sts[0], sts[1:]
-        elif cle in ("topic", "sommaire", "pdf") and re.search(r"https?://\S+", val):
+        elif cle == "arret" and val.isdigit():
+            bloc["arret"] = int(val)
+        elif cle in ("topic", "sommaire", "pdf", "suite") and re.search(r"https?://\S+", val):
             m = re.search(r"https?://\S+", val)
             bloc.setdefault(cle, []).append((val[:m.start()].strip(" =:-"), m[0]))
         else:
@@ -2287,6 +2295,128 @@ def agrandir_pokemons():
                 p.write_bytes(neuf.encode("utf-8"))
     print(f"Stickers de Pokémon agrandis de 40 % : {n} nouveau(x)")
 
+BANDEAU_JOURS = 3      # bandeau NEW / UP : entrées datées de moins de N jours avant la plus récente
+
+def lire_nouveautes():
+    """fiches/nouveautes.txt : « date | new, up ou masque | slugs séparés par des virgules | texte facultatif »."""
+    f, res = FICHES / "nouveautes.txt", []
+    if f.exists():
+        for l in f.read_text(encoding="utf-8-sig").splitlines():
+            x = [c.strip() for c in l.split("|", 3)] + [""]
+            if not l.lstrip().startswith("#") and len(x) > 3 and re.fullmatch(r"\d{4}-\d\d-\d\d", x[0]) and x[1] in ("new", "up", "masque"):
+                res.append({"date": x[0], "type": x[1], "slugs": [a.strip() for a in x[2].split(",") if a.strip()], "texte": x[3]})
+    return res
+
+def noter_nouveautes(metas):
+    """Ajoute à nouveautes.txt les livres inconnus (new) et ceux qui ont gagné des pages (up)."""
+    f, c = FICHES / "nouveautes.txt", FICHES / "nouveautes-comptes.json"
+    if not f.exists():
+        return
+    avant = json.loads(c.read_text(encoding="utf-8")) if c.exists() else {}
+    connus = {a for e in lire_nouveautes() for a in e["slugs"]}
+    jour = datetime.date.today().isoformat()
+    neufs = [m["slug"] for m in metas if m["slug"] not in connus]
+    lignes = [f"{jour} | new | {', '.join(neufs)} |"] if neufs else []
+    for m in metas:
+        ajout = m["n"] - avant.get(m["slug"], m["n"])
+        if m["slug"] in connus and ajout > 0:
+            lignes.append(f"{jour} | up | {m['slug']} | {ajout} page(s) de plus")
+    if lignes:
+        t = f.read_text(encoding="utf-8-sig")
+        f.write_text(t.rstrip("\n") + "\n" + "\n".join(lignes) + "\n", encoding="utf-8")
+        print("Nouveautés notées dans fiches/nouveautes.txt (à relire) :", *lignes, sep="\n  ")
+    c.write_text(json.dumps({m["slug"]: m["n"] for m in metas}, indent=0, sort_keys=True), encoding="utf-8")
+
+def bandeaux(livres):
+    """Champ « badge » (new ou up) des livres ajoutés ou complétés récemment."""
+    es = [e for e in lire_nouveautes() if e["type"] != "masque"]
+    if not es:
+        return
+    seuil = (datetime.date.fromisoformat(max(e["date"] for e in es)) - datetime.timedelta(days=BANDEAU_JOURS - 1)).isoformat()
+    b = {}
+    for e in sorted(es, key=lambda e: e["date"]):
+        if e["date"] >= seuil:
+            for a in e["slugs"]:
+                b[a] = "new" if b.get(a) == "new" else e["type"]
+    for l in livres:
+        if l["slug"] in b:
+            l["badge"] = b[l["slug"]]
+
+def ecrire_nouveautes(metas):
+    """docs/nouveautes.html : l'historique des ajouts, du plus récent au plus ancien."""
+    M = {m["slug"]: m for m in metas}
+    es = [e for e in lire_nouveautes() if e["type"] != "masque"]
+    mois = "janvier février mars avril mai juin juillet août septembre octobre novembre décembre".split()
+    def date(d):
+        a, m, j = map(int, d.split("-"))
+        return f"{'1er' if j == 1 else j} {mois[m-1]} {a}"
+    debut = date(min(e["date"] for e in es)) if es else ""
+    corps = f'<div class="tete"><h1>Nouveautés</h1><p>Les fictions ajoutées ou complétées sur le site, depuis son ouverture le {debut}.</p></div>'
+    for d in sorted({e["date"] for e in es}, reverse=True):
+        corps += f'<section class="panel nouv"><h2 class="sec">{date(d)}</h2>'
+        for type_, titre in (("new", "Ajouts"), ("up", "Mises à jour")):
+            bloc = ""
+            for e in (e for e in es if e["date"] == d and e["type"] == type_):
+                items = "".join(f'<li><a href="fictions/{a}/index.html">{html.escape(M[a]["titre"])}</a> <small>par {html.escape(M[a]["auteur"])}</small></li>'
+                                for a in e["slugs"] if a in M)
+                texte = f"<p>{html.escape(e['texte'])}</p>" if e["texte"] else ""
+                if len(e["slugs"]) > 20:
+                    items = f"<details><summary>Voir les {len(e['slugs'])} titres</summary><ul>{items}</ul></details>"
+                elif items:
+                    items = f"<ul>{items}</ul>"
+                bloc += texte + items
+            if bloc:
+                corps += f'<h3><span class="bandeau {type_}">{type_.upper()}</span> {titre}</h3>{bloc}'
+        corps += "</section>"
+    (SITE / "nouveautes.html").write_text(page("Nouveautés", corps, "", 'data-page="nouveautes"'), encoding="utf-8")
+
+def message_suite(info):
+    """Encadré de fin d'une fiction en cours : Google Doc (« Suite : » ou sommaire) sinon topic à la page d'arrêt."""
+    lien = lambda u, t: f'<a href="{html.escape(u)}" target="_blank" rel="noopener">{t}</a>'
+    google = [u for _, u in info.get("suite", []) + info.get("sommaire", []) if "docs.google.com" in u]
+    autre = [u for _, u in info.get("suite", [])]
+    topics, arret = info.get("topic", []), info.get("arret")
+    t = "<p><b>Cette fiction n’est pas terminée.</b></p>"
+    if google:
+        t += f'<p>Pour lire la suite, consultez {lien(google[0], "le Google Doc suivant")}.</p>'
+    elif autre:
+        t += f'<p>Pour lire la suite, {lien(autre[-1], "allez ici")}.</p>'
+    if topics:
+        u, ou = topics[-1][1], "sur le topic"
+        if arret:
+            u, n = re.subn(r"(/forums/\d+-\d+-\d+-)\d+(-)", rf"\g<1>{arret}\g<2>", u)
+            if n:
+                ou = f"sur le topic, à partir de la page {arret}"
+        t += f'<p>{"Ou continuez" if google or autre else "Pour lire la suite, allez"} {lien(u, ou)}.</p>'
+    return f'<aside class="suite">{t}</aside>'
+
+def messages_suite(metas):
+    """Pose le message sur la dernière page du dernier tome de chaque fiction « En cours » (le retire des autres)."""
+    infos, dernier = lire_infos(), {}
+    for m in metas:
+        serie, _, tome = m["titre"].partition(" – ")
+        num = re.fullmatch(r"(?:Tome (\d+))?", tome)
+        if num:       # ni pavés, ni spin-offs, ni tomes extras
+            k, n = (serie, m["auteur"]), int(num[1] or 0)
+            if k not in dernier or n > dernier[k][0]:
+                dernier[k] = (n, m)
+    cibles = {}
+    for (serie, auteur), (_, m) in dernier.items():
+        i = {**infos.get(cle_infos(serie, auteur), {}), **infos.get(cle_infos(m["titre"], auteur), {})}
+        if i.get("statut") == "en-cours":
+            cibles[SITE / "fictions" / m["slug"] / f"{m['n']}.html"] = message_suite(i)
+    motif = re.compile(r'<aside class="suite">.*?</aside>', re.S)
+    for p in SITE.glob("fictions/*/[0-9]*.html"):
+        texte = p.read_bytes().decode("utf-8")
+        if p not in cibles and '<aside class="suite">' not in texte:
+            continue
+        neuf = motif.sub("", texte)
+        if p in cibles:
+            neuf = neuf.replace("</main></article>", "</main>" + cibles[p] + "</article>", 1)
+        if neuf != texte:
+            p.write_bytes(neuf.encode("utf-8"))
+    print(f"Message « à suivre » : {len(cibles)} fiction(s) en cours")
+
 def main():
     for d in (SITE / "assets", SITE / "img", SITE / "couvertures", SITE / "fictions", FICHES / "polices", ODT):
         d.mkdir(parents=True, exist_ok=True)
@@ -2327,13 +2457,17 @@ def main():
     (SITE / "assets/titres.js").write_text("const TITRES=" + json.dumps(titres, ensure_ascii=False, separators=(",", ":")) + ";", encoding="utf-8")
     liens_ch = liens_chapitres(metas)
     livres = [{**{k: v for k, v in m.items() if k != "fiche"}, **({"cache": True} if m["slug"] in caches else {})} for m in metas]       # la fiche sert à refaire la page, inutile à l'accueil ; "cache" = tome extra, hors des listes
+    noter_nouveautes(metas)
+    bandeaux(livres)
+    ecrire_nouveautes(metas)
+    messages_suite(metas)
     miniatures(livres)
     attribuer_auteurs(livres)
     aut = auteurs()
     spins = spinoffs(metas, aut)
     (SITE / "assets/catalogue.js").write_text("const CATALOGUE=" + json.dumps(livres, ensure_ascii=False) + ";\nconst LIENS=" + json.dumps(liens_series(), ensure_ascii=False) + ";\nconst EXTRAS=" + json.dumps(extras(), ensure_ascii=False) + ";\nconst AUTEURS=" + json.dumps(aut, ensure_ascii=False) + ";\nconst SPINOFFS=" + json.dumps(spins, ensure_ascii=False) + ";\nconst LIENSCH=" + json.dumps(liens_ch, ensure_ascii=False) + ";\nconst PAVES=" + json.dumps(pav, ensure_ascii=False, separators=(",", ":")) + ";\nconst VISIBLES=CATALOGUE.filter(f=>!f.cache);", encoding="utf-8")
     corps = ('<img class="accueil-logo" src="assets/logo.webp" alt="FicEnLivre"><div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
-             'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil).</p></div>'
+             'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil). Fictions ajoutées ou complétées : voir les <a href="nouveautes.html">Nouveautés</a>.</p></div>'
              '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Titre de fiction, arc, partie ou chapitre">'
              '<button class="btn">Rechercher</button><button type="button" class="btn" id="plusf" aria-expanded="false" aria-controls="filtres" title="Filtres">+</button><select id="tri" aria-label="Tri"><option value="titre">Tri alphabétique</option><option value="auteur">Tri par auteur</option><option value="statut">Tri par statut</option></select></form></section>'
              '<h2 class="sec">Fictions <span id="compte"></span></h2><div class="filtres" id="filtres" hidden>'

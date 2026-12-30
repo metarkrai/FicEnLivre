@@ -52,6 +52,8 @@ if(f){titre('Cette fiction');lien('☰',document.body.dataset.chap?'Retour au so
 bloc('duo');
 lien('ⓘ','Introduction','introduction.html',page==='introduction');
 lien('⌂','Fictions','index.html',page==='fictions');
+bloc();
+lien('★','Nouveautés','nouveautes.html',page==='nouveautes');
 bloc('duo etat');
 lien('✎','Auteurs','auteurs.html',page==='auteurs');
 lien('▤','État du projet','etat.html',page==='etat');

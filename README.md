@@ -47,3 +47,9 @@ Relancer `python scripts/odt_vers_site.py` après modification.
 ## Étiquettes des nouveaux tomes
 Ne pas remplir les genres ni l'univers (étiquettes) d'un nouveau tome : le propriétaire du site s'en charge.
 Se contenter de déposer le tome et de le chapitrer proprement. Ne pas retoucher les étiquettes existantes sans demande.
+
+## Nouveautés et fictions en cours
+`fiches/nouveautes.txt` alimente la page Nouveautés et les bandeaux NEW / UP de l'accueil (entrées des 3 jours
+précédant la plus récente, réglage `BANDEAU_JOURS`). Les livres nouveaux ou rallongés y sont ajoutés tout seuls.
+Les fictions « En cours » ont un message à la dernière page de leur dernier tome : remplir `Arrêt :` (page du topic)
+et, s'il existe, `Suite :` (Google Doc) dans `fiches/infos-fictions.txt`.
