@@ -95,6 +95,7 @@ body.bloque{overflow:hidden}.masque{position:fixed;top:0;right:0;bottom:0;left:0
 .tiroir .mq ul{list-style:none}.tiroir .mq li{display:flex;gap:8px;margin-bottom:8px}.tiroir .mq li a{flex:1;min-width:0;padding:8px 10px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}.tiroir .mq li button{flex:none;width:40px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}
 .ltoc li.ici a{background:var(--sea);border-color:var(--sea);color:var(--surface);font-weight:700}
 main img.sf,.avatar img.sf{border-radius:0}
+main img.blanc,.avatar img.blanc{background:#fff}
 .lecture{max-width:72ch;margin:0 auto;font-size:calc(18px * var(--z,1))}
 .lecture header{margin-bottom:18px}.lecture h2{font-size:1.5em}
 .arc{font:700 13px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--sea);margin-bottom:4px}

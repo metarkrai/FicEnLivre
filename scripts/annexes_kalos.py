@@ -24,7 +24,7 @@ TOMES = {n: f"fic-bl0op-tome-{n}" for n in range(1, 6)}
 EXTRA = "fic-bl0op-speciaux"
 TITRES = ("Dictionnaire", "Références poétiques", "Grimoire")
 ANNEXES = S.FICHES / "annexes"
-STICKER_REFS = '<img src="../../img/1f/1f24113ffa24022d.webp" loading="lazy" alt="" width="136" height="102" data-sf="../../img/1f/1f24113ffa24022d-sf.webp" style="width:4.636em">'
+STICKER_REFS = '<img src="../../img/1f/1f24113ffa24022d.webp" loading="lazy" alt="" width="136" height="102" data-sf="1" style="width:4.636em">'
 
 # (auteur, [(poème, tome de première apparition ou None)], note éventuelle) ; ordre de lecture de l'auteur, les ajouts s'y glissent
 REFS = [

@@ -127,11 +127,13 @@ EN_PT = {"pt": 1, "in": 72, "cm": 72 / 2.54, "mm": 72 / 25.4}
 
 STICKER_PX = 300    # au-delà, ce n'est plus un sticker
 
-FONDS = {}      # image -> nom de la variante, ou None (analyse faite une seule fois)
+FONDS = {}      # image -> True si son fond blanc est à retirer (analyse faite une seule fois)
+# stickers retirés comme doublons : empreinte -> [fichier gardé, valeur de data-sf ("1", "fond" ou "")]
+DOUBLONS = json.loads(f.read_text(encoding="utf-8")) if (f := RACINE / "fiches" / "doublons-stickers.json").exists() else {}
 
 def sans_fond(dest):
     if dest not in FONDS:
-        FONDS[dest] = detourer(dest)
+        FONDS[dest] = detourable(dest)
     return FONDS[dest]
 
 def ecrire_image(im, dest):
@@ -173,28 +175,21 @@ def relie_au_bord(masque, l, h):
                     j = reste.find(255, k, v + n)
     return bytes(fond)
 
-def detourer(dest):
-    """Crée <image>-sf.webp, fond blanc rendu transparent ; renvoie son nom, ou None."""
-    sortie = dest.with_name(dest.stem + "-sf.webp")
-    if sortie.exists() and intacte(sortie):
-        return sortie.name
+def detourable(dest):
+    """Sticker sur fond blanc : le navigateur sait alors le rendre transparent (fonction detourer de lecture.js,
+    même calcul). Aucune copie n'est enregistrée."""
     with Image.open(dest) as im:
         if max(im.size) > STICKER_PX:
-            return None
+            return False
         im = im.convert("RGBA")
-    r, v, b, a = im.split()
+    r, v, b, _ = im.split()
     blanc = ImageChops.darker(ImageChops.darker(r, v), b).point(lambda x: 255 if x >= 232 else 0)
     l, h = im.size
     bord = [blanc.getpixel((x, y)) for x in range(l) for y in (0, h - 1)] + [blanc.getpixel((x, y)) for y in range(h) for x in (0, l - 1)]
     if bord.count(255) < len(bord) * .2:
-        return None
+        return False
     fond = Image.frombytes("L", (l, h), relie_au_bord(blanc.tobytes(), l, h))     # seul le blanc relié au bord est retiré
-    part = fond.histogram()[255] / (l * h)
-    if not .03 < part < .92:
-        return None
-    im.putalpha(ImageChops.subtract(a, fond))
-    ecrire_image(im, sortie)
-    return sortie.name
+    return .03 < fond.histogram()[255] / (l * h) < .92
 
 SCENE_SOMBRE = 60
 
@@ -253,6 +248,12 @@ def preparer(cle, data):
                 zone = (x + g, y + h, x + d, y + bas)
             ROGNAGES[cle] = zone, (zone[2] - zone[0]) / im.width if zone else 1
     zone, garde = ROGNAGES[cle]
+    if cle in DOUBLONS and (SITE / "img" / DOUBLONS[cle][0]).exists():
+        nom, fond = DOUBLONS[cle]
+        with Image.open(SITE / "img" / nom) as im:
+            dim = ' width="%d" height="%d"' % im.size
+        PRETES[cle] = nom, dim + (' data-sf="%s"' % fond if fond else ""), garde
+        return PRETES[cle]
     nom = cle[:2] + "/" + cle + ("-r" if zone else "") + ".webp"
     dest = SITE / "img" / nom
     if not (dest.exists() and intacte(dest)):
@@ -265,9 +266,8 @@ def preparer(cle, data):
             ecrire_image(im, dest)
     with Image.open(dest) as im:
         dim = ' width="%d" height="%d"' % im.size
-    autre = sans_fond(dest)
-    if autre:
-        dim += ' data-sf="../../img/%s/%s"' % (nom[:2], autre)
+    if sans_fond(dest):
+        dim += ' data-sf="1"'
     PRETES[cle] = nom, dim, garde
     return PRETES[cle]
 
@@ -954,6 +954,7 @@ body.bloque{overflow:hidden}.masque{position:fixed;top:0;right:0;bottom:0;left:0
 .tiroir .mq ul{list-style:none}.tiroir .mq li{display:flex;gap:8px;margin-bottom:8px}.tiroir .mq li a{flex:1;min-width:0;padding:8px 10px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink)}.tiroir .mq li button{flex:none;width:40px;border:1px solid var(--line);border-radius:8px;background:var(--surface2)}
 .ltoc li.ici a{background:var(--sea);border-color:var(--sea);color:var(--surface);font-weight:700}
 main img.sf,.avatar img.sf{border-radius:0}
+main img.blanc,.avatar img.blanc{background:#fff}
 .lecture{max-width:72ch;margin:0 auto;font-size:calc(18px * var(--z,1))}
 .lecture header{margin-bottom:18px}.lecture h2{font-size:1.5em}
 .arc{font:700 13px var(--body);text-transform:uppercase;letter-spacing:.08em;color:var(--sea);margin-bottom:4px}
@@ -1033,8 +1034,24 @@ function agrandissables(zone){zone.querySelectorAll('img[data-grand]').forEach(i
  const z=document.createElement('span'),petit=i.style.width;z.className='zoom';z.tabIndex=0;z.setAttribute('role','button');z.setAttribute('aria-label','Agrandir l’image');
  i.replaceWith(z);z.append(i);const basculer=v=>{v.preventDefault();v.stopPropagation();const g=z.classList.toggle('grand');i.style.width=g?(i.dataset.grand||'24em'):petit;z.setAttribute('aria-label',g?'Réduire l’image':'Agrandir l’image')};
  z.addEventListener('click',basculer);z.addEventListener('keydown',v=>{if(v.key==='Enter'||v.key===' ')basculer(v)})})}
-function stickers(zone){agrandissables(zone);composer(zone);decorer(zone);zone.querySelectorAll('img[data-sf]').forEach(i=>{i.dataset.o=i.dataset.o||i.getAttribute('src');
- const s=sansFond?i.dataset.sf:i.dataset.o;if(i.getAttribute('src')!==s)i.setAttribute('src',s);i.classList.toggle('sf',sansFond)})}
+// data-sf : "1" = fond blanc retiré ici, à la demande ; "fond" = image déjà transparente, posée sur du blanc ;
+// un chemin = copie transparente enregistrée (anciennes pages)
+const DETOURES=new Map();
+function detourer(i){const l=i.naturalWidth,h=i.naturalHeight,c=document.createElement('canvas');c.width=l;c.height=h;
+ const x=c.getContext('2d');x.drawImage(i,0,0);const im=x.getImageData(0,0,l,h),p=im.data,vu=new Uint8Array(l*h),pile=[];
+ const voir=n=>{if(!vu[n]&&Math.min(p[4*n],p[4*n+1],p[4*n+2])>=232){vu[n]=1;pile.push(n)}};
+ for(let a=0;a<l;a++){voir(a);voir((h-1)*l+a)}for(let b=0;b<h;b++){voir(b*l);voir(b*l+l-1)}
+ while(pile.length){const n=pile.pop(),a=n%l;p[4*n+3]=0;if(a)voir(n-1);if(a<l-1)voir(n+1);if(n>=l)voir(n-l);if(n<l*(h-1))voir(n+l)}
+ x.putImageData(im,0,0);return c.toDataURL('image/webp',.9)}
+function fond(i){const v=i.dataset.sf,o=i.dataset.o=i.dataset.o||i.getAttribute('src');
+ const poser=(s,sf)=>{if(i.getAttribute('src')!==s)i.setAttribute('src',s);i.classList.toggle('sf',sf)};
+ if(v==='fond'){i.classList.toggle('blanc',!sansFond);i.classList.toggle('sf',sansFond)}
+ else if(!sansFond)poser(o,false);
+ else if(v!=='1')poser(v,true);
+ else if(DETOURES.has(o))poser(DETOURES.get(o),true);
+ else if(i.complete&&i.naturalWidth&&i.getAttribute('src')===o){try{DETOURES.set(o,detourer(i))}catch(e){return}poser(DETOURES.get(o),true)}
+ else i.addEventListener('load',()=>fond(i),{once:true})}
+function stickers(zone){agrandissables(zone);composer(zone);decorer(zone);zone.querySelectorAll('img[data-sf]').forEach(fond)}
 const nomFond=()=>sansFond?'◧ Stickers sans fond':'◨ Stickers avec fond';
 function boutonFond(c){return bouton(nomFond(),b=>{sansFond=!sansFond;noter('sansfond',sansFond);stickers(document);b.textContent=nomFond()},c)}
 function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren();if(!l.length)return false;
@@ -2265,6 +2282,13 @@ def polices_site():
                 % (famille, poids, style, dest, plages[jeu]))
     return css
 
+def noter_detoures():
+    """fiches/stickers-detoures.txt : les stickers dont le fond blanc est retiré à l'affichage."""
+    vus = set()
+    for p in SITE.glob("fictions/*/*.html"):
+        vus.update(re.findall(r'<img src="../../img/([^"]+)"[^>]*? data-sf="(?!fond)', p.read_text(encoding="utf-8")))
+    (FICHES / "stickers-detoures.txt").write_text("".join(n + "\n" for n in sorted(vus)), encoding="utf-8")
+
 def polices():
     """Copie les fichiers de fiches/polices/ ; le nom du fichier = nom de la police."""
     css = ""
@@ -2447,6 +2471,7 @@ def main():
             print("  ERREUR :", e)
     if fichiers and not erreurs:
         nettoyer_images()
+        noter_detoures()
     refaire_fiches(catalogue)
     if not erreurs:
         agrandir_pokemons()

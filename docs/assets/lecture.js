@@ -55,8 +55,24 @@ function agrandissables(zone){zone.querySelectorAll('img[data-grand]').forEach(i
  const z=document.createElement('span'),petit=i.style.width;z.className='zoom';z.tabIndex=0;z.setAttribute('role','button');z.setAttribute('aria-label','Agrandir l’image');
  i.replaceWith(z);z.append(i);const basculer=v=>{v.preventDefault();v.stopPropagation();const g=z.classList.toggle('grand');i.style.width=g?(i.dataset.grand||'24em'):petit;z.setAttribute('aria-label',g?'Réduire l’image':'Agrandir l’image')};
  z.addEventListener('click',basculer);z.addEventListener('keydown',v=>{if(v.key==='Enter'||v.key===' ')basculer(v)})})}
-function stickers(zone){agrandissables(zone);composer(zone);decorer(zone);zone.querySelectorAll('img[data-sf]').forEach(i=>{i.dataset.o=i.dataset.o||i.getAttribute('src');
- const s=sansFond?i.dataset.sf:i.dataset.o;if(i.getAttribute('src')!==s)i.setAttribute('src',s);i.classList.toggle('sf',sansFond)})}
+// data-sf : "1" = fond blanc retiré ici, à la demande ; "fond" = image déjà transparente, posée sur du blanc ;
+// un chemin = copie transparente enregistrée (anciennes pages)
+const DETOURES=new Map();
+function detourer(i){const l=i.naturalWidth,h=i.naturalHeight,c=document.createElement('canvas');c.width=l;c.height=h;
+ const x=c.getContext('2d');x.drawImage(i,0,0);const im=x.getImageData(0,0,l,h),p=im.data,vu=new Uint8Array(l*h),pile=[];
+ const voir=n=>{if(!vu[n]&&Math.min(p[4*n],p[4*n+1],p[4*n+2])>=232){vu[n]=1;pile.push(n)}};
+ for(let a=0;a<l;a++){voir(a);voir((h-1)*l+a)}for(let b=0;b<h;b++){voir(b*l);voir(b*l+l-1)}
+ while(pile.length){const n=pile.pop(),a=n%l;p[4*n+3]=0;if(a)voir(n-1);if(a<l-1)voir(n+1);if(n>=l)voir(n-l);if(n<l*(h-1))voir(n+l)}
+ x.putImageData(im,0,0);return c.toDataURL('image/webp',.9)}
+function fond(i){const v=i.dataset.sf,o=i.dataset.o=i.dataset.o||i.getAttribute('src');
+ const poser=(s,sf)=>{if(i.getAttribute('src')!==s)i.setAttribute('src',s);i.classList.toggle('sf',sf)};
+ if(v==='fond'){i.classList.toggle('blanc',!sansFond);i.classList.toggle('sf',sansFond)}
+ else if(!sansFond)poser(o,false);
+ else if(v!=='1')poser(v,true);
+ else if(DETOURES.has(o))poser(DETOURES.get(o),true);
+ else if(i.complete&&i.naturalWidth&&i.getAttribute('src')===o){try{DETOURES.set(o,detourer(i))}catch(e){return}poser(DETOURES.get(o),true)}
+ else i.addEventListener('load',()=>fond(i),{once:true})}
+function stickers(zone){agrandissables(zone);composer(zone);decorer(zone);zone.querySelectorAll('img[data-sf]').forEach(fond)}
 const nomFond=()=>sansFond?'◧ Stickers sans fond':'◨ Stickers avec fond';
 function boutonFond(c){return bouton(nomFond(),b=>{sansFond=!sansFond;noter('sansfond',sansFond);stickers(document);b.textContent=nomFond()},c)}
 function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren();if(!l.length)return false;
