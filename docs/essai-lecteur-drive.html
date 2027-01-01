@@ -1,19 +1,63 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Essai du lecteur Google Drive</title>
-<style>body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px}button{font:inherit;padding:10px 16px;cursor:pointer}iframe{width:100%;height:160px;border:1px solid #ccc;border-radius:8px}section{margin:20px 0}</style></head><body>
-<p style="background:#1f65b7;color:#fff;border-radius:8px;padding:8px 12px;font-weight:700">Version 4 de la page</p>
-<p id="etat" style="font-weight:700">Aucun lecteur ouvert.</p>
+<style>
+:root{--bg:#eef3ee;--surface:#fff;--ink:#16282b;--line:#d3ddd5;--sea:#17757c;--sea-soft:#dbeeec}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1a1d;--surface:#15262a;--ink:#e6efec;--line:#294045;--sea:#5cc6c4;--sea-soft:#17383c}}
+body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px;background:var(--bg);color:var(--ink)}
+a{color:var(--sea)}select{font:inherit}
+.v{background:#1f65b7;color:#fff;border-radius:8px;padding:8px 12px;font-weight:700}
+.mu{margin:10px 0}
+.mu>button{font:inherit;font-size:14px;max-width:100%;padding:5px 14px;border:1px solid var(--sea);border-radius:999px;background:var(--sea-soft);color:var(--sea);font-weight:700;cursor:pointer;text-align:left}
+.boite{border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
+.barre{display:flex;align-items:center;gap:8px;padding:4px 10px;font-size:14px}
+.barre b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.barre button{font:inherit;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
+iframe{display:block;width:100%;border:0}
+pre{overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px}
+</style></head><body>
+<p class="v">Version 5 de la page</p>
 <h1>Essai du lecteur Google Drive</h1>
-<p>Trois petits morceaux synthétiques de 45 secondes, créés pour ce test. Rien n'est chargé depuis Drive avant le clic.</p>
-<section><h2>Calme</h2><button data-id="1cfwxKugUQLGdrIwIAFoHChTyEBxGjgnv">▶ Écouter la musique</button></section>
-<section><h2>Mystère</h2><button data-id="1JD1_34OxQoc62fTDUZDzeQQFwkfsczGX">▶ Écouter la musique</button></section>
-<section><h2>Entrain</h2><button data-id="14LvB2VIS_QYAKGRTcow4SM2NZgb1KwUt">▶ Écouter la musique</button></section>
+<p><label>Hauteur du cadre Drive : <select id="h"><option value="160">160 (actuelle)</option><option value="110">110</option><option value="80">80</option></select></label></p>
+
+<h2>Texte d'essai</h2>
+<p>Comme dans une fiction, voici des liens de musique. La page les remplace par un bouton.</p>
+<p>Le soir tombe sur la route.</p>
+<p><a href="https://www.youtube.com/watch?v=bOjTNcqt-kM">musique 1</a></p>
+<p>Un bruit étrange vient de la grotte.</p>
+<p><a href="https://youtu.be/XAYhNHhxN0A?t=10">musique 2</a></p>
+<p>Le combat commence.</p>
+<p><a href="https://m.youtube.com/watch?v=dQw4w9WgXcQ&amp;list=essai">musique 3</a></p>
+<p>Et voici un morceau qui n'est pas dans le tableau : il reste sur YouTube.</p>
+<p><a href="https://www.youtube.com/watch?v=CFw-cdcRYgc">musique 4</a></p>
+
+<h2>Tableau d'essai utilisé</h2>
+<pre id="table">identifiant YouTube;identifiant Drive;titre
+bOjTNcqt-kM;1cfwxKugUQLGdrIwIAFoHChTyEBxGjgnv;Son d'essai calme
+XAYhNHhxN0A;1JD1_34OxQoc62fTDUZDzeQQFwkfsczGX;Son d'essai mystère
+dQw4w9WgXcQ;14LvB2VIS_QYAKGRTcow4SM2NZgb1KwUt;Son d'essai entraînant, avec un titre très long pour voir comment il se coupe sur un petit écran</pre>
+
 <script>
-// un seul lecteur à la fois : retirer le cadre précédent coupe son son
-let lecteur,bouton;
-for(const b of document.querySelectorAll('button[data-id]'))b.onclick=()=>{
-if(lecteur)lecteur.replaceWith(bouton);
-const f=document.createElement('iframe');f.src='https://drive.google.com/file/d/'+b.dataset.id+'/preview';f.allow='autoplay';f.title='Lecteur Google Drive';b.replaceWith(f);lecteur=f;bouton=b;
-document.getElementById('etat').textContent='Lecteur ouvert : '+f.closest('section').querySelector('h2').textContent+' (les autres sont fermés).'};
+const table={};
+for(const l of document.getElementById('table').textContent.trim().split('\n').slice(1)){const [y,d,t]=l.split(';');table[y]={drive:d,titre:t}}
+const hauteur=document.getElementById('h');
+let ouvert,bouton;
+// un seul lecteur à la fois : retirer le cadre coupe son son
+function fermer(){if(ouvert){ouvert.replaceWith(bouton);ouvert=null}}
+function ouvrir(b,src,titre,h){
+ fermer();
+ const boite=document.createElement('div'),barre=document.createElement('div'),nom=document.createElement('b'),x=document.createElement('button'),f=document.createElement('iframe');
+ boite.className='boite';barre.className='barre';nom.textContent=titre;x.textContent='✕ Fermer';x.onclick=fermer;
+ f.src=src;f.height=h;f.allow='autoplay; encrypted-media';f.referrerPolicy='strict-origin-when-cross-origin';f.title=titre;
+ barre.append(nom,x);boite.append(barre,f);b.replaceWith(boite);ouvert=boite;bouton=b;
+}
+for(const a of document.querySelectorAll('a[href*="youtu"]')){
+ const id=a.href.match(/(?:youtu\.be\/|[?&]v=)([\w-]{11})/)[1],m=table[id];
+ const d=document.createElement('div'),b=document.createElement('button');d.className='mu';
+ b.textContent='▶ '+(m?m.titre:'Écouter sur YouTube');
+ b.onclick=()=>m?ouvrir(b,'https://drive.google.com/file/d/'+m.drive+'/preview',m.titre,hauteur.value)
+   :ouvrir(b,'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1','Vidéo YouTube',220);
+ d.append(b);a.closest('p').replaceWith(d);
+}
+hauteur.onchange=fermer;
 </script></body></html>
