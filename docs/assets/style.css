@@ -23,8 +23,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;text-wrap:b
 #top b{font:700 18px var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 #top form{margin-left:auto;flex:0 1 360px}#top input{width:100%}
 body[data-chap] #top{position:static}
-.pied-rail button,#bmenu,.btn,.outils button,.musique button{min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
-.pied-rail button:hover,#bmenu:hover,.btn:hover,.outils button:hover,.musique button:hover{border-color:var(--sea)}
+.pied-rail button,#bmenu,.btn,.outils button,.musique button,.video button{min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.pied-rail button:hover,#bmenu:hover,.btn:hover,.outils button:hover,.musique button:hover,.video button:hover{border-color:var(--sea)}
 .btn.plein{background:var(--sea);border-color:var(--sea);color:var(--surface)}
 .btn.off{opacity:.45;cursor:default;border-style:dashed}
 .tete{margin-bottom:18px}.tete h1{font-size:clamp(28px,4vw,36px)}.tete p{color:var(--muted);max-width:68ch;margin-top:4px}
@@ -108,6 +108,7 @@ nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margi
 #lecteur{position:fixed;right:10px;bottom:10px;z-index:40;width:216px;padding:7px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 #lecteur div{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:13px}#lecteur span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #lecteur button{border:1px solid var(--line);background:var(--surface2);border-radius:6px;width:30px;height:28px}#lecteur iframe{display:block;width:200px;height:200px;border:0;border-radius:6px}
+.video{display:block}.video button{text-align:left}.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;margin:.3em 0}.video iframe.court{max-width:340px;aspect-ratio:9/16}
 .musique button{text-align:left}.morte{color:var(--muted);font-size:.9em}
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}

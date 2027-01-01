@@ -359,11 +359,23 @@ def youtube(url):
     t = sum(int(x or 0) * k for x, k in zip(m.groups(), (3600, 60, 1))) if m else 0
     return v, t
 
+# vidéos faites pour être regardées (et non écoutées) : liste tenue à la main
+A_REGARDER = ({l.split()[0] for l in f.read_text(encoding="utf-8-sig").splitlines() if l.strip() and not l.lstrip().startswith("#")}
+              if (f := RACINE / "fiches" / "videos-a-regarder.txt").exists() else set())
+
+def nommer_videos(h):
+    """« Musique d'ambiance : » écrit devant une vidéo à regarder devient « Vidéo : »."""
+    return re.sub(r"[Mm]usique d(?:’|'|&#x27;)[Aa]mbiance(?=\s*:?\s*\(?\s*<span class=\"video\">)", "Vidéo", h)
+
 def lien(url, texte):
     """url et texte sont déjà échappés pour le HTML."""
     a = '<a href="%s" target="_blank" rel="noopener">%s</a>' % (url, texte)
     y = youtube(html.unescape(url))
-    if y:
+    if y and y[0] in A_REGARDER:
+        court = ' data-court="1"' if "/shorts/" in url else ""    # format vertical
+        a = ('<span class="video"><button type="button" data-v="%s" data-t="%d"%s>▶ Voir la vidéo</button> '
+             % (*y, court)) + a + '</span>'
+    elif y:
         a = ('<span class="musique"><button type="button" data-v="%s" data-t="%d">▶ Musique d\'ambiance</button> '
              % y) + a + '</span>'
     return a
@@ -587,7 +599,7 @@ def chapitres(z):
             continue
         if avant and brut.lower() == "introduction":
             continue
-        h = liens_bruts(rendre(z, styles, p, base))
+        h = nommer_videos(liens_bruts(rendre(z, styles, p, base)))
         cl = classes(styles, p.get(q("text", "style-name")))
         if "saut-avant" in cl:
             res[-1]["html"].append(SAUT)
@@ -762,7 +774,7 @@ def statistiques(metas, livres, spins, catalogue):
     r["distinctes"] = len(distinctes)
     # musiques d'ambiance : une vidéo reprise sur plusieurs pages ne compte qu'une fois
     r["musiques"] = len({i for p in SITE.glob("fictions/*/[0-9]*.html")
-                         for i in re.findall(r'data-v="([\w-]{11})"', p.read_text(encoding="utf-8"))})
+                         for i in re.findall(r'data-v="([\w-]{11})"', p.read_text(encoding="utf-8"))} - A_REGARDER)
     visibles = [l for l in livres if not l.get("cache")]
     auteurs_f = {a for l in visibles for a in l.get("auteurs", [l["auteur"]]) if a != "XXX" and a.strip().lower() not in COLLECTIFS}
     auteurs_s = {x["a"] for x in spins if x["a"].strip().lower() not in COLLECTIFS}
@@ -892,8 +904,8 @@ h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;text-wrap:b
 #top b{font:700 18px var(--display);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
 #top form{margin-left:auto;flex:0 1 360px}#top input{width:100%}
 body[data-chap] #top{position:static}
-.pied-rail button,#bmenu,.btn,.outils button,.musique button{min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
-.pied-rail button:hover,#bmenu:hover,.btn:hover,.outils button:hover,.musique button:hover{border-color:var(--sea)}
+.pied-rail button,#bmenu,.btn,.outils button,.musique button,.video button{min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.pied-rail button:hover,#bmenu:hover,.btn:hover,.outils button:hover,.musique button:hover,.video button:hover{border-color:var(--sea)}
 .btn.plein{background:var(--sea);border-color:var(--sea);color:var(--surface)}
 .btn.off{opacity:.45;cursor:default;border-style:dashed}
 .tete{margin-bottom:18px}.tete h1{font-size:clamp(28px,4vw,36px)}.tete p{color:var(--muted);max-width:68ch;margin-top:4px}
@@ -977,6 +989,7 @@ nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margi
 #lecteur{position:fixed;right:10px;bottom:10px;z-index:40;width:216px;padding:7px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 #lecteur div{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:13px}#lecteur span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #lecteur button{border:1px solid var(--line);background:var(--surface2);border-radius:6px;width:30px;height:28px}#lecteur iframe{display:block;width:200px;height:200px;border:0;border-radius:6px}
+.video{display:block}.video button{text-align:left}.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;margin:.3em 0}.video iframe.court{max-width:340px;aspect-ratio:9/16}
 .musique button{text-align:left}.morte{color:var(--muted);font-size:.9em}
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}
@@ -1070,8 +1083,8 @@ function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren()
   li.append(a,bouton('✕',()=>{const s=etat();s.marques=s.marques.filter(y=>y.d!==q.d);noter(k,s);listeMarques(zone,ouvrir)}));u.append(li)});
  zone.append(el('h3','Marque-pages'),u);return true}
 // titres et états des vidéos, relevés par le script (assets/videos.js)
-function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.querySelectorAll('.musique button:not([data-vu])').forEach(b=>{b.dataset.vu=1;
- const i=b.dataset.v,v=V[i];if(!v)return;if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent='▶ Musique d\'ambiance (autre version)';return}
+function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.querySelectorAll('.musique button:not([data-vu]),.video button:not([data-vu])').forEach(b=>{b.dataset.vu=1;
+ const i=b.dataset.v,v=V[i];if(!v)return;if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent=b.closest('.video')?'▶ Voir la vidéo (autre version)':'▶ Musique d\'ambiance (autre version)';return}
  const nom=v.t||'titre inconnu';b.dataset.nom=v.t;
  if(v.e==='ok'){if(v.t)b.textContent='▶ '+v.t;return}
  const s=el('span','','morte'),a=el('a',v.e==='restreinte'?'Ouvrir sur YouTube':'Chercher une autre version');a.target='_blank';a.rel='noopener';
@@ -1086,6 +1099,12 @@ document.addEventListener('click',v=>{const b=v.target.closest('.musique button'
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
  f.allow='autoplay; encrypted-media';f.referrerPolicy='strict-origin-when-cross-origin';f.title='Lecteur YouTube';
  z.append(t,f);document.body.append(z)});
+// vidéo à regarder : lecteur en grand, dans le texte, à la place du bouton
+document.addEventListener('click',v=>{const b=v.target.closest('.video button');if(!b)return;arreter();
+ const f=document.createElement('iframe');if(b.dataset.court)f.className='court';
+ f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
+ f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title=b.dataset.nom||'Vidéo YouTube';
+ b.replaceWith(f)});
 
 if(d.chap){
  const total=(CATALOGUE.find(f=>f.slug===d.fic)||{}).n||+d.chap,page=document.getElementById('page'),pied=page.querySelector('nav.pied');
