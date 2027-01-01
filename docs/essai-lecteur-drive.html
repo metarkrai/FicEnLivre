@@ -2,7 +2,9 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Essai du lecteur Google Drive</title>
 <style>body{font:16px/1.5 system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px}button{font:inherit;padding:10px 16px;cursor:pointer}iframe{width:100%;height:160px;border:1px solid #ccc;border-radius:8px}section{margin:20px 0}</style></head><body>
-<h1>Essai du lecteur Google Drive (version 2)</h1>
+<p style="background:#1f65b7;color:#fff;border-radius:8px;padding:8px 12px;font-weight:700">Version 3 de la page</p>
+<p id="etat" style="font-weight:700">Aucun lecteur ouvert.</p>
+<h1>Essai du lecteur Google Drive</h1>
 <p>Trois petits morceaux synthétiques de 45 secondes, créés pour ce test. Rien n'est chargé depuis Drive avant le clic.</p>
 <section><h2>Calme</h2><button data-id="1cfwxKugUQLGdrIwIAFoHChTyEBxGjgnv">▶ Écouter la musique</button></section>
 <section><h2>Mystère</h2><button data-id="1JD1_34OxQoc62fTDUZDzeQQFwkfsczGX">▶ Écouter la musique</button></section>
@@ -12,5 +14,6 @@
 let lecteur,bouton;
 for(const b of document.querySelectorAll('button[data-id]'))b.onclick=()=>{
 if(lecteur)lecteur.replaceWith(bouton);
-const f=document.createElement('iframe');f.src='https://drive.google.com/file/d/'+b.dataset.id+'/preview';f.allow='autoplay';f.title='Lecteur Google Drive';b.replaceWith(f);lecteur=f;bouton=b};
+const f=document.createElement('iframe');f.src='https://drive.google.com/file/d/'+b.dataset.id+'/preview';f.allow='autoplay';f.title='Lecteur Google Drive';b.replaceWith(f);lecteur=f;bouton=b;
+document.getElementById('etat').textContent='Lecteur ouvert : '+b.closest('section').querySelector('h2').textContent+' (les autres sont fermés).'};
 </script></body></html>
