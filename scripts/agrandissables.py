@@ -18,8 +18,10 @@ from PIL import Image
 
 RACINE = Path(__file__).resolve().parent.parent
 HAUTEUR = 3.583      # hauteur d'un sticker, en em
-LARGEUR_TEXTE = 41.142   # largeur de la zone de texte de l'ODT, en em (16,4 cm à 11,3 pt)
-GRAND_FORCE = 24         # image restée petite dans l'ODT, ou fournie dans images-en-grand : taille choisie, en em
+# zone de texte du modèle : page A4 21 cm, marges 2,3 et 1,3 cm = 17,4 cm, soit en em à 11,3 pt
+LARGEUR_TEXTE = 17.4 * 72 / 2.54 / 11.3
+# tailles de grandes_images.py : 2 ou 3,3 stickers (9,558 ou 15,771 em), ou la zone de texte moins 1 cm
+GRAND_FORCE = 15.771     # image restée petite dans l'ODT, ou fournie dans images-en-grand : 3,3 stickers
 BALISE = re.compile(r'<img src="\.\./\.\./img/[0-9a-f]{2}/([0-9a-f]{16})[^"]*"[^>]*>')
 
 def part(em):
