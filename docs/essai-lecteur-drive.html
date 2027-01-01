@@ -16,9 +16,10 @@ a{color:var(--sea)}select{font:inherit}
 iframe{display:block;width:100%;border:0}
 pre{overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px}
 </style></head><body>
-<p class="v">Version 6 de la page</p>
+<p class="v">Version 7 de la page</p>
 <h1>Essai du lecteur Google Drive</h1>
 <p><label>Hauteur du cadre Drive : <select id="h"><option value="160">160 (actuelle)</option><option value="110">110</option><option value="80">80</option></select></label></p>
+<p><label>Départ de la musique : <select id="t"><option value="">selon le lien (t=…)</option><option value="0">début</option><option value="5">5 s</option><option value="30">30 s</option><option value="60">1 min</option></select></label></p>
 
 <h2>Texte d'essai</h2>
 <p>Comme dans une fiction, voici des liens de musique. La page les remplace par un bouton.</p>
@@ -52,7 +53,12 @@ new IntersectionObserver((vues,o)=>{if(!vues.some(v=>v.isIntersecting))return;o.
  image.src=image.dataset.src},{rootMargin:'200px'}).observe(image);
 const table={};
 for(const l of document.getElementById('table').textContent.trim().split('\n').slice(1)){const [y,d,t]=l.split(';');table[y]={drive:d,titre:t}}
-const hauteur=document.getElementById('h');
+const hauteur=document.getElementById('h'),choix=document.getElementById('t');
+// t=12, t=12s, t=1m30s ou start=12 dans le lien -> secondes
+function depart(url){
+ const m=url.match(/[?&#](?:t|start)=(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?/);
+ return m?(+m[1]||0)*3600+(+m[2]||0)*60+(+m[3]||0):0;
+}
 let ouvert,bouton;
 // un seul lecteur à la fois : retirer le cadre coupe son son
 function fermer(){if(ouvert){ouvert.replaceWith(bouton);ouvert=null}}
@@ -66,10 +72,12 @@ function ouvrir(b,src,titre,h){
 for(const a of document.querySelectorAll('a[href*="youtu"]')){
  const id=a.href.match(/(?:youtu\.be\/|[?&]v=)([\w-]{11})/)[1],m=table[id];
  const d=document.createElement('div'),b=document.createElement('button');d.className='mu';
- b.textContent='▶ '+(m?m.titre:'Écouter sur YouTube');
- b.onclick=()=>m?ouvrir(b,'https://drive.google.com/file/d/'+m.drive+'/preview',m.titre,hauteur.value)
-   :ouvrir(b,'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1','Vidéo YouTube',220);
+ const lien=depart(a.href);
+ b.textContent='▶ '+(m?m.titre:'Écouter sur YouTube')+(lien?' (à partir de '+lien+' s)':'');
+ b.onclick=()=>{const t=choix.value===''?lien:+choix.value;
+  m?ouvrir(b,'https://drive.google.com/file/d/'+m.drive+'/preview'+(t?'?t='+t+'s':''),m.titre+(t?' — départ demandé : '+t+' s':''),hauteur.value)
+   :ouvrir(b,'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1'+(t?'&start='+t:''),'Vidéo YouTube',220)};
  d.append(b);a.closest('p').replaceWith(d);
 }
-hauteur.onchange=fermer;
+hauteur.onchange=choix.onchange=fermer;
 </script></body></html>
