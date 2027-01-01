@@ -1036,7 +1036,7 @@ function composer(zone){zone.querySelectorAll('main:not([data-mis])').forEach(m=
 // images « à agrandir » (data-grand) : petites avec un +, en grand au clic
 function agrandissables(zone){zone.querySelectorAll('img[data-grand]').forEach(i=>{if(i.parentNode.classList.contains('zoom'))return;
  const z=document.createElement('span'),petit=i.style.width;z.className='zoom';z.tabIndex=0;z.setAttribute('role','button');z.setAttribute('aria-label','Agrandir l’image');
- i.replaceWith(z);z.append(i);const basculer=v=>{v.preventDefault();v.stopPropagation();const g=z.classList.toggle('grand');i.style.width=g?(i.dataset.grand||'24em'):petit;z.setAttribute('aria-label',g?'Réduire l’image':'Agrandir l’image')};
+ i.replaceWith(z);z.append(i);const basculer=v=>{v.preventDefault();v.stopPropagation();const g=z.classList.toggle('grand');z.style.width=g?(i.dataset.grand||'60%'):'';i.style.width=g?'100%':petit;z.setAttribute('aria-label',g?'Réduire l’image':'Agrandir l’image')};
  z.addEventListener('click',basculer);z.addEventListener('keydown',v=>{if(v.key==='Enter'||v.key===' ')basculer(v)})})}
 // data-sf : "1" = fond blanc retiré ici, à la demande ; "fond" = image déjà transparente, posée sur du blanc ;
 // un chemin = copie transparente enregistrée (anciennes pages)

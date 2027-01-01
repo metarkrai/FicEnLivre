@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Images « à agrandir » : affichées en taille sticker pendant la lecture, avec un petit +, et en grand au clic.
+"""Images « à agrandir » : affichées en taille sticker pendant la lecture, avec un petit +, et au clic à la taille
+qu'elles ont dans l'ODT (même part de la largeur du texte).
 
 fiches/agrandissables.txt :
     nom-de-la-fic                      -> toutes ses images affichées plus grandes qu'un sticker
     nom-de-la-fic  nom-de-l-image      -> en plus, une image précise restée petite (nom du fichier, sans .webp)
+    nom-de-la-fic  -nom-de-l-image     -> jamais de + sur cette image
 
 Image ratée : déposer sa version en grand dans fiches/images-en-grand/<nom-de-la-fic>/ (nom de fichier libre).
 La petite image ressemblante est retrouvée dans la fiction et remplacée.
@@ -16,7 +18,13 @@ from PIL import Image
 
 RACINE = Path(__file__).resolve().parent.parent
 HAUTEUR = 3.583      # hauteur d'un sticker, en em
+LARGEUR_TEXTE = 41.142   # largeur de la zone de texte de l'ODT, en em (16,4 cm à 11,3 pt)
+GRAND_FORCE = 24         # image restée petite dans l'ODT, ou fournie dans images-en-grand : taille choisie, en em
 BALISE = re.compile(r'<img src="\.\./\.\./img/[0-9a-f]{2}/([0-9a-f]{16})[^"]*"[^>]*>')
+
+def part(em):
+    """Largeur agrandie, en pourcentage de la zone de texte."""
+    return "%.1f%%" % min(100, 100 * em / LARGEUR_TEXTE)
 
 def marquer(balise, nom, forcees):
     if "data-grand" in balise or " class=" in balise:
@@ -26,10 +34,12 @@ def marquer(balise, nom, forcees):
     if not (l and h and em):
         return balise
     l, h, em = int(l[1]), int(h[1]), float(em[1])
+    if "-" + nom in forcees:
+        return balise
     if nom in forcees:
-        grand = "max(24em,%dpx)" % l
+        grand = part(GRAND_FORCE)
     elif em * h / l > 5:
-        grand = "max(%.3fem,%dpx)" % (em, l)
+        grand = part(em)
     else:
         return balise
     petit = min(HAUTEUR * l / h, 6.5, em)
@@ -75,7 +85,7 @@ def remplacer(racine, dossier, fichier):
                     return m[0]
                 nb += 1
                 return (f'<img src="../../img/{rel}" loading="lazy" alt="" width="{L}" height="{H}" '
-                        f'data-grand="max(24em,{L}px)" style="width:{min(HAUTEUR * L / H, 6.5):.3f}em">')
+                        f'data-grand="{part(GRAND_FORCE)}" style="width:{min(HAUTEUR * L / H, 6.5):.3f}em">')
             debut, fin = texte.find("<main"), texte.find("</main>")
             if debut < 0 or fin < 0:
                 continue
