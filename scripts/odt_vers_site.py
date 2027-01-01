@@ -990,6 +990,7 @@ nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margi
 #lecteur div{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:13px}#lecteur span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #lecteur button{border:1px solid var(--line);background:var(--surface2);border-radius:6px;width:30px;height:28px}#lecteur iframe{display:block;width:200px;height:200px;border:0;border-radius:6px}
 .video{display:block}.video button{text-align:left}.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;margin:.3em 0}.video iframe.court{max-width:340px;aspect-ratio:9/16}
+.musique:has(.lecteur-drive){display:block}.lecteur-drive{display:block;max-width:420px;margin:.3em 0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}.lecteur-drive .barre{display:flex;align-items:center;gap:8px;padding:4px 8px;font-size:14px}.lecteur-drive b{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.lecteur-drive iframe{display:block;width:100%;height:160px;border:0}
 .musique button{text-align:left}.morte{color:var(--muted);font-size:.9em}
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}
@@ -1084,7 +1085,8 @@ function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren()
  zone.append(el('h3','Marque-pages'),u);return true}
 // titres et états des vidéos, relevés par le script (assets/videos.js)
 function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.querySelectorAll('.musique button:not([data-vu]),.video button:not([data-vu])').forEach(b=>{b.dataset.vu=1;
- const i=b.dataset.v,v=V[i];if(!v)return;if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent=b.closest('.video')?'▶ Voir la vidéo (autre version)':'▶ Musique d\'ambiance (autre version)';return}
+ const i=b.dataset.v,v=V[i];if(!v)return;if(v.d){b.dataset.d=v.d;b.dataset.nom=v.t;if(v.t)b.textContent='▶ '+v.t;return}
+ if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent=b.closest('.video')?'▶ Voir la vidéo (autre version)':'▶ Musique d\'ambiance (autre version)';return}
  const nom=v.t||'titre inconnu';b.dataset.nom=v.t;
  if(v.e==='ok'){if(v.t)b.textContent='▶ '+v.t;return}
  const s=el('span','','morte'),a=el('a',v.e==='restreinte'?'Ouvrir sur YouTube':'Chercher une autre version');a.target='_blank';a.rel='noopener';
@@ -1092,8 +1094,14 @@ function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.queryS
  if(v.e!=='restreinte'&&!v.t)a.textContent='Voir le lien';
  s.append((v.e==='restreinte'?'♪ Lecture impossible ici : ':'✖ Vidéo indisponible : ')+nom+' · ',a);b.replaceWith(s)})}
 // un seul petit lecteur, fixe : la musique continue pendant le défilement
-function arreter(){document.getElementById('lecteur')?.remove()}
-document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b)return;arreter();
+// un seul son à la fois : retirer un cadre coupe son son, son bouton revient
+function arreter(){document.getElementById('lecteur')?.remove();document.querySelectorAll('.lecteur-drive,.video iframe').forEach(x=>x.replaceWith(x.bouton))}
+document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b||!b.dataset.v)return;arreter();
+ // musique sur Drive : lecteur dans le texte, à la place du bouton
+ if(b.dataset.d){const z=el('span','','lecteur-drive'),t=el('span','','barre'),g=document.createElement('iframe');
+  t.append(el('b','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕ Fermer',arreter));
+  g.src='https://drive.google.com/file/d/'+b.dataset.d+'/preview';g.allow='autoplay';g.title='Lecteur Google Drive';
+  z.bouton=b;z.append(t,g);b.replaceWith(z);return}
  const z=el('div'),t=el('div'),f=document.createElement('iframe');z.id='lecteur';
  t.append(el('span','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕',arreter));
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
@@ -1101,7 +1109,7 @@ document.addEventListener('click',v=>{const b=v.target.closest('.musique button'
  z.append(t,f);document.body.append(z)});
 // vidéo à regarder : lecteur en grand, dans le texte, à la place du bouton
 document.addEventListener('click',v=>{const b=v.target.closest('.video button');if(!b)return;arreter();
- const f=document.createElement('iframe');if(b.dataset.court)f.className='court';
+ const f=document.createElement('iframe');f.bouton=b;if(b.dataset.court)f.className='court';
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
  f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title=b.dataset.nom||'Vidéo YouTube';
  b.replaceWith(f)});
@@ -2248,6 +2256,14 @@ def tester_video(i):
     except Exception:
         pass
 
+def musiques_drive():
+    """{identifiant YouTube : identifiant Drive}, d'après fiches/musiques-drive.csv (youtube;drive;fichier)."""
+    f = FICHES / "musiques-drive.csv"
+    if not f.exists():
+        return {}
+    with open(f, encoding="utf-8-sig", newline="") as entree:
+        return {l["youtube"].strip(): l["drive"].strip() for l in csv.DictReader(entree, delimiter=";") if l.get("drive")}
+
 def videos(forcer=False):
     """Vérifie les vidéos citées dans le site ; écrit youtube.json, videos-a-verifier.csv et assets/videos.js."""
     cites = {}
@@ -2292,6 +2308,10 @@ def videos(forcer=False):
     with open(FICHES / "videos-a-verifier.csv", "w", encoding="utf-8-sig", newline="") as sortie:
         w = csv.writer(sortie, delimiter=";")
         w.writerows([["etat", "titre", "lien", "pages"], *soucis])
+    # musiques hébergées sur Drive (fiches/musiques-drive.csv) : lecteur Drive à la place de celui de YouTube
+    for i, d in musiques_drive().items():
+        if i in site:
+            site[i]["d"] = d
     (SITE / "assets/videos.js").write_text("const VIDEOS=" + json.dumps(site, ensure_ascii=False) + ";", encoding="utf-8")
     if soucis:
         print(" ", len(soucis), "vidéo(s) à vérifier : fiches/videos-a-verifier.csv")

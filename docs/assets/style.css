@@ -109,6 +109,7 @@ nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margi
 #lecteur div{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:13px}#lecteur span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #lecteur button{border:1px solid var(--line);background:var(--surface2);border-radius:6px;width:30px;height:28px}#lecteur iframe{display:block;width:200px;height:200px;border:0;border-radius:6px}
 .video{display:block}.video button{text-align:left}.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;margin:.3em 0}.video iframe.court{max-width:340px;aspect-ratio:9/16}
+.musique:has(.lecteur-drive){display:block}.lecteur-drive{display:block;max-width:420px;margin:.3em 0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}.lecteur-drive .barre{display:flex;align-items:center;gap:8px;padding:4px 8px;font-size:14px}.lecteur-drive b{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.lecteur-drive iframe{display:block;width:100%;height:160px;border:0}
 .musique button{text-align:left}.morte{color:var(--muted);font-size:.9em}
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}

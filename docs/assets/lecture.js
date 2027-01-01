@@ -82,7 +82,8 @@ function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren()
  zone.append(el('h3','Marque-pages'),u);return true}
 // titres et états des vidéos, relevés par le script (assets/videos.js)
 function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.querySelectorAll('.musique button:not([data-vu]),.video button:not([data-vu])').forEach(b=>{b.dataset.vu=1;
- const i=b.dataset.v,v=V[i];if(!v)return;if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent=b.closest('.video')?'▶ Voir la vidéo (autre version)':'▶ Musique d\'ambiance (autre version)';return}
+ const i=b.dataset.v,v=V[i];if(!v)return;if(v.d){b.dataset.d=v.d;b.dataset.nom=v.t;if(v.t)b.textContent='▶ '+v.t;return}
+ if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent=b.closest('.video')?'▶ Voir la vidéo (autre version)':'▶ Musique d\'ambiance (autre version)';return}
  const nom=v.t||'titre inconnu';b.dataset.nom=v.t;
  if(v.e==='ok'){if(v.t)b.textContent='▶ '+v.t;return}
  const s=el('span','','morte'),a=el('a',v.e==='restreinte'?'Ouvrir sur YouTube':'Chercher une autre version');a.target='_blank';a.rel='noopener';
@@ -90,8 +91,14 @@ function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.queryS
  if(v.e!=='restreinte'&&!v.t)a.textContent='Voir le lien';
  s.append((v.e==='restreinte'?'♪ Lecture impossible ici : ':'✖ Vidéo indisponible : ')+nom+' · ',a);b.replaceWith(s)})}
 // un seul petit lecteur, fixe : la musique continue pendant le défilement
-function arreter(){document.getElementById('lecteur')?.remove()}
-document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b)return;arreter();
+// un seul son à la fois : retirer un cadre coupe son son, son bouton revient
+function arreter(){document.getElementById('lecteur')?.remove();document.querySelectorAll('.lecteur-drive,.video iframe').forEach(x=>x.replaceWith(x.bouton))}
+document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b||!b.dataset.v)return;arreter();
+ // musique sur Drive : lecteur dans le texte, à la place du bouton
+ if(b.dataset.d){const z=el('span','','lecteur-drive'),t=el('span','','barre'),g=document.createElement('iframe');
+  t.append(el('b','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕ Fermer',arreter));
+  g.src='https://drive.google.com/file/d/'+b.dataset.d+'/preview';g.allow='autoplay';g.title='Lecteur Google Drive';
+  z.bouton=b;z.append(t,g);b.replaceWith(z);return}
  const z=el('div'),t=el('div'),f=document.createElement('iframe');z.id='lecteur';
  t.append(el('span','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕',arreter));
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
@@ -99,7 +106,7 @@ document.addEventListener('click',v=>{const b=v.target.closest('.musique button'
  z.append(t,f);document.body.append(z)});
 // vidéo à regarder : lecteur en grand, dans le texte, à la place du bouton
 document.addEventListener('click',v=>{const b=v.target.closest('.video button');if(!b)return;arreter();
- const f=document.createElement('iframe');if(b.dataset.court)f.className='court';
+ const f=document.createElement('iframe');f.bouton=b;if(b.dataset.court)f.className='court';
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
  f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';f.title=b.dataset.nom||'Vidéo YouTube';
  b.replaceWith(f)});
