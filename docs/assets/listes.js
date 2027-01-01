@@ -6,13 +6,15 @@ const ligne=f=>{const li=el('li'),a=lien('fictions/'+f.slug+'/index.html'),sp=el
  sp.append(f.titre);if(type!=='auteurs'){sp.append(el('br'),el('small','par '+f.auteur))}a.append(sp);li.append(a);return li};
 if(type==='auteurs'){const g=new Map(),SP=typeof SPINOFFS==='undefined'?[]:SPINOFFS;VISIBLES.forEach(f=>(f.auteurs||[f.auteur]).filter(a=>a!=='XXX').forEach(a=>{if(!g.has(a))g.set(a,[]);g.get(a).push(f)}));
  SP.forEach(x=>{if(!g.has(x.a))g.set(x.a,[])});
- const sp=new Set(SP.map(x=>x.a)),noms=tri(g.keys()),cartes=new Map(),l=el('div','','liste-cartes'),barre=el('div','','filtres-auteurs'),E={f:true,s:true},
-  vide=el('p','Aucun filtre actif : activez « Fictions » ou « Spin-offs » pour voir des auteurs.','attente');
- noms.forEach(n=>{const c=carteAuteur(n,g.get(n),'');cartes.set(n,c);l.append(c)});
- const maj=()=>{let k=0;noms.forEach(n=>{const v=(E.f&&g.get(n).length>0)||(E.s&&sp.has(n));cartes.get(n).hidden=!v;if(v)k++});vide.hidden=k>0};
- [['f','Fictions',noms.filter(n=>g.get(n).length>0).length],['s','Spin-offs',noms.filter(n=>sp.has(n)).length]].forEach(([k,t,c])=>{const b=el('button',t+' ('+c+')','btn plein');b.type='button';b.setAttribute('aria-pressed','true');
+ const sp=new Set(SP.map(x=>x.a)),fic=n=>g.get(n).some(f=>!f.risitas),ris=n=>g.get(n).some(f=>f.risitas),noms=tri(g.keys()),cartes=new Map(),
+  l=el('div','','liste-cartes'),lr=el('div','','liste-cartes'),hr=el('h2','Auteurs de risitas','sec'),barre=el('div','','filtres-auteurs'),E={f:true,s:true,r:true},
+  vide=el('p','Aucun filtre actif : activez « Fictions », « Spin-offs » ou « Risitas » pour voir des auteurs.','attente');
+ // les auteurs qui n'ont écrit que des risitas sont rangés après les autres
+ noms.forEach(n=>{const c=carteAuteur(n,g.get(n),'');cartes.set(n,c);(ris(n)&&!fic(n)&&!sp.has(n)?lr:l).append(c)});
+ const maj=()=>{let k=0;noms.forEach(n=>{const v=(E.f&&fic(n))||(E.s&&sp.has(n))||(E.r&&ris(n));cartes.get(n).hidden=!v;if(v)k++});vide.hidden=k>0;hr.hidden=![...lr.children].some(c=>!c.hidden)};
+ [['f','Fictions',noms.filter(fic).length],['s','Spin-offs',noms.filter(n=>sp.has(n)).length],['r','Risitas',noms.filter(ris).length]].forEach(([k,t,c])=>{const b=el('button',t+' ('+c+')','btn plein');b.type='button';b.setAttribute('aria-pressed','true');
   b.onclick=()=>{E[k]=!E[k];b.classList.toggle('plein',E[k]);b.setAttribute('aria-pressed',E[k]);maj()};barre.append(b)});
- z.append(barre,vide,l);maj()}
+ z.append(barre,vide,l,hr,lr);maj()}
 else if(type==='univers'||type==='genres'){const cle=type==='univers'?'univers':'genre',val=f=>type==='univers'?(f.univers||[]):f.genres,g=new Map();
  VISIBLES.forEach(f=>val(f).forEach(v=>{if(!g.has(v))g.set(v,[]);g.get(v).push(f)}));
  if(!g.size)z.append(el('p','Aucun pour le moment.','attente'));

@@ -699,7 +699,7 @@ def ecrire_listes():
         f = FICHES / nom
         return f.read_text(encoding="utf-8-sig") if f.exists() else '<p class="attente">Explications à venir.</p>'
     pages = (("introduction", "Introduction", "", "introduction.html"),
-             ("auteurs", "Auteurs", "Tous les auteurs de fictions ou de spin-offs présents dans le projet FicEnLivre.", ""),
+             ("auteurs", "Auteurs", "Tous les auteurs de fictions, de spin-offs ou de risitas présents dans le projet FicEnLivre.", ""),
              ("univers", "Univers", "Les univers dont les fictions sont tirées.", ""),
              ("genres", "Genres", "Les fictions classées par genre.", ""),
              ("pdf", "PDF imprimables", "", "pdf-imprimables.html"))
@@ -755,7 +755,7 @@ def statistiques(metas, livres, spins, catalogue):
         if not re.search(r"paves|speciaux", m["slug"]):
             num = sum(1 for e in som if e.get("num"))
             r["chapitres"] += num if num >= 5 else sum(1 for e in som if not re.match(r"avant-propos|annexe|remerciements|sommaire", e["titre"], re.I))
-        n = m.get("pages") or pages.get(m["fichier"], 0)
+        n = 0 if m.get("risitas") else m.get("pages") or pages.get(m["fichier"], 0)   # un risitas n'est pas un tome
         r["pages"] += n
         r["tomes_pages"] += bool(n)
         for e in som:
@@ -776,10 +776,14 @@ def statistiques(metas, livres, spins, catalogue):
     r["musiques"] = len({i for p in SITE.glob("fictions/*/[0-9]*.html")
                          for i in re.findall(r'data-v="([\w-]{11})"', p.read_text(encoding="utf-8"))} - A_REGARDER)
     visibles = [l for l in livres if not l.get("cache")]
-    auteurs_f = {a for l in visibles for a in l.get("auteurs", [l["auteur"]]) if a != "XXX" and a.strip().lower() not in COLLECTIFS}
+    de = lambda ls: {a for l in ls for a in l.get("auteurs", [l["auteur"]]) if a != "XXX" and a.strip().lower() not in COLLECTIFS}
+    fics = [l for l in visibles if not l.get("risitas")]
+    auteurs_f, auteurs_r = de(fics), de(l for l in visibles if l.get("risitas"))
     auteurs_s = {x["a"] for x in spins if x["a"].strip().lower() not in COLLECTIFS}
-    r.update(auteurs=len(auteurs_f | auteurs_s), auteurs_fics=len(auteurs_f), auteurs_spins=len(auteurs_s),
-             fictions=len({serie_de(l["titre"]) for l in visibles}), tomes=len(livres))
+    r.update(auteurs=len(auteurs_f | auteurs_s | auteurs_r), auteurs_fics=len(auteurs_f), auteurs_spins=len(auteurs_s),
+             auteurs_risitas=len(auteurs_r), fics_et_spins=len(auteurs_f & auteurs_s),
+             fictions=len({serie_de(l["titre"]) for l in fics}), risitas=len({serie_de(l["titre"]) for l in visibles if l.get("risitas")}),
+             tomes=sum(not l.get("risitas") for l in livres))
     imp, noms = lire_impression(), {l["fichier"] for l in livres}
     lignes = [v for k, v in imp.items() if k in noms]
     r.update(pdf=sum(bool(l.get("pdf")) for l in livres), a5=sum(bool(v.get("a5")) for v in lignes),
@@ -798,8 +802,9 @@ def ecrire_etat(r):
     fois = f'{r["mots"] / MOTS_HP:.1f}'.replace(".", ",")
     corps = ('<div class="tete"><h1>État du projet</h1><p>Le bilan de la bibliothèque, recalculé à chaque mise à jour du site.</p></div>'
         + bloc("Les auteurs", tuile(n(r["auteurs"]), "auteurs au total"), tuile(n(r["auteurs_fics"]), "auteurs de fictions"),
-               tuile(n(r["auteurs_spins"]), "auteurs de spin-offs", f'dont {r["auteurs_fics"] + r["auteurs_spins"] - r["auteurs"]} ont écrit fictions et spin-offs'))
-        + bloc("La bibliothèque", tuile(n(r["fictions"]), "fictions"), tuile(n(r["tomes"]), "tomes", "Tomes annexes inclus"),
+               tuile(n(r["auteurs_spins"]), "auteurs de spin-offs", f'dont {r["fics_et_spins"]} ont écrit fictions et spin-offs'),
+               tuile(n(r["auteurs_risitas"]), "auteurs de risitas"))
+        + bloc("La bibliothèque", tuile(n(r["fictions"]), "fictions"), tuile(n(r["risitas"]), "risitas"), tuile(n(r["tomes"]), "tomes", "Tomes annexes inclus"),
                tuile(n(r["chapitres"]), "chapitres", "Hors annexes"), tuile(n(r["mots"]), "mots"), pages)
         + f'<div class="hp"><b>≈ {fois} fois la saga Harry Potter</b><span>En nombre de mots (la saga en français fait environ 1,2 million de mots)… '
           f'et sans compter les {n(r["images"])} images !</span></div>'
@@ -821,7 +826,7 @@ def versionner():
             p.write_text(n, encoding="utf-8")
 
 SOMBRE = "--bg:#0e1a1d;--surface:#15262a;--surface2:#1a2f33;--ink:#e6efec;--muted:#93a8a6;--line:#294045;--sea:#5cc6c4;--sea-soft:#17383c;--marker:#f26a80;--sand:#3a3524;--shadow:0 1px 2px #0006,0 8px 22px #0005;color-scheme:dark"
-CSS_PLUS = """.zoom{display:inline-block;position:relative;max-width:100%;cursor:zoom-in}.zoom::after{content:"+";position:absolute;right:2px;bottom:2px;width:17px;height:17px;border-radius:4px;background:#000b;color:#fff;font:700 15px/16px sans-serif;text-align:center;pointer-events:none}.zoom img{display:block}.zoom.grand{cursor:zoom-out}.zoom.grand::after{content:"−"}
+CSS_PLUS = """.types{display:inline-flex;gap:6px}.tag.risitas{background:var(--sand);color:var(--ink);font-weight:700}.pli button{all:unset;cursor:pointer;display:inline-block}.pli button:focus-visible{outline:2px solid var(--sea)}.pli i{font-style:normal}#liste[hidden],#liste-r[hidden]{display:none}.zoom{display:inline-block;position:relative;max-width:100%;cursor:zoom-in}.zoom::after{content:"+";position:absolute;right:2px;bottom:2px;width:17px;height:17px;border-radius:4px;background:#000b;color:#fff;font:700 15px/16px sans-serif;text-align:center;pointer-events:none}.zoom img{display:block}.zoom.grand{cursor:zoom-out}.zoom.grand::after{content:"−"}
 
 .tbtn{display:none;min-height:40px;margin-top:8px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);font-weight:700}
 #voile{display:none}#recherche input{flex:1 1 7rem;min-width:0}#plusf{flex:0 0 auto;min-width:44px;justify-content:center;font-size:20px;line-height:1}
@@ -1289,7 +1294,7 @@ let ou=nav;function bloc(c){ou=document.createElement('div');ou.className='bloc'
 function titre(t){const b=document.createElement('b');b.textContent=t;nav.append(b)}
 const page=document.body.dataset.page||(moi?'':(P.get('auteur')||P.get('genre')||P.get('univers')?'':'fictions'));
 const f=CATALOGUE.find(x=>x.slug===moi);
-if(f){titre('Cette fiction');lien('☰',document.body.dataset.chap?'Retour au sommaire':'Sommaire','fictions/'+moi+'/index.html',!document.body.dataset.chap);
+if(f){titre(f.risitas?'Ce risitas':'Cette fiction');lien('☰',document.body.dataset.chap?'Retour au sommaire':'Sommaire','fictions/'+moi+'/index.html',!document.body.dataset.chap);
  try{const d=JSON.parse(localStorage.getItem('fic:'+moi)).dernier;if(d)lien('▶','Reprendre','fictions/'+moi+'/'+d+'.html#reprise')}catch(x){}titre('Site')}
 bloc('duo');
 lien('ⓘ','Introduction','introduction.html',page==='introduction');
@@ -1318,34 +1323,41 @@ const ORDRE=['en-cours','hiatus','terminee','incomplete','arretee'],rs=f=>{const
 ORDRE.forEach(s=>{const f=VISIBLES.find(f=>f.statut===s);if(f)$('statut').add(new Option(f.statut_nom,s))});
 const P=new URLSearchParams(location.search);for(const k of ['q','auteur','genre','univers','statut','tri'])if(P.get(k))$(k).value=P.get(k);
 const plat=t=>t.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/’/g,"'");
+const VUS={f:true,r:true},PLIE={f:false,r:false},genreDe=f=>f.risitas?'r':'f';
 function filtrees(mot=true){const t=plat($('q').value),m=mot?plat($('mot').value.trim()):'',a=$('auteur').value,g=$('genre').value,u=$('univers').value,tri=$('tri').value,st=$('statut').value;
- return VISIBLES.filter(f=>(!st||f.statut===st||(f.aussi||[]).some(x=>x[0]===st))&&(!a||auts(f).includes(a))&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(t)&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(m))
+ return VISIBLES.filter(f=>VUS[genreDe(f)]&&(!st||f.statut===st||(f.aussi||[]).some(x=>x[0]===st))&&(!a||auts(f).includes(a))&&(!g||f.genres.includes(g))&&(!u||(f.univers||[]).includes(u))&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(t)&&plat(f.titre+' '+f.surnom+' '+auts(f).join(' ')).includes(m))
  .sort((x,y)=>(tri==='statut'?rs(x)-rs(y):x[tri].localeCompare(y[tri],'fr'))||x.titre.localeCompare(y.titre,'fr'))}
 function bouton(t,url,c){const a=el(url?'a':'span',t,'btn '+c);if(url)a.href=url;return a}
 const serie=f=>f.titre.split(' – ')[0],ouvertes=new Set();
 const rang=f=>{const s=f.titre.split(' – ')[1]||'',n=+(s.match(/\\d+/)||[0])[0];return (/extra/i.test(s)?3000:s.startsWith('Tome')?0:s.startsWith('Spin')?1000:2000)+n};
-function afficher(){const l=filtrees(),G=new Map();l.forEach(f=>{if(!G.has(serie(f)))G.set(serie(f),[]);G.get(serie(f)).push(f)});
- $('compte').textContent='('+G.size+')';
+function afficher(){const l=filtrees(),parSerie=v=>{const G=new Map();v.forEach(f=>{if(!G.has(serie(f)))G.set(serie(f),[]);G.get(serie(f)).push(f)});return G},
+ G=parSerie(l.filter(f=>!f.risitas)),GR=parSerie(l.filter(f=>f.risitas));
+ $('compte').textContent='('+G.size+')';$('compte-r').textContent='('+GR.size+')';
+ for(const [k,t,z] of [['f','titre-f','liste'],['r','titre-r','liste-r']]){const b=$(t).firstChild;$(t).hidden=!VUS[k];$(z).hidden=!VUS[k]||PLIE[k];b.setAttribute('aria-expanded',!PLIE[k]);b.querySelector('i').textContent=PLIE[k]?'▸':'▾'}
  const carte=(f,b=f.badge)=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
   cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';cv.append(i)}if(b)cv.append(el('span',b.toUpperCase(),'bandeau '+b));h.append(n);
   c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur+(auts(f).length>1||auts(f)[0]!==f.auteur?' ('+auts(f).join(', ')+')':'')),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
-  if(f.statut)tags.append(el('span',f.statut_nom,'tag statut '+f.statut));(f.aussi||[]).forEach(x=>tags.append(el('span',x[1],'tag statut '+x[0])));(f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
+  if(f.risitas)tags.append(el('span','Risitas','tag risitas'));if(f.statut)tags.append(el('span',f.statut_nom,'tag statut '+f.statut));(f.aussi||[]).forEach(x=>tags.append(el('span',x[1],'tag statut '+x[0])));(f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
   const j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
   const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
-  r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'),pdf);c.append(j,r);d.append(cv,c);return d};
- $('liste').replaceChildren(...[...G].map(([nom,v])=>{v.sort((a,b)=>rang(a)-rang(b));const premier=carte(v[0],v[0].badge||(v.slice(1).some(f=>f.badge)?'up':undefined)),L=typeof LIENS==='undefined'?null:LIENS[nom];
+  r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'));if(!f.risitas)r.append(pdf);c.append(j,r);d.append(cv,c);return d};
+ const cartes=S=>[...S].map(([nom,v])=>{v.sort((a,b)=>rang(a)-rang(b));const premier=carte(v[0],v[0].badge||(v.slice(1).some(f=>f.badge)?'up':undefined)),L=typeof LIENS==='undefined'?null:LIENS[nom];
   if(v.length<2&&!L)return premier;const z=el('div','','serie'),suite=el('div','','suite');z.append(premier);
   if(L){const a=el('a',L.texte,'lien-serie');a.href=L.url;a.target='_blank';a.rel='noopener';z.append(a)}
   if(v.length>1){const b=el('button','','btn plus'),n=v.length-1,maj=()=>{const o=ouvertes.has(nom);b.textContent=(o?'− Replier':'+ '+n+(n>1?' autres tomes':' autre tome'));b.setAttribute('aria-expanded',o);
      suite.replaceChildren(...(o?v.slice(1).map(f=>carte(f)):[]))};
    b.type='button';b.onclick=()=>{ouvertes.has(nom)?ouvertes.delete(nom):ouvertes.add(nom);maj()};maj();z.append(b,suite)}
-  return z}));
+  return z});
+ $('liste').replaceChildren(...cartes(G));$('liste-r').replaceChildren(...cartes(GR));
  // entrées hors fictions (fiches/extras.json), toujours en dernier
- const X=(typeof EXTRAS==='undefined'?[]:EXTRAS).filter(x=>!$('statut').value&&!$('auteur').value&&!$('genre').value&&!$('univers').value&&plat(x.titre+' '+x.texte).includes(plat($('q').value))&&plat(x.titre+' '+x.texte).includes(plat($('mot').value.trim())));
+ const X=(typeof EXTRAS==='undefined'?[]:EXTRAS).filter(x=>VUS.f&&!$('statut').value&&!$('auteur').value&&!$('genre').value&&!$('univers').value&&plat(x.titre+' '+x.texte).includes(plat($('q').value))&&plat(x.titre+' '+x.texte).includes(plat($('mot').value.trim())));
  X.forEach(x=>{const d=el('div','','carte extra'),duo=el('div','','extra-duo'),c=el('div','','infos'),h=el('h3',x.titre),r=el('div','','row');
   (x.liens||[{nom:'Ouvrir',url:x.url,couverture:x.couverture}]).forEach(l=>{const cv=el('a','','cv'),i=el('img');cv.href=l.url;cv.title=l.nom;i.src=l.couverture;i.alt=l.nom;i.loading='lazy';cv.append(i);duo.append(cv);r.append(bouton(l.nom,l.url,'plein'))});
   c.append(h,el('small',x.texte),r);d.append(duo,c);$('liste').append(d)});
- if(!l.length&&!X.length)$('liste').append(el('p','Aucune fiction ne correspond.'))}
+ if(VUS.f&&!G.size&&!X.length)$('liste').append(el('p','Aucune fiction ne correspond.'));
+ if(VUS.r&&!GR.size)$('liste-r').append(el('p','Aucun risitas ne correspond.'));$('aucun-type').hidden=VUS.f||VUS.r}
+['f','r'].forEach(k=>{const b=$('voir-'+k);b.onclick=()=>{VUS[k]=!VUS[k];b.classList.toggle('plein',VUS[k]);b.setAttribute('aria-pressed',VUS[k]);afficher();if($('mot').value.trim())chercherTitres()};
+ $('titre-'+k).firstChild.onclick=()=>{PLIE[k]=!PLIE[k];afficher()}});
 ['q','mot','auteur','genre','univers','statut','tri'].forEach(i=>$(i).addEventListener('input',afficher));
 const ouvrirF=o=>{$('filtres').hidden=!o;$('plusf').textContent=o?'−':'+';$('plusf').setAttribute('aria-expanded',o)};
 $('plusf').onclick=()=>ouvrirF($('filtres').hidden);ouvrirF(['auteur','genre','univers','statut'].some(k=>$(k).value));
@@ -1374,13 +1386,15 @@ const ligne=f=>{const li=el('li'),a=lien('fictions/'+f.slug+'/index.html'),sp=el
  sp.append(f.titre);if(type!=='auteurs'){sp.append(el('br'),el('small','par '+f.auteur))}a.append(sp);li.append(a);return li};
 if(type==='auteurs'){const g=new Map(),SP=typeof SPINOFFS==='undefined'?[]:SPINOFFS;VISIBLES.forEach(f=>(f.auteurs||[f.auteur]).filter(a=>a!=='XXX').forEach(a=>{if(!g.has(a))g.set(a,[]);g.get(a).push(f)}));
  SP.forEach(x=>{if(!g.has(x.a))g.set(x.a,[])});
- const sp=new Set(SP.map(x=>x.a)),noms=tri(g.keys()),cartes=new Map(),l=el('div','','liste-cartes'),barre=el('div','','filtres-auteurs'),E={f:true,s:true},
-  vide=el('p','Aucun filtre actif : activez « Fictions » ou « Spin-offs » pour voir des auteurs.','attente');
- noms.forEach(n=>{const c=carteAuteur(n,g.get(n),'');cartes.set(n,c);l.append(c)});
- const maj=()=>{let k=0;noms.forEach(n=>{const v=(E.f&&g.get(n).length>0)||(E.s&&sp.has(n));cartes.get(n).hidden=!v;if(v)k++});vide.hidden=k>0};
- [['f','Fictions',noms.filter(n=>g.get(n).length>0).length],['s','Spin-offs',noms.filter(n=>sp.has(n)).length]].forEach(([k,t,c])=>{const b=el('button',t+' ('+c+')','btn plein');b.type='button';b.setAttribute('aria-pressed','true');
+ const sp=new Set(SP.map(x=>x.a)),fic=n=>g.get(n).some(f=>!f.risitas),ris=n=>g.get(n).some(f=>f.risitas),noms=tri(g.keys()),cartes=new Map(),
+  l=el('div','','liste-cartes'),lr=el('div','','liste-cartes'),hr=el('h2','Auteurs de risitas','sec'),barre=el('div','','filtres-auteurs'),E={f:true,s:true,r:true},
+  vide=el('p','Aucun filtre actif : activez « Fictions », « Spin-offs » ou « Risitas » pour voir des auteurs.','attente');
+ // les auteurs qui n'ont écrit que des risitas sont rangés après les autres
+ noms.forEach(n=>{const c=carteAuteur(n,g.get(n),'');cartes.set(n,c);(ris(n)&&!fic(n)&&!sp.has(n)?lr:l).append(c)});
+ const maj=()=>{let k=0;noms.forEach(n=>{const v=(E.f&&fic(n))||(E.s&&sp.has(n))||(E.r&&ris(n));cartes.get(n).hidden=!v;if(v)k++});vide.hidden=k>0;hr.hidden=![...lr.children].some(c=>!c.hidden)};
+ [['f','Fictions',noms.filter(fic).length],['s','Spin-offs',noms.filter(n=>sp.has(n)).length],['r','Risitas',noms.filter(ris).length]].forEach(([k,t,c])=>{const b=el('button',t+' ('+c+')','btn plein');b.type='button';b.setAttribute('aria-pressed','true');
   b.onclick=()=>{E[k]=!E[k];b.classList.toggle('plein',E[k]);b.setAttribute('aria-pressed',E[k]);maj()};barre.append(b)});
- z.append(barre,vide,l);maj()}
+ z.append(barre,vide,l,hr,lr);maj()}
 else if(type==='univers'||type==='genres'){const cle=type==='univers'?'univers':'genre',val=f=>type==='univers'?(f.univers||[]):f.genres,g=new Map();
  VISIBLES.forEach(f=>val(f).forEach(v=>{if(!g.has(v))g.set(v,[]);g.get(v).push(f)}));
  if(!g.size)z.append(el('p','Aucun pour le moment.','attente'));
@@ -1824,6 +1838,14 @@ function afficher(){
 s.onchange=afficher;addEventListener('pageshow',afficher);afficher();
 })();"""
 
+def lire_risitas():
+    """fiches/risitas.txt : un nom de fichier ODT (sans « .odt ») par ligne. Ces livres sont des risitas, pas des
+    fictions : listés à part sur l'accueil, la page Auteurs et l'état du projet."""
+    f = FICHES / "risitas.txt"
+    if not f.exists():
+        return set()
+    return {l.strip() for l in f.read_text(encoding="utf-8-sig").splitlines() if l.strip() and not l.lstrip().startswith("#")}
+
 def ecrire_fiche(meta, ligne):
     """Page de présentation d'une fiction, d'après sa ligne du catalogue ; complète meta."""
     s, couv, f = meta["slug"], meta["couverture"], meta["fiche"]
@@ -1841,6 +1863,9 @@ def ecrire_fiche(meta, ligne):
     tags = f'<span class="tag statut {statut}">{STATUTS[statut]}</span>' if statut else ""
     aussi = infos.get("aussi", [])
     tags += "".join(f'<span class="tag statut {x}">{STATUTS[x]}</span>' for x in aussi)
+    risitas = meta["fichier"] in lire_risitas()
+    if risitas:
+        tags = '<span class="tag risitas">Risitas</span>' + tags
     tags += "".join(f'<span class="tag univers">Univers : {html.escape(u)}</span>' for u in univers)
     tags += "".join(f'<span class="tag">{html.escape(g)}</span>' for g in genres)
     synopsis = "".join(f"<p>{html.escape(l)}</p>" for l in ligne["synopsis"].splitlines() if l.strip())
@@ -1859,6 +1884,9 @@ def ecrire_fiche(meta, ligne):
     d = SITE / "fictions" / s
     (d / "index.html").write_text(page(titre, corps, "../../", f'data-fic="{s}"', ["videos.js", "lecture.js"]), encoding="utf-8")
     meta.update(titre=titre, statut=statut or "", statut_nom=STATUTS.get(statut, ""), aussi=[[x, STATUTS[x]] for x in aussi], surnom=ligne["surnom"], auteur=ligne["auteur"], univers=univers, genres=genres, pdf=lien_pdf)
+    meta.pop("risitas", None)
+    if risitas:
+        meta["risitas"] = True
 
 def migrer(meta):
     """Fictions converties avant la structure en arbre : sommaire reconstruit d'après l'ancienne liste."""
@@ -2455,7 +2483,7 @@ def ecrire_nouveautes(metas):
         for type_, titre in (("new", "Ajouts"), ("up", "Mises à jour")):
             bloc = ""
             for e in (e for e in es if e["date"] == d and e["type"] == type_):
-                items = "".join(f'<li><a href="fictions/{a}/index.html">{html.escape(M[a]["titre"])}</a> <small>par {html.escape(M[a]["auteur"])}</small></li>'
+                items = "".join(f'<li><a href="fictions/{a}/index.html">{html.escape(M[a]["titre"])}</a> <small>par {html.escape(M[a]["auteur"])}</small>' + (' <span class="tag risitas">Risitas</span>' if M[a].get("risitas") else "") + '</li>'
                                 for a in e["slugs"] if a in M)
                 texte = f"<p>{html.escape(e['texte'])}</p>" if e["texte"] else ""
                 if len(e["slugs"]) > 20:
@@ -2568,14 +2596,16 @@ def main():
     corps = ('<img class="accueil-logo" src="assets/logo.webp" alt="FicEnLivre"><div class="tete"><h1>Bibliothèque</h1><p>Lisez les fictions directement ici, ou ouvrez leur PDF. '
              'Le site retient où vous vous êtes arrêté et vos marque-pages (sur cet appareil). Fictions ajoutées ou complétées : voir les <a href="nouveautes.html">Nouveautés</a>.</p></div>'
              '<section class="panel" id="recherche-zone"><form id="recherche" class="chercher"><input id="mot" type="search" placeholder="Titre de fiction, arc, partie ou chapitre">'
-             '<button class="btn">Rechercher</button><button type="button" class="btn" id="plusf" aria-expanded="false" aria-controls="filtres" title="Filtres">+</button><select id="tri" aria-label="Tri"><option value="titre">Tri alphabétique</option><option value="auteur">Tri par auteur</option><option value="statut">Tri par statut</option></select></form></section>'
-             '<h2 class="sec">Fictions <span id="compte"></span></h2><div class="filtres" id="filtres" hidden>'
+             '<button class="btn">Rechercher</button><button type="button" class="btn" id="plusf" aria-expanded="false" aria-controls="filtres" title="Filtres">+</button><span class="types" role="group" aria-label="Afficher"><button type="button" class="btn plein" id="voir-f" aria-pressed="true">Fictions</button><button type="button" class="btn plein" id="voir-r" aria-pressed="true">Risitas</button></span><select id="tri" aria-label="Tri"><option value="titre">Tri alphabétique</option><option value="auteur">Tri par auteur</option><option value="statut">Tri par statut</option></select></form></section>'
+             '<h2 class="sec pli" id="titre-f"><button type="button" aria-controls="liste">Fictions <span id="compte"></span> <i aria-hidden="true">▾</i></button></h2><div class="filtres" id="filtres" hidden>'
              '<select id="auteur"><option value="">Tous les auteurs</option></select>'
              '<select id="univers"><option value="">Tous les univers</option></select>'
              '<select id="genre"><option value="">Tous les genres</option></select>'
              '<select id="statut"><option value="">Tous les statuts</option></select>'
              '</div>'
-             '<div id="liste"></div><div id="trouves"></div>')
+             '<p id="aucun-type" hidden>Activez « Fictions » ou « Risitas » pour afficher la bibliothèque.</p><div id="liste"></div>'
+             '<h2 class="sec pli" id="titre-r"><button type="button" aria-controls="liste-r">Risitas <span id="compte-r"></span> <i aria-hidden="true">▾</i></button></h2>'
+             '<div id="liste-r"></div><div id="trouves"></div>')
     (SITE / "index.html").write_text(page("Bibliothèque", corps, "", 'data-page="fictions"', scripts=["accueil.js"]), encoding="utf-8")
     ecrire_listes()
     ecrire_etat(statistiques(metas, livres, spins, lire_catalogue()))
