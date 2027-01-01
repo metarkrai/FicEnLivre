@@ -990,7 +990,8 @@ nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margi
 #lecteur div{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:13px}#lecteur span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #lecteur button{border:1px solid var(--line);background:var(--surface2);border-radius:6px;width:30px;height:28px}#lecteur iframe{display:block;width:200px;height:200px;border:0;border-radius:6px}
 .video{display:block}.video button{text-align:left}.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;margin:.3em 0}.video iframe.court{max-width:340px;aspect-ratio:9/16}
-.musique:has(.lecteur-drive){display:block}.lecteur-drive{display:block;max-width:420px;margin:.3em 0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}.lecteur-drive .barre{display:flex;align-items:center;gap:8px;padding:2px 4px 2px 8px;font-size:13px;line-height:1.3}.lecteur-drive .barre button{min-height:28px;padding:0 10px;font-size:13px}.lecteur-drive b{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.lecteur-drive .cadre{display:block;height:120px;overflow:hidden}.lecteur-drive iframe{display:block;width:133.34%;height:160px;border:0;transform:scale(.75);transform-origin:0 0}
+.musique:has(.lecteur-drive){display:block}.lecteur-drive{display:block;max-width:420px;margin:.3em 0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}.lecteur-drive .barre{display:flex;align-items:center;gap:8px;padding:2px 4px 2px 8px;font-size:13px;line-height:1.3}.lecteur-drive .barre button{min-height:28px;padding:0 10px;font-size:13px}.lecteur-drive b{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.lecteur-drive .cadre{display:block;height:80px;overflow:hidden}.lecteur-drive iframe{display:block;width:200%;height:160px;border:0;transform:scale(.5);transform-origin:0 0}
+.musique:has(.lecteur-yt){display:block}.lecteur-yt{display:block;max-width:640px;margin:.3em 0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}.lecteur-yt .barre{display:flex;align-items:center;gap:8px;padding:2px 4px 2px 8px;font-size:13px;line-height:1.3}.lecteur-yt .barre button{min-height:28px;padding:0 10px;font-size:13px}.lecteur-yt b{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.lecteur-yt iframe{display:block;width:100%;height:220px;border:0}
 .musique button{text-align:left}.morte{color:var(--muted);font-size:.9em}
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}
@@ -1095,18 +1096,19 @@ function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.queryS
  s.append((v.e==='restreinte'?'♪ Lecture impossible ici : ':'✖ Vidéo indisponible : ')+nom+' · ',a);b.replaceWith(s)})}
 // un seul petit lecteur, fixe : la musique continue pendant le défilement
 // un seul son à la fois : retirer un cadre coupe son son, son bouton revient
-function arreter(){document.getElementById('lecteur')?.remove();document.querySelectorAll('.lecteur-drive,.video iframe').forEach(x=>x.replaceWith(x.bouton))}
+function arreter(){document.getElementById('lecteur')?.remove();document.querySelectorAll('.lecteur-drive,.lecteur-yt,.video iframe').forEach(x=>x.replaceWith(x.bouton))}
 document.addEventListener('click',v=>{const b=v.target.closest('.musique button');if(!b||!b.dataset.v)return;arreter();
  // musique sur Drive : lecteur dans le texte, à la place du bouton
  if(b.dataset.d){const z=el('span','','lecteur-drive'),t=el('span','','barre'),g=document.createElement('iframe');
   t.append(el('b','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕ Fermer',arreter));
   g.src='https://drive.google.com/file/d/'+b.dataset.d+'/preview';g.allow='autoplay';g.title='Lecteur Google Drive';
   const c=el('span','','cadre');c.append(g);z.bouton=b;z.append(t,c);b.replaceWith(z);return}
- const z=el('div'),t=el('div'),f=document.createElement('iframe');z.id='lecteur';
- t.append(el('span','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕',arreter));
+ // musique sur YouTube : lecteur dans le texte, à la place du bouton
+ const z=el('span','','lecteur-yt'),t=el('span','','barre'),f=document.createElement('iframe');
+ t.append(el('b','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕ Fermer',arreter));
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
  f.allow='autoplay; encrypted-media';f.referrerPolicy='strict-origin-when-cross-origin';f.title='Lecteur YouTube';
- z.append(t,f);document.body.append(z)});
+ z.bouton=b;z.append(t,f);b.replaceWith(z)});
 // vidéo à regarder : lecteur en grand, dans le texte, à la place du bouton
 document.addEventListener('click',v=>{const b=v.target.closest('.video button');if(!b)return;arreter();
  const f=document.createElement('iframe');f.bouton=b;if(b.dataset.court)f.className='court';

@@ -16,9 +16,9 @@ a{color:var(--sea)}select{font:inherit}
 iframe{display:block;width:100%;border:0;transform-origin:0 0}.cadre{display:block;overflow:hidden}
 pre{overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px}
 </style></head><body>
-<p class="v">Version 8 de la page</p>
+<p class="v">Version 9 de la page</p>
 <h1>Essai du lecteur Google Drive</h1>
-<p><label>Zoom du lecteur Drive : <select id="z"><option value="1">100 % (160 px de haut)</option><option value="0.75" selected>75 % (120 px)</option><option value="0.6">60 % (96 px)</option><option value="0.5">50 % (80 px)</option></select></label></p>
+<p><label>Zoom du lecteur Drive : <select id="z"><option value="1">100 % (160 px de haut)</option><option value="0.75">75 % (120 px)</option><option value="0.6">60 % (96 px)</option><option value="0.5" selected>50 % (80 px)</option></select></label></p>
 
 <h2>Texte d'essai</h2>
 <p>Comme dans une fiction, voici des liens de musique. La page les remplace par un bouton.</p>
@@ -36,6 +36,16 @@ pre{overflow:auto;background:var(--surface);border:1px solid var(--line);border-
 bOjTNcqt-kM;1cfwxKugUQLGdrIwIAFoHChTyEBxGjgnv;Son d'essai calme
 XAYhNHhxN0A;1JD1_34OxQoc62fTDUZDzeQQFwkfsczGX;Son d'essai mystère
 dQw4w9WgXcQ;14LvB2VIS_QYAKGRTcow4SM2NZgb1KwUt;Son d'essai entraînant, avec un titre très long pour voir comment il se coupe sur un petit écran</pre>
+
+<h2>Essai SoundCloud</h2>
+<p><label>Taille : <select id="sc"><option value="166">moyenne (166 px)</option><option value="120">petite (120 px)</option><option value="20">mini (20 px)</option></select></label></p>
+<div class="autre" data-sc="https://soundcloud.com/patate-910733317/masquerade-of-lies/s-aV8FP4n7q0T" data-titre="Patate Chaude : Masquerade of Lies"></div>
+<div class="autre" data-sc="https://soundcloud.com/anime-enix/28-m27" data-titre="SoundCloud : 28 M27"></div>
+
+<h2>Essai Vocaroo</h2>
+<div class="autre" data-voc="1a88btoieeKv" data-titre="Vocaroo, lien récent (voca.ro)"></div>
+<div class="autre" data-voc="17utUfuUolY3" data-titre="Vocaroo, autre lien"></div>
+<div class="autre" data-voc="s1BJAdKpwo4a" data-titre="Vocaroo, ancien lien (peut-être disparu)"></div>
 
 <h2>Image rangée sur Drive</h2>
 <p>Elle n'est demandée à Drive que lorsqu'on s'approche d'elle en faisant défiler.</p>
@@ -80,5 +90,15 @@ for(const a of document.querySelectorAll('a[href*="youtu"]')){
    :ouvrir(b,'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1'+(lien?'&start='+lien:''),'Vidéo YouTube',220,1);
  d.append(b);a.closest('p').replaceWith(d);
 }
+// SoundCloud et Vocaroo : un bouton, puis le lecteur à sa place
+const tailleSc=document.getElementById('sc');
+for(const d of document.querySelectorAll('.autre')){
+ const b=document.createElement('button'),sc=d.dataset.sc,titre=d.dataset.titre;d.className='mu';b.textContent='▶ '+titre;
+ b.onclick=()=>{const h=+tailleSc.value;
+  sc?ouvrir(b,'https://w.soundcloud.com/player/?auto_play=true&visual=false'+(h<166?'&show_artwork=false&show_comments=false':'')+'&url='+encodeURIComponent(sc),titre,h,1)
+    :ouvrir(b,'https://vocaroo.com/embed/'+d.dataset.voc+'?autoplay=0',titre,60,1)};
+ d.append(b);
+}
+tailleSc.onchange=fermer;
 zoom.onchange=fermer;
 </script></body></html>
