@@ -229,6 +229,8 @@ def bandes_noires(im):
         zone[axe], zone[axe + 2] = coupe_a, long_ - coupe_z
     return tuple(zone) if zone != [0, 0, l, h] else None
 
+# images à ne jamais publier (empreinte du fichier contenu dans l'ODT) : ni copiées sur le site, ni affichées
+INTERDITES = {"4c92bc6d2e7c70a3", "7c8b43811d36251c", "a7a5a3bb2815ee57", "ef11724ade6d9ea2"}
 ROGNAGES = {}   # empreinte -> (zone à garder ou None, part de la largeur conservée)
 # bandes noires repérées après coup, à l'œil : empreinte -> zone à garder (après le rognage automatique)
 RECADRAGES = json.loads(f.read_text(encoding="utf-8")) if (f := RACINE / "fiches" / "recadrages.json").exists() else {}
@@ -280,7 +282,7 @@ def preparer_images(z, contenu):
             uniques[cle] = chemin
         except Exception:
             pass        # signalée au moment de l'affichage
-    a_faire = [(c, p) for c, p in uniques.items() if c not in PRETES]
+    a_faire = [(c, p) for c, p in uniques.items() if c not in PRETES and c not in INTERDITES]
     if not a_faire:
         return
     print("  ", len(a_faire), "image(s) à préparer", flush=True)
@@ -301,9 +303,13 @@ def image(z, cadre, base):
     chemin = posixpath.normpath(img.get(HREF, ""))
     try:
         cle = LUES.get((z.filename, chemin))
+        if cle in INTERDITES:
+            return ""
         if cle not in PRETES:
             data = z.read(chemin)
             cle = LUES[z.filename, chemin] = hashlib.sha1(data).hexdigest()[:16]
+            if cle in INTERDITES:
+                return ""
             preparer(cle, data)
         nom, dim, garde = PRETES[cle]
     except Exception as e:
