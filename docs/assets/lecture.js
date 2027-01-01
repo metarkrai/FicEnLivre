@@ -82,7 +82,7 @@ function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren()
  zone.append(el('h3','Marque-pages'),u);return true}
 // titres et états des vidéos, relevés par le script (assets/videos.js)
 function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.querySelectorAll('.musique button:not([data-vu]),.video button:not([data-vu])').forEach(b=>{b.dataset.vu=1;
- const i=b.dataset.v,v=V[i];if(!v)return;if(v.d){b.dataset.d=v.d;b.dataset.nom=v.t;if(v.t)b.textContent='▶ '+v.t;return}
+ const i=b.dataset.v,v=V[i];if(!v)return;if(v.d){b.dataset.d=v.d;const u=b.parentNode.querySelector('a');if(u&&u.textContent.trim().startsWith('http'))u.hidden=true;b.dataset.nom=v.t;if(v.t)b.textContent='▶ '+v.t;return}
  if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent=b.closest('.video')?'▶ Voir la vidéo (autre version)':'▶ Musique d\'ambiance (autre version)';return}
  const nom=v.t||'titre inconnu';b.dataset.nom=v.t;
  if(v.e==='ok'){if(v.t)b.textContent='▶ '+v.t;return}
@@ -98,7 +98,7 @@ document.addEventListener('click',v=>{const b=v.target.closest('.musique button'
  if(b.dataset.d){const z=el('span','','lecteur-drive'),t=el('span','','barre'),g=document.createElement('iframe');
   t.append(el('b','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕ Fermer',arreter));
   g.src='https://drive.google.com/file/d/'+b.dataset.d+'/preview';g.allow='autoplay';g.title='Lecteur Google Drive';
-  z.bouton=b;z.append(t,g);b.replaceWith(z);return}
+  const c=el('span','','cadre');c.append(g);z.bouton=b;z.append(t,c);b.replaceWith(z);return}
  const z=el('div'),t=el('div'),f=document.createElement('iframe');z.id='lecteur';
  t.append(el('span','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕',arreter));
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;

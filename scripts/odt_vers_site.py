@@ -990,7 +990,7 @@ nav.pied{display:flex;justify-content:space-between;gap:8px;max-width:72ch;margi
 #lecteur div{display:flex;align-items:center;gap:6px;margin-bottom:6px;font-size:13px}#lecteur span{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #lecteur button{border:1px solid var(--line);background:var(--surface2);border-radius:6px;width:30px;height:28px}#lecteur iframe{display:block;width:200px;height:200px;border:0;border-radius:6px}
 .video{display:block}.video button{text-align:left}.video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;margin:.3em 0}.video iframe.court{max-width:340px;aspect-ratio:9/16}
-.musique:has(.lecteur-drive){display:block}.lecteur-drive{display:block;max-width:420px;margin:.3em 0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}.lecteur-drive .barre{display:flex;align-items:center;gap:8px;padding:4px 8px;font-size:14px}.lecteur-drive b{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.lecteur-drive iframe{display:block;width:100%;height:160px;border:0}
+.musique:has(.lecteur-drive){display:block}.lecteur-drive{display:block;max-width:420px;margin:.3em 0;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}.lecteur-drive .barre{display:flex;align-items:center;gap:8px;padding:2px 4px 2px 8px;font-size:13px;line-height:1.3}.lecteur-drive .barre button{min-height:28px;padding:0 10px;font-size:13px}.lecteur-drive b{flex:1;min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.lecteur-drive .cadre{display:block;height:96px;overflow:hidden}.lecteur-drive iframe{display:block;width:133.34%;height:128px;border:0;transform:scale(.75);transform-origin:0 0}
 .musique button{text-align:left}.morte{color:var(--muted);font-size:.9em}
 [hidden]{display:none!important}
 @media(max-width:699px){.outils .btn,.outils button{padding:6px 10px;font-size:14px;min-height:36px}}
@@ -1085,7 +1085,7 @@ function listeMarques(zone,ouvrir){const l=etat().marques;zone.replaceChildren()
  zone.append(el('h3','Marque-pages'),u);return true}
 // titres et états des vidéos, relevés par le script (assets/videos.js)
 function decorer(zone){const V=typeof VIDEOS==='undefined'?{}:VIDEOS;zone.querySelectorAll('.musique button:not([data-vu]),.video button:not([data-vu])').forEach(b=>{b.dataset.vu=1;
- const i=b.dataset.v,v=V[i];if(!v)return;if(v.d){b.dataset.d=v.d;b.dataset.nom=v.t;if(v.t)b.textContent='▶ '+v.t;return}
+ const i=b.dataset.v,v=V[i];if(!v)return;if(v.d){b.dataset.d=v.d;const u=b.parentNode.querySelector('a');if(u&&u.textContent.trim().startsWith('http'))u.hidden=true;b.dataset.nom=v.t;if(v.t)b.textContent='▶ '+v.t;return}
  if(v.r){b.dataset.v=v.r;b.dataset.t=0;b.textContent=b.closest('.video')?'▶ Voir la vidéo (autre version)':'▶ Musique d\'ambiance (autre version)';return}
  const nom=v.t||'titre inconnu';b.dataset.nom=v.t;
  if(v.e==='ok'){if(v.t)b.textContent='▶ '+v.t;return}
@@ -1101,7 +1101,7 @@ document.addEventListener('click',v=>{const b=v.target.closest('.musique button'
  if(b.dataset.d){const z=el('span','','lecteur-drive'),t=el('span','','barre'),g=document.createElement('iframe');
   t.append(el('b','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕ Fermer',arreter));
   g.src='https://drive.google.com/file/d/'+b.dataset.d+'/preview';g.allow='autoplay';g.title='Lecteur Google Drive';
-  z.bouton=b;z.append(t,g);b.replaceWith(z);return}
+  const c=el('span','','cadre');c.append(g);z.bouton=b;z.append(t,c);b.replaceWith(z);return}
  const z=el('div'),t=el('div'),f=document.createElement('iframe');z.id='lecteur';
  t.append(el('span','♪ '+(b.dataset.nom||'Musique d\'ambiance')),bouton('✕',arreter));
  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.v+'?autoplay=1&start='+b.dataset.t;
