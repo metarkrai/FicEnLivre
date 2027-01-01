@@ -26,6 +26,9 @@ BALISE = re.compile(r'<img src="\.\./\.\./img/[0-9a-f]{2}/([0-9a-f]{16})[^"]*"[^
 
 def part(em):
     """Largeur agrandie, en pourcentage de la zone de texte."""
+    # en dessous de 20 em, taille liée au texte (comme dans l'ODT) : en %, elle devient minuscule sur téléphone
+    if em < 20:
+        return "min(100%%, %.2fem)" % em
     return "%.1f%%" % min(100, 100 * em / LARGEUR_TEXTE)
 
 def marquer(balise, nom, forcees):
