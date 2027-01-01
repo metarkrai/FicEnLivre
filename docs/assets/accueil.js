@@ -18,13 +18,18 @@ function afficher(){const l=filtrees(),parSerie=v=>{const G=new Map();v.forEach(
  G=parSerie(l.filter(f=>!f.risitas)),GR=parSerie(l.filter(f=>f.risitas));
  $('compte').textContent='('+G.size+')';$('compte-r').textContent='('+GR.size+')';
  for(const [k,t,z] of [['f','titre-f','liste'],['r','titre-r','liste-r']]){const b=$(t).firstChild;$(t).hidden=!VUS[k];$(z).hidden=!VUS[k]||PLIE[k];b.setAttribute('aria-expanded',!PLIE[k]);b.querySelector('i').textContent=PLIE[k]?'▸':'▾'}
- const carte=(f,b=f.badge)=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
+ const courte=f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte courte'),t=el('div','','ligne'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','ligne');
+  n.href=base+'index.html';h.append(n);t.append(h,el('small','par '+f.auteur));if(f.badge)t.append(el('span',f.badge.toUpperCase(),'bandeau '+f.badge));
+  tags.append(el('span','Risitas','tag risitas'));if(f.statut)tags.append(el('span',f.statut_nom,'tag statut '+f.statut));(f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));
+  const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
+  r.append(el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'),bouton('Lire',base+(k?'index.html':'1.html'),'plein'),pdf);d.append(t,tags,r);return d};
+ const carte=(f,b=f.badge)=>{if(f.risitas)return courte(f);const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
   cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';cv.append(i)}if(b)cv.append(el('span',b.toUpperCase(),'bandeau '+b));h.append(n);
   c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur+(auts(f).length>1||auts(f)[0]!==f.auteur?' ('+auts(f).join(', ')+')':'')),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
-  if(f.risitas)tags.append(el('span','Risitas','tag risitas'));if(f.statut)tags.append(el('span',f.statut_nom,'tag statut '+f.statut));(f.aussi||[]).forEach(x=>tags.append(el('span',x[1],'tag statut '+x[0])));(f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
+  if(f.statut)tags.append(el('span',f.statut_nom,'tag statut '+f.statut));(f.aussi||[]).forEach(x=>tags.append(el('span',x[1],'tag statut '+x[0])));(f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
   const j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
   const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
-  r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'));if(!f.risitas)r.append(pdf);c.append(j,r);d.append(cv,c);return d};
+  r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'),pdf);c.append(j,r);d.append(cv,c);return d};
  const cartes=S=>[...S].map(([nom,v])=>{v.sort((a,b)=>rang(a)-rang(b));const premier=carte(v[0],v[0].badge||(v.slice(1).some(f=>f.badge)?'up':undefined)),L=typeof LIENS==='undefined'?null:LIENS[nom];
   if(v.length<2&&!L)return premier;const z=el('div','','serie'),suite=el('div','','suite');z.append(premier);
   if(L){const a=el('a',L.texte,'lien-serie');a.href=L.url;a.target='_blank';a.rel='noopener';z.append(a)}

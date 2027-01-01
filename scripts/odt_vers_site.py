@@ -826,7 +826,7 @@ def versionner():
             p.write_text(n, encoding="utf-8")
 
 SOMBRE = "--bg:#0e1a1d;--surface:#15262a;--surface2:#1a2f33;--ink:#e6efec;--muted:#93a8a6;--line:#294045;--sea:#5cc6c4;--sea-soft:#17383c;--marker:#f26a80;--sand:#3a3524;--shadow:0 1px 2px #0006,0 8px 22px #0005;color-scheme:dark"
-CSS_PLUS = """.types{display:inline-flex;gap:6px}.tag.risitas{background:var(--sand);color:var(--ink);font-weight:700}.pli button{all:unset;cursor:pointer;display:inline-block}.pli button:focus-visible{outline:2px solid var(--sea)}.pli i{font-style:normal}#liste[hidden],#liste-r[hidden]{display:none}.zoom{display:inline-block;position:relative;max-width:100%;cursor:zoom-in}.zoom::after{content:"+";position:absolute;right:2px;bottom:2px;width:17px;height:17px;border-radius:4px;background:#000b;color:#fff;font:700 15px/16px sans-serif;text-align:center;pointer-events:none}.zoom img{display:block}.zoom.grand{cursor:zoom-out}.zoom.grand::after{content:"−"}
+CSS_PLUS = """.carte.courte{display:flex;flex-direction:column;gap:6px;padding:10px 14px}.carte.courte .ligne{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}.carte.courte h3{margin:0}.carte.courte .bandeau{position:static;transform:none}.carte.courte .ligne>small{margin-right:auto}.carte.courte .ligne:first-child>small{margin-right:0}.types{display:inline-flex;gap:6px}.tag.risitas{background:var(--sand);color:var(--ink);font-weight:700}.pli button{all:unset;cursor:pointer;display:inline-block}.pli button:focus-visible{outline:2px solid var(--sea)}.pli i{font-style:normal}#liste[hidden],#liste-r[hidden]{display:none}.zoom{display:inline-block;position:relative;max-width:100%;cursor:zoom-in}.zoom::after{content:"+";position:absolute;right:2px;bottom:2px;width:17px;height:17px;border-radius:4px;background:#000b;color:#fff;font:700 15px/16px sans-serif;text-align:center;pointer-events:none}.zoom img{display:block}.zoom.grand{cursor:zoom-out}.zoom.grand::after{content:"−"}
 
 .tbtn{display:none;min-height:40px;margin-top:8px;padding:6px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);font-weight:700}
 #voile{display:none}#recherche input{flex:1 1 7rem;min-width:0}#plusf{flex:0 0 auto;min-width:44px;justify-content:center;font-size:20px;line-height:1}
@@ -925,7 +925,7 @@ main p.hit{background:var(--sand);box-shadow:0 0 0 6px var(--sand)}
 .filtres{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
 input,select{padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);min-width:0}
 .filtres select{flex:0 1 14rem}
-#liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+#liste,#liste-r{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
 .carte{display:flex;gap:14px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);text-decoration:none;color:inherit}
 .carte:hover{border-color:var(--sea)}.carte h3 a{text-decoration:none;color:inherit}.carte .row{gap:8px}.carte .btn{min-height:34px;padding:3px 14px}
 .cv{flex:0 0 92px;aspect-ratio:2/3;align-self:flex-start;border-radius:6px;overflow:hidden;background:var(--sea-soft);border:1px solid var(--line);display:grid;place-items:center;font:700 26px var(--display);color:var(--sea)}
@@ -1334,13 +1334,18 @@ function afficher(){const l=filtrees(),parSerie=v=>{const G=new Map();v.forEach(
  G=parSerie(l.filter(f=>!f.risitas)),GR=parSerie(l.filter(f=>f.risitas));
  $('compte').textContent='('+G.size+')';$('compte-r').textContent='('+GR.size+')';
  for(const [k,t,z] of [['f','titre-f','liste'],['r','titre-r','liste-r']]){const b=$(t).firstChild;$(t).hidden=!VUS[k];$(z).hidden=!VUS[k]||PLIE[k];b.setAttribute('aria-expanded',!PLIE[k]);b.querySelector('i').textContent=PLIE[k]?'▸':'▾'}
- const carte=(f,b=f.badge)=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
+ const courte=f=>{const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte courte'),t=el('div','','ligne'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','ligne');
+  n.href=base+'index.html';h.append(n);t.append(h,el('small','par '+f.auteur));if(f.badge)t.append(el('span',f.badge.toUpperCase(),'bandeau '+f.badge));
+  tags.append(el('span','Risitas','tag risitas'));if(f.statut)tags.append(el('span',f.statut_nom,'tag statut '+f.statut));(f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));
+  const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
+  r.append(el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'),bouton('Lire',base+(k?'index.html':'1.html'),'plein'),pdf);d.append(t,tags,r);return d};
+ const carte=(f,b=f.badge)=>{if(f.risitas)return courte(f);const base='fictions/'+f.slug+'/',k=lus(f),d=el('div','','carte'),cv=el('a',f.couverture?'':f.titre[0],'cv'),c=el('div','','infos'),h=el('h3'),n=el('a',f.surnom||f.titre),tags=el('div'),r=el('div','','row');
   cv.href=n.href=base+'index.html';if(f.couverture){const i=el('img');i.src=f.mini||f.couverture;i.alt='';i.loading='lazy';cv.append(i)}if(b)cv.append(el('span',b.toUpperCase(),'bandeau '+b));h.append(n);
   c.append(h,el('small',(f.surnom?f.titre+' · ':'')+'par '+f.auteur+(auts(f).length>1||auts(f)[0]!==f.auteur?' ('+auts(f).join(', ')+')':'')),el('small',k?k+' / '+f.n+' chapitres lus':f.n+' chapitres'));
-  if(f.risitas)tags.append(el('span','Risitas','tag risitas'));if(f.statut)tags.append(el('span',f.statut_nom,'tag statut '+f.statut));(f.aussi||[]).forEach(x=>tags.append(el('span',x[1],'tag statut '+x[0])));(f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
+  if(f.statut)tags.append(el('span',f.statut_nom,'tag statut '+f.statut));(f.aussi||[]).forEach(x=>tags.append(el('span',x[1],'tag statut '+x[0])));(f.univers||[]).forEach(x=>tags.append(el('span','Univers : '+x,'tag univers')));f.genres.forEach(x=>tags.append(el('span',x,'tag')));if(tags.childElementCount)c.append(tags);
   const j=el('div','','jauge'),i=el('i');i.style.width=(f.n?100*k/f.n:0)+'%';j.append(i);
   const pdf=bouton('PDF',f.pdf,f.pdf?'':'off');if(!f.pdf)pdf.title='Lien pas encore ajouté';
-  r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'));if(!f.risitas)r.append(pdf);c.append(j,r);d.append(cv,c);return d};
+  r.append(bouton('Lire',base+(k?'index.html':'1.html'),'plein'),pdf);c.append(j,r);d.append(cv,c);return d};
  const cartes=S=>[...S].map(([nom,v])=>{v.sort((a,b)=>rang(a)-rang(b));const premier=carte(v[0],v[0].badge||(v.slice(1).some(f=>f.badge)?'up':undefined)),L=typeof LIENS==='undefined'?null:LIENS[nom];
   if(v.length<2&&!L)return premier;const z=el('div','','serie'),suite=el('div','','suite');z.append(premier);
   if(L){const a=el('a',L.texte,'lien-serie');a.href=L.url;a.target='_blank';a.rel='noopener';z.append(a)}
@@ -1864,8 +1869,10 @@ def ecrire_fiche(meta, ligne):
     aussi = infos.get("aussi", [])
     tags += "".join(f'<span class="tag statut {x}">{STATUTS[x]}</span>' for x in aussi)
     risitas = meta["fichier"] in lire_risitas()
-    if risitas:
+    if risitas:     # pas un tome : ni couverture ni vignette
         tags = '<span class="tag risitas">Risitas</span>' + tags
+        couv, img = "", ""
+        meta["couverture"] = ""
     tags += "".join(f'<span class="tag univers">Univers : {html.escape(u)}</span>' for u in univers)
     tags += "".join(f'<span class="tag">{html.escape(g)}</span>' for g in genres)
     synopsis = "".join(f"<p>{html.escape(l)}</p>" for l in ligne["synopsis"].splitlines() if l.strip())
