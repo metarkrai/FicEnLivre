@@ -13,13 +13,12 @@ a{color:var(--sea)}select{font:inherit}
 .barre{display:flex;align-items:center;gap:8px;padding:4px 10px;font-size:14px}
 .barre b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .barre button{font:inherit;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}
-iframe{display:block;width:100%;border:0}
+iframe{display:block;width:100%;border:0;transform-origin:0 0}.cadre{display:block;overflow:hidden}
 pre{overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px}
 </style></head><body>
-<p class="v">Version 7 de la page</p>
+<p class="v">Version 8 de la page</p>
 <h1>Essai du lecteur Google Drive</h1>
-<p><label>Hauteur du cadre Drive : <select id="h"><option value="160">160 (actuelle)</option><option value="110">110</option><option value="80">80</option></select></label></p>
-<p><label>Départ de la musique : <select id="t"><option value="">selon le lien (t=…)</option><option value="0">début</option><option value="5">5 s</option><option value="30">30 s</option><option value="60">1 min</option></select></label></p>
+<p><label>Zoom du lecteur Drive : <select id="z"><option value="1">100 % (160 px de haut)</option><option value="0.75" selected>75 % (120 px)</option><option value="0.6">60 % (96 px)</option><option value="0.5">50 % (80 px)</option></select></label></p>
 
 <h2>Texte d'essai</h2>
 <p>Comme dans une fiction, voici des liens de musique. La page les remplace par un bouton.</p>
@@ -53,7 +52,7 @@ new IntersectionObserver((vues,o)=>{if(!vues.some(v=>v.isIntersecting))return;o.
  image.src=image.dataset.src},{rootMargin:'200px'}).observe(image);
 const table={};
 for(const l of document.getElementById('table').textContent.trim().split('\n').slice(1)){const [y,d,t]=l.split(';');table[y]={drive:d,titre:t}}
-const hauteur=document.getElementById('h'),choix=document.getElementById('t');
+const zoom=document.getElementById('z');
 // t=12, t=12s, t=1m30s ou start=12 dans le lien -> secondes
 function depart(url){
  const m=url.match(/[?&#](?:t|start)=(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?/);
@@ -62,22 +61,24 @@ function depart(url){
 let ouvert,bouton;
 // un seul lecteur à la fois : retirer le cadre coupe son son
 function fermer(){if(ouvert){ouvert.replaceWith(bouton);ouvert=null}}
-function ouvrir(b,src,titre,h){
+// z : le lecteur est dessiné en grand puis rétréci, rien n'est rogné
+function ouvrir(b,src,titre,h,z){
  fermer();
  const boite=document.createElement('div'),barre=document.createElement('div'),nom=document.createElement('b'),x=document.createElement('button'),f=document.createElement('iframe');
  boite.className='boite';barre.className='barre';nom.textContent=titre;x.textContent='✕ Fermer';x.onclick=fermer;
- f.src=src;f.height=h;f.allow='autoplay; encrypted-media';f.referrerPolicy='strict-origin-when-cross-origin';f.title=titre;
- barre.append(nom,x);boite.append(barre,f);b.replaceWith(boite);ouvert=boite;bouton=b;
+ const cadre=document.createElement('div');cadre.className='cadre';cadre.style.height=h*z+'px';
+ f.src=src;f.height=h;f.style.width=100/z+'%';f.style.transform='scale('+z+')';cadre.append(f);f.allow='autoplay; encrypted-media';f.referrerPolicy='strict-origin-when-cross-origin';f.title=titre;
+ barre.append(nom,x);boite.append(barre,cadre);b.replaceWith(boite);ouvert=boite;bouton=b;
 }
 for(const a of document.querySelectorAll('a[href*="youtu"]')){
  const id=a.href.match(/(?:youtu\.be\/|[?&]v=)([\w-]{11})/)[1],m=table[id];
  const d=document.createElement('div'),b=document.createElement('button');d.className='mu';
  const lien=depart(a.href);
- b.textContent='▶ '+(m?m.titre:'Écouter sur YouTube')+(lien?' (à partir de '+lien+' s)':'');
- b.onclick=()=>{const t=choix.value===''?lien:+choix.value;
-  m?ouvrir(b,'https://drive.google.com/file/d/'+m.drive+'/preview'+(t?'?t='+t+'s':''),m.titre+(t?' — départ demandé : '+t+' s':''),hauteur.value)
-   :ouvrir(b,'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1'+(t?'&start='+t:''),'Vidéo YouTube',220)};
+ b.textContent='▶ '+(m?m.titre:'Écouter sur YouTube');
+ // Drive ignore t= : le départ n'est transmis qu'à YouTube
+ b.onclick=()=>m?ouvrir(b,'https://drive.google.com/file/d/'+m.drive+'/preview',m.titre,160,+zoom.value)
+   :ouvrir(b,'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1'+(lien?'&start='+lien:''),'Vidéo YouTube',220,1);
  d.append(b);a.closest('p').replaceWith(d);
 }
-hauteur.onchange=choix.onchange=fermer;
+zoom.onchange=fermer;
 </script></body></html>
