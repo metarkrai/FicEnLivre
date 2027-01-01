@@ -16,7 +16,7 @@ a{color:var(--sea)}select{font:inherit}
 iframe{display:block;width:100%;border:0}
 pre{overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12px}
 </style></head><body>
-<p class="v">Version 5 de la page</p>
+<p class="v">Version 6 de la page</p>
 <h1>Essai du lecteur Google Drive</h1>
 <p><label>Hauteur du cadre Drive : <select id="h"><option value="160">160 (actuelle)</option><option value="110">110</option><option value="80">80</option></select></label></p>
 
@@ -37,7 +37,19 @@ bOjTNcqt-kM;1cfwxKugUQLGdrIwIAFoHChTyEBxGjgnv;Son d'essai calme
 XAYhNHhxN0A;1JD1_34OxQoc62fTDUZDzeQQFwkfsczGX;Son d'essai mystère
 dQw4w9WgXcQ;14LvB2VIS_QYAKGRTcow4SM2NZgb1KwUt;Son d'essai entraînant, avec un titre très long pour voir comment il se coupe sur un petit écran</pre>
 
+<h2>Image rangée sur Drive</h2>
+<p>Elle n'est demandée à Drive que lorsqu'on s'approche d'elle en faisant défiler.</p>
+<p id="etat-image" style="font-weight:700">Image : pas encore demandée.</p>
+<div style="height:120vh;border-left:3px dashed var(--line);padding-left:12px">Fais défiler vers le bas…</div>
+<img id="image" data-src="https://drive.google.com/thumbnail?id=1ESaMry-KrSePdRKjf_jfUEejQFHM1pLJ&amp;sz=w1200" alt="Paysage d'essai" width="1600" height="1000" referrerpolicy="no-referrer" style="display:block;width:100%;height:auto;background:var(--surface)">
+
 <script>
+const image=document.getElementById('image'),etat=document.getElementById('etat-image');
+new IntersectionObserver((vues,o)=>{if(!vues.some(v=>v.isIntersecting))return;o.disconnect();
+ etat.textContent='Image : demandée à Drive…';
+ image.onload=()=>etat.textContent='Image : affichée depuis Drive ('+image.naturalWidth+' px de large).';
+ image.onerror=()=>etat.textContent='Image : Drive ne l’a pas fournie.';
+ image.src=image.dataset.src},{rootMargin:'200px'}).observe(image);
 const table={};
 for(const l of document.getElementById('table').textContent.trim().split('\n').slice(1)){const [y,d,t]=l.split(';');table[y]={drive:d,titre:t}}
 const hauteur=document.getElementById('h');
