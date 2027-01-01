@@ -1,3 +1,5 @@
 # Image ratée : déposer sa version en grand dans fiches/images-en-grand/<nom-de-la-fic>/
 # Une fiction par ligne. Pour une image précise restée petite : nom-de-la-fic nom-de-l-image
 allez-celestin-choisis-un-pouvoir
+# 1 an en Corée : seulement les photos qui s'enchaînent (page 14)
+1-an-en-coree =53860c46c5e2ff41 =ac76836de9526310 =7ec459168ef41f43 =9b6c5a905953c63a

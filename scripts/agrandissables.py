@@ -6,6 +6,7 @@ fiches/agrandissables.txt :
     nom-de-la-fic                      -> toutes ses images affichées plus grandes qu'un sticker
     nom-de-la-fic  nom-de-l-image      -> en plus, une image précise restée petite (nom du fichier, sans .webp)
     nom-de-la-fic  -nom-de-l-image     -> jamais de + sur cette image
+    nom-de-la-fic  =nom-de-l-image     -> + sur les seules images ainsi listées (séries de photos), à leur taille de l'ODT
 
 Image ratée : déposer sa version en grand dans fiches/images-en-grand/<nom-de-la-fic>/ (nom de fichier libre).
 La petite image ressemblante est retrouvée dans la fiction et remplacée.
@@ -39,11 +40,12 @@ def marquer(balise, nom, forcees):
     if not (l and h and em):
         return balise
     l, h, em = int(l[1]), int(h[1]), float(em[1])
-    if "-" + nom in forcees:
+    seules = any(f.startswith("=") for f in forcees)
+    if "-" + nom in forcees or (seules and "=" + nom not in forcees):
         return balise
     if nom in forcees:
         grand = part(GRAND_FORCE)
-    elif em * h / l > 5:
+    elif seules or em * h / l > 5:
         grand = part(em)
     else:
         return balise
