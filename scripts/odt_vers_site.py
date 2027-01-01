@@ -754,6 +754,9 @@ def statistiques(metas, livres, spins, catalogue):
             r["grandes"] += gr
             distinctes.update(re.findall(r'<img\b[^>]*?\ssrc="\.\./\.\./(img/[^"]+)"', art))
     r["distinctes"] = len(distinctes)
+    # musiques d'ambiance : une vidéo reprise sur plusieurs pages ne compte qu'une fois
+    r["musiques"] = len({i for p in SITE.glob("fictions/*/[0-9]*.html")
+                         for i in re.findall(r'data-v="([\w-]{11})"', p.read_text(encoding="utf-8"))})
     visibles = [l for l in livres if not l.get("cache")]
     auteurs_f = {a for l in visibles for a in l.get("auteurs", [l["auteur"]]) if a != "XXX" and a.strip().lower() not in COLLECTIFS}
     auteurs_s = {x["a"] for x in spins if x["a"].strip().lower() not in COLLECTIFS}
@@ -784,6 +787,7 @@ def ecrire_etat(r):
           f'et sans compter les {n(r["images"])} images !</span></div>'
         + bloc("Les images", tuile(n(r["images"]), "images affichées"), tuile(n(r["distinctes"]), "images différentes"),
                tuile(n(r["grandes"]), "grandes images"))
+        + bloc("La musique d’ambiance", tuile(n(r["musiques"]), "vidéos YouTube différentes"))
         + bloc("Les PDF", tuile(n(r["pdf"]), "PDF listés"), tuile(n(r["a5"]), "PDF imprimables A5"), tuile(n(r["pdf_autres"]), "autres éditions", "PDF issus d’autres maisons d’éditions"))
         + bloc("Les couvertures", tuile(n(r["couvertures"]), "1res de couverture", f'+ {r["attente"]} provisoires'),
                tuile(n(r["totales"]), "couvertures totales"), tuile(n(r["quatriemes"]), "4èmes de couverture"), tuile(n(r["tranches"]), "tranches")))
