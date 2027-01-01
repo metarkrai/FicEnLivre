@@ -8,6 +8,9 @@
 <section><h2>Mystère</h2><button data-id="1JD1_34OxQoc62fTDUZDzeQQFwkfsczGX">▶ Écouter la musique</button></section>
 <section><h2>Entrain</h2><button data-id="14LvB2VIS_QYAKGRTcow4SM2NZgb1KwUt">▶ Écouter la musique</button></section>
 <script>
+// un seul lecteur à la fois : retirer le cadre précédent coupe son son
+let lecteur,bouton;
 for(const b of document.querySelectorAll('button[data-id]'))b.onclick=()=>{
-const f=document.createElement('iframe');f.src='https://drive.google.com/file/d/'+b.dataset.id+'/preview';f.allow='autoplay';f.title='Lecteur Google Drive';b.replaceWith(f)};
+if(lecteur)lecteur.replaceWith(bouton);
+const f=document.createElement('iframe');f.src='https://drive.google.com/file/d/'+b.dataset.id+'/preview';f.allow='autoplay';f.title='Lecteur Google Drive';b.replaceWith(f);lecteur=f;bouton=b};
 </script></body></html>
