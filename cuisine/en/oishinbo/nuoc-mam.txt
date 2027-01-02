@@ -1,12 +1,14 @@
 nom: Nuoc mam
 en_clair: Salty Vietnamese sauce of small fish fermented with salt.
 resume: An amber liquid drawn from small salted, fermented fish, which seasons fresh fish without masking it.
-legendes: The fish sauce, in the hollow of a small dish
+legendes: The fish sauce, in the hollow of a small dish | Fried ca com anchovies: p.165 | The vats where fish ferments: p.165
 legendes_photos: nuoc mam and small fish
 
 ## The essentials
 A sauce of small salted fish long fermented, the liquid drawn off: very salty and fragrant, a few drops season a dish like salt or soy.
 {{t11-nuoc-mam-g1}}
+In Vietnam the prized raw material is ca com, an anchovy, also eaten fried; the fish ferments with salt in large vats.
+{{t66-cacom-frit}} {{t66-cuves-nuocmam}}
 ## Uses
 - Dip for cooked fish: with fresh coriander and sliced green chilli; it suits fish because it tastes of it.
 - For [[cha-gio|spring rolls]]: thinned with lime, vinegar, sugar, garlic and chilli.
@@ -18,3 +20,4 @@ Made of anchovies and other small fish salted, fermented and pressed; thinned wi
 - 魚醤 (ぎょしょう) fish sauce
 - 香菜 (しゃんつぁい) coriander
 - 青唐辛子 (あおとうがらし) green chilli
+- cá cơm anchovy

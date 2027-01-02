@@ -13,19 +13,29 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, friture, calmar
-tome: 
-chapitre: 
+tome: 66
+chapitre: 601
 episode: 
 image: ds-016-sq.jpg
-planches: ds-016-large.jpg |; ds-etape-0498.jpg | Préparer la pâte de calmar; ds-etape-0499.jpg | ; ds-etape-0500.jpg | ; ds-etape-0501.jpg | Façonner et frire, Pour la version mijotée
+planches: ds-016-large.jpg |; ds-etape-0498.jpg | Préparer la pâte de calmar; ds-etape-0499.jpg | ; ds-etape-0500.jpg | ; ds-etape-0501.jpg | Façonner et frire, Pour la version mijotée; t66-calmar-des.jpg | Le corps du calmar coupé en petits dés : p.68; t66-calmar-robot.jpg | Œuf, gingembre, saké et sel dans le robot : p.68; t66-calmar-negi.jpg | On ajoute beaucoup de ciboule : p.68; t66-koban-forme.jpg | La farce façonnée en galette sur une soucoupe : p.69; t66-koban-friture.jpg | La friture des galettes : p.69; t66-koban-plat.jpg | Les galettes de calmar frites : p.67; t66-koban-mijote.jpg | Les galettes mijotées avec le pak-choï : p.69
 statut: à vérifier
 resume: Pâte de calmar à la ciboule, façonnée en ovale, frite à 170 °C puis mijotée brièvement au dashi avec du pak-choï.
-note_interne: Fiche tirée du jeu DS (recette n°16) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées.  Le jeu la situait au tome 30 (histoire n°5) : aucun chapitre de ce tome ne porte ce titre (vérifié le 25/12/2026), attribution retirée.
+note_interne: Fiche tirée du jeu DS (recette n°16) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées.  Le jeu la situait au tome 30 (histoire n°5) : aucun chapitre de ce tome ne porte ce titre (vérifié le 25/12/2026), attribution retirée. Tome 66 : histoire retrouvée p.66-69 (ch. 601) ; le résumé « après une agression » de la fiche DS ne correspondait pas au récit, retiré.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°16
 verification: 
 
 ## L'essentiel
 Le calmar est mixé avec œuf, gingembre et saké en pâte lisse, additionnée de beaucoup de ciboule. Étalée sur une assiette huilée en forme de koban (pièce ovale), puis glissée dans l'huile.
+
+## Le tour de main
+Le corps d’un calmar très frais est coupé en petits dés, puis mixé avec un œuf, du gingembre râpé, du saké et une simple pincée de sel.
+{{t66-calmar-des}} {{t66-calmar-robot}}
+Une fois en pâte, on ajoute beaucoup de longue ciboule hachée et on ne donne qu’un tour de robot.
+{{t66-calmar-negi}}
+On façonne des galettes ovales et plates sur une soucoupe, puis on les frit.
+{{t66-koban-forme}} {{t66-koban-friture}} {{t66-koban-plat}}
+Elles se mangent telles quelles ou mijotées avec du pak-choï à la sauce soja et au saké. Les tentacules, eux, font un [[geso-shioyaki|geso-yaki]].
+{{t66-koban-mijote}}
 
 ## Recette simple
 ### Ingrédients (quantités du jeu, pour 1 personne)
@@ -50,7 +60,7 @@ Mijoté :
 4. Chauffez dashi, saké et shoyu, ajoutez pak-choï et koban, mijotez brièvement.
 
 ## Repères
-Recette du jeu DS, qui la rattache à l'histoire « 出産のお祝い ». Après une agression, un ami de Yamaoka est consolé par un repas improvisé.
+Ces galettes viennent de l’histoire « 出産のお祝い » (cadeau de naissance), reprise dans le jeu DS.
 
 ## Conseil
 Prendre un calmar assez frais pour le manger cru et ne pas trop le frire, pour qu'il reste moelleux. Délicieux frit à l'instant comme mijoté.

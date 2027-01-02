@@ -3,12 +3,16 @@ en_clair: Glutamate powder that boosts the savoury taste of a broth.
 resume: A clear broth with more or less added glutamate is tasted blind; a strong dose crushes the nuances.
 litteral: chemical seasoning
 autres_noms: うま味調味料, グルタミン酸ナトリウム, 味の素
-legendes: The three bowls marked イ, ロ and ハ | A bowl of clear broth close up | The empty seasoning shaker: p.182
+legendes: The three bowls marked イ, ロ and ハ | A bowl of clear broth close up | The empty seasoning shaker: p.182 | A sugarcane field, far from the molasses used: p.34
 legendes_photos: the tip of an earspoon used as a measure
 
 ## The essentials
 Monosodium glutamate is the powdered form of one of the [[umami]] tastes, the one given by [[kombu]] and ripe vegetables; the Japanese chemist Kikunae Ikeda isolated it from kombu in 1908. Inosinate comes from fish and meat, notably [[katsuobushi]]: a good [[dashi]] combines both. Too much in a clear broth gives a full but flat taste that covers fine flavours; a very small dose is barely noticeable.
 {{mw-079-cuillere}} {{t38-saliere}}
+## A change of name
+In Japan the powder long called "chemical seasoning" was renamed "umami seasoning" (うま味調味料). Today it is mostly produced by fermenting cane molasses, the residue left after sugar extraction.
+{{t66-canne-sucre}}
+
 ## In ramen
 Many shops use it generously, partly to cover the bitterness of kansui; bones, meat, fish, vegetables and good soy sauce are enough to do without.
 ## Blind tasting

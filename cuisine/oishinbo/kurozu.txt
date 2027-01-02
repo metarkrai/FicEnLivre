@@ -13,15 +13,15 @@ saveur: acide
 familles: fermentation
 type: fabrication
 etiquettes: fermentation, kagoshima
-tome: 13
-chapitre: 118
+tome: 13, 66
+chapitre: 118, 600
 pages: 142-148
 episode: 
 image: t13-kurozu-jarres.jpg
-planches: t13-kurozu-jarres.jpg | Champ de jarres : p.143; t13-kurozu-koji-riz.jpg | Ensemencer le riz de kōji : p.144; t13-kurozu-koji-salle.jpg | Remuer le kōji en chambre chaude : p.144; t13-kurozu-mise-en-jarre.jpg | Verser le kōji dans la jarre : p.145; t13-kurozu-furikoji.jpg | Voile de kōji à la surface : p.145; t13-kurozu-remuer.jpg | Remuer la jarre : p.146; t13-kurozu-louche.jpg | Le vinaigre à la louche : p.147
+planches: t13-kurozu-jarres.jpg | Champ de jarres : p.143; t13-kurozu-koji-riz.jpg | Ensemencer le riz de kōji : p.144; t13-kurozu-koji-salle.jpg | Remuer le kōji en chambre chaude : p.144; t13-kurozu-mise-en-jarre.jpg | Verser le kōji dans la jarre : p.145; t13-kurozu-furikoji.jpg | Voile de kōji à la surface : p.145; t13-kurozu-remuer.jpg | Remuer la jarre : p.146; t13-kurozu-louche.jpg | Le vinaigre à la louche : p.147; t66-kurozu-bouteille.jpg | La bouteille de vinaigre noir : p.28
 statut: à vérifier
 resume: Riz cuit à la vapeur, kōji et eau dans des jarres posées en plein air : un an plus tard, un vinaigre doux et profond.
-note_interne: Le manga précise que le riz est blanchi (crainte des résidus dans le son) ; les producteurs actuels utilisent aussi du riz peu poli ou complet.
+note_interne: Le manga précise que le riz est blanchi (crainte des résidus dans le son) ; les producteurs actuels utilisent aussi du riz peu poli ou complet. Tome 66 : p.28.
 sources: https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/tubozukurikurozu.html ; https://www.muji.com/jp/ja/store/articles/shokoku/14621
 verification: tome 13 japonais lu page par page (23/12/2026) ; quantités recoupées sur le web, recettes non testées
 photos: mw-118-kurozu.jpg | du vinaigre noir ; mw-118-koji.jpg | riz couvert de kōji jaune ; mw-118-jarres.jpg | jarres de vinaigre noir en fermentation
@@ -40,6 +40,8 @@ On croit souvent qu'il doit sa couleur au riz complet : il peut pourtant se fair
 - Fermentation et maturation durent au moins un an dans la méthode traditionnelle.
 
 ## À savoir
+Sous le même nom se vendent aussi des vinaigres noirs faits en un mois environ, loin d’une vraie maturation d’un an ou plus : lisez l’étiquette.
+{{t66-kurozu-bouteille}}
 La fabrication maison n'est pas conseillée (contaminations). Pour cuisiner, remplacez-le par un vinaigre de riz brun, ou à défaut un vinaigre de riz avec une pointe de balsamique clair.
 
 ## Recette simple

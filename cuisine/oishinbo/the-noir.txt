@@ -13,10 +13,10 @@ familles: boisson
 type: ingrédient
 etiquettes: 
 tome: 52, 66
-chapitre: 479
+chapitre: 479, 602, 603, 604
 episode: 
 image: t52-the.jpg
-planches: t52-the.jpg | Les feuilles de thé et la soupe filtrée : p.149
+planches: t52-the.jpg | Les feuilles de thé et la soupe filtrée : p.149; t66-the-citron-lait.jpg | Citron ou lait avec le thé de Ceylan : p.89; t66-feuilles-a.jpg | Des feuilles de Darjeeling entières : p.82; t66-feuilles-bc.jpg | Feuilles moyennes et thé broyé : p.83; t66-plantation.jpg | La cueillette en altitude à Sri Lanka : p.109; t66-deux-feuilles.jpg | Le bourgeon et ses deux jeunes feuilles : p.110; t66-fletrissage.jpg | Le flétrissage des feuilles à l’air sec : p.111; t66-roulage.jpg | Le roulage qui fait sortir le suc : p.112; t66-oxydation.jpg | Les claies où le thé s’oxyde : p.114; t66-feuilles-plants.jpg | Feuille d’Assam (grande) et de plant chinois (petite) : p.120; t66-tips.jpg | Les bourgeons argentés dans le thé fini : p.126; t66-op-bop.jpg | Feuilles entières et feuilles coupées : p.135
 statut: à vérifier
 sources: 
 resume: Feuilles entièrement oxydées.
@@ -24,5 +24,28 @@ resume: Feuilles entièrement oxydées.
 ## L'essentiel
 Le Darjeeling, parfumé, léger, plus doux et plus rond que le Ceylan (Sri Lanka), vif et coloré. Le Darjeeling resserre le goût d'un consommé à la tomate : voir [[consomme-tomate-the]].
 {{t52-the}}
+Ceylan est l’ancien nom du Sri Lanka. Ses thés, vifs et francs, supportent bien le lait ou le citron ; le Darjeeling, plus aromatique, avec une note de muscat dans les meilleures récoltes, se boit plutôt nature.
+{{t66-the-citron-lait}}
+## Feuilles entières ou coupées
+Feuilles longues entières, feuilles moyennes, ou brisures fines des sachets : plus le thé est petit, plus l’infusion fonce vite, au détriment du parfum. « Orange Pekoe » désigne une feuille entière, « Broken Orange Pekoe » une feuille coupée, au goût plus fort. Pekoe vient d’un mot chinois pour la feuille ; orange renvoie à la couleur de la feuille oxydée.
+{{t66-feuilles-a}} {{t66-feuilles-bc}} {{t66-op-bop}}
+## De la feuille au thé
+On cueille à la main un bourgeon et ses deux jeunes feuilles, en altitude (plus de 1 800 mètres à Uva, au Sri Lanka).
+{{t66-plantation}} {{t66-deux-feuilles}}
+Les feuilles flétrissent 12 à 14 heures sous de l’air sec, puis sont roulées pour libérer leur suc. Au Sri Lanka on les coupe et on les tamise en plusieurs tailles.
+{{t66-fletrissage}} {{t66-roulage}}
+Elles s’oxydent ensuite naturellement, sans levure ajoutée, de 50 minutes à 3 heures, avant le séchage.
+{{t66-oxydation}}
+## Le Darjeeling
+On y cultive des théiers de type chinois, assam ou hybride ; le chinois donne le meilleur.
+{{t66-feuilles-plants}}
+Les jardins sont plus hauts qu’à Uva et les rendements faibles. La récolte commence en mars ou avril, la plus estimée est la deuxième, en juin. Les feuilles sont roulées une seule fois, sans être coupées, puis oxydées environ 2 heures 30. Les bourgeons argentés (tips) signalent la qualité, que résume le sigle FTGFOP (Fine Tippy Golden Flowery Orange Pekoe). Le manga appelle « thé de l’empereur » une cueillette d’un bourgeon et d’une seule feuille, à la deuxième récolte.
+{{t66-tips}}
 ## Technique
 Eau bouillante, théière préchauffée, durée selon la taille des feuilles.
+Les grandes feuilles demandent plus de temps que les brisures.
+
+## Lexique
+- ダージリン Darjeeling
+- 一芯二葉 (いっしんによう) un bourgeon et deux feuilles
+- FTGFOP grade des plus beaux thés à feuilles entières

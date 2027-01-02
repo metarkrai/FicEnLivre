@@ -1,10 +1,15 @@
 nom: Sansho
 en_clair: A lemony Japanese berry that tingles the tongue.
 legendes_photos: grinding with a sansho wood pestle
+legendes: Simmered ebi-imo topped with kinome: p.145
 
 ## The essentials
 Sanshō (山椒) is Japanese pepper, a cousin of Sichuan pepper. The powder goes with grilled eel; the young leaves (kinome) garnish and scent broths. The wood is used too: a peeled, cleaned branch used as a pestle gives miso or other preparations a pleasant woody note. The wood is credited with medicinal virtues.
 {{mw-043-sansho}}
+A small sprig of kinome on simmered ebi-imo (a shrimp-shaped [[satoimo]]) scents and garnishes it.
+{{t66-ebi-imo-kinome}}
 
 ## Glossary
 - 山椒 (sanshō) Japanese pepper
+- 木の芽 (きのめ) young sansho leaves
+- 海老芋 (えびいも) "shrimp" taro

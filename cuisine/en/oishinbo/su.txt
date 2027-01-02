@@ -1,7 +1,7 @@
 nom: Rice vinegar
 en_clair: Mild rice vinegar.
 resume: Mild rice vinegar.
-legendes: Brown rice, rice, cider and wine vinegar | Rice fermenting in the vat | Acetic fermentation in the trough | Two rice vinegars to compare | Rice vinegar
+legendes: Brown rice, rice, cider and wine vinegar | Rice fermenting in the vat | Acetic fermentation in the trough | Two rice vinegars to compare | Rice vinegar | Rice inoculated with koji: p.40 | The vats where the rice mash ferments: p.41 | The film covering the vinegar vat: p.42 | Floating the bacterial film on the new vat: p.43 | Bottling the vinegar: p.44
 
 ## The essentials
 Rice alcohol turned into acetic acid; black vinegar (kurozu) ages longer. It seasons sushi rice.
@@ -12,5 +12,16 @@ In Japan "rice vinegar" (komezu) must hold at least 40 g rice per litre; the res
 ## Making it
 Traditional: sake mash (about a month), acetic fermentation with a starter vinegar (one to three months), then five months to a year of ageing. Fast, stirred tank: a few days.
 {{t34-su-cuve}} {{t34-su-bassin}}
+## At a brewery in Miyazu
+A house in Miyazu (Kyoto) makes its pure rice vinegar from start to finish, with rice from its own isolated, pesticide-free paddies: more than 120 g of rice per litre, three times the legal minimum.
+First comes the [[koji]] (about 45 hours), then a starter, then the mash in three additions, followed by a sweet koji as for amazake.
+{{t66-koji-riz}} {{t66-cuves-moromi}}
+To start the vinegar, the film of bacteria is lifted from a fermenting vat and floated on the new one: in 3 days it covers the whole surface. Surface fermentation lasts 3 to 4 months, followed by 7 months of rest and filtration. Vats with air blown in are much faster.
+{{t66-voile-cuve}} {{t66-voile-depose}} {{t66-embouteillage}}
+
 ## At table
 In Europe salads use wine or cider vinegar; for shellfish and seaweed rice vinegar is better, the others bringing out the sea smell.
+
+## Glossary
+- 純米酢 (じゅんまいず) pure rice vinegar
+- 酢酸菌膜 (さくさんきんまく) film of acetic bacteria

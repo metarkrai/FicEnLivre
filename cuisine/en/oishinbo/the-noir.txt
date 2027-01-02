@@ -1,10 +1,33 @@
 nom: Black tea
 en_clair: Fully oxidised leaves.
 resume: Fully oxidised leaves.
-legendes: Tea leaves and the strained soup
+legendes: Tea leaves and the strained soup | Lemon or milk with Ceylon tea: p.89 | Whole Darjeeling leaves: p.82 | Medium leaves and crushed tea: p.83 | Picking in the Sri Lankan highlands: p.109 | The bud and two young leaves: p.110 | Withering the leaves in dry air: p.111 | Rolling to release the juice: p.112 | The racks where the tea oxidises: p.114 | Assam leaf (large) and China bush leaf (small): p.120 | Silver tips in the finished tea: p.126 | Whole leaves and cut leaves: p.135
 
 ## The essentials
 Darjeeling, fragrant and light, milder and rounder than brisk, deep-coloured Ceylon (Sri Lanka). Darjeeling tightens the taste of a tomato consommé: see [[consomme-tomate-the]].
 {{t52-the}}
+Ceylon is the old name of Sri Lanka. Its teas, brisk and direct, take milk or lemon well; Darjeeling, more aromatic, with a muscat note in the best harvests, is better drunk plain.
+{{t66-the-citron-lait}}
+## Whole or cut leaves
+Long whole leaves, medium leaves, or the fine broken tea of tea bags: the smaller the tea, the faster the cup darkens, at the cost of aroma. "Orange Pekoe" means a whole leaf, "Broken Orange Pekoe" a cut leaf with a stronger taste. Pekoe comes from a Chinese word for the leaf; orange refers to the colour of the oxidised leaf.
+{{t66-feuilles-a}} {{t66-feuilles-bc}} {{t66-op-bop}}
+## From leaf to tea
+One bud and its two young leaves are picked by hand, at altitude (over 1,800 metres in Uva, Sri Lanka).
+{{t66-plantation}} {{t66-deux-feuilles}}
+The leaves wither 12 to 14 hours in dry air, then are rolled to release their juice. In Sri Lanka they are cut and sifted into several sizes.
+{{t66-fletrissage}} {{t66-roulage}}
+They then oxidise naturally, with no added yeast, for 50 minutes to 3 hours, before drying.
+{{t66-oxydation}}
+## Darjeeling
+China, Assam and hybrid tea bushes are grown there; the China type gives the best.
+{{t66-feuilles-plants}}
+The gardens are higher than in Uva and yields are low. Harvest starts in March or April, and the most prized is the second flush, in June. The leaves are rolled only once, without cutting, then oxidised for about 2 hours 30. Silver buds (tips) are a sign of quality, summed up by the grade FTGFOP (Fine Tippy Golden Flowery Orange Pekoe). The manga calls "emperor’s tea" a picking of one bud and a single leaf at the second flush.
+{{t66-tips}}
 ## Technique
 Boiling water, warmed pot, time by leaf size.
+Large leaves need longer than broken ones.
+
+## Glossary
+- ダージリン Darjeeling
+- 一芯二葉 (いっしんによう) one bud and two leaves
+- FTGFOP grade of the finest whole-leaf teas

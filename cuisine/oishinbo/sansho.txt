@@ -6,14 +6,20 @@ pays: Japon
 saveur: salé
 familles: légume
 type: ingrédient
+image: t66-ebi-imo-kinome.jpg
+planches: t66-ebi-imo-kinome.jpg | Un ebi-imo mijoté coiffé de kinome : p.145
 statut: à vérifier
-note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches.
+note_interne: Fiche de définition créée pour expliquer un terme employé dans d’autres fiches. Tome 66 : p.145-146.
 photos: mw-043-sansho.jpg | broyer avec un pilon en bois de sanshō
 notes_mw: oui
 
 ## L'essentiel
 Le sanshō (山椒) est un poivrier japonais, cousin du poivre du Sichuan. La poudre accompagne l'anguille grillée ; les jeunes feuilles (kinome) décorent et parfument les bouillons. Le bois sert aussi : une branche écorcée et nettoyée, employée comme pilon, parfume le miso ou d'autres préparations d'une agréable note boisée. On prête à ce bois des vertus médicinales.
 {{mw-043-sansho}}
+Une petite branche de kinome posée sur un ebi-imo mijoté (un [[satoimo]] en forme de crevette) le parfume et le décore.
+{{t66-ebi-imo-kinome}}
 
 ## Lexique
 - 山椒 (sanshō) poivrier du Japon
+- 木の芽 (きのめ) jeunes feuilles de sanshō
+- 海老芋 (えびいも) taro « crevette »

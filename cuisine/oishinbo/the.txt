@@ -13,7 +13,7 @@ familles: boisson
 type: thème
 etiquettes: 
 tome: 19, 29, 66
-chapitre: 171, 268
+chapitre: 171, 268, 602, 603, 604
 episode: 
 image: t19-dobin-the.jpg
 statut: à vérifier
@@ -26,6 +26,7 @@ notes_mw: oui
 ## L'essentiel
 Tous les thés viennent du même théier ; la différence tient à l'oxydation. Voir [[sencha]], [[gyokuro]], [[matcha]], [[the-noir]].
 {{t19-dobin-the}}
+Le [[the-noir|thé noir]] est oxydé jusqu’au bout, tandis que le thé vert est chauffé dès la cueillette pour bloquer l’oxydation.
 ## Le thé des gares
 Le thé des boîtes-repas de train était autrefois vendu dans un petit pot de terre cuite ; un pot en plastique rempli d'eau bouillante peut donner une odeur désagréable : préférer céramique, verre ou inox.
 {{mw-171-bouteille-the}} {{mw-171-pots-the}}

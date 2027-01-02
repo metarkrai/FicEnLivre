@@ -2,7 +2,15 @@ nom: Truffle
 en_clair: Underground mushroom with a powerful aroma.
 resume: An underground mushroom highly prized for its powerful, rich flavour.
 legendes_photos: Black truffles | truffle salad | whole truffles
+legendes: Black truffles: p.8 | Two Italian white truffles: p.23 | The dog searching for white truffle: p.24 | White truffles in the basket: p.24
 
 ## The essentials
 The truffle is an underground fungus much sought for its powerful, rich aroma, served for instance in a salad at a banquet. It is associated with pigs, long used to find and dig it up; because they damage the mycelium, dogs are now preferred, as they do not care to eat truffles and do not try to dig them out.
 {{mw-002-truffe}} {{mw-040-truffes}} {{mw-040-salade-truffe}}
+{{t66-truffes-noires}}
+## White truffle
+Italy’s white truffle has an aroma several times stronger than the black one. Specialists search for it with a trained dog, which detects it tens of centimetres underground, for instance near Florence. Its smell is so strong that Italy forbids carrying it on planes, the manga says. It is cut into julienne over [[spaghetti-truffe-blanche|spaghetti]] with olive oil.
+{{t66-truffes-blanches}} {{t66-chien-truffier}} {{t66-panier-truffes}}
+
+## Glossary
+- 白トリュフ (しろトリュフ) white truffle

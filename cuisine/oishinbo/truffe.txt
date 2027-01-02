@@ -9,8 +9,10 @@ pays: France
 saveur: neutre
 familles: champignon
 type: ingrédient
-tome: 1
-chapitre: 2
+tome: 1, 66
+chapitre: 2, 599
+image: t66-truffes-noires.jpg
+planches: t66-truffes-noires.jpg | Des truffes noires : p.8; t66-truffes-blanches.jpg | Deux truffes blanches d’Italie : p.23; t66-chien-truffier.jpg | Le chien cherche la truffe blanche : p.24; t66-panier-truffes.jpg | Les truffes blanches dans le panier : p.24
 statut: à vérifier
 resume: Champignon souterrain très recherché pour son parfum puissant et riche.
 sources: chapitre ; notes de Mugiwara325
@@ -20,3 +22,10 @@ notes_mw: oui
 ## L'essentiel
 La truffe est un champignon souterrain très recherché pour son parfum puissant et riche, servi par exemple en salade dans un banquet. On l'associe aux cochons, longtemps employés pour la repérer et la déterrer ; comme ils abîment le mycélium en fouillant, on préfère aujourd'hui les chiens, qui n'aiment pas la manger et n'essaient pas de la déterrer.
 {{mw-002-truffe}} {{mw-040-truffes}} {{mw-040-salade-truffe}}
+{{t66-truffes-noires}}
+## La truffe blanche
+La truffe blanche d’Italie a un parfum plusieurs fois plus puissant que la noire. Des spécialistes la cherchent avec un chien dressé, qui la repère à des dizaines de centimètres sous terre, par exemple près de Florence. Son odeur est si forte que l’Italie interdit de la transporter en avion, dit le manga. On la taille en julienne sur des [[spaghetti-truffe-blanche|spaghetti]] à l’huile d’olive.
+{{t66-truffes-blanches}} {{t66-chien-truffier}} {{t66-panier-truffes}}
+
+## Lexique
+- 白トリュフ (しろトリュフ) truffe blanche

@@ -13,14 +13,14 @@ saveur: umami
 familles: condiment
 type: notion
 etiquettes: umami, glutamate, dégustation, bouillon, test
-tome: 9, 38
-chapitre: 79, 348, 352
+tome: 9, 38, 66
+chapitre: 79, 348, 352, 600
 episode: 
 image: t09-suppon-g1.jpg
-planches: t09-suppon-g1.jpg | Les trois bols marqués イ, ロ et ハ; t09-suppon-g2.jpg | Bol de bouillon clair vu de près; t38-saliere.jpg | Le flacon de glutamate, resté vide : p.182
+planches: t09-suppon-g1.jpg | Les trois bols marqués イ, ロ et ハ; t09-suppon-g2.jpg | Bol de bouillon clair vu de près; t38-saliere.jpg | Le flacon de glutamate, resté vide : p.182; t66-canne-sucre.jpg | Un champ de canne à sucre, loin de la mélasse employée : p.34
 statut: à vérifier
 resume: Un bouillon clair auquel on ajoute plus ou moins de glutamate se goûte à l'aveugle ; une dose forte écrase les nuances.
-note_interne: Le test est montré avec trois bols de bouillon de tortue clair marqués イ, ロ, ハ : イ avec un quart de petite cuillère de poudre, ロ avec trois cuillères à oreille, ハ sans rien. Sur trente dégustateurs, 24 préfèrent イ et 25 donnent ハ pour le moins bon ; deux Américains répondent à l'inverse. Les proportions sont du récit, non vérifiées ; le glutamate de sodium est un additif autorisé et sans danger aux doses d'usage, nous ne reprenons pas ici les propos du manga sur la santé. Aucune source officielle consultée : voir a-verifier.
+note_interne: Le test est montré avec trois bols de bouillon de tortue clair marqués イ, ロ, ハ : イ avec un quart de petite cuillère de poudre, ロ avec trois cuillères à oreille, ハ sans rien. Sur trente dégustateurs, 24 préfèrent イ et 25 donnent ハ pour le moins bon ; deux Américains répondent à l'inverse. Les proportions sont du récit, non vérifiées ; le glutamate de sodium est un additif autorisé et sans danger aux doses d'usage, nous ne reprenons pas ici les propos du manga sur la santé. Aucune source officielle consultée : voir a-verifier. Tome 66 : p.32-34.
 sources: 
 verification: Test relu sur l'exemplaire ; aucune dose recoupée.
 photos: mw-079-cuillere.jpg | le bout d'un cure-oreille, cuillère à doser
@@ -29,6 +29,10 @@ notes_mw: oui
 ## L'essentiel
 Le glutamate de sodium est la forme en poudre de l'un des goûts [[umami]], celui que donnent l'algue [[kombu]] et les légumes mûrs ; le chimiste japonais Kikunae Ikeda l'a isolé du kombu en 1908. L'inosinate, lui, vient du poisson et de la viande, en particulier du [[katsuobushi]] : un bon [[dashi]] réunit les deux. En excès dans un bouillon clair, le glutamate donne un goût plein mais plat, qui recouvre les saveurs fines ; en très petite dose, il se remarque à peine.
 {{mw-079-cuillere}} {{t38-saliere}}
+## Un changement de nom
+Au Japon, la poudre longtemps appelée « assaisonnement chimique » a été rebaptisée « assaisonnement umami » (うま味調味料). Elle est aujourd’hui surtout produite par fermentation de mélasse de canne, le résidu qui reste après l’extraction du sucre.
+{{t66-canne-sucre}}
+
 ## Dans les ramen
 Beaucoup d'échoppes en mettent généreusement, entre autres pour couvrir l'amertume du kansui ; os, viande, poisson, légumes et une bonne sauce soja suffisent à s'en passer.
 ## Goûter à l'aveugle

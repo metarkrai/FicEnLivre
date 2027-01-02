@@ -1,7 +1,7 @@
 nom: Omelette with daikon-washed oysters
 en_clair: Soft omelette with oysters, garlic and spring onion, finished with fish sauce.
 resume: Oysters washed with grated daikon, quickly sautéed with garlic and spring onion, wrapped in a barely set egg.
-legendes:  | Washing the oysters | Sautéing the ingredients |  | Brushing with nuoc mam
+legendes: | Washing the oysters | Sautéing the ingredients |  | Brushing with nuoc mam | Oysters, eggs, garlic and fish sauce: p.199 | Oysters join the garlic and leek: p.200 | Pouring the beaten egg in a circle: p.201 | Brushing on the fish sauce: p.201 | A wedge of oyster omelette: p.202
 
 ## The essentials
 An oyster omelette, the oysters as soft as the egg: the egg comes off at 70% done to stay creamy, and a brush of nuoc mam replaces salt.
@@ -9,6 +9,12 @@ An oyster omelette, the oysters as soft as the egg: the egg comes off at 70% don
 ## Technique
 The key is washing: grated daikon catches the oysters' dirt without damaging them. Once everything is in the pan, work fast.
 {{ds-etape-0433}} {{ds-etape-0434}}
+{{t66-huitres-ingredients}}
+In an oiled wok, chopped garlic and 5 mm pieces of leek are first fried until fragrant, then the shucked oysters go in. When their surface is seared, beaten egg is poured in a circle, over medium heat.
+{{t66-huitres-wok}} {{t66-omelette-oeuf}}
+Overcooked, oysters turn acrid; just seared, they develop their aroma and lose their sea smell.
+{{t66-omelette-pinceau}} {{t66-omelette-part}}
+
 ## Good to know
 For fragile people, cook oysters and egg through.
 

@@ -1,0 +1,50 @@
+nom: Œuf de cane couvé (hột vịt lộn)
+japonais: ホビロン
+litteral: 
+romaji: 
+anglais: Balut (hot vit lon)
+francais: 
+en_clair: Un œuf de cane incubé, contenant un embryon, que l’on fait bouillir et mange à la coque.
+autres_noms: 
+theme: 
+liens: nuoc-mam, cha-gio
+pays: Vietnam
+saveur: salé
+familles: œuf, volaille
+type: plat
+etiquettes: vietnam, œuf
+tome: 66
+chapitre: 605, 606
+pages: 
+episode: 
+image: t66-oeufs-cuisson.jpg
+planches: t66-oeufs-cuisson.jpg | Les œufs de cane dans la casserole : p.157; t66-hot-vit-lon-servi.jpg | L’œuf servi avec herbes et sel : p.175
+statut: à vérifier
+resume: Spécialité du Vietnam : un œuf de cane près d’éclore, bouilli et servi avec des herbes et du sel assaisonné.
+note_interne: Manga p.157 et 175-178. Durée et âge des œufs d’après la source, non testés.
+sources: https://www.vickypham.com/blog/fertilized-duck-eggs-hot-vit-lon
+verification: tome 66 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Le hột vịt lộn est un œuf de cane que l’on a laissé couver : un caneton s’y forme. On le fait simplement bouillir, puis on le mange à la coque avec des herbes et du sel assaisonné.
+{{t66-oeufs-cuisson}} {{t66-hot-vit-lon-servi}}
+Son goût se situe entre l’œuf et la volaille, et rappelle la peau tendre qui tapisse la carapace du crabe.
+
+## À savoir
+N’achetez que chez un vendeur fiable, qui les garde au frais, et faites bouillir longtemps. À éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles. Ce plat peut heurter, à cause de l’embryon.
+
+## Recette simple
+### Ingrédients
+- 4 œufs de cane couvés (14 à 17 jours)
+- sel, poivre et citron vert
+- rau răm (coriandre vietnamienne) et gingembre
+
+### Étapes
+1. Rincez les œufs sans les fêler et couvrez-les d’eau froide dans une casserole.
+2. Portez à ébullition et laissez bouillir 35 minutes.
+3. Posez chaque œuf le gros bout en haut, cassez le sommet et retirez la membrane.
+4. Buvez le jus, assaisonnez et mangez avec les herbes.
+
+## Lexique
+- ホビロン (hột vịt lộn) œuf de cane couvé
+- rau răm coriandre vietnamienne

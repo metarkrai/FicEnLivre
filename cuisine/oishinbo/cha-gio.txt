@@ -13,15 +13,15 @@ saveur: salé
 familles: viande, poisson
 type: plat
 etiquettes: friture
-tome: 19, 26
-chapitre: 177, 242
+tome: 19, 26, 66
+chapitre: 177, 242, 605, 606
 pages: 
 episode: 
 image: t19-nems-plat.jpg
-planches: t19-nems-plat.jpg | Nems, herbes et sauce : p.196; t19-nems-friture.jpg | Crevette, porc et légumes, puis friture : p.197; t19-nems-menthe.jpg | La menthe avant de rouler : p.198; t19-nems-tremper.jpg | Tremper dans le nuoc-mâm : p.198; t26-plat.jpg | Les nems et leur montagne de feuilles : p.154; t26-feuille.jpg | Un nem sur sa feuille de laitue : p.155; t26-sauce.jpg | La sauce au nuoc-mâm : p.155
+planches: t19-nems-plat.jpg | Nems, herbes et sauce : p.196; t19-nems-friture.jpg | Crevette, porc et légumes, puis friture : p.197; t19-nems-menthe.jpg | La menthe avant de rouler : p.198; t19-nems-tremper.jpg | Tremper dans le nuoc-mâm : p.198; t26-plat.jpg | Les nems et leur montagne de feuilles : p.154; t26-feuille.jpg | Un nem sur sa feuille de laitue : p.155; t26-sauce.jpg | La sauce au nuoc-mâm : p.155; t66-nems-assiette.jpg | Des nems dans une assiette : p.155; t66-nems-herbes.jpg | Petits nems de Saigon et brassée d’herbes : p.166; t66-nem-laitue.jpg | Le nem roulé dans la laitue avec les herbes : p.167; t66-sauce-nuocmam.jpg | La sauce au nuoc-mam : p.167
 statut: à vérifier
 resume: Petits rouleaux de galette de riz frits, roulés dans la laitue avec coriandre et menthe, puis trempés.
-note_interne: proportions reconstituées, non testées
+note_interne: proportions reconstituées, non testées Tome 66 : p.155 et 166-168.
 sources: https://thewoksoflife.com/cha-gio-vietnamese-fried-spring-rolls/ ; https://www.sbs.com.au/food/recipe/vietnamese-fried-spring-rolls/jwizhop7h ; https://rasamalaysia.com/wprm_print/762124
 verification: tome 19 japonais lu page par page (24/12/2026) ; quantités recoupées sur le web, recettes non testées
 photos: mw-177-chagio.jpg | chả giò ; mw-177-chagio-salade.jpg | dans la laitue, trempé dans la sauce ; mw-177-goicuon.jpg | gỏi cuốn
@@ -36,9 +36,14 @@ Les chả giò sont les rouleaux frits ; on les mange seuls ou dans une feuille 
 ## La farce
 Crevettes fraîches et porc bien hachés, cacahuètes, pousses de soja, ciboule chinoise ; ou porc haché et pâte de crevette, dans une galette de farine de blé.
 {{t19-nems-friture}}
+{{t66-nems-assiette}}
+À Saigon, on les fait petits, dans de fines galettes de farine de riz, et on les enveloppe de laitue avec une brassée d’herbes, dont le dokudami (rau diếp cá).
+{{t66-nems-herbes}} {{t66-nem-laitue}}
+
 ## La sauce et les herbes
 [[nuoc-mam|Nuoc-mâm]] allongé d'eau, de citron vert, de vinaigre, de sucre, d'ail et de piment. Avec la menthe et la coriandre, le dokudami (houttuynia, au parfum marqué).
 {{t19-nems-tremper}} {{t26-sauce}}
+{{t66-sauce-nuocmam}}
 
 ## Recette simple
 ### Ingrédients

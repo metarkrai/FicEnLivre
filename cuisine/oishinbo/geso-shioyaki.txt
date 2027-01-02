@@ -1,0 +1,50 @@
+nom: Tentacules de calmar grillés au sel (geso-yaki)
+japonais: げそ焼き
+litteral: 
+romaji: 
+anglais: Salt-grilled squid tentacles
+francais: 
+en_clair: Des tentacules de calmar très frais, grillés au sel et arrosés de sudachi.
+autres_noms: 
+theme: 
+liens: ika-frais, ika-koban-age, sudachi
+pays: Japon
+saveur: salé
+familles: céphalopode
+type: plat
+etiquettes: calmar, grillade
+tome: 66
+chapitre: 601
+pages: 
+episode: 
+image: t66-geso-grille.jpg
+planches: t66-geso-grille.jpg | Les tentacules grillés au sel avec un sudachi : p.66
+statut: à vérifier
+resume: Avec un calmar très frais, les tentacules se grillent au sel sur la braise et se mangent avec un jus de sudachi.
+note_interne: Manga p.66. Quantités et temps reconstitués, non testés.
+sources: 
+verification: tome 66 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Les tentacules (geso) d’un [[ika-frais|calmar très frais]] se grillent au sel, de préférence sur du charbon de bois, puis se mangent avec un filet de sudachi, un petit agrume vert. Le corps du même calmar sert aux [[ika-koban-age|galettes frites]].
+{{t66-geso-grille}}
+
+## À savoir
+Retirez le bec et frottez les ventouses pour enlever les petits anneaux durs. Faites cuire les tentacules à cœur, sans les laisser longtemps, sinon ils durcissent.
+
+## Recette simple
+### Ingrédients
+- les tentacules de 2 calmars très frais
+- 1/2 cuillère à café de sel
+- 1 sudachi, ou un demi-citron vert
+
+### Étapes
+1. Retirez le bec, frottez les ventouses et rincez, puis épongez très bien.
+2. Salez légèrement et attendez 5 minutes.
+3. Grillez sur la braise ou sous le gril bien chaud 3 à 4 minutes par face.
+4. Servez aussitôt avec le jus de sudachi.
+
+## Lexique
+- 下足・げそ tentacules de calmar
+- 炭火 (すみび) feu de charbon de bois
+- 酢橘 (すだち) sudachi, petit agrume vert

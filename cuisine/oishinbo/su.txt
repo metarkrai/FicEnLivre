@@ -14,7 +14,7 @@ familles: fermentation
 type: fabrication
 etiquettes: 
 tome: 34, 36, 66
-chapitre: 314, 333
+chapitre: 314, 333, 600
 episode: 
 image: t34-vinaigres-bouteilles.jpg
 statut: à vérifier
@@ -22,7 +22,7 @@ sources:
 resume: Vinaigre doux de riz.
 conservation: se garde longtemps
 
-planches: t34-vinaigres-bouteilles.jpg | Vinaigre de riz complet, de riz, de cidre et de vin : p.150; t34-su-cuve.jpg | La fermentation du riz en cuve : p.152; t34-su-bassin.jpg | La fermentation acétique dans le bac : p.153; t34-su-bouteilles.jpg | Deux vinaigres de riz à comparer : p.153; t36-komezu-bouteille.jpg | Le vinaigre de riz : p.167
+planches: t34-vinaigres-bouteilles.jpg | Vinaigre de riz complet, de riz, de cidre et de vin : p.150; t34-su-cuve.jpg | La fermentation du riz en cuve : p.152; t34-su-bassin.jpg | La fermentation acétique dans le bac : p.153; t34-su-bouteilles.jpg | Deux vinaigres de riz à comparer : p.153; t36-komezu-bouteille.jpg | Le vinaigre de riz : p.167; t66-koji-riz.jpg | Le riz ensemencé de kōji : p.40; t66-cuves-moromi.jpg | Les cuves où le moût de riz fermente : p.41; t66-voile-cuve.jpg | Le voile qui couvre la cuve de vinaigre : p.42; t66-voile-depose.jpg | On dépose le voile de bactéries sur la nouvelle cuve : p.43; t66-embouteillage.jpg | L’embouteillage du vinaigre : p.44
 
 ## L'essentiel
 Alcool de riz transformé en acide acétique ; le vinaigre noir (kurozu) vieillit plus longtemps. Il assaisonne le riz à sushi.
@@ -33,5 +33,16 @@ Au Japon, un « vinaigre de riz » (komezu) doit contenir au moins 40 g de riz p
 ## Fabrication
 Traditionnelle : moût de saké (environ un mois), fermentation acétique avec un vinaigre « levain » (un à trois mois), puis vieillissement de cinq mois à un an. Rapide, en cuve brassée : quelques jours.
 {{t34-su-cuve}} {{t34-su-bassin}}
+## Dans une brasserie de Miyazu
+Une maison de Miyazu (Kyoto) fait son vinaigre pur riz de bout en bout, à partir de riz de ses propres rizières, isolées et sans pesticides : plus de 120 g de riz par litre, trois fois le minimum légal.
+On prépare d’abord le [[koji]] (environ 45 heures), puis un levain, puis le moût en trois ajouts, suivis d’un kōji sucré comme pour l’amazake.
+{{t66-koji-riz}} {{t66-cuves-moromi}}
+Pour lancer le vinaigre, on prélève le voile de bactéries d’une cuve en fermentation et on le pose sur la nouvelle : en 3 jours il couvre toute la surface. La fermentation en surface dure 3 à 4 mois, suivie de 7 mois de repos et d’une filtration. Les cuves où l’on insuffle de l’air vont bien plus vite.
+{{t66-voile-cuve}} {{t66-voile-depose}} {{t66-embouteillage}}
+
 ## À table
 En Europe, les salades se font au vinaigre de vin ou de cidre ; pour coquillages et algues, le vinaigre de riz est préférable, les autres accentuant l'odeur marine.
+
+## Lexique
+- 純米酢 (じゅんまいず) vinaigre pur riz
+- 酢酸菌膜 (さくさんきんまく) voile de bactéries acétiques

@@ -1,0 +1,51 @@
+nom: Spaghetti à la truffe blanche
+japonais: 白トリュフのスパゲッティ
+litteral: 
+romaji: 
+anglais: White truffle spaghetti
+francais: 
+en_clair: Des pâtes fraîches fines, de l’huile d’olive vierge, du sel et de la truffe blanche en julienne.
+autres_noms: 
+theme: 
+liens: truffe
+pays: Italie
+saveur: salé
+familles: champignon, céréale
+type: plat
+etiquettes: truffe, pâtes, italie
+tome: 66
+chapitre: 599
+pages: 
+episode: 
+image: t66-spaghetti-plat.jpg
+planches: t66-spaghetti-plat.jpg | Les spaghetti à la julienne de truffe blanche : p.20; t66-spaghetti-huile.jpg | Les pâtes enrobées d’huile d’olive puis de truffe : p.25
+statut: à vérifier
+resume: Trois ingrédients et du sel : des pâtes très simples pour laisser toute la place au parfum de la truffe blanche.
+note_interne: Gestes tirés du manga (p.20-25). Quantités reconstituées (environ 5 g de truffe par personne d’après la source), non testées.
+sources: https://www.scattidigusto.it/2021/12/28/tagliolini-al-tartufo-ricetta/
+verification: tome 66 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Des spaghetti fins, frais et faits main, sont enrobés d’huile d’olive vierge, mêlés à une julienne de [[truffe|truffe blanche]] et seulement salés. Rien d’autre : le parfum de la truffe blanche, plusieurs fois plus puissant que celui de la noire, fait tout le plat.
+{{t66-spaghetti-plat}} {{t66-spaghetti-huile}}
+
+## À savoir
+La truffe blanche se mange crue, ajoutée au dernier moment : la cuisson lui ferait perdre son parfum. Elle coûte très cher et quelques grammes par personne suffisent.
+
+## Recette simple
+### Ingrédients
+- 180 g de tagliolini ou spaghetti frais très fins
+- 3 cuillères à soupe d’huile d’olive vierge
+- sel
+- 10 g de truffe blanche
+
+### Étapes
+1. Brossez la truffe sans la laver à grande eau, puis taillez-la en fine julienne au dernier moment.
+2. Faites cuire les pâtes 2 à 3 minutes dans une grande eau salée.
+3. Égouttez en gardant une petite louche d’eau de cuisson.
+4. Enrobez les pâtes d’huile d’olive, assouplissez avec un peu d’eau de cuisson et salez.
+5. Mêlez la truffe et servez aussitôt dans des assiettes chaudes.
+
+## Lexique
+- 白トリュフ (しろトリュフ) truffe blanche
+- 手打ち (てうち) fait main

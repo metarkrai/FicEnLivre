@@ -1,0 +1,66 @@
+nom: Marmite vietnamienne aux fruits de mer (lẩu hải sản)
+japonais: ベトナムの海鮮鍋
+litteral: 
+romaji: 
+anglais: Vietnamese seafood hotpot (lau hai san)
+francais: 
+en_clair: Une marmite de fruits de mer à partager, au bouillon de poulet acidulé au tamarin.
+autres_noms: 
+theme: 
+liens: nuoc-mam, cha-gio, herbes-aromates
+pays: Vietnam
+saveur: acide
+familles: fruits de mer, nouilles
+type: plat
+etiquettes: marmite, vietnam, tamarin
+tome: 66
+chapitre: 606
+pages: 
+episode: 
+image: t66-lau-table.jpg
+planches: t66-lau-table.jpg | Fruits de mer, nouilles et bouillon sur la table : p.169; t66-tamarin.jpg | Les gousses de tamarin : p.169; t66-lau-crevettes.jpg | Les crevettes dans le bouillon : p.170; t66-lau-nouilles.jpg | Les nouilles arrosées de bouillon : p.171; t66-herbes-marche.jpg | Les herbes au marché : p.173
+statut: à vérifier
+resume: Bouillon de poulet, tamarin et nuoc-mam sur la table : chacun y cuit crevettes, porc et calmar, puis verse le bouillon sur des nouilles.
+note_interne: Manga p.169-173. Quantités reconstituées à partir d’une recette de marmite aigre-piquante, non testées.
+sources: https://delightfulplate.com/?p=84021
+verification: tome 66 lu page par page ; recette reconstituée, non testée
+
+## L'essentiel
+Un bouillon de poulet assaisonné au [[nuoc-mam|nuoc-mam]] et à l’huile pimentée, parfumé d’oignon rouge frit, frémit sur la table. On y cuit crevettes, porc et calmar, avec beaucoup d’[[herbes-aromates|herbes]].
+{{t66-lau-table}} {{t66-lau-crevettes}}
+L’acidité vient du tamarin plutôt que du vinaigre : on délaie la pulpe environ une minute dans le bouillon chaud, puis on la presse.
+{{t66-tamarin}}
+Au marché on trouve menthe, aneth, citronnelle, ciboulette et basilic, ainsi que le mắm nêm, une pâte de poisson fermenté pour la marmite.
+{{t66-herbes-marche}}
+Le bouillon finit versé sur des nouilles de blé.
+{{t66-lau-nouilles}}
+
+## À savoir
+Cuisez bien crevettes, porc et calmar. Utilisez des pinces et des ustensiles différents pour le cru et le cuit.
+
+## Recette simple
+### Ingrédients
+- 1,5 litre de bouillon de poulet
+- 40 g de pulpe de tamarin
+- 2 cuillères à soupe de nuoc-mam
+- 1 cuillère à soupe de sucre
+- 1 cuillère à café d’huile pimentée
+- 1 oignon rouge
+- 300 g de crevettes
+- 300 g de calmar nettoyé
+- 250 g de porc en tranches très fines
+- herbes fraîches
+- 300 g de nouilles de blé
+
+### Étapes
+1. Faites dorer l’oignon rouge émincé dans un peu d’huile.
+2. Portez le bouillon à ébullition, délayez-y le tamarin dans une passoire, pressez et jetez les graines.
+3. Assaisonnez de nuoc-mam, sucre et huile pimentée, ajoutez l’oignon et laissez frémir 10 minutes.
+4. Cuisez les nouilles à part, égouttez-les.
+5. Posez la marmite sur un réchaud et cuisez à table porc, crevettes, calmar et herbes.
+6. Terminez en versant le bouillon sur les nouilles.
+
+## Lexique
+- lẩu hải sản marmite de fruits de mer
+- タマリンド tamarin
+- mắm nêm pâte de poisson fermenté

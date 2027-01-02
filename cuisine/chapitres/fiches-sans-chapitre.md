@@ -2,8 +2,8 @@
 
 Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chapitres pour un tome et aucun pour un autre.
 
-- Fiches à compléter pour au moins un tome : 42
-- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 177
+- Fiches à compléter pour au moins un tome : 39
+- Fiches sans tome ni chapitre (jeu DS ou origine inconnue) : 174
 
 ## Tome 64 (2)
 
@@ -13,12 +13,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 ## Tome 65 (1)
 
 - Okayu (`okayu`)
-
-## Tome 66 (3)
-
-- Vinaigre de riz (`su`)
-- Thé noir (`the-noir`)
-- Thé (`the`)
 
 ## Tome 67 (3)
 
@@ -140,7 +134,7 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 
 - Cuisine de Fukushima (`fukushima`)
 
-## Sans tome (177)
+## Sans tome (174)
 
 - Ankake (sauce liée) (`ankake`)
 - Bac plat (`bac-inox`)
@@ -192,7 +186,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Plat en terre à griller (`horokunabe`)
 - Papier houshō (`houshogami`)
 - Huile d'olive extra vierge (`huile-olive`)
-- Calmar frit en forme de koban (`ika-koban-age`)
 - Croquettes de calmar (`ika-korokke`)
 - Ikura (œufs de saumon) (`ikura`)
 - Langouste en brochette, sauce truffe (`ise-ebi-truffe`)
@@ -202,7 +195,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Kabayaki (`kabayaki`)
 - Huîtres frites sur riz au kimchi (`kaki-karaage-kimchi-don`)
 - Huîtres frites enveloppées de kimchi (`kaki-kimchi-tsutsumi`)
-- Omelette aux huîtres lavées au daikon (`kaki-omelette`)
 - Broche en métal (`kanagushi`)
 - Moutarde japonaise (`karashi`)
 - Karintō blanc (`karinto-blanc`)
@@ -265,7 +257,6 @@ Liste produite par `scripts/cuisine_chapitres.py`. Une fiche peut avoir des chap
 - Baguettes de cuisine (`saibashi`)
 - Saumon sakeji (`sakeji`)
 - Marmite aux trois soja (`sandai-mame-nabe`)
-- Sanshō (`sansho`)
 - Filets de poulet marinés au miso (`sasami-miso-zuke`)
 - Satoimo (taro) (`satoimo`)
 - Pancake de patate douce (`satsuma-pancake`)

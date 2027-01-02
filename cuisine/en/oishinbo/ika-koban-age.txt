@@ -1,9 +1,19 @@
 nom: Koban-shaped fried squid
 en_clair: Oval patties of chopped squid, fried then simmered.
 resume: Squid paste with spring onion, shaped into ovals, fried at 170 °C then briefly simmered in dashi with pak choi.
-legendes:  | Making the squid paste |  |  | Shaping and frying, For the simmered version
+legendes: | Making the squid paste |  |  | Shaping and frying, For the simmered version | The squid body cut into small dice: p.68 | Egg, ginger, sake and salt in the processor: p.68 | Adding plenty of leek: p.68 | Shaping the paste on a saucer: p.69 | Frying the patties: p.69 | Fried squid patties: p.67 | The patties simmered with pak choi: p.69
 ## The essentials
 The squid is blended with egg, ginger and sake into a smooth paste, with plenty of spring onion added. Spread on an oiled plate in the shape of a koban (oval coin), then slid into the oil.
+## The method
+The body of a very fresh squid is cut into small dice, then blended with an egg, grated ginger, sake and just a pinch of salt.
+{{t66-calmar-des}} {{t66-calmar-robot}}
+Once it is a paste, plenty of chopped Japanese leek goes in, with just one more pulse.
+{{t66-calmar-negi}}
+Flat oval patties are shaped on a saucer, then deep-fried.
+{{t66-koban-forme}} {{t66-koban-friture}} {{t66-koban-plat}}
+They are eaten as they are or simmered with pak choi in soy sauce and sake. The tentacles make [[geso-shioyaki|geso-yaki]].
+{{t66-koban-mijote}}
+
 ## Simple recipe
 ### Ingredients (game quantities, serves 1)
 - squid: 3
@@ -26,7 +36,7 @@ For simmering:
 3. Slide into oil at 170 °C and fry until golden.
 4. Heat dashi, sake and shoyu, add pak choi and the patties, simmer briefly.
 ## Background
-Recipe from the DS game, which ties it to the story "出産のお祝い". After an assault, a friend of Yamaoka's is comforted with an improvised meal.
+These patties come from the story "出産のお祝い" (a birth present), taken up by the DS game.
 ## Tip
 Use squid fresh enough to eat raw and do not fry it too long, so it stays soft. Delicious just fried or simmered.
 ## Glossary

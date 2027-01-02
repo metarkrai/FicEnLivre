@@ -13,14 +13,14 @@ saveur: salé
 familles: condiment
 type: ingrédient
 etiquettes: fermenté, poisson, condiment
-tome: 11, 19, 38
-chapitre: 96, 97, 177, 346, 352
+tome: 11, 19, 38, 66
+chapitre: 96, 97, 177, 346, 352, 606
 episode: 46
 image: t11-nuoc-mam-g1.jpg
-planches: t11-nuoc-mam-g1.jpg | La sauce de poisson, au creux d'une petite coupelle
+planches: t11-nuoc-mam-g1.jpg | La sauce de poisson, au creux d'une petite coupelle; t66-cacom-frit.jpg | Des anchois cá cơm frits : p.165; t66-cuves-nuocmam.jpg | Les cuves où le poisson fermente : p.165
 statut: à vérifier
 resume: Liquide ambré tiré de petits poissons salés et fermentés, qui assaisonne sans masquer le poisson frais.
-note_interne: Le manga la présente comme un assaisonnement « fait de poisson », choisi pour accompagner du poisson ; un personnage la rapproche de la sauce japonaise shottsuru. Rien d'autre dans le chapitre.
+note_interne: Le manga la présente comme un assaisonnement « fait de poisson », choisi pour accompagner du poisson ; un personnage la rapproche de la sauce japonaise shottsuru. Rien d'autre dans le chapitre. Tome 66 : p.165.
 sources: 
 verification: 
 photos: mw-097-nuocmam.jpg | nuoc-mam et petits poissons
@@ -29,6 +29,8 @@ notes_mw: oui
 ## L'essentiel
 Sauce faite de petits poissons salés puis longuement fermentés, dont on récupère le liquide : très salée et parfumée, quelques gouttes assaisonnent un plat comme le sel ou la sauce soja.
 {{t11-nuoc-mam-g1}}
+Au Vietnam, la matière première de choix est le cá cơm, un anchois, aussi mangé frit ; le poisson fermente au sel dans de grandes cuves.
+{{t66-cacom-frit}} {{t66-cuves-nuocmam}}
 ## Usages
 - Trempette pour poisson cuit : avec coriandre fraîche et piment vert émincé ; il s'accorde au poisson parce qu'il en a le goût.
 - Pour les [[cha-gio|nems]] : allongé de citron vert, vinaigre, sucre, ail et piment.
@@ -40,3 +42,4 @@ Fait d'anchois et autres petits poissons salés, fermentés puis pressés ; allo
 - 魚醤 (ぎょしょう) sauce de poisson
 - 香菜 (しゃんつぁい) coriandre
 - 青唐辛子 (あおとうがらし) piment vert
+- cá cơm anchois

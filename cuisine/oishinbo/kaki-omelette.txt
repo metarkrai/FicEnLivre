@@ -13,15 +13,15 @@ saveur: salé
 familles: 
 type: plat
 etiquettes: jeu DS, huître, lavage au daikon
-tome: 
+tome: 66
 tome_jeu_ds: 79
-chapitre: 
+chapitre: 607
 episode: 
 image: ds-002-sq.jpg
-planches: ds-002-large.jpg |; ds-etape-0431.jpg | Laver les huîtres; ds-etape-0432.jpg | Sauter les ingrédients; ds-etape-0433.jpg | ; ds-etape-0434.jpg | Badigeonner de nuoc-mam
+planches: ds-002-large.jpg |; ds-etape-0431.jpg | Laver les huîtres; ds-etape-0432.jpg | Sauter les ingrédients; ds-etape-0433.jpg | ; ds-etape-0434.jpg | Badigeonner de nuoc-mam; t66-huitres-ingredients.jpg | Huîtres, œufs, ail et nuoc-mam : p.199; t66-huitres-wok.jpg | Les huîtres rejoignent l’ail et la ciboule : p.200; t66-omelette-oeuf.jpg | L’œuf battu versé en tournant : p.201; t66-omelette-pinceau.jpg | Le nuoc-mam passé au pinceau : p.201; t66-omelette-part.jpg | Une part d’omelette aux huîtres : p.202
 statut: à vérifier
 resume: Huîtres lavées au daikon râpé, sautées vite avec ail et ciboule, enrobées d'un œuf à peine pris.
-note_interne: Fiche tirée du jeu DS (recette n°2) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. 
+note_interne: Fiche tirée du jeu DS (recette n°2) : gestes, ordre et proportions citées viennent du jeu ; quantités du jeu (comité des recettes du DS, pour 1 pers.) ; les étapes sont reformulées. Tome 66 : p.197-202.
 sources: jeu Nintendo DS « 美味しんぼ DSレシピ集 » (2007), recette n°2
 verification: 
 saison: automne, hiver, printemps
@@ -32,6 +32,12 @@ Une omelette aux huîtres, moelleuses comme l'œuf : on retire l'œuf à 70 % de
 ## Technique
 Le geste clé est le lavage : le daikon râpé attrape les saletés des huîtres sans les abîmer. Une fois les ingrédients dans la poêle, travailler vite.
 {{ds-etape-0433}} {{ds-etape-0434}}
+{{t66-huitres-ingredients}}
+Dans le wok huilé, on fait d’abord embaumer l’ail haché et la ciboule en tronçons de 5 mm, puis on ajoute les huîtres décortiquées. Quand leur surface est saisie, l’œuf battu est versé en tournant, à feu moyen.
+{{t66-huitres-wok}} {{t66-omelette-oeuf}}
+Trop cuite, l’huître devient âcre ; juste saisie, elle développe ses arômes et perd son odeur marine.
+{{t66-omelette-pinceau}} {{t66-omelette-part}}
+
 ## À savoir
 Pour les personnes fragiles, cuire huîtres et œuf à cœur.
 
